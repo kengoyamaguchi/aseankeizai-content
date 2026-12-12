@@ -1,0 +1,66 @@
+{
+  "slug": "indonesia-apindo-survey-67-percent-no-expansion-58-percent-stagnant-2027",
+  "title": "インドネシア経営者協会の調査、67%が今後12か月は事業を拡大せず 58%が今年は停滞",
+  "country": "インドネシア",
+  "category": "経済",
+  "articleType": "news",
+  "lead": "インドネシア経営者協会（Apindo）の調査で、事業者の67%が今後12か月は事業を拡大しない考えであることがわかった。今年は58%の企業が事業の停滞、29%が減少を報告した。2027年は32%が好転、20%が悪化を見込み、慎重な姿勢が続く。",
+  "summaryHtml": "<ul><li>インドネシア経営者協会（Apindo、Asosiasi Pengusaha Indonesia）の年央調査で、67%の事業者が今後12か月は事業を拡大しないと答えた（Kontan、JournalArta）。</li><li>同協会の2027年見通しの発表では、今年は58%の企業が事業の停滞、29%が前年より減少と報じられた（Tinta Berita）。</li><li>2027年の見通しは、32%が好転、20%が悪化で、残りの大半は横ばいである。</li><li>投資の伸び率は2024年の20.8%から2025年の約12.7%、2026年1〜9月の約7%へ低下した。2026年は外国投資が国内投資を上回り、出所は香港・中国・シンガポールに集中している。</li><li>協会の役員は、事業開始に平均約65日かかる（他国は約1週間）として、規制緩和と許認可の期間短縮を求めた。</li></ul>",
+  "bodyHtml": "<h3>調査が示した「様子見」の姿勢</h3><p>Kontanによると、Apindo のシンタ・W・カムダニ（Shinta W. Kamdani）会長は、事業者の67%が今後12か月は事業を拡大しないと述べた。同協会の年央調査には2027年の見通しも含まれる。2027年については、32%の事業者が状況の好転を、20%が悪化を見込み、残りの大半は横ばいとみている。記事は、経済界の楽観はまだ完全には戻っていないと伝えている。</p><p>これとは別に、Tinta Beritaは、ジャカルタ南部で12月10日に開かれたApindo 2027年経済・事業見通しの記者会見の内容として、今年は58%の企業が事業の停滞を、29%が前年より減少を報告したと報じた。記事はこの2つを足して停滞または減少が87%としている。なお、Kontanとジャーナル・アルタ（JournalArta）はシンタ会長の発言の場を12月7日のKompas 100 CEO Forumとしており、会見の日付とは食い違う。調査の名称や対象企業数、回答の分母は、確認した記事のいずれにも書かれていない。</p><p>製造業購買担当者景気指数（PMI）は11月に54.8と、拡大と縮小の境目である50を上回った（Tinta Berita）。それでも事業者の回答に停滞が多いことは、景況感を示す指標と個々の企業の実感にずれがあることをうかがわせる。</p><h3>投資の伸びは鈍化し、外資に偏る</h3><p>Kontanによると、投資の伸び率は2024年が20.8%、2025年が約12.7%、2026年は9月までで約7%と、年を追って低下している。2026年は外国投資（PMA）が国内投資（PMDN）を上回り、国内投資の寄与は縮小した。シンタ会長は、投資家の関心は大きいものの、それを実際の投資に変える必要があると述べた。外国投資の出所が香港、中国、シンガポールに集中している点も挙げ、出所の分散と既存の通商協定の活用を提案した。</p><p>規制面の課題も示された。Tinta Beritaによると、協会の貿易担当役員アンネ・パトリシア・スタント（Anne Patricia Sutanto）氏は、インドネシアで事業を始めるのに平均約65日かかるのに対し、他国は約1週間だと述べた。協会は、規制緩和（デレギュレーション）、手続きの詰まりの解消、許認可の期間短縮、機関間の調整を求めている。</p><h3>日系企業への影響と今後の焦点</h3><p>現地企業の拡大意欲が弱いことは、設備、部材、サービスの国内需要が伸び悩む可能性を意味する。許認可に平均約65日かかるという指摘は、新たに工場や拠点を立ち上げる日系企業の計画にも関わる。外国投資が国内投資を上回る構図のもとでは、外資系企業がインドネシアの投資全体を支える度合いが高まっているとみられる。</p><p>今後の焦点は、政府が規制緩和をどこまで進めるかである。協会の提言が政策に反映されるかどうかは、確認した記事からは分からない。2027年の投資の伸びが2026年の約7%を上回るかどうかが、経済界の慎重さが和らぐかを測る目安になるとみられる。</p>",
+  "dataFigure": "67%",
+  "dataLabel": "今後12か月に事業拡大を予定しない事業者の割合",
+  "dataSource": "インドネシア経営者協会（Apindo）の調査、Kontan、2026年12月12日",
+  "chart": {
+    "bars": [
+      {
+        "label": "2024年",
+        "value": 20.8,
+        "display": "20.8%"
+      },
+      {
+        "label": "2025年",
+        "value": 12.7,
+        "display": "約12.7%"
+      },
+      {
+        "label": "26年〜9月",
+        "value": 7,
+        "display": "約7%"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "name": "Kontan",
+      "title": "67% Pengusaha Tahan Ekspansi, Apindo Soroti Prospek Investasi 2027",
+      "url": "https://nasional.kontan.co.id/news/67-pengusaha-tahan-ekspansi-apindo-soroti-prospek-investasi-2027",
+      "date": "2026-12-12"
+    },
+    {
+      "name": "JournalArta",
+      "title": "Apindo: 67% Pengusaha Tunda Ekspansi dalam 12 Bulan",
+      "url": "https://journalarta.com/news/2026/12/12/apindo-pengusaha-tunda-ekspansi/",
+      "date": "2026-12-12"
+    },
+    {
+      "name": "Tinta Berita",
+      "title": "Survei Apindo: 58 Persen Perusahaan Stagnan, 29 Persen Alami Penurunan",
+      "url": "https://tintaberita.com/ekonomi/survei-apindo-perusahaan-stagnan/",
+      "date": "2026-12-11"
+    }
+  ],
+  "seoTitle": "Apindo調査、67%が今後12か月は拡大せず",
+  "seoDescription": "インドネシア経営者協会の調査で67%の事業者が今後12か月は事業を拡大しない考え。58%が今年は停滞、2027年は32%が好転を見込む。投資の伸びは約7%に鈍化。",
+  "tags": [
+    "Apindo",
+    "インドネシア経営者協会",
+    "シンタ・カムダニ",
+    "事業拡大",
+    "外国投資",
+    "PMI",
+    "規制緩和"
+  ],
+  "publishAt": "2026-12-13T07:00:00+09:00",
+  "language": "ja",
+  "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/indonesia-apindo-survey-67-percent-no-expansion-58-percent-stagnant-2027.png"
+}
