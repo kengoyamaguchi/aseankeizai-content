@@ -1,0 +1,46 @@
+{
+  "slug": "singapore-sgcarmart-mycarforum-membership-database-breach-pdpc-dec-13-2026",
+  "title": "シンガポールの自動車売買サイトSgcarmart、会員データに不正アクセス 6項目流出のおそれ",
+  "country": "シンガポール",
+  "category": "IT・スタートアップ",
+  "articleType": "news",
+  "lead": "シンガポールの自動車売買サイトSgcarmartは12月13日、掲示板MyCarForumと共有する会員データベースが不正アクセスを受けたと会員に通知した。氏名や住所、車両登録番号など6項目が流出したおそれがある。国内では10月下旬からデータ流出の報告が相次いでいる。",
+  "summaryHtml": "<ul><li>Sgcarmartは12月5日、システムの一部への不正アクセスを検知した。会員への通知は12月13日。</li><li>流出のおそれがあるのは氏名、メールアドレス、携帯電話番号、生年月日、住所、車両登録番号の6項目。影響を受けた人数は公表していない。</li><li>全アカウントのパスワードを初期化し、個人情報保護委員会（PDPC）に届け出た。悪用は今のところ確認されていないと説明している。</li><li>10月24日から12月10日までに、国内の組織が関わるサイバー事件が少なくとも21件報じられた。</li></ul>",
+  "bodyHtml": "<h3>共有の会員基盤が標的に</h3><p>地元紙ストレーツ・タイムズ（The Straits Times）によると、自動車の売買サイトSgcarmartは12月13日、会員にメールで「データセキュリティの事案」を知らせた。同社は12月5日にシステムの一部への不正アクセスを検知していた。Sgcarmartと自動車愛好家の掲示板MyCarForumは会員を共有しており、同じユーザー名とパスワードで両方を使える。このため両サイトの会員が対象になりうる。</p><p>流出のおそれがあるのは、氏名、メールアドレス、携帯電話番号、生年月日、住所、車両登録番号の6項目である。同社は影響を受けた人数を明らかにしていない。Sgcarmartはサイト上で、月に160万人超が利用すると表示している。</p><h3>会社の対応</h3><p>同社は事態を封じ込めたうえで、サイバーセキュリティとフォレンジックの専門家と調査を進めている。全アカウントのパスワードを初期化し、利用者は再設定しなければログインできない。個人情報保護委員会（Personal Data Protection Commission、PDPC）には届け出を済ませた。セキュリティやアクセス管理、監視の体制を強め、影響を受けた利用者を支援する専任のチームも設けた。ニュース専門局CNAの報道によると、同社は情報が悪用された証拠は今のところ見つかっていないと説明している。</p><h3>相次ぐ流出と企業の備え</h3><p>ストレーツ・タイムズの集計では、10月24日から12月10日までに、国内の組織やその委託先が関わるサイバー事件が少なくとも21件報じられた。多くは個人情報の流出で、旅行会社、医療機関、金融会社、慈善団体などに及ぶ。</p><p>車両登録番号と住所、電話番号が組み合わさると、車の売買を装った詐欺などに悪用されるおそれがあるとみられる。シンガポールで車を持つ駐在員や、社用車の売買でこうしたサイトを使う企業は、パスワードの再設定に加え、身に覚えのない連絡への注意が必要になる。顧客情報を扱う日系企業にとっても、委託先を含めた管理体制を点検する材料となりそうだ。PDPCの調査の行方と、同社が影響の範囲を示すかが注目される。</p>",
+  "dataFigure": "6項目",
+  "dataLabel": "流出のおそれがある会員情報の項目数",
+  "dataSource": "ストレーツ・タイムズ、2026年12月13日",
+  "sources": [
+    {
+      "name": "The Straits Times",
+      "title": "Shared membership database of Sgcarmart, MyCarForum compromised in cyberbreach",
+      "url": "https://www.straitstimes.com/singapore/shared-membership-database-of-sgcarmart-mycarforum-compromised-in-cyberbreach",
+      "date": "2026-12-13"
+    },
+    {
+      "name": "Yahoo News Singapore（The Straits Times の転載）",
+      "title": "Shared membership database of Sgcarmart, MyCarForum compromised in cyberbreach",
+      "url": "https://sg.news.yahoo.com/shared-membership-database-sgcarmart-mycarforum-093000182.html",
+      "date": "2026-12-13"
+    },
+    {
+      "name": "Red Hot Singapore（CNA の記事の要約）",
+      "title": "Sgcarmart, MyCarForum membership database hit by cyber breach",
+      "url": "https://www.redhot.sg/sgcarmart-mycarforum-membership-database-hit-by-cyber-breach-749922.html",
+      "date": "2026-12-13"
+    }
+  ],
+  "seoTitle": "Sgcarmart、会員データに不正アクセス",
+  "seoDescription": "シンガポールの自動車売買サイトSgcarmartが、MyCarForumと共有する会員データへの不正アクセスを通知。氏名や住所、車両登録番号など6項目が流出したおそれ。",
+  "publishAt": "2026-12-14T00:30:00+09:00",
+  "tags": [
+    "シンガポール",
+    "Sgcarmart",
+    "MyCarForum",
+    "PDPC",
+    "情報漏えい",
+    "サイバーセキュリティ"
+  ],
+  "language": "ja",
+  "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/singapore-sgcarmart-mycarforum-membership-database-breach-pdpc-dec-13-2026.png"
+}

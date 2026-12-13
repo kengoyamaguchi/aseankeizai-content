@@ -1,0 +1,47 @@
+{
+  "slug": "philippines-adb-27-million-engtek-laguna-liquid-cooling-data-centre-500-jobs",
+  "title": "ADB、エングテックに2,700万ドル出資 ラグナ州でデータセンター向け冷却部品を増産",
+  "country": "フィリピン",
+  "category": "IT・スタートアップ",
+  "articleType": "news",
+  "lead": "アジア開発銀行（ADB）は、精密部品メーカーのエングテックに2,700万ドルを出資した。資金はフィリピン・ラグナ州の工場の拡張に充て、データセンター向けの液冷部品を増産する。少なくとも500人の雇用が生まれる見込みで、AI需要を受けた工程技術の移転の例となる。",
+  "summaryHtml": "<ul><li>ADBはシンガポールで設立されたEng Teknologi International（エングテック）に2,700万ドルを出資した。</li><li>ラグナ州の工場を拡張し、データセンター向けの液冷部品を作る。雇用は少なくとも500人増える見込み。</li><li>地域の拠点から工程技術や品質管理の仕組みをフィリピンに移す。</li><li>ADBが先月始めたAI・デジタル経済の地域基盤の案件で、比政府のAIインフラ計画を後押しするとしている。</li></ul>",
+  "bodyHtml": "<h3>AI需要で冷却部品を増産</h3><p>ADBが12月11日に出した発表によると、ADBはEng Teknologi International Pte. Ltd.（Engtek、エングテック）に2,700万ドル（約43億円）を出資した。資金はラグナ州にある工場の拡張に使い、データセンター向けの液冷部品を生産する。ADBは、この拡張で少なくとも500人の雇用が生まれ、地域の拠点から工程の技術、品質の仕組み、生産の基準がフィリピンに移るとしている。出資比率や生産能力、拡張の完成時期は明らかにしていない。</p><p>エングテックはシンガポールで設立された精密加工の会社で、マレーシア、フィリピン、シンガポールに拠点を持つ。空調、半導体製造装置、自動車、データセンターの熱管理向けに高精度の金属部品を作る。2023年には投資会社プライムムーバーズ・エクイティ（PrimeMovers Equity）から出資を受けた。比紙マニラ・タイムズ（The Manila Times）は、同社の創業を1974年のマレーシアと伝えている。</p><h3>ADBの地域基盤と政府計画</h3><p>今回の出資は、ADBが先月立ち上げた「AI・デジタル経済のためのASEAN地域プラットフォーム」の案件の一つである。同プラットフォームは2030年までに官民で最大50億ドル（約8,000億円）を集めることを目指す。ADBは、フィリピン政府の「AI+インフラ・マスタープラン2026〜2033」の目標を支えると説明した。ADBのアンドリュー・ジェフリーズ（Andrew Jeffries）フィリピン事務所長は、同国には強い電子・半導体産業があると述べた。</p><h3>供給網の受け皿として</h3><p>AIの普及でデータセンターの発熱が増え、空冷に代わる液冷の需要が伸びているとされる。サーバーの周辺部品の生産を東南アジアに広げる動きの中で、ラグナ州のような電子産業の集積地が受け皿になるとみられる。ラグナ州には日系の電子・部品メーカーも多く進出しており、熟練工の確保や部材の調達で競合と協業の両面が生じる可能性がある。拡張の規模や時期が今後示されるか注目される。</p>",
+  "dataFigure": "2,700万ドル",
+  "dataLabel": "ADBのエングテックへの出資額",
+  "dataSource": "アジア開発銀行、2026年12月11日",
+  "sources": [
+    {
+      "name": "Asian Development Bank",
+      "title": "ADB Invests $27 Million to Enhance Digital Infrastructure Supply Chain Resilience in Southeast Asia",
+      "url": "https://www.adb.org/news/adb-invests-27-million-enhance-digital-infrastructure-supply-chain-resilience-southeast-asia",
+      "date": "2026-12-11"
+    },
+    {
+      "name": "Philippine Daily Inquirer",
+      "title": "ADB invests $27M in Singapore-based Engtek",
+      "url": "https://business.inquirer.net/626030/adb-invests-27m-in-singapore-based-engtek",
+      "date": "2026-12-12"
+    },
+    {
+      "name": "The Manila Times",
+      "title": "ADB invests $27M in EngTek's Laguna plant",
+      "url": "https://www.manilatimes.net/2026/12/12/business/top-business/adb-invests-27m-in-engteks-laguna-plant/2488739",
+      "date": "2026-12-12"
+    }
+  ],
+  "seoTitle": "ADB、エングテックに2,700万ドル出資",
+  "seoDescription": "ADBがエングテックに2,700万ドルを出資。フィリピン・ラグナ州の工場を拡張してデータセンター向け液冷部品を増産し、少なくとも500人を雇用する見込み。",
+  "publishAt": "2026-12-14T00:50:00+09:00",
+  "tags": [
+    "フィリピン",
+    "ADB",
+    "エングテック",
+    "Engtek",
+    "ラグナ州",
+    "データセンター",
+    "液冷"
+  ],
+  "language": "ja",
+  "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/philippines-adb-27-million-engtek-laguna-liquid-cooling-data-centre-500-jobs.png"
+}

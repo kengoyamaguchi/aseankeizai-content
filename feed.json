@@ -1,7 +1,180 @@
 {
-  "generatedAt": "2026-12-13T22:30:36+09:00",
+  "generatedAt": "2026-12-13T23:30:36+09:00",
   "site": "東南アジア経済新聞",
   "articles": [
+    {
+      "slug": "philippines-adb-27-million-engtek-laguna-liquid-cooling-data-centre-500-jobs",
+      "title": "ADB、エングテックに2,700万ドル出資 ラグナ州でデータセンター向け冷却部品を増産",
+      "country": "フィリピン",
+      "category": "IT・スタートアップ",
+      "articleType": "news",
+      "lead": "アジア開発銀行（ADB）は、精密部品メーカーのエングテックに2,700万ドルを出資した。資金はフィリピン・ラグナ州の工場の拡張に充て、データセンター向けの液冷部品を増産する。少なくとも500人の雇用が生まれる見込みで、AI需要を受けた工程技術の移転の例となる。",
+      "summaryHtml": "<ul><li>ADBはシンガポールで設立されたEng Teknologi International（エングテック）に2,700万ドルを出資した。</li><li>ラグナ州の工場を拡張し、データセンター向けの液冷部品を作る。雇用は少なくとも500人増える見込み。</li><li>地域の拠点から工程技術や品質管理の仕組みをフィリピンに移す。</li><li>ADBが先月始めたAI・デジタル経済の地域基盤の案件で、比政府のAIインフラ計画を後押しするとしている。</li></ul>",
+      "bodyHtml": "<h3>AI需要で冷却部品を増産</h3><p>ADBが12月11日に出した発表によると、ADBはEng Teknologi International Pte. Ltd.（Engtek、エングテック）に2,700万ドル（約43億円）を出資した。資金はラグナ州にある工場の拡張に使い、データセンター向けの液冷部品を生産する。ADBは、この拡張で少なくとも500人の雇用が生まれ、地域の拠点から工程の技術、品質の仕組み、生産の基準がフィリピンに移るとしている。出資比率や生産能力、拡張の完成時期は明らかにしていない。</p><p>エングテックはシンガポールで設立された精密加工の会社で、マレーシア、フィリピン、シンガポールに拠点を持つ。空調、半導体製造装置、自動車、データセンターの熱管理向けに高精度の金属部品を作る。2023年には投資会社プライムムーバーズ・エクイティ（PrimeMovers Equity）から出資を受けた。比紙マニラ・タイムズ（The Manila Times）は、同社の創業を1974年のマレーシアと伝えている。</p><h3>ADBの地域基盤と政府計画</h3><p>今回の出資は、ADBが先月立ち上げた「AI・デジタル経済のためのASEAN地域プラットフォーム」の案件の一つである。同プラットフォームは2030年までに官民で最大50億ドル（約8,000億円）を集めることを目指す。ADBは、フィリピン政府の「AI+インフラ・マスタープラン2026〜2033」の目標を支えると説明した。ADBのアンドリュー・ジェフリーズ（Andrew Jeffries）フィリピン事務所長は、同国には強い電子・半導体産業があると述べた。</p><h3>供給網の受け皿として</h3><p>AIの普及でデータセンターの発熱が増え、空冷に代わる液冷の需要が伸びているとされる。サーバーの周辺部品の生産を東南アジアに広げる動きの中で、ラグナ州のような電子産業の集積地が受け皿になるとみられる。ラグナ州には日系の電子・部品メーカーも多く進出しており、熟練工の確保や部材の調達で競合と協業の両面が生じる可能性がある。拡張の規模や時期が今後示されるか注目される。</p>",
+      "dataFigure": "2,700万ドル",
+      "dataLabel": "ADBのエングテックへの出資額",
+      "dataSource": "アジア開発銀行、2026年12月11日",
+      "sources": [
+        {
+          "name": "Asian Development Bank",
+          "title": "ADB Invests $27 Million to Enhance Digital Infrastructure Supply Chain Resilience in Southeast Asia",
+          "url": "https://www.adb.org/news/adb-invests-27-million-enhance-digital-infrastructure-supply-chain-resilience-southeast-asia",
+          "date": "2026-12-11"
+        },
+        {
+          "name": "Philippine Daily Inquirer",
+          "title": "ADB invests $27M in Singapore-based Engtek",
+          "url": "https://business.inquirer.net/626030/adb-invests-27m-in-singapore-based-engtek",
+          "date": "2026-12-12"
+        },
+        {
+          "name": "The Manila Times",
+          "title": "ADB invests $27M in EngTek's Laguna plant",
+          "url": "https://www.manilatimes.net/2026/12/12/business/top-business/adb-invests-27m-in-engteks-laguna-plant/2488739",
+          "date": "2026-12-12"
+        }
+      ],
+      "seoTitle": "ADB、エングテックに2,700万ドル出資",
+      "seoDescription": "ADBがエングテックに2,700万ドルを出資。フィリピン・ラグナ州の工場を拡張してデータセンター向け液冷部品を増産し、少なくとも500人を雇用する見込み。",
+      "publishAt": "2026-12-14T00:50:00+09:00",
+      "tags": [
+        "フィリピン",
+        "ADB",
+        "エングテック",
+        "Engtek",
+        "ラグナ州",
+        "データセンター",
+        "液冷"
+      ],
+      "language": "ja",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/philippines-adb-27-million-engtek-laguna-liquid-cooling-data-centre-500-jobs.png"
+    },
+    {
+      "slug": "thailand-hotel-association-accommodation-act-review-9-40-rooms-registration",
+      "title": "タイホテル協会、宿泊施設法案の見直しを要望 9〜40室を登録だけで認める点を問題視",
+      "country": "タイ",
+      "category": "観光・航空",
+      "articleType": "news",
+      "lead": "タイホテル協会（THA）は、2004年のホテル法に代わる宿泊施設法案の見直しを法制委員会に求めた。9〜40室の施設が登録だけで営業できる点や、コンドミニアムの日貸しに道を開くおそれを問題視している。法案への意見募集は12月17日まで。",
+      "summaryHtml": "<ul><li>THAは法制委員会事務局に、宿泊施設法案の見直しを求める意見書を出した。法案はホステルや民泊まで1本の法律で扱い、成立すればホテル法は廃止される。</li><li>法案は施設を3区分に分け、9〜40室または31〜150人の第2類は営業前の登録だけで足りる。</li><li>THAは8室または30人を超える施設に営業許可を義務づけるよう求めた。火災時の避難の安全を理由に挙げる。</li><li>住宅やコンドミニアムの日貸しの抜け道になる懸念を示し、オンライン旅行会社に掲載物件の確認を課すよう求めた。</li></ul>",
+      "bodyHtml": "<h3>無許可の小規模施設を制度に取り込む法案</h3><p>英字紙バンコク・ポスト（Bangkok Post）によると、宿泊施設法案は、無許可で営業する小規模なホテルを合法化する狙いを持つ。議会では、地方行政局や政党が出した複数の案と並んで審議される見通しで、法令の公開サイトでの意見募集は12月17日までとなっている。成立すれば、2004年のホテル法は廃止される。</p><p>法案は施設を3つに分ける。第1類は8室以下または宿泊客30人まで、第2類は9〜40室または31〜150人、第3類は40室超かつ150人超である。このうち第2類は、営業を始める前の登録だけで足りる。経済紙ターンセタギット（ฐานเศรษฐกิจ）は、根拠を法案の第16条と伝えている。</p><h3>協会が求める修正</h3><p>タイホテル協会（Thai Hotels Association、THA）のティエンプラシット・チャイヤパトラヌン（Thienprasit Chaiyapatranun）会長らは、8室または30人を超える施設は第3類として営業許可を義務づけるべきだと主張した。宿泊客は建物の配置や避難路に不慣れで、火災が起きた際に危険が大きいためだという。法案では要件を満たした事業者の登録を登録官が拒めないが、要件がとても広いため矛盾があると指摘した。一方で、小規模事業者が登録制で制度に入ること自体には反対していない。</p><p>宿泊施設という幅広い言葉を使うことで、現在は禁じられている住宅やコンドミニアムの日貸しに抜け道ができるとの懸念も示した。住民の暮らしや住宅価格への影響にも触れた。オンライン旅行会社（OTA）には、掲載する物件が合法に登録されているかを確かめる義務を課すよう求めた。</p><p>ターンセタギットによると、協会はホテル法そのものの廃止に反対し、新法を作るならホテル事業の章を設けて許可制と安全基準を残すよう求めた。ホテルやリゾートといった呼称を許可を得た第3類だけに認めることや、営業前の建物検査を30日以内に行うことも提案した。法案は、届け出をせずに第1類の事業を営んだ場合の罰金を50万バーツ（約235万円）以下、さらに1日1万バーツ（約4.7万円）以下と定めており、協会は抑止として弱いと指摘した。</p><h3>ホテル・不動産事業者への影響</h3><p>法案が今の形で成立すれば、中規模の宿泊施設は参入しやすくなる一方、既存ホテルとの安全基準の差が広がる可能性がある。タイでホテルを運営する日系企業や、コンドミニアムを開発・保有する企業にとっては、日貸しの扱いが物件の運用や入居者の生活環境を左右する論点となる。意見募集の結果を受けて、法制委員会がどこまで修正するかが注目される。</p>",
+      "dataFigure": "12月17日",
+      "dataLabel": "宿泊施設法案への意見募集の締め切り",
+      "dataSource": "バンコク・ポスト、2026年12月12日",
+      "sources": [
+        {
+          "name": "Bangkok Post",
+          "title": "Hotels want revisions to Accommodation Act",
+          "url": "https://www.bangkokpost.com/business/general/3370940/hotels-want-revisions-to-accommodation-act",
+          "date": "2026-12-12"
+        },
+        {
+          "name": "ฐานเศรษฐกิจ（Thansettakij）",
+          "title": "สมาคมโรงแรมไทย จี้ทบทวน พ.ร.บ. สถานที่พักแรม วิตกความปลอดภัย เปิดช่องที่พักผิดกม.เข้าระบบ",
+          "url": "https://www.thansettakij.com/business/tourism/675672",
+          "date": "2026-12-11"
+        }
+      ],
+      "seoTitle": "タイホテル協会、宿泊施設法案の見直し要望",
+      "seoDescription": "タイホテル協会が、ホテル法に代わる宿泊施設法案の見直しを要望。9〜40室の施設が登録だけで営業できる点や、コンドミニアムの日貸しの抜け道を懸念する。",
+      "publishAt": "2026-12-14T00:40:00+09:00",
+      "tags": [
+        "タイ",
+        "タイホテル協会",
+        "宿泊施設法",
+        "ホテル法",
+        "法制委員会",
+        "民泊"
+      ],
+      "language": "ja",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/thailand-hotel-association-accommodation-act-review-9-40-rooms-registration.png"
+    },
+    {
+      "slug": "singapore-sgcarmart-mycarforum-membership-database-breach-pdpc-dec-13-2026",
+      "title": "シンガポールの自動車売買サイトSgcarmart、会員データに不正アクセス 6項目流出のおそれ",
+      "country": "シンガポール",
+      "category": "IT・スタートアップ",
+      "articleType": "news",
+      "lead": "シンガポールの自動車売買サイトSgcarmartは12月13日、掲示板MyCarForumと共有する会員データベースが不正アクセスを受けたと会員に通知した。氏名や住所、車両登録番号など6項目が流出したおそれがある。国内では10月下旬からデータ流出の報告が相次いでいる。",
+      "summaryHtml": "<ul><li>Sgcarmartは12月5日、システムの一部への不正アクセスを検知した。会員への通知は12月13日。</li><li>流出のおそれがあるのは氏名、メールアドレス、携帯電話番号、生年月日、住所、車両登録番号の6項目。影響を受けた人数は公表していない。</li><li>全アカウントのパスワードを初期化し、個人情報保護委員会（PDPC）に届け出た。悪用は今のところ確認されていないと説明している。</li><li>10月24日から12月10日までに、国内の組織が関わるサイバー事件が少なくとも21件報じられた。</li></ul>",
+      "bodyHtml": "<h3>共有の会員基盤が標的に</h3><p>地元紙ストレーツ・タイムズ（The Straits Times）によると、自動車の売買サイトSgcarmartは12月13日、会員にメールで「データセキュリティの事案」を知らせた。同社は12月5日にシステムの一部への不正アクセスを検知していた。Sgcarmartと自動車愛好家の掲示板MyCarForumは会員を共有しており、同じユーザー名とパスワードで両方を使える。このため両サイトの会員が対象になりうる。</p><p>流出のおそれがあるのは、氏名、メールアドレス、携帯電話番号、生年月日、住所、車両登録番号の6項目である。同社は影響を受けた人数を明らかにしていない。Sgcarmartはサイト上で、月に160万人超が利用すると表示している。</p><h3>会社の対応</h3><p>同社は事態を封じ込めたうえで、サイバーセキュリティとフォレンジックの専門家と調査を進めている。全アカウントのパスワードを初期化し、利用者は再設定しなければログインできない。個人情報保護委員会（Personal Data Protection Commission、PDPC）には届け出を済ませた。セキュリティやアクセス管理、監視の体制を強め、影響を受けた利用者を支援する専任のチームも設けた。ニュース専門局CNAの報道によると、同社は情報が悪用された証拠は今のところ見つかっていないと説明している。</p><h3>相次ぐ流出と企業の備え</h3><p>ストレーツ・タイムズの集計では、10月24日から12月10日までに、国内の組織やその委託先が関わるサイバー事件が少なくとも21件報じられた。多くは個人情報の流出で、旅行会社、医療機関、金融会社、慈善団体などに及ぶ。</p><p>車両登録番号と住所、電話番号が組み合わさると、車の売買を装った詐欺などに悪用されるおそれがあるとみられる。シンガポールで車を持つ駐在員や、社用車の売買でこうしたサイトを使う企業は、パスワードの再設定に加え、身に覚えのない連絡への注意が必要になる。顧客情報を扱う日系企業にとっても、委託先を含めた管理体制を点検する材料となりそうだ。PDPCの調査の行方と、同社が影響の範囲を示すかが注目される。</p>",
+      "dataFigure": "6項目",
+      "dataLabel": "流出のおそれがある会員情報の項目数",
+      "dataSource": "ストレーツ・タイムズ、2026年12月13日",
+      "sources": [
+        {
+          "name": "The Straits Times",
+          "title": "Shared membership database of Sgcarmart, MyCarForum compromised in cyberbreach",
+          "url": "https://www.straitstimes.com/singapore/shared-membership-database-of-sgcarmart-mycarforum-compromised-in-cyberbreach",
+          "date": "2026-12-13"
+        },
+        {
+          "name": "Yahoo News Singapore（The Straits Times の転載）",
+          "title": "Shared membership database of Sgcarmart, MyCarForum compromised in cyberbreach",
+          "url": "https://sg.news.yahoo.com/shared-membership-database-sgcarmart-mycarforum-093000182.html",
+          "date": "2026-12-13"
+        },
+        {
+          "name": "Red Hot Singapore（CNA の記事の要約）",
+          "title": "Sgcarmart, MyCarForum membership database hit by cyber breach",
+          "url": "https://www.redhot.sg/sgcarmart-mycarforum-membership-database-hit-by-cyber-breach-749922.html",
+          "date": "2026-12-13"
+        }
+      ],
+      "seoTitle": "Sgcarmart、会員データに不正アクセス",
+      "seoDescription": "シンガポールの自動車売買サイトSgcarmartが、MyCarForumと共有する会員データへの不正アクセスを通知。氏名や住所、車両登録番号など6項目が流出したおそれ。",
+      "publishAt": "2026-12-14T00:30:00+09:00",
+      "tags": [
+        "シンガポール",
+        "Sgcarmart",
+        "MyCarForum",
+        "PDPC",
+        "情報漏えい",
+        "サイバーセキュリティ"
+      ],
+      "language": "ja",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/singapore-sgcarmart-mycarforum-membership-database-breach-pdpc-dec-13-2026.png"
+    },
+    {
+      "slug": "philippines-aev-completes-40-percent-aic-sale-gip-blackrock-p11-47-billion",
+      "title": "アボイティス、インフラ子会社AICの40%をブラックロック系GIPに売却 114.7億ペソ",
+      "country": "フィリピン",
+      "category": "企業・産業",
+      "articleType": "news",
+      "lead": "フィリピンの財閥アボイティス・グループの持ち株会社AEVは12月10日、インフラ子会社アボイティス・インフラキャピタル（AIC）株40%の売却を完了した。買い手は米ブラックロック傘下のGIPで、対価は約114.7億ペソ。空港・水道・通信鉄塔の事業に世界有数のインフラ投資家が加わる。",
+      "summaryHtml": "<ul><li>AEVは12月10日、AIC株40%のGIP系2社への売却を完了したと証券取引所に開示した。</li><li>対価は現金一括で約114.7億ペソ。うち約46.5億ペソはAICの新株の払込みで、残りがAEVの受け取り分となる。</li><li>契約の署名は2025年12月23日。2026年6月に競争委員会が承認し、11月5日に取引の範囲を見直す契約改定を結んでいた。</li><li>AICは国内で空港運営、水道、通信鉄塔の事業を持つ。AEVは60%を持ち続ける。</li></ul>",
+      "bodyHtml": "<h3>署名から約1年で完了</h3><p>アボイティス・エクイティ・ベンチャーズ（Aboitiz Equity Ventures、AEV）がフィリピン証券取引所（PSE）に出した開示によると、同社はインフラ部門のアボイティス・インフラキャピタル（Aboitiz InfraCapital、AIC）の株式40%を、GIP EM ONYX PTE. LTD.とGIP EM ONYX, INC.の2社に売る取引を12月10日に完了した。2社はブラックロック（BlackRock）傘下のグローバル・インフラストラクチャー・パートナーズ（Global Infrastructure Partners、GIP）が運用する。</p><p>両者は2025年12月23日に株式の引き受けと売買の契約を結んだ。2026年6月11日にフィリピン競争委員会（PCC）の承認を得たあと、11月5日には、当事者が合意した取引範囲の変更を盛り込んだ改定契約を結んだ。完了の条件には、証券取引委員会（SEC）によるAICの授権資本の増加の承認も含まれていた。範囲の変更が具体的に何を指すかは、開示には書かれていない。</p><h3>対価の内訳</h3><p>対価は総額114億7,245万ペソ、約114.7億ペソ（約287億円）で、完了時に現金で一括して払われた。このうち約46.5億ペソ（約116億円）はAICが新株の払込みとして受け取り、残りがAEVの取り分となる。比日刊紙インクワイアラー（Philippine Daily Inquirer）は、AEVの取り分を約68.2億ペソ（約171億円）と伝えている。同紙によると、AEVはAIC株の60%を持ち続ける。</p><p>AICの事業は、国内の空港運営、水道、通信鉄塔に広がる。開示は、GIPが運輸、エネルギー、水、デジタルの各分野で積んだ投資経験をAICの基盤に生かせると説明し、取引をAEVの事業の組み替えと「テクグロマリット」への転換の一環に位置づけた。</p><h3>インフラ投資と日系企業への意味</h3><p>AICにとっては、新株の払込みによる資金と、海外のインフラ投資家の運営ノウハウの両方を得る形になる。空港や水道のような長期の事業では、資金の出し手と運営の知見が案件の進み方を左右するとみられる。フィリピンではインフラ整備に民間資本を呼び込む動きが続いており、大手財閥が海外の機関投資家と組む例が増えるか注目される。</p><p>日系企業にとっては、空港や水道の周辺で建設、設備、運営の受注を狙う際の相手先の株主構成が変わることになる。GIPの関与のもとで、AICが今後どの案件に資金を振り向けるかが焦点となる。</p>",
+      "dataFigure": "40%",
+      "dataLabel": "AEVがGIP系2社に売却したAICの株式の比率",
+      "dataSource": "AEVのフィリピン証券取引所への開示、2026年12月10日付",
+      "sources": [
+        {
+          "name": "Philippine Stock Exchange (PSE Edge) / Aboitiz Equity Ventures",
+          "title": "[Amend-3] Acquisition or Disposition of Shares of Another Corporation (SEC Form 17-C)",
+          "url": "https://edge.pse.com.ph/downloadHtml.do?file_id=2006608",
+          "date": "2026-12-11"
+        },
+        {
+          "name": "Philippine Daily Inquirer",
+          "title": "BlackRock seals P11.5-B Aboitiz InfraCapital buy-in deal",
+          "url": "https://business.inquirer.net/626037/blackrock-seals-p11-5-b-aboitiz-infracapital-buy-in-deal",
+          "date": "2026-12-12"
+        }
+      ],
+      "seoTitle": "アボイティス、AIC株40%をGIPに売却完了",
+      "seoDescription": "フィリピンのアボイティスAEVは12月10日、インフラ子会社AICの40%をブラックロック傘下GIPの2社に約114.7億ペソで売る取引を完了した。",
+      "publishAt": "2026-12-14T00:20:00+09:00",
+      "tags": [
+        "フィリピン",
+        "アボイティス",
+        "AEV",
+        "アボイティス・インフラキャピタル",
+        "ブラックロック",
+        "GIP"
+      ],
+      "language": "ja",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/philippines-aev-completes-40-percent-aic-sale-gip-blackrock-p11-47-billion.png"
+    },
     {
       "slug": "indonesia-kai-nusantara-explorer-nataru-booking-cabin-rp13-9-33-9-million",
       "title": "インドネシア国鉄KAI、豪華観光列車の年末年始分の予約を開始 1室1,390万〜3,390万ルピア",
@@ -17322,68 +17495,6 @@
       "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/indonesia-rupiah-record-low-18414-dec-2-2026-bond-inflows-nov-26-8-trillion.png"
     },
     {
-      "slug": "malaysia-fbm-klci-expands-to-50-stocks-dec-21-2026-20-new-constituents",
-      "language": "ja",
-      "title": "FBM KLCI、12月21日に50銘柄へ拡大 新規20社を発表 時価総額カバー率は70.5%に",
-      "country": "マレーシア",
-      "category": "金融・市場",
-      "articleType": "news",
-      "lead": "ブルサ・マレーシアとFTSEラッセルは12月3日、マレーシアの代表株価指数FBM KLCIの構成銘柄を12月21日に30から50へ増やすと発表した。新規の20社にはシメ・ダービー、トップ・グローブ、KPJヘルスケアなどが入る。本市場の時価総額に占める比率は約58.8%から約70.5%に高まる。",
-      "summaryHtml": "<ul><li>ブルサ・マレーシア（Bursa Malaysia Bhd）とFTSEラッセル（FTSE Russell）が12月3日、共同声明でFBM KLCIの構成銘柄を2026年12月21日に30から50へ増やすと発表した。</li><li>新規の20社には、Eco-Shop Marketing、IJM、KPJ Healthcare、Sime Darby、Top Glove、Westports Holdingsなどが入る。</li><li>拡大後の指数は本市場の時価総額の約70.5%を占める。従来の30銘柄では約58.8%だった。</li><li>新規20社は、最終的な指数ウェートの50%で12月に組み入れる。残りの50%は2027年6月の定期見直しで反映する。既存の30銘柄は従来のウェートのままである。</li><li>FBM Mid 70指数は70から50銘柄に減らし、FBMMCAPに改称する。同じ12月21日付である。</li></ul>",
-      "bodyHtml": "<h3>何が決まったのか</h3><p>マレー・メール（Malay Mail、ベルナマ配信）によると、ブルサ・マレーシアとFTSEラッセルは12月3日の共同声明で、FBM KLCIの構成銘柄を12月21日付で30から50に増やすと明らかにした。今回発表された20社は第1段階にあたる。ブルサ・マレーシアのファド・モハメド（Fad'l Mohamed）最高経営責任者（CEO）は、8月の発表時に、拡大後の指数はマレーシア経済をより広く映すと述べていた（ザ・スター、The Star）。拡大後の指数は、本市場（メインマーケット）の時価総額の約70.5%を占める。従来の30銘柄の構成では約58.8%だった。FBM KLCIの銘柄数の見直しは、100銘柄から30銘柄に絞った2009年7月以来で、2026年8月にザ・スターが初の大幅な改定と報じていた。</p><p>新規の20社は、Eco-Shop Marketing、IJM Corporation、KPJ Healthcare、Sime Darby、Top Glove Corporation、Alliance Bank Malaysia、Dialog Group、Frontken Corporation、Gas Malaysia、IGB Real Estate Investment Trust、Inari Amertron、Malayan Cement、Malaysian Pacific Industries、QL Resources、Sime Darby Property、Sunway Construction Group、TIME dotCom、United Plantations、Vitrox Corporation、Westports Holdingsである。これらの20社は、シーアイエムビー・リサーチ（CIMB Research）が11月25日に予想した顔ぶれと同じである。控えの候補（リザーブリスト）には、Bursa Malaysia、Genting Malaysia、Sunway REIT、UWC、Yinsonの5社が入った。</p><h3>2段階で組み入れ、Mid 70は50銘柄に</h3><p>新規の20社は、最終的な指数ウェートの50%で12月21日に組み入れ、残る50%は2027年6月の定期見直しで反映する。ザ・スターは、2027年6月21日に100%になると伝えている。既存の30銘柄は従来のウェートのままである。段階的に組み入れる目的は、売買が一時に集中するのを避け、運用側の入れ替えを円滑にすることだと、8月の記事は説明している。同じ見直しで、FTSE Bursa Malaysia Mid 70指数は70から50銘柄に減り、FTSE Bursa Malaysia Mid Cap Index（FBMMCAP）に改称される。Mid 70から外れる25社のうち20社は拡大後のFBM KLCIに移り、残る5社はAirAsia Group、Hap Seng Consolidated、Oriental Holdings、Tanco Holdings、Zetrix AIである。FBMMCAPには、MTT Shipping and Logistics、NationGate Holdings、SkyeChip、Southern Cable Group、TMK Chemicalの5社が新たに加わる。</p><h3>市場への影響と日系投資家の視点</h3><p>11月25日のザ・スターによると、CIMBリサーチは、新規20社が12月時点の指数に占める割合を合計で約8.9%と試算した。また、拡大により金融サービスの比率が約43%から約36.6%に下がり、これまで指数に入っていなかった技術や、消費、不動産、エネルギーの比重が高まるとみる。個別では、メイバンク（Malayan Banking）が12.9%から10.8%、パブリック・バンク（Public Bank）が11.4%から9.5%、CIMBグループが10.2%から8.5%、テナガ・ナショナル（Tenaga Nasional）が10.1%から8.4%に下がる試算である。ただし、同社は、FBM KLCIに連動する運用資金（パッシブ運用）の規模が限られるため、短期の影響は小幅にとどまる可能性があるとも指摘している。これらは12月の発表前に出た試算であり、実際の株価や資金の動きは12月21日以降に分かる。</p><p>日本の投資家にとっては、マレーシアの株式を市場全体の代表として見るときの物差しが変わることを意味する。銀行や公益に偏っていた指数に、医療、素材、物流、技術関連が加わり、現地で事業をする日系企業にとっては、取引先や競合の上場企業が指数に入るかどうかが、資金調達や知名度に影響する可能性がある。2027年6月の見直しで、残りのウェートがどう反映されるかが次の焦点となる。</p>",
-      "dataFigure": "70.5%",
-      "dataLabel": "拡大後のFBM KLCIが占める本市場の時価総額比率（従来の30銘柄は58.8%）",
-      "dataSource": "ブルサ・マレーシアとFTSEラッセルの共同声明（マレー・メール配信）、2026年12月3日",
-      "chart": {
-        "bars": [
-          {
-            "label": "従来30銘柄",
-            "value": 58.8,
-            "display": "58.8%"
-          },
-          {
-            "label": "50銘柄",
-            "value": 70.5,
-            "display": "70.5%"
-          }
-        ]
-      },
-      "sources": [
-        {
-          "name": "Malay Mail（ベルナマ配信）",
-          "title": "Eco-Shop, KPJ Healthcare, Top Glove among 20 companies joining expanded Bursa Malaysia index on Dec 21",
-          "url": "https://www.malaymail.com/news/money/2026/12/03/eco-shop-kpj-healthcare-top-glove-among-20-companies-joining-expanded-bursa-malaysia-index-on-dec-21/245810",
-          "date": "2026-12-03"
-        },
-        {
-          "name": "The Star",
-          "title": "Additions to FBM KLCI expansion identified",
-          "url": "https://www.thestar.com.my/business/business-news/2026/11/25/additions-to-fbm-klci-expansion-identified",
-          "date": "2026-11-25"
-        },
-        {
-          "name": "The Star",
-          "title": "FBM KLCI to broaden to 50 constituent stocks",
-          "url": "https://www.thestar.com.my/business/business-news/2026/08/21/fbm-klci-to-broaden-to-50-constituent-stocks",
-          "date": "2026-08-21"
-        }
-      ],
-      "seoTitle": "FBM KLCI、12月21日に50銘柄へ 新規20社を発表",
-      "seoDescription": "ブルサ・マレーシアとFTSEラッセルが12月3日、FBM KLCIを12月21日に30から50銘柄へ拡大すると発表。新規20社にはシメ・ダービーやトップ・グローブが入り、カバー率は約70.5%に。",
-      "tags": [
-        "マレーシア",
-        "FBM KLCI",
-        "ブルサ・マレーシア",
-        "FTSEラッセル",
-        "Sime Darby",
-        "Top Glove",
-        "KPJ Healthcare",
-        "CIMBリサーチ"
-      ],
-      "publishAt": "2026-12-03T21:00:00+09:00",
-      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/malaysia-fbm-klci-expands-to-50-stocks-dec-21-2026-20-new-constituents.png"
-    },
-    {
       "slug": "philippines-ppp-center-20-projects-p818-billion-award-before-marcos-term-end",
       "title": "フィリピンPPP庁、マルコス政権の任期内に20件・8,180億ペソの官民連携案件の発注を目指す",
       "country": "フィリピン",
@@ -17454,6 +17565,68 @@
       ],
       "language": "ja",
       "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/philippines-ppp-center-20-projects-p818-billion-award-before-marcos-term-end.png"
+    },
+    {
+      "slug": "malaysia-fbm-klci-expands-to-50-stocks-dec-21-2026-20-new-constituents",
+      "language": "ja",
+      "title": "FBM KLCI、12月21日に50銘柄へ拡大 新規20社を発表 時価総額カバー率は70.5%に",
+      "country": "マレーシア",
+      "category": "金融・市場",
+      "articleType": "news",
+      "lead": "ブルサ・マレーシアとFTSEラッセルは12月3日、マレーシアの代表株価指数FBM KLCIの構成銘柄を12月21日に30から50へ増やすと発表した。新規の20社にはシメ・ダービー、トップ・グローブ、KPJヘルスケアなどが入る。本市場の時価総額に占める比率は約58.8%から約70.5%に高まる。",
+      "summaryHtml": "<ul><li>ブルサ・マレーシア（Bursa Malaysia Bhd）とFTSEラッセル（FTSE Russell）が12月3日、共同声明でFBM KLCIの構成銘柄を2026年12月21日に30から50へ増やすと発表した。</li><li>新規の20社には、Eco-Shop Marketing、IJM、KPJ Healthcare、Sime Darby、Top Glove、Westports Holdingsなどが入る。</li><li>拡大後の指数は本市場の時価総額の約70.5%を占める。従来の30銘柄では約58.8%だった。</li><li>新規20社は、最終的な指数ウェートの50%で12月に組み入れる。残りの50%は2027年6月の定期見直しで反映する。既存の30銘柄は従来のウェートのままである。</li><li>FBM Mid 70指数は70から50銘柄に減らし、FBMMCAPに改称する。同じ12月21日付である。</li></ul>",
+      "bodyHtml": "<h3>何が決まったのか</h3><p>マレー・メール（Malay Mail、ベルナマ配信）によると、ブルサ・マレーシアとFTSEラッセルは12月3日の共同声明で、FBM KLCIの構成銘柄を12月21日付で30から50に増やすと明らかにした。今回発表された20社は第1段階にあたる。ブルサ・マレーシアのファド・モハメド（Fad'l Mohamed）最高経営責任者（CEO）は、8月の発表時に、拡大後の指数はマレーシア経済をより広く映すと述べていた（ザ・スター、The Star）。拡大後の指数は、本市場（メインマーケット）の時価総額の約70.5%を占める。従来の30銘柄の構成では約58.8%だった。FBM KLCIの銘柄数の見直しは、100銘柄から30銘柄に絞った2009年7月以来で、2026年8月にザ・スターが初の大幅な改定と報じていた。</p><p>新規の20社は、Eco-Shop Marketing、IJM Corporation、KPJ Healthcare、Sime Darby、Top Glove Corporation、Alliance Bank Malaysia、Dialog Group、Frontken Corporation、Gas Malaysia、IGB Real Estate Investment Trust、Inari Amertron、Malayan Cement、Malaysian Pacific Industries、QL Resources、Sime Darby Property、Sunway Construction Group、TIME dotCom、United Plantations、Vitrox Corporation、Westports Holdingsである。これらの20社は、シーアイエムビー・リサーチ（CIMB Research）が11月25日に予想した顔ぶれと同じである。控えの候補（リザーブリスト）には、Bursa Malaysia、Genting Malaysia、Sunway REIT、UWC、Yinsonの5社が入った。</p><h3>2段階で組み入れ、Mid 70は50銘柄に</h3><p>新規の20社は、最終的な指数ウェートの50%で12月21日に組み入れ、残る50%は2027年6月の定期見直しで反映する。ザ・スターは、2027年6月21日に100%になると伝えている。既存の30銘柄は従来のウェートのままである。段階的に組み入れる目的は、売買が一時に集中するのを避け、運用側の入れ替えを円滑にすることだと、8月の記事は説明している。同じ見直しで、FTSE Bursa Malaysia Mid 70指数は70から50銘柄に減り、FTSE Bursa Malaysia Mid Cap Index（FBMMCAP）に改称される。Mid 70から外れる25社のうち20社は拡大後のFBM KLCIに移り、残る5社はAirAsia Group、Hap Seng Consolidated、Oriental Holdings、Tanco Holdings、Zetrix AIである。FBMMCAPには、MTT Shipping and Logistics、NationGate Holdings、SkyeChip、Southern Cable Group、TMK Chemicalの5社が新たに加わる。</p><h3>市場への影響と日系投資家の視点</h3><p>11月25日のザ・スターによると、CIMBリサーチは、新規20社が12月時点の指数に占める割合を合計で約8.9%と試算した。また、拡大により金融サービスの比率が約43%から約36.6%に下がり、これまで指数に入っていなかった技術や、消費、不動産、エネルギーの比重が高まるとみる。個別では、メイバンク（Malayan Banking）が12.9%から10.8%、パブリック・バンク（Public Bank）が11.4%から9.5%、CIMBグループが10.2%から8.5%、テナガ・ナショナル（Tenaga Nasional）が10.1%から8.4%に下がる試算である。ただし、同社は、FBM KLCIに連動する運用資金（パッシブ運用）の規模が限られるため、短期の影響は小幅にとどまる可能性があるとも指摘している。これらは12月の発表前に出た試算であり、実際の株価や資金の動きは12月21日以降に分かる。</p><p>日本の投資家にとっては、マレーシアの株式を市場全体の代表として見るときの物差しが変わることを意味する。銀行や公益に偏っていた指数に、医療、素材、物流、技術関連が加わり、現地で事業をする日系企業にとっては、取引先や競合の上場企業が指数に入るかどうかが、資金調達や知名度に影響する可能性がある。2027年6月の見直しで、残りのウェートがどう反映されるかが次の焦点となる。</p>",
+      "dataFigure": "70.5%",
+      "dataLabel": "拡大後のFBM KLCIが占める本市場の時価総額比率（従来の30銘柄は58.8%）",
+      "dataSource": "ブルサ・マレーシアとFTSEラッセルの共同声明（マレー・メール配信）、2026年12月3日",
+      "chart": {
+        "bars": [
+          {
+            "label": "従来30銘柄",
+            "value": 58.8,
+            "display": "58.8%"
+          },
+          {
+            "label": "50銘柄",
+            "value": 70.5,
+            "display": "70.5%"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "name": "Malay Mail（ベルナマ配信）",
+          "title": "Eco-Shop, KPJ Healthcare, Top Glove among 20 companies joining expanded Bursa Malaysia index on Dec 21",
+          "url": "https://www.malaymail.com/news/money/2026/12/03/eco-shop-kpj-healthcare-top-glove-among-20-companies-joining-expanded-bursa-malaysia-index-on-dec-21/245810",
+          "date": "2026-12-03"
+        },
+        {
+          "name": "The Star",
+          "title": "Additions to FBM KLCI expansion identified",
+          "url": "https://www.thestar.com.my/business/business-news/2026/11/25/additions-to-fbm-klci-expansion-identified",
+          "date": "2026-11-25"
+        },
+        {
+          "name": "The Star",
+          "title": "FBM KLCI to broaden to 50 constituent stocks",
+          "url": "https://www.thestar.com.my/business/business-news/2026/08/21/fbm-klci-to-broaden-to-50-constituent-stocks",
+          "date": "2026-08-21"
+        }
+      ],
+      "seoTitle": "FBM KLCI、12月21日に50銘柄へ 新規20社を発表",
+      "seoDescription": "ブルサ・マレーシアとFTSEラッセルが12月3日、FBM KLCIを12月21日に30から50銘柄へ拡大すると発表。新規20社にはシメ・ダービーやトップ・グローブが入り、カバー率は約70.5%に。",
+      "tags": [
+        "マレーシア",
+        "FBM KLCI",
+        "ブルサ・マレーシア",
+        "FTSEラッセル",
+        "Sime Darby",
+        "Top Glove",
+        "KPJ Healthcare",
+        "CIMBリサーチ"
+      ],
+      "publishAt": "2026-12-03T21:00:00+09:00",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/malaysia-fbm-klci-expands-to-50-stocks-dec-21-2026-20-new-constituents.png"
     },
     {
       "slug": "thailand-gasohol-e10-up-0-75-baht-dec-3-oil-fuel-fund-deficit",
