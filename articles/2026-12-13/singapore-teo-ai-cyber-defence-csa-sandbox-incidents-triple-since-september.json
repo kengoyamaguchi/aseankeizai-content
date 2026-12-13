@@ -1,0 +1,41 @@
+{
+  "slug": "singapore-teo-ai-cyber-defence-csa-sandbox-incidents-triple-since-september",
+  "title": "シンガポール、サイバー防衛にAI活用を要請 9月以降のインシデント報告は月平均3倍",
+  "country": "シンガポール",
+  "category": "IT・スタートアップ",
+  "articleType": "news",
+  "lead": "シンガポールのジョセフィン・テオ・デジタル開発・情報相は12月11日、サイバー攻撃の防御側もAIを使うべきだと訴えた。9月以降に報告されたサイバーインシデントは月平均で1〜8月の3倍に増えており、サイバーセキュリティ庁（CSA）は重要分野でAIを使う試験運用を進めている。",
+  "summaryHtml": "<ul><li>テオ大臣（Josephine Teo）が12月11日、情報セキュリティ専門家協会（AiSP）の表彰式で演説し、防御側のAI活用を求めた。</li><li>CSAの集計では、9月以降のサイバーインシデントの報告件数は月平均で1〜8月平均の3倍になった。</li><li>CSAは重要分野のセキュリティ運用にAIを使う試験（サンドボックス）を進め、得た知見を広く共有する。</li><li>CSAは2027年4〜6月期から専門職の認定制度を試行し、AiSPと専門職の窓口組織を設ける。</li></ul>",
+  "bodyHtml": "<h3>攻撃の増加と防御側のAI活用</h3><p>テオ・デジタル開発・情報相は12月11日、情報セキュリティ専門家協会（Association of Information Security Professionals、AiSP）のサイバーセキュリティ表彰式で開会の演説をした。会場は同日朝に首相が正式に開いたプンゴル・デジタル地区である。CSAが公表した演説の全文によると、9月以降に報告されたサイバーインシデントの件数は月平均で1〜8月平均の3倍となった。大臣は、現時点ではシンガポールを狙ったものではないとみられ、世界的な無差別型の攻撃の波に巻き込まれているとの見方を示した。</p><p>大臣は、防御側もAIを使って弱点を見つけ、検知と対応を速める必要があると述べた。CSAは重要分野でセキュリティ運用にAIを使う試験をサンドボックスで進めており、そこで得た教訓を広く共有するという。ビジネス・タイムズ（The Business Times）は、このサンドボックスの詳細は乏しいと伝えている。対象企業、期間、予算は公表されていない。</p><h3>重要インフラと業界団体の動き</h3><p>演説によると、11月には政府と重要分野の担当者が、AIエージェントの群れによる模擬攻撃を受ける重要インフラ防衛演習に臨んだ。分野別には、金融管理局（MAS）が大手の銀行と保険会社を集めてAIを使った脅威への対応を協議し、保健省（MOH）は病院とポリクリニックにITシステムの監視を強めるよう指導した。民間航空庁（CAAS）は、空港関連の事業者にITと運用システムの監視・防護を強めさせるとしている。</p><p>人材面では、CSAが2027年4〜6月期から専門職の認定制度（Professional Accreditation Framework）を試行し、資格だけでなく知識・技能・経験を評価する。CSAとAiSPは基準づくりを担う組織を設ける。CSAの調査では、国内のサイバー専門職の10人に8人が所属先でAIツールを使っていると答え、10人に9人がAIを使った脅威には新しい技能が要ると答えた。国内のサイバー専門職は1万人を超える。</p><h3>進出企業への影響</h3><p>中小企業向けには、外部の専門家が最高情報セキュリティ責任者の役割を担う「CISO-as-a-Service」があり、条件を満たせば費用の最大70％の補助を受けられる。金融・医療・航空などの重要分野に関わる日系企業は、監督官庁から監視体制の強化を求められる場面が増えるとみられる。サンドボックスの成果がどの範囲に公開されるかが注目される。</p>",
+  "dataFigure": "3倍",
+  "dataLabel": "9月以降のサイバーインシデント報告件数（月平均、1〜8月比）",
+  "dataSource": "シンガポール・サイバーセキュリティ庁（テオ大臣の演説）、2026年12月11日",
+  "sources": [
+    {
+      "name": "Cyber Security Agency of Singapore",
+      "title": "Opening Address by Minister Josephine Teo at AiSP's The Cybersecurity Awards and Gala Dinner on 11 December 2026",
+      "url": "https://www.csa.gov.sg/news-events/speeches/opening-address-by-minister-josephine-teo-at-aisp-s-the-cybersecurity-awards-and-gala-dinner-on-11-december-2026/",
+      "date": "2026-12-11"
+    },
+    {
+      "name": "The Business Times",
+      "title": "Cyberdefenders must harness AI to fight increasingly sophisticated attacks: Josephine Teo",
+      "url": "https://www.businesstimes.com.sg/singapore/cyberdefenders-must-harness-ai-fight-increasingly-sophisticated-attacks-josephine-teo",
+      "date": "2026-12-11"
+    }
+  ],
+  "seoTitle": "シンガポール、サイバー防衛にAI活用要請",
+  "seoDescription": "テオ大臣が12月11日、サイバー防衛でのAI活用を要請した。9月以降のインシデント報告は月平均3倍に増え、CSAは重要分野でAIのサンドボックスを試行している。",
+  "publishAt": "2026-12-13T19:30:00+09:00",
+  "tags": [
+    "シンガポール",
+    "サイバーセキュリティ庁",
+    "CSA",
+    "ジョセフィン・テオ",
+    "AiSP",
+    "サイバー攻撃",
+    "AI"
+  ],
+  "language": "ja",
+  "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/singapore-teo-ai-cyber-defence-csa-sandbox-incidents-triple-since-september.png"
+}
