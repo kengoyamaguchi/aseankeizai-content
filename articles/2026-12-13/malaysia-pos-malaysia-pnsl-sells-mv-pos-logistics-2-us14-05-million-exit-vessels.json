@@ -1,0 +1,66 @@
+{
+  "slug": "malaysia-pos-malaysia-pnsl-sells-mv-pos-logistics-2-us14-05-million-exit-vessels",
+  "title": "ポス・マレーシア、最後の貨物船を1,405万ドルで売却 船舶保有から撤退へ",
+  "country": "マレーシア",
+  "category": "企業・産業",
+  "articleType": "news",
+  "lead": "マレーシアのポス・マレーシア（Pos Malaysia Bhd）は12月10日、子会社PNSLが持つ貨物船MV Pos Logistics 2をギリシャ系の特別目的会社に1,405万米ドル（約22億円）で売ると開示した。先に売却を決めた1号船と合わせ、船舶保有から撤退する。完了は2027年第1四半期の見込みである。",
+  "summaryHtml": "<ul><li>ポス・マレーシアは12月10日、子会社PNSL（PNSL Bhd）が貨物船MV Pos Logistics 2を、Vagdim Marine SA（バグディム・マリン）に現金1,405万米ドル（約22億円）で売る契約を結んだと、ブルサ・マレーシアに開示した。</li><li>同船は2012年建造で載貨重量79,427トン、売却完了は2027年第1四半期の見込みである。</li><li>The Edgeによると、売却価格は独立鑑定人の評価額1,225万米ドル（約20億円）を14.7%上回り、売却益は1,107万リンギ（約4億3,000万円）の見込みである。</li><li>船の維持に毎月約100万リンギ（約3,900万円）かかっていた費用がなくなり、2027年2月に予定されていた約200万リンギ（約7,800万円）のドック入りも買い手が負担する。</li><li>1号船の売却と合わせ、同社は船舶保有事業から完全に撤退する。</li></ul>",
+  "bodyHtml": "<h3>売却の内容</h3><p>The Star（ベルナマ配信）によると、売り手はポス・マレーシアの間接の完全子会社PNSL、買い手はバグディム・マリンで、12月10日に売却の覚書（MOA）を結び、同日ブルサ・マレーシアに届け出た。対象のMV Pos Logisticsは、マレーシア船籍で、ポート・クラン登録の2012年建造のばら積み貨物船である。価格は現金1,405万米ドル（約22億円、1ドル＝約160円で換算）で、完了は2027年第1四半期の見込みである。The Edgeによると、買い手はギリシャの海運関係者が所有する特別目的会社である。同社は2017年7月に同船を1,786万米ドル（約29億円）で購入しており、今回の価格はそれを下回る。</p><h3>報道間の数字の違い</h3><p>同じ1,405万米ドルでも、リンギでの金額は報道で異なる。The StarとBusiness Todayは5,791万リンギ（約22億円、1リンギ＝約38.8円で換算）としている。The Edgeは5,823万リンギ（約23億円）とし、このうち5,646万リンギ（約22億円）をPNSLのグループ内債務の返済に、145万リンギ（約5,600万円）を取引費用に充てると伝えた。この2つを足すと5,791万リンギとなり、The Edgeの5,823万リンギとは約32万リンギ差がある。差の理由は記事に書かれていない。資金の使途も表現が異なり、The Starは、キャッシュフローの強化、社内の運営費、取引費用の補填としている。</p><h3>財務への効果</h3><p>The Edgeによると、2026年9月30日時点の未監査の帳簿価額は4,538万リンギ（約18億円）で、売却益は約1,107万リンギと見込まれる。同日時点でPNSLが負うグループ内の債務は1億4,150万リンギ（約55億円）で、ギアリング（負債比率）は1.58倍から1.52倍に下がる。船を持ち続けるための費用は月約100万リンギで、これもなくなる。The Edgeは、これに先立つ1号船の売却額を1,290万米ドル（約21億円）と伝えている。</p><h3>見通し</h3><p>同社は船舶保有を非中核事業と位置づけており、今回の売却で、物流・郵便の本業に経営資源を集める方針がはっきりしたとみられる。売却益や債務の減少が、通期の損益にどの程度反映されるかは、2027年第1四半期の完了後に確認できる。日系企業にとって直接の影響は限られるとみられるが、マレーシアの郵便・物流事業者の財務体質を見る材料になる。</p>",
+  "dataFigure": "1,405万ドル",
+  "dataLabel": "MV Pos Logistics 2の売却価格（約22億円）",
+  "dataSource": "ポス・マレーシアのブルサ開示、The Edge Malaysia、2026年12月10日",
+  "chart": {
+    "bars": [
+      {
+        "label": "2017購入",
+        "value": 17.86,
+        "display": "$17.86M"
+      },
+      {
+        "label": "鑑定額",
+        "value": 12.25,
+        "display": "$12.25M"
+      },
+      {
+        "label": "売却額",
+        "value": 14.05,
+        "display": "$14.05M"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "name": "The Edge Malaysia",
+      "title": "Pos Malaysia sells another vessel to ease costs, marking exit from ship ownership business",
+      "url": "https://theedgemalaysia.com/node/829272",
+      "date": "2026-12-10"
+    },
+    {
+      "name": "The Star（ベルナマ配信）",
+      "title": "Pos Malaysia unit signs RM57.91mil deal to sell PL2 vessel",
+      "url": "https://www.thestar.com.my/business/business-news/2026/12/10/pos-malaysia-unit-signs-rm5791mil-deal-to-sell-pl2-vessel",
+      "date": "2026-12-10"
+    },
+    {
+      "name": "Business Today",
+      "title": "Pos Malaysia to dispose marine vessel for RM57 million as it looks to exit from non-core business",
+      "url": "https://www.businesstoday.com.my/2026/12/10/pos-malaysia-to-dispose-marine-vessel-for-rm57-million-as-it-looks-to-exit-from-non-core-business/",
+      "date": "2026-12-10"
+    }
+  ],
+  "seoTitle": "ポス・マレーシア、貨物船を約22億円で売却",
+  "seoDescription": "ポス・マレーシアの子会社PNSLが12月10日、貨物船MV Pos Logistics 2を1,405万米ドルで売却すると開示。1号船と合わせ船舶保有から撤退する。完了は2027年第1四半期の見込み。",
+  "tags": [
+    "ポス・マレーシア",
+    "Pos Malaysia",
+    "PNSL",
+    "MV Pos Logistics 2",
+    "船舶売却",
+    "ブルサ・マレーシア",
+    "非中核事業"
+  ],
+  "publishAt": "2026-12-13T11:20:00+09:00",
+  "language": "ja",
+  "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/malaysia-pos-malaysia-pnsl-sells-mv-pos-logistics-2-us14-05-million-exit-vessels.png"
+}

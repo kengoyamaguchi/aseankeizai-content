@@ -1,7 +1,338 @@
 {
-  "generatedAt": "2026-12-13T09:24:40+09:00",
+  "generatedAt": "2026-12-13T10:25:35+09:00",
   "site": "東南アジア経済新聞",
   "articles": [
+    {
+      "slug": "indonesia-djp-financial-account-reporting-coretax-pmk-108-2025-from-jan-2027",
+      "title": "インドネシア税務総局、2027年から口座情報の報告様式を変更 国際基準のXML3.0に",
+      "country": "インドネシア",
+      "category": "政治・政策",
+      "articleType": "news",
+      "lead": "インドネシア税務総局（DJP）は、金融機関による顧客の口座情報の報告を、2027年からCoretax経由の新しい様式で受け付ける。財務省令2025年第108号に基づき、報告の様式はXMLスキーマ2.0から3.0へ移る。国内の個人預金口座の一部には、合計残高10億ルピア以上という報告の下限がある。",
+      "summaryHtml": "<ul><li>DJPのインゲ・ディアナ・リスマンティ（Inge Diana Rismawanti）氏は、2027年も報告はCoretax経由だが、財務省令2025年第108号（PMK 108/2025）に基づき様式と仕組みが変わると説明した（Bisnis.com）。</li><li>報告義務を負うのは、銀行、貯蓄金融機関、保管機関、投資事業体、一部の保険会社などである。</li><li>XMLスキーマは2.0から3.0に替わり、経済協力開発機構（OECD）の共通報告基準（CRS）に合わせる。</li><li>IKPIによると、2026年分のデータは2027年1月1日から報告でき、DJPは口座情報を年次納税申告書（SPT）と突き合わせられる。国内の個人預金口座の一部には、合計残高10億ルピア（約960万円）以上の報告の下限がある。</li><li>DJPの担当者は、多くの報告に納税者番号（NPWP）がなく、データが合わない問題があったと述べた。</li></ul>",
+      "bodyHtml": "<h3>何が変わるのか</h3><p>Bisnis.comによると、DJPのインゲ・ディアナ・リスマンティ広報・納税者サービス局長は、2027年の口座情報の報告も引き続きCoretaxで行うが、財務省令2025年第108号（PMK 108/2025）の下で、様式と仕組みが変わると説明した。報告は2018年に始まり、Coretaxでの報告は2025年に始まっている。2027年1月1日から、様式はXMLスキーマ2.0から3.0に替わり、OECDのCRSに合わせられる。根拠法は、税務目的の金融情報アクセスに関する政令代替法を承認した2017年第9号法である。対象の金融機関は、銀行、貯蓄金融機関、保管機関、投資事業体、一部の保険会社などとされる。</p><p>IKPI（インドネシア税務コンサルタント協会）とKontanの12月10日付の記事は、2026年分のデータは2027年1月1日から報告でき、DJPは口座の情報を納税者の年次納税申告書（SPT）と突き合わせて確認できると伝えている。Kontanは、年末残高をSPTと照らせるとしている（記事の後半は有料で未確認）。移行期間の位置づけについては、DJP東ジャカルタ事務所の11月27日付の発表が、2026年を移行の年、2027年を国際的な情報交換の年と書いており、出典の表現は少し異なる。</p><h3>金融機関の実務</h3><p>DJPのアブドゥル・ガフル（Abdul Ghafur）国際租税情報交換課長は、12月8日のウェビナーで、旧省令（2017年第70号）から2025年第108号に移ったのは、国際的な評価を受けた見直しだと述べた。多くの報告に納税者番号（NPWP）がなく、データが合わない問題があったという。金融機関は、顧客の自己申告を検証し、納税上の居住地を確認し、複数の国があれば全て報告し、顧客確認（KYC）やマネーロンダリング対策の手続きと合わせて行う必要がある。同氏は、約5,000万件のSPTを確認するため、金融機関の協力が必要だとも述べた。</p><p>DJP東ジャカルタ事務所の発表によると、国内の個人預金口座の一部には、合計残高10億ルピア（約960万円、1ルピア＝約0.0096円で換算）以上という報告の下限がある。口座数が25件までの機関は、XMLファイルを作らず、ウェブ画面に直接入力できる。顧客の本人確認は、検証済みの住民番号（NIK）または16桁のNPWPに合わせる。データは税務の目的だけに使われ、秘密が守られるとされる。</p><h3>日系企業への影響</h3><p>インドネシアに現地法人や支店を持つ日系の銀行・保険会社などは、報告の様式を新しいものに切り替える必要があるとみられる。インドネシアに口座を持つ個人や企業は、申告内容と口座の情報が突き合わされる前提で、納税者番号などの登録情報を確認しておくことが実務上の課題になる。報告の様式や対象の詳細は、財務省令の本文と税務総局の指針で確認する必要がある。</p>",
+      "dataFigure": "10億ルピア",
+      "dataLabel": "国内の個人預金口座の一部に適用される合計残高の報告下限（約960万円）",
+      "dataSource": "インドネシア税務総局（DJP）東ジャカルタ事務所、2026年11月27日",
+      "sources": [
+        {
+          "name": "Bisnis.com",
+          "title": "DJP Terapkan Skema Baru Pelaporan Data Rekening via Coretax Mulai 2027",
+          "url": "https://ekonomi.bisnis.com/read/20261212/259/2029050/djp-terapkan-skema-baru-pelaporan-data-rekening-via-coretax-mulai-2027",
+          "date": "2026-12-12"
+        },
+        {
+          "name": "IKPI",
+          "title": "Mulai 2027, DJP Gunakan Data Rekening Keuangan untuk Cocokkan SPT Wajib Pajak",
+          "url": "https://ikpi.or.id/articles/mulai-2027-djp-gunakan-data-rekening-keuangan-untuk-cocokkan-spt-wajib-pajak",
+          "date": "2026-12-10"
+        },
+        {
+          "name": "Kontan Insight",
+          "title": "Ditjen Pajak Lebih Mudah Awasi Data Rekening Wajib Pajak",
+          "url": "https://insight.kontan.co.id/news/ditjen-pajak-lebih-mudah-awasi-data-rekening-wajib-pajak",
+          "date": "2026-12-10"
+        },
+        {
+          "name": "インドネシア税務総局（DJP）",
+          "title": "Pajak Jaktim Undang Sektor Keuangan Sikapi Aturan Terbaru",
+          "url": "https://www.pajak.go.id/en/press-releases/pajak-jaktim-undang-sektor-keuangan-sikapi-aturan-terbaru",
+          "date": "2026-11-27"
+        }
+      ],
+      "seoTitle": "インドネシア、口座情報の報告様式を2027年に変更",
+      "seoDescription": "インドネシア税務総局が2027年から、金融機関の口座情報の報告をCoretaxの新様式（XML3.0）で受け付ける。財務省令2025年第108号に基づく。10億ルピア以上の下限など実務の要点を整理。",
+      "tags": [
+        "税務総局",
+        "DJP",
+        "Coretax",
+        "PMK 108/2025",
+        "共通報告基準",
+        "口座情報",
+        "金融機関",
+        "納税申告書"
+      ],
+      "publishAt": "2026-12-13T11:50:00+09:00",
+      "language": "ja",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/indonesia-djp-financial-account-reporting-coretax-pmk-108-2025-from-jan-2027.png"
+    },
+    {
+      "slug": "indonesia-pfii-financial-centre-batam-bintan-option-airlangga-dec-11-2026",
+      "title": "インドネシア、国際金融センターの候補にバタム・ビンタン 経済調整相は決定前と説明",
+      "country": "インドネシア",
+      "category": "金融・市場",
+      "articleType": "news",
+      "lead": "インドネシア政府が、国際金融センター（PFII）の候補地にジャカルタ、バリに加えてバタム、ビンタンを検討している。アイルランガ経済調整相は12月11日、可能性はあるがまだ決めていないと述べた。プラボウォ大統領は12月3日、米企業がシンガポールに近い立地を求めていると語った。",
+      "summaryHtml": "<ul><li>プラボウォ大統領は12月3日、バリ島で開かれたニュー・アジア・フォーラムで、バリのPFIIは整備に約3年かかり、バタムまたはビンタンも選択肢になり得ると述べた（DDTCNews）。</li><li>アイルランガ・ハルタルト（Airlangga Hartarto）経済調整相は12月11日、バタム・ビンタンは有望になり得るが決定はしていないと記者団に述べた（Bisnis.com）。</li><li>PFII法（2026年第6号法）は複数のPFIIを認め、指定は財務相の提案に基づく政府規則で行う。候補地は経済特区の外であることが条件とされる（DDTCNews）。</li><li>政府は関連の4つの規則を準備中で、政令案と大統領令案は起案の許可が出ており、財務省令案2本は省内で協議中である（Bisnis.com）。</li><li>優遇には法人所得税の免除があり、Bisnis.comは50年間の100%免除と伝えている。</li></ul>",
+      "bodyHtml": "<h3>大統領の発言と経済調整相の説明</h3><p>DDTCNewsによると、プラボウォ・スビアント大統領は12月3日、バリ島ヌサドゥアで開かれたニュー・アジア・フォーラム2026（ダナンタラ・インドネシアが主催）で演説した。バリにPFIIを置く計画は進んでおり、整備には約3年かかると述べたという。あわせて、多くの米国企業がシンガポールに近いバタムまたはビンタンを求めていると語り、需要が十分なら両地域に置く選択肢を開いた。</p><p>Bisnis.comによると、アイルランガ経済調整相は12月11日、ジャカルタの経済調整省で記者団に、バタム・ビンタンも有望になり得るが、まだ決めていないと述べた。同氏は、インフラが最も整っているジャカルタを先に、次にバリとする考えを示している。2026年8月14日には、大統領が国会に、PFIIはジャカルタとバリに作ると伝えていた。</p><h3>法制度と準備状況</h3><p>PFII法は2026年7月に国会を通過した。DDTCNewsは同法を2026年第6号法と伝え、複数のPFIIを認める（第3条第2項）。PFIIは財務相の提案に基づく政府規則で指定され、候補地は経済特区（KEK）の外でなければならないとしている。DDTCNewsは、現時点でこの種の拠点はジャカルタの1か所だけで、PFIIはジャカルタを移行段階の拠点として始まると以前から説明されてきたと書いている。</p><p>Bisnis.comによると、政府は4つの規則を準備している。指定と中央・地方政府の支援に関する政令案、PFII評議会の権限などに関する大統領令案、予算配分に関する財務省令案、税・関税の優遇に関する財務省令案である。政令案と大統領令案は起案の許可を得ており、財務省令案は省内で協議が続き、近く終わるという。</p><h3>優遇措置と日系企業への影響</h3><p>DDTCNewsは、優遇措置として、国外源泉所得の所得税免除、法人所得税の100%減免、外国人の金融専門家らへの一定期間の最終所得税0%、ゴールデンビザの保有者で、PFII内のファミリーオフィスに登録した外国人の国内居住者扱いの除外、PFII内の投資活動による外国納税者の所得への源泉徴収の免除を挙げている。Bisnis.comは、法人所得税について50年間の100%免除が主な優遇だと伝えており、期間の記載は両記事で異なる。</p><p>日系の金融機関や商社にとって、拠点の場所は、人材の確保、シンガポールとの距離、税の優遇を比べる判断材料になる。バタム・ビンタンが候補に加わるかどうかは、確認した記事の範囲では日程が示されておらず、規則の整備と合わせて注目される。</p>",
+      "dataFigure": "約3年",
+      "dataLabel": "プラボウォ大統領が示したバリのPFII整備にかかる期間",
+      "dataSource": "プラボウォ大統領、ニュー・アジア・フォーラム、DDTCNews、2026年12月4日",
+      "sources": [
+        {
+          "name": "Bisnis.com",
+          "title": "Pusat Finansial (PFII) di Bali Belum Siap, Pemerintah Lirik Prospek di Batam-Bintan",
+          "url": "https://ekonomi.bisnis.com/read/20261212/9/2029039/pusat-finansial-pfii-di-bali-belum-siap-pemerintah-lirik-prospek-di-batam-bintan",
+          "date": "2026-12-12"
+        },
+        {
+          "name": "DDTCNews",
+          "title": "Selain Bali, Prabowo Buka Opsi Pusat Finansial di Batam atau Bintan",
+          "url": "https://news.ddtc.co.id/berita/nasional/1824669/selain-bali-prabowo-buka-opsi-pusat-finansial-di-batam-atau-bintan",
+          "date": "2026-12-04"
+        },
+        {
+          "name": "IKPI",
+          "title": "Prabowo Bidik Batam dan Bintan Jadi Pusat Keuangan Internasional",
+          "url": "https://ikpi.or.id/articles/prabowo-bidik-batam-dan-bintan-jadi-pusat-keuangan-internasional",
+          "date": "2026-12-04"
+        }
+      ],
+      "seoTitle": "インドネシア、金融センター候補にバタム検討",
+      "seoDescription": "インドネシア政府が国際金融センター（PFII）の候補にバタム・ビンタンを検討。アイルランガ経済調整相は12月11日、決定はまだと説明。バリは整備に約3年、4つの規則を準備中。",
+      "tags": [
+        "PFII",
+        "国際金融センター",
+        "バタム",
+        "ビンタン",
+        "アイルランガ・ハルタルト",
+        "プラボウォ",
+        "ダナンタラ",
+        "税制優遇"
+      ],
+      "publishAt": "2026-12-13T11:40:00+09:00",
+      "language": "ja",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/indonesia-pfii-financial-centre-batam-bintan-option-airlangga-dec-11-2026.png"
+    },
+    {
+      "slug": "indonesia-nickel-ore-imports-2027-rkab-cut-fini-philippines-25-million-wmt",
+      "title": "インドネシア、2027年のニッケル鉱石輸入増の見通し 比から2,500万トン超",
+      "country": "インドネシア",
+      "category": "企業・産業",
+      "articleType": "news",
+      "lead": "インドネシアのニッケル産業フォーラム（FINI）は12月11日、政府が2027年の採掘計画（RKAB）で生産を減らす方針のため、製錬所向けのニッケル鉱石の輸入が増えるとの見通しを示した。フィリピンからは2,500万湿量トンを超えるという。エネルギー鉱物資源省は、輸入の申請はまだ届いていないと述べた。",
+      "summaryHtml": "<ul><li>FINIのアリフ・ペルダナ・クスマ（Arif Perdana Kusumah）会長は12月11日、2027年のRKAB削減を受け、ニッケル鉱石の輸入が増えるとの見通しをBisnis.comに語った。</li><li>フィリピンからの輸入は2027年に2,500万湿量トン（wmt）を超え、2026年の実績を上回る見込みだという。ソロモン諸島からは2026年に約50万wmtが入った。</li><li>エネルギー鉱物資源省（ESDM）は、2027年の鉱石生産を2億2,500万〜2億5,000万トンと見込む。2026年の目標は2億5,000万〜3億トンである。</li><li>同省のトリ・ウィナルノ（Tri Winarno）鉱物・石炭総局長は、輸入の申請はまだ届いておらず、輸入自体には反対しないとしつつ、国内の埋蔵量の持続性を考える必要があると述べた。</li><li>エネルギー・シフト・インスティテュートのアフマド・ズフディ（Ahmad Zuhdi）氏は、輸入には運賃や品位調整の費用がかかり、国の歳入にも影響し得ると指摘した。</li></ul>",
+      "bodyHtml": "<h3>採掘計画の削減が輸入を促す</h3><p>Bisnis.comによると、FINIのアリフ会長は12月11日、政府がRKAB 2027で生産量を削る計画のため、2027年はニッケル鉱石の輸入が増えるとの見方を示した。フィリピンからの輸入は2027年に2,500万湿量トン（wmt）を超え、今年の実績を上回る見込みだという。フィリピンは容量が大きく、輸送・物流費が競争力を持つため、主な供給元であり続けるとされる。同氏はフィリピンの2026年の供給能力を約6,300万wmtと見積もっている。ソロモン諸島からは2026年に約50万wmtが入ったが、ニューカレドニアなどからはまだ実績がなく、製錬所は双方を検討している。量は物流の採算次第である。</p><p>ESDMは、2027年のニッケル鉱石の生産を2億2,500万〜2億5,000万トンと見込んでいる。記事は、2026年の目標を2億5,000万〜3億トンとしており、削減の狙いは世界価格の下支えだと伝えている。2027年の幅はトリ総局長の発言として引用されている。</p><h3>製錬方式で採算に差</h3><p>アリフ会長は、高圧酸浸出（HPAL）方式の事業は生産を支える見通しだが、乾式のRKEF方式は2027年も利幅が薄いと述べた。HPALに使う硫黄の価格は、1トン当たり1,000ドル（約16万円、1ドル＝約160円で換算）超から約500ドル（約8万円）まで下がり、コバルトは上がったため、HPALの利幅はかなり改善したという。どの製錬方式が鉱石を輸入に頼りやすいかは、この採算の差に左右されるとみられる。</p><h3>政府と専門家の見方</h3><p>ESDMのトリ総局長は12月11日、ジャカルタのエネルギー・鉱物フェスティバルで、輸入の申請はまだ省に届いていないと述べた。製錬所が輸入すること自体には反対しない考えだが、輸入の中身が重要だとした。国内の埋蔵量の持続性を考える必要があるとも述べている。</p><p>エネルギー・シフト・インスティテュートのズフディ氏は、輸入は製錬所が稼働率を保つ手段として合理的だとしつつ、制約を挙げた。フィリピンは量が最大でも供給が逼迫しやすく、天候に左右され、品位も低い。海上輸送、製錬所の桟橋の能力、品位の確保が壁になり、運賃・保険・品位や水分の調整費がかさむ。低品位の鉱石はエネルギーと薬剤の使用を増やし、利幅を圧迫する。鉱山の近くにある製錬所は立地で有利である。同氏は、輸入が増えれば、国内の割当削減が加工品の供給や世界価格に及ぼす効果が弱まり得るとも指摘した。貿易黒字は保てても、国内に残る付加価値は減り、上流の使用料や税収が落ちる可能性があるとしている。</p><h3>日系企業への影響と見通し</h3><p>インドネシアのニッケル製品は、電池材料やステンレス鋼の原料として日系企業の調達にも関わる。鉱石の輸入が増えれば、製錬コストと加工品の供給量が変わる可能性があるが、価格や供給への影響は、確認した記事の範囲では示されていない。ESDMが輸入の申請をどう扱うか、RKAB 2027の最終的な割当量がいつ確定するかが、当面の焦点である。</p>",
+      "dataFigure": "2,500万t超",
+      "dataLabel": "FINIが見込む2027年のフィリピンからのニッケル鉱石輸入量（湿量トン）",
+      "dataSource": "ニッケル産業フォーラム（FINI）、Bisnis.com、2026年12月11日",
+      "sources": [
+        {
+          "name": "Bisnis.com",
+          "title": "RKAB 2027 Dipangkas, FINI Prediksi Impor Bijih Nikel Melonjak",
+          "url": "https://ekonomi.bisnis.com/read/20261211/44/2028865/rkab-2027-dipangkas-fini-prediksi-impor-bijih-nikel-melonjak",
+          "date": "2026-12-11"
+        },
+        {
+          "name": "Bisnis.com",
+          "title": "Impor Bijih Nikel Berpotensi Naik pada 2027, Begini Respons ESDM",
+          "url": "https://ekonomi.bisnis.com/read/20261211/44/2028880/impor-bijih-nikel-berpotensi-naik-pada-2027-begini-respons-esdm",
+          "date": "2026-12-11"
+        },
+        {
+          "name": "Bisnis.com",
+          "title": "Impor Bijih Nikel Diprediksi Naik 2027, Pengamat Soroti Risiko Biaya-Penerimaan Negara",
+          "url": "https://ekonomi.bisnis.com/read/20261211/44/2028903/impor-bijih-nikel-diprediksi-naik-2027-pengamat-soroti-risiko-biaya-penerimaan-negara",
+          "date": "2026-12-11"
+        }
+      ],
+      "seoTitle": "インドネシア、ニッケル鉱石輸入が増える見通し",
+      "seoDescription": "インドネシアのニッケル産業フォーラムは、2027年の採掘計画の削減で鉱石輸入が増えると予測。フィリピンから2,500万湿量トン超。エネルギー鉱物資源省は申請は未着と説明。",
+      "tags": [
+        "ニッケル",
+        "FINI",
+        "RKAB",
+        "エネルギー鉱物資源省",
+        "HPAL",
+        "RKEF",
+        "フィリピン",
+        "鉱石輸入"
+      ],
+      "publishAt": "2026-12-13T11:30:00+09:00",
+      "language": "ja",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/indonesia-nickel-ore-imports-2027-rkab-cut-fini-philippines-25-million-wmt.png"
+    },
+    {
+      "slug": "malaysia-pos-malaysia-pnsl-sells-mv-pos-logistics-2-us14-05-million-exit-vessels",
+      "title": "ポス・マレーシア、最後の貨物船を1,405万ドルで売却 船舶保有から撤退へ",
+      "country": "マレーシア",
+      "category": "企業・産業",
+      "articleType": "news",
+      "lead": "マレーシアのポス・マレーシア（Pos Malaysia Bhd）は12月10日、子会社PNSLが持つ貨物船MV Pos Logistics 2をギリシャ系の特別目的会社に1,405万米ドル（約22億円）で売ると開示した。先に売却を決めた1号船と合わせ、船舶保有から撤退する。完了は2027年第1四半期の見込みである。",
+      "summaryHtml": "<ul><li>ポス・マレーシアは12月10日、子会社PNSL（PNSL Bhd）が貨物船MV Pos Logistics 2を、Vagdim Marine SA（バグディム・マリン）に現金1,405万米ドル（約22億円）で売る契約を結んだと、ブルサ・マレーシアに開示した。</li><li>同船は2012年建造で載貨重量79,427トン、売却完了は2027年第1四半期の見込みである。</li><li>The Edgeによると、売却価格は独立鑑定人の評価額1,225万米ドル（約20億円）を14.7%上回り、売却益は1,107万リンギ（約4億3,000万円）の見込みである。</li><li>船の維持に毎月約100万リンギ（約3,900万円）かかっていた費用がなくなり、2027年2月に予定されていた約200万リンギ（約7,800万円）のドック入りも買い手が負担する。</li><li>1号船の売却と合わせ、同社は船舶保有事業から完全に撤退する。</li></ul>",
+      "bodyHtml": "<h3>売却の内容</h3><p>The Star（ベルナマ配信）によると、売り手はポス・マレーシアの間接の完全子会社PNSL、買い手はバグディム・マリンで、12月10日に売却の覚書（MOA）を結び、同日ブルサ・マレーシアに届け出た。対象のMV Pos Logisticsは、マレーシア船籍で、ポート・クラン登録の2012年建造のばら積み貨物船である。価格は現金1,405万米ドル（約22億円、1ドル＝約160円で換算）で、完了は2027年第1四半期の見込みである。The Edgeによると、買い手はギリシャの海運関係者が所有する特別目的会社である。同社は2017年7月に同船を1,786万米ドル（約29億円）で購入しており、今回の価格はそれを下回る。</p><h3>報道間の数字の違い</h3><p>同じ1,405万米ドルでも、リンギでの金額は報道で異なる。The StarとBusiness Todayは5,791万リンギ（約22億円、1リンギ＝約38.8円で換算）としている。The Edgeは5,823万リンギ（約23億円）とし、このうち5,646万リンギ（約22億円）をPNSLのグループ内債務の返済に、145万リンギ（約5,600万円）を取引費用に充てると伝えた。この2つを足すと5,791万リンギとなり、The Edgeの5,823万リンギとは約32万リンギ差がある。差の理由は記事に書かれていない。資金の使途も表現が異なり、The Starは、キャッシュフローの強化、社内の運営費、取引費用の補填としている。</p><h3>財務への効果</h3><p>The Edgeによると、2026年9月30日時点の未監査の帳簿価額は4,538万リンギ（約18億円）で、売却益は約1,107万リンギと見込まれる。同日時点でPNSLが負うグループ内の債務は1億4,150万リンギ（約55億円）で、ギアリング（負債比率）は1.58倍から1.52倍に下がる。船を持ち続けるための費用は月約100万リンギで、これもなくなる。The Edgeは、これに先立つ1号船の売却額を1,290万米ドル（約21億円）と伝えている。</p><h3>見通し</h3><p>同社は船舶保有を非中核事業と位置づけており、今回の売却で、物流・郵便の本業に経営資源を集める方針がはっきりしたとみられる。売却益や債務の減少が、通期の損益にどの程度反映されるかは、2027年第1四半期の完了後に確認できる。日系企業にとって直接の影響は限られるとみられるが、マレーシアの郵便・物流事業者の財務体質を見る材料になる。</p>",
+      "dataFigure": "1,405万ドル",
+      "dataLabel": "MV Pos Logistics 2の売却価格（約22億円）",
+      "dataSource": "ポス・マレーシアのブルサ開示、The Edge Malaysia、2026年12月10日",
+      "chart": {
+        "bars": [
+          {
+            "label": "2017購入",
+            "value": 17.86,
+            "display": "$17.86M"
+          },
+          {
+            "label": "鑑定額",
+            "value": 12.25,
+            "display": "$12.25M"
+          },
+          {
+            "label": "売却額",
+            "value": 14.05,
+            "display": "$14.05M"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "name": "The Edge Malaysia",
+          "title": "Pos Malaysia sells another vessel to ease costs, marking exit from ship ownership business",
+          "url": "https://theedgemalaysia.com/node/829272",
+          "date": "2026-12-10"
+        },
+        {
+          "name": "The Star（ベルナマ配信）",
+          "title": "Pos Malaysia unit signs RM57.91mil deal to sell PL2 vessel",
+          "url": "https://www.thestar.com.my/business/business-news/2026/12/10/pos-malaysia-unit-signs-rm5791mil-deal-to-sell-pl2-vessel",
+          "date": "2026-12-10"
+        },
+        {
+          "name": "Business Today",
+          "title": "Pos Malaysia to dispose marine vessel for RM57 million as it looks to exit from non-core business",
+          "url": "https://www.businesstoday.com.my/2026/12/10/pos-malaysia-to-dispose-marine-vessel-for-rm57-million-as-it-looks-to-exit-from-non-core-business/",
+          "date": "2026-12-10"
+        }
+      ],
+      "seoTitle": "ポス・マレーシア、貨物船を約22億円で売却",
+      "seoDescription": "ポス・マレーシアの子会社PNSLが12月10日、貨物船MV Pos Logistics 2を1,405万米ドルで売却すると開示。1号船と合わせ船舶保有から撤退する。完了は2027年第1四半期の見込み。",
+      "tags": [
+        "ポス・マレーシア",
+        "Pos Malaysia",
+        "PNSL",
+        "MV Pos Logistics 2",
+        "船舶売却",
+        "ブルサ・マレーシア",
+        "非中核事業"
+      ],
+      "publishAt": "2026-12-13T11:20:00+09:00",
+      "language": "ja",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/malaysia-pos-malaysia-pnsl-sells-mv-pos-logistics-2-us14-05-million-exit-vessels.png"
+    },
+    {
+      "slug": "thailand-doosan-ccl-plant-groundbreaking-araya-samut-prakan-dec-11-2026",
+      "title": "韓国ドゥサン、タイでAI向け基板材料CCLの工場に着工 投資は約1,800億ウォン",
+      "country": "タイ",
+      "category": "企業・産業",
+      "articleType": "news",
+      "lead": "韓国のドゥサン（Doosan Corporation）が12月11日、タイ・サムットプラカーン県のアラヤ工業団地で銅張積層板（CCL）工場の建設を始めたと、タイの経済ニュースサイトが報じた。投資額は約1,800億ウォン（約218億円）とされる。AIサーバーなど向けの基板材料で、供給網の分散が狙いである。",
+      "summaryHtml": "<ul><li>Thailand Business Newsによると、ドゥサンは12月11日、サムットプラカーン県バンボー郡のアラヤ工業団地で銅張積層板（CCL）工場の建設を始めた。</li><li>投資額は約1,800億ウォン（約1億3,600万ドル、約218億円）、敷地は約7万3,000平方メートルと伝えられている。</li><li>CCLはプリント基板に使う材料で、AIアクセラレーター、高速ネットワークスイッチ、光モジュールなどの需要が背景にある。</li><li>2026年4月の同社発表の報道では、工場は2026年内に着工し、量産は2028年下期を目指すとされていた。</li><li>タイ投資委員会（BOI）は2026年7月8日の会合で、事業を承認したと報じられている。</li></ul>",
+      "bodyHtml": "<h3>着工の内容</h3><p>Thailand Business Newsは12月12日、ドゥサンがタイでCCL工場の建設を始めたと報じた。着工式は12月11日にサムットプラカーン県バンボー郡のアラヤ工業団地で開かれたという。投資額は約1,800億ウォン（約1億3,600万ドル、約218億円、1ドル＝約160円で換算）、敷地は約7万3,000平方メートルである。製品は、AIインフラやネットワーク機器向けの高性能CCLとされる。同社は需要の増加と、供給網の地理的な分散を求める顧客の要請に応えるための投資だと説明している。この工場は、韓国、中国、タイにまたがる同社の生産網に加わる。</p><p>CCLは銅箔と絶縁材を貼り合わせた基板の素材で、プリント基板の原料にあたる。同サイトは、AIアクセラレーター、高速ネットワークスイッチ、光モジュールの需要拡大が背景にあるとし、今回の投資が、AI向け半導体の国内生産を直ちに押し上げるわけではないとも指摘している。川上の部材である点がその理由である。</p><h3>数字や日程の食い違い</h3><p>報道の間で、数字と日程は一致していない。投資額は、アジア経済（Asiae）が2026年4月29日付で約1,800億ウォンと報じた。Evertiqは同額を「1億2,000万ドル弱」と換算し、Thailand Business Newsは1億3,600万ドルとしている。ウォンの額は同じで、ドル換算が異なる。</p><p>タイ側の承認額も別の数字で報じられている。The Guru（韓国）は、BOIが7月8日の会合で事業を承認したと報じ、申請者をドゥサン・エレクトロ・マテリアルズ・タイランドとし、投資額を60億バーツ（約282億円、1バーツ＝約4.7円で換算）とした。同記事は本文で約2,700億ウォンと換算する一方、写真の説明では約1,800億ウォンとしており、記事の中でも一致しない。1,800億ウォンとの差の理由は、確認した記事では説明されていない。</p><p>操業の時期も異なる。Asiaeは量産を2028年下期としており、The Guruも2028年下期の量産開始を伝えている。Thailand Business Newsは、2028年第1四半期に試験生産、第2四半期に商業運転を開始するとしつつ、同じ記事の中で商業生産は2028年まで見込まれないとも書いている。</p><h3>日系企業への影響と見通し</h3><p>タイには日系を含む多くの電子部品・基板メーカーが拠点を置いており、近隣に基板材料の生産拠点ができれば、調達先の選択肢が広がる可能性がある。一方で、材料メーカー同士の競争が強まるとの見方もできる。同サイトは、プリント基板メーカーのほか、化学品・素材の供給会社、物流、工業団地の運営会社などが恩恵を受け得るとみている。BOIのナリット事務局長は、AI・先端電子のバリューチェーンの重要な部分がタイに入る点を指摘したと報じられている。工場の稼働は2028年以降で、実際にどこまで周辺の供給網が育つかは、今後の注目点である。</p>",
+      "dataFigure": "約1,800億ウォン",
+      "dataLabel": "新CCL工場への投資額（約218億円）",
+      "dataSource": "ドゥサン、Asiae、2026年4月29日",
+      "sources": [
+        {
+          "name": "Thailand Business News",
+          "title": "Doosan's US$136 million investment in Thailand bolsters the nation's role in the AI server materials supply chain",
+          "url": "https://www.thailand-business-news.com/business/345379-doosans-us136-million-investment-in-thailand-bolsters-the-nations-role-in-the-ai-server-materials-supply-chain",
+          "date": "2026-12-12"
+        },
+        {
+          "name": "Asia Business Daily（Asiae）",
+          "title": "Doosan Establishes CCL Production Base in Thailand to Meet Growing AI Data Center Demand",
+          "url": "https://view.asiae.co.kr/en/article/2026042916080898122",
+          "date": "2026-04-29"
+        },
+        {
+          "name": "Evertiq",
+          "title": "Doosan Corporation to establish CCL production base in Thailand",
+          "url": "https://evertiq.com/news/2026-05-20-doosan-corporation-to-establish-ccl-production-base-in-thailand",
+          "date": "2026-05-20"
+        },
+        {
+          "name": "The Guru",
+          "title": "두산, '2770억 투자' 태국 AI 반도체 소재 생산 거점 연내 착공 청신호…BOI 최종 승인",
+          "url": "https://www.theguru.co.kr/news/article.html?no=104197",
+          "date": "2026-07-09"
+        }
+      ],
+      "seoTitle": "ドゥサン、タイでCCL工場に着工",
+      "seoDescription": "韓国ドゥサンが12月11日、タイのアラヤ工業団地でAIサーバー向け基板材料CCLの工場に着工したと報じられた。投資は約1,800億ウォン（約218億円）。報道間の数字の違いも整理した。",
+      "tags": [
+        "ドゥサン",
+        "Doosan",
+        "CCL",
+        "銅張積層板",
+        "アラヤ工業団地",
+        "サムットプラカーン",
+        "BOI",
+        "AIサーバー"
+      ],
+      "publishAt": "2026-12-13T11:10:00+09:00",
+      "language": "ja",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/thailand-doosan-ccl-plant-groundbreaking-araya-samut-prakan-dec-11-2026.png"
+    },
+    {
+      "slug": "singapore-ura-gls-holland-plain-berlayar-close-1305-homes-tender-mar-2027",
+      "title": "シンガポール、住宅用地2区画を売りに出す 計約1,300戸、入札は2027年3月",
+      "country": "シンガポール",
+      "category": "不動産・インフラ",
+      "articleType": "news",
+      "lead": "シンガポール都市再開発庁（URA）は12月10日、政府土地売却（GLS）計画の住宅用地2区画を売りに出した。ホランド・プレーンが約610戸、ベルラヤー・クローズが約695戸で、入札は2027年3月に締め切られる。12月8日にはイースト・コースト・ロードの用地の落札者も決まった。",
+      "summaryHtml": "<ul><li>URAは12月10日、2026年下期のGLS計画の住宅用地として、Holland Plain（ホランド・プレーン）とBerlayar Close（ベルラヤー・クローズ）を売りに出した。見込まれる住宅は約610戸と約695戸である。</li><li>入札の締め切りは、ホランド・プレーンが2027年3月4日正午、ベルラヤー・クローズが3月18日である。</li><li>12月8日には、East Coast Road（イースト・コースト・ロード）の用地（住宅、99年リース）を、Teambuild Village（ティームビルド・ビレッジ）とMacritchie Developments（マクリッチー・デベロップメンツ）の共同入札者に割り当てた。価格は1億4,225万8,000Sドル（約175億円）である。</li><li>同用地の価格は、延べ床面積1平方メートル当たり1万6,156.5Sドル（約199万円）である。</li><li>12月2日の発表では、2027年上期の計画は確定リスト10区画と予備リスト11区画で、民間住宅は計9,200戸と2026年下期と同じ規模である。</li></ul>",
+      "bodyHtml": "<h3>2区画の概要と入札日程</h3><p>URAの12月10日の発表によると、売りに出されたのは2026年下期のGLS計画に属する住宅用地2区画である。ホランド・プレーンは約610戸、ベルラヤー・クローズは約695戸の住宅を見込める。2区画を合わせると約1,305戸になる。入札はホランド・プレーンが2027年3月4日正午、ベルラヤー・クローズが2027年3月18日に締め切られる。区画ごとの敷地面積や延べ床面積は、確認した発表本文には書かれておらず、付属資料に記載されている。</p><h3>直前に決まったイースト・コースト・ロードの水準</h3><p>URAは12月8日、イースト・コースト・ロードの用地の入札結果を発表した。入札は2026年9月29日に始まり、12月3日に締め切られた。最も高い価格を示したのは、ティームビルド・ビレッジとマクリッチー・デベロップメンツの共同入札者で、価格は1億4,225万8,000Sドル（約175億円、1Sドル＝約123円で換算）である。用地は2区画に分かれ、面積は2,481.1平方メートルと3,021.9平方メートル、最大延べ床面積は8,805平方メートル、用途は住宅で借地期間は99年である。延べ床面積1平方メートル当たりの価格は1万6,156.5Sドル（約199万円）と示された。</p><p>当編集部の試算では、1平方フィート当たりに直すと約1,501Sドル（約18万5,000円）になる。発表には、応札者の数やほかの入札額は書かれていない。</p><h3>2027年上期の供給計画</h3><p>URAは12月2日、2027年上期のGLS計画を発表している。確定リストは10区画、予備リストは11区画で、見込める民間住宅は計9,200戸と、2026年下期と同じである。確定リストだけで4,760戸（エグゼクティブ・コンドミニアム＝EC650戸を含む）で、URAは2021〜2023年の平均（約3,190戸）より5割近く多いとしている。民間の再開発を含め、今後4〜5年に完成する民間住宅は約63,000戸で、従来の57,000戸から増えた。このうち3万4,000戸超は、今後2年に販売される可能性のある未売却分である。</p><h3>日系企業への影響と見通し</h3><p>住宅用地の供給が高い水準で続くことは、日系を含む不動産開発会社や建設会社にとって、案件の機会が続くことを意味する。一方で、完成予定の住宅が約63,000戸に増えるため、販売競争は強まる可能性がある。2区画の入札は2027年3月に締め切られ、12月8日に決まったイースト・コースト・ロードの価格が、入札額を考える際の目安になるとみられる。URAは市場の状況を見ながら、半期ごとに計画を見直すとしている。</p>",
+      "dataFigure": "約1,305戸",
+      "dataLabel": "2区画で見込まれる住宅戸数（ホランド・プレーン610戸、ベルラヤー・クローズ695戸）",
+      "dataSource": "シンガポール都市再開発庁（URA）、2026年12月10日",
+      "chart": {
+        "bars": [
+          {
+            "label": "ホランド",
+            "value": 610,
+            "display": "約610戸"
+          },
+          {
+            "label": "ベルラヤー",
+            "value": 695,
+            "display": "約695戸"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "name": "シンガポール都市再開発庁（URA）",
+          "title": "URA releases two sale sites at Holland Plain and Berlayar Close",
+          "url": "https://www.ura.gov.sg/news/media/pr26-89/",
+          "date": "2026-12-10"
+        },
+        {
+          "name": "シンガポール都市再開発庁（URA）",
+          "title": "Tender award for URA sale site at East Coast Road",
+          "url": "https://www.ura.gov.sg/news/media/pr26-88/",
+          "date": "2026-12-08"
+        },
+        {
+          "name": "シンガポール都市再開発庁（URA）",
+          "title": "Private housing supply under the Government Land Sales programme sustained at a high level in the first half of 2027",
+          "url": "https://www.ura.gov.sg/news/media/pr26-86/",
+          "date": "2026-12-02"
+        }
+      ],
+      "seoTitle": "シンガポール、住宅用地2区画を売却へ",
+      "seoDescription": "シンガポール都市再開発庁が12月10日、ホランド・プレーンとベルラヤー・クローズの住宅用地を売りに出した。計約1,305戸、入札は2027年3月。イースト・コースト・ロードは約175億円で落札。",
+      "tags": [
+        "URA",
+        "政府土地売却",
+        "ホランド・プレーン",
+        "ベルラヤー・クローズ",
+        "イースト・コースト・ロード",
+        "住宅用地",
+        "入札"
+      ],
+      "publishAt": "2026-12-13T11:00:00+09:00",
+      "language": "ja",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/singapore-ura-gls-holland-plain-berlayar-close-1305-homes-tender-mar-2027.png"
+    },
     {
       "slug": "philippines-bsp-bond-pricing-convention-jan-4-2027-jpmorgan-gbi-em-jan-29",
       "title": "フィリピン中銀、銀行に債券価格の国際方式への移行を指示 2027年1月4日に切り替え",

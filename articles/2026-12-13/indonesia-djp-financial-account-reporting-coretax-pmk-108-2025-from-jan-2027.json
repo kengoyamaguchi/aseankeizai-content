@@ -1,0 +1,54 @@
+{
+  "slug": "indonesia-djp-financial-account-reporting-coretax-pmk-108-2025-from-jan-2027",
+  "title": "インドネシア税務総局、2027年から口座情報の報告様式を変更 国際基準のXML3.0に",
+  "country": "インドネシア",
+  "category": "政治・政策",
+  "articleType": "news",
+  "lead": "インドネシア税務総局（DJP）は、金融機関による顧客の口座情報の報告を、2027年からCoretax経由の新しい様式で受け付ける。財務省令2025年第108号に基づき、報告の様式はXMLスキーマ2.0から3.0へ移る。国内の個人預金口座の一部には、合計残高10億ルピア以上という報告の下限がある。",
+  "summaryHtml": "<ul><li>DJPのインゲ・ディアナ・リスマンティ（Inge Diana Rismawanti）氏は、2027年も報告はCoretax経由だが、財務省令2025年第108号（PMK 108/2025）に基づき様式と仕組みが変わると説明した（Bisnis.com）。</li><li>報告義務を負うのは、銀行、貯蓄金融機関、保管機関、投資事業体、一部の保険会社などである。</li><li>XMLスキーマは2.0から3.0に替わり、経済協力開発機構（OECD）の共通報告基準（CRS）に合わせる。</li><li>IKPIによると、2026年分のデータは2027年1月1日から報告でき、DJPは口座情報を年次納税申告書（SPT）と突き合わせられる。国内の個人預金口座の一部には、合計残高10億ルピア（約960万円）以上の報告の下限がある。</li><li>DJPの担当者は、多くの報告に納税者番号（NPWP）がなく、データが合わない問題があったと述べた。</li></ul>",
+  "bodyHtml": "<h3>何が変わるのか</h3><p>Bisnis.comによると、DJPのインゲ・ディアナ・リスマンティ広報・納税者サービス局長は、2027年の口座情報の報告も引き続きCoretaxで行うが、財務省令2025年第108号（PMK 108/2025）の下で、様式と仕組みが変わると説明した。報告は2018年に始まり、Coretaxでの報告は2025年に始まっている。2027年1月1日から、様式はXMLスキーマ2.0から3.0に替わり、OECDのCRSに合わせられる。根拠法は、税務目的の金融情報アクセスに関する政令代替法を承認した2017年第9号法である。対象の金融機関は、銀行、貯蓄金融機関、保管機関、投資事業体、一部の保険会社などとされる。</p><p>IKPI（インドネシア税務コンサルタント協会）とKontanの12月10日付の記事は、2026年分のデータは2027年1月1日から報告でき、DJPは口座の情報を納税者の年次納税申告書（SPT）と突き合わせて確認できると伝えている。Kontanは、年末残高をSPTと照らせるとしている（記事の後半は有料で未確認）。移行期間の位置づけについては、DJP東ジャカルタ事務所の11月27日付の発表が、2026年を移行の年、2027年を国際的な情報交換の年と書いており、出典の表現は少し異なる。</p><h3>金融機関の実務</h3><p>DJPのアブドゥル・ガフル（Abdul Ghafur）国際租税情報交換課長は、12月8日のウェビナーで、旧省令（2017年第70号）から2025年第108号に移ったのは、国際的な評価を受けた見直しだと述べた。多くの報告に納税者番号（NPWP）がなく、データが合わない問題があったという。金融機関は、顧客の自己申告を検証し、納税上の居住地を確認し、複数の国があれば全て報告し、顧客確認（KYC）やマネーロンダリング対策の手続きと合わせて行う必要がある。同氏は、約5,000万件のSPTを確認するため、金融機関の協力が必要だとも述べた。</p><p>DJP東ジャカルタ事務所の発表によると、国内の個人預金口座の一部には、合計残高10億ルピア（約960万円、1ルピア＝約0.0096円で換算）以上という報告の下限がある。口座数が25件までの機関は、XMLファイルを作らず、ウェブ画面に直接入力できる。顧客の本人確認は、検証済みの住民番号（NIK）または16桁のNPWPに合わせる。データは税務の目的だけに使われ、秘密が守られるとされる。</p><h3>日系企業への影響</h3><p>インドネシアに現地法人や支店を持つ日系の銀行・保険会社などは、報告の様式を新しいものに切り替える必要があるとみられる。インドネシアに口座を持つ個人や企業は、申告内容と口座の情報が突き合わされる前提で、納税者番号などの登録情報を確認しておくことが実務上の課題になる。報告の様式や対象の詳細は、財務省令の本文と税務総局の指針で確認する必要がある。</p>",
+  "dataFigure": "10億ルピア",
+  "dataLabel": "国内の個人預金口座の一部に適用される合計残高の報告下限（約960万円）",
+  "dataSource": "インドネシア税務総局（DJP）東ジャカルタ事務所、2026年11月27日",
+  "sources": [
+    {
+      "name": "Bisnis.com",
+      "title": "DJP Terapkan Skema Baru Pelaporan Data Rekening via Coretax Mulai 2027",
+      "url": "https://ekonomi.bisnis.com/read/20261212/259/2029050/djp-terapkan-skema-baru-pelaporan-data-rekening-via-coretax-mulai-2027",
+      "date": "2026-12-12"
+    },
+    {
+      "name": "IKPI",
+      "title": "Mulai 2027, DJP Gunakan Data Rekening Keuangan untuk Cocokkan SPT Wajib Pajak",
+      "url": "https://ikpi.or.id/articles/mulai-2027-djp-gunakan-data-rekening-keuangan-untuk-cocokkan-spt-wajib-pajak",
+      "date": "2026-12-10"
+    },
+    {
+      "name": "Kontan Insight",
+      "title": "Ditjen Pajak Lebih Mudah Awasi Data Rekening Wajib Pajak",
+      "url": "https://insight.kontan.co.id/news/ditjen-pajak-lebih-mudah-awasi-data-rekening-wajib-pajak",
+      "date": "2026-12-10"
+    },
+    {
+      "name": "インドネシア税務総局（DJP）",
+      "title": "Pajak Jaktim Undang Sektor Keuangan Sikapi Aturan Terbaru",
+      "url": "https://www.pajak.go.id/en/press-releases/pajak-jaktim-undang-sektor-keuangan-sikapi-aturan-terbaru",
+      "date": "2026-11-27"
+    }
+  ],
+  "seoTitle": "インドネシア、口座情報の報告様式を2027年に変更",
+  "seoDescription": "インドネシア税務総局が2027年から、金融機関の口座情報の報告をCoretaxの新様式（XML3.0）で受け付ける。財務省令2025年第108号に基づく。10億ルピア以上の下限など実務の要点を整理。",
+  "tags": [
+    "税務総局",
+    "DJP",
+    "Coretax",
+    "PMK 108/2025",
+    "共通報告基準",
+    "口座情報",
+    "金融機関",
+    "納税申告書"
+  ],
+  "publishAt": "2026-12-13T11:50:00+09:00",
+  "language": "ja",
+  "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/indonesia-djp-financial-account-reporting-coretax-pmk-108-2025-from-jan-2027.png"
+}

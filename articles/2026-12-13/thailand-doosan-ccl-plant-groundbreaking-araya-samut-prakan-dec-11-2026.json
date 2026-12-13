@@ -1,0 +1,54 @@
+{
+  "slug": "thailand-doosan-ccl-plant-groundbreaking-araya-samut-prakan-dec-11-2026",
+  "title": "韓国ドゥサン、タイでAI向け基板材料CCLの工場に着工 投資は約1,800億ウォン",
+  "country": "タイ",
+  "category": "企業・産業",
+  "articleType": "news",
+  "lead": "韓国のドゥサン（Doosan Corporation）が12月11日、タイ・サムットプラカーン県のアラヤ工業団地で銅張積層板（CCL）工場の建設を始めたと、タイの経済ニュースサイトが報じた。投資額は約1,800億ウォン（約218億円）とされる。AIサーバーなど向けの基板材料で、供給網の分散が狙いである。",
+  "summaryHtml": "<ul><li>Thailand Business Newsによると、ドゥサンは12月11日、サムットプラカーン県バンボー郡のアラヤ工業団地で銅張積層板（CCL）工場の建設を始めた。</li><li>投資額は約1,800億ウォン（約1億3,600万ドル、約218億円）、敷地は約7万3,000平方メートルと伝えられている。</li><li>CCLはプリント基板に使う材料で、AIアクセラレーター、高速ネットワークスイッチ、光モジュールなどの需要が背景にある。</li><li>2026年4月の同社発表の報道では、工場は2026年内に着工し、量産は2028年下期を目指すとされていた。</li><li>タイ投資委員会（BOI）は2026年7月8日の会合で、事業を承認したと報じられている。</li></ul>",
+  "bodyHtml": "<h3>着工の内容</h3><p>Thailand Business Newsは12月12日、ドゥサンがタイでCCL工場の建設を始めたと報じた。着工式は12月11日にサムットプラカーン県バンボー郡のアラヤ工業団地で開かれたという。投資額は約1,800億ウォン（約1億3,600万ドル、約218億円、1ドル＝約160円で換算）、敷地は約7万3,000平方メートルである。製品は、AIインフラやネットワーク機器向けの高性能CCLとされる。同社は需要の増加と、供給網の地理的な分散を求める顧客の要請に応えるための投資だと説明している。この工場は、韓国、中国、タイにまたがる同社の生産網に加わる。</p><p>CCLは銅箔と絶縁材を貼り合わせた基板の素材で、プリント基板の原料にあたる。同サイトは、AIアクセラレーター、高速ネットワークスイッチ、光モジュールの需要拡大が背景にあるとし、今回の投資が、AI向け半導体の国内生産を直ちに押し上げるわけではないとも指摘している。川上の部材である点がその理由である。</p><h3>数字や日程の食い違い</h3><p>報道の間で、数字と日程は一致していない。投資額は、アジア経済（Asiae）が2026年4月29日付で約1,800億ウォンと報じた。Evertiqは同額を「1億2,000万ドル弱」と換算し、Thailand Business Newsは1億3,600万ドルとしている。ウォンの額は同じで、ドル換算が異なる。</p><p>タイ側の承認額も別の数字で報じられている。The Guru（韓国）は、BOIが7月8日の会合で事業を承認したと報じ、申請者をドゥサン・エレクトロ・マテリアルズ・タイランドとし、投資額を60億バーツ（約282億円、1バーツ＝約4.7円で換算）とした。同記事は本文で約2,700億ウォンと換算する一方、写真の説明では約1,800億ウォンとしており、記事の中でも一致しない。1,800億ウォンとの差の理由は、確認した記事では説明されていない。</p><p>操業の時期も異なる。Asiaeは量産を2028年下期としており、The Guruも2028年下期の量産開始を伝えている。Thailand Business Newsは、2028年第1四半期に試験生産、第2四半期に商業運転を開始するとしつつ、同じ記事の中で商業生産は2028年まで見込まれないとも書いている。</p><h3>日系企業への影響と見通し</h3><p>タイには日系を含む多くの電子部品・基板メーカーが拠点を置いており、近隣に基板材料の生産拠点ができれば、調達先の選択肢が広がる可能性がある。一方で、材料メーカー同士の競争が強まるとの見方もできる。同サイトは、プリント基板メーカーのほか、化学品・素材の供給会社、物流、工業団地の運営会社などが恩恵を受け得るとみている。BOIのナリット事務局長は、AI・先端電子のバリューチェーンの重要な部分がタイに入る点を指摘したと報じられている。工場の稼働は2028年以降で、実際にどこまで周辺の供給網が育つかは、今後の注目点である。</p>",
+  "dataFigure": "約1,800億ウォン",
+  "dataLabel": "新CCL工場への投資額（約218億円）",
+  "dataSource": "ドゥサン、Asiae、2026年4月29日",
+  "sources": [
+    {
+      "name": "Thailand Business News",
+      "title": "Doosan's US$136 million investment in Thailand bolsters the nation's role in the AI server materials supply chain",
+      "url": "https://www.thailand-business-news.com/business/345379-doosans-us136-million-investment-in-thailand-bolsters-the-nations-role-in-the-ai-server-materials-supply-chain",
+      "date": "2026-12-12"
+    },
+    {
+      "name": "Asia Business Daily（Asiae）",
+      "title": "Doosan Establishes CCL Production Base in Thailand to Meet Growing AI Data Center Demand",
+      "url": "https://view.asiae.co.kr/en/article/2026042916080898122",
+      "date": "2026-04-29"
+    },
+    {
+      "name": "Evertiq",
+      "title": "Doosan Corporation to establish CCL production base in Thailand",
+      "url": "https://evertiq.com/news/2026-05-20-doosan-corporation-to-establish-ccl-production-base-in-thailand",
+      "date": "2026-05-20"
+    },
+    {
+      "name": "The Guru",
+      "title": "두산, '2770억 투자' 태국 AI 반도체 소재 생산 거점 연내 착공 청신호…BOI 최종 승인",
+      "url": "https://www.theguru.co.kr/news/article.html?no=104197",
+      "date": "2026-07-09"
+    }
+  ],
+  "seoTitle": "ドゥサン、タイでCCL工場に着工",
+  "seoDescription": "韓国ドゥサンが12月11日、タイのアラヤ工業団地でAIサーバー向け基板材料CCLの工場に着工したと報じられた。投資は約1,800億ウォン（約218億円）。報道間の数字の違いも整理した。",
+  "tags": [
+    "ドゥサン",
+    "Doosan",
+    "CCL",
+    "銅張積層板",
+    "アラヤ工業団地",
+    "サムットプラカーン",
+    "BOI",
+    "AIサーバー"
+  ],
+  "publishAt": "2026-12-13T11:10:00+09:00",
+  "language": "ja",
+  "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/thailand-doosan-ccl-plant-groundbreaking-araya-samut-prakan-dec-11-2026.png"
+}
