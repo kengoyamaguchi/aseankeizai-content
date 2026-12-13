@@ -1,0 +1,54 @@
+{
+  "slug": "malaysia-sarawak-h2ornbill-sumitomo-hydrogen-rm8-5-billion-cancelled-or-delayed",
+  "title": "住友商事のサラワク水素事業が中止、事業費85億リンギ 州首相は延期と説明",
+  "country": "マレーシア",
+  "category": "エネルギー・環境",
+  "articleType": "news",
+  "lead": "マレーシア・サラワク州で住友商事などが進めていた水素事業H2ornbill（事業費85億リンギ、約3,300億円）の中止が、12月8日のブルームバーグの報道で明らかになった。住友商事は8月下旬に中止を決めたと説明する一方、州首相は12月11日に延期だと述べ、説明が食い違っている。",
+  "summaryHtml": "<ul><li>住友商事（Sumitomo Corporation）、ENEOS、サラワク州政府系のSEDC Energyは2023年、サラワク州ビンツルで年9万トンの水素を作り、主に日本へ輸出する構想を発表した。事業費は85億リンギ（約3,300億円）で、着工には至っていない（The Star、Malay Mail）。</li><li>ブルームバーグは12月8日、日本政府の補助制度の採択リストに同事業が入っていないと報じた。住友商事の広報担当は、8月下旬に中止を決めたと述べた（The Star）。</li><li>SEDC Energyは12月9日、事業の採算は日本の15年間の差額決済契約（CfD）型の補助に大きく依存していたと説明し、州の水素戦略は維持するとした。</li><li>サラワク州のアバン・ジョハリ首相（選挙期間中の暫定首相）は12月11日の遊説で延期と述べた。9日には、企業が投資計画を見直したと説明していた。</li><li>州内では小規模な水素製造と水素ステーションの運営が続く。大規模生産では物流費が課題とされる。</li></ul>",
+  "bodyHtml": "<h3>日本向け水素の構想と、中止の経緯</h3><p>H2ornbillは、住友商事、ENEOS、サラワク州経済開発公社（SEDC）傘下のSEDC Energyが2023年に発表した事業である。Malay Mailによると、ビンツル（Bintulu）で2030年までに年約9万トンのクリーン水素を作り、メチルシクロヘキサン（MCH）という液体の運び手に変えて、船で日本へ送る計画だった。事業費は85億リンギ（約3,300億円）で、The Starはブルームバーグの数字として約20億米ドルと記している。</p><p>The Starによると、ブルームバーグは12月8日、住友商事が事業の中止を決めたと報じた。日本の経済産業省のサイトに載った補助制度の採択リストに同事業が入らなかったという。住友商事の広報担当は、8月下旬に中止を決めたと述べた。着工はしておらず、関係者は、採択されなかったことで採算が合わなくなったと説明している。</p><h3>中止と延期で食い違う説明</h3><p>SEDC Energyは12月9日の声明で、日本と韓国のパートナーが、補助を得るまでの初期費用をすべて負担していたと説明した。日本向けのH2ornbillは、15年間の差額決済契約（CfD）型の補助に採算が大きく左右され、韓国向けのH2biscusは、韓国のクリーン水素の購入契約（15年）が前提だった。同社は、州の水素戦略は変えないとしている。</p><p>アバン・ジョハリ（Abang Johari Openg）首相は12月9日の記者会見で、投資は日本政府の優遇措置に左右されるとし、企業が計画を見直したようだと述べた。別の合弁案（新技術を使う）は検討中とした。11日の遊説では、日本企業が優遇を得られず延期するのだと述べ、州にはすでにメタノールの製造業者がいるとも語った。同日のThe Starは、住友商事が8月下旬に中止を決めたとの広報担当の発言も併せて伝えている。中止と延期のどちらが実態に近いかは、出典を読む限り確認できない。州議会選挙の期間中の発言である点にも留意が要る。暫定副首相のシム・クイ・ヒアン（Sim Kui Hian）氏は、損失は出ていないと述べた。</p><h3>日系企業への示唆と今後の注目点</h3><p>海外で作る水素やアンモニアを日本へ運ぶ構想は、日本側の補助が採算の前提になりやすい。今回の件は、補助の採択が事業の成否を左右することを示す事例とみられる。日本で水素・アンモニアの調達を検討する企業にとっては、東南アジアの供給元の候補が減る可能性がある。</p><p>サラワク州は、ダル・ハナ（Darul Hana）の水素プラント（電解方式、月約4トン）と、サラワク州の石油会社ペトロス（Petroleum Sarawak Bhd）の水素ステーション2か所を稼働させている。ビンツルの3つ目のステーションは2027年1〜3月期に稼働する予定である。州側は、大規模生産では物流費が最大の課題だと説明している。今後は、検討中とされる別の合弁案が具体化するか、日本の補助制度の次の募集に再び応じる動きが出るかが焦点になる。</p>",
+  "dataFigure": "85億リンギ",
+  "dataLabel": "H2ornbill事業の事業費（約3,300億円）",
+  "dataSource": "The Star、Malay Mail、2026年12月9〜11日",
+  "sources": [
+    {
+      "name": "The Star",
+      "title": "Sumitomo project delayed, not cancelled, says Abang Jo",
+      "url": "https://www.thestar.com.my/news/nation/2026/12/11/sumitomo-project-delayed-not-cancelled-says-abang-jo",
+      "date": "2026-12-11"
+    },
+    {
+      "name": "The Star",
+      "title": "Sumitomo-backed RM8.5bil Sarawak hydrogen project axed",
+      "url": "https://www.thestar.com.my/business/business-news/2026/12/09/sumitomo-backed-rm85bil-sarawak-hydrogen-project-axed",
+      "date": "2026-12-09"
+    },
+    {
+      "name": "The Star",
+      "title": "Sarawak staying the course on hydrogen despite setbacks",
+      "url": "https://www.thestar.com.my/news/nation/2026/12/09/sarawak-staying-the-course-on-hydrogen-despite-setbacks",
+      "date": "2026-12-09"
+    },
+    {
+      "name": "Malay Mail",
+      "title": "Sarawak to press ahead with hydrogen plans despite cancellation of RM8.5b H2ornbill project, says Abang Johari",
+      "url": "https://www.malaymail.com/news/malaysia/2026/12/09/sarawak-to-press-ahead-with-hydrogen-plans-despite-cancellation-of-rm85b-h2ornbill-project-says-abang-johari/246586",
+      "date": "2026-12-09"
+    }
+  ],
+  "seoTitle": "住友商事のサラワク水素事業、中止か延期か",
+  "seoDescription": "住友商事などがサラワク州で進めた水素事業H2ornbill（85億リンギ）が中止に。州首相は延期と説明し、食い違う。日本の補助が採算を左右した。",
+  "tags": [
+    "住友商事",
+    "ENEOS",
+    "SEDC Energy",
+    "H2ornbill",
+    "サラワク州",
+    "グリーン水素",
+    "アバン・ジョハリ",
+    "ビンツル"
+  ],
+  "publishAt": "2026-12-13T18:30:00+09:00",
+  "language": "ja",
+  "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/malaysia-sarawak-h2ornbill-sumitomo-hydrogen-rm8-5-billion-cancelled-or-delayed.png"
+}

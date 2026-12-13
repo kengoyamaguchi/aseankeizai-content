@@ -1,0 +1,53 @@
+{
+  "slug": "indonesia-kalimantan-power-deficit-186mw-senipah-46mw-restart-pln-end-december",
+  "title": "カリマンタンの電力不足186MW、Senipah発電所が46MWを再送電 PLNは年末の解消を目指す",
+  "country": "インドネシア",
+  "category": "エネルギー・環境",
+  "articleType": "news",
+  "lead": "インドネシア国有電力PLNは、カリマンタン連系系統で12月8日時点にピーク時186.29MWの供給不足があると明らかにした。東カリマンタン州のSenipah発電所が12月8日に46MWの送電を再開し、年末までの解消を目指す。ローリング停電の影響を受けた約100万の顧客への補償は、対象の確認が続いている。",
+  "summaryHtml": "<ul><li>PLNのデータでは、12月8日時点のカリマンタン連系系統のピーク需要は2,381.76MW、供給可能量は2,195.47MWで、186.29MWが不足している（ANTARA）。</li><li>東カリマンタン州のPLTGU Senipah 1号機（天然ガス複合火力）が12月8日午前11時5分（WITA）に、タービン修理を終えて46MWの送電を再開した。</li><li>東・北カリマンタンの管内では不足が昼間で約66.5MW、夜間で約89.3MWである。Asam-Asam 5号機（100MW）は12月第3週、Tanjung Batuのガス火力（70MW）は第4週に復帰する見通しである。</li><li>PLNは年末までの解消を目標とし、借り上げ発電機（Embalut 40MW、Tarjun 18MW、Sampit・Selat 各20MW）も使う。</li><li>ローリング停電の影響を受けた約100万の顧客について、補償の対象かどうかを確認している。金額は決まっていない（Kaltim Post）。</li></ul>",
+  "bodyHtml": "<h3>186MWの不足と、Senipah発電所の再送電</h3><p>ANTARAによると、PLN東・北カリマンタン配電ユニット（UID Kaltimra）のムチャマド・チャリク・ファドリ（Muchamad Chaliq Fadli）責任者は12月11日、カリマンタン連系系統の電力事情を説明した。12月8日時点のピーク需要は2,381.76MW、供給可能量は2,195.47MWで、不足は186.29MWである。東・北カリマンタンの管内では、不足は昼間が約66.5MW、夜間が約89.3MWとされる。</p><p>東カリマンタン州クタイ・カルタネガラ県にあるPLTGU Senipah 1号機は、米ヒューストンで修理したタービンを戻し、12月8日午前11時5分（WITA）に46MWの送電を再開した。事業者は民間のPT Kartanegara Energi Perkasaで、純出力は117MWある。修理中に供給できたのは約36MWだった。今回の46MWは、技術的な準備ができ次第、段階的に引き上げるとされる。</p><h3>復旧の見通しと補償</h3><p>PLNは優先して復旧させるユニットとして、Senipah 1号機に加え、石炭火力のAsam-Asam 5号機（100MW）を12月第3週、ガス火力のTanjung Batu Peaking Unit 2（70MW）を第4週に戻す計画を示した。ANTARAによると、3つの優先ユニットを合わせると216MWになり、すべて満稼働すれば、不足を埋めたうえで約29.71MWの余裕が出るという。出典は216MWの内訳を示していない。100＋70＋46＝216と合うため、Senipahを現在の46MWで数えているとみられるが、確認できていない。Senipahの純出力は117MWである。借り上げ発電機は、Embalutが40MW、Tarjunが18MW、SampitとSelatが各20MWである。PLNは、年末までの解消を目標としている。</p><p>Kaltim Postによると、12月9日にファドリ氏は、ローリング停電の影響を受けた約100万の顧客について、補償の対象かどうかを確認していると述べた。ANTARAによると、確認はエネルギー・鉱物資源大臣の2025年規則第2号に基づく。補償は、行う場合、電気料金の減額、またはプリペイドのトークンの加算で行うとされ、顧客が事務所へ行く必要はない。金額は決まっておらず、実施するかどうかも確定していない。</p><h3>企業への影響と今後の焦点</h3><p>日系企業への直接の言及は、確認した記事にはない。ただ、カリマンタンは資源の開発や製造の拠点が点在する地域であり、電力の不足が続けば、現地で操業する企業の稼働や自家発電の費用に響くとみられる。東カリマンタン州のセノ・アジ（Seno Aji）副知事は、大規模な産業が自家発電所を建て、余剰電力をPLNに売る案を提案したと、Kaltim Postは伝えている。</p><p>なお、確認できた直近の出典は、ANTARAの英語版（12月11日）とインドネシア語版（12月12日）で、PLNの同じ説明に基づく。独立した別の報道機関の最新の数字は確認できていない。186.29MWは12月8日時点の数字で、再送電後の最新の需給は不明である。今後は、Asam-Asam 5号機とTanjung Batuの復帰が予定どおり進むか、年末の解消目標を達成できるかが焦点になる。</p>",
+  "dataFigure": "186.29MW",
+  "dataLabel": "カリマンタン連系系統のピーク時の電力不足（12月8日時点）",
+  "dataSource": "PLN発表、ANTARA、2026年12月11日",
+  "sources": [
+    {
+      "name": "ANTARA News",
+      "title": "Senipah plant restart helps ease Kalimantan power shortage",
+      "url": "https://en.antaranews.com/news/449527/senipah-plant-restart-helps-ease-kalimantan-power-shortage",
+      "date": "2026-12-11"
+    },
+    {
+      "name": "ANTARA Kaltim",
+      "title": "PLTGU Senipah kembali salurkan 46 MW perkuat listrik Kalimantan",
+      "url": "https://kaltim.antaranews.com/berita/273247/pltgu-senipah-kembali-salurkan-46-mw-perkuat-listrik-kalimantan",
+      "date": "2026-12-12"
+    },
+    {
+      "name": "Kaltim Post",
+      "title": "Soal Kompensasi Pemadaman Listrik Bergilir, PLN Masih Evaluasi dan Verifikasi 1 Juta Pelanggan",
+      "url": "https://kaltimpost.jawapos.com/utama/2612090126/soal-kompensasi-pemadaman-listrik-bergilir-pln-masih-evaluasi-dan-verifikasi-1-juta-pelanggan",
+      "date": "2026-12-09"
+    },
+    {
+      "name": "Kaltim Post",
+      "title": "Wagub Seno Aji Usul Industri Besar Bangun Pembangkit Sendiri, Surplus Daya Bisa Dijual ke PLN",
+      "url": "https://kaltimpost.jawapos.com/utama/2612090134/wagub-seno-aji-usul-industri-besar-bangun-pembangkit-sendiri-surplus-daya-bisa-dijual-ke-pln",
+      "date": "2026-12-09"
+    }
+  ],
+  "seoTitle": "カリマンタンの電力不足186MW、年末解消へ",
+  "seoDescription": "PLNによると、カリマンタン連系系統は12月8日時点で186.29MWが不足。Senipah発電所が46MWの送電を再開し、年末の解消を目指す。約100万顧客の補償は確認中。",
+  "tags": [
+    "PLN",
+    "カリマンタン",
+    "Senipah",
+    "ローリング停電",
+    "東カリマンタン州",
+    "電力不足",
+    "Asam-Asam"
+  ],
+  "publishAt": "2026-12-13T19:10:00+09:00",
+  "language": "ja",
+  "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/indonesia-kalimantan-power-deficit-186mw-senipah-46mw-restart-pln-end-december.png"
+}
