@@ -1,7 +1,135 @@
 {
-  "generatedAt": "2026-12-13T17:28:11+09:00",
+  "generatedAt": "2026-12-13T20:53:51+09:00",
   "site": "東南アジア経済新聞",
   "articles": [
+    {
+      "slug": "philippines-pal-manila-delhi-mumbai-nonstop-flights-dec-14-15-a321neo",
+      "title": "フィリピン航空、マニラ―デリー線を14日、ムンバイ線を15日に就航 インドへ直行便",
+      "country": "フィリピン",
+      "category": "観光・航空",
+      "articleType": "news",
+      "lead": "フィリピン航空（PAL）は、マニラとインドのデリー、ムンバイを結ぶ直行便を12月14日と15日に就航させる。デリー線は週3往復、ムンバイ線は週4往復で、168席のA321neoを使う。IT・業務委託や医薬で結びつきを強める両国の出張需要を取り込む。",
+      "summaryHtml": "<ul><li>マニラ―デリー線（PR642/643）は12月14日に始まり、マニラ発は月・水・金の週3往復。</li><li>マニラ―ムンバイ線（PR646/647）は12月15日に始まり、マニラ発は火・木・土・日の週4往復。</li><li>機材はエアバスA321neo（168席、ビジネス12席・エコノミー156席）。</li><li>両国の貿易額は2025〜26年度に39億ドル。IT、業務委託（BPM）、医薬、インフラで協力が進む。</li></ul>",
+      "bodyHtml": "<h3>デリーは再開、ムンバイは新規</h3><p>コンテクスト（Context.ph）によると、フラッグキャリアのフィリピン航空（Philippine Airlines）は、マニラ―デリー線の初便を12月14日、マニラ―ムンバイ線の初便を15日に運航する。同社は9月25日に両路線の計画を発表しており、当時は「インド政府の承認が条件」としていた（GMAニュース）。航空路線の専門サイト、エアロルーツ（AeroRoutes）によると、同社がデリーに乗り入れていたのは2013年6月までで、当時はバンコク経由だった。</p><p>デリー線はPR642がマニラを月・水・金の22時40分に出て翌3時にデリーに着き、PR643がデリーを8時台に出てマニラに17時に着く（デリー発の時刻はコンテクストが8時20分、GMAとエアロルーツは8時15分と記す）。ムンバイ線はPR646がマニラを火・木・土・日の22時40分に出て翌3時5分に着き、PR647がムンバイを7時15分に出てマニラに17時に着く。いずれも現地時刻である。機材は168席のエアバスA321neoで、フルフラットのビジネス席12席とエコノミー席156席を備える。</p><h3>貿易39億ドル、出張と貨物に追い風</h3><p>コンテクストは、両国の貿易額が2025〜26年度に39億ドル（約6,240億円）に達したと伝えている。情報技術、ビジネス・プロセス・マネジメント（BPM）、医薬品、インフラで協力が深まっており、直行便は出張や投資の視察を後押しし、航空貨物の輸送力も増やすとみられる。フィリピンに住むインド系の住民や、医学を学ぶインド人留学生の往来にも使われる。PALのリチャード・ナトール（Richard Nuttall）社長は9月の発表で、両路線が「アジアで最も活力のある経済の一つ」での路線網を強めると述べていた。</p><p>フィリピンに拠点を置き、インドのIT・業務委託会社や製薬会社と取引する日系企業にとっては、乗り継ぎなしで行き来できる選択肢が増える。A321neoは中型の単通路機で、1便あたりの席数は限られるため、搭乗率や増便の有無が今後の焦点になりそうだ。</p>",
+      "dataFigure": "週7往復",
+      "dataLabel": "PALのマニラ―インド直行便（デリー週3、ムンバイ週4）",
+      "dataSource": "Context.ph 2026年12月13日、GMA News 2026年9月25日",
+      "sources": [
+        {
+          "name": "Context.ph",
+          "title": "PAL restores nonstop flights to India, boosting PH-India economic and people-to-people ties",
+          "url": "https://context.ph/2026/12/13/pal-restores-nonstop-flights-to-india-boosting-ph-india-economic-and-people-to-people-ties/",
+          "date": "2026-12-13"
+        },
+        {
+          "name": "GMA News",
+          "title": "PAL to launch nonstop Manila-Delhi, Manila-Mumbai flights in December 2026",
+          "url": "https://www.gmanetwork.com/news/money/companies/1003678/pal-to-launch-nonstop-manila-delhi-manila-mumbai-flights-in-december-2026/story/",
+          "date": "2026-09-25"
+        },
+        {
+          "name": "AeroRoutes",
+          "title": "Philippine Airlines Resumes India Service From Dec 2026",
+          "url": "https://www.aeroroutes.com/eng/60925-prnw26in",
+          "date": "2026-09-25"
+        }
+      ],
+      "seoTitle": "フィリピン航空、デリー・ムンバイ直行便を就航",
+      "seoDescription": "フィリピン航空はマニラ―デリー線を12月14日、マニラ―ムンバイ線を15日に就航させる。週3往復と週4往復で、168席のA321neoを使う。両国の貿易額は39億ドル。",
+      "publishAt": "2026-12-13T21:50:00+09:00",
+      "tags": [
+        "フィリピン",
+        "フィリピン航空",
+        "Philippine Airlines",
+        "インド",
+        "デリー",
+        "ムンバイ",
+        "A321neo"
+      ],
+      "language": "ja",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/philippines-pal-manila-delhi-mumbai-nonstop-flights-dec-14-15-a321neo.png"
+    },
+    {
+      "slug": "vietnam-dong-nai-minh-hung-industrial-park-groundbreaking-484-ha-2-trillion-dong",
+      "title": "ベトナム・ドンナイ市でミンフン工業団地が着工 484.65ヘクタール、事業費約2兆ドン",
+      "country": "ベトナム",
+      "category": "不動産・インフラ",
+      "articleType": "news",
+      "lead": "ベトナム南部のドンナイ市で12月12日、ミンフン工業団地（484.65ヘクタール）が着工した。事業費は約2兆ドン（約122億円）。同市で2026年に着工した工業団地は5か所目で、ホーチミン市近郊の製造業の受け皿が広がる。",
+      "summaryHtml": "<ul><li>ドンナイ市ミンフン坊で12月12日、ミンフン工業団地の着工式が開かれ、ファム・ザー・トゥック常任副首相が出席した。</li><li>開発はタインフオン不動産投資（Thành Phương）。総面積484.65ヘクタールのうち工場用地は341.27ヘクタールで、事業費は約2兆ドン。</li><li>2027年1〜3月期に造成済みの用地を入居企業に引き渡し、4〜6月期にインフラを完成させる予定。</li><li>ドンナイ市では40の工業団地が稼働し、登録投資額は440億ドル超。2030年までに約89団地を計画する。</li></ul>",
+      "bodyHtml": "<h3>高速道路の結節点に近い北部の新団地</h3><p>国営通信系のベトナムプラス（VietnamPlus）とベトナム・ニュース（Viet Nam News）によると、ドンナイ市ミンフン坊で12月12日、ミンフン工業団地（Khu công nghiệp Minh Hưng）の着工式が開かれた。党政治局員のファム・ザー・トゥック（Phạm Gia Túc）常任副首相が出席した。開発・運営はタインフオン不動産投資（Công ty cổ phần Đầu tư Bất động sản Thành Phương）が担う。</p><p>総面積は484.65ヘクタールで、うち341.27ヘクタールを工場用地、56.91ヘクタールを緑地にあてる。事業費は約2兆ドン（約122億円）である。ハイテク、電機・電子、機械製造、加工業の企業を誘致する。団地はミンフン・韓国工業団地に隣接し、国道13号線・14号線と省道741号線に接続する。ホーチミン市―チョンタイン、チョンタイン―ザーギアの両高速道路の分岐点から約2キロメートルの位置にあり、ベトナムプラスは、中部高原と東南部を結ぶ物流に好条件だと伝えている。</p><h3>インフラの仕様と日程</h3><p>計画では、幹線道路の幅は62メートル、団地内の道路は25〜32メートルとする。110/22キロボルトの変電所（設計容量189メガボルトアンペア）、1日9万立方メートルの給水設備、1日8万立方メートルの集中排水処理場を整える。開発会社は2027年1〜3月期に造成済みの用地を入居企業（二次投資家）に引き渡し、同年4〜6月期にインフラを完成させる予定だ。手続きの一括代行、人材の育成・供給、労働者向けの社会住宅や専門家向け住宅の整備にも取り組むとしている。現時点で入居企業の名前は公表されていない。</p><h3>2030年までに約89団地、日系企業の選択肢に</h3><p>ドンナイ市人民委員会のグエン・バン・ウット（Nguyễn Văn Út）委員長によると、旧ビンフオック省との統合後の同市では40の工業団地が稼働しており、登録投資額は440億ドル（約7兆円）を超える。市は2030年までに約89の工業団地を整備する計画で、ミンフンは2026年に着工した5か所目の団地となり、年内に着工した団地の面積は合計2,000ヘクタールを超えた。市は南部をハイテク産業と都市・サービス、北部を多業種の工業と裾野産業に振り分ける方針を示した。</p><p>ホーチミン市近郊は日系を含む製造業の主な進出先の一つである。用地の引き渡しが2027年初めに始まれば、電機・電子や機械の部品メーカーにとって新たな候補地になるとみられる。一方、事業費のドル換算は報道によって食い違う（ベトナム・ニュースは見出しで6,700万ドル、本文で7,670万ドルと記す）ため、本稿はドン建ての金額を基準とした。インフラ工事が予定どおり進むかや、入居企業の顔ぶれが注目される。</p>",
+      "dataFigure": "484.65ha",
+      "dataLabel": "ミンフン工業団地の総面積",
+      "dataSource": "VietnamPlus 2026年12月12日、Viet Nam News 2026年12月12日",
+      "sources": [
+        {
+          "name": "VietnamPlus",
+          "title": "Đồng Nai: Khởi công Khu công nghiệp Minh Hưng gần 2.000 tỷ đồng",
+          "url": "https://www.vietnamplus.vn/dong-nai-khoi-cong-khu-cong-nghiep-minh-hung-gan-2000-ty-dong-post1154180.vnp",
+          "date": "2026-12-12"
+        },
+        {
+          "name": "Viet Nam News",
+          "title": "Đồng Nai breaks ground on $67 million industrial park",
+          "url": "https://vietnamnews.vn/economy/1806460/dong-nai-breaks-ground-on-67-million-industrial-park.html",
+          "date": "2026-12-12"
+        }
+      ],
+      "seoTitle": "ドンナイ市でミンフン工業団地が着工",
+      "seoDescription": "ベトナム南部ドンナイ市で12月12日、484.65ヘクタールのミンフン工業団地が着工した。事業費は約2兆ドン。2027年1〜3月期に用地を引き渡す予定。",
+      "publishAt": "2026-12-13T21:40:00+09:00",
+      "tags": [
+        "ベトナム",
+        "ドンナイ",
+        "ミンフン工業団地",
+        "工業団地",
+        "タインフオン不動産投資",
+        "ファム・ザー・トゥック"
+      ],
+      "language": "ja",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/vietnam-dong-nai-minh-hung-industrial-park-groundbreaking-484-ha-2-trillion-dong.png"
+    },
+    {
+      "slug": "indonesia-nataru-13-functional-toll-roads-free-247-km-sumatra-java-ikn",
+      "title": "インドネシア、年末年始に供用前の高速道路13区間を無料開放 計247.4キロ",
+      "country": "インドネシア",
+      "category": "不動産・インフラ",
+      "articleType": "news",
+      "lead": "インドネシア政府は、クリスマスと年末年始の休暇に合わせ、正式な供用前の高速道路13区間（計247.4キロメートル）を通行料なしで暫定開放する。スマトラ、ジャワ、新首都ヌサンタラ（IKN）の区間が対象で、帰省・行楽の渋滞を分散させる狙いだ。",
+      "summaryHtml": "<ul><li>公共事業省と有料道路規制庁（BPJT）は、供用前の「機能的」区間として13区間・計247.4キロメートルを無料で開放すると明らかにした。</li><li>スマトラ3区間（計105.47キロ）、ジャワ9区間、カリマンタンのIKNアクセス道路（32.93キロ）で構成する。</li><li>利用できるのはバス以外のⅠ類車に限り、通行は原則7〜17時（西部時間）。IKNは6〜18時（中部時間）とする。</li><li>BPJTと道路総局は、沿線の休憩施設18か所の電力・水・駐車場なども点検した。</li></ul>",
+      "bodyHtml": "<h3>スマトラからIKNまで13区間</h3><p>CNBCインドネシアとインダストリー（Industry.co.id）によると、政府は2026年のクリスマスと2027年の新年の休暇期間（現地でナタルと呼ばれる）に、建設がほぼ終わり正式な供用を待つ高速道路を「機能的区間（tol fungsional）」として無料で暫定開放する。対象は13区間で、総延長は247.4キロメートルである。</p><p>スマトラでは、シグリ―バンダアチェ高速道路の第1区間（23.88キロ）、レンガット（Rengat）―プカンバル高速道路の一部（12.40キロ）、パレンバン―ブトゥン高速道路の第1〜5区間（69.19キロ）の計105.47キロを開ける。ジャワでは、スラン―パニンバン第2区間（24.18キロ）、ジャカルタ―チカンペックⅡ南側の第6区間（8.50キロ）、チアウィ―スカブミ第3区間（13.70キロ）、プロボリンゴ―バニュワンギ第3区間（25.60キロ）のほか、ソロ―ジョクジャカルタ―新ジョクジャカルタ国際空港線、ジョクジャカルタ―バウェン線の一部、クディリのドホ空港への1.5キロのアクセス道路などが入る。カリマンタンでは、プラウ・バラン橋を含むIKNへのアクセス道路32.93キロが対象となる。</p><h3>乗用車などに限定、時間帯も制限</h3><p>BPJTのニ・コマン・ラスミニアティ（Ni Komang Rasminiati）長官によると、機能的区間はⅠ類車のうちバスを除く車両に限って開放し、通行時間は原則として西部時間の7時から17時まで、IKNの区間は中部時間の6時から18時までとする。現地の状況を見て、警察や地元の交通当局と協議したうえで時間を延ばすこともある。公共事業省のドディ・ハンゴド（Dody Hanggodo）大臣は、休憩施設などの支援施設を整えることの重要性を強調した。BPJTと道路総局は、路面の穴をなくすことや最低サービス基準の充足、料金所の要員増強を高速道路の運営会社と確認し、休憩施設18か所の出入り口、駐車場、電力と給水の準備状況も点検した。政府広報庁（Bakom）のフィトラ・ファイサル・ハスティアディ（Fithra Faisal Hastiadi）デプティは、無料区間の開放を年末年始の準備の一つに挙げた。インダストリーによると、政府は主要な地点で交通整理も準備している。</p><h3>物流・出張への影響</h3><p>年末年始はジャワ島を中心に人の移動が集中する。本紙既報のとおり、政府は大型トラックの通行を一定期間制限する方針も示しており、無料区間の開放は乗用車の流れを分散させる狙いがあるとみられる。開放の具体的な開始日と終了日は、両紙の記事には書かれていない。物流網や出張の計画を立てる日系企業にとっては、トラック規制の日程と合わせ、各区間の開放時間を確かめておく必要がありそうだ。</p>",
+      "dataFigure": "247.4km",
+      "dataLabel": "年末年始に無料開放する高速道路13区間の総延長",
+      "dataSource": "CNBC Indonesia 2026年12月13日、Industry.co.id 2026年12月11日",
+      "sources": [
+        {
+          "name": "CNBC Indonesia",
+          "title": "13 Ruas Tol Dibuka Gratis saat Nataru 2026-2027, Ini Daftarnya!",
+          "url": "https://www.cnbcindonesia.com/news/20261213094748-4-793688/13-ruas-tol-dibuka-gratis-saat-nataru-2026-2027-ini-daftarnya",
+          "date": "2026-12-13"
+        },
+        {
+          "name": "Industry.co.id",
+          "title": "Pemerintah Buka 13 Ruas Tol Gratis Sepanjang 247,4 Km untuk Libur Nataru 2026/2027",
+          "url": "https://www.industry.co.id/read/160660/pemerintah-buka-13-ruas-tol-gratis-sepanjang-2474-km-untuk-libur-nataru-20262027",
+          "date": "2026-12-11"
+        }
+      ],
+      "seoTitle": "インドネシア、高速13区間を年末年始に無料開放",
+      "seoDescription": "インドネシア政府は年末年始の休暇に、供用前の高速道路13区間・計247.4キロメートルを無料で暫定開放する。スマトラ、ジャワ、IKNが対象で、乗用車などに限る。",
+      "publishAt": "2026-12-13T21:30:00+09:00",
+      "tags": [
+        "インドネシア",
+        "高速道路",
+        "BPJT",
+        "公共事業省",
+        "IKN",
+        "年末年始",
+        "ドディ・ハンゴド"
+      ],
+      "language": "ja",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/indonesia-nataru-13-functional-toll-roads-free-247-km-sumatra-java-ikn.png"
+    },
     {
       "slug": "malaysia-invest-labuan-launch-hannah-yeoh-five-mous-dec-12-2026",
       "title": "マレーシアのラブアン公社、投資誘致会社インベスト・ラブアンを始動 覚書5件",

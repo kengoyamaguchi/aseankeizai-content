@@ -1,0 +1,47 @@
+{
+  "slug": "philippines-pal-manila-delhi-mumbai-nonstop-flights-dec-14-15-a321neo",
+  "title": "フィリピン航空、マニラ―デリー線を14日、ムンバイ線を15日に就航 インドへ直行便",
+  "country": "フィリピン",
+  "category": "観光・航空",
+  "articleType": "news",
+  "lead": "フィリピン航空（PAL）は、マニラとインドのデリー、ムンバイを結ぶ直行便を12月14日と15日に就航させる。デリー線は週3往復、ムンバイ線は週4往復で、168席のA321neoを使う。IT・業務委託や医薬で結びつきを強める両国の出張需要を取り込む。",
+  "summaryHtml": "<ul><li>マニラ―デリー線（PR642/643）は12月14日に始まり、マニラ発は月・水・金の週3往復。</li><li>マニラ―ムンバイ線（PR646/647）は12月15日に始まり、マニラ発は火・木・土・日の週4往復。</li><li>機材はエアバスA321neo（168席、ビジネス12席・エコノミー156席）。</li><li>両国の貿易額は2025〜26年度に39億ドル。IT、業務委託（BPM）、医薬、インフラで協力が進む。</li></ul>",
+  "bodyHtml": "<h3>デリーは再開、ムンバイは新規</h3><p>コンテクスト（Context.ph）によると、フラッグキャリアのフィリピン航空（Philippine Airlines）は、マニラ―デリー線の初便を12月14日、マニラ―ムンバイ線の初便を15日に運航する。同社は9月25日に両路線の計画を発表しており、当時は「インド政府の承認が条件」としていた（GMAニュース）。航空路線の専門サイト、エアロルーツ（AeroRoutes）によると、同社がデリーに乗り入れていたのは2013年6月までで、当時はバンコク経由だった。</p><p>デリー線はPR642がマニラを月・水・金の22時40分に出て翌3時にデリーに着き、PR643がデリーを8時台に出てマニラに17時に着く（デリー発の時刻はコンテクストが8時20分、GMAとエアロルーツは8時15分と記す）。ムンバイ線はPR646がマニラを火・木・土・日の22時40分に出て翌3時5分に着き、PR647がムンバイを7時15分に出てマニラに17時に着く。いずれも現地時刻である。機材は168席のエアバスA321neoで、フルフラットのビジネス席12席とエコノミー席156席を備える。</p><h3>貿易39億ドル、出張と貨物に追い風</h3><p>コンテクストは、両国の貿易額が2025〜26年度に39億ドル（約6,240億円）に達したと伝えている。情報技術、ビジネス・プロセス・マネジメント（BPM）、医薬品、インフラで協力が深まっており、直行便は出張や投資の視察を後押しし、航空貨物の輸送力も増やすとみられる。フィリピンに住むインド系の住民や、医学を学ぶインド人留学生の往来にも使われる。PALのリチャード・ナトール（Richard Nuttall）社長は9月の発表で、両路線が「アジアで最も活力のある経済の一つ」での路線網を強めると述べていた。</p><p>フィリピンに拠点を置き、インドのIT・業務委託会社や製薬会社と取引する日系企業にとっては、乗り継ぎなしで行き来できる選択肢が増える。A321neoは中型の単通路機で、1便あたりの席数は限られるため、搭乗率や増便の有無が今後の焦点になりそうだ。</p>",
+  "dataFigure": "週7往復",
+  "dataLabel": "PALのマニラ―インド直行便（デリー週3、ムンバイ週4）",
+  "dataSource": "Context.ph 2026年12月13日、GMA News 2026年9月25日",
+  "sources": [
+    {
+      "name": "Context.ph",
+      "title": "PAL restores nonstop flights to India, boosting PH-India economic and people-to-people ties",
+      "url": "https://context.ph/2026/12/13/pal-restores-nonstop-flights-to-india-boosting-ph-india-economic-and-people-to-people-ties/",
+      "date": "2026-12-13"
+    },
+    {
+      "name": "GMA News",
+      "title": "PAL to launch nonstop Manila-Delhi, Manila-Mumbai flights in December 2026",
+      "url": "https://www.gmanetwork.com/news/money/companies/1003678/pal-to-launch-nonstop-manila-delhi-manila-mumbai-flights-in-december-2026/story/",
+      "date": "2026-09-25"
+    },
+    {
+      "name": "AeroRoutes",
+      "title": "Philippine Airlines Resumes India Service From Dec 2026",
+      "url": "https://www.aeroroutes.com/eng/60925-prnw26in",
+      "date": "2026-09-25"
+    }
+  ],
+  "seoTitle": "フィリピン航空、デリー・ムンバイ直行便を就航",
+  "seoDescription": "フィリピン航空はマニラ―デリー線を12月14日、マニラ―ムンバイ線を15日に就航させる。週3往復と週4往復で、168席のA321neoを使う。両国の貿易額は39億ドル。",
+  "publishAt": "2026-12-13T21:50:00+09:00",
+  "tags": [
+    "フィリピン",
+    "フィリピン航空",
+    "Philippine Airlines",
+    "インド",
+    "デリー",
+    "ムンバイ",
+    "A321neo"
+  ],
+  "language": "ja",
+  "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/philippines-pal-manila-delhi-mumbai-nonstop-flights-dec-14-15-a321neo.png"
+}
