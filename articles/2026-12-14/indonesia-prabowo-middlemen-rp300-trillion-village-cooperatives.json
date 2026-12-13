@@ -1,0 +1,40 @@
+{
+  "slug": "indonesia-prabowo-middlemen-rp300-trillion-village-cooperatives",
+  "title": "プラボウォ大統領、仲買人の利益は年300兆ルピアと指摘 村の協同組合で食品流通の仲介を1段階に",
+  "country": "インドネシア",
+  "category": "消費・小売",
+  "lead": "インドネシアのプラボウォ大統領は12月11日の閣議で、食料品の流通で仲買人が得る利益が年300兆ルピア（約2兆6,100億円）に上ると述べた。4〜5段階ある仲介を、村の協同組合を軸に1段階に減らす方針を示した。",
+  "summaryHtml": "<ul><li>プラボウォ大統領は12月11日、大統領官邸での全体閣議で、仲買人（tengkulak）が得る利益は年300兆ルピア（約2兆6,100億円）に上ると述べた（ビスニス、デティック）。</li><li>農家から消費者までの仲介は4〜5段階あり、これを1段階に減らして、その分を農家と消費者に回すとした。</li><li>手段として、流通の仕組みの強化と、村ごとの協同組合「コペラシ・デサ・メラプティ」を挙げた。</li><li>デティックによると、稼働する協同組合を3万にする目標を示した。</li></ul>",
+  "bodyHtml": "<h3>仲介の段階が食品価格を押し上げると説明</h3><p>インドネシアの経済紙ビスニス（Bisnis.com）とニュースサイトのデティック（detikFinance）によると、プラボウォ・スビアント（Prabowo Subianto）大統領は12月11日、ジャカルタの大統領官邸で開いた全体閣議で、食料品の流通にかかわる仲買人（tengkulak）が年に300兆ルピア（約2兆6,100億円）の利益を得ていると述べた。農家から消費者に届くまでに4〜5段階の仲介があり、それが食品の価格を押し上げているという認識を示した。大統領は、この仲介を1段階に減らし、浮いた分を農家の手取りと消費者の負担軽減に回すとした。</p><p>300兆ルピアという数字の算定の根拠は、出典では示されていない。大統領の発言として報じられた数字であり、政府の統計として公表されたものではない点に注意が必要である。</p><h3>村の協同組合を流通の担い手に</h3><p>手段として大統領が挙げたのは、流通の仕組みの強化と、村ごとに設ける協同組合「コペラシ・デサ・メラプティ」（Koperasi Desa Merah Putih）である。デティックによると、稼働する協同組合を3万にする目標を示した。協同組合が農産物の集荷や販売を担えば、仲買人を介さずに農家と市場を結べるという考え方である。ただし、協同組合ごとの資金や運営の体制、既存の卸売・物流業者との役割分担は、今回の報道では具体的に示されていない。</p><h3>食品・小売業界への影響</h3><p>インドネシアで食品の製造や小売を手がける日系企業は、原料の調達や商品の配送で地場の卸売・流通業者に頼ることが多い。協同組合を軸とした流通網が広がれば、調達先や価格の決まり方が変わる可能性がある。一方で、構想が実際の流通をどこまで置き換えられるかは、協同組合の稼働の進み具合に左右される。目標の3万組合に向けた整備の進み方と、仲介を減らすための具体的な規則が出るかが注目される。</p>",
+  "dataFigure": "300兆ルピア",
+  "dataLabel": "大統領が示した仲買人の年間利益",
+  "dataSource": "ビスニス、2026年12月12日",
+  "sources": [
+    {
+      "name": "Bisnis.com",
+      "title": "Prabowo Geram Tengkulak Sedot Rp300 Triliun, Bikin Harga Pangan Mahal",
+      "url": "https://ekonomi.bisnis.com/read/20261212/12/2029051/prabowo-geram-tengkulak-sedot-rp300-triliun-bikin-harga-pangan-mahal",
+      "date": "2026-12-12"
+    },
+    {
+      "name": "detikFinance",
+      "title": "Rencana Prabowo Pangkas Tengkulak yang Cuan Rp 300 T Lewat Kopdes",
+      "url": "https://finance.detik.com/berita-ekonomi-bisnis/d-8795143/rencana-prabowo-pangkas-tengkulak-yang-cuan-rp-300-t-lewat-kopdes",
+      "date": "2026-12-13"
+    }
+  ],
+  "seoTitle": "インドネシア大統領、仲買人の利益300兆ルピア",
+  "seoDescription": "インドネシアのプラボウォ大統領が、食品流通の仲買人の利益は年300兆ルピアと指摘。4〜5段階の仲介を村の協同組合を軸に1段階に減らす方針を示した。",
+  "publishAt": "2026-12-14T09:20:00+09:00",
+  "tags": [
+    "インドネシア",
+    "プラボウォ大統領",
+    "仲買人",
+    "コペラシ・デサ・メラプティ",
+    "食品流通",
+    "協同組合"
+  ],
+  "language": "ja",
+  "articleType": "news",
+  "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/indonesia-prabowo-middlemen-rp300-trillion-village-cooperatives.png"
+}

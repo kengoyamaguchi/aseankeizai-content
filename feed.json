@@ -1,7 +1,324 @@
 {
-  "generatedAt": "2026-12-14T06:36:13+09:00",
+  "generatedAt": "2026-12-14T07:33:01+09:00",
   "site": "東南アジア経済新聞",
   "articles": [
+    {
+      "slug": "indonesia-prabowo-middlemen-rp300-trillion-village-cooperatives",
+      "title": "プラボウォ大統領、仲買人の利益は年300兆ルピアと指摘 村の協同組合で食品流通の仲介を1段階に",
+      "country": "インドネシア",
+      "category": "消費・小売",
+      "lead": "インドネシアのプラボウォ大統領は12月11日の閣議で、食料品の流通で仲買人が得る利益が年300兆ルピア（約2兆6,100億円）に上ると述べた。4〜5段階ある仲介を、村の協同組合を軸に1段階に減らす方針を示した。",
+      "summaryHtml": "<ul><li>プラボウォ大統領は12月11日、大統領官邸での全体閣議で、仲買人（tengkulak）が得る利益は年300兆ルピア（約2兆6,100億円）に上ると述べた（ビスニス、デティック）。</li><li>農家から消費者までの仲介は4〜5段階あり、これを1段階に減らして、その分を農家と消費者に回すとした。</li><li>手段として、流通の仕組みの強化と、村ごとの協同組合「コペラシ・デサ・メラプティ」を挙げた。</li><li>デティックによると、稼働する協同組合を3万にする目標を示した。</li></ul>",
+      "bodyHtml": "<h3>仲介の段階が食品価格を押し上げると説明</h3><p>インドネシアの経済紙ビスニス（Bisnis.com）とニュースサイトのデティック（detikFinance）によると、プラボウォ・スビアント（Prabowo Subianto）大統領は12月11日、ジャカルタの大統領官邸で開いた全体閣議で、食料品の流通にかかわる仲買人（tengkulak）が年に300兆ルピア（約2兆6,100億円）の利益を得ていると述べた。農家から消費者に届くまでに4〜5段階の仲介があり、それが食品の価格を押し上げているという認識を示した。大統領は、この仲介を1段階に減らし、浮いた分を農家の手取りと消費者の負担軽減に回すとした。</p><p>300兆ルピアという数字の算定の根拠は、出典では示されていない。大統領の発言として報じられた数字であり、政府の統計として公表されたものではない点に注意が必要である。</p><h3>村の協同組合を流通の担い手に</h3><p>手段として大統領が挙げたのは、流通の仕組みの強化と、村ごとに設ける協同組合「コペラシ・デサ・メラプティ」（Koperasi Desa Merah Putih）である。デティックによると、稼働する協同組合を3万にする目標を示した。協同組合が農産物の集荷や販売を担えば、仲買人を介さずに農家と市場を結べるという考え方である。ただし、協同組合ごとの資金や運営の体制、既存の卸売・物流業者との役割分担は、今回の報道では具体的に示されていない。</p><h3>食品・小売業界への影響</h3><p>インドネシアで食品の製造や小売を手がける日系企業は、原料の調達や商品の配送で地場の卸売・流通業者に頼ることが多い。協同組合を軸とした流通網が広がれば、調達先や価格の決まり方が変わる可能性がある。一方で、構想が実際の流通をどこまで置き換えられるかは、協同組合の稼働の進み具合に左右される。目標の3万組合に向けた整備の進み方と、仲介を減らすための具体的な規則が出るかが注目される。</p>",
+      "dataFigure": "300兆ルピア",
+      "dataLabel": "大統領が示した仲買人の年間利益",
+      "dataSource": "ビスニス、2026年12月12日",
+      "sources": [
+        {
+          "name": "Bisnis.com",
+          "title": "Prabowo Geram Tengkulak Sedot Rp300 Triliun, Bikin Harga Pangan Mahal",
+          "url": "https://ekonomi.bisnis.com/read/20261212/12/2029051/prabowo-geram-tengkulak-sedot-rp300-triliun-bikin-harga-pangan-mahal",
+          "date": "2026-12-12"
+        },
+        {
+          "name": "detikFinance",
+          "title": "Rencana Prabowo Pangkas Tengkulak yang Cuan Rp 300 T Lewat Kopdes",
+          "url": "https://finance.detik.com/berita-ekonomi-bisnis/d-8795143/rencana-prabowo-pangkas-tengkulak-yang-cuan-rp-300-t-lewat-kopdes",
+          "date": "2026-12-13"
+        }
+      ],
+      "seoTitle": "インドネシア大統領、仲買人の利益300兆ルピア",
+      "seoDescription": "インドネシアのプラボウォ大統領が、食品流通の仲買人の利益は年300兆ルピアと指摘。4〜5段階の仲介を村の協同組合を軸に1段階に減らす方針を示した。",
+      "publishAt": "2026-12-14T09:20:00+09:00",
+      "tags": [
+        "インドネシア",
+        "プラボウォ大統領",
+        "仲買人",
+        "コペラシ・デサ・メラプティ",
+        "食品流通",
+        "協同組合"
+      ],
+      "language": "ja",
+      "articleType": "news",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/indonesia-prabowo-middlemen-rp300-trillion-village-cooperatives.png"
+    },
+    {
+      "slug": "indonesia-insw-2027-priorities-isrm-january-system-85-percent-e-ska-stm",
+      "title": "インドネシアINSW、2027年の重点3項目を決定 輸出入の単一リスク管理は開発85%で1月適用へ",
+      "country": "インドネシア",
+      "category": "貿易・物流",
+      "lead": "インドネシアの国家シングルウィンドウ（INSW）運営委員会は12月11日、2027年の重点に単一リスク管理（ISRM）の強化など3項目を決めた。ISRMのシステム開発は85%まで進み、12月の試験運用を経て2027年1月に適用を始める。",
+      "summaryHtml": "<ul><li>INSW運営委員会が12月11日にジャカルタで会合を開き、経済調整省が12日に結果を発表した。</li><li>2027年の重点は、単一リスク管理（ISRM）の強化、電子原産地証明（e-SKA）と輸出手続きの一括申請の統合、戦略物資の輸出管理（STM）の導入の3つ。</li><li>ISRMのシステム開発は85%まで進んだ。12月に利用者の受け入れテストと試験運用を行い、2027年1月に適用を始める。根拠の規則は最終調整の段階にある。</li><li>運送事業者向けの一括申請は76港に広がり、うち42港で料金の一括請求を導入した。</li></ul>",
+      "bodyHtml": "<h3>12月9日の続報、重点3項目と工程が明らかに</h3><p>インドネシア経済調整省の発表によると、国家シングルウィンドウ（INSW、Indonesia National Single Window）の運営委員会は12月11日、ジャカルタで2026年の会合を開いた。経済調整省のスシウィジョノ・ムギアルソ（Susiwijono Moegiarso）事務次官や、国家シングルウィンドウ庁（LNSW）のオザ・オラフィア（Oza Olavia）長官らが出席した。本紙は12月9日、同事務次官が輸出入の単一リスク管理（ISRM、Indonesia Single Risk Management）を2027年1月1日に始めたい意向を示したと伝えた。今回の会合では、2027年の重点3項目と、ISRMの準備の進み具合が具体的に示された。日刊紙コンパス（Kompas.com）も13日に報じている。</p><h3>企業ごとのリスク評価で手続きに差</h3><p>ISRMは、輸出入の手続きで各省庁が使う唯一の基準となる。企業の評価は、品目や事業そのものに伴うリスク、運用上のリスク、法令順守の実績の3つを組み合わせて決める。リスクが低いと評価された企業は手続きが簡単で速くなり、リスクの高い企業には監督が強まる。発表によると、システム開発は85%まで進んだ。12月に利用者による受け入れテスト（UAT）と試験運用を行い、2027年1月に適用を始める。根拠となる規則は最終調整の段階にあり、リスクの基準は関係省庁と国家汚職防止戦略（Stranas PK）の枠組みで協議したという。</p><p>2つ目の重点は、電子原産地証明（e-SKA）と輸出の一括申請（SSm Ekspor）の統合である。2027年1月に発効する通商協定が多いため、開発を急ぐとしている。3つ目は、軍事にも転用できる汎用品を対象とする戦略物資の輸出管理（STM、Strategic Trade Management）の導入で、まず原子力関連の品目から検討を始める。運送事業者向けの一括申請（SSm Pengangkut）はすでに76港に広がり、うち42港で料金の一括請求を導入した。</p><h3>日系企業は評価基準の公表に注目</h3><p>部品や原材料を輸入して生産する日系の製造業や、輸出入を扱う物流会社にとって、ISRMの評価は通関の速さと検査の頻度を左右しうる。法令順守の実績が評価に入るため、日頃の申告の正確さが手続きの差として表れる可能性がある。ただし、具体的な評価項目や、評価の結果を企業がどう確かめられるかは今回の発表では示されていない。規則の確定と12月の試験運用の結果が、1月の適用が予定どおり進むかを見る材料になる。e-SKAの統合が進めば、通商協定の特恵関税を使う際の手続きが軽くなることも期待される。</p>",
+      "dataFigure": "85%",
+      "dataLabel": "ISRMのシステム開発の進み具合",
+      "dataSource": "インドネシア経済調整省、2026年12月12日",
+      "sources": [
+        {
+          "name": "Kementerian Koordinator Bidang Perekonomian",
+          "title": "Perkuat Integrasi Layanan Ekspor-Impor, Dewan Pengarah INSW Fokuskan Tiga Isu Strategis pada 2027",
+          "url": "https://www.ekon.go.id/publikasi/detail/7303/perkuat-integrasi-layanan-ekspor-impor-dewan-pengarah-insw-fokuskan-tiga-isu-strategis-pada-2027",
+          "date": "2026-12-12"
+        },
+        {
+          "name": "Kompas.com",
+          "title": "INSW Tetapkan 3 Prioritas 2027, Sistem Penilaian Risiko Ekspor-Impor Mulai Berlaku Januari",
+          "url": "https://money.kompas.com/read/2026/12/13/161600626/insw-tetapkan-3-prioritas-2027-sistem-penilaian-risiko-ekspor-impor-mulai",
+          "date": "2026-12-13"
+        }
+      ],
+      "seoTitle": "インドネシアINSW、2027年の重点3項目",
+      "seoDescription": "インドネシアのINSW運営委員会が2027年の重点3項目を決定。輸出入の単一リスク管理（ISRM）は開発85%で、12月の試験運用を経て2027年1月に適用。",
+      "publishAt": "2026-12-14T09:10:00+09:00",
+      "tags": [
+        "インドネシア",
+        "INSW",
+        "ISRM",
+        "経済調整省",
+        "通関",
+        "e-SKA"
+      ],
+      "language": "ja",
+      "articleType": "news",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/indonesia-insw-2027-priorities-isrm-january-system-85-percent-e-ska-stm.png"
+    },
+    {
+      "slug": "vietnam-14-listed-developers-debt-up-112-trillion-dong-vinhomes-84-percent-tcbs",
+      "title": "ベトナム上場不動産14社の借入、9か月で37%増の415兆ドン 増加分の84%はビンホームズ",
+      "country": "ベトナム",
+      "category": "不動産・インフラ",
+      "lead": "ベトナムの上場住宅開発14社の借入残高が、9月末に415兆ドン（約2兆5,300億円）と年初から37.1%増えた。テクコムバンク証券（TCBS）の集計で、増加分の約84%はビンホームズが占める。利息を在庫に計上する処理が将来の利益率を押し下げうるとの指摘もある。",
+      "summaryHtml": "<ul><li>TCBSの集計では、上場住宅開発14社の借入残高は9月30日時点で415兆1,660億ドン（約2兆5,300億円）。年初から112兆3,790億ドン（約6,900億円）、37.1%増えた。</li><li>ビンホームズ（Vinhomes）の増加は94兆3,000億ドンで、増加分の約84%を占める。同社を除く13社の伸びは11.6%にとどまる。</li><li>14社の在庫は532兆9,020億ドン（約3兆2,500億円）に膨らんだ。</li><li>9か月に支払った利息のうち4兆6,970億ドン（約290億円）は費用に計上されず在庫に積まれ、TCBSは2027〜28年の引き渡し時に利益率を押し下げうるとみる。</li></ul>",
+      "bodyHtml": "<h3>借入の増加はビンホームズに集中</h3><p>ベトナムの有力紙VnExpressとダンチ（Dân Trí）が12月13日、テクコムバンク証券（TCBS、Chứng khoán Kỹ Thương）の7〜9月期の集計を伝えた。上場している住宅開発会社14社の借入残高は、9月30日時点で415兆1,660億ドン（約2兆5,300億円）となり、年初から112兆3,790億ドン（約6,900億円）、37.1%増えた。VnExpressはこの増加額を約43億ドルと換算している。</p><p>増加の大半は最大手のビンホームズ（Vinhomes）による。同社の借入は9か月で94兆3,000億ドン（約5,800億円）増え、14社の増加分の約84%を占めた。残高は240兆6,220億ドン（約1兆4,700億円）である。同社を除く13社の残高は174兆5,440億ドンで、伸び率は11.6%だった。14社のうち借入を増やしたのは8社、減らしたのは6社で、全額を返した会社もある。ダンチはマイバンク証券の集計として、13社の9か月の純利益のうち約92%をビンホームズが占めると伝えており、借入と利益の両方で1社への集中が際立つ。</p><h3>在庫に積まれた利息</h3><p>借入とともに在庫も膨らんだ。14社の在庫は9か月で136兆2,820億ドン（約8,300億円）増え、532兆9,020億ドン（約3兆2,500億円）になった。TCBSによると、14社が9か月に実際に払った利息は19兆5,960億ドンだったが、損益計算書の利息費用は14兆8,990億ドンにとどまる。差の4兆6,970億ドン（約290億円）は、開発中の物件の原価として在庫に計上された。TCBSは、この費用が2027〜28年に物件を引き渡す際に売上原価に回り、利益率を押し下げうるとみている。社債の発行も続き、ダンチによると14社は2025年から2026年半ばまでに76兆8,900億ドン（約4,700億円）を発行し、平均利回りは年11.86%だった。</p><h3>日系企業への示唆</h3><p>ベトナムでは日系の不動産会社や商社が、地場の開発会社と組んで住宅や都市開発を進めている。業界全体の借入が増えていても、その大半が1社に偏っている点は、相手先ごとに財務の状況を見極める必要があることを示す。数字は9月末時点で、その後の動きは含まない。10〜12月期の決算で借入と在庫の伸びが続くか、2027年以降の引き渡しで利益率がどう推移するかが注目される。</p>",
+      "dataFigure": "37.1%",
+      "dataLabel": "上場住宅開発14社の借入の伸び（9月末、年初比）",
+      "dataSource": "TCBS（VnExpress、2026年12月13日）",
+      "sources": [
+        {
+          "name": "VnExpress",
+          "title": "Các doanh nghiệp bất động sản đã vay thêm 4,3 tỷ USD năm nay",
+          "url": "https://vnexpress.net/cac-doanh-nghiep-bat-dong-san-da-vay-them-4-3-ty-usd-nam-nay-5155464.html",
+          "date": "2026-12-13"
+        },
+        {
+          "name": "Dân Trí",
+          "title": "Nợ vay của 14 doanh nghiệp bất động sản đầu ngành tăng nhanh",
+          "url": "https://dantri.com.vn/kinh-doanh/no-vay-cua-14-doanh-nghiep-bat-dong-san-dau-nganh-tang-nhanh-20261213221625845.htm",
+          "date": "2026-12-13"
+        }
+      ],
+      "seoTitle": "ベトナム不動産14社の借入37%増、8割超が1社",
+      "seoDescription": "ベトナムの上場住宅開発14社の借入残高が9月末に415兆ドンと年初比37.1%増。増加分の84%はビンホームズ。在庫に計上した利息が将来の利益率を押し下げうる。",
+      "publishAt": "2026-12-14T09:00:00+09:00",
+      "tags": [
+        "ベトナム",
+        "不動産",
+        "ビンホームズ",
+        "Vinhomes",
+        "TCBS",
+        "借入"
+      ],
+      "language": "ja",
+      "articleType": "news",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/vietnam-14-listed-developers-debt-up-112-trillion-dong-vinhomes-84-percent-tcbs.png"
+    },
+    {
+      "slug": "thailand-nesdc-2027-risks-tech-debt-ai-bubble-growth-2-5-percent",
+      "title": "タイNESDC、2027年のリスクにテック企業の債務とAIバブル 成長率2.5%の予測は維持",
+      "country": "タイ",
+      "category": "経済",
+      "lead": "タイの国家経済社会開発委員会（NESDC）のダヌチャ長官は、2027年の景気の注視点として、投資を急ぐテック企業の債務とAI関連資産のバブルの兆しを挙げた。成長率の予測は2.0〜3.0%（中央値2.5%）に据え置いた。",
+      "summaryHtml": "<ul><li>NESDCは2027年の成長率予測を2.0〜3.0%、中央値2.5%のまま維持した。</li><li>ダヌチャ長官は、多くの事業に急いで投資するテック企業の債務を注視点に挙げた。米国の利上げが続けば資金調達コストが上がり、投資計画に響くおそれがあるとした。</li><li>株価や企業価値が実際の利益より速く上がるAI資産のバブルの兆しも挙げたが、慌てる必要はないと述べた。</li><li>世界の通商と地政学の紛争もリスクとし、タイとEUの自由貿易協定（FTA）が期限内に妥結すれば影響を和らげられるとした。</li></ul>",
+      "bodyHtml": "<h3>成長予測は据え置き、注視点を明示</h3><p>タイの経済紙タンセタキット（Thansettakij）と通信社インフォクエスト（InfoQuest）、英字紙ネーション（The Nation）が12月13日に伝えた。政府の経済計画を担う国家経済社会開発委員会（NESDC）のダヌチャ・ピチャヤナン（Danucha Pichayanan）長官は、2027年の成長率の予測を2.0〜3.0%、中央値2.5%のまま維持したうえで、景気の下振れにつながりうる点を整理した。ネーションは予測を変えていないと明記しており、数字そのものは新しくない。今回の発言の意味は、当局がどこに危うさを見ているかを具体的に示した点にある。</p><h3>テック企業の資金繰りとAIバブル</h3><p>長官が挙げた1つ目のリスクは、世界の通商の行方と地政学的な紛争の長期化である。新たな自由貿易協定（FTA）の交渉を急げば影響を減らせるとし、特にタイと欧州連合（EU）のFTAが期限内に妥結すれば効果が大きいと述べた。</p><p>2つ目は、複数の事業に急いで投資しているテック企業の債務である。米連邦準備制度理事会（FRB）が利上げを続ければ資金調達のコストが上がり、投資計画に響くおそれがあるという。3つ目は、株価や企業価値が実際の利益より速く上がっているAI資産のバブルの兆しである。長官は「慌てる必要はない」との趣旨を述べつつ、NESDCとして動向を注視するとした。</p><h3>自動車の再編と年末の観光</h3><p>長官は、政府が2027年に自動車業界の再編を進めるとし、輸入電気自動車（EV）の物品税の引き上げ、旧車の買い替え補助、電動バイクの購入支援を挙げた。メーカーはピックアップトラックがバイオディーゼルB20燃料で走れることを確かめたという。観光では、年末の繁忙期に加え、バンコクのソンワット通りが英誌タイムアウト（Time Out）の2026年の「世界で最もクールな通り」に選ばれたこと（ネーションによる）や、タイの伝統衣装が国連教育科学文化機関（ユネスコ）の無形文化遺産に登録されたことが追い風になるとみる。ただ、外国人客の動向は引き続き見守る必要があるとした。</p><h3>日系企業への示唆</h3><p>タイで生産する日系の自動車・電機メーカーにとって、輸入EVへの課税強化や買い替え補助は国内販売の条件を変える。また、データセンター投資の資金繰りが細れば、関連する建設や電力設備、部品の需要にも響きうる。2027年は通商交渉の進み方とともに、AI関連投資の持続性が景気の分かれ目になるとみられる。</p>",
+      "dataFigure": "2.5%",
+      "dataLabel": "NESDCの2027年の成長率予測（中央値）",
+      "dataSource": "タンセタキット、インフォクエスト、2026年12月13日",
+      "sources": [
+        {
+          "name": "Thansettakij",
+          "title": "สภาพัฒน์ จับตาหนี้ธุรกิจเทค ฟองสบู่ AI ปี 70 หวังท่องเที่ยวประคองสิ้นปี",
+          "url": "https://www.thansettakij.com/economy/675798",
+          "date": "2026-12-13"
+        },
+        {
+          "name": "InfoQuest",
+          "title": "ท่องเที่ยวปลายปีได้แรงหนุนชุดไทย-ทรงวาด! สภาพัฒน์มองเศรษฐกิจปี 70 ยังไปต่อกรอบ 2.5% จับตาหนี้ธุรกิจเทค-ฟองสบู่ AI",
+          "url": "https://www.infoquest.co.th/2026/692814",
+          "date": "2026-12-13"
+        },
+        {
+          "name": "The Nation",
+          "title": "NESDC monitors tech sector debt and AI bubble risks for 2027",
+          "url": "https://www.nationthailand.com/business/economy/40074586",
+          "date": "2026-12-13"
+        }
+      ],
+      "seoTitle": "タイNESDC、テック債務とAIバブルを注視",
+      "seoDescription": "タイのNESDCが2027年のリスクにテック企業の債務とAIバブルの兆しを挙げた。成長率予測は2.0〜3.0%（中央値2.5%）で据え置き。EUとのFTA妥結に期待。",
+      "publishAt": "2026-12-14T08:50:00+09:00",
+      "tags": [
+        "タイ",
+        "NESDC",
+        "ダヌチャ長官",
+        "AIバブル",
+        "2027年見通し",
+        "タイEU・FTA"
+      ],
+      "language": "ja",
+      "articleType": "news",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/thailand-nesdc-2027-risks-tech-debt-ai-bubble-growth-2-5-percent.png"
+    },
+    {
+      "slug": "singapore-pm-wong-g20-miami-canada-visit-economic-partnership-framework",
+      "title": "シンガポールのウォン首相、米マイアミのG20首脳会議へ カナダも訪れ経済連携の枠組みを協議",
+      "country": "シンガポール",
+      "category": "政治・政策",
+      "lead": "シンガポール首相府は12月13日、ウォン首相が13〜16日に米マイアミを訪れ、議長国のトランプ大統領の招きでG20首脳会議に出ると発表した。シンガポールは加盟国ではないが、ほぼ20年にわたり招待国として参加してきた。続く16〜17日にはカナダを訪れ、経済連携の枠組みを話し合う。",
+      "summaryHtml": "<ul><li>ローレンス・ウォン首相は12月13〜16日に米マイアミを訪れ、2026年のG20議長国であるトランプ大統領の招きで首脳会議に出る（首相府）。</li><li>米議長国の議題は規制負担の軽減、手ごろで安定したエネルギー供給網、新興技術の3つで、首相は新興技術などの議論に加わる。</li><li>シンガポールはG20の加盟国ではないが、ほぼ20年にわたり招待国として参加してきた（ビジネス・タイムズ）。</li><li>首相は16〜17日にオタワを訪れ、カナダ・シンガポール経済連携枠組みを協議する。シンガポール首相によるカナダへの二国間訪問は1995年以来となる（カナダ首相府）。</li></ul>",
+      "bodyHtml": "<h3>招待国として20年近く参加</h3><p>シンガポール首相府（PMO）によると、ローレンス・ウォン（Lawrence Wong）首相は12月13〜16日に米フロリダ州マイアミを訪れ、G20首脳会議に出席する。2026年のG20議長国である米国のドナルド・トランプ（Donald Trump）大統領が招いた。米国は議題として、規制負担の軽減、手ごろで安定したエネルギーのサプライチェーン、新興技術の3つを掲げる。首相府は、ウォン首相がイノベーションを後押しする政策や新興技術をめぐる議論に加わり、会議の合間に各国の首脳と個別に会うと説明した。ビビアン・バラクリシュナン（Vivian Balakrishnan）外相が同行し、首相の不在中は13〜15日をガン・キムヨン（Gan Kim Yong）副首相、16日をK・シャンムガム（K Shanmugam）上級相が代行する。</p><p>現地紙ビジネス・タイムズ（The Business Times）によると、首脳会議はトランプ氏が所有するゴルフリゾートで開かれる。G20首脳会議が米国で開かれるのは2009年以来である。シンガポールはG20の加盟国ではないが、ほぼ20年にわたって招待国として参加してきた。今年の招待国は16か国で、ベトナムも含まれる。2026年はシンガポールと米国の国交樹立60周年にあたる。</p><h3>カナダとは経済連携の枠組みを協議</h3><p>カナダ首相府が12月9日に出した発表によると、ウォン首相は米国に続いて12月16〜17日にオタワを訪れ、マーク・カーニー（Mark Carney）首相と会談する。シンガポール首相によるカナダへの二国間訪問は1995年以来となる。両首脳は、カナダ・シンガポール経済連携枠組み（Canada-Singapore Economic Partnership Framework）の協議を進め、優先分野への投資、エネルギーと食料の安全保障、サプライチェーンのほか、人工知能（AI）、量子技術、サステナブルファイナンスでの協力も取り上げる。カナダ首相府は、カナダと東南アジア諸国連合（ASEAN）の自由貿易協定の交渉が実質的に妥結しており、2027年に署名される見込みだとしている。</p><p>シンガポールは米国に続き、北米のカナダとも経済関係の土台を固めようとしているとみられる。シンガポールに地域統括拠点を置く日系企業にとっても、主要国との通商の枠組みの行方は域内の生産・調達の前提に関わる。G20での議論と、カナダとの枠組みにどのような具体策が盛り込まれるかが今後の焦点になる。</p>",
+      "dataFigure": "1995年以来",
+      "dataLabel": "シンガポール首相のカナダ二国間訪問",
+      "dataSource": "カナダ首相府、2026年12月9日",
+      "sources": [
+        {
+          "name": "Prime Minister's Office Singapore",
+          "title": "PM Lawrence Wong to Visit the United States of America (Dec 2026)",
+          "url": "https://www.pmo.gov.sg/newsroom/pm-lawrence-wong-to-visit-the-united-states-of-america-dec-2026/",
+          "date": "2026-12-13"
+        },
+        {
+          "name": "The Business Times",
+          "title": "PM Wong heads to Miami for G20 summit hosted by Trump",
+          "url": "https://www.businesstimes.com.sg/international/pm-wong-heads-miami-g20-summit-hosted-trump",
+          "date": "2026-12-13"
+        },
+        {
+          "name": "Prime Minister of Canada",
+          "title": "Prime Minister Carney to welcome Prime Minister of Singapore Lawrence Wong to Canada",
+          "url": "https://www.pm.gc.ca/en/node/54749",
+          "date": "2026-12-09"
+        }
+      ],
+      "seoTitle": "ウォン首相、G20首脳会議へ カナダも訪問",
+      "seoDescription": "シンガポールのウォン首相が12月13〜16日に米マイアミのG20首脳会議に出席し、16〜17日にカナダを訪問。経済連携枠組みを協議する。首相の訪加は1995年以来。",
+      "publishAt": "2026-12-14T08:40:00+09:00",
+      "tags": [
+        "シンガポール",
+        "ローレンス・ウォン",
+        "G20",
+        "マイアミ",
+        "カナダ",
+        "経済連携枠組み"
+      ],
+      "language": "ja",
+      "articleType": "news",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/singapore-pm-wong-g20-miami-canada-visit-economic-partnership-framework.png"
+    },
+    {
+      "slug": "malaysia-skds-subsidised-diesel-extended-charities-religious-bodies-anwar-sabah",
+      "title": "マレーシア、補助ディーゼル制度SKDSを慈善団体と宗教施設に拡大 アンワル首相がサバ州で表明",
+      "country": "マレーシア",
+      "category": "エネルギー・環境",
+      "lead": "マレーシアのアンワル首相は12月13日、補助ディーゼルを供給する制度SKDSの対象を、福祉・慈善団体と宗教団体に広げると表明した。運送事業者向けに設計された制度の枠が広がる一方、首相は不正な横流しへの警戒も示した。",
+      "summaryHtml": "<ul><li>アンワル首相が12月13日、サバ州パパールでの政府行事で、補助ディーゼル制度SKDSを福祉・慈善団体と宗教団体に広げると述べた。</li><li>宗教団体にはモスクのほか、教会などイスラム教以外の礼拝所も含まれる（ベルナマ通信）。</li><li>登録は国内取引・生活費省（KPDN）が受け持つ。首相は「漏えい」に触れ、規則違反は認めないとした。</li><li>FMTによると、SKDSの補助価格は1リットル2.15リンギ（約83円）、補助のない価格は4.37リンギ（約170円）。</li><li>適用がサバ州に限るかどうかは媒体で書き方が分かれ、開始時期も示されていない。</li></ul>",
+      "bodyHtml": "<h3>運送業向けの制度を非営利の団体へ</h3><p>国営ベルナマ通信（Bernama）によると、アンワル・イブラヒム（Anwar Ibrahim）首相は12月13日、サバ州パパールで開かれた政府行事「Yakin MADANI Sabah 2026」の閉会式で、補助ディーゼル管理制度（SKDS、Sistem Kawalan Diesel Bersubsidi）の対象に福祉・慈善団体と宗教団体を加えると述べた。宗教団体にはモスクに加え、教会などイスラム教以外の礼拝所も含まれる。首相は理由として、サバ州は移動距離が長く、ディーゼルの需要が大きいことを挙げた。</p><p>SKDSは、対象の事業者にフリートカードを配り、補助価格のディーゼルを供給する仕組みである。地元紙フリー・マレーシア・トゥデイ（FMT）は、半島部、サバ州、サラワク州、ラブアンの陸上貨物車23区分が対象で、6月1日からは登録を条件にジープとピックアップにも広がったと説明する。今回の拡大は、物流を支える事業向けだった制度を、地域社会の非営利の担い手にも開く点で性格が変わる。</p><h3>価格差は2倍、横流しへの警戒も</h3><p>FMTによると、SKDSの補助ディーゼルは1リットル2.15リンギ（約83円）、補助のないディーゼルは4.37リンギ（約170円）で、2倍を超える差がある。首相は、SKDSの補助の枠が最近300リットルに引き上げられたと述べた（FMTがシナル・ハリアン紙の報道として伝えた）。何あたりの量かは示されていない。価格差が大きいほど、不正な転売の誘因も強まるとみられる。首相は、サバ州に限らず「漏えい」は起こり得るとして、規則に反する利用は許さないと述べ、登録は国内取引・生活費省（KPDN）が担うとした。</p><p>FMTは、クダットとバンギ島を結ぶフェリーの事業者にも、条件付きで2027年1月1日から補助ディーゼルを広げると伝えた。ベルナマ通信によると、首相は同じ場で、道路交通局（JPJ）や入国管理局、KPDNの執行担当者に払う手当を、来年から月200リンギ（約7,800円）から300リンギ（約1万1,600円）に引き上げるとも述べた。</p><h3>適用範囲と開始時期はこれから</h3><p>今回の拡大がサバ州に限られるかどうかは、出典で書き方が分かれる。FMTとマレー・メール（Malay Mail）の見出しは「サバ州で」としているが、ベルナマ通信とザ・サン（The Sun）は地域を明示していない。開始時期や、団体ごとの割当量も示されていない。KPDNが登録の要件と時期をどう定めるかが次の焦点になる。</p><p>現地で物流や建設に携わる日系企業にとって、補助ディーゼルの対象が広がること自体の直接の影響は小さいとみられる。ただ、補助の対象と監視の仕組みは燃料コストの前提を左右するため、制度の運用がどう変わるかは引き続き注目される。</p>",
+      "dataFigure": "2.15リンギ",
+      "dataLabel": "SKDSの補助ディーゼル価格（1リットル）",
+      "dataSource": "フリー・マレーシア・トゥデイ、2026年12月13日",
+      "sources": [
+        {
+          "name": "Bernama",
+          "title": "SKDS Extended To Charitable, Religious Bodies - PM Anwar",
+          "url": "https://www.bernama.com/en/general/news.php?id=2647562",
+          "date": "2026-12-13"
+        },
+        {
+          "name": "Free Malaysia Today",
+          "title": "Diesel subsidy scheme extended to charities, religious bodies, in Sabah",
+          "url": "https://www.freemalaysiatoday.com/category/nation/2026/12/13/diesel-subsidy-scheme-extended-to-charities-religious-bodies-in-sabah",
+          "date": "2026-12-13"
+        },
+        {
+          "name": "The Sun",
+          "title": "Government extends SKDS diesel subsidy to welfare and religious bodies, says Anwar",
+          "url": "https://thesun.my/news/malaysia-news/government-extends-skds-diesel-subsidy-to-welfare-and-religious-bodies-says-anwar/",
+          "date": "2026-12-13"
+        },
+        {
+          "name": "Malay Mail",
+          "title": "Mosques, churches and charities in Sabah to get diesel subsidies under expanded scheme",
+          "url": "https://www.malaymail.com/news/malaysia/2026/12/13/mosques-churches-and-charities-in-sabah-to-get-diesel-subsidies-under-expanded-scheme/247066",
+          "date": "2026-12-13"
+        }
+      ],
+      "seoTitle": "マレーシア、補助ディーゼルを宗教施設にも拡大",
+      "seoDescription": "マレーシアのアンワル首相が補助ディーゼル制度SKDSを福祉・慈善団体と宗教団体に広げると表明。補助価格は1リットル2.15リンギ。適用範囲と開始時期は未定。",
+      "publishAt": "2026-12-14T08:30:00+09:00",
+      "tags": [
+        "マレーシア",
+        "SKDS",
+        "ディーゼル補助",
+        "アンワル首相",
+        "サバ州",
+        "KPDN"
+      ],
+      "language": "ja",
+      "articleType": "news",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/malaysia-skds-subsidised-diesel-extended-charities-religious-bodies-anwar-sabah.png"
+    },
+    {
+      "slug": "vietnam-us-reciprocal-trade-agreement-signing-g20-miami-greer-zero-tariff",
+      "title": "米越の互恵貿易協定、G20会期中に署名へ 米通商代表「越は米工業品の関税をゼロに」",
+      "country": "ベトナム",
+      "category": "貿易・物流",
+      "lead": "米ホワイトハウスは12月12日、トランプ大統領がマイアミでのG20首脳会議の会期中に、ベトナムのトー・ラム書記長兼国家主席と貿易協定に署名すると発表した。米通商代表は、ベトナムが米国の工業品の関税をゼロにすると説明したが、米国側の税率は明らかになっていない。",
+      "summaryHtml": "<ul><li>米ホワイトハウスは12月12日（米国時間）、トランプ大統領がG20首脳会議の会期中にトー・ラム書記長兼国家主席と協定に署名すると発表した。署名は14日（米国時間）の予定と報じられた。</li><li>グリア米通商代表は13日、ベトナムが米国の工業品すべての関税をゼロにし、農産品もほぼすべての関税をなくすと述べた（ロイター）。</li><li>米国がベトナム製品にかける最終の税率は公表されていない。米政権はこれまで、協定がまとまれば上限20%、決裂すれば35%と説明してきた。</li><li>米越の貿易額は1995年の約4億5,000万ドルから2025年に2,095億ドルへ拡大した（ベトナム政府ポータル）。</li></ul>",
+      "bodyHtml": "<h3>交渉は署名の段階へ</h3><p>ロイター（Reuters）と米CNBCによると、米ホワイトハウスは12月12日（米国時間）、ドナルド・トランプ（Donald Trump）大統領が米国主催のG20首脳会議の会期中に、ベトナムのトー・ラム（Tô Lâm）書記長兼国家主席と貿易協定に署名すると発表した。会場はマイアミ近郊ドラルにある同大統領所有のゴルフリゾートである。CNBCは署名を14日（米国時間）と伝え、協定の詳細は公表されていないとした。ベトナムの有力紙VnExpressによると、トー・ラム氏は13日未明にマイアミに到着した。G20への出席は初めてとなる。本稿の執筆時点で、署名はまだ行われていない。</p><p>ロイターによると、ジェミソン・グリア（Jamieson Greer）米通商代表は13日の米テレビ番組で、ベトナムが米国の工業品すべての関税をゼロにし、農産品もほぼすべての関税をなくすと述べた。一方で、米国がベトナム製品にかける関税の水準には触れなかった。米政権はこれまで、協定がまとまれば上限20%、交渉が決裂すれば35%に引き上げると説明してきた。協定で最終の税率が決まるのか、協議がさらに続くのかは分かっていない。</p><h3>2025年10月の枠組みからの流れ</h3><p>VnExpressによると、両国は2025年10月の枠組みで、米国がベトナム原産品への互恵関税20%を維持し、一部の品目を0%とする一方、ベトナムが米国の工業品と農産品のほぼすべてに優遇的な市場アクセスを与えることで合意していた。レ・ミン・フン（Lê Minh Hưng）首相は12月9日、両国が交渉の結果を発表する準備をしていると述べた。ベトナム商工省は11月下旬から、交渉をまとめれば、過剰生産能力をめぐる米通商法301条の調査の仮決定で示された最大35%より低い税率になりうると説明している。</p><p>ベトナム政府ポータルによると、米越の貿易額は1995年の約4億5,000万ドル（約720億円）から、2025年には2,095億ドル（約33兆5,000億円）に増えた。2026年は1〜11月で2,000億ドル（約32兆円）を超えた。米国はベトナムにとって最大の輸出先である。ロイターは、G20の場で航空などの米企業との商談も発表されうるとするベトナム政府関係者の話を伝えている。</p><h3>日系企業にとっての焦点は米国側の税率</h3><p>ベトナムで生産し米国に輸出する日系の電機、繊維、家具などのメーカーにとって、最も重要なのは米国がベトナム製品にかける税率と、その対象品目の範囲である。ベトナム側の関税撤廃は米国製の部材や設備の調達コストを下げうるが、米国向け輸出の採算を左右するのは米国側の条件である。署名後に公表される協定の本文と、原産地の規則がどう定められるかが注目される。</p>",
+      "dataFigure": "2,095億ドル",
+      "dataLabel": "2025年の米越貿易額",
+      "dataSource": "ベトナム政府ポータル、2026年12月13日",
+      "sources": [
+        {
+          "name": "Reuters（U.S. News掲載）",
+          "title": "Vietnam to Cut Tariffs on US Industrial Goods to Zero, US Trade Chief Says",
+          "url": "https://www.usnews.com/news/top-news/articles/2026-12-13/vietnam-to-cut-tariffs-on-us-industrial-goods-to-zero-us-trade-chief-says",
+          "date": "2026-12-13"
+        },
+        {
+          "name": "CNBC",
+          "title": "Trump expected to sign Vietnam trade deal and meet China's Xi at G20 summit",
+          "url": "https://www.cnbc.com/2026/12/12/trump-expected-to-sign-vietnam-trade-deal-meet-xi-at-g20-summit.html",
+          "date": "2026-12-12"
+        },
+        {
+          "name": "VnExpress",
+          "title": "Mỹ dự kiến ký thỏa thuận thương mại với Việt Nam tuần tới",
+          "url": "https://vnexpress.net/my-du-kien-ky-thoa-thuan-thuong-mai-voi-viet-nam-tuan-toi-5155561.html",
+          "date": "2026-12-13"
+        },
+        {
+          "name": "Báo Điện tử Chính phủ",
+          "title": "Kim ngạch thương mại Việt Nam – Hoa Kỳ tăng 465 lần sau 30 năm",
+          "url": "https://baochinhphu.vn/kim-ngach-thuong-mai-viet-nam-hoa-ky-tang-465-lan-sau-30-nam-102261212202427451.htm",
+          "date": "2026-12-13"
+        }
+      ],
+      "seoTitle": "米越貿易協定、G20会期中に署名へ",
+      "seoDescription": "米越の互恵貿易協定がマイアミのG20会期中に署名される見通し。米通商代表はベトナムが米工業品の関税をゼロにすると説明。米国側の税率は未公表。",
+      "publishAt": "2026-12-14T08:20:00+09:00",
+      "tags": [
+        "ベトナム",
+        "米国",
+        "互恵貿易協定",
+        "トー・ラム",
+        "グリア通商代表",
+        "G20",
+        "関税"
+      ],
+      "language": "ja",
+      "articleType": "news",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/vietnam-us-reciprocal-trade-agreement-signing-g20-miami-greer-zero-tariff.png"
+    },
     {
       "slug": "philippines-garment-exports-2027-20-percent-1-2-billion-fobap-us-tariff-eu-fta",
       "title": "フィリピンの衣料輸出、2027年は20%増の12億ドルへ 米関税とEU協定が焦点",
@@ -17780,68 +18097,6 @@
       "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/indonesia-rupiah-record-low-18414-dec-2-2026-bond-inflows-nov-26-8-trillion.png"
     },
     {
-      "slug": "malaysia-fbm-klci-expands-to-50-stocks-dec-21-2026-20-new-constituents",
-      "language": "ja",
-      "title": "FBM KLCI、12月21日に50銘柄へ拡大 新規20社を発表 時価総額カバー率は70.5%に",
-      "country": "マレーシア",
-      "category": "金融・市場",
-      "articleType": "news",
-      "lead": "ブルサ・マレーシアとFTSEラッセルは12月3日、マレーシアの代表株価指数FBM KLCIの構成銘柄を12月21日に30から50へ増やすと発表した。新規の20社にはシメ・ダービー、トップ・グローブ、KPJヘルスケアなどが入る。本市場の時価総額に占める比率は約58.8%から約70.5%に高まる。",
-      "summaryHtml": "<ul><li>ブルサ・マレーシア（Bursa Malaysia Bhd）とFTSEラッセル（FTSE Russell）が12月3日、共同声明でFBM KLCIの構成銘柄を2026年12月21日に30から50へ増やすと発表した。</li><li>新規の20社には、Eco-Shop Marketing、IJM、KPJ Healthcare、Sime Darby、Top Glove、Westports Holdingsなどが入る。</li><li>拡大後の指数は本市場の時価総額の約70.5%を占める。従来の30銘柄では約58.8%だった。</li><li>新規20社は、最終的な指数ウェートの50%で12月に組み入れる。残りの50%は2027年6月の定期見直しで反映する。既存の30銘柄は従来のウェートのままである。</li><li>FBM Mid 70指数は70から50銘柄に減らし、FBMMCAPに改称する。同じ12月21日付である。</li></ul>",
-      "bodyHtml": "<h3>何が決まったのか</h3><p>マレー・メール（Malay Mail、ベルナマ配信）によると、ブルサ・マレーシアとFTSEラッセルは12月3日の共同声明で、FBM KLCIの構成銘柄を12月21日付で30から50に増やすと明らかにした。今回発表された20社は第1段階にあたる。ブルサ・マレーシアのファド・モハメド（Fad'l Mohamed）最高経営責任者（CEO）は、8月の発表時に、拡大後の指数はマレーシア経済をより広く映すと述べていた（ザ・スター、The Star）。拡大後の指数は、本市場（メインマーケット）の時価総額の約70.5%を占める。従来の30銘柄の構成では約58.8%だった。FBM KLCIの銘柄数の見直しは、100銘柄から30銘柄に絞った2009年7月以来で、2026年8月にザ・スターが初の大幅な改定と報じていた。</p><p>新規の20社は、Eco-Shop Marketing、IJM Corporation、KPJ Healthcare、Sime Darby、Top Glove Corporation、Alliance Bank Malaysia、Dialog Group、Frontken Corporation、Gas Malaysia、IGB Real Estate Investment Trust、Inari Amertron、Malayan Cement、Malaysian Pacific Industries、QL Resources、Sime Darby Property、Sunway Construction Group、TIME dotCom、United Plantations、Vitrox Corporation、Westports Holdingsである。これらの20社は、シーアイエムビー・リサーチ（CIMB Research）が11月25日に予想した顔ぶれと同じである。控えの候補（リザーブリスト）には、Bursa Malaysia、Genting Malaysia、Sunway REIT、UWC、Yinsonの5社が入った。</p><h3>2段階で組み入れ、Mid 70は50銘柄に</h3><p>新規の20社は、最終的な指数ウェートの50%で12月21日に組み入れ、残る50%は2027年6月の定期見直しで反映する。ザ・スターは、2027年6月21日に100%になると伝えている。既存の30銘柄は従来のウェートのままである。段階的に組み入れる目的は、売買が一時に集中するのを避け、運用側の入れ替えを円滑にすることだと、8月の記事は説明している。同じ見直しで、FTSE Bursa Malaysia Mid 70指数は70から50銘柄に減り、FTSE Bursa Malaysia Mid Cap Index（FBMMCAP）に改称される。Mid 70から外れる25社のうち20社は拡大後のFBM KLCIに移り、残る5社はAirAsia Group、Hap Seng Consolidated、Oriental Holdings、Tanco Holdings、Zetrix AIである。FBMMCAPには、MTT Shipping and Logistics、NationGate Holdings、SkyeChip、Southern Cable Group、TMK Chemicalの5社が新たに加わる。</p><h3>市場への影響と日系投資家の視点</h3><p>11月25日のザ・スターによると、CIMBリサーチは、新規20社が12月時点の指数に占める割合を合計で約8.9%と試算した。また、拡大により金融サービスの比率が約43%から約36.6%に下がり、これまで指数に入っていなかった技術や、消費、不動産、エネルギーの比重が高まるとみる。個別では、メイバンク（Malayan Banking）が12.9%から10.8%、パブリック・バンク（Public Bank）が11.4%から9.5%、CIMBグループが10.2%から8.5%、テナガ・ナショナル（Tenaga Nasional）が10.1%から8.4%に下がる試算である。ただし、同社は、FBM KLCIに連動する運用資金（パッシブ運用）の規模が限られるため、短期の影響は小幅にとどまる可能性があるとも指摘している。これらは12月の発表前に出た試算であり、実際の株価や資金の動きは12月21日以降に分かる。</p><p>日本の投資家にとっては、マレーシアの株式を市場全体の代表として見るときの物差しが変わることを意味する。銀行や公益に偏っていた指数に、医療、素材、物流、技術関連が加わり、現地で事業をする日系企業にとっては、取引先や競合の上場企業が指数に入るかどうかが、資金調達や知名度に影響する可能性がある。2027年6月の見直しで、残りのウェートがどう反映されるかが次の焦点となる。</p>",
-      "dataFigure": "70.5%",
-      "dataLabel": "拡大後のFBM KLCIが占める本市場の時価総額比率（従来の30銘柄は58.8%）",
-      "dataSource": "ブルサ・マレーシアとFTSEラッセルの共同声明（マレー・メール配信）、2026年12月3日",
-      "chart": {
-        "bars": [
-          {
-            "label": "従来30銘柄",
-            "value": 58.8,
-            "display": "58.8%"
-          },
-          {
-            "label": "50銘柄",
-            "value": 70.5,
-            "display": "70.5%"
-          }
-        ]
-      },
-      "sources": [
-        {
-          "name": "Malay Mail（ベルナマ配信）",
-          "title": "Eco-Shop, KPJ Healthcare, Top Glove among 20 companies joining expanded Bursa Malaysia index on Dec 21",
-          "url": "https://www.malaymail.com/news/money/2026/12/03/eco-shop-kpj-healthcare-top-glove-among-20-companies-joining-expanded-bursa-malaysia-index-on-dec-21/245810",
-          "date": "2026-12-03"
-        },
-        {
-          "name": "The Star",
-          "title": "Additions to FBM KLCI expansion identified",
-          "url": "https://www.thestar.com.my/business/business-news/2026/11/25/additions-to-fbm-klci-expansion-identified",
-          "date": "2026-11-25"
-        },
-        {
-          "name": "The Star",
-          "title": "FBM KLCI to broaden to 50 constituent stocks",
-          "url": "https://www.thestar.com.my/business/business-news/2026/08/21/fbm-klci-to-broaden-to-50-constituent-stocks",
-          "date": "2026-08-21"
-        }
-      ],
-      "seoTitle": "FBM KLCI、12月21日に50銘柄へ 新規20社を発表",
-      "seoDescription": "ブルサ・マレーシアとFTSEラッセルが12月3日、FBM KLCIを12月21日に30から50銘柄へ拡大すると発表。新規20社にはシメ・ダービーやトップ・グローブが入り、カバー率は約70.5%に。",
-      "tags": [
-        "マレーシア",
-        "FBM KLCI",
-        "ブルサ・マレーシア",
-        "FTSEラッセル",
-        "Sime Darby",
-        "Top Glove",
-        "KPJ Healthcare",
-        "CIMBリサーチ"
-      ],
-      "publishAt": "2026-12-03T21:00:00+09:00",
-      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/malaysia-fbm-klci-expands-to-50-stocks-dec-21-2026-20-new-constituents.png"
-    },
-    {
       "slug": "philippines-ppp-center-20-projects-p818-billion-award-before-marcos-term-end",
       "title": "フィリピンPPP庁、マルコス政権の任期内に20件・8,180億ペソの官民連携案件の発注を目指す",
       "country": "フィリピン",
@@ -17912,6 +18167,68 @@
       ],
       "language": "ja",
       "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/philippines-ppp-center-20-projects-p818-billion-award-before-marcos-term-end.png"
+    },
+    {
+      "slug": "malaysia-fbm-klci-expands-to-50-stocks-dec-21-2026-20-new-constituents",
+      "language": "ja",
+      "title": "FBM KLCI、12月21日に50銘柄へ拡大 新規20社を発表 時価総額カバー率は70.5%に",
+      "country": "マレーシア",
+      "category": "金融・市場",
+      "articleType": "news",
+      "lead": "ブルサ・マレーシアとFTSEラッセルは12月3日、マレーシアの代表株価指数FBM KLCIの構成銘柄を12月21日に30から50へ増やすと発表した。新規の20社にはシメ・ダービー、トップ・グローブ、KPJヘルスケアなどが入る。本市場の時価総額に占める比率は約58.8%から約70.5%に高まる。",
+      "summaryHtml": "<ul><li>ブルサ・マレーシア（Bursa Malaysia Bhd）とFTSEラッセル（FTSE Russell）が12月3日、共同声明でFBM KLCIの構成銘柄を2026年12月21日に30から50へ増やすと発表した。</li><li>新規の20社には、Eco-Shop Marketing、IJM、KPJ Healthcare、Sime Darby、Top Glove、Westports Holdingsなどが入る。</li><li>拡大後の指数は本市場の時価総額の約70.5%を占める。従来の30銘柄では約58.8%だった。</li><li>新規20社は、最終的な指数ウェートの50%で12月に組み入れる。残りの50%は2027年6月の定期見直しで反映する。既存の30銘柄は従来のウェートのままである。</li><li>FBM Mid 70指数は70から50銘柄に減らし、FBMMCAPに改称する。同じ12月21日付である。</li></ul>",
+      "bodyHtml": "<h3>何が決まったのか</h3><p>マレー・メール（Malay Mail、ベルナマ配信）によると、ブルサ・マレーシアとFTSEラッセルは12月3日の共同声明で、FBM KLCIの構成銘柄を12月21日付で30から50に増やすと明らかにした。今回発表された20社は第1段階にあたる。ブルサ・マレーシアのファド・モハメド（Fad'l Mohamed）最高経営責任者（CEO）は、8月の発表時に、拡大後の指数はマレーシア経済をより広く映すと述べていた（ザ・スター、The Star）。拡大後の指数は、本市場（メインマーケット）の時価総額の約70.5%を占める。従来の30銘柄の構成では約58.8%だった。FBM KLCIの銘柄数の見直しは、100銘柄から30銘柄に絞った2009年7月以来で、2026年8月にザ・スターが初の大幅な改定と報じていた。</p><p>新規の20社は、Eco-Shop Marketing、IJM Corporation、KPJ Healthcare、Sime Darby、Top Glove Corporation、Alliance Bank Malaysia、Dialog Group、Frontken Corporation、Gas Malaysia、IGB Real Estate Investment Trust、Inari Amertron、Malayan Cement、Malaysian Pacific Industries、QL Resources、Sime Darby Property、Sunway Construction Group、TIME dotCom、United Plantations、Vitrox Corporation、Westports Holdingsである。これらの20社は、シーアイエムビー・リサーチ（CIMB Research）が11月25日に予想した顔ぶれと同じである。控えの候補（リザーブリスト）には、Bursa Malaysia、Genting Malaysia、Sunway REIT、UWC、Yinsonの5社が入った。</p><h3>2段階で組み入れ、Mid 70は50銘柄に</h3><p>新規の20社は、最終的な指数ウェートの50%で12月21日に組み入れ、残る50%は2027年6月の定期見直しで反映する。ザ・スターは、2027年6月21日に100%になると伝えている。既存の30銘柄は従来のウェートのままである。段階的に組み入れる目的は、売買が一時に集中するのを避け、運用側の入れ替えを円滑にすることだと、8月の記事は説明している。同じ見直しで、FTSE Bursa Malaysia Mid 70指数は70から50銘柄に減り、FTSE Bursa Malaysia Mid Cap Index（FBMMCAP）に改称される。Mid 70から外れる25社のうち20社は拡大後のFBM KLCIに移り、残る5社はAirAsia Group、Hap Seng Consolidated、Oriental Holdings、Tanco Holdings、Zetrix AIである。FBMMCAPには、MTT Shipping and Logistics、NationGate Holdings、SkyeChip、Southern Cable Group、TMK Chemicalの5社が新たに加わる。</p><h3>市場への影響と日系投資家の視点</h3><p>11月25日のザ・スターによると、CIMBリサーチは、新規20社が12月時点の指数に占める割合を合計で約8.9%と試算した。また、拡大により金融サービスの比率が約43%から約36.6%に下がり、これまで指数に入っていなかった技術や、消費、不動産、エネルギーの比重が高まるとみる。個別では、メイバンク（Malayan Banking）が12.9%から10.8%、パブリック・バンク（Public Bank）が11.4%から9.5%、CIMBグループが10.2%から8.5%、テナガ・ナショナル（Tenaga Nasional）が10.1%から8.4%に下がる試算である。ただし、同社は、FBM KLCIに連動する運用資金（パッシブ運用）の規模が限られるため、短期の影響は小幅にとどまる可能性があるとも指摘している。これらは12月の発表前に出た試算であり、実際の株価や資金の動きは12月21日以降に分かる。</p><p>日本の投資家にとっては、マレーシアの株式を市場全体の代表として見るときの物差しが変わることを意味する。銀行や公益に偏っていた指数に、医療、素材、物流、技術関連が加わり、現地で事業をする日系企業にとっては、取引先や競合の上場企業が指数に入るかどうかが、資金調達や知名度に影響する可能性がある。2027年6月の見直しで、残りのウェートがどう反映されるかが次の焦点となる。</p>",
+      "dataFigure": "70.5%",
+      "dataLabel": "拡大後のFBM KLCIが占める本市場の時価総額比率（従来の30銘柄は58.8%）",
+      "dataSource": "ブルサ・マレーシアとFTSEラッセルの共同声明（マレー・メール配信）、2026年12月3日",
+      "chart": {
+        "bars": [
+          {
+            "label": "従来30銘柄",
+            "value": 58.8,
+            "display": "58.8%"
+          },
+          {
+            "label": "50銘柄",
+            "value": 70.5,
+            "display": "70.5%"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "name": "Malay Mail（ベルナマ配信）",
+          "title": "Eco-Shop, KPJ Healthcare, Top Glove among 20 companies joining expanded Bursa Malaysia index on Dec 21",
+          "url": "https://www.malaymail.com/news/money/2026/12/03/eco-shop-kpj-healthcare-top-glove-among-20-companies-joining-expanded-bursa-malaysia-index-on-dec-21/245810",
+          "date": "2026-12-03"
+        },
+        {
+          "name": "The Star",
+          "title": "Additions to FBM KLCI expansion identified",
+          "url": "https://www.thestar.com.my/business/business-news/2026/11/25/additions-to-fbm-klci-expansion-identified",
+          "date": "2026-11-25"
+        },
+        {
+          "name": "The Star",
+          "title": "FBM KLCI to broaden to 50 constituent stocks",
+          "url": "https://www.thestar.com.my/business/business-news/2026/08/21/fbm-klci-to-broaden-to-50-constituent-stocks",
+          "date": "2026-08-21"
+        }
+      ],
+      "seoTitle": "FBM KLCI、12月21日に50銘柄へ 新規20社を発表",
+      "seoDescription": "ブルサ・マレーシアとFTSEラッセルが12月3日、FBM KLCIを12月21日に30から50銘柄へ拡大すると発表。新規20社にはシメ・ダービーやトップ・グローブが入り、カバー率は約70.5%に。",
+      "tags": [
+        "マレーシア",
+        "FBM KLCI",
+        "ブルサ・マレーシア",
+        "FTSEラッセル",
+        "Sime Darby",
+        "Top Glove",
+        "KPJ Healthcare",
+        "CIMBリサーチ"
+      ],
+      "publishAt": "2026-12-03T21:00:00+09:00",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/malaysia-fbm-klci-expands-to-50-stocks-dec-21-2026-20-new-constituents.png"
     },
     {
       "slug": "thailand-gasohol-e10-up-0-75-baht-dec-3-oil-fuel-fund-deficit",
