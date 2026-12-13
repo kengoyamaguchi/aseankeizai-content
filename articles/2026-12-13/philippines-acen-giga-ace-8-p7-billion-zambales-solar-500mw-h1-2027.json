@@ -1,0 +1,60 @@
+{
+  "slug": "philippines-acen-giga-ace-8-p7-billion-zambales-solar-500mw-h1-2027",
+  "title": "ACEN、ザンバレスの太陽光子会社に70億ペソを追加出資 2027年上期に500MW完成へ",
+  "country": "フィリピン",
+  "category": "エネルギー・環境",
+  "articleType": "news",
+  "lead": "フィリピンの再生可能エネルギー会社ACEN（ACEN Corp.）は、ザンバレス州の太陽光・蓄電池事業を担う子会社ギガ・エース8（Giga Ace 8 Inc.）に、70億ペソ（約175億円）を追加出資する。フィリピン・スター紙（12月13日付）が、規制当局への提出書類をもとに伝えた。同社は2027年上期までに約500MWの太陽光の完成を目指している。",
+  "summaryHtml": "<ul><li>ACENは子会社ギガ・エース8の償還優先株A種6億9,990万株（1株の額面10ペソ）を引き受ける形で、追加出資する。総額は約70億ペソ（約175億円）で、最初の払込は20億ペソ（約50億円）。</li><li>同紙は、対象の事業としてザンバレス州のパラウイグ・ソーラー2（Palauig Solar 2、300メガワットピーク）と、蓄電池設備（520メガワット時）を挙げた。</li><li>ACENは今年、同社に6月に11億5,000万ペソ（約29億円）、10月に30億ペソ（約75億円）を出資していた。</li><li>ACENの11月27日の発表によると、約500MWの太陽光を2027年上期に完成させる目標で、追加分はザンバレス州にある。同州では800MWの蓄電池も開発中である。</li><li>稼働・建設中の再エネ容量は3GW超で、開発パイプラインは7GWと同社は説明している。</li></ul>",
+  "bodyHtml": "<h3>追加出資の中身</h3><p>フィリピン・スター紙（12月13日付）によると、ACENは規制当局への提出書類で、子会社ギガ・エース8（Giga Ace 8 Inc.）への追加出資を明らかにした。ACENが引き受けるのは、償還優先株A種（redeemable preferred “A” shares）6億9,990万株で、1株の額面は10ペソである。これは約70億ペソ（約175億円）に当たり、最初の払込は20億ペソ（約50億円）という。同紙は、ACENが10月に30億ペソ、6月に11億5,000万ペソを同社に出資していたことも伝えている。出資の対象として同紙が挙げたのは、ザンバレス州のパラウイグ・ソーラー2（300メガワットピーク）と、蓄電池設備パラウイグ2（520メガワット時）である。いずれの容量も同紙の記載であり、ACENの11月27日の発表には書かれていない。</p><h3>狙いは夏の電力需要とエルニーニョ</h3><p>ACENは11月27日の発表で、約500MWの太陽光事業を2027年上期までに完成させる目標を示した。起こる可能性があるとするスーパー・エルニーニョを見据えた計画で、追加の容量はザンバレス州にある。夏場の日中の電力需要の増加と、乾燥による水力発電の制約に備える狙いである。同州では800MWの蓄電池も開発中と説明している。フィリピン・スター紙は、冷房機器の使用が増える日中の需要に応える狙いと伝え、社長兼CEOのエリック・フランシア（Eric Francia）氏が、すでに建設中の案件の完成を急ぐ方針を示したとしている。今回の追加出資が、500MWの目標とどう結び付くかは、両方の出典とも明示していない。出資先のパラウイグ・ソーラー2がその一部とみられるが、確認はできていない。</p><h3>日系企業への影響</h3><p>ACENは、フィリピンで稼働・建設中の再エネ容量が3GW超、開発パイプラインが7GWあるとしている。小売電力の子会社ACEN RESは、グリーンエネルギー・オプション・プログラム（GEOP）の事業者で、エネルギー規制委員会（ERC）の報告で市場の50%超を占めると、ACENは説明している。最近の顧客として、日本企業の現地法人とみられる名前も並ぶ。ローソン（Lawson）、郵船ロジスティクス（Yusen Logistics）、ファースト・スミデン・サーキッツ（First Sumiden Circuits）である。フィリピンで工場や物流拠点を運営する日系企業にとって、再エネの調達先が増えれば、電力コストの見通しと脱炭素の選択肢が広がるとみられる。ただし、追加出資の決定は、直ちに電力の供給開始を意味しない。2027年の夏までに計画どおり稼働するかが、今後の注目点である。円換算は1ペソ＝約2.5円で計算した。</p>",
+  "dataFigure": "70億ペソ",
+  "dataLabel": "ACENのギガ・エース8への追加出資（引受額）",
+  "dataSource": "フィリピン・スター紙、2026年12月13日",
+  "chart": {
+    "bars": [
+      {
+        "label": "6月",
+        "value": 1.15,
+        "display": "11.5億ペソ"
+      },
+      {
+        "label": "10月",
+        "value": 3,
+        "display": "30億ペソ"
+      },
+      {
+        "label": "今回引受",
+        "value": 7,
+        "display": "70億ペソ"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "name": "The Philippine Star",
+      "title": "ACEN allots additional P7 billion for Zambales solar venture",
+      "url": "https://www.philstar.com/business/2026/12/13/2576408/acen-allots-additional-p7-billion-zambales-solar-venture",
+      "date": "2026-12-13"
+    },
+    {
+      "name": "ACEN",
+      "title": "ACEN targets completion of 500 MW of solar projects in first half of 2027 ahead of potential super El Niño",
+      "url": "https://www.acenrenewables.com/2026/11/acen-targets-completion-of-500-mw-of-solar-projects-in-first-half-of-2027-ahead-of-potential-super-el-nino/",
+      "date": "2026-11-27"
+    }
+  ],
+  "seoTitle": "ACEN、ザンバレス太陽光子会社に70億ペソ追加出資",
+  "seoDescription": "フィリピンのACENは子会社ギガ・エース8に約70億ペソを追加出資する。ザンバレス州で2027年上期までに約500MWの太陽光の完成を目指し、蓄電池も開発する。",
+  "tags": [
+    "ACEN",
+    "ギガ・エース8",
+    "ザンバレス",
+    "太陽光",
+    "蓄電池",
+    "エルニーニョ",
+    "エリック・フランシア"
+  ],
+  "publishAt": "2026-12-13T09:50:00+09:00",
+  "language": "ja",
+  "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/philippines-acen-giga-ace-8-p7-billion-zambales-solar-500mw-h1-2027.png"
+}
