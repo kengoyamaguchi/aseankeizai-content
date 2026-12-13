@@ -1,0 +1,60 @@
+{
+  "slug": "singapore-childcare-leave-up-to-12-days-2028-government-full-reimbursement",
+  "title": "シンガポール、子の看護休暇を2028年から年最大12日に 費用は政府が全額負担",
+  "country": "シンガポール",
+  "category": "政治・政策",
+  "articleType": "news",
+  "lead": "シンガポール政府は12月11日、働く親の子の看護休暇を2028年1月から子の数に応じて年8〜12日に増やし、企業に義務付けると発表した。2027年1月からは取得分の給与を政府が企業に全額払い戻す。日系を含む雇用主は勤務体制と人員の計画を見直す必要がある。",
+  "summaryHtml": "<ul><li>2028年1月1日から、12歳以下のシンガポール国籍の子を持つ働く親は、子が1人なら年8日、2人なら10日、3人以上なら12日の子の看護休暇を取れる。今の Childcare Leave と Extended Childcare Leave を置き換える義務の制度になる。</li><li>2027年1月1日から、取得された子の看護休暇の給与は政府が企業に全額払い戻す。上限は4週あたり1万Sドル（約123万円）、1日500Sドル（約6万1,500円）。</li><li>2028年1月1日からは出産・父親・共有育児などの休暇も含めて全期間を政府が負担し、上限は4週あたり1.2万Sドル（約148万円）、1日600Sドル（約7万4,000円）に上がる。</li><li>公務員には2027年7月1日から先に適用する。準備ができた企業は2027年から前倒しで新しい日数を入れられる。</li></ul>",
+  "bodyHtml": "<h3>子の数に応じて年8〜12日、2028年から義務に</h3><p>シンガポール首相府の人口・人材局（National Population and Talent Division、NPTD）と社会・家族開発省（MSF）は12月11日、働く親の子の看護休暇を拡充すると発表した。2028年1月1日から、12歳以下のシンガポール国籍の子を持つ親1人あたりの日数を子の数で決める。子が1人なら年8日、2人なら10日、3人以上なら12日で、親どうしで日数を譲ることはできない。今の Childcare Leave（CCL）と Extended Childcare Leave（ECL）を置き換え、企業に義務付ける。</p><p>今の制度では、末子が6歳以下なら年6日、末子が7〜12歳なら年2日にとどまる。CNA によると、政府は例として、7〜12歳の子が1人いる親は年8日となり今の4倍になること、6歳以下の子が2人いる夫婦は2人で計20日となり今の計12日から増えることを挙げた。2028年からは暦年で管理し、対象は子の出生日から12歳になる年の12月31日までとなる。</p><h3>給与は政府が全額払い戻し、2027年から前倒し</h3><p>企業の負担を抑えるため、2027年1月1日から、取得された子の看護休暇の給与は政府が全額を企業に払い戻す。上限は4週あたり1万Sドル（約123万円）、1日500Sドル（約6万1,500円）である。今の日数のままの企業にも、新しい日数を前倒しで入れる企業にも適用される。今は4〜6日目の分だけが払い戻しの対象だった。</p><p>2028年1月1日からは、出産、養子、父親、共有育児、子の看護のすべての休暇について、全期間を政府が負担する。上限は4週あたり1.2万Sドル（約148万円）、1日600Sドル（約7万4,000円）に引き上げる。公務員には2027年7月1日から先に新しい日数を適用する。</p><h3>少子化対策の一環、雇用主は人員計画の見直しを</h3><p>今回の拡充は、8月の独立記念日集会（National Day Rally）でローレンス・ウォン首相が予告していたもので、開始日と払い戻しの条件が今回決まった。結婚・子育ての見直しを検討する作業部会（Marriage and Parenthood Reset Workgroup）の最初の提言にあたり、提言の全体は2027年初めにまとまる見通しである。インドラニー・ラジャ首相府相（Indranee Rajah）は、職場はこの新しい現実に向き合う必要があるという趣旨を述べた。</p><p>費用は政府が負担するため、企業の直接のコストは限られる。一方で、子育て中の社員の不在日が増えることから、日系企業を含む在シンガポールの雇用主は、代替要員や業務の引き継ぎの仕組みを整える必要がある。2027年から前倒しで導入するかどうかも、人材確保の面から検討課題になるとみられる。</p>",
+  "dataFigure": "年12日",
+  "dataLabel": "2028年から子3人以上の働く親が取れる子の看護休暇",
+  "dataSource": "シンガポール人口・人材局、2026年12月11日",
+  "chart": {
+    "bars": [
+      {
+        "label": "子1人",
+        "value": 8,
+        "display": "8日"
+      },
+      {
+        "label": "子2人",
+        "value": 10,
+        "display": "10日"
+      },
+      {
+        "label": "子3人以上",
+        "value": 12,
+        "display": "12日"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "name": "National Population and Talent Division",
+      "title": "Enhanced Childcare Leave to be Mandated from 2028; Employers who are Ready Can Implement Earlier from 2027",
+      "url": "https://www.population.gov.sg/media-centre/enhanced-childcare-leave-to-be-mandated-from-2028/",
+      "date": "2026-12-11"
+    },
+    {
+      "name": "CNA",
+      "title": "Up to 12 days' annual childcare leave for working parents from 2028, government to cover full cost",
+      "url": "https://www.channelnewsasia.com/singapore/indranee-rajah-childcare-leave-working-parents-6709996",
+      "date": "2026-12-11"
+    }
+  ],
+  "seoTitle": "シンガポール、子の看護休暇を最大12日に",
+  "seoDescription": "シンガポール政府は2028年1月から子の看護休暇を子の数に応じて年8〜12日に増やし義務化する。2027年からは給与を政府が全額払い戻す。制度の中身と雇用主への影響を整理する。",
+  "publishAt": "2026-12-13T17:00:00+09:00",
+  "tags": [
+    "シンガポール",
+    "子の看護休暇",
+    "NPTD",
+    "社会・家族開発省",
+    "インドラニー・ラジャ",
+    "少子化対策",
+    "雇用"
+  ],
+  "language": "ja",
+  "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/singapore-childcare-leave-up-to-12-days-2028-government-full-reimbursement.png"
+}

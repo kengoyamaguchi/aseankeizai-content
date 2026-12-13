@@ -1,0 +1,55 @@
+{
+  "slug": "philippines-marcos-seafarer-identity-document-validity-5-to-10-years",
+  "title": "フィリピン大統領、船員身分証明書の有効期間を5年から10年に延長",
+  "country": "フィリピン",
+  "category": "政治・政策",
+  "articleType": "news",
+  "lead": "フィリピンのマルコス大統領は12月11日、船員身分証明書（SID）の有効期間を5年から10年に延ばすと発表し、即日効力を持つとした。世界で働くフィリピン人船員は約46万人にのぼり、更新の手間と費用が減る。外国船社による船員の配乗にも影響するとみられる。",
+  "summaryHtml": "<ul><li>マルコス大統領は12月11日のビデオメッセージで、船員身分証明書（Seafarer's Identity Document、SID）の有効期間を5年から10年に延ばすと発表した。これから更新される SID が対象で、即日効力を持つ。</li><li>SID は海事産業庁（Marina）が発行し、上陸休暇、通過、船の乗り換え、帰国の際の身元確認に使う。</li><li>大統領によると、世界で働くフィリピン人船員は約46万人。移住労働者省の数字では、2026年1〜10月の船員の派遣は302,342人で、前年同期の468,179人から減った。</li><li>オンラインでの更新を今後数か月のうちに導入することを検討している。細則は Marina の指針を待つ。</li></ul>",
+  "bodyHtml": "<h3>SID の有効期間を倍に、即日効力</h3><p>デイリー・トリビューン紙（Daily Tribune）とビジネスミラー紙（BusinessMirror）によると、フェルディナンド・マルコス大統領は12月11日、ビデオメッセージで船員身分証明書（Seafarer's Identity Document、SID）の有効期間を5年から10年に延ばすと発表した。改革は即日効力を持ち、これから更新される SID が対象となる。</p><p>SID は海事産業庁（Maritime Industry Authority、Marina）が発行する船員の身分証で、寄港地での上陸休暇、国をまたぐ通過、船の乗り換え、帰国の際に身元を確かめるために使う。有効期間が倍になることで、船員が更新のために手続きをする回数と書類が減る。運輸省で海事を担当するマルクス・ラカニラオ次官（Markus V. Lacanilao）は、更新の回数と書類が減るとして歓迎した。</p><h3>船員の派遣は1〜10月に大きく減少</h3><p>マルコス大統領によると、世界で働くフィリピン人船員は約46万人（460,000人）にのぼる。ビジネスミラー紙が伝えた移住労働者省（DMW）の数字では、2026年1〜10月の船員の派遣は302,342人で、前年同期の468,179人から減った。同紙は減少率を27.47%としているが、両年の人数から計算すると約35%減となる。手続きの負担を減らす今回の措置は、海外で働く船員の支援策の一つと位置付けられる。</p><p>一方、法的な根拠となる大統領令などの番号や署名日は、報道では示されていない。デイリー・トリビューン紙は、オンラインでの更新を今後数か月のうちに導入することを検討していると伝えた。ビジネスミラー紙は時期に触れていない。実際の運用は Marina が出す指針に従うことになる。</p><h3>外国船社の配乗にも影響</h3><p>フィリピンは世界有数の船員の供給国で、日本の海運会社が運航する船にもフィリピン人船員が多く乗っているとみられる。SID の更新の間隔が延びれば、船員の乗船の予定を組む際の書類上の制約が減る。Marina の指針で、すでに発行された SID の扱いや更新の手順がどう定められるかが注目される。</p>",
+  "dataFigure": "10年",
+  "dataLabel": "フィリピンの船員身分証明書の新しい有効期間（従来は5年）",
+  "dataSource": "デイリー・トリビューン紙、2026年12月11日",
+  "chart": {
+    "bars": [
+      {
+        "label": "前年同期",
+        "value": 468179,
+        "display": "468,179人"
+      },
+      {
+        "label": "今年1-10月",
+        "value": 302342,
+        "display": "302,342人"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "name": "Daily Tribune",
+      "title": "Marcos doubles seafarer IDs validity",
+      "url": "https://tribune.net.ph/2026/12/11/marcos-doubles-seafarer-ids-validity",
+      "date": "2026-12-11"
+    },
+    {
+      "name": "BusinessMirror",
+      "title": "PBBM extends seafarer's docs validity from 5 to 10 years",
+      "url": "https://businessmirror.com.ph/2026/12/11/pbbm-extends-seafarers-docs-validity-from-5-to-10-years/",
+      "date": "2026-12-11"
+    }
+  ],
+  "seoTitle": "フィリピン、船員証の有効期間を10年に",
+  "seoDescription": "フィリピンのマルコス大統領が船員身分証明書（SID）の有効期間を5年から10年に延ばした。約46万人の船員に関わる制度変更の中身と、派遣数の減少、今後の手続きを整理する。",
+  "publishAt": "2026-12-13T17:20:00+09:00",
+  "tags": [
+    "フィリピン",
+    "マルコス大統領",
+    "船員",
+    "SID",
+    "海事産業庁",
+    "Marina",
+    "海運"
+  ],
+  "language": "ja",
+  "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/philippines-marcos-seafarer-identity-document-validity-5-to-10-years.png"
+}

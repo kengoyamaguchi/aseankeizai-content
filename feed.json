@@ -1,7 +1,169 @@
 {
-  "generatedAt": "2026-12-13T14:27:31+09:00",
+  "generatedAt": "2026-12-13T15:51:14+09:00",
   "site": "東南アジア経済新聞",
   "articles": [
+    {
+      "slug": "philippines-marcos-seafarer-identity-document-validity-5-to-10-years",
+      "title": "フィリピン大統領、船員身分証明書の有効期間を5年から10年に延長",
+      "country": "フィリピン",
+      "category": "政治・政策",
+      "articleType": "news",
+      "lead": "フィリピンのマルコス大統領は12月11日、船員身分証明書（SID）の有効期間を5年から10年に延ばすと発表し、即日効力を持つとした。世界で働くフィリピン人船員は約46万人にのぼり、更新の手間と費用が減る。外国船社による船員の配乗にも影響するとみられる。",
+      "summaryHtml": "<ul><li>マルコス大統領は12月11日のビデオメッセージで、船員身分証明書（Seafarer's Identity Document、SID）の有効期間を5年から10年に延ばすと発表した。これから更新される SID が対象で、即日効力を持つ。</li><li>SID は海事産業庁（Marina）が発行し、上陸休暇、通過、船の乗り換え、帰国の際の身元確認に使う。</li><li>大統領によると、世界で働くフィリピン人船員は約46万人。移住労働者省の数字では、2026年1〜10月の船員の派遣は302,342人で、前年同期の468,179人から減った。</li><li>オンラインでの更新を今後数か月のうちに導入することを検討している。細則は Marina の指針を待つ。</li></ul>",
+      "bodyHtml": "<h3>SID の有効期間を倍に、即日効力</h3><p>デイリー・トリビューン紙（Daily Tribune）とビジネスミラー紙（BusinessMirror）によると、フェルディナンド・マルコス大統領は12月11日、ビデオメッセージで船員身分証明書（Seafarer's Identity Document、SID）の有効期間を5年から10年に延ばすと発表した。改革は即日効力を持ち、これから更新される SID が対象となる。</p><p>SID は海事産業庁（Maritime Industry Authority、Marina）が発行する船員の身分証で、寄港地での上陸休暇、国をまたぐ通過、船の乗り換え、帰国の際に身元を確かめるために使う。有効期間が倍になることで、船員が更新のために手続きをする回数と書類が減る。運輸省で海事を担当するマルクス・ラカニラオ次官（Markus V. Lacanilao）は、更新の回数と書類が減るとして歓迎した。</p><h3>船員の派遣は1〜10月に大きく減少</h3><p>マルコス大統領によると、世界で働くフィリピン人船員は約46万人（460,000人）にのぼる。ビジネスミラー紙が伝えた移住労働者省（DMW）の数字では、2026年1〜10月の船員の派遣は302,342人で、前年同期の468,179人から減った。同紙は減少率を27.47%としているが、両年の人数から計算すると約35%減となる。手続きの負担を減らす今回の措置は、海外で働く船員の支援策の一つと位置付けられる。</p><p>一方、法的な根拠となる大統領令などの番号や署名日は、報道では示されていない。デイリー・トリビューン紙は、オンラインでの更新を今後数か月のうちに導入することを検討していると伝えた。ビジネスミラー紙は時期に触れていない。実際の運用は Marina が出す指針に従うことになる。</p><h3>外国船社の配乗にも影響</h3><p>フィリピンは世界有数の船員の供給国で、日本の海運会社が運航する船にもフィリピン人船員が多く乗っているとみられる。SID の更新の間隔が延びれば、船員の乗船の予定を組む際の書類上の制約が減る。Marina の指針で、すでに発行された SID の扱いや更新の手順がどう定められるかが注目される。</p>",
+      "dataFigure": "10年",
+      "dataLabel": "フィリピンの船員身分証明書の新しい有効期間（従来は5年）",
+      "dataSource": "デイリー・トリビューン紙、2026年12月11日",
+      "chart": {
+        "bars": [
+          {
+            "label": "前年同期",
+            "value": 468179,
+            "display": "468,179人"
+          },
+          {
+            "label": "今年1-10月",
+            "value": 302342,
+            "display": "302,342人"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "name": "Daily Tribune",
+          "title": "Marcos doubles seafarer IDs validity",
+          "url": "https://tribune.net.ph/2026/12/11/marcos-doubles-seafarer-ids-validity",
+          "date": "2026-12-11"
+        },
+        {
+          "name": "BusinessMirror",
+          "title": "PBBM extends seafarer's docs validity from 5 to 10 years",
+          "url": "https://businessmirror.com.ph/2026/12/11/pbbm-extends-seafarers-docs-validity-from-5-to-10-years/",
+          "date": "2026-12-11"
+        }
+      ],
+      "seoTitle": "フィリピン、船員証の有効期間を10年に",
+      "seoDescription": "フィリピンのマルコス大統領が船員身分証明書（SID）の有効期間を5年から10年に延ばした。約46万人の船員に関わる制度変更の中身と、派遣数の減少、今後の手続きを整理する。",
+      "publishAt": "2026-12-13T17:20:00+09:00",
+      "tags": [
+        "フィリピン",
+        "マルコス大統領",
+        "船員",
+        "SID",
+        "海事産業庁",
+        "Marina",
+        "海運"
+      ],
+      "language": "ja",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/philippines-marcos-seafarer-identity-document-validity-5-to-10-years.png"
+    },
+    {
+      "slug": "thailand-anutin-jppcc-dec-14-quick-big-wins-seven-industries-21-projects",
+      "title": "タイ首相、14日に官民合同経済委 7産業の早期施策21件を審議",
+      "country": "タイ",
+      "category": "経済",
+      "articleType": "news",
+      "lead": "タイのアヌティン首相は12月14日、官民合同経済問題解決委員会（กรอ.）を首相府で開き、自動車・部品や電子など7産業で早く成果を出す施策「Quick Big Wins」を審議する。民間は21件の案件を用意し、企業向け電気料金の値上げの見直しも求める。日系の製造業にも関わる内容とみられる。",
+      "summaryHtml": "<ul><li>アヌティン首相は12月14日、官民合同経済問題解決委員会（กรอ.、JPPCC）を開く。2026年で3回目となる。</li><li>対象は農業・食品加工、自動車・部品、スマート電子、観光、医療・健康、小売・商業、クリエイティブ経済の7産業。民間の経済3団体（กกร.）が21件の案件をまとめた。</li><li>目標は成長率3%超、投資の対GDP比30%、IMDの競争力ランキングで2030年までに上位20位。成長率の目標年は報道によって2027年と2030年で異なる。</li><li>民間は企業向け電気料金の値上げ（1キロワット時あたり平均4.73バーツ＝約22円、22.5%上げ）の延期か見直し、1月に始まる従業員福祉基金の拠出の2年延期を求める。</li></ul>",
+      "bodyHtml": "<h3>首相が議長、7産業で早期の成果を狙う</h3><p>ネーション紙（The Nation）とタンセタキット紙（Thansettakij）によると、アヌティン・チャーンウィーラクン（Anutin Charnvirakul）首相（兼内相）は12月14日、首相府で官民合同経済問題解決委員会（กรอ.、Joint Public and Private Sector Committee for Economic Problem Solving、JPPCC）を開く。2026年に入って3回目の開催で、政府の「Reinvent Thailand」構想の下で、早く大きな成果を出す施策「Quick Big Wins（QBW）」を選ぶ。</p><p>対象は、農業・食品加工、自動車・部品、スマート電子、観光、医療・健康、小売・商業、クリエイティブ経済の7産業である。タイ商業会議所や工業連盟などでつくる民間の経済3団体合同常任委員会（กกร.、JSCCIB）が21件の案件を作った。報道では案件の具体的な中身は明らかにされていない。</p><h3>準備会合で目標と点検の仕組みを重点に</h3><p>12月10日の準備会合には、エークニティ・ニティタンプラパート（Ekniti Nitithanprapas）副首相兼財務相、スパチー・スタムパン（Suphajee Suthumpun）副首相兼商務相、ヨッチャナン・ウォンサワット（Yodchanan Wongsawat）副首相兼高等教育相、国家経済社会開発評議会（NESDC）、กกร.が出席した。準備会合では、2027年と2030年の測れる目標を付けること、2027年までに実行できる案件を前倒しすること、点検と評価の仕組みを設けることの3点を重点として確認した。</p><p>目標は、経済成長率3%超、投資の対GDP比30%、スイスの国際経営開発研究所（IMD）の競争力ランキングで2030年までに上位20位である。ただし、ネーション紙は成長率3%超と投資30%をいずれも2030年までの目標とし、タンセタキット紙は成長率3%超を2027年の目標として伝えており、報道で目標年が食い違っている。会合の情報の出どころは、ネーション紙では首相府の関係者とされる。</p><h3>電気料金と基金の拠出、民間は負担の先送りを要望</h3><p>民間側は、企業向け電気料金の値上げを延期するか見直すよう求める。2027年1〜4月の料金は、家庭などの第1群が1キロワット時あたり平均3.86バーツ（約18円）、企業などの第2群が同4.73バーツ（約22円）で、第2群は22.5%の値上げとなる。1月1日に始まる予定の従業員福祉基金への拠出を2年延ばすことも求めている。</p><p>7産業には日系企業の進出が多い自動車・部品と電子が含まれ、電気料金の扱いは工場の操業コストに直結する。14日の会合でどの案件が採用され、電気料金の要望にどこまで応えるかが注目される。</p>",
+      "dataFigure": "21件",
+      "dataLabel": "タイの民間経済3団体が官民合同経済委に出す早期施策の案件",
+      "dataSource": "タンセタキット紙、2026年12月12日",
+      "sources": [
+        {
+          "name": "The Nation",
+          "title": "Anutin to chair talks on boosting growth in seven sectors",
+          "url": "https://www.nationthailand.com/business/economy/40074573",
+          "date": "2026-12-13"
+        },
+        {
+          "name": "Thansettakij",
+          "title": "'อนุทิน' ถก กรอ. 14 ธ.ค.นี้ เคาะ 'Quick Big Wins' ดันเป้าเศรษฐกิจปี 70 ทะลุ 3%",
+          "url": "https://www.thansettakij.com/economy/675784",
+          "date": "2026-12-13"
+        },
+        {
+          "name": "Thansettakij",
+          "title": "กกร. ผนึก \"เอกนิติ\" เร่งเครื่อง Reinvent Thailand ชู 21 Quick Big Wins",
+          "url": "https://www.thansettakij.com/economy/675760",
+          "date": "2026-12-12"
+        }
+      ],
+      "seoTitle": "タイ官民合同経済委、7産業21件審議",
+      "seoDescription": "タイのアヌティン首相が12月14日に官民合同経済委員会を開き、自動車・部品や電子など7産業の早期施策21件を審議する。目標と民間の電気料金の要望を整理する。",
+      "publishAt": "2026-12-13T17:10:00+09:00",
+      "tags": [
+        "タイ",
+        "アヌティン首相",
+        "官民合同経済委員会",
+        "Quick Big Wins",
+        "Reinvent Thailand",
+        "電気料金",
+        "エークニティ財務相"
+      ],
+      "language": "ja",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/thailand-anutin-jppcc-dec-14-quick-big-wins-seven-industries-21-projects.png"
+    },
+    {
+      "slug": "singapore-childcare-leave-up-to-12-days-2028-government-full-reimbursement",
+      "title": "シンガポール、子の看護休暇を2028年から年最大12日に 費用は政府が全額負担",
+      "country": "シンガポール",
+      "category": "政治・政策",
+      "articleType": "news",
+      "lead": "シンガポール政府は12月11日、働く親の子の看護休暇を2028年1月から子の数に応じて年8〜12日に増やし、企業に義務付けると発表した。2027年1月からは取得分の給与を政府が企業に全額払い戻す。日系を含む雇用主は勤務体制と人員の計画を見直す必要がある。",
+      "summaryHtml": "<ul><li>2028年1月1日から、12歳以下のシンガポール国籍の子を持つ働く親は、子が1人なら年8日、2人なら10日、3人以上なら12日の子の看護休暇を取れる。今の Childcare Leave と Extended Childcare Leave を置き換える義務の制度になる。</li><li>2027年1月1日から、取得された子の看護休暇の給与は政府が企業に全額払い戻す。上限は4週あたり1万Sドル（約123万円）、1日500Sドル（約6万1,500円）。</li><li>2028年1月1日からは出産・父親・共有育児などの休暇も含めて全期間を政府が負担し、上限は4週あたり1.2万Sドル（約148万円）、1日600Sドル（約7万4,000円）に上がる。</li><li>公務員には2027年7月1日から先に適用する。準備ができた企業は2027年から前倒しで新しい日数を入れられる。</li></ul>",
+      "bodyHtml": "<h3>子の数に応じて年8〜12日、2028年から義務に</h3><p>シンガポール首相府の人口・人材局（National Population and Talent Division、NPTD）と社会・家族開発省（MSF）は12月11日、働く親の子の看護休暇を拡充すると発表した。2028年1月1日から、12歳以下のシンガポール国籍の子を持つ親1人あたりの日数を子の数で決める。子が1人なら年8日、2人なら10日、3人以上なら12日で、親どうしで日数を譲ることはできない。今の Childcare Leave（CCL）と Extended Childcare Leave（ECL）を置き換え、企業に義務付ける。</p><p>今の制度では、末子が6歳以下なら年6日、末子が7〜12歳なら年2日にとどまる。CNA によると、政府は例として、7〜12歳の子が1人いる親は年8日となり今の4倍になること、6歳以下の子が2人いる夫婦は2人で計20日となり今の計12日から増えることを挙げた。2028年からは暦年で管理し、対象は子の出生日から12歳になる年の12月31日までとなる。</p><h3>給与は政府が全額払い戻し、2027年から前倒し</h3><p>企業の負担を抑えるため、2027年1月1日から、取得された子の看護休暇の給与は政府が全額を企業に払い戻す。上限は4週あたり1万Sドル（約123万円）、1日500Sドル（約6万1,500円）である。今の日数のままの企業にも、新しい日数を前倒しで入れる企業にも適用される。今は4〜6日目の分だけが払い戻しの対象だった。</p><p>2028年1月1日からは、出産、養子、父親、共有育児、子の看護のすべての休暇について、全期間を政府が負担する。上限は4週あたり1.2万Sドル（約148万円）、1日600Sドル（約7万4,000円）に引き上げる。公務員には2027年7月1日から先に新しい日数を適用する。</p><h3>少子化対策の一環、雇用主は人員計画の見直しを</h3><p>今回の拡充は、8月の独立記念日集会（National Day Rally）でローレンス・ウォン首相が予告していたもので、開始日と払い戻しの条件が今回決まった。結婚・子育ての見直しを検討する作業部会（Marriage and Parenthood Reset Workgroup）の最初の提言にあたり、提言の全体は2027年初めにまとまる見通しである。インドラニー・ラジャ首相府相（Indranee Rajah）は、職場はこの新しい現実に向き合う必要があるという趣旨を述べた。</p><p>費用は政府が負担するため、企業の直接のコストは限られる。一方で、子育て中の社員の不在日が増えることから、日系企業を含む在シンガポールの雇用主は、代替要員や業務の引き継ぎの仕組みを整える必要がある。2027年から前倒しで導入するかどうかも、人材確保の面から検討課題になるとみられる。</p>",
+      "dataFigure": "年12日",
+      "dataLabel": "2028年から子3人以上の働く親が取れる子の看護休暇",
+      "dataSource": "シンガポール人口・人材局、2026年12月11日",
+      "chart": {
+        "bars": [
+          {
+            "label": "子1人",
+            "value": 8,
+            "display": "8日"
+          },
+          {
+            "label": "子2人",
+            "value": 10,
+            "display": "10日"
+          },
+          {
+            "label": "子3人以上",
+            "value": 12,
+            "display": "12日"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "name": "National Population and Talent Division",
+          "title": "Enhanced Childcare Leave to be Mandated from 2028; Employers who are Ready Can Implement Earlier from 2027",
+          "url": "https://www.population.gov.sg/media-centre/enhanced-childcare-leave-to-be-mandated-from-2028/",
+          "date": "2026-12-11"
+        },
+        {
+          "name": "CNA",
+          "title": "Up to 12 days' annual childcare leave for working parents from 2028, government to cover full cost",
+          "url": "https://www.channelnewsasia.com/singapore/indranee-rajah-childcare-leave-working-parents-6709996",
+          "date": "2026-12-11"
+        }
+      ],
+      "seoTitle": "シンガポール、子の看護休暇を最大12日に",
+      "seoDescription": "シンガポール政府は2028年1月から子の看護休暇を子の数に応じて年8〜12日に増やし義務化する。2027年からは給与を政府が全額払い戻す。制度の中身と雇用主への影響を整理する。",
+      "publishAt": "2026-12-13T17:00:00+09:00",
+      "tags": [
+        "シンガポール",
+        "子の看護休暇",
+        "NPTD",
+        "社会・家族開発省",
+        "インドラニー・ラジャ",
+        "少子化対策",
+        "雇用"
+      ],
+      "language": "ja",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/singapore-childcare-leave-up-to-12-days-2028-government-full-reimbursement.png"
+    },
     {
       "slug": "vietnam-pvep-arctic-jsc-oil-gas-cooperation-agreement-moscow-2026",
       "title": "ベトナムのPVEP、ロシアのARCTIC JSCと石油ガス協力協定 モスクワで署名",
@@ -16216,68 +16378,6 @@
       "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/indonesia-rupiah-record-low-18414-dec-2-2026-bond-inflows-nov-26-8-trillion.png"
     },
     {
-      "slug": "malaysia-fbm-klci-expands-to-50-stocks-dec-21-2026-20-new-constituents",
-      "language": "ja",
-      "title": "FBM KLCI、12月21日に50銘柄へ拡大 新規20社を発表 時価総額カバー率は70.5%に",
-      "country": "マレーシア",
-      "category": "金融・市場",
-      "articleType": "news",
-      "lead": "ブルサ・マレーシアとFTSEラッセルは12月3日、マレーシアの代表株価指数FBM KLCIの構成銘柄を12月21日に30から50へ増やすと発表した。新規の20社にはシメ・ダービー、トップ・グローブ、KPJヘルスケアなどが入る。本市場の時価総額に占める比率は約58.8%から約70.5%に高まる。",
-      "summaryHtml": "<ul><li>ブルサ・マレーシア（Bursa Malaysia Bhd）とFTSEラッセル（FTSE Russell）が12月3日、共同声明でFBM KLCIの構成銘柄を2026年12月21日に30から50へ増やすと発表した。</li><li>新規の20社には、Eco-Shop Marketing、IJM、KPJ Healthcare、Sime Darby、Top Glove、Westports Holdingsなどが入る。</li><li>拡大後の指数は本市場の時価総額の約70.5%を占める。従来の30銘柄では約58.8%だった。</li><li>新規20社は、最終的な指数ウェートの50%で12月に組み入れる。残りの50%は2027年6月の定期見直しで反映する。既存の30銘柄は従来のウェートのままである。</li><li>FBM Mid 70指数は70から50銘柄に減らし、FBMMCAPに改称する。同じ12月21日付である。</li></ul>",
-      "bodyHtml": "<h3>何が決まったのか</h3><p>マレー・メール（Malay Mail、ベルナマ配信）によると、ブルサ・マレーシアとFTSEラッセルは12月3日の共同声明で、FBM KLCIの構成銘柄を12月21日付で30から50に増やすと明らかにした。今回発表された20社は第1段階にあたる。ブルサ・マレーシアのファド・モハメド（Fad'l Mohamed）最高経営責任者（CEO）は、8月の発表時に、拡大後の指数はマレーシア経済をより広く映すと述べていた（ザ・スター、The Star）。拡大後の指数は、本市場（メインマーケット）の時価総額の約70.5%を占める。従来の30銘柄の構成では約58.8%だった。FBM KLCIの銘柄数の見直しは、100銘柄から30銘柄に絞った2009年7月以来で、2026年8月にザ・スターが初の大幅な改定と報じていた。</p><p>新規の20社は、Eco-Shop Marketing、IJM Corporation、KPJ Healthcare、Sime Darby、Top Glove Corporation、Alliance Bank Malaysia、Dialog Group、Frontken Corporation、Gas Malaysia、IGB Real Estate Investment Trust、Inari Amertron、Malayan Cement、Malaysian Pacific Industries、QL Resources、Sime Darby Property、Sunway Construction Group、TIME dotCom、United Plantations、Vitrox Corporation、Westports Holdingsである。これらの20社は、シーアイエムビー・リサーチ（CIMB Research）が11月25日に予想した顔ぶれと同じである。控えの候補（リザーブリスト）には、Bursa Malaysia、Genting Malaysia、Sunway REIT、UWC、Yinsonの5社が入った。</p><h3>2段階で組み入れ、Mid 70は50銘柄に</h3><p>新規の20社は、最終的な指数ウェートの50%で12月21日に組み入れ、残る50%は2027年6月の定期見直しで反映する。ザ・スターは、2027年6月21日に100%になると伝えている。既存の30銘柄は従来のウェートのままである。段階的に組み入れる目的は、売買が一時に集中するのを避け、運用側の入れ替えを円滑にすることだと、8月の記事は説明している。同じ見直しで、FTSE Bursa Malaysia Mid 70指数は70から50銘柄に減り、FTSE Bursa Malaysia Mid Cap Index（FBMMCAP）に改称される。Mid 70から外れる25社のうち20社は拡大後のFBM KLCIに移り、残る5社はAirAsia Group、Hap Seng Consolidated、Oriental Holdings、Tanco Holdings、Zetrix AIである。FBMMCAPには、MTT Shipping and Logistics、NationGate Holdings、SkyeChip、Southern Cable Group、TMK Chemicalの5社が新たに加わる。</p><h3>市場への影響と日系投資家の視点</h3><p>11月25日のザ・スターによると、CIMBリサーチは、新規20社が12月時点の指数に占める割合を合計で約8.9%と試算した。また、拡大により金融サービスの比率が約43%から約36.6%に下がり、これまで指数に入っていなかった技術や、消費、不動産、エネルギーの比重が高まるとみる。個別では、メイバンク（Malayan Banking）が12.9%から10.8%、パブリック・バンク（Public Bank）が11.4%から9.5%、CIMBグループが10.2%から8.5%、テナガ・ナショナル（Tenaga Nasional）が10.1%から8.4%に下がる試算である。ただし、同社は、FBM KLCIに連動する運用資金（パッシブ運用）の規模が限られるため、短期の影響は小幅にとどまる可能性があるとも指摘している。これらは12月の発表前に出た試算であり、実際の株価や資金の動きは12月21日以降に分かる。</p><p>日本の投資家にとっては、マレーシアの株式を市場全体の代表として見るときの物差しが変わることを意味する。銀行や公益に偏っていた指数に、医療、素材、物流、技術関連が加わり、現地で事業をする日系企業にとっては、取引先や競合の上場企業が指数に入るかどうかが、資金調達や知名度に影響する可能性がある。2027年6月の見直しで、残りのウェートがどう反映されるかが次の焦点となる。</p>",
-      "dataFigure": "70.5%",
-      "dataLabel": "拡大後のFBM KLCIが占める本市場の時価総額比率（従来の30銘柄は58.8%）",
-      "dataSource": "ブルサ・マレーシアとFTSEラッセルの共同声明（マレー・メール配信）、2026年12月3日",
-      "chart": {
-        "bars": [
-          {
-            "label": "従来30銘柄",
-            "value": 58.8,
-            "display": "58.8%"
-          },
-          {
-            "label": "50銘柄",
-            "value": 70.5,
-            "display": "70.5%"
-          }
-        ]
-      },
-      "sources": [
-        {
-          "name": "Malay Mail（ベルナマ配信）",
-          "title": "Eco-Shop, KPJ Healthcare, Top Glove among 20 companies joining expanded Bursa Malaysia index on Dec 21",
-          "url": "https://www.malaymail.com/news/money/2026/12/03/eco-shop-kpj-healthcare-top-glove-among-20-companies-joining-expanded-bursa-malaysia-index-on-dec-21/245810",
-          "date": "2026-12-03"
-        },
-        {
-          "name": "The Star",
-          "title": "Additions to FBM KLCI expansion identified",
-          "url": "https://www.thestar.com.my/business/business-news/2026/11/25/additions-to-fbm-klci-expansion-identified",
-          "date": "2026-11-25"
-        },
-        {
-          "name": "The Star",
-          "title": "FBM KLCI to broaden to 50 constituent stocks",
-          "url": "https://www.thestar.com.my/business/business-news/2026/08/21/fbm-klci-to-broaden-to-50-constituent-stocks",
-          "date": "2026-08-21"
-        }
-      ],
-      "seoTitle": "FBM KLCI、12月21日に50銘柄へ 新規20社を発表",
-      "seoDescription": "ブルサ・マレーシアとFTSEラッセルが12月3日、FBM KLCIを12月21日に30から50銘柄へ拡大すると発表。新規20社にはシメ・ダービーやトップ・グローブが入り、カバー率は約70.5%に。",
-      "tags": [
-        "マレーシア",
-        "FBM KLCI",
-        "ブルサ・マレーシア",
-        "FTSEラッセル",
-        "Sime Darby",
-        "Top Glove",
-        "KPJ Healthcare",
-        "CIMBリサーチ"
-      ],
-      "publishAt": "2026-12-03T21:00:00+09:00",
-      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/malaysia-fbm-klci-expands-to-50-stocks-dec-21-2026-20-new-constituents.png"
-    },
-    {
       "slug": "philippines-ppp-center-20-projects-p818-billion-award-before-marcos-term-end",
       "title": "フィリピンPPP庁、マルコス政権の任期内に20件・8,180億ペソの官民連携案件の発注を目指す",
       "country": "フィリピン",
@@ -16348,6 +16448,68 @@
       ],
       "language": "ja",
       "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/philippines-ppp-center-20-projects-p818-billion-award-before-marcos-term-end.png"
+    },
+    {
+      "slug": "malaysia-fbm-klci-expands-to-50-stocks-dec-21-2026-20-new-constituents",
+      "language": "ja",
+      "title": "FBM KLCI、12月21日に50銘柄へ拡大 新規20社を発表 時価総額カバー率は70.5%に",
+      "country": "マレーシア",
+      "category": "金融・市場",
+      "articleType": "news",
+      "lead": "ブルサ・マレーシアとFTSEラッセルは12月3日、マレーシアの代表株価指数FBM KLCIの構成銘柄を12月21日に30から50へ増やすと発表した。新規の20社にはシメ・ダービー、トップ・グローブ、KPJヘルスケアなどが入る。本市場の時価総額に占める比率は約58.8%から約70.5%に高まる。",
+      "summaryHtml": "<ul><li>ブルサ・マレーシア（Bursa Malaysia Bhd）とFTSEラッセル（FTSE Russell）が12月3日、共同声明でFBM KLCIの構成銘柄を2026年12月21日に30から50へ増やすと発表した。</li><li>新規の20社には、Eco-Shop Marketing、IJM、KPJ Healthcare、Sime Darby、Top Glove、Westports Holdingsなどが入る。</li><li>拡大後の指数は本市場の時価総額の約70.5%を占める。従来の30銘柄では約58.8%だった。</li><li>新規20社は、最終的な指数ウェートの50%で12月に組み入れる。残りの50%は2027年6月の定期見直しで反映する。既存の30銘柄は従来のウェートのままである。</li><li>FBM Mid 70指数は70から50銘柄に減らし、FBMMCAPに改称する。同じ12月21日付である。</li></ul>",
+      "bodyHtml": "<h3>何が決まったのか</h3><p>マレー・メール（Malay Mail、ベルナマ配信）によると、ブルサ・マレーシアとFTSEラッセルは12月3日の共同声明で、FBM KLCIの構成銘柄を12月21日付で30から50に増やすと明らかにした。今回発表された20社は第1段階にあたる。ブルサ・マレーシアのファド・モハメド（Fad'l Mohamed）最高経営責任者（CEO）は、8月の発表時に、拡大後の指数はマレーシア経済をより広く映すと述べていた（ザ・スター、The Star）。拡大後の指数は、本市場（メインマーケット）の時価総額の約70.5%を占める。従来の30銘柄の構成では約58.8%だった。FBM KLCIの銘柄数の見直しは、100銘柄から30銘柄に絞った2009年7月以来で、2026年8月にザ・スターが初の大幅な改定と報じていた。</p><p>新規の20社は、Eco-Shop Marketing、IJM Corporation、KPJ Healthcare、Sime Darby、Top Glove Corporation、Alliance Bank Malaysia、Dialog Group、Frontken Corporation、Gas Malaysia、IGB Real Estate Investment Trust、Inari Amertron、Malayan Cement、Malaysian Pacific Industries、QL Resources、Sime Darby Property、Sunway Construction Group、TIME dotCom、United Plantations、Vitrox Corporation、Westports Holdingsである。これらの20社は、シーアイエムビー・リサーチ（CIMB Research）が11月25日に予想した顔ぶれと同じである。控えの候補（リザーブリスト）には、Bursa Malaysia、Genting Malaysia、Sunway REIT、UWC、Yinsonの5社が入った。</p><h3>2段階で組み入れ、Mid 70は50銘柄に</h3><p>新規の20社は、最終的な指数ウェートの50%で12月21日に組み入れ、残る50%は2027年6月の定期見直しで反映する。ザ・スターは、2027年6月21日に100%になると伝えている。既存の30銘柄は従来のウェートのままである。段階的に組み入れる目的は、売買が一時に集中するのを避け、運用側の入れ替えを円滑にすることだと、8月の記事は説明している。同じ見直しで、FTSE Bursa Malaysia Mid 70指数は70から50銘柄に減り、FTSE Bursa Malaysia Mid Cap Index（FBMMCAP）に改称される。Mid 70から外れる25社のうち20社は拡大後のFBM KLCIに移り、残る5社はAirAsia Group、Hap Seng Consolidated、Oriental Holdings、Tanco Holdings、Zetrix AIである。FBMMCAPには、MTT Shipping and Logistics、NationGate Holdings、SkyeChip、Southern Cable Group、TMK Chemicalの5社が新たに加わる。</p><h3>市場への影響と日系投資家の視点</h3><p>11月25日のザ・スターによると、CIMBリサーチは、新規20社が12月時点の指数に占める割合を合計で約8.9%と試算した。また、拡大により金融サービスの比率が約43%から約36.6%に下がり、これまで指数に入っていなかった技術や、消費、不動産、エネルギーの比重が高まるとみる。個別では、メイバンク（Malayan Banking）が12.9%から10.8%、パブリック・バンク（Public Bank）が11.4%から9.5%、CIMBグループが10.2%から8.5%、テナガ・ナショナル（Tenaga Nasional）が10.1%から8.4%に下がる試算である。ただし、同社は、FBM KLCIに連動する運用資金（パッシブ運用）の規模が限られるため、短期の影響は小幅にとどまる可能性があるとも指摘している。これらは12月の発表前に出た試算であり、実際の株価や資金の動きは12月21日以降に分かる。</p><p>日本の投資家にとっては、マレーシアの株式を市場全体の代表として見るときの物差しが変わることを意味する。銀行や公益に偏っていた指数に、医療、素材、物流、技術関連が加わり、現地で事業をする日系企業にとっては、取引先や競合の上場企業が指数に入るかどうかが、資金調達や知名度に影響する可能性がある。2027年6月の見直しで、残りのウェートがどう反映されるかが次の焦点となる。</p>",
+      "dataFigure": "70.5%",
+      "dataLabel": "拡大後のFBM KLCIが占める本市場の時価総額比率（従来の30銘柄は58.8%）",
+      "dataSource": "ブルサ・マレーシアとFTSEラッセルの共同声明（マレー・メール配信）、2026年12月3日",
+      "chart": {
+        "bars": [
+          {
+            "label": "従来30銘柄",
+            "value": 58.8,
+            "display": "58.8%"
+          },
+          {
+            "label": "50銘柄",
+            "value": 70.5,
+            "display": "70.5%"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "name": "Malay Mail（ベルナマ配信）",
+          "title": "Eco-Shop, KPJ Healthcare, Top Glove among 20 companies joining expanded Bursa Malaysia index on Dec 21",
+          "url": "https://www.malaymail.com/news/money/2026/12/03/eco-shop-kpj-healthcare-top-glove-among-20-companies-joining-expanded-bursa-malaysia-index-on-dec-21/245810",
+          "date": "2026-12-03"
+        },
+        {
+          "name": "The Star",
+          "title": "Additions to FBM KLCI expansion identified",
+          "url": "https://www.thestar.com.my/business/business-news/2026/11/25/additions-to-fbm-klci-expansion-identified",
+          "date": "2026-11-25"
+        },
+        {
+          "name": "The Star",
+          "title": "FBM KLCI to broaden to 50 constituent stocks",
+          "url": "https://www.thestar.com.my/business/business-news/2026/08/21/fbm-klci-to-broaden-to-50-constituent-stocks",
+          "date": "2026-08-21"
+        }
+      ],
+      "seoTitle": "FBM KLCI、12月21日に50銘柄へ 新規20社を発表",
+      "seoDescription": "ブルサ・マレーシアとFTSEラッセルが12月3日、FBM KLCIを12月21日に30から50銘柄へ拡大すると発表。新規20社にはシメ・ダービーやトップ・グローブが入り、カバー率は約70.5%に。",
+      "tags": [
+        "マレーシア",
+        "FBM KLCI",
+        "ブルサ・マレーシア",
+        "FTSEラッセル",
+        "Sime Darby",
+        "Top Glove",
+        "KPJ Healthcare",
+        "CIMBリサーチ"
+      ],
+      "publishAt": "2026-12-03T21:00:00+09:00",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/malaysia-fbm-klci-expands-to-50-stocks-dec-21-2026-20-new-constituents.png"
     },
     {
       "slug": "thailand-gasohol-e10-up-0-75-baht-dec-3-oil-fuel-fund-deficit",
