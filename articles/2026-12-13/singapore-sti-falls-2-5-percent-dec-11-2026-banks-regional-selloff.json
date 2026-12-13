@@ -1,0 +1,47 @@
+{
+  "slug": "singapore-sti-falls-2-5-percent-dec-11-2026-banks-regional-selloff",
+  "title": "シンガポールSTI、11日に2.5%超下落 域内株安で銀行株が重し",
+  "country": "シンガポール",
+  "category": "金融・市場",
+  "articleType": "news",
+  "language": "ja",
+  "lead": "11日のシンガポール株式市場でストレーツ・タイムズ指数（STI）は2.5%超下げ、4,780前後で取引を終えた。AI関連の資金調達への懸念と米国の追加利上げ観測による域内の株安が波及し、DBSなど地場銀行3行が下げを主導したと報じられている。",
+  "summaryHtml": "<ul><li>11日のSTIは、マレーシアのザ・スター紙によると前日比2.52%安の4,784.88。アジア・デイリー（AI記者による記事と明記）は131.85ポイント（2.69%）安の4,777.29と伝えており、終値は報道で食い違う。</li><li>アジア・デイリーによると、DBSは4.19%安、OCBCは4.8%安、UOBは4%近く安。3行で同日の売買代金22.6億Sドル（約2,760億円）の約半分を占めた。</li><li>スター紙によると、同日は日経平均が3.76%安、韓国KOSPIが5.36%安、台湾加権指数が5.31%安、MSCIアジア（日本除く）が3.13%安。</li><li>スター紙は背景に、AI関連の資金調達への懸念と米国の追加金融引き締めへの警戒を挙げる。FRBは9日に政策金利を0.25ポイント上げ、4.00〜4.25%とした。</li></ul>",
+  "bodyHtml": "<h3>終値は報道で食い違う</h3><p>11日のシンガポール株式市場で、ストレーツ・タイムズ指数（STI）は大きく下げた。マレーシアのザ・スター（The Star）紙は、同日夕の域内株価の一覧でSTIを2.52%安の4,784.88と伝えた。一方、アジア・デイリー（Asia Daily、AI記者による記事と明記）は、前日の終値4,909.14から131.85ポイント（2.69%）安の4,777.29で取引を終えたと報じている。両者の差は7.59ポイントで、理由は出典に書かれていない。本稿は両方の数字を併記する。シンガポール取引所（SGX）の公式の終値は確認していない。</p><h3>銀行株が下げを主導</h3><p>アジア・デイリーによると、下げの中心は地場銀行3行だった。DBSグループ（DBS Group）は4.19%安の62.12Sドル（約7,580円）、OCBCは4.8%安の24.80Sドル（約3,030円）、UOBは4%近く安の33.80Sドル（約4,120円）で引けた。3行はSGXの売買代金22.6億Sドル（約2,760億円）の約半分を占めた。値下がり銘柄は360、値上がり銘柄は204だった。同記事は、取引所を運営するSGXが4.8%安の20.12Sドルとなり、STIで最も下げた銘柄だったとも伝える。ただし、同記事はこの下げを、1月11日に始まる株主総会の請求に関する新ルールと結びつけておらず、因果関係は確認されていない。</p><p>午前の時点では、The Library（Business Timesなどを引用する市場まとめ）がDBSを3.25%安、OCBCを3.88%安、UOBを3.10%安と伝え、下げの理由をFRBの利上げと説明していた。下げ幅は午後に広がったことになる。</p><h3>域内株安とFRBの利上げ</h3><p>スター紙によると、11日はアジア株が総じて下げた。日経平均は3.76%安の57,564.61、韓国のKOSPIは5.36%安の5,064.32、台湾の加権指数は5.31%安の36,814.39、香港のハンセン指数は0.88%安の22,227.41だった。MSCIアジア（日本除く）指数は3.13%下げた。同紙は背景として、AI関連の資金調達への懸念と、米国の追加金融引き締めによる投資家のリスク回避を挙げている。FRBは9日に政策金利を0.25ポイント引き上げ、4.00〜4.25%とした。アジア・デイリーは、FRBが2027年も追加の利上げがあり得ると示したと伝える。</p><p>銀行の収益に関わる材料も出ている。アジア・デイリーは、UOBが通期の純金利マージン（NIM）の見通しを1.75%未満に引き下げ、預金獲得競争を理由に挙げたと報じた。3か月物のSORA（シンガポールの市場金利の指標）は10日時点で1.4316%で、OCBCのエコノミストは2027年末に約1.7%を予想している。</p><h3>日系企業にとっての見方</h3><p>シンガポールの地場銀行は、日系企業の現地法人にとって主要な融資や決済の取引先である。金利が上がる局面での預金・貸出金利の動きは、Sドル建ての資金調達コストに関わるとみられる。ただし、今回の株価下落が貸出条件にすぐ影響するかは、出典からは分からない。株安が続くのか、地合いが落ち着くのかは、週明けの域内市場の反応で見極める必要がある。なお、円換算は1Sドル＝約122円で計算した。</p>",
+  "dataFigure": "-2.5%",
+  "dataLabel": "11日のSTIの下落率（スター紙の数字）",
+  "dataSource": "ザ・スター（マレーシア）、2026年12月11日",
+  "sources": [
+    {
+      "name": "The Star（マレーシア）",
+      "title": "Bursa Malaysia extends losing streak to nine days amid regional selloff",
+      "url": "https://www.thestar.com.my/business/business-news/2026/12/11/bursa-malaysia-extends-losing-streak-to-nine-days-amid-regional-selloff",
+      "date": "2026-12-11"
+    },
+    {
+      "name": "Asia Daily",
+      "title": "Singapore Stocks Slide 2.69% as Bank Shares Sink in Regional Sell-Off",
+      "url": "https://asiadaily.org/news/22704/",
+      "date": "2026-12-12"
+    },
+    {
+      "name": "The Library",
+      "title": "Singapore Markets — Mid-Morning Update: Banks Lead the STI Lower as the Rout Deepens Past 2% (Dec 11, 2026)",
+      "url": "https://thelibraryestate.com/singapore-markets-mid-morning-update-banks-lead-the-sti-lower-as-the-rout-deepens-past-2-dec-11-2026/",
+      "date": "2026-12-11"
+    }
+  ],
+  "seoTitle": "シンガポールSTI、11日に2.5%超下落",
+  "seoDescription": "11日のシンガポール株はSTIが2.5%超下落。DBS・OCBC・UOBの銀行株が下げを主導し、域内の株安とFRB利上げが重しとなった。終値は報道で食い違う。",
+  "tags": [
+    "STI",
+    "DBS",
+    "OCBC",
+    "UOB",
+    "SGX",
+    "FRB",
+    "シンガポール株"
+  ],
+  "publishAt": "2026-12-13T15:00:00+09:00",
+  "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/singapore-sti-falls-2-5-percent-dec-11-2026-banks-regional-selloff.png"
+}
