@@ -128,6 +128,69 @@ const warn=(x,y,s)=>g(x,y,s,`<path d="M0 -80 L72 50 L-72 50 Z" fill="${C.gold}" 
 const signal=(x,y,r,col)=>`<circle cx="${x}" cy="${y}" r="${r}" fill="${col}"/><g fill="none" stroke="#FFFFFF" stroke-width="${r/10}" stroke-linecap="round"><path d="M${x-r*0.32} ${y+r*0.05} a${r*0.45} ${r*0.45} 0 0 1 ${r*0.64} 0"/><path d="M${x-r*0.55} ${y-r*0.12} a${r*0.75} ${r*0.75} 0 0 1 ${r*1.1} 0"/></g><circle cx="${x}" cy="${y+r*0.3}" r="${r*0.1}" fill="#FFFFFF"/>`;
 const pump=(x,y,s)=>g(x,y,s,`<rect x="-50" y="-170" width="100" height="170" rx="8" fill="${C.dgreen}"/><rect x="-36" y="-154" width="72" height="44" rx="4" fill="#E8F1E2"/><path d="M0 -92 C-16 -70 -20 -56 0 -46 C20 -56 16 -70 0 -92 Z" fill="#FFFFFF"/><path d="M50 -130 C90 -130 92 -60 70 -40" fill="none" stroke="#2A2F36" stroke-width="7" stroke-linecap="round"/><rect x="58" y="-46" width="22" height="12" rx="3" fill="#2A2F36"/>`);
 const waves=(arr)=>`<g stroke="#A9C3D9" stroke-width="3" stroke-linecap="round" opacity="0.7">${arr.map(w=>`<path d="M${w[0]} ${w[1]} h${w[2]}"/>`).join('')}</g>`;
-G.ILL={floor,bolt,plane,env,warn,signal,pump,waves,C,g,frame,sea,ground,hills,clouds,pylon,wire,turbine,solar,smoke,factory,gasPlant,cship,lng,train,track,crane,flng,skyline,blocks,bank,board,candles,arrow,coins,note,tag,safe,bars,pie,bell,doc,stamp,gavel,chip,rack,car,charger,parcel,phone,bess,tower,person,stall,shop,house,bulb,merge,route,barrier,magnifier,palm,thermo,sprout,brain,flag};
+
+// ---- 外接矩形（lint_illust.js が使う。描画には使わない）----
+// 各部品の呼び出し引数から {box:[x0,y0,x1,y1], foot:足元のy|null, kind} を返す。
+// kind: land=地面に立つ物 / sea=海に浮かぶ物 / free=浮いてよい物（飛行機・雲・記号・吹き出し）/ bg=背景
+const R=(x,y,s,x0,y0,x1,y1)=>[x+x0*s,y+y0*s,x+x1*s,y+y1*s];
+const BOX={
+ pylon:(x,y,s)=>({box:R(x,y,s,-62,-220,62,0),foot:y,kind:'land'}),
+ turbine:(x,y,s)=>({box:R(x,y,s,-116,-310,116,11),foot:y,kind:'land'}),
+ solar:(x,y,w)=>({box:[x,y,x+w+20,y+38],foot:y+38,kind:'land'}),
+ factory:(x,y,s)=>({box:R(x,y,s,0,-140,160,0),foot:y,kind:'land'}),
+ gasPlant:(x,y,s)=>({box:R(x,y,s,0,-130,120,0),foot:y,kind:'land'}),
+ bess:(x,y,s)=>({box:R(x,y,s,0,-110,180,0),foot:y,kind:'land'}),
+ cship:(x,y,s)=>({box:R(x,y,s,-235,-100,235,54),foot:y,kind:'sea'}),
+ lng:(x,y,s)=>({box:R(x,y,s,0,-24,300,22),foot:y,kind:'sea'}),
+ flng:(x,y,s)=>({box:R(x,y,s,0,-62,380,36),foot:y,kind:'sea'}),
+ train:(x,y,s,n)=>({box:R(x,y,s,0,-84,150+(n||0)*132,11),foot:y,kind:'land'}),
+ crane:(x,y,s)=>({box:R(x,y,s,-48,-108,52,0),foot:y,kind:'land'}),
+ bank:(x,y,s)=>({box:R(x,y,s,-140,-210,140,0),foot:y,kind:'land'}),
+ board:(x,y,w,h)=>({box:[x,y,x+w,y+h],foot:null,kind:'free'}),
+ candles:(x,y,w,h)=>({box:[x,y,x+w,y+h],foot:null,kind:'free'}),
+ arrow:(x,y,s)=>({box:R(x,y,s,-56,-60,56,60),foot:null,kind:'free'}),
+ coins:(x,y,n,s)=>({box:R(x,y,s||1,-34,-((n||1)-1)*11-15,34,11),foot:y,kind:'land'}),
+ note:(x,y,s)=>({box:R(x,y,s,-66,-40,66,40),foot:null,kind:'free'}),
+ tag:(x,y,s)=>({box:R(x,y,s,-125,-72,108,72),foot:null,kind:'free'}),
+ safe:(x,y,s)=>({box:R(x,y,s,-90,-180,90,10),foot:y,kind:'land'}),
+ bars:(x,y,w,vals,cols,h)=>{h=h||200;const m=Math.max(0,...(vals||[0]));return {box:[x-10,y-m*h,x+w+10,y+4],foot:null,kind:'free'};},
+ pie:(x,y,r)=>({box:[x-r,y-r,x+r,y+r],foot:null,kind:'free'}),
+ bell:(x,y,s)=>({box:R(x,y,s,-118,-118,118,30),foot:null,kind:'free'}),
+ doc:(x,y,s)=>({box:R(x,y,s,-80,-170,80,30),foot:null,kind:'free'}),
+ stamp:(x,y,s)=>({box:R(x,y,s,-37,-37,37,37),foot:null,kind:'free'}),
+ gavel:(x,y,s)=>({box:R(x,y,s,-80,-60,80,142),foot:null,kind:'free'}),
+ chip:(x,y,s)=>({box:R(x,y,s,-86,-86,86,86),foot:null,kind:'free'}),
+ rack:(x,y,s)=>({box:R(x,y,s,0,-200,90,0),foot:y,kind:'land'}),
+ car:(x,y,s)=>({box:R(x,y,s,-110,-104,132,6),foot:y,kind:'land'}),
+ charger:(x,y,s)=>({box:R(x,y,s,-30,-150,30,0),foot:y,kind:'land'}),
+ parcel:(x,y,s)=>({box:R(x,y,s,-40,-58,40,28),foot:y+28*s,kind:'land'}),
+ phone:(x,y,s)=>({box:R(x,y,s,-62,-120,62,120),foot:null,kind:'free'}),
+ tower:(x,y,s)=>({box:R(x,y,s,-30,-262,30,0),foot:y,kind:'land'}),
+ person:(x,y,s)=>({box:R(x,y,s,-24,-108,24,0),foot:y,kind:'land'}),
+ stall:(x,y,s)=>({box:R(x,y,s,-80,-186,80,4),foot:y,kind:'land'}),
+ shop:(x,y,s)=>({box:R(x,y,s,-6,-140,106,0),foot:y,kind:'land'}),
+ house:(x,y,s)=>({box:R(x,y,s,-60,-110,60,0),foot:y,kind:'land'}),
+ bulb:(x,y,s)=>({box:R(x,y,s,-48,-88,48,16),foot:null,kind:'free'}),
+ magnifier:(x,y,s)=>({box:R(x,y,s,-56,-56,90,90),foot:null,kind:'free'}),
+ palm:(x,y,s)=>({box:R(x,y,s,-55,-185,90,0),foot:y,kind:'land'}),
+ thermo:(x,y,s)=>({box:R(x,y,s,-32,-200,32,42),foot:null,kind:'free'}),
+ sprout:(x,y,s)=>({box:R(x,y,s,-40,-90,40,40),foot:y+40*s,kind:'land'}),
+ brain:(x,y,s)=>({box:R(x,y,s,-118,-130,118,52),foot:null,kind:'free'}),
+ plane:(x,y,s)=>({box:R(x,y,s,-90,-70,100,56),foot:null,kind:'free'}),
+ env:(x,y,s)=>({box:R(x,y,s,-110,-150,110,70),foot:null,kind:'free'}),
+ warn:(x,y,s)=>({box:R(x,y,s,-72,-80,72,50),foot:null,kind:'free'}),
+ pump:(x,y,s)=>({box:R(x,y,s,-50,-170,90,0),foot:y,kind:'land'}),
+ bolt:(x,y,s)=>({box:R(x,y,s,-22,-22,22,22),foot:null,kind:'free'}),
+ flag:(c,x,y,s,pole)=>({box:R(x,y,s||1,-2,0,66,44),foot:null,kind:'flag',pole:pole}),
+ skyline:()=>({kind:'bg'}), blocks:()=>({kind:'bg'}), hills:()=>({kind:'bg'}), clouds:()=>({kind:'bg'}),
+ wire:()=>({kind:'bg'}), route:()=>({kind:'bg'}), merge:()=>({kind:'bg'}), smoke:()=>({kind:'bg'}), waves:()=>({kind:'bg'}),
+ signal:(x,y,r)=>({box:[x-r,y-r,x+r,y+r],foot:null,kind:'free'}),
+ barrier:(x,y,w)=>({box:[x,y,x+w,y+60],foot:null,kind:'free'}),
+ track:(y)=>({band:[y,y+12,'land'],kind:'band'}),
+ sea:(y)=>({band:[y,630,'sea'],kind:'band'}),
+ ground:(y,col,y2)=>({band:[y,y2||630,'land'],kind:'band'}),
+ floor:(y)=>({band:[y,630,'land'],kind:'band'}),
+};
+G.ILL={floor,bolt,plane,env,warn,signal,pump,waves,C,g,frame,sea,ground,hills,clouds,pylon,wire,turbine,solar,smoke,factory,gasPlant,cship,lng,train,track,crane,flng,skyline,blocks,bank,board,candles,arrow,coins,note,tag,safe,bars,pie,bell,doc,stamp,gavel,chip,rack,car,charger,parcel,phone,bess,tower,person,stall,shop,house,bulb,merge,route,barrier,magnifier,palm,thermo,sprout,brain,flag,BOX};
 })(typeof window!=='undefined'?window:globalThis);
 if(typeof module!=='undefined')module.exports=globalThis.ILL;

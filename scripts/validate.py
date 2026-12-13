@@ -3,14 +3,23 @@
 
 使い方: python3 scripts/validate.py articles/2026-11-18 [ほかのディレクトリやファイル]
 ファイルごとに OK か問題の一覧を出す。1つでも問題があれば終了コード1。
+警告（「（警告: …）」）は終了コードを変えない。実行ログに残し、fact-checker が通すか直すかを決める。
+
+2026-12 に足した検査（仕様書 6.3）
+- 出典の日付：news は、少なくとも1件が publishAt の48時間以内。すべてが3日より前なら NG。
+- 相場記事：同じ国で直近7日に相場の記事があれば警告（週1本まで）。
+- scripts/lint_numbers.py：円換算の検算、見出しなどの数字と本文の突き合わせ。
+- scripts/lint_illust.js：場面ファイルがある記事のイラスト検査（旗竿・端の切れ・重なり・浮き）。
 
 分量は日本語なので単語では数えられない。すべて「タグを除いた文字数」で数える。
 """
-import difflib, html, json, re, sys
+import difflib, html, json, re, shutil, subprocess, sys
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+import lint_numbers  # noqa: E402
 TAX = json.loads((ROOT / "taxonomy.json").read_text(encoding="utf-8"))
 COUNTRIES = {c["name"] for c in TAX["countries"]}
 CATEGORIES = {c["name"] for c in TAX["categories"]}
@@ -26,6 +35,9 @@ CURRENCIES = ("ルピア", "ドン", "バーツ", "ペソ", "リンギット", "
 MONEY = re.compile(r"[0-9０-９][0-9０-９,.，．兆億万千百]*\s*(?:" + "|".join(CURRENCIES) + ")")
 BUDDHIST = re.compile(r"(?<![0-9])25[0-9]{2}(?![0-9])")
 EMPTY_H3 = re.compile(r"<h3[^>]*>\s*</h3>", re.I)
+# 相場の記事（為替・株価・指数）。見出しで判定する
+MARKET = re.compile(r"為替|相場|株価|株式市場|株価指数|総合指数|最安値|最高値|ルピア安|ルピア高|バーツ安|バーツ高|ペソ安|ペソ高|"
+                    r"リンギ安|リンギ高|ドン安|ドン高|Sドル安|Sドル高|ジャカルタ総合|JCI|IHSG|SET指数|PSEi|KLCI|STI|VN指数|VN-Index")
 
 
 def text(h):
@@ -49,11 +61,99 @@ def known_articles(exclude):
             t = datetime.fromisoformat(a["publishAt"])
         except Exception:
             continue
-        out.append((p.stem, a.get("title", ""), t))
+        out.append((p.stem, a.get("title", ""), t, a.get("country", "")))
     return out
 
 
 def check(path):
+    errs, _ = check_all(path)
+    return errs
+
+
+def check_sources_fresh(a):
+    """news は出典の少なくとも1件が publishAt の48時間以内。すべて3日より前なら NG。"""
+    if a.get("articleType") != "news":
+        return []
+    try:
+        pub = datetime.fromisoformat(a["publishAt"]).astimezone(JST)
+    except Exception:
+        return []
+    dates = []
+    for s in a.get("sources") or []:
+        try:
+            dates.append(datetime.fromisoformat(str(s.get("date", ""))[:10]).date())
+        except ValueError:
+            pass
+    if not dates:
+        return ["出典の date が読めない（YYYY-MM-DD）"]
+    newest = max(dates)
+    if newest < (pub - timedelta(days=3)).date():
+        return [f"出典がすべて古い（最新 {newest}、公開 {pub.date()}）。古い記事を新着と取り違えていないか"]
+    if newest < (pub - timedelta(hours=48)).date():
+        return [f"news なのに48時間以内の出典が無い（最新 {newest}、公開 {pub.date()}）"]
+    if newest > pub.date() + timedelta(days=1):
+        return [f"出典の日付が公開日より先（{newest}）"]
+    return []
+
+
+def check_market(a, others):
+    """相場の記事は国ごとに週1本まで（警告）。"""
+    if not MARKET.search(a.get("title", "")):
+        return []
+    try:
+        mine = datetime.fromisoformat(a["publishAt"])
+    except Exception:
+        return []
+    for slug, title, t, country in others:
+        if country == a.get("country") and MARKET.search(title or "") and timedelta(0) <= mine - t <= timedelta(days=7):
+            return [f"相場の記事が直近7日に同じ国である（{slug}）。節目・政策対応が無ければ書かない"]
+    return []
+
+
+def check_illust(path, a):
+    """場面ファイルがあれば lint_illust.js で検査する。(errors, warnings)。"""
+    scene = ROOT / "illust" / "scenes" / f"{a.get('slug', path.stem)}.js"
+    if not scene.exists():
+        return [], []
+    node = shutil.which("node")
+    if not node:
+        return ["node が無いので lint_illust.js を実行できない（イラストを検査できない）"], []
+    try:
+        r = subprocess.run([node, str(ROOT / "scripts" / "lint_illust.js"), "--json", str(path)],
+                           capture_output=True, text=True, timeout=60)
+        res = json.loads(r.stdout or "[]")
+    except Exception as e:
+        return [f"lint_illust.js を実行できない: {e}"], []
+    errs, warns = [], []
+    for item in res:
+        errs += [f"イラスト: {m}" for m in item.get("errors", [])]
+        warns += [f"イラスト: {m}" for m in item.get("warnings", [])]
+    return errs, warns
+
+
+def check_all(path):
+    """(errors, warnings)。"""
+    errs = check_rules(path)
+    warns = []
+    try:
+        a = json.loads(path.read_text(encoding="utf-8"))
+    except Exception:
+        return errs, warns
+    if not isinstance(a, dict) or not a.get("publishAt"):
+        return errs, warns
+    others = known_articles(path)
+    errs += check_sources_fresh(a)
+    warns += check_market(a, others)
+    e, w = lint_numbers.check(a)
+    errs += e
+    warns += w
+    e, w = check_illust(path, a)
+    errs += e
+    warns += w
+    return errs, warns
+
+
+def check_rules(path):
     errs = []
     try:
         a = json.loads(path.read_text(encoding="utf-8"))
@@ -73,7 +173,7 @@ def check(path):
         errs.append("slug の形式")
 
     others = known_articles(path)
-    if a["slug"] in {s for s, _, _ in others}:
+    if a["slug"] in {o[0] for o in others}:
         errs.append("slug が既にある")
 
     # 分類
@@ -176,7 +276,7 @@ def check(path):
         mine = datetime.fromisoformat(a["publishAt"])
     except Exception:
         mine = datetime.now(JST)
-    for _, title, t in others:
+    for _, title, t, _c in others:
         if not title or abs((mine - t).days) > 30:
             continue
         r = difflib.SequenceMatcher(None, a["title"], title).ratio()
@@ -194,8 +294,11 @@ def main():
         files += sorted(p.rglob("*.json")) if p.is_dir() else [p]
     bad = 0
     for f in files:
-        e = check(f)
-        print(f"{f}: {'OK' if not e else '; '.join(e)}")
+        e, w = check_all(f)
+        line = "OK" if not e else "; ".join(e)
+        if w:
+            line += "（警告: " + "; ".join(w) + "）"
+        print(f"{f}: {line}")
         bad += bool(e)
     sys.exit(1 if bad else 0)
 
