@@ -26,7 +26,7 @@ argument-hint: "[起動方式 A|B|C（省略時 A）]"
    - researcher の報告は鵜呑みにせず、数字・名前・日付を出典ページで照らし直す（必要なら自分で開く）。
    - `publishAt` は実行時刻の30分後から、同じ回の記事は10分間隔。強い記事を先に。
    - 円換算は `config/rates.json` のレートで計算し「約」を付ける（出典にレートがあればそれでもよいが、5％以内に収まること）。
-8. **図版とイラスト**：`python3 scripts/make_images.py articles/YYYY-MM-DD` → 記事ごとに `illust/scenes/<slug>.js`（`illust/README.md` の形式）→ `node scripts/make_illust.js articles/YYYY-MM-DD`。できた PNG を Read で開いて確かめる。
+8. **図版とイラスト**：`python3 scripts/make_images.py <この回の記事JSON…>` → 記事ごとに `illust/scenes/<slug>.js`（`illust/README.md` の形式）→ `node scripts/make_illust.js <この回の記事JSON…>`。**日付のフォルダごと渡さない**（過去の記事の画像まで描き直され、公開済みの画像が無用に差し替わる）。できた PNG を Read で開いて確かめる。終わったら `git status --short` で、この回の記事以外のファイルが変わっていないことを確かめる（変わっていたら `git checkout -- <そのファイル>`）。
 9. **照合**：`fact-checker` エージェントに、この回に書いた記事JSONのパスをすべて渡す（記事が多ければ2〜3本ずつに分けて並行で呼んでよい）。「要修正」は直し、「削除」は記事JSON・場面ファイル・画像を消す。警告への判断は記録に写す。
 10. **検査**：`python3 scripts/validate.py articles/YYYY-MM-DD`（`lint_numbers.py` と `lint_illust.js` を含む）が、この回の記事についてすべて OK になるまで直す。直せない記事は削除する。過去の記事の NG は直さない（この回の対象外）。
 11. **公開**
