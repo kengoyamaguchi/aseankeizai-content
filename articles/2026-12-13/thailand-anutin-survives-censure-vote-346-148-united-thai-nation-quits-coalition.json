@@ -1,0 +1,79 @@
+{
+  "slug": "thailand-anutin-survives-censure-vote-346-148-united-thai-nation-quits-coalition",
+  "title": "タイ下院、アヌティン首相の不信任案を否決 信任346票・不信任148票 国民統一党は連立離脱",
+  "country": "タイ",
+  "category": "政治・政策",
+  "lead": "タイ下院は12月11日、アヌティン・チャーンウィラクーン（Anutin Charnvirakul）首相の不信任案を、信任346票、不信任148票、棄権5票で否決した。同じ日に国民統一党が連立を離脱し、タイ商工会議所は経済政策の継続を求めた。首相は政治の安定が投資家の信頼に必要だと述べている。",
+  "summaryHtml": "<ul><li>下院は12月7〜10日の審議を経て、11日の採決でアヌティン首相の不信任案を否決した。499人が投票し、信任346、不信任148、棄権5だった（The Nation、Al Jazeera）。</li><li>野党・人民党（People's Party）は汚職、権力の乱用、えこひいき、独立機関への介入などを主張した。政府は否定し、誤りがあれば改めると表明した（The Nation）。</li><li>国民統一党（United Thai Nation）は11日付で連立離脱を表明した。理由は燃料・電気料金への対応と、行政の一部への疑念で、現職の比例代表議員は2人である（The Nation、Thansettakij）。</li><li>タイ商工会議所のポーイ・アラムワッタナノン（Poj Aramwattananont）会頭は、経済・財政・貿易・投資政策の継続を求めた（The Nation）。</li><li>首相は12日のテレビ番組で、2027年度予算、エネルギー転換、自由貿易協定（FTA）交渉、経済協力開発機構（OECD）加盟を優先事項に挙げた（The Nation）。</li></ul>",
+  "bodyHtml": "<h3>採決の結果と争点</h3><p>The Nationによると、下院の不信任審議は12月7日から10日までの4日間行われ、11日の採決で首相への信任が不信任を上回った。投票した499人のうち、信任は346人、不信任は148人、棄権は5人だった。Al Jazeeraも同じ票数を伝えている。首相を含む閣僚18人も全員が信任された。この中には、デジタル経済社会相や財務相、商務相などが含まれる。</p><p>不信任案を提出したのは野党・人民党で、党首のナタポン・ルアンパンヤウット（Natthaphong Ruengpanyawut）氏が論戦の先頭に立った。野党は、汚職、権力の乱用、政治的なえこひいき、独立した憲法機関への介入、経済問題や自然災害への対応を批判した。ただし、これらは野党側の主張であり、裁判所や当局が認定したものではない。首相は10日の閉会発言で野党の指摘を退け、政権は憲法に基づいて成立したと述べる一方、誤りがありうることは認め、改善を約束した（The Nation）。</p><p>政府側の議席の数え方には食い違いがある。The Nationの採決の記事は連立を16党291議席としているが、同紙の商工会議所の記事は信任票が「292から346に増えた」と書く。連立外のクラタム党（Kla Tham）について、The Nationは57議席、Al Jazeeraは58票としている。本紙では、両紙で一致する票数だけを採った。</p><h3>国民統一党の連立離脱</h3><p>採決と同じ11日、国民統一党は連立からの離脱を表明した。The Nationは、エネルギー価格の問題が解決していないことと、ガバナンスへの懸念、独立した憲法機関への介入の疑いを理由に挙げている。Thansettakijによると、同党は燃料油・電気料金を引き下げる提案への政府の対応が具体性に欠けるとし、執行部の一部について適法性やえこひいき、独立機関の自律性への疑念を示した。声明は人名や個別の案件を挙げていない。同党の現職の比例代表議員は2人で、離脱による議席への影響は小さい。ただ、電気・燃料料金への対応が連立内の不満の一つになったことは、エネルギーコストに敏感な製造業にとって注目点である。</p><h3>経済界の要請と首相の優先事項</h3><p>タイ商工会議所・貿易委員会（Board of Trade of Thailand）のポーイ会頭は採決後、経済・財政・貿易・投資政策の継続を求めた。救済策は費用対効果を重んじ、財政規律を守り、本当に困っている人に絞るべきだとした。今後3〜6カ月で事業環境や投資を後押しする法制度の改革を進めることや、観光の回復の遅れ、国内の購買力の弱さへの対応も挙げた。民間は12月14日に、7つの産業分野の「クイック・ウィンズ（Quick Wins）」を首相に提示する予定で、2027年の「セカンド・テイクオフ（Second Take-off）」を目指す。この官民会合の内容は、本紙の別記事で伝えている。</p><p>首相は12日のテレビ番組「Talk with PM Anutin」で、批判を検討すると述べた。優先事項には、2027年度予算、エネルギー転換、生活水準の向上、経済発展と投資促進、FTA交渉、OECD加盟を挙げた。政治の安定は国内外の投資家の信頼と、貿易交渉に必要だとも述べている。今後は、2027年度予算の審議や、燃料・電気料金への対応が、政権運営と日系企業の事業環境の双方を左右するとみられる。</p>",
+  "dataFigure": "346票",
+  "dataLabel": "アヌティン首相への信任票（不信任148票、棄権5票）",
+  "dataSource": "タイ下院の採決、The Nation、2026年12月11日",
+  "chart": {
+    "bars": [
+      {
+        "label": "信任",
+        "value": 346,
+        "display": "346票"
+      },
+      {
+        "label": "不信任",
+        "value": 148,
+        "display": "148票"
+      },
+      {
+        "label": "棄権",
+        "value": 5,
+        "display": "5票"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "name": "The Nation",
+      "title": "Anutin survives censure vote with 346 votes in favour and 148 against",
+      "url": "https://www.nationthailand.com/news/politics/40074513",
+      "date": "2026-12-11"
+    },
+    {
+      "name": "Al Jazeera",
+      "title": "Thai PM Anutin Charnvirakul survives no-confidence vote",
+      "url": "https://www.aljazeera.com/news/2026/12/11/thai-prime-minister-survives-no-confidence-vote",
+      "date": "2026-12-11"
+    },
+    {
+      "name": "The Nation",
+      "title": "Thai Chamber urges steady economic policy after no-confidence vote",
+      "url": "https://www.nationthailand.com/business/economy/40074526",
+      "date": "2026-12-11"
+    },
+    {
+      "name": "The Nation",
+      "title": "Anutin pledges to act on criticism after no-confidence vote",
+      "url": "https://www.nationthailand.com/news/politics/40074552",
+      "date": "2026-12-12"
+    },
+    {
+      "name": "Thansettakij",
+      "title": "รทสช. ประกาศถอนตัวจากร่วมรัฐบาล",
+      "url": "https://www.thansettakij.com/politics/675676",
+      "date": "2026-12-11"
+    }
+  ],
+  "seoTitle": "タイ首相の不信任案を否決、信任346票",
+  "seoDescription": "タイ下院は12月11日、アヌティン首相の不信任案を信任346票、不信任148票で否決。国民統一党は連立を離脱し、商工会議所は経済政策の継続を求めた。",
+  "tags": [
+    "アヌティン首相",
+    "Anutin Charnvirakul",
+    "不信任案",
+    "人民党",
+    "国民統一党",
+    "タイ商工会議所",
+    "ポーイ・アラムワッタナノン",
+    "OECD加盟"
+  ],
+  "publishAt": "2026-12-13T23:00:00+09:00",
+  "language": "ja",
+  "articleType": "news",
+  "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/thailand-anutin-survives-censure-vote-346-148-united-thai-nation-quits-coalition.png"
+}
