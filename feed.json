@@ -1,7 +1,60 @@
 {
-  "generatedAt": "2026-12-13T09:05:59+09:00",
+  "generatedAt": "2026-12-13T09:24:40+09:00",
   "site": "東南アジア経済新聞",
   "articles": [
+    {
+      "slug": "philippines-bsp-bond-pricing-convention-jan-4-2027-jpmorgan-gbi-em-jan-29",
+      "title": "フィリピン中銀、銀行に債券価格の国際方式への移行を指示 2027年1月4日に切り替え",
+      "country": "フィリピン",
+      "category": "金融・市場",
+      "articleType": "news",
+      "lead": "フィリピン中央銀行（BSP）は、監督下の銀行などに、ペソ建て債券の価格算出を国際的な方式に切り替える準備を指示した。移行日は2027年1月4日で、JPモルガンの新興国国債指数（GBI-EM）への組み入れは1月29日に始まる。フィリピン・スター紙（12月13日付）が伝えた。",
+      "summaryHtml": "<ul><li>フィリピン・スター紙（12月13日付）によると、BSPは監督下の金融機関に、利付国債、個人向け国債、社債の価格算出を国際的な方式へ移す準備を指示した。</li><li>移行日は2027年1月4日。10月9日の財務省（BTr）、BSP、証券取引委員会（SEC）、保険委員会（IC）の共同発表でも、同じ日付が示されていた。</li><li>同紙は、新方式では従来の20%の価格調整がなくなると伝える。満期まで保有する投資家の利払いと元本は変わらず、途中売却の評価額は変わりうるという。</li><li>JPモルガンのGBI-EMへの組み入れは1月29日に始まる。完全組み入れ時の比率は、同紙が1.64%、BusinessWorld紙（5月）が推計1.78%と、数字が食い違う。</li><li>同紙は、12月29日は対象証券の取引が午前のみで当日決済になると伝える。この点は10月の報道では確認できなかった。</li></ul>",
+      "bodyHtml": "<h3>10月に決まり、12月に準備を指示</h3><p>ペソ建て国債の価格算出を国際慣行に合わせる方針は、10月に公表されていた。Daily Tribune と InsiderPH（いずれも10月9日付）によると、財務省（BTr）、BSP、証券取引委員会（SEC）、保険委員会（IC）が共同で発表し、2027年1月4日から国際的な価格算出方式を適用する。規制とシステムは2026年末までに整える計画で、フィリピン取引所（PDEx）が改定する固定利付債の市場ルールにも盛り込まれる。両紙によると、満期まで保有する投資家への影響はなく、取引時の決済金額の計算方法が変わりうるという。フィリピン・スター紙（12月13日付）は、BSPが銀行などの監督対象機関に、この移行への準備を指示したと伝えた。対象は利付国債、個人向け国債、社債である。</p><p>同紙によると、新方式では価格が交渉された利回り全体から計算され、従来の20%の価格調整がなくなる。税務上の扱いは変わらないという。ただし、この「20%の価格調整」の中身は、10月の報道では説明されておらず、本稿では他の出典で確認できていない。10月の記事は、決済時の価格算出の技術的な違いとしか書いていない。</p><h3>12月29日の取引制限と指数組み入れ</h3><p>フィリピン・スター紙によると、SECは12月1日に上場・取引ルールの改正を承認し、PDExが実施の指針を出した。12月29日は対象証券の取引が午前のみで、当日決済となり、通常の取引は1月4日に再開する。この日程は同紙のみの情報で、10月の3紙には出ていない。</p><p>1月29日のJPモルガンのGBI-EMへの組み入れは、4つの出典で一致している。BusinessWorld（5月1日付）は、SEC委員長の声明を伝える記事の中で、フィリピン国債の初の組み入れであり、対象は9銘柄で合計約490億ドル（約7.8兆円）、推計比率は1.78%と書いている。フィリピン・スター紙は、完全組み入れ時の比率を1.64%とし、10か月かけて段階的に入れると伝える。数字の違いは、推計の時期の違いによるとみられるが、確認できていない。指数会社が示す最終の比率も、今回は確認していない。また、Daily Tribune は価格方式の移行と組み入れが同時期になるとみられると書くが、日付は1月4日と1月29日で、25日の開きがある。</p><h3>日系企業が確認したい点</h3><p>フィリピン・スター紙は、当局が、外国投資家の参加拡大で市場の流動性が高まり、国の借入コストが下がる可能性があるとみていると伝える。一方、InsiderPH によると、当局は資金流入額の見積もりを示していない。ペソ建て債券を保有・運用する日系の金融機関や現地法人は、1月4日以降の決済金額の計算が、社内のシステムや会計処理に合っているかを確認する必要がある。12月29日の取引制限も、年末の資金繰りに影響しうる。今後は、BSPの通達やPDExの指針の原文で、価格算出の具体的な変更点を確かめることが注目される。本稿は売買の判断を示すものではない。円換算は1ドル＝約160円で計算した。</p>",
+      "dataFigure": "1月4日",
+      "dataLabel": "ペソ建て債券の価格算出を国際方式に切り替える日（2027年）",
+      "dataSource": "フィリピン・スター紙、2026年12月13日",
+      "sources": [
+        {
+          "name": "The Philippine Star",
+          "title": "BSP orders banks to adopt global bond pricing rules",
+          "url": "https://www.philstar.com/business/2026/12/13/2576416/bsp-orders-banks-adopt-global-bond-pricing-rules",
+          "date": "2026-12-13"
+        },
+        {
+          "name": "Daily Tribune",
+          "title": "Phl to adopt global bond pricing rules in January 2027",
+          "url": "https://tribune.net.ph/2026/10/09/phl-to-adopt-global-bond-pricing-rules-in-january-2027",
+          "date": "2026-10-09"
+        },
+        {
+          "name": "InsiderPH",
+          "title": "PH clears path for global bond funds ahead of J.P. Morgan index entry",
+          "url": "https://insiderph.com/ph-clears-path-for-global-bond-funds-ahead-of-jp-morgan-index-entry",
+          "date": "2026-10-09"
+        },
+        {
+          "name": "BusinessWorld",
+          "title": "SEC says PHL bond inclusion in JPMorgan index reflects reforms",
+          "url": "https://www.bworldonline.com/corporate/2026/05/01/746766/sec-says-phl-bond-inclusion-in-jpmorgan-index-reflects-reforms/",
+          "date": "2026-05-01"
+        }
+      ],
+      "seoTitle": "フィリピン中銀、債券価格の国際方式移行を指示",
+      "seoDescription": "フィリピン中銀は銀行に、ペソ建て債券の価格算出を2027年1月4日に国際方式へ切り替える準備を指示した。JPモルガン指数への組み入れは1月29日に始まる。",
+      "tags": [
+        "BSP",
+        "フィリピン中央銀行",
+        "JPモルガン",
+        "GBI-EM",
+        "PDEx",
+        "フィリピン国債",
+        "債券価格"
+      ],
+      "publishAt": "2026-12-13T10:00:00+09:00",
+      "language": "ja",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/philippines-bsp-bond-pricing-convention-jan-4-2027-jpmorgan-gbi-em-jan-29.png"
+    },
     {
       "slug": "philippines-acen-giga-ace-8-p7-billion-zambales-solar-500mw-h1-2027",
       "title": "ACEN、ザンバレスの太陽光子会社に70億ペソを追加出資 2027年上期に500MW完成へ",
