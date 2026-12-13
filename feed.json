@@ -1,7 +1,292 @@
 {
-  "generatedAt": "2026-12-13T23:30:36+09:00",
+  "generatedAt": "2026-12-14T06:36:13+09:00",
   "site": "東南アジア経済新聞",
   "articles": [
+    {
+      "slug": "philippines-garment-exports-2027-20-percent-1-2-billion-fobap-us-tariff-eu-fta",
+      "title": "フィリピンの衣料輸出、2027年は20%増の12億ドルへ 米関税とEU協定が焦点",
+      "country": "フィリピン",
+      "category": "貿易・物流",
+      "lead": "在比外国バイヤー協会（FOBAP）のロバート・ヤング会長は、フィリピンの2027年の衣料輸出が20%増の12億ドル（約1,920億円）になるとの見通しを示した。バングラデシュからの受注移転が追い風だが、米国の関税判断と欧州連合（EU）との協定が前提になる。",
+      "summaryHtml": "<ul><li>FOBAPのヤング会長は、2026年に約10億ドル（約1,600億円）の衣料輸出が、2027年は20%増の12億ドルになると見通した。</li><li>輸出の80〜85%は米国向け。ヤング会長は、米国のフィリピン品への関税率12.5%が他のASEAN諸国の18〜25%より低いことを強みに挙げた。確定は1月5日の米通商代表部の判断待ちである。</li><li>有利な関税が続けば米国向け受注は5〜10%増える可能性があり、EUとの自由貿易協定が実現すれば輸出は3〜5%上乗せされうる。</li><li>賃金紛争で工場が止まったバングラデシュから、少なくとも3件の受注がすでに移った。</li><li>米国の関税とEU協定が実現しなければ、2027年も約10億ドルで頭打ちになると警告した。</li></ul>",
+      "bodyHtml": "<h3>米国向けが8割超、関税率の差が追い風</h3><p>地元紙デイリー・トリビューン（Daily Tribune）とニュースサイトのコンテクスト・ピーエイチ（Context.ph）は12月13日、FOBAPのロバート・ヤング（Robert Young）会長の見通しを伝えた。2026年の衣料輸出は約10億ドル（約1,600億円）の見込みで、2027年は20%増の12億ドル（約1,920億円）を見込む。輸出の80〜85%は米国向けで、残る15〜20%がEU、カナダ、オーストラリア、ASEAN近隣国に向かう。得意品目はスポーツウェア、婦人ブラウス、子ども服、下着などである。</p><p>ヤング氏によると、米国のフィリピン品への関税率は12.5%で、他のASEAN諸国は18〜25%だという。この差が保たれれば、米国向けの受注は5〜10%増える可能性がある。ただし記事の書き方は分かれる。トリビューンは12.5%を課されている税率として書くが、コンテクスト・ピーエイチは「米国が12.5%の関税を確定させれば」と、確定前の扱いにしている。業界は、米通商代表部（USTR）の判断が出る1月5日まで待つ姿勢だとトリビューンは伝える。</p><h3>バングラデシュからの移転とEU協定</h3><p>バングラデシュでは賃金をめぐる労働争議で一部の工場が止まり、少なくとも3件の受注がフィリピンの製造業者に移った。フィリピン紙フィルスター（Philstar）は12月1日付の記事で、この移転によって約5,000万ドル（約80億円）の追加受注の可能性があると伝えている。EUとの自由貿易協定が成立すれば、輸出はさらに3〜5%増えうるが、協定の署名は2027年半ばになる可能性がある。EU向けの上乗せは、輸入生地を使えるように原産地規則が緩和されることが条件だとされる。</p><h3>前提が崩れた場合の見通し</h3><p>ヤング氏は、米国の関税とEU協定が実現しなければ、2027年も約10億ドルで頭打ちになると警告した。2件の記事はいずれも同じ会長の発言に基づいており、独立した2つの取材ではない。見通しは業界団体の見立てで、実績や政府統計ではない点に注意が要る。出典に日系企業の名前は出てこないが、フィリピンで縫製や衣料の調達を手がける企業にとって、米国向けの関税率の差は生産拠点を選ぶ材料になり、1月5日の米国の判断が注目される。</p>",
+      "dataFigure": "12億ドル",
+      "dataLabel": "2027年の衣料輸出の見通し（FOBAP会長）",
+      "dataSource": "デイリー・トリビューン、2026年12月13日",
+      "chart": {
+        "bars": [
+          {
+            "label": "2026年",
+            "value": 10,
+            "display": "10億ドル"
+          },
+          {
+            "label": "2027年",
+            "value": 12,
+            "display": "12億ドル"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "name": "Daily Tribune",
+          "title": "Phl garment export seen growing $1.2B next year",
+          "url": "https://tribune.net.ph/2026/12/13/phl-garment-export-seen-growing-12b-next-year",
+          "date": "2026-12-13"
+        },
+        {
+          "name": "Context.ph",
+          "title": "Philippine garment exporters gain Bangladesh orders, target $1.2B",
+          "url": "https://context.ph/2026/12/13/philippine-garment-exporters-gain-bangladesh-orders-target-1-2b/",
+          "date": "2026-12-13"
+        },
+        {
+          "name": "Philstar",
+          "title": "Garment exports near $1 billion level",
+          "url": "https://www.philstar.com/bansa/2026/12/01/2573715/garment-exports-near-1-billion-level",
+          "date": "2026-12-01"
+        }
+      ],
+      "seoTitle": "フィリピンの衣料輸出、2027年は12億ドルへ",
+      "seoDescription": "FOBAP会長は、フィリピンの2027年の衣料輸出が20%増の12億ドルになると見通した。バングラデシュからの受注移転が追い風で、米国の関税判断とEU協定が前提になる。",
+      "publishAt": "2026-12-14T07:50:00+09:00",
+      "tags": [
+        "フィリピン",
+        "衣料輸出",
+        "FOBAP",
+        "ロバート・ヤング",
+        "米国関税",
+        "EU自由貿易協定",
+        "バングラデシュ"
+      ],
+      "language": "ja",
+      "articleType": "news",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/philippines-garment-exports-2027-20-percent-1-2-billion-fobap-us-tariff-eu-fta.png"
+    },
+    {
+      "slug": "vietnam-viettel-airbus-helicopters-aerospace-cooperation-mro-parts-dec-11-2026",
+      "title": "ベトナムのViettel、エアバス・ヘリコプターズと航空宇宙で協力合意 整備と部品製造を調査",
+      "country": "ベトナム",
+      "category": "企業・産業",
+      "lead": "ベトナムの軍系通信大手ヴィエッテル（Viettel）傘下の製造会社が12月11日、エアバス・ヘリコプターズと航空宇宙分野の協力で合意した。国内の航空機需要と整備能力を調べ、長期では航空部品の供給網入りを目指す。投資額と時期は公表されていない。",
+      "summaryHtml": "<ul><li>ヴィエッテル・マニュファクチャリング（Viettel Manufacturing Corporation）とエアバス・ヘリコプターズが、12月11日にハノイのベトナム国際防衛展示会2026で合意に署名した。</li><li>当面は、ベトナムの航空機需要の調査と、整備・修理・オーバーホール（MRO）を含む航空宇宙の産業能力の評価を行う。</li><li>国内で航空機構造や機器組み込みの製造に着手できるかも調べる。長期の目標は、国際的な相手先ブランド製造（OEM）の水準への引き上げである。</li><li>合意の呼び方は媒体で異なり、協定とする記事と覚書とする記事がある。投資の規模と日程は公表されていない。</li></ul>",
+      "bodyHtml": "<h3>需要調査と整備能力の評価から着手</h3><p>国営通信ベトナムプラス（VietnamPlus）によると、署名は12月11日、ハノイで開かれたベトナム国際防衛展示会2026の会期中に行われた。当事者は、軍系の通信・工業グループであるヴィエッテル（Viettel）傘下のヴィエッテル・マニュファクチャリングと、エアバス・ヘリコプターズ（Airbus Helicopters）である。初期の段階では、長期の協力の工程表をつくり、ベトナムの航空機需要を評価するとともに、整備・修理・オーバーホール（MRO）を含む航空宇宙の産業能力を調べる。その後、ベトナム国内で航空機の構造部品の製造や機器の組み込みに取り組む準備ができているかを検討する。</p><p>新聞アンニントゥドー（An ninh Thủ đô）は、調査の対象をヘリコプター需要、国内での航空宇宙活動とMROの評価、航空部品の製造準備の3点と整理した。エアバス・ヘリコプターズのアジア太平洋地域の営業・マーケティング担当ディレクター、トーマス・ゼーマン（Thomas Zeman）氏がコメントしている。同紙によると、エアバスのベトナム事業は2026年に40周年を迎える。1986年に最初のピューマ・ヘリコプターが就航した。</p><h3>供給網入りが長期の目標</h3><p>ベトナムプラスは、長期の目標をヴィエッテルの製造能力を国際的なOEMの水準に近づけることと書く。技術力、品質管理、特殊工程の認証の取得を進める。経済専門誌キンテー・タイチン（Tạp chí Kinh tế - Tài chính）はロイターに寄せられたヴィエッテルの説明として、長期の狙いをエアバス・ヘリコプターズの世界の製造網に部品を供給することと伝えた。同誌は、ヴィエッテルが投資の規模も実施の時期も公表していないと書く。</p><p>名称は出典で分かれる。ベトナムプラスは「包括的戦略協力協定」、キンテー・タイチンは「戦略的協力協定」と書き、アンニントゥドーは見出しで「覚書」としている。拘束力の強さは本稿の出典からは分からない。ヴィエッテルとグループ会社は同じ展示会で、契約2件と協力合意・覚書6件を結んだとされ、相手はトルコ、ポーランド、米国、インドネシア、タイの企業などである。トルコのロケットサン（Roketsan）とは防衛産業協力の覚書を交わした。</p><h3>日系企業にとっての意味</h3><p>出典に日系企業は登場しないが、ベトナムで航空機部品の製造や整備の協業先を探す企業にとって、地場の有力企業が欧州の機体メーカーとの関係を築き始めたことは、参入環境の変化を知る材料になる。ただし現段階は需要と能力の調査で、部品の受注や工場の新設は決まっていない。調査の結果と、次の具体的な契約が出るかどうかが注目される。</p>",
+      "dataFigure": "12月11日",
+      "dataLabel": "Viettelとエアバス・ヘリコプターズの合意署名日",
+      "dataSource": "ベトナムプラス、2026年12月13日",
+      "sources": [
+        {
+          "name": "VietnamPlus",
+          "title": "Viettel partners with Airbus Helicopters to develop aerospace industry",
+          "url": "https://en.vietnamplus.vn/viettel-partners-with-airbus-helicopters-to-develop-aerospace-industry-post357093.vnp",
+          "date": "2026-12-13"
+        },
+        {
+          "name": "An ninh Thủ đô",
+          "title": "Airbus và Tổng công ty sản xuất thiết bị Viettel ký Biên bản ghi nhớ nâng cao năng lực hàng không vũ trụ",
+          "url": "https://anninhthudo.vn/airbus-va-tong-cong-ty-san-xuat-thiet-bi-viettel-ky-bien-ban-ghi-nho-nang-cao-nang-luc-hang-khong-vu-tru-post678957.antd",
+          "date": "2026-12-11"
+        },
+        {
+          "name": "Tạp chí Kinh tế - Tài chính",
+          "title": "Tài chính doanh nghiệp 24/7: Viettel ký thỏa thuận hợp tác về công nghiệp trực thăng",
+          "url": "https://tapchikinhtetaichinh.vn/tai-chinh-doanh-nghiep-24-7-petrovietnam-uoc-doanh-thu-gan-1-48-trieu-ty-dong-shb-nang-von-dieu-le-len-53-228-ty-dong-175271.html",
+          "date": "2026-12-11"
+        }
+      ],
+      "seoTitle": "Viettel、エアバス・ヘリコプターズと協力合意",
+      "seoDescription": "ベトナムのViettel傘下がエアバス・ヘリコプターズと航空宇宙で協力合意。航空機需要とMRO能力を調べ、長期では航空部品の供給網入りを目指す。投資額は未公表。",
+      "publishAt": "2026-12-14T07:40:00+09:00",
+      "tags": [
+        "ベトナム",
+        "Viettel",
+        "エアバス・ヘリコプターズ",
+        "航空宇宙",
+        "MRO",
+        "ベトナム国際防衛展示会"
+      ],
+      "language": "ja",
+      "articleType": "news",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/vietnam-viettel-airbus-helicopters-aerospace-cooperation-mro-parts-dec-11-2026.png"
+    },
+    {
+      "slug": "indonesia-ptba-coal-dme-us-partner-signing-g20-miami-prabowo-trump",
+      "title": "PTBA、石炭DME事業で米国の提携先と署名の見通し G20で米大統領との会談の可能性",
+      "country": "インドネシア",
+      "category": "エネルギー・環境",
+      "lead": "インドネシアの国営石炭会社ブキット・アサム（PTBA）が、石炭から作るDME事業で米国の提携先と署名する見通しだと、政府広報庁の長官が説明した。署名はG20首脳会議（12月14〜15日）に合わせたプラボウォ大統領とトランプ米大統領の会談が実現した場合の話で、会談は確定していない。",
+      "summaryHtml": "<ul><li>政府広報庁（Bakom）のシャハガンダ・ナインゴラン長官は、プラボウォ氏とトランプ氏の二国間会談の機会があり、PTBAと米国の提携先によるDME事業の協力に署名する場になるとテキストメッセージで答えた。</li><li>会談は「期待される」段階で、確定ではない。署名する米企業の名前、日時、内容は出典に書かれていない。</li><li>G20首脳会議は12月14〜15日、米フロリダ州ドラルで開かれ、アイルランガ経済調整相らが随行する見込み。</li><li>DME事業は南スマトラ州タンジュンエニムで、初期の年産能力は約140万トン。8月の時点で提携先は未定で、最終投資判断は2027年の予定だった。</li></ul>",
+      "bodyHtml": "<h3>会談に合わせた署名の見通し</h3><p>インドネシアの経済紙ビスニス（Bisnis.com）が12月13日に伝えた。政府広報庁（Bakom）のシャハガンダ・ナインゴラン（Syahganda Nainggolan）長官はテキストメッセージで、プラボウォ・スビアント（Prabowo Subianto）大統領とトランプ米大統領の二国間会談の機会があると述べた。その場で、PTBAと米国の提携先が進める石炭由来のジメチルエーテル（DME）事業の協力について、署名があるとも答えた。ただし記事は会談を「期待される」「可能性」と書いており、署名の日時や相手の企業名は示していない。</p><p>G20首脳会議は12月14〜15日、米フロリダ州ドラルのトランプ・ナショナル・ドラル・マイアミで開かれる。大統領には、アイルランガ・ハルタルト（Airlangga Hartarto）経済調整相、ロサン・ルスラニ（Rosan Roeslani）投資・下流化相、テディ・インドラ・ウィジャヤ（Teddy Indra Wijaya）官房長官が随行する見込みである。</p><h3>DME事業のこれまで</h3><p>DMEは液化石油ガス（LPG）の代替燃料で、石炭の下流化を進めるインドネシア政府が力を入れる分野である。事業地は南スマトラ州タンジュンエニムで、初期の年産能力は約140万トンとされる。ティルト（Tirto）が8月6日に伝えたPTBA幹部の説明では、140万トンのDMEには年約700万トンの石炭が要る。事業全体はダナンタラ（Danantara）が取りまとめ、PTBAは技術支援と操業、国営石油会社プルタミナ（Pertamina）は製品の買い手となる。DMEでLPG輸入の一部を置き換える計画で、年約800万トンの輸入のうち約100万トンが対象とされた。</p><p>事業は順調だったわけではない。ビスニスの1月12日の記事によると、主要な投資家だった米エア・プロダクツ・アンド・ケミカルズ（Air Products and Chemicals）が撤退して事業が止まり、その後PTBAが中国企業などと協議したが、関心を示したのは1社にとどまった。8月の時点でPTBAは、提携先は未決定で米中の企業がダナンタラに接触していると説明し、事業化の検証を2026年末、最終投資判断を2027年に置いていた。12月の今回、米国の提携先との署名が語られたのは、この8月の説明から一歩進んだ内容である。</p><h3>今後の注目点</h3><p>署名が実現すれば、止まっていた大型の下流化事業に新しい出資者が付くかどうかの手がかりになる。ただ、会談が開かれるか、署名する米企業がどこかは現時点で不明で、結果は14〜15日の会議で分かる。今回の出典に日系企業の名前は出てこないが、インドネシアで石炭や燃料の事業に関わる企業にとっては、政府がLPG輸入の削減と下流化を同時に進める動きとして注目される。</p>",
+      "dataFigure": "140万トン",
+      "dataLabel": "DME事業の初期の年産能力（南スマトラ州）",
+      "dataSource": "ビスニス、2026年12月13日",
+      "sources": [
+        {
+          "name": "Bisnis.com",
+          "title": "Peluang Pertemuan Bilateral Prabowo-Trump, Bukit Asam (PTBA) Siapkan Kerja Sama DME",
+          "url": "https://market.bisnis.com/read/20261213/192/2029166/peluang-pertemuan-bilateral-prabowo-trump-bukit-asam-ptba-siapkan-kerja-sama-dme",
+          "date": "2026-12-13"
+        },
+        {
+          "name": "Bisnis.com",
+          "title": "Prabowo Dijadwalkan Hadiri KTT G20 Miami",
+          "url": "https://kabar24.bisnis.com/read/20261210/15/2028444/prabowo-dijadwalkan-hadiri-ktt-g20-miami",
+          "date": "2026-12-10"
+        },
+        {
+          "name": "Tirto",
+          "title": "PTBA Beberkan Kelanjutan Proyek DME, Cari Mitra, Incar Insentif",
+          "url": "https://tirto.id/ptba-beberkan-kelanjutan-proyek-dme-cari-mitra-incar-insentif-hAUs",
+          "date": "2026-08-06"
+        },
+        {
+          "name": "Bisnis.com",
+          "title": "Proyek DME Batu Bara Bangkit Lagi Usai Mati Suri",
+          "url": "https://ekonomi.bisnis.com/read/20260112/44/1943420/proyek-dme-batu-bara-bangkit-lagi-usai-mati-suri",
+          "date": "2026-01-12"
+        }
+      ],
+      "seoTitle": "PTBA、石炭DMEで米提携先と署名の見通し",
+      "seoDescription": "インドネシアのPTBAが石炭DME事業で米国の提携先と署名する見通し。G20に合わせたプラボウォ氏とトランプ氏の会談の可能性も。署名相手は未公表。",
+      "publishAt": "2026-12-14T07:30:00+09:00",
+      "tags": [
+        "インドネシア",
+        "PTBA",
+        "ブキット・アサム",
+        "DME",
+        "ダナンタラ",
+        "プルタミナ",
+        "G20",
+        "プラボウォ大統領"
+      ],
+      "language": "ja",
+      "articleType": "news",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/indonesia-ptba-coal-dme-us-partner-signing-g20-miami-prabowo-trump.png"
+    },
+    {
+      "slug": "malaysia-sarawak-state-election-gps-77-of-82-seats-abang-johari-third-term",
+      "title": "サラワク州議会選でGPSが82議席中77議席 アバン・ジョハリ氏が3期目の州首相に",
+      "country": "マレーシア",
+      "category": "政治・政策",
+      "lead": "マレーシア・サラワク州で12月12日に投票された州議会選で、与党連合のサラワク政党連合（GPS）が定数82のうち77議席を得た。アバン・ジョハリ氏は13日、3期目の州首相として宣誓した。議席数は報道機関で76議席と77議席に分かれ、ベラガ選挙区の扱いが違う。",
+      "summaryHtml": "<ul><li>サラワク州議会選は12月12日に投票され、GPSは11月28日の告示日に無投票で得た29議席と投票での当選を合わせ、定数82のうち77議席を得たと報じられた。</li><li>ベルナマは76議席と伝えた。投票箱の到着が遅れたベラガ選挙区を含めておらず、マレーシアの他の報道は77議席としている。</li><li>野党と無所属は5議席。DAPが3議席、PBMと無所属が1議席ずつである。</li><li>アバン・ジョハリ氏は13日にクチンのアスタナ・ネグリで宣誓した。内閣の顔ぶれは数日中に決まる見込み。</li></ul>",
+      "bodyHtml": "<h3>無投票の29議席に、投票での当選を上乗せ</h3><p>マレーメール（Malay Mail、ボルネオ・ポスト配信）などによると、サラワク州議会（定数82）の選挙は12月12日に投票された。サラワク政党連合（Gabungan Parti Sarawak、GPS）は、11月28日の告示日に29議席を無投票で確保していた。投票があった53議席のうち48議席を加えると77議席になる（マレーメール、フリー・マレーシア・トゥデイ＝FMT）。FMTは、前回2021年の76議席から1議席増えたと伝えている。</p><p>数字は報道機関で食い違う。国営通信ベルナマ（Bernama）はGPSが投票で47議席を得て合計76議席になったと報じたが、この数字に、山間部から投票箱が届くのが遅れたベラガ（Belaga）選挙区は入っていない。マレーメールは、ベラガを非公式にはGPSが制したと伝えており、77議席はベラガを含む数字とみられる。選挙管理委員会の正式な発表を本稿の出典では確認できていない。</p><p>残る5議席は野党と無所属が占めた。民主行動党（DAP）は3議席で、パドゥンギンとペンディンを守り、バトゥ・リンタンを新たに獲得した。パルティ・バンサ・マレーシア（PBM）のラリー・スン（Larry Sng）氏がペラゴス、無所属のアニ・ジャナ（Anyi Jana）氏がンゲマを制した。州DAP議長のチョン・チェンジェン（Chong Chieng Jen）氏はコタ・セントサで敗れた。</p><h3>3期目の宣誓と今後の日程</h3><p>GPS議長のアバン・ジョハリ・トゥン・オペン（Abang Johari Tun Openg）氏は13日、クチンのアスタナ・ネグリで、州元首のワン・ジュナイディ・トゥアンク・ジャアファル（Wan Junaidi Tuanku Jaafar）氏の前で宣誓した。ベルナマとFMTは3期目と伝えており、2017年1月13日に初めて就任し、2021年12月18日に2期目に入っている。76歳である。閣僚の任命は数日中に行われる見込みで、顔ぶれはまだ示されていない。</p><p>12日夜の勝利演説でアバン・ジョハリ氏は、1963年マレーシア協定（MA63）に基づく州の権利を引き続き求め、連邦政府との良好な関係を保つ考えを示した。FMTは、アンワル・イブラヒム首相から祝意の電話があったと書いている。ザ・スター（The Star）は、経済の強化や教育の重視にも触れたと伝える。</p><h3>事業者が注目する点</h3><p>サラワク州では、住友商事などが進めていた水素事業H2ornbillの中止または延期をめぐり、住友商事と州首相の説明が食い違っている。当サイトが12月13日に伝えたとおりである。州政権の体制が続くことで、水素を含む州の産業政策が今後どう示されるかが、現地で事業を進める日系企業の関心事になるとみられる。出典には得票率や投票率、新内閣の政策の記述がなく、内閣の発表が次の焦点である。</p>",
+      "dataFigure": "77議席",
+      "dataLabel": "GPSが得た州議会の議席（定数82、報道ベース）",
+      "dataSource": "マレーメール、FMT、2026年12月13日",
+      "chart": {
+        "bars": [
+          {
+            "label": "GPS",
+            "value": 77,
+            "display": "77議席"
+          },
+          {
+            "label": "DAP",
+            "value": 3,
+            "display": "3議席"
+          },
+          {
+            "label": "PBM",
+            "value": 1,
+            "display": "1議席"
+          },
+          {
+            "label": "無所属",
+            "value": 1,
+            "display": "1議席"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "name": "Malay Mail",
+          "title": "Abang Johari sworn in as Sarawak premier again after GPS landslide",
+          "url": "https://www.malaymail.com/news/malaysia/2026/12/13/abang-johari-sworn-in-as-sarawak-premier-again-after-gps-landslide/247038",
+          "date": "2026-12-13"
+        },
+        {
+          "name": "The Star",
+          "title": "GPS dominates state polls",
+          "url": "https://www.thestar.com.my/news/nation/2026/12/13/gps-dominates-state-polls",
+          "date": "2026-12-13"
+        },
+        {
+          "name": "Bernama",
+          "title": "Abang Johari Sworn In As Premier For Third Term After GPS Landslide",
+          "url": "https://www.bernama.com/en/general/news.php?id=2647484",
+          "date": "2026-12-13"
+        },
+        {
+          "name": "Free Malaysia Today",
+          "title": "Abang Jo sworn in for third term as Sarawak premier",
+          "url": "https://www.freemalaysiatoday.com/category/nation/2026/12/13/abang-jo-sworn-in-for-third-term-as-sarawak-premier",
+          "date": "2026-12-13"
+        }
+      ],
+      "seoTitle": "サラワク州議会選、GPSが77議席を獲得",
+      "seoDescription": "サラワク州議会選で与党連合GPSが定数82のうち77議席を獲得。アバン・ジョハリ氏が3期目の州首相に就任した。ベラガ選挙区の扱いで議席数の報道が分かれる。",
+      "publishAt": "2026-12-14T07:20:00+09:00",
+      "tags": [
+        "マレーシア",
+        "サラワク州",
+        "GPS",
+        "アバン・ジョハリ",
+        "州議会選",
+        "DAP",
+        "MA63"
+      ],
+      "language": "ja",
+      "articleType": "news",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/malaysia-sarawak-state-election-gps-77-of-82-seats-abang-johari-third-term.png"
+    },
+    {
+      "slug": "thailand-bangkok-pm25-work-from-home-dec-14-15-25-provinces-ordered",
+      "title": "バンコク都がPM2.5で14〜15日の在宅勤務を要請 政府は25県に発生源対策を指示",
+      "country": "タイ",
+      "category": "エネルギー・環境",
+      "lead": "バンコク都は12月14〜15日の在宅勤務を官民の機関と学校に要請した。16日にかけて大気の流れが弱まり、PM2.5がたまるおそれがあるためだ。13日には政府も、中部・東部の25県の知事に野焼きの取り締まりなどを指示した。",
+      "summaryHtml": "<ul><li>バンコク都（BMA）は、運用上可能な場合に12月14〜15日の在宅勤務を検討するよう、政府機関・民間企業・教育機関に求めた。義務ではなく要請である。</li><li>12月14〜16日は大気の流れが制限され、16日には1,125平方メートル毎秒まで下がる見込み。知事は12日、24時間平均を36.8マイクログラム毎立方メートルと説明した。</li><li>政府は中部・東部の25県の知事に、野焼きの取り締まりや警報の一本化を指示した。今年のホットスポットは前年同期の約2倍に上る。</li><li>閣議の承認を求める車両対策として、15年超の車からB20対応のピックアップなどに買い替えると8万バーツ（約38万円）を値引きする案が示された。</li></ul>",
+      "bodyHtml": "<h3>大気の流れの低下を見越した在宅勤務の要請</h3><p>英字紙ネーション（The Nation）によると、バンコク都（Bangkok Metropolitan Administration、BMA）は12月13日、政府機関、民間企業、教育機関に対し、運用上可能な場合には14〜15日の在宅勤務を検討するよう求めた。12月14〜16日は大気の流れ（ventilation）が制限され、16日には1,125平方メートル毎秒まで低下する見込みで、その前に車両の排出ガスと移動を減らす狙いがある。公共サービスを直接提供する部署と、シリキット王太后（Queen Sirikit）の王室火葬儀の準備に当たる部署は対象から外れる。</p><p>チャドチャート・シティパン（Chadchart Sittipunt）知事は12月12日、1時間値のPM2.5は下降傾向にあり、24時間平均は36.8マイクログラム毎立方メートルだと説明した。在宅勤務の要請は、12日付の「最急」の文書で本庁各課に出された。経済紙ターンセタギット（ฐานเศรษฐกิจ）は、在宅勤務を検討する基準として、翌日の予報で35区以上がオレンジ色となり、かつ大気の流れが2,000平方メートル毎秒を下回ることを挙げた。風向きや中部・東部のホットスポットの数も条件に含まれる。全50区で37.5マイクログラムを超えるとLINEで警報を出し、1区でも75マイクログラムを超えると携帯電話への一斉通知（Cell Broadcast）を送る。</p><h3>政府は25県に発生源対策を指示</h3><p>ネーションの別の記事によると、政府はエルニーニョの影響で煙霧が例年より早く出ているとして、中部・東部の25県の知事に対策を指示した。エクニティ・ニティタンプラパート（Ekniti Nitithanprapas）財務相が防災の緊急会議を主宰した。指示は、PM2.5の情報公開と野焼きの罰則の周知・執行、防災局（DDPM）と宇宙技術開発機関（GISTDA）の警報の統合、農業の野焼きの規制強化、風上・風下の県の連携、知事への現場指揮権の付与などである。ホットスポットは前年同期の約2倍で、DDPMは12日朝、PM2.5が赤色になったピサヌローク県で携帯電話への一斉通知を出した。気象局は、大気の流れが改善するのは12月19〜20日ごろとみている。</p><h3>車両対策は閣議の承認待ち</h3><p>政府は車両の排出対策を閣議に諮り、承認を求める。「Help Thais Plus」は2027年1月4日の開始予定で、15年超使った車を手放してB20対応のピックアップなどを買えば、8万バーツ（約38万円）を値引きし、旧車の廃車価値も受け取れる。あわせて、B20に対応しない車のフィルターとホースの交換費用を政府が負担し、電動バイク約40万台分に1台1.7万バーツ（約8万円）を、既存のEV 3.5の支援に上乗せする。いずれも承認前の案で、確定したものではない。</p><h3>日系企業が確かめておく点</h3><p>在宅勤務は要請にとどまるが、バンコクで事業所や工場を運営する日系企業は、従業員の出勤や学校の休校への対応を事前に決めておく必要がある。休校はPM2.5が37.5マイクログラムを超えれば学校長が最長3日、区長が最長7日と決められている。買い替え支援は自動車関連の日系企業にも関わるため、閣議の結論が注目される。</p>",
+      "dataFigure": "25県",
+      "dataLabel": "PM2.5対策の指示を受けた中部・東部の県",
+      "dataSource": "ネーション、2026年12月13日",
+      "sources": [
+        {
+          "name": "The Nation",
+          "title": "Bangkok calls for two days of working from home over PM2.5 build-up risk",
+          "url": "https://www.nationthailand.com/news/general/40074569",
+          "date": "2026-12-13"
+        },
+        {
+          "name": "The Nation",
+          "title": "Thailand orders 25 provinces to tighten controls on PM2.5 pollution",
+          "url": "https://www.nationthailand.com/news/policy/40074592",
+          "date": "2026-12-13"
+        },
+        {
+          "name": "ฐานเศรษฐกิจ（Thansettakij）",
+          "title": "ขอความร่วมมือ WFH 14–15 ธ.ค. ลดเดินทางรถยนต์แหล่งกำเนิดฝุ่น PM2.5",
+          "url": "https://www.thansettakij.com/general-news/675816",
+          "date": "2026-12-13"
+        }
+      ],
+      "seoTitle": "バンコク都がPM2.5で在宅勤務を要請",
+      "seoDescription": "バンコク都が12月14〜15日の在宅勤務を要請。政府は中部・東部25県の知事にPM2.5の発生源対策を指示した。車両の買い替え支援案は閣議の承認待ち。",
+      "publishAt": "2026-12-14T07:10:00+09:00",
+      "tags": [
+        "タイ",
+        "バンコク都",
+        "PM2.5",
+        "在宅勤務",
+        "チャドチャート知事",
+        "Help Thais Plus",
+        "防災局"
+      ],
+      "language": "ja",
+      "articleType": "news",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/thailand-bangkok-pm25-work-from-home-dec-14-15-25-provinces-ordered.png"
+    },
     {
       "slug": "philippines-adb-27-million-engtek-laguna-liquid-cooling-data-centre-500-jobs",
       "title": "ADB、エングテックに2,700万ドル出資 ラグナ州でデータセンター向け冷却部品を増産",
@@ -17495,6 +17780,68 @@
       "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/indonesia-rupiah-record-low-18414-dec-2-2026-bond-inflows-nov-26-8-trillion.png"
     },
     {
+      "slug": "malaysia-fbm-klci-expands-to-50-stocks-dec-21-2026-20-new-constituents",
+      "language": "ja",
+      "title": "FBM KLCI、12月21日に50銘柄へ拡大 新規20社を発表 時価総額カバー率は70.5%に",
+      "country": "マレーシア",
+      "category": "金融・市場",
+      "articleType": "news",
+      "lead": "ブルサ・マレーシアとFTSEラッセルは12月3日、マレーシアの代表株価指数FBM KLCIの構成銘柄を12月21日に30から50へ増やすと発表した。新規の20社にはシメ・ダービー、トップ・グローブ、KPJヘルスケアなどが入る。本市場の時価総額に占める比率は約58.8%から約70.5%に高まる。",
+      "summaryHtml": "<ul><li>ブルサ・マレーシア（Bursa Malaysia Bhd）とFTSEラッセル（FTSE Russell）が12月3日、共同声明でFBM KLCIの構成銘柄を2026年12月21日に30から50へ増やすと発表した。</li><li>新規の20社には、Eco-Shop Marketing、IJM、KPJ Healthcare、Sime Darby、Top Glove、Westports Holdingsなどが入る。</li><li>拡大後の指数は本市場の時価総額の約70.5%を占める。従来の30銘柄では約58.8%だった。</li><li>新規20社は、最終的な指数ウェートの50%で12月に組み入れる。残りの50%は2027年6月の定期見直しで反映する。既存の30銘柄は従来のウェートのままである。</li><li>FBM Mid 70指数は70から50銘柄に減らし、FBMMCAPに改称する。同じ12月21日付である。</li></ul>",
+      "bodyHtml": "<h3>何が決まったのか</h3><p>マレー・メール（Malay Mail、ベルナマ配信）によると、ブルサ・マレーシアとFTSEラッセルは12月3日の共同声明で、FBM KLCIの構成銘柄を12月21日付で30から50に増やすと明らかにした。今回発表された20社は第1段階にあたる。ブルサ・マレーシアのファド・モハメド（Fad'l Mohamed）最高経営責任者（CEO）は、8月の発表時に、拡大後の指数はマレーシア経済をより広く映すと述べていた（ザ・スター、The Star）。拡大後の指数は、本市場（メインマーケット）の時価総額の約70.5%を占める。従来の30銘柄の構成では約58.8%だった。FBM KLCIの銘柄数の見直しは、100銘柄から30銘柄に絞った2009年7月以来で、2026年8月にザ・スターが初の大幅な改定と報じていた。</p><p>新規の20社は、Eco-Shop Marketing、IJM Corporation、KPJ Healthcare、Sime Darby、Top Glove Corporation、Alliance Bank Malaysia、Dialog Group、Frontken Corporation、Gas Malaysia、IGB Real Estate Investment Trust、Inari Amertron、Malayan Cement、Malaysian Pacific Industries、QL Resources、Sime Darby Property、Sunway Construction Group、TIME dotCom、United Plantations、Vitrox Corporation、Westports Holdingsである。これらの20社は、シーアイエムビー・リサーチ（CIMB Research）が11月25日に予想した顔ぶれと同じである。控えの候補（リザーブリスト）には、Bursa Malaysia、Genting Malaysia、Sunway REIT、UWC、Yinsonの5社が入った。</p><h3>2段階で組み入れ、Mid 70は50銘柄に</h3><p>新規の20社は、最終的な指数ウェートの50%で12月21日に組み入れ、残る50%は2027年6月の定期見直しで反映する。ザ・スターは、2027年6月21日に100%になると伝えている。既存の30銘柄は従来のウェートのままである。段階的に組み入れる目的は、売買が一時に集中するのを避け、運用側の入れ替えを円滑にすることだと、8月の記事は説明している。同じ見直しで、FTSE Bursa Malaysia Mid 70指数は70から50銘柄に減り、FTSE Bursa Malaysia Mid Cap Index（FBMMCAP）に改称される。Mid 70から外れる25社のうち20社は拡大後のFBM KLCIに移り、残る5社はAirAsia Group、Hap Seng Consolidated、Oriental Holdings、Tanco Holdings、Zetrix AIである。FBMMCAPには、MTT Shipping and Logistics、NationGate Holdings、SkyeChip、Southern Cable Group、TMK Chemicalの5社が新たに加わる。</p><h3>市場への影響と日系投資家の視点</h3><p>11月25日のザ・スターによると、CIMBリサーチは、新規20社が12月時点の指数に占める割合を合計で約8.9%と試算した。また、拡大により金融サービスの比率が約43%から約36.6%に下がり、これまで指数に入っていなかった技術や、消費、不動産、エネルギーの比重が高まるとみる。個別では、メイバンク（Malayan Banking）が12.9%から10.8%、パブリック・バンク（Public Bank）が11.4%から9.5%、CIMBグループが10.2%から8.5%、テナガ・ナショナル（Tenaga Nasional）が10.1%から8.4%に下がる試算である。ただし、同社は、FBM KLCIに連動する運用資金（パッシブ運用）の規模が限られるため、短期の影響は小幅にとどまる可能性があるとも指摘している。これらは12月の発表前に出た試算であり、実際の株価や資金の動きは12月21日以降に分かる。</p><p>日本の投資家にとっては、マレーシアの株式を市場全体の代表として見るときの物差しが変わることを意味する。銀行や公益に偏っていた指数に、医療、素材、物流、技術関連が加わり、現地で事業をする日系企業にとっては、取引先や競合の上場企業が指数に入るかどうかが、資金調達や知名度に影響する可能性がある。2027年6月の見直しで、残りのウェートがどう反映されるかが次の焦点となる。</p>",
+      "dataFigure": "70.5%",
+      "dataLabel": "拡大後のFBM KLCIが占める本市場の時価総額比率（従来の30銘柄は58.8%）",
+      "dataSource": "ブルサ・マレーシアとFTSEラッセルの共同声明（マレー・メール配信）、2026年12月3日",
+      "chart": {
+        "bars": [
+          {
+            "label": "従来30銘柄",
+            "value": 58.8,
+            "display": "58.8%"
+          },
+          {
+            "label": "50銘柄",
+            "value": 70.5,
+            "display": "70.5%"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "name": "Malay Mail（ベルナマ配信）",
+          "title": "Eco-Shop, KPJ Healthcare, Top Glove among 20 companies joining expanded Bursa Malaysia index on Dec 21",
+          "url": "https://www.malaymail.com/news/money/2026/12/03/eco-shop-kpj-healthcare-top-glove-among-20-companies-joining-expanded-bursa-malaysia-index-on-dec-21/245810",
+          "date": "2026-12-03"
+        },
+        {
+          "name": "The Star",
+          "title": "Additions to FBM KLCI expansion identified",
+          "url": "https://www.thestar.com.my/business/business-news/2026/11/25/additions-to-fbm-klci-expansion-identified",
+          "date": "2026-11-25"
+        },
+        {
+          "name": "The Star",
+          "title": "FBM KLCI to broaden to 50 constituent stocks",
+          "url": "https://www.thestar.com.my/business/business-news/2026/08/21/fbm-klci-to-broaden-to-50-constituent-stocks",
+          "date": "2026-08-21"
+        }
+      ],
+      "seoTitle": "FBM KLCI、12月21日に50銘柄へ 新規20社を発表",
+      "seoDescription": "ブルサ・マレーシアとFTSEラッセルが12月3日、FBM KLCIを12月21日に30から50銘柄へ拡大すると発表。新規20社にはシメ・ダービーやトップ・グローブが入り、カバー率は約70.5%に。",
+      "tags": [
+        "マレーシア",
+        "FBM KLCI",
+        "ブルサ・マレーシア",
+        "FTSEラッセル",
+        "Sime Darby",
+        "Top Glove",
+        "KPJ Healthcare",
+        "CIMBリサーチ"
+      ],
+      "publishAt": "2026-12-03T21:00:00+09:00",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/malaysia-fbm-klci-expands-to-50-stocks-dec-21-2026-20-new-constituents.png"
+    },
+    {
       "slug": "philippines-ppp-center-20-projects-p818-billion-award-before-marcos-term-end",
       "title": "フィリピンPPP庁、マルコス政権の任期内に20件・8,180億ペソの官民連携案件の発注を目指す",
       "country": "フィリピン",
@@ -17565,68 +17912,6 @@
       ],
       "language": "ja",
       "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/philippines-ppp-center-20-projects-p818-billion-award-before-marcos-term-end.png"
-    },
-    {
-      "slug": "malaysia-fbm-klci-expands-to-50-stocks-dec-21-2026-20-new-constituents",
-      "language": "ja",
-      "title": "FBM KLCI、12月21日に50銘柄へ拡大 新規20社を発表 時価総額カバー率は70.5%に",
-      "country": "マレーシア",
-      "category": "金融・市場",
-      "articleType": "news",
-      "lead": "ブルサ・マレーシアとFTSEラッセルは12月3日、マレーシアの代表株価指数FBM KLCIの構成銘柄を12月21日に30から50へ増やすと発表した。新規の20社にはシメ・ダービー、トップ・グローブ、KPJヘルスケアなどが入る。本市場の時価総額に占める比率は約58.8%から約70.5%に高まる。",
-      "summaryHtml": "<ul><li>ブルサ・マレーシア（Bursa Malaysia Bhd）とFTSEラッセル（FTSE Russell）が12月3日、共同声明でFBM KLCIの構成銘柄を2026年12月21日に30から50へ増やすと発表した。</li><li>新規の20社には、Eco-Shop Marketing、IJM、KPJ Healthcare、Sime Darby、Top Glove、Westports Holdingsなどが入る。</li><li>拡大後の指数は本市場の時価総額の約70.5%を占める。従来の30銘柄では約58.8%だった。</li><li>新規20社は、最終的な指数ウェートの50%で12月に組み入れる。残りの50%は2027年6月の定期見直しで反映する。既存の30銘柄は従来のウェートのままである。</li><li>FBM Mid 70指数は70から50銘柄に減らし、FBMMCAPに改称する。同じ12月21日付である。</li></ul>",
-      "bodyHtml": "<h3>何が決まったのか</h3><p>マレー・メール（Malay Mail、ベルナマ配信）によると、ブルサ・マレーシアとFTSEラッセルは12月3日の共同声明で、FBM KLCIの構成銘柄を12月21日付で30から50に増やすと明らかにした。今回発表された20社は第1段階にあたる。ブルサ・マレーシアのファド・モハメド（Fad'l Mohamed）最高経営責任者（CEO）は、8月の発表時に、拡大後の指数はマレーシア経済をより広く映すと述べていた（ザ・スター、The Star）。拡大後の指数は、本市場（メインマーケット）の時価総額の約70.5%を占める。従来の30銘柄の構成では約58.8%だった。FBM KLCIの銘柄数の見直しは、100銘柄から30銘柄に絞った2009年7月以来で、2026年8月にザ・スターが初の大幅な改定と報じていた。</p><p>新規の20社は、Eco-Shop Marketing、IJM Corporation、KPJ Healthcare、Sime Darby、Top Glove Corporation、Alliance Bank Malaysia、Dialog Group、Frontken Corporation、Gas Malaysia、IGB Real Estate Investment Trust、Inari Amertron、Malayan Cement、Malaysian Pacific Industries、QL Resources、Sime Darby Property、Sunway Construction Group、TIME dotCom、United Plantations、Vitrox Corporation、Westports Holdingsである。これらの20社は、シーアイエムビー・リサーチ（CIMB Research）が11月25日に予想した顔ぶれと同じである。控えの候補（リザーブリスト）には、Bursa Malaysia、Genting Malaysia、Sunway REIT、UWC、Yinsonの5社が入った。</p><h3>2段階で組み入れ、Mid 70は50銘柄に</h3><p>新規の20社は、最終的な指数ウェートの50%で12月21日に組み入れ、残る50%は2027年6月の定期見直しで反映する。ザ・スターは、2027年6月21日に100%になると伝えている。既存の30銘柄は従来のウェートのままである。段階的に組み入れる目的は、売買が一時に集中するのを避け、運用側の入れ替えを円滑にすることだと、8月の記事は説明している。同じ見直しで、FTSE Bursa Malaysia Mid 70指数は70から50銘柄に減り、FTSE Bursa Malaysia Mid Cap Index（FBMMCAP）に改称される。Mid 70から外れる25社のうち20社は拡大後のFBM KLCIに移り、残る5社はAirAsia Group、Hap Seng Consolidated、Oriental Holdings、Tanco Holdings、Zetrix AIである。FBMMCAPには、MTT Shipping and Logistics、NationGate Holdings、SkyeChip、Southern Cable Group、TMK Chemicalの5社が新たに加わる。</p><h3>市場への影響と日系投資家の視点</h3><p>11月25日のザ・スターによると、CIMBリサーチは、新規20社が12月時点の指数に占める割合を合計で約8.9%と試算した。また、拡大により金融サービスの比率が約43%から約36.6%に下がり、これまで指数に入っていなかった技術や、消費、不動産、エネルギーの比重が高まるとみる。個別では、メイバンク（Malayan Banking）が12.9%から10.8%、パブリック・バンク（Public Bank）が11.4%から9.5%、CIMBグループが10.2%から8.5%、テナガ・ナショナル（Tenaga Nasional）が10.1%から8.4%に下がる試算である。ただし、同社は、FBM KLCIに連動する運用資金（パッシブ運用）の規模が限られるため、短期の影響は小幅にとどまる可能性があるとも指摘している。これらは12月の発表前に出た試算であり、実際の株価や資金の動きは12月21日以降に分かる。</p><p>日本の投資家にとっては、マレーシアの株式を市場全体の代表として見るときの物差しが変わることを意味する。銀行や公益に偏っていた指数に、医療、素材、物流、技術関連が加わり、現地で事業をする日系企業にとっては、取引先や競合の上場企業が指数に入るかどうかが、資金調達や知名度に影響する可能性がある。2027年6月の見直しで、残りのウェートがどう反映されるかが次の焦点となる。</p>",
-      "dataFigure": "70.5%",
-      "dataLabel": "拡大後のFBM KLCIが占める本市場の時価総額比率（従来の30銘柄は58.8%）",
-      "dataSource": "ブルサ・マレーシアとFTSEラッセルの共同声明（マレー・メール配信）、2026年12月3日",
-      "chart": {
-        "bars": [
-          {
-            "label": "従来30銘柄",
-            "value": 58.8,
-            "display": "58.8%"
-          },
-          {
-            "label": "50銘柄",
-            "value": 70.5,
-            "display": "70.5%"
-          }
-        ]
-      },
-      "sources": [
-        {
-          "name": "Malay Mail（ベルナマ配信）",
-          "title": "Eco-Shop, KPJ Healthcare, Top Glove among 20 companies joining expanded Bursa Malaysia index on Dec 21",
-          "url": "https://www.malaymail.com/news/money/2026/12/03/eco-shop-kpj-healthcare-top-glove-among-20-companies-joining-expanded-bursa-malaysia-index-on-dec-21/245810",
-          "date": "2026-12-03"
-        },
-        {
-          "name": "The Star",
-          "title": "Additions to FBM KLCI expansion identified",
-          "url": "https://www.thestar.com.my/business/business-news/2026/11/25/additions-to-fbm-klci-expansion-identified",
-          "date": "2026-11-25"
-        },
-        {
-          "name": "The Star",
-          "title": "FBM KLCI to broaden to 50 constituent stocks",
-          "url": "https://www.thestar.com.my/business/business-news/2026/08/21/fbm-klci-to-broaden-to-50-constituent-stocks",
-          "date": "2026-08-21"
-        }
-      ],
-      "seoTitle": "FBM KLCI、12月21日に50銘柄へ 新規20社を発表",
-      "seoDescription": "ブルサ・マレーシアとFTSEラッセルが12月3日、FBM KLCIを12月21日に30から50銘柄へ拡大すると発表。新規20社にはシメ・ダービーやトップ・グローブが入り、カバー率は約70.5%に。",
-      "tags": [
-        "マレーシア",
-        "FBM KLCI",
-        "ブルサ・マレーシア",
-        "FTSEラッセル",
-        "Sime Darby",
-        "Top Glove",
-        "KPJ Healthcare",
-        "CIMBリサーチ"
-      ],
-      "publishAt": "2026-12-03T21:00:00+09:00",
-      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/malaysia-fbm-klci-expands-to-50-stocks-dec-21-2026-20-new-constituents.png"
     },
     {
       "slug": "thailand-gasohol-e10-up-0-75-baht-dec-3-oil-fuel-fund-deficit",

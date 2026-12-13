@@ -1,0 +1,77 @@
+{
+  "slug": "malaysia-sarawak-state-election-gps-77-of-82-seats-abang-johari-third-term",
+  "title": "サラワク州議会選でGPSが82議席中77議席 アバン・ジョハリ氏が3期目の州首相に",
+  "country": "マレーシア",
+  "category": "政治・政策",
+  "lead": "マレーシア・サラワク州で12月12日に投票された州議会選で、与党連合のサラワク政党連合（GPS）が定数82のうち77議席を得た。アバン・ジョハリ氏は13日、3期目の州首相として宣誓した。議席数は報道機関で76議席と77議席に分かれ、ベラガ選挙区の扱いが違う。",
+  "summaryHtml": "<ul><li>サラワク州議会選は12月12日に投票され、GPSは11月28日の告示日に無投票で得た29議席と投票での当選を合わせ、定数82のうち77議席を得たと報じられた。</li><li>ベルナマは76議席と伝えた。投票箱の到着が遅れたベラガ選挙区を含めておらず、マレーシアの他の報道は77議席としている。</li><li>野党と無所属は5議席。DAPが3議席、PBMと無所属が1議席ずつである。</li><li>アバン・ジョハリ氏は13日にクチンのアスタナ・ネグリで宣誓した。内閣の顔ぶれは数日中に決まる見込み。</li></ul>",
+  "bodyHtml": "<h3>無投票の29議席に、投票での当選を上乗せ</h3><p>マレーメール（Malay Mail、ボルネオ・ポスト配信）などによると、サラワク州議会（定数82）の選挙は12月12日に投票された。サラワク政党連合（Gabungan Parti Sarawak、GPS）は、11月28日の告示日に29議席を無投票で確保していた。投票があった53議席のうち48議席を加えると77議席になる（マレーメール、フリー・マレーシア・トゥデイ＝FMT）。FMTは、前回2021年の76議席から1議席増えたと伝えている。</p><p>数字は報道機関で食い違う。国営通信ベルナマ（Bernama）はGPSが投票で47議席を得て合計76議席になったと報じたが、この数字に、山間部から投票箱が届くのが遅れたベラガ（Belaga）選挙区は入っていない。マレーメールは、ベラガを非公式にはGPSが制したと伝えており、77議席はベラガを含む数字とみられる。選挙管理委員会の正式な発表を本稿の出典では確認できていない。</p><p>残る5議席は野党と無所属が占めた。民主行動党（DAP）は3議席で、パドゥンギンとペンディンを守り、バトゥ・リンタンを新たに獲得した。パルティ・バンサ・マレーシア（PBM）のラリー・スン（Larry Sng）氏がペラゴス、無所属のアニ・ジャナ（Anyi Jana）氏がンゲマを制した。州DAP議長のチョン・チェンジェン（Chong Chieng Jen）氏はコタ・セントサで敗れた。</p><h3>3期目の宣誓と今後の日程</h3><p>GPS議長のアバン・ジョハリ・トゥン・オペン（Abang Johari Tun Openg）氏は13日、クチンのアスタナ・ネグリで、州元首のワン・ジュナイディ・トゥアンク・ジャアファル（Wan Junaidi Tuanku Jaafar）氏の前で宣誓した。ベルナマとFMTは3期目と伝えており、2017年1月13日に初めて就任し、2021年12月18日に2期目に入っている。76歳である。閣僚の任命は数日中に行われる見込みで、顔ぶれはまだ示されていない。</p><p>12日夜の勝利演説でアバン・ジョハリ氏は、1963年マレーシア協定（MA63）に基づく州の権利を引き続き求め、連邦政府との良好な関係を保つ考えを示した。FMTは、アンワル・イブラヒム首相から祝意の電話があったと書いている。ザ・スター（The Star）は、経済の強化や教育の重視にも触れたと伝える。</p><h3>事業者が注目する点</h3><p>サラワク州では、住友商事などが進めていた水素事業H2ornbillの中止または延期をめぐり、住友商事と州首相の説明が食い違っている。当サイトが12月13日に伝えたとおりである。州政権の体制が続くことで、水素を含む州の産業政策が今後どう示されるかが、現地で事業を進める日系企業の関心事になるとみられる。出典には得票率や投票率、新内閣の政策の記述がなく、内閣の発表が次の焦点である。</p>",
+  "dataFigure": "77議席",
+  "dataLabel": "GPSが得た州議会の議席（定数82、報道ベース）",
+  "dataSource": "マレーメール、FMT、2026年12月13日",
+  "chart": {
+    "bars": [
+      {
+        "label": "GPS",
+        "value": 77,
+        "display": "77議席"
+      },
+      {
+        "label": "DAP",
+        "value": 3,
+        "display": "3議席"
+      },
+      {
+        "label": "PBM",
+        "value": 1,
+        "display": "1議席"
+      },
+      {
+        "label": "無所属",
+        "value": 1,
+        "display": "1議席"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "name": "Malay Mail",
+      "title": "Abang Johari sworn in as Sarawak premier again after GPS landslide",
+      "url": "https://www.malaymail.com/news/malaysia/2026/12/13/abang-johari-sworn-in-as-sarawak-premier-again-after-gps-landslide/247038",
+      "date": "2026-12-13"
+    },
+    {
+      "name": "The Star",
+      "title": "GPS dominates state polls",
+      "url": "https://www.thestar.com.my/news/nation/2026/12/13/gps-dominates-state-polls",
+      "date": "2026-12-13"
+    },
+    {
+      "name": "Bernama",
+      "title": "Abang Johari Sworn In As Premier For Third Term After GPS Landslide",
+      "url": "https://www.bernama.com/en/general/news.php?id=2647484",
+      "date": "2026-12-13"
+    },
+    {
+      "name": "Free Malaysia Today",
+      "title": "Abang Jo sworn in for third term as Sarawak premier",
+      "url": "https://www.freemalaysiatoday.com/category/nation/2026/12/13/abang-jo-sworn-in-for-third-term-as-sarawak-premier",
+      "date": "2026-12-13"
+    }
+  ],
+  "seoTitle": "サラワク州議会選、GPSが77議席を獲得",
+  "seoDescription": "サラワク州議会選で与党連合GPSが定数82のうち77議席を獲得。アバン・ジョハリ氏が3期目の州首相に就任した。ベラガ選挙区の扱いで議席数の報道が分かれる。",
+  "publishAt": "2026-12-14T07:20:00+09:00",
+  "tags": [
+    "マレーシア",
+    "サラワク州",
+    "GPS",
+    "アバン・ジョハリ",
+    "州議会選",
+    "DAP",
+    "MA63"
+  ],
+  "language": "ja",
+  "articleType": "news",
+  "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/malaysia-sarawak-state-election-gps-77-of-82-seats-abang-johari-third-term.png"
+}
