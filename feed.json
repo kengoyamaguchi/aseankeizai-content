@@ -1,7 +1,90 @@
 {
-  "generatedAt": "2026-12-14T10:27:10+09:00",
+  "generatedAt": "2026-12-14T11:30:24+09:00",
   "site": "東南アジア経済新聞",
   "articles": [
+    {
+      "slug": "vietnam-green-sm-food-delivery-pause-jan-11-2027-platform-upgrade",
+      "title": "ベトナムのGreen SM、料理宅配を2027年1月11日から一時停止 再開時期は示さず",
+      "country": "ベトナム",
+      "category": "消費・小売",
+      "lead": "ベトナムの配車大手Green SM（旧Xanh SM）は、料理宅配の受け付けを2027年1月10日で止め、11日から一時停止すると提携飲食店に通知した。理由はプラットフォームの高度化とし、再開の時期は示していない。参入から約1年半で、2社が9割超を握る市場の構図が改めて意識される。",
+      "summaryHtml": "<ul><li>運営会社GSMは12月12日、提携飲食店に料理宅配の一時停止を通知した。注文は2027年1月10日23時59分まで受け付ける。</li><li>1月11日から提携店はアプリGreen SM Foodに表示されなくなる。提携店との電子商取引の契約も同時に一時停止する。</li><li>1月10日までの取引は1月15日まで照合・支払い・苦情対応を続け、未引き出しの残高は店の登録口座に振り込む。</li><li>料理宅配は2025年6月にハノイで始まり、7月にホーチミン市へ広げた。再開時期は発表されていない。</li><li>シンガポールのMomentum Worksによると、ベトナムの料理宅配市場は21億ドルで、ShopeeFoodとGrabFoodが96%を占める。</li></ul>",
+      "bodyHtml": "<h3>1月10日で受け付け終了、契約も一時停止</h3><p>ベトナムの有力紙VnExpressとZnewsによると、配車サービスGreen SMを運営するGSM（Công ty cổ phần Di chuyển Xanh và Thông minh）は12月12日、提携する飲食店に料理宅配サービスの一時停止を伝えた。新規の注文は2027年1月10日23時59分まで受け付け、11日0時から提携店はアプリGreen SM Foodに表示されなくなる。利用者はこの時点から注文できない。会社は停止の理由を、プラットフォームの高度化と運営品質の向上のためと説明している。</p><p>停止は飲食店との契約にも及ぶ。Znewsが伝えた通知によると、Green SMと提携店が結んだ電子商取引サービスの契約は同時に一時停止となり、停止に同意しない店については、通知が契約解除の通知とみなされる。1月10日までの取引は1月15日まで照合・支払い・苦情対応を続け、引き出されていない残高は各店が登録した銀行口座へ振り込むという。再開の時期は発表されていない。</p><h3>参入から約1年半、2強の壁</h3><p>Znewsによると、GSMはビングループ（Vingroup）創業者の富豪ファム・ニャット・ブオン（Phạm Nhật Vượng）氏の企業である。VnExpressによると同氏の子息ファム・ニャット・ミン・ホアン（Phạm Nhật Minh Hoàng）氏が経営する。2023年に電気自動車のタクシーで営業を始め、バイク配車や配送に広げた。10月時点で運転手は30万人近く、資本の規模は43兆ドン（約2,600億円）超としている。</p><p>料理宅配は2025年6月16日、Xanh SM Ngonの名でハノイで始まった。開始時の提携店は2,000店超で、7月23日にホーチミン市へ広げた。注文をまとめずに店から客へ直接届ける相乗りなしの配達を売りにしていた。VnExpressが取材したニャチャンの飲食店主は、同サービス経由の注文は1日3〜5件で、他の2つの宅配アプリより少なかったと話している。</p><p>市場の構図は厳しい。VnExpressが引くMomentum Works（シンガポール）の年初の報告では、ベトナムの料理宅配市場は21億ドル（約3,360億円）で、ShopeeFoodとGrabFoodの2社で96%を占める。当時Xanh Ngonの名だったGreen SMの宅配の売上は1億ドル（約160億円）に届かず、シェアはごくわずかだった。</p><h3>飲食店と日系企業への影響</h3><p>会社はあくまで一時停止としており、撤退と決まったわけではない。ただ再開時期が示されない以上、提携店は1月10日以降の売り先を既存の2強アプリなどに寄せることになるとみられる。Green SMは配車や配送の事業は続けるとみられ、料理宅配の資源を本業にどう振り向けるかが注目される。</p><p>ベトナムで外食店を展開する日系企業にとっては、宅配の販路が事実上2社に絞られることで、手数料や販促条件の交渉力が問われる局面になる可能性がある。再開の有無と時期、停止期間中に運転手や提携店をどう扱うかが、今後の焦点となる。</p>",
+      "dataFigure": "96%",
+      "dataLabel": "ShopeeFoodとGrabFoodの料理宅配市場シェア（合計）",
+      "dataSource": "Momentum Works（VnExpress、2026年12月12日）",
+      "sources": [
+        {
+          "name": "VnExpress",
+          "title": "Green SM sẽ ngừng mảng giao đồ ăn từ ngày 11/1/2027 để nâng cấp nền tảng",
+          "url": "https://vnexpress.net/green-sm-se-ngung-mang-giao-do-an-tu-ngay-11-1-2027-de-nang-cap-nen-tang-5155394.html",
+          "date": "2026-12-12"
+        },
+        {
+          "name": "Znews",
+          "title": "Green SM tạm dừng dịch vụ giao đồ ăn từ 11/1/2027",
+          "url": "https://znews.vn/green-sm-tam-dung-dich-vu-giao-do-an-tu-1112027-post1702967.html",
+          "date": "2026-12-12"
+        }
+      ],
+      "seoTitle": "Green SM、料理宅配を1月11日から一時停止",
+      "seoDescription": "ベトナムの配車大手Green SMが料理宅配を2027年1月11日から一時停止すると提携店に通知。再開時期は未定。市場はShopeeFoodとGrabFoodが96%を握る。",
+      "publishAt": "2026-12-14T12:30:00+09:00",
+      "tags": [
+        "ベトナム",
+        "Green SM",
+        "GSM",
+        "料理宅配",
+        "ShopeeFood",
+        "GrabFood",
+        "ビングループ"
+      ],
+      "language": "ja",
+      "articleType": "news",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/vietnam-green-sm-food-delivery-pause-jan-11-2027-platform-upgrade.png"
+    },
+    {
+      "slug": "singapore-sembcorp-b-grimm-power-33-percent-stake-s-441-million-thailand-gas-lng",
+      "title": "セムコープ、タイのB.Grimm系2社に33%出資 4.41億Sドルでタイのガス火力・LNGに参入",
+      "country": "シンガポール",
+      "category": "企業・産業",
+      "lead": "シンガポールのエネルギー大手セムコープ・インダストリーズは12月14日、タイのB.Grimm Powerからガス火力発電とLNGの子会社2社の株式33%ずつを約4.41億Sドル（約542億円）で取得すると発表した。工業団地の発電所網を足がかりに、タイの電力・ガス市場に本格的に入る。",
+      "summaryHtml": "<ul><li>セムコープの間接完全子会社が、B.Grimm Powerから発電子会社BPHLとLNG子会社BGLNGの株式をそれぞれ33%取得する契約を結んだ。</li><li>取得額は約4.41億Sドルで、外部借り入れと手元資金でまかなう。完了は2027年上期の見込みで、当局などの承認が条件となる。</li><li>BPHLは6つの工業団地で18の発電所を運営し、ガス火力の総設備容量は約2.2GW。タイ発電公社（EGAT）との長期売電契約などに支えられている。</li><li>BGLNGはタイへのLNG輸入・輸送の許可を持ち、年間の輸入能力は120万トン。セムコープとB.Grimm Powerは合弁を通じてLNGの調達で協力する。</li></ul>",
+      "bodyHtml": "<h3>発電とLNGの2社に少数出資</h3><p>シンガポール取引所（SGX）への開示とプレスリリースによると、セムコープ・インダストリーズ（Sembcorp Industries）の間接完全子会社は、タイのB.Grimm Power（B.Grimm Power Public Company Limited）と株式売買契約を結んだ。取得するのは、ガス火力発電のB.Grimm Power Holding (Laem Chabang)（BPHL）と、天然ガスの調達・供給を担うB.Grimm LNG（BGLNG）の株式で、それぞれ33%となる。取得額は約4.41億Sドル（約542億円）で、12月11日時点の1Sドル＝26.17バーツで換算した額としている。資金は外部からの借り入れと手元資金を組み合わせる。</p><p>完了は2027年上期の見込みで、規制当局の承認などが条件となる。セムコープは、完了と同時に利益の上積みにつながる案件だと説明している。経済紙ザ・ビジネス・タイムズ（The Business Times）も同日、少数株主としての出資として報じた。</p><h3>工業団地の発電所網とLNGの輸入枠</h3><p>BPHLは、タイの東部経済回廊（EEC）を含む6つの工業団地に18の発電所を持ち、ガス火力の総設備容量は約2.2GWに上る。電力は、タイ発電公社（EGAT）との長期の売電契約と、工業団地の需要家への販売に支えられている。会社側は、先端製造業やデータセンターの電力需要の伸びに応えられる立地だと位置づける。</p><p>BGLNGは天然ガスの調達・供給・卸売を手がけ、LNGを調達してBPHLの発電所に燃料を供給している。タイへのLNGの輸入・輸送の許可を持ち、年間の輸入能力は120万トンである。セムコープとB.Grimm Powerは今後、合弁を通じてLNGの調達と供給で協力し、BPHLの発電所やタイのほかの顧客に届ける。セムコープは世界で12.1GWのガス火力を持ち、シンガポールと豪州でのガス事業の経験を生かすとしている。</p><p>セムコープのウォン・キムイン（Wong Kim Yin）グループCEOは、長期契約に裏付けられた質の高い資産だとし、「Our investment will be earnings-accretive」と述べた。B.Grimm Powerのハラルド・リンク（Harald Link）会長は、産業やデータセンターの顧客に安定した電力を届けると述べている。</p><h3>タイ進出の日系企業にとっての意味</h3><p>今回の出資は少数株式で、発電所の運営はB.Grimm Powerの体制が続くとみられる。一方で、LNGの調達をセムコープと組むことで、燃料の確保や価格の安定につながるかが注目される。工業団地の電力の需要家には、タイに進出した日系の製造業も含まれるとみられ、燃料調達の体制が変わることで電力の供給条件に影響が出るかが焦点となる。</p><p>セムコープにとっては、シンガポールと豪州に続くガスの足場をタイに築く案件となる。取引の完了と、合弁の具体的な形や規模がいつ示されるかが、次の確認点となる。</p>",
+      "dataFigure": "33%",
+      "dataLabel": "セムコープがBPHLとBGLNGで取得する株式の比率",
+      "dataSource": "セムコープ・インダストリーズ、2026年12月14日",
+      "sources": [
+        {
+          "name": "Sembcorp Industries（SGX開示）",
+          "title": "Sembcorp Strengthens Gas and Power Portfolio with Strategic Investment into B.Grimm Power",
+          "url": "https://links.sgx.com/1.0.0/corporate-announcements/E0M5UPCJ2OQDNJ6B/915106_PRESS%20RELEASE%20-%20PROPOSED%20ACQUISITION%20OF%20SHARES%20IN%20B.GRIMM.pdf",
+          "date": "2026-12-14"
+        },
+        {
+          "name": "The Business Times",
+          "title": "Sembcorp to acquire minority stake in Thai energy company B Grimm Power for S$441 million",
+          "url": "https://www.businesstimes.com.sg/companies-markets/sembcorp-acquire-minority-stake-thai-energy-company-b-grimm-power-s441-million",
+          "date": "2026-12-14"
+        }
+      ],
+      "seoTitle": "セムコープ、B.Grimm系2社に33%出資",
+      "seoDescription": "セムコープがタイのB.Grimm Powerのガス火力子会社BPHLとLNG子会社BGLNGの株式33%ずつを約4.41億Sドルで取得。完了は2027年上期の見込み。",
+      "publishAt": "2026-12-14T12:20:00+09:00",
+      "tags": [
+        "シンガポール",
+        "セムコープ",
+        "Sembcorp",
+        "B.Grimm Power",
+        "タイ",
+        "LNG",
+        "ガス火力",
+        "EGAT"
+      ],
+      "language": "ja",
+      "articleType": "news",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/singapore-sembcorp-b-grimm-power-33-percent-stake-s-441-million-thailand-gas-lng.png"
+    },
     {
       "slug": "singapore-nea-haze-act-second-notices-10-firms-4-under-investigation",
       "title": "シンガポール環境庁、ヘイズ法で拠点10社に2回目の通知 4社が調査対象と開示",
@@ -18508,68 +18591,6 @@
       "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/indonesia-rupiah-record-low-18414-dec-2-2026-bond-inflows-nov-26-8-trillion.png"
     },
     {
-      "slug": "malaysia-fbm-klci-expands-to-50-stocks-dec-21-2026-20-new-constituents",
-      "language": "ja",
-      "title": "FBM KLCI、12月21日に50銘柄へ拡大 新規20社を発表 時価総額カバー率は70.5%に",
-      "country": "マレーシア",
-      "category": "金融・市場",
-      "articleType": "news",
-      "lead": "ブルサ・マレーシアとFTSEラッセルは12月3日、マレーシアの代表株価指数FBM KLCIの構成銘柄を12月21日に30から50へ増やすと発表した。新規の20社にはシメ・ダービー、トップ・グローブ、KPJヘルスケアなどが入る。本市場の時価総額に占める比率は約58.8%から約70.5%に高まる。",
-      "summaryHtml": "<ul><li>ブルサ・マレーシア（Bursa Malaysia Bhd）とFTSEラッセル（FTSE Russell）が12月3日、共同声明でFBM KLCIの構成銘柄を2026年12月21日に30から50へ増やすと発表した。</li><li>新規の20社には、Eco-Shop Marketing、IJM、KPJ Healthcare、Sime Darby、Top Glove、Westports Holdingsなどが入る。</li><li>拡大後の指数は本市場の時価総額の約70.5%を占める。従来の30銘柄では約58.8%だった。</li><li>新規20社は、最終的な指数ウェートの50%で12月に組み入れる。残りの50%は2027年6月の定期見直しで反映する。既存の30銘柄は従来のウェートのままである。</li><li>FBM Mid 70指数は70から50銘柄に減らし、FBMMCAPに改称する。同じ12月21日付である。</li></ul>",
-      "bodyHtml": "<h3>何が決まったのか</h3><p>マレー・メール（Malay Mail、ベルナマ配信）によると、ブルサ・マレーシアとFTSEラッセルは12月3日の共同声明で、FBM KLCIの構成銘柄を12月21日付で30から50に増やすと明らかにした。今回発表された20社は第1段階にあたる。ブルサ・マレーシアのファド・モハメド（Fad'l Mohamed）最高経営責任者（CEO）は、8月の発表時に、拡大後の指数はマレーシア経済をより広く映すと述べていた（ザ・スター、The Star）。拡大後の指数は、本市場（メインマーケット）の時価総額の約70.5%を占める。従来の30銘柄の構成では約58.8%だった。FBM KLCIの銘柄数の見直しは、100銘柄から30銘柄に絞った2009年7月以来で、2026年8月にザ・スターが初の大幅な改定と報じていた。</p><p>新規の20社は、Eco-Shop Marketing、IJM Corporation、KPJ Healthcare、Sime Darby、Top Glove Corporation、Alliance Bank Malaysia、Dialog Group、Frontken Corporation、Gas Malaysia、IGB Real Estate Investment Trust、Inari Amertron、Malayan Cement、Malaysian Pacific Industries、QL Resources、Sime Darby Property、Sunway Construction Group、TIME dotCom、United Plantations、Vitrox Corporation、Westports Holdingsである。これらの20社は、シーアイエムビー・リサーチ（CIMB Research）が11月25日に予想した顔ぶれと同じである。控えの候補（リザーブリスト）には、Bursa Malaysia、Genting Malaysia、Sunway REIT、UWC、Yinsonの5社が入った。</p><h3>2段階で組み入れ、Mid 70は50銘柄に</h3><p>新規の20社は、最終的な指数ウェートの50%で12月21日に組み入れ、残る50%は2027年6月の定期見直しで反映する。ザ・スターは、2027年6月21日に100%になると伝えている。既存の30銘柄は従来のウェートのままである。段階的に組み入れる目的は、売買が一時に集中するのを避け、運用側の入れ替えを円滑にすることだと、8月の記事は説明している。同じ見直しで、FTSE Bursa Malaysia Mid 70指数は70から50銘柄に減り、FTSE Bursa Malaysia Mid Cap Index（FBMMCAP）に改称される。Mid 70から外れる25社のうち20社は拡大後のFBM KLCIに移り、残る5社はAirAsia Group、Hap Seng Consolidated、Oriental Holdings、Tanco Holdings、Zetrix AIである。FBMMCAPには、MTT Shipping and Logistics、NationGate Holdings、SkyeChip、Southern Cable Group、TMK Chemicalの5社が新たに加わる。</p><h3>市場への影響と日系投資家の視点</h3><p>11月25日のザ・スターによると、CIMBリサーチは、新規20社が12月時点の指数に占める割合を合計で約8.9%と試算した。また、拡大により金融サービスの比率が約43%から約36.6%に下がり、これまで指数に入っていなかった技術や、消費、不動産、エネルギーの比重が高まるとみる。個別では、メイバンク（Malayan Banking）が12.9%から10.8%、パブリック・バンク（Public Bank）が11.4%から9.5%、CIMBグループが10.2%から8.5%、テナガ・ナショナル（Tenaga Nasional）が10.1%から8.4%に下がる試算である。ただし、同社は、FBM KLCIに連動する運用資金（パッシブ運用）の規模が限られるため、短期の影響は小幅にとどまる可能性があるとも指摘している。これらは12月の発表前に出た試算であり、実際の株価や資金の動きは12月21日以降に分かる。</p><p>日本の投資家にとっては、マレーシアの株式を市場全体の代表として見るときの物差しが変わることを意味する。銀行や公益に偏っていた指数に、医療、素材、物流、技術関連が加わり、現地で事業をする日系企業にとっては、取引先や競合の上場企業が指数に入るかどうかが、資金調達や知名度に影響する可能性がある。2027年6月の見直しで、残りのウェートがどう反映されるかが次の焦点となる。</p>",
-      "dataFigure": "70.5%",
-      "dataLabel": "拡大後のFBM KLCIが占める本市場の時価総額比率（従来の30銘柄は58.8%）",
-      "dataSource": "ブルサ・マレーシアとFTSEラッセルの共同声明（マレー・メール配信）、2026年12月3日",
-      "chart": {
-        "bars": [
-          {
-            "label": "従来30銘柄",
-            "value": 58.8,
-            "display": "58.8%"
-          },
-          {
-            "label": "50銘柄",
-            "value": 70.5,
-            "display": "70.5%"
-          }
-        ]
-      },
-      "sources": [
-        {
-          "name": "Malay Mail（ベルナマ配信）",
-          "title": "Eco-Shop, KPJ Healthcare, Top Glove among 20 companies joining expanded Bursa Malaysia index on Dec 21",
-          "url": "https://www.malaymail.com/news/money/2026/12/03/eco-shop-kpj-healthcare-top-glove-among-20-companies-joining-expanded-bursa-malaysia-index-on-dec-21/245810",
-          "date": "2026-12-03"
-        },
-        {
-          "name": "The Star",
-          "title": "Additions to FBM KLCI expansion identified",
-          "url": "https://www.thestar.com.my/business/business-news/2026/11/25/additions-to-fbm-klci-expansion-identified",
-          "date": "2026-11-25"
-        },
-        {
-          "name": "The Star",
-          "title": "FBM KLCI to broaden to 50 constituent stocks",
-          "url": "https://www.thestar.com.my/business/business-news/2026/08/21/fbm-klci-to-broaden-to-50-constituent-stocks",
-          "date": "2026-08-21"
-        }
-      ],
-      "seoTitle": "FBM KLCI、12月21日に50銘柄へ 新規20社を発表",
-      "seoDescription": "ブルサ・マレーシアとFTSEラッセルが12月3日、FBM KLCIを12月21日に30から50銘柄へ拡大すると発表。新規20社にはシメ・ダービーやトップ・グローブが入り、カバー率は約70.5%に。",
-      "tags": [
-        "マレーシア",
-        "FBM KLCI",
-        "ブルサ・マレーシア",
-        "FTSEラッセル",
-        "Sime Darby",
-        "Top Glove",
-        "KPJ Healthcare",
-        "CIMBリサーチ"
-      ],
-      "publishAt": "2026-12-03T21:00:00+09:00",
-      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/malaysia-fbm-klci-expands-to-50-stocks-dec-21-2026-20-new-constituents.png"
-    },
-    {
       "slug": "philippines-ppp-center-20-projects-p818-billion-award-before-marcos-term-end",
       "title": "フィリピンPPP庁、マルコス政権の任期内に20件・8,180億ペソの官民連携案件の発注を目指す",
       "country": "フィリピン",
@@ -18640,6 +18661,68 @@
       ],
       "language": "ja",
       "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/philippines-ppp-center-20-projects-p818-billion-award-before-marcos-term-end.png"
+    },
+    {
+      "slug": "malaysia-fbm-klci-expands-to-50-stocks-dec-21-2026-20-new-constituents",
+      "language": "ja",
+      "title": "FBM KLCI、12月21日に50銘柄へ拡大 新規20社を発表 時価総額カバー率は70.5%に",
+      "country": "マレーシア",
+      "category": "金融・市場",
+      "articleType": "news",
+      "lead": "ブルサ・マレーシアとFTSEラッセルは12月3日、マレーシアの代表株価指数FBM KLCIの構成銘柄を12月21日に30から50へ増やすと発表した。新規の20社にはシメ・ダービー、トップ・グローブ、KPJヘルスケアなどが入る。本市場の時価総額に占める比率は約58.8%から約70.5%に高まる。",
+      "summaryHtml": "<ul><li>ブルサ・マレーシア（Bursa Malaysia Bhd）とFTSEラッセル（FTSE Russell）が12月3日、共同声明でFBM KLCIの構成銘柄を2026年12月21日に30から50へ増やすと発表した。</li><li>新規の20社には、Eco-Shop Marketing、IJM、KPJ Healthcare、Sime Darby、Top Glove、Westports Holdingsなどが入る。</li><li>拡大後の指数は本市場の時価総額の約70.5%を占める。従来の30銘柄では約58.8%だった。</li><li>新規20社は、最終的な指数ウェートの50%で12月に組み入れる。残りの50%は2027年6月の定期見直しで反映する。既存の30銘柄は従来のウェートのままである。</li><li>FBM Mid 70指数は70から50銘柄に減らし、FBMMCAPに改称する。同じ12月21日付である。</li></ul>",
+      "bodyHtml": "<h3>何が決まったのか</h3><p>マレー・メール（Malay Mail、ベルナマ配信）によると、ブルサ・マレーシアとFTSEラッセルは12月3日の共同声明で、FBM KLCIの構成銘柄を12月21日付で30から50に増やすと明らかにした。今回発表された20社は第1段階にあたる。ブルサ・マレーシアのファド・モハメド（Fad'l Mohamed）最高経営責任者（CEO）は、8月の発表時に、拡大後の指数はマレーシア経済をより広く映すと述べていた（ザ・スター、The Star）。拡大後の指数は、本市場（メインマーケット）の時価総額の約70.5%を占める。従来の30銘柄の構成では約58.8%だった。FBM KLCIの銘柄数の見直しは、100銘柄から30銘柄に絞った2009年7月以来で、2026年8月にザ・スターが初の大幅な改定と報じていた。</p><p>新規の20社は、Eco-Shop Marketing、IJM Corporation、KPJ Healthcare、Sime Darby、Top Glove Corporation、Alliance Bank Malaysia、Dialog Group、Frontken Corporation、Gas Malaysia、IGB Real Estate Investment Trust、Inari Amertron、Malayan Cement、Malaysian Pacific Industries、QL Resources、Sime Darby Property、Sunway Construction Group、TIME dotCom、United Plantations、Vitrox Corporation、Westports Holdingsである。これらの20社は、シーアイエムビー・リサーチ（CIMB Research）が11月25日に予想した顔ぶれと同じである。控えの候補（リザーブリスト）には、Bursa Malaysia、Genting Malaysia、Sunway REIT、UWC、Yinsonの5社が入った。</p><h3>2段階で組み入れ、Mid 70は50銘柄に</h3><p>新規の20社は、最終的な指数ウェートの50%で12月21日に組み入れ、残る50%は2027年6月の定期見直しで反映する。ザ・スターは、2027年6月21日に100%になると伝えている。既存の30銘柄は従来のウェートのままである。段階的に組み入れる目的は、売買が一時に集中するのを避け、運用側の入れ替えを円滑にすることだと、8月の記事は説明している。同じ見直しで、FTSE Bursa Malaysia Mid 70指数は70から50銘柄に減り、FTSE Bursa Malaysia Mid Cap Index（FBMMCAP）に改称される。Mid 70から外れる25社のうち20社は拡大後のFBM KLCIに移り、残る5社はAirAsia Group、Hap Seng Consolidated、Oriental Holdings、Tanco Holdings、Zetrix AIである。FBMMCAPには、MTT Shipping and Logistics、NationGate Holdings、SkyeChip、Southern Cable Group、TMK Chemicalの5社が新たに加わる。</p><h3>市場への影響と日系投資家の視点</h3><p>11月25日のザ・スターによると、CIMBリサーチは、新規20社が12月時点の指数に占める割合を合計で約8.9%と試算した。また、拡大により金融サービスの比率が約43%から約36.6%に下がり、これまで指数に入っていなかった技術や、消費、不動産、エネルギーの比重が高まるとみる。個別では、メイバンク（Malayan Banking）が12.9%から10.8%、パブリック・バンク（Public Bank）が11.4%から9.5%、CIMBグループが10.2%から8.5%、テナガ・ナショナル（Tenaga Nasional）が10.1%から8.4%に下がる試算である。ただし、同社は、FBM KLCIに連動する運用資金（パッシブ運用）の規模が限られるため、短期の影響は小幅にとどまる可能性があるとも指摘している。これらは12月の発表前に出た試算であり、実際の株価や資金の動きは12月21日以降に分かる。</p><p>日本の投資家にとっては、マレーシアの株式を市場全体の代表として見るときの物差しが変わることを意味する。銀行や公益に偏っていた指数に、医療、素材、物流、技術関連が加わり、現地で事業をする日系企業にとっては、取引先や競合の上場企業が指数に入るかどうかが、資金調達や知名度に影響する可能性がある。2027年6月の見直しで、残りのウェートがどう反映されるかが次の焦点となる。</p>",
+      "dataFigure": "70.5%",
+      "dataLabel": "拡大後のFBM KLCIが占める本市場の時価総額比率（従来の30銘柄は58.8%）",
+      "dataSource": "ブルサ・マレーシアとFTSEラッセルの共同声明（マレー・メール配信）、2026年12月3日",
+      "chart": {
+        "bars": [
+          {
+            "label": "従来30銘柄",
+            "value": 58.8,
+            "display": "58.8%"
+          },
+          {
+            "label": "50銘柄",
+            "value": 70.5,
+            "display": "70.5%"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "name": "Malay Mail（ベルナマ配信）",
+          "title": "Eco-Shop, KPJ Healthcare, Top Glove among 20 companies joining expanded Bursa Malaysia index on Dec 21",
+          "url": "https://www.malaymail.com/news/money/2026/12/03/eco-shop-kpj-healthcare-top-glove-among-20-companies-joining-expanded-bursa-malaysia-index-on-dec-21/245810",
+          "date": "2026-12-03"
+        },
+        {
+          "name": "The Star",
+          "title": "Additions to FBM KLCI expansion identified",
+          "url": "https://www.thestar.com.my/business/business-news/2026/11/25/additions-to-fbm-klci-expansion-identified",
+          "date": "2026-11-25"
+        },
+        {
+          "name": "The Star",
+          "title": "FBM KLCI to broaden to 50 constituent stocks",
+          "url": "https://www.thestar.com.my/business/business-news/2026/08/21/fbm-klci-to-broaden-to-50-constituent-stocks",
+          "date": "2026-08-21"
+        }
+      ],
+      "seoTitle": "FBM KLCI、12月21日に50銘柄へ 新規20社を発表",
+      "seoDescription": "ブルサ・マレーシアとFTSEラッセルが12月3日、FBM KLCIを12月21日に30から50銘柄へ拡大すると発表。新規20社にはシメ・ダービーやトップ・グローブが入り、カバー率は約70.5%に。",
+      "tags": [
+        "マレーシア",
+        "FBM KLCI",
+        "ブルサ・マレーシア",
+        "FTSEラッセル",
+        "Sime Darby",
+        "Top Glove",
+        "KPJ Healthcare",
+        "CIMBリサーチ"
+      ],
+      "publishAt": "2026-12-03T21:00:00+09:00",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/malaysia-fbm-klci-expands-to-50-stocks-dec-21-2026-20-new-constituents.png"
     },
     {
       "slug": "thailand-gasohol-e10-up-0-75-baht-dec-3-oil-fuel-fund-deficit",
