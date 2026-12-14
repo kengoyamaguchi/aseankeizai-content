@@ -1,0 +1,76 @@
+{
+  "slug": "malaysia-klibor-3-month-3-78-percent-highest-since-feb-2016-liquidity",
+  "title": "マレーシアの3か月物KLIBOR、3.78%で2016年2月以来の高さ 流動性の引き締まりで",
+  "country": "マレーシア",
+  "category": "金融・市場",
+  "lead": "マレーシアの銀行間金利である3か月物KLIBORが12月14日に3.78%となり、2016年2月以来の高い水準になったと、ブルームバーグが伝えた。中央銀行BNMの政策金利は2.75%で据え置かれているが、市場金利は12月に入って営業日ごとにじわじわ上昇している。",
+  "summaryHtml": "<ul><li>3か月物KLIBORは12月14日に3.78%。12月1日の3.71%から0.07ポイント上がり、2016年2月以来の高さ（ブルームバーグ）。</li><li>BNMのデータでは、6か月物が3.75%から3.81%へ上がった一方、1か月物は3.02%から3.03%でほぼ横ばい。</li><li>銀行システムの貸出残高は1〜10月に5.3%増え、2025年の4.8%増を上回った。</li><li>BNMの政策金利（OPR）は11月5日の会合で2.75%に据え置かれた。</li><li>CIMB銀行は、預金獲得競争、高い預貸率、政府債の大きな償還により、長めの調達コストは2027年にかけて高止まりしうるとみる。</li></ul>",
+  "bodyHtml": "<h3>KLIBORは12月に入って上昇が続く</h3><p>ブルームバーグ配信の記事をザ・スター（The Star）が12月14日に掲載した。3か月物のクアラルンプール銀行間取引金利（KLIBOR）は3.78%に上がり、2016年2月以来の高さになった。マレーシア中央銀行（BNM）が公表するKLIBORの表で12月の値を確かめると、3か月物は12月1日の3.71%から、2日に3.72%、3日に3.73%、4日に3.74%、7日から9日に3.75%、10日に3.76%、11日に3.77%、14日に3.78%と上がり続けた。6か月物は12月1日の3.75%から14日の3.81%へ上がった。1か月物は3.02%から3.03%とほぼ動いていない。</p><p>BNMの政策金利（OPR）は、11月5日の金融政策委員会で2.75%に据え置かれた。14日の3か月物KLIBORとの差は約1.03ポイントになる（本稿の計算）。市場金利が先に上がっている形である。</p><h3>要因は信用需要と資金の偏り</h3><p>記事によると、銀行システムの貸出残高は1〜10月に5.3%増え、2025年の4.8%増を上回った（BNMのデータ）。マレーシア経済は2026年に5%超の成長が見込まれ、これが信用需要を支えているという。流動性が引き締まった背景としては、一部のアナリストが、規制上の流動性要件と銀行間の資金の偏りを挙げているとも書く。</p><p>CIMB銀行（CIMB Bank）の地域トレジャリー・市場調査責任者ミシェル・チア（Michelle Chia）氏は、預金獲得競争、高い預貸率、政府債の大きな償還により、長めの調達コストは2027年にかけて高止まりしうるとみる。</p><h3>日系企業への影響と見通し</h3><p>KLIBORは、現地の変動金利の融資で参照される例が多い。現地で資金を借りている日系企業や進出企業にとっては、政策金利が動かなくても借入コストが上がりうることを意味する。ただし、個々の契約でどの金利を参照するかは企業ごとに異なり、影響の大きさは契約内容による。</p><p>今後は、BNMが政策金利をどう扱うかと、銀行間の資金繰りが落ち着くかどうかが注目される。本稿の水準と日付は、ブルームバーグの記事とBNMの公表データで確認した。2016年2月以来という比較は記事の記述であり、BNMの表では12月分しか確認できていない。</p>",
+  "dataFigure": "3.78%",
+  "dataLabel": "3か月物KLIBOR（12月14日）",
+  "dataSource": "マレーシア中央銀行（BNM）、2026年12月14日",
+  "chart": {
+    "bars": [
+      {
+        "label": "12/1",
+        "value": 3.71,
+        "display": "3.71%"
+      },
+      {
+        "label": "12/4",
+        "value": 3.74,
+        "display": "3.74%"
+      },
+      {
+        "label": "12/7",
+        "value": 3.75,
+        "display": "3.75%"
+      },
+      {
+        "label": "12/10",
+        "value": 3.76,
+        "display": "3.76%"
+      },
+      {
+        "label": "12/14",
+        "value": 3.78,
+        "display": "3.78%"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "name": "The Star（Bloomberg）",
+      "title": "Malaysia interbank rate hits decade high as liquidity tightens",
+      "url": "https://www.thestar.com.my/business/business-news/2026/12/14/malaysia-interbank-rate-hits-decade-high-as-liquidity-tightens",
+      "date": "2026-12-14"
+    },
+    {
+      "name": "Bank Negara Malaysia",
+      "title": "KLIBOR data download",
+      "url": "https://financialmarkets.bnm.gov.my/data-download-klibor",
+      "date": "2026-12-14"
+    },
+    {
+      "name": "The Star",
+      "title": "Bank Negara keeps OPR steady at 2.75%",
+      "url": "https://www.thestar.com.my/business/business-news/2026/11/05/bank-negara-keeps-opr-steady-at-275",
+      "date": "2026-11-05"
+    }
+  ],
+  "seoTitle": "マレーシア3か月物KLIBOR、2016年2月以来の3.78%",
+  "seoDescription": "マレーシアの3か月物KLIBORが12月14日に3.78%と2016年2月以来の高さ。政策金利は2.75%のまま。貸出は1〜10月に5.3%増で、流動性が引き締まっている。",
+  "tags": [
+    "マレーシア",
+    "KLIBOR",
+    "BNM",
+    "政策金利",
+    "OPR",
+    "CIMB銀行",
+    "銀行間金利"
+  ],
+  "publishAt": "2026-12-14T17:40:00+09:00",
+  "articleType": "news",
+  "language": "ja",
+  "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/malaysia-klibor-3-month-3-78-percent-highest-since-feb-2016-liquidity.png"
+}

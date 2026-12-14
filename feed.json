@@ -1,7 +1,262 @@
 {
-  "generatedAt": "2026-12-14T15:29:42+09:00",
+  "generatedAt": "2026-12-14T16:33:33+09:00",
   "site": "東南アジア経済新聞",
   "articles": [
+    {
+      "slug": "singapore-ntu-insignia-50-million-deeptech-fund-frontier-ai-fund-1",
+      "title": "NTUとInsignia、深層技術の新興企業向けに5,000万ドルの基金 1社最大500万ドル",
+      "country": "シンガポール",
+      "category": "IT・スタートアップ",
+      "lead": "シンガポールの南洋理工大学（NTU）とベンチャーキャピタルのインシグニア・ベンチャーズ・パートナーズ（Insignia Ventures Partners）が深層技術の新興企業に投資する5,000万米ドル（約80億円）の基金を設立したと、12月14日付の報道が伝えた。1社あたり最大500万米ドルを投資し、最初の投資先はNTU発の半導体企業である。",
+      "summaryHtml": "<ul><li>NTUとインシグニアが基金を設立した。DealStreetAsiaは名称をInsignia Ventures Partners Frontier AI Fund 1と伝える。</li><li>規模は5,000万ドル。1社あたり最大500万ドルを投資する。Asia Business Outlookは米ドル建てと明記し、DealStreetAsiaは通貨を明記していない。</li><li>対象はAI、スマートロボット、無人機・自動運転、半導体、サイバーセキュリティ。</li><li>最初の投資先は、NTUの教授らが2000年に設立した半導体レーザー・光部品のデンスライト・セミコンダクターズ（DenseLight Semiconductors）。</li></ul>",
+      "bodyHtml": "<h3>NTU発の技術に専用の資金</h3><p>NTUとインシグニアが設立した基金は、DealStreetAsiaの報道ではInsignia Ventures Partners Frontier AI Fund 1という名称で、規模は5,000万ドルである。Asia Business Outlookは、これを5,000万米ドル（約80億円）と書く。DealStreetAsiaは通貨を$記号だけで書いており、本稿では米ドルとして扱う。投資の上限は1社あたり500万米ドル（約8億円）で、企業の事業の必要性と成長の機会に応じて決めるという。</p><p>対象分野は、人工知能（AI）、スマートロボット、無人機・自動運転、半導体、サイバーセキュリティである。基金の名称に「AI」が入っているが、対象はAIに限らない。</p><h3>最初の投資先は半導体のスピンオフ</h3><p>最初の投資先は、NTUの半導体スピンオフ第1号とされるデンスライト・セミコンダクターズである。2000年にNTUの教授や研究者らが設立し、通信、医療画像、インフラ監視向けの半導体レーザーと光部品を開発している。両紙によると、2026年7月には台湾の電子部品メーカー、ライトン（LITEON）が、デンスライト・セミコンダクターズの親会社であるデンスライト・フォトニクス（DenseLight Photonics）に3,430万米ドル（約55億円）の戦略投資を発表している。</p><p>インシグニアは2017年にシンガポールで設立され、90社超に投資してきたと、DealStreetAsiaは書く。同紙は、NTUのルイス・フィー（Louis Phee）副学長（イノベーション・起業担当）が、スピンオフ企業は独自の技術と商業的な可能性を持つ例が多いが、事業の拡大や新しい市場への参入には資金、産業界とのつながり、経営の知見が必要だと述べたと伝える。インシグニアのイングラン・タン（Yinglan Tan）創業マネージング・パートナーは、NTUの研究力と、創業者を支援してきた経験を組み合わせ、シンガポールから国際競争力のある技術企業を育てると述べた。</p><h3>日系企業への影響と見通し</h3><p>今回の発表に日系企業は登場せず、出典にも日本との関係は書かれていない。ただ、大学発の半導体・ロボット・サイバーセキュリティの企業に専用の資金が付くことで、共同研究や出資先を探す日系企業にとっては、シンガポールで接点を持てる新興企業の候補が増える可能性がある。もっとも、基金の投資先が最初の1社以外にどう広がるかは、まだ示されていない。</p><p>なお、本稿はDealStreetAsiaとAsia Business Outlookの2本の報道に基づく。NTUとインシグニアの発表そのものは確認できておらず、基金の名称が法的な正式名称かどうかも、両紙の記事からは確かめられない。</p>",
+      "dataFigure": "5,000万ドル",
+      "dataLabel": "NTUとインシグニアが設立した基金の規模",
+      "dataSource": "DealStreetAsia、Asia Business Outlook、2026年12月14日",
+      "sources": [
+        {
+          "name": "DealStreetAsia",
+          "title": "NTU Singapore, Insignia launch $50m fund for deep-tech startups",
+          "url": "https://www.dealstreetasia.com/stories/ntu-singapore-insignia-deeptech-fund-503876/",
+          "date": "2026-12-14"
+        },
+        {
+          "name": "Asia Business Outlook",
+          "title": "Singapore's NTU and Insignia Launch $50 Million Deep-Tech Fund",
+          "url": "https://www.asiabusinessoutlook.com/news/singapores-ntu-and-insignia-launch-50-million-deeptech-fund-nwid-12939.html",
+          "date": "2026-12-14"
+        }
+      ],
+      "seoTitle": "NTUとInsignia、深層技術向け5,000万ドル基金",
+      "seoDescription": "シンガポールのNTUとInsignia Venturesが深層技術の新興企業向けに5,000万米ドルの基金を設立。1社最大500万米ドル。AI・半導体・ロボットが対象で、最初の投資先は半導体企業。",
+      "tags": [
+        "シンガポール",
+        "NTU",
+        "Insignia Ventures",
+        "深層技術",
+        "ディープテック",
+        "ベンチャー基金",
+        "デンスライト"
+      ],
+      "publishAt": "2026-12-14T17:50:00+09:00",
+      "articleType": "news",
+      "language": "ja",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/singapore-ntu-insignia-50-million-deeptech-fund-frontier-ai-fund-1.png"
+    },
+    {
+      "slug": "malaysia-klibor-3-month-3-78-percent-highest-since-feb-2016-liquidity",
+      "title": "マレーシアの3か月物KLIBOR、3.78%で2016年2月以来の高さ 流動性の引き締まりで",
+      "country": "マレーシア",
+      "category": "金融・市場",
+      "lead": "マレーシアの銀行間金利である3か月物KLIBORが12月14日に3.78%となり、2016年2月以来の高い水準になったと、ブルームバーグが伝えた。中央銀行BNMの政策金利は2.75%で据え置かれているが、市場金利は12月に入って営業日ごとにじわじわ上昇している。",
+      "summaryHtml": "<ul><li>3か月物KLIBORは12月14日に3.78%。12月1日の3.71%から0.07ポイント上がり、2016年2月以来の高さ（ブルームバーグ）。</li><li>BNMのデータでは、6か月物が3.75%から3.81%へ上がった一方、1か月物は3.02%から3.03%でほぼ横ばい。</li><li>銀行システムの貸出残高は1〜10月に5.3%増え、2025年の4.8%増を上回った。</li><li>BNMの政策金利（OPR）は11月5日の会合で2.75%に据え置かれた。</li><li>CIMB銀行は、預金獲得競争、高い預貸率、政府債の大きな償還により、長めの調達コストは2027年にかけて高止まりしうるとみる。</li></ul>",
+      "bodyHtml": "<h3>KLIBORは12月に入って上昇が続く</h3><p>ブルームバーグ配信の記事をザ・スター（The Star）が12月14日に掲載した。3か月物のクアラルンプール銀行間取引金利（KLIBOR）は3.78%に上がり、2016年2月以来の高さになった。マレーシア中央銀行（BNM）が公表するKLIBORの表で12月の値を確かめると、3か月物は12月1日の3.71%から、2日に3.72%、3日に3.73%、4日に3.74%、7日から9日に3.75%、10日に3.76%、11日に3.77%、14日に3.78%と上がり続けた。6か月物は12月1日の3.75%から14日の3.81%へ上がった。1か月物は3.02%から3.03%とほぼ動いていない。</p><p>BNMの政策金利（OPR）は、11月5日の金融政策委員会で2.75%に据え置かれた。14日の3か月物KLIBORとの差は約1.03ポイントになる（本稿の計算）。市場金利が先に上がっている形である。</p><h3>要因は信用需要と資金の偏り</h3><p>記事によると、銀行システムの貸出残高は1〜10月に5.3%増え、2025年の4.8%増を上回った（BNMのデータ）。マレーシア経済は2026年に5%超の成長が見込まれ、これが信用需要を支えているという。流動性が引き締まった背景としては、一部のアナリストが、規制上の流動性要件と銀行間の資金の偏りを挙げているとも書く。</p><p>CIMB銀行（CIMB Bank）の地域トレジャリー・市場調査責任者ミシェル・チア（Michelle Chia）氏は、預金獲得競争、高い預貸率、政府債の大きな償還により、長めの調達コストは2027年にかけて高止まりしうるとみる。</p><h3>日系企業への影響と見通し</h3><p>KLIBORは、現地の変動金利の融資で参照される例が多い。現地で資金を借りている日系企業や進出企業にとっては、政策金利が動かなくても借入コストが上がりうることを意味する。ただし、個々の契約でどの金利を参照するかは企業ごとに異なり、影響の大きさは契約内容による。</p><p>今後は、BNMが政策金利をどう扱うかと、銀行間の資金繰りが落ち着くかどうかが注目される。本稿の水準と日付は、ブルームバーグの記事とBNMの公表データで確認した。2016年2月以来という比較は記事の記述であり、BNMの表では12月分しか確認できていない。</p>",
+      "dataFigure": "3.78%",
+      "dataLabel": "3か月物KLIBOR（12月14日）",
+      "dataSource": "マレーシア中央銀行（BNM）、2026年12月14日",
+      "chart": {
+        "bars": [
+          {
+            "label": "12/1",
+            "value": 3.71,
+            "display": "3.71%"
+          },
+          {
+            "label": "12/4",
+            "value": 3.74,
+            "display": "3.74%"
+          },
+          {
+            "label": "12/7",
+            "value": 3.75,
+            "display": "3.75%"
+          },
+          {
+            "label": "12/10",
+            "value": 3.76,
+            "display": "3.76%"
+          },
+          {
+            "label": "12/14",
+            "value": 3.78,
+            "display": "3.78%"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "name": "The Star（Bloomberg）",
+          "title": "Malaysia interbank rate hits decade high as liquidity tightens",
+          "url": "https://www.thestar.com.my/business/business-news/2026/12/14/malaysia-interbank-rate-hits-decade-high-as-liquidity-tightens",
+          "date": "2026-12-14"
+        },
+        {
+          "name": "Bank Negara Malaysia",
+          "title": "KLIBOR data download",
+          "url": "https://financialmarkets.bnm.gov.my/data-download-klibor",
+          "date": "2026-12-14"
+        },
+        {
+          "name": "The Star",
+          "title": "Bank Negara keeps OPR steady at 2.75%",
+          "url": "https://www.thestar.com.my/business/business-news/2026/11/05/bank-negara-keeps-opr-steady-at-275",
+          "date": "2026-11-05"
+        }
+      ],
+      "seoTitle": "マレーシア3か月物KLIBOR、2016年2月以来の3.78%",
+      "seoDescription": "マレーシアの3か月物KLIBORが12月14日に3.78%と2016年2月以来の高さ。政策金利は2.75%のまま。貸出は1〜10月に5.3%増で、流動性が引き締まっている。",
+      "tags": [
+        "マレーシア",
+        "KLIBOR",
+        "BNM",
+        "政策金利",
+        "OPR",
+        "CIMB銀行",
+        "銀行間金利"
+      ],
+      "publishAt": "2026-12-14T17:40:00+09:00",
+      "articleType": "news",
+      "language": "ja",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/malaysia-klibor-3-month-3-78-percent-highest-since-feb-2016-liquidity.png"
+    },
+    {
+      "slug": "philippines-bsp-dec-17-meeting-economists-25bp-hike-poll-5-75-percent",
+      "title": "フィリピン中銀の17日会合、25bp利上げ予想が優勢 調査で10人中8人・12人中9人",
+      "country": "フィリピン",
+      "category": "金融・市場",
+      "lead": "フィリピン中央銀行（BSP）は12月17日に金融政策決定会合を開く。マニラ・ブレティンの調査では10人中8人、フィリピン・スターの調査では12人中9人が、政策金利を5.50%から5.75%へ25ベーシスポイント（bp）引き上げると予想した。2026年はすでに累計125bp引き上げており、利上げを続けるか止めるかが焦点となる。",
+      "summaryHtml": "<ul><li>BSPの会合は12月17日（木）で、現行の政策金利は5.50%。2026年は4月・6月・8月に各25bp、10月に50bp、累計125bp引き上げた。</li><li>マニラ・ブレティンは10人中8人、フィリピン・スターは12人中9人が25bpの利上げ（5.75%）を予想。据え置き予想は両紙とも少数である。</li><li>11月の物価上昇率は7.4%で、10月の7.8%から低下した。コア物価上昇率は5.4%。7〜9月期のGDP成長率は2.1%で、コロナ禍後で最低の水準とされる。</li><li>12月を最後の利上げとみる声がある一方、2027年にも追加利上げを見込む声があり、見方は割れている。</li></ul>",
+      "bodyHtml": "<h3>2紙の調査で利上げが多数</h3><p>BSPの金融政策決定会合は12月17日（木）に開かれる。現行の政策金利は5.50%で、2026年は4月、6月、8月に各25bp、10月に50bp引き上げて、累計は125bpになった。12月に25bpを引き上げれば、累計は150bpとなる（累計は本稿の計算）。</p><p>マニラ・ブレティン（Manila Bulletin）は12月13日、銀行・シンクタンクなど10機関を調べた結果、8機関が25bpの利上げ（5.75%）を予想し、据え置きはドイツ銀行（Deutsche Bank）とキャピタル・エコノミクス（Capital Economics）の2機関だったと伝えた。フィリピン・スター（The Philippine Star）は12月14日、同紙が調べたエコノミスト12人のうち9人が25bpの利上げ、3人が据え置きを予想したと伝えた。調査の対象と人数は両紙で異なり、別々の調査である。</p><h3>物価は高止まり、成長は減速</h3><p>11月の消費者物価上昇率は7.4%で、10月の7.8%から下がった。コア物価上昇率は5.4%である。7〜9月期のGDP成長率は2.1%で、コロナ禍後で最も低い水準とマニラ・ブレティンは書く。成長の鈍化が続くなかで、物価の高止まりにどこまで利上げで対応するかが論点になっている。</p><p>マニラ・ブレティンによると、ユーオービー（UOB）は、輸入物価の上振れが国内成長の減速への懸念を上回るとして、ペソを支える意味でも利上げを支持した。国内の銀行BPIのエミリオ・ネリ・ジュニア（Emilio Neri Jr.）氏は、物価が目標を大きく上回るなかで引き締めを止めれば、物価への許容度が高まったと受け取られかねないとの見方を示したと、両紙が伝える。</p><h3>12月で打ち止めか、2027年も続くか</h3><p>12月の利上げ幅は予想がほぼそろう一方、その先の見方は割れている。両紙の記事によると、チャイナバンク（Chinabank）のドミニ・ベラスケス（Domini Velasquez）氏は12月が最後の利上げになるとみており、2026年の物価上昇率を5.9%、2027年を4%と、いずれもBSPの予測より低く見込む。ユニオンバンク（UnionBank）のルーベン・カルロ・アスンシオン（Ruben Carlo Asuncion）氏とセキュリティ・バンク（Security Bank）のアンヘロ・タニンコ（Angelo Taningco）氏も、12月を利上げ局面の終わりとみる。DBSは2027年1〜3月期までに引き締めが終わるとみる。</p><p>これに対し、RCBCのマイケル・リカフォート（Michael Ricafort）氏は2027年に少なくとも2回の追加利上げを見込み、BPIのネリ氏は2027年1〜3月期に利上げの余地があるとみる。ドイツ銀行は12月は据え置き、2027年2月に25bpの利上げを予想する。パンテオン・マクロエコノミクス（Pantheon Macroeconomics）のミゲル・チャンコ（Miguel Chanco）氏は12月は据え置きとし、2027年後半は利下げが中心になるとみる。</p><h3>日系企業への影響と見通し</h3><p>政策金利の引き上げは、現地で借り入れる日系企業の資金コストを押し上げ、ペソの動きや消費にも影響する。17日の決定で利上げ幅と今後の方針がどう示されるかが、2027年の事業計画や価格設定を考えるうえでの判断材料になる。なお、本稿は会合前の予想をまとめたもので、決定内容は17日の発表を確認する必要がある。BSPの一次資料は今回確認できておらず、2紙の報道に基づく。</p>",
+      "dataFigure": "5.50%",
+      "dataLabel": "BSPの現行政策金利（17日会合で判断）",
+      "dataSource": "フィリピン・スター、マニラ・ブレティン、2026年12月13〜14日",
+      "sources": [
+        {
+          "name": "Manila Bulletin",
+          "title": "Eight of 10 economists tip BSP hike despite slow growth",
+          "url": "https://mb.com.ph/2026/12/13/eight-of-10-economists-tip-bsp-hike-despite-slow-growth",
+          "date": "2026-12-13"
+        },
+        {
+          "name": "The Philippine Star",
+          "title": "Final BSP rate hike for the year looms",
+          "url": "https://www.philstar.com/business/2026/12/14/2576619/final-bsp-rate-hike-year-looms",
+          "date": "2026-12-14"
+        }
+      ],
+      "seoTitle": "フィリピン中銀17日会合、25bp利上げ予想が優勢",
+      "seoDescription": "BSPは12月17日に金融政策決定会合。2紙の調査では10人中8人、12人中9人が25bp利上げ（5.75%）を予想。11月の物価上昇率は7.4%、7〜9月期の成長率は2.1%。",
+      "tags": [
+        "フィリピン",
+        "BSP",
+        "フィリピン中央銀行",
+        "政策金利",
+        "利上げ",
+        "インフレ",
+        "ペソ"
+      ],
+      "publishAt": "2026-12-14T17:30:00+09:00",
+      "articleType": "news",
+      "language": "ja",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/philippines-bsp-dec-17-meeting-economists-25bp-hike-poll-5-75-percent.png"
+    },
+    {
+      "slug": "indonesia-us-seven-mous-3-4-billion-dollars-miami-ceo-forum-dec-2026",
+      "title": "インドネシアと米国、G20脇で7件の覚書 総額34億ドルのうちガス化事業が20億ドル",
+      "country": "インドネシア",
+      "category": "企業・産業",
+      "lead": "インドネシアと米国の企業・政府系ファンドは12月13日、米マイアミのG20首脳会議に合わせたCEOフォーラムで、エネルギーやサイバーセキュリティなど7件の覚書を結んだ。総額は34億ドル（約5,440億円）と報じられ、ガス化技術と低排出の発電所を巡る20億ドルの案件が最大である。",
+      "summaryHtml": "<ul><li>12月13日、マイアミのG20首脳会議に合わせた「インドネシア・米国CEOフォーラム2026」で、7件の覚書に署名した。プラボウォ大統領が立ち会った。</li><li>総額は34億ドル（約5,440億円）。分野はエネルギー、人材育成、サイバーセキュリティ、防衛産業である。</li><li>最大はダナンタラ・デベロップメント・マネジメント・ファンドとラティチュード・エナジー（Latitude Energy）の20億ドルで、ガス化技術と低排出の発電所の開発が対象。</li><li>プルタミナとベーカー・ヒューズ（Baker Hughes）は8億ドルでエネルギー技術・機器・サービスで合意した。</li><li>防衛産業のD&Mホールディングス（D&M Holdings）との1件は、金額が未確認とされた。</li></ul>",
+      "bodyHtml": "<h3>7件の覚書の内訳</h3><p>署名は12月13日（日）、米フロリダ州マイアミで開かれたG20首脳会議に合わせて行われた。国営通信アンタラ（ANTARA）と経済紙コンタン（Kontan）が12月14日に伝えた。開会のあいさつは、インドネシア商工会議所（Kadin）のアニンディヤ・バクリ（Anindya Bakrie）会長で、基調講演は米商務省のビル・グイデラ（Bill Guidera）氏が務めた。両紙とも肩書をDeputy Under Secretary of Commerceと書く。</p><p>7件の当事者と金額は、両紙で次のとおり一致している。</p><ul><li>ダナンタラ・デベロップメント・マネジメント・ファンド（Danantara Development Management Fund）とラティチュード・エナジー：20億ドル（約3,200億円）。ガス化技術と低排出の発電所の開発。</li><li>国営石油プルタミナ（Pertamina）とベーカー・ヒューズ：8億ドル（約1,280億円）。エネルギー技術、機器供給、石油・ガス向けサービス。</li><li>ダナンタラ・インベストメント・マネジメント（Danantara Investment Management）とハイピーク・エナジー（HighPeak Energy）：2億5,000万ドル（約400億円）。石油・ガス分野。</li><li>PTエネルギ・メガ・プルサダ（PT Energi Mega Persada Tbk）とハイピーク・エナジー：2億ドル（約320億円）。石油・ガスの探鉱・生産。</li><li>ダナンタラ・デベロップメント・マネジメント・ファンドとパロアルト・ネットワークス（Palo Alto Networks）：1億ドル（約160億円）。サイバーセキュリティ、クラウドの保護、AIの活用。</li><li>プルタミナとコロラド鉱山大学（Colorado School of Mines）：50万ドル（約8,000万円）。エネルギー分野の研究と人材育成。</li><li>ダナンタラ・デベロップメント・マネジメント・ファンドとD&Mホールディングス：防衛産業の開発・製造施設。金額は確認中とされた。</li></ul><h3>総額の数字と、覚書の位置づけ</h3><p>総額は34億ドルで、コンタンはこれを62.56兆ルピアに相当すると書く。金額が示された6件を足すと約33.5億ドルで、四捨五入すると総額の34億ドルになる（足し算は本稿の計算）。D&Mホールディングスの分が総額に含まれるかどうかは、出典に説明がない。ここでは34億ドルを出典の総額として扱う。</p><p>覚書は、将来の協力を確認する意向表明であり、投資の実行や契約の成立を保証するものではない。署名時点では、各案件の着工時期や資金の拠出時期は報じられていない。また、ラティチュード・エナジーとの20億ドルの案件が、過去の覚書の金額確定なのか、新たな合意なのかは、2紙の記事からは読み取れない。</p><p>プラボウォ（Prabowo Subianto）大統領は同じ場で、この1年に二国間の貿易が伸びたことを歓迎したと、両紙は伝える。具体的な貿易額は、開いた2本の記事には出ていない。</p><h3>日系企業への影響と見通し</h3><p>今回の覚書に日系企業は含まれておらず、出典にも日本との関係は書かれていない。ただし、プルタミナやダナンタラ側の基金が米国の企業と進める石油・ガス、発電、サイバーセキュリティの案件は、インドネシアでエネルギーや情報システムの事業に関わる日系企業にとって、競合や協業の相手が増える動きとして注目される。実際の投資に移るかどうかは、今後の個別契約の発表を待つ必要がある。</p>",
+      "dataFigure": "34億ドル",
+      "dataLabel": "インドネシア・米国の覚書7件の総額",
+      "dataSource": "ANTARA、Kontan、2026年12月14日",
+      "sources": [
+        {
+          "name": "Kontan",
+          "title": "RI-AS Sepakati 7 Kerja Sama Senilai US$ 3,4 Miliar, Cek Daftarnya!",
+          "url": "https://nasional.kontan.co.id/news/ri-as-sepakati-7-kerja-sama-senilai-us-34-miliar-cek-daftarnya",
+          "date": "2026-12-14"
+        },
+        {
+          "name": "ANTARA",
+          "title": "Indonesia, US seal seven strategic partnerships worth US$3.4 billion",
+          "url": "https://en.antaranews.com/news/449819/indonesia-us-seal-seven-strategic-partnerships-worth-us34-billion",
+          "date": "2026-12-14"
+        }
+      ],
+      "seoTitle": "インドネシアと米国、7件の覚書 総額34億ドル",
+      "seoDescription": "インドネシアと米国の企業・政府系ファンドは12月13日、G20に合わせたCEOフォーラムで7件の覚書に署名。総額34億ドル、最大はガス化と低排出発電の20億ドル。",
+      "tags": [
+        "インドネシア",
+        "米国",
+        "覚書",
+        "ダナンタラ",
+        "プルタミナ",
+        "ベーカー・ヒューズ",
+        "G20",
+        "プラボウォ大統領"
+      ],
+      "publishAt": "2026-12-14T17:20:00+09:00",
+      "articleType": "news",
+      "language": "ja",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/indonesia-us-seven-mous-3-4-billion-dollars-miami-ceo-forum-dec-2026.png"
+    },
+    {
+      "slug": "thailand-kro-joint-committee-7-industries-1-341-trillion-baht-44-laws-dec-2026",
+      "title": "タイ官民合同経済委、7産業の付加価値を2027年に1.341兆バーツ上積み 法令44件の改正を閣議へ",
+      "country": "タイ",
+      "category": "経済",
+      "lead": "タイ政府は12月14日、官民合同経済委員会（กรอ.）の第3回会合で、7産業の2027年の付加価値の追加目標を1.341兆バーツ（約6兆3,000億円）と決めた。2030年の目標は5.374兆バーツ（約25兆2,600億円）である。事業の障壁となる法令や手続き44件の改正案は、15日の閣議に提出する準備が進む。",
+      "summaryHtml": "<ul><li>12月14日の官民合同経済委員会（第3回）で、アヌティン首相が議長を務め、エクニティ副首相兼財務相が結果を報告した。</li><li>7産業の付加価値の追加目標は2027年が1.341兆バーツ、2030年が5.374兆バーツで、2030年の目標はGDPの約23%に当たるとされる。</li><li>2030年までに、成長力を2.7%から3%超へ、投資のGDP比を23%から30%へ、世界競争力順位を26位から20位以内へ高める目標も示した。</li><li>事業の障壁を取り除く法令・手続きの改正案44件を、15日の閣議に提出する準備を進める。税制優遇などは次の段階で検討する。</li><li>国家経済社会開発評議会（NESDC）などが四半期ごとに進捗を点検し、首相に報告する仕組みを設ける。</li></ul>",
+      "bodyHtml": "<h3>7産業に2027年の数値目標</h3><p>タイ政府は12月14日、政府庁舎で官民合同経済委員会（กรอ.、Joint Public-Private Consultative Committee）の第3回会合を開いた。議長はアヌティン・チャーンウィーラクン（Anutin Charnvirakul）首相で、副委員長のエクニティ・ニティタンプラパート（Ekniti Nitithanprapas）副首相兼財務相が結果を説明した。タイの経済紙タンセタキット（Thansettakij）とカオフーン（Kaohoon）の報道による。当サイトは前日の12月13日に、7産業の早期施策21件を審議する予告を掲載しており、今回はその結果にあたる。</p><p>クイック・ビッグ・ウィン（Quick Big Wins）と呼ぶ早期施策の対象は7産業で、2027年の付加価値の追加目標は合計1.341兆バーツ（約6兆3,000億円）である。産業別の内訳は次のとおり（2紙で一致）。</p><ul><li>医療・ヘルス：2,750億バーツ（約1兆2,930億円）</li><li>クリエイティブ経済：2,400億バーツ（約1兆1,280億円）</li><li>農業・食品加工：2,150億バーツ（約1兆100億円）</li><li>小売・卸売：2,000億バーツ（約9,400億円）</li><li>自動車・部品：1,610億バーツ（約7,570億円）</li><li>スマート電子：1,250億バーツ（約5,880億円）</li><li>観光：1,250億バーツ（約5,880億円）</li></ul><p>2030年の目標は7産業の合計で5.374兆バーツ（約25兆2,600億円）とされ、2紙ともGDPの約23%に当たると書く。カオフーンは医療・ヘルスの2030年の目標を1.1兆バーツと伝えるが、タンセタキットは同産業の2030年の数値を挙げていない。</p><h3>成長力と投資の目標、日系に近い措置</h3><p>エクニティ氏は、2030年までに成長力を現在の2.7%から3%超へ、投資のGDP比を23%から30%へ引き上げる目標を示した。世界競争力ランキングは26位から20位以内を目指す。民間投資の伸びが年10%超を保てば30%は難しくないと説明した。タンセタキットは、民間投資が今年平均で約14%増えているとも伝える。成長力、投資比率、順位の数字は2紙で一致している。</p><p>産業ごとの措置では、日系企業の事業に近い分野も含まれる。自動車・部品では電動車（xEV）などの生産拠点化と先端部品、航空宇宙・医療機器への部品の転用を挙げた。スマート電子では現地調達率の引き上げとデータセンターの誘致、農業・食品では高付加価値の飼料・ペットフードとエネルギー作物（エタノール混合燃料E20向けなど）が柱である。観光ではスマート観光データの整備、地方都市への分散、ビザや入国手続きのワンストップ化を掲げた。</p><h3>44件の法令改正と進捗管理</h3><p>民間の事業を妨げる法令・手続きの改正案44件は、12月15日の閣議に提出する準備を進めている。両紙は閣議での承認までは伝えておらず、見通しの段階である。目的は、手続きや許認可の簡素化、事業期間と費用の明確化など、行政を規制する側から促進する側に変えることにある。追加の税制優遇などは、民間からの要望を受けて次の段階で検討するという。</p><p>進捗は四半期ごとに点検する。タンセタキットは国家経済社会開発評議会（NESDC）が2027年の目標を四半期に分けた一覧表を作り、統合チームが首相に報告すると伝える。カオフーンは同委の事務局長が一覧表を作るとしており、担当する機関の書き方が両紙で異なる。</p><h3>日系企業への影響と見通し</h3><p>タイで自動車、電子部品、食品、観光などを手がける日系企業にとって、現地調達率の引き上げやデータセンター誘致、ビザ手続きの簡素化は、事業環境に直接関わる。ただし、各措置の具体的な制度設計や優遇の内容はまだ示されておらず、閣議での扱いと、次の段階の税制措置が注目される。数値目標は政府と民間の合意であり、達成の裏付けとなる予算や法改正の進み具合を見極める必要がある。</p>",
+      "dataFigure": "1.341兆バーツ",
+      "dataLabel": "7産業の2027年の付加価値の追加目標",
+      "dataSource": "タイ官民合同経済委員会（タンセタキット、カオフーン）、2026年12月14日",
+      "chart": {
+        "bars": [
+          {
+            "label": "2027年",
+            "value": 1.341,
+            "display": "1.341兆"
+          },
+          {
+            "label": "2030年",
+            "value": 5.374,
+            "display": "5.374兆"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "name": "Thansettakij",
+          "title": "กรอ. เคาะควิกวินปี 70 ปั๊มรายได้ 7 อุตสาหกรรม 1.34 ล้านล้าน ชงครม.แก้ 44 กฎหมาย",
+          "url": "https://www.thansettakij.com/economy/675843",
+          "date": "2026-12-14"
+        },
+        {
+          "name": "Kaohoon",
+          "title": "กรอ. ไฟเขียว 7 อุตสาหกรรม เพิ่มมูลค่า 5.37 ล้านลบ. ชง ครม. พรุ่งนี้ปลดล็อก 44 กฎหมาย",
+          "url": "https://www.kaohoon.com/news/local/888934",
+          "date": "2026-12-14"
+        }
+      ],
+      "seoTitle": "タイ官民合同経済委、7産業に1.341兆バーツ目標",
+      "seoDescription": "タイ政府は官民合同経済委員会で7産業の2027年の付加価値の追加目標を1.341兆バーツと決定。2030年は5.374兆バーツ。法令44件の改正案は15日の閣議に提出する準備を進める。",
+      "tags": [
+        "タイ",
+        "官民合同経済委員会",
+        "アヌティン首相",
+        "エクニティ副首相",
+        "クイック・ビッグ・ウィン",
+        "7産業",
+        "NESDC"
+      ],
+      "publishAt": "2026-12-14T17:10:00+09:00",
+      "articleType": "news",
+      "language": "ja",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/thailand-kro-joint-committee-7-industries-1-341-trillion-baht-44-laws-dec-2026.png"
+    },
     {
       "slug": "malaysia-kelantan-509-federal-projects-3-24-billion-ringgit-2027",
       "title": "マレーシア、ケランタン州に2027年の連邦開発509件 予算枠は32.4億リンギ",
@@ -19619,6 +19874,68 @@
       "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/indonesia-rupiah-record-low-18414-dec-2-2026-bond-inflows-nov-26-8-trillion.png"
     },
     {
+      "slug": "malaysia-fbm-klci-expands-to-50-stocks-dec-21-2026-20-new-constituents",
+      "language": "ja",
+      "title": "FBM KLCI、12月21日に50銘柄へ拡大 新規20社を発表 時価総額カバー率は70.5%に",
+      "country": "マレーシア",
+      "category": "金融・市場",
+      "articleType": "news",
+      "lead": "ブルサ・マレーシアとFTSEラッセルは12月3日、マレーシアの代表株価指数FBM KLCIの構成銘柄を12月21日に30から50へ増やすと発表した。新規の20社にはシメ・ダービー、トップ・グローブ、KPJヘルスケアなどが入る。本市場の時価総額に占める比率は約58.8%から約70.5%に高まる。",
+      "summaryHtml": "<ul><li>ブルサ・マレーシア（Bursa Malaysia Bhd）とFTSEラッセル（FTSE Russell）が12月3日、共同声明でFBM KLCIの構成銘柄を2026年12月21日に30から50へ増やすと発表した。</li><li>新規の20社には、Eco-Shop Marketing、IJM、KPJ Healthcare、Sime Darby、Top Glove、Westports Holdingsなどが入る。</li><li>拡大後の指数は本市場の時価総額の約70.5%を占める。従来の30銘柄では約58.8%だった。</li><li>新規20社は、最終的な指数ウェートの50%で12月に組み入れる。残りの50%は2027年6月の定期見直しで反映する。既存の30銘柄は従来のウェートのままである。</li><li>FBM Mid 70指数は70から50銘柄に減らし、FBMMCAPに改称する。同じ12月21日付である。</li></ul>",
+      "bodyHtml": "<h3>何が決まったのか</h3><p>マレー・メール（Malay Mail、ベルナマ配信）によると、ブルサ・マレーシアとFTSEラッセルは12月3日の共同声明で、FBM KLCIの構成銘柄を12月21日付で30から50に増やすと明らかにした。今回発表された20社は第1段階にあたる。ブルサ・マレーシアのファド・モハメド（Fad'l Mohamed）最高経営責任者（CEO）は、8月の発表時に、拡大後の指数はマレーシア経済をより広く映すと述べていた（ザ・スター、The Star）。拡大後の指数は、本市場（メインマーケット）の時価総額の約70.5%を占める。従来の30銘柄の構成では約58.8%だった。FBM KLCIの銘柄数の見直しは、100銘柄から30銘柄に絞った2009年7月以来で、2026年8月にザ・スターが初の大幅な改定と報じていた。</p><p>新規の20社は、Eco-Shop Marketing、IJM Corporation、KPJ Healthcare、Sime Darby、Top Glove Corporation、Alliance Bank Malaysia、Dialog Group、Frontken Corporation、Gas Malaysia、IGB Real Estate Investment Trust、Inari Amertron、Malayan Cement、Malaysian Pacific Industries、QL Resources、Sime Darby Property、Sunway Construction Group、TIME dotCom、United Plantations、Vitrox Corporation、Westports Holdingsである。これらの20社は、シーアイエムビー・リサーチ（CIMB Research）が11月25日に予想した顔ぶれと同じである。控えの候補（リザーブリスト）には、Bursa Malaysia、Genting Malaysia、Sunway REIT、UWC、Yinsonの5社が入った。</p><h3>2段階で組み入れ、Mid 70は50銘柄に</h3><p>新規の20社は、最終的な指数ウェートの50%で12月21日に組み入れ、残る50%は2027年6月の定期見直しで反映する。ザ・スターは、2027年6月21日に100%になると伝えている。既存の30銘柄は従来のウェートのままである。段階的に組み入れる目的は、売買が一時に集中するのを避け、運用側の入れ替えを円滑にすることだと、8月の記事は説明している。同じ見直しで、FTSE Bursa Malaysia Mid 70指数は70から50銘柄に減り、FTSE Bursa Malaysia Mid Cap Index（FBMMCAP）に改称される。Mid 70から外れる25社のうち20社は拡大後のFBM KLCIに移り、残る5社はAirAsia Group、Hap Seng Consolidated、Oriental Holdings、Tanco Holdings、Zetrix AIである。FBMMCAPには、MTT Shipping and Logistics、NationGate Holdings、SkyeChip、Southern Cable Group、TMK Chemicalの5社が新たに加わる。</p><h3>市場への影響と日系投資家の視点</h3><p>11月25日のザ・スターによると、CIMBリサーチは、新規20社が12月時点の指数に占める割合を合計で約8.9%と試算した。また、拡大により金融サービスの比率が約43%から約36.6%に下がり、これまで指数に入っていなかった技術や、消費、不動産、エネルギーの比重が高まるとみる。個別では、メイバンク（Malayan Banking）が12.9%から10.8%、パブリック・バンク（Public Bank）が11.4%から9.5%、CIMBグループが10.2%から8.5%、テナガ・ナショナル（Tenaga Nasional）が10.1%から8.4%に下がる試算である。ただし、同社は、FBM KLCIに連動する運用資金（パッシブ運用）の規模が限られるため、短期の影響は小幅にとどまる可能性があるとも指摘している。これらは12月の発表前に出た試算であり、実際の株価や資金の動きは12月21日以降に分かる。</p><p>日本の投資家にとっては、マレーシアの株式を市場全体の代表として見るときの物差しが変わることを意味する。銀行や公益に偏っていた指数に、医療、素材、物流、技術関連が加わり、現地で事業をする日系企業にとっては、取引先や競合の上場企業が指数に入るかどうかが、資金調達や知名度に影響する可能性がある。2027年6月の見直しで、残りのウェートがどう反映されるかが次の焦点となる。</p>",
+      "dataFigure": "70.5%",
+      "dataLabel": "拡大後のFBM KLCIが占める本市場の時価総額比率（従来の30銘柄は58.8%）",
+      "dataSource": "ブルサ・マレーシアとFTSEラッセルの共同声明（マレー・メール配信）、2026年12月3日",
+      "chart": {
+        "bars": [
+          {
+            "label": "従来30銘柄",
+            "value": 58.8,
+            "display": "58.8%"
+          },
+          {
+            "label": "50銘柄",
+            "value": 70.5,
+            "display": "70.5%"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "name": "Malay Mail（ベルナマ配信）",
+          "title": "Eco-Shop, KPJ Healthcare, Top Glove among 20 companies joining expanded Bursa Malaysia index on Dec 21",
+          "url": "https://www.malaymail.com/news/money/2026/12/03/eco-shop-kpj-healthcare-top-glove-among-20-companies-joining-expanded-bursa-malaysia-index-on-dec-21/245810",
+          "date": "2026-12-03"
+        },
+        {
+          "name": "The Star",
+          "title": "Additions to FBM KLCI expansion identified",
+          "url": "https://www.thestar.com.my/business/business-news/2026/11/25/additions-to-fbm-klci-expansion-identified",
+          "date": "2026-11-25"
+        },
+        {
+          "name": "The Star",
+          "title": "FBM KLCI to broaden to 50 constituent stocks",
+          "url": "https://www.thestar.com.my/business/business-news/2026/08/21/fbm-klci-to-broaden-to-50-constituent-stocks",
+          "date": "2026-08-21"
+        }
+      ],
+      "seoTitle": "FBM KLCI、12月21日に50銘柄へ 新規20社を発表",
+      "seoDescription": "ブルサ・マレーシアとFTSEラッセルが12月3日、FBM KLCIを12月21日に30から50銘柄へ拡大すると発表。新規20社にはシメ・ダービーやトップ・グローブが入り、カバー率は約70.5%に。",
+      "tags": [
+        "マレーシア",
+        "FBM KLCI",
+        "ブルサ・マレーシア",
+        "FTSEラッセル",
+        "Sime Darby",
+        "Top Glove",
+        "KPJ Healthcare",
+        "CIMBリサーチ"
+      ],
+      "publishAt": "2026-12-03T21:00:00+09:00",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/malaysia-fbm-klci-expands-to-50-stocks-dec-21-2026-20-new-constituents.png"
+    },
+    {
       "slug": "philippines-ppp-center-20-projects-p818-billion-award-before-marcos-term-end",
       "title": "フィリピンPPP庁、マルコス政権の任期内に20件・8,180億ペソの官民連携案件の発注を目指す",
       "country": "フィリピン",
@@ -19689,68 +20006,6 @@
       ],
       "language": "ja",
       "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/philippines-ppp-center-20-projects-p818-billion-award-before-marcos-term-end.png"
-    },
-    {
-      "slug": "malaysia-fbm-klci-expands-to-50-stocks-dec-21-2026-20-new-constituents",
-      "language": "ja",
-      "title": "FBM KLCI、12月21日に50銘柄へ拡大 新規20社を発表 時価総額カバー率は70.5%に",
-      "country": "マレーシア",
-      "category": "金融・市場",
-      "articleType": "news",
-      "lead": "ブルサ・マレーシアとFTSEラッセルは12月3日、マレーシアの代表株価指数FBM KLCIの構成銘柄を12月21日に30から50へ増やすと発表した。新規の20社にはシメ・ダービー、トップ・グローブ、KPJヘルスケアなどが入る。本市場の時価総額に占める比率は約58.8%から約70.5%に高まる。",
-      "summaryHtml": "<ul><li>ブルサ・マレーシア（Bursa Malaysia Bhd）とFTSEラッセル（FTSE Russell）が12月3日、共同声明でFBM KLCIの構成銘柄を2026年12月21日に30から50へ増やすと発表した。</li><li>新規の20社には、Eco-Shop Marketing、IJM、KPJ Healthcare、Sime Darby、Top Glove、Westports Holdingsなどが入る。</li><li>拡大後の指数は本市場の時価総額の約70.5%を占める。従来の30銘柄では約58.8%だった。</li><li>新規20社は、最終的な指数ウェートの50%で12月に組み入れる。残りの50%は2027年6月の定期見直しで反映する。既存の30銘柄は従来のウェートのままである。</li><li>FBM Mid 70指数は70から50銘柄に減らし、FBMMCAPに改称する。同じ12月21日付である。</li></ul>",
-      "bodyHtml": "<h3>何が決まったのか</h3><p>マレー・メール（Malay Mail、ベルナマ配信）によると、ブルサ・マレーシアとFTSEラッセルは12月3日の共同声明で、FBM KLCIの構成銘柄を12月21日付で30から50に増やすと明らかにした。今回発表された20社は第1段階にあたる。ブルサ・マレーシアのファド・モハメド（Fad'l Mohamed）最高経営責任者（CEO）は、8月の発表時に、拡大後の指数はマレーシア経済をより広く映すと述べていた（ザ・スター、The Star）。拡大後の指数は、本市場（メインマーケット）の時価総額の約70.5%を占める。従来の30銘柄の構成では約58.8%だった。FBM KLCIの銘柄数の見直しは、100銘柄から30銘柄に絞った2009年7月以来で、2026年8月にザ・スターが初の大幅な改定と報じていた。</p><p>新規の20社は、Eco-Shop Marketing、IJM Corporation、KPJ Healthcare、Sime Darby、Top Glove Corporation、Alliance Bank Malaysia、Dialog Group、Frontken Corporation、Gas Malaysia、IGB Real Estate Investment Trust、Inari Amertron、Malayan Cement、Malaysian Pacific Industries、QL Resources、Sime Darby Property、Sunway Construction Group、TIME dotCom、United Plantations、Vitrox Corporation、Westports Holdingsである。これらの20社は、シーアイエムビー・リサーチ（CIMB Research）が11月25日に予想した顔ぶれと同じである。控えの候補（リザーブリスト）には、Bursa Malaysia、Genting Malaysia、Sunway REIT、UWC、Yinsonの5社が入った。</p><h3>2段階で組み入れ、Mid 70は50銘柄に</h3><p>新規の20社は、最終的な指数ウェートの50%で12月21日に組み入れ、残る50%は2027年6月の定期見直しで反映する。ザ・スターは、2027年6月21日に100%になると伝えている。既存の30銘柄は従来のウェートのままである。段階的に組み入れる目的は、売買が一時に集中するのを避け、運用側の入れ替えを円滑にすることだと、8月の記事は説明している。同じ見直しで、FTSE Bursa Malaysia Mid 70指数は70から50銘柄に減り、FTSE Bursa Malaysia Mid Cap Index（FBMMCAP）に改称される。Mid 70から外れる25社のうち20社は拡大後のFBM KLCIに移り、残る5社はAirAsia Group、Hap Seng Consolidated、Oriental Holdings、Tanco Holdings、Zetrix AIである。FBMMCAPには、MTT Shipping and Logistics、NationGate Holdings、SkyeChip、Southern Cable Group、TMK Chemicalの5社が新たに加わる。</p><h3>市場への影響と日系投資家の視点</h3><p>11月25日のザ・スターによると、CIMBリサーチは、新規20社が12月時点の指数に占める割合を合計で約8.9%と試算した。また、拡大により金融サービスの比率が約43%から約36.6%に下がり、これまで指数に入っていなかった技術や、消費、不動産、エネルギーの比重が高まるとみる。個別では、メイバンク（Malayan Banking）が12.9%から10.8%、パブリック・バンク（Public Bank）が11.4%から9.5%、CIMBグループが10.2%から8.5%、テナガ・ナショナル（Tenaga Nasional）が10.1%から8.4%に下がる試算である。ただし、同社は、FBM KLCIに連動する運用資金（パッシブ運用）の規模が限られるため、短期の影響は小幅にとどまる可能性があるとも指摘している。これらは12月の発表前に出た試算であり、実際の株価や資金の動きは12月21日以降に分かる。</p><p>日本の投資家にとっては、マレーシアの株式を市場全体の代表として見るときの物差しが変わることを意味する。銀行や公益に偏っていた指数に、医療、素材、物流、技術関連が加わり、現地で事業をする日系企業にとっては、取引先や競合の上場企業が指数に入るかどうかが、資金調達や知名度に影響する可能性がある。2027年6月の見直しで、残りのウェートがどう反映されるかが次の焦点となる。</p>",
-      "dataFigure": "70.5%",
-      "dataLabel": "拡大後のFBM KLCIが占める本市場の時価総額比率（従来の30銘柄は58.8%）",
-      "dataSource": "ブルサ・マレーシアとFTSEラッセルの共同声明（マレー・メール配信）、2026年12月3日",
-      "chart": {
-        "bars": [
-          {
-            "label": "従来30銘柄",
-            "value": 58.8,
-            "display": "58.8%"
-          },
-          {
-            "label": "50銘柄",
-            "value": 70.5,
-            "display": "70.5%"
-          }
-        ]
-      },
-      "sources": [
-        {
-          "name": "Malay Mail（ベルナマ配信）",
-          "title": "Eco-Shop, KPJ Healthcare, Top Glove among 20 companies joining expanded Bursa Malaysia index on Dec 21",
-          "url": "https://www.malaymail.com/news/money/2026/12/03/eco-shop-kpj-healthcare-top-glove-among-20-companies-joining-expanded-bursa-malaysia-index-on-dec-21/245810",
-          "date": "2026-12-03"
-        },
-        {
-          "name": "The Star",
-          "title": "Additions to FBM KLCI expansion identified",
-          "url": "https://www.thestar.com.my/business/business-news/2026/11/25/additions-to-fbm-klci-expansion-identified",
-          "date": "2026-11-25"
-        },
-        {
-          "name": "The Star",
-          "title": "FBM KLCI to broaden to 50 constituent stocks",
-          "url": "https://www.thestar.com.my/business/business-news/2026/08/21/fbm-klci-to-broaden-to-50-constituent-stocks",
-          "date": "2026-08-21"
-        }
-      ],
-      "seoTitle": "FBM KLCI、12月21日に50銘柄へ 新規20社を発表",
-      "seoDescription": "ブルサ・マレーシアとFTSEラッセルが12月3日、FBM KLCIを12月21日に30から50銘柄へ拡大すると発表。新規20社にはシメ・ダービーやトップ・グローブが入り、カバー率は約70.5%に。",
-      "tags": [
-        "マレーシア",
-        "FBM KLCI",
-        "ブルサ・マレーシア",
-        "FTSEラッセル",
-        "Sime Darby",
-        "Top Glove",
-        "KPJ Healthcare",
-        "CIMBリサーチ"
-      ],
-      "publishAt": "2026-12-03T21:00:00+09:00",
-      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/malaysia-fbm-klci-expands-to-50-stocks-dec-21-2026-20-new-constituents.png"
     },
     {
       "slug": "thailand-gasohol-e10-up-0-75-baht-dec-3-oil-fuel-fund-deficit",
