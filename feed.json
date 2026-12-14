@@ -1,7 +1,128 @@
 {
-  "generatedAt": "2026-12-14T20:28:58+09:00",
+  "generatedAt": "2026-12-14T21:27:48+09:00",
   "site": "東南アジア経済新聞",
   "articles": [
+    {
+      "slug": "thailand-general-insurance-fund-2027-payout-1-55-billion-baht",
+      "title": "タイ損害保険基金、2027年に15.5億バーツを弁済へ 免許取消の15社分、完了は2050年",
+      "country": "タイ",
+      "category": "金融・市場",
+      "articleType": "news",
+      "lead": "タイの損害保険基金（GIF）は、免許を取り消された損害保険会社15社の契約者・債権者に対し、2027年に15.5億バーツ（約73億円）を弁済する計画を示した。2026年11月30日時点の支払いは114億バーツ余り。累計の弁済は480億バーツ（約2,260億円）に達する見通しで、完了は2050年の見込み。処理はなお長期に及ぶ。",
+      "summaryHtml": "<ul><li>GIFは2027年に15.5億バーツを弁済する計画で、内訳は承認に諮る請求向けが14億バーツ、承認済みの債権者向けが1.5億バーツ。</li><li>2026年11月30日時点で、18万4,282件の請求に114.3億バーツを支払った。承認済みで受け取りの確認が済んでいない請求が3万7,318件、4.52億バーツある。</li><li>対象は免許取消の15社。うち5社は債権の審査中で、タイ・インシュアランスは2026年12月、残る4社は2027年中の審査完了を見込む。</li><li>累計の弁済額は480億バーツに達する見通しで、2050年に終える見込み。</li></ul>",
+      "bodyHtml": "<h3>2027年の弁済は15.5億バーツ</h3><p>バンコク・ポスト（Bangkok Post）が12月14日に報じ、タイの経済ニュースサイトのShare2Tradeが12月11日に伝えたところによると、損害保険基金（กองทุนประกันวินาศภัย、General Insurance Fund、GIF）は2027年に15.5億バーツ（約73億円）の弁済を計画している。内訳は、承認に諮る予定の請求向けが14億バーツ（約66億円）、承認済みで受け取りの確認を待つ債権者向けが1.5億バーツ（約7億円）である。GIFは、損害保険会社が免許を取り消された際に契約者と債権者を守るため、法律に基づいて設けられた基金だ。</p><p>GIFの管理者代行のカンラヤー・チュックホーム（กัลยา จุกหอม）氏によると、2026年11月30日時点で、免許を取り消された保険会社の債権者に18万4,282件、計114.3億バーツ（約537億円）を支払った。承認済みだが債権者が受け取りを確認していない請求は3万7,318件、4.52億バーツ（約21億円）ある。長期の見通しでは、累計の弁済額は480億バーツ（約2,260億円）に達し、2050年に終える見込みだ。</p><h3>15社のうち5社は債権の審査中</h3><p>対象は免許を取り消された15社である。4社は処理を終え、4社は破産手続きか外部の清算人による清算の途中、2社は破産管財人の後を受けて基金が残りを弁済している。残る5社、アジア・インシュアランス1950（เอเชียประกันภัย 1950）、ザ・ワン・インシュアランス（เดอะ วัน ประกันภัย）、タイ・インシュアランス（ไทยประกันภัย）、サウスイースト・インシュアランス（อาคเนย์ประกันภัย）、シンマンコン・インシュアランス（สินมั่นคงประกันภัย）は債権の審査が続く。</p><p>この5社について、GIFはこれまでに73万4,401件の請求を審査し、うち35万8,774件が2026年の審査分だった。タイ・インシュアランスは2026年12月、残る4社は2027年中に審査を終える見込みである。時効を過ぎた保険金については、2017〜2026年に929万バーツを返還し、11月30日時点で1.21億バーツ（約5.7億円）が6万1,792人分残っている。権利者は時効から10年以内であれば請求できる。</p><h3>日系企業への影響と今後</h3><p>GIFは2027年の方針として、弁済の加速と債権者の権利の保護、清算中の会社の資産の回収、電子システムの整備による情報の連携などを挙げた。審査の進み具合が弁済の速さを左右するとみられる。</p><p>タイで事業を行う日系企業にとっては、自社や従業員の保険の引受先の信用力を確かめる重要性を示す事例といえる。破綻した保険会社の契約がある場合、承認済みの請求で受け取りの確認が済んでいないものや、時効後に返還を受けられる保険金がないか、GIFの窓口で確認する余地がある。残る4社の審査が2027年にどこまで進むかが注目される。</p>",
+      "dataFigure": "15.5億バーツ",
+      "dataLabel": "損害保険基金の2027年の弁済計画",
+      "dataSource": "タイ損害保険基金（Bangkok Post、Share2Trade）、2026年12月",
+      "chart": {
+        "bars": [
+          {
+            "label": "承認前請求",
+            "value": 14,
+            "display": "14億"
+          },
+          {
+            "label": "承認済み",
+            "value": 1.5,
+            "display": "1.5億"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "name": "Bangkok Post",
+          "title": "General Insurance Fund set to pay B1.55bn in claims next year",
+          "url": "https://www.bangkokpost.com/business/general/3372020/general-insurance-fund-set-to-pay-b155bn-in-claims-next-year",
+          "date": "2026-12-14"
+        },
+        {
+          "name": "Share2Trade",
+          "title": "กปว.ตั้งเป้าปี 70 ชำระคืนหนี้ 1,550 ล้านบาท หลังปี 69 จ่ายเจ้าหนี้กว่า 1.14 หมื่นล.",
+          "url": "https://www.share2trade.com/news/62096/",
+          "date": "2026-12-11"
+        }
+      ],
+      "seoTitle": "タイ損保基金、2027年に15.5億バーツ弁済へ",
+      "seoDescription": "タイの損害保険基金は、免許取消の損保15社の債権者に2027年15.5億バーツを弁済する計画。11月末までの支払いは114.3億バーツで、累計480億バーツの弁済は2050年に終える見通し。",
+      "tags": [
+        "タイ",
+        "損害保険基金",
+        "GIF",
+        "保険",
+        "免許取消",
+        "タイ・インシュアランス",
+        "シンマンコン・インシュアランス"
+      ],
+      "publishAt": "2026-12-14T22:10:00+09:00",
+      "language": "ja",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/thailand-general-insurance-fund-2027-payout-1-55-billion-baht.png"
+    },
+    {
+      "slug": "singapore-smf-budget-2027-survey-69-percent-consider-moving-offshore-johor",
+      "title": "シンガポール製造業連盟の調査、成長企業の69%が国外移転を検討 82%がジョホール",
+      "country": "シンガポール",
+      "category": "経済",
+      "articleType": "news",
+      "lead": "シンガポール製造業連盟（SMF）は12月14日、2027年度予算への要望と会員調査の結果を公表した。コスト負担の中でも成長している製造業者の69%が国外へ移転した、移転を決めた、または検討しており、その82%がマレーシアのジョホール州を移転先に挙げた。人件費や資金調達の負担が利益を圧迫している。",
+      "summaryHtml": "<ul><li>SMFは10月20日〜11月1日に100社超を調査し、12月14日に2027年度予算への要望とともに結果を公表した。予算案は2027年2月に国会に示される。</li><li>コスト対策で最も多かった要望は、製造業の中小企業向けの期限付きの運営コスト支援（59%）で、工業用施設の賃料軽減（36%）が続いた。</li><li>最大のコスト圧力は人件費（外国人労働者の課徴金や宿舎を含む）で、50%が挙げた。2026年に営業利益率が悪化した企業は44%だった。</li><li>成長している企業の69%が国外移転を実施・決定・検討しており、その74%が事業コストを理由に、82%がジョホールを移転先に挙げた。</li><li>米国の関税の影響を受ける企業は65%で、そのうち59%が売上を失った。</li></ul>",
+      "bodyHtml": "<h3>コスト対策と賃料の軽減が要望の上位</h3><p>シンガポール製造業連盟（Singapore Manufacturing Federation、SMF）が12月14日に公表した調査は、10の業種部会にまたがる100社超を対象に、2026年10月20日から11月1日に実施した。2027年度予算は2月に国会に示される予定で、SMFはこれに先立ち要望をまとめた。ストレーツ・タイムズ（The Straits Times）によると、予算で最も効果が大きい措置として、事業・エネルギーコストの軽減を選んだ企業は34%だった。</p><p>コスト対策として最も多く求められたのは、製造業の中小企業向けの期限付きの運営コスト支援で、回答の59%に上った。対象となる工業用施設の賃料軽減が36%で続き、AI・自動化・生産性の支援は21%、人材・技能の施策は16%にとどまった。目先のコストへの手当てを求める声が、投資支援を大きく上回った形である。</p><h3>利益率の悪化と資金調達の壁</h3><p>最大のコスト圧力として50%の企業が人件費を挙げた。外国人労働者の課徴金や宿舎の費用を含む。次いで原材料・部品、運賃・物流だった。2026年に営業利益率が悪化した企業は44%、キャッシュフローが悪化した企業は28%である。対応として、60%が利益率の低下を受け入れ、40%が採用を減らすか凍結し、28%が拡張や投資を先送りした。</p><p>資金面では、2026年に資金調達を求めた企業が70%あり、そのうち53%が調達に苦労した。苦労した企業の65%は、金利や手数料を最大の障害に挙げた。SMFは、政府保証付き融資の金利引き下げとリスク分担の拡大、審査の迅速化、中小企業向け補助金の一部前払いを提言した。外国人労働者の課徴金、累進賃金モデル（Progressive Wage Model）、S Passの給与基準が重なる影響を評価し、今後の引き上げは段階的にするよう求めている。</p><h3>成長企業の国外移転とジョホール</h3><p>調査で目を引くのは、コスト負担の中でも成長している企業の動きである。こうした企業の69%が、国外へ事業を移した、移すことを決めた、または検討していると答えた。そのうち74%は事業コストを主な理由に挙げ、82%がマレーシアのジョホール州を移転先に挙げた。米国の関税の影響を受ける企業は65%で、そのうち59%が関税や貿易の混乱で売上を失った。SMFは、多国籍企業への引き合わせ、市場参入の支援、トレーサビリティ対応への共同出資を求めた。</p><p>人手不足も重い。64%が採用難を抱え、その94%が実害を報告した。残業や臨時雇用、賃金のコスト増（51%）、受注の喪失や辞退（49%）、納期の遅れ（46%）である。AIは81%が試験導入または導入済みだが、生産性が大きく向上したのはそのうち35%だった。2027〜2029年のデジタル化・自動化・AIへの投資を5万Sドル（約620万円）未満にとどめる企業が55%あり、投資の規模は小さい。SMFのウェイン・ヤップ（Wayne Yap）グループ最高経営責任者は、予算は目先のコスト圧力への対応と、長期的な競争力の強化を両立させる必要があると述べた。</p><h3>日系企業への影響</h3><p>シンガポールに製造拠点を置く日系企業にとって、調査に答えた地場の製造業者の60%が取引を保つために利益率の低下を受け入れている点は、調達先の財務の健全性を見るうえで注意が要るとみられる。成長企業の国外移転先としてジョホール州が圧倒的に多いことは、取引先の生産拠点が国境を越えて分かれる動きが続くことを示しており、物流や品質管理の体制にも影響しうる。2月の予算案で、コスト支援や外国人労働者の制度にどこまで手当てが入るかが注目される。</p>",
+      "dataFigure": "69%",
+      "dataLabel": "成長企業のうち国外移転を実施・決定・検討する割合",
+      "dataSource": "シンガポール製造業連盟（SMF）、2026年12月14日",
+      "chart": {
+        "bars": [
+          {
+            "label": "運営費支援",
+            "value": 59,
+            "display": "59%"
+          },
+          {
+            "label": "賃料軽減",
+            "value": 36,
+            "display": "36%"
+          },
+          {
+            "label": "AI自動化",
+            "value": 21,
+            "display": "21%"
+          },
+          {
+            "label": "人材技能",
+            "value": 16,
+            "display": "16%"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "name": "Singapore Manufacturing Federation",
+          "title": "Budget 2027 members' survey",
+          "url": "https://smfederation.org.sg/press-release/budget-2027-smf-members-survey/",
+          "date": "2026-12-14"
+        },
+        {
+          "name": "The Straits Times",
+          "title": "Reliefs for business costs, rents top Singapore manufacturers' wish list for Budget 2027",
+          "url": "https://www.straitstimes.com/business/business-cost-rental-reliefs-top-singapore-manufacturers-wish-list-for-budget-2027",
+          "date": "2026-12-14"
+        }
+      ],
+      "seoTitle": "星製造業、成長企業の69%が国外移転を検討",
+      "seoDescription": "シンガポール製造業連盟は2027年度予算への要望と調査を公表。成長企業の69%が国外移転を検討し、82%がジョホールを候補に挙げた。運営コスト支援の要望が59%で最多。",
+      "tags": [
+        "シンガポール",
+        "シンガポール製造業連盟",
+        "SMF",
+        "2027年度予算",
+        "ジョホール",
+        "中小企業",
+        "外国人労働者",
+        "米関税"
+      ],
+      "publishAt": "2026-12-14T22:00:00+09:00",
+      "language": "ja",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/singapore-smf-budget-2027-survey-69-percent-consider-moving-offshore-johor.png"
+    },
     {
       "slug": "indonesia-soekarno-hatta-airport-nataru-3-7-million-passengers-peak-dec-24",
       "title": "スカルノ・ハッタ空港、年末年始の旅客370万人を予測 出発ピークは12月24日",
@@ -20272,68 +20393,6 @@
       "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/indonesia-rupiah-record-low-18414-dec-2-2026-bond-inflows-nov-26-8-trillion.png"
     },
     {
-      "slug": "malaysia-fbm-klci-expands-to-50-stocks-dec-21-2026-20-new-constituents",
-      "language": "ja",
-      "title": "FBM KLCI、12月21日に50銘柄へ拡大 新規20社を発表 時価総額カバー率は70.5%に",
-      "country": "マレーシア",
-      "category": "金融・市場",
-      "articleType": "news",
-      "lead": "ブルサ・マレーシアとFTSEラッセルは12月3日、マレーシアの代表株価指数FBM KLCIの構成銘柄を12月21日に30から50へ増やすと発表した。新規の20社にはシメ・ダービー、トップ・グローブ、KPJヘルスケアなどが入る。本市場の時価総額に占める比率は約58.8%から約70.5%に高まる。",
-      "summaryHtml": "<ul><li>ブルサ・マレーシア（Bursa Malaysia Bhd）とFTSEラッセル（FTSE Russell）が12月3日、共同声明でFBM KLCIの構成銘柄を2026年12月21日に30から50へ増やすと発表した。</li><li>新規の20社には、Eco-Shop Marketing、IJM、KPJ Healthcare、Sime Darby、Top Glove、Westports Holdingsなどが入る。</li><li>拡大後の指数は本市場の時価総額の約70.5%を占める。従来の30銘柄では約58.8%だった。</li><li>新規20社は、最終的な指数ウェートの50%で12月に組み入れる。残りの50%は2027年6月の定期見直しで反映する。既存の30銘柄は従来のウェートのままである。</li><li>FBM Mid 70指数は70から50銘柄に減らし、FBMMCAPに改称する。同じ12月21日付である。</li></ul>",
-      "bodyHtml": "<h3>何が決まったのか</h3><p>マレー・メール（Malay Mail、ベルナマ配信）によると、ブルサ・マレーシアとFTSEラッセルは12月3日の共同声明で、FBM KLCIの構成銘柄を12月21日付で30から50に増やすと明らかにした。今回発表された20社は第1段階にあたる。ブルサ・マレーシアのファド・モハメド（Fad'l Mohamed）最高経営責任者（CEO）は、8月の発表時に、拡大後の指数はマレーシア経済をより広く映すと述べていた（ザ・スター、The Star）。拡大後の指数は、本市場（メインマーケット）の時価総額の約70.5%を占める。従来の30銘柄の構成では約58.8%だった。FBM KLCIの銘柄数の見直しは、100銘柄から30銘柄に絞った2009年7月以来で、2026年8月にザ・スターが初の大幅な改定と報じていた。</p><p>新規の20社は、Eco-Shop Marketing、IJM Corporation、KPJ Healthcare、Sime Darby、Top Glove Corporation、Alliance Bank Malaysia、Dialog Group、Frontken Corporation、Gas Malaysia、IGB Real Estate Investment Trust、Inari Amertron、Malayan Cement、Malaysian Pacific Industries、QL Resources、Sime Darby Property、Sunway Construction Group、TIME dotCom、United Plantations、Vitrox Corporation、Westports Holdingsである。これらの20社は、シーアイエムビー・リサーチ（CIMB Research）が11月25日に予想した顔ぶれと同じである。控えの候補（リザーブリスト）には、Bursa Malaysia、Genting Malaysia、Sunway REIT、UWC、Yinsonの5社が入った。</p><h3>2段階で組み入れ、Mid 70は50銘柄に</h3><p>新規の20社は、最終的な指数ウェートの50%で12月21日に組み入れ、残る50%は2027年6月の定期見直しで反映する。ザ・スターは、2027年6月21日に100%になると伝えている。既存の30銘柄は従来のウェートのままである。段階的に組み入れる目的は、売買が一時に集中するのを避け、運用側の入れ替えを円滑にすることだと、8月の記事は説明している。同じ見直しで、FTSE Bursa Malaysia Mid 70指数は70から50銘柄に減り、FTSE Bursa Malaysia Mid Cap Index（FBMMCAP）に改称される。Mid 70から外れる25社のうち20社は拡大後のFBM KLCIに移り、残る5社はAirAsia Group、Hap Seng Consolidated、Oriental Holdings、Tanco Holdings、Zetrix AIである。FBMMCAPには、MTT Shipping and Logistics、NationGate Holdings、SkyeChip、Southern Cable Group、TMK Chemicalの5社が新たに加わる。</p><h3>市場への影響と日系投資家の視点</h3><p>11月25日のザ・スターによると、CIMBリサーチは、新規20社が12月時点の指数に占める割合を合計で約8.9%と試算した。また、拡大により金融サービスの比率が約43%から約36.6%に下がり、これまで指数に入っていなかった技術や、消費、不動産、エネルギーの比重が高まるとみる。個別では、メイバンク（Malayan Banking）が12.9%から10.8%、パブリック・バンク（Public Bank）が11.4%から9.5%、CIMBグループが10.2%から8.5%、テナガ・ナショナル（Tenaga Nasional）が10.1%から8.4%に下がる試算である。ただし、同社は、FBM KLCIに連動する運用資金（パッシブ運用）の規模が限られるため、短期の影響は小幅にとどまる可能性があるとも指摘している。これらは12月の発表前に出た試算であり、実際の株価や資金の動きは12月21日以降に分かる。</p><p>日本の投資家にとっては、マレーシアの株式を市場全体の代表として見るときの物差しが変わることを意味する。銀行や公益に偏っていた指数に、医療、素材、物流、技術関連が加わり、現地で事業をする日系企業にとっては、取引先や競合の上場企業が指数に入るかどうかが、資金調達や知名度に影響する可能性がある。2027年6月の見直しで、残りのウェートがどう反映されるかが次の焦点となる。</p>",
-      "dataFigure": "70.5%",
-      "dataLabel": "拡大後のFBM KLCIが占める本市場の時価総額比率（従来の30銘柄は58.8%）",
-      "dataSource": "ブルサ・マレーシアとFTSEラッセルの共同声明（マレー・メール配信）、2026年12月3日",
-      "chart": {
-        "bars": [
-          {
-            "label": "従来30銘柄",
-            "value": 58.8,
-            "display": "58.8%"
-          },
-          {
-            "label": "50銘柄",
-            "value": 70.5,
-            "display": "70.5%"
-          }
-        ]
-      },
-      "sources": [
-        {
-          "name": "Malay Mail（ベルナマ配信）",
-          "title": "Eco-Shop, KPJ Healthcare, Top Glove among 20 companies joining expanded Bursa Malaysia index on Dec 21",
-          "url": "https://www.malaymail.com/news/money/2026/12/03/eco-shop-kpj-healthcare-top-glove-among-20-companies-joining-expanded-bursa-malaysia-index-on-dec-21/245810",
-          "date": "2026-12-03"
-        },
-        {
-          "name": "The Star",
-          "title": "Additions to FBM KLCI expansion identified",
-          "url": "https://www.thestar.com.my/business/business-news/2026/11/25/additions-to-fbm-klci-expansion-identified",
-          "date": "2026-11-25"
-        },
-        {
-          "name": "The Star",
-          "title": "FBM KLCI to broaden to 50 constituent stocks",
-          "url": "https://www.thestar.com.my/business/business-news/2026/08/21/fbm-klci-to-broaden-to-50-constituent-stocks",
-          "date": "2026-08-21"
-        }
-      ],
-      "seoTitle": "FBM KLCI、12月21日に50銘柄へ 新規20社を発表",
-      "seoDescription": "ブルサ・マレーシアとFTSEラッセルが12月3日、FBM KLCIを12月21日に30から50銘柄へ拡大すると発表。新規20社にはシメ・ダービーやトップ・グローブが入り、カバー率は約70.5%に。",
-      "tags": [
-        "マレーシア",
-        "FBM KLCI",
-        "ブルサ・マレーシア",
-        "FTSEラッセル",
-        "Sime Darby",
-        "Top Glove",
-        "KPJ Healthcare",
-        "CIMBリサーチ"
-      ],
-      "publishAt": "2026-12-03T21:00:00+09:00",
-      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/malaysia-fbm-klci-expands-to-50-stocks-dec-21-2026-20-new-constituents.png"
-    },
-    {
       "slug": "philippines-ppp-center-20-projects-p818-billion-award-before-marcos-term-end",
       "title": "フィリピンPPP庁、マルコス政権の任期内に20件・8,180億ペソの官民連携案件の発注を目指す",
       "country": "フィリピン",
@@ -20404,6 +20463,68 @@
       ],
       "language": "ja",
       "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/philippines-ppp-center-20-projects-p818-billion-award-before-marcos-term-end.png"
+    },
+    {
+      "slug": "malaysia-fbm-klci-expands-to-50-stocks-dec-21-2026-20-new-constituents",
+      "language": "ja",
+      "title": "FBM KLCI、12月21日に50銘柄へ拡大 新規20社を発表 時価総額カバー率は70.5%に",
+      "country": "マレーシア",
+      "category": "金融・市場",
+      "articleType": "news",
+      "lead": "ブルサ・マレーシアとFTSEラッセルは12月3日、マレーシアの代表株価指数FBM KLCIの構成銘柄を12月21日に30から50へ増やすと発表した。新規の20社にはシメ・ダービー、トップ・グローブ、KPJヘルスケアなどが入る。本市場の時価総額に占める比率は約58.8%から約70.5%に高まる。",
+      "summaryHtml": "<ul><li>ブルサ・マレーシア（Bursa Malaysia Bhd）とFTSEラッセル（FTSE Russell）が12月3日、共同声明でFBM KLCIの構成銘柄を2026年12月21日に30から50へ増やすと発表した。</li><li>新規の20社には、Eco-Shop Marketing、IJM、KPJ Healthcare、Sime Darby、Top Glove、Westports Holdingsなどが入る。</li><li>拡大後の指数は本市場の時価総額の約70.5%を占める。従来の30銘柄では約58.8%だった。</li><li>新規20社は、最終的な指数ウェートの50%で12月に組み入れる。残りの50%は2027年6月の定期見直しで反映する。既存の30銘柄は従来のウェートのままである。</li><li>FBM Mid 70指数は70から50銘柄に減らし、FBMMCAPに改称する。同じ12月21日付である。</li></ul>",
+      "bodyHtml": "<h3>何が決まったのか</h3><p>マレー・メール（Malay Mail、ベルナマ配信）によると、ブルサ・マレーシアとFTSEラッセルは12月3日の共同声明で、FBM KLCIの構成銘柄を12月21日付で30から50に増やすと明らかにした。今回発表された20社は第1段階にあたる。ブルサ・マレーシアのファド・モハメド（Fad'l Mohamed）最高経営責任者（CEO）は、8月の発表時に、拡大後の指数はマレーシア経済をより広く映すと述べていた（ザ・スター、The Star）。拡大後の指数は、本市場（メインマーケット）の時価総額の約70.5%を占める。従来の30銘柄の構成では約58.8%だった。FBM KLCIの銘柄数の見直しは、100銘柄から30銘柄に絞った2009年7月以来で、2026年8月にザ・スターが初の大幅な改定と報じていた。</p><p>新規の20社は、Eco-Shop Marketing、IJM Corporation、KPJ Healthcare、Sime Darby、Top Glove Corporation、Alliance Bank Malaysia、Dialog Group、Frontken Corporation、Gas Malaysia、IGB Real Estate Investment Trust、Inari Amertron、Malayan Cement、Malaysian Pacific Industries、QL Resources、Sime Darby Property、Sunway Construction Group、TIME dotCom、United Plantations、Vitrox Corporation、Westports Holdingsである。これらの20社は、シーアイエムビー・リサーチ（CIMB Research）が11月25日に予想した顔ぶれと同じである。控えの候補（リザーブリスト）には、Bursa Malaysia、Genting Malaysia、Sunway REIT、UWC、Yinsonの5社が入った。</p><h3>2段階で組み入れ、Mid 70は50銘柄に</h3><p>新規の20社は、最終的な指数ウェートの50%で12月21日に組み入れ、残る50%は2027年6月の定期見直しで反映する。ザ・スターは、2027年6月21日に100%になると伝えている。既存の30銘柄は従来のウェートのままである。段階的に組み入れる目的は、売買が一時に集中するのを避け、運用側の入れ替えを円滑にすることだと、8月の記事は説明している。同じ見直しで、FTSE Bursa Malaysia Mid 70指数は70から50銘柄に減り、FTSE Bursa Malaysia Mid Cap Index（FBMMCAP）に改称される。Mid 70から外れる25社のうち20社は拡大後のFBM KLCIに移り、残る5社はAirAsia Group、Hap Seng Consolidated、Oriental Holdings、Tanco Holdings、Zetrix AIである。FBMMCAPには、MTT Shipping and Logistics、NationGate Holdings、SkyeChip、Southern Cable Group、TMK Chemicalの5社が新たに加わる。</p><h3>市場への影響と日系投資家の視点</h3><p>11月25日のザ・スターによると、CIMBリサーチは、新規20社が12月時点の指数に占める割合を合計で約8.9%と試算した。また、拡大により金融サービスの比率が約43%から約36.6%に下がり、これまで指数に入っていなかった技術や、消費、不動産、エネルギーの比重が高まるとみる。個別では、メイバンク（Malayan Banking）が12.9%から10.8%、パブリック・バンク（Public Bank）が11.4%から9.5%、CIMBグループが10.2%から8.5%、テナガ・ナショナル（Tenaga Nasional）が10.1%から8.4%に下がる試算である。ただし、同社は、FBM KLCIに連動する運用資金（パッシブ運用）の規模が限られるため、短期の影響は小幅にとどまる可能性があるとも指摘している。これらは12月の発表前に出た試算であり、実際の株価や資金の動きは12月21日以降に分かる。</p><p>日本の投資家にとっては、マレーシアの株式を市場全体の代表として見るときの物差しが変わることを意味する。銀行や公益に偏っていた指数に、医療、素材、物流、技術関連が加わり、現地で事業をする日系企業にとっては、取引先や競合の上場企業が指数に入るかどうかが、資金調達や知名度に影響する可能性がある。2027年6月の見直しで、残りのウェートがどう反映されるかが次の焦点となる。</p>",
+      "dataFigure": "70.5%",
+      "dataLabel": "拡大後のFBM KLCIが占める本市場の時価総額比率（従来の30銘柄は58.8%）",
+      "dataSource": "ブルサ・マレーシアとFTSEラッセルの共同声明（マレー・メール配信）、2026年12月3日",
+      "chart": {
+        "bars": [
+          {
+            "label": "従来30銘柄",
+            "value": 58.8,
+            "display": "58.8%"
+          },
+          {
+            "label": "50銘柄",
+            "value": 70.5,
+            "display": "70.5%"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "name": "Malay Mail（ベルナマ配信）",
+          "title": "Eco-Shop, KPJ Healthcare, Top Glove among 20 companies joining expanded Bursa Malaysia index on Dec 21",
+          "url": "https://www.malaymail.com/news/money/2026/12/03/eco-shop-kpj-healthcare-top-glove-among-20-companies-joining-expanded-bursa-malaysia-index-on-dec-21/245810",
+          "date": "2026-12-03"
+        },
+        {
+          "name": "The Star",
+          "title": "Additions to FBM KLCI expansion identified",
+          "url": "https://www.thestar.com.my/business/business-news/2026/11/25/additions-to-fbm-klci-expansion-identified",
+          "date": "2026-11-25"
+        },
+        {
+          "name": "The Star",
+          "title": "FBM KLCI to broaden to 50 constituent stocks",
+          "url": "https://www.thestar.com.my/business/business-news/2026/08/21/fbm-klci-to-broaden-to-50-constituent-stocks",
+          "date": "2026-08-21"
+        }
+      ],
+      "seoTitle": "FBM KLCI、12月21日に50銘柄へ 新規20社を発表",
+      "seoDescription": "ブルサ・マレーシアとFTSEラッセルが12月3日、FBM KLCIを12月21日に30から50銘柄へ拡大すると発表。新規20社にはシメ・ダービーやトップ・グローブが入り、カバー率は約70.5%に。",
+      "tags": [
+        "マレーシア",
+        "FBM KLCI",
+        "ブルサ・マレーシア",
+        "FTSEラッセル",
+        "Sime Darby",
+        "Top Glove",
+        "KPJ Healthcare",
+        "CIMBリサーチ"
+      ],
+      "publishAt": "2026-12-03T21:00:00+09:00",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/malaysia-fbm-klci-expands-to-50-stocks-dec-21-2026-20-new-constituents.png"
     },
     {
       "slug": "thailand-gasohol-e10-up-0-75-baht-dec-3-oil-fuel-fund-deficit",
