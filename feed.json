@@ -1,7 +1,139 @@
 {
-  "generatedAt": "2026-12-14T16:33:33+09:00",
+  "generatedAt": "2026-12-14T17:30:42+09:00",
   "site": "東南アジア経済新聞",
   "articles": [
+    {
+      "slug": "singapore-singpost-street-posting-boxes-parcels-300-upgrade-dec-2026",
+      "title": "シンガポール・ポスト、街頭ポスト約300基を小包対応に 靴箱大まで投函可",
+      "country": "シンガポール",
+      "category": "貿易・物流",
+      "articleType": "news",
+      "lead": "シンガポールの郵便大手シンガポール・ポスト（SingPost）は12月14日、街頭の郵便ポストを手紙だけでなく小包も受け付けるよう改修すると発表した。第1段階で700基余りのうち約300基の投入口を広げ、靴箱ほどの小包まで投函できるようにする。通販の発送や返品の増加に合わせた。",
+      "summaryHtml": "<ul><li>SingPostは12月から3〜6か月かけて、街頭ポストを段階的に小包対応に改修する。</li><li>第1段階は約300基で、小包用の投入口を幅26センチ、高さ13センチに広げる。</li><li>宛名付きの小包、通販の返品、プリペイドラベル付きの小包などを受け付ける。</li><li>米国と一部の欧州連合（EU）向けは、関税や通関申告の要件の変化を理由に郵便局での差し出しを勧めている。</li></ul>",
+      "bodyHtml": "<h3>2つの投入口の1つを小包用に</h3><p>シンガポールのCNAによると、SingPost（Singapore Post）は全国に700基余りある街頭の郵便ポストのうち、まず約300基を改修する。国内向けと国際向けの手紙を1つの投入口で受け付け、もう1つの投入口を幅26センチ、高さ13センチに広げて小包用とする。工事は12月に始まり、3〜6か月かけて段階的に進める。設置場所によっては許認可が必要で、時間がかかるものもあるという。</p><p>受け付けるのは、投入口を通る大きさの宛名付きの小包、通販の返品、同社の定額封筒SmartPac、プリペイドラベル付きの小包である。法人契約のない個人も、同社の発送サービスezy2shipで申告と支払いを済ませ、追跡付きのラベルを貼れば投函できる。ポストに付いたQRコードを同社のアプリで読み、続けて小包のバーコードを読み取ると、荷物を追跡できる。</p><h3>米国・一部EU向けは郵便局で</h3><p>CNAによると、SingPostは米国と一部のEU向けの小包について、関税や税、通関申告の要件が変わり続けていることを理由に、郵便局で差し出すよう勧めている。AsiaOneも同じ発表を伝えた。通関の手続きが要る宛先は、窓口での確認を前提に、街頭ポストでの手軽な発送とは切り分けた形とみられる。</p><p>同社の最高執行責任者（COO）、ネオ・スーイン（Neo Su Yin）氏は、小包と返品は「now part of daily life」（いまや日常の一部）だと述べた。</p><h3>ラストワンマイルの拠点を増やす</h3><p>ネオ氏の発言のとおり、通販の発送や返品は日常的なものになった。既存の街頭ポストを使えば、新たな用地を確保せずに差し出しの拠点を増やせる。小規模な通販事業者や個人の売り手にとっては、郵便局の営業時間に縛られずに発送や返品ができる利点がある。現地で通販や物流を手がける日系企業にとっては、返品の受け付け方法の選択肢が増えることになり、利用の広がりが注目される。</p>",
+      "dataFigure": "約300基",
+      "dataLabel": "第1段階で小包対応に改修する街頭ポスト（全体は700基余り）",
+      "dataSource": "CNA、2026年12月14日",
+      "sources": [
+        {
+          "name": "CNA",
+          "title": "SingPost to upgrade street posting boxes to accept shoebox-sized parcels",
+          "url": "https://www.channelnewsasia.com/singapore/singpost-street-posting-box-upgrade-shoebox-sized-parcels-6714201",
+          "date": "2026-12-14"
+        },
+        {
+          "name": "AsiaOne",
+          "title": "SingPost to upgrade posting boxes to fit shoebox-sized parcels",
+          "url": "https://www.asiaone.com/singapore/singpost-posting-boxes-parcel-sending",
+          "date": "2026-12-14"
+        }
+      ],
+      "seoTitle": "SingPost、街頭ポスト約300基を小包対応に",
+      "seoDescription": "シンガポール・ポストは12月14日、街頭の郵便ポストを小包対応に改修すると発表した。第1段階で約300基の投入口を広げ、靴箱大の小包や通販の返品を受け付ける。",
+      "publishAt": "2026-12-14T19:00:00+09:00",
+      "tags": [
+        "シンガポール",
+        "SingPost",
+        "郵便",
+        "小包",
+        "EC",
+        "ラストワンマイル"
+      ],
+      "language": "ja",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/singapore-singpost-street-posting-boxes-parcels-300-upgrade-dec-2026.png"
+    },
+    {
+      "slug": "vietnam-government-bond-repayment-2035-462-trillion-dong-state-audit-3-2-times",
+      "title": "ベトナム国債、2035年の償還が約462兆ドンに集中 平年の3.2倍と国家監査院",
+      "country": "ベトナム",
+      "category": "経済",
+      "articleType": "news",
+      "lead": "ベトナム国家監査院が2025年度の国家予算決算の監査で、国債の償還が2035年に約462兆ドン（約2兆8,200億円）に膨らむと指摘していたことが分かった。2025年に発行した国債が10年物に偏ったためで、2025〜2033年の年平均の約3.2倍にあたる。現地紙が12月13日に報じた。",
+      "summaryHtml": "<ul><li>国家監査院（KTNN）は2025年度決算の監査報告で、2035年に償還を迎える国債が461兆8,930億ドンになると示した。</li><li>2025年の国債発行は371兆5,000億ドンで計画の74.3%にとどまり、調達の中心は10年物だった。</li><li>2025年末の公的債務は4,280兆ドン超でGDP比33.35%、法定上限の60%は下回る。</li><li>2026年1〜11月の国債発行は392兆3,970億ドンで、引き下げた年間計画400兆ドンの98.1%を消化した。</li></ul>",
+      "bodyHtml": "<h3>10年物への偏りが償還の山をつくる</h3><p>ベトナムの有力紙VnExpressが12月13日に報じたところによると、国家監査院（Kiểm toán Nhà nước、KTNN）は国会に提出した2025年度の国家予算決算の監査報告で、国債償還の負担が2035年に急に重くなると指摘した。2025年の国債発行は371兆5,000億ドン（約2兆2,700億円）で、年間計画の74.3%にとどまった。資金調達が主に10年物で行われたため、10年後の2035年に償還を迎える額は約462兆ドン（461兆8,930億ドン）に達し、2025〜2033年の年平均の約3.2倍になるという。経済誌Kiến thức Đầu tưの記事を転載したNgười Quan Sátも、同じ数字を伝えた。</p><p>監査報告は国会の会期中に示され、司法省のポータルによると、国会は11月13日に2025年度決算を承認する決議を可決した。今回の報道は、報告の中から償還の集中という論点を取り上げたもので、新たな政府の発表ではない。</p><h3>債務比率は上限内、返済負担は収入の16.8%</h3><p>VnExpressによると、2025年末の公的債務は4,280兆ドン超で前年から9.4%増え、GDP比は33.35%だった。このうち政府債務は4,070兆ドン超で約11.4%増えた。法定の上限は公的債務がGDP比60%、政府債務が同50%で、比率の面では余裕がある。一方、2025年の政府の債務返済は450兆ドン超で、予算収入総額の約16.8%を占めた（上限は25%）。財政赤字は400兆ドン超でGDP比3.1%となり、前年より0.3ポイント上がった。</p><p>監査院は公共投資の執行にも触れている。2025年の執行率は97.8%と高かったが、このうち前払いが31.4%を占め、期限を過ぎても回収できていない前払い金は約10兆3,580億ドンと33.5%増えた。執行が遅れている事業は約1,500件あるという。</p><h3>2026年の発行は計画をほぼ消化</h3><p>経済誌VnEconomyが12月12日に伝えたところでは、2026年1〜11月の国債発行は392兆3,970億ドンで、当初から100兆ドン減らした修正後の年間計画400兆ドンの98.1%に達した。同紙がベトナム債券市場協会（VBMA）の集計として伝えた11月単月の発行は23兆9,740億ドンで前月比65.44%減だった。同月の落札率は69.5%、平均落札利回りは年4.37%だったという。</p><p>償還が特定の年に集まると、その年の借り換えの規模が膨らみ、金利が上がる局面では財政の利払いが重くなりやすい。今後の発行で年限をどう分散させるかが焦点になるとみられる。ベトナム国債の主な買い手は国内の銀行で、償還と借り換えの規模は銀行の資金繰りや国内の金利水準にも響く。現地で資金を調達する日系企業にとっても、長めの金利の動きとあわせて注目される論点である。</p>",
+      "dataFigure": "約462兆ドン",
+      "dataLabel": "2035年に償還を迎える国債（2025〜2033年の年平均の約3.2倍）",
+      "dataSource": "ベトナム国家監査院の監査報告（VnExpress、2026年12月13日）",
+      "sources": [
+        {
+          "name": "VnExpress",
+          "title": "Áp lực trả nợ trái phiếu Chính phủ sẽ đột biến vào năm 2035",
+          "url": "https://vnexpress.net/ap-luc-tra-no-trai-phieu-chinh-phu-se-dot-bien-vao-nam-2035-5155472.html",
+          "date": "2026-12-13"
+        },
+        {
+          "name": "Người Quan Sát",
+          "title": "Áp lực trả nợ trái phiếu Chính phủ có thể tăng vọt lên gần 462.000 tỷ đồng vào năm 2035",
+          "url": "https://nguoiquansat.vn/ap-luc-tra-no-trai-phieu-chinh-phu-co-the-tang-vot-len-gan-462-000-ty-dong-vao-nam-2035-333235.html",
+          "date": "2026-12-14"
+        },
+        {
+          "name": "VnEconomy",
+          "title": "Ngân hàng khó mở rộng hấp thụ trái phiếu Chính phủ trong ngắn hạn",
+          "url": "https://vneconomy.vn/ngan-hang-kho-mo-rong-hap-thu-trai-phieu-chinh-phu-trong-ngan-han.htm",
+          "date": "2026-12-12"
+        },
+        {
+          "name": "ベトナム司法省",
+          "title": "Quốc hội phê chuẩn quyết toán ngân sách nhà nước năm 2025",
+          "url": "https://moj.gov.vn/portal/tin-tuc/chi-tiet/quoc-hoi-phe-chuan-quyet-toan-ngan-sach-nha-nuoc-nam-2025-tog6fq3a17.html",
+          "date": "2026-11-13"
+        }
+      ],
+      "seoTitle": "ベトナム国債、2035年償還が約462兆ドンに",
+      "seoDescription": "ベトナム国家監査院は2025年度決算の監査で、10年物に偏った国債発行のため2035年の償還が約462兆ドンと年平均の約3.2倍に膨らむと指摘した。公的債務はGDP比33.35%。",
+      "publishAt": "2026-12-14T18:50:00+09:00",
+      "tags": [
+        "ベトナム",
+        "国債",
+        "国家監査院",
+        "KTNN",
+        "公的債務",
+        "VBMA"
+      ],
+      "language": "ja",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/vietnam-government-bond-repayment-2035-462-trillion-dong-state-audit-3-2-times.png"
+    },
+    {
+      "slug": "singapore-mas-simplified-advisory-framework-basic-insurance-four-items-dec-2026",
+      "title": "シンガポールMAS、基本的な保険の販売で助言手続きを簡素化 聞き取りは4項目に",
+      "country": "シンガポール",
+      "category": "金融・市場",
+      "articleType": "news",
+      "lead": "シンガポール金融管理局（MAS）は12月14日、死亡・障害・重大疾病に備える基本的な保険を勧める際の助言手続きを簡素にする枠組みを発表し、即日施行した。政府の家計ガイドに沿って勧める場合、顧客から聞き取る情報を4項目に絞れる。保険会社や銀行の販売実務が変わる。",
+      "summaryHtml": "<ul><li>MASは12月14日、基本的な保険の購入を後押しする簡素な助言の枠組みを発表し、同日から施行した。</li><li>対象は死亡、恒久的な障害、重大疾病への保障を提供する単純な保険である。</li><li>MoneySenseの家計ガイドに沿って勧める場合、聞き取りは保障の必要、加入済みの保険、年収、健康状態の4項目でよい。</li><li>高齢者など弱い立場の顧客には、この枠組みを使えない。</li><li>2024年3月に意見を募った案の最終決定にあたる。</li></ul>",
+      "bodyHtml": "<h3>政府ガイドに沿えば聞き取りを4項目に</h3><p>シンガポール金融管理局（Monetary Authority of Singapore、MAS）の発表によると、新しい枠組みは、死亡、恒久的な障害、重大疾病への保障を提供する単純な保険が対象である。金融機関が、政府の金融教育プログラムMoneySenseの家計ガイド「Your Financial Basics」に基づいて商品を勧める場合、顧客から集める情報は、保障の必要と要望、加入済みの保険、年収、持病などの健康状態の4項目でよくなる。ガイドは、適切な保障額や、手取りの給与のうち保険にあてる金額の目安を示している。</p><p>通常の助言では、金融機関は商品が顧客に合うかを判断するため、より幅広い情報を聞き取る必要がある。新しい枠組みは、保障の中身が分かりやすい商品に限って手続きを軽くし、保障の不足を埋める加入を促すねらいがあるとみられる。</p><h3>消費者保護の仕組みは残す</h3><p>簡素化しても、金融機関はガイドの内容を顧客に説明し、加入済みの保険を考え合わせ、必要なリスクを開示しなければならない。顧客がガイドの目安から外れた選択をする場合は、その点を示し、顧客の了承を得てから手続きを進める。</p><p>弱い立場の顧客は対象外となる。MASによると、62歳以上、英語での会話や読み書きが得意でない、一定の学歴に満たない、の3条件のうち2つ以上に当てはまる顧客のほか、金融の知識が乏しい人や判断能力が損なわれている人など、金融機関が弱い立場と判断した顧客には、従来どおりの助言手続きが必要になる。</p><h3>2年越しの最終決定、販売現場への影響</h3><p>英字紙ストレーツ・タイムズによると、MASは2024年3月にこの案について意見を募っていた。当初の案は、2023年10月に始まった家計ガイドに沿って勧める定期保険と標準的な重大疾病保険を対象としていた。今回の発表は、その最終的な形を示したものになる。</p><p>シンガポールでは保険会社のほか、銀行や独立系の代理店が保険を販売している。聞き取りが短くなれば、窓口やオンラインでの販売の手間が減り、販売の効率が上がる可能性がある。現地で保険や銀行の事業を手がける日系の金融機関にとっても、商品説明や記録の手順を見直すきっかけになりそうだ。一方で、弱い立場の顧客を見分ける手順を整えることが求められ、各社の運用が注目される。</p>",
+      "dataFigure": "4項目",
+      "dataLabel": "基本的な保険を勧める際に聞き取る情報（簡素な助言の枠組み）",
+      "dataSource": "シンガポール金融管理局（MAS）、2026年12月14日",
+      "sources": [
+        {
+          "name": "Monetary Authority of Singapore",
+          "title": "MAS Introduces Simplified Advisory Framework to Facilitate Purchase of Basic Insurance Protection",
+          "url": "https://www.mas.gov.sg/news/media-releases/2026/mas-introduces-simplified-advisory-framework-to-facilitate-purchase-of-basic-insurance-protection",
+          "date": "2026-12-14"
+        },
+        {
+          "name": "The Straits Times",
+          "title": "MAS introduces simplified advisory framework to facilitate purchase of basic insurance protection",
+          "url": "https://www.straitstimes.com/business/mas-introduces-simplified-advisory-framework-to-facilitate-purchase-of-basic-insurance-protection",
+          "date": "2026-12-14"
+        }
+      ],
+      "seoTitle": "MAS、基本的な保険の助言を簡素化 聞き取り4項目",
+      "seoDescription": "シンガポール金融管理局（MAS）は12月14日、死亡・障害・重大疾病に備える基本的な保険の助言手続きを簡素にする枠組みを即日施行した。聞き取りは4項目に絞れる。",
+      "publishAt": "2026-12-14T18:40:00+09:00",
+      "tags": [
+        "シンガポール",
+        "MAS",
+        "保険",
+        "MoneySense",
+        "Your Financial Basics",
+        "金融規制"
+      ],
+      "language": "ja",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/singapore-mas-simplified-advisory-framework-basic-insurance-four-items-dec-2026.png"
+    },
     {
       "slug": "singapore-ntu-insignia-50-million-deeptech-fund-frontier-ai-fund-1",
       "title": "NTUとInsignia、深層技術の新興企業向けに5,000万ドルの基金 1社最大500万ドル",
@@ -19874,68 +20006,6 @@
       "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/indonesia-rupiah-record-low-18414-dec-2-2026-bond-inflows-nov-26-8-trillion.png"
     },
     {
-      "slug": "malaysia-fbm-klci-expands-to-50-stocks-dec-21-2026-20-new-constituents",
-      "language": "ja",
-      "title": "FBM KLCI、12月21日に50銘柄へ拡大 新規20社を発表 時価総額カバー率は70.5%に",
-      "country": "マレーシア",
-      "category": "金融・市場",
-      "articleType": "news",
-      "lead": "ブルサ・マレーシアとFTSEラッセルは12月3日、マレーシアの代表株価指数FBM KLCIの構成銘柄を12月21日に30から50へ増やすと発表した。新規の20社にはシメ・ダービー、トップ・グローブ、KPJヘルスケアなどが入る。本市場の時価総額に占める比率は約58.8%から約70.5%に高まる。",
-      "summaryHtml": "<ul><li>ブルサ・マレーシア（Bursa Malaysia Bhd）とFTSEラッセル（FTSE Russell）が12月3日、共同声明でFBM KLCIの構成銘柄を2026年12月21日に30から50へ増やすと発表した。</li><li>新規の20社には、Eco-Shop Marketing、IJM、KPJ Healthcare、Sime Darby、Top Glove、Westports Holdingsなどが入る。</li><li>拡大後の指数は本市場の時価総額の約70.5%を占める。従来の30銘柄では約58.8%だった。</li><li>新規20社は、最終的な指数ウェートの50%で12月に組み入れる。残りの50%は2027年6月の定期見直しで反映する。既存の30銘柄は従来のウェートのままである。</li><li>FBM Mid 70指数は70から50銘柄に減らし、FBMMCAPに改称する。同じ12月21日付である。</li></ul>",
-      "bodyHtml": "<h3>何が決まったのか</h3><p>マレー・メール（Malay Mail、ベルナマ配信）によると、ブルサ・マレーシアとFTSEラッセルは12月3日の共同声明で、FBM KLCIの構成銘柄を12月21日付で30から50に増やすと明らかにした。今回発表された20社は第1段階にあたる。ブルサ・マレーシアのファド・モハメド（Fad'l Mohamed）最高経営責任者（CEO）は、8月の発表時に、拡大後の指数はマレーシア経済をより広く映すと述べていた（ザ・スター、The Star）。拡大後の指数は、本市場（メインマーケット）の時価総額の約70.5%を占める。従来の30銘柄の構成では約58.8%だった。FBM KLCIの銘柄数の見直しは、100銘柄から30銘柄に絞った2009年7月以来で、2026年8月にザ・スターが初の大幅な改定と報じていた。</p><p>新規の20社は、Eco-Shop Marketing、IJM Corporation、KPJ Healthcare、Sime Darby、Top Glove Corporation、Alliance Bank Malaysia、Dialog Group、Frontken Corporation、Gas Malaysia、IGB Real Estate Investment Trust、Inari Amertron、Malayan Cement、Malaysian Pacific Industries、QL Resources、Sime Darby Property、Sunway Construction Group、TIME dotCom、United Plantations、Vitrox Corporation、Westports Holdingsである。これらの20社は、シーアイエムビー・リサーチ（CIMB Research）が11月25日に予想した顔ぶれと同じである。控えの候補（リザーブリスト）には、Bursa Malaysia、Genting Malaysia、Sunway REIT、UWC、Yinsonの5社が入った。</p><h3>2段階で組み入れ、Mid 70は50銘柄に</h3><p>新規の20社は、最終的な指数ウェートの50%で12月21日に組み入れ、残る50%は2027年6月の定期見直しで反映する。ザ・スターは、2027年6月21日に100%になると伝えている。既存の30銘柄は従来のウェートのままである。段階的に組み入れる目的は、売買が一時に集中するのを避け、運用側の入れ替えを円滑にすることだと、8月の記事は説明している。同じ見直しで、FTSE Bursa Malaysia Mid 70指数は70から50銘柄に減り、FTSE Bursa Malaysia Mid Cap Index（FBMMCAP）に改称される。Mid 70から外れる25社のうち20社は拡大後のFBM KLCIに移り、残る5社はAirAsia Group、Hap Seng Consolidated、Oriental Holdings、Tanco Holdings、Zetrix AIである。FBMMCAPには、MTT Shipping and Logistics、NationGate Holdings、SkyeChip、Southern Cable Group、TMK Chemicalの5社が新たに加わる。</p><h3>市場への影響と日系投資家の視点</h3><p>11月25日のザ・スターによると、CIMBリサーチは、新規20社が12月時点の指数に占める割合を合計で約8.9%と試算した。また、拡大により金融サービスの比率が約43%から約36.6%に下がり、これまで指数に入っていなかった技術や、消費、不動産、エネルギーの比重が高まるとみる。個別では、メイバンク（Malayan Banking）が12.9%から10.8%、パブリック・バンク（Public Bank）が11.4%から9.5%、CIMBグループが10.2%から8.5%、テナガ・ナショナル（Tenaga Nasional）が10.1%から8.4%に下がる試算である。ただし、同社は、FBM KLCIに連動する運用資金（パッシブ運用）の規模が限られるため、短期の影響は小幅にとどまる可能性があるとも指摘している。これらは12月の発表前に出た試算であり、実際の株価や資金の動きは12月21日以降に分かる。</p><p>日本の投資家にとっては、マレーシアの株式を市場全体の代表として見るときの物差しが変わることを意味する。銀行や公益に偏っていた指数に、医療、素材、物流、技術関連が加わり、現地で事業をする日系企業にとっては、取引先や競合の上場企業が指数に入るかどうかが、資金調達や知名度に影響する可能性がある。2027年6月の見直しで、残りのウェートがどう反映されるかが次の焦点となる。</p>",
-      "dataFigure": "70.5%",
-      "dataLabel": "拡大後のFBM KLCIが占める本市場の時価総額比率（従来の30銘柄は58.8%）",
-      "dataSource": "ブルサ・マレーシアとFTSEラッセルの共同声明（マレー・メール配信）、2026年12月3日",
-      "chart": {
-        "bars": [
-          {
-            "label": "従来30銘柄",
-            "value": 58.8,
-            "display": "58.8%"
-          },
-          {
-            "label": "50銘柄",
-            "value": 70.5,
-            "display": "70.5%"
-          }
-        ]
-      },
-      "sources": [
-        {
-          "name": "Malay Mail（ベルナマ配信）",
-          "title": "Eco-Shop, KPJ Healthcare, Top Glove among 20 companies joining expanded Bursa Malaysia index on Dec 21",
-          "url": "https://www.malaymail.com/news/money/2026/12/03/eco-shop-kpj-healthcare-top-glove-among-20-companies-joining-expanded-bursa-malaysia-index-on-dec-21/245810",
-          "date": "2026-12-03"
-        },
-        {
-          "name": "The Star",
-          "title": "Additions to FBM KLCI expansion identified",
-          "url": "https://www.thestar.com.my/business/business-news/2026/11/25/additions-to-fbm-klci-expansion-identified",
-          "date": "2026-11-25"
-        },
-        {
-          "name": "The Star",
-          "title": "FBM KLCI to broaden to 50 constituent stocks",
-          "url": "https://www.thestar.com.my/business/business-news/2026/08/21/fbm-klci-to-broaden-to-50-constituent-stocks",
-          "date": "2026-08-21"
-        }
-      ],
-      "seoTitle": "FBM KLCI、12月21日に50銘柄へ 新規20社を発表",
-      "seoDescription": "ブルサ・マレーシアとFTSEラッセルが12月3日、FBM KLCIを12月21日に30から50銘柄へ拡大すると発表。新規20社にはシメ・ダービーやトップ・グローブが入り、カバー率は約70.5%に。",
-      "tags": [
-        "マレーシア",
-        "FBM KLCI",
-        "ブルサ・マレーシア",
-        "FTSEラッセル",
-        "Sime Darby",
-        "Top Glove",
-        "KPJ Healthcare",
-        "CIMBリサーチ"
-      ],
-      "publishAt": "2026-12-03T21:00:00+09:00",
-      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/malaysia-fbm-klci-expands-to-50-stocks-dec-21-2026-20-new-constituents.png"
-    },
-    {
       "slug": "philippines-ppp-center-20-projects-p818-billion-award-before-marcos-term-end",
       "title": "フィリピンPPP庁、マルコス政権の任期内に20件・8,180億ペソの官民連携案件の発注を目指す",
       "country": "フィリピン",
@@ -20006,6 +20076,68 @@
       ],
       "language": "ja",
       "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/philippines-ppp-center-20-projects-p818-billion-award-before-marcos-term-end.png"
+    },
+    {
+      "slug": "malaysia-fbm-klci-expands-to-50-stocks-dec-21-2026-20-new-constituents",
+      "language": "ja",
+      "title": "FBM KLCI、12月21日に50銘柄へ拡大 新規20社を発表 時価総額カバー率は70.5%に",
+      "country": "マレーシア",
+      "category": "金融・市場",
+      "articleType": "news",
+      "lead": "ブルサ・マレーシアとFTSEラッセルは12月3日、マレーシアの代表株価指数FBM KLCIの構成銘柄を12月21日に30から50へ増やすと発表した。新規の20社にはシメ・ダービー、トップ・グローブ、KPJヘルスケアなどが入る。本市場の時価総額に占める比率は約58.8%から約70.5%に高まる。",
+      "summaryHtml": "<ul><li>ブルサ・マレーシア（Bursa Malaysia Bhd）とFTSEラッセル（FTSE Russell）が12月3日、共同声明でFBM KLCIの構成銘柄を2026年12月21日に30から50へ増やすと発表した。</li><li>新規の20社には、Eco-Shop Marketing、IJM、KPJ Healthcare、Sime Darby、Top Glove、Westports Holdingsなどが入る。</li><li>拡大後の指数は本市場の時価総額の約70.5%を占める。従来の30銘柄では約58.8%だった。</li><li>新規20社は、最終的な指数ウェートの50%で12月に組み入れる。残りの50%は2027年6月の定期見直しで反映する。既存の30銘柄は従来のウェートのままである。</li><li>FBM Mid 70指数は70から50銘柄に減らし、FBMMCAPに改称する。同じ12月21日付である。</li></ul>",
+      "bodyHtml": "<h3>何が決まったのか</h3><p>マレー・メール（Malay Mail、ベルナマ配信）によると、ブルサ・マレーシアとFTSEラッセルは12月3日の共同声明で、FBM KLCIの構成銘柄を12月21日付で30から50に増やすと明らかにした。今回発表された20社は第1段階にあたる。ブルサ・マレーシアのファド・モハメド（Fad'l Mohamed）最高経営責任者（CEO）は、8月の発表時に、拡大後の指数はマレーシア経済をより広く映すと述べていた（ザ・スター、The Star）。拡大後の指数は、本市場（メインマーケット）の時価総額の約70.5%を占める。従来の30銘柄の構成では約58.8%だった。FBM KLCIの銘柄数の見直しは、100銘柄から30銘柄に絞った2009年7月以来で、2026年8月にザ・スターが初の大幅な改定と報じていた。</p><p>新規の20社は、Eco-Shop Marketing、IJM Corporation、KPJ Healthcare、Sime Darby、Top Glove Corporation、Alliance Bank Malaysia、Dialog Group、Frontken Corporation、Gas Malaysia、IGB Real Estate Investment Trust、Inari Amertron、Malayan Cement、Malaysian Pacific Industries、QL Resources、Sime Darby Property、Sunway Construction Group、TIME dotCom、United Plantations、Vitrox Corporation、Westports Holdingsである。これらの20社は、シーアイエムビー・リサーチ（CIMB Research）が11月25日に予想した顔ぶれと同じである。控えの候補（リザーブリスト）には、Bursa Malaysia、Genting Malaysia、Sunway REIT、UWC、Yinsonの5社が入った。</p><h3>2段階で組み入れ、Mid 70は50銘柄に</h3><p>新規の20社は、最終的な指数ウェートの50%で12月21日に組み入れ、残る50%は2027年6月の定期見直しで反映する。ザ・スターは、2027年6月21日に100%になると伝えている。既存の30銘柄は従来のウェートのままである。段階的に組み入れる目的は、売買が一時に集中するのを避け、運用側の入れ替えを円滑にすることだと、8月の記事は説明している。同じ見直しで、FTSE Bursa Malaysia Mid 70指数は70から50銘柄に減り、FTSE Bursa Malaysia Mid Cap Index（FBMMCAP）に改称される。Mid 70から外れる25社のうち20社は拡大後のFBM KLCIに移り、残る5社はAirAsia Group、Hap Seng Consolidated、Oriental Holdings、Tanco Holdings、Zetrix AIである。FBMMCAPには、MTT Shipping and Logistics、NationGate Holdings、SkyeChip、Southern Cable Group、TMK Chemicalの5社が新たに加わる。</p><h3>市場への影響と日系投資家の視点</h3><p>11月25日のザ・スターによると、CIMBリサーチは、新規20社が12月時点の指数に占める割合を合計で約8.9%と試算した。また、拡大により金融サービスの比率が約43%から約36.6%に下がり、これまで指数に入っていなかった技術や、消費、不動産、エネルギーの比重が高まるとみる。個別では、メイバンク（Malayan Banking）が12.9%から10.8%、パブリック・バンク（Public Bank）が11.4%から9.5%、CIMBグループが10.2%から8.5%、テナガ・ナショナル（Tenaga Nasional）が10.1%から8.4%に下がる試算である。ただし、同社は、FBM KLCIに連動する運用資金（パッシブ運用）の規模が限られるため、短期の影響は小幅にとどまる可能性があるとも指摘している。これらは12月の発表前に出た試算であり、実際の株価や資金の動きは12月21日以降に分かる。</p><p>日本の投資家にとっては、マレーシアの株式を市場全体の代表として見るときの物差しが変わることを意味する。銀行や公益に偏っていた指数に、医療、素材、物流、技術関連が加わり、現地で事業をする日系企業にとっては、取引先や競合の上場企業が指数に入るかどうかが、資金調達や知名度に影響する可能性がある。2027年6月の見直しで、残りのウェートがどう反映されるかが次の焦点となる。</p>",
+      "dataFigure": "70.5%",
+      "dataLabel": "拡大後のFBM KLCIが占める本市場の時価総額比率（従来の30銘柄は58.8%）",
+      "dataSource": "ブルサ・マレーシアとFTSEラッセルの共同声明（マレー・メール配信）、2026年12月3日",
+      "chart": {
+        "bars": [
+          {
+            "label": "従来30銘柄",
+            "value": 58.8,
+            "display": "58.8%"
+          },
+          {
+            "label": "50銘柄",
+            "value": 70.5,
+            "display": "70.5%"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "name": "Malay Mail（ベルナマ配信）",
+          "title": "Eco-Shop, KPJ Healthcare, Top Glove among 20 companies joining expanded Bursa Malaysia index on Dec 21",
+          "url": "https://www.malaymail.com/news/money/2026/12/03/eco-shop-kpj-healthcare-top-glove-among-20-companies-joining-expanded-bursa-malaysia-index-on-dec-21/245810",
+          "date": "2026-12-03"
+        },
+        {
+          "name": "The Star",
+          "title": "Additions to FBM KLCI expansion identified",
+          "url": "https://www.thestar.com.my/business/business-news/2026/11/25/additions-to-fbm-klci-expansion-identified",
+          "date": "2026-11-25"
+        },
+        {
+          "name": "The Star",
+          "title": "FBM KLCI to broaden to 50 constituent stocks",
+          "url": "https://www.thestar.com.my/business/business-news/2026/08/21/fbm-klci-to-broaden-to-50-constituent-stocks",
+          "date": "2026-08-21"
+        }
+      ],
+      "seoTitle": "FBM KLCI、12月21日に50銘柄へ 新規20社を発表",
+      "seoDescription": "ブルサ・マレーシアとFTSEラッセルが12月3日、FBM KLCIを12月21日に30から50銘柄へ拡大すると発表。新規20社にはシメ・ダービーやトップ・グローブが入り、カバー率は約70.5%に。",
+      "tags": [
+        "マレーシア",
+        "FBM KLCI",
+        "ブルサ・マレーシア",
+        "FTSEラッセル",
+        "Sime Darby",
+        "Top Glove",
+        "KPJ Healthcare",
+        "CIMBリサーチ"
+      ],
+      "publishAt": "2026-12-03T21:00:00+09:00",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/malaysia-fbm-klci-expands-to-50-stocks-dec-21-2026-20-new-constituents.png"
     },
     {
       "slug": "thailand-gasohol-e10-up-0-75-baht-dec-3-oil-fuel-fund-deficit",

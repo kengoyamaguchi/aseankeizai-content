@@ -1,0 +1,40 @@
+{
+  "slug": "singapore-mas-simplified-advisory-framework-basic-insurance-four-items-dec-2026",
+  "title": "シンガポールMAS、基本的な保険の販売で助言手続きを簡素化 聞き取りは4項目に",
+  "country": "シンガポール",
+  "category": "金融・市場",
+  "articleType": "news",
+  "lead": "シンガポール金融管理局（MAS）は12月14日、死亡・障害・重大疾病に備える基本的な保険を勧める際の助言手続きを簡素にする枠組みを発表し、即日施行した。政府の家計ガイドに沿って勧める場合、顧客から聞き取る情報を4項目に絞れる。保険会社や銀行の販売実務が変わる。",
+  "summaryHtml": "<ul><li>MASは12月14日、基本的な保険の購入を後押しする簡素な助言の枠組みを発表し、同日から施行した。</li><li>対象は死亡、恒久的な障害、重大疾病への保障を提供する単純な保険である。</li><li>MoneySenseの家計ガイドに沿って勧める場合、聞き取りは保障の必要、加入済みの保険、年収、健康状態の4項目でよい。</li><li>高齢者など弱い立場の顧客には、この枠組みを使えない。</li><li>2024年3月に意見を募った案の最終決定にあたる。</li></ul>",
+  "bodyHtml": "<h3>政府ガイドに沿えば聞き取りを4項目に</h3><p>シンガポール金融管理局（Monetary Authority of Singapore、MAS）の発表によると、新しい枠組みは、死亡、恒久的な障害、重大疾病への保障を提供する単純な保険が対象である。金融機関が、政府の金融教育プログラムMoneySenseの家計ガイド「Your Financial Basics」に基づいて商品を勧める場合、顧客から集める情報は、保障の必要と要望、加入済みの保険、年収、持病などの健康状態の4項目でよくなる。ガイドは、適切な保障額や、手取りの給与のうち保険にあてる金額の目安を示している。</p><p>通常の助言では、金融機関は商品が顧客に合うかを判断するため、より幅広い情報を聞き取る必要がある。新しい枠組みは、保障の中身が分かりやすい商品に限って手続きを軽くし、保障の不足を埋める加入を促すねらいがあるとみられる。</p><h3>消費者保護の仕組みは残す</h3><p>簡素化しても、金融機関はガイドの内容を顧客に説明し、加入済みの保険を考え合わせ、必要なリスクを開示しなければならない。顧客がガイドの目安から外れた選択をする場合は、その点を示し、顧客の了承を得てから手続きを進める。</p><p>弱い立場の顧客は対象外となる。MASによると、62歳以上、英語での会話や読み書きが得意でない、一定の学歴に満たない、の3条件のうち2つ以上に当てはまる顧客のほか、金融の知識が乏しい人や判断能力が損なわれている人など、金融機関が弱い立場と判断した顧客には、従来どおりの助言手続きが必要になる。</p><h3>2年越しの最終決定、販売現場への影響</h3><p>英字紙ストレーツ・タイムズによると、MASは2024年3月にこの案について意見を募っていた。当初の案は、2023年10月に始まった家計ガイドに沿って勧める定期保険と標準的な重大疾病保険を対象としていた。今回の発表は、その最終的な形を示したものになる。</p><p>シンガポールでは保険会社のほか、銀行や独立系の代理店が保険を販売している。聞き取りが短くなれば、窓口やオンラインでの販売の手間が減り、販売の効率が上がる可能性がある。現地で保険や銀行の事業を手がける日系の金融機関にとっても、商品説明や記録の手順を見直すきっかけになりそうだ。一方で、弱い立場の顧客を見分ける手順を整えることが求められ、各社の運用が注目される。</p>",
+  "dataFigure": "4項目",
+  "dataLabel": "基本的な保険を勧める際に聞き取る情報（簡素な助言の枠組み）",
+  "dataSource": "シンガポール金融管理局（MAS）、2026年12月14日",
+  "sources": [
+    {
+      "name": "Monetary Authority of Singapore",
+      "title": "MAS Introduces Simplified Advisory Framework to Facilitate Purchase of Basic Insurance Protection",
+      "url": "https://www.mas.gov.sg/news/media-releases/2026/mas-introduces-simplified-advisory-framework-to-facilitate-purchase-of-basic-insurance-protection",
+      "date": "2026-12-14"
+    },
+    {
+      "name": "The Straits Times",
+      "title": "MAS introduces simplified advisory framework to facilitate purchase of basic insurance protection",
+      "url": "https://www.straitstimes.com/business/mas-introduces-simplified-advisory-framework-to-facilitate-purchase-of-basic-insurance-protection",
+      "date": "2026-12-14"
+    }
+  ],
+  "seoTitle": "MAS、基本的な保険の助言を簡素化 聞き取り4項目",
+  "seoDescription": "シンガポール金融管理局（MAS）は12月14日、死亡・障害・重大疾病に備える基本的な保険の助言手続きを簡素にする枠組みを即日施行した。聞き取りは4項目に絞れる。",
+  "publishAt": "2026-12-14T18:40:00+09:00",
+  "tags": [
+    "シンガポール",
+    "MAS",
+    "保険",
+    "MoneySense",
+    "Your Financial Basics",
+    "金融規制"
+  ],
+  "language": "ja",
+  "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/singapore-mas-simplified-advisory-framework-basic-insurance-four-items-dec-2026.png"
+}
