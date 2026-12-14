@@ -1,7 +1,109 @@
 {
-  "generatedAt": "2026-12-14T17:30:42+09:00",
+  "generatedAt": "2026-12-14T18:30:24+09:00",
   "site": "東南アジア経済新聞",
   "articles": [
+    {
+      "slug": "vietnam-zalo-ai-summit-2026-auto-test-43-to-85-percent-5-months-agentic-ai",
+      "title": "ベトナムのZalo、AIサミットで自動テスト比率が5か月で43%から85%に",
+      "country": "ベトナム",
+      "category": "IT・スタートアップ",
+      "articleType": "news",
+      "lead": "ベトナムのメッセージアプリZalo（ザロ）が12月12日、AIの年次会議Zalo AI Summit 2026を開き、AI技術者450人超が参加した。現地紙Znewsは、同社のAIエージェントによる自動テストの比率が、導入後5か月で43%から85%に上がったと伝えた。",
+      "summaryHtml": "<ul><li>Zalo AI Summit 2026は12月12日（土）午前に開かれ、会場にはAI技術者450人超が集まった。オンラインの視聴は数万回規模とされる。テーマはエージェント型AIの波の中のベトナム。</li><li>Znewsによると、Zaloのソフトウェア自動テストの比率は、AIエージェントの導入後5か月で43%から85%に上がった。</li><li>データ分析アシスタントの精度は、Zaloの社内評価で99.2%とされる。同社の担当者は、AIアシスタントが利用者8,200万人超のサービスを支えると説明した。</li><li>音声でメッセージを作る機能の利用者は1,400万人、満足度は76%とZnewsは伝える。</li><li>併催のAI開発競技Zalo AI Challenge 2026には2,300チーム超が参加し、賞金総額は1万2,000ドル（約192万円）だった。</li></ul>",
+      "bodyHtml": "<h3>エージェント型AIを軸にした年次会議</h3><p>Zalo（ザロ）は、ベトナムで広く使われるメッセージアプリである。同社は2017年から毎年、AIの会議を開いており、今回は12月12日（土）午前にVNG Campusで開催した（VietNamNet）。テーマはベトナムとエージェント型AIの波（Việt Nam trong làn sóng AI tác nhân）で、現地には450人超のAI技術者が集まった。オンラインの視聴は数万回と報じられている。登壇した研究者は、北陸先端科学技術大学院大学（JAIST）のグエン・レ・ミン（Nguyễn Lê Minh）教授、ハノイ工科大学のグエン・フィ・レ（Nguyễn Phi Lê）准教授、グエン・ハ・フォン（Nguyễn Hà Phong）博士らである。</p><h3>Zaloの現場でのAI活用</h3><p>Znewsによると、Zaloのシニア・プロダクトマネージャーのグエン・チュウ・ルアット（Nguyễn Triệu Luật）氏は、最新技術を追うよりも日常の不便から出発する姿勢を説明した。例として挙がったのは、高齢者が声調記号つきで正確に打つ難しさや、忙しくて音声メッセージを聞けない人の存在である。Znewsは、音声でメッセージを作る機能の利用者が1,400万人、満足度が76%とし、音声の文字起こしは880万、多言語のAI翻訳は340万、画像の文字抽出は290万、通話字幕は40万の利用者がいると記す。これらの数字は、誰の発言かが記事で明示されておらず、Zaloの発表に由来するとみられる。</p><p>開発面では、AIマネージャーのチャン・ヴァン・ホア（Trần Văn Hòa）氏が、AIエージェントによる自動テストを紹介した。エージェントが機能の説明を読み、テストの手順を書いて実機で動かし、画面が変わると自動で手順を直す。Znewsは、導入後5か月で自動テストの比率が43%から85%に上がったと伝える。データサイエンス・マネージャーのグエン・ダン・チエン（Nguyễn Đăng Chiến）氏は、2つのAIアシスタントが利用者8,200万人超のサービスを支えていると説明した。データ分析アシスタントの精度は、Zaloの社内評価で99.2%だったという。Znewsは、製品チームの月間の分析回数が11倍になり、実験の評価レポートの作成が3日から数分に縮まったとも書く。自動テストの比率、精度、利用者数などの数字はZnewsにだけあり、VietNamNetには載っていない。最終判断は人間が担うとチエン氏が述べたとも、Znewsは伝える。</p><h3>研究者が示した課題</h3><p>学術側の登壇者は、課題を挙げた。JAISTのミン教授は、AIを信頼できる実行役にするには、モデルの性能だけでなく、必要な情報の選択や記憶、隔離された環境での実行を担う運用の層が重要だと述べた。レ准教授は医用画像への応用で、質問の言い回しを変えるだけで診断が逆転するなどの誤りが起きると指摘した。複雑な多エージェント構成より、過去の類似症例の照合と小型の専用モデルの組み合わせの方が精度が高かったという。フォン博士は、ロボットでは誤動作が取り返しにくく、物理世界の学習データがインターネット上のデータに遠く及ばないと述べた。</p><h3>併催の競技会と日系企業への示唆</h3><p>併催のZalo AI Challenge 2026は10月26日から11月23日まで開かれ、2,300チーム超が参加した。音声で操作するエージェントを競うLifeMateとデータ分析のDataMateの2部門があり、優勝はLifeMateがTrustedAI、DataMateがFuhoだった。賞金総額は1万2,000ドル（約192万円）で、各部門の1位が3,500ドル、2位が2,500ドルである。ZnewsはZalo AI Challengeのメディアパートナーとして記載されており、数字の多くはZaloの発表によるもので、第三者の検証は記事にない点には留意が必要だ。</p><p>ベトナムでAI開発や開発委託を検討する日系企業にとっては、現地の大手サービス企業がエージェント型AIを開発工程に取り入れ始めたことを示す材料となる。自動テストの比率が実際に定着するかは、今後の発表で確かめる必要がある。</p>",
+      "dataFigure": "43→85%",
+      "dataLabel": "Zaloの自動テスト比率（AIエージェント導入後5か月）",
+      "dataSource": "Znews、2026年12月12日",
+      "chart": {
+        "bars": [
+          {
+            "label": "導入前",
+            "value": 43,
+            "display": "43%"
+          },
+          {
+            "label": "5か月後",
+            "value": 85,
+            "display": "85%"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "name": "Znews",
+          "title": "Zalo AI Summit 2026: Việc đơn giản để AI giải quyết theo cách đơn giản",
+          "url": "https://znews.vn/zalo-ai-summit-2026-viec-don-gian-de-ai-giai-quyet-theo-cach-don-gian-post1703000.html",
+          "date": "2026-12-12"
+        },
+        {
+          "name": "VietNamNet",
+          "title": "Zalo AI Summit 2026: Đưa AI tác nhân vào giải quyết bài toán thực tiễn",
+          "url": "https://vietnamnet.vn/zalo-ai-summit-2026-dua-ai-tac-nhan-giai-quyet-bai-toan-thuc-tien-2584587.html",
+          "date": "2026-12-13"
+        }
+      ],
+      "seoTitle": "Zalo、AIサミットで自動テスト比率43%から85%に",
+      "seoDescription": "ベトナムのZaloがAIサミットを開催。Znewsによると、AIエージェントで自動テスト比率が5か月で43%から85%に上昇。利用者8,200万人超のサービスを支えるAIアシスタントも紹介した。",
+      "publishAt": "2026-12-14T19:15:00+09:00",
+      "tags": [
+        "Zalo",
+        "VNG",
+        "AIサミット",
+        "エージェント型AI",
+        "JAIST",
+        "Zalo AI Challenge",
+        "ベトナム"
+      ],
+      "language": "ja",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/vietnam-zalo-ai-summit-2026-auto-test-43-to-85-percent-5-months-agentic-ai.png"
+    },
+    {
+      "slug": "philippines-manila-water-tariff-jan-2027-maynilad-56-21-manila-water-54-24",
+      "title": "マニラ首都圏の水道料金、2027年1月に値上げ 基本料金は1立方メートル3.35〜3.54ペソ上昇",
+      "country": "フィリピン",
+      "category": "不動産・インフラ",
+      "articleType": "news",
+      "lead": "フィリピンの水道・下水道庁（MWSS）の規制局は12月14日、マニラ首都圏の水道2社が2027年1月から料金を引き上げると確認した。平均基本料金は1立方メートルあたり、Maynilad（マイニラッド）が56.21ペソ（約141円）、Manila Water（マニラ・ウォーター）が54.24ペソ（約136円）になる。",
+      "summaryHtml": "<ul><li>MWSS規制局（MWSS-RO）が12月14日に確認した。平均基本料金は1立方メートルあたり、Maynilad が52.86ペソ（約132円）から56.21ペソ（約141円）へ3.35ペソ、Manila Water が50.70ペソ（約127円）から54.24ペソ（約136円）へ3.54ペソ上がる。</li><li>月額の請求は、使用量10立方メートルで Maynilad が187.67ペソ（約469円）から199.70ペソ（約499円）、Manila Water が284.19ペソ（約710円）から303.79ペソ（約759円）になる。</li><li>30立方メートルでは、Maynilad が1,348.56ペソ（約3,371円）から1,441.67ペソ（約3,604円）、Manila Water が1,281.62ペソ（約3,204円）から1,370.45ペソ（約3,426円）になる。</li><li>外貨差調整（FCDA）は、Maynilad が0.01ペソから0.08ペソへ上がり、Manila Water は0.46ペソで据え置かれる。</li><li>規制局のパトリック・レスター・ティ（Patrick Lester Ty）氏は、エルニーニョは料金調整に影響しないと述べた。</li></ul>",
+      "bodyHtml": "<h3>規制局が確認した新料金</h3><p>フィリピンの現地紙Daily Tribune、Manila Bulletin、Philippine Daily Inquirerが12月14日、マニラ首都圏の水道料金の改定を伝えた。水道・下水道庁（Metropolitan Waterworks and Sewerage System、MWSS）の規制局（MWSS-RO）が同日、水道事業を担う民間2社の新料金を示した。西側地区を担うMaynilad（マイニラッド）と、東側地区を担うManila Water（マニラ・ウォーター）である。適用開始について、TribuneとManila Bulletinは2027年1月1日とし、Inquirerは「2027年第1四半期」と書く。本稿は日付を明記した前2紙に従う。Tribuneによると、MWSSの理事会は12月4日に改定を承認した。Manila Bulletinは、Maynilad が10月29日、Manila Water が10月30日に料金案を提出したと伝える。</p><p>平均基本料金は1立方メートルあたり、Maynilad が52.86ペソから56.21ペソ（約141円）へ3.35ペソ、Manila Water が50.70ペソから54.24ペソ（約136円）へ3.54ペソ上がる。伸び率にすると、前者が6%強、後者が7%弱にあたる。外貨差調整（FCDA）は、Manila Water が0.46ペソのまま据え置かれる。Maynilad は0.01ペソから0.08ペソに上がる。ただしTribuneは、Maynilad の上方調整を0.09ペソと書いており、Manila BulletinとInquirerの0.08ペソと食い違う。本稿は2紙が一致する0.08ペソを採った。FCDAは四半期ごとに見直される仕組みとされる。</p><h3>月額の請求はどう変わるか</h3><p>3紙が共通して挙げるのは、使用量別の月額請求の増加額である。10立方メートルでは Maynilad が12.03ペソ（約30円）増の199.70ペソ、Manila Water が19.60ペソ（約49円）増の303.79ペソとなる。20立方メートルでは Maynilad が45.54ペソ増の705.60ペソ、Manila Water が43.48ペソ増の672.06ペソである。30立方メートルでは Maynilad が93.11ペソ（約233円）増の1,441.67ペソ、Manila Water が88.83ペソ（約222円）増の1,370.45ペソで、増加額は2社でほぼ並ぶ。一方、下水接続のない需要家向けの全部込みの増加額は、Tribuneが Maynilad 4.38ペソ・Manila Water 4.72ペソと書く。Inquirerは1立方メートルあたり少なくとも5ペソの値上がりとし、Manila Water 5.92ペソ・Maynilad 5.07ペソという別の数字を挙げる。数字の基準が揃わないため、本稿では採らない。</p><h3>背景と今後の注目点</h3><p>規制局でチーフ・レギュレーター（主席規制官）を務めるティ氏は、Manila Bulletinによると、エルニーニョは料金調整に影響しないと述べた。同紙によると、同氏は2022年に始まった料金の再設定（レート・リベーシング）の次の第5弾が、予定された引き上げのなかで最も小さくなる見通しだとも説明した（記者の要約）。Tribuneは、理事会が事業者の申請料金に加え、投資計画の達成状況を踏まえて判断したと伝える。両社は2026年の設備投資の目標を達成見込みとしているが、規制局のさらなる検証が残るという。</p><p>マニラ首都圏の日系企業にとっては、駐在員の住居費や事務所・工場の水道代に響く可能性がある。ただし3紙が示す月額の例は使用量別の請求額で、商業用や工業用の料金区分への影響は記事に書かれていない。事業所の契約区分ごとの影響は、各社の請求書で確認する必要がある。2026年の設備投資の検証結果や、2027年以降の料金の見通しが今後の焦点になるとみられる。</p>",
+      "dataFigure": "56.21ペソ",
+      "dataLabel": "Maynilad の新しい平均基本料金（1立方メートル、2027年1月から）",
+      "dataSource": "MWSS規制局（Daily Tribune、Manila Bulletin、2026年12月14日）",
+      "sources": [
+        {
+          "name": "Daily Tribune",
+          "title": "MWSS clears 2027 water tariff reset",
+          "url": "https://tribune.net.ph/2026/12/14/mwss-clears-2027-water-tariff-reset",
+          "date": "2026-12-14"
+        },
+        {
+          "name": "Manila Bulletin",
+          "title": "Higher water bills await Metro Manila consumers starting January 2027",
+          "url": "https://mb.com.ph/2026/12/14/higher-water-bills-await-metro-manila-consumers-starting-january-2027",
+          "date": "2026-12-14"
+        },
+        {
+          "name": "Philippine Daily Inquirer",
+          "title": "Maynilad, Manila Water rates to jump in Q1 2027",
+          "url": "https://business.inquirer.net/626408/maynilad-manila-water-rates-to-jump-in-q1-2027",
+          "date": "2026-12-14"
+        }
+      ],
+      "seoTitle": "マニラ首都圏の水道料金、2027年1月に値上げ",
+      "seoDescription": "フィリピンのMWSS規制局が2027年1月の水道料金改定を確認。平均基本料金は1立方メートルでMaynilad 56.21ペソ、Manila Water 54.24ペソ。月額請求の増加額も整理した。",
+      "publishAt": "2026-12-14T19:05:00+09:00",
+      "tags": [
+        "フィリピン",
+        "水道料金",
+        "MWSS",
+        "Maynilad",
+        "Manila Water",
+        "マニラ首都圏",
+        "FCDA"
+      ],
+      "language": "ja",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/philippines-manila-water-tariff-jan-2027-maynilad-56-21-manila-water-54-24.png"
+    },
     {
       "slug": "singapore-singpost-street-posting-boxes-parcels-300-upgrade-dec-2026",
       "title": "シンガポール・ポスト、街頭ポスト約300基を小包対応に 靴箱大まで投函可",
@@ -20006,6 +20108,68 @@
       "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/indonesia-rupiah-record-low-18414-dec-2-2026-bond-inflows-nov-26-8-trillion.png"
     },
     {
+      "slug": "malaysia-fbm-klci-expands-to-50-stocks-dec-21-2026-20-new-constituents",
+      "language": "ja",
+      "title": "FBM KLCI、12月21日に50銘柄へ拡大 新規20社を発表 時価総額カバー率は70.5%に",
+      "country": "マレーシア",
+      "category": "金融・市場",
+      "articleType": "news",
+      "lead": "ブルサ・マレーシアとFTSEラッセルは12月3日、マレーシアの代表株価指数FBM KLCIの構成銘柄を12月21日に30から50へ増やすと発表した。新規の20社にはシメ・ダービー、トップ・グローブ、KPJヘルスケアなどが入る。本市場の時価総額に占める比率は約58.8%から約70.5%に高まる。",
+      "summaryHtml": "<ul><li>ブルサ・マレーシア（Bursa Malaysia Bhd）とFTSEラッセル（FTSE Russell）が12月3日、共同声明でFBM KLCIの構成銘柄を2026年12月21日に30から50へ増やすと発表した。</li><li>新規の20社には、Eco-Shop Marketing、IJM、KPJ Healthcare、Sime Darby、Top Glove、Westports Holdingsなどが入る。</li><li>拡大後の指数は本市場の時価総額の約70.5%を占める。従来の30銘柄では約58.8%だった。</li><li>新規20社は、最終的な指数ウェートの50%で12月に組み入れる。残りの50%は2027年6月の定期見直しで反映する。既存の30銘柄は従来のウェートのままである。</li><li>FBM Mid 70指数は70から50銘柄に減らし、FBMMCAPに改称する。同じ12月21日付である。</li></ul>",
+      "bodyHtml": "<h3>何が決まったのか</h3><p>マレー・メール（Malay Mail、ベルナマ配信）によると、ブルサ・マレーシアとFTSEラッセルは12月3日の共同声明で、FBM KLCIの構成銘柄を12月21日付で30から50に増やすと明らかにした。今回発表された20社は第1段階にあたる。ブルサ・マレーシアのファド・モハメド（Fad'l Mohamed）最高経営責任者（CEO）は、8月の発表時に、拡大後の指数はマレーシア経済をより広く映すと述べていた（ザ・スター、The Star）。拡大後の指数は、本市場（メインマーケット）の時価総額の約70.5%を占める。従来の30銘柄の構成では約58.8%だった。FBM KLCIの銘柄数の見直しは、100銘柄から30銘柄に絞った2009年7月以来で、2026年8月にザ・スターが初の大幅な改定と報じていた。</p><p>新規の20社は、Eco-Shop Marketing、IJM Corporation、KPJ Healthcare、Sime Darby、Top Glove Corporation、Alliance Bank Malaysia、Dialog Group、Frontken Corporation、Gas Malaysia、IGB Real Estate Investment Trust、Inari Amertron、Malayan Cement、Malaysian Pacific Industries、QL Resources、Sime Darby Property、Sunway Construction Group、TIME dotCom、United Plantations、Vitrox Corporation、Westports Holdingsである。これらの20社は、シーアイエムビー・リサーチ（CIMB Research）が11月25日に予想した顔ぶれと同じである。控えの候補（リザーブリスト）には、Bursa Malaysia、Genting Malaysia、Sunway REIT、UWC、Yinsonの5社が入った。</p><h3>2段階で組み入れ、Mid 70は50銘柄に</h3><p>新規の20社は、最終的な指数ウェートの50%で12月21日に組み入れ、残る50%は2027年6月の定期見直しで反映する。ザ・スターは、2027年6月21日に100%になると伝えている。既存の30銘柄は従来のウェートのままである。段階的に組み入れる目的は、売買が一時に集中するのを避け、運用側の入れ替えを円滑にすることだと、8月の記事は説明している。同じ見直しで、FTSE Bursa Malaysia Mid 70指数は70から50銘柄に減り、FTSE Bursa Malaysia Mid Cap Index（FBMMCAP）に改称される。Mid 70から外れる25社のうち20社は拡大後のFBM KLCIに移り、残る5社はAirAsia Group、Hap Seng Consolidated、Oriental Holdings、Tanco Holdings、Zetrix AIである。FBMMCAPには、MTT Shipping and Logistics、NationGate Holdings、SkyeChip、Southern Cable Group、TMK Chemicalの5社が新たに加わる。</p><h3>市場への影響と日系投資家の視点</h3><p>11月25日のザ・スターによると、CIMBリサーチは、新規20社が12月時点の指数に占める割合を合計で約8.9%と試算した。また、拡大により金融サービスの比率が約43%から約36.6%に下がり、これまで指数に入っていなかった技術や、消費、不動産、エネルギーの比重が高まるとみる。個別では、メイバンク（Malayan Banking）が12.9%から10.8%、パブリック・バンク（Public Bank）が11.4%から9.5%、CIMBグループが10.2%から8.5%、テナガ・ナショナル（Tenaga Nasional）が10.1%から8.4%に下がる試算である。ただし、同社は、FBM KLCIに連動する運用資金（パッシブ運用）の規模が限られるため、短期の影響は小幅にとどまる可能性があるとも指摘している。これらは12月の発表前に出た試算であり、実際の株価や資金の動きは12月21日以降に分かる。</p><p>日本の投資家にとっては、マレーシアの株式を市場全体の代表として見るときの物差しが変わることを意味する。銀行や公益に偏っていた指数に、医療、素材、物流、技術関連が加わり、現地で事業をする日系企業にとっては、取引先や競合の上場企業が指数に入るかどうかが、資金調達や知名度に影響する可能性がある。2027年6月の見直しで、残りのウェートがどう反映されるかが次の焦点となる。</p>",
+      "dataFigure": "70.5%",
+      "dataLabel": "拡大後のFBM KLCIが占める本市場の時価総額比率（従来の30銘柄は58.8%）",
+      "dataSource": "ブルサ・マレーシアとFTSEラッセルの共同声明（マレー・メール配信）、2026年12月3日",
+      "chart": {
+        "bars": [
+          {
+            "label": "従来30銘柄",
+            "value": 58.8,
+            "display": "58.8%"
+          },
+          {
+            "label": "50銘柄",
+            "value": 70.5,
+            "display": "70.5%"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "name": "Malay Mail（ベルナマ配信）",
+          "title": "Eco-Shop, KPJ Healthcare, Top Glove among 20 companies joining expanded Bursa Malaysia index on Dec 21",
+          "url": "https://www.malaymail.com/news/money/2026/12/03/eco-shop-kpj-healthcare-top-glove-among-20-companies-joining-expanded-bursa-malaysia-index-on-dec-21/245810",
+          "date": "2026-12-03"
+        },
+        {
+          "name": "The Star",
+          "title": "Additions to FBM KLCI expansion identified",
+          "url": "https://www.thestar.com.my/business/business-news/2026/11/25/additions-to-fbm-klci-expansion-identified",
+          "date": "2026-11-25"
+        },
+        {
+          "name": "The Star",
+          "title": "FBM KLCI to broaden to 50 constituent stocks",
+          "url": "https://www.thestar.com.my/business/business-news/2026/08/21/fbm-klci-to-broaden-to-50-constituent-stocks",
+          "date": "2026-08-21"
+        }
+      ],
+      "seoTitle": "FBM KLCI、12月21日に50銘柄へ 新規20社を発表",
+      "seoDescription": "ブルサ・マレーシアとFTSEラッセルが12月3日、FBM KLCIを12月21日に30から50銘柄へ拡大すると発表。新規20社にはシメ・ダービーやトップ・グローブが入り、カバー率は約70.5%に。",
+      "tags": [
+        "マレーシア",
+        "FBM KLCI",
+        "ブルサ・マレーシア",
+        "FTSEラッセル",
+        "Sime Darby",
+        "Top Glove",
+        "KPJ Healthcare",
+        "CIMBリサーチ"
+      ],
+      "publishAt": "2026-12-03T21:00:00+09:00",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/malaysia-fbm-klci-expands-to-50-stocks-dec-21-2026-20-new-constituents.png"
+    },
+    {
       "slug": "philippines-ppp-center-20-projects-p818-billion-award-before-marcos-term-end",
       "title": "フィリピンPPP庁、マルコス政権の任期内に20件・8,180億ペソの官民連携案件の発注を目指す",
       "country": "フィリピン",
@@ -20076,68 +20240,6 @@
       ],
       "language": "ja",
       "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/philippines-ppp-center-20-projects-p818-billion-award-before-marcos-term-end.png"
-    },
-    {
-      "slug": "malaysia-fbm-klci-expands-to-50-stocks-dec-21-2026-20-new-constituents",
-      "language": "ja",
-      "title": "FBM KLCI、12月21日に50銘柄へ拡大 新規20社を発表 時価総額カバー率は70.5%に",
-      "country": "マレーシア",
-      "category": "金融・市場",
-      "articleType": "news",
-      "lead": "ブルサ・マレーシアとFTSEラッセルは12月3日、マレーシアの代表株価指数FBM KLCIの構成銘柄を12月21日に30から50へ増やすと発表した。新規の20社にはシメ・ダービー、トップ・グローブ、KPJヘルスケアなどが入る。本市場の時価総額に占める比率は約58.8%から約70.5%に高まる。",
-      "summaryHtml": "<ul><li>ブルサ・マレーシア（Bursa Malaysia Bhd）とFTSEラッセル（FTSE Russell）が12月3日、共同声明でFBM KLCIの構成銘柄を2026年12月21日に30から50へ増やすと発表した。</li><li>新規の20社には、Eco-Shop Marketing、IJM、KPJ Healthcare、Sime Darby、Top Glove、Westports Holdingsなどが入る。</li><li>拡大後の指数は本市場の時価総額の約70.5%を占める。従来の30銘柄では約58.8%だった。</li><li>新規20社は、最終的な指数ウェートの50%で12月に組み入れる。残りの50%は2027年6月の定期見直しで反映する。既存の30銘柄は従来のウェートのままである。</li><li>FBM Mid 70指数は70から50銘柄に減らし、FBMMCAPに改称する。同じ12月21日付である。</li></ul>",
-      "bodyHtml": "<h3>何が決まったのか</h3><p>マレー・メール（Malay Mail、ベルナマ配信）によると、ブルサ・マレーシアとFTSEラッセルは12月3日の共同声明で、FBM KLCIの構成銘柄を12月21日付で30から50に増やすと明らかにした。今回発表された20社は第1段階にあたる。ブルサ・マレーシアのファド・モハメド（Fad'l Mohamed）最高経営責任者（CEO）は、8月の発表時に、拡大後の指数はマレーシア経済をより広く映すと述べていた（ザ・スター、The Star）。拡大後の指数は、本市場（メインマーケット）の時価総額の約70.5%を占める。従来の30銘柄の構成では約58.8%だった。FBM KLCIの銘柄数の見直しは、100銘柄から30銘柄に絞った2009年7月以来で、2026年8月にザ・スターが初の大幅な改定と報じていた。</p><p>新規の20社は、Eco-Shop Marketing、IJM Corporation、KPJ Healthcare、Sime Darby、Top Glove Corporation、Alliance Bank Malaysia、Dialog Group、Frontken Corporation、Gas Malaysia、IGB Real Estate Investment Trust、Inari Amertron、Malayan Cement、Malaysian Pacific Industries、QL Resources、Sime Darby Property、Sunway Construction Group、TIME dotCom、United Plantations、Vitrox Corporation、Westports Holdingsである。これらの20社は、シーアイエムビー・リサーチ（CIMB Research）が11月25日に予想した顔ぶれと同じである。控えの候補（リザーブリスト）には、Bursa Malaysia、Genting Malaysia、Sunway REIT、UWC、Yinsonの5社が入った。</p><h3>2段階で組み入れ、Mid 70は50銘柄に</h3><p>新規の20社は、最終的な指数ウェートの50%で12月21日に組み入れ、残る50%は2027年6月の定期見直しで反映する。ザ・スターは、2027年6月21日に100%になると伝えている。既存の30銘柄は従来のウェートのままである。段階的に組み入れる目的は、売買が一時に集中するのを避け、運用側の入れ替えを円滑にすることだと、8月の記事は説明している。同じ見直しで、FTSE Bursa Malaysia Mid 70指数は70から50銘柄に減り、FTSE Bursa Malaysia Mid Cap Index（FBMMCAP）に改称される。Mid 70から外れる25社のうち20社は拡大後のFBM KLCIに移り、残る5社はAirAsia Group、Hap Seng Consolidated、Oriental Holdings、Tanco Holdings、Zetrix AIである。FBMMCAPには、MTT Shipping and Logistics、NationGate Holdings、SkyeChip、Southern Cable Group、TMK Chemicalの5社が新たに加わる。</p><h3>市場への影響と日系投資家の視点</h3><p>11月25日のザ・スターによると、CIMBリサーチは、新規20社が12月時点の指数に占める割合を合計で約8.9%と試算した。また、拡大により金融サービスの比率が約43%から約36.6%に下がり、これまで指数に入っていなかった技術や、消費、不動産、エネルギーの比重が高まるとみる。個別では、メイバンク（Malayan Banking）が12.9%から10.8%、パブリック・バンク（Public Bank）が11.4%から9.5%、CIMBグループが10.2%から8.5%、テナガ・ナショナル（Tenaga Nasional）が10.1%から8.4%に下がる試算である。ただし、同社は、FBM KLCIに連動する運用資金（パッシブ運用）の規模が限られるため、短期の影響は小幅にとどまる可能性があるとも指摘している。これらは12月の発表前に出た試算であり、実際の株価や資金の動きは12月21日以降に分かる。</p><p>日本の投資家にとっては、マレーシアの株式を市場全体の代表として見るときの物差しが変わることを意味する。銀行や公益に偏っていた指数に、医療、素材、物流、技術関連が加わり、現地で事業をする日系企業にとっては、取引先や競合の上場企業が指数に入るかどうかが、資金調達や知名度に影響する可能性がある。2027年6月の見直しで、残りのウェートがどう反映されるかが次の焦点となる。</p>",
-      "dataFigure": "70.5%",
-      "dataLabel": "拡大後のFBM KLCIが占める本市場の時価総額比率（従来の30銘柄は58.8%）",
-      "dataSource": "ブルサ・マレーシアとFTSEラッセルの共同声明（マレー・メール配信）、2026年12月3日",
-      "chart": {
-        "bars": [
-          {
-            "label": "従来30銘柄",
-            "value": 58.8,
-            "display": "58.8%"
-          },
-          {
-            "label": "50銘柄",
-            "value": 70.5,
-            "display": "70.5%"
-          }
-        ]
-      },
-      "sources": [
-        {
-          "name": "Malay Mail（ベルナマ配信）",
-          "title": "Eco-Shop, KPJ Healthcare, Top Glove among 20 companies joining expanded Bursa Malaysia index on Dec 21",
-          "url": "https://www.malaymail.com/news/money/2026/12/03/eco-shop-kpj-healthcare-top-glove-among-20-companies-joining-expanded-bursa-malaysia-index-on-dec-21/245810",
-          "date": "2026-12-03"
-        },
-        {
-          "name": "The Star",
-          "title": "Additions to FBM KLCI expansion identified",
-          "url": "https://www.thestar.com.my/business/business-news/2026/11/25/additions-to-fbm-klci-expansion-identified",
-          "date": "2026-11-25"
-        },
-        {
-          "name": "The Star",
-          "title": "FBM KLCI to broaden to 50 constituent stocks",
-          "url": "https://www.thestar.com.my/business/business-news/2026/08/21/fbm-klci-to-broaden-to-50-constituent-stocks",
-          "date": "2026-08-21"
-        }
-      ],
-      "seoTitle": "FBM KLCI、12月21日に50銘柄へ 新規20社を発表",
-      "seoDescription": "ブルサ・マレーシアとFTSEラッセルが12月3日、FBM KLCIを12月21日に30から50銘柄へ拡大すると発表。新規20社にはシメ・ダービーやトップ・グローブが入り、カバー率は約70.5%に。",
-      "tags": [
-        "マレーシア",
-        "FBM KLCI",
-        "ブルサ・マレーシア",
-        "FTSEラッセル",
-        "Sime Darby",
-        "Top Glove",
-        "KPJ Healthcare",
-        "CIMBリサーチ"
-      ],
-      "publishAt": "2026-12-03T21:00:00+09:00",
-      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/malaysia-fbm-klci-expands-to-50-stocks-dec-21-2026-20-new-constituents.png"
     },
     {
       "slug": "thailand-gasohol-e10-up-0-75-baht-dec-3-oil-fuel-fund-deficit",
