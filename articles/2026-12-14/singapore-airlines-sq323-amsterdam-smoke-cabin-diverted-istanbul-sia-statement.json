@@ -1,0 +1,43 @@
+{
+  "slug": "singapore-airlines-sq323-amsterdam-smoke-cabin-diverted-istanbul-sia-statement",
+  "title": "シンガポール航空のアムステルダム発SQ323、機内の煙でイスタンブールに着陸 原因を調査",
+  "country": "シンガポール",
+  "category": "観光・航空",
+  "articleType": "news",
+  "lead": "シンガポール航空（SIA）のアムステルダム発シンガポール行きSQ323便が12月11日、客室で煙が検知されたためイスタンブールに目的地を変えて着陸した。SIAは13日、着陸は問題なく、原因を調べていると説明し、乗客に謝罪した。",
+  "summaryHtml": "<ul><li>SQ323便は12月11日、客室で煙が検知され、黒海上空で引き返してイスタンブール空港に着陸した。</li><li>SIAの広報担当者は13日、現地時間午後5時23分に問題なく着陸し、乗客は通常どおり降機したとCNAに説明した。</li><li>SIAは乗客に軽食とホテルを手配し、必要に応じて乗り継ぎを振り替えた。原因は調査中としている。</li><li>トルコの報道は調理室のコーヒーマシンからの煙と伝えたが、オーブンとする報道もあり、SIAは特定していない。</li><li>機材はボーイング777-300ERで、負傷者の報告はない。</li></ul>",
+  "bodyHtml": "<h3>黒海上空で引き返し、イスタンブールへ</h3><p>航空ニュースサイトのエアロコーナー（AeroCorner）によると、SQ323便はボーイング777-300ER型機で、12月11日（金）午前10時46分に予定より26分遅れてアムステルダムを出発した。黒海上空のトルコ・トラブゾン沖で引き返し、約85分後にイスタンブール空港に着陸した。トルコの報道を伝えるユーロニュース（トルコ語版）は、客室乗務員が調理室（ギャレー）の煙に気づいて機長に伝え、空港の消防隊が念のため待機したとしている。負傷者の報告はない。</p><p>シンガポールのCNAによると、SIAの広報担当者は13日、同機が現地時間午後5時23分に問題なく着陸し、乗客は通常どおり降機したと説明した。SIAは乗客に最新情報を伝え、軽食とホテルを提供し、必要に応じて先の便を振り替えた。原因を調べているとし、乗客に謝罪した。乗客はその後、別の便名でイスタンブールからシンガポールに運ばれた。</p><h3>原因の報道は分かれる</h3><p>煙の発生源について、ユーロニュースはトルコのハベルテュルク（Habertürk）の報道として、調理室のコーヒーマシンと伝えた。一方、エアロコーナーが紹介したトルコの航空系サイトは調理室のオーブンの火災としており、報道は一致していない。SIAは、どの機器が関係したかを明らかにしていない。乗客と乗員の人数も公表されていない。</p><h3>欧州路線の利用者への影響</h3><p>CNAがフライトレーダー24（Flightradar24）の情報として伝えたところでは、当初のシンガポール到着予定は12日午前5時55分だったが、乗客を乗せた便が着いたのは13日の午前3時過ぎで、到着は約21時間遅れた。シンガポール経由で欧州と東南アジアを行き来する出張者にとって、乗り継ぎの多い長距離便の遅れは日程への影響が大きい。SIAの調査で原因が特定され、機材の点検や運航の手順に何らかの対応が出るかが注目される。年末の繁忙期を前に、同社の欧州便の定時運航にも関心が集まりそうだ。</p>",
+  "sources": [
+    {
+      "name": "CNA",
+      "title": "Singapore Airlines flight from Amsterdam diverted to Istanbul after smoke detected in cabin",
+      "url": "https://www.channelnewsasia.com/singapore/singapore-airlines-sia-amsterdam-flight-diversion-istanbul-smoke-6712891",
+      "date": "2026-12-13"
+    },
+    {
+      "name": "AeroCorner",
+      "title": "Singapore Airlines SQ323 Diverts to Istanbul After Smoke in the Galley on an Amsterdam to Singapore Flight",
+      "url": "https://aerocorner.com/news/singapore-airlines-sq323-amsterdam-istanbul-galley-smoke-diversion/",
+      "date": "2026-12-11"
+    },
+    {
+      "name": "Euronews Türkçe",
+      "title": "Singapur uçağında duman tespit edildi, uçak İstanbul'a acil iniş yaptı",
+      "url": "https://tr.euronews.com/2026/12/11/singapur-ucaginda-duman-tespit-edildi-ucak-istanbula-acil-inis-yapti",
+      "date": "2026-12-11"
+    }
+  ],
+  "seoTitle": "シンガポール航空SQ323、煙でイスタンブールへ",
+  "seoDescription": "シンガポール航空のアムステルダム発SQ323便が12月11日、客室の煙でイスタンブールに目的地を変更した。SIAは13日、着陸は問題なく原因を調査中と説明し謝罪した。",
+  "publishAt": "2026-12-14T10:40:00+09:00",
+  "tags": [
+    "シンガポール",
+    "シンガポール航空",
+    "SIA",
+    "SQ323",
+    "イスタンブール",
+    "ボーイング777"
+  ],
+  "language": "ja",
+  "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/singapore-airlines-sq323-amsterdam-smoke-cabin-diverted-istanbul-sia-statement.png"
+}

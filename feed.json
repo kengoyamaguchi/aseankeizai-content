@@ -1,7 +1,237 @@
 {
-  "generatedAt": "2026-12-14T08:31:52+09:00",
+  "generatedAt": "2026-12-14T09:30:44+09:00",
   "site": "東南アジア経済新聞",
   "articles": [
+    {
+      "slug": "vietnam-sun-phuquoc-airways-2027-58-aircraft-62-international-routes-apec",
+      "title": "ベトナムのサン・フーコック航空、2027年に58機・国際線62路線へ APECに照準",
+      "country": "ベトナム",
+      "category": "観光・航空",
+      "articleType": "news",
+      "lead": "ベトナムの複合企業サン・グループ（Sun Group）は、傘下のサン・フーコック航空の機材を2027年に33機から58機に増やし、国際線を62路線にする計画を示した。現地各紙が12月12日に伝えた。2027年のAPEC首脳会議の開催地フーコック島を軸に、観光と航空の拡大を急ぐ。",
+      "summaryHtml": "<ul><li>サン・グループはフーコック島で開いた顧客会議で、2027年の計画を示した。約15の国・地域から約400人が参加した。</li><li>サン・フーコック航空は機材を33機から58機に増やし、うち8機はエアバスA330の大型機とする。路線は国内22、国際62を計画する。</li><li>新たな国際線の就航地として、メルボルン、シドニー、ムンバイ、ニューデリー、サンクトペテルブルクを挙げた。</li><li>2026年の旅客は510万人を見込む。グループは2030年に客室10万室、年7,000万人の利用客を目標に掲げる。</li><li>宿泊・娯楽部門の2026年の利用客は2,000万人超を見込み、うち外国客は約880万人で26%増となる見通し。</li></ul>",
+      "bodyHtml": "<h3>機材を約1.8倍に、国際線は約4倍</h3><p>ベトナムの大手紙VnExpressやダン・チー（Dân trí）、カフェエフ（CafeF）によると、サン・グループは12月12日までにフーコック島で顧客会議を開き、2027年の戦略を発表した。航空子会社のサン・フーコック航空（Sun PhuQuoc Airways）は、33機の機材を2027年に58機へ増やす。うち8機はエアバスA330の大型機とする。路線は国内22、国際62とし、VnExpressとカフェエフは国際線の数が2026年のほぼ4倍になると伝える。VnExpressの見出しは機材の倍増としているが、33機から58機への増加は約1.8倍にあたる。</p><p>新規の国際線の候補には、豪州のメルボルンとシドニー、インドのムンバイとニューデリー、ロシアのサンクトペテルブルクが挙がった。ハノイ、ダナン、ホーチミン市発の国際線も増やす。2026年の旅客は510万人、取引先は65市場で830社超を見込む。ダン・チーによると、同社は2030年に100機、2035年に200機を目標とし、2031年からボーイング787-9型機40機の受領を見込む。契約額は225億ドル（約3.6兆円）とされる。</p><h3>宿泊・娯楽も拡大、2030年に年7,000万人</h3><p>グループの宿泊・娯楽部門サン・ホスピタリティ・アンド・エンターテインメント（S.H.E.）は、2026年に国内のホテルやリゾート、娯楽施設の利用客が2,000万人を超え、前年比15%増になると見込む。うち外国客は約880万人で26%増の見通し。2030年までに客室10万室、ホテル・リゾート・ゴルフ場65カ所、テーマパーク15カ所、年7,000万人の利用客を目標とする。会議では、旅行予約サイトのクルック（Klook）、ケーケーデイ（KKday）、トリップ・ドットコム（Trip.com）との覚書や、アント・インターナショナルの決済サービスAlipay+との初の覚書も結んだ。ペトロリメックス・アビエーション（Petrolimex Aviation）は燃料供給の戦略的なスポンサーとなり、持続可能な航空燃料（SAF）でも協力する。</p><h3>APEC 2027を控えたフーコック</h3><p>フーコック島は2027年のAPEC首脳会議の開催地で、拡張した空港、軽量軌道交通、会議・展示場などが開業を控える。ダン・チーによると、第1ターミナルとフーコック国際空港の拡張・改修に約5,000億ドン（約31億円）を投じ、受け入れ能力を年900万人（2025年比50%増）に高めた。全長3,300メートルの第2滑走路は運用を始め、第2ターミナルは2027年4月に開業する見込みで、第1期の能力は年2,000万人とされる。数字はいずれも会社側の計画や見込みで、実績ではない。路線網が計画どおり広がれば、日本からの観光客やMICE（会議・報奨旅行）の需要の取り込み、同島で事業機会を探る日系のホテル・旅行会社の判断にも影響するとみられる。</p>",
+      "dataFigure": "58機",
+      "dataLabel": "サン・フーコック航空の2027年の機材計画",
+      "dataSource": "VnExpress、2026年12月12日",
+      "chart": {
+        "bars": [
+          {
+            "label": "2026年",
+            "value": 33,
+            "display": "33機"
+          },
+          {
+            "label": "2027年",
+            "value": 58,
+            "display": "58機"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "name": "VnExpress",
+          "title": "Sun Group đặt kế hoạch tăng gấp đôi đội bay trong năm 2027",
+          "url": "https://vnexpress.net/sun-group-dat-ke-hoach-tang-gap-doi-doi-bay-trong-nam-2027-5155442.html",
+          "date": "2026-12-12"
+        },
+        {
+          "name": "Dân trí",
+          "title": "Sun PhuQuoc Airways sẽ mở 62 đường bay quốc tế trong năm 2027",
+          "url": "https://dantri.com.vn/du-lich/sun-phuquoc-airways-se-mo-62-duong-bay-quoc-te-trong-nam-2027-20261212150940857.htm",
+          "date": "2026-12-12"
+        },
+        {
+          "name": "CafeF",
+          "title": "Sun Group công bố chiến lược năm 2027, đặt mục tiêu 100.000 phòng lưu trú và 100 tàu bay vào năm 2030",
+          "url": "https://cafef.vn/sun-group-cong-bo-chien-luoc-nam-2027-dat-muc-tieu-100000-phong-luu-tru-va-100-tau-bay-vao-nam-2030-188261212214653169.chn",
+          "date": "2026-12-12"
+        }
+      ],
+      "seoTitle": "サン・フーコック航空、2027年に58機へ",
+      "seoDescription": "ベトナムのサン・グループは、サン・フーコック航空の機材を2027年に33機から58機へ増やし、国際線を62路線にする計画を示した。APEC開催地フーコック島を軸に拡大する。",
+      "publishAt": "2026-12-14T10:50:00+09:00",
+      "tags": [
+        "ベトナム",
+        "サン・グループ",
+        "Sun Group",
+        "サン・フーコック航空",
+        "フーコック",
+        "APEC 2027",
+        "エアバスA330"
+      ],
+      "language": "ja",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/vietnam-sun-phuquoc-airways-2027-58-aircraft-62-international-routes-apec.png"
+    },
+    {
+      "slug": "singapore-airlines-sq323-amsterdam-smoke-cabin-diverted-istanbul-sia-statement",
+      "title": "シンガポール航空のアムステルダム発SQ323、機内の煙でイスタンブールに着陸 原因を調査",
+      "country": "シンガポール",
+      "category": "観光・航空",
+      "articleType": "news",
+      "lead": "シンガポール航空（SIA）のアムステルダム発シンガポール行きSQ323便が12月11日、客室で煙が検知されたためイスタンブールに目的地を変えて着陸した。SIAは13日、着陸は問題なく、原因を調べていると説明し、乗客に謝罪した。",
+      "summaryHtml": "<ul><li>SQ323便は12月11日、客室で煙が検知され、黒海上空で引き返してイスタンブール空港に着陸した。</li><li>SIAの広報担当者は13日、現地時間午後5時23分に問題なく着陸し、乗客は通常どおり降機したとCNAに説明した。</li><li>SIAは乗客に軽食とホテルを手配し、必要に応じて乗り継ぎを振り替えた。原因は調査中としている。</li><li>トルコの報道は調理室のコーヒーマシンからの煙と伝えたが、オーブンとする報道もあり、SIAは特定していない。</li><li>機材はボーイング777-300ERで、負傷者の報告はない。</li></ul>",
+      "bodyHtml": "<h3>黒海上空で引き返し、イスタンブールへ</h3><p>航空ニュースサイトのエアロコーナー（AeroCorner）によると、SQ323便はボーイング777-300ER型機で、12月11日（金）午前10時46分に予定より26分遅れてアムステルダムを出発した。黒海上空のトルコ・トラブゾン沖で引き返し、約85分後にイスタンブール空港に着陸した。トルコの報道を伝えるユーロニュース（トルコ語版）は、客室乗務員が調理室（ギャレー）の煙に気づいて機長に伝え、空港の消防隊が念のため待機したとしている。負傷者の報告はない。</p><p>シンガポールのCNAによると、SIAの広報担当者は13日、同機が現地時間午後5時23分に問題なく着陸し、乗客は通常どおり降機したと説明した。SIAは乗客に最新情報を伝え、軽食とホテルを提供し、必要に応じて先の便を振り替えた。原因を調べているとし、乗客に謝罪した。乗客はその後、別の便名でイスタンブールからシンガポールに運ばれた。</p><h3>原因の報道は分かれる</h3><p>煙の発生源について、ユーロニュースはトルコのハベルテュルク（Habertürk）の報道として、調理室のコーヒーマシンと伝えた。一方、エアロコーナーが紹介したトルコの航空系サイトは調理室のオーブンの火災としており、報道は一致していない。SIAは、どの機器が関係したかを明らかにしていない。乗客と乗員の人数も公表されていない。</p><h3>欧州路線の利用者への影響</h3><p>CNAがフライトレーダー24（Flightradar24）の情報として伝えたところでは、当初のシンガポール到着予定は12日午前5時55分だったが、乗客を乗せた便が着いたのは13日の午前3時過ぎで、到着は約21時間遅れた。シンガポール経由で欧州と東南アジアを行き来する出張者にとって、乗り継ぎの多い長距離便の遅れは日程への影響が大きい。SIAの調査で原因が特定され、機材の点検や運航の手順に何らかの対応が出るかが注目される。年末の繁忙期を前に、同社の欧州便の定時運航にも関心が集まりそうだ。</p>",
+      "sources": [
+        {
+          "name": "CNA",
+          "title": "Singapore Airlines flight from Amsterdam diverted to Istanbul after smoke detected in cabin",
+          "url": "https://www.channelnewsasia.com/singapore/singapore-airlines-sia-amsterdam-flight-diversion-istanbul-smoke-6712891",
+          "date": "2026-12-13"
+        },
+        {
+          "name": "AeroCorner",
+          "title": "Singapore Airlines SQ323 Diverts to Istanbul After Smoke in the Galley on an Amsterdam to Singapore Flight",
+          "url": "https://aerocorner.com/news/singapore-airlines-sq323-amsterdam-istanbul-galley-smoke-diversion/",
+          "date": "2026-12-11"
+        },
+        {
+          "name": "Euronews Türkçe",
+          "title": "Singapur uçağında duman tespit edildi, uçak İstanbul'a acil iniş yaptı",
+          "url": "https://tr.euronews.com/2026/12/11/singapur-ucaginda-duman-tespit-edildi-ucak-istanbula-acil-inis-yapti",
+          "date": "2026-12-11"
+        }
+      ],
+      "seoTitle": "シンガポール航空SQ323、煙でイスタンブールへ",
+      "seoDescription": "シンガポール航空のアムステルダム発SQ323便が12月11日、客室の煙でイスタンブールに目的地を変更した。SIAは13日、着陸は問題なく原因を調査中と説明し謝罪した。",
+      "publishAt": "2026-12-14T10:40:00+09:00",
+      "tags": [
+        "シンガポール",
+        "シンガポール航空",
+        "SIA",
+        "SQ323",
+        "イスタンブール",
+        "ボーイング777"
+      ],
+      "language": "ja",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/singapore-airlines-sq323-amsterdam-smoke-cabin-diverted-istanbul-sia-statement.png"
+    },
+    {
+      "slug": "thailand-deputy-pm-yodchanan-prema-global-drugmakers-clinical-research-wellness",
+      "title": "タイ副首相、外資製薬に臨床研究投資を要請 ウェルネス経済は3.5兆バーツ目標",
+      "country": "タイ",
+      "category": "企業・産業",
+      "articleType": "news",
+      "lead": "タイのヨットチャナン副首相は、外資系製薬会社でつくる製薬研究製造業協会（PReMA）の年次総会で、タイの大学や病院との長期の研究連携と臨床研究への投資を呼びかけた。政府はウェルネス経済を2032年に3.5兆バーツ（約16.5兆円）規模にする目標を掲げる。",
+      "summaryHtml": "<ul><li>ヨットチャナン副首相兼高等教育・科学・研究・イノベーション相が、バンコクで開かれたPReMAの年次総会で基調講演をした。</li><li>政府はウェルネス経済を2032年までに3.5兆バーツ規模にし、タイをアジアの長寿の拠点にする目標を掲げる。</li><li>柱は予防医療の拠点、ホテルを療養拠点にする健康旅行、臨床研究を軸にした技術革新の拠点の3つ。</li><li>PReMAは全国の臨床研究ロードマップづくりと、食品医薬品局など5機関との覚書による研究承認の迅速化を進める。</li><li>会員企業は保健省とも、臨床研究への投資を促す覚書を結んだ。</li></ul>",
+      "bodyHtml": "<h3>副首相が外資製薬に連携を要請</h3><p>タイ紙ターンセタキット（Thansettakij）とネーション（The Nation）が12月13日に伝えた。ヨットチャナン・ウォンサワット（Yodchanan Wongsawat）副首相兼高等教育・科学・研究・イノベーション相は、バンコクのホテルで開かれたPReMAの年次総会で基調講演をし、海外の製薬会社にタイの大学や病院との長期の研究提携を求めた。総会の開催日は両紙とも記していない。ネーションの記事はターンセタキットを出典としており、2紙の内容は同じ取材に基づく。</p><p>政府はウェルネス経済の規模を2032年までに3.5兆バーツ（約16.5兆円）に引き上げる目標を掲げる。11月の全国ウェルネス経済委員会の議論を受け、3つの柱を示した。第1は予防医療の拠点で、年齢層別に4種類の標準的な健診パッケージを設け、病院と観光・ホテル業をつなぐ。第2はホテルを医療・リハビリの拠点にし、全国に療養都市の網を広げて海外の患者を呼び込む構想。第3は臨床研究を中心に研究能力と人材を高め、製薬投資を呼び込む技術革新の拠点である。</p><h3>研究承認の迅速化と臨床研究の工程表</h3><p>業界側の動きも示された。PReMAは、9月7日に保健システム研究所（HSRI）と開いた政策フォーラムを土台に、2027年の国の政策づくりに向けた臨床研究のロードマップをまとめる。研究の承認を早めるため、タイ食品医薬品局（Thai FDA）、HSRI、中央研究倫理委員会を支える財団、国立ワクチン機構（NVI）、タイ製薬製造業協会（TPMA）の5機関と覚書を交わす取り組みも進める。会員企業は、医療投資の拠点づくりを掲げる政策の一環として、保健省と臨床研究への投資を促す覚書を結んだ。PReMAの会長はロシュ・タイランドのマシュー・サイモン・コーツ（Matthew Simon Coates）氏、最高経営責任者はハラルド・シュプレンガー（Harald Sprenger）氏が務める。</p><h3>日系製薬・医療関連企業への含意</h3><p>治験の承認手続きが短くなれば、タイを東南アジアの臨床試験の拠点に据える選択肢が広がるとみられる。タイで事業を展開する日系の製薬会社や医療機器、受託研究の企業にとっては、承認期間や倫理審査の運用が具体的にどう変わるかが判断材料になる。一方、5機関との覚書の署名時期や、ウェルネス経済の目標に向けた予算の裏付けは今回の報道では示されておらず、2027年の政策への反映が注目される。</p>",
+      "dataFigure": "3.5兆バーツ",
+      "dataLabel": "2032年のウェルネス経済の目標規模",
+      "dataSource": "ターンセタキット、2026年12月13日",
+      "sources": [
+        {
+          "name": "Thansettakij",
+          "title": "รัฐเปิด 3 เสาหลักเศรษฐกิจสุขภาพ ดันมูลค่า 3.5 ล้านล้าน",
+          "url": "https://www.thansettakij.com/health-wellness/health/675790",
+          "date": "2026-12-13"
+        },
+        {
+          "name": "The Nation",
+          "title": "Thailand courts global drugmakers in 3.5tn-baht wellness push",
+          "url": "https://www.nationthailand.com/business/economy/40074578",
+          "date": "2026-12-13"
+        }
+      ],
+      "seoTitle": "タイ副首相、外資製薬に臨床研究投資を要請",
+      "seoDescription": "タイのヨットチャナン副首相は製薬業界団体PReMAの総会で、外資製薬に大学・病院との研究連携と臨床研究投資を求めた。ウェルネス経済は2032年に3.5兆バーツが目標。",
+      "publishAt": "2026-12-14T10:30:00+09:00",
+      "tags": [
+        "タイ",
+        "ヨットチャナン副首相",
+        "PReMA",
+        "臨床研究",
+        "ウェルネス経済",
+        "製薬",
+        "タイ食品医薬品局"
+      ],
+      "language": "ja",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/thailand-deputy-pm-yodchanan-prema-global-drugmakers-clinical-research-wellness.png"
+    },
+    {
+      "slug": "indonesia-djp-first-tax-payment-mbg-free-meals-lampung-foundation",
+      "title": "インドネシア国税総局、無償給食MBG事業から初の納税 ランプン州の財団が支払い",
+      "country": "インドネシア",
+      "category": "政治・政策",
+      "articleType": "news",
+      "lead": "インドネシア財務省の国税総局（DJP）は、政府の無償栄養給食（MBG）事業から国内で初めて納税を受けたと明らかにした。ランプン州の財団が地方局の指導を受けて支払った。全国の調理拠点や運営財団に納税を促すモデルにしたい考えだ。",
+      "summaryHtml": "<ul><li>DJPのブンクル・ランプン地方局は、ランプン州の財団ヤヤサン・アルフィアン・フシンから、MBG事業による国内初の納税を受けた。</li><li>財団はバンダルランプンの中規模納税者向け税務署に登録された納税者で、地方局との調整や教育、相談を経て納税した。</li><li>地方局は給食の担当部署と調整し、すべての財団と調理拠点（SPPG）に納税を促す書面が出された。</li><li>納税額や税目、地域の調理拠点の数は公表されていない。</li><li>地方局長は、事業の資金管理には説明責任が要るとし、今回の例を全国の手本にしたいと述べた。</li></ul>",
+      "bodyHtml": "<h3>地方局の指導を経て初の納税</h3><p>コンパス（Kompas.com）とCNBCインドネシアによると、DJPのブンクル・ランプン地方局（Kanwil DJP Bengkulu dan Lampung）は、MBG事業の運営にかかわる財団ヤヤサン・アルフィアン・フシン（Yayasan Alfian Husin）から納税を受けた。両紙はこれを、MBG事業から国内で初めての税収と伝えている。財団はバンダルランプンの中規模納税者向け税務署（KPP Madya Bandar Lampung）に登録されており、地方局による調整、教育、相談を受けた後に納税した。CNBCインドネシアは、この内容がDJPの報道発表に基づくとしている。</p><p>地方局で広報・相談を担当するタウフィク（Taufiq）課長が給食の提供を担当するアフマド・ヘリ・スティアワン（Achmad Hery Setiawan）氏と調整し、その後、同氏がすべての財団と調理拠点（SPPG）に納税義務を果たすよう求める書面を出した。地方局の職員はランプン州の調理拠点に税務の技術的な説明を行い、相談にも応じた。税務署は今後もMBGの納税者への助言を続けるという。</p><h3>「説明責任」を強調、金額は非公表</h3><p>地方局長のシギット・ダナン・ジョヨ（Sigit Danang Joyo）氏は、MBGを将来世代への大きな国家投資と位置づけ、「資金管理には説明責任がなければならない」と述べた。ランプンの例が全国の手本になることへの期待も示した。一方、納税額や税目、根拠となる規定の詳細、州内の調理拠点の数は、両紙とも伝えていない。初めての納税という位置づけも、DJP側の説明に基づく。日付も報道で分かれており、コンパスは発言を13日（日）、CNBCインドネシアは14日（月）のものとしている。</p><h3>給食事業に関わる企業への含意</h3><p>MBGは当局者自身が国家の大きな投資と呼ぶ事業で、調理拠点の運営には各地の財団が関わる。税務当局が地方単位で納税の指導を始めたことは、事業の拡大に合わせて資金の流れの透明性を高める動きとみられる。食材や調理設備、物流を通じて調理拠点と取引する企業、日系の食品・設備メーカーの現地法人にとっても、取引先の税務の整備が進めば、請求や源泉徴収の手続きが変わる可能性がある。ほかの州の地方局が同様の指導に動くかが注目される。</p>",
+      "sources": [
+        {
+          "name": "Kompas.com",
+          "title": "Program MBG Mulai Setor Pajak, Yayasan dari Lampung Ini yang Pertama Membayar",
+          "url": "https://money.kompas.com/read/2026/12/13/134230626/program-mbg-mulai-setor-pajak-yayasan-dari-lampung-ini-yang-pertama-membayar",
+          "date": "2026-12-13"
+        },
+        {
+          "name": "CNBC Indonesia",
+          "title": "DJP Mulai Tampung Setoran Pajak SPPG MBG",
+          "url": "https://www.cnbcindonesia.com/news/20261213213657-4-793760/djp-mulai-tampung-setoran-pajak-sppg-mbg",
+          "date": "2026-12-14"
+        }
+      ],
+      "seoTitle": "インドネシア、無償給食MBGから初の納税",
+      "seoDescription": "インドネシア国税総局は、無償栄養給食（MBG）事業から国内初の納税をランプン州の財団から受けたと発表した。全国の調理拠点に納税を促すモデルにする考えだ。",
+      "publishAt": "2026-12-14T10:20:00+09:00",
+      "tags": [
+        "インドネシア",
+        "国税総局",
+        "DJP",
+        "無償栄養給食",
+        "MBG",
+        "ランプン州",
+        "SPPG"
+      ],
+      "language": "ja",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/indonesia-djp-first-tax-payment-mbg-free-meals-lampung-foundation.png"
+    },
+    {
+      "slug": "philippines-2027-budget-bicam-third-day-five-issues-ratification-dec-23",
+      "title": "フィリピン2027年度予算、両院協議が3日目へ 争点5件残し12月23日の批准めざす",
+      "country": "フィリピン",
+      "category": "政治・政策",
+      "articleType": "news",
+      "lead": "フィリピンの7.2兆ペソ（約18兆円）の2027年度予算案を一本化する上下両院協議会は、12月14日に3日目に入る見通しとなった。上院財政委員長は争点が少なくとも5件残ると述べたが、議会は12月23日の批准目標を維持している。",
+      "summaryHtml": "<ul><li>上院は12月10日、2027年度の一般歳出法案を出席18人中16人の賛成で可決した。反対1、棄権1だった。</li><li>両院協議会は12日午後、パサイ市のフィリピン国際会議場で始まった。予算規模は7.2兆ペソで、議会は報告書の批准を12月23日に予定する。</li><li>エヘルシト上院財政委員長は、保健や社会福祉の配分、外国援助事業の資金の復活など、少なくとも5件の争点が残ると説明した。</li><li>協議は14日夕方に再開する見通しで、ガチャリアン上院議長が報告書の電子版の受け入れに同意したため、批准日は動かさない。</li><li>下院のスアンシング歳出委員長は、下院版に1兆ペソの挿入があったとの指摘を否定した。</li></ul>",
+      "bodyHtml": "<h3>上院可決から両院協議へ</h3><p>フィリピン上院は12月10日、2027年度の一般歳出法案（下院法案10858号）を可決した。国営フィリピン通信（PNA）によると、出席した18人のうち16人が賛成し、少数党院内総務のアラン・ピーター・カエタノ（Alan Peter Cayetano）議員が反対、イミー・マルコス（Imee Marcos）議員が棄権した。上下両院の案の違いを調整する両院協議会は12日午後、マニラ首都圏パサイ市のフィリピン国際会議場（PICC）で始まった。予算規模は7.2兆ペソ（約18兆円）で、11月25日に本紙が伝えた上院の審議入りから、成立前の最終段階に進んだことになる。</p><p>上院財政委員長のJV・エヘルシト（JV Ejercito）議員は、少なくとも5件の重大な争点があると述べた。PNAが伝える主な論点は、保健と社会福祉の配分の違いと、外国援助事業（FAPs）の資金の復活である。エヘルシト氏はフィリピン健康保険公社（PhilHealth）への補助金や、入院患者の自己負担をなくすゼロ・バランス・ビリングなど、上院版の保健予算を守りたい考えを示している。</p><h3>14日夕方に再開、批准日は維持</h3><p>マニラ・タイムズによると、エヘルシト氏は13日、協議が月曜の14日までずれ込む可能性に触れ、再開は同日午後4時半から5時ごろになるとの見通しを示した。上院は同日、条約の批准のための本会議も開く。シェルウィン・ガチャリアン（Sherwin Gatchalian）上院議長が、印刷に10日かかるとされた紙の報告書ではなく電子版を受け入れることに同意したため、批准の目標日は12月23日のまま据え置かれた。批准後、予算案は大統領の署名に回る。</p><p>下院歳出委員長のミカエラ・スアンシング（Mikaela Suansing）議員は、下院版に1兆ペソ（約2.5兆円）の挿入があったとする報道を否定し、「下院は利権型の予算を擁護しない」と述べた。下院による減額の一部は、予算の執行率の低さや事業の遅れを理由にしたものだと説明している。</p><h3>インフラ・援助事業の行方が焦点</h3><p>外国援助事業の資金は、国際協力機構（JICA）の円借款を含む交通・インフラ案件の進み具合に関わるとみられ、日系の建設会社やコンサルタントにとって配分の結論は注視すべき点になる。保健分野の積み増しが通れば、医療機器や医薬品の需要にも影響しうる。現時点で議会は12月23日の批准を前提に日程を組んでおり、14日以降の協議で争点がどこまで解消するかが注目される。</p>",
+      "dataFigure": "7.2兆ペソ",
+      "dataLabel": "フィリピンの2027年度予算案の規模",
+      "dataSource": "フィリピン通信（PNA）、2026年12月12日",
+      "sources": [
+        {
+          "name": "Philippine News Agency",
+          "title": "Bicam begins deliberations on P7.2-T budget for 2027",
+          "url": "https://www.pna.gov.ph/article/bicam-begins-deliberations-on-p72-t-budget-for-2027",
+          "date": "2026-12-12"
+        },
+        {
+          "name": "The Manila Times",
+          "title": "Budget bicam talks may extend to Monday as 5 issues remain unresolved — Ejercito",
+          "url": "https://www.manilatimes.net/2026/12/13/news/budget-bicam-talks-may-extend-to-monday-as-5-issues-remain-unresolved-ejercito/2489206",
+          "date": "2026-12-13"
+        },
+        {
+          "name": "Philippine Daily Inquirer",
+          "title": "Bicam on 2027 budget enters third day amid unresolved issues",
+          "url": "https://newsinfo.inquirer.net/2357216/bicam-extends-2027-budget-talks-to-third-day-amid-unresolved-issues",
+          "date": "2026-12-14"
+        }
+      ],
+      "seoTitle": "比2027年度予算、両院協議が3日目へ",
+      "seoDescription": "フィリピンの7.2兆ペソの2027年度予算案を調整する両院協議会が3日目に入る。争点は少なくとも5件残るが、議会は12月23日の批准目標を維持している。",
+      "publishAt": "2026-12-14T10:10:00+09:00",
+      "tags": [
+        "フィリピン",
+        "2027年度予算",
+        "両院協議会",
+        "JV・エヘルシト",
+        "ミカエラ・スアンシング",
+        "シェルウィン・ガチャリアン",
+        "PhilHealth"
+      ],
+      "language": "ja",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/philippines-2027-budget-bicam-third-day-five-issues-ratification-dec-23.png"
+    },
     {
       "slug": "indonesia-forbes-50-richest-2026-total-wealth-306-to-178-billion-hartono",
       "title": "Forbes番付のインドネシア富豪、35人が資産減 首位ハルトノ家は169億ドル減の269億ドル",
@@ -18231,68 +18461,6 @@
       "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/indonesia-rupiah-record-low-18414-dec-2-2026-bond-inflows-nov-26-8-trillion.png"
     },
     {
-      "slug": "malaysia-fbm-klci-expands-to-50-stocks-dec-21-2026-20-new-constituents",
-      "language": "ja",
-      "title": "FBM KLCI、12月21日に50銘柄へ拡大 新規20社を発表 時価総額カバー率は70.5%に",
-      "country": "マレーシア",
-      "category": "金融・市場",
-      "articleType": "news",
-      "lead": "ブルサ・マレーシアとFTSEラッセルは12月3日、マレーシアの代表株価指数FBM KLCIの構成銘柄を12月21日に30から50へ増やすと発表した。新規の20社にはシメ・ダービー、トップ・グローブ、KPJヘルスケアなどが入る。本市場の時価総額に占める比率は約58.8%から約70.5%に高まる。",
-      "summaryHtml": "<ul><li>ブルサ・マレーシア（Bursa Malaysia Bhd）とFTSEラッセル（FTSE Russell）が12月3日、共同声明でFBM KLCIの構成銘柄を2026年12月21日に30から50へ増やすと発表した。</li><li>新規の20社には、Eco-Shop Marketing、IJM、KPJ Healthcare、Sime Darby、Top Glove、Westports Holdingsなどが入る。</li><li>拡大後の指数は本市場の時価総額の約70.5%を占める。従来の30銘柄では約58.8%だった。</li><li>新規20社は、最終的な指数ウェートの50%で12月に組み入れる。残りの50%は2027年6月の定期見直しで反映する。既存の30銘柄は従来のウェートのままである。</li><li>FBM Mid 70指数は70から50銘柄に減らし、FBMMCAPに改称する。同じ12月21日付である。</li></ul>",
-      "bodyHtml": "<h3>何が決まったのか</h3><p>マレー・メール（Malay Mail、ベルナマ配信）によると、ブルサ・マレーシアとFTSEラッセルは12月3日の共同声明で、FBM KLCIの構成銘柄を12月21日付で30から50に増やすと明らかにした。今回発表された20社は第1段階にあたる。ブルサ・マレーシアのファド・モハメド（Fad'l Mohamed）最高経営責任者（CEO）は、8月の発表時に、拡大後の指数はマレーシア経済をより広く映すと述べていた（ザ・スター、The Star）。拡大後の指数は、本市場（メインマーケット）の時価総額の約70.5%を占める。従来の30銘柄の構成では約58.8%だった。FBM KLCIの銘柄数の見直しは、100銘柄から30銘柄に絞った2009年7月以来で、2026年8月にザ・スターが初の大幅な改定と報じていた。</p><p>新規の20社は、Eco-Shop Marketing、IJM Corporation、KPJ Healthcare、Sime Darby、Top Glove Corporation、Alliance Bank Malaysia、Dialog Group、Frontken Corporation、Gas Malaysia、IGB Real Estate Investment Trust、Inari Amertron、Malayan Cement、Malaysian Pacific Industries、QL Resources、Sime Darby Property、Sunway Construction Group、TIME dotCom、United Plantations、Vitrox Corporation、Westports Holdingsである。これらの20社は、シーアイエムビー・リサーチ（CIMB Research）が11月25日に予想した顔ぶれと同じである。控えの候補（リザーブリスト）には、Bursa Malaysia、Genting Malaysia、Sunway REIT、UWC、Yinsonの5社が入った。</p><h3>2段階で組み入れ、Mid 70は50銘柄に</h3><p>新規の20社は、最終的な指数ウェートの50%で12月21日に組み入れ、残る50%は2027年6月の定期見直しで反映する。ザ・スターは、2027年6月21日に100%になると伝えている。既存の30銘柄は従来のウェートのままである。段階的に組み入れる目的は、売買が一時に集中するのを避け、運用側の入れ替えを円滑にすることだと、8月の記事は説明している。同じ見直しで、FTSE Bursa Malaysia Mid 70指数は70から50銘柄に減り、FTSE Bursa Malaysia Mid Cap Index（FBMMCAP）に改称される。Mid 70から外れる25社のうち20社は拡大後のFBM KLCIに移り、残る5社はAirAsia Group、Hap Seng Consolidated、Oriental Holdings、Tanco Holdings、Zetrix AIである。FBMMCAPには、MTT Shipping and Logistics、NationGate Holdings、SkyeChip、Southern Cable Group、TMK Chemicalの5社が新たに加わる。</p><h3>市場への影響と日系投資家の視点</h3><p>11月25日のザ・スターによると、CIMBリサーチは、新規20社が12月時点の指数に占める割合を合計で約8.9%と試算した。また、拡大により金融サービスの比率が約43%から約36.6%に下がり、これまで指数に入っていなかった技術や、消費、不動産、エネルギーの比重が高まるとみる。個別では、メイバンク（Malayan Banking）が12.9%から10.8%、パブリック・バンク（Public Bank）が11.4%から9.5%、CIMBグループが10.2%から8.5%、テナガ・ナショナル（Tenaga Nasional）が10.1%から8.4%に下がる試算である。ただし、同社は、FBM KLCIに連動する運用資金（パッシブ運用）の規模が限られるため、短期の影響は小幅にとどまる可能性があるとも指摘している。これらは12月の発表前に出た試算であり、実際の株価や資金の動きは12月21日以降に分かる。</p><p>日本の投資家にとっては、マレーシアの株式を市場全体の代表として見るときの物差しが変わることを意味する。銀行や公益に偏っていた指数に、医療、素材、物流、技術関連が加わり、現地で事業をする日系企業にとっては、取引先や競合の上場企業が指数に入るかどうかが、資金調達や知名度に影響する可能性がある。2027年6月の見直しで、残りのウェートがどう反映されるかが次の焦点となる。</p>",
-      "dataFigure": "70.5%",
-      "dataLabel": "拡大後のFBM KLCIが占める本市場の時価総額比率（従来の30銘柄は58.8%）",
-      "dataSource": "ブルサ・マレーシアとFTSEラッセルの共同声明（マレー・メール配信）、2026年12月3日",
-      "chart": {
-        "bars": [
-          {
-            "label": "従来30銘柄",
-            "value": 58.8,
-            "display": "58.8%"
-          },
-          {
-            "label": "50銘柄",
-            "value": 70.5,
-            "display": "70.5%"
-          }
-        ]
-      },
-      "sources": [
-        {
-          "name": "Malay Mail（ベルナマ配信）",
-          "title": "Eco-Shop, KPJ Healthcare, Top Glove among 20 companies joining expanded Bursa Malaysia index on Dec 21",
-          "url": "https://www.malaymail.com/news/money/2026/12/03/eco-shop-kpj-healthcare-top-glove-among-20-companies-joining-expanded-bursa-malaysia-index-on-dec-21/245810",
-          "date": "2026-12-03"
-        },
-        {
-          "name": "The Star",
-          "title": "Additions to FBM KLCI expansion identified",
-          "url": "https://www.thestar.com.my/business/business-news/2026/11/25/additions-to-fbm-klci-expansion-identified",
-          "date": "2026-11-25"
-        },
-        {
-          "name": "The Star",
-          "title": "FBM KLCI to broaden to 50 constituent stocks",
-          "url": "https://www.thestar.com.my/business/business-news/2026/08/21/fbm-klci-to-broaden-to-50-constituent-stocks",
-          "date": "2026-08-21"
-        }
-      ],
-      "seoTitle": "FBM KLCI、12月21日に50銘柄へ 新規20社を発表",
-      "seoDescription": "ブルサ・マレーシアとFTSEラッセルが12月3日、FBM KLCIを12月21日に30から50銘柄へ拡大すると発表。新規20社にはシメ・ダービーやトップ・グローブが入り、カバー率は約70.5%に。",
-      "tags": [
-        "マレーシア",
-        "FBM KLCI",
-        "ブルサ・マレーシア",
-        "FTSEラッセル",
-        "Sime Darby",
-        "Top Glove",
-        "KPJ Healthcare",
-        "CIMBリサーチ"
-      ],
-      "publishAt": "2026-12-03T21:00:00+09:00",
-      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/malaysia-fbm-klci-expands-to-50-stocks-dec-21-2026-20-new-constituents.png"
-    },
-    {
       "slug": "philippines-ppp-center-20-projects-p818-billion-award-before-marcos-term-end",
       "title": "フィリピンPPP庁、マルコス政権の任期内に20件・8,180億ペソの官民連携案件の発注を目指す",
       "country": "フィリピン",
@@ -18363,6 +18531,68 @@
       ],
       "language": "ja",
       "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/philippines-ppp-center-20-projects-p818-billion-award-before-marcos-term-end.png"
+    },
+    {
+      "slug": "malaysia-fbm-klci-expands-to-50-stocks-dec-21-2026-20-new-constituents",
+      "language": "ja",
+      "title": "FBM KLCI、12月21日に50銘柄へ拡大 新規20社を発表 時価総額カバー率は70.5%に",
+      "country": "マレーシア",
+      "category": "金融・市場",
+      "articleType": "news",
+      "lead": "ブルサ・マレーシアとFTSEラッセルは12月3日、マレーシアの代表株価指数FBM KLCIの構成銘柄を12月21日に30から50へ増やすと発表した。新規の20社にはシメ・ダービー、トップ・グローブ、KPJヘルスケアなどが入る。本市場の時価総額に占める比率は約58.8%から約70.5%に高まる。",
+      "summaryHtml": "<ul><li>ブルサ・マレーシア（Bursa Malaysia Bhd）とFTSEラッセル（FTSE Russell）が12月3日、共同声明でFBM KLCIの構成銘柄を2026年12月21日に30から50へ増やすと発表した。</li><li>新規の20社には、Eco-Shop Marketing、IJM、KPJ Healthcare、Sime Darby、Top Glove、Westports Holdingsなどが入る。</li><li>拡大後の指数は本市場の時価総額の約70.5%を占める。従来の30銘柄では約58.8%だった。</li><li>新規20社は、最終的な指数ウェートの50%で12月に組み入れる。残りの50%は2027年6月の定期見直しで反映する。既存の30銘柄は従来のウェートのままである。</li><li>FBM Mid 70指数は70から50銘柄に減らし、FBMMCAPに改称する。同じ12月21日付である。</li></ul>",
+      "bodyHtml": "<h3>何が決まったのか</h3><p>マレー・メール（Malay Mail、ベルナマ配信）によると、ブルサ・マレーシアとFTSEラッセルは12月3日の共同声明で、FBM KLCIの構成銘柄を12月21日付で30から50に増やすと明らかにした。今回発表された20社は第1段階にあたる。ブルサ・マレーシアのファド・モハメド（Fad'l Mohamed）最高経営責任者（CEO）は、8月の発表時に、拡大後の指数はマレーシア経済をより広く映すと述べていた（ザ・スター、The Star）。拡大後の指数は、本市場（メインマーケット）の時価総額の約70.5%を占める。従来の30銘柄の構成では約58.8%だった。FBM KLCIの銘柄数の見直しは、100銘柄から30銘柄に絞った2009年7月以来で、2026年8月にザ・スターが初の大幅な改定と報じていた。</p><p>新規の20社は、Eco-Shop Marketing、IJM Corporation、KPJ Healthcare、Sime Darby、Top Glove Corporation、Alliance Bank Malaysia、Dialog Group、Frontken Corporation、Gas Malaysia、IGB Real Estate Investment Trust、Inari Amertron、Malayan Cement、Malaysian Pacific Industries、QL Resources、Sime Darby Property、Sunway Construction Group、TIME dotCom、United Plantations、Vitrox Corporation、Westports Holdingsである。これらの20社は、シーアイエムビー・リサーチ（CIMB Research）が11月25日に予想した顔ぶれと同じである。控えの候補（リザーブリスト）には、Bursa Malaysia、Genting Malaysia、Sunway REIT、UWC、Yinsonの5社が入った。</p><h3>2段階で組み入れ、Mid 70は50銘柄に</h3><p>新規の20社は、最終的な指数ウェートの50%で12月21日に組み入れ、残る50%は2027年6月の定期見直しで反映する。ザ・スターは、2027年6月21日に100%になると伝えている。既存の30銘柄は従来のウェートのままである。段階的に組み入れる目的は、売買が一時に集中するのを避け、運用側の入れ替えを円滑にすることだと、8月の記事は説明している。同じ見直しで、FTSE Bursa Malaysia Mid 70指数は70から50銘柄に減り、FTSE Bursa Malaysia Mid Cap Index（FBMMCAP）に改称される。Mid 70から外れる25社のうち20社は拡大後のFBM KLCIに移り、残る5社はAirAsia Group、Hap Seng Consolidated、Oriental Holdings、Tanco Holdings、Zetrix AIである。FBMMCAPには、MTT Shipping and Logistics、NationGate Holdings、SkyeChip、Southern Cable Group、TMK Chemicalの5社が新たに加わる。</p><h3>市場への影響と日系投資家の視点</h3><p>11月25日のザ・スターによると、CIMBリサーチは、新規20社が12月時点の指数に占める割合を合計で約8.9%と試算した。また、拡大により金融サービスの比率が約43%から約36.6%に下がり、これまで指数に入っていなかった技術や、消費、不動産、エネルギーの比重が高まるとみる。個別では、メイバンク（Malayan Banking）が12.9%から10.8%、パブリック・バンク（Public Bank）が11.4%から9.5%、CIMBグループが10.2%から8.5%、テナガ・ナショナル（Tenaga Nasional）が10.1%から8.4%に下がる試算である。ただし、同社は、FBM KLCIに連動する運用資金（パッシブ運用）の規模が限られるため、短期の影響は小幅にとどまる可能性があるとも指摘している。これらは12月の発表前に出た試算であり、実際の株価や資金の動きは12月21日以降に分かる。</p><p>日本の投資家にとっては、マレーシアの株式を市場全体の代表として見るときの物差しが変わることを意味する。銀行や公益に偏っていた指数に、医療、素材、物流、技術関連が加わり、現地で事業をする日系企業にとっては、取引先や競合の上場企業が指数に入るかどうかが、資金調達や知名度に影響する可能性がある。2027年6月の見直しで、残りのウェートがどう反映されるかが次の焦点となる。</p>",
+      "dataFigure": "70.5%",
+      "dataLabel": "拡大後のFBM KLCIが占める本市場の時価総額比率（従来の30銘柄は58.8%）",
+      "dataSource": "ブルサ・マレーシアとFTSEラッセルの共同声明（マレー・メール配信）、2026年12月3日",
+      "chart": {
+        "bars": [
+          {
+            "label": "従来30銘柄",
+            "value": 58.8,
+            "display": "58.8%"
+          },
+          {
+            "label": "50銘柄",
+            "value": 70.5,
+            "display": "70.5%"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "name": "Malay Mail（ベルナマ配信）",
+          "title": "Eco-Shop, KPJ Healthcare, Top Glove among 20 companies joining expanded Bursa Malaysia index on Dec 21",
+          "url": "https://www.malaymail.com/news/money/2026/12/03/eco-shop-kpj-healthcare-top-glove-among-20-companies-joining-expanded-bursa-malaysia-index-on-dec-21/245810",
+          "date": "2026-12-03"
+        },
+        {
+          "name": "The Star",
+          "title": "Additions to FBM KLCI expansion identified",
+          "url": "https://www.thestar.com.my/business/business-news/2026/11/25/additions-to-fbm-klci-expansion-identified",
+          "date": "2026-11-25"
+        },
+        {
+          "name": "The Star",
+          "title": "FBM KLCI to broaden to 50 constituent stocks",
+          "url": "https://www.thestar.com.my/business/business-news/2026/08/21/fbm-klci-to-broaden-to-50-constituent-stocks",
+          "date": "2026-08-21"
+        }
+      ],
+      "seoTitle": "FBM KLCI、12月21日に50銘柄へ 新規20社を発表",
+      "seoDescription": "ブルサ・マレーシアとFTSEラッセルが12月3日、FBM KLCIを12月21日に30から50銘柄へ拡大すると発表。新規20社にはシメ・ダービーやトップ・グローブが入り、カバー率は約70.5%に。",
+      "tags": [
+        "マレーシア",
+        "FBM KLCI",
+        "ブルサ・マレーシア",
+        "FTSEラッセル",
+        "Sime Darby",
+        "Top Glove",
+        "KPJ Healthcare",
+        "CIMBリサーチ"
+      ],
+      "publishAt": "2026-12-03T21:00:00+09:00",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/malaysia-fbm-klci-expands-to-50-stocks-dec-21-2026-20-new-constituents.png"
     },
     {
       "slug": "thailand-gasohol-e10-up-0-75-baht-dec-3-oil-fuel-fund-deficit",
