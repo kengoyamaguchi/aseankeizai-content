@@ -1,7 +1,162 @@
 {
-  "generatedAt": "2026-12-14T14:41:41+09:00",
+  "generatedAt": "2026-12-14T15:29:42+09:00",
   "site": "東南アジア経済新聞",
   "articles": [
+    {
+      "slug": "malaysia-kelantan-509-federal-projects-3-24-billion-ringgit-2027",
+      "title": "マレーシア、ケランタン州に2027年の連邦開発509件 予算枠は32.4億リンギ",
+      "country": "マレーシア",
+      "category": "不動産・インフラ",
+      "articleType": "news",
+      "lead": "マレーシアのアクマル・ナスルラ経済相は12月14日、第13次マレーシア計画の第2ローリングプランで、東海岸のケランタン州の連邦開発事業509件を承認したと明らかにした。2027年の予算枠は32.4億リンギ（約1,257億円）で、洪水対策と水道、中小企業向けの工業用地が柱となる。",
+      "summaryHtml": "<ul><li>ケランタン州の連邦開発事業509件を承認。2027年の当初の予算枠は32.4億リンギで、2026年の32.0億リンギから増えた。</li><li>州の優先課題は洪水対策と安定した水の供給。ルビール・ダムの計画、マチャン浄水場の建設、古い水道管の交換を進める。</li><li>連邦政府は州経済開発公社（PKINK）に2027年、7事業（新規5、継続2）で5,750万リンギを配る。</li><li>新規事業にはクムミンの中小企業向け工場8棟とフードコート、市場の改修（1,000万リンギ）がある。このほか、パシルプテの工業用地取得を続けるため4,000万リンギを融資する。</li><li>零細・中小企業の付加価値は2025年に6,898億リンギでGDPの39.7%。2030年に50%へ引き上げる目標。</li></ul>",
+      "bodyHtml": "<h3>509件、予算枠は前年から小幅増</h3><p>アクマル・ナスルラ・モハド・ナシル（Akmal Nasrullah Mohd Nasir）経済相が、州都コタバル近郊のプンカランチュパで中小企業向け工場13棟の開所式に出席した際に述べた（ベルナマ通信）。第13次マレーシア計画（RMK13、2026〜2030年）の第2ローリングプランで承認した連邦開発事業は509件で、2027年の当初の予算枠は32.4億リンギ（約1,257億円）となる。2026年の32.0億リンギ（約1,242億円）から小幅に増えた。</p><p>この金額は2027年に割り当てる当初の枠で、事業費の総額ではない。</p><h3>洪水と水道が最優先</h3><p>経済相は、州の開発の優先課題として洪水対策と安定した水の供給を挙げた。長期の洪水対策としてルビール（Lebir）ダムの計画を進めるほか、マチャン浄水場（Loji Rawatan Air Machang）の建設と、老朽化した水道管の交換を続ける。いずれも個別の金額は示されていない。経済相は、安定した給水は住民の暮らしに欠かせず、企業にとっては操業を予定どおり進める支えになるとして、基礎インフラと工業地区の整備を並行させる必要があると述べた。</p><h3>中小企業向けの工業用地を拡充</h3><p>連邦政府はこのほか、ケランタン州経済開発公社（PKINK）に2027年、5,750万リンギ（約22億3,000万円）を配る。7事業で、うち5件が新規、2件が継続である。新規事業には、コタバルのクムミン（Kemumin）での中小企業向け工場8棟とフードコートの建設、市場ブカッ・シティ・アイシャ（Bazar Siti Aisyah）の改修（1,000万リンギ、約3億9,000万円）がある。このほか、パシルプテのチェラン・トゥリ（Cherang Tuli）工業地区の用地取得を続けるため、連邦政府が4,000万リンギ（約15億5,000万円）を融資する。この5,750万リンギが32.4億リンギの内数かどうかは、報道によって書き方が異なる。</p><p>この日に開所した13棟は、第12次計画の第3ローリングプランで経済省がPKINKに出した2,180万リンギ（約8億5,000万円）で建てた。経済相は、零細・中小企業が生んだ付加価値が2025年に6,898億リンギ（約26兆7,600億円）とGDPの39.7%を占め、RMK13では2030年までに50%へ引き上げる目標だと説明した。マレーシアの成長率は2026年1〜9月が5.6%で、2027年は4.2〜5.2%を見込む。</p><h3>日系企業への影響と見通し</h3><p>東海岸のケランタン州では、工業用地と水インフラの整備が並行して進む。東海岸を部品の加工や食品などの生産地として検討する日系企業にとっては、工業団地の造成と給水の安定が進むかが判断材料になるとみられる。予算枠は当初の額であり、各事業の着工時期や入札の進み方が今後の焦点となる。</p>",
+      "dataFigure": "509件",
+      "dataLabel": "ケランタン州で承認された2027年の連邦開発事業",
+      "dataSource": "ベルナマ通信、2026年12月14日",
+      "chart": {
+        "bars": [
+          {
+            "label": "2026年",
+            "value": 32,
+            "display": "32.0億"
+          },
+          {
+            "label": "2027年",
+            "value": 32.4,
+            "display": "32.4億"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "name": "Bernama",
+          "title": "509 Projek Pembangunan Persekutuan RM3.24 Bilion Diluluskan Untuk Kelantan",
+          "url": "https://www.bernama.com/bm/am/news.php?id=2647827",
+          "date": "2026-12-14"
+        },
+        {
+          "name": "Free Malaysia Today",
+          "title": "509 projek pembangunan persekutuan RM3.24 bilion untuk Kelantan",
+          "url": "https://www.freemalaysiatoday.com/category/bahasa/tempatan/2026/12/14/509-projek-pembangunan-persekutuan-rm3-24-bilion-untuk-kelantan",
+          "date": "2026-12-14"
+        },
+        {
+          "name": "New Straits Times",
+          "title": "509 federal development projects approved for Kelantan with RM3.24bil allocation",
+          "url": "https://www.nst.com.my/business/corporate/2026/12/1599069/509-federal-development-projects-approved-kelantan-rm324bil",
+          "date": "2026-12-14"
+        },
+        {
+          "name": "Berita Harian",
+          "title": "RMK13: Kelantan terima RM3.24 bilion, 509 projek pembangunan diluluskan",
+          "url": "https://www.bharian.com.my/berita/nasional/2026/12/1759621/rmk13-kelantan-terima-rm324-bilion-509-projek-pembangunan-diluluskan",
+          "date": "2026-12-14"
+        }
+      ],
+      "seoTitle": "ケランタン州、連邦開発509件を承認",
+      "seoDescription": "マレーシア経済相は、ケランタン州の連邦開発事業509件を承認し、2027年の予算枠を32.4億リンギとしたと発表。洪水対策と水道、中小企業向け工業用地の整備が柱となる。",
+      "tags": [
+        "マレーシア",
+        "ケランタン州",
+        "第13次マレーシア計画",
+        "アクマル・ナスルラ",
+        "PKINK",
+        "洪水対策",
+        "中小企業"
+      ],
+      "publishAt": "2026-12-14T16:50:00+09:00",
+      "language": "ja",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/malaysia-kelantan-509-federal-projects-3-24-billion-ringgit-2027.png"
+    },
+    {
+      "slug": "indonesia-apbn-november-2026-tax-revenue-23-3-percent-subsidies-106-percent",
+      "title": "インドネシア、11月末の税収2,014.9兆ルピアで23.3%増 補助金は予算枠の106.3%に",
+      "country": "インドネシア",
+      "category": "経済",
+      "articleType": "news",
+      "lead": "インドネシア財務省は12月14日、2026年度国家予算（APBN）の11月末の執行状況を公表した。税収は2,014.9兆ルピア（約17兆5,300億円）で前年同期比23.3%増えた。一方、エネルギーなどの補助金・補填金はすでに年間の予算枠の106.3%に達し、12月には中央政府の支出がなお571.5兆ルピア残る。",
+      "summaryHtml": "<ul><li>11月末までの税収は2,014.9兆ルピアで前年同期比23.3%増。上半期報告の通年見通しに対する進捗は87.2%。</li><li>付加価値税・奢侈品販売税は891.79兆ルピアで36.8%増、石油・ガス以外の所得税は978.05兆ルピアで15.6%増。土地・建物税とその他の税は減った。</li><li>財政赤字は464.7兆ルピアでGDP比1.8%。通年ではGDP比2.85%を見込む。</li><li>補助金・補填金は475.3兆ルピアで、予算枠の106.3%。前年同期比37.7%増。</li><li>中央政府の歳出は2,674兆ルピアで予算枠の84.9%。年末の見通しまで12月に571.5兆ルピアの支出が残る。</li></ul>",
+      "bodyHtml": "<h3>税収は付加価値税がけん引</h3><p>スアヒル・ナザラ（Suahasil Nazara）財務相が12月14日の定例会見「APBN KiTa」で明らかにした。11月30日時点の税収は2,014.9兆ルピア（約17兆5,300億円）で、前年同期を23.3%上回った。上半期報告で示した通年見通しに対する進捗は87.2%である。</p><p>税目別では、付加価値税・奢侈品販売税（PPN・PPnBM）が891.79兆ルピア（約7兆7,600億円）で36.8%増と、石油・ガスの所得税に次ぐ伸びだった。石油・ガス以外の所得税は978.05兆ルピア（約8兆5,100億円）で15.6%増、石油・ガスの所得税は57.25兆ルピアで89.7%増だった。一方、土地・建物税（PBB）は25.94兆ルピアで4.9%減、その他の税は61.9兆ルピアで21.3%減った。電子商取引などデジタル経済からの所得税・付加価値税は16.2兆ルピアだった（アンタラ通信）。</p><h3>赤字はGDP比1.8%、通年は2.85%の見込み</h3><p>CNBCインドネシアによると、歳入は2,919兆ルピア（約25兆4,000億円）で目標の92.6%に達し、前年同期比24.1%増えた。歳出は3,383.7兆ルピア（約29兆4,400億円）で予算枠の88.1%、16.2%増である。この結果、財政赤字は464.7兆ルピア（約4兆400億円）でGDP比1.8%となり、利払いを除いた基礎的財政収支は82.5兆ルピア（約7,180億円）の黒字だった。カタダタ（Katadata）によると、赤字などの総額は12月7日の国会の場ですでに示されており、今回は税目別の内訳や12月の支出の見通しが新たに加わった。</p><p>財務相は通年の赤字をGDP比2.85%と見込み、予算は順調に執行されているとの認識を示した。カタダタによると、政府は通年の赤字見通しを当初のGDP比2.68%から2.85%に広げており、12月の支出がどこまで膨らむかが焦点となる。</p><h3>補助金は予算枠を超過、12月に支出が集中</h3><p>エネルギーと非エネルギーの補助金・補填金は475.3兆ルピア（約4兆1,400億円）で、予算枠の106.3%に達した。前年同期比では37.7%増である。内訳は補助金が295.9兆ルピア、国営電力PLNや国営石油プルタミナ（Pertamina）に価格の差額を埋める補填金が179.4兆ルピアで、両社への支払いは12月も続く。財務相は補助金と補填金が家計の購買力と成長を支えると説明した。</p><p>中央政府の歳出は2,674兆ルピア（約23兆2,600億円）で、予算枠3,149.7兆ルピアの84.9%にとどまる。上半期報告の年末見通し3,245.5兆ルピアに届くには、12月に571.5兆ルピア（約4兆9,700億円）を使う計算で、省庁分が187.5兆ルピア、省庁以外が384兆ルピアである。省庁の歳出は11月末で1,442.9兆ルピアと、予算枠の95.5%まで進んでいる。</p><h3>日系企業への影響と見通し</h3><p>付加価値税の大幅な伸びは、消費と輸入の取引にかかる税の徴収が強まっていることをうかがわせる。現地で販売や輸入を手がける日系企業にとっては、税務当局の運用がどう変わるかが注目される。年末に政府支出が集中することで、公共事業や政府調達に関わる企業の受注・入金が12月にずれ込む動きも注目される。</p><p>一方、補助金が予算を超えて膨らんでいることは、2027年度の燃料・電力価格の扱いを左右しうる。通年の赤字見通しが広がるなか、政府が補助金の対象や価格をどう見直すかが、製造業のエネルギーコストを見通すうえでの焦点になるとみられる。</p>",
+      "dataFigure": "23.3%",
+      "dataLabel": "11月末までの税収の前年同期比の伸び",
+      "dataSource": "インドネシア財務省（アンタラ通信）、2026年12月14日",
+      "chart": {
+        "bars": [
+          {
+            "label": "非石油所得",
+            "value": 978.05,
+            "display": "978.05兆"
+          },
+          {
+            "label": "付加価値税",
+            "value": 891.79,
+            "display": "891.79兆"
+          },
+          {
+            "label": "その他",
+            "value": 61.9,
+            "display": "61.9兆"
+          },
+          {
+            "label": "石油所得",
+            "value": 57.25,
+            "display": "57.25兆"
+          },
+          {
+            "label": "土地建物税",
+            "value": 25.94,
+            "display": "25.94兆"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "name": "ANTARA",
+          "title": "Penerimaan pajak tumbuh 23,3 persen menjadi Rp2.014,9 triliun",
+          "url": "https://www.antaranews.com/berita/5919283/penerimaan-pajak-tumbuh-233-persen-menjadi-rp20149-triliun",
+          "date": "2026-12-14"
+        },
+        {
+          "name": "ANTARA",
+          "title": "Menkeu sebut pemerintah perlu belanjakan Rp571,5 triliun pada Desember",
+          "url": "https://www.antaranews.com/berita/5919311/menkeu-sebut-pemerintah-perlu-belanjakan-rp5715-triliun-pada-desember",
+          "date": "2026-12-14"
+        },
+        {
+          "name": "ANTARA",
+          "title": "Menkeu: Subsidi dan kompensasi jaga daya beli-pertumbuhan ekonomi",
+          "url": "https://www.antaranews.com/berita/5919295/menkeu-subsidi-dan-kompensasi-jaga-daya-beli-pertumbuhan-ekonomi",
+          "date": "2026-12-14"
+        },
+        {
+          "name": "CNBC Indonesia",
+          "title": "Defisit APBN Tembus Rp464,7 T hingga November 2026, Setara 1,8% PDB",
+          "url": "https://www.cnbcindonesia.com/news/20261214101151-4-793863/defisit-apbn-tembus-rp4647-t-hingga-november-2026-setara-18-pdb",
+          "date": "2026-12-14"
+        },
+        {
+          "name": "Katadata",
+          "title": "Defisit APBN Capai Rp 464,7 T per November, Menkeu Pastikan Fiskal Masih Aman",
+          "url": "https://katadata.co.id/finansial/makro/6b165d26b1a23/defisit-apbn-capai-rp-464-7-t-per-november-menkeu-pastikan-fiskal-masih-aman",
+          "date": "2026-12-07"
+        }
+      ],
+      "seoTitle": "インドネシア税収23.3%増、補助金は予算超過",
+      "seoDescription": "インドネシア財務省は11月末の国家予算の執行を公表。税収は2,014.9兆ルピアで23.3%増、補助金・補填金は予算枠の106.3%。財政赤字はGDP比1.8%、通年は2.85%の見込み。",
+      "tags": [
+        "インドネシア",
+        "国家予算",
+        "APBN",
+        "税収",
+        "スアヒル・ナザラ",
+        "補助金",
+        "財政赤字"
+      ],
+      "publishAt": "2026-12-14T16:40:00+09:00",
+      "language": "ja",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/indonesia-apbn-november-2026-tax-revenue-23-3-percent-subsidies-106-percent.png"
+    },
     {
       "slug": "malaysia-tng-digital-0-5-percent-merchant-fee-qr-payments-from-january-2027",
       "title": "マレーシアのTNG、2027年1月からQR決済に0.5%の加盟店手数料 月4,000リンギ以下は還元",
@@ -19464,68 +19619,6 @@
       "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/indonesia-rupiah-record-low-18414-dec-2-2026-bond-inflows-nov-26-8-trillion.png"
     },
     {
-      "slug": "malaysia-fbm-klci-expands-to-50-stocks-dec-21-2026-20-new-constituents",
-      "language": "ja",
-      "title": "FBM KLCI、12月21日に50銘柄へ拡大 新規20社を発表 時価総額カバー率は70.5%に",
-      "country": "マレーシア",
-      "category": "金融・市場",
-      "articleType": "news",
-      "lead": "ブルサ・マレーシアとFTSEラッセルは12月3日、マレーシアの代表株価指数FBM KLCIの構成銘柄を12月21日に30から50へ増やすと発表した。新規の20社にはシメ・ダービー、トップ・グローブ、KPJヘルスケアなどが入る。本市場の時価総額に占める比率は約58.8%から約70.5%に高まる。",
-      "summaryHtml": "<ul><li>ブルサ・マレーシア（Bursa Malaysia Bhd）とFTSEラッセル（FTSE Russell）が12月3日、共同声明でFBM KLCIの構成銘柄を2026年12月21日に30から50へ増やすと発表した。</li><li>新規の20社には、Eco-Shop Marketing、IJM、KPJ Healthcare、Sime Darby、Top Glove、Westports Holdingsなどが入る。</li><li>拡大後の指数は本市場の時価総額の約70.5%を占める。従来の30銘柄では約58.8%だった。</li><li>新規20社は、最終的な指数ウェートの50%で12月に組み入れる。残りの50%は2027年6月の定期見直しで反映する。既存の30銘柄は従来のウェートのままである。</li><li>FBM Mid 70指数は70から50銘柄に減らし、FBMMCAPに改称する。同じ12月21日付である。</li></ul>",
-      "bodyHtml": "<h3>何が決まったのか</h3><p>マレー・メール（Malay Mail、ベルナマ配信）によると、ブルサ・マレーシアとFTSEラッセルは12月3日の共同声明で、FBM KLCIの構成銘柄を12月21日付で30から50に増やすと明らかにした。今回発表された20社は第1段階にあたる。ブルサ・マレーシアのファド・モハメド（Fad'l Mohamed）最高経営責任者（CEO）は、8月の発表時に、拡大後の指数はマレーシア経済をより広く映すと述べていた（ザ・スター、The Star）。拡大後の指数は、本市場（メインマーケット）の時価総額の約70.5%を占める。従来の30銘柄の構成では約58.8%だった。FBM KLCIの銘柄数の見直しは、100銘柄から30銘柄に絞った2009年7月以来で、2026年8月にザ・スターが初の大幅な改定と報じていた。</p><p>新規の20社は、Eco-Shop Marketing、IJM Corporation、KPJ Healthcare、Sime Darby、Top Glove Corporation、Alliance Bank Malaysia、Dialog Group、Frontken Corporation、Gas Malaysia、IGB Real Estate Investment Trust、Inari Amertron、Malayan Cement、Malaysian Pacific Industries、QL Resources、Sime Darby Property、Sunway Construction Group、TIME dotCom、United Plantations、Vitrox Corporation、Westports Holdingsである。これらの20社は、シーアイエムビー・リサーチ（CIMB Research）が11月25日に予想した顔ぶれと同じである。控えの候補（リザーブリスト）には、Bursa Malaysia、Genting Malaysia、Sunway REIT、UWC、Yinsonの5社が入った。</p><h3>2段階で組み入れ、Mid 70は50銘柄に</h3><p>新規の20社は、最終的な指数ウェートの50%で12月21日に組み入れ、残る50%は2027年6月の定期見直しで反映する。ザ・スターは、2027年6月21日に100%になると伝えている。既存の30銘柄は従来のウェートのままである。段階的に組み入れる目的は、売買が一時に集中するのを避け、運用側の入れ替えを円滑にすることだと、8月の記事は説明している。同じ見直しで、FTSE Bursa Malaysia Mid 70指数は70から50銘柄に減り、FTSE Bursa Malaysia Mid Cap Index（FBMMCAP）に改称される。Mid 70から外れる25社のうち20社は拡大後のFBM KLCIに移り、残る5社はAirAsia Group、Hap Seng Consolidated、Oriental Holdings、Tanco Holdings、Zetrix AIである。FBMMCAPには、MTT Shipping and Logistics、NationGate Holdings、SkyeChip、Southern Cable Group、TMK Chemicalの5社が新たに加わる。</p><h3>市場への影響と日系投資家の視点</h3><p>11月25日のザ・スターによると、CIMBリサーチは、新規20社が12月時点の指数に占める割合を合計で約8.9%と試算した。また、拡大により金融サービスの比率が約43%から約36.6%に下がり、これまで指数に入っていなかった技術や、消費、不動産、エネルギーの比重が高まるとみる。個別では、メイバンク（Malayan Banking）が12.9%から10.8%、パブリック・バンク（Public Bank）が11.4%から9.5%、CIMBグループが10.2%から8.5%、テナガ・ナショナル（Tenaga Nasional）が10.1%から8.4%に下がる試算である。ただし、同社は、FBM KLCIに連動する運用資金（パッシブ運用）の規模が限られるため、短期の影響は小幅にとどまる可能性があるとも指摘している。これらは12月の発表前に出た試算であり、実際の株価や資金の動きは12月21日以降に分かる。</p><p>日本の投資家にとっては、マレーシアの株式を市場全体の代表として見るときの物差しが変わることを意味する。銀行や公益に偏っていた指数に、医療、素材、物流、技術関連が加わり、現地で事業をする日系企業にとっては、取引先や競合の上場企業が指数に入るかどうかが、資金調達や知名度に影響する可能性がある。2027年6月の見直しで、残りのウェートがどう反映されるかが次の焦点となる。</p>",
-      "dataFigure": "70.5%",
-      "dataLabel": "拡大後のFBM KLCIが占める本市場の時価総額比率（従来の30銘柄は58.8%）",
-      "dataSource": "ブルサ・マレーシアとFTSEラッセルの共同声明（マレー・メール配信）、2026年12月3日",
-      "chart": {
-        "bars": [
-          {
-            "label": "従来30銘柄",
-            "value": 58.8,
-            "display": "58.8%"
-          },
-          {
-            "label": "50銘柄",
-            "value": 70.5,
-            "display": "70.5%"
-          }
-        ]
-      },
-      "sources": [
-        {
-          "name": "Malay Mail（ベルナマ配信）",
-          "title": "Eco-Shop, KPJ Healthcare, Top Glove among 20 companies joining expanded Bursa Malaysia index on Dec 21",
-          "url": "https://www.malaymail.com/news/money/2026/12/03/eco-shop-kpj-healthcare-top-glove-among-20-companies-joining-expanded-bursa-malaysia-index-on-dec-21/245810",
-          "date": "2026-12-03"
-        },
-        {
-          "name": "The Star",
-          "title": "Additions to FBM KLCI expansion identified",
-          "url": "https://www.thestar.com.my/business/business-news/2026/11/25/additions-to-fbm-klci-expansion-identified",
-          "date": "2026-11-25"
-        },
-        {
-          "name": "The Star",
-          "title": "FBM KLCI to broaden to 50 constituent stocks",
-          "url": "https://www.thestar.com.my/business/business-news/2026/08/21/fbm-klci-to-broaden-to-50-constituent-stocks",
-          "date": "2026-08-21"
-        }
-      ],
-      "seoTitle": "FBM KLCI、12月21日に50銘柄へ 新規20社を発表",
-      "seoDescription": "ブルサ・マレーシアとFTSEラッセルが12月3日、FBM KLCIを12月21日に30から50銘柄へ拡大すると発表。新規20社にはシメ・ダービーやトップ・グローブが入り、カバー率は約70.5%に。",
-      "tags": [
-        "マレーシア",
-        "FBM KLCI",
-        "ブルサ・マレーシア",
-        "FTSEラッセル",
-        "Sime Darby",
-        "Top Glove",
-        "KPJ Healthcare",
-        "CIMBリサーチ"
-      ],
-      "publishAt": "2026-12-03T21:00:00+09:00",
-      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/malaysia-fbm-klci-expands-to-50-stocks-dec-21-2026-20-new-constituents.png"
-    },
-    {
       "slug": "philippines-ppp-center-20-projects-p818-billion-award-before-marcos-term-end",
       "title": "フィリピンPPP庁、マルコス政権の任期内に20件・8,180億ペソの官民連携案件の発注を目指す",
       "country": "フィリピン",
@@ -19596,6 +19689,68 @@
       ],
       "language": "ja",
       "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/philippines-ppp-center-20-projects-p818-billion-award-before-marcos-term-end.png"
+    },
+    {
+      "slug": "malaysia-fbm-klci-expands-to-50-stocks-dec-21-2026-20-new-constituents",
+      "language": "ja",
+      "title": "FBM KLCI、12月21日に50銘柄へ拡大 新規20社を発表 時価総額カバー率は70.5%に",
+      "country": "マレーシア",
+      "category": "金融・市場",
+      "articleType": "news",
+      "lead": "ブルサ・マレーシアとFTSEラッセルは12月3日、マレーシアの代表株価指数FBM KLCIの構成銘柄を12月21日に30から50へ増やすと発表した。新規の20社にはシメ・ダービー、トップ・グローブ、KPJヘルスケアなどが入る。本市場の時価総額に占める比率は約58.8%から約70.5%に高まる。",
+      "summaryHtml": "<ul><li>ブルサ・マレーシア（Bursa Malaysia Bhd）とFTSEラッセル（FTSE Russell）が12月3日、共同声明でFBM KLCIの構成銘柄を2026年12月21日に30から50へ増やすと発表した。</li><li>新規の20社には、Eco-Shop Marketing、IJM、KPJ Healthcare、Sime Darby、Top Glove、Westports Holdingsなどが入る。</li><li>拡大後の指数は本市場の時価総額の約70.5%を占める。従来の30銘柄では約58.8%だった。</li><li>新規20社は、最終的な指数ウェートの50%で12月に組み入れる。残りの50%は2027年6月の定期見直しで反映する。既存の30銘柄は従来のウェートのままである。</li><li>FBM Mid 70指数は70から50銘柄に減らし、FBMMCAPに改称する。同じ12月21日付である。</li></ul>",
+      "bodyHtml": "<h3>何が決まったのか</h3><p>マレー・メール（Malay Mail、ベルナマ配信）によると、ブルサ・マレーシアとFTSEラッセルは12月3日の共同声明で、FBM KLCIの構成銘柄を12月21日付で30から50に増やすと明らかにした。今回発表された20社は第1段階にあたる。ブルサ・マレーシアのファド・モハメド（Fad'l Mohamed）最高経営責任者（CEO）は、8月の発表時に、拡大後の指数はマレーシア経済をより広く映すと述べていた（ザ・スター、The Star）。拡大後の指数は、本市場（メインマーケット）の時価総額の約70.5%を占める。従来の30銘柄の構成では約58.8%だった。FBM KLCIの銘柄数の見直しは、100銘柄から30銘柄に絞った2009年7月以来で、2026年8月にザ・スターが初の大幅な改定と報じていた。</p><p>新規の20社は、Eco-Shop Marketing、IJM Corporation、KPJ Healthcare、Sime Darby、Top Glove Corporation、Alliance Bank Malaysia、Dialog Group、Frontken Corporation、Gas Malaysia、IGB Real Estate Investment Trust、Inari Amertron、Malayan Cement、Malaysian Pacific Industries、QL Resources、Sime Darby Property、Sunway Construction Group、TIME dotCom、United Plantations、Vitrox Corporation、Westports Holdingsである。これらの20社は、シーアイエムビー・リサーチ（CIMB Research）が11月25日に予想した顔ぶれと同じである。控えの候補（リザーブリスト）には、Bursa Malaysia、Genting Malaysia、Sunway REIT、UWC、Yinsonの5社が入った。</p><h3>2段階で組み入れ、Mid 70は50銘柄に</h3><p>新規の20社は、最終的な指数ウェートの50%で12月21日に組み入れ、残る50%は2027年6月の定期見直しで反映する。ザ・スターは、2027年6月21日に100%になると伝えている。既存の30銘柄は従来のウェートのままである。段階的に組み入れる目的は、売買が一時に集中するのを避け、運用側の入れ替えを円滑にすることだと、8月の記事は説明している。同じ見直しで、FTSE Bursa Malaysia Mid 70指数は70から50銘柄に減り、FTSE Bursa Malaysia Mid Cap Index（FBMMCAP）に改称される。Mid 70から外れる25社のうち20社は拡大後のFBM KLCIに移り、残る5社はAirAsia Group、Hap Seng Consolidated、Oriental Holdings、Tanco Holdings、Zetrix AIである。FBMMCAPには、MTT Shipping and Logistics、NationGate Holdings、SkyeChip、Southern Cable Group、TMK Chemicalの5社が新たに加わる。</p><h3>市場への影響と日系投資家の視点</h3><p>11月25日のザ・スターによると、CIMBリサーチは、新規20社が12月時点の指数に占める割合を合計で約8.9%と試算した。また、拡大により金融サービスの比率が約43%から約36.6%に下がり、これまで指数に入っていなかった技術や、消費、不動産、エネルギーの比重が高まるとみる。個別では、メイバンク（Malayan Banking）が12.9%から10.8%、パブリック・バンク（Public Bank）が11.4%から9.5%、CIMBグループが10.2%から8.5%、テナガ・ナショナル（Tenaga Nasional）が10.1%から8.4%に下がる試算である。ただし、同社は、FBM KLCIに連動する運用資金（パッシブ運用）の規模が限られるため、短期の影響は小幅にとどまる可能性があるとも指摘している。これらは12月の発表前に出た試算であり、実際の株価や資金の動きは12月21日以降に分かる。</p><p>日本の投資家にとっては、マレーシアの株式を市場全体の代表として見るときの物差しが変わることを意味する。銀行や公益に偏っていた指数に、医療、素材、物流、技術関連が加わり、現地で事業をする日系企業にとっては、取引先や競合の上場企業が指数に入るかどうかが、資金調達や知名度に影響する可能性がある。2027年6月の見直しで、残りのウェートがどう反映されるかが次の焦点となる。</p>",
+      "dataFigure": "70.5%",
+      "dataLabel": "拡大後のFBM KLCIが占める本市場の時価総額比率（従来の30銘柄は58.8%）",
+      "dataSource": "ブルサ・マレーシアとFTSEラッセルの共同声明（マレー・メール配信）、2026年12月3日",
+      "chart": {
+        "bars": [
+          {
+            "label": "従来30銘柄",
+            "value": 58.8,
+            "display": "58.8%"
+          },
+          {
+            "label": "50銘柄",
+            "value": 70.5,
+            "display": "70.5%"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "name": "Malay Mail（ベルナマ配信）",
+          "title": "Eco-Shop, KPJ Healthcare, Top Glove among 20 companies joining expanded Bursa Malaysia index on Dec 21",
+          "url": "https://www.malaymail.com/news/money/2026/12/03/eco-shop-kpj-healthcare-top-glove-among-20-companies-joining-expanded-bursa-malaysia-index-on-dec-21/245810",
+          "date": "2026-12-03"
+        },
+        {
+          "name": "The Star",
+          "title": "Additions to FBM KLCI expansion identified",
+          "url": "https://www.thestar.com.my/business/business-news/2026/11/25/additions-to-fbm-klci-expansion-identified",
+          "date": "2026-11-25"
+        },
+        {
+          "name": "The Star",
+          "title": "FBM KLCI to broaden to 50 constituent stocks",
+          "url": "https://www.thestar.com.my/business/business-news/2026/08/21/fbm-klci-to-broaden-to-50-constituent-stocks",
+          "date": "2026-08-21"
+        }
+      ],
+      "seoTitle": "FBM KLCI、12月21日に50銘柄へ 新規20社を発表",
+      "seoDescription": "ブルサ・マレーシアとFTSEラッセルが12月3日、FBM KLCIを12月21日に30から50銘柄へ拡大すると発表。新規20社にはシメ・ダービーやトップ・グローブが入り、カバー率は約70.5%に。",
+      "tags": [
+        "マレーシア",
+        "FBM KLCI",
+        "ブルサ・マレーシア",
+        "FTSEラッセル",
+        "Sime Darby",
+        "Top Glove",
+        "KPJ Healthcare",
+        "CIMBリサーチ"
+      ],
+      "publishAt": "2026-12-03T21:00:00+09:00",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/malaysia-fbm-klci-expands-to-50-stocks-dec-21-2026-20-new-constituents.png"
     },
     {
       "slug": "thailand-gasohol-e10-up-0-75-baht-dec-3-oil-fuel-fund-deficit",
