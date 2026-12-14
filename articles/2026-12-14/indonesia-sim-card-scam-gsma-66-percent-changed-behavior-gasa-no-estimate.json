@@ -1,0 +1,67 @@
+{
+ "slug": "indonesia-sim-card-scam-gsma-66-percent-changed-behavior-gasa-no-estimate",
+ "title": "インドネシアの詐欺対策、SIMの海外悪用が焦点に 消費者の66%が行動変更、届け出は17%",
+ "country": "インドネシア",
+ "category": "IT・スタートアップ",
+ "lead": "通信業界団体GSMAの調査で、インドネシアの消費者の66%が詐欺を受けて行動を変え、被害者の警察への届け出は17%にとどまった。国内SIMの海外での悪用を巡り、業界団体や通信事業者が12月13〜14日に見解を示したが、数字の読み方には食い違いも出ている。",
+ "summaryHtml": "<ul><li>GSMAの報告（12月9日）によると、インドネシアの消費者の66%が詐欺で行動を変えた。被害者の警察への届け出は17%で、ASEAN全体の36%を下回る。</li><li>GSMAのジュリアン・ゴーマン（Julian Gorman）氏は、詐欺に使われるインドネシアのSIMの多くは海外で運用されていると述べたと、ビスニス・ドットコム（Bisnis.com）は伝える。</li><li>通信業界団体Mastelは、国際ローミング協定に詐欺の早期検知を盛り込むよう求めた。XLSMARTは、使用場所だけでは結論できないと述べた。</li><li>国際団体GASAは、インドネシアのSIMが海外で使われた割合の信頼できる推計を持っていないと述べた。</li></ul>",
+ "bodyHtml": "<h3>GSMAの調査と発言</h3><p>GSMAは12月9日、ジャカルタで、インドネシアの消費者の66%が詐欺で行動を変えたとする2026年版のASEAN消費者詐欺報告の結果を発表した。詐欺の被害者のうち警察に届け出る割合は17%で、ASEAN全体の36%を下回る。地域全体では、知らない電話やリンクを無視する消費者が41%に上る。GSMAのゴーマン氏は、通信網、デジタルのプラットフォーム、金融サービスの隙を詐欺師が突くと述べ、被害が出る前に防ぐことを目指すとした。</p><p>ビスニスの12月13日付の記事は、ゴーマン氏が12月10日に、詐欺に使われるインドネシアの多くのSIMは国外で運用され、詐欺の約7割かそれ以上が国境をまたぐと述べたと伝える。この発言は、GSMAの12月9日付のプレスリリースには載っていない。</p><h3>業界団体と事業者の反応</h3><p>通信業界団体Mastel（インドネシア・テレマティカ協会）のサルウォト・アトモスタルノ（Sarwoto Atmosutarno）会長は、国際ローミング協定を料金や事業者間の精算だけでなく、サイバーセキュリティや詐欺の早期検知にも広げるべきだと述べた。e-KYC（電子的な本人確認）を進めるなら国際ローミング協定の見直しも必要だとし、事業者がセキュリティ事業者と組めば通信パターンの異常を検出できるとした。</p><p>通信大手XLSMART（PT XLSMART Telecom Sejahtera Tbk）の規制外交・提言担当上級副社長アルビン・アスラム（Alvin Aslam）氏は、インドネシアの番号を海外から詐欺に使うことは技術的にはありうるとしつつ、使用場所だけでは関与を結論できないと述べた。海外にいる正当な利用者がインドネシアの番号を使う場合もあるためで、指摘された番号数は確認済みのSIM数とは直ちにみなせないとも説明した。対策として、生体認証による登録、販売網の管理、通信パターンの監視、当局との連携を挙げた。同社を含む特定の事業者が詐欺に関与したとの指摘は、これらの記事には出ていない。</p><h3>数字の読み方には食い違い</h3><p>ビスニスの12月14日付の記事で、国際団体グローバル・アンチスキャム・アライアンス（GASA）のアジア太平洋ディレクター、ブライアン・D・ハンリー（Brian D. Hanley）氏は、GSMAの「70%超」は詐欺全般の越境性に関する数字で、インドネシアのSIMが海外で使われる割合を示すものではないと指摘した。インドネシアの番号を狙った詐欺のうち、国内SIMが海外で使われた割合について、信頼できる推計は持っていないという。一例として、東ジャワ警察が5月に、1件の捜査で2万5,400枚のSIMを押収したことを挙げ、海外に流出しているSIMの全体量は不明とした。</p><p>同氏が挙げた対策は、生体認証登録の評価、販売店まで含めた監督、個人が自分名義の番号を確認し通報できる仕組み、販売代理店の監査である。正当なローミングを妨げないことにも注意を促した。</p><h3>企業への影響</h3><p>インドネシアで通信、決済、EC、フィンテックを手がける日系企業にとって、SIMの本人確認や詐欺の検知は、利用者の信頼とコンプライアンスの費用に関わる。本人確認の強化が規制の方向になれば、登録や認証の手続きの見直しを迫られる可能性がある。ただし、海外での悪用の規模は確かな推計がなく、今後の当局の発表や調査が待たれる。</p>",
+ "dataFigure": "66%",
+ "dataLabel": "詐欺で行動を変えたインドネシアの消費者の割合",
+ "dataSource": "GSMA、2026年12月9日",
+ "chart": {
+  "bars": [
+   {
+    "label": "インドネシア",
+    "value": 17,
+    "display": "17%"
+   },
+   {
+    "label": "ASEAN",
+    "value": 36,
+    "display": "36%"
+   }
+  ]
+ },
+ "sources": [
+  {
+   "name": "Bisnis.com",
+   "title": "GASA Ungkap Modus Perdagangan SIM Card Indonesia untuk Sindikat Scam",
+   "url": "https://teknologi.bisnis.com/read/20261214/101/2029212/gasa-ungkap-modus-perdagangan-sim-card-indonesia-untuk-sindikat-scam",
+   "date": "2026-12-14"
+  },
+  {
+   "name": "Bisnis.com",
+   "title": "Nomor Indonesia Dipakai Sindikat Scam di Luar Negeri, Mastel Soroti Perjanjian Roaming",
+   "url": "https://teknologi.bisnis.com/read/20261213/101/2029165/nomor-indonesia-dipakai-sindikat-scam-di-luar-negeri-mastel-soroti-perjanjian-roaming",
+   "date": "2026-12-13"
+  },
+  {
+   "name": "Bisnis.com",
+   "title": "Nomor SIM Card Indonesia Banyak Dipakai untuk Scam, Ini Tanggapan XLSMART",
+   "url": "https://teknologi.bisnis.com/read/20261213/101/2029157/nomor-sim-card-indonesia-banyak-dipakai-untuk-scam-ini-tanggapan-xlsmart",
+   "date": "2026-12-13"
+  },
+  {
+   "name": "GSMA",
+   "title": "GSMA: Tackling Scams and Strengthening Digital Trust Critical to Indonesia's Next Phase of Digital Growth",
+   "url": "https://www.gsma.com/newsroom/press-release/gsma-tackling-scams-and-strengthening-digital-trust-critical-to-indonesias-next-phase-of-digital-growth/",
+   "date": "2026-12-09"
+  }
+ ],
+ "seoTitle": "インドネシア、SIMの海外悪用が詐欺対策の焦点に",
+ "seoDescription": "GSMAの調査でインドネシアの消費者の66%が詐欺で行動を変えた。SIMの海外悪用を巡り、Mastel、XLSMART、GASAが見解を示し、数字の読み方に食い違いも出ている。",
+ "publishAt": "2026-12-14T14:00:00+09:00",
+ "tags": [
+  "GSMA",
+  "SIMカード",
+  "詐欺対策",
+  "Mastel",
+  "XLSMART",
+  "GASA",
+  "e-KYC"
+ ],
+ "articleType": "news",
+ "language": "ja",
+ "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/indonesia-sim-card-scam-gsma-66-percent-changed-behavior-gasa-no-estimate.png"
+}

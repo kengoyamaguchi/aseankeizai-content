@@ -1,0 +1,66 @@
+{
+ "slug": "indonesia-bank-indonesia-december-2026-rdg-bi-rate-6-percent-hike-outlook-split",
+ "title": "インドネシア中銀、12月15〜16日の理事会 6%からの追加利上げで予想割れる",
+ "country": "インドネシア",
+ "category": "金融・市場",
+ "lead": "インドネシア中央銀行（BI）は12月15〜16日に理事会を開く。政策金利は11月に25bp引き上げた6%で、地場銀行のエコノミストの間で12月の追加利上げの有無について見方が分かれている。米国との金利差やルピア安が判断材料になる。",
+ "summaryHtml": "<ul><li>BIは12月15〜16日に理事会を開く。決定は会合の終了後に発表される見通しである。</li><li>BIは11月の理事会で政策金利を25bp（0.25ポイント）引き上げて6%にした。預金ファシリティ金利は5.25%、貸出ファシリティ金利は6.75%である。</li><li>バンク・ダナモンのイルマン・ファイズ氏は12月に25bp上げて6.25%になると予想し、50bpの可能性も指摘する。バンク・マンディリのアンドリー・アスモロ氏は6%の据え置きと見る。</li><li>米連邦公開市場委員会（FOMC）は12月8〜9日に25bpの利上げを決めた。米FF金利の上限4.25%との差は現在175bpで、BIが25bp上げれば200bp、50bpなら225bpになる。</li><li>11月の事前予想は据え置きが多数だったが、実際の決定は利上げだった。</li></ul>",
+ "bodyHtml": "<h3>11月は事前予想を覆す利上げ</h3><p>地元紙ビスニス・ドットコム（Bisnis.com）によると、BIは11月17〜18日の理事会で政策金利（BI Rate）を25bp引き上げ、6%とした。預金ファシリティ金利は5.25%、貸出ファシリティ金利は6.75%である。デスリー・ダマヤンティ（Destry Damayanti）総裁は、ルピアの安定の強化と、今後の不確実性への先手の対応のためと説明し、2026〜27年のインフレ率を2.5%±1%に収める方針を示した。同紙が引いた事前調査（11人）では、据え置きが6人、25bpの利上げが4人、50bpの利上げが1人で、実際の決定は少数派の見方に沿った。12月13日付の同紙は、2026年に入ってからの利上げは4回、計125bpと伝えている。</p><h3>12月の見方は割れている</h3><p>12月13日付のビスニスが伝えたバンク・ダナモン（PT Bank Danamon Indonesia Tbk.）のイルマン・ファイズ（Irman Faiz）氏の調査リポートは、12月に25bp引き上げて6.25%になるとの見方が基本である。12月10日付の同紙は、同氏が書面コメントでリスクは50bp（6.50%）の側に傾くとも述べたと伝える。50bpの場合は米国との金利差が225bpに広がり、2027年前半のルピアの変動に備える余力になるという説明である。同氏は2027年末のBI Rateの予想を6.25%から6.75%に引き上げた。</p><p>一方、バンク・マンディリ（PT Bank Mandiri (Persero) Tbk.）のチーフエコノミスト、アンドリー・アスモロ（Andry Asmoro）氏は、12月9日にオンラインで開かれた同行の経済見通しの説明会で、12月の理事会は6%の据え置きと予想した。2027年に25bpの利上げを見込んでいる。同じ時期に出た予想でも、年内の追加利上げの要否について結論が異なる。</p><h3>米国との金利差とルピア</h3><p>ビスニスによると、米FOMCは12月8〜9日の会合で25bpの利上げを決め、FF金利の誘導目標は4.00〜4.25%になった。参加者の予測の2027年末の中央値は4.6%で、9月時点の4.1%から上がった。BI Rateの6%と米FF金利の上限4.25%との差は現在175bpで、BIが25bp上げれば200bp、50bpなら225bpになる。マンディリ銀行の調査室の数字として、ルピアは年初来9.6%安の1ドル＝18,370ルピア（約160円）である。</p><h3>日系企業にとっての意味</h3><p>利上げが続けば、インドネシアでルピア建ての借入や運転資金を使う日系企業の資金調達費用に響くとみられる。ルピア安は、輸入原材料に頼る製造業のコストと、現地収益の円換算にも影響する。理事会は16日までで、結果はその後に発表されるため、据え置き、25bp、50bpのどれになっても、為替や貸出金利の前提を見直す企業が出てくる可能性がある。本稿は理事会前の見方を整理したもので、決定の内容を断定するものではない。</p>",
+ "dataFigure": "6%",
+ "dataLabel": "BIの政策金利（11月に25bp引き上げ後）",
+ "dataSource": "Bisnis.com、2026年11月18日",
+ "chart": {
+  "bars": [
+   {
+    "label": "現在",
+    "value": 175,
+    "display": "175bp"
+   },
+   {
+    "label": "25bp上げ",
+    "value": 200,
+    "display": "200bp"
+   },
+   {
+    "label": "50bp上げ",
+    "value": 225,
+    "display": "225bp"
+   }
+  ]
+ },
+ "sources": [
+  {
+   "name": "Bisnis.com",
+   "title": "BI Rate Diperkirakan Kembali Naik pada RDG Desember 2026",
+   "url": "https://ekonomi.bisnis.com/read/20261213/9/2029145/bi-rate-diperkirakan-kembali-naik-pada-rdg-desember-2026",
+   "date": "2026-12-13"
+  },
+  {
+   "name": "Bisnis.com",
+   "title": "AS Naikkan Suku Bunga, Ekonom Proyeksikan BI Rate Naik sampai 6,75% hingga 2027",
+   "url": "https://finansial.bisnis.com/read/20261210/11/2028542/as-naikkan-suku-bunga-ekonom-proyeksikan-bi-rate-naik-sampai-675-hingga-2027",
+   "date": "2026-12-10"
+  },
+  {
+   "name": "Bisnis.com",
+   "title": "Breaking! Bank Indonesia Kerek BI Rate Jadi 6% pada November 2026",
+   "url": "https://finansial.bisnis.com/read/20261118/11/2022401/breaking-bank-indonesia-kerek-bi-rate-jadi-6-pada-november-2026",
+   "date": "2026-11-18"
+  }
+ ],
+ "seoTitle": "BI、12月理事会で追加利上げを巡り見方割れる",
+ "seoDescription": "インドネシア中銀は12月15〜16日に理事会を開く。政策金利は11月に25bp上げて6%。ダナモン銀行は利上げ、マンディリ銀行は据え置きを予想し、見方が分かれている。",
+ "publishAt": "2026-12-14T13:10:00+09:00",
+ "tags": [
+  "インドネシア中央銀行",
+  "BI Rate",
+  "デスリー・ダマヤンティ",
+  "バンク・ダナモン",
+  "バンク・マンディリ",
+  "ルピア",
+  "利上げ"
+ ],
+ "articleType": "news",
+ "language": "ja",
+ "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/indonesia-bank-indonesia-december-2026-rdg-bi-rate-6-percent-hike-outlook-split.png"
+}

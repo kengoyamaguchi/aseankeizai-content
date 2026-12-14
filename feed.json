@@ -1,7 +1,363 @@
 {
-  "generatedAt": "2026-12-14T11:30:24+09:00",
+  "generatedAt": "2026-12-14T12:30:27+09:00",
   "site": "東南アジア経済新聞",
   "articles": [
+    {
+      "slug": "indonesia-sim-card-scam-gsma-66-percent-changed-behavior-gasa-no-estimate",
+      "title": "インドネシアの詐欺対策、SIMの海外悪用が焦点に 消費者の66%が行動変更、届け出は17%",
+      "country": "インドネシア",
+      "category": "IT・スタートアップ",
+      "lead": "通信業界団体GSMAの調査で、インドネシアの消費者の66%が詐欺を受けて行動を変え、被害者の警察への届け出は17%にとどまった。国内SIMの海外での悪用を巡り、業界団体や通信事業者が12月13〜14日に見解を示したが、数字の読み方には食い違いも出ている。",
+      "summaryHtml": "<ul><li>GSMAの報告（12月9日）によると、インドネシアの消費者の66%が詐欺で行動を変えた。被害者の警察への届け出は17%で、ASEAN全体の36%を下回る。</li><li>GSMAのジュリアン・ゴーマン（Julian Gorman）氏は、詐欺に使われるインドネシアのSIMの多くは海外で運用されていると述べたと、ビスニス・ドットコム（Bisnis.com）は伝える。</li><li>通信業界団体Mastelは、国際ローミング協定に詐欺の早期検知を盛り込むよう求めた。XLSMARTは、使用場所だけでは結論できないと述べた。</li><li>国際団体GASAは、インドネシアのSIMが海外で使われた割合の信頼できる推計を持っていないと述べた。</li></ul>",
+      "bodyHtml": "<h3>GSMAの調査と発言</h3><p>GSMAは12月9日、ジャカルタで、インドネシアの消費者の66%が詐欺で行動を変えたとする2026年版のASEAN消費者詐欺報告の結果を発表した。詐欺の被害者のうち警察に届け出る割合は17%で、ASEAN全体の36%を下回る。地域全体では、知らない電話やリンクを無視する消費者が41%に上る。GSMAのゴーマン氏は、通信網、デジタルのプラットフォーム、金融サービスの隙を詐欺師が突くと述べ、被害が出る前に防ぐことを目指すとした。</p><p>ビスニスの12月13日付の記事は、ゴーマン氏が12月10日に、詐欺に使われるインドネシアの多くのSIMは国外で運用され、詐欺の約7割かそれ以上が国境をまたぐと述べたと伝える。この発言は、GSMAの12月9日付のプレスリリースには載っていない。</p><h3>業界団体と事業者の反応</h3><p>通信業界団体Mastel（インドネシア・テレマティカ協会）のサルウォト・アトモスタルノ（Sarwoto Atmosutarno）会長は、国際ローミング協定を料金や事業者間の精算だけでなく、サイバーセキュリティや詐欺の早期検知にも広げるべきだと述べた。e-KYC（電子的な本人確認）を進めるなら国際ローミング協定の見直しも必要だとし、事業者がセキュリティ事業者と組めば通信パターンの異常を検出できるとした。</p><p>通信大手XLSMART（PT XLSMART Telecom Sejahtera Tbk）の規制外交・提言担当上級副社長アルビン・アスラム（Alvin Aslam）氏は、インドネシアの番号を海外から詐欺に使うことは技術的にはありうるとしつつ、使用場所だけでは関与を結論できないと述べた。海外にいる正当な利用者がインドネシアの番号を使う場合もあるためで、指摘された番号数は確認済みのSIM数とは直ちにみなせないとも説明した。対策として、生体認証による登録、販売網の管理、通信パターンの監視、当局との連携を挙げた。同社を含む特定の事業者が詐欺に関与したとの指摘は、これらの記事には出ていない。</p><h3>数字の読み方には食い違い</h3><p>ビスニスの12月14日付の記事で、国際団体グローバル・アンチスキャム・アライアンス（GASA）のアジア太平洋ディレクター、ブライアン・D・ハンリー（Brian D. Hanley）氏は、GSMAの「70%超」は詐欺全般の越境性に関する数字で、インドネシアのSIMが海外で使われる割合を示すものではないと指摘した。インドネシアの番号を狙った詐欺のうち、国内SIMが海外で使われた割合について、信頼できる推計は持っていないという。一例として、東ジャワ警察が5月に、1件の捜査で2万5,400枚のSIMを押収したことを挙げ、海外に流出しているSIMの全体量は不明とした。</p><p>同氏が挙げた対策は、生体認証登録の評価、販売店まで含めた監督、個人が自分名義の番号を確認し通報できる仕組み、販売代理店の監査である。正当なローミングを妨げないことにも注意を促した。</p><h3>企業への影響</h3><p>インドネシアで通信、決済、EC、フィンテックを手がける日系企業にとって、SIMの本人確認や詐欺の検知は、利用者の信頼とコンプライアンスの費用に関わる。本人確認の強化が規制の方向になれば、登録や認証の手続きの見直しを迫られる可能性がある。ただし、海外での悪用の規模は確かな推計がなく、今後の当局の発表や調査が待たれる。</p>",
+      "dataFigure": "66%",
+      "dataLabel": "詐欺で行動を変えたインドネシアの消費者の割合",
+      "dataSource": "GSMA、2026年12月9日",
+      "chart": {
+        "bars": [
+          {
+            "label": "インドネシア",
+            "value": 17,
+            "display": "17%"
+          },
+          {
+            "label": "ASEAN",
+            "value": 36,
+            "display": "36%"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "name": "Bisnis.com",
+          "title": "GASA Ungkap Modus Perdagangan SIM Card Indonesia untuk Sindikat Scam",
+          "url": "https://teknologi.bisnis.com/read/20261214/101/2029212/gasa-ungkap-modus-perdagangan-sim-card-indonesia-untuk-sindikat-scam",
+          "date": "2026-12-14"
+        },
+        {
+          "name": "Bisnis.com",
+          "title": "Nomor Indonesia Dipakai Sindikat Scam di Luar Negeri, Mastel Soroti Perjanjian Roaming",
+          "url": "https://teknologi.bisnis.com/read/20261213/101/2029165/nomor-indonesia-dipakai-sindikat-scam-di-luar-negeri-mastel-soroti-perjanjian-roaming",
+          "date": "2026-12-13"
+        },
+        {
+          "name": "Bisnis.com",
+          "title": "Nomor SIM Card Indonesia Banyak Dipakai untuk Scam, Ini Tanggapan XLSMART",
+          "url": "https://teknologi.bisnis.com/read/20261213/101/2029157/nomor-sim-card-indonesia-banyak-dipakai-untuk-scam-ini-tanggapan-xlsmart",
+          "date": "2026-12-13"
+        },
+        {
+          "name": "GSMA",
+          "title": "GSMA: Tackling Scams and Strengthening Digital Trust Critical to Indonesia's Next Phase of Digital Growth",
+          "url": "https://www.gsma.com/newsroom/press-release/gsma-tackling-scams-and-strengthening-digital-trust-critical-to-indonesias-next-phase-of-digital-growth/",
+          "date": "2026-12-09"
+        }
+      ],
+      "seoTitle": "インドネシア、SIMの海外悪用が詐欺対策の焦点に",
+      "seoDescription": "GSMAの調査でインドネシアの消費者の66%が詐欺で行動を変えた。SIMの海外悪用を巡り、Mastel、XLSMART、GASAが見解を示し、数字の読み方に食い違いも出ている。",
+      "publishAt": "2026-12-14T14:00:00+09:00",
+      "tags": [
+        "GSMA",
+        "SIMカード",
+        "詐欺対策",
+        "Mastel",
+        "XLSMART",
+        "GASA",
+        "e-KYC"
+      ],
+      "articleType": "news",
+      "language": "ja",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/indonesia-sim-card-scam-gsma-66-percent-changed-behavior-gasa-no-estimate.png"
+    },
+    {
+      "slug": "philippines-meralco-sta-rita-ppa-expire-dec-25-no-extension-p1-kwh-drop",
+      "title": "メラルコ、サンタ・リタ火力の契約を再延長せず 発電費は1kWhあたり約1ペソ下がる見通し",
+      "country": "フィリピン",
+      "category": "エネルギー・環境",
+      "lead": "フィリピンの電力大手メラルコ（Meralco）は、1,000MWのサンタ・リタ・ガス火力との電力購入契約を、期限の12月25日で再延長しない方針である。同社は発電費が1kWhあたり約1ペソ下がるとみている。後継の調達は入札の最中で、供給の置き換えが焦点になる。",
+      "summaryHtml": "<ul><li>メラルコはサンタ・リタ・ガス火力（1,000MW）の延長済み電力購入契約（PPA）を、12月25日の期限で失効させる方針である。</li><li>契約は1997年に結ばれ、メラルコは系統の信頼性と国産天然ガスの開発を守るため3回延長してきた。政府は、供給を失えば公共に重い影響が出るとして延長を承認した。</li><li>メラルコは、発電費が1kWhあたり約1ペソ（約2.5円）下がるとみている。</li><li>後継は、エネルギー省（DOE）の新しい電源構成方針と進行中の中間負荷ガス入札で調達する考えである。</li><li>後継の調達規模は、2紙で数字が異なる。同じ案件かどうかは記事から判断できない。</li></ul>",
+      "bodyHtml": "<h3>3回の延長を経て期限切れへ</h3><p>マニラ・ブレチン（Manila Bulletin）によると、メラルコはサンタ・リタ・ガス火力の延長済み電力購入契約（PPA）を、12月25日の期限で失効させる。デイリー・トリビューン（Daily Tribune）は、この契約が1997年に結ばれ、電力不足への懸念の中で延長されてきたと書く。マニラ・ブレチンは延長が3回あったとし、政府は発電所の供給を失えば公共に重い影響が出るとして承認したと伝える。規模は両紙とも1,000MWである。マニラ・ブレチンによると、契約相手はプライム・コアジェン・サンタ・リタ（Prime CoreGen Sta. Rita Inc.）である。</p><p>メラルコの上級副社長で規制管理責任者のホセ・ロナルド・バレス（Jose Ronald Valles）氏は、エネルギー省（DOE）の新しい電源構成方針と、進行中の天然ガス入札があるため、さらなる延長は不要との考えを示した。</p><h3>発電費は約1ペソの低下を見込む</h3><p>12月11日の記者会見で、メラルコの公益事業経済の責任者ローレンス・S・フェルナンデス（Lawrence S. Fernandez）氏は、契約が切れれば約1ペソの低下を見込むと述べた（トリビューン）。1ペソは約2.5円に当たる。サンタ・リタの1,000MWは調達の構成に入り、スポット市場からの購入を減らしてきたという。同氏は、中東情勢の影響を受けやすい輸入液化天然ガス（LNG）への依存を減らす効果にも触れ、現在の供給の半分超が天然ガス（マランパヤ産を含む）由来だと説明した。新しい購入にはDOEとフィリピン競争委員会（PCC）の監督があり、最終的な契約には電力規制委員会（ERC）の承認が要る。発電費の低下は同社の見立てであり、実際の料金は市場と契約の結果で変わる。</p><p>12月の家庭向け電気料金は、マニラ・ブレチンによると1kWhあたり15.5903ペソ（約39円）で、11月の15.5510ペソから0.0393ペソ上がった。</p><h3>後継の調達は数字が分かれる</h3><p>マニラ・ブレチンは、9月にマリベレス・パワー・ジェン（Mariveles Power Gen Corp.）、スアル・パワー（Sual Power Inc.）、GNパワー・マリベレス・エナジー・センター（GNPower Mariveles Energy Center）の3社を選び、計600MWのベースロード電源を調達すると伝える。供給の開始は2028年2月26日と2029年2月26日である。別にDOEの中間負荷ガス入札が進行中という。一方、トリビューンは、900MWのベースロードの入札が完了してERCへの提出前の手続きにあり、別の200MWの契約がERCの承認待ちと伝える。テラ・ソーラー（Terra Solar）第2期で250MWを加え、2027年に再生可能エネルギー450MWの確保を目指すとも書く。2紙の数字は一致せず、同じ案件かどうかは記事から判断できない。</p><h3>日系企業にとっての意味</h3><p>フィリピンで工場や商業施設を運営する日系企業にとって、電気料金の動きは操業コストに直結する。契約の失効で発電費が下がるかどうかは、後継の調達の価格と開始時期に左右されるとみられる。今後は、ERCによる契約の審査と、DOEの中間負荷ガス入札の結果が注目される。</p>",
+      "dataFigure": "約1ペソ/kWh",
+      "dataLabel": "メラルコが見込む発電費の低下幅",
+      "dataSource": "Daily Tribune、2026年12月11日",
+      "sources": [
+        {
+          "name": "Manila Bulletin",
+          "title": "Meralco prepares to exit Sta. Rita power deal after three extensions",
+          "url": "https://mb.com.ph/2026/12/14/meralco-prepares-to-exit-sta-rita-power-deal-after-three-extensions",
+          "date": "2026-12-14"
+        },
+        {
+          "name": "Daily Tribune",
+          "title": "Meralco sees P1/kWh drop after Santa Rita exit",
+          "url": "https://tribune.net.ph/2026/12/11/meralco-sees-p1kwh-drop-after-santa-rita-exit",
+          "date": "2026-12-11"
+        }
+      ],
+      "seoTitle": "メラルコ、サンタ・リタ火力の契約を再延長せず",
+      "seoDescription": "フィリピンのメラルコは、サンタ・リタ・ガス火力（1,000MW）との契約を12月25日の期限で再延長しない方針。発電費は1kWhあたり約1ペソ下がるとみている。",
+      "publishAt": "2026-12-14T13:50:00+09:00",
+      "tags": [
+        "メラルコ",
+        "Meralco",
+        "サンタ・リタ",
+        "電力購入契約",
+        "エネルギー省",
+        "天然ガス"
+      ],
+      "articleType": "news",
+      "language": "ja",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/philippines-meralco-sta-rita-ppa-expire-dec-25-no-extension-p1-kwh-drop.png"
+    },
+    {
+      "slug": "thailand-motor-expo-2026-bookings-106628-up-32-percent-chinese-8-of-top-10",
+      "title": "タイのモーターエキスポ、予約10万6,628台で閉幕 前年比32.4%増 上位10社の8社が中国系",
+      "country": "タイ",
+      "category": "消費・小売",
+      "lead": "バンコクで開かれた自動車展示会「モーターエキスポ2026」が閉幕し、四輪と二輪の予約は計10万6,628台になった。前年の8万509台から32.4%増えた。四輪の予約上位10社のうち8社は中国系ブランドだった。",
+      "summaryHtml": "<ul><li>予約は計10万6,628台。内訳は四輪9万4,871台（前年比26.1%増）と二輪1万1,757台（123.4%増）で、前年の数字はスーパーバイクマグ（Superbikemag）の集計による。</li><li>来場者は174万8,890人。会場で動いた金額は主催者の推計で約910億バーツ（約4,280億円）。</li><li>四輪の予約はトヨタの1万5,006台が首位で、OMODA & JAECOOの1万1,498台が続く。上位10社のうち8社が中国系である。</li><li>上位20位に入った日系5社の予約は計2万8,618台で、四輪全体の約3割に当たる（本紙の計算）。</li><li>動力別の内訳は抽選企画の参加者のデータで、BEV（電気自動車）が48.2%だった。</li></ul>",
+      "bodyHtml": "<h3>予約は前年から3割増</h3><p>タイの有力紙タイラット（Thairath）、ターンセータキット（Thansettakij）、二輪専門誌スーパーバイクマグは12月14日、バンコクで開かれたモーターエキスポ2026の結果を報じた。予約は四輪と二輪の合計で10万6,628台である。スーパーバイクマグの表では、前年の四輪は7万5,246台、二輪は5,263台で、合計は8万509台。これに対し四輪は26.1%増、二輪は123.4%増、合計は32.4%増となる。四輪の平均価格は1台104万9,592バーツ（約493万円）、二輪は9万7,814バーツ（約46万円）。来場者は174万8,890人で、会場で動いた金額は約910億バーツ（約4,280億円）と主催者は推計している。</p><p>見出しの数字は媒体で分かれる。ターンセータキットは四輪のみの9万台台、タイラットとスーパーバイクマグは二輪を含む10万台超を前面に出しており、対象範囲の違いである。なお、これらは予約であり、販売や登録の台数ではない（タイラットの注記）。</p><h3>上位10社の8社が中国系</h3><p>タイラットによると、四輪の予約はトヨタ（Toyota）が1万5,006台で首位。OMODA & JAECOOが1万1,498台、MGが5,649台、ホンダ（Honda）が5,298台、BYDが5,179台と続く。6〜10位はチェリー（Chery）、長城汽車（GWM）、長安汽車（Changan）、吉利汽車（Geely）、広汽（GAC）で、上位10社のうち8社が中国系である。11位以下では三菱自動車が3,298台、いすゞが2,687台、マツダが2,329台だった。上位20位に入った日系はトヨタ、ホンダ、三菱、いすゞ、マツダの5社で、合計は2万8,618台。四輪の予約9万4,871台の約3割に当たる（この比率は本紙の計算）。</p><h3>動力別は参加者のデータ</h3><p>動力別の割合は、車を買って車を当てる企画に参加した客のデータである。BEVが48.2%、ハイブリッド（HEV）が33.1%、内燃機関（ICE）が11.1%、プラグインハイブリッド（PHEV）が7.6%だった。同じデータで車体別はSUVが63.5%、セダンが25.4%、MPVが4.7%、ピックアップが4.4%。人気車種の上位は、ホンダHR-V、JAECOO 5 EV、ホンダ・シティ、トヨタ・ヤリスクロス、OMODA 4 EVである。タイラットは、このデータが予約全体とは別の集計であると注記している。</p><h3>日系企業にとっての意味</h3><p>日系ブランドは上位に残るものの、四輪の予約上位では中国系が厚い。タイで自動車や部品を扱う日系企業にとっては、中国系ブランドの存在感と、企画の参加者に限れば電動車への関心の高さを示す数字になる。ただし予約から納車までに差が出るため、実際の販売や登録の動きは今後の統計で確認する必要がある。</p>",
+      "dataFigure": "106,628台",
+      "dataLabel": "モーターエキスポ2026の予約台数（四輪・二輪の合計）",
+      "dataSource": "タイラット、2026年12月14日",
+      "chart": {
+        "bars": [
+          {
+            "label": "トヨタ",
+            "value": 15006,
+            "display": "15,006台"
+          },
+          {
+            "label": "OMODA",
+            "value": 11498,
+            "display": "11,498台"
+          },
+          {
+            "label": "MG",
+            "value": 5649,
+            "display": "5,649台"
+          },
+          {
+            "label": "ホンダ",
+            "value": 5298,
+            "display": "5,298台"
+          },
+          {
+            "label": "BYD",
+            "value": 5179,
+            "display": "5,179台"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "name": "Thairath",
+          "title": "ยอดจองรถ Motor Expo 2026 ทะลุแสนคัน Toyota คว้าแชมป์ เงินสะพัด 9.1 หมื่นล้าน",
+          "url": "https://www.thairath.co.th/news/auto/news/2978155",
+          "date": "2026-12-14"
+        },
+        {
+          "name": "Thansettakij",
+          "title": "มอเตอร์ เอ็กซ์โป 2026 ปิดยอดจอง 9 หมื่นคัน โตโยต้า ที่หนึ่ง OMODA&JAECOO มาแรง",
+          "url": "https://www.thansettakij.com/motor/motor/675829",
+          "date": "2026-12-14"
+        },
+        {
+          "name": "Superbikemag",
+          "title": "ปิดฉาก Motor Expo 2026 ยอดจองทะลุ 106,628 คัน เงินสะพัด 9.1 หมื่นล้านบาท",
+          "url": "https://www.superbikemag.com/motor-expo-2026-final-booking-sales-summary/",
+          "date": "2026-12-14"
+        }
+      ],
+      "seoTitle": "タイのモーターエキスポ、予約10万6,628台で閉幕",
+      "seoDescription": "タイのモーターエキスポ2026が閉幕し、予約は計10万6,628台で前年比32.4%増。四輪の上位10社の8社は中国系。日系5社は合計2万8,618台で、四輪の約3割。",
+      "publishAt": "2026-12-14T13:40:00+09:00",
+      "tags": [
+        "モーターエキスポ",
+        "タイ",
+        "トヨタ",
+        "BYD",
+        "OMODA & JAECOO",
+        "EV",
+        "自動車"
+      ],
+      "articleType": "news",
+      "language": "ja",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/thailand-motor-expo-2026-bookings-106628-up-32-percent-chinese-8-of-top-10.png"
+    },
+    {
+      "slug": "philippines-october-2026-debt-service-p320-billion-amortization-treasury",
+      "title": "フィリピン、10月の債務返済は3,204.6億ペソ 前年同月の約4.9倍 元本償還が集中",
+      "country": "フィリピン",
+      "category": "経済",
+      "lead": "フィリピン財務省のデータによると、2026年10月の政府の債務返済額は3,204.6億ペソ（約8,010億円）で、前年同月の657.8億ペソから約4.9倍に増えた。元本償還が約78%を占め、1〜10月の累計は1.97兆ペソ（約4.9兆円）に達した。",
+      "summaryHtml": "<ul><li>10月の債務返済額は3,204.6億ペソ。前年同月の657.8億ペソより387%多い。</li><li>内訳は元本償還2,499.8億ペソ（全体の約78%）と利払い704.7億ペソ。利払いは前年同月比22.8%増。</li><li>1〜10月の返済額は1.97兆ペソで、前年同期の1.93兆ペソより1.9%多い。元本償還は6.9%減の1.13兆ペソ、利払いは16.5%増の8,425.3億ペソ。</li><li>フィリピン・スター（The Philippine Star）は2026年の返済計画2.05兆ペソの約96%と伝える。マニラ・ブレチン（Manila Bulletin）は2025年通年の過去最高（2.1兆ペソ）の93.8%と書く。</li></ul>",
+      "bodyHtml": "<h3>10月に国内債の元本償還が集中</h3><p>フィリピン・スターとマニラ・ブレチンは、財務省（BTr）のデータに基づき、2026年10月の政府の債務返済額が3,204.6億ペソ（約8,010億円）だったと報じた。前年同月の657.8億ペソ（約1,640億円）に対して387%の増加で、金額は約4.9倍である（倍率は両紙の数字からの計算）。増加の大半は元本償還で、2,499.8億ペソ（約6,250億円）と全体の約78%を占める。前年10月は84.2億ペソだった。元本償還の内訳は国内債が2,395.3億ペソ、対外債が104.5億ペソである。利払いは704.7億ペソ（約1,760億円）で、前年同月の573.7億ペソから22.8%増えた。</p><p>マニラ・ブレチンによると、前年は2025年8月に5,979億ペソ、9月に2,379億ペソの国内債の大型償還があり、10月の元本償還は84.2億ペソにとどまっていた。2026年は2月に3,785億ペソ、4月に2,436億ペソ、9月に1,100億ペソ、10月に2,395億ペソと、国内債の大口償還が月をまたいで出ている。このため、10月の4.9倍という数字は、前年10月の元本償還が小さかったことも押し上げている。</p><h3>累計は微増、利払いは増加が続く</h3><p>1〜10月の返済額は1.97兆ペソで、前年同期の1.93兆ペソから1.9%増にとどまる。元本償還は1.13兆ペソ（約2.8兆円）で、前年同期の1.21兆ペソから6.9%減った。内訳は国内債が9,805億ペソ、対外債が1,476億ペソ（27.1%減）である。これに対し、利払いは8,425.3億ペソ（約2.1兆円）で、前年同期の7,232億ペソから16.5%増えた。国内債の利払いが6,347億ペソ（18.4%増）、対外債が2,078億ペソ（11.1%増）で、利払いは累計の返済額の42.8%を占める。</p><p>計画との比較は、2紙で基準が異なる。フィリピン・スターは、予算当局が示した2026年の債務返済計画2.05兆ペソ（約5.1兆円）の約96%に達したと書く。マニラ・ブレチンは、2025年通年の返済額が過去最高の2.1兆ペソ（約5.3兆円）で、1〜10月はその93.8%に当たると伝える。マニラ・ブレチンは別に、10月末の政府債務残高が19.95兆ペソ（約49.9兆円）となり、年末の目標19.77兆ペソ（約49.4兆円）を上回ったとも報じている。</p><h3>日系企業にとっての見方</h3><p>財政の返済負担が元本の集中と利払いの増加の両面で重くなっていることは、フィリピンで事業をする企業にとって、政府の資金調達や財政運営を見る材料になる。計画比では残りは約4%分にとどまる計算だが、月別の実額は償還日程次第である。今後は財務省の月次データと、政府債務残高の推移が注目される。</p>",
+      "dataFigure": "3,204.6億ペソ",
+      "dataLabel": "2026年10月の政府の債務返済額",
+      "dataSource": "フィリピン財務省（BTr）データ、2026年12月14日報道",
+      "chart": {
+        "bars": [
+          {
+            "label": "25年10月",
+            "value": 657.8,
+            "display": "657.8億"
+          },
+          {
+            "label": "26年10月",
+            "value": 3204.6,
+            "display": "3,204.6億"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "name": "The Philippine Star",
+          "title": "Debt payments soar to P320 billion in October",
+          "url": "https://www.philstar.com/business/2026/12/14/2576611/debt-payments-soar-p320-billion-october",
+          "date": "2026-12-14"
+        },
+        {
+          "name": "Manila Bulletin",
+          "title": "Rising interest bills push government debt servicing close to ₱2 trillion",
+          "url": "https://mb.com.ph/2026/12/14/rising-interest-bills-push-government-debt-servicing-close-to-2-trillion",
+          "date": "2026-12-14"
+        }
+      ],
+      "seoTitle": "フィリピン、10月の債務返済は3,204.6億ペソ",
+      "seoDescription": "フィリピンの2026年10月の政府の債務返済は3,204.6億ペソで、前年同月の約4.9倍。元本償還が約78%を占めた。1〜10月は1.97兆ペソで、利払いは16.5%増。",
+      "publishAt": "2026-12-14T13:30:00+09:00",
+      "tags": [
+        "フィリピン財務省",
+        "債務返済",
+        "元本償還",
+        "利払い",
+        "政府債務",
+        "ペソ"
+      ],
+      "articleType": "news",
+      "language": "ja",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/philippines-october-2026-debt-service-p320-billion-amortization-treasury.png"
+    },
+    {
+      "slug": "malaysia-my-value-up-programme-88-companies-year-end-plan-submission",
+      "title": "マレーシア、MY Value Upの計画提出が年末の節目に 対象は時価総額の8割を占める88社",
+      "country": "マレーシア",
+      "category": "金融・市場",
+      "lead": "マレーシアの証券委員会（SC）とブルサ・マレーシアが4月に始めた「MY Value Up」で、年末が上場大手88社の価値向上計画の提出の節目になる。制度は任意で、SCの発表に提出期限の記載はないが、年末までの提出が見込まれる。株主還元や資本効率の見直しが進むかが注目される。",
+      "summaryHtml": "<ul><li>MY Value Upは、SCとブルサ・マレーシアが2026年4月20日に発表した上場企業の価値向上の枠組みである。対象は上位88社で、ブルサの時価総額の約8割を占める。</li><li>6月9日公表のガイドブックは、制度を「任意だが強く推奨」と位置づけた。2026年は理解と調整、2027年は計画の公表開始の段階とされる。</li><li>12月14日付のザ・スター（The Star）は、12月を計画提出の目安と伝える。12月5日付の同紙は、具体的な日程は設定されていないが年末までの提出が見込まれるとする。</li><li>ファンド運用会社の幹部は、FBM KLCI構成銘柄の予想自己資本利益率（ROE）を10%強と説明した。上位500社の半数近くはROEが8%未満である。</li></ul>",
+      "bodyHtml": "<h3>88社が対象の任意の制度</h3><p>SCとブルサ・マレーシア（Bursa Malaysia）は2026年4月20日、上場企業の長期的な価値創造を促すMY Value Up Programmeを発表した。対象は時価総額が約40億リンギ（約1,550億円）以上の上位88社で、ブルサ全体の時価総額の約8割を占める。SCのモハマド・ファイズ・アズミ（Mohammad Faiz Azmi）議長は、形式的な法令順守の文化から、能動的な価値創造の文化へ移ることが狙いだと述べた。ブルサのファドル・モハメド（Fad'l Mohamed）最高経営責任者（CEO）は、参加企業の業績の認知を高めることが目的と説明した。6月9日には制度のガイドブックが公表され、ザヒド副首相が投資会議で発表した。ガイドブックは参加を「任意だが強く推奨」とし、2026年を理解と調整の段階、2027年を対象企業が計画の公表を始める段階と位置づけている。</p><h3>年末は提出の目安</h3><p>ザ・スターの12月14日付の記事は、12月を計画の提出の「目標期限」と表現している。一方、12月5日付の同紙の論評は、具体的な日程は設定されていないが、参加企業は年末までの提出を見込まれていると書く。SCの4月20日と6月9日の発表文には12月の期限の記載はない。このため本稿では、年末を報道上の目安として扱う。ファンド運用会社フォートレス・キャピタル・アセット・マネジメント（Fortress Capital Asset Management）のトーマス・ヨン（Thomas Yong）CEOは、年末は終着点ではなく出発点とみるべきだと述べ、提出はSCとブルサに非公開で行われるとも説明した。</p><h3>市場が見る水準と資金の動き</h3><p>ヨン氏によると、FBM KLCIは予想利益に対して約14〜15倍、簿価に対して約1.4〜1.5倍で取引され、予想ROEは10%強である。AHAMアセット・マネジメント（AHAM Asset Management）のデビッド・ロー（David Loh）氏は、ブルサ上位500社のほぼ半数でROEが8%に届かないと指摘し、制度は資本効率の改善を狙うものだと語った。マラッカ証券（Malacca Securities）調査部長のルイ・ロー（Loui Low）氏は、利益成長やROE、株主還元の数値目標が計画に入ることを期待する。ヨン氏は、従業員積立基金（EPF）、国民投資公社（PNB）、リタイアメント・ファンド（Retirement Fund Inc）が、原則を信頼できる形で採る企業に資金を振り向けると約束していると説明した。</p><h3>日系の投資家・進出企業にとって</h3><p>マレーシアの上場大手と取引する日系企業や、同国の株式に投資する日本の機関投資家にとって、各社が株主還元や資本政策の目標をどこまで具体的に示すかは確認すべき点になる。ただし制度は任意で、計画の公表は2027年に始まる段階にある。提出された計画の中身と、それに応じて資金が動くかどうかは、今後の開示を待つ必要がある。</p>",
+      "dataFigure": "88社",
+      "dataLabel": "MY Value Upの対象企業（時価総額の約8割）",
+      "dataSource": "証券委員会（SC）、2026年4月20日",
+      "sources": [
+        {
+          "name": "The Star",
+          "title": "A measured approach",
+          "url": "https://www.thestar.com.my/business/business-news/2026/12/14/a-measured-approach",
+          "date": "2026-12-14"
+        },
+        {
+          "name": "マレーシア証券委員会（SC）",
+          "title": "SC and Bursa Malaysia Introduce MY Value Up Programme",
+          "url": "https://www.sc.com.my/resources/media/media-release/sc-and-bursa-malaysia-introduce-my-value-up-programme",
+          "date": "2026-04-20"
+        },
+        {
+          "name": "マレーシア証券委員会（SC）",
+          "title": "SC and Bursa Malaysia Launch MY Value Up Guidebook",
+          "url": "https://www.sc.com.my/resources/media/media-release/sc-and-bursa-malaysia-launch-my-value-up-guidebook",
+          "date": "2026-06-09"
+        },
+        {
+          "name": "The Star",
+          "title": "A structured value creation plan",
+          "url": "https://www.thestar.com.my/business/insight/2026/12/05/a-structured-value-creation-plan",
+          "date": "2026-12-05"
+        }
+      ],
+      "seoTitle": "MY Value Up、年末が上場大手88社の節目に",
+      "seoDescription": "マレーシアのMY Value Upで、上場大手88社の価値向上計画の提出が年末の節目になる。制度は任意で、年末までの提出が見込まれる。KLCIの予想ROEは10%強とされる。",
+      "publishAt": "2026-12-14T13:20:00+09:00",
+      "tags": [
+        "MY Value Up",
+        "マレーシア証券委員会",
+        "ブルサ・マレーシア",
+        "FBM KLCI",
+        "EPF",
+        "PNB",
+        "株主還元"
+      ],
+      "articleType": "news",
+      "language": "ja",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/malaysia-my-value-up-programme-88-companies-year-end-plan-submission.png"
+    },
+    {
+      "slug": "indonesia-bank-indonesia-december-2026-rdg-bi-rate-6-percent-hike-outlook-split",
+      "title": "インドネシア中銀、12月15〜16日の理事会 6%からの追加利上げで予想割れる",
+      "country": "インドネシア",
+      "category": "金融・市場",
+      "lead": "インドネシア中央銀行（BI）は12月15〜16日に理事会を開く。政策金利は11月に25bp引き上げた6%で、地場銀行のエコノミストの間で12月の追加利上げの有無について見方が分かれている。米国との金利差やルピア安が判断材料になる。",
+      "summaryHtml": "<ul><li>BIは12月15〜16日に理事会を開く。決定は会合の終了後に発表される見通しである。</li><li>BIは11月の理事会で政策金利を25bp（0.25ポイント）引き上げて6%にした。預金ファシリティ金利は5.25%、貸出ファシリティ金利は6.75%である。</li><li>バンク・ダナモンのイルマン・ファイズ氏は12月に25bp上げて6.25%になると予想し、50bpの可能性も指摘する。バンク・マンディリのアンドリー・アスモロ氏は6%の据え置きと見る。</li><li>米連邦公開市場委員会（FOMC）は12月8〜9日に25bpの利上げを決めた。米FF金利の上限4.25%との差は現在175bpで、BIが25bp上げれば200bp、50bpなら225bpになる。</li><li>11月の事前予想は据え置きが多数だったが、実際の決定は利上げだった。</li></ul>",
+      "bodyHtml": "<h3>11月は事前予想を覆す利上げ</h3><p>地元紙ビスニス・ドットコム（Bisnis.com）によると、BIは11月17〜18日の理事会で政策金利（BI Rate）を25bp引き上げ、6%とした。預金ファシリティ金利は5.25%、貸出ファシリティ金利は6.75%である。デスリー・ダマヤンティ（Destry Damayanti）総裁は、ルピアの安定の強化と、今後の不確実性への先手の対応のためと説明し、2026〜27年のインフレ率を2.5%±1%に収める方針を示した。同紙が引いた事前調査（11人）では、据え置きが6人、25bpの利上げが4人、50bpの利上げが1人で、実際の決定は少数派の見方に沿った。12月13日付の同紙は、2026年に入ってからの利上げは4回、計125bpと伝えている。</p><h3>12月の見方は割れている</h3><p>12月13日付のビスニスが伝えたバンク・ダナモン（PT Bank Danamon Indonesia Tbk.）のイルマン・ファイズ（Irman Faiz）氏の調査リポートは、12月に25bp引き上げて6.25%になるとの見方が基本である。12月10日付の同紙は、同氏が書面コメントでリスクは50bp（6.50%）の側に傾くとも述べたと伝える。50bpの場合は米国との金利差が225bpに広がり、2027年前半のルピアの変動に備える余力になるという説明である。同氏は2027年末のBI Rateの予想を6.25%から6.75%に引き上げた。</p><p>一方、バンク・マンディリ（PT Bank Mandiri (Persero) Tbk.）のチーフエコノミスト、アンドリー・アスモロ（Andry Asmoro）氏は、12月9日にオンラインで開かれた同行の経済見通しの説明会で、12月の理事会は6%の据え置きと予想した。2027年に25bpの利上げを見込んでいる。同じ時期に出た予想でも、年内の追加利上げの要否について結論が異なる。</p><h3>米国との金利差とルピア</h3><p>ビスニスによると、米FOMCは12月8〜9日の会合で25bpの利上げを決め、FF金利の誘導目標は4.00〜4.25%になった。参加者の予測の2027年末の中央値は4.6%で、9月時点の4.1%から上がった。BI Rateの6%と米FF金利の上限4.25%との差は現在175bpで、BIが25bp上げれば200bp、50bpなら225bpになる。マンディリ銀行の調査室の数字として、ルピアは年初来9.6%安の1ドル＝18,370ルピア（約160円）である。</p><h3>日系企業にとっての意味</h3><p>利上げが続けば、インドネシアでルピア建ての借入や運転資金を使う日系企業の資金調達費用に響くとみられる。ルピア安は、輸入原材料に頼る製造業のコストと、現地収益の円換算にも影響する。理事会は16日までで、結果はその後に発表されるため、据え置き、25bp、50bpのどれになっても、為替や貸出金利の前提を見直す企業が出てくる可能性がある。本稿は理事会前の見方を整理したもので、決定の内容を断定するものではない。</p>",
+      "dataFigure": "6%",
+      "dataLabel": "BIの政策金利（11月に25bp引き上げ後）",
+      "dataSource": "Bisnis.com、2026年11月18日",
+      "chart": {
+        "bars": [
+          {
+            "label": "現在",
+            "value": 175,
+            "display": "175bp"
+          },
+          {
+            "label": "25bp上げ",
+            "value": 200,
+            "display": "200bp"
+          },
+          {
+            "label": "50bp上げ",
+            "value": 225,
+            "display": "225bp"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "name": "Bisnis.com",
+          "title": "BI Rate Diperkirakan Kembali Naik pada RDG Desember 2026",
+          "url": "https://ekonomi.bisnis.com/read/20261213/9/2029145/bi-rate-diperkirakan-kembali-naik-pada-rdg-desember-2026",
+          "date": "2026-12-13"
+        },
+        {
+          "name": "Bisnis.com",
+          "title": "AS Naikkan Suku Bunga, Ekonom Proyeksikan BI Rate Naik sampai 6,75% hingga 2027",
+          "url": "https://finansial.bisnis.com/read/20261210/11/2028542/as-naikkan-suku-bunga-ekonom-proyeksikan-bi-rate-naik-sampai-675-hingga-2027",
+          "date": "2026-12-10"
+        },
+        {
+          "name": "Bisnis.com",
+          "title": "Breaking! Bank Indonesia Kerek BI Rate Jadi 6% pada November 2026",
+          "url": "https://finansial.bisnis.com/read/20261118/11/2022401/breaking-bank-indonesia-kerek-bi-rate-jadi-6-pada-november-2026",
+          "date": "2026-11-18"
+        }
+      ],
+      "seoTitle": "BI、12月理事会で追加利上げを巡り見方割れる",
+      "seoDescription": "インドネシア中銀は12月15〜16日に理事会を開く。政策金利は11月に25bp上げて6%。ダナモン銀行は利上げ、マンディリ銀行は据え置きを予想し、見方が分かれている。",
+      "publishAt": "2026-12-14T13:10:00+09:00",
+      "tags": [
+        "インドネシア中央銀行",
+        "BI Rate",
+        "デスリー・ダマヤンティ",
+        "バンク・ダナモン",
+        "バンク・マンディリ",
+        "ルピア",
+        "利上げ"
+      ],
+      "articleType": "news",
+      "language": "ja",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/indonesia-bank-indonesia-december-2026-rdg-bi-rate-6-percent-hike-outlook-split.png"
+    },
     {
       "slug": "vietnam-green-sm-food-delivery-pause-jan-11-2027-platform-upgrade",
       "title": "ベトナムのGreen SM、料理宅配を2027年1月11日から一時停止 再開時期は示さず",
@@ -18591,6 +18947,68 @@
       "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/indonesia-rupiah-record-low-18414-dec-2-2026-bond-inflows-nov-26-8-trillion.png"
     },
     {
+      "slug": "malaysia-fbm-klci-expands-to-50-stocks-dec-21-2026-20-new-constituents",
+      "language": "ja",
+      "title": "FBM KLCI、12月21日に50銘柄へ拡大 新規20社を発表 時価総額カバー率は70.5%に",
+      "country": "マレーシア",
+      "category": "金融・市場",
+      "articleType": "news",
+      "lead": "ブルサ・マレーシアとFTSEラッセルは12月3日、マレーシアの代表株価指数FBM KLCIの構成銘柄を12月21日に30から50へ増やすと発表した。新規の20社にはシメ・ダービー、トップ・グローブ、KPJヘルスケアなどが入る。本市場の時価総額に占める比率は約58.8%から約70.5%に高まる。",
+      "summaryHtml": "<ul><li>ブルサ・マレーシア（Bursa Malaysia Bhd）とFTSEラッセル（FTSE Russell）が12月3日、共同声明でFBM KLCIの構成銘柄を2026年12月21日に30から50へ増やすと発表した。</li><li>新規の20社には、Eco-Shop Marketing、IJM、KPJ Healthcare、Sime Darby、Top Glove、Westports Holdingsなどが入る。</li><li>拡大後の指数は本市場の時価総額の約70.5%を占める。従来の30銘柄では約58.8%だった。</li><li>新規20社は、最終的な指数ウェートの50%で12月に組み入れる。残りの50%は2027年6月の定期見直しで反映する。既存の30銘柄は従来のウェートのままである。</li><li>FBM Mid 70指数は70から50銘柄に減らし、FBMMCAPに改称する。同じ12月21日付である。</li></ul>",
+      "bodyHtml": "<h3>何が決まったのか</h3><p>マレー・メール（Malay Mail、ベルナマ配信）によると、ブルサ・マレーシアとFTSEラッセルは12月3日の共同声明で、FBM KLCIの構成銘柄を12月21日付で30から50に増やすと明らかにした。今回発表された20社は第1段階にあたる。ブルサ・マレーシアのファド・モハメド（Fad'l Mohamed）最高経営責任者（CEO）は、8月の発表時に、拡大後の指数はマレーシア経済をより広く映すと述べていた（ザ・スター、The Star）。拡大後の指数は、本市場（メインマーケット）の時価総額の約70.5%を占める。従来の30銘柄の構成では約58.8%だった。FBM KLCIの銘柄数の見直しは、100銘柄から30銘柄に絞った2009年7月以来で、2026年8月にザ・スターが初の大幅な改定と報じていた。</p><p>新規の20社は、Eco-Shop Marketing、IJM Corporation、KPJ Healthcare、Sime Darby、Top Glove Corporation、Alliance Bank Malaysia、Dialog Group、Frontken Corporation、Gas Malaysia、IGB Real Estate Investment Trust、Inari Amertron、Malayan Cement、Malaysian Pacific Industries、QL Resources、Sime Darby Property、Sunway Construction Group、TIME dotCom、United Plantations、Vitrox Corporation、Westports Holdingsである。これらの20社は、シーアイエムビー・リサーチ（CIMB Research）が11月25日に予想した顔ぶれと同じである。控えの候補（リザーブリスト）には、Bursa Malaysia、Genting Malaysia、Sunway REIT、UWC、Yinsonの5社が入った。</p><h3>2段階で組み入れ、Mid 70は50銘柄に</h3><p>新規の20社は、最終的な指数ウェートの50%で12月21日に組み入れ、残る50%は2027年6月の定期見直しで反映する。ザ・スターは、2027年6月21日に100%になると伝えている。既存の30銘柄は従来のウェートのままである。段階的に組み入れる目的は、売買が一時に集中するのを避け、運用側の入れ替えを円滑にすることだと、8月の記事は説明している。同じ見直しで、FTSE Bursa Malaysia Mid 70指数は70から50銘柄に減り、FTSE Bursa Malaysia Mid Cap Index（FBMMCAP）に改称される。Mid 70から外れる25社のうち20社は拡大後のFBM KLCIに移り、残る5社はAirAsia Group、Hap Seng Consolidated、Oriental Holdings、Tanco Holdings、Zetrix AIである。FBMMCAPには、MTT Shipping and Logistics、NationGate Holdings、SkyeChip、Southern Cable Group、TMK Chemicalの5社が新たに加わる。</p><h3>市場への影響と日系投資家の視点</h3><p>11月25日のザ・スターによると、CIMBリサーチは、新規20社が12月時点の指数に占める割合を合計で約8.9%と試算した。また、拡大により金融サービスの比率が約43%から約36.6%に下がり、これまで指数に入っていなかった技術や、消費、不動産、エネルギーの比重が高まるとみる。個別では、メイバンク（Malayan Banking）が12.9%から10.8%、パブリック・バンク（Public Bank）が11.4%から9.5%、CIMBグループが10.2%から8.5%、テナガ・ナショナル（Tenaga Nasional）が10.1%から8.4%に下がる試算である。ただし、同社は、FBM KLCIに連動する運用資金（パッシブ運用）の規模が限られるため、短期の影響は小幅にとどまる可能性があるとも指摘している。これらは12月の発表前に出た試算であり、実際の株価や資金の動きは12月21日以降に分かる。</p><p>日本の投資家にとっては、マレーシアの株式を市場全体の代表として見るときの物差しが変わることを意味する。銀行や公益に偏っていた指数に、医療、素材、物流、技術関連が加わり、現地で事業をする日系企業にとっては、取引先や競合の上場企業が指数に入るかどうかが、資金調達や知名度に影響する可能性がある。2027年6月の見直しで、残りのウェートがどう反映されるかが次の焦点となる。</p>",
+      "dataFigure": "70.5%",
+      "dataLabel": "拡大後のFBM KLCIが占める本市場の時価総額比率（従来の30銘柄は58.8%）",
+      "dataSource": "ブルサ・マレーシアとFTSEラッセルの共同声明（マレー・メール配信）、2026年12月3日",
+      "chart": {
+        "bars": [
+          {
+            "label": "従来30銘柄",
+            "value": 58.8,
+            "display": "58.8%"
+          },
+          {
+            "label": "50銘柄",
+            "value": 70.5,
+            "display": "70.5%"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "name": "Malay Mail（ベルナマ配信）",
+          "title": "Eco-Shop, KPJ Healthcare, Top Glove among 20 companies joining expanded Bursa Malaysia index on Dec 21",
+          "url": "https://www.malaymail.com/news/money/2026/12/03/eco-shop-kpj-healthcare-top-glove-among-20-companies-joining-expanded-bursa-malaysia-index-on-dec-21/245810",
+          "date": "2026-12-03"
+        },
+        {
+          "name": "The Star",
+          "title": "Additions to FBM KLCI expansion identified",
+          "url": "https://www.thestar.com.my/business/business-news/2026/11/25/additions-to-fbm-klci-expansion-identified",
+          "date": "2026-11-25"
+        },
+        {
+          "name": "The Star",
+          "title": "FBM KLCI to broaden to 50 constituent stocks",
+          "url": "https://www.thestar.com.my/business/business-news/2026/08/21/fbm-klci-to-broaden-to-50-constituent-stocks",
+          "date": "2026-08-21"
+        }
+      ],
+      "seoTitle": "FBM KLCI、12月21日に50銘柄へ 新規20社を発表",
+      "seoDescription": "ブルサ・マレーシアとFTSEラッセルが12月3日、FBM KLCIを12月21日に30から50銘柄へ拡大すると発表。新規20社にはシメ・ダービーやトップ・グローブが入り、カバー率は約70.5%に。",
+      "tags": [
+        "マレーシア",
+        "FBM KLCI",
+        "ブルサ・マレーシア",
+        "FTSEラッセル",
+        "Sime Darby",
+        "Top Glove",
+        "KPJ Healthcare",
+        "CIMBリサーチ"
+      ],
+      "publishAt": "2026-12-03T21:00:00+09:00",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/malaysia-fbm-klci-expands-to-50-stocks-dec-21-2026-20-new-constituents.png"
+    },
+    {
       "slug": "philippines-ppp-center-20-projects-p818-billion-award-before-marcos-term-end",
       "title": "フィリピンPPP庁、マルコス政権の任期内に20件・8,180億ペソの官民連携案件の発注を目指す",
       "country": "フィリピン",
@@ -18661,68 +19079,6 @@
       ],
       "language": "ja",
       "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/philippines-ppp-center-20-projects-p818-billion-award-before-marcos-term-end.png"
-    },
-    {
-      "slug": "malaysia-fbm-klci-expands-to-50-stocks-dec-21-2026-20-new-constituents",
-      "language": "ja",
-      "title": "FBM KLCI、12月21日に50銘柄へ拡大 新規20社を発表 時価総額カバー率は70.5%に",
-      "country": "マレーシア",
-      "category": "金融・市場",
-      "articleType": "news",
-      "lead": "ブルサ・マレーシアとFTSEラッセルは12月3日、マレーシアの代表株価指数FBM KLCIの構成銘柄を12月21日に30から50へ増やすと発表した。新規の20社にはシメ・ダービー、トップ・グローブ、KPJヘルスケアなどが入る。本市場の時価総額に占める比率は約58.8%から約70.5%に高まる。",
-      "summaryHtml": "<ul><li>ブルサ・マレーシア（Bursa Malaysia Bhd）とFTSEラッセル（FTSE Russell）が12月3日、共同声明でFBM KLCIの構成銘柄を2026年12月21日に30から50へ増やすと発表した。</li><li>新規の20社には、Eco-Shop Marketing、IJM、KPJ Healthcare、Sime Darby、Top Glove、Westports Holdingsなどが入る。</li><li>拡大後の指数は本市場の時価総額の約70.5%を占める。従来の30銘柄では約58.8%だった。</li><li>新規20社は、最終的な指数ウェートの50%で12月に組み入れる。残りの50%は2027年6月の定期見直しで反映する。既存の30銘柄は従来のウェートのままである。</li><li>FBM Mid 70指数は70から50銘柄に減らし、FBMMCAPに改称する。同じ12月21日付である。</li></ul>",
-      "bodyHtml": "<h3>何が決まったのか</h3><p>マレー・メール（Malay Mail、ベルナマ配信）によると、ブルサ・マレーシアとFTSEラッセルは12月3日の共同声明で、FBM KLCIの構成銘柄を12月21日付で30から50に増やすと明らかにした。今回発表された20社は第1段階にあたる。ブルサ・マレーシアのファド・モハメド（Fad'l Mohamed）最高経営責任者（CEO）は、8月の発表時に、拡大後の指数はマレーシア経済をより広く映すと述べていた（ザ・スター、The Star）。拡大後の指数は、本市場（メインマーケット）の時価総額の約70.5%を占める。従来の30銘柄の構成では約58.8%だった。FBM KLCIの銘柄数の見直しは、100銘柄から30銘柄に絞った2009年7月以来で、2026年8月にザ・スターが初の大幅な改定と報じていた。</p><p>新規の20社は、Eco-Shop Marketing、IJM Corporation、KPJ Healthcare、Sime Darby、Top Glove Corporation、Alliance Bank Malaysia、Dialog Group、Frontken Corporation、Gas Malaysia、IGB Real Estate Investment Trust、Inari Amertron、Malayan Cement、Malaysian Pacific Industries、QL Resources、Sime Darby Property、Sunway Construction Group、TIME dotCom、United Plantations、Vitrox Corporation、Westports Holdingsである。これらの20社は、シーアイエムビー・リサーチ（CIMB Research）が11月25日に予想した顔ぶれと同じである。控えの候補（リザーブリスト）には、Bursa Malaysia、Genting Malaysia、Sunway REIT、UWC、Yinsonの5社が入った。</p><h3>2段階で組み入れ、Mid 70は50銘柄に</h3><p>新規の20社は、最終的な指数ウェートの50%で12月21日に組み入れ、残る50%は2027年6月の定期見直しで反映する。ザ・スターは、2027年6月21日に100%になると伝えている。既存の30銘柄は従来のウェートのままである。段階的に組み入れる目的は、売買が一時に集中するのを避け、運用側の入れ替えを円滑にすることだと、8月の記事は説明している。同じ見直しで、FTSE Bursa Malaysia Mid 70指数は70から50銘柄に減り、FTSE Bursa Malaysia Mid Cap Index（FBMMCAP）に改称される。Mid 70から外れる25社のうち20社は拡大後のFBM KLCIに移り、残る5社はAirAsia Group、Hap Seng Consolidated、Oriental Holdings、Tanco Holdings、Zetrix AIである。FBMMCAPには、MTT Shipping and Logistics、NationGate Holdings、SkyeChip、Southern Cable Group、TMK Chemicalの5社が新たに加わる。</p><h3>市場への影響と日系投資家の視点</h3><p>11月25日のザ・スターによると、CIMBリサーチは、新規20社が12月時点の指数に占める割合を合計で約8.9%と試算した。また、拡大により金融サービスの比率が約43%から約36.6%に下がり、これまで指数に入っていなかった技術や、消費、不動産、エネルギーの比重が高まるとみる。個別では、メイバンク（Malayan Banking）が12.9%から10.8%、パブリック・バンク（Public Bank）が11.4%から9.5%、CIMBグループが10.2%から8.5%、テナガ・ナショナル（Tenaga Nasional）が10.1%から8.4%に下がる試算である。ただし、同社は、FBM KLCIに連動する運用資金（パッシブ運用）の規模が限られるため、短期の影響は小幅にとどまる可能性があるとも指摘している。これらは12月の発表前に出た試算であり、実際の株価や資金の動きは12月21日以降に分かる。</p><p>日本の投資家にとっては、マレーシアの株式を市場全体の代表として見るときの物差しが変わることを意味する。銀行や公益に偏っていた指数に、医療、素材、物流、技術関連が加わり、現地で事業をする日系企業にとっては、取引先や競合の上場企業が指数に入るかどうかが、資金調達や知名度に影響する可能性がある。2027年6月の見直しで、残りのウェートがどう反映されるかが次の焦点となる。</p>",
-      "dataFigure": "70.5%",
-      "dataLabel": "拡大後のFBM KLCIが占める本市場の時価総額比率（従来の30銘柄は58.8%）",
-      "dataSource": "ブルサ・マレーシアとFTSEラッセルの共同声明（マレー・メール配信）、2026年12月3日",
-      "chart": {
-        "bars": [
-          {
-            "label": "従来30銘柄",
-            "value": 58.8,
-            "display": "58.8%"
-          },
-          {
-            "label": "50銘柄",
-            "value": 70.5,
-            "display": "70.5%"
-          }
-        ]
-      },
-      "sources": [
-        {
-          "name": "Malay Mail（ベルナマ配信）",
-          "title": "Eco-Shop, KPJ Healthcare, Top Glove among 20 companies joining expanded Bursa Malaysia index on Dec 21",
-          "url": "https://www.malaymail.com/news/money/2026/12/03/eco-shop-kpj-healthcare-top-glove-among-20-companies-joining-expanded-bursa-malaysia-index-on-dec-21/245810",
-          "date": "2026-12-03"
-        },
-        {
-          "name": "The Star",
-          "title": "Additions to FBM KLCI expansion identified",
-          "url": "https://www.thestar.com.my/business/business-news/2026/11/25/additions-to-fbm-klci-expansion-identified",
-          "date": "2026-11-25"
-        },
-        {
-          "name": "The Star",
-          "title": "FBM KLCI to broaden to 50 constituent stocks",
-          "url": "https://www.thestar.com.my/business/business-news/2026/08/21/fbm-klci-to-broaden-to-50-constituent-stocks",
-          "date": "2026-08-21"
-        }
-      ],
-      "seoTitle": "FBM KLCI、12月21日に50銘柄へ 新規20社を発表",
-      "seoDescription": "ブルサ・マレーシアとFTSEラッセルが12月3日、FBM KLCIを12月21日に30から50銘柄へ拡大すると発表。新規20社にはシメ・ダービーやトップ・グローブが入り、カバー率は約70.5%に。",
-      "tags": [
-        "マレーシア",
-        "FBM KLCI",
-        "ブルサ・マレーシア",
-        "FTSEラッセル",
-        "Sime Darby",
-        "Top Glove",
-        "KPJ Healthcare",
-        "CIMBリサーチ"
-      ],
-      "publishAt": "2026-12-03T21:00:00+09:00",
-      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/malaysia-fbm-klci-expands-to-50-stocks-dec-21-2026-20-new-constituents.png"
     },
     {
       "slug": "thailand-gasohol-e10-up-0-75-baht-dec-3-oil-fuel-fund-deficit",
