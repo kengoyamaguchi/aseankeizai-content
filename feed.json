@@ -1,7 +1,368 @@
 {
-  "generatedAt": "2026-12-14T13:28:41+09:00",
+  "generatedAt": "2026-12-14T14:41:41+09:00",
   "site": "東南アジア経済新聞",
   "articles": [
+    {
+      "slug": "malaysia-tng-digital-0-5-percent-merchant-fee-qr-payments-from-january-2027",
+      "title": "マレーシアのTNG、2027年1月からQR決済に0.5%の加盟店手数料 月4,000リンギ以下は還元",
+      "country": "マレーシア",
+      "category": "IT・スタートアップ",
+      "articleType": "news",
+      "lead": "マレーシアで電子財布「タッチ・ン・ゴー（Touch 'n Go）eウォレット」を運営するTNGデジタル（TNG Digital）は、2027年1月1日からQR決済に0.5%の加盟店手数料を課す。月の受取額が4,000リンギ（約15万5,000円）以下の加盟店には全額を還元するが、超える店は負担が生じ、消費者団体などが見直しを求めている。",
+      "summaryHtml": "<ul><li>手数料は2027年1月1日から。TNGのQRコードと決済リンクで受けた支払いに0.5%を課す。免除は2026年12月31日で終わる。</li><li>月の受取額が4,000リンギ（約15万5,000円）以下の加盟店には、翌月20日までに自動で全額を還元する。申請は不要。TNGは加盟店の60%超がこの水準以下と説明している。</li><li>4,000リンギを超えると手数料がかかる。ソヤシンカウ（SoyaCincau）の試算では、月1万リンギ（約38万8,000円）で50リンギ（約1,940円）、2万リンギ（約77万6,000円）で100リンギ（約3,880円）。</li><li>認可を受けた慈善団体と礼拝所は免除が続く。加盟店が手数料を客に上乗せすることは禁じられる。</li><li>消費者団体連合（Fomca）や業界関係者は、しきい値の引き上げや見直しを求めている。</li></ul>",
+      "bodyHtml": "<h3>手数料の仕組み</h3><p>TNGデジタルは12月10日、加盟店向けに、QRコードと決済リンクで受け取る支払いへ0.5%の加盟店手数料（MDR）を2027年1月1日から課すと発表した。免除は2026年12月31日で終わる。ロウヤット（Lowyat.NET）によると、手数料は決済のたびに自動で差し引かれ、既存のQRコードや入金の日程は変わらない。</p><p>月間の受取額（TNG経由の合計）が4,000リンギ（約15万5,000円）以下の加盟店には、手数料を翌月20日までに自動で全額還元する。申請は要らず、店舗数や規模も問わない。判定は月ごとである。TNGは、加盟店の60%超がこの水準以下で、実質的な負担がないと説明している。月間の受取額が4,000リンギを超えると手数料が生じる。ソヤシンカウは、初めの4,000リンギを含む当月の対象決済の全額に0.5%がかかると説明し、1万リンギ（約38万8,000円）で50リンギ（約1,940円）、2万リンギ（約77万6,000円）で100リンギ（約3,880円）と試算している。確認したほかの記事に、超過分だけを課金するという記述はない。</p><p>認可を受けた慈善団体と礼拝所は、TNGの承認を条件に免除が続く。加盟店が手数料を客に上乗せすることは加盟店規約で禁じられ、違反すれば口座の停止や解約がありうる（ロウヤット）。</p><h3>他社との比較と各方面の反応</h3><p>ソヤシンカウがまとめた料率では、DuitNow QRで受け取る場合のブースト（Boost）が1.0%、シーペイ（ShopeePay）が1.0%、ビジネス・グラブペイ（Business GrabPay）のウォレットが2.5%、RHB銀行が口座・電子財布の資金で0.35%である。条件は各社で異なり、単純には比べられない。</p><p>ザ・スター（The Star）によると、消費者団体連合（Fomca）の最高経営責任者サラバナン・タンビラジャー（Saravanan Thambirajah）氏は、月1万リンギの受取なら手数料は約50リンギで、値上げや現金払いへの回帰を招きかねないと懸念を示した。マレーシア・シンガポール喫茶店経営者総会の元会長ホー・スー・モン（Ho Su Mong）氏は、4,000リンギは低すぎるとして2万5,000リンギ（約97万円）への引き上げを求めた。社会経済研究センター（SERC）のリー・ヘン・ギー（Lee Heng Guie）氏は、4,000リンギ以下の小規模店は還元が翌月になるため、日々の資金繰りが一時的に厳しくなりうると指摘した。バンク・ムアマラートのチーフエコノミスト、モハド・アフザニザム・アブドゥル・ラシッド（Mohd Afzanizam Abdul Rashid）氏は、市場の競争が重要だと述べた。</p><p>マレーシア華人公会（MCA）青年団は、中央銀行バンク・ネガラ（Bank Negara Malaysia）が2023年9月29日に示した、零細・小規模事業者のDuitNow QR受け取りに手数料を課さないという説明との整合を問い、説明を求めた（マレーシアキニ）。バンク・ネガラの見解は、確認した記事には出ていない。</p><h3>日系企業への影響と見通し</h3><p>TNG eウォレットは、CIMBグループの2025年年次報告書によると、全国230万超の加盟店決済ポイントで使える。マレーシアで店舗を運営する日系の小売・外食・サービス企業にとっては、TNG経由の月間受取額が4,000リンギを超えるかどうかが、2027年1月からのコストを左右するとみられる。店舗単位か法人単位かの扱いは、確認した記事に明記がない。</p><p>バンク・ネガラの2025年年次報告書によると、DuitNow QRの取引は30億件で前年の2倍に増えた（ザ・スター）。QR決済の普及が進んだ段階で、加盟店手数料を課す動きが他社に広がるかが焦点になる。TNGが見直しに応じるかも、今後の注目点である。</p>",
+      "dataFigure": "0.5%",
+      "dataLabel": "TNGが2027年1月から課すQR決済の加盟店手数料率",
+      "dataSource": "ザ・スター、2026年12月12日",
+      "chart": {
+        "bars": [
+          {
+            "label": "RHB",
+            "value": 0.35,
+            "display": "0.35%"
+          },
+          {
+            "label": "TNG",
+            "value": 0.5,
+            "display": "0.5%"
+          },
+          {
+            "label": "Boost",
+            "value": 1,
+            "display": "1.0%"
+          },
+          {
+            "label": "Shopee",
+            "value": 1,
+            "display": "1.0%"
+          },
+          {
+            "label": "Grab",
+            "value": 2.5,
+            "display": "2.5%"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "name": "The Star",
+          "title": "Over 60% of traders will not be affected, says TNG Digital",
+          "url": "https://www.thestar.com.my/news/nation/2026/12/12/over-60-of-traders-will-not-be-affected-says-tng-digital",
+          "date": "2026-12-12"
+        },
+        {
+          "name": "The Star",
+          "title": "TNG urged to retain 0.5% fee waiver",
+          "url": "https://www.thestar.com.my/news/nation/2026/12/12/tng-urged-to-retain-05-fee-waiver",
+          "date": "2026-12-12"
+        },
+        {
+          "name": "Lowyat.NET",
+          "title": "TNG eWallet MDR QR payments Jan 2027",
+          "url": "https://www.lowyat.net/2026/411374/tng-ewallet-mdr-qr-payments-jan-2027/",
+          "date": "2026-12-11"
+        },
+        {
+          "name": "SoyaCincau",
+          "title": "TNG eWallet's 0.5% QR fee: Should merchants go back to cash?",
+          "url": "https://soyacincau.com/2026/12/11/tng-ewallet-mdr-0-5-pct-time-to-go-back-to-cash/",
+          "date": "2026-12-11"
+        },
+        {
+          "name": "Malaysiakini",
+          "title": "MCA Youth wants Bank Negara to clarify TNG's new merchant discount rate policy",
+          "url": "https://www.malaysiakini.com/news/916269-mca-youth-wants-bank-negara-to-clarify-tngs-new-merchant-discount-rate-policy",
+          "date": "2026-12-10"
+        }
+      ],
+      "seoTitle": "TNG、QR決済に0.5%の加盟店手数料",
+      "seoDescription": "マレーシアのTNGデジタルは2027年1月1日からQR決済に0.5%の加盟店手数料を課す。月4,000リンギ以下は全額還元。消費者団体はしきい値の引き上げや見直しを求めている。",
+      "tags": [
+        "マレーシア",
+        "TNGデジタル",
+        "Touch n Go",
+        "QR決済",
+        "加盟店手数料",
+        "DuitNow QR",
+        "バンク・ネガラ"
+      ],
+      "publishAt": "2026-12-14T16:10:00+09:00",
+      "language": "ja",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/malaysia-tng-digital-0-5-percent-merchant-fee-qr-payments-from-january-2027.png"
+    },
+    {
+      "slug": "thailand-phuket-1-25-million-residents-9000-condos-kathu-patong-expressway",
+      "title": "プーケット、居住・就労者は推計125万人 高速道の内閣提出は2027年1〜3月期へ",
+      "country": "タイ",
+      "category": "不動産・インフラ",
+      "articleType": "news",
+      "lead": "タイ南部プーケットで暮らし働く人は、不動産コンサルティング会社クッシュマン・アンド・ウェイクフィールド・タイランドの推計で125万人にのぼり、登録人口の3倍近い。人口とコンドミニアムの増加に交通網の整備が追いつかず、カトゥ〜パトン高速道路の内閣提出は2027年1〜3月期にずれ込む見通しだ。",
+      "summaryHtml": "<ul><li>プーケットで暮らし働く人は推計125万人以上で、2025年末の登録人口43万2,464人の3倍近い。推計はクッシュマン・アンド・ウェイクフィールド・タイランドによる。</li><li>2026年に少なくとも9,000戸のコンドミニアムが新規に販売された。価格は300万バーツ（約1,410万円）から3億バーツ（約14億1,000万円）超で、外国人が中心。最大の買い手はロシア人。</li><li>合法的に就労する外国人は、2024年12月の10万5,773人から2026年8月末に14万5,475人へ増えた。</li><li>カトゥ〜パトン高速道路（3.98キロ、167.57億バーツ＝約788億円）の内閣提出は2027年1〜3月期、入札は2027年末ごろ。9月時点の計画は2026年12月の内閣提出だった。</li><li>空港〜チャロン間の軽量鉄道の第1期は保留。高速道路の開通後に交通量を見直す。</li></ul>",
+      "bodyHtml": "<h3>人口とコンドミニアムが急増</h3><p>タイの英字紙ザ・ネーション（The Nation）は12月14日、プーケットの人口増にインフラ整備が追いついていないと報じた。クッシュマン・アンド・ウェイクフィールド・タイランド（Cushman &amp; Wakefield Thailand）の調査・コンサルティング部門長スラチェット・コンチープ（Surachet Kongcheep）氏の推計によると、プーケットで暮らし働く人は125万人以上にのぼる。2025年末の登録人口は43万2,464人で、3倍近い規模である。観光収入ではバンコクに次ぐ2位とされる。</p><p>不動産の需要も強い。2026年に開発会社が新規に販売したコンドミニアムは少なくとも9,000戸で、価格は300万バーツ（約1,410万円）から3億バーツ（約14億1,000万円）超まで幅がある。販売はバンタオ〜スリン地区が多く、買い手は外国人が中心で、ロシア人が最も多い。スラチェット氏は、2027年も2026年と同程度の成長を見込む。記事は9,000戸の数字や登録人口の出どころを示していない。</p><p>外国人の就労も増えた。合法的に就労する外国人は、2024年12月の10万5,773人から2026年8月末に14万5,475人へ増えた。長期滞在の外国人は推計20万5,000人にのぼる。いずれも出どころは記事に明記されていない。</p><h3>高速道路と鉄道は手続き待ち</h3><p>渋滞の解消策の柱は、カトゥ〜パトン高速道路である。全長3.98キロ、事業費は167.57億バーツ（約788億円）で、タイ高速道路公社（EXAT）の理事会が改定した計画を承認した。財務省の意見を待つ段階で、内閣への提出は2027年1〜3月期、入札は2027年末ごろになる見通しだ。9月13日付のザ・ネーションの記事では、事業費の内訳は用地取得が57.92億バーツ（約272億円）、工事・監理が109.65億バーツ（約515億円）で、内閣提出は2026年12月、着工は2027年10月、開通は2031年10月の計画だった。9月16日付の記事は、施工業者の選定を2027年4月としていた。12月14日の報道は入札の開始を2027年末ごろとしており、施工業者の選定時期は9月時点の計画から数か月以上後ろにずれるとみられる。12月14日の記事に、新しい開通時期は示されていない。</p><p>空港につながる高速道路網では、用地収用費が100億バーツ（約470億円）を超える。空港側の延伸は2028年に内閣へ提出し、全線の開通目標は2032年である。空港のインターチェンジは道路局が契約済みで、約2キロの道路の勅令案は閣議で原則承認された。国道402号線の渋滞を和らげる狙いである。空港〜チャロン間の軽量鉄道の第1期は保留で、高速道路の開通後に交通量を見直したうえで着工時期を決める（MRTA）。ピパット・ラーチャキットプラカーン（Phiphat Ratchakitprakarn）副首相兼運輸相は、政府が2027年にインフラ投資を加速し、プーケットの3つの大型事業も含めると述べた。</p><h3>日系企業への影響と見通し</h3><p>日系企業の名や日本人の数は報道に出ていない。ただ、人口と観光客、外国人の就労者が増えるなかで、空港と市街地、ビーチ地区の移動に時間がかかる状況は、リゾート不動産を扱う企業や、観光・小売・サービスで人を雇う企業、物流の企業にとって、運営費や人材確保に影響するとみられる。</p><p>焦点は、内閣の承認時期、財務省の意見、入札の時期である。工程の遅れが続けば、2031年の開通目標も後ろにずれるおそれがある。他方、道路局の空港インターチェンジは契約済みで、渋滞対策の一部は先に進む見通しだ。</p>",
+      "dataFigure": "125万人",
+      "dataLabel": "プーケットで暮らし働く人の推計",
+      "dataSource": "ザ・ネーション、2026年12月14日",
+      "chart": {
+        "bars": [
+          {
+            "label": "登録人口",
+            "value": 432464,
+            "display": "43万2,464"
+          },
+          {
+            "label": "推計人口",
+            "value": 1250000,
+            "display": "125万"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "name": "The Nation",
+          "title": "Phuket's rise as a global city puts infrastructure under strain",
+          "url": "https://www.nationthailand.com/news/general/40074598",
+          "date": "2026-12-14"
+        },
+        {
+          "name": "The Nation",
+          "title": "Thailand's EXAT plans to raise THB20bn for Phuket expressway Phase 1",
+          "url": "https://www.nationthailand.com/business/economy/40070962",
+          "date": "2026-09-13"
+        },
+        {
+          "name": "The Nation",
+          "title": "Government targets 2031 Phuket expressway Phase 1 opening to cut trips to five minutes",
+          "url": "https://nationthailand.com/news/policy/40071082",
+          "date": "2026-09-16"
+        }
+      ],
+      "seoTitle": "プーケットの居住者は推計125万人 高速道は遅れ",
+      "seoDescription": "プーケットで暮らし働く人は推計125万人で、登録人口の3倍近い。2026年にコンドミニアム9,000戸超が販売された。カトゥ〜パトン高速道路の内閣提出は2027年1〜3月期にずれ込む見通し。",
+      "tags": [
+        "タイ",
+        "プーケット",
+        "カトゥ〜パトン高速道路",
+        "EXAT",
+        "コンドミニアム",
+        "クッシュマン・アンド・ウェイクフィールド"
+      ],
+      "publishAt": "2026-12-14T16:00:00+09:00",
+      "language": "ja",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/thailand-phuket-1-25-million-residents-9000-condos-kathu-patong-expressway.png"
+    },
+    {
+      "slug": "philippines-peza-3-billion-pesos-five-public-ecozones-first-quarter-2027",
+      "title": "フィリピンPEZA、公共エコゾーン5か所に約30億ペソ 2027年1〜3月期の指定めざす",
+      "country": "フィリピン",
+      "category": "不動産・インフラ",
+      "articleType": "news",
+      "lead": "フィリピン経済区庁（PEZA）は、既存の経済特区が満杯になったため、自己資金で約30億ペソ（約75億円）を投じ、公共エコゾーン5か所を開発する計画を明らかにした。2027年1〜3月期の指定をめざす。2026年の投資承認は過去最高となる見通しで、工場用地の受け皿の拡大が課題になっている。",
+      "summaryHtml": "<ul><li>PEZAは約30億ペソ（約75億円）で、公共エコゾーン5か所を開発する計画。内訳は実現可能性調査に約5億ペソ（約12億5,000万円）、初期の用地整備に20億〜25億ペソ（約50億〜63億円）。</li><li>財源はPEZAの自己資金。既存のエコゾーンが満杯のため、地方自治体と組み、公有の未利用地を使う考え。</li><li>ジョシュア・ビンカン（Joshua Bingcang）長官は、2027年1〜3月期に公共エコゾーンとして指定したい考えを示した。</li><li>2026年の承認額は3,219.3億ペソ（約8,048億円）の見込みで、2012年の3,119億ペソ（約7,798億円）を超え過去最高。2027年の目標は3,400億ペソ（約8,500億円）。</li><li>2027年の投資誘致ミッションの対象国は14か国で、日本が筆頭に挙がった。</li></ul>",
+      "bodyHtml": "<h3>用地不足を自前で埋める</h3><p>フィリピン・スター（The Philippine Star）が12月13日に伝えたところでは、PEZAのジョシュア・ビンカン長官は、約30億ペソ（約75億円）を使って5か所のエコゾーンを開発する計画を示した。内訳は、実現可能性調査に約5億ペソ（約12億5,000万円）、初期の用地整備に20億〜25億ペソ（約50億〜63億円）である。財源はPEZAの自己資金でまかなえるとしている。既存のエコゾーンは満杯で、地方自治体と組み、公有の未利用地を活用する考えだ。</p><p>両報道とも、北イロコス州、サンバレス州、ヌエバ・エシハ州、パラワン州、ビサヤ、ミンダナオの地名を挙げる。コンテクスト・ピーエイチ（Context.ph）が12月9日に伝えた内容では、北イロコスは農工業、パラワンは再生可能エネルギーと農工業、ビサヤは半導体、ミンダナオは重要鉱物の加工を想定する。パラワンではイワヒグ（Iwahig）刑務所の農場の土地（初期4,000ヘクタール）が検討されている。どの地名が5か所にあたるのかは報道から読み取れない（コンテクスト・ピーエイチはサンバレスとヌエバ・エシハを1項目にまとめて書いている）。</p><p>時期の説明も報道で少し違う。スター紙によると、ビンカン長官は第1四半期までに公共エコゾーンとして宣言できればと述べた（年は明示されておらず、コンテクスト・ピーエイチの報道から2027年とみられる）。コンテクスト・ピーエイチは、2027年1〜3月期までに公開協議（意見聴取）を開く目標だと伝える。公共エコゾーンは、優遇した土地の賃料を提示できる可能性があるという。</p><h3>承認額は過去最高の見込み</h3><p>PEZAの2026年の投資承認額は、3,219.3億ペソ（約8,048億円）の見込みで、過去最高だった2012年の3,119億ペソ（約7,798億円）を上回る。1〜10月の承認額は3,096.3億ペソ（約7,741億円）だった。2027年の目標は3,400億ペソ（約8,500億円）で、ビンカン長官は、案件の見通しから5,000億ペソ（約1兆2,500億円）に届く可能性にも言及した。</p><p>PEZAは2027年に投資誘致ミッションを派遣する。対象は日本、台湾、米国、韓国、シンガポール、ドイツ、オランダ、カナダ、オーストラリア、インド、アラブ首長国連邦、サウジアラビア、ニュージーランド、ポーランドの14か国で、日本が筆頭に挙がった。重点分野は、半導体、電子、AI、EV・電池、航空宇宙、GCC・IT-BPM、医薬、データセンター、物流、食品加工、再生可能エネルギーである。</p><h3>日系企業への影響</h3><p>個別の日系企業の名は報道に出ていない。ただ、既存のエコゾーンが満杯という説明は、新たに工場や拠点を構えたい企業にとって、用地の選択肢が限られていることを意味する。PEZA自らが用地を整備し、賃料の優遇を示せるなら、製造業や再生可能エネルギーの事業者には選択肢が増える。一方、5か所の確定した立地、賃料の水準、整備の完了時期は、現時点で報じられていない。</p><p>今回の計画は実現可能性調査の段階にあり、2027年1〜3月期の指定や公開協議が予定どおり進むかが次の焦点になる。PEZA自身の発表は、確認した範囲では見つかっていないため、今後の公式発表で立地と金額を確かめる必要がある。</p>",
+      "dataFigure": "30億ペソ",
+      "dataLabel": "PEZAが公共エコゾーン5か所の開発に充てる見込みの額",
+      "dataSource": "フィリピン・スター、2026年12月13日",
+      "chart": {
+        "bars": [
+          {
+            "label": "2012年",
+            "value": 3119,
+            "display": "3,119億"
+          },
+          {
+            "label": "26年見込",
+            "value": 3219.3,
+            "display": "3,219.3億"
+          },
+          {
+            "label": "27年目標",
+            "value": 3400,
+            "display": "3,400億"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "name": "The Philippine Star",
+          "title": "PEZA plans to spend P3 billion to develop 5 ecozones",
+          "url": "https://www.philstar.com/business/2026/12/13/2576414/peza-plans-spend-p3-billion-develop-5-ecozones/amp/",
+          "date": "2026-12-13"
+        },
+        {
+          "name": "Context.ph",
+          "title": "PEZA earmarks P3B to develop five public ecozones",
+          "url": "https://context.ph/2026/12/09/peza-earmarks-p3b-to-develop-five-public-ecozones/",
+          "date": "2026-12-09"
+        }
+      ],
+      "seoTitle": "PEZA、公共エコゾーン5か所に約30億ペソ",
+      "seoDescription": "フィリピン経済区庁（PEZA）は約30億ペソを自己資金で投じ、公共エコゾーン5か所を開発する計画。2027年1〜3月期の指定をめざす。2026年の承認額は過去最高の3,219.3億ペソの見込み。",
+      "tags": [
+        "フィリピン",
+        "PEZA",
+        "エコゾーン",
+        "ジョシュア・ビンカン",
+        "経済特区",
+        "投資誘致"
+      ],
+      "publishAt": "2026-12-14T15:50:00+09:00",
+      "language": "ja",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/philippines-peza-3-billion-pesos-five-public-ecozones-first-quarter-2027.png"
+    },
+    {
+      "slug": "vietnam-vinhomes-private-bond-up-to-9-trillion-dong-secured-24-months",
+      "title": "ビンホームズ、最大9兆ドンの担保付き私募債を計画 満期は最長24か月",
+      "country": "ベトナム",
+      "category": "金融・市場",
+      "articleType": "news",
+      "lead": "ベトナムの不動産最大手ビンホームズ（Vinhomes）の取締役会は、最大9兆ドン（約549億円）の私募債の発行を決議し、12月11日に開示した。担保付きで、満期は発行日から最長24か月。9月末の現金は年初から19%減っており、資金調達の動きとして注目される。",
+      "summaryHtml": "<ul><li>ビンホームズの取締役会が最大9兆ドン（約549億円）の私募債の発行を決議し、12月11日に開示した。</li><li>転換できない社債で、ワラントは付かず、担保付き。満期は発行日から最長24か月。金利は固定と変動の組み合わせで、水準は示されていない。</li><li>引受は最善努力型で、引受機関の名前は報じられていない。担保は同社または第三者が合法的に所有する資産。</li><li>9月30日時点の現金・現金同等物は39兆5,300億ドン（約2,411億円）で、年初から19%減。</li><li>9か月累計の税引き後利益は75兆590億ドン（約4,579億円）で、前年同期比390%増。</li></ul>",
+      "bodyHtml": "<h3>私募債の条件</h3><p>ベトナムの経済メディアのマーケットタイムズ（Markettimes）とカフェエフ（CafeF）は12月14日、ビンホームズが12月11日に出した情報開示を伝えた。報道によると、取締役会の決議で、発行総額は最大9兆ドン（約549億円）。転換できない社債で、ワラント（新株予約権）は付かない。発行は私募で、担保が付く。満期は発行日から最長24か月、金利は固定と変動の組み合わせで、水準は示されていない。引受は最善努力（ベスト・エフォート）型を予定しており、引受機関の名前は報じられていない。</p><p>担保は、ビンホームズ自身、または第三者が合法的に所有する資産とされる。発行の目的は、開示を伝える記事の本文には書かれていない。カフェエフの写真の説明文は「債務を再構築するため」としているが、会社の説明として書かれたものではなく、目的は確認できない。</p><h3>9月末の財務</h3><p>同じ報道は、ビンホームズの2026年7〜9月期の連結財務も紹介している。9月30日時点の現金・現金同等物は39兆5,300億ドン（約2,411億円）で、年初から19%減った。棚卸資産は247兆ドン超（約1兆5,100億円）、総資産は1,330兆ドン超（約8兆1,100億円）で、総資産は年初から69%増えた。9か月累計では、税引き後利益が75兆590億ドン（約4,579億円）で前年同期比390%増、営業キャッシュフローは181兆700億ドン（約1兆1,000億円）の黒字だった。現金や総資産は9月末の時点の数字、利益とキャッシュフローは9か月の累計である点に注意が要る。</p><p>財務・投資担当ディレクターのファム・アイン・コイ氏（Phạm Anh Khôi）は、資金不足を理由に多くの事業を遅らせているという情報を誤解だと否定し、売れた分だけ建てる方針を述べた。カフェエフによると、同社が見直したのは未販売の区画の工程だけで、販売済みの工程は変わらないという。</p><h3>借入の増加と今後の注目点</h3><p>当サイトが12月14日付で伝えたとおり、上場不動産14社の借入の増加分の大半は、ビンホームズの借入が占めている。今回の私募債は、同社が借入に加えて社債による資金調達を計画していることをうかがわせる。利益とキャッシュフローは大きい一方、現金は年初より減っており、開発と引き渡しの資金をどう確保するかが焦点になる。</p><p>ベトナムで住宅開発や建設を合弁や受注で手がける日系企業にとって、パートナーや発注者の資金調達の状況は、事業計画の前提になる。今回の開示には、金利の水準、発行時期、引受機関が示されていない。発行条件が決まる段階で、改めて確認する必要がある。なお、本稿は個別の債券や株式の売買を勧めるものではない。</p>",
+      "dataFigure": "9兆ドン",
+      "dataLabel": "ビンホームズが計画する私募債の発行上限",
+      "dataSource": "マーケットタイムズ、2026年12月14日",
+      "sources": [
+        {
+          "name": "Markettimes",
+          "title": "Vinhomes lên kế hoạch phát hành 9.000 tỷ đồng trái phiếu",
+          "url": "https://markettimes.vn/vinhomes-len-ke-hoach-phat-hanh-9-000-ty-dong-trai-phieu-135780.html",
+          "date": "2026-12-14"
+        },
+        {
+          "name": "CafeF",
+          "title": "Vinhomes lên kế hoạch phát hành 9.000 tỷ đồng trái phiếu",
+          "url": "https://cafef.vn/vinhomes-len-ke-hoach-phat-hanh-9000-ty-dong-trai-phieu-188261214115711942.chn",
+          "date": "2026-12-14"
+        }
+      ],
+      "seoTitle": "ビンホームズ、最大9兆ドンの私募債を計画",
+      "seoDescription": "ベトナム最大手の不動産開発会社ビンホームズが、最大9兆ドンの担保付き私募債の発行を決議した。満期は最長24か月。9月末の現金は年初比19%減、9か月の税引き後利益は390%増。",
+      "tags": [
+        "ベトナム",
+        "ビンホームズ",
+        "Vinhomes",
+        "私募債",
+        "社債",
+        "不動産開発"
+      ],
+      "publishAt": "2026-12-14T15:40:00+09:00",
+      "language": "ja",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/vietnam-vinhomes-private-bond-up-to-9-trillion-dong-secured-24-months.png"
+    },
+    {
+      "slug": "malaysia-vehicle-market-2026-forecast-800000-national-brands-67-percent",
+      "title": "マレーシア新車、2026年は80万台の見通し 上半期は国産2社が67%",
+      "country": "マレーシア",
+      "category": "消費・小売",
+      "articleType": "news",
+      "lead": "マレーシア自動車協会（MAA）は2026年の新車総需要を80万台と見込む。2025年の過去最高である82万752台を下回る水準だが、1〜10月は67万3,412台で前年より約3%増えた。上半期は国産2社が67%を占め、中国ブランドとEVが伸びる一方、非国産ではトヨタとホンダの車種が上位に並ぶ。",
+      "summaryHtml": "<ul><li>MAAの2026年の新車総需要の見通しは80万台（乗用車74万4,000台、商用車5万6,000台）。2025年は過去最高の82万752台。</li><li>1〜10月の販売は67万3,412台で、前年同期の65万5,327台を約3%上回った（ザ・スターは2.8%増）。</li><li>上半期の国産2社（プロトン、プロドゥア）のシェアは67%で、前年同期の63%から上昇。1〜10月は国産が8.2%増、非国産が6.6%減。</li><li>完全EVの登録は上半期に3万1,738台で、前年同期比85.1%増。中国ブランドのシェアは8月末で7.7%（前年は6.1%）。</li><li>BIMB証券リサーチは2026年を83万台と予想し、MAAの見通しとは食い違う。</li></ul>",
+      "bodyHtml": "<h3>80万台の見通しと実績の差</h3><p>マレーシア国営ベルナマ通信が配信し、マレー・メール（Malay Mail）が12月14日に掲載した記事によると、MAAは2026年の新車総需要（TIV）を80万台と見込む。内訳は乗用車74万4,000台、商用車5万6,000台である。2025年は過去最高の82万752台（2024年は81万6,747台）で、2026年の見通しはこれを下回る。一方、実績は堅調で、1〜6月は38万5,353台（前年同期37万3,636台）、1〜10月は67万3,412台（同65万5,327台）だった。1〜10月の累計は見通しの約84%（当サイトの計算）に達している。</p><p>見通しには食い違いがある。BIMB証券リサーチ（BIMB Securities Research）は、MAAのデータを引いたザ・スター（The Star）の11月24日付記事で、2026年を83万台と予想し、10月までの実績は通年予想の約81%だとしている。2027年は80万〜82万台とほぼ横ばいを見込む。MAAの80万台とBIMBの83万台のどちらに近づくかは、11〜12月の販売しだいである。</p><h3>国産2社が6割超、非国産ではトヨタとホンダが上位</h3><p>国産のプロトン（Proton）とプロドゥア（Perodua）の上半期のシェアは67%で、前年同期の63%から上がった。ザ・スターによると、1〜10月の国産は44万8,364台で8.2%増、非国産は22万5,048台で6.6%減だった。社別では、プロドゥアが27万6,042台（4.6%減）、プロトンが18万2,510台（40.5%増）である。10月単月はプロドゥア2万8,645台、プロトン1万9,004台、マツダ（Mazda）1,304台で、マツダは新型CX-5の効果で前月比32.1%増えた。</p><p>非国産で売れている車種は、トヨタとホンダが占める。1〜10月の累計は、トヨタ・ハイラックスが1万9,135台、ホンダ・シティが1万8,214台、トヨタ・ヴィオスが1万6,963台、トヨタ・アルファードが1万4,408台、ホンダHR-Vが1万306台と続く。非国産全体が減るなかで、日系ブランドだけの増減は出典に示されていない。</p><h3>中国ブランドとEV、制度の変化</h3><p>中国ブランドの合計シェアは8月末で7.7%と、前年同期の6.1%から上がった。主なブランドはオモダ（Omoda）、ジェクー（Jaecoo）、BYDである。完全EVの登録は上半期に3万1,738台と、前年同期の1万7,143台から85.1%増えた。ザ・スターによると、1〜10月のEV登録は5万8,129台（前年同期4万4,813台）で、新車登録に占める比率は8.1%。10月は4,592台で前月比23.8%減だった。10月のEVのうち、プロトンのe.MASが61.3%、BYDが7.3%を占めた。</p><p>制度面では、輸入完成車（CBU）のEVに対する税の免除が2025年12月31日に終わった。2026年7月1日からは、投資貿易産業省（MITI）が輸入CBUのEVの条件を改め、輸入価格（CIF）の下限を20万リンギ（約776万円）、出力を180キロワット以上とした。8月にはジョハリ・アブドゥル・ガニ（Johari Abdul Ghani）大臣が、EVの販売ごとに課金して充電設備の資金にする案を検討していると述べている。6月1日に施行された割賦販売法の改正では、固定金利が廃止され、実効金利と元本逓減方式に移った。9月18日時点で20行のうち14行が移行を終え、残る6行は12月31日までに移行する見込みである。</p><h3>日系企業への影響</h3><p>国産2社が6割超を占め、非国産全体が1〜10月に6.6%減るなかで、日系ブランドは国産勢と中国勢の双方との競合が続く構図である。EVへの課金の議論や、割賦販売の金利計算方式の変更は、ディーラーや自動車ローンを扱う金融会社の事業にも影響するとみられる。月次の販売統計が出るたびに、国産と非国産の差、EVの比率、通年の着地が80万台と83万台のどちらに近いかが注目される。</p>",
+      "dataFigure": "80万台",
+      "dataLabel": "MAAの2026年の新車総需要見通し",
+      "dataSource": "マレーシア自動車協会（ベルナマ配信）、2026年12月14日",
+      "chart": {
+        "bars": [
+          {
+            "label": "2024年",
+            "value": 816747,
+            "display": "816,747台"
+          },
+          {
+            "label": "2025年",
+            "value": 820752,
+            "display": "820,752台"
+          },
+          {
+            "label": "26年見通し",
+            "value": 800000,
+            "display": "800,000台"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "name": "Malay Mail（Bernama配信）",
+          "title": "Malaysia auto sector eyes 800,000 TIV driven by tech-savvy buyers and Chinese brands",
+          "url": "https://www.malaymail.com/news/money/2026/12/14/malaysia-auto-sector-eyes-800000-tiv-driven-by-tech-savvy-buyers-and-chinese-brands/247123",
+          "date": "2026-12-14"
+        },
+        {
+          "name": "The Star",
+          "title": "National vehicle sales stay on track for fourth straight record year",
+          "url": "https://www.thestar.com.my/business/business-news/2026/11/24/national-vehicle-sales-stay-on-track-for-fourth-straight-record-year",
+          "date": "2026-11-24"
+        }
+      ],
+      "seoTitle": "マレーシア新車、2026年は80万台の見通し",
+      "seoDescription": "マレーシア自動車協会は2026年の新車総需要を80万台と見込む。1〜10月は67万3,412台で約3%増。上半期は国産2社が67%、中国ブランドとEVが伸び、トヨタ・ホンダが非国産の上位に並ぶ。",
+      "tags": [
+        "マレーシア",
+        "MAA",
+        "プロトン",
+        "プロドゥア",
+        "トヨタ",
+        "ホンダ",
+        "EV",
+        "BYD"
+      ],
+      "publishAt": "2026-12-14T15:30:00+09:00",
+      "language": "ja",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/malaysia-vehicle-market-2026-forecast-800000-national-brands-67-percent.png"
+    },
+    {
+      "slug": "vietnam-us-miami-documents-vietnam-airlines-boeing-737-8-lease-3-3-billion",
+      "title": "米越、マイアミで協力文書を交換 ベトナム航空がボーイング機19機を33億ドルでリース",
+      "country": "ベトナム",
+      "category": "政治・政策",
+      "articleType": "news",
+      "lead": "ベトナムのトー・ラム党書記長兼国家主席の立会いで、現地時間12月13日に米フロリダ州マイアミで米越の協力文書が交換された。ベトナム航空はボーイング737-8の19機を、総額33億ドル（約5,280億円）で2028年からリースする。航空に加え、AI、エネルギー、原子力など幅広い分野が対象だが、金額が報じられたのはこの1件にとどまる。",
+      "summaryHtml": "<ul><li>12月13日（現地時間）、米フロリダ州マイアミで、トー・ラム（Tô Lâm）党書記長兼国家主席の立会いのもと、ベトナムと米国の企業・機関による協力文書が交換された。発言したのはゴ・バン・トゥアン（Ngô Văn Tuấn）財務相と、米国のクリストファー・ランドー（Christopher Landau）国務副長官。</li><li>ベトナム航空は、ボーイング737-8の19機を総額33億ドル（約5,280億円）のリースで調達する。引き渡しは2028年に始まる。</li><li>サン・フーコック・エアウェイズ（Sun PhuQuoc Airways）は、ボーイング777Xを最大20機購入する。金額は報じられていない。</li><li>科学技術省と米メタ（Meta Platforms）がAI・デジタル技術の覚書を交わし、ハノイ市と現地法人がトランプ・タワー・ハノイの投資方針承認の決定書を交換した。</li><li>出典に金額が書かれているのは737-8のリースだけで、ほかの契約や覚書の金額・条件は示されていない。</li></ul>",
+      "bodyHtml": "<h3>航空分野だけが金額と時期を示した</h3><p>ベトナムの報道機関ベトナムプラス（VietnamPlus）とビーネコノミー（VnEconomy）は12月14日、トー・ラム党書記長兼国家主席が12月13日（現地時間）にマイアミで立ち会った協力文書の交換式を報じた。ベトナム側で発言したのはゴ・バン・トゥアン財務相、米側は国務副長官のクリストファー・ランドー氏である。</p><p>最も具体的なのは航空である。ベトナム航空（Vietnam Airlines）は、ボーイング737-8の19機を総額33億ドル（約5,280億円）で借り受ける。引き渡しは2028年に始まる。貸し手はアボロン（Avolon）、AIPキャピタル（AIP Capital）、SMBCアビエーション・キャピタル（SMBC Aviation Capital）で、ベトナム語版の記事は当事者にボーイングも挙げている。ベトナムプラスのベトナム語版は、このリースを、発注済みの737-8の50機が届くまでの運航能力を補う位置づけだと伝える。</p><p>サン・フーコック・エアウェイズはボーイング777Xを最大20機購入する。ベトナム語版は、2026年2月に決まったボーイング787-9の購入と合わせ、同社の広胴機は計60機に達すると伝えている。このほか、ベトナム航空がボーイング、IAE、GEエンジン・サービス、フェデックス（FedEx）、アトラス・エア・ワールドワイド・ホールディングス（Atlas Air Worldwide Holdings）と、ベトジェット・エア（Vietjet Air）がFTAIアビエーション（FTAI Aviation）と文書を交わした。内容は報じられていない。</p><h3>航空以外は覚書や投資方針の承認が中心</h3><p>先端技術では、科学技術省とメタがAIとデジタル技術に関する覚書を交わした。ベトテル（Viettel）はアマゾン・ウェブ・サービス（AWS）と、ベトナム・ワクチン社（VNVC）はモデルナ（Moderna）と文書を交換した。エネルギーでは、ペトロベトナム（PVN）が米GEヴァーノバ（GE Vernova International）と、ビンソン製油石油化学（BSR）が米マーキス・エナジー（Marquis Energy）と文書を交わした。原子力では、ベトナムの放射線・原子力安全庁が米原子力規制委員会（NRC）などと文書を交換している。</p><p>ベトナム語版は、ソビコ（Sovico）とソラナ財団（Solana Foundation）、VNGとナスダック（Nasdaq）、サイゴン・ツーリスト（Saigontourist）と米JBTツアーなども挙げる。英語版は金融・観光・革新の分野で署名があったとだけ書き、相手を示していない。ハノイ市人民委員会とトランプ・インターナショナル・ベトナム（Trump International Vietnam JSC）は、トランプ・タワー・ハノイの投資方針を承認する決定書を交わした。投資額や規模は報じられていない。</p><h3>日系企業への影響と見方</h3><p>今回の報道に日系企業の名は直接出ていない。33億ドルのリースは、ベトナムの航空会社が機材の確保にリースを使い、リース会社や米航空機メーカーとの結びつきを強めていることを示す。航空機の部品供給や整備、リースに関わる日系企業にとっては、ベトナムの機材増強が続くことを示す材料になるとみられる。</p><p>注意したいのは、今回の文書の多くが覚書や投資方針の承認の段階にあり、金額も実行時期も出典に示されていない点である。12月14日付の別稿で伝えた米越の互恵貿易協定の署名は、今回の文書交換の報道には含まれていない。各社の契約が実行に移るかどうかは、追加の開示や正式な契約の締結を待つ必要がある。</p>",
+      "dataFigure": "33億ドル",
+      "dataLabel": "ベトナム航空のボーイング737-8（19機）のリース総額",
+      "dataSource": "ベトナムプラス、2026年12月14日",
+      "sources": [
+        {
+          "name": "VietnamPlus",
+          "title": "Top leader witnesses exchange of Vietnam-US cooperation agreements",
+          "url": "https://en.vietnamplus.vn/top-leader-witnesses-exchange-of-vietnam-us-cooperation-agreements-post357126.vnp",
+          "date": "2026-12-14"
+        },
+        {
+          "name": "VnEconomy",
+          "title": "Top Vietnamese leader witnesses exchange of Vietnam-US cooperation agreements",
+          "url": "https://en.vneconomy.vn/top-vietnamese-leader-witnesses-exchange-of-vietnam-us-cooperation-agreements.htm",
+          "date": "2026-12-14"
+        },
+        {
+          "name": "VietnamPlus（ベトナム語）",
+          "title": "Tổng Bí thư, Chủ tịch nước Tô Lâm chứng kiến Lễ trao các văn kiện hợp tác Việt Nam-Hoa Kỳ",
+          "url": "https://www.vietnamplus.vn/tong-bi-thu-chu-tich-nuoc-to-lam-chung-kien-le-trao-cac-van-kien-hop-tac-viet-nam-hoa-ky-post1154391.vnp",
+          "date": "2026-12-14"
+        },
+        {
+          "name": "Tiền Phong",
+          "title": "Trao quyết định chấp thuận chủ trương đầu tư Trump Tower Hanoi",
+          "url": "https://tienphong.vn/trao-quyet-dinh-chap-thuan-chu-truong-dau-tu-trump-tower-hanoi-post1902774.tpo",
+          "date": "2026-12-14"
+        }
+      ],
+      "seoTitle": "米越が文書交換 ベトナム航空は33億ドルでリース",
+      "seoDescription": "米フロリダ州マイアミで12月13日、米越の協力文書が交換された。ベトナム航空はボーイング737-8の19機を総額33億ドルで2028年からリース。メタやGEヴァーノバとの覚書も交わされた。",
+      "tags": [
+        "ベトナム",
+        "トー・ラム",
+        "ベトナム航空",
+        "ボーイング",
+        "メタ",
+        "トランプ・タワー・ハノイ",
+        "米越関係"
+      ],
+      "publishAt": "2026-12-14T15:20:00+09:00",
+      "language": "ja",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/vietnam-us-miami-documents-vietnam-airlines-boeing-737-8-lease-3-3-billion.png"
+    },
     {
       "slug": "vietnam-mof-ev-charging-special-power-tariff-after-2029-draft-circular-60",
       "title": "ベトナム財務省、EV充電の特別電気料金の期限後を懸念 2029年10月で適用終了",
@@ -19103,6 +19464,68 @@
       "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/indonesia-rupiah-record-low-18414-dec-2-2026-bond-inflows-nov-26-8-trillion.png"
     },
     {
+      "slug": "malaysia-fbm-klci-expands-to-50-stocks-dec-21-2026-20-new-constituents",
+      "language": "ja",
+      "title": "FBM KLCI、12月21日に50銘柄へ拡大 新規20社を発表 時価総額カバー率は70.5%に",
+      "country": "マレーシア",
+      "category": "金融・市場",
+      "articleType": "news",
+      "lead": "ブルサ・マレーシアとFTSEラッセルは12月3日、マレーシアの代表株価指数FBM KLCIの構成銘柄を12月21日に30から50へ増やすと発表した。新規の20社にはシメ・ダービー、トップ・グローブ、KPJヘルスケアなどが入る。本市場の時価総額に占める比率は約58.8%から約70.5%に高まる。",
+      "summaryHtml": "<ul><li>ブルサ・マレーシア（Bursa Malaysia Bhd）とFTSEラッセル（FTSE Russell）が12月3日、共同声明でFBM KLCIの構成銘柄を2026年12月21日に30から50へ増やすと発表した。</li><li>新規の20社には、Eco-Shop Marketing、IJM、KPJ Healthcare、Sime Darby、Top Glove、Westports Holdingsなどが入る。</li><li>拡大後の指数は本市場の時価総額の約70.5%を占める。従来の30銘柄では約58.8%だった。</li><li>新規20社は、最終的な指数ウェートの50%で12月に組み入れる。残りの50%は2027年6月の定期見直しで反映する。既存の30銘柄は従来のウェートのままである。</li><li>FBM Mid 70指数は70から50銘柄に減らし、FBMMCAPに改称する。同じ12月21日付である。</li></ul>",
+      "bodyHtml": "<h3>何が決まったのか</h3><p>マレー・メール（Malay Mail、ベルナマ配信）によると、ブルサ・マレーシアとFTSEラッセルは12月3日の共同声明で、FBM KLCIの構成銘柄を12月21日付で30から50に増やすと明らかにした。今回発表された20社は第1段階にあたる。ブルサ・マレーシアのファド・モハメド（Fad'l Mohamed）最高経営責任者（CEO）は、8月の発表時に、拡大後の指数はマレーシア経済をより広く映すと述べていた（ザ・スター、The Star）。拡大後の指数は、本市場（メインマーケット）の時価総額の約70.5%を占める。従来の30銘柄の構成では約58.8%だった。FBM KLCIの銘柄数の見直しは、100銘柄から30銘柄に絞った2009年7月以来で、2026年8月にザ・スターが初の大幅な改定と報じていた。</p><p>新規の20社は、Eco-Shop Marketing、IJM Corporation、KPJ Healthcare、Sime Darby、Top Glove Corporation、Alliance Bank Malaysia、Dialog Group、Frontken Corporation、Gas Malaysia、IGB Real Estate Investment Trust、Inari Amertron、Malayan Cement、Malaysian Pacific Industries、QL Resources、Sime Darby Property、Sunway Construction Group、TIME dotCom、United Plantations、Vitrox Corporation、Westports Holdingsである。これらの20社は、シーアイエムビー・リサーチ（CIMB Research）が11月25日に予想した顔ぶれと同じである。控えの候補（リザーブリスト）には、Bursa Malaysia、Genting Malaysia、Sunway REIT、UWC、Yinsonの5社が入った。</p><h3>2段階で組み入れ、Mid 70は50銘柄に</h3><p>新規の20社は、最終的な指数ウェートの50%で12月21日に組み入れ、残る50%は2027年6月の定期見直しで反映する。ザ・スターは、2027年6月21日に100%になると伝えている。既存の30銘柄は従来のウェートのままである。段階的に組み入れる目的は、売買が一時に集中するのを避け、運用側の入れ替えを円滑にすることだと、8月の記事は説明している。同じ見直しで、FTSE Bursa Malaysia Mid 70指数は70から50銘柄に減り、FTSE Bursa Malaysia Mid Cap Index（FBMMCAP）に改称される。Mid 70から外れる25社のうち20社は拡大後のFBM KLCIに移り、残る5社はAirAsia Group、Hap Seng Consolidated、Oriental Holdings、Tanco Holdings、Zetrix AIである。FBMMCAPには、MTT Shipping and Logistics、NationGate Holdings、SkyeChip、Southern Cable Group、TMK Chemicalの5社が新たに加わる。</p><h3>市場への影響と日系投資家の視点</h3><p>11月25日のザ・スターによると、CIMBリサーチは、新規20社が12月時点の指数に占める割合を合計で約8.9%と試算した。また、拡大により金融サービスの比率が約43%から約36.6%に下がり、これまで指数に入っていなかった技術や、消費、不動産、エネルギーの比重が高まるとみる。個別では、メイバンク（Malayan Banking）が12.9%から10.8%、パブリック・バンク（Public Bank）が11.4%から9.5%、CIMBグループが10.2%から8.5%、テナガ・ナショナル（Tenaga Nasional）が10.1%から8.4%に下がる試算である。ただし、同社は、FBM KLCIに連動する運用資金（パッシブ運用）の規模が限られるため、短期の影響は小幅にとどまる可能性があるとも指摘している。これらは12月の発表前に出た試算であり、実際の株価や資金の動きは12月21日以降に分かる。</p><p>日本の投資家にとっては、マレーシアの株式を市場全体の代表として見るときの物差しが変わることを意味する。銀行や公益に偏っていた指数に、医療、素材、物流、技術関連が加わり、現地で事業をする日系企業にとっては、取引先や競合の上場企業が指数に入るかどうかが、資金調達や知名度に影響する可能性がある。2027年6月の見直しで、残りのウェートがどう反映されるかが次の焦点となる。</p>",
+      "dataFigure": "70.5%",
+      "dataLabel": "拡大後のFBM KLCIが占める本市場の時価総額比率（従来の30銘柄は58.8%）",
+      "dataSource": "ブルサ・マレーシアとFTSEラッセルの共同声明（マレー・メール配信）、2026年12月3日",
+      "chart": {
+        "bars": [
+          {
+            "label": "従来30銘柄",
+            "value": 58.8,
+            "display": "58.8%"
+          },
+          {
+            "label": "50銘柄",
+            "value": 70.5,
+            "display": "70.5%"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "name": "Malay Mail（ベルナマ配信）",
+          "title": "Eco-Shop, KPJ Healthcare, Top Glove among 20 companies joining expanded Bursa Malaysia index on Dec 21",
+          "url": "https://www.malaymail.com/news/money/2026/12/03/eco-shop-kpj-healthcare-top-glove-among-20-companies-joining-expanded-bursa-malaysia-index-on-dec-21/245810",
+          "date": "2026-12-03"
+        },
+        {
+          "name": "The Star",
+          "title": "Additions to FBM KLCI expansion identified",
+          "url": "https://www.thestar.com.my/business/business-news/2026/11/25/additions-to-fbm-klci-expansion-identified",
+          "date": "2026-11-25"
+        },
+        {
+          "name": "The Star",
+          "title": "FBM KLCI to broaden to 50 constituent stocks",
+          "url": "https://www.thestar.com.my/business/business-news/2026/08/21/fbm-klci-to-broaden-to-50-constituent-stocks",
+          "date": "2026-08-21"
+        }
+      ],
+      "seoTitle": "FBM KLCI、12月21日に50銘柄へ 新規20社を発表",
+      "seoDescription": "ブルサ・マレーシアとFTSEラッセルが12月3日、FBM KLCIを12月21日に30から50銘柄へ拡大すると発表。新規20社にはシメ・ダービーやトップ・グローブが入り、カバー率は約70.5%に。",
+      "tags": [
+        "マレーシア",
+        "FBM KLCI",
+        "ブルサ・マレーシア",
+        "FTSEラッセル",
+        "Sime Darby",
+        "Top Glove",
+        "KPJ Healthcare",
+        "CIMBリサーチ"
+      ],
+      "publishAt": "2026-12-03T21:00:00+09:00",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/malaysia-fbm-klci-expands-to-50-stocks-dec-21-2026-20-new-constituents.png"
+    },
+    {
       "slug": "philippines-ppp-center-20-projects-p818-billion-award-before-marcos-term-end",
       "title": "フィリピンPPP庁、マルコス政権の任期内に20件・8,180億ペソの官民連携案件の発注を目指す",
       "country": "フィリピン",
@@ -19173,68 +19596,6 @@
       ],
       "language": "ja",
       "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/philippines-ppp-center-20-projects-p818-billion-award-before-marcos-term-end.png"
-    },
-    {
-      "slug": "malaysia-fbm-klci-expands-to-50-stocks-dec-21-2026-20-new-constituents",
-      "language": "ja",
-      "title": "FBM KLCI、12月21日に50銘柄へ拡大 新規20社を発表 時価総額カバー率は70.5%に",
-      "country": "マレーシア",
-      "category": "金融・市場",
-      "articleType": "news",
-      "lead": "ブルサ・マレーシアとFTSEラッセルは12月3日、マレーシアの代表株価指数FBM KLCIの構成銘柄を12月21日に30から50へ増やすと発表した。新規の20社にはシメ・ダービー、トップ・グローブ、KPJヘルスケアなどが入る。本市場の時価総額に占める比率は約58.8%から約70.5%に高まる。",
-      "summaryHtml": "<ul><li>ブルサ・マレーシア（Bursa Malaysia Bhd）とFTSEラッセル（FTSE Russell）が12月3日、共同声明でFBM KLCIの構成銘柄を2026年12月21日に30から50へ増やすと発表した。</li><li>新規の20社には、Eco-Shop Marketing、IJM、KPJ Healthcare、Sime Darby、Top Glove、Westports Holdingsなどが入る。</li><li>拡大後の指数は本市場の時価総額の約70.5%を占める。従来の30銘柄では約58.8%だった。</li><li>新規20社は、最終的な指数ウェートの50%で12月に組み入れる。残りの50%は2027年6月の定期見直しで反映する。既存の30銘柄は従来のウェートのままである。</li><li>FBM Mid 70指数は70から50銘柄に減らし、FBMMCAPに改称する。同じ12月21日付である。</li></ul>",
-      "bodyHtml": "<h3>何が決まったのか</h3><p>マレー・メール（Malay Mail、ベルナマ配信）によると、ブルサ・マレーシアとFTSEラッセルは12月3日の共同声明で、FBM KLCIの構成銘柄を12月21日付で30から50に増やすと明らかにした。今回発表された20社は第1段階にあたる。ブルサ・マレーシアのファド・モハメド（Fad'l Mohamed）最高経営責任者（CEO）は、8月の発表時に、拡大後の指数はマレーシア経済をより広く映すと述べていた（ザ・スター、The Star）。拡大後の指数は、本市場（メインマーケット）の時価総額の約70.5%を占める。従来の30銘柄の構成では約58.8%だった。FBM KLCIの銘柄数の見直しは、100銘柄から30銘柄に絞った2009年7月以来で、2026年8月にザ・スターが初の大幅な改定と報じていた。</p><p>新規の20社は、Eco-Shop Marketing、IJM Corporation、KPJ Healthcare、Sime Darby、Top Glove Corporation、Alliance Bank Malaysia、Dialog Group、Frontken Corporation、Gas Malaysia、IGB Real Estate Investment Trust、Inari Amertron、Malayan Cement、Malaysian Pacific Industries、QL Resources、Sime Darby Property、Sunway Construction Group、TIME dotCom、United Plantations、Vitrox Corporation、Westports Holdingsである。これらの20社は、シーアイエムビー・リサーチ（CIMB Research）が11月25日に予想した顔ぶれと同じである。控えの候補（リザーブリスト）には、Bursa Malaysia、Genting Malaysia、Sunway REIT、UWC、Yinsonの5社が入った。</p><h3>2段階で組み入れ、Mid 70は50銘柄に</h3><p>新規の20社は、最終的な指数ウェートの50%で12月21日に組み入れ、残る50%は2027年6月の定期見直しで反映する。ザ・スターは、2027年6月21日に100%になると伝えている。既存の30銘柄は従来のウェートのままである。段階的に組み入れる目的は、売買が一時に集中するのを避け、運用側の入れ替えを円滑にすることだと、8月の記事は説明している。同じ見直しで、FTSE Bursa Malaysia Mid 70指数は70から50銘柄に減り、FTSE Bursa Malaysia Mid Cap Index（FBMMCAP）に改称される。Mid 70から外れる25社のうち20社は拡大後のFBM KLCIに移り、残る5社はAirAsia Group、Hap Seng Consolidated、Oriental Holdings、Tanco Holdings、Zetrix AIである。FBMMCAPには、MTT Shipping and Logistics、NationGate Holdings、SkyeChip、Southern Cable Group、TMK Chemicalの5社が新たに加わる。</p><h3>市場への影響と日系投資家の視点</h3><p>11月25日のザ・スターによると、CIMBリサーチは、新規20社が12月時点の指数に占める割合を合計で約8.9%と試算した。また、拡大により金融サービスの比率が約43%から約36.6%に下がり、これまで指数に入っていなかった技術や、消費、不動産、エネルギーの比重が高まるとみる。個別では、メイバンク（Malayan Banking）が12.9%から10.8%、パブリック・バンク（Public Bank）が11.4%から9.5%、CIMBグループが10.2%から8.5%、テナガ・ナショナル（Tenaga Nasional）が10.1%から8.4%に下がる試算である。ただし、同社は、FBM KLCIに連動する運用資金（パッシブ運用）の規模が限られるため、短期の影響は小幅にとどまる可能性があるとも指摘している。これらは12月の発表前に出た試算であり、実際の株価や資金の動きは12月21日以降に分かる。</p><p>日本の投資家にとっては、マレーシアの株式を市場全体の代表として見るときの物差しが変わることを意味する。銀行や公益に偏っていた指数に、医療、素材、物流、技術関連が加わり、現地で事業をする日系企業にとっては、取引先や競合の上場企業が指数に入るかどうかが、資金調達や知名度に影響する可能性がある。2027年6月の見直しで、残りのウェートがどう反映されるかが次の焦点となる。</p>",
-      "dataFigure": "70.5%",
-      "dataLabel": "拡大後のFBM KLCIが占める本市場の時価総額比率（従来の30銘柄は58.8%）",
-      "dataSource": "ブルサ・マレーシアとFTSEラッセルの共同声明（マレー・メール配信）、2026年12月3日",
-      "chart": {
-        "bars": [
-          {
-            "label": "従来30銘柄",
-            "value": 58.8,
-            "display": "58.8%"
-          },
-          {
-            "label": "50銘柄",
-            "value": 70.5,
-            "display": "70.5%"
-          }
-        ]
-      },
-      "sources": [
-        {
-          "name": "Malay Mail（ベルナマ配信）",
-          "title": "Eco-Shop, KPJ Healthcare, Top Glove among 20 companies joining expanded Bursa Malaysia index on Dec 21",
-          "url": "https://www.malaymail.com/news/money/2026/12/03/eco-shop-kpj-healthcare-top-glove-among-20-companies-joining-expanded-bursa-malaysia-index-on-dec-21/245810",
-          "date": "2026-12-03"
-        },
-        {
-          "name": "The Star",
-          "title": "Additions to FBM KLCI expansion identified",
-          "url": "https://www.thestar.com.my/business/business-news/2026/11/25/additions-to-fbm-klci-expansion-identified",
-          "date": "2026-11-25"
-        },
-        {
-          "name": "The Star",
-          "title": "FBM KLCI to broaden to 50 constituent stocks",
-          "url": "https://www.thestar.com.my/business/business-news/2026/08/21/fbm-klci-to-broaden-to-50-constituent-stocks",
-          "date": "2026-08-21"
-        }
-      ],
-      "seoTitle": "FBM KLCI、12月21日に50銘柄へ 新規20社を発表",
-      "seoDescription": "ブルサ・マレーシアとFTSEラッセルが12月3日、FBM KLCIを12月21日に30から50銘柄へ拡大すると発表。新規20社にはシメ・ダービーやトップ・グローブが入り、カバー率は約70.5%に。",
-      "tags": [
-        "マレーシア",
-        "FBM KLCI",
-        "ブルサ・マレーシア",
-        "FTSEラッセル",
-        "Sime Darby",
-        "Top Glove",
-        "KPJ Healthcare",
-        "CIMBリサーチ"
-      ],
-      "publishAt": "2026-12-03T21:00:00+09:00",
-      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/malaysia-fbm-klci-expands-to-50-stocks-dec-21-2026-20-new-constituents.png"
     },
     {
       "slug": "thailand-gasohol-e10-up-0-75-baht-dec-3-oil-fuel-fund-deficit",
