@@ -1,7 +1,163 @@
 {
-  "generatedAt": "2026-12-14T12:30:27+09:00",
+  "generatedAt": "2026-12-14T13:28:41+09:00",
   "site": "東南アジア経済新聞",
   "articles": [
+    {
+      "slug": "vietnam-mof-ev-charging-special-power-tariff-after-2029-draft-circular-60",
+      "title": "ベトナム財務省、EV充電の特別電気料金の期限後を懸念 2029年10月で適用終了",
+      "country": "ベトナム",
+      "category": "エネルギー・環境",
+      "articleType": "news",
+      "lead": "ベトナム財務省は、電気自動車（EV）の充電所に適用する特別電気料金が2029年10月末に期限を迎えた後の扱いが不明確で、事業者が投資回収を見積もりにくいと指摘した。商工省は期限後の自動延長の規定を削る改正案を詰めている。",
+      "summaryHtml": "<ul><li>充電所向けの特別料金は2026年11月1日から2029年10月末までの3年間で、平均小売価格の71〜195%。</li><li>商工省の改正案は、新料金が無ければ期限後も特別料金を続けるとした規定を削る。</li><li>1kV以下のピーク時は、充電所の195%に対しほかの事業向けは248%。</li><li>財務省は既存の事業への影響を評価し、期限前に新料金か移行の仕組みを出すよう求めた。</li></ul>",
+      "bodyHtml": "<h3>期限後の料金が見えない</h3><p>ベトナムの有力紙VnExpressは12月13日、商工省が12月8日付でまとめた意見の取りまとめ文書をもとに、財務省の指摘を報じた。対象は、首相決定14/2025/QĐ-TTgに基づくEV充電所向けの特別電気料金である。適用期間は2026年11月1日から2029年10月末までで、料金は電圧と時間帯に応じて平均小売価格の71〜195%となる。</p><p>商工省の通達60号（60/2025/TT-BCT）は、新しい料金表が無ければ3年後も充電所に特別料金を適用し続けると定めていた。商工省の業界誌によると、同省電力局（Cục Điện lực）は通達60号の改正案を詰めており、決定14号との整合を理由に、この自動延長の規定を削る。財務省は、2029年11月以降に充電所が特別料金のままか、ほかの事業者と同じ料金になるかが分からず、事業者が財務計画や投資回収の期間を見積もりにくいと指摘した。</p><h3>ピーク時の電力費は27%超増える可能性</h3><p>VnExpressによると、1kV以下の電圧のピーク時間帯では、充電所向けの特別料金が平均小売価格の195%なのに対し、ほかの事業向けは248%である。充電所が一般の事業向け料金に移れば、この時間帯の電力費は27%超増える可能性があるという。財務省は商工省に、完成済みや建設中の事業への影響を評価し、3年の期限が切れる前に新しい料金か移行の仕組みを権限のある機関に出すよう求めた。北部電力総公社（EVNNPC）とラオカイ省、カントー市の商工局も早めの方針を求め、ドンナイ省の商工局は、特別料金の開始と終了の時期、期限後の扱いを決定14号の改正案に書き込むよう求めた。起草側は、適用期間が終わった後に評価して案を出すと答えた。</p><h3>充電網への投資判断に影響</h3><p>改正案はこのほか、データセンター向けの料金の扱いの明確化や、工業団地の卸売電力の電圧区分を「1kV超〜35kV」にまとめる内容も含む。充電所は投資の回収に年数がかかるため、3年後の電力費が読めないことは、充電網の整備を進める事業者の判断を慎重にさせるとみられる。ベトナムでEVや充電設備、工業団地に関わる日系企業にとっても、改正案の最終的な内容と、期限後の料金の方針が出る時期が注目される。</p>",
+      "dataFigure": "195%",
+      "dataLabel": "1kV以下のピーク時の充電所向け特別料金（平均小売価格比）",
+      "dataSource": "VnExpress、2026年12月13日",
+      "chart": {
+        "bars": [
+          {
+            "label": "充電所",
+            "value": 195,
+            "display": "195%"
+          },
+          {
+            "label": "他の事業",
+            "value": 248,
+            "display": "248%"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "name": "VnExpress",
+          "title": "Bộ Tài chính lo nhà đầu tư trạm sạc xe điện khó tính thời gian hoàn vốn",
+          "url": "https://vnexpress.net/bo-tai-chinh-lo-nha-dau-tu-tram-sac-xe-dien-kho-tinh-thoi-gian-hoan-von-5155644.html",
+          "date": "2026-12-13"
+        },
+        {
+          "name": "Tạp chí Công Thương",
+          "title": "Bộ Công Thương hoàn thiện dự thảo quy định về thực hiện giá bán điện",
+          "url": "https://tapchicongthuong.vn/bo-cong-thuong-hoan-thien-du-thao-quy-dinh-ve-thuc-hien-gia-ban-dien-573044.htm",
+          "date": "2026-12-10"
+        }
+      ],
+      "seoTitle": "ベトナム、EV充電の特別料金の期限後に懸念",
+      "seoDescription": "ベトナム財務省は、EV充電所向けの特別電気料金が2029年10月末に終わった後の扱いが不明確だと指摘。商工省は期限後の自動延長の規定を削る改正案を詰めている。",
+      "publishAt": "2026-12-14T14:30:00+09:00",
+      "tags": [
+        "ベトナム",
+        "EV充電",
+        "電気料金",
+        "財務省",
+        "商工省",
+        "通達60号",
+        "EVNNPC"
+      ],
+      "language": "ja",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/vietnam-mof-ev-charging-special-power-tariff-after-2029-draft-circular-60.png"
+    },
+    {
+      "slug": "malaysia-proton-2027-export-target-30000-units-206-vendors-83-percent-local",
+      "title": "マレーシアのプロトン、2027年の輸出3万台目標 部品調達先206社の83%が国内",
+      "country": "マレーシア",
+      "category": "企業・産業",
+      "articleType": "news",
+      "lead": "マレーシアの国民車メーカー、プロトン（Proton）は2027年に輸出を3万台へ倍増させる目標を掲げる。部品の取引先206社のうち83%は国内企業で、2026年の購買額は47億リンギ（約1,820億円）の見込み。増産と輸出の拡大は国内の部品産業にも波及する。",
+      "summaryHtml": "<ul><li>11月末までの輸出は18か国に1万3,000台（ザ・スター紙は1万3,661台）。2027年は3万台を目指す。</li><li>2026年1〜11月の販売は20万2,668台で、2018年の6万4,744台の約3倍になった。</li><li>部品の取引先206社のうち83%が国内企業。2026年の購買額は47億リンギの見込み。</li><li>2027年1〜3月期にタンジュン・マリム工場を一時止め、年25万台の能力を50%増やす。</li></ul>",
+      "bodyHtml": "<h3>輸出は3万台へ倍増めざす</h3><p>マレーシア国営ベルナマ通信（Bernama）は12月13日、プロトンの事業の現状を報じた。プロトンは11月末までに18か国へ1万3,000台を輸出し、2027年には3万台を目指す。英字紙ザ・スター（The Star）は12月9日、同じ時点の輸出を1万3,661台と伝えており、数字に差がある。販売は2018年の6万4,744台から2025年に15万7,976台へ増え、2026年は11月末までで20万2,668台と2018年の約3倍になった。</p><p>ザ・スターによると、プロトンは2027年1〜3月期にペラ州タンジュン・マリム工場を一時止め、現在の年25万台の生産能力を50%増やす改修を行う。今後5年で50億リンギ（約1,940億円）を追加で投資する。2027年の販売目標は27万台で、2030年に輸出10万台・30か国、2035年に年50万台の販売のうち半分を輸出とする目標も掲げる。株式はDRBハイコム（DRB-Hicom）が50.1%、中国の吉利汽車（Geely Automobile Holdings）が49.9%を持つ。</p><h3>部品は国内調達が中心</h3><p>ベルナマによると、部品の取引先206社のうち83%（170社強）がマレーシアの企業で、2026年の購買額は47億リンギ（約1,820億円）の見込みである。現地調達率は、AMAと呼ぶ車台の車種で80〜86%、Xシリーズで66〜75%にとどまるのに対し、EVは20〜30%である。工場周辺の自動車ハイテクバレー（AHTV）には、部品会社の支出を含め70億リンギ（約2,720億円）の投資が実行されつつあり、35社が移転済み、15社が移転を予定している。EVの組立工場は年2万台から4万2,000台へ能力を引き上げ中で、2027年のハリラヤ（断食明け大祭）後には1日の生産を約1,000台から1,500台に増やす。</p><h3>日系企業への影響</h3><p>マレーシアの自動車市場では、日系各社がプロドゥア（Perodua）やプロトンと競い、部品の分野でも取引がある。プロトンの増産と輸出の拡大は、国内の部品会社の受注を増やす一方、EVで現地調達率が低い点は、電池や電装品の分野で国内の供給網に空白があることを示す。改修期間中の生産の落ち込みと、輸出先での販売の伸びが今後の焦点になるとみられる。</p>",
+      "dataFigure": "30,000台",
+      "dataLabel": "プロトンの2027年の輸出目標",
+      "dataSource": "ベルナマ、2026年12月13日",
+      "chart": {
+        "bars": [
+          {
+            "label": "2018年",
+            "value": 64744,
+            "display": "64,744台"
+          },
+          {
+            "label": "2025年",
+            "value": 157976,
+            "display": "157,976台"
+          },
+          {
+            "label": "26年累計",
+            "value": 202668,
+            "display": "202,668台"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "name": "Bernama",
+          "title": "Proton's Journey Back To The Top Built On People And Homegrown Capabilities",
+          "url": "https://www.bernama.com/en/news.php?id=2647456",
+          "date": "2026-12-13"
+        },
+        {
+          "name": "The Star",
+          "title": "Proton to raise production capacity by 50% next year",
+          "url": "https://www.thestar.com.my/business/business-news/2026/12/09/proton-to-raise-production-capacity-by-50-next-year",
+          "date": "2026-12-09"
+        }
+      ],
+      "seoTitle": "プロトン、2027年に輸出3万台目標",
+      "seoDescription": "マレーシアのプロトンは2027年に輸出3万台を目指す。部品の取引先206社の83%が国内企業で、2026年の購買額は47億リンギの見込み。工場の能力は50%増やす。",
+      "publishAt": "2026-12-14T14:20:00+09:00",
+      "tags": [
+        "マレーシア",
+        "プロトン",
+        "Proton",
+        "吉利汽車",
+        "DRBハイコム",
+        "タンジュン・マリム",
+        "自動車部品"
+      ],
+      "language": "ja",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/malaysia-proton-2027-export-target-30000-units-206-vendors-83-percent-local.png"
+    },
+    {
+      "slug": "singapore-edb-aws-mou-100mw-data-centre-capacity-ai-cloud",
+      "title": "シンガポールEDBとAWS、データセンター100MWの追加配分で覚書 AI需要に対応",
+      "country": "シンガポール",
+      "category": "不動産・インフラ",
+      "articleType": "news",
+      "lead": "シンガポール経済開発庁（EDB）とアマゾン・ウェブ・サービス（AWS）は12月14日、AWSにデータセンターの容量100MWを追加で配分する案について覚書を結んだ。電力と土地の制約から容量を絞って割り当ててきた同国で、AI需要への対応が一段と進む。",
+      "summaryHtml": "<ul><li>EDBとAWSは12月14日、AWSへの100MWの追加容量の配分案について覚書を結んだ。配分は確定ではなく案の段階である。</li><li>容量は国内の企業や公的機関、域内向けにサービスを出す企業のクラウドとAIの需要に充てる。</li><li>両者はAIの導入加速や人材育成など、国のAIミッションを支える方法も探る。</li><li>8月には別に4社が各50MWの配分を受け、新規容量の半分以上を低炭素エネルギーで賄う条件が付いた。</li></ul>",
+      "bodyHtml": "<h3>100MWは配分案の段階</h3><p>シンガポールの経済紙ビジネス・タイムズ（The Business Times）によると、経済開発庁（Economic Development Board、EDB）とアマゾン・ウェブ・サービス（Amazon Web Services、AWS）は12月14日、AWSにデータセンターの容量100MW（メガワット）を追加で配分する案について覚書（MOU）を結んだ。追加の容量は、シンガポールの企業、公的機関、域内向けにサービスを提供する企業からのクラウドとAIの需要に充てる。先端のAIや半導体の技術を展開する拠点としての地位を強める狙いもある。</p><p>両者は、AIの導入の加速、AIの事業者の集積、AI人材の育成についても、国家AIミッション（National AI Missions）を支える方法を探る。アマゾンはすでに国内の太陽光発電2件の主な買い手で、EDPリニューアブルズ（EDP Renewables）の62MWとセムコープ（Sembcorp）の17.6MWの電力を引き取っている。</p><h3>容量は入札で絞って配分</h3><p>シンガポールは電力と土地への負荷を抑えるため、2019年にデータセンターの新設を一時止めた。情報通信メディア開発庁（IMDA）は2024年5月に「グリーン・データセンター・ロードマップ」を出し、近いうちに国内の容量を少なくとも300MW増やす方針を示した。</p><p>シンガポールのニュース局CNAによると、新設の一時停止を解いた後の1回目の配分は2022年7月に始まった80MWで、エクイニクス（Equinix）、GDS、マイクロソフト（Microsoft）、エアトランク（AirTrunk）とバイトダンス（ByteDance）の連合が受けた。2回目は2026年8月で、デジタル・リアルティ（Digital Realty）、エクイニクス、ケッペル・データセンターズ（Keppel Data Centres）、STテレメディア・グローバル・データセンターズ（STTGDC）がそれぞれ50MWの配分を受けた。この4社には、新規容量の少なくとも半分を低炭素エネルギーで賄う条件が付き、拠点はいずれもジュロン島にある。9月には、IT負荷3MW以上のデータセンター事業者に免許を求める制度が国会に出された。</p><h3>電力と水の制約が続く</h3><p>今回の覚書は、個別の事業者との交渉で容量を割り当てる形とみられ、条件（低炭素電力の比率など）は明らかになっていない。データセンターには大量の電力と、冷却方式によっては水が要る。クラウドやAIの基盤を使う日系企業にとっては、国内で使える計算資源が増える一方、電力や用地の制約の中で、どのような条件で配分が確定するかが注目される。</p>",
+      "dataFigure": "100MW",
+      "dataLabel": "EDBとAWSの覚書で示されたデータセンター容量の追加配分案",
+      "dataSource": "ビジネス・タイムズ、2026年12月14日",
+      "sources": [
+        {
+          "name": "The Business Times",
+          "title": "EDB, AWS ink MOU on proposed 100 MW of new data centre capacity in Singapore",
+          "url": "https://www.businesstimes.com.sg/singapore/edb-aws-ink-mou-proposed-100-mw-new-data-centre-capacity-singapore",
+          "date": "2026-12-14"
+        },
+        {
+          "name": "CNA",
+          "title": "Green energy requirement for new Singapore data centres helps, but does not make them sustainable: Experts",
+          "url": "https://www.channelnewsasia.com/singapore/data-centre-sustainable-green-electricity-low-carbon-6604601",
+          "date": "2026-12-14"
+        }
+      ],
+      "seoTitle": "シンガポールEDBとAWS、DC容量100MWで覚書",
+      "seoDescription": "シンガポール経済開発庁とAWSが、データセンター容量100MWの追加配分案で覚書を結んだ。クラウドとAIの需要に充てる。8月には4社が各50MWの配分を受けている。",
+      "publishAt": "2026-12-14T14:10:00+09:00",
+      "tags": [
+        "シンガポール",
+        "EDB",
+        "AWS",
+        "アマゾン",
+        "データセンター",
+        "AI",
+        "ジュロン島"
+      ],
+      "language": "ja",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/singapore-edb-aws-mou-100mw-data-centre-capacity-ai-cloud.png"
+    },
     {
       "slug": "indonesia-sim-card-scam-gsma-66-percent-changed-behavior-gasa-no-estimate",
       "title": "インドネシアの詐欺対策、SIMの海外悪用が焦点に 消費者の66%が行動変更、届け出は17%",
@@ -18947,68 +19103,6 @@
       "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/indonesia-rupiah-record-low-18414-dec-2-2026-bond-inflows-nov-26-8-trillion.png"
     },
     {
-      "slug": "malaysia-fbm-klci-expands-to-50-stocks-dec-21-2026-20-new-constituents",
-      "language": "ja",
-      "title": "FBM KLCI、12月21日に50銘柄へ拡大 新規20社を発表 時価総額カバー率は70.5%に",
-      "country": "マレーシア",
-      "category": "金融・市場",
-      "articleType": "news",
-      "lead": "ブルサ・マレーシアとFTSEラッセルは12月3日、マレーシアの代表株価指数FBM KLCIの構成銘柄を12月21日に30から50へ増やすと発表した。新規の20社にはシメ・ダービー、トップ・グローブ、KPJヘルスケアなどが入る。本市場の時価総額に占める比率は約58.8%から約70.5%に高まる。",
-      "summaryHtml": "<ul><li>ブルサ・マレーシア（Bursa Malaysia Bhd）とFTSEラッセル（FTSE Russell）が12月3日、共同声明でFBM KLCIの構成銘柄を2026年12月21日に30から50へ増やすと発表した。</li><li>新規の20社には、Eco-Shop Marketing、IJM、KPJ Healthcare、Sime Darby、Top Glove、Westports Holdingsなどが入る。</li><li>拡大後の指数は本市場の時価総額の約70.5%を占める。従来の30銘柄では約58.8%だった。</li><li>新規20社は、最終的な指数ウェートの50%で12月に組み入れる。残りの50%は2027年6月の定期見直しで反映する。既存の30銘柄は従来のウェートのままである。</li><li>FBM Mid 70指数は70から50銘柄に減らし、FBMMCAPに改称する。同じ12月21日付である。</li></ul>",
-      "bodyHtml": "<h3>何が決まったのか</h3><p>マレー・メール（Malay Mail、ベルナマ配信）によると、ブルサ・マレーシアとFTSEラッセルは12月3日の共同声明で、FBM KLCIの構成銘柄を12月21日付で30から50に増やすと明らかにした。今回発表された20社は第1段階にあたる。ブルサ・マレーシアのファド・モハメド（Fad'l Mohamed）最高経営責任者（CEO）は、8月の発表時に、拡大後の指数はマレーシア経済をより広く映すと述べていた（ザ・スター、The Star）。拡大後の指数は、本市場（メインマーケット）の時価総額の約70.5%を占める。従来の30銘柄の構成では約58.8%だった。FBM KLCIの銘柄数の見直しは、100銘柄から30銘柄に絞った2009年7月以来で、2026年8月にザ・スターが初の大幅な改定と報じていた。</p><p>新規の20社は、Eco-Shop Marketing、IJM Corporation、KPJ Healthcare、Sime Darby、Top Glove Corporation、Alliance Bank Malaysia、Dialog Group、Frontken Corporation、Gas Malaysia、IGB Real Estate Investment Trust、Inari Amertron、Malayan Cement、Malaysian Pacific Industries、QL Resources、Sime Darby Property、Sunway Construction Group、TIME dotCom、United Plantations、Vitrox Corporation、Westports Holdingsである。これらの20社は、シーアイエムビー・リサーチ（CIMB Research）が11月25日に予想した顔ぶれと同じである。控えの候補（リザーブリスト）には、Bursa Malaysia、Genting Malaysia、Sunway REIT、UWC、Yinsonの5社が入った。</p><h3>2段階で組み入れ、Mid 70は50銘柄に</h3><p>新規の20社は、最終的な指数ウェートの50%で12月21日に組み入れ、残る50%は2027年6月の定期見直しで反映する。ザ・スターは、2027年6月21日に100%になると伝えている。既存の30銘柄は従来のウェートのままである。段階的に組み入れる目的は、売買が一時に集中するのを避け、運用側の入れ替えを円滑にすることだと、8月の記事は説明している。同じ見直しで、FTSE Bursa Malaysia Mid 70指数は70から50銘柄に減り、FTSE Bursa Malaysia Mid Cap Index（FBMMCAP）に改称される。Mid 70から外れる25社のうち20社は拡大後のFBM KLCIに移り、残る5社はAirAsia Group、Hap Seng Consolidated、Oriental Holdings、Tanco Holdings、Zetrix AIである。FBMMCAPには、MTT Shipping and Logistics、NationGate Holdings、SkyeChip、Southern Cable Group、TMK Chemicalの5社が新たに加わる。</p><h3>市場への影響と日系投資家の視点</h3><p>11月25日のザ・スターによると、CIMBリサーチは、新規20社が12月時点の指数に占める割合を合計で約8.9%と試算した。また、拡大により金融サービスの比率が約43%から約36.6%に下がり、これまで指数に入っていなかった技術や、消費、不動産、エネルギーの比重が高まるとみる。個別では、メイバンク（Malayan Banking）が12.9%から10.8%、パブリック・バンク（Public Bank）が11.4%から9.5%、CIMBグループが10.2%から8.5%、テナガ・ナショナル（Tenaga Nasional）が10.1%から8.4%に下がる試算である。ただし、同社は、FBM KLCIに連動する運用資金（パッシブ運用）の規模が限られるため、短期の影響は小幅にとどまる可能性があるとも指摘している。これらは12月の発表前に出た試算であり、実際の株価や資金の動きは12月21日以降に分かる。</p><p>日本の投資家にとっては、マレーシアの株式を市場全体の代表として見るときの物差しが変わることを意味する。銀行や公益に偏っていた指数に、医療、素材、物流、技術関連が加わり、現地で事業をする日系企業にとっては、取引先や競合の上場企業が指数に入るかどうかが、資金調達や知名度に影響する可能性がある。2027年6月の見直しで、残りのウェートがどう反映されるかが次の焦点となる。</p>",
-      "dataFigure": "70.5%",
-      "dataLabel": "拡大後のFBM KLCIが占める本市場の時価総額比率（従来の30銘柄は58.8%）",
-      "dataSource": "ブルサ・マレーシアとFTSEラッセルの共同声明（マレー・メール配信）、2026年12月3日",
-      "chart": {
-        "bars": [
-          {
-            "label": "従来30銘柄",
-            "value": 58.8,
-            "display": "58.8%"
-          },
-          {
-            "label": "50銘柄",
-            "value": 70.5,
-            "display": "70.5%"
-          }
-        ]
-      },
-      "sources": [
-        {
-          "name": "Malay Mail（ベルナマ配信）",
-          "title": "Eco-Shop, KPJ Healthcare, Top Glove among 20 companies joining expanded Bursa Malaysia index on Dec 21",
-          "url": "https://www.malaymail.com/news/money/2026/12/03/eco-shop-kpj-healthcare-top-glove-among-20-companies-joining-expanded-bursa-malaysia-index-on-dec-21/245810",
-          "date": "2026-12-03"
-        },
-        {
-          "name": "The Star",
-          "title": "Additions to FBM KLCI expansion identified",
-          "url": "https://www.thestar.com.my/business/business-news/2026/11/25/additions-to-fbm-klci-expansion-identified",
-          "date": "2026-11-25"
-        },
-        {
-          "name": "The Star",
-          "title": "FBM KLCI to broaden to 50 constituent stocks",
-          "url": "https://www.thestar.com.my/business/business-news/2026/08/21/fbm-klci-to-broaden-to-50-constituent-stocks",
-          "date": "2026-08-21"
-        }
-      ],
-      "seoTitle": "FBM KLCI、12月21日に50銘柄へ 新規20社を発表",
-      "seoDescription": "ブルサ・マレーシアとFTSEラッセルが12月3日、FBM KLCIを12月21日に30から50銘柄へ拡大すると発表。新規20社にはシメ・ダービーやトップ・グローブが入り、カバー率は約70.5%に。",
-      "tags": [
-        "マレーシア",
-        "FBM KLCI",
-        "ブルサ・マレーシア",
-        "FTSEラッセル",
-        "Sime Darby",
-        "Top Glove",
-        "KPJ Healthcare",
-        "CIMBリサーチ"
-      ],
-      "publishAt": "2026-12-03T21:00:00+09:00",
-      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/malaysia-fbm-klci-expands-to-50-stocks-dec-21-2026-20-new-constituents.png"
-    },
-    {
       "slug": "philippines-ppp-center-20-projects-p818-billion-award-before-marcos-term-end",
       "title": "フィリピンPPP庁、マルコス政権の任期内に20件・8,180億ペソの官民連携案件の発注を目指す",
       "country": "フィリピン",
@@ -19079,6 +19173,68 @@
       ],
       "language": "ja",
       "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/philippines-ppp-center-20-projects-p818-billion-award-before-marcos-term-end.png"
+    },
+    {
+      "slug": "malaysia-fbm-klci-expands-to-50-stocks-dec-21-2026-20-new-constituents",
+      "language": "ja",
+      "title": "FBM KLCI、12月21日に50銘柄へ拡大 新規20社を発表 時価総額カバー率は70.5%に",
+      "country": "マレーシア",
+      "category": "金融・市場",
+      "articleType": "news",
+      "lead": "ブルサ・マレーシアとFTSEラッセルは12月3日、マレーシアの代表株価指数FBM KLCIの構成銘柄を12月21日に30から50へ増やすと発表した。新規の20社にはシメ・ダービー、トップ・グローブ、KPJヘルスケアなどが入る。本市場の時価総額に占める比率は約58.8%から約70.5%に高まる。",
+      "summaryHtml": "<ul><li>ブルサ・マレーシア（Bursa Malaysia Bhd）とFTSEラッセル（FTSE Russell）が12月3日、共同声明でFBM KLCIの構成銘柄を2026年12月21日に30から50へ増やすと発表した。</li><li>新規の20社には、Eco-Shop Marketing、IJM、KPJ Healthcare、Sime Darby、Top Glove、Westports Holdingsなどが入る。</li><li>拡大後の指数は本市場の時価総額の約70.5%を占める。従来の30銘柄では約58.8%だった。</li><li>新規20社は、最終的な指数ウェートの50%で12月に組み入れる。残りの50%は2027年6月の定期見直しで反映する。既存の30銘柄は従来のウェートのままである。</li><li>FBM Mid 70指数は70から50銘柄に減らし、FBMMCAPに改称する。同じ12月21日付である。</li></ul>",
+      "bodyHtml": "<h3>何が決まったのか</h3><p>マレー・メール（Malay Mail、ベルナマ配信）によると、ブルサ・マレーシアとFTSEラッセルは12月3日の共同声明で、FBM KLCIの構成銘柄を12月21日付で30から50に増やすと明らかにした。今回発表された20社は第1段階にあたる。ブルサ・マレーシアのファド・モハメド（Fad'l Mohamed）最高経営責任者（CEO）は、8月の発表時に、拡大後の指数はマレーシア経済をより広く映すと述べていた（ザ・スター、The Star）。拡大後の指数は、本市場（メインマーケット）の時価総額の約70.5%を占める。従来の30銘柄の構成では約58.8%だった。FBM KLCIの銘柄数の見直しは、100銘柄から30銘柄に絞った2009年7月以来で、2026年8月にザ・スターが初の大幅な改定と報じていた。</p><p>新規の20社は、Eco-Shop Marketing、IJM Corporation、KPJ Healthcare、Sime Darby、Top Glove Corporation、Alliance Bank Malaysia、Dialog Group、Frontken Corporation、Gas Malaysia、IGB Real Estate Investment Trust、Inari Amertron、Malayan Cement、Malaysian Pacific Industries、QL Resources、Sime Darby Property、Sunway Construction Group、TIME dotCom、United Plantations、Vitrox Corporation、Westports Holdingsである。これらの20社は、シーアイエムビー・リサーチ（CIMB Research）が11月25日に予想した顔ぶれと同じである。控えの候補（リザーブリスト）には、Bursa Malaysia、Genting Malaysia、Sunway REIT、UWC、Yinsonの5社が入った。</p><h3>2段階で組み入れ、Mid 70は50銘柄に</h3><p>新規の20社は、最終的な指数ウェートの50%で12月21日に組み入れ、残る50%は2027年6月の定期見直しで反映する。ザ・スターは、2027年6月21日に100%になると伝えている。既存の30銘柄は従来のウェートのままである。段階的に組み入れる目的は、売買が一時に集中するのを避け、運用側の入れ替えを円滑にすることだと、8月の記事は説明している。同じ見直しで、FTSE Bursa Malaysia Mid 70指数は70から50銘柄に減り、FTSE Bursa Malaysia Mid Cap Index（FBMMCAP）に改称される。Mid 70から外れる25社のうち20社は拡大後のFBM KLCIに移り、残る5社はAirAsia Group、Hap Seng Consolidated、Oriental Holdings、Tanco Holdings、Zetrix AIである。FBMMCAPには、MTT Shipping and Logistics、NationGate Holdings、SkyeChip、Southern Cable Group、TMK Chemicalの5社が新たに加わる。</p><h3>市場への影響と日系投資家の視点</h3><p>11月25日のザ・スターによると、CIMBリサーチは、新規20社が12月時点の指数に占める割合を合計で約8.9%と試算した。また、拡大により金融サービスの比率が約43%から約36.6%に下がり、これまで指数に入っていなかった技術や、消費、不動産、エネルギーの比重が高まるとみる。個別では、メイバンク（Malayan Banking）が12.9%から10.8%、パブリック・バンク（Public Bank）が11.4%から9.5%、CIMBグループが10.2%から8.5%、テナガ・ナショナル（Tenaga Nasional）が10.1%から8.4%に下がる試算である。ただし、同社は、FBM KLCIに連動する運用資金（パッシブ運用）の規模が限られるため、短期の影響は小幅にとどまる可能性があるとも指摘している。これらは12月の発表前に出た試算であり、実際の株価や資金の動きは12月21日以降に分かる。</p><p>日本の投資家にとっては、マレーシアの株式を市場全体の代表として見るときの物差しが変わることを意味する。銀行や公益に偏っていた指数に、医療、素材、物流、技術関連が加わり、現地で事業をする日系企業にとっては、取引先や競合の上場企業が指数に入るかどうかが、資金調達や知名度に影響する可能性がある。2027年6月の見直しで、残りのウェートがどう反映されるかが次の焦点となる。</p>",
+      "dataFigure": "70.5%",
+      "dataLabel": "拡大後のFBM KLCIが占める本市場の時価総額比率（従来の30銘柄は58.8%）",
+      "dataSource": "ブルサ・マレーシアとFTSEラッセルの共同声明（マレー・メール配信）、2026年12月3日",
+      "chart": {
+        "bars": [
+          {
+            "label": "従来30銘柄",
+            "value": 58.8,
+            "display": "58.8%"
+          },
+          {
+            "label": "50銘柄",
+            "value": 70.5,
+            "display": "70.5%"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "name": "Malay Mail（ベルナマ配信）",
+          "title": "Eco-Shop, KPJ Healthcare, Top Glove among 20 companies joining expanded Bursa Malaysia index on Dec 21",
+          "url": "https://www.malaymail.com/news/money/2026/12/03/eco-shop-kpj-healthcare-top-glove-among-20-companies-joining-expanded-bursa-malaysia-index-on-dec-21/245810",
+          "date": "2026-12-03"
+        },
+        {
+          "name": "The Star",
+          "title": "Additions to FBM KLCI expansion identified",
+          "url": "https://www.thestar.com.my/business/business-news/2026/11/25/additions-to-fbm-klci-expansion-identified",
+          "date": "2026-11-25"
+        },
+        {
+          "name": "The Star",
+          "title": "FBM KLCI to broaden to 50 constituent stocks",
+          "url": "https://www.thestar.com.my/business/business-news/2026/08/21/fbm-klci-to-broaden-to-50-constituent-stocks",
+          "date": "2026-08-21"
+        }
+      ],
+      "seoTitle": "FBM KLCI、12月21日に50銘柄へ 新規20社を発表",
+      "seoDescription": "ブルサ・マレーシアとFTSEラッセルが12月3日、FBM KLCIを12月21日に30から50銘柄へ拡大すると発表。新規20社にはシメ・ダービーやトップ・グローブが入り、カバー率は約70.5%に。",
+      "tags": [
+        "マレーシア",
+        "FBM KLCI",
+        "ブルサ・マレーシア",
+        "FTSEラッセル",
+        "Sime Darby",
+        "Top Glove",
+        "KPJ Healthcare",
+        "CIMBリサーチ"
+      ],
+      "publishAt": "2026-12-03T21:00:00+09:00",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/malaysia-fbm-klci-expands-to-50-stocks-dec-21-2026-20-new-constituents.png"
     },
     {
       "slug": "thailand-gasohol-e10-up-0-75-baht-dec-3-oil-fuel-fund-deficit",

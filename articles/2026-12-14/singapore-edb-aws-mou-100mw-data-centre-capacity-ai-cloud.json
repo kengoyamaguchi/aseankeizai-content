@@ -1,0 +1,41 @@
+{
+ "slug": "singapore-edb-aws-mou-100mw-data-centre-capacity-ai-cloud",
+ "title": "シンガポールEDBとAWS、データセンター100MWの追加配分で覚書 AI需要に対応",
+ "country": "シンガポール",
+ "category": "不動産・インフラ",
+ "articleType": "news",
+ "lead": "シンガポール経済開発庁（EDB）とアマゾン・ウェブ・サービス（AWS）は12月14日、AWSにデータセンターの容量100MWを追加で配分する案について覚書を結んだ。電力と土地の制約から容量を絞って割り当ててきた同国で、AI需要への対応が一段と進む。",
+ "summaryHtml": "<ul><li>EDBとAWSは12月14日、AWSへの100MWの追加容量の配分案について覚書を結んだ。配分は確定ではなく案の段階である。</li><li>容量は国内の企業や公的機関、域内向けにサービスを出す企業のクラウドとAIの需要に充てる。</li><li>両者はAIの導入加速や人材育成など、国のAIミッションを支える方法も探る。</li><li>8月には別に4社が各50MWの配分を受け、新規容量の半分以上を低炭素エネルギーで賄う条件が付いた。</li></ul>",
+ "bodyHtml": "<h3>100MWは配分案の段階</h3><p>シンガポールの経済紙ビジネス・タイムズ（The Business Times）によると、経済開発庁（Economic Development Board、EDB）とアマゾン・ウェブ・サービス（Amazon Web Services、AWS）は12月14日、AWSにデータセンターの容量100MW（メガワット）を追加で配分する案について覚書（MOU）を結んだ。追加の容量は、シンガポールの企業、公的機関、域内向けにサービスを提供する企業からのクラウドとAIの需要に充てる。先端のAIや半導体の技術を展開する拠点としての地位を強める狙いもある。</p><p>両者は、AIの導入の加速、AIの事業者の集積、AI人材の育成についても、国家AIミッション（National AI Missions）を支える方法を探る。アマゾンはすでに国内の太陽光発電2件の主な買い手で、EDPリニューアブルズ（EDP Renewables）の62MWとセムコープ（Sembcorp）の17.6MWの電力を引き取っている。</p><h3>容量は入札で絞って配分</h3><p>シンガポールは電力と土地への負荷を抑えるため、2019年にデータセンターの新設を一時止めた。情報通信メディア開発庁（IMDA）は2024年5月に「グリーン・データセンター・ロードマップ」を出し、近いうちに国内の容量を少なくとも300MW増やす方針を示した。</p><p>シンガポールのニュース局CNAによると、新設の一時停止を解いた後の1回目の配分は2022年7月に始まった80MWで、エクイニクス（Equinix）、GDS、マイクロソフト（Microsoft）、エアトランク（AirTrunk）とバイトダンス（ByteDance）の連合が受けた。2回目は2026年8月で、デジタル・リアルティ（Digital Realty）、エクイニクス、ケッペル・データセンターズ（Keppel Data Centres）、STテレメディア・グローバル・データセンターズ（STTGDC）がそれぞれ50MWの配分を受けた。この4社には、新規容量の少なくとも半分を低炭素エネルギーで賄う条件が付き、拠点はいずれもジュロン島にある。9月には、IT負荷3MW以上のデータセンター事業者に免許を求める制度が国会に出された。</p><h3>電力と水の制約が続く</h3><p>今回の覚書は、個別の事業者との交渉で容量を割り当てる形とみられ、条件（低炭素電力の比率など）は明らかになっていない。データセンターには大量の電力と、冷却方式によっては水が要る。クラウドやAIの基盤を使う日系企業にとっては、国内で使える計算資源が増える一方、電力や用地の制約の中で、どのような条件で配分が確定するかが注目される。</p>",
+ "dataFigure": "100MW",
+ "dataLabel": "EDBとAWSの覚書で示されたデータセンター容量の追加配分案",
+ "dataSource": "ビジネス・タイムズ、2026年12月14日",
+ "sources": [
+  {
+   "name": "The Business Times",
+   "title": "EDB, AWS ink MOU on proposed 100 MW of new data centre capacity in Singapore",
+   "url": "https://www.businesstimes.com.sg/singapore/edb-aws-ink-mou-proposed-100-mw-new-data-centre-capacity-singapore",
+   "date": "2026-12-14"
+  },
+  {
+   "name": "CNA",
+   "title": "Green energy requirement for new Singapore data centres helps, but does not make them sustainable: Experts",
+   "url": "https://www.channelnewsasia.com/singapore/data-centre-sustainable-green-electricity-low-carbon-6604601",
+   "date": "2026-12-14"
+  }
+ ],
+ "seoTitle": "シンガポールEDBとAWS、DC容量100MWで覚書",
+ "seoDescription": "シンガポール経済開発庁とAWSが、データセンター容量100MWの追加配分案で覚書を結んだ。クラウドとAIの需要に充てる。8月には4社が各50MWの配分を受けている。",
+ "publishAt": "2026-12-14T14:10:00+09:00",
+ "tags": [
+  "シンガポール",
+  "EDB",
+  "AWS",
+  "アマゾン",
+  "データセンター",
+  "AI",
+  "ジュロン島"
+ ],
+ "language": "ja",
+ "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/singapore-edb-aws-mou-100mw-data-centre-capacity-ai-cloud.png"
+}
