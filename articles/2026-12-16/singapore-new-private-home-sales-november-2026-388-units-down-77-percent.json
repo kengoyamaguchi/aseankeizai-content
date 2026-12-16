@@ -1,0 +1,60 @@
+{
+  "slug": "singapore-new-private-home-sales-november-2026-388-units-down-77-percent",
+  "title": "シンガポール、11月の民間住宅の新規販売は388戸で前月比77%減 新規発売ゼロ",
+  "country": "シンガポール",
+  "category": "不動産・インフラ",
+  "articleType": "news",
+  "lead": "シンガポール都市再開発庁（URA）が12月15日に公表したデータによると、11月の民間住宅の新規販売はEC（エグゼクティブ・コンドミニアム）を除いて388戸で、10月の1,716戸から約77%減った。新規発売がなかったためだが、前年同月の325戸は約19%上回った。",
+  "summaryHtml": "<ul><li>11月の販売は388戸（EC除く）。ECを含めると397戸で、新規発売は0戸だった。</li><li>10月は1,716戸（EC除く）。前年同月の325戸からは約19%増えた。</li><li>地区別は、中心部以外の中央地域が約57%、中央地域の外が約35%、中心部は30戸。</li><li>10月に発売されたLucerne GrandとThomson Reserveが11月に162戸を売り、月間販売の41.8%を占めた。</li><li>ハトンズ・アジア（Huttons Asia）の推計では、1〜11月の発売は6,822戸で、前年同期の11,083戸から38.4%減った。</li></ul>",
+  "bodyHtml": "<h3>販売の内訳</h3><p>URAのデータをもとに、ビジネス・タイムズが12月15日（火）に伝えた。本記事は、同紙の記事を転載したRed Hot SingaporeとBeloudで確認した。開発業者が11月に売った民間住宅は、EC除きで388戸だった。10月の1,716戸から約77%減り、前年同月の325戸から約19%増えた。ECを含めると397戸で、新規発売はなかった。2025年11月は販売346戸、発売347戸、2026年10月は販売1,731戸、発売2,058戸だった。</p><p>地区別では、中心部以外の中央地域（Rest of Central Region）が約57%、中央地域の外（Outside Central Region）が約35%を占め、中心部（Core Central Region）は30戸にとどまった。10月に発売されたLucerne GrandとThomson Reserveは、11月にあわせて162戸を売り、月間販売の41.8%を占めた。新規発売がなくても、10月発売の物件が販売を支えた形である。</p><h3>新規発売の不在</h3><p>ハトンズ・アジアのマーク・イップ（Mark Yip）最高経営責任者は、11月に新たな売り出しがなく、供給が大きく絞られたと述べた。新規発売がなかった月は、2007年6月以降で2回目だという。同社の推計では、2026年1〜11月の発売は6,822戸で、前年同期の11,083戸から38.4%減った（Beloud）。10月は年内で最大の発売の波だった。11月の販売減は、その反動と年末の閑散期に入ったことを映すとみられる。</p><h3>見通しと日系企業への影響</h3><p>12月の販売は、新規発売の有無に左右されやすい。開発業者が発売を控えた月は、販売が伸びにくいことを今回の数字は示している。シンガポールで住宅開発や建材・設備の供給に関わる日系企業にとって、発売計画と販売ペースの動きは、需要を見るうえでの手がかりになる。</p><p>なお、本記事の数字は、URAの発表を伝えるビジネス・タイムズの転載記事に基づく。URAの原資料は、本記事の作成時に確認できていない。2つの転載は同じ記事に由来するため、独立した出典は実質1つである。</p>",
+  "dataFigure": "388戸",
+  "dataLabel": "11月の民間住宅の新規販売（EC除く）",
+  "dataSource": "シンガポール都市再開発庁（URA）、ビジネス・タイムズ転載、2026年12月15日",
+  "chart": {
+    "bars": [
+      {
+        "label": "25年11月",
+        "value": 325,
+        "display": "325戸"
+      },
+      {
+        "label": "26年10月",
+        "value": 1716,
+        "display": "1,716戸"
+      },
+      {
+        "label": "26年11月",
+        "value": 388,
+        "display": "388戸"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "name": "Red Hot Singapore（Business Times転載）",
+      "title": "Singapore new private home sales down 77% month on month in November as launches dry up",
+      "url": "https://www.redhot.sg/singapore-new-private-home-sales-down-77-month-on-month-in-november-as-launches-dry-up-750522.html",
+      "date": "2026-12-15"
+    },
+    {
+      "name": "Beloud（Business Times転載）",
+      "title": "Singapore new private home sales down 77% month on month in November as launches dry up",
+      "url": "https://www.beloud.com/news/152466515",
+      "date": "2026-12-15"
+    }
+  ],
+  "seoTitle": "シンガポール11月の新築住宅販売388戸、77%減",
+  "seoDescription": "シンガポールの11月の民間住宅の新規販売はEC除きで388戸、前月比約77%減。新規発売はゼロだったが、前年同月は約19%上回った。ハトンズは1〜11月の発売38.4%減と推計。",
+  "tags": [
+    "シンガポール",
+    "民間住宅",
+    "URA",
+    "新築販売",
+    "ハトンズ・アジア",
+    "マーク・イップ",
+    "EC"
+  ],
+  "publishAt": "2026-12-16T13:40:00+09:00",
+  "language": "ja",
+  "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/singapore-new-private-home-sales-november-2026-388-units-down-77-percent.png"
+}
