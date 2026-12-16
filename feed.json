@@ -1,7 +1,527 @@
 {
-  "generatedAt": "2026-12-14T21:27:48+09:00",
+  "generatedAt": "2026-12-16T10:27:06+09:00",
   "site": "東南アジア経済新聞",
   "articles": [
+    {
+      "slug": "indonesia-external-debt-october-2026-461-3-billion-dollars-gdp-30-8-percent",
+      "title": "インドネシアの対外債務、10月末は4,613億ドルに増加 政府分が膨らみGDP比30.8%",
+      "country": "インドネシア",
+      "category": "金融・市場",
+      "lead": "インドネシア中央銀行（BI）の12月15日の発表によると、2026年10月末の対外債務は4,613億ドル（約73.8兆円）で、9月末の4,603億ドルから10億ドル増えた。政府の債務が2,211億ドルに増え、国内総生産（GDP）比は30.8%だった。ビスニス・ドットコムが伝えた。",
+      "summaryHtml": "<ul><li>10月末の対外債務は4,613億ドル（約73.8兆円）で、9月末の4,603億ドルから10億ドル増えた。</li><li>政府の対外債務は2,211億ドル（約35.4兆円）で、9月末の2,202億ドルから増えた。要因は外貨ローンの引き出しと、国債への外国資金の流入である。</li><li>民間の対外債務は1,976億ドル（約31.6兆円）でほぼ横ばい。金融法人は増え、非金融法人は減った。</li><li>GDP比は30.8%。長期債務は全体の84.1%、民間分では76.3%を占める。</li><li>BIの第3四半期の発表は、9月末を4,589億ドルとしており、ビスニスが書く4,603億ドルと食い違う。</li></ul>",
+      "bodyHtml": "<h3>政府の債務が増加、民間は横ばい</h3><p>ビスニス・ドットコムによると、BIが12月15日に公表した2026年10月末の対外債務は4,613億ドル（約73.8兆円）で、9月末の4,603億ドルから10億ドル増えた。内訳は、政府が2,211億ドル（約35.4兆円）、民間が1,976億ドル（約31.6兆円）である。政府分は9月末の2,202億ドルから増えており、BIは外貨ローンの引き出しと、国債（SBN）への外国資金の流入を要因に挙げた。</p><p>民間の債務はほぼ横ばいで、金融法人の債務が増え、非金融法人の債務が減って相殺された。製造業、金融・保険、電力・ガス、鉱業の4部門で民間債務の80%を占める。中央銀行の債務は金額が示されておらず、非居住者によるインドネシア中銀債（SRBI）の保有増加が増加の要因とされた。</p><h3>GDP比と債務の構成</h3><p>対外債務のGDP比は30.8%で、長期債務が全体の84.1%を占める。政府の債務はほぼ全額が長期で、民間では76.3%である。政府の債務の使途を部門別にみると、保健・社会活動が21.9%、行政・国防・義務的社会保障が21.4%、教育が16%、建設が11.3%、運輸・倉庫が8.5%である。</p><p>BIの広報担当のラムダン・デニー・プラコソ（Ramdan Denny Prakoso）氏は、政府とBIの連携を重視する姿勢を示した。BIは対外債務の構造は健全だとの見方を示している。10月分の前年同月比は、ビスニスの記事に記載がない。</p><h3>食い違う9月末の数字</h3><p>ビスニスは9月末の総額を4,603億ドルと書く。一方、BIが11月16日に出した第3四半期の発表は、9月末を4,589億ドルとし、前年比7.2%増、GDP比30.9%、民間債務は1,963億ドルと書く。政府債務の2,202億ドルは両方で一致するが、総額は異なる。民間債務は、ビスニスの10月分が1,976億ドルで「ほぼ横ばい」とされ、BIの9月末の1,963億ドルより高い。数値の改定か、集計の基準の違いが考えられるが、出典は理由を説明していない。本稿は、10月の数字についてビスニスの報道を用いた。BIの10月分の発表ページは開けなかった。</p><h3>日系企業への影響と見通し</h3><p>インドネシアに進出する日系企業にとっては、ルピア安や金利上昇の局面で、対外債務の水準は為替と資金調達環境を測る材料になる。GDP比は30%台で推移しており、短期の返済負担が急に重くなる構造ではないとみられるが、国債への外国資金の流れは相場の動きに左右される。BIの理事会の結果と、11月分の統計が注目される。</p>",
+      "dataFigure": "4,613億ドル",
+      "dataLabel": "2026年10月末の対外債務残高",
+      "dataSource": "インドネシア中央銀行（ビスニス・ドットコム）、2026年12月15日",
+      "chart": {
+        "bars": [
+          {
+            "label": "政府",
+            "value": 221.1,
+            "display": "2,211億ドル"
+          },
+          {
+            "label": "民間",
+            "value": 197.6,
+            "display": "1,976億ドル"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "name": "Bisnis.com",
+          "title": "Utang Luar Negeri Indonesia Naik Jadi US$461,3 Miliar pada Oktober 2026",
+          "url": "https://ekonomi.bisnis.com/read/20261215/9/2029673/utang-luar-negeri-indonesia-naik-jadi-us4613-miliar-pada-oktober-2026",
+          "date": "2026-12-15"
+        },
+        {
+          "name": "Bank Indonesia",
+          "title": "Utang Luar Negeri Indonesia Triwulan III 2026 Tetap Terjaga",
+          "url": "https://www.bi.go.id/id/iru/highlight-news/Pages/Utang-Luar-Negeri-Indonesia-Triwulan-III-2026-Tetap-Terjaga.aspx",
+          "date": "2026-11-16"
+        }
+      ],
+      "seoTitle": "インドネシアの対外債務、10月末は4,613億ドル",
+      "seoDescription": "インドネシア中央銀行によると、10月末の対外債務は4,613億ドルで、9月末から10億ドル増えた。政府分は2,211億ドル、GDP比は30.8%。",
+      "tags": [
+        "インドネシア",
+        "対外債務",
+        "インドネシア中央銀行",
+        "BI",
+        "SBN",
+        "SRBI",
+        "GDP比"
+      ],
+      "publishAt": "2026-12-16T12:30:00+09:00",
+      "language": "ja",
+      "articleType": "news",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/indonesia-external-debt-october-2026-461-3-billion-dollars-gdp-30-8-percent.png"
+    },
+    {
+      "slug": "singapore-police-akira-ransomware-international-operation-2026",
+      "title": "シンガポール警察、Akiraランサムウェアの国際共同作戦に参加 国内の関連設備を押収",
+      "country": "シンガポール",
+      "category": "IT・スタートアップ",
+      "lead": "シンガポール警察（SPF）は12月15日、欧州刑事警察機構（ユーロポール）などが調整した身代金要求型ウイルス「Akira」の国際共同作戦に参加したと発表した。12月9日の作戦で、国内にあった関連設備を押収した。シンガポールでは2023年以降、少なくとも37件、183万シンガポールドル（約2.3億円）の被害が出ている。",
+      "summaryHtml": "<ul><li>SPFのサイバー司令部は、12月9日の作戦で、Akiraの活動を支えるとみられる国内のインフラを押収した。ユーロポールとユーロジャストが調整した。</li><li>シンガポールのほか、日本、米国、英国、ドイツなど12か国の当局が参加し、ルーマニアで容疑者1人が逮捕された。</li><li>300超のサーバーとドメインを押収または無効化し、750超のサーバーのイメージを取得した。暗号資産などは300万ユーロ超（約5.6億円）。</li><li>シンガポールの被害は2023年以降で少なくとも37件、損失は少なくとも183万シンガポールドル（約2.3億円）である。</li><li>Akiraは2023年3月から活動し、世界で1万2,000超の組織が被害を受け、推計損失は3.55億ユーロ（約660億円）超とされる。</li></ul>",
+      "bodyHtml": "<h3>国際共同作戦、国内の設備を押収</h3><p>ザ・スター（The Star）とマレーシア・メールが伝えたシンガポールのメディアの報道によると、SPFのサイバー司令部は12月9日の作戦で、Akiraの活動を支えるとみられるシンガポール国内のインフラを押収した。今後の犯罪利用を防ぎ、捜査の証拠を保全するのが目的である。作戦はユーロポールとユーロジャスト（欧州連合の司法協力機関）が調整した。</p><p>シンガポールのほか、参加したのは、フィンランド、フランス、ドイツ、イタリア、日本、オランダ、ポーランド、ルーマニア、スウェーデン、スイス、英国、米国の当局である。ルーマニアで容疑者1人が逮捕された。300超のサーバーとドメインを押収または無効化し、750超のサーバーのイメージを取得した。押収した暗号資産と法定通貨は300万ユーロ（約5.6億円）超で、ドイツの当局が1,650件超の被害通知を出し、作戦全体で600件超の悪用通知が出された（マレーシア・メール、ユーロポールの情報として）。</p><h3>被害の規模</h3><p>SPFによると、シンガポールでは2023年以降、少なくとも37件の被害があり、損失は少なくとも183万シンガポールドル（約2.3億円）である。Akiraは2023年3月から活動し、世界で1万2,000超の組織に影響し、推計損失は3.55億ユーロ（約660億円）超とされる（ユーロポールの情報）。被害を受けた企業名は、当局の発表では明らかにされていない。</p><h3>日系企業への影響と見通し</h3><p>身代金要求型ウイルスの被害は、シンガポールに地域拠点を置く企業にも及んでいる。日本の当局も今回の作戦に参加した。ただし、出典は日系企業の被害には触れていない。</p><p>押収で攻撃の基盤は一時的に弱まるが、集団が拠点を移して活動を再開する可能性は残る。企業側は、バックアップの運用、外部からの接続の管理、被害発生時の通報体制を点検する必要がある。SPFは、国際的な法執行機関と引き続き連携して、サイバー犯罪者の活動を妨害するとしている。本稿は、SPFやユーロポールの原文ではなく、報道2件に基づく。</p>",
+      "dataFigure": "37件",
+      "dataLabel": "シンガポールでの被害件数（2023年以降、少なくとも）",
+      "dataSource": "シンガポール警察（ザ・スター）、2026年12月15日",
+      "sources": [
+        {
+          "name": "The Star",
+          "title": "Singapore police join international agencies in op targeting ransomware group; one arrested overseas",
+          "url": "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/12/15/singapore-police-join-international-agencies-in-op-targeting-ransomware-group-one-arrested-overseas",
+          "date": "2026-12-15"
+        },
+        {
+          "name": "Malay Mail",
+          "title": "Singapore joins global operation against Akira ransomware that hit 12,000 organisations; servers seized",
+          "url": "https://www.malaymail.com/news/singapore/2026/12/15/singapore-joins-global-operation-against-akira-ransomware-that-hit-12000-organisations-servers-seized/247283",
+          "date": "2026-12-15"
+        }
+      ],
+      "seoTitle": "シンガポール警察、Akira対策の国際作戦に参加",
+      "seoDescription": "シンガポール警察は12月9日のAkiraランサムウェアの国際共同作戦に参加し、国内の関連設備を押収した。日本を含む12か国の当局が参加。国内の被害は2023年以降37件以上。",
+      "tags": [
+        "シンガポール",
+        "Akira",
+        "ランサムウェア",
+        "シンガポール警察",
+        "ユーロポール",
+        "サイバーセキュリティ",
+        "国際共同作戦"
+      ],
+      "publishAt": "2026-12-16T12:20:00+09:00",
+      "language": "ja",
+      "articleType": "news",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/singapore-police-akira-ransomware-international-operation-2026.png"
+    },
+    {
+      "slug": "malaysia-national-ageing-blueprint-2045-oil-gas-older-workers-rehire-pilot-2027",
+      "title": "マレーシア、石油・ガスで高齢労働者の再雇用を2027年に試行 国家高齢化計画NAB 2045の一環",
+      "country": "マレーシア",
+      "category": "政治・政策",
+      "lead": "マレーシアのアクマル・ナスルラ経済相は12月15日、高齢の石油・ガス労働者を再雇用する試行事業を2027年に始めると述べた。12月2日に国会へ提出された20年計画「国家高齢化ブループリント（NAB）2045」の一部で、若年層の雇用を減らさずに知識を継承できるかを検証する。",
+      "summaryHtml": "<ul><li>経済相は12月15日、マレーシア石油資源公社（MPRC）と共同で、高齢の石油・ガス労働者を再雇用する試行事業を2027年に始めると述べた（フリー・マレーシア・トゥデイ）。</li><li>高齢者を特定の専門職に置き、若年層の雇用機会を損なわずに知識を移せるかを検証する。結果しだいで他の産業に広げる可能性がある。</li><li>NAB 2045は5つの柱、34の戦略、125の施策からなり、期間は2026〜2045年の3期である。</li><li>65歳以上は2026年に約290万人で人口の8.4%。2048年に14%となり「高齢国」になる見通しである。</li><li>2027年度予算は、介護の施策に4,000万リンギ超（約15億円）を充てた。</li></ul>",
+      "bodyHtml": "<h3>石油・ガスで高齢者の再雇用を試行</h3><p>フリー・マレーシア・トゥデイ（FMT）によると、アクマル・ナスルラ・モハメド・ナシル（Akmal Nasrullah Mohd Nasir）経済相は12月15日、マレーシア石油資源公社（MPRC）と共同で、高齢の石油・ガス労働者を再雇用する試行事業を来年始めると述べた。高齢者を特定の専門職に配置し、経験と知識を若手に引き継げるかを確かめる。経済相は、知識の移転を体系的に進めれば、若い世代の雇用機会を奪わずに高齢者の就労を続けられるとした。</p><p>試行はNAB 2045の一部で、MPRCでの結果しだいで他の産業への拡大を検討する。</p><h3>NAB 2045の中身と高齢化の見通し</h3><p>NAB 2045は12月2日に下院へ提出された。ザ・スター（The Star）によると、5つの柱のもとに34の戦略と125の施策があり、第1期が2026〜2027年、第2期が2028〜2030年、第3期が2031〜2045年である。進捗は6か月ごとに国家経済行動会議へ報告する。</p><p>マレーシアの人口は2026年に3,440万人で、65歳以上は約290万人、8.4%を占める。2048年には65歳以上が14%（FMTは14.2%）となり、国連の基準で「高齢国」になる見通しである。高齢化社会に入った2021年から27年で到達する計算になる。合計特殊出生率は2025年に1.5で、人口を維持できる2.1を下回る（マレーシ・メール、ザ・スター）。</p><p>マレーシア・メールによると、対策を取らない場合、高齢化に関する公的支出はGDP比4.1%（2023年）から2050年に7.5%に増え、潜在成長率は3.6%から約2%に下がり、連邦政府の債務はGDP比で140%近くになる。マレーシア・メールによると、経済相はこれは確定ではなくリスクだと説明した。</p><h3>予算と制度の説明</h3><p>2027年度予算は、介護の施策に4,000万リンギ超（約15億円）を充てた。介護人材8,000人の訓練、介護サービスのサービス税の引き下げ、統合ケア専門センター2か所などが含まれる。第13次マレーシア計画は、2030年までに熟練した介護人材5万人を目標にしている（マレーシア・メール）。</p><p>マレーシア・メールによると、政府は退職年齢の見直しは65歳への引き上げを意味しないと説明した。白書自体は、新税や新たな負担金、医療保険の義務化を導入せず、EPF加入者に年金の購入を自動的には義務づけないとしている。一方、税基盤を広げるための税制の見直しは別に行うという。再雇用は、助言役や研修担当などの形で、本人の選択として進める方針である。</p><h3>日系企業への影響と見通し</h3><p>マレーシアに拠点を置く日系企業にとっては、現地の雇用と人事の制度が長期でどう動くかの材料になる。退職年齢は引き上げないとされており、定年後の再雇用や技能継承の仕組みづくりが焦点とみられる。試行事業の対象は石油・ガス分野に限られ、他の産業への拡大は結果しだいである。2027年の開始時期の詳細と、民間企業への働きかけの有無が注目される。</p>",
+      "dataFigure": "2048年",
+      "dataLabel": "マレーシアが「高齢国」になる見通しの年（65歳以上が14%）",
+      "dataSource": "マレーシア経済省、国家高齢化ブループリント（ザ・スター）、2026年12月2日",
+      "sources": [
+        {
+          "name": "Free Malaysia Today",
+          "title": "Pilot programme to rehire older O&G workers to begin next year, says Akmal",
+          "url": "https://www.freemalaysiatoday.com/category/nation/2026/12/15/pilot-programme-to-rehire-older-o-g-workers-to-begin-next-year-says-akmal",
+          "date": "2026-12-15"
+        },
+        {
+          "name": "Malay Mail",
+          "title": "Malaysia set to become an aged nation by 2048: What the White Paper means for you",
+          "url": "https://www.malaymail.com/news/malaysia/2026/12/10/malaysia-set-to-become-an-aged-nation-by-2048-what-the-white-paper-means-for-you/246498",
+          "date": "2026-12-10"
+        },
+        {
+          "name": "The Star",
+          "title": "20-year plan to prepare Malaysia for ageing nation tabled in Parliament",
+          "url": "https://www.thestar.com.my/news/nation/2026/12/02/20-year-plan-to-prepare-malaysia-for-ageing-nation-tabled-in-parliament",
+          "date": "2026-12-02"
+        }
+      ],
+      "seoTitle": "マレーシア、石油・ガスで高齢者再雇用を試行",
+      "seoDescription": "マレーシアは国家高齢化計画NAB 2045の一環で、石油・ガスの高齢労働者を再雇用する試行事業を2027年に開始。65歳以上は2048年に人口の14%となる見通し。",
+      "tags": [
+        "マレーシア",
+        "国家高齢化ブループリント",
+        "NAB 2045",
+        "高齢者再雇用",
+        "MPRC",
+        "アクマル・ナスルラ",
+        "高齢化"
+      ],
+      "publishAt": "2026-12-16T12:10:00+09:00",
+      "language": "ja",
+      "articleType": "news",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/malaysia-national-ageing-blueprint-2045-oil-gas-older-workers-rehire-pilot-2027.png"
+    },
+    {
+      "slug": "philippines-remittances-october-2026-personal-3-63-billion-dollars-10-month-high",
+      "title": "フィリピンの海外送金、10月は個人送金36.3億ドルで10か月ぶりの高水準 伸びは3.1%",
+      "country": "フィリピン",
+      "category": "経済",
+      "lead": "フィリピン中央銀行（BSP）の12月15日の発表によると、10月の個人送金は36.29億ドル（約5,800億円）で、前年同月比3.1%増えた。銀行経由の現金送金は32.68億ドル（約5,200億円）で、2025年12月以来、10か月ぶりの高さとなった。ペソ安が進む中、家計の収入を支える送金が持ち直した。",
+      "summaryHtml": "<ul><li>10月の個人送金は36.29億ドル（約5,800億円）で、前年同月比3.1%増。9月は35.53億ドルだった。</li><li>銀行経由の現金送金は32.68億ドル（約5,200億円）で約3%増。2025年12月の35.22億ドル以来の高さである。</li><li>1〜10月の個人送金は332.8億ドル（約5.3兆円）で2.4%増。現金送金は298.83億ドル（約4.8兆円）だった。</li><li>現金送金の送金元は、1〜10月で米国が39.8%、シンガポール7.2%、サウジアラビア6.4%、日本5.9%、英国4.6%（GMAニュース）。</li><li>RCBCのエコノミストは、ドルとペソの相場が64ペソ台で、2月28日から約11.2%上がったと指摘した。</li></ul>",
+      "bodyHtml": "<h3>個人送金は36.29億ドル、現金送金も10か月ぶりの高さ</h3><p>GMAニュースによると、BSPが12月15日（火）に発表した10月の個人送金（personal remittances）は36.29億ドル（約5,800億円）で、前年同月の35.19億ドルから3.1%増えた。9月は35.53億ドルである。フィリピン・スターは「36.3億ドル」と丸めて報じ、2025年12月の38.9億ドル以来の高水準で、伸びは1月の3.5%増以来の高さだとした。</p><p>銀行経由の現金送金（cash remittances）は32.68億ドル（約5,200億円）で、前年同月の31.71億ドルから約3%増えた。2025年12月の35.22億ドル以来、10か月ぶりの高さである。フィリピン・スターによると、陸上で働く労働者の送金は26.3億ドル（約4,200億円）で3.2%増、船員の送金は6.4億ドル（約1,020億円）で2.3%増だった。「10か月ぶり」の基準は、個人送金（フィリピン・スター）と現金送金（GMAニュース、デイリー・トリビューン）で異なる。</p><h3>累計と送金元</h3><p>1〜10月の個人送金は332.8億ドル（約5.3兆円）で、前年同期の324.93億ドルから2.4%増えた。現金送金は298.83億ドル（約4.8兆円）で、前年同期は292.02億ドルである。第3四半期の個人送金は国内総生産（GDP）の8.4%に当たる（フィリピン・スター）。</p><p>現金送金の送金元は、1〜10月の割合で、米国が39.8%、シンガポールが7.2%、サウジアラビアが6.4%、日本が5.9%、英国が4.6%である。日本の割合は、GMAニュースが5.9%、デイリー・トリビューンが5%と書き、数字が食い違う。BSPは、送金業者を経由した分は本店のある国（多くは米国）に計上されると説明している（GMAニュース）。</p><h3>エコノミストの見方と日系企業への影響</h3><p>フィリピン商業銀行（RCBC）のチーフエコノミスト、マイケル・リカフォート（Michael Ricafort）氏は、第4四半期は海外就労者の送金とペソへの換算が季節的に増えると指摘した。ドルとペソの相場は64ペソ台で、2026年2月28日から約11.2%上がったという。送金の伸びが前年比で1桁台でも、明るい材料だと述べた（デイリー・トリビューン）。</p><p>レイエス・タカンドン社のシニアアドバイザー、ジョナサン・ラベラス（Jonathan Ravelas）氏は、地政学的な緊張の緩和が追い風になった可能性があるとしつつ、本当の強さは海外就労者の粘り強さにあると述べ、年末に向けて送金がさらに勢いを増すとみる（フィリピン・スター）。</p><p>送金は家計の消費を支える。フィリピンで消費財を売る日系企業にとっては、年末商戦の需要を測る材料になる。12月分の送金と、ペソ相場の動きが今後の注目点である。本稿はBSPの原データを開けておらず、報道3件の数字に基づく。</p>",
+      "dataFigure": "36.3億ドル",
+      "dataLabel": "10月の個人送金（前年同月比3.1%増）",
+      "dataSource": "フィリピン中央銀行（GMAニュース）、2026年12月15日",
+      "chart": {
+        "bars": [
+          {
+            "label": "前年10月",
+            "value": 35.19,
+            "display": "35.19億ドル"
+          },
+          {
+            "label": "9月",
+            "value": 35.53,
+            "display": "35.53億ドル"
+          },
+          {
+            "label": "10月",
+            "value": 36.29,
+            "display": "36.29億ドル"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "name": "GMA News Online",
+          "title": "October remittances climb to 10-month high",
+          "url": "https://www.gmanetwork.com/news/money/economy/1012709/october-remittances-climb-to-10-month-high/story/",
+          "date": "2026-12-15"
+        },
+        {
+          "name": "Daily Tribune",
+          "title": "OFW cash remittances hit 10-month high of $3.27B in October",
+          "url": "https://tribune.net.ph/2026/12/15/ofw-cash-remittances-hit-10-month-high-of-327b-in-october",
+          "date": "2026-12-15"
+        },
+        {
+          "name": "The Philippine Star",
+          "title": "OFW remittances hit $3.63 billion in October",
+          "url": "https://www.philstar.com/business/2026/12/16/2577046/ofw-remittances-hit-363-billion-october",
+          "date": "2026-12-16"
+        }
+      ],
+      "seoTitle": "フィリピン10月の個人送金36.3億ドル 3.1%増",
+      "seoDescription": "フィリピン中央銀行によると、10月の個人送金は36.29億ドルで前年同月比3.1%増。現金送金は32.68億ドルで10か月ぶりの高さ。1〜10月の個人送金は332.8億ドル。",
+      "tags": [
+        "フィリピン",
+        "海外送金",
+        "BSP",
+        "海外就労者",
+        "個人送金",
+        "RCBC",
+        "ペソ"
+      ],
+      "publishAt": "2026-12-16T12:00:00+09:00",
+      "language": "ja",
+      "articleType": "news",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/philippines-remittances-october-2026-personal-3-63-billion-dollars-10-month-high.png"
+    },
+    {
+      "slug": "philippines-cebu-pacific-november-2026-passengers-6-8-percent",
+      "title": "セブパシフィック、11月の旅客は6.8%増の228.6万人 国際線の搭乗率は6.9ポイント上昇",
+      "country": "フィリピン",
+      "category": "観光・航空",
+      "lead": "フィリピンの格安航空大手セブパシフィック（Cebu Pacific）は、2026年11月の旅客数が前年同月比6.8%増の228.6万人だったと発表した。国際線の搭乗率は83.7%で、前年同月から6.9ポイント上がった。1〜11月の累計は2,514万人で、2025年の年間旅客に迫っている。",
+      "summaryHtml": "<ul><li>11月の旅客は228.6万人で前年同月比6.8%増。国内線は165.7万人（5.7%増）、国際線は62.9万人（9.7%増）。</li><li>全体の搭乗率は84.5%（前年同月81.8%）。国際線は83.7%で、前年同月の76.8%から6.9ポイント上がった。</li><li>11月の座席供給は3.3%増で、旅客の伸びが供給を上回った。国際線の座席は0.6%増にとどまった。</li><li>1〜11月の旅客は2,514万人で4%増。2025年の年間旅客は2,688万人である。</li><li>親会社セブ・エア（Cebu Air）の1〜9月は、売上高が962.3億ペソ（約2,400億円）で、127.8億ペソ（約320億円）の純損失だった。</li></ul>",
+      "bodyHtml": "<h3>11月は国際線の搭乗率が大きく改善</h3><p>GMAニュースによると、セブパシフィックの2026年11月の旅客は228.6万人で、前年同月の214万人から6.8%増えた。国内線は165.7万人で5.7%増、国際線は62.9万人で9.7%増である。マニラ・ブレティンとデイリー・トリビューンは、旅客数を229万人と丸めて伝えている。</p><p>搭乗率は全体で84.5%と、前年同月の81.8%を上回った。国内線は84.8%（前年同月83.8%）、国際線は83.7%（同76.8%）で、国際線が6.9ポイントと大きく改善した。デイリー・トリビューンによると、11月の座席供給は全体で3.3%増、うち国際線は0.6%増、国内線は4.4%増で、旅客の伸びが供給の伸びを上回った。</p><h3>1〜11月の累計は2,514万人</h3><p>1〜11月の累計旅客は2,514万人で、前年同期の2,417万人から4%増えた。国内線は1,889.6万人で5%増、国際線は624.4万人で1.1%増である（GMAニュース）。累計の座席供給は3,049万人分で6%増え、旅客の伸びを上回ったため、累計の搭乗率は82.5%にとどまる（マニラ・ブレティン）。11月は、この関係が逆転した形になる。</p><p>2025年の年間旅客は2,688万人で、1〜11月の累計との差は174万人である。マニラ・ブレティンは、同社が年末の旅行需要を受けて旅客の記録更新を視野に入れていると伝えた。社長兼最高商務責任者のアレクサンダー・ラオ（Alexander Lao）氏は、年末のピークと2027年に向けて先行予約が堅調で、楽観的だと述べた。路線網は国内35か所、国際25か所である。</p><h3>赤字が続く収支と機材</h3><p>親会社セブ・エアの1〜9月の売上高は962.3億ペソ（約2,400億円）で、10%増えた。旅客収入が約68%を占める。一方、純損失は127.8億ペソ（約320億円）だった（マニラ・ブレティン）。旅客が増えても、黒字化には座席の使い方と費用の管理が問われる。同社は燃費の良いエアバスA321neoを7機加える。</p><p>フィリピンへ出張・駐在する日本人にとっては、国際線の需要の強さは、座席の取りやすさや運賃に影響しうる材料である。ただし、出典に日本路線の個別の数字は無い。12月の旅客数と、2025年の年間実績を超えるかどうかが、次の注目点である。会社の原資料（取引所への開示）は確認できておらず、報道3件の数字に基づく。</p>",
+      "dataFigure": "6.8%",
+      "dataLabel": "11月の旅客数の前年同月比",
+      "dataSource": "セブパシフィック（GMAニュース）、2026年12月15日",
+      "sources": [
+        {
+          "name": "GMA News Online",
+          "title": "Cebu Pacific passenger traffic rises 6.8% to 2.286M in November",
+          "url": "https://www.gmanetwork.com/news/money/companies/1012681/cebu-pacific-passenger-traffic-rises-6-8-to-2-286m-in-november/story/",
+          "date": "2026-12-15"
+        },
+        {
+          "name": "Manila Bulletin",
+          "title": "Cebu Pacific eyes record passenger traffic as holiday travel demand soars",
+          "url": "https://mb.com.ph/2026/12/15/cebu-pacific-eyes-record-passenger-traffic-as-holiday-travel-demand-soars",
+          "date": "2026-12-15"
+        },
+        {
+          "name": "Daily Tribune",
+          "title": "Fuller flights buoy Cebu Pacific's 2027 outlook",
+          "url": "https://tribune.net.ph/2026/12/15/fuller-flights-buoy-cebu-pacifics-2027-outlook",
+          "date": "2026-12-16"
+        }
+      ],
+      "seoTitle": "セブパシフィック、11月旅客6.8%増 国際線好調",
+      "seoDescription": "セブパシフィックの11月の旅客は前年同月比6.8%増の228.6万人。国際線の搭乗率は83.7%で6.9ポイント上昇。1〜11月の累計は2,514万人で、2025年の年間実績に迫る。",
+      "tags": [
+        "フィリピン",
+        "セブパシフィック",
+        "Cebu Pacific",
+        "旅客数",
+        "搭乗率",
+        "セブ・エア",
+        "アレクサンダー・ラオ"
+      ],
+      "publishAt": "2026-12-16T11:50:00+09:00",
+      "language": "ja",
+      "articleType": "news",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/philippines-cebu-pacific-november-2026-passengers-6-8-percent.png"
+    },
+    {
+      "slug": "singapore-mas-survey-december-2026-growth-6-percent-2027-3-8-percent",
+      "title": "シンガポールの民間予測、2026年成長率を6%に上方修正 MAS調査 2027年は3.8%",
+      "country": "シンガポール",
+      "category": "経済",
+      "lead": "シンガポール金融管理局（MAS）が12月15日に公表した民間予測者の調査で、2026年のGDP成長率の予測（中央値）は6%となり、9月調査の5%から上がった。2027年は3.1%から3.8%に引き上げられた。一方、下振れ要因に「AIバブルの崩壊」を挙げた回答は87.5%に増えた。",
+      "summaryHtml": "<ul><li>MASの12月の調査で、2026年のGDP成長率の予測（中央値）は6%（9月調査は5%）、2027年は3.8%（同3.1%）に上がった。</li><li>2026年7〜9月期の成長率は前年同期比6.1%、1〜9月期は6.2%。10〜12月期は5.5%と見込まれている。</li><li>2026年の物価上昇率は総合1.9%、コア1.7%に下がった。2027年は総合・コアとも1.9%の予測である。</li><li>下振れ要因に「AIバブルの崩壊」を挙げた回答は87.5%で、9月調査の64.7%から増えた。</li><li>2027年1月の会合で為替バンドの傾きの引き締めを予想した回答は10.5%（9月は5.3%）で、大半は変更なしとみている。</li></ul>",
+      "bodyHtml": "<h3>2026年は6%、2027年は3.8%に上方修正</h3><p>MASは12月15日、民間の予測者を対象にした調査の結果を公表した。11月24日に25人へ調査票を送り、20人が回答した（ビジネス・タイムズの記事のロングブリッジ転載）。2026年のGDP成長率の予測（中央値）は6%で、9月調査の5%から1ポイント上がり、2027年は3.1%から3.8%になった。2026年7〜9月期の成長率は前年同期比6.1%、1〜9月期は6.2%で、10〜12月期は5.5%と見込まれている。</p><p>2026年の業種別の成長率予測は、卸・小売が11.3%、建設が9.4%、製造業が9.1%である。非石油国内輸出（NODX）は34.8%増の予測で、9月調査の17%増から大きく上がった（ロングブリッジ）。物価上昇率は、2026年が総合1.9%（9月調査は2.1%）、コア1.7%（同1.9%）、2027年は総合・コアとも1.9%である。2026年末の失業率は2.0%と見込まれている（BigGo）。</p><h3>AIバブルが最大の下振れ要因</h3><p>下振れ要因に「AIバブルの崩壊」を挙げた回答は87.5%で、9月調査の64.7%から増えた。最も重要なリスクに挙げた割合は68.8%である。2位は中東紛争の長期化・悪化、3位は貿易摩擦だった。上振れ要因では、技術サイクルの持続を挙げた回答が93.8%に上った。</p><p>DBSのシニアエコノミスト、チュア・ハン・テン（Chua Han Teng）氏は、上方修正は1〜9月の堅調な成長を反映したものだと述べた。スタンダードチャータードのASEAN担当エコノミスト、ジョナサン・コー（Jonathan Koh）氏は、AI関連の業種が成長の主な牽引役になってきたと述べ、AI需要が鈍れば総合GDPの重しになりうると指摘した。メイバンクのチュア・ハク・ビン（Chua Hak Bin）氏は、2027年を4.2%とコンセンサスより強く見ており、見出しのGDPは強いが労働市場と小売・飲食などの消費関連業種は弱い「K字型」の拡大に懸念を示した。</p><h3>金融政策の見方と政府の見通し</h3><p>MASは10月の会合で、為替政策（S$NEER）の上昇率を維持した。傾きの引き上げを予想していたエコノミストが多く、市場の予想とは異なる結果だった（ロングブリッジ）。今回の調査で、2027年1月の会合で傾きの引き締めを予想した回答は10.5%（9月調査は5.3%）にとどまり、大半は変更なしとみている。</p><p>政府は11月に、2026年の成長率の見通しを約6%に引き上げ、2027年は2.5〜4.5%とした（BigGo）。民間の中央値3.8%は、政府の見通しの範囲に入る。</p><p>シンガポールに地域統括拠点を置く日系企業にとっては、輸出の拡大は追い風になる一方、成長がAI関連に偏っているとの指摘もある。今後はAI投資の動向と、労働市場や消費関連業種への波及が注目される。本稿はMASの原資料を開けておらず、ロングブリッジ、BigGo、CNAを引用した報道に基づく。</p>",
+      "dataFigure": "3.8%",
+      "dataLabel": "2027年のGDP成長率予測（中央値、9月調査は3.1%）",
+      "dataSource": "MAS民間予測者調査（ビジネス・タイムズ）、2026年12月15日",
+      "chart": {
+        "bars": [
+          {
+            "label": "26年前回",
+            "value": 5,
+            "display": "5%"
+          },
+          {
+            "label": "26年今回",
+            "value": 6,
+            "display": "6%"
+          },
+          {
+            "label": "27年前回",
+            "value": 3.1,
+            "display": "3.1%"
+          },
+          {
+            "label": "27年今回",
+            "value": 3.8,
+            "display": "3.8%"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "name": "Longbridge（Business Times配信）",
+          "title": "Economists raise 2027 Singapore full-year growth forecast to 3.8% in latest MAS poll",
+          "url": "https://longbridge.com/en/news/308792570",
+          "date": "2026-12-15"
+        },
+        {
+          "name": "BigGo Finance",
+          "title": "Singapore Economists Lift 2026 GDP Forecast to 6%, See Slower 3.8% Growth in 2027",
+          "url": "https://finance.biggo.com/news/110bd853-c4e7-4c2a-9692-45822d068a55",
+          "date": "2026-12-15"
+        },
+        {
+          "name": "Matrix News（CNA引用）",
+          "title": "Economists lift Singapore's 2026 growth forecast to 6%, citing AI risks",
+          "url": "https://web.matrixnews.in/news/j7ioa5bflumde/economists-lift-singapores-2026-growth-forecast-to-6-percent-citing-ai-risks",
+          "date": "2026-12-15"
+        }
+      ],
+      "seoTitle": "MAS調査、シンガポール2026年成長6%に上方修正",
+      "seoDescription": "MASの民間予測者調査で、シンガポールの2026年成長率予測は6%、2027年は3.8%に上方修正。AIバブル崩壊を下振れ要因に挙げた回答は87.5%に増えた。",
+      "tags": [
+        "シンガポール",
+        "MAS",
+        "GDP成長率",
+        "民間予測者調査",
+        "AIバブル",
+        "DBS",
+        "S$NEER"
+      ],
+      "publishAt": "2026-12-16T11:40:00+09:00",
+      "language": "ja",
+      "articleType": "news",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/singapore-mas-survey-december-2026-growth-6-percent-2027-3-8-percent.png"
+    },
+    {
+      "slug": "thailand-fy2028-budget-deficit-3-02-percent-no-vat-hike-medium-term-fiscal-plan",
+      "title": "タイ、2028年度のVAT引き上げを見送り 中期財政計画で赤字はGDP比3.02%に縮小",
+      "country": "タイ",
+      "category": "経済",
+      "lead": "タイ政府は2028〜2031年度の中期財政計画で、2028年度のVAT（付加価値税）を7%から8.5%に上げる案を見送った。ロイターによると、2028年度の歳出は3兆9,150億バーツ（約18兆4,000億円）、財政赤字はGDP比3.02%で、赤字額は前年度の7,880億バーツから6,530億バーツに減る見通しである。",
+      "summaryHtml": "<ul><li>首相が議長を務める国家財政金融政策委員会が12月14日に2028〜2031年度の中期財政計画案を支持し、15日の閣議に諮られた。</li><li>エクニティ財務相兼副首相は、2028年のVAT引き上げは不要と述べた。タイ・エグザミナーによると、予定していた引き上げ幅は7%から8.5%だった。前の計画（2027〜2030年度）は2028年と2030年に増税などを想定していた。</li><li>ロイターによると、2028年度の歳出は3兆9,150億バーツで前年度比3.35%増、赤字は6,530億バーツで17.13%減、GDP比3.02%である。</li><li>公的債務は2028年度末にGDP比67.71%（ロイター）。法定上限の70%は変えない。</li><li>10〜11月の総歳入は目標を約460億バーツ（約2,160億円）上回った。国民党は代わりの財源が不明だと批判している。</li></ul>",
+      "bodyHtml": "<h3>VATの引き上げを外した中期計画</h3><p>ネーション（The Nation）によると、12月14日（月）に首相が議長を務める国家財政金融政策委員会が、2028〜2031年度の4年間の中期財政計画案を支持し、翌15日（火）の閣議に諮られた。エクニティ・ニティタンプラパス（Ekniti Nitithanprapas）財務相兼副首相は、2028年のVAT引き上げは不要と述べた。タイ・エグザミナーによると、予定していた引き上げ幅は現行の7%から8.5%だった。前の計画（2027〜2030年度）は、2028年と2030年にVATの引き上げか同等の歳入措置を想定していた。</p><p>財政赤字を2029年までにGDP比3%未満にする目標は維持する。ネーションは直近の赤字の見通しをGDP比3.1〜3.2%と伝え、タイ・エグザミナーは4.4%から約3.2%に下がると書いた。年度の指定が出典で異なるため、本稿では年度が明示されたロイターの数字を軸にする。</p><h3>2028年度予算案の数字</h3><p>ロイターによると、2028年度の歳出は3兆9,150億バーツ（約18兆4,000億円）で、2027年度の3兆7,880億バーツ（約17兆8,000億円）より3.35%増える。赤字は6,530億バーツ（約3兆700億円）で、2027年度の7,880億バーツ（約3兆7,000億円）から17.13%減り、GDP比は3.02%になる。計算は1ドル＝34.05バーツで、歳出は約1,149.8億ドルである。2028年度予算案は、来週の閣議で審議される見通しである。</p><p>公的債務は、ロイターが2028年度末にGDP比67.71%とする。ネーションとタイ・エグザミナーは、ピークを66〜67%と書く。基準の時点が異なる可能性があるが、記事は理由を説明していない。政府債務はGDP比62〜63%（ネーション）で、法定上限70%は変えない。財務相は、格付け会社の見通しが「ネガティブ」から「安定的」に改善したと述べた（機関名は出典に無い）。</p><h3>歳入の上振れと、野党の批判</h3><p>ネーションによると、10〜11月の2か月間の総歳入は目標を約460億バーツ（約2,160億円）、純歳入は約360億バーツ（約1,690億円）上回った。タイ・エグザミナーは純歳入の上振れを300億〜360億バーツと書く。歳入はGDP比15%未満で、地域平均の約18%、経済協力開発機構（OECD）の21%以上を下回る（財政政策局のヴィニット局長）。</p><p>国民党（People's Party）のシリカンヤ・タンサクン副党首は、VATの据え置きは「良いニュース」だとしながら、代わりの財源が不明だと批判した。タイ・エグザミナーによると、野党の試算では歳入の穴は1,000億〜1,400億バーツ（約4,700億〜6,600億円）で、追加の借り入れや歳出削減が要る。これは野党の試算であり、政府の公式な見通しではない。</p><h3>日系企業への影響と見通し</h3><p>VATの据え置きは、消費者向けの販売価格や、国内で調達する部材のコストを動かす要因が一つ減ることを意味する。一方で、財政赤字の縮小を歳出の削減や追加の借り入れで進めるなら、公共事業や政府調達の発注に影響が出る可能性がある。2028年度予算案の審議と、増税を回避した分の財源をどう手当てするかが、注目点である。出典は報道3件で、財務省や閣議資料の原文は確認できていない。</p>",
+      "dataFigure": "3.02%",
+      "dataLabel": "2028年度予算案の財政赤字（GDP比）",
+      "dataSource": "ロイター（Yahoo Finance配信）、2026年12月15日",
+      "chart": {
+        "bars": [
+          {
+            "label": "2027年度",
+            "value": 788,
+            "display": "7,880億"
+          },
+          {
+            "label": "2028年度",
+            "value": 653,
+            "display": "6,530億"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "name": "ロイター（Yahoo Finance配信）",
+          "title": "Thailand projects spending of $115 billion for 2028 fiscal year",
+          "url": "https://finance.yahoo.com/economy/policy/articles/thailand-projects-spending-115-billion-081417412.html",
+          "date": "2026-12-15"
+        },
+        {
+          "name": "The Nation",
+          "title": "Fiscal policy panel backs fiscal plan, sees no need for 2028 VAT hike",
+          "url": "https://www.nationthailand.com/business/economy/40074631",
+          "date": "2026-12-14"
+        },
+        {
+          "name": "Thai Examiner",
+          "title": "Finance minister claims a strong fiscal run as planned VAT hike in 2028 is scrapped at high level talks",
+          "url": "https://www.thaiexaminer.com/thai-news-foreigners/2026/12/14/finance-minister-claims-a-strong-fiscal-run-as-planned-vat-hike-in-2028-is-scrapped-at-high-level-talks/",
+          "date": "2026-12-14"
+        }
+      ],
+      "seoTitle": "タイ、2028年度のVAT引き上げ見送り 赤字3.02%",
+      "seoDescription": "タイは中期財政計画（2028〜2031年度）で2028年度のVAT引き上げを見送った。2028年度の歳出は3兆9,150億バーツ、赤字はGDP比3.02%で6,530億バーツの見通し。",
+      "tags": [
+        "タイ",
+        "中期財政計画",
+        "VAT",
+        "エクニティ",
+        "2028年度予算",
+        "財政赤字",
+        "国民党"
+      ],
+      "publishAt": "2026-12-16T11:30:00+09:00",
+      "language": "ja",
+      "articleType": "news",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/thailand-fy2028-budget-deficit-3-02-percent-no-vat-hike-medium-term-fiscal-plan.png"
+    },
+    {
+      "slug": "vietnam-us-reciprocal-trade-agreement-joint-statement-talks-concluded",
+      "title": "米越、互恵貿易協定の交渉終結で共同声明に署名 関税率や条文は報じられず、正式署名はこれから",
+      "country": "ベトナム",
+      "category": "貿易・物流",
+      "lead": "ベトナムのトー・ラム書記長兼国家主席と米国のトランプ大統領は現地時間12月14日、G20首脳会議の場で、互恵的な貿易協定（ART）の交渉終結を確認する共同声明に署名した。2025年4月に始まった交渉は終わったが、関税率や協定本文は報じられておらず、正式署名と発効には国内手続きが残る。",
+      "summaryHtml": "<ul><li>現地時間12月14日午後、マイアミでトー・ラム氏とトランプ氏が、ARTの交渉終結を確認する共同声明に署名した（ベトナム通信社、VNA）。</li><li>交渉は2025年4月に始まり、対面の正式会合は7回。対象は関税、非関税措置、デジタル貿易、経済安全保障などに及ぶ。</li><li>関税率や協定本文は、VNAの報道に示されていない。両国は正式署名と発効に向けて、国内手続きを進める。</li><li>米越の二国間貿易は約2,004億ドル（約32兆円）で、VNAは期間を明記せず2025年比28.7%増と伝える。米国はベトナムの最大の輸出市場である。</li><li>二重課税回避協定の改正議定書も、草案の全文で両国が原則合意している。</li></ul>",
+      "bodyHtml": "<h3>共同声明の内容</h3><p>VNAによると、署名は現地時間12月14日午後、G20首脳会議の場でマイアミ（フロリダ州）で行われた。交渉は2025年4月に始まり、対面の正式会合を7回、閣僚級・実務レベルのオンライン会合を多数重ねた。対象は、関税、輸入許可・技術的貿易障壁・農業・知的財産・税関協力・サービス・投資・環境といった非関税措置、デジタル貿易、経済安全保障、商業機会、執行である。ARTは、2000年の二国間貿易協定と2007年の貿易投資枠組み協定を補完し、発展させる位置づけとされる。12月14日に伝えた「G20会期中に署名へ」の続報にあたる。</p><p>トランプ氏は、ベトナムは米国の第7位の貿易相手で、協定は「ゴールドスタンダード」の内容だと述べ、残りの手続きを速やかに終えて早期の署名に向かうとした。トー・ラム氏は、ベトナム企業が米国のパートナーと約1,400億ドル（約22兆円）近い商業契約を結び、うち約1,000億ドル（約16兆円）がボーイング機の購入とリースだと説明した。</p><p>数字の出どころには注意が要る。VNAが国際報道を整理した記事は、ホワイトハウスの数字として「協定の合計は190億ドル（約3.0兆円）超」「うちボーイング777型機20機超の契約が132億ドル（約2.1兆円）」を紹介している。トー・ラム氏の1,400億ドルとは範囲が異なる可能性があり、本稿では混ぜずに並べた。</p><h3>市場開放の中身と今後の手続き</h3><p>工業貿易省のルオン・ホアン・タイ（Luong Hoang Thai）次官はVNAの取材に、ベトナムが米国の物品・サービスに市場を広く開き、米国は域内の他国に与える条件と同等の市場安定を約束すると説明した。投資、知的財産、デジタル経済、医薬品、技術的貿易障壁にも及ぶという。同省は11月21日付の政府決議403/NQ-CPで、貿易黒字の管理と輸出市場の多角化を提案しており、批准の過程で、貿易黒字のリスクと特定市場への過度な依存を管理する行動計画を作る方針である。</p><p>VNAの報道には、具体的な関税率や譲許の中身は示されていない。関税がどの水準になるかは、協定本文や米側の資料が出るまで確定しない。</p><h3>二重課税と投資の数字</h3><p>同じ日、ゴ・ヴァン・トゥアン（Ngo Van Tuan）財務相が議長を務めるベトナムと米国のビジネス円卓会議がマイアミで開かれ、米企業が二重課税回避協定の早期の署名・発効を求めた。同協定は2015年7月7日にワシントンで署名されたが未発効で、米上院の承認待ちである。改正議定書は草案の全文で両国が原則合意しており、米企業の関心としてアップルの名が挙がった（VNA）。</p><p>米国の対越投資は、2026年10月30日時点で、有効投資国154か国のうち11位である。1,622件、登録資本は約126億ドル（約2兆円）弱で、外国直接投資全体の2.2%にとどまる。2026年1〜10月の新規投資は127件、約3.3億ドル（約530億円）で、前年同期比45.9%減だった（VNA）。</p><h3>日系企業への影響と見通し</h3><p>ベトナムに生産拠点を置き、米国向けに輸出する日系企業にとって、ARTの関税条件は調達や輸出先の判断に直結する。ただしVNAの報道に関税率が示されていないため、現時点で影響を見積もることはできない。正式署名の日程も示されておらず、批准と発効までの手続きが注目される。出典は主にVNAで、米政府（通商代表部、ホワイトハウス）の一次資料は確認できていない。</p>",
+      "dataFigure": "2,004億ドル",
+      "dataLabel": "米越の二国間貿易額（期間は出典に明記なし）",
+      "dataSource": "ベトナム通信社（VietnamPlus）、2026年12月15日",
+      "sources": [
+        {
+          "name": "VietnamPlus（VNA）",
+          "title": "Vietnam, US conclude negotiations on reciprocal, fair, balanced trade deal",
+          "url": "https://en.vietnamplus.vn/vietnam-us-conclude-negotiations-on-reciprocal-fair-balanced-trade-deal-post357198.vnp",
+          "date": "2026-12-15"
+        },
+        {
+          "name": "VietnamPlus（VNA）",
+          "title": "Vietnam, US sign joint statement concluding negotiations on reciprocal trade agreement",
+          "url": "https://en.vietnamplus.vn/vietnam-us-sign-joint-statement-concluding-negotiations-on-reciprocal-trade-agreement-post357199.vnp",
+          "date": "2026-12-15"
+        },
+        {
+          "name": "VietnamPlus（VNA）",
+          "title": "Vietnam-US trade agreement expands cooperation opportunities, moves up global value chains: Deputy Minister",
+          "url": "https://en.vietnamplus.vn/vietnam-us-trade-agreement-expands-cooperation-opportunities-moves-up-global-value-chains-deputy-minister-post357243.vnp",
+          "date": "2026-12-15"
+        },
+        {
+          "name": "VietnamPlus（VNA）",
+          "title": "Vietnam, US step up efforts to sign protocol amending double taxation agreement",
+          "url": "https://en.vietnamplus.vn/vietnam-us-step-up-efforts-to-sign-protocol-amending-double-taxation-agreement-post357228.vnp",
+          "date": "2026-12-15"
+        },
+        {
+          "name": "VietnamPlus（VNA）",
+          "title": "Int'l media spotlight Vietnam-US conclusion of reciprocal trade agreement talks",
+          "url": "https://en.vietnamplus.vn/intl-media-spotlight-vietnam-us-conclusion-of-reciprocal-trade-agreement-talks-post357246.vnp",
+          "date": "2026-12-15"
+        }
+      ],
+      "seoTitle": "米越、互恵貿易協定の交渉終結で共同声明に署名",
+      "seoDescription": "トー・ラム書記長とトランプ大統領は12月14日、互恵貿易協定（ART）の交渉終結を確認する共同声明に署名した。関税率や条文はVNAの報道に無く、正式署名と発効は今後の手続きになる。",
+      "tags": [
+        "ベトナム",
+        "米国",
+        "互恵貿易協定",
+        "ART",
+        "トー・ラム",
+        "トランプ",
+        "二重課税回避協定",
+        "G20"
+      ],
+      "publishAt": "2026-12-16T11:20:00+09:00",
+      "language": "ja",
+      "articleType": "news",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/vietnam-us-reciprocal-trade-agreement-joint-statement-talks-concluded.png"
+    },
+    {
+      "slug": "thailand-cabinet-approves-450-baht-tourist-entry-fee-2026-12-15",
+      "title": "タイ内閣、外国人旅行者に一律450バーツの入国手数料を承認 空路は施行日から徴収",
+      "country": "タイ",
+      "category": "観光・航空",
+      "lead": "タイ内閣は12月15日、外国人旅行者に空路・陸路・海路を問わず一律450バーツ（約2,100円）の入国手数料を課す案を承認した。初期段階の年間収入は149.1億バーツ（約701億円）の見込みで、官報掲載の180日後に施行する。空港旅客サービス料の引き上げと重なり、旅行者の負担増が注目される。",
+      "summaryHtml": "<ul><li>内閣は12月15日、外国人旅行者に一律450バーツの入国手数料を課すことを承認した。従来案は空路300バーツ、陸路・海路150バーツだった。</li><li>官報掲載の180日後に施行する。徴収は空路が施行日から、陸路・海路は施行日の1年後からである。</li><li>初回入国から30日以内なら何度入国しても追加の支払いは要らず、観光促進基金が手配する保険が付く。</li><li>初期段階の年間収入は約149.1億バーツ（約701億円）の見込みで、入国者数によって変わる。収入は観光促進基金に入る。</li><li>有効な就労許可証の保持者、外交・公用旅券の保持者、乗り継ぎ客、2歳以下の子どもなどは免除される。</li></ul>",
+      "bodyHtml": "<h3>空路・陸路・海路で一律に</h3><p>タイ政府の副報道官によると、内閣は12月15日（火）、外国人旅行者の入国手数料を空路・陸路・海路の区別なく450バーツ（約2,100円）とする案を承認した。従来案は空路が300バーツ（約1,400円）、陸路・海路が150バーツ（約700円）で、一律に改めた（タイPBSワールド）。官報掲載から180日後に施行し、空路は施行日から、陸路・海路は施行日の1年後から徴収する。支払い方法には、航空券への組み込み、ウェブサイト、アプリ、セルフサービス端末などが挙がっている。</p><p>初回入国から30日以内であれば、何度入国しても追加の支払いは要らない。観光促進基金（Thailand Tourism Promotion Fund）が手配する保険も付く。収入は同基金に入り、観光インフラ、観光地、サービス、人材、旅行者保険に使う。実施にあたっては、運輸省（タイ民間航空局）、国家警察入国管理局、内務省、外務省が準備する。</p><h3>免除の対象と、見落としやすい点</h3><p>免除は8つの類型である。王族と政府・国家機関の公式ゲスト、外交・公用旅券と国連・EUの渡航文書の保持者、有効な就労許可証（または労働省規則に基づく特別就労許可）を持つ外国人、国境通行証の保持者、国際乗り継ぎ客、商用車両の乗務員と運行者、2歳以下の子ども、委員会が指定し閣議が承認したその他の者が並ぶ（タイPBSワールド）。就労許可証を持つ駐在員は免除の対象に入る一方、出典の列挙に短期の出張者は見当たらない。</p><p>タイ・エグザミナー（Thai Examiner）は、退職・婚姻・教育を理由とする長期滞在ビザ、デスティネーション・タイランド・ビザ、タイランド・プリビレッジの会員は、明示的な免除に入っていないと指摘する。細則が出るまで、これらの扱いは確定していない。</p><h3>空港の費用と観光客数の中で</h3><p>Kaohoon International は、空港運営会社（AOT）の国際線旅客サービス料が1人730バーツ（約3,400円）から1,120バーツ（約5,300円）に上がっているため、空路の旅行者の追加負担は、引き上げ分の390バーツと450バーツを合わせて約840バーツ（約3,900円）になると伝えた。タイ・エグザミナーによると、サービス料の引き上げは6月20日に適用された。</p><p>観光スポーツ省の暫定値では、1月1日〜12月12日の外国人旅行者は2,949万人で前年同期比4.15%減、観光収入は約1.44兆バーツ（約6.8兆円）だった（新華社）。意見公募では、手数料の導入に80.5%が賛成した（タイPBSワールド）。タイ・エグザミナーは、450バーツの水準への賛成を78.3%、参加者を5,954人と伝えている。</p><p>日本からの出張や観光に関わる企業にとっては、旅行費用の上乗せとして、出張規程や旅行商品の価格設定に影響しうる。施行は官報掲載の180日後のため、実際の徴収は2027年になる見通しで、タイ・エグザミナーは空路の徴収開始を2027年下半期とみている。免除の細則と徴収の手順が、今後の注目点である。</p>",
+      "dataFigure": "450バーツ",
+      "dataLabel": "外国人旅行者の入国手数料（一律）",
+      "dataSource": "タイ政府閣議（タイPBSワールド）、2026年12月15日",
+      "chart": {
+        "bars": [
+          {
+            "label": "前案陸海",
+            "value": 150,
+            "display": "150バーツ"
+          },
+          {
+            "label": "前案空路",
+            "value": 300,
+            "display": "300バーツ"
+          },
+          {
+            "label": "承認案",
+            "value": 450,
+            "display": "450バーツ"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "name": "Kaohoon International",
+          "title": "Thai Cabinet Approves THB450 Tourism Fee For Foreign Visitors",
+          "url": "https://www.kaohooninternational.com/economics/596542",
+          "date": "2026-12-15"
+        },
+        {
+          "name": "Thai PBS World",
+          "title": "Cabinet approves flat ฿450 foreign tourist entry fee",
+          "url": "https://www.thaipbsworld.com/travel-tourism/574302",
+          "date": "2026-12-15"
+        },
+        {
+          "name": "Thai Examiner",
+          "title": "Tourism levy approved by cabinet and is expected to be in force in 2027 with travel insurance policies",
+          "url": "https://www.thaiexaminer.com/thai-news-foreigners/2026/12/16/tourism-levy-approved-by-cabinet-and-is-expected-to-be-in-force-in-2027-with-travel-insurance-policies/",
+          "date": "2026-12-16"
+        },
+        {
+          "name": "新華社",
+          "title": "Thailand approves 13-USD tourism fee for foreign visitors",
+          "url": "https://english.news.cn/20261215/eb2de35fb34e469eb87ee352128236ec/c.html",
+          "date": "2026-12-15"
+        }
+      ],
+      "seoTitle": "タイ、外国人旅行者に450バーツの入国手数料",
+      "seoDescription": "タイ内閣は12月15日、外国人旅行者に一律450バーツの入国手数料を課す案を承認。官報掲載の180日後に施行し、空路は施行日から徴収する。就労許可証保持者は免除。",
+      "tags": [
+        "タイ",
+        "入国手数料",
+        "観光促進基金",
+        "外国人旅行者",
+        "AOT",
+        "観光スポーツ省",
+        "就労許可証"
+      ],
+      "publishAt": "2026-12-16T11:10:00+09:00",
+      "language": "ja",
+      "articleType": "news",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/thailand-cabinet-approves-450-baht-tourist-entry-fee-2026-12-15.png"
+    },
     {
       "slug": "thailand-general-insurance-fund-2027-payout-1-55-billion-baht",
       "title": "タイ損害保険基金、2027年に15.5億バーツを弁済へ 免許取消の15社分、完了は2050年",
@@ -20393,6 +20913,68 @@
       "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/indonesia-rupiah-record-low-18414-dec-2-2026-bond-inflows-nov-26-8-trillion.png"
     },
     {
+      "slug": "malaysia-fbm-klci-expands-to-50-stocks-dec-21-2026-20-new-constituents",
+      "language": "ja",
+      "title": "FBM KLCI、12月21日に50銘柄へ拡大 新規20社を発表 時価総額カバー率は70.5%に",
+      "country": "マレーシア",
+      "category": "金融・市場",
+      "articleType": "news",
+      "lead": "ブルサ・マレーシアとFTSEラッセルは12月3日、マレーシアの代表株価指数FBM KLCIの構成銘柄を12月21日に30から50へ増やすと発表した。新規の20社にはシメ・ダービー、トップ・グローブ、KPJヘルスケアなどが入る。本市場の時価総額に占める比率は約58.8%から約70.5%に高まる。",
+      "summaryHtml": "<ul><li>ブルサ・マレーシア（Bursa Malaysia Bhd）とFTSEラッセル（FTSE Russell）が12月3日、共同声明でFBM KLCIの構成銘柄を2026年12月21日に30から50へ増やすと発表した。</li><li>新規の20社には、Eco-Shop Marketing、IJM、KPJ Healthcare、Sime Darby、Top Glove、Westports Holdingsなどが入る。</li><li>拡大後の指数は本市場の時価総額の約70.5%を占める。従来の30銘柄では約58.8%だった。</li><li>新規20社は、最終的な指数ウェートの50%で12月に組み入れる。残りの50%は2027年6月の定期見直しで反映する。既存の30銘柄は従来のウェートのままである。</li><li>FBM Mid 70指数は70から50銘柄に減らし、FBMMCAPに改称する。同じ12月21日付である。</li></ul>",
+      "bodyHtml": "<h3>何が決まったのか</h3><p>マレー・メール（Malay Mail、ベルナマ配信）によると、ブルサ・マレーシアとFTSEラッセルは12月3日の共同声明で、FBM KLCIの構成銘柄を12月21日付で30から50に増やすと明らかにした。今回発表された20社は第1段階にあたる。ブルサ・マレーシアのファド・モハメド（Fad'l Mohamed）最高経営責任者（CEO）は、8月の発表時に、拡大後の指数はマレーシア経済をより広く映すと述べていた（ザ・スター、The Star）。拡大後の指数は、本市場（メインマーケット）の時価総額の約70.5%を占める。従来の30銘柄の構成では約58.8%だった。FBM KLCIの銘柄数の見直しは、100銘柄から30銘柄に絞った2009年7月以来で、2026年8月にザ・スターが初の大幅な改定と報じていた。</p><p>新規の20社は、Eco-Shop Marketing、IJM Corporation、KPJ Healthcare、Sime Darby、Top Glove Corporation、Alliance Bank Malaysia、Dialog Group、Frontken Corporation、Gas Malaysia、IGB Real Estate Investment Trust、Inari Amertron、Malayan Cement、Malaysian Pacific Industries、QL Resources、Sime Darby Property、Sunway Construction Group、TIME dotCom、United Plantations、Vitrox Corporation、Westports Holdingsである。これらの20社は、シーアイエムビー・リサーチ（CIMB Research）が11月25日に予想した顔ぶれと同じである。控えの候補（リザーブリスト）には、Bursa Malaysia、Genting Malaysia、Sunway REIT、UWC、Yinsonの5社が入った。</p><h3>2段階で組み入れ、Mid 70は50銘柄に</h3><p>新規の20社は、最終的な指数ウェートの50%で12月21日に組み入れ、残る50%は2027年6月の定期見直しで反映する。ザ・スターは、2027年6月21日に100%になると伝えている。既存の30銘柄は従来のウェートのままである。段階的に組み入れる目的は、売買が一時に集中するのを避け、運用側の入れ替えを円滑にすることだと、8月の記事は説明している。同じ見直しで、FTSE Bursa Malaysia Mid 70指数は70から50銘柄に減り、FTSE Bursa Malaysia Mid Cap Index（FBMMCAP）に改称される。Mid 70から外れる25社のうち20社は拡大後のFBM KLCIに移り、残る5社はAirAsia Group、Hap Seng Consolidated、Oriental Holdings、Tanco Holdings、Zetrix AIである。FBMMCAPには、MTT Shipping and Logistics、NationGate Holdings、SkyeChip、Southern Cable Group、TMK Chemicalの5社が新たに加わる。</p><h3>市場への影響と日系投資家の視点</h3><p>11月25日のザ・スターによると、CIMBリサーチは、新規20社が12月時点の指数に占める割合を合計で約8.9%と試算した。また、拡大により金融サービスの比率が約43%から約36.6%に下がり、これまで指数に入っていなかった技術や、消費、不動産、エネルギーの比重が高まるとみる。個別では、メイバンク（Malayan Banking）が12.9%から10.8%、パブリック・バンク（Public Bank）が11.4%から9.5%、CIMBグループが10.2%から8.5%、テナガ・ナショナル（Tenaga Nasional）が10.1%から8.4%に下がる試算である。ただし、同社は、FBM KLCIに連動する運用資金（パッシブ運用）の規模が限られるため、短期の影響は小幅にとどまる可能性があるとも指摘している。これらは12月の発表前に出た試算であり、実際の株価や資金の動きは12月21日以降に分かる。</p><p>日本の投資家にとっては、マレーシアの株式を市場全体の代表として見るときの物差しが変わることを意味する。銀行や公益に偏っていた指数に、医療、素材、物流、技術関連が加わり、現地で事業をする日系企業にとっては、取引先や競合の上場企業が指数に入るかどうかが、資金調達や知名度に影響する可能性がある。2027年6月の見直しで、残りのウェートがどう反映されるかが次の焦点となる。</p>",
+      "dataFigure": "70.5%",
+      "dataLabel": "拡大後のFBM KLCIが占める本市場の時価総額比率（従来の30銘柄は58.8%）",
+      "dataSource": "ブルサ・マレーシアとFTSEラッセルの共同声明（マレー・メール配信）、2026年12月3日",
+      "chart": {
+        "bars": [
+          {
+            "label": "従来30銘柄",
+            "value": 58.8,
+            "display": "58.8%"
+          },
+          {
+            "label": "50銘柄",
+            "value": 70.5,
+            "display": "70.5%"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "name": "Malay Mail（ベルナマ配信）",
+          "title": "Eco-Shop, KPJ Healthcare, Top Glove among 20 companies joining expanded Bursa Malaysia index on Dec 21",
+          "url": "https://www.malaymail.com/news/money/2026/12/03/eco-shop-kpj-healthcare-top-glove-among-20-companies-joining-expanded-bursa-malaysia-index-on-dec-21/245810",
+          "date": "2026-12-03"
+        },
+        {
+          "name": "The Star",
+          "title": "Additions to FBM KLCI expansion identified",
+          "url": "https://www.thestar.com.my/business/business-news/2026/11/25/additions-to-fbm-klci-expansion-identified",
+          "date": "2026-11-25"
+        },
+        {
+          "name": "The Star",
+          "title": "FBM KLCI to broaden to 50 constituent stocks",
+          "url": "https://www.thestar.com.my/business/business-news/2026/08/21/fbm-klci-to-broaden-to-50-constituent-stocks",
+          "date": "2026-08-21"
+        }
+      ],
+      "seoTitle": "FBM KLCI、12月21日に50銘柄へ 新規20社を発表",
+      "seoDescription": "ブルサ・マレーシアとFTSEラッセルが12月3日、FBM KLCIを12月21日に30から50銘柄へ拡大すると発表。新規20社にはシメ・ダービーやトップ・グローブが入り、カバー率は約70.5%に。",
+      "tags": [
+        "マレーシア",
+        "FBM KLCI",
+        "ブルサ・マレーシア",
+        "FTSEラッセル",
+        "Sime Darby",
+        "Top Glove",
+        "KPJ Healthcare",
+        "CIMBリサーチ"
+      ],
+      "publishAt": "2026-12-03T21:00:00+09:00",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/malaysia-fbm-klci-expands-to-50-stocks-dec-21-2026-20-new-constituents.png"
+    },
+    {
       "slug": "philippines-ppp-center-20-projects-p818-billion-award-before-marcos-term-end",
       "title": "フィリピンPPP庁、マルコス政権の任期内に20件・8,180億ペソの官民連携案件の発注を目指す",
       "country": "フィリピン",
@@ -20463,68 +21045,6 @@
       ],
       "language": "ja",
       "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/philippines-ppp-center-20-projects-p818-billion-award-before-marcos-term-end.png"
-    },
-    {
-      "slug": "malaysia-fbm-klci-expands-to-50-stocks-dec-21-2026-20-new-constituents",
-      "language": "ja",
-      "title": "FBM KLCI、12月21日に50銘柄へ拡大 新規20社を発表 時価総額カバー率は70.5%に",
-      "country": "マレーシア",
-      "category": "金融・市場",
-      "articleType": "news",
-      "lead": "ブルサ・マレーシアとFTSEラッセルは12月3日、マレーシアの代表株価指数FBM KLCIの構成銘柄を12月21日に30から50へ増やすと発表した。新規の20社にはシメ・ダービー、トップ・グローブ、KPJヘルスケアなどが入る。本市場の時価総額に占める比率は約58.8%から約70.5%に高まる。",
-      "summaryHtml": "<ul><li>ブルサ・マレーシア（Bursa Malaysia Bhd）とFTSEラッセル（FTSE Russell）が12月3日、共同声明でFBM KLCIの構成銘柄を2026年12月21日に30から50へ増やすと発表した。</li><li>新規の20社には、Eco-Shop Marketing、IJM、KPJ Healthcare、Sime Darby、Top Glove、Westports Holdingsなどが入る。</li><li>拡大後の指数は本市場の時価総額の約70.5%を占める。従来の30銘柄では約58.8%だった。</li><li>新規20社は、最終的な指数ウェートの50%で12月に組み入れる。残りの50%は2027年6月の定期見直しで反映する。既存の30銘柄は従来のウェートのままである。</li><li>FBM Mid 70指数は70から50銘柄に減らし、FBMMCAPに改称する。同じ12月21日付である。</li></ul>",
-      "bodyHtml": "<h3>何が決まったのか</h3><p>マレー・メール（Malay Mail、ベルナマ配信）によると、ブルサ・マレーシアとFTSEラッセルは12月3日の共同声明で、FBM KLCIの構成銘柄を12月21日付で30から50に増やすと明らかにした。今回発表された20社は第1段階にあたる。ブルサ・マレーシアのファド・モハメド（Fad'l Mohamed）最高経営責任者（CEO）は、8月の発表時に、拡大後の指数はマレーシア経済をより広く映すと述べていた（ザ・スター、The Star）。拡大後の指数は、本市場（メインマーケット）の時価総額の約70.5%を占める。従来の30銘柄の構成では約58.8%だった。FBM KLCIの銘柄数の見直しは、100銘柄から30銘柄に絞った2009年7月以来で、2026年8月にザ・スターが初の大幅な改定と報じていた。</p><p>新規の20社は、Eco-Shop Marketing、IJM Corporation、KPJ Healthcare、Sime Darby、Top Glove Corporation、Alliance Bank Malaysia、Dialog Group、Frontken Corporation、Gas Malaysia、IGB Real Estate Investment Trust、Inari Amertron、Malayan Cement、Malaysian Pacific Industries、QL Resources、Sime Darby Property、Sunway Construction Group、TIME dotCom、United Plantations、Vitrox Corporation、Westports Holdingsである。これらの20社は、シーアイエムビー・リサーチ（CIMB Research）が11月25日に予想した顔ぶれと同じである。控えの候補（リザーブリスト）には、Bursa Malaysia、Genting Malaysia、Sunway REIT、UWC、Yinsonの5社が入った。</p><h3>2段階で組み入れ、Mid 70は50銘柄に</h3><p>新規の20社は、最終的な指数ウェートの50%で12月21日に組み入れ、残る50%は2027年6月の定期見直しで反映する。ザ・スターは、2027年6月21日に100%になると伝えている。既存の30銘柄は従来のウェートのままである。段階的に組み入れる目的は、売買が一時に集中するのを避け、運用側の入れ替えを円滑にすることだと、8月の記事は説明している。同じ見直しで、FTSE Bursa Malaysia Mid 70指数は70から50銘柄に減り、FTSE Bursa Malaysia Mid Cap Index（FBMMCAP）に改称される。Mid 70から外れる25社のうち20社は拡大後のFBM KLCIに移り、残る5社はAirAsia Group、Hap Seng Consolidated、Oriental Holdings、Tanco Holdings、Zetrix AIである。FBMMCAPには、MTT Shipping and Logistics、NationGate Holdings、SkyeChip、Southern Cable Group、TMK Chemicalの5社が新たに加わる。</p><h3>市場への影響と日系投資家の視点</h3><p>11月25日のザ・スターによると、CIMBリサーチは、新規20社が12月時点の指数に占める割合を合計で約8.9%と試算した。また、拡大により金融サービスの比率が約43%から約36.6%に下がり、これまで指数に入っていなかった技術や、消費、不動産、エネルギーの比重が高まるとみる。個別では、メイバンク（Malayan Banking）が12.9%から10.8%、パブリック・バンク（Public Bank）が11.4%から9.5%、CIMBグループが10.2%から8.5%、テナガ・ナショナル（Tenaga Nasional）が10.1%から8.4%に下がる試算である。ただし、同社は、FBM KLCIに連動する運用資金（パッシブ運用）の規模が限られるため、短期の影響は小幅にとどまる可能性があるとも指摘している。これらは12月の発表前に出た試算であり、実際の株価や資金の動きは12月21日以降に分かる。</p><p>日本の投資家にとっては、マレーシアの株式を市場全体の代表として見るときの物差しが変わることを意味する。銀行や公益に偏っていた指数に、医療、素材、物流、技術関連が加わり、現地で事業をする日系企業にとっては、取引先や競合の上場企業が指数に入るかどうかが、資金調達や知名度に影響する可能性がある。2027年6月の見直しで、残りのウェートがどう反映されるかが次の焦点となる。</p>",
-      "dataFigure": "70.5%",
-      "dataLabel": "拡大後のFBM KLCIが占める本市場の時価総額比率（従来の30銘柄は58.8%）",
-      "dataSource": "ブルサ・マレーシアとFTSEラッセルの共同声明（マレー・メール配信）、2026年12月3日",
-      "chart": {
-        "bars": [
-          {
-            "label": "従来30銘柄",
-            "value": 58.8,
-            "display": "58.8%"
-          },
-          {
-            "label": "50銘柄",
-            "value": 70.5,
-            "display": "70.5%"
-          }
-        ]
-      },
-      "sources": [
-        {
-          "name": "Malay Mail（ベルナマ配信）",
-          "title": "Eco-Shop, KPJ Healthcare, Top Glove among 20 companies joining expanded Bursa Malaysia index on Dec 21",
-          "url": "https://www.malaymail.com/news/money/2026/12/03/eco-shop-kpj-healthcare-top-glove-among-20-companies-joining-expanded-bursa-malaysia-index-on-dec-21/245810",
-          "date": "2026-12-03"
-        },
-        {
-          "name": "The Star",
-          "title": "Additions to FBM KLCI expansion identified",
-          "url": "https://www.thestar.com.my/business/business-news/2026/11/25/additions-to-fbm-klci-expansion-identified",
-          "date": "2026-11-25"
-        },
-        {
-          "name": "The Star",
-          "title": "FBM KLCI to broaden to 50 constituent stocks",
-          "url": "https://www.thestar.com.my/business/business-news/2026/08/21/fbm-klci-to-broaden-to-50-constituent-stocks",
-          "date": "2026-08-21"
-        }
-      ],
-      "seoTitle": "FBM KLCI、12月21日に50銘柄へ 新規20社を発表",
-      "seoDescription": "ブルサ・マレーシアとFTSEラッセルが12月3日、FBM KLCIを12月21日に30から50銘柄へ拡大すると発表。新規20社にはシメ・ダービーやトップ・グローブが入り、カバー率は約70.5%に。",
-      "tags": [
-        "マレーシア",
-        "FBM KLCI",
-        "ブルサ・マレーシア",
-        "FTSEラッセル",
-        "Sime Darby",
-        "Top Glove",
-        "KPJ Healthcare",
-        "CIMBリサーチ"
-      ],
-      "publishAt": "2026-12-03T21:00:00+09:00",
-      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/malaysia-fbm-klci-expands-to-50-stocks-dec-21-2026-20-new-constituents.png"
     },
     {
       "slug": "thailand-gasohol-e10-up-0-75-baht-dec-3-oil-fuel-fund-deficit",

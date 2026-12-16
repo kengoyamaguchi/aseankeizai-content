@@ -1,0 +1,41 @@
+{
+  "slug": "singapore-police-akira-ransomware-international-operation-2026",
+  "title": "シンガポール警察、Akiraランサムウェアの国際共同作戦に参加 国内の関連設備を押収",
+  "country": "シンガポール",
+  "category": "IT・スタートアップ",
+  "lead": "シンガポール警察（SPF）は12月15日、欧州刑事警察機構（ユーロポール）などが調整した身代金要求型ウイルス「Akira」の国際共同作戦に参加したと発表した。12月9日の作戦で、国内にあった関連設備を押収した。シンガポールでは2023年以降、少なくとも37件、183万シンガポールドル（約2.3億円）の被害が出ている。",
+  "summaryHtml": "<ul><li>SPFのサイバー司令部は、12月9日の作戦で、Akiraの活動を支えるとみられる国内のインフラを押収した。ユーロポールとユーロジャストが調整した。</li><li>シンガポールのほか、日本、米国、英国、ドイツなど12か国の当局が参加し、ルーマニアで容疑者1人が逮捕された。</li><li>300超のサーバーとドメインを押収または無効化し、750超のサーバーのイメージを取得した。暗号資産などは300万ユーロ超（約5.6億円）。</li><li>シンガポールの被害は2023年以降で少なくとも37件、損失は少なくとも183万シンガポールドル（約2.3億円）である。</li><li>Akiraは2023年3月から活動し、世界で1万2,000超の組織が被害を受け、推計損失は3.55億ユーロ（約660億円）超とされる。</li></ul>",
+  "bodyHtml": "<h3>国際共同作戦、国内の設備を押収</h3><p>ザ・スター（The Star）とマレーシア・メールが伝えたシンガポールのメディアの報道によると、SPFのサイバー司令部は12月9日の作戦で、Akiraの活動を支えるとみられるシンガポール国内のインフラを押収した。今後の犯罪利用を防ぎ、捜査の証拠を保全するのが目的である。作戦はユーロポールとユーロジャスト（欧州連合の司法協力機関）が調整した。</p><p>シンガポールのほか、参加したのは、フィンランド、フランス、ドイツ、イタリア、日本、オランダ、ポーランド、ルーマニア、スウェーデン、スイス、英国、米国の当局である。ルーマニアで容疑者1人が逮捕された。300超のサーバーとドメインを押収または無効化し、750超のサーバーのイメージを取得した。押収した暗号資産と法定通貨は300万ユーロ（約5.6億円）超で、ドイツの当局が1,650件超の被害通知を出し、作戦全体で600件超の悪用通知が出された（マレーシア・メール、ユーロポールの情報として）。</p><h3>被害の規模</h3><p>SPFによると、シンガポールでは2023年以降、少なくとも37件の被害があり、損失は少なくとも183万シンガポールドル（約2.3億円）である。Akiraは2023年3月から活動し、世界で1万2,000超の組織に影響し、推計損失は3.55億ユーロ（約660億円）超とされる（ユーロポールの情報）。被害を受けた企業名は、当局の発表では明らかにされていない。</p><h3>日系企業への影響と見通し</h3><p>身代金要求型ウイルスの被害は、シンガポールに地域拠点を置く企業にも及んでいる。日本の当局も今回の作戦に参加した。ただし、出典は日系企業の被害には触れていない。</p><p>押収で攻撃の基盤は一時的に弱まるが、集団が拠点を移して活動を再開する可能性は残る。企業側は、バックアップの運用、外部からの接続の管理、被害発生時の通報体制を点検する必要がある。SPFは、国際的な法執行機関と引き続き連携して、サイバー犯罪者の活動を妨害するとしている。本稿は、SPFやユーロポールの原文ではなく、報道2件に基づく。</p>",
+  "dataFigure": "37件",
+  "dataLabel": "シンガポールでの被害件数（2023年以降、少なくとも）",
+  "dataSource": "シンガポール警察（ザ・スター）、2026年12月15日",
+  "sources": [
+    {
+      "name": "The Star",
+      "title": "Singapore police join international agencies in op targeting ransomware group; one arrested overseas",
+      "url": "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/12/15/singapore-police-join-international-agencies-in-op-targeting-ransomware-group-one-arrested-overseas",
+      "date": "2026-12-15"
+    },
+    {
+      "name": "Malay Mail",
+      "title": "Singapore joins global operation against Akira ransomware that hit 12,000 organisations; servers seized",
+      "url": "https://www.malaymail.com/news/singapore/2026/12/15/singapore-joins-global-operation-against-akira-ransomware-that-hit-12000-organisations-servers-seized/247283",
+      "date": "2026-12-15"
+    }
+  ],
+  "seoTitle": "シンガポール警察、Akira対策の国際作戦に参加",
+  "seoDescription": "シンガポール警察は12月9日のAkiraランサムウェアの国際共同作戦に参加し、国内の関連設備を押収した。日本を含む12か国の当局が参加。国内の被害は2023年以降37件以上。",
+  "tags": [
+    "シンガポール",
+    "Akira",
+    "ランサムウェア",
+    "シンガポール警察",
+    "ユーロポール",
+    "サイバーセキュリティ",
+    "国際共同作戦"
+  ],
+  "publishAt": "2026-12-16T12:20:00+09:00",
+  "language": "ja",
+  "articleType": "news",
+  "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/singapore-police-akira-ransomware-international-operation-2026.png"
+}
