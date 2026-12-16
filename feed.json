@@ -1,7 +1,258 @@
 {
-  "generatedAt": "2026-12-16T15:32:58+09:00",
+  "generatedAt": "2026-12-16T16:32:23+09:00",
   "site": "東南アジア経済新聞",
   "articles": [
+    {
+      "slug": "philippines-icc-wddsp-water-district-project-89-86-percent-lwua-adb",
+      "title": "フィリピンICC内閣委、水道区開発事業の変更を承認勧告 残り7件で約50万人に給水",
+      "country": "フィリピン",
+      "category": "不動産・インフラ",
+      "lead": "フィリピン財務省は12月15日、投資調整委員会（ICC）の内閣委員会が、地方水道庁（LWUA）の水道区開発事業（WDDSP）の主要な変更を承認するよう勧告したと発表した。事業は89.86%まで進み、残る7件の完了で約50万人に水が届く見込みである。アジア開発銀行（ADB）のソブリン融資を使う政府開発援助（ODA）事業だ。",
+      "summaryHtml": "<ul><li>ICC内閣委員会（財務長官フレデリック・ゴー氏が共同議長）が、LWUAの水道区開発事業（WDDSP）の主要な変更の承認を勧告した。財務省の写真説明では勧告日は12月7日で、発表は15日である。</li><li>WDDSPは89.86%が完了し、41件の下位事業のうち34件が完了している。変更の対象は残り7件である。</li><li>変更により、11の水道区で水源の割当てが増える。対象はバヤワン、コタバト、メトロ・キダパワン、ノルザガライなどである。</li><li>完成すれば約50万人のフィリピン人が恩恵を受ける見込みである。</li><li>資金はODAで、ADBのソブリン融資を使う。変更後の事業費や融資額は、確認した3件の出典に記載がない。</li></ul>",
+      "bodyHtml": "<h3>ICC内閣委が変更を勧告</h3><p>フィリピン財務省（DOF）によると、投資調整委員会（Investment Coordination Committee、ICC）の内閣委員会は、地方水道庁（Local Water Utilities Administration、LWUA）が進める水道区開発事業（Water District Development Sector Project、WDDSP）の主要な変更について、承認を勧告した。内閣委員会はフレデリック・ゴー（Frederick D. Go）財務長官が共同議長を務める。財務省の写真説明では勧告日は12月7日で、発表は12月15日である。見出しに承認と書く報道もあるが、本文はいずれも承認の勧告と書いており、最終の承認は確認できない。</p><p>変更の中身は、残る下位事業の完了と水源の割当ての増加である。11の水道区で水源の割当てを増やす。対象はバヤワン（Bayawan）、コタバト（Cotabato）、メトロ・キダパワン（Metro Kidapawan）、マノロ・フォルティッチ（Manolo Fortich）、ノルザガライ（Norzagaray）、プラリデル（Plaridel）、ポロモロク（Polomolok）、サンタ・マリア（Santa Maria）、タニャイ（Tanjay）、メトロ・トゥゲガラオ（Metro Tuguegarao）、バレンシア市（Valencia City）である。出典は増加分を立方リットルを単位に300万と書くが、一般の水量の単位（立方メートル）と合わず誤記の可能性があるため、本稿では数量を採らない。</p><h3>進捗は89.86%、残り7件</h3><p>LWUAは事業全体の89.86%を完了した。41件の下位事業のうち34件が終わり、残りは7件である。34件を41件で割ると約83%となり、89.86%とは一致しない。進捗を事業費や工事量などで測っている可能性があるが、出典は算出方法を説明していない。7件が完成すれば、約50万人のフィリピン人が給水の改善を受けられる見込みである。ゴー長官は、清潔な水は国民の暮らしの質を引き上げるうえで欠かせないという趣旨を述べ、ICCの手続きは承認した事業が具体的な成果を出すためにあると説明した。</p><h3>エルニーニョへの備えと今後</h3><p>DOFとGMA Newsは、予測される非常に強いエルニーニョへの備えとして位置づけている。PNAはエルニーニョの影響への備えと書くのみで、非常に強いとは書いておらず、表現は出典で異なる。資金はODAで、ADBのソブリン融資を使う。事業はフィリピン開発計画2023〜2028に沿い、マルコス大統領が重要インフラの完成を急ぐよう指示したことにも沿うという。日系企業との直接のつながりは出典にないが、マニラ首都圏の外に工場や拠点を置く企業にとって、地方の給水の整備状況は立地を選ぶ際の材料となりうる。今後は、最終の承認と、残り7件の工事の進み具合が注目される。</p>",
+      "dataFigure": "89.86%",
+      "dataLabel": "WDDSPの完了率（LWUA）",
+      "dataSource": "フィリピン財務省、2026年12月15日",
+      "chart": {
+        "bars": [
+          {
+            "label": "完了",
+            "value": 34,
+            "display": "34件"
+          },
+          {
+            "label": "残り",
+            "value": 7,
+            "display": "7件"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "name": "フィリピン財務省（DOF）",
+          "title": "ICC approves completion of clean water for 500k Filipinos",
+          "url": "https://www.dof.gov.ph/icc-approves-completion-of-clean-water-for-500k-filipinos/",
+          "date": "2026-12-15"
+        },
+        {
+          "name": "フィリピン通信社（PNA）",
+          "title": "Investment Coordination Committee OKs completion of clean water projects",
+          "url": "https://www.pna.gov.ph/article/investment-coordination-committee-oks-completion-of-clean-water-projects",
+          "date": "2026-12-15"
+        },
+        {
+          "name": "GMA News",
+          "title": "Investment committee approves adjustments to water district dev't project",
+          "url": "https://www.gmanetwork.com/news/money/economy/1012688/investment-committee-approves-adjustments-to-water-district-dev-t-project/story/",
+          "date": "2026-12-15"
+        }
+      ],
+      "seoTitle": "ICC内閣委、水道区開発事業の変更を勧告",
+      "seoDescription": "フィリピンのICC内閣委が地方水道庁の水道区開発事業の変更を承認勧告。完了率は89.86%で、残る7件の完成で約50万人に給水する見込み。ADBのODA事業。",
+      "tags": [
+        "フィリピン",
+        "ICC",
+        "地方水道庁",
+        "LWUA",
+        "WDDSP",
+        "アジア開発銀行",
+        "フレデリック・ゴー"
+      ],
+      "publishAt": "2026-12-16T19:30:00+09:00",
+      "articleType": "news",
+      "language": "ja",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/philippines-icc-wddsp-water-district-project-89-86-percent-lwua-adb.png"
+    },
+    {
+      "slug": "singapore-netherlands-joint-statement-wong-jetten-g20-semiconductor-defence",
+      "title": "シンガポールとオランダ、首脳が共同声明 半導体の作業部会で協力強化、防衛技術や海運も",
+      "country": "シンガポール",
+      "category": "政治・政策",
+      "lead": "シンガポールのローレンス・ウォン首相とオランダのロブ・イェッテン首相は12月15日、米マイアミでのG20サミットの傍らで共同声明を出し、政治・安全保障、海事・貿易、ハイテクの3分野で協力を深めると表明した。半導体では二国間の作業部会を通じて連携を強める。金額や数値目標は示されていない。",
+      "summaryHtml": "<ul><li>共同声明は、政治・安全保障、海事・貿易、ハイテク・農業食品・研究の3本柱を中心に、持続可能性も扱う。</li><li>防衛技術では2023年の覚書に基づき、無人水上艇（USV）の事業などで協力を広げる。海洋安全保障、海底インフラの保護、サイバー分野でも協力を探る。</li><li>海事では、2025年3月署名の協定に基づく「シンガポール・ロッテルダム・グリーン／デジタル海運回廊」の取り組みを強める。</li><li>ハイテクでは、半導体の二国間作業部会を通じた協力を強め、AI、量子技術、農業食品の革新でも協力を探る。</li><li>水管理、二酸化炭素の回収・利用・貯留（CCUS）、水素・アンモニア、持続可能な航空燃料（SAF）でも知見を共有し、両国は2050年のネットゼロをめざす。</li></ul>",
+      "bodyHtml": "<h3>3本柱で協力を広げる</h3><p>シンガポール外務省（MFA）が12月15日に公表した共同声明によると、ウォン首相とイェッテン首相は、米マイアミで開かれたG20サミットの傍らで声明を出した。声明は、長年の強固な関係と強い貿易の結びつきを確認したうえで、協力分野を3つの柱に整理している。政治・安全保障、海事・貿易、ハイテク・農業食品・研究・学術協力とイノベーションである。</p><p>政治・安全保障では、多国間主義や国連、ルールに基づく国際秩序、自由貿易を守る姿勢を示した。海洋安全保障と重要な海底インフラの保護で安全保障協力を探り、2023年の防衛技術に関する覚書に基づいて、無人水上艇（USV）の事業などで協力を広げる。サイバー分野では能力構築や脅威情報の共有を進める。2025年11月には、シンガポールのHTX（Home Team Science and Technology Agency）とオランダ司法・治安省が公共の安全に関する覚書を結んでおり、声明はこれにも触れている。</p><h3>海運回廊と半導体、水管理</h3><p>海事・貿易では、シンガポール港とロッテルダム港を生かした貿易・投資の協力を打ち出した。港どうしの連携では、2025年3月に署名した協力協定に基づく「シンガポール・ロッテルダム・グリーン／デジタル海運回廊」の取り組みを強める。両国はG20やWTOなどの場でも、ルールに基づく開かれた貿易と強靱なサプライチェーンを進める。</p><p>ハイテク分野では、地政学的な衝撃に対する企業の耐性を高め、安全で多角化したバリューチェーンをつくる方針を示した。半導体は、二国間の作業部会を通じて協力を強める。AI、量子技術、種子の研究開発や高度な農業といった農業食品の革新でも協力を探る。持続可能性では、IPCCなど多国間の場での気候適応の協力、シンガポールの持続可能性・環境省とオランダのインフラ・水管理省の覚書に基づく水管理と沿岸防護、CCUSの知見共有、水素やアンモニアなどの代替燃料の開発、SAFの導入を挙げた。2050年のネットゼロをめざす点で両国は一致している。</p><h3>ウォン首相はG20で予測可能な規制を訴え</h3><p>Malay Mailによると、ウォン首相はG20の成長と規制緩和の全体会合で、規則を減らすだけでは足りず、企業には明確で一貫し予測可能な規制と制度への信頼が必要だと述べた。開かれた安定した国際環境の確保、規制の定期的な見直し、詐欺など国境を越える脅威への国際協力を訴えた。シンガポールは2027年にASEAN議長国を務める予定だと同紙は伝える。声明は既存の覚書や協定、作業部会を確認し深める内容が中心で、金額や数値目標はなく、実際の成果は今後の作業部会や覚書の進み方次第である。シンガポールを拠点に欧州との取引や半導体のサプライチェーンを組む日系企業にとって、両国の協力の中身は注目される。</p>",
+      "dataFigure": "3本柱",
+      "dataLabel": "共同声明の前文が挙げる協力分野（政治・安保、海事・貿易、ハイテク）",
+      "dataSource": "シンガポール外務省、2026年12月15日",
+      "sources": [
+        {
+          "name": "シンガポール外務省（MFA）",
+          "title": "Joint Statement on Enhancing the Partnership Between the Republic of Singapore and the Kingdom of the Netherlands",
+          "url": "https://www.mfa.gov.sg/newsroom/press-statements-transcripts-and-photos/joint-statement-on-enhancing-the-partnership-between-the-republic-of-singapore-and-the-kingdom-of-the-netherlands/",
+          "date": "2026-12-15"
+        },
+        {
+          "name": "Malay Mail",
+          "title": "Singapore PM urges G20 to keep global economy open and predictable to support growth",
+          "url": "https://www.malaymail.com/news/singapore/2026/12/15/singapore-pm-urges-g20-to-keep-global-economy-open-and-predictable-to-support-growth/247238",
+          "date": "2026-12-15"
+        }
+      ],
+      "seoTitle": "シンガポールとオランダ、首脳が共同声明",
+      "seoDescription": "シンガポールとオランダの首脳がG20の傍らで共同声明。半導体の作業部会、防衛技術、ロッテルダム港との海運回廊などで協力を深める。金額や目標は示されず。",
+      "tags": [
+        "シンガポール",
+        "オランダ",
+        "ローレンス・ウォン",
+        "ロブ・イェッテン",
+        "G20",
+        "半導体",
+        "海運回廊"
+      ],
+      "publishAt": "2026-12-16T19:20:00+09:00",
+      "articleType": "news",
+      "language": "ja",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/singapore-netherlands-joint-statement-wong-jetten-g20-semiconductor-defence.png"
+    },
+    {
+      "slug": "malaysia-us-computer-exports-jan-oct-2026-3-7-billion-usd-16-2-percent-bloomberg",
+      "title": "米国のコンピューター機器輸出、1〜10月はマレーシアが首位 37億ドルで16.2%",
+      "country": "マレーシア",
+      "category": "IT・スタートアップ",
+      "lead": "ブルームバーグの集計によると、米国の2026年1〜10月の「デジタル処理装置」の輸出で、マレーシアは37億ドル（約5,900億円）、世界合計の16.2%を占めて最大の仕向け先だった。米商務省が11月に先端AIチップの購入に許可を求める規則を導入する直前の数字で、マレーシア政府は輸入企業の特定を米国に求めている。",
+      "summaryHtml": "<ul><li>米国勢調査局（US Census Bureau）の貿易記録をブルームバーグが集計した。対象は2026年の最初の10か月で、区分名は「デジタル処理装置」である。</li><li>マレーシア向けは37億ドルで、世界合計の16.2%を占めて首位。マレーシアとタイの合計は金額ベースで21.2%で、2025年通年は2.6%だった。</li><li>この区分はゲーム用デスクトップからAIサーバーまで幅広く、メーカーや型番は統計から分からない。</li><li>米商務省は11月、シンガポール、マレーシア、タイ、インドネシア、ブラジルのデータセンター事業者による先端AIチップの購入に許可を求める規則を導入した。</li><li>マレーシアのジョハリ・アブドル・ガニ投資・貿易・産業相は12月1日の国会で、誰がチップを輸入しているのかさえ分からないと述べた。</li></ul>",
+      "bodyHtml": "<h3>最大の仕向け先はマレーシア</h3><p>マレーシアの報道機関Free Malaysia TodayとThe Edge Malaysiaが12月16日に配信したブルームバーグの記事によると、米国のコンピューター・付属品の世界向け輸出は10月に過去最高となった。ブルームバーグが米国勢調査局の貿易記録を詳しく集計したところ、2026年の最初の10か月で、「デジタル処理装置」と呼ばれる区分の輸出のうちマレーシア向けは37億ドル（約5,900億円）で、世界合計の16.2%と最大だった。マレーシアとタイを合わせると金額ベースで21.2%になり、2025年通年の2.6%から大きく上がった。なお、この2.6%はマレーシアとタイの合計の割合である。</p><p>この区分にはゲーム用のデスクトップ機から高性能なAIサーバーまで含まれ、統計だけではメーカーや型番は分からない。米税関・国境警備局（CBP）は2026年、エヌビディアのGB300 NVL72サーバーラックを同じ区分に分類する判断を示している。ブルームバーグは、マレーシア向け37億ドルのうち約3分の1が、1台平均10万ドル以上の出荷があったとされる税関区分・月の分で、AIサーバーが含まれる可能性を示す材料だとしている。ただし製品の中身は確認できておらず、AIチップの数量そのものを示す数字ではない。</p><h3>新規則と政府の対応</h3><p>米商務省は11月、シンガポール、マレーシア、タイ、インドネシア、ブラジルのデータセンター事業者が、エヌビディアなど米国メーカーの先端AIチップを買う際に許可を求める規則を導入した。中国企業が海外のデータセンターを通じて先端の計算資源に遠隔でアクセスすることや、チップの転用を抑える狙いがある。ジョハリ・アブドル・ガニ（Johari Abdul Ghani）投資・貿易・産業相は12月1日の国会で、誰がこれらのチップを輸入しているのかさえ分からないと述べた。マレーシアは米国に対し、エヌビディアのAIチップを輸入する企業のリストを示すよう求めており、執行に必要な基本情報が足りないという。</p><h3>今後の焦点と日系企業への含み</h3><p>記事によると、ハワード・ラトニック（Howard Lutnick）商務長官は12月17日（木）に上院銀行委員会で証言する予定で、輸出規制と許可の判断が論点になる。超党派の上院議員は、中国向けやマレーシア・タイなどの仲介業者向けのエヌビディア製品の出荷について、許可の取り消しか停止を求めたという。マレーシアでデータセンターや半導体関連の事業を検討する日系企業にとって、米国の輸出管理の運用は設備の調達時期やコストを左右しうるため、規則の運用と米議会の動きが注目される。本稿の数字はブルームバーグの集計に基づき、米国勢調査局の統計表そのものは確認していない。</p>",
+      "dataFigure": "16.2%",
+      "dataLabel": "米国のデジタル処理装置輸出に占めるマレーシア向けの割合（2026年1〜10月）",
+      "dataSource": "ブルームバーグ（Free Malaysia Today配信）、2026年12月16日",
+      "sources": [
+        {
+          "name": "Free Malaysia Today",
+          "title": "Malaysia tops US exports of computer equipment linked to Nvidia AI chips",
+          "url": "https://www.freemalaysiatoday.com/category/business/2026/12/16/malaysia-tops-us-exports-of-computer-equipment-linked-to-nvidia-ai-chips",
+          "date": "2026-12-16"
+        },
+        {
+          "name": "The Edge Malaysia",
+          "title": "US computer exports to Southeast Asia surged before latest curbs, led by Malaysia",
+          "url": "https://theedgemalaysia.com/node/829897",
+          "date": "2026-12-16"
+        }
+      ],
+      "seoTitle": "米国の計算機器輸出、マレーシアが首位",
+      "seoDescription": "ブルームバーグの集計で、米国の2026年1〜10月のデジタル処理装置の輸出は、マレーシア向けが37億ドルで16.2%と首位。米国のAIチップ規制の直前の数字。",
+      "tags": [
+        "マレーシア",
+        "エヌビディア",
+        "AIデータセンター",
+        "米国勢調査局",
+        "米商務省",
+        "輸出規制",
+        "ジョハリ・アブドル・ガニ"
+      ],
+      "publishAt": "2026-12-16T19:10:00+09:00",
+      "articleType": "news",
+      "language": "ja",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/malaysia-us-computer-exports-jan-oct-2026-3-7-billion-usd-16-2-percent-bloomberg.png"
+    },
+    {
+      "slug": "indonesia-garuda-jan-sep-2026-revenue-13-2-percent-fuel-cost-rights-issue-fleet",
+      "title": "ガルーダ・インドネシア、1〜9月売上13.2%増も燃料費高で赤字 増資と機材増強で再建図る",
+      "country": "インドネシア",
+      "category": "観光・航空",
+      "lead": "ガルーダ・インドネシア（GIAA）は12月15日の公開説明会で、2026年1〜9月の売上が前年同期比13.2%増となった一方、中東情勢によるジェット燃料の高騰で増収分の大半が消えたと説明した。純損失は縮んだが小幅にとどまる。同社はGMFアエロアジア株を使った増資と機材の増強で立て直しを図る。",
+      "summaryHtml": "<ul><li>2026年1〜9月の売上は前年同期比13.2%増で、Kontanは約27億ドル（約4,300億円）と伝える。</li><li>増収分は約3億ドル（約480億円）だったが、燃料費の増加が約3.1億ドル（約500億円）に達し、ほぼ吸収された。</li><li>純損失は1.85億ドル（約300億円）から1.79億ドル（約290億円）に縮小した。期間の書き方は出典で分かれる。</li><li>2026年9月の稼働可能機は106機で、前年同月より17機増えた。総機材は2026年12月に141機を目標にする。</li><li>増資は株主が11月6日に承認済みで、GMFアエロアジア株の5.66兆ルピア（約490億円）相当の現物出資を含む。ペリタ航空との合併は協議が続く。</li></ul>",
+      "bodyHtml": "<h3>増収分を燃料費の増加が打ち消す</h3><p>ガルーダ・インドネシア（PT Garuda Indonesia (Persero) Tbk、証券コードGIAA）は12月15日の公開説明会で、2026年1〜9月の売上が前年同期比13.2%増になったと説明した。財務・リスク管理担当取締役のソフィア・I・ワッティメナ（Sophia I. Wattimena）氏によると、増収分は約3億ドル（約480億円）だったが、燃料費の増加が約3.1億ドル（約500億円）に達し、ほぼ吸収された。トーマス・スギアルト・ウンタロ（Thomas Sugiarto Oentoro）社長は、中東での戦争が今年最大の課題の一つだと述べた。Kontanは、航空燃料の価格が2倍を超えたと書いている。</p><p>純損失は前年の1.85億ドル（約300億円）から1.79億ドル（約290億円）に縮んだ。ただし期間の書き方は出典で分かれる。ワッティメナ氏の発言を引いたKontanとInvestorTrustは2026年第3四半期の数字として伝える一方、Kontanは同じ記事の別の箇所で9か月の純損失の減少率を3%としており、四半期か累計かは出典から確定できない。本稿は金額のみを記す。人件費と金融費用の減少が、整備費と減価償却費の増加を一部相殺したという。</p><h3>機材は稼働機の確保を急ぐ</h3><p>変革担当取締役のニール・レイモンド・ミルズ（Neil Raymond Mills）氏によると、2026年9月の稼働可能機は106機で、前年同月より17機多い。内訳はグループのシティリンク（Citilink）が12機、ガルーダ本体が5機である。総機材の目標は2026年12月に141機、2027年6月に140機で、稼働可能機は123機まで増やす。納入予定は、ボーイング737-8が2026年10〜12月に1機、2027年1〜3月に3機、4〜6月に2機、エアバスA330-900が4〜6月に1機で、2027年上期までに計7機となる。</p><h3>増資でGMFの過半数株主に戻る</h3><p>増資（既存株主への株主割当、PMHMETD）は株主が11月6日に承認し、金融庁（OJK）の効力発生の通知も得ている。目的は、航空機整備子会社のGMFアエロアジア（PT Garuda Maintenance Facility Aero Asia Tbk、GMFI）の直接の過半数株主に戻ることだ。ガルーダ株の91.11%を持つダナンタラ・アセット・マネジメント（Danantara Asset Management）が、GMFI株を5.66兆ルピア（約490億円）相当で現物出資して応じ、一般株主は現金で申し込む。資金は機内の刷新、接続性の向上、ラウンジの改修、機体の再塗装にあてる。</p><h3>ペリタ航空との合併は協議が続く</h3><p>ペリタ航空（Pelita Air Service）との合併について、ウンタロ社長は協議が続いており詳細は答えられないと述べた。ダナンタラ・インドネシアの最高執行責任者（COO）で、国営企業を所管するBP BUMN長官のドニー・オスカリア（Dony Oskaria）氏は、できるだけ早く実現したいとしつつ、ペリタ航空を含む財務の立て直しが先だとInvestorTrustは伝える。時期は示されていない。ジャカルタやバリへの出張でガルーダやシティリンクを使う日本人ビジネスパーソンにとっては、機材の更新や運航の安定が当面の注目点となる。</p>",
+      "dataFigure": "13.2%",
+      "dataLabel": "ガルーダの2026年1〜9月の売上増加率（前年同期比）",
+      "dataSource": "Kontan、2026年12月15日",
+      "chart": {
+        "bars": [
+          {
+            "label": "増収分",
+            "value": 3,
+            "display": "約3億ドル"
+          },
+          {
+            "label": "燃料費増",
+            "value": 3.1,
+            "display": "約3.1億ドル"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "name": "Kontan",
+          "title": "Perbaiki Kinerja, Garuda Indonesia (GIAA) Andalkan Rights Issue dan Pemulihan Armada",
+          "url": "https://investasi.kontan.co.id/news/perbaiki-kinerja-garuda-indonesia-giaa-andalkan-rights-issue-dan-pemulihan-armada",
+          "date": "2026-12-15"
+        },
+        {
+          "name": "Kontan",
+          "title": "Merger Garuda Indonesia (GIAA) dan Pelita Air Masih Dibahas, Ini Perkembangannya",
+          "url": "https://industri.kontan.co.id/news/merger-garuda-indonesia-giaa-dan-pelita-air-masih-dibahas-ini-perkembangannya",
+          "date": "2026-12-15"
+        },
+        {
+          "name": "InvestorTrust",
+          "title": "Garuda-Pelita Air Siapkan Merger, Pembenahan Keuangan Jadi Prioritas",
+          "url": "https://investortrust.id/market/125770/garuda-pelita-air-siapkan-merger-pembenahan-keuangan-jadi-prioritas",
+          "date": "2026-12-16"
+        }
+      ],
+      "seoTitle": "ガルーダ、売上13.2%増も燃料高で赤字",
+      "seoDescription": "ガルーダ・インドネシアの1〜9月の売上は13.2%増。増収分は燃料費の増加でほぼ消えた。GMF株を使う増資と機材増強で再建を急ぐ。ペリタ航空との合併は協議中。",
+      "tags": [
+        "インドネシア",
+        "ガルーダ・インドネシア",
+        "GIAA",
+        "シティリンク",
+        "GMFアエロアジア",
+        "ダナンタラ",
+        "ペリタ航空"
+      ],
+      "publishAt": "2026-12-16T19:00:00+09:00",
+      "articleType": "news",
+      "language": "ja",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/indonesia-garuda-jan-sep-2026-revenue-13-2-percent-fuel-cost-rights-issue-fleet.png"
+    },
+    {
+      "slug": "vietnam-tt-group-hanwa-american-aymium-biocarbon-plant-mou-miami",
+      "title": "ベトナムのT&T、ハンワ米子会社などとバイオカーボン工場の覚書 投資額は未公表",
+      "country": "ベトナム",
+      "category": "エネルギー・環境",
+      "lead": "ベトナムの民間大手T＆Tグループは現地時間12月13日、米フロリダ州マイアミで、日本のハンワ・グループの米国子会社ハンワ・アメリカンと米エイミアムの3社でバイオカーボン工場の検討に関する覚書を交わした。ベトナム国内の植林木と農業残渣を原料にする構想だが、投資額や能力、場所、時期は公表されていない。",
+      "summaryHtml": "<ul><li>T&Tグループ、ハンワ・アメリカン（Hanwa American Corp.）、エイミアム（National Carbon Technologies）の3社が、現地時間12月13日午後にマイアミで覚書を交わした。</li><li>植林木と農業副産物（もみ殻や稲わら、コーヒーの殻、カシューナッツの殻など）を原料に、バイオカーボンと水素を多く含む合成ガスを造る工場の検討である。</li><li>T&Tとベトナム林業総公社（Vinafor）が原料の供給と候補地を調べ、エイミアムが技術移転、ハンワ・アメリカンが市場開拓と販売を受け持つ。</li><li>投資総額、工場の能力、場所、時期はまだ公表されていない。</li><li>ベトナムは2024年に耕種部門から9,361万トンの副産物が出た。政府は2030年までに主要作物の副産物の半分を再利用する目標を掲げる。</li></ul>",
+      "bodyHtml": "<h3>日米ベトナム3社が原料から販売までを分担</h3><p>ベトナムの経済紙The Investorや日刊紙Tiền Phong（ティエンフォン）によると、覚書に署名したのは、実業家ドー・クアン・ヒエン（Đỗ Quang Hiển）氏のT&Tグループ、日本のハンワ・グループの米国子会社であるハンワ・アメリカン、米国のナショナル・カーボン・テクノロジーズ（商号エイミアム、Aymium）の3社である。署名はトー・ラム（Tô Lâm）総書記兼国家主席の米国訪問に合わせて、マイアミで現地時間13日午後（ハノイ時間では14日未明）に行われた。</p><p>構想は、ベトナム国内の植林木と農業副産物を原料に、バイオカーボンと水素を多く含む合成ガスを製造する施設を開発するものだ。T&Tとベトナム林業総公社（Vinafor）が原料供給の可能性を評価し、候補地を探す。エイミアムは技術と技術移転を担い、ハンワ・アメリカンは市場開拓と製品の販売を受け持つ。Tiền Phongによると、ハンワ・アメリカンは1968年に米国で設立され、エイミアムは2012年の設立で北米に稼働中の生産拠点が4か所ある。T&Tグループの総経理（Tổng giám đốc）マイ・スアン・ソン（Mai Xuân Sơn）氏は、ベトナムは農林業の資源に強みがあり、深く加工して付加価値を高める余地がなお大きいという趣旨を述べた。</p><h3>原料となる副産物と森林は豊富</h3><p>The Investorによると、2024年に耕種部門から出た農業副産物は9,361万トンに上る。2025年の植林面積は約489万ヘクタールで、このうち416万ヘクタール超が生産林である。木材の伐採量は2,560万立方メートルで、前年比6.9%増えた。首相決定540号（540/QĐ-TTg）は、2030年までに主要作物の副産物の半分を再利用し、木材の伐採・加工で出る残渣の50%をバイオ燃料や木製品に使うと定める。Tiền Phongは、2035年までの循環経済の行動計画（決定222号）にも触れている。</p><h3>具体化はこれから</h3><p>The Investorは、投資総額、工場の能力、建設地、実施時期はまだ公表されておらず、今回は協力の枠組みにとどまると書いている。出典は今回の覚書を協力の枠組みと位置づけており、実際に工場が建つかどうかは今後の調査結果次第である。日系企業ではハンワの米国子会社が販売面を担う点が目を引く。ベトナムの農林業の副産物を脱炭素の素材に転換する動きとして、今後の具体化が注目される。</p>",
+      "dataFigure": "9,361万トン",
+      "dataLabel": "2024年にベトナムの耕種部門から出た農業副産物の量",
+      "dataSource": "The Investor、2026年12月14日",
+      "sources": [
+        {
+          "name": "The Investor",
+          "title": "T&T Group joins US-based firms to develop biocarbon plant in Vietnam",
+          "url": "https://theinvestor.vn/tt-group-joins-us-based-firms-to-develop-biocarbon-plant-in-vietnam-d20667.html",
+          "date": "2026-12-14"
+        },
+        {
+          "name": "Tiền Phong",
+          "title": "T&T cùng đối tác Hoa Kỳ phát triển nhà máy sản xuất biocarbon tại Việt Nam",
+          "url": "https://tienphong.vn/tt-cung-doi-tac-hoa-ky-phat-trien-nha-may-san-xuat-biocarbon-tai-viet-nam-post1902784.tpo",
+          "date": "2026-12-14"
+        },
+        {
+          "name": "VnBusiness",
+          "title": "T&T cùng đối tác Hoa Kỳ phát triển nhà máy sản xuất biocarbon tại Việt Nam",
+          "url": "https://vnbusiness.vn/tt-cung-doi-tac-hoa-ky-phat-trien-nha-may-san-xuat-biocarbon-tai-viet-nam.html",
+          "date": "2026-12-14"
+        }
+      ],
+      "seoTitle": "T&T、ハンワ米子会社とバイオカーボン覚書",
+      "seoDescription": "ベトナムのT&Tグループが日本のハンワ・グループの米国子会社などと、植林木や農業残渣を原料にしたバイオカーボン工場の覚書を交わした。投資額は未公表。",
+      "tags": [
+        "ベトナム",
+        "T&Tグループ",
+        "ハンワ",
+        "エイミアム",
+        "バイオカーボン",
+        "Vinafor",
+        "循環経済"
+      ],
+      "publishAt": "2026-12-16T18:50:00+09:00",
+      "articleType": "news",
+      "language": "ja",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/vietnam-tt-group-hanwa-american-aymium-biocarbon-plant-mou-miami.png"
+    },
     {
       "slug": "malaysia-masa-budget-2027-shipping-tax-break-fleet-tonnage-1-million-tonnes",
       "title": "マレーシア船主協会、登録船腹は2027年に100万トン超増加へ 予算の税優遇で",
@@ -22854,6 +23105,68 @@
       "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/indonesia-rupiah-record-low-18414-dec-2-2026-bond-inflows-nov-26-8-trillion.png"
     },
     {
+      "slug": "malaysia-fbm-klci-expands-to-50-stocks-dec-21-2026-20-new-constituents",
+      "language": "ja",
+      "title": "FBM KLCI、12月21日に50銘柄へ拡大 新規20社を発表 時価総額カバー率は70.5%に",
+      "country": "マレーシア",
+      "category": "金融・市場",
+      "articleType": "news",
+      "lead": "ブルサ・マレーシアとFTSEラッセルは12月3日、マレーシアの代表株価指数FBM KLCIの構成銘柄を12月21日に30から50へ増やすと発表した。新規の20社にはシメ・ダービー、トップ・グローブ、KPJヘルスケアなどが入る。本市場の時価総額に占める比率は約58.8%から約70.5%に高まる。",
+      "summaryHtml": "<ul><li>ブルサ・マレーシア（Bursa Malaysia Bhd）とFTSEラッセル（FTSE Russell）が12月3日、共同声明でFBM KLCIの構成銘柄を2026年12月21日に30から50へ増やすと発表した。</li><li>新規の20社には、Eco-Shop Marketing、IJM、KPJ Healthcare、Sime Darby、Top Glove、Westports Holdingsなどが入る。</li><li>拡大後の指数は本市場の時価総額の約70.5%を占める。従来の30銘柄では約58.8%だった。</li><li>新規20社は、最終的な指数ウェートの50%で12月に組み入れる。残りの50%は2027年6月の定期見直しで反映する。既存の30銘柄は従来のウェートのままである。</li><li>FBM Mid 70指数は70から50銘柄に減らし、FBMMCAPに改称する。同じ12月21日付である。</li></ul>",
+      "bodyHtml": "<h3>何が決まったのか</h3><p>マレー・メール（Malay Mail、ベルナマ配信）によると、ブルサ・マレーシアとFTSEラッセルは12月3日の共同声明で、FBM KLCIの構成銘柄を12月21日付で30から50に増やすと明らかにした。今回発表された20社は第1段階にあたる。ブルサ・マレーシアのファド・モハメド（Fad'l Mohamed）最高経営責任者（CEO）は、8月の発表時に、拡大後の指数はマレーシア経済をより広く映すと述べていた（ザ・スター、The Star）。拡大後の指数は、本市場（メインマーケット）の時価総額の約70.5%を占める。従来の30銘柄の構成では約58.8%だった。FBM KLCIの銘柄数の見直しは、100銘柄から30銘柄に絞った2009年7月以来で、2026年8月にザ・スターが初の大幅な改定と報じていた。</p><p>新規の20社は、Eco-Shop Marketing、IJM Corporation、KPJ Healthcare、Sime Darby、Top Glove Corporation、Alliance Bank Malaysia、Dialog Group、Frontken Corporation、Gas Malaysia、IGB Real Estate Investment Trust、Inari Amertron、Malayan Cement、Malaysian Pacific Industries、QL Resources、Sime Darby Property、Sunway Construction Group、TIME dotCom、United Plantations、Vitrox Corporation、Westports Holdingsである。これらの20社は、シーアイエムビー・リサーチ（CIMB Research）が11月25日に予想した顔ぶれと同じである。控えの候補（リザーブリスト）には、Bursa Malaysia、Genting Malaysia、Sunway REIT、UWC、Yinsonの5社が入った。</p><h3>2段階で組み入れ、Mid 70は50銘柄に</h3><p>新規の20社は、最終的な指数ウェートの50%で12月21日に組み入れ、残る50%は2027年6月の定期見直しで反映する。ザ・スターは、2027年6月21日に100%になると伝えている。既存の30銘柄は従来のウェートのままである。段階的に組み入れる目的は、売買が一時に集中するのを避け、運用側の入れ替えを円滑にすることだと、8月の記事は説明している。同じ見直しで、FTSE Bursa Malaysia Mid 70指数は70から50銘柄に減り、FTSE Bursa Malaysia Mid Cap Index（FBMMCAP）に改称される。Mid 70から外れる25社のうち20社は拡大後のFBM KLCIに移り、残る5社はAirAsia Group、Hap Seng Consolidated、Oriental Holdings、Tanco Holdings、Zetrix AIである。FBMMCAPには、MTT Shipping and Logistics、NationGate Holdings、SkyeChip、Southern Cable Group、TMK Chemicalの5社が新たに加わる。</p><h3>市場への影響と日系投資家の視点</h3><p>11月25日のザ・スターによると、CIMBリサーチは、新規20社が12月時点の指数に占める割合を合計で約8.9%と試算した。また、拡大により金融サービスの比率が約43%から約36.6%に下がり、これまで指数に入っていなかった技術や、消費、不動産、エネルギーの比重が高まるとみる。個別では、メイバンク（Malayan Banking）が12.9%から10.8%、パブリック・バンク（Public Bank）が11.4%から9.5%、CIMBグループが10.2%から8.5%、テナガ・ナショナル（Tenaga Nasional）が10.1%から8.4%に下がる試算である。ただし、同社は、FBM KLCIに連動する運用資金（パッシブ運用）の規模が限られるため、短期の影響は小幅にとどまる可能性があるとも指摘している。これらは12月の発表前に出た試算であり、実際の株価や資金の動きは12月21日以降に分かる。</p><p>日本の投資家にとっては、マレーシアの株式を市場全体の代表として見るときの物差しが変わることを意味する。銀行や公益に偏っていた指数に、医療、素材、物流、技術関連が加わり、現地で事業をする日系企業にとっては、取引先や競合の上場企業が指数に入るかどうかが、資金調達や知名度に影響する可能性がある。2027年6月の見直しで、残りのウェートがどう反映されるかが次の焦点となる。</p>",
+      "dataFigure": "70.5%",
+      "dataLabel": "拡大後のFBM KLCIが占める本市場の時価総額比率（従来の30銘柄は58.8%）",
+      "dataSource": "ブルサ・マレーシアとFTSEラッセルの共同声明（マレー・メール配信）、2026年12月3日",
+      "chart": {
+        "bars": [
+          {
+            "label": "従来30銘柄",
+            "value": 58.8,
+            "display": "58.8%"
+          },
+          {
+            "label": "50銘柄",
+            "value": 70.5,
+            "display": "70.5%"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "name": "Malay Mail（ベルナマ配信）",
+          "title": "Eco-Shop, KPJ Healthcare, Top Glove among 20 companies joining expanded Bursa Malaysia index on Dec 21",
+          "url": "https://www.malaymail.com/news/money/2026/12/03/eco-shop-kpj-healthcare-top-glove-among-20-companies-joining-expanded-bursa-malaysia-index-on-dec-21/245810",
+          "date": "2026-12-03"
+        },
+        {
+          "name": "The Star",
+          "title": "Additions to FBM KLCI expansion identified",
+          "url": "https://www.thestar.com.my/business/business-news/2026/11/25/additions-to-fbm-klci-expansion-identified",
+          "date": "2026-11-25"
+        },
+        {
+          "name": "The Star",
+          "title": "FBM KLCI to broaden to 50 constituent stocks",
+          "url": "https://www.thestar.com.my/business/business-news/2026/08/21/fbm-klci-to-broaden-to-50-constituent-stocks",
+          "date": "2026-08-21"
+        }
+      ],
+      "seoTitle": "FBM KLCI、12月21日に50銘柄へ 新規20社を発表",
+      "seoDescription": "ブルサ・マレーシアとFTSEラッセルが12月3日、FBM KLCIを12月21日に30から50銘柄へ拡大すると発表。新規20社にはシメ・ダービーやトップ・グローブが入り、カバー率は約70.5%に。",
+      "tags": [
+        "マレーシア",
+        "FBM KLCI",
+        "ブルサ・マレーシア",
+        "FTSEラッセル",
+        "Sime Darby",
+        "Top Glove",
+        "KPJ Healthcare",
+        "CIMBリサーチ"
+      ],
+      "publishAt": "2026-12-03T21:00:00+09:00",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/malaysia-fbm-klci-expands-to-50-stocks-dec-21-2026-20-new-constituents.png"
+    },
+    {
       "slug": "philippines-ppp-center-20-projects-p818-billion-award-before-marcos-term-end",
       "title": "フィリピンPPP庁、マルコス政権の任期内に20件・8,180億ペソの官民連携案件の発注を目指す",
       "country": "フィリピン",
@@ -22924,68 +23237,6 @@
       ],
       "language": "ja",
       "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/philippines-ppp-center-20-projects-p818-billion-award-before-marcos-term-end.png"
-    },
-    {
-      "slug": "malaysia-fbm-klci-expands-to-50-stocks-dec-21-2026-20-new-constituents",
-      "language": "ja",
-      "title": "FBM KLCI、12月21日に50銘柄へ拡大 新規20社を発表 時価総額カバー率は70.5%に",
-      "country": "マレーシア",
-      "category": "金融・市場",
-      "articleType": "news",
-      "lead": "ブルサ・マレーシアとFTSEラッセルは12月3日、マレーシアの代表株価指数FBM KLCIの構成銘柄を12月21日に30から50へ増やすと発表した。新規の20社にはシメ・ダービー、トップ・グローブ、KPJヘルスケアなどが入る。本市場の時価総額に占める比率は約58.8%から約70.5%に高まる。",
-      "summaryHtml": "<ul><li>ブルサ・マレーシア（Bursa Malaysia Bhd）とFTSEラッセル（FTSE Russell）が12月3日、共同声明でFBM KLCIの構成銘柄を2026年12月21日に30から50へ増やすと発表した。</li><li>新規の20社には、Eco-Shop Marketing、IJM、KPJ Healthcare、Sime Darby、Top Glove、Westports Holdingsなどが入る。</li><li>拡大後の指数は本市場の時価総額の約70.5%を占める。従来の30銘柄では約58.8%だった。</li><li>新規20社は、最終的な指数ウェートの50%で12月に組み入れる。残りの50%は2027年6月の定期見直しで反映する。既存の30銘柄は従来のウェートのままである。</li><li>FBM Mid 70指数は70から50銘柄に減らし、FBMMCAPに改称する。同じ12月21日付である。</li></ul>",
-      "bodyHtml": "<h3>何が決まったのか</h3><p>マレー・メール（Malay Mail、ベルナマ配信）によると、ブルサ・マレーシアとFTSEラッセルは12月3日の共同声明で、FBM KLCIの構成銘柄を12月21日付で30から50に増やすと明らかにした。今回発表された20社は第1段階にあたる。ブルサ・マレーシアのファド・モハメド（Fad'l Mohamed）最高経営責任者（CEO）は、8月の発表時に、拡大後の指数はマレーシア経済をより広く映すと述べていた（ザ・スター、The Star）。拡大後の指数は、本市場（メインマーケット）の時価総額の約70.5%を占める。従来の30銘柄の構成では約58.8%だった。FBM KLCIの銘柄数の見直しは、100銘柄から30銘柄に絞った2009年7月以来で、2026年8月にザ・スターが初の大幅な改定と報じていた。</p><p>新規の20社は、Eco-Shop Marketing、IJM Corporation、KPJ Healthcare、Sime Darby、Top Glove Corporation、Alliance Bank Malaysia、Dialog Group、Frontken Corporation、Gas Malaysia、IGB Real Estate Investment Trust、Inari Amertron、Malayan Cement、Malaysian Pacific Industries、QL Resources、Sime Darby Property、Sunway Construction Group、TIME dotCom、United Plantations、Vitrox Corporation、Westports Holdingsである。これらの20社は、シーアイエムビー・リサーチ（CIMB Research）が11月25日に予想した顔ぶれと同じである。控えの候補（リザーブリスト）には、Bursa Malaysia、Genting Malaysia、Sunway REIT、UWC、Yinsonの5社が入った。</p><h3>2段階で組み入れ、Mid 70は50銘柄に</h3><p>新規の20社は、最終的な指数ウェートの50%で12月21日に組み入れ、残る50%は2027年6月の定期見直しで反映する。ザ・スターは、2027年6月21日に100%になると伝えている。既存の30銘柄は従来のウェートのままである。段階的に組み入れる目的は、売買が一時に集中するのを避け、運用側の入れ替えを円滑にすることだと、8月の記事は説明している。同じ見直しで、FTSE Bursa Malaysia Mid 70指数は70から50銘柄に減り、FTSE Bursa Malaysia Mid Cap Index（FBMMCAP）に改称される。Mid 70から外れる25社のうち20社は拡大後のFBM KLCIに移り、残る5社はAirAsia Group、Hap Seng Consolidated、Oriental Holdings、Tanco Holdings、Zetrix AIである。FBMMCAPには、MTT Shipping and Logistics、NationGate Holdings、SkyeChip、Southern Cable Group、TMK Chemicalの5社が新たに加わる。</p><h3>市場への影響と日系投資家の視点</h3><p>11月25日のザ・スターによると、CIMBリサーチは、新規20社が12月時点の指数に占める割合を合計で約8.9%と試算した。また、拡大により金融サービスの比率が約43%から約36.6%に下がり、これまで指数に入っていなかった技術や、消費、不動産、エネルギーの比重が高まるとみる。個別では、メイバンク（Malayan Banking）が12.9%から10.8%、パブリック・バンク（Public Bank）が11.4%から9.5%、CIMBグループが10.2%から8.5%、テナガ・ナショナル（Tenaga Nasional）が10.1%から8.4%に下がる試算である。ただし、同社は、FBM KLCIに連動する運用資金（パッシブ運用）の規模が限られるため、短期の影響は小幅にとどまる可能性があるとも指摘している。これらは12月の発表前に出た試算であり、実際の株価や資金の動きは12月21日以降に分かる。</p><p>日本の投資家にとっては、マレーシアの株式を市場全体の代表として見るときの物差しが変わることを意味する。銀行や公益に偏っていた指数に、医療、素材、物流、技術関連が加わり、現地で事業をする日系企業にとっては、取引先や競合の上場企業が指数に入るかどうかが、資金調達や知名度に影響する可能性がある。2027年6月の見直しで、残りのウェートがどう反映されるかが次の焦点となる。</p>",
-      "dataFigure": "70.5%",
-      "dataLabel": "拡大後のFBM KLCIが占める本市場の時価総額比率（従来の30銘柄は58.8%）",
-      "dataSource": "ブルサ・マレーシアとFTSEラッセルの共同声明（マレー・メール配信）、2026年12月3日",
-      "chart": {
-        "bars": [
-          {
-            "label": "従来30銘柄",
-            "value": 58.8,
-            "display": "58.8%"
-          },
-          {
-            "label": "50銘柄",
-            "value": 70.5,
-            "display": "70.5%"
-          }
-        ]
-      },
-      "sources": [
-        {
-          "name": "Malay Mail（ベルナマ配信）",
-          "title": "Eco-Shop, KPJ Healthcare, Top Glove among 20 companies joining expanded Bursa Malaysia index on Dec 21",
-          "url": "https://www.malaymail.com/news/money/2026/12/03/eco-shop-kpj-healthcare-top-glove-among-20-companies-joining-expanded-bursa-malaysia-index-on-dec-21/245810",
-          "date": "2026-12-03"
-        },
-        {
-          "name": "The Star",
-          "title": "Additions to FBM KLCI expansion identified",
-          "url": "https://www.thestar.com.my/business/business-news/2026/11/25/additions-to-fbm-klci-expansion-identified",
-          "date": "2026-11-25"
-        },
-        {
-          "name": "The Star",
-          "title": "FBM KLCI to broaden to 50 constituent stocks",
-          "url": "https://www.thestar.com.my/business/business-news/2026/08/21/fbm-klci-to-broaden-to-50-constituent-stocks",
-          "date": "2026-08-21"
-        }
-      ],
-      "seoTitle": "FBM KLCI、12月21日に50銘柄へ 新規20社を発表",
-      "seoDescription": "ブルサ・マレーシアとFTSEラッセルが12月3日、FBM KLCIを12月21日に30から50銘柄へ拡大すると発表。新規20社にはシメ・ダービーやトップ・グローブが入り、カバー率は約70.5%に。",
-      "tags": [
-        "マレーシア",
-        "FBM KLCI",
-        "ブルサ・マレーシア",
-        "FTSEラッセル",
-        "Sime Darby",
-        "Top Glove",
-        "KPJ Healthcare",
-        "CIMBリサーチ"
-      ],
-      "publishAt": "2026-12-03T21:00:00+09:00",
-      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/malaysia-fbm-klci-expands-to-50-stocks-dec-21-2026-20-new-constituents.png"
     },
     {
       "slug": "thailand-gasohol-e10-up-0-75-baht-dec-3-oil-fuel-fund-deficit",

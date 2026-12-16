@@ -1,0 +1,61 @@
+{
+ "slug": "philippines-icc-wddsp-water-district-project-89-86-percent-lwua-adb",
+ "title": "フィリピンICC内閣委、水道区開発事業の変更を承認勧告 残り7件で約50万人に給水",
+ "country": "フィリピン",
+ "category": "不動産・インフラ",
+ "lead": "フィリピン財務省は12月15日、投資調整委員会（ICC）の内閣委員会が、地方水道庁（LWUA）の水道区開発事業（WDDSP）の主要な変更を承認するよう勧告したと発表した。事業は89.86%まで進み、残る7件の完了で約50万人に水が届く見込みである。アジア開発銀行（ADB）のソブリン融資を使う政府開発援助（ODA）事業だ。",
+ "summaryHtml": "<ul><li>ICC内閣委員会（財務長官フレデリック・ゴー氏が共同議長）が、LWUAの水道区開発事業（WDDSP）の主要な変更の承認を勧告した。財務省の写真説明では勧告日は12月7日で、発表は15日である。</li><li>WDDSPは89.86%が完了し、41件の下位事業のうち34件が完了している。変更の対象は残り7件である。</li><li>変更により、11の水道区で水源の割当てが増える。対象はバヤワン、コタバト、メトロ・キダパワン、ノルザガライなどである。</li><li>完成すれば約50万人のフィリピン人が恩恵を受ける見込みである。</li><li>資金はODAで、ADBのソブリン融資を使う。変更後の事業費や融資額は、確認した3件の出典に記載がない。</li></ul>",
+ "bodyHtml": "<h3>ICC内閣委が変更を勧告</h3><p>フィリピン財務省（DOF）によると、投資調整委員会（Investment Coordination Committee、ICC）の内閣委員会は、地方水道庁（Local Water Utilities Administration、LWUA）が進める水道区開発事業（Water District Development Sector Project、WDDSP）の主要な変更について、承認を勧告した。内閣委員会はフレデリック・ゴー（Frederick D. Go）財務長官が共同議長を務める。財務省の写真説明では勧告日は12月7日で、発表は12月15日である。見出しに承認と書く報道もあるが、本文はいずれも承認の勧告と書いており、最終の承認は確認できない。</p><p>変更の中身は、残る下位事業の完了と水源の割当ての増加である。11の水道区で水源の割当てを増やす。対象はバヤワン（Bayawan）、コタバト（Cotabato）、メトロ・キダパワン（Metro Kidapawan）、マノロ・フォルティッチ（Manolo Fortich）、ノルザガライ（Norzagaray）、プラリデル（Plaridel）、ポロモロク（Polomolok）、サンタ・マリア（Santa Maria）、タニャイ（Tanjay）、メトロ・トゥゲガラオ（Metro Tuguegarao）、バレンシア市（Valencia City）である。出典は増加分を立方リットルを単位に300万と書くが、一般の水量の単位（立方メートル）と合わず誤記の可能性があるため、本稿では数量を採らない。</p><h3>進捗は89.86%、残り7件</h3><p>LWUAは事業全体の89.86%を完了した。41件の下位事業のうち34件が終わり、残りは7件である。34件を41件で割ると約83%となり、89.86%とは一致しない。進捗を事業費や工事量などで測っている可能性があるが、出典は算出方法を説明していない。7件が完成すれば、約50万人のフィリピン人が給水の改善を受けられる見込みである。ゴー長官は、清潔な水は国民の暮らしの質を引き上げるうえで欠かせないという趣旨を述べ、ICCの手続きは承認した事業が具体的な成果を出すためにあると説明した。</p><h3>エルニーニョへの備えと今後</h3><p>DOFとGMA Newsは、予測される非常に強いエルニーニョへの備えとして位置づけている。PNAはエルニーニョの影響への備えと書くのみで、非常に強いとは書いておらず、表現は出典で異なる。資金はODAで、ADBのソブリン融資を使う。事業はフィリピン開発計画2023〜2028に沿い、マルコス大統領が重要インフラの完成を急ぐよう指示したことにも沿うという。日系企業との直接のつながりは出典にないが、マニラ首都圏の外に工場や拠点を置く企業にとって、地方の給水の整備状況は立地を選ぶ際の材料となりうる。今後は、最終の承認と、残り7件の工事の進み具合が注目される。</p>",
+ "dataFigure": "89.86%",
+ "dataLabel": "WDDSPの完了率（LWUA）",
+ "dataSource": "フィリピン財務省、2026年12月15日",
+ "chart": {
+  "bars": [
+   {
+    "label": "完了",
+    "value": 34,
+    "display": "34件"
+   },
+   {
+    "label": "残り",
+    "value": 7,
+    "display": "7件"
+   }
+  ]
+ },
+ "sources": [
+  {
+   "name": "フィリピン財務省（DOF）",
+   "title": "ICC approves completion of clean water for 500k Filipinos",
+   "url": "https://www.dof.gov.ph/icc-approves-completion-of-clean-water-for-500k-filipinos/",
+   "date": "2026-12-15"
+  },
+  {
+   "name": "フィリピン通信社（PNA）",
+   "title": "Investment Coordination Committee OKs completion of clean water projects",
+   "url": "https://www.pna.gov.ph/article/investment-coordination-committee-oks-completion-of-clean-water-projects",
+   "date": "2026-12-15"
+  },
+  {
+   "name": "GMA News",
+   "title": "Investment committee approves adjustments to water district dev't project",
+   "url": "https://www.gmanetwork.com/news/money/economy/1012688/investment-committee-approves-adjustments-to-water-district-dev-t-project/story/",
+   "date": "2026-12-15"
+  }
+ ],
+ "seoTitle": "ICC内閣委、水道区開発事業の変更を勧告",
+ "seoDescription": "フィリピンのICC内閣委が地方水道庁の水道区開発事業の変更を承認勧告。完了率は89.86%で、残る7件の完成で約50万人に給水する見込み。ADBのODA事業。",
+ "tags": [
+  "フィリピン",
+  "ICC",
+  "地方水道庁",
+  "LWUA",
+  "WDDSP",
+  "アジア開発銀行",
+  "フレデリック・ゴー"
+ ],
+ "publishAt": "2026-12-16T19:30:00+09:00",
+ "articleType": "news",
+ "language": "ja",
+ "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/philippines-icc-wddsp-water-district-project-89-86-percent-lwua-adb.png"
+}

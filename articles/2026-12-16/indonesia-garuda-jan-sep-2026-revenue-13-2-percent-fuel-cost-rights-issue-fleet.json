@@ -1,0 +1,61 @@
+{
+ "slug": "indonesia-garuda-jan-sep-2026-revenue-13-2-percent-fuel-cost-rights-issue-fleet",
+ "title": "ガルーダ・インドネシア、1〜9月売上13.2%増も燃料費高で赤字 増資と機材増強で再建図る",
+ "country": "インドネシア",
+ "category": "観光・航空",
+ "lead": "ガルーダ・インドネシア（GIAA）は12月15日の公開説明会で、2026年1〜9月の売上が前年同期比13.2%増となった一方、中東情勢によるジェット燃料の高騰で増収分の大半が消えたと説明した。純損失は縮んだが小幅にとどまる。同社はGMFアエロアジア株を使った増資と機材の増強で立て直しを図る。",
+ "summaryHtml": "<ul><li>2026年1〜9月の売上は前年同期比13.2%増で、Kontanは約27億ドル（約4,300億円）と伝える。</li><li>増収分は約3億ドル（約480億円）だったが、燃料費の増加が約3.1億ドル（約500億円）に達し、ほぼ吸収された。</li><li>純損失は1.85億ドル（約300億円）から1.79億ドル（約290億円）に縮小した。期間の書き方は出典で分かれる。</li><li>2026年9月の稼働可能機は106機で、前年同月より17機増えた。総機材は2026年12月に141機を目標にする。</li><li>増資は株主が11月6日に承認済みで、GMFアエロアジア株の5.66兆ルピア（約490億円）相当の現物出資を含む。ペリタ航空との合併は協議が続く。</li></ul>",
+ "bodyHtml": "<h3>増収分を燃料費の増加が打ち消す</h3><p>ガルーダ・インドネシア（PT Garuda Indonesia (Persero) Tbk、証券コードGIAA）は12月15日の公開説明会で、2026年1〜9月の売上が前年同期比13.2%増になったと説明した。財務・リスク管理担当取締役のソフィア・I・ワッティメナ（Sophia I. Wattimena）氏によると、増収分は約3億ドル（約480億円）だったが、燃料費の増加が約3.1億ドル（約500億円）に達し、ほぼ吸収された。トーマス・スギアルト・ウンタロ（Thomas Sugiarto Oentoro）社長は、中東での戦争が今年最大の課題の一つだと述べた。Kontanは、航空燃料の価格が2倍を超えたと書いている。</p><p>純損失は前年の1.85億ドル（約300億円）から1.79億ドル（約290億円）に縮んだ。ただし期間の書き方は出典で分かれる。ワッティメナ氏の発言を引いたKontanとInvestorTrustは2026年第3四半期の数字として伝える一方、Kontanは同じ記事の別の箇所で9か月の純損失の減少率を3%としており、四半期か累計かは出典から確定できない。本稿は金額のみを記す。人件費と金融費用の減少が、整備費と減価償却費の増加を一部相殺したという。</p><h3>機材は稼働機の確保を急ぐ</h3><p>変革担当取締役のニール・レイモンド・ミルズ（Neil Raymond Mills）氏によると、2026年9月の稼働可能機は106機で、前年同月より17機多い。内訳はグループのシティリンク（Citilink）が12機、ガルーダ本体が5機である。総機材の目標は2026年12月に141機、2027年6月に140機で、稼働可能機は123機まで増やす。納入予定は、ボーイング737-8が2026年10〜12月に1機、2027年1〜3月に3機、4〜6月に2機、エアバスA330-900が4〜6月に1機で、2027年上期までに計7機となる。</p><h3>増資でGMFの過半数株主に戻る</h3><p>増資（既存株主への株主割当、PMHMETD）は株主が11月6日に承認し、金融庁（OJK）の効力発生の通知も得ている。目的は、航空機整備子会社のGMFアエロアジア（PT Garuda Maintenance Facility Aero Asia Tbk、GMFI）の直接の過半数株主に戻ることだ。ガルーダ株の91.11%を持つダナンタラ・アセット・マネジメント（Danantara Asset Management）が、GMFI株を5.66兆ルピア（約490億円）相当で現物出資して応じ、一般株主は現金で申し込む。資金は機内の刷新、接続性の向上、ラウンジの改修、機体の再塗装にあてる。</p><h3>ペリタ航空との合併は協議が続く</h3><p>ペリタ航空（Pelita Air Service）との合併について、ウンタロ社長は協議が続いており詳細は答えられないと述べた。ダナンタラ・インドネシアの最高執行責任者（COO）で、国営企業を所管するBP BUMN長官のドニー・オスカリア（Dony Oskaria）氏は、できるだけ早く実現したいとしつつ、ペリタ航空を含む財務の立て直しが先だとInvestorTrustは伝える。時期は示されていない。ジャカルタやバリへの出張でガルーダやシティリンクを使う日本人ビジネスパーソンにとっては、機材の更新や運航の安定が当面の注目点となる。</p>",
+ "dataFigure": "13.2%",
+ "dataLabel": "ガルーダの2026年1〜9月の売上増加率（前年同期比）",
+ "dataSource": "Kontan、2026年12月15日",
+ "chart": {
+  "bars": [
+   {
+    "label": "増収分",
+    "value": 3,
+    "display": "約3億ドル"
+   },
+   {
+    "label": "燃料費増",
+    "value": 3.1,
+    "display": "約3.1億ドル"
+   }
+  ]
+ },
+ "sources": [
+  {
+   "name": "Kontan",
+   "title": "Perbaiki Kinerja, Garuda Indonesia (GIAA) Andalkan Rights Issue dan Pemulihan Armada",
+   "url": "https://investasi.kontan.co.id/news/perbaiki-kinerja-garuda-indonesia-giaa-andalkan-rights-issue-dan-pemulihan-armada",
+   "date": "2026-12-15"
+  },
+  {
+   "name": "Kontan",
+   "title": "Merger Garuda Indonesia (GIAA) dan Pelita Air Masih Dibahas, Ini Perkembangannya",
+   "url": "https://industri.kontan.co.id/news/merger-garuda-indonesia-giaa-dan-pelita-air-masih-dibahas-ini-perkembangannya",
+   "date": "2026-12-15"
+  },
+  {
+   "name": "InvestorTrust",
+   "title": "Garuda-Pelita Air Siapkan Merger, Pembenahan Keuangan Jadi Prioritas",
+   "url": "https://investortrust.id/market/125770/garuda-pelita-air-siapkan-merger-pembenahan-keuangan-jadi-prioritas",
+   "date": "2026-12-16"
+  }
+ ],
+ "seoTitle": "ガルーダ、売上13.2%増も燃料高で赤字",
+ "seoDescription": "ガルーダ・インドネシアの1〜9月の売上は13.2%増。増収分は燃料費の増加でほぼ消えた。GMF株を使う増資と機材増強で再建を急ぐ。ペリタ航空との合併は協議中。",
+ "tags": [
+  "インドネシア",
+  "ガルーダ・インドネシア",
+  "GIAA",
+  "シティリンク",
+  "GMFアエロアジア",
+  "ダナンタラ",
+  "ペリタ航空"
+ ],
+ "publishAt": "2026-12-16T19:00:00+09:00",
+ "articleType": "news",
+ "language": "ja",
+ "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/indonesia-garuda-jan-sep-2026-revenue-13-2-percent-fuel-cost-rights-issue-fleet.png"
+}
