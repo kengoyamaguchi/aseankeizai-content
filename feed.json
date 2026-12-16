@@ -1,7 +1,67 @@
 {
-  "generatedAt": "2026-12-17T06:33:17+09:00",
+  "generatedAt": "2026-12-17T08:25:36+09:00",
   "site": "東南アジア経済新聞",
   "articles": [
+    {
+      "slug": "malaysia-irb-mytax-tax-agent-online-appointment-mandatory-july-2027",
+      "title": "マレーシア内国歳入庁、税務代理人の選任を2027年7月1日からMyTaxで義務化",
+      "country": "マレーシア",
+      "category": "政治・政策",
+      "articleType": "news",
+      "lead": "マレーシア内国歳入庁（HASiL）は、納税者が税務代理人を使う場合の選任と授権を、2027年7月1日からオンラインの納税者ポータルMyTaxで行うよう義務づける。それまでは紙の様式CP55による授権も併用できる。現地法人の税務を外部の会計事務所に任せる日系企業にも、手続きの見直しが必要になるとみられる。",
+      "summaryHtml": "<ul><li>マレーシア内国歳入庁（Lembaga Hasil Dalam Negeri Malaysia、LHDN。英語名Inland Revenue Board of Malaysia、通称HASiL）の公式サイトは、2027年7月1日から、税務代理人を使う納税者はMyTaxで代理人を選任し、電子申告の権限を与えなければならないと案内している（ページの最終更新は2026年12月16日）。</li><li>MyTaxでの選任は2026年11月2日に始まった。同時に選任できる税務代理人は最大2人で、同じ事務所でも別の事務所でもよい。</li><li>これまで使ってきた紙の様式CP55への署名による授権は、7月1日までの移行期間は併用できる。義務化後はMyTaxでの選任が必要になる。</li><li>HASiLは2026年11月2日から16日に、一定の条件を満たす納税者へ選任の申し出をメールで送った。応答がないまま2027年6月30日を過ぎると、申し出は自動で取り消される。</li><li>税務代理人向けの電子申告システムTAeFでは、CP55に基づく新規のe-Form登録が2027年1月1日に止まり、5月1日に機能が閉じる。</li></ul>",
+      "bodyHtml": "<h3>2027年7月1日から選任はオンラインに一本化</h3><p>HASiLの公式サイトによると、所得税法1967の第152A条第3項の改正を受け、2027年7月1日以降は、税務代理人を使いたい納税者はMyTaxで代理人を選任し、必要な権限を電子的に与えなければならない。HASiLの「オンライン選任」のページは、2027年1月1日から、所得税法のほか不動産譲渡益税法1976、石油（所得税）法1967、ラブアン事業活動税法1990の改正に伴い、選任・授権・取消をMyTaxで行うと記している。ただし、オンラインでの選任が義務になるのは2027年7月1日からで、それまでは紙の様式CP55への署名による授権も使える。HASiLの公式サイトは、2026年12月16日に更新されている。</p><h3>すでに始まっている移行手続き</h3><p>MyTaxでの選任は2026年11月2日に始まった。同時に選任できる税務代理人は最大2人までで、同じ事務所の2人でも、別の事務所の2人でもよい。HASiLは、紙のCP55で代理人に申告を任せていた納税者のうち、一定の条件を満たす人へ、2026年11月2日から16日に選任の申し出をメールで送った。対象は、2026年9月30日までの12か月間に、代理人がTAeFで所得税の申告書、雇用主関連の様式（E、CP22、SPC）、予定納税の申告（CP204など）のいずれかを提出していた納税者である。条件には、納税者のファイルと代理人のライセンスがともに有効であることも含まれる。納税者は、MyTaxの「Profile」にある「Tax Agent Appointment」で申し出を承諾するか辞退する。2027年6月30日までに応答しなければ、申し出は自動で取り消される。HASiLの別のページは、この場合の表示を「辞退」としている。</p><p>代理人の側では、TAeFのe-Form機能に期限がある。2026年12月31日まではCP55に基づく登録を続けられるが、2027年1月1日からは新規の登録ができなくなる。登録済みで未了の案件は4月30日までに終える必要があり、5月1日にTAeFのe-Form機能は閉じる。その後にTAeFから提出できるのは、顧客がMyTaxで選任と授権を済ませた案件に限られる。</p><h3>日付の食い違いに注意</h3><p>義務化の日付は、情報源によって異なる。税務・人事サービスのヴィアルト・パートナーズ（Vialto Partners）が10月6日に出した案内は、2027年1月1日に義務化される見込みと書いていた。マレーシアの民間の会計事務所L&amp;Coの11月13日付の解説も、2027年1月1日から義務になるとし、申し出の有効期限を2027年1月31日としている。一方、HASiLの公式サイトは義務化を2027年7月1日と明記しており、申し出が自動で取り消される日も2027年6月30日である。本稿は更新日が新しいHASiLの案内に従った。HASiL自身のページにも1月1日と7月1日が併記されており、日付が混ざった一因とみられるが、これは推測である。実際の手続きは、HASiLの案内か担当の税務代理人に確かめる必要がある。</p><h3>日系企業への影響</h3><p>HASiLの案内は日系企業に触れていない。ただ、マレーシアの現地法人や駐在員の税務を外部の会計事務所に任せている企業では、誰がMyTaxを管理し、どの事務所を選任するかを、2027年7月までに決める必要がある。メールで届いた申し出に応じないまま2027年6月30日を過ぎると、申し出は自動で取り消される。選任の状況を早めに点検しておくことが実務上の課題になる。ここまでの見通しは、案内の内容から考えた推測である。本稿はHASiLの公式サイトの記載に基づく。報道での確認はできていない。</p>",
+      "dataFigure": "2027年7月1日",
+      "dataLabel": "MyTaxでの税務代理人の選任が義務になる日",
+      "dataSource": "マレーシア内国歳入庁（HASiL）、2026年12月16日更新",
+      "sources": [
+        {
+          "name": "HASiL（マレーシア内国歳入庁）",
+          "title": "Transition to Online Appointment（税務代理人のオンライン選任への移行）",
+          "url": "https://www.hasil.gov.my/en/ejen-cukai/pelantikan-ejen-cukai-oleh-pembayar-cukai/peralihan-kepada-lantikan-secara-dalam-talian/",
+          "date": "2026-12-16"
+        },
+        {
+          "name": "HASiL（マレーシア内国歳入庁）",
+          "title": "Online Appointment of a Tax Agents",
+          "url": "https://www.hasil.gov.my/en/ejen-cukai/pelantikan-ejen-cukai-oleh-pembayar-cukai/pelantikan-ejen-cukai-secara-dalam-talian/",
+          "date": "2026-12-16"
+        },
+        {
+          "name": "HASiL（マレーシア内国歳入庁）",
+          "title": "Transition Phase For Online Appointment Of Tax Agents And Closure Of The e-Forms Functions In TAeF",
+          "url": "https://www.hasil.gov.my/en/ejen-cukai/pengurusan-pelanggan-oleh-ejen-cukai-melalui-taef/fasa-peralihan-lantikan-ejen-cukai-secara-dalam-talian-penutupan-fungsi-e-borang-di-taef/",
+          "date": "2026-12-16"
+        },
+        {
+          "name": "Vialto Partners",
+          "title": "Malaysia | Employment Tax | Mandatory electronic appointment of tax agents and implementation of TAeF 3.0",
+          "url": "https://vialtopartners.com/regional-alerts/malaysia-employment-tax-mandatory-electronic-appointment-of-tax-agents-and-implementation-of-taef-3-0",
+          "date": "2026-10-06"
+        },
+        {
+          "name": "L&Co（マレーシアの会計事務所）",
+          "title": "LHDN 2027 Update: Complete Guide to Appointing a Tax Agent via MyTax",
+          "url": "https://landco.my/social/mytax-online-application/",
+          "date": "2026-11-13"
+        }
+      ],
+      "seoTitle": "マレーシア、税務代理人の選任をMyTaxで義務化",
+      "seoDescription": "マレーシア内国歳入庁は、税務代理人の選任と授権を2027年7月1日からMyTaxで行うよう義務づける。同時に選べるのは最大2人で、移行期間は紙のCP55も併用できる。",
+      "tags": [
+        "マレーシア",
+        "内国歳入庁",
+        "HASiL",
+        "LHDN",
+        "MyTax",
+        "税務代理人",
+        "TAeF",
+        "CP55"
+      ],
+      "publishAt": "2026-12-17T09:00:00+09:00",
+      "language": "ja",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/malaysia-irb-mytax-tax-agent-online-appointment-mandatory-july-2027.png"
+    },
     {
       "slug": "singapore-cpf-interest-rates-jan-mar-2027-basic-healthcare-sum-83000",
       "title": "シンガポールCPF、2027年1〜3月の利率を発表 特別口座は年4% 医療保障額は8.3万Sドル",
@@ -36694,247 +36754,6 @@
       "publishAt": "2026-11-17T08:30:00+09:00",
       "language": "ja",
       "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/indonesia-nickel-ore-quota-2027-further-cut-bahlil-price-15800.png"
-    },
-    {
-      "slug": "thailand-foreign-arrivals-26-1-million-nov-7-2026-down-4-71-percent",
-      "title": "タイの外国人客、11月7日までに2,610万人で4.71%減 第1週は前週比18%増",
-      "country": "タイ",
-      "category": "観光・航空",
-      "articleType": "news",
-      "lead": "タイ観光スポーツ省の暫定値で、1月1日から11月7日までの外国人客数は約2,610万人と前年同期を4.71%下回った。11月第1週は前週比18.15%増の63万6,432人だったが、累計の落ち込みは1〜10月の4.59%から広がった。",
-      "summaryHtml": "<ul><li>1月1日〜11月7日の外国人客数は2,610万738人で、前年同期比4.71%減。外国人の消費額は1兆2,724億バーツだった（The Nation）。</li><li>1〜10月は2,546万4,306人で4.59%減、消費額は2.85%減の1.24兆バーツだった。</li><li>11月1〜7日の客数は63万6,432人で、前週比18.15%増。マレーシア、中国、ロシア、インド、米国の順に多かった。</li><li>1〜10月は中国が12.44%増の424万人、マレーシアが16.34%減の323万人、韓国が26.86%減だった。</li></ul>",
-      "bodyHtml": "<h3>累計は5%近い減少、高需要期入りでも差は縮まらず</h3><p>The Nationによると、タイのSurasak Phancharoenworakul観光スポーツ相が公表した暫定値で、1月1日から11月7日までの外国人客数は2,610万738人だった。前年同期比4.71%減で、外国人の消費額は1兆2,724億バーツ（約6.0兆円）だった。直前の1〜10月は2,546万4,306人で4.59%減、消費額は2.85%減の1.24兆バーツ（約5.9兆円）だったため、累計の落ち込み幅はわずかに広がった。11月1〜7日の客数は63万6,432人で、2,610万738人から2,546万4,306人を引いた数と一致する。</p><p>ロイターは11月2日、1〜10月の減少を観光省の数字として伝え、コロナ禍前の2019年には過去最高の約4,000万人に近い客数を記録していたと説明している。2026年は、その水準から離れた状態が続いている。</p><h3>11月第1週は前週比18%増、マレーシアと中国が上位</h3><p>11月1〜7日は、1日平均が9万919人だった。短距離市場は36万1,720人で前週比16.12%増、長距離市場は27万4,712人で20.94%増だった。国・地域別では、マレーシアが7万9,693人（前年同週比28.87%増）、中国が7万5,610人（46.88%増）、ロシアが4万8,584人（9.18%増）、インドが3万6,816人（前週比9.95%減）、米国が2万8,234人（前年同週比32.80%増）だった。The Nationは、マレーシアとシンガポールの増加について、ディワリ（ヒンドゥー教の祝日）の影響を挙げている。</p><p>1〜10月の累計で見ると、中国は12.44%増の424万人で最大の市場となった。2位のマレーシアは16.34%減の323万人、韓国は上位10市場で最も大きい26.86%減だった。週次では伸びても、累計の市場別では明暗が分かれている。11月7日までの累計の上位は、中国431万9,986人、マレーシア330万6,177人、インド196万1,233人、ロシア146万2,925人、韓国95万3,491人である。</p><h3>日系企業への含意</h3><p>11月から2月にかけてはタイの高需要期にあたるが、累計の差が縮まっていないことは、回復の勢いが限られている可能性を示す。需要が中国とマレーシアに偏り、マレーシアは累計で大きく落ち込んでいる点も、ホテルや小売、航空関連のビジネスにとって確認すべき材料である。本稿で確認した出典には、日本からの訪問客数は含まれていない。日系の宿泊・小売・飲食事業者は、自社の主要顧客の国籍別動向を、今後公表される国・地域別の数字と照らして確認する必要があるとみられる。</p><p>本稿の円換算は、1バーツ=約4.7円で算出した。Pattaya Mailが伝えた11月6日のバーツの終値（1ドル=33.55バーツ）と、日銀が公表した11月11日の東京市場17時時点のドル円（約158.9円）を用いた。</p>",
-      "dataFigure": "-4.71%",
-      "dataLabel": "1月1日〜11月7日の外国人客数（前年同期比）",
-      "dataSource": "タイ観光スポーツ省の暫定値をThe Nationが報道、2026年11月9日",
-      "chart": {
-        "bars": [
-          {
-            "label": "マレーシア",
-            "value": 79693,
-            "display": "79,693"
-          },
-          {
-            "label": "中国",
-            "value": 75610,
-            "display": "75,610"
-          },
-          {
-            "label": "ロシア",
-            "value": 48584,
-            "display": "48,584"
-          },
-          {
-            "label": "インド",
-            "value": 36816,
-            "display": "36,816"
-          },
-          {
-            "label": "米国",
-            "value": 28234,
-            "display": "28,234"
-          }
-        ]
-      },
-      "sources": [
-        {
-          "name": "The Nation",
-          "title": "Thailand's weekly tourist arrivals rise 18.15% but year-to-date gap remains",
-          "url": "https://www.nationthailand.com/news/tourism/40073281",
-          "date": "2026-11-09"
-        },
-        {
-          "name": "The Nation",
-          "title": "Thailand's tourist arrivals fall 4.59% to 25.46m in 10 months",
-          "url": "https://nationthailand.com/news/tourism/40073122",
-          "date": "2026-11-05"
-        },
-        {
-          "name": "The Star（Reuters）",
-          "title": "Thailand's foreign tourist arrivals down 4.59% on year so far in 2026",
-          "url": "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/11/02/thailand039s-foreign-tourist-arrivals-down-459-on-year-so-far-in-2026",
-          "date": "2026-11-02"
-        },
-        {
-          "name": "Pattaya Mail",
-          "title": "Baht expected to trade between 33.10 and 33.80 against US dollar this week",
-          "url": "https://www.pattayamail.com/news/baht-expected-to-trade-between-33-10-and-33-80-against-us-dollar-this-week-571327",
-          "date": "2026-11-09"
-        },
-        {
-          "name": "日本銀行",
-          "title": "東京市場の為替相場（2026年11月11日）",
-          "url": "https://www.boj.or.jp/statistics/market/forex/fxdaily/fxlist/fx261111.pdf",
-          "date": "2026-11-11"
-        }
-      ],
-      "seoTitle": "タイの外国人客、累計2,610万人で4.71%減",
-      "seoDescription": "タイの1月1日〜11月7日の外国人客数は2,610万人で前年同期比4.71%減。11月第1週は前週比18%増。市場別の動向と日系企業への含意を整理する。",
-      "tags": [
-        "タイ",
-        "外国人観光客",
-        "タイ観光スポーツ省",
-        "Surasak Phancharoenworakul",
-        "中国人観光客",
-        "マレーシア"
-      ],
-      "publishAt": "2026-11-17T08:00:00+09:00",
-      "language": "ja",
-      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/thailand-foreign-arrivals-26-1-million-nov-7-2026-down-4-71-percent.png"
-    },
-    {
-      "slug": "singapore-airlines-h1-2026-27-net-profit-down-43-9-percent-fuel-cost",
-      "title": "シンガポール航空、4〜9月の純利益44%減 売上高は過去最高の約1.39兆円",
-      "country": "シンガポール",
-      "category": "観光・航空",
-      "articleType": "news",
-      "lead": "シンガポール航空（SIA）は11月11日、2026/27会計年度の上半期（4〜9月）決算を発表した。売上高は半期で過去最高となったが、燃料費の急増で純利益は43.9%減った。7〜9月期だけでは純利益が前年の4倍に増えた。",
-      "summaryHtml": "<ul><li>4〜9月の売上高は前年同期比16.8%増の112億9,700万シンガポールドルで、半期として過去最高だった。</li><li>営業利益は29.1%減の5億6,900万シンガポールドル、純利益は43.9%減の1億3,400万シンガポールドルだった。</li><li>ヘッジ前の燃料費は90.3%増の47億500万シンガポールドル。ヘッジ益を差し引いた実質の燃料費は56.0%増だった。</li><li>7〜9月期の純利益は2億1,000万シンガポールドルで、前年同期の5,200万シンガポールドルを上回った。</li><li>中間配当は1株7セントで、12月11日に支払う。</li></ul>",
-      "bodyHtml": "<h3>増収も減益、燃料費が重荷</h3><p>シンガポール航空（Singapore Airlines、SIA）が11月11日に発表した2026/27会計年度の上半期（4〜9月）決算によると、売上高は前年同期比16.8%増の112億9,700万シンガポールドル（約1.39兆円）で、半期として過去最高だった。一方、総費用は20.9%増の107億2,800万シンガポールドル（約1.32兆円）に膨らみ、営業利益は29.1%減の5億6,900万シンガポールドル（約701億円）、純利益は43.9%減の1億3,400万シンガポールドル（約165億円）に落ち込んだ。</p><p>費用増の中心は燃料である。ヘッジ前の燃料費は90.3%増の47億500万シンガポールドル（約5,800億円）に達した。ヘッジで7億3,100万シンガポールドル（約900億円）の利益が出たため、実質の燃料費は56.0%増の39億7,400万シンガポールドル（約4,900億円）にとどまった。燃料を除く費用は6.8%増の67億5,400万シンガポールドル（約8,320億円）で、燃料の伸びに比べれば小さい。同社は、中東情勢を受けて高止まりしているジェット燃料価格を、運賃や貨物運賃の調整だけでは完全には吸収できていないとしている。</p><h3>7〜9月期は回復、エア・インディアの損失は縮小</h3><p>7〜9月期に限ると、売上高は14.3%増の55億8,300万シンガポールドル（約6,880億円）、営業利益は16.3%増の4億6,300万シンガポールドル（約570億円）、純利益は2億1,000万シンガポールドル（約259億円）で、前年同期の5,200万シンガポールドル（約64億円）から大きく増えた。上半期の純利益1億3,400万シンガポールドルとの差し引きでは、4〜6月期は赤字だった計算になる（本紙の算出で、発表資料に直接の記載はない）。</p><p>持ち分法による損失は、主にエア・インディア（Air India）に関するもので、上半期は前年より6,800万シンガポールドル（約84億円）、7〜9月期は1億1,000万シンガポールドル（約136億円）減った。ただし、損失の絶対額は発表資料に示されていない。Bernamaによると、SIAとスクート（Scoot）の旅客数は半期として過去最高の2,180万人（5.0%増）で、貨物収入は30.2%増の13億9,400万シンガポールドル（約1,717億円）、貨物の積載率は2.0ポイント上昇の58.5%だった。</p><h3>配当と見通し</h3><p>中間配当は普通配当が1株2セント、特別配当が5セントで、合計7セント（約8.6円）である。基準日は11月26日、支払いは12月11日。9月30日時点の保有機材は224機で、発注残は58機ある。見通しについて、同社は旅客需要が季節的な需要に支えられて堅調で、貨物は半導体やクラウド関連の荷動きが堅調としている。一方で、燃料価格は紛争前に比べて高い水準にあり、中東情勢の不確実性は続くとみている。Bernamaによると、スクートのジッダ路線とSIAのドバイ路線は運休が続き、リヤドへの就航は2027年3月に延期された。</p><p>シンガポールを拠点に東南アジアや日本との間を行き来する駐在員や出張者にとっては、航空会社が燃料高を運賃にどこまで転嫁するかが、今後の航空券の価格を左右するとみられる。貨物では半導体関連の荷動きが堅調とされ、電子部品を扱う日系メーカーの物流の動きを測る材料にもなる。</p><p>本稿の円換算は、1シンガポールドル=約123円で算出した。Trading Economicsの11月16日のドル/シンガポールドル（1.2893）と、日銀が公表した11月11日の東京市場17時時点のドル円（約158.9円）を用いた。</p>",
-      "dataFigure": "-43.9%",
-      "dataLabel": "4〜9月期の純利益（前年同期比）",
-      "dataSource": "シンガポール航空の決算発表、2026年11月11日",
-      "chart": {
-        "bars": [
-          {
-            "label": "前年4-9月",
-            "value": 239,
-            "display": "S$239M"
-          },
-          {
-            "label": "今年4-9月",
-            "value": 134,
-            "display": "S$134M"
-          },
-          {
-            "label": "前年7-9月",
-            "value": 52,
-            "display": "S$52M"
-          },
-          {
-            "label": "今年7-9月",
-            "value": 210,
-            "display": "S$210M"
-          }
-        ]
-      },
-      "sources": [
-        {
-          "name": "Singapore Airlines",
-          "title": "Unaudited Financial Results for the Half Year Ended 30 September 2026（プレスリリースNR05/26）",
-          "url": "https://www.singaporeair.com/content/dam/sia/web-assets/pdfs/Press_Release/NR0526.pdf",
-          "date": "2026-11-11"
-        },
-        {
-          "name": "Malay Mail（Bernama）",
-          "title": "Singapore Airlines first-half profit plunges 44pc to S$134m on higher fuel costs",
-          "url": "https://www.malaymail.com/news/singapore/2026/11/11/singapore-airlines-first-half-profit-plunges-44pc-to-s134m-on-higher-fuel-costs/242889",
-          "date": "2026-11-11"
-        },
-        {
-          "name": "日本銀行",
-          "title": "東京市場の為替相場（2026年11月11日）",
-          "url": "https://www.boj.or.jp/statistics/market/forex/fxdaily/fxlist/fx261111.pdf",
-          "date": "2026-11-11"
-        },
-        {
-          "name": "Trading Economics",
-          "title": "Singapore Currency（USD/SGD）",
-          "url": "https://tradingeconomics.com/singapore/currency",
-          "date": "2026-11-16"
-        }
-      ],
-      "seoTitle": "シンガポール航空、上期純利益44%減",
-      "seoDescription": "シンガポール航空の2026/27年度上期は売上高が過去最高の約1.39兆円、純利益は43.9%減。燃料費の急増、エア・インディアの損失、配当と見通しを解説する。",
-      "tags": [
-        "シンガポール航空",
-        "Singapore Airlines",
-        "スクート",
-        "Air India",
-        "燃料費",
-        "航空貨物"
-      ],
-      "publishAt": "2026-11-17T07:30:00+09:00",
-      "language": "ja",
-      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/singapore-airlines-h1-2026-27-net-profit-down-43-9-percent-fuel-cost.png"
-    },
-    {
-      "slug": "indonesia-ftse-russell-removes-14-stocks-december-2026-rupiah-bi-meeting",
-      "title": "FTSE Russell、インドネシア株14銘柄を12月に除外 分類は維持、BIは18日に決定",
-      "country": "インドネシア",
-      "category": "金融・市場",
-      "articleType": "news",
-      "lead": "FTSE Russellは12月の指数見直しで、インドネシアの14銘柄を世界指数から外す。11月14日にCNBCインドネシアが伝えた。分類は新興国のまま維持された。16日のジャカルタ総合指数は小幅安で、ルピアも下げ、インドネシア銀行は18日に金利を決める。",
-      "summaryHtml": "<ul><li>FTSE Russellは2026年12月の四半期見直しで、インドネシア株14銘柄を除外する。内訳は大型株1、中型株2、小型株2、超小型株9で、12月21日の寄り付きから有効になる（CNBCインドネシア）。</li><li>インドネシアは「セカンダリー新興国」の分類を維持し、監視リストにも入らなかった。ただし新規組み入れなど一部の変更は先送りが続く。</li><li>16日のジャカルタ総合指数は前日比0.44%安の5,320.98、ルピアは1ドル=18,258ルピアだった（Kontan）。</li><li>インドネシア銀行（BI）は17〜18日に会合を開く。政策金利は5.75%で、予想の中央値は据え置きである。</li></ul>",
-      "bodyHtml": "<h3>FTSE Russellの12月見直しで14銘柄を除外</h3><p>CNBCインドネシアは11月14日、FTSE Russellが2026年12月の四半期見直しでインドネシアの14銘柄を世界指数から除外すると伝えた。内訳は、大型株がBank Syariah Indonesia（BRIS）の1銘柄、中型株がDayamitra Telekomunikasi（Mitratel、MTEL）とTower Bersama Infrastructure（TBIG）の2銘柄、小型株がMitra Adiperkasa（MAPI）とPabrik Kertas Tjiwi Kimia（TKIM）の2銘柄、超小型株がBank Mayapada Internasional、Multi Bintang Indonesia、Tempo Scan Pacificなど9銘柄である。変更は12月18日の取引終了後に反映され、21日の寄り付きから有効になる。結果は12月4日の取引終了まで修正されることがあり、7日に確定する。</p><p>除外の理由について、Fortune Indonesiaは14銘柄が株式保有の高集中（High Shareholding Concentration、HSC）のリストに入っているためと伝えている。一方、CNBCインドネシアは銘柄ごとの理由を示していない。同紙によれば、FTSE Russellの方針では、規制当局から保有の集中について警告を受けた銘柄は、次の見直しで除外される。</p><h3>分類は維持、新規組み入れは先送りが続く</h3><p>FTSE Russellは、インドネシアをセカンダリー新興国の分類に据え置き、監視リストにも加えなかった。インドネシアの指数に対する特別な扱いは12月の見直しまで続き、ほかの一部の変更は2027年3月の見直し以降に先送りされる。Fortune Indonesiaは、浮動株比率の引き上げも少なくとも2027年3月の見直しまで認められないと伝えた。</p><p>Kiwoom SekuritasのLiza Camelia調査部長は、パッシブ資金の売りで該当銘柄に圧力がかかり得る一方、業績などの基礎条件が自動的に悪化するわけではないと指摘する。売り圧力は12月18日の引け前に最も強まり、再編後は和らぐとの見方で、流動性の薄い超小型株は値動きが大きくなり得るという。流出額の試算は、両紙とも示していない。インドネシア証券取引所（BEI）のJeffrey Hendrik社長は、指数提供会社の判断を尊重するとしたうえで、透明性、流動性、監督の改善に向けた改革を続けると述べた。</p><h3>16日の市場とBIの会合</h3><p>Kontanによると、16日のジャカルタ総合指数（IHSG）は前日比0.44%（23.43ポイント）安の5,320.98で取引を終えた。前の週は5.82%上昇していた。素材株が4.76%、エネルギー株が3.19%下げた一方、金融株は0.41%、情報技術株は0.67%上昇した。売買代金は13.03兆ルピア（約1,130億円）で、20日平均の約16.77兆ルピア（約1,460億円）を下回った。ルピアは0.35%安の1ドル=18,258ルピアだった。同紙は、鉱業権者に利益の70%以上を国庫へ預けさせるとの報道や、輸出を政府指定の一つの窓口に集約するとの報道が、素材株とエネルギー株の重荷になったと伝えている。本紙は、この二つの報道の内容を確認できていない。</p><p>インドネシア銀行（Bank Indonesia、BI）は17〜18日に金融政策決定会合を開き、決定は18日に公表される。政策金利は現在5.75%で、ブルームバーグの予想の中央値は据え置きである。ただ、ルピアを支えるために利上げを見込むエコノミストもいる。</p><h3>日系企業・投資家への影響</h3><p>今回の除外は、14銘柄の指数連動資金の売りにつながる可能性があるものの、分類が維持されたことで、市場全体の評価が一段と下がる事態は避けられた形である。インドネシアに投資する日本の機関投資家にとっては、12月18日までのパッシブ資金の動きと、除外銘柄の流動性が当面の確認点になるとみられる。また、ルピア安が続けば、ドル建てで部材を輸入する日系メーカーや、ドル建ての債務を抱える現地法人の負担が増える。BIの18日の判断は、その先行きを占う材料として注目される。個別銘柄の売買を勧めるものではない。</p><p>本稿の円換算は、日銀が公表した11月11日の東京市場17時時点のドル円（約158.9円）と、1ドル=18,258ルピアから算出した（1ルピア=約0.0087円）。</p>",
-      "dataFigure": "14銘柄",
-      "dataLabel": "FTSE Russellが12月に除外するインドネシア株",
-      "dataSource": "FTSE Russellの見直し結果をCNBCインドネシアが報道、2026年11月14日",
-      "chart": {
-        "bars": [
-          {
-            "label": "大型株",
-            "value": 1,
-            "display": "1銘柄"
-          },
-          {
-            "label": "中型株",
-            "value": 2,
-            "display": "2銘柄"
-          },
-          {
-            "label": "小型株",
-            "value": 2,
-            "display": "2銘柄"
-          },
-          {
-            "label": "超小型株",
-            "value": 9,
-            "display": "9銘柄"
-          }
-        ]
-      },
-      "sources": [
-        {
-          "name": "CNBC Indonesia",
-          "title": "FTSE Russell Coret 14 Saham RI dari Indeks Global, Ini Daftarnya",
-          "url": "https://www.cnbcindonesia.com/market/20261114103044-17-785206/ftse-russell-coret-14-saham-ri-dari-indeks-global-ini-daftarnya/amp",
-          "date": "2026-11-14"
-        },
-        {
-          "name": "Fortune Indonesia",
-          "title": "14 Saham RI Keluar dari Indeks FTSE, Seberapa Besar Risiko Outflow?",
-          "url": "https://www.fortuneidn.com/market/14-saham-ri-keluar-dari-indeks-ftse-seberapa-besar-risiko-outflow-00-3dhnm-yc20tj",
-          "date": "2026-11-16"
-        },
-        {
-          "name": "Kontan",
-          "title": "Terkoreksi 0,44% ke 5.320, Cermati Proyeksi IHSG pada Perdagangan Selasa (17/11)",
-          "url": "https://investasi.kontan.co.id/news/terkoreksi-044-ke-5320-cermati-proyeksi-ihsg-pada-perdagangan-selasa-1711",
-          "date": "2026-11-16"
-        },
-        {
-          "name": "日本銀行",
-          "title": "東京市場の為替相場（2026年11月11日）",
-          "url": "https://www.boj.or.jp/statistics/market/forex/fxdaily/fxlist/fx261111.pdf",
-          "date": "2026-11-11"
-        }
-      ],
-      "seoTitle": "FTSE Russell、インドネシア14銘柄除外",
-      "seoDescription": "FTSE Russellが12月の見直しでインドネシア株14銘柄を除外。分類は維持された。16日のIHSGとルピア、BIの18日会合を整理し、日系企業への影響を解説する。",
-      "tags": [
-        "インドネシア",
-        "FTSE Russell",
-        "ジャカルタ総合指数",
-        "ルピア",
-        "インドネシア銀行",
-        "Bank Syariah Indonesia",
-        "Mitratel",
-        "Liza Camelia"
-      ],
-      "publishAt": "2026-11-17T07:00:00+09:00",
-      "language": "ja",
-      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/indonesia-ftse-russell-removes-14-stocks-december-2026-rupiah-bi-meeting.png"
     }
   ]
 }
