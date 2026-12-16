@@ -1,7 +1,264 @@
 {
-  "generatedAt": "2026-12-17T03:09:07+09:00",
+  "generatedAt": "2026-12-17T06:33:17+09:00",
   "site": "東南アジア経済新聞",
   "articles": [
+    {
+      "slug": "singapore-cpf-interest-rates-jan-mar-2027-basic-healthcare-sum-83000",
+      "title": "シンガポールCPF、2027年1〜3月の利率を発表 特別口座は年4% 医療保障額は8.3万Sドル",
+      "country": "シンガポール",
+      "category": "金融・市場",
+      "articleType": "news",
+      "lead": "シンガポールの中央積立基金（CPF）は12月15日付で、2027年1〜3月の利率と2027年の基本医療保障額（BHS）を公表した。普通口座は年2.5%、特別・メディセーブ・退職口座は年4%で、BHSは8万3,000シンガポールドル（約1,021万円）である。",
+      "summaryHtml": "<ul><li>CPF は2026年12月15日付のニュースリリースで、2027年1〜3月の利率と2027年のBHSを公表した。</li><li>利率は、普通口座（OA）が年2.5%、特別口座（SA）、メディセーブ口座（MA）、退職口座（RA）が年4%である。</li><li>追加利息は合算残高の最初の6万Sドル（約738万円）が対象で、OAは2万Sドル（約246万円）が上限。55歳未満は1%、55歳以上は最初の3万Sドル（約369万円）に2%、次の3万Sドルに1%が付く。</li><li>2027年のBHSは8万3,000Sドル。2026年に65歳になった人の固定額は7万9,000Sドル（約972万円）である。</li><li>CPF の雇用主向けページは、2027年1月1日から、シニア従業員の退職後の十分性を高めるため拠出率を引き上げると案内している。対象の年齢層と具体的な率は確認できていない。</li></ul>",
+      "bodyHtml": "<h3>2027年1〜3月の利率</h3><p>CPF の利率ページ（2026年12月15日更新）によると、2027年1月1日から3月31日までの基本利率は、普通口座（OA）が年2.5%、特別口座（SA）、メディセーブ口座（MA）、退職口座（RA）が年4%である。これに加えて、政府による追加利息が付く。対象は、各口座の合算残高の最初の6万シンガポールドル（以下Sドル、約738万円）で、OAからは2万Sドル（約246万円）までが対象になる。55歳未満には1%、55歳以上には最初の3万Sドル（約369万円）に2%、次の3万Sドルに1%が付く。OAの追加利息はSAまたはRAに入り、CPF LIFE の加入者も合算残高に対して追加利息を受ける。</p><p>CPF のニュースリリース一覧には、2026年9月22日付で、SA、MA、RAの4%の下限を2027年12月31日まで延長するという政府の発表も載っている。</p><h3>基本医療保障額（BHS）</h3><p>CPF のBHSのページ（同日更新）は、現在のBHSを8万3,000Sドル（約1,021万円）とし、毎年調整するとしている。2026年に65歳になった人の固定額は7万9,000Sドル（約972万円）で、65歳に達した年ごとに額が決まる表になっている。2026年の現行額はこのページに載っておらず、前年からの変化は確認できていない。</p><h3>日系企業の人事・給与担当への影響</h3><p>CPF の雇用主向けページによると、現行の拠出率（2026年1月1日から）は、55歳以下で雇用主17%、従業員20%、合計37%である。表は、月給750Sドル超のシンガポール市民と永住権者（3年目以降）を対象にしている。ページは、シニア従業員の退職後の十分性を高めるため、2027年1月1日から拠出率を引き上げると案内している（5月21日付の更新）。引き上げ後の具体的な率は今回開いたページに記載がなく、未確認である。</p><p>CPF は引き上げの対象をシニア従業員としており、どの年齢層が対象かは開いたページに記載がない。シニア従業員を雇う日系企業は、2027年1月の給与計算に向けて、CPF の案内で自社の従業員が該当するかを確認する必要がある。利率や医療保障額の変更は、従業員の積立残高や退職後の見通しに関わるため、現地採用者向けの説明資料を見直す機会になるとみられる。今後は、2027年1月からの拠出率が示される案内の確認が先決である。</p>",
+      "dataFigure": "年4%",
+      "dataLabel": "2027年1〜3月の特別・メディセーブ・退職口座の利率",
+      "dataSource": "シンガポール中央積立基金（CPF）、2026年12月15日",
+      "sources": [
+        {
+          "name": "CPF",
+          "title": "What are the CPF interest rates?",
+          "url": "https://www.cpf.gov.sg/interestrate",
+          "date": "2026-12-15"
+        },
+        {
+          "name": "CPF",
+          "title": "What is the Basic Healthcare Sum?",
+          "url": "https://www.cpf.gov.sg/bhs",
+          "date": "2026-12-15"
+        },
+        {
+          "name": "CPF",
+          "title": "News Releases",
+          "url": "https://www.cpf.gov.sg/member/infohub/news/news-releases",
+          "date": "2026-12-15"
+        },
+        {
+          "name": "CPF",
+          "title": "How much CPF contributions to pay",
+          "url": "https://www.cpf.gov.sg/employer/employer-obligations/how-much-cpf-contributions-to-pay",
+          "date": "2026-10-19"
+        }
+      ],
+      "seoTitle": "CPF、2027年1〜3月の利率とBHSを発表",
+      "seoDescription": "シンガポールCPFが2027年1〜3月の利率を公表。普通口座は年2.5%、特別・医療・退職口座は年4%。2027年の基本医療保障額は8万3,000Sドル。",
+      "tags": [
+        "シンガポール",
+        "CPF",
+        "中央積立基金",
+        "基本医療保障額",
+        "BHS",
+        "メディセーブ",
+        "拠出率"
+      ],
+      "publishAt": "2026-12-17T07:40:00+09:00",
+      "language": "ja",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/singapore-cpf-interest-rates-jan-mar-2027-basic-healthcare-sum-83000.png"
+    },
+    {
+      "slug": "indonesia-hunian-berimbang-audit-bpkp-housing-minister-maruarar",
+      "title": "インドネシア住宅省、開発業者のバランス型住宅義務を監査へ 期間は約3か月",
+      "country": "インドネシア",
+      "category": "不動産・インフラ",
+      "articleType": "news",
+      "lead": "インドネシアのマルアラル・シライト住宅・居住区域相は、開発業者に簡易住宅の整備を求めるバランス型住宅の義務について、財務開発監督庁（BPKP）に監査を依頼する方針を示した。約3か月での完了を目指し、取締りの体制づくりも進める。",
+      "summaryHtml": "<ul><li>住宅・居住区域相のマルアラル・シライト（Maruarar Sirait）氏は12月14日、国会第5委員会（Komisi V）との作業会議で、バランス型住宅（hunian berimbang）の義務の監査を財務開発監督庁（BPKP）に依頼すると説明した。</li><li>目標は約3か月での完了である。Kontan は2〜3か月と伝えている。</li><li>この義務は2011年から続く住宅・居住区法などに基づく。Kontan によると、大臣は2011年から実行されていない法の執行だと説明した。</li><li>Akurat は、大臣が4月1日からは現場で執行に移れると述べたと伝える。記事に年の記載はない。</li><li>省は大統領令案とバランス型住宅取締りタスクフォースの設立も準備している。</li></ul>",
+      "bodyHtml": "<h3>監査の中身と期間</h3><p>Akurat と、IQPlus の配信を載せたBCAセクリタス（BCA Sekuritas）によると、マルアラル・シライト住宅・居住区域相は12月14日（月）の国会第5委員会との作業会議で、バランス型住宅の義務を監査すると述べた。Akurat は、大臣が、監査を3か月で終えることを目標にしていると説明したと伝える。Kontan は、期間を2〜3か月と書いている。</p><p>バランス型住宅は、開発業者に簡易住宅（rumah sederhana）の供給を求める仕組みである。Kontan によると、監査は住宅・居住区法、集合住宅法、関連する政令の順守を確かめるもので、監査の主体は財務開発監督庁（BPKP）である。大臣は12月15日の記者への説明で、2011年から実行されていない法を動かすためだと述べたと同紙は伝える。監査の依頼書について、Akurat とIQPlusは12月14日時点で今週中に送る予定と書いたが、Kontan は12月15日付の記事で既に提出したと書いており、出典の間で時期の記述が異なる。</p><h3>取締りの体制づくり</h3><p>Akurat によると、省は監査と並行して、大統領令（Perpres）案を練っている。この大統領令はバランス型住宅取締りタスクフォース（Satgas Penegakan Hunian Berimbang）の法的な根拠になる。森林地域の取締りタスクフォース（Satgas PKH）を手本にし、会計検査院（BPK）、BPKP、法務省と調整しているという。大統領令の番号や公布の状況、タスクフォースの発足日は、3紙のどの記事にも書かれていない。</p><p>Akurat は、大臣が4月1日からは現場で執行に移れると述べたと伝えている。記事に年の記載はないが、文脈からは2027年4月とみられる。</p><h3>開発業者と日系企業への影響</h3><p>今回は、あくまで監査を始める段階であり、個別の開発業者に不備があったと認定されたわけではない。割合などの具体的な義務の中身も、3紙の記事には出てこない。インドネシアで住宅や複合開発を手がける日系の開発・出資企業にとっては、既存の案件で義務をどう満たしているかを確認される可能性があり、新規の許認可の審査でも運用が厳しくなる可能性がある。ただし、これは出典に書かれた影響ではなく、制度の運用が変わる場合に想定される点である。今後は、監査の結果の公表、大統領令の公布、タスクフォースの発足時期が焦点となる。</p>",
+      "dataFigure": "約3か月",
+      "dataLabel": "BPKPによるバランス型住宅義務の監査の目標期間",
+      "dataSource": "Akurat、2026年12月14日",
+      "sources": [
+        {
+          "name": "Kontan",
+          "title": "Setelah 15 Tahun, Pemerintah Mulai Audit Kewajiban Hunian Berimbang Pengembang",
+          "url": "https://industri.kontan.co.id/news/setelah-15-tahun-pemerintah-mulai-audit-kewajiban-hunian-berimbang-pengembang",
+          "date": "2026-12-15"
+        },
+        {
+          "name": "Akurat",
+          "title": "Pemerintah Tertibkan Pengembang Yang Bandel Soal Hunian Berimbang",
+          "url": "https://akurat.co/infrastruktur/914883/pemerintah-tertibkan-pengembang-yang-bandel-soal-hunian-berimbang",
+          "date": "2026-12-14"
+        },
+        {
+          "name": "BCA Sekuritas（IQPlus配信）",
+          "title": "Kementerian PKP Komitmen Percepat Penegakan Aturan Hunian Berimbang",
+          "url": "https://bcasekuritas.co.id/latest-news/news/kementerian-pkp-komitmen-percepat-penegakan-aturan-hunian-berimbang",
+          "date": "2026-12-14"
+        }
+      ],
+      "seoTitle": "インドネシア、バランス型住宅義務を監査へ",
+      "seoDescription": "インドネシアの住宅・居住区域相が、開発業者のバランス型住宅の義務について財務開発監督庁に監査を依頼。約3か月での完了を目指し、取締りタスクフォースも準備する。",
+      "tags": [
+        "インドネシア",
+        "バランス型住宅",
+        "hunian berimbang",
+        "マルアラル・シライト",
+        "BPKP",
+        "住宅・居住区域省",
+        "不動産開発"
+      ],
+      "publishAt": "2026-12-17T07:30:00+09:00",
+      "language": "ja",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/indonesia-hunian-berimbang-audit-bpkp-housing-minister-maruarar.png"
+    },
+    {
+      "slug": "thailand-sme-loans-fall-4-2-percent-q3-2026-large-firms-10-4-percent",
+      "title": "タイの中小企業向け融資、7〜9月期は4.2%減 大企業向けは10.4%増",
+      "country": "タイ",
+      "category": "金融・市場",
+      "articleType": "news",
+      "lead": "タイの経済紙ネーション（The Nation）によると、2026年7〜9月期の貸出残高は大企業向けが前年同期比10.4%増えた一方、中小企業向けは4.2%減った。中小向けの不良債権比率は9.1%に上り、成長策を支える銀行の融資姿勢が問われている。",
+      "summaryHtml": "<ul><li>2026年7〜9月期の貸出残高は、大企業向けが前年同期比10.4%増、中小企業向けが4.2%減だった。ネーションはタイ中央銀行のデータとして伝えている。</li><li>中小企業向け貸出のうち、不良債権は9.1%、信用リスクが大きく上昇したステージ2は15.7%。タイランド・ビジネス・ニュースも同じ9.10%と15.70%を報じている。</li><li>成長策リインベント・タイランド（Reinvent Thailand）は、7産業で2027年に1.34兆バーツ（約6.3兆円）の売上増を目指す。エクニティ・ニティタンプラパス（Ekniti Nitithanprapas）財務相の説明である。</li><li>銀行側は資金調達の支援を掲げるが、具体的な貸出目標は示していない。</li><li>中央銀行は12月8日、中小向けの保証制度SMEs Credit Boostの貸出が800億バーツ（約3,760億円）を超えたと報告した。</li></ul>",
+      "bodyHtml": "<h3>大企業と中小企業で分かれた貸出の動き</h3><p>ネーションによると、2026年7〜9月期の貸出残高は大企業向けが前年同期比10.4%増となり、中小企業向けは4.2%減った。同紙はタイ中央銀行のデータとして伝えている。大企業向けの融資が伸びる一方で、中小企業向けの融資は縮んでいる。</p><p>背景には返済の不安がある。同紙によると、中小企業向け貸出の不良債権の比率は9.1%、信用リスクが大きく上昇したステージ2は15.7%で、単純に足すと約25%にあたる。タイランド・ビジネス・ニュースも、中小企業向けの不良債権が9.10%、返済に難のある先がさらに15.70%あると伝えており、数字は一致する。ただし、同紙は15.70%の定義を書いておらず、ネーションがいうステージ2と同じかどうかは確認できない。どちらの記事も、この比率を出した機関名を示していない。</p><h3>成長策を支える資金は届くのか</h3><p>ネーションによると、エクニティ財務相は、リインベント・タイランドで7産業が2027年に1.34兆バーツ（約6.3兆円）の売上増を目指すと説明した。これに対し、タイ銀行協会は資金調達の支援を約束したが、具体的な貸出目標は示していない。同協会の会長で、クルンタイ銀行（Krungthai Bank）のCEOでもあるパヨン・スリワニット（Payong Srivanich）氏が12月10日に戦略を説明した。</p><p>中央銀行は12月8日の報告で、中小企業向けの保証制度SMEs Credit Boostによる貸出が800億バーツ（約3,760億円）を超えたとした。この貸出期間は記事に明記されていない。タイランド・ビジネス・ニュースによると、クルンタイ銀行は中小企業向けの融資で700億〜800億バーツ（約3,290億〜3,760億円）を償却した。期間は記事に書かれていない。この額は保証制度の貸出額とは別の数字である。同紙は、クルンタイ銀行系のKrungthai COMPASSの分析も紹介し、約45万2,000社のうち、2022〜2025年に成長の軌道にある会社は13.5%、縮小または赤字の会社は30.7%だったとしている。</p><h3>日系企業への影響と今後</h3><p>タイで事業を営む日系企業は、部品や素材を中小の納入業者から調達していることが多い。納入先の資金繰りが悪化すれば、供給の安定や支払い条件の見直しにつながる可能性がある。一方、日系企業が現地の銀行から調達する場合は、大企業向けの融資が伸びる流れの恩恵を受けるとみられる。今後は、銀行が中小向けの目標を示すか、保証制度の資金が小規模な納入業者に届くかが注目される。なお、本稿の数字は報道に基づくもので、中央銀行の元資料は確認できていない。</p>",
+      "dataFigure": "4.2%減",
+      "dataLabel": "2026年7〜9月期の中小企業向け貸出残高（前年同期比）",
+      "dataSource": "The Nation（タイ中央銀行のデータ）、2026年12月15日",
+      "sources": [
+        {
+          "name": "The Nation",
+          "title": "Reinvent Thailand Puts Banks' Lending to Small Firms to The Test",
+          "url": "https://www.nationthailand.com/business/economy/40074649",
+          "date": "2026-12-15"
+        },
+        {
+          "name": "Thailand Business News",
+          "title": "Just 13.5% of Thai Firms Still Show Growth Momentum",
+          "url": "https://www.thailand-business-news.com/news/345710-just-13-5-of-thai-firms-still-show-growth-momentum",
+          "date": "2026-12-15"
+        }
+      ],
+      "seoTitle": "タイ中小向け融資4.2%減、大企業は10.4%増",
+      "seoDescription": "タイの2026年7〜9月期の貸出残高は、中小企業向けが前年同期比4.2%減、大企業向けは10.4%増。中小の不良債権比率は9.1%に上る。",
+      "tags": [
+        "タイ",
+        "中小企業",
+        "融資",
+        "不良債権",
+        "リインベント・タイランド",
+        "クルンタイ銀行",
+        "タイ中央銀行",
+        "SMEs Credit Boost"
+      ],
+      "publishAt": "2026-12-17T07:20:00+09:00",
+      "language": "ja",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/thailand-sme-loans-fall-4-2-percent-q3-2026-large-firms-10-4-percent.png"
+    },
+    {
+      "slug": "indonesia-grab-electric-vehicles-over-42000-triple-end-2025",
+      "title": "グラブ・インドネシア、電動車両が4.2万台超に 2025年末の約3倍",
+      "country": "インドネシア",
+      "category": "企業・産業",
+      "articleType": "news",
+      "lead": "配車大手グラブ（Grab）のインドネシア法人は、同社のサービスで走る電動の二輪・四輪が4.2万台を超え、2025年末の約3倍になったと明らかにした。充電や電池交換の拠点も増やしているが、運転手の収入への効果は同社の試算にとどまる。",
+      "summaryHtml": "<ul><li>グラブ・インドネシアのネネン・グナディ（Neneng Goenadi）CEOは12月14日（月）、ジャカルタでの発表の場で、同社のエコシステムの電動車両が4.2万台を超えたと述べた。二輪と四輪の合計である。</li><li>台数は2025年末の約3倍。Metro TV は、2026年5月時点で約2.8万台、2025年は約1.4万台だったと伝える。</li><li>走行距離は約6億7,200万km、ガソリンの節約は約2,380万リットルと推計している。温室効果ガスの削減量は約5.6万トンとされる。</li><li>四輪用の稼働中の充電コネクタは1,252基、二輪用の急速充電は750か所、四輪用の充電拠点は4か所。Kontan は電池交換拠点が1,700か所超あると報じる。</li><li>運転手のコスト削減や収入増の数字は、グラブの推定である。</li></ul>",
+      "bodyHtml": "<h3>台数は約半年で約1.5倍に</h3><p>Metro TV、Kontan、コラン・ジャカルタ（Koran Jakarta）によると、グラブ・インドネシアのネネン・グナディCEOは12月14日（月）、ジャカルタで開いた「Langkah Hijau Grab untuk Indonesia」と題した発表の場で、同社のエコシステムで走る電動車両が4.2万台を超えたと明らかにした。二輪と四輪の合計で、コラン・ジャカルタは2026年11月までの数字として伝えている。台数は2025年末の約3倍にあたる。</p><p>Metro TV は、2026年5月時点で約2.8万台、2025年は約1.4万台だったと書く。この数字を並べると、5月から11月までの約半年で、約2.8万台から4.2万台超へ約1.5倍になった計算である。コラン・ジャカルタは、事業を展開する都市を13都市と伝えている。</p><h3>充電・電池交換網とコストの試算</h3><p>設備は、四輪用の稼働中の充電コネクタが1,252基、アルヴァ（Alva）ブランドの二輪用急速充電が750か所、四輪専用の充電拠点が4か所である。Kontan はこのほか、電池交換の拠点が1,700か所超、整備拠点が50か所超あると報じている。</p><p>電動車両による走行距離は約6億7,200万km、ガソリンの節約量は約2,380万リットルとされるが、いずれも推計値である。温室効果ガスの削減量は、Metro TV が5万5,849トン、コラン・ジャカルタが約5万6,000トンと伝えており、ここでは約5.6万トンと表記した。Kontan によると、グラブはエネルギー費と運行費が二輪で最大27%、四輪で最大59%減ると見込み、運転手の純収入は二輪で56%超、四輪で60〜70%増える可能性があるとしている。これらの数字は第三者の検証を受けたものではなく、グラブ自身の試算である点に注意が必要である。</p><h3>日系企業にとっての意味</h3><p>3紙の記事には、電動車両の車種やメーカーごとの内訳は出てこない。このため日系の二輪・四輪メーカーの販売にどう影響するかは、出典からは読み取れない。ただ、配車事業者が自社の運転手の車両を電動に切り替えると、車両の調達、充電や電池交換のインフラ、整備の分野で新しい取引や競争が生まれるとみられる。今後は、台数の伸びが続くか、運転手の収入の改善が実際に確認されるかが焦点となる。</p>",
+      "dataFigure": "4.2万台超",
+      "dataLabel": "グラブ・インドネシアの電動車両台数（二輪・四輪の合計）",
+      "dataSource": "Kontan・Koran Jakarta、2026年12月15日",
+      "chart": {
+        "bars": [
+          {
+            "label": "2025年",
+            "value": 1.4,
+            "display": "約1.4万"
+          },
+          {
+            "label": "26年5月",
+            "value": 2.8,
+            "display": "約2.8万"
+          },
+          {
+            "label": "26年11月",
+            "value": 4.2,
+            "display": "4.2万超"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "name": "Kontan",
+          "title": "Grab Perluas Armada Kendaraan Listrik, Mitra Pengemudi Bisa Hemat Biaya Operasional",
+          "url": "https://industri.kontan.co.id/news/grab-perluas-armada-kendaraan-listrik-mitra-pengemudi-bisa-hemat-biaya-operasional",
+          "date": "2026-12-15"
+        },
+        {
+          "name": "Metro TV News",
+          "title": "Grab Catat 42 Ribu Kendaraan Listrik, Naik Tiga Kali Lipat",
+          "url": "https://www.metrotvnews.com/read/NP6CPAMZ-grab-catat-42-ribu-kendaraan-listrik-naik-tiga-kali-lipat",
+          "date": "2026-12-14"
+        },
+        {
+          "name": "Koran Jakarta",
+          "title": "Gunakan Kendaraan Listrik, Grab Kini Hemat 23,8 Juta Liter Bensin",
+          "url": "https://koran-jakarta.com/2026-12-15/gunakan-kendaraan-listrik-grab-kini-hemat-238-juta-liter-bensin",
+          "date": "2026-12-15"
+        }
+      ],
+      "seoTitle": "グラブ・インドネシア、電動車両4.2万台超",
+      "seoDescription": "グラブ・インドネシアの電動の二輪・四輪が4.2万台を超え、2025年末の約3倍に。充電・電池交換の拠点も拡大。運転手の収入効果は同社の試算。",
+      "tags": [
+        "インドネシア",
+        "グラブ",
+        "Grab",
+        "ネネン・グナディ",
+        "電動車両",
+        "EV",
+        "充電",
+        "配車"
+      ],
+      "publishAt": "2026-12-17T07:10:00+09:00",
+      "language": "ja",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/indonesia-grab-electric-vehicles-over-42000-triple-end-2025.png"
+    },
+    {
+      "slug": "malaysia-ecoworld-tnb-genco-off-grid-ccgt-feasibility-negeri-sembilan",
+      "title": "エコ・ワールドとTNBジェンコ、ネグリ・スンビラン州で送電網に頼らないガス発電所を共同調査",
+      "country": "マレーシア",
+      "category": "エネルギー・環境",
+      "articleType": "news",
+      "lead": "マレーシアの不動産開発会社エコ・ワールド・デベロップメント・グループが、電力大手テナガ・ナショナルの発電子会社TNBジェンコと覚書を結んだ。ネグリ・スンビラン州の開発地で、送電網につながないガス火力発電所を共同開発できるかを調べる。",
+      "summaryHtml": "<ul><li>エコ・ワールド・デベロップメント・グループ（Eco World Development Group Bhd、EcoWorld）と、テナガ・ナショナル（Tenaga Nasional Bhd）の発電部門TNBパワー・ジェネレーション（TNB Power Generation Sdn Bhd、TNBジェンコ）は、12月16日の声明で覚書（MoU）を発表した。</li><li>対象は、ネグリ・スンビラン州のマレーシア・ビジョン・バレー2.0（Malaysia Vision Valley 2.0、MVV 2.0）に、送電網につながないコンバインドサイクル・ガスタービン（CCGT）発電所を共同で開発できるかの検討である。</li><li>覚書は協業の枠組み、各社の役割、推定開発費、商業条件を扱う。発電所の出力、範囲、工程はこれから行う実現可能性調査で決める。</li><li>出力や事業費の数字は公表されていない。計画を進めるかどうかは、技術面と商業面の評価を踏まえて決めるとしている。</li><li>EdgeProp は背景として、エコ・ビジネス・パーク7社が9月22日にデータセンター事業者へ産業用地を売る条件付き契約を結んだと伝えている。</li></ul>",
+      "bodyHtml": "<h3>送電網の外で電力を確保する構想</h3><p>マレー・メール（Malay Mail）、EdgeProp、ダガンニュース（DagangNews）によると、エコ・ワールド・デベロップメント・グループ（EcoWorld）とTNBジェンコは12月16日（水）の声明で、ネグリ・スンビラン州のマレーシア・ビジョン・バレー2.0（MVV 2.0）に、送電網につながないオフグリッドのコンバインドサイクル・ガスタービン（CCGT）発電所を共同開発できるかを調べる覚書を結んだと発表した。声明にはEcoWorldのチャン・キムワー（Chang Khim Wah）社長兼最高経営責任者（CEO）と、TNBジェンコのシャリル・アブドゥル・ラティフ（Shahrir Abdul Latiff）マネージングディレクターの名前が載っている。</p><p>覚書は、協業の枠組み、各社の役割、推定開発費、商業条件を整理する内容である。発電所の出力、範囲、実施の工程は、これから行う実現可能性調査で決める。署名日は3紙とも書いておらず、出力（メガワット）や事業費の数字も示されていない。声明は、計画を進めるかどうかは技術面と商業面の評価を踏まえて判断するとしており、現段階は投資決定ではなく調査の入り口にとどまる。</p><h3>背景にあるデータセンターの用地売却</h3><p>EdgeProp は背景として、エコ・ビジネス・パーク7社（Eco Business Park 7 Sdn Bhd）が9月22日に、テラ・データ・センターズ・マレーシア（Tera Data Centers (Malaysia) Sdn Bhd）へ産業用地2区画、合計221.665エーカー（89.70ヘクタール）を売る条件付きの売買契約を結んだと伝える。価格は約10.13億リンギ（約393億円）である。ダガンニュースも同じ土地の売却を、2026年9月の出来事として約10.13億リンギと報じている。ただし、売買契約は条件付きで、売却が完了したとは書かれていない。また、この用地とMVV 2.0の位置関係は、3紙の記事からは読み取れない。</p><p>データセンターや工業団地は大きな電力を必要とする。国の送電網の外に発電設備を持つ案が検討に上がった背景には、立地を選ぶ側にとって電力の確保が重要な条件になっていることがあるとみられるが、これは記事の記述ではなく、こちらの推測である。</p><h3>日系企業への影響と今後の焦点</h3><p>3紙の記事に日系企業の名前は出てこない。ただ、マレーシアでデータセンターや工場の新設を検討する日系企業にとって、電力を安定して確保できるかは用地選びの前提になる。送電網に頼らない電源が実現すれば、選択肢が増える可能性がある。一方、ガス火力は燃料の調達や排出の扱いが課題になり得るため、調査の結果が出るまでは判断材料として限られる。今後は、実現可能性調査の結果として出力と事業費、工程がいつ示されるかが注目される。</p>",
+      "dataFigure": "10.13億リンギ",
+      "dataLabel": "テラ社向け産業用地2区画の売却額（条件付き契約）",
+      "dataSource": "EdgeProp、2026年12月16日",
+      "sources": [
+        {
+          "name": "Malay Mail",
+          "title": "EcoWorld looks beyond national grid to power its industrial and data centre ambitions",
+          "url": "https://www.malaymail.com/news/money/2026/12/16/ecoworld-looks-beyond-national-grid-to-power-its-industrial-and-data-centre-ambitions/247420",
+          "date": "2026-12-16"
+        },
+        {
+          "name": "EdgeProp.my",
+          "title": "EcoWorld, TNB Genco explore off-grid power plant in Negeri Sembilan",
+          "url": "https://www.edgeprop.my/content/1918779/ecoworld-tnb-genco-explore-grid-power-plant-negeri-sembilan",
+          "date": "2026-12-16"
+        },
+        {
+          "name": "DagangNews",
+          "title": "EcoWorld teroka loji janakuasa gas luar grid bersama TNB Genco untuk tampung permintaan tenaga MVV 2.0 di Negeri Sembilan",
+          "url": "https://www.dagangnews.com/article/terkini/ecoworld-teroka-loji-janakuasa-gas-luar-grid-bersama-tnb-genco-untuk-tampung-permintaan-tenaga-mvv-20-di-negeri-sembilan-79473",
+          "date": "2026-12-16"
+        }
+      ],
+      "seoTitle": "エコ・ワールドとTNB、独立型ガス発電を調査",
+      "seoDescription": "マレーシアのエコ・ワールドとTNBジェンコが、ネグリ・スンビラン州で送電網につながないガス火力発電所を共同調査する覚書を結んだ。出力と事業費は未定。",
+      "tags": [
+        "マレーシア",
+        "エコ・ワールド",
+        "EcoWorld",
+        "TNBジェンコ",
+        "テナガ・ナショナル",
+        "データセンター",
+        "ネグリ・スンビラン州",
+        "MVV 2.0"
+      ],
+      "publishAt": "2026-12-17T07:00:00+09:00",
+      "language": "ja",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/malaysia-ecoworld-tnb-genco-off-grid-ccgt-feasibility-negeri-sembilan.png"
+    },
     {
       "slug": "singapore-chan-brothers-data-breach-80000-customers-passport-pdpc",
       "title": "シンガポールの旅行会社チャン・ブラザーズ、顧客約8万人の旅券情報など流出の恐れ",
@@ -24058,6 +24315,68 @@
       "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/indonesia-rupiah-record-low-18414-dec-2-2026-bond-inflows-nov-26-8-trillion.png"
     },
     {
+      "slug": "malaysia-fbm-klci-expands-to-50-stocks-dec-21-2026-20-new-constituents",
+      "language": "ja",
+      "title": "FBM KLCI、12月21日に50銘柄へ拡大 新規20社を発表 時価総額カバー率は70.5%に",
+      "country": "マレーシア",
+      "category": "金融・市場",
+      "articleType": "news",
+      "lead": "ブルサ・マレーシアとFTSEラッセルは12月3日、マレーシアの代表株価指数FBM KLCIの構成銘柄を12月21日に30から50へ増やすと発表した。新規の20社にはシメ・ダービー、トップ・グローブ、KPJヘルスケアなどが入る。本市場の時価総額に占める比率は約58.8%から約70.5%に高まる。",
+      "summaryHtml": "<ul><li>ブルサ・マレーシア（Bursa Malaysia Bhd）とFTSEラッセル（FTSE Russell）が12月3日、共同声明でFBM KLCIの構成銘柄を2026年12月21日に30から50へ増やすと発表した。</li><li>新規の20社には、Eco-Shop Marketing、IJM、KPJ Healthcare、Sime Darby、Top Glove、Westports Holdingsなどが入る。</li><li>拡大後の指数は本市場の時価総額の約70.5%を占める。従来の30銘柄では約58.8%だった。</li><li>新規20社は、最終的な指数ウェートの50%で12月に組み入れる。残りの50%は2027年6月の定期見直しで反映する。既存の30銘柄は従来のウェートのままである。</li><li>FBM Mid 70指数は70から50銘柄に減らし、FBMMCAPに改称する。同じ12月21日付である。</li></ul>",
+      "bodyHtml": "<h3>何が決まったのか</h3><p>マレー・メール（Malay Mail、ベルナマ配信）によると、ブルサ・マレーシアとFTSEラッセルは12月3日の共同声明で、FBM KLCIの構成銘柄を12月21日付で30から50に増やすと明らかにした。今回発表された20社は第1段階にあたる。ブルサ・マレーシアのファド・モハメド（Fad'l Mohamed）最高経営責任者（CEO）は、8月の発表時に、拡大後の指数はマレーシア経済をより広く映すと述べていた（ザ・スター、The Star）。拡大後の指数は、本市場（メインマーケット）の時価総額の約70.5%を占める。従来の30銘柄の構成では約58.8%だった。FBM KLCIの銘柄数の見直しは、100銘柄から30銘柄に絞った2009年7月以来で、2026年8月にザ・スターが初の大幅な改定と報じていた。</p><p>新規の20社は、Eco-Shop Marketing、IJM Corporation、KPJ Healthcare、Sime Darby、Top Glove Corporation、Alliance Bank Malaysia、Dialog Group、Frontken Corporation、Gas Malaysia、IGB Real Estate Investment Trust、Inari Amertron、Malayan Cement、Malaysian Pacific Industries、QL Resources、Sime Darby Property、Sunway Construction Group、TIME dotCom、United Plantations、Vitrox Corporation、Westports Holdingsである。これらの20社は、シーアイエムビー・リサーチ（CIMB Research）が11月25日に予想した顔ぶれと同じである。控えの候補（リザーブリスト）には、Bursa Malaysia、Genting Malaysia、Sunway REIT、UWC、Yinsonの5社が入った。</p><h3>2段階で組み入れ、Mid 70は50銘柄に</h3><p>新規の20社は、最終的な指数ウェートの50%で12月21日に組み入れ、残る50%は2027年6月の定期見直しで反映する。ザ・スターは、2027年6月21日に100%になると伝えている。既存の30銘柄は従来のウェートのままである。段階的に組み入れる目的は、売買が一時に集中するのを避け、運用側の入れ替えを円滑にすることだと、8月の記事は説明している。同じ見直しで、FTSE Bursa Malaysia Mid 70指数は70から50銘柄に減り、FTSE Bursa Malaysia Mid Cap Index（FBMMCAP）に改称される。Mid 70から外れる25社のうち20社は拡大後のFBM KLCIに移り、残る5社はAirAsia Group、Hap Seng Consolidated、Oriental Holdings、Tanco Holdings、Zetrix AIである。FBMMCAPには、MTT Shipping and Logistics、NationGate Holdings、SkyeChip、Southern Cable Group、TMK Chemicalの5社が新たに加わる。</p><h3>市場への影響と日系投資家の視点</h3><p>11月25日のザ・スターによると、CIMBリサーチは、新規20社が12月時点の指数に占める割合を合計で約8.9%と試算した。また、拡大により金融サービスの比率が約43%から約36.6%に下がり、これまで指数に入っていなかった技術や、消費、不動産、エネルギーの比重が高まるとみる。個別では、メイバンク（Malayan Banking）が12.9%から10.8%、パブリック・バンク（Public Bank）が11.4%から9.5%、CIMBグループが10.2%から8.5%、テナガ・ナショナル（Tenaga Nasional）が10.1%から8.4%に下がる試算である。ただし、同社は、FBM KLCIに連動する運用資金（パッシブ運用）の規模が限られるため、短期の影響は小幅にとどまる可能性があるとも指摘している。これらは12月の発表前に出た試算であり、実際の株価や資金の動きは12月21日以降に分かる。</p><p>日本の投資家にとっては、マレーシアの株式を市場全体の代表として見るときの物差しが変わることを意味する。銀行や公益に偏っていた指数に、医療、素材、物流、技術関連が加わり、現地で事業をする日系企業にとっては、取引先や競合の上場企業が指数に入るかどうかが、資金調達や知名度に影響する可能性がある。2027年6月の見直しで、残りのウェートがどう反映されるかが次の焦点となる。</p>",
+      "dataFigure": "70.5%",
+      "dataLabel": "拡大後のFBM KLCIが占める本市場の時価総額比率（従来の30銘柄は58.8%）",
+      "dataSource": "ブルサ・マレーシアとFTSEラッセルの共同声明（マレー・メール配信）、2026年12月3日",
+      "chart": {
+        "bars": [
+          {
+            "label": "従来30銘柄",
+            "value": 58.8,
+            "display": "58.8%"
+          },
+          {
+            "label": "50銘柄",
+            "value": 70.5,
+            "display": "70.5%"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "name": "Malay Mail（ベルナマ配信）",
+          "title": "Eco-Shop, KPJ Healthcare, Top Glove among 20 companies joining expanded Bursa Malaysia index on Dec 21",
+          "url": "https://www.malaymail.com/news/money/2026/12/03/eco-shop-kpj-healthcare-top-glove-among-20-companies-joining-expanded-bursa-malaysia-index-on-dec-21/245810",
+          "date": "2026-12-03"
+        },
+        {
+          "name": "The Star",
+          "title": "Additions to FBM KLCI expansion identified",
+          "url": "https://www.thestar.com.my/business/business-news/2026/11/25/additions-to-fbm-klci-expansion-identified",
+          "date": "2026-11-25"
+        },
+        {
+          "name": "The Star",
+          "title": "FBM KLCI to broaden to 50 constituent stocks",
+          "url": "https://www.thestar.com.my/business/business-news/2026/08/21/fbm-klci-to-broaden-to-50-constituent-stocks",
+          "date": "2026-08-21"
+        }
+      ],
+      "seoTitle": "FBM KLCI、12月21日に50銘柄へ 新規20社を発表",
+      "seoDescription": "ブルサ・マレーシアとFTSEラッセルが12月3日、FBM KLCIを12月21日に30から50銘柄へ拡大すると発表。新規20社にはシメ・ダービーやトップ・グローブが入り、カバー率は約70.5%に。",
+      "tags": [
+        "マレーシア",
+        "FBM KLCI",
+        "ブルサ・マレーシア",
+        "FTSEラッセル",
+        "Sime Darby",
+        "Top Glove",
+        "KPJ Healthcare",
+        "CIMBリサーチ"
+      ],
+      "publishAt": "2026-12-03T21:00:00+09:00",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/malaysia-fbm-klci-expands-to-50-stocks-dec-21-2026-20-new-constituents.png"
+    },
+    {
       "slug": "philippines-ppp-center-20-projects-p818-billion-award-before-marcos-term-end",
       "title": "フィリピンPPP庁、マルコス政権の任期内に20件・8,180億ペソの官民連携案件の発注を目指す",
       "country": "フィリピン",
@@ -24128,68 +24447,6 @@
       ],
       "language": "ja",
       "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/philippines-ppp-center-20-projects-p818-billion-award-before-marcos-term-end.png"
-    },
-    {
-      "slug": "malaysia-fbm-klci-expands-to-50-stocks-dec-21-2026-20-new-constituents",
-      "language": "ja",
-      "title": "FBM KLCI、12月21日に50銘柄へ拡大 新規20社を発表 時価総額カバー率は70.5%に",
-      "country": "マレーシア",
-      "category": "金融・市場",
-      "articleType": "news",
-      "lead": "ブルサ・マレーシアとFTSEラッセルは12月3日、マレーシアの代表株価指数FBM KLCIの構成銘柄を12月21日に30から50へ増やすと発表した。新規の20社にはシメ・ダービー、トップ・グローブ、KPJヘルスケアなどが入る。本市場の時価総額に占める比率は約58.8%から約70.5%に高まる。",
-      "summaryHtml": "<ul><li>ブルサ・マレーシア（Bursa Malaysia Bhd）とFTSEラッセル（FTSE Russell）が12月3日、共同声明でFBM KLCIの構成銘柄を2026年12月21日に30から50へ増やすと発表した。</li><li>新規の20社には、Eco-Shop Marketing、IJM、KPJ Healthcare、Sime Darby、Top Glove、Westports Holdingsなどが入る。</li><li>拡大後の指数は本市場の時価総額の約70.5%を占める。従来の30銘柄では約58.8%だった。</li><li>新規20社は、最終的な指数ウェートの50%で12月に組み入れる。残りの50%は2027年6月の定期見直しで反映する。既存の30銘柄は従来のウェートのままである。</li><li>FBM Mid 70指数は70から50銘柄に減らし、FBMMCAPに改称する。同じ12月21日付である。</li></ul>",
-      "bodyHtml": "<h3>何が決まったのか</h3><p>マレー・メール（Malay Mail、ベルナマ配信）によると、ブルサ・マレーシアとFTSEラッセルは12月3日の共同声明で、FBM KLCIの構成銘柄を12月21日付で30から50に増やすと明らかにした。今回発表された20社は第1段階にあたる。ブルサ・マレーシアのファド・モハメド（Fad'l Mohamed）最高経営責任者（CEO）は、8月の発表時に、拡大後の指数はマレーシア経済をより広く映すと述べていた（ザ・スター、The Star）。拡大後の指数は、本市場（メインマーケット）の時価総額の約70.5%を占める。従来の30銘柄の構成では約58.8%だった。FBM KLCIの銘柄数の見直しは、100銘柄から30銘柄に絞った2009年7月以来で、2026年8月にザ・スターが初の大幅な改定と報じていた。</p><p>新規の20社は、Eco-Shop Marketing、IJM Corporation、KPJ Healthcare、Sime Darby、Top Glove Corporation、Alliance Bank Malaysia、Dialog Group、Frontken Corporation、Gas Malaysia、IGB Real Estate Investment Trust、Inari Amertron、Malayan Cement、Malaysian Pacific Industries、QL Resources、Sime Darby Property、Sunway Construction Group、TIME dotCom、United Plantations、Vitrox Corporation、Westports Holdingsである。これらの20社は、シーアイエムビー・リサーチ（CIMB Research）が11月25日に予想した顔ぶれと同じである。控えの候補（リザーブリスト）には、Bursa Malaysia、Genting Malaysia、Sunway REIT、UWC、Yinsonの5社が入った。</p><h3>2段階で組み入れ、Mid 70は50銘柄に</h3><p>新規の20社は、最終的な指数ウェートの50%で12月21日に組み入れ、残る50%は2027年6月の定期見直しで反映する。ザ・スターは、2027年6月21日に100%になると伝えている。既存の30銘柄は従来のウェートのままである。段階的に組み入れる目的は、売買が一時に集中するのを避け、運用側の入れ替えを円滑にすることだと、8月の記事は説明している。同じ見直しで、FTSE Bursa Malaysia Mid 70指数は70から50銘柄に減り、FTSE Bursa Malaysia Mid Cap Index（FBMMCAP）に改称される。Mid 70から外れる25社のうち20社は拡大後のFBM KLCIに移り、残る5社はAirAsia Group、Hap Seng Consolidated、Oriental Holdings、Tanco Holdings、Zetrix AIである。FBMMCAPには、MTT Shipping and Logistics、NationGate Holdings、SkyeChip、Southern Cable Group、TMK Chemicalの5社が新たに加わる。</p><h3>市場への影響と日系投資家の視点</h3><p>11月25日のザ・スターによると、CIMBリサーチは、新規20社が12月時点の指数に占める割合を合計で約8.9%と試算した。また、拡大により金融サービスの比率が約43%から約36.6%に下がり、これまで指数に入っていなかった技術や、消費、不動産、エネルギーの比重が高まるとみる。個別では、メイバンク（Malayan Banking）が12.9%から10.8%、パブリック・バンク（Public Bank）が11.4%から9.5%、CIMBグループが10.2%から8.5%、テナガ・ナショナル（Tenaga Nasional）が10.1%から8.4%に下がる試算である。ただし、同社は、FBM KLCIに連動する運用資金（パッシブ運用）の規模が限られるため、短期の影響は小幅にとどまる可能性があるとも指摘している。これらは12月の発表前に出た試算であり、実際の株価や資金の動きは12月21日以降に分かる。</p><p>日本の投資家にとっては、マレーシアの株式を市場全体の代表として見るときの物差しが変わることを意味する。銀行や公益に偏っていた指数に、医療、素材、物流、技術関連が加わり、現地で事業をする日系企業にとっては、取引先や競合の上場企業が指数に入るかどうかが、資金調達や知名度に影響する可能性がある。2027年6月の見直しで、残りのウェートがどう反映されるかが次の焦点となる。</p>",
-      "dataFigure": "70.5%",
-      "dataLabel": "拡大後のFBM KLCIが占める本市場の時価総額比率（従来の30銘柄は58.8%）",
-      "dataSource": "ブルサ・マレーシアとFTSEラッセルの共同声明（マレー・メール配信）、2026年12月3日",
-      "chart": {
-        "bars": [
-          {
-            "label": "従来30銘柄",
-            "value": 58.8,
-            "display": "58.8%"
-          },
-          {
-            "label": "50銘柄",
-            "value": 70.5,
-            "display": "70.5%"
-          }
-        ]
-      },
-      "sources": [
-        {
-          "name": "Malay Mail（ベルナマ配信）",
-          "title": "Eco-Shop, KPJ Healthcare, Top Glove among 20 companies joining expanded Bursa Malaysia index on Dec 21",
-          "url": "https://www.malaymail.com/news/money/2026/12/03/eco-shop-kpj-healthcare-top-glove-among-20-companies-joining-expanded-bursa-malaysia-index-on-dec-21/245810",
-          "date": "2026-12-03"
-        },
-        {
-          "name": "The Star",
-          "title": "Additions to FBM KLCI expansion identified",
-          "url": "https://www.thestar.com.my/business/business-news/2026/11/25/additions-to-fbm-klci-expansion-identified",
-          "date": "2026-11-25"
-        },
-        {
-          "name": "The Star",
-          "title": "FBM KLCI to broaden to 50 constituent stocks",
-          "url": "https://www.thestar.com.my/business/business-news/2026/08/21/fbm-klci-to-broaden-to-50-constituent-stocks",
-          "date": "2026-08-21"
-        }
-      ],
-      "seoTitle": "FBM KLCI、12月21日に50銘柄へ 新規20社を発表",
-      "seoDescription": "ブルサ・マレーシアとFTSEラッセルが12月3日、FBM KLCIを12月21日に30から50銘柄へ拡大すると発表。新規20社にはシメ・ダービーやトップ・グローブが入り、カバー率は約70.5%に。",
-      "tags": [
-        "マレーシア",
-        "FBM KLCI",
-        "ブルサ・マレーシア",
-        "FTSEラッセル",
-        "Sime Darby",
-        "Top Glove",
-        "KPJ Healthcare",
-        "CIMBリサーチ"
-      ],
-      "publishAt": "2026-12-03T21:00:00+09:00",
-      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/malaysia-fbm-klci-expands-to-50-stocks-dec-21-2026-20-new-constituents.png"
     },
     {
       "slug": "thailand-gasohol-e10-up-0-75-baht-dec-3-oil-fuel-fund-deficit",
