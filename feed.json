@@ -1,7 +1,264 @@
 {
-  "generatedAt": "2026-12-16T12:34:20+09:00",
+  "generatedAt": "2026-12-16T13:57:38+09:00",
   "site": "東南アジア経済新聞",
   "articles": [
+    {
+      "slug": "singapore-instarem-suspension-second-week-refunds-mas",
+      "title": "シンガポールの決済インスタレム、停止が2週目に 残高の返金を開始",
+      "country": "シンガポール",
+      "category": "金融・市場",
+      "lead": "シンガポールの越境決済サービス「インスタレム（Instarem）」の送金とカードのサービス停止が2週目に入った。同社は12月15日、利用者への返金を始めたと告知したが、原因と再開の時期は示していない。金融管理局（MAS）は親会社のニウム（Nium）に原因の調査を求めている。",
+      "summaryHtml": "<ul><li>インスタレムの送金とカードのサービス（旅行用カードAmazeを含む）は、システム内で不審な動きを検知した12月5日から使えない（CNA）。</li><li>利用者によると、アプリは12月2日の計画的な保守から使えなくなった。保守は約1時間の予定だった。</li><li>同社は12月15日、影響を受けた顧客への返金を始めたとサイトで告知した。返金はPayNowで行われている。</li><li>同社の最高執行責任者は、顧客の資金は損なわれていないと説明している。</li><li>MASは12月6日、親会社ニウムに徹底した原因の調査と是正措置を求めると表明した。</li></ul>",
+      "bodyHtml": "<h3>停止の経緯</h3><p>CNAによると、シンガポールを拠点とする越境決済サービスのインスタレムは、送金とカードのサービスを止めてから1週間以上たっても再開できていない。旅行用カードAmazeも使えない状態が続く。同社の説明では、サービスが使えなくなったのは、社内のシステムで「irregular activity（不審な動き）」を検知した12月5日からである。</p><p>ただし、利用者側の記録はもう少し早い。旅行情報サイトのザ・マイルライオン（The MileLion）によると、アプリは12月2日の夜、計画的な保守として約1時間の予定で止まり、そのまま再開しなかった。12月4日には、アプリの通知でAmazeカードの決済も止まっていることが初めて認められた。フィンテック・ニュース・シンガポールによると、最高執行責任者（COO）のスペンサー・ハンロン（Spencer Hanlon）氏は同日、法人顧客へのメールで不審な動きを検知したと伝えた。同氏は12月5日にCNAに対し、事故対応の手順を直ちに発動し、顧客の資金を守るための予防措置としてサービスを止めたと述べ、顧客の資金は損なわれていないと説明した。</p><h3>返金と当局の対応</h3><p>同社は12月15日、影響を受けた顧客への返金を始めたとサイトで告知した。利用者によると、返金はシンガポールの即時送金サービスPayNowを通じ、アプリ内の残高とみられる額が振り込まれた。フィンテック・ニュース・シンガポールによると、振り込みは12月8日に始まり、親会社のニウム名義で行われた。CNAによると、事前の案内が無く、戸惑う利用者もいた。</p><p>MASは12月6日、ニウムに対応を求めていると表明し、同社は徹底した原因の調査を行い、必要な是正措置をとる必要があるとした。CNAによると、停止の原因と再開の時期について、同社からの説明はまだ無い。カードを個人のクレジットカードに結びつけていた利用者からは、アプリに入れずにカードの登録を外せないとの不安の声も出ている。</p><h3>年末の渡航期に打撃</h3><p>停止は年末の旅行の繁忙期と重なった。外貨での支払いに使うAmazeカードを当てにしていた利用者は、別の多通貨カードへの切り替えを急いでいる。シンガポールでは、12月5日にスタンダードチャータード銀行のサービスが一時使えなくなり、10月には華僑銀行（OCBC）のネットバンキングに数時間の障害が起きた。金融サービスの停止が続く中で、MASが求める原因調査の結果と再開の見通しが注目される。年末に域内を行き来する駐在員や出張者にとっても、決済サービスの停止に備えた支払い手段の確保が課題になりそうだ。</p>",
+      "dataFigure": "12月5日",
+      "dataLabel": "同社が説明するサービス停止の開始日",
+      "dataSource": "CNA、2026年12月15日",
+      "sources": [
+        {
+          "name": "CNA",
+          "title": "Instarem, Amaze card users frustrated by lack of updates as suspension enters second week",
+          "url": "https://www.channelnewsasia.com/singapore/instarem-amaze-card-suspended-refunds-6717466",
+          "date": "2026-12-15"
+        },
+        {
+          "name": "The MileLion",
+          "title": "Instarem outage: The longest hour",
+          "url": "https://milelion.com/2026/12/09/instarem-outage-the-longest-hour/",
+          "date": "2026-12-09"
+        },
+        {
+          "name": "Fintech News Singapore",
+          "title": "Instarem PayNow refunds",
+          "url": "https://fintechnews.sg/143758/payments/instarem-paynow-refunds/",
+          "date": "2026-12-10"
+        }
+      ],
+      "seoTitle": "決済インスタレム停止2週目、返金を開始",
+      "seoDescription": "シンガポールの越境決済インスタレムの送金・カード停止が2週目に。同社は12月15日に返金開始を告知したが原因と再開時期は未公表。MASが原因調査を求める。",
+      "tags": [
+        "シンガポール",
+        "インスタレム",
+        "Instarem",
+        "ニウム",
+        "Nium",
+        "Amaze",
+        "MAS",
+        "PayNow"
+      ],
+      "publishAt": "2026-12-16T17:20:00+09:00",
+      "articleType": "news",
+      "language": "ja",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/singapore-instarem-suspension-second-week-refunds-mas.png"
+    },
+    {
+      "slug": "malaysia-kk-mart-bursa-debut-1500-stores-2028",
+      "title": "マレーシアのコンビニKKマート上場 2028年6月までに1,500店、4州に初出店",
+      "country": "マレーシア",
+      "category": "消費・小売",
+      "lead": "マレーシアの24時間営業のコンビニ「KKスーパーマート」を運営するKKマート・リテールは12月15日、ブルサ・マレーシアのメイン市場に上場した。店舗数は10月末で1,106店で、2028年6月期末までに1,500店をめざす。2027年6月までにサバ州など4州へ初めて出店する。",
+      "summaryHtml": "<ul><li>KKマート・リテールは12月15日、ブルサ・マレーシアのメイン市場に上場した。初値は公募価格を1.89%上回る0.54リンギで、初値での時価総額は18億9,000万リンギ（約733億円）だった。</li><li>店舗数は2026年10月31日時点で1,106店。2028年6月期末までに1,500店に増やす計画である。</li><li>2027年6月までにプルリス、クランタン、トレンガヌ、サバの4州に初めて出店する。</li><li>7月に配送センターで新しい倉庫管理システムを入れた影響で欠品が出て、7〜10月の既存店売上の伸びが6%落ち込んだ。</li><li>2026年6月期の売上高は17億7,000万リンギ（約687億円）、純利益は1億250万リンギ（約39.8億円）だった。</li></ul>",
+      "bodyHtml": "<h3>上場初日と出店計画</h3><p>ザ・サン（The Sun）によると、コンビニ「KKスーパーマート」を運営するKKマート・リテール（KK Mart Retail Bhd）は12月15日、ブルサ・マレーシアのメイン市場に上場した。初値は公募価格の0.53リンギを1.89%上回る0.54リンギで、初値での時価総額は18億9,000万リンギ（約733億円）となった。終値は0.555リンギだった。本紙は12月6日に公募の結果を伝えている。</p><p>2001年にクチャイラマで1号店を開いた同社の店舗数は、2026年10月31日時点で1,106店である。2028年6月期末までに1,500店に増やす。2027年6月までに、まだ店の無いプルリス、クランタン、トレンガヌ、サバの4州に進出し、クランタンとトレンガヌはそれぞれ10店から始める。サバ州では、まず半島部から経験のある従業員を送って体制を整える。サラワク州には2013年から出店している。創業者でグループ社長のチャイ・キー・カン（Chai Kee Kan）氏は、上場は終点ではなく「the beginning of another chapter」だと述べた。</p><p>交通の拠点も狙う。クアラルンプールへ通う人が使うゴンバック統合ターミナル（TBG）にすでに2店を開いており、東海岸鉄道（ECRL）の駅などへの出店をめざす。</p><h3>物流の混乱と利益率</h3><p>同社は2026年7月、バラコンの配送センターに新しい倉庫管理システムを入れた。切り替えで倉庫の生産性が落ち、配送の遅れと一部店舗での欠品が起き、7〜10月の既存店売上の伸びが6%落ち込んだ。チャイ氏は11月に状況は落ち着き、12月には通常の運営に戻る見通しだと説明した。</p><p>2026年6月期の売上高は17億7,000万リンギ（約687億円）で、前期の15億7,000万リンギ（約609億円）から増えた。純利益は1億250万リンギ（約39.8億円）と前期の9,700万リンギ（約37.6億円）を上回ったが、純利益率は前期の6.2%から約5.8%に下がった。売上の約49.1%は午後10時から午前10時の間に生まれている。ザ・スター（The Star）によると、チャイ氏は、来年の最低賃金の引き上げには業務の効率化で対応できるとの見方を示した。</p><h3>日系企業への示唆</h3><p>KKマートは上場を機に、東海岸とボルネオ島のまだ店の無い州に進む。会長のアブドゥル・ラーマン・ママット（Abd Rahman Mamat）氏は、コンビニでは物流が利益率を左右すると述べた。食品や日用品をコンビニ向けに供給する日系メーカーにとっては、販路が地方に広がる一方、配送網の安定やコストの管理が取引の条件になるとみられる。上場後の出店の速さと利益率の行方が注目される。</p>",
+      "dataFigure": "1,500店",
+      "dataLabel": "2028年6月期末の店舗数の目標（10月末は1,106店）",
+      "dataSource": "ザ・サン、2026年12月15日",
+      "chart": {
+        "bars": [
+          {
+            "label": "10月末",
+            "value": 1106,
+            "display": "1,106店"
+          },
+          {
+            "label": "目標",
+            "value": 1500,
+            "display": "1,500店"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "name": "The Sun",
+          "title": "KK Mart makes debut on Bursa Malaysia, focuses on next stage of growth post-listing",
+          "url": "https://thesun.my/business/kk-mart-makes-debut-on-bursa-malaysia-focuses-on-next-stage-of-growth-post-listing/",
+          "date": "2026-12-15"
+        },
+        {
+          "name": "The Star",
+          "title": "KK Mart to prioritise disciplined scaling up plan",
+          "url": "https://www.thestar.com.my/business/business-news/2026/12/16/kk-mart-to-prioritise-disciplined-scaling-up-plan",
+          "date": "2026-12-16"
+        }
+      ],
+      "seoTitle": "KKマート上場、2028年までに1,500店めざす",
+      "seoDescription": "マレーシアのコンビニKKマートが12月15日に上場。10月末の1,106店を2028年6月期末までに1,500店に増やし、サバ州など4州に初出店する。",
+      "tags": [
+        "マレーシア",
+        "KKマート",
+        "KK Mart",
+        "コンビニ",
+        "ブルサ・マレーシア",
+        "上場"
+      ],
+      "publishAt": "2026-12-16T17:10:00+09:00",
+      "articleType": "news",
+      "language": "ja",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/malaysia-kk-mart-bursa-debut-1500-stores-2028.png"
+    },
+    {
+      "slug": "philippines-supermarkets-expect-lower-christmas-sales-stagflation",
+      "title": "フィリピンのスーパー業界、年末商戦は前年割れを予想 物価高で家計が節約",
+      "country": "フィリピン",
+      "category": "消費・小売",
+      "lead": "フィリピンのスーパーマーケット協会の会長は、今年の年末商戦の売上が前年を下回るとの見方を示した。物価高と景気の減速で家計が支出を絞り、露天商からは売上が半減したとの声も出ている。内需に頼る小売・消費財の企業にとって、年明けの見通しも慎重になっている。",
+      "summaryHtml": "<ul><li>フィリピン合同スーパーマーケット協会（PAGASA）のスティーブン・クア会長は、年末商戦の売上は前年を下回ると予想し、前年並みなら成果だと述べた。</li><li>新規出店の増加やオンライン・低価格の販売業者との競争で、消費者の限られた予算が分散している。</li><li>卸売業者は支払い猶予を短くし、納品前の現金払いを求めるようになった。</li><li>7〜9月期の成長率は、コロナ禍を除くと2009年以来の低さで、物価の上昇は前年の5倍の速さとされる。</li><li>マニラの市場の露天商は、売上が25%から50%減ったと話している。</li></ul>",
+      "bodyHtml": "<h3>スーパー業界は「前年並みなら成果」</h3><p>フィリピン・スター（The Philippine Star）によると、フィリピン合同スーパーマーケット協会（Philippine Amalgamated Supermarkets Association、PAGASA）のスティーブン・クア（Steven Cua）会長は記者団に対し、今年の年末商戦の売上は前年を下回るとの見通しを示した。物価高で家計が苦しい中、前年並みの売上を確保できれば成果だとし、「If you're flat, you should be happy」と述べた。</p><p>クア会長は、海外で働くフィリピン人の送金が年末の消費を支えるとみる一方、消費のもう一つの担い手である業務委託（BPO）産業には逆風が吹いていると指摘した。新しいスーパーや小売店の出店が相次ぎ、限られた家計の予算が分散していることや、実店舗のスーパーがオンラインの販売業者や低価格の店との競争にさらされていることも挙げた。こうした中で、卸売業者は支払い猶予を短くし、納品前の現金払いを求めるようになったという。フィリピン小売業者協会は年末の消費に楽観的な見方を示していたが、クア会長はこれを予測というより願望に近いと評した。</p><h3>景気減速と物価高が消費を圧迫</h3><p>ビジネスワールド（BusinessWorld）に掲載されたブルームバーグの記事によると、フィリピン経済の7〜9月期の成長率は、コロナ禍の時期を除くと2009年以来の低さだった。物価は前年の5倍の速さで上がり、失業率は上昇し、家計の債務は過去最高の水準にある。ペソはドルに対して年初から8.2%下落し、輸入品の値上がりにつながっている。</p><p>同記事によると、マニラのディビソリア市場でクリスマス用品を売る露天商は売上が少なくとも25%減ったと話し、人形などを売る別の露天商は約50%減ったとみている。不動産業者の女性は、クリスマスの食卓の食材費が前年の約2,500ペソ（約6,250円）から約3,500ペソ（約8,750円）に上がったと話した。中央銀行が9月下旬に公表した調査では、今後12か月に高額品の購入を考える世帯は5.5%にとどまった。メトロバンク（Metropolitan Bank &amp; Trust）のエコノミスト、ニコラス・マパ（Nicholas Mapa）氏は、頼れる成長の源が無いと述べた。野村ホールディングスのエウベン・パラクエルス（Euben Paracuelles）氏は、スタグフレーションの状態が2027年上半期まで続くとみる。</p><h3>日系企業への影響と今後</h3><p>本紙は12月14日、クリスマス食材250品のうち154品が値上がりしたと伝えた。今回のスーパー業界の見通しは、値上がりが販売量の落ち込みとして表れ始めたことを示している。食品・日用品の製造や小売を手がける日系企業にとって、年末商戦の不振と卸の取引条件の厳しさは、在庫や資金繰りの計画に響くとみられる。中央銀行は12月17日に金融政策を決める予定で、ブルームバーグの調査では追加利上げを見込むエコノミストが多い。金利と物価の行方が、2027年の消費の戻りを左右しそうだ。</p>",
+      "dataFigure": "5.5%",
+      "dataLabel": "今後12か月に高額品の購入を考える世帯の割合（中央銀行調査）",
+      "dataSource": "BusinessWorld（ブルームバーグ配信）、2026年12月16日",
+      "sources": [
+        {
+          "name": "The Philippine Star",
+          "title": "Supermarkets gear up for lower holiday sales",
+          "url": "https://www.philstar.com/business/2026/12/16/2577040/supermarkets-gear-lower-holiday-sales",
+          "date": "2026-12-16"
+        },
+        {
+          "name": "BusinessWorld（Bloomberg 配信）",
+          "title": "Holiday spirit proving no match for stagflation in Philippines",
+          "url": "https://bworldonline.com/bloomberg/2026/12/16/801524/holiday-spirit-proving-no-match-for-stagflation-in-philippines/",
+          "date": "2026-12-16"
+        }
+      ],
+      "seoTitle": "比スーパー業界、年末商戦は前年割れを予想",
+      "seoDescription": "フィリピンのスーパーマーケット協会は年末商戦の売上が前年を下回ると予想した。物価高と景気減速で家計が節約し、卸は現金払いを求め始めている。",
+      "tags": [
+        "フィリピン",
+        "スーパーマーケット",
+        "PAGASA",
+        "年末商戦",
+        "物価高",
+        "スタグフレーション"
+      ],
+      "publishAt": "2026-12-16T17:00:00+09:00",
+      "articleType": "news",
+      "language": "ja",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/philippines-supermarkets-expect-lower-christmas-sales-stagflation.png"
+    },
+    {
+      "slug": "vietnam-law-33-2026-sme-three-year-cit-exemption-2027",
+      "title": "ベトナム、新設中小企業の法人税を3年免除 改正税法が2027年1月施行",
+      "country": "ベトナム",
+      "category": "政治・政策",
+      "lead": "ベトナムで、新設の中小企業の法人税を3年間免除する改正税法（法律33/2026/QH16）が2027年1月1日に施行される。課税方式を選べる売上の上限も30億ドンから100億ドンに上がる。大企業が取引先の中小企業を支援した費用も損金にできるようになり、現地の日系企業の取引にも関わる。",
+      "summaryHtml": "<ul><li>国会は11月20日、法人税法・非農業用地使用税法・個人所得税法をまとめて改める法律33/2026/QH16を可決した。施行は2027年1月1日。</li><li>新設の中小企業は、最初の事業登録証の交付日から3年間、法人税が免除される。</li><li>大企業がバリューチェーン上の中小企業に行う研修、技術コンサル、製品改良、技術移転の費用は、法人税の計算で控除できる。</li><li>所得ベースと売上ベースの課税方式を選べる年間売上の上限は、30億ドン（約1,830万円）から100億ドン（約6,100万円）に上がる。</li><li>非農業用地使用税では、2027年7月1日から遊休地に税率0.2%がかかる。</li></ul>",
+      "bodyHtml": "<h3>法人税の3年免除と損金の拡大</h3><p>ベトナム通信（VNA）が12月16日に伝えたところによると、国会が11月20日に可決した法律33/2026/QH16は、法人税法、非農業用地使用税法、個人所得税法の3法をまとめて改めるもので、2027年1月1日に施行される。柱は、新設の中小企業に対する法人税の3年間の免除で、起点は最初の事業登録証が交付された日である。</p><p>もう一つの柱が、大企業や中核企業による中小企業の支援である。バリューチェーンに加わる中小企業の従業員の研修や再研修、技術コンサルティング、製品の改良、技術移転にかかった費用は、法人税の課税所得を計算する際に控除できるようになる。サプライヤーの育成を進める製造業にとって、支援の費用を税務上どう扱えるかがはっきりすることになる。</p><h3>課税方式の選択と土地の税</h3><p>VNAによると、課税方式を選べる年間売上の上限は、2027年1月1日から30億ドン（約1,830万円）から100億ドン（約6,100万円）に上がる。小規模な企業は、所得に基づく課税と売上に基づく課税を選びやすくなる。個人事業主と家計の事業については、年間売上の免税基準を10億ドン（約610万円）に引き上げたとVNAは伝える。</p><p>会計ソフト会社MISAの解説によると、非農業用地使用税では、遊休地を課税の対象に加え、2027年7月1日から税率を0.2%とする。段階的に進める投資事業の土地は0.03%である。1平方メートルあたりの課税価格を3年周期で固定する規定は、2028年1月1日から適用される。財務省税・手数料政策局のチュオン・バー・トゥアン（Truong Ba Tuan）副局長は、この2年で民間企業を支えるために多くの税の規定を改めたと述べた。</p><h3>民間部門の育成策の一環</h3><p>改正は、民間経済の発展をうたう共産党政治局の決議68号を制度にする取り組みの一つである。2027年7月1日には中小企業発展法も施行され、国の予算による200億ドン（約1億2,200万円）以下の入札案件は中小企業に割り当てられる。財政学院のリー・フオン・ズエン（Ly Phuong Duyen）准教授は、民間部門が2030年までに年10〜12%成長し、国内総生産（GDP）の55〜58%を占めるとの見通しを示した。</p><p>ハノイ中小企業協会のマック・クオック・アイン（Mac Quoc Anh）副会長は、3年免除を新設の中小企業への実際的な支援と評価した。一方で、免除の恩恵は課税所得のある企業に限られ、利益の出ていない新設企業には市場・資金・経営面の支援がなお必要だと指摘した。施行前に設立した企業の扱いなど細部は、今後の政令や通達で示されるとみられる。現地法人を新たに設ける日系の中小企業にとっては、設立の時期と免除の起点の関係が注目される。</p>",
+      "dataFigure": "3年間",
+      "dataLabel": "新設中小企業の法人税免除の期間（2027年1月施行）",
+      "dataSource": "ベトナム通信（VNA）、2026年12月16日",
+      "chart": {
+        "bars": [
+          {
+            "label": "改正前",
+            "value": 30,
+            "display": "30億ドン"
+          },
+          {
+            "label": "改正後",
+            "value": 100,
+            "display": "100億ドン"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "name": "VietnamPlus (VNA)",
+          "title": "New tax policies to drive private sector growth",
+          "url": "https://en.vietnamplus.vn/new-tax-policies-to-drive-private-sector-growth-post357270.vnp",
+          "date": "2026-12-16"
+        },
+        {
+          "name": "MISA AMIS",
+          "title": "Luật 33/2026/QH16: Những điểm mới về 3 luật thuế TNDN, TNCN và Luật Thuế sử dụng đất phi nông nghiệp",
+          "url": "https://amis.misa.vn/307401/luat-33-2026-qh16/",
+          "date": "2026-12-08"
+        }
+      ],
+      "seoTitle": "ベトナム、新設中小企業の法人税を3年免除",
+      "seoDescription": "ベトナムの改正税法（法律33/2026/QH16）が2027年1月に施行。新設中小企業の法人税を3年免除し、課税方式を選べる売上上限を100億ドンに引き上げる。",
+      "tags": [
+        "ベトナム",
+        "法人税",
+        "中小企業",
+        "法律33/2026/QH16",
+        "財務省",
+        "決議68号"
+      ],
+      "publishAt": "2026-12-16T16:50:00+09:00",
+      "articleType": "news",
+      "language": "ja",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/vietnam-law-33-2026-sme-three-year-cit-exemption-2027.png"
+    },
+    {
+      "slug": "indonesia-us-reciprocal-trade-agreement-amendment-signed-tariff-19-percent",
+      "title": "インドネシアと米国、相互貿易協定の改定に署名 相互関税19%を維持",
+      "country": "インドネシア",
+      "category": "政治・政策",
+      "lead": "インドネシア政府は12月15日、米国との相互貿易協定（ART）の改定に署名した。米国の相互関税は19%に据え置かれ、パーム油など主要品目の免除も維持された。米通商法301条の調査で最大18%の関税案が出ており、2027年3月までの最終判断に向けた足場になる。",
+      "summaryHtml": "<ul><li>インドネシアと米国は12月15日、マイアミでの20か国・地域（G20）首脳会議の合間に、相互貿易協定（ART）の改定に署名した。</li><li>米国がインドネシア製品にかける相互関税は19%のまま。2025年4月に示された32%から下がった水準である。</li><li>粗パーム油（CPO）、天然ゴム、コーヒー、カカオの関税免除は維持された。</li><li>インドネシアは交渉で、追加関税の上限の確実性、関税変更前の二国間協議の強化、繊維・履物など労働集約型産業への配慮を求めた。</li><li>米通商代表部（USTR）は11月25日、301条の調査に基づき最大18%の関税案を示しており、最終判断は遅くとも2027年3月とされる。</li></ul>",
+      "bodyHtml": "<h3>改定の中身</h3><p>CNBCインドネシアとオケゾン（Okezone）によると、インドネシア政府は12月15日、米フロリダ州マイアミで開かれたG20首脳会議の合間に、米国との相互貿易協定（Agreement on Reciprocal Trade、ART）の改定に署名した。オケゾンによると、交渉はアイルランガ・ハルタルト（Airlangga Hartarto）経済担当調整相と、USTRのジェミソン・グリア（Jamieson Greer）代表が主導した。</p><p>改定後も、米国がインドネシア製品にかける相互関税は19%で、2026年2月の合意の水準を保った。米国が2025年4月に示した32%からは大きく下がった水準である。粗パーム油、天然ゴム、コーヒー、カカオといった主要品目の関税免除も、引き続き協定の枠内に残った。アイルランガ氏は声明で、改定の完了は世界経済の不確実性が高まる中で、通商政策の確実性と予見可能性を強める点で「戦略的な意味を持つ」と述べた。</p><h3>301条調査への備え</h3><p>今回の改定の背景には、USTRが2026年3月11日に始めた通商法301条の調査がある。製造業の過剰生産能力を問題にした調査で、USTRは11月25日、インドネシア製品に最大18%の関税を課す案を示した。一部の品目は除外されている。最終判断は遅くとも2027年3月とされる（CNBCインドネシア）。</p><p>インドネシアは改定の交渉で、追加関税の上限を確実にすること、主要品目の免除を守ること、関税を変える前に二国間で協議する仕組みを強めること、繊維と履物など労働集約型産業に貿易上の配慮をすることを求めた。CNBCインドネシアによると、改定は両国の約束の法的な基盤を強め、対話と協議の枠組みを設けるもので、政府は301条の手続きでの立場を支えるものと位置づける。ただし、開いた出典には、追加関税の上限の具体的な数字は示されていない。</p><h3>日系企業への影響と今後</h3><p>本紙は11月26日に18%の関税案を、12月14日にG20の場で両国が結んだ7件の覚書を伝えた。今回の署名で、相互関税の水準と主要品目の免除は当面確かになったが、301条に基づく関税がどう決まるかはなお残る。インドネシアから米国に製品を輸出する日系企業にとっては、19%の相互関税に301条の関税がどう重なるかが、2027年の生産・調達計画の前提になるとみられる。</p><p>政府は今後、協定の実施に向けた国内手続きを進めるとしている。改定で設けた協議の仕組みが、2027年3月までのUSTRの最終判断にどう生かされるかが注目される。</p>",
+      "dataFigure": "19%",
+      "dataLabel": "米国のインドネシア製品への相互関税（改定後も維持）",
+      "dataSource": "CNBCインドネシア、2026年12月16日",
+      "chart": {
+        "bars": [
+          {
+            "label": "当初",
+            "value": 32,
+            "display": "32%"
+          },
+          {
+            "label": "改定後",
+            "value": 19,
+            "display": "19%"
+          },
+          {
+            "label": "301条案",
+            "value": 18,
+            "display": "最大18%"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "name": "CNBC Indonesia",
+          "title": "RI-AS Resmi Tandatangani Perjanjian Perdagangan: Tarif ART Tetap 19%",
+          "url": "https://www.cnbcindonesia.com/news/20261216103115-4-794649/ri-as-resmi-tandatangani-perjanjian-perdagangan-tarif-art-tetap-19",
+          "date": "2026-12-16"
+        },
+        {
+          "name": "Okezone",
+          "title": "Indonesia dan AS Teken Amendemen Perjanjian Dagang, Beri Kepastian Ekspor",
+          "url": "https://economy.okezone.com/read/2026/12/16/320/3260171/indonesia-dan-as-teken-amendemen-perjanjian-dagang-beri-kepastian-ekspor",
+          "date": "2026-12-16"
+        }
+      ],
+      "seoTitle": "インドネシアと米、貿易協定改定に署名 関税19%維持",
+      "seoDescription": "インドネシアと米国は12月15日、相互貿易協定の改定に署名した。相互関税19%とパーム油などの免除を維持。301条の最大18%案の判断は2027年3月まで。",
+      "tags": [
+        "インドネシア",
+        "米国",
+        "相互貿易協定",
+        "ART",
+        "アイルランガ",
+        "USTR",
+        "301条",
+        "関税"
+      ],
+      "publishAt": "2026-12-16T16:40:00+09:00",
+      "articleType": "news",
+      "language": "ja",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/indonesia-us-reciprocal-trade-agreement-amendment-signed-tariff-19-percent.png"
+    },
     {
       "slug": "vietnam-quang-ninh-tourism-2026-23-million-visitors-2027-target-24-5-million",
       "title": "クアンニン省、2026年の来訪者は約2,300万人の見込み 2027年は2,450万人が目標",
@@ -22161,68 +22418,6 @@
       "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/indonesia-rupiah-record-low-18414-dec-2-2026-bond-inflows-nov-26-8-trillion.png"
     },
     {
-      "slug": "malaysia-fbm-klci-expands-to-50-stocks-dec-21-2026-20-new-constituents",
-      "language": "ja",
-      "title": "FBM KLCI、12月21日に50銘柄へ拡大 新規20社を発表 時価総額カバー率は70.5%に",
-      "country": "マレーシア",
-      "category": "金融・市場",
-      "articleType": "news",
-      "lead": "ブルサ・マレーシアとFTSEラッセルは12月3日、マレーシアの代表株価指数FBM KLCIの構成銘柄を12月21日に30から50へ増やすと発表した。新規の20社にはシメ・ダービー、トップ・グローブ、KPJヘルスケアなどが入る。本市場の時価総額に占める比率は約58.8%から約70.5%に高まる。",
-      "summaryHtml": "<ul><li>ブルサ・マレーシア（Bursa Malaysia Bhd）とFTSEラッセル（FTSE Russell）が12月3日、共同声明でFBM KLCIの構成銘柄を2026年12月21日に30から50へ増やすと発表した。</li><li>新規の20社には、Eco-Shop Marketing、IJM、KPJ Healthcare、Sime Darby、Top Glove、Westports Holdingsなどが入る。</li><li>拡大後の指数は本市場の時価総額の約70.5%を占める。従来の30銘柄では約58.8%だった。</li><li>新規20社は、最終的な指数ウェートの50%で12月に組み入れる。残りの50%は2027年6月の定期見直しで反映する。既存の30銘柄は従来のウェートのままである。</li><li>FBM Mid 70指数は70から50銘柄に減らし、FBMMCAPに改称する。同じ12月21日付である。</li></ul>",
-      "bodyHtml": "<h3>何が決まったのか</h3><p>マレー・メール（Malay Mail、ベルナマ配信）によると、ブルサ・マレーシアとFTSEラッセルは12月3日の共同声明で、FBM KLCIの構成銘柄を12月21日付で30から50に増やすと明らかにした。今回発表された20社は第1段階にあたる。ブルサ・マレーシアのファド・モハメド（Fad'l Mohamed）最高経営責任者（CEO）は、8月の発表時に、拡大後の指数はマレーシア経済をより広く映すと述べていた（ザ・スター、The Star）。拡大後の指数は、本市場（メインマーケット）の時価総額の約70.5%を占める。従来の30銘柄の構成では約58.8%だった。FBM KLCIの銘柄数の見直しは、100銘柄から30銘柄に絞った2009年7月以来で、2026年8月にザ・スターが初の大幅な改定と報じていた。</p><p>新規の20社は、Eco-Shop Marketing、IJM Corporation、KPJ Healthcare、Sime Darby、Top Glove Corporation、Alliance Bank Malaysia、Dialog Group、Frontken Corporation、Gas Malaysia、IGB Real Estate Investment Trust、Inari Amertron、Malayan Cement、Malaysian Pacific Industries、QL Resources、Sime Darby Property、Sunway Construction Group、TIME dotCom、United Plantations、Vitrox Corporation、Westports Holdingsである。これらの20社は、シーアイエムビー・リサーチ（CIMB Research）が11月25日に予想した顔ぶれと同じである。控えの候補（リザーブリスト）には、Bursa Malaysia、Genting Malaysia、Sunway REIT、UWC、Yinsonの5社が入った。</p><h3>2段階で組み入れ、Mid 70は50銘柄に</h3><p>新規の20社は、最終的な指数ウェートの50%で12月21日に組み入れ、残る50%は2027年6月の定期見直しで反映する。ザ・スターは、2027年6月21日に100%になると伝えている。既存の30銘柄は従来のウェートのままである。段階的に組み入れる目的は、売買が一時に集中するのを避け、運用側の入れ替えを円滑にすることだと、8月の記事は説明している。同じ見直しで、FTSE Bursa Malaysia Mid 70指数は70から50銘柄に減り、FTSE Bursa Malaysia Mid Cap Index（FBMMCAP）に改称される。Mid 70から外れる25社のうち20社は拡大後のFBM KLCIに移り、残る5社はAirAsia Group、Hap Seng Consolidated、Oriental Holdings、Tanco Holdings、Zetrix AIである。FBMMCAPには、MTT Shipping and Logistics、NationGate Holdings、SkyeChip、Southern Cable Group、TMK Chemicalの5社が新たに加わる。</p><h3>市場への影響と日系投資家の視点</h3><p>11月25日のザ・スターによると、CIMBリサーチは、新規20社が12月時点の指数に占める割合を合計で約8.9%と試算した。また、拡大により金融サービスの比率が約43%から約36.6%に下がり、これまで指数に入っていなかった技術や、消費、不動産、エネルギーの比重が高まるとみる。個別では、メイバンク（Malayan Banking）が12.9%から10.8%、パブリック・バンク（Public Bank）が11.4%から9.5%、CIMBグループが10.2%から8.5%、テナガ・ナショナル（Tenaga Nasional）が10.1%から8.4%に下がる試算である。ただし、同社は、FBM KLCIに連動する運用資金（パッシブ運用）の規模が限られるため、短期の影響は小幅にとどまる可能性があるとも指摘している。これらは12月の発表前に出た試算であり、実際の株価や資金の動きは12月21日以降に分かる。</p><p>日本の投資家にとっては、マレーシアの株式を市場全体の代表として見るときの物差しが変わることを意味する。銀行や公益に偏っていた指数に、医療、素材、物流、技術関連が加わり、現地で事業をする日系企業にとっては、取引先や競合の上場企業が指数に入るかどうかが、資金調達や知名度に影響する可能性がある。2027年6月の見直しで、残りのウェートがどう反映されるかが次の焦点となる。</p>",
-      "dataFigure": "70.5%",
-      "dataLabel": "拡大後のFBM KLCIが占める本市場の時価総額比率（従来の30銘柄は58.8%）",
-      "dataSource": "ブルサ・マレーシアとFTSEラッセルの共同声明（マレー・メール配信）、2026年12月3日",
-      "chart": {
-        "bars": [
-          {
-            "label": "従来30銘柄",
-            "value": 58.8,
-            "display": "58.8%"
-          },
-          {
-            "label": "50銘柄",
-            "value": 70.5,
-            "display": "70.5%"
-          }
-        ]
-      },
-      "sources": [
-        {
-          "name": "Malay Mail（ベルナマ配信）",
-          "title": "Eco-Shop, KPJ Healthcare, Top Glove among 20 companies joining expanded Bursa Malaysia index on Dec 21",
-          "url": "https://www.malaymail.com/news/money/2026/12/03/eco-shop-kpj-healthcare-top-glove-among-20-companies-joining-expanded-bursa-malaysia-index-on-dec-21/245810",
-          "date": "2026-12-03"
-        },
-        {
-          "name": "The Star",
-          "title": "Additions to FBM KLCI expansion identified",
-          "url": "https://www.thestar.com.my/business/business-news/2026/11/25/additions-to-fbm-klci-expansion-identified",
-          "date": "2026-11-25"
-        },
-        {
-          "name": "The Star",
-          "title": "FBM KLCI to broaden to 50 constituent stocks",
-          "url": "https://www.thestar.com.my/business/business-news/2026/08/21/fbm-klci-to-broaden-to-50-constituent-stocks",
-          "date": "2026-08-21"
-        }
-      ],
-      "seoTitle": "FBM KLCI、12月21日に50銘柄へ 新規20社を発表",
-      "seoDescription": "ブルサ・マレーシアとFTSEラッセルが12月3日、FBM KLCIを12月21日に30から50銘柄へ拡大すると発表。新規20社にはシメ・ダービーやトップ・グローブが入り、カバー率は約70.5%に。",
-      "tags": [
-        "マレーシア",
-        "FBM KLCI",
-        "ブルサ・マレーシア",
-        "FTSEラッセル",
-        "Sime Darby",
-        "Top Glove",
-        "KPJ Healthcare",
-        "CIMBリサーチ"
-      ],
-      "publishAt": "2026-12-03T21:00:00+09:00",
-      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/malaysia-fbm-klci-expands-to-50-stocks-dec-21-2026-20-new-constituents.png"
-    },
-    {
       "slug": "philippines-ppp-center-20-projects-p818-billion-award-before-marcos-term-end",
       "title": "フィリピンPPP庁、マルコス政権の任期内に20件・8,180億ペソの官民連携案件の発注を目指す",
       "country": "フィリピン",
@@ -22293,6 +22488,68 @@
       ],
       "language": "ja",
       "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/philippines-ppp-center-20-projects-p818-billion-award-before-marcos-term-end.png"
+    },
+    {
+      "slug": "malaysia-fbm-klci-expands-to-50-stocks-dec-21-2026-20-new-constituents",
+      "language": "ja",
+      "title": "FBM KLCI、12月21日に50銘柄へ拡大 新規20社を発表 時価総額カバー率は70.5%に",
+      "country": "マレーシア",
+      "category": "金融・市場",
+      "articleType": "news",
+      "lead": "ブルサ・マレーシアとFTSEラッセルは12月3日、マレーシアの代表株価指数FBM KLCIの構成銘柄を12月21日に30から50へ増やすと発表した。新規の20社にはシメ・ダービー、トップ・グローブ、KPJヘルスケアなどが入る。本市場の時価総額に占める比率は約58.8%から約70.5%に高まる。",
+      "summaryHtml": "<ul><li>ブルサ・マレーシア（Bursa Malaysia Bhd）とFTSEラッセル（FTSE Russell）が12月3日、共同声明でFBM KLCIの構成銘柄を2026年12月21日に30から50へ増やすと発表した。</li><li>新規の20社には、Eco-Shop Marketing、IJM、KPJ Healthcare、Sime Darby、Top Glove、Westports Holdingsなどが入る。</li><li>拡大後の指数は本市場の時価総額の約70.5%を占める。従来の30銘柄では約58.8%だった。</li><li>新規20社は、最終的な指数ウェートの50%で12月に組み入れる。残りの50%は2027年6月の定期見直しで反映する。既存の30銘柄は従来のウェートのままである。</li><li>FBM Mid 70指数は70から50銘柄に減らし、FBMMCAPに改称する。同じ12月21日付である。</li></ul>",
+      "bodyHtml": "<h3>何が決まったのか</h3><p>マレー・メール（Malay Mail、ベルナマ配信）によると、ブルサ・マレーシアとFTSEラッセルは12月3日の共同声明で、FBM KLCIの構成銘柄を12月21日付で30から50に増やすと明らかにした。今回発表された20社は第1段階にあたる。ブルサ・マレーシアのファド・モハメド（Fad'l Mohamed）最高経営責任者（CEO）は、8月の発表時に、拡大後の指数はマレーシア経済をより広く映すと述べていた（ザ・スター、The Star）。拡大後の指数は、本市場（メインマーケット）の時価総額の約70.5%を占める。従来の30銘柄の構成では約58.8%だった。FBM KLCIの銘柄数の見直しは、100銘柄から30銘柄に絞った2009年7月以来で、2026年8月にザ・スターが初の大幅な改定と報じていた。</p><p>新規の20社は、Eco-Shop Marketing、IJM Corporation、KPJ Healthcare、Sime Darby、Top Glove Corporation、Alliance Bank Malaysia、Dialog Group、Frontken Corporation、Gas Malaysia、IGB Real Estate Investment Trust、Inari Amertron、Malayan Cement、Malaysian Pacific Industries、QL Resources、Sime Darby Property、Sunway Construction Group、TIME dotCom、United Plantations、Vitrox Corporation、Westports Holdingsである。これらの20社は、シーアイエムビー・リサーチ（CIMB Research）が11月25日に予想した顔ぶれと同じである。控えの候補（リザーブリスト）には、Bursa Malaysia、Genting Malaysia、Sunway REIT、UWC、Yinsonの5社が入った。</p><h3>2段階で組み入れ、Mid 70は50銘柄に</h3><p>新規の20社は、最終的な指数ウェートの50%で12月21日に組み入れ、残る50%は2027年6月の定期見直しで反映する。ザ・スターは、2027年6月21日に100%になると伝えている。既存の30銘柄は従来のウェートのままである。段階的に組み入れる目的は、売買が一時に集中するのを避け、運用側の入れ替えを円滑にすることだと、8月の記事は説明している。同じ見直しで、FTSE Bursa Malaysia Mid 70指数は70から50銘柄に減り、FTSE Bursa Malaysia Mid Cap Index（FBMMCAP）に改称される。Mid 70から外れる25社のうち20社は拡大後のFBM KLCIに移り、残る5社はAirAsia Group、Hap Seng Consolidated、Oriental Holdings、Tanco Holdings、Zetrix AIである。FBMMCAPには、MTT Shipping and Logistics、NationGate Holdings、SkyeChip、Southern Cable Group、TMK Chemicalの5社が新たに加わる。</p><h3>市場への影響と日系投資家の視点</h3><p>11月25日のザ・スターによると、CIMBリサーチは、新規20社が12月時点の指数に占める割合を合計で約8.9%と試算した。また、拡大により金融サービスの比率が約43%から約36.6%に下がり、これまで指数に入っていなかった技術や、消費、不動産、エネルギーの比重が高まるとみる。個別では、メイバンク（Malayan Banking）が12.9%から10.8%、パブリック・バンク（Public Bank）が11.4%から9.5%、CIMBグループが10.2%から8.5%、テナガ・ナショナル（Tenaga Nasional）が10.1%から8.4%に下がる試算である。ただし、同社は、FBM KLCIに連動する運用資金（パッシブ運用）の規模が限られるため、短期の影響は小幅にとどまる可能性があるとも指摘している。これらは12月の発表前に出た試算であり、実際の株価や資金の動きは12月21日以降に分かる。</p><p>日本の投資家にとっては、マレーシアの株式を市場全体の代表として見るときの物差しが変わることを意味する。銀行や公益に偏っていた指数に、医療、素材、物流、技術関連が加わり、現地で事業をする日系企業にとっては、取引先や競合の上場企業が指数に入るかどうかが、資金調達や知名度に影響する可能性がある。2027年6月の見直しで、残りのウェートがどう反映されるかが次の焦点となる。</p>",
+      "dataFigure": "70.5%",
+      "dataLabel": "拡大後のFBM KLCIが占める本市場の時価総額比率（従来の30銘柄は58.8%）",
+      "dataSource": "ブルサ・マレーシアとFTSEラッセルの共同声明（マレー・メール配信）、2026年12月3日",
+      "chart": {
+        "bars": [
+          {
+            "label": "従来30銘柄",
+            "value": 58.8,
+            "display": "58.8%"
+          },
+          {
+            "label": "50銘柄",
+            "value": 70.5,
+            "display": "70.5%"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "name": "Malay Mail（ベルナマ配信）",
+          "title": "Eco-Shop, KPJ Healthcare, Top Glove among 20 companies joining expanded Bursa Malaysia index on Dec 21",
+          "url": "https://www.malaymail.com/news/money/2026/12/03/eco-shop-kpj-healthcare-top-glove-among-20-companies-joining-expanded-bursa-malaysia-index-on-dec-21/245810",
+          "date": "2026-12-03"
+        },
+        {
+          "name": "The Star",
+          "title": "Additions to FBM KLCI expansion identified",
+          "url": "https://www.thestar.com.my/business/business-news/2026/11/25/additions-to-fbm-klci-expansion-identified",
+          "date": "2026-11-25"
+        },
+        {
+          "name": "The Star",
+          "title": "FBM KLCI to broaden to 50 constituent stocks",
+          "url": "https://www.thestar.com.my/business/business-news/2026/08/21/fbm-klci-to-broaden-to-50-constituent-stocks",
+          "date": "2026-08-21"
+        }
+      ],
+      "seoTitle": "FBM KLCI、12月21日に50銘柄へ 新規20社を発表",
+      "seoDescription": "ブルサ・マレーシアとFTSEラッセルが12月3日、FBM KLCIを12月21日に30から50銘柄へ拡大すると発表。新規20社にはシメ・ダービーやトップ・グローブが入り、カバー率は約70.5%に。",
+      "tags": [
+        "マレーシア",
+        "FBM KLCI",
+        "ブルサ・マレーシア",
+        "FTSEラッセル",
+        "Sime Darby",
+        "Top Glove",
+        "KPJ Healthcare",
+        "CIMBリサーチ"
+      ],
+      "publishAt": "2026-12-03T21:00:00+09:00",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/malaysia-fbm-klci-expands-to-50-stocks-dec-21-2026-20-new-constituents.png"
     },
     {
       "slug": "thailand-gasohol-e10-up-0-75-baht-dec-3-oil-fuel-fund-deficit",

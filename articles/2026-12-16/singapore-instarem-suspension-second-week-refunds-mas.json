@@ -1,0 +1,48 @@
+{
+  "slug": "singapore-instarem-suspension-second-week-refunds-mas",
+  "title": "シンガポールの決済インスタレム、停止が2週目に 残高の返金を開始",
+  "country": "シンガポール",
+  "category": "金融・市場",
+  "lead": "シンガポールの越境決済サービス「インスタレム（Instarem）」の送金とカードのサービス停止が2週目に入った。同社は12月15日、利用者への返金を始めたと告知したが、原因と再開の時期は示していない。金融管理局（MAS）は親会社のニウム（Nium）に原因の調査を求めている。",
+  "summaryHtml": "<ul><li>インスタレムの送金とカードのサービス（旅行用カードAmazeを含む）は、システム内で不審な動きを検知した12月5日から使えない（CNA）。</li><li>利用者によると、アプリは12月2日の計画的な保守から使えなくなった。保守は約1時間の予定だった。</li><li>同社は12月15日、影響を受けた顧客への返金を始めたとサイトで告知した。返金はPayNowで行われている。</li><li>同社の最高執行責任者は、顧客の資金は損なわれていないと説明している。</li><li>MASは12月6日、親会社ニウムに徹底した原因の調査と是正措置を求めると表明した。</li></ul>",
+  "bodyHtml": "<h3>停止の経緯</h3><p>CNAによると、シンガポールを拠点とする越境決済サービスのインスタレムは、送金とカードのサービスを止めてから1週間以上たっても再開できていない。旅行用カードAmazeも使えない状態が続く。同社の説明では、サービスが使えなくなったのは、社内のシステムで「irregular activity（不審な動き）」を検知した12月5日からである。</p><p>ただし、利用者側の記録はもう少し早い。旅行情報サイトのザ・マイルライオン（The MileLion）によると、アプリは12月2日の夜、計画的な保守として約1時間の予定で止まり、そのまま再開しなかった。12月4日には、アプリの通知でAmazeカードの決済も止まっていることが初めて認められた。フィンテック・ニュース・シンガポールによると、最高執行責任者（COO）のスペンサー・ハンロン（Spencer Hanlon）氏は同日、法人顧客へのメールで不審な動きを検知したと伝えた。同氏は12月5日にCNAに対し、事故対応の手順を直ちに発動し、顧客の資金を守るための予防措置としてサービスを止めたと述べ、顧客の資金は損なわれていないと説明した。</p><h3>返金と当局の対応</h3><p>同社は12月15日、影響を受けた顧客への返金を始めたとサイトで告知した。利用者によると、返金はシンガポールの即時送金サービスPayNowを通じ、アプリ内の残高とみられる額が振り込まれた。フィンテック・ニュース・シンガポールによると、振り込みは12月8日に始まり、親会社のニウム名義で行われた。CNAによると、事前の案内が無く、戸惑う利用者もいた。</p><p>MASは12月6日、ニウムに対応を求めていると表明し、同社は徹底した原因の調査を行い、必要な是正措置をとる必要があるとした。CNAによると、停止の原因と再開の時期について、同社からの説明はまだ無い。カードを個人のクレジットカードに結びつけていた利用者からは、アプリに入れずにカードの登録を外せないとの不安の声も出ている。</p><h3>年末の渡航期に打撃</h3><p>停止は年末の旅行の繁忙期と重なった。外貨での支払いに使うAmazeカードを当てにしていた利用者は、別の多通貨カードへの切り替えを急いでいる。シンガポールでは、12月5日にスタンダードチャータード銀行のサービスが一時使えなくなり、10月には華僑銀行（OCBC）のネットバンキングに数時間の障害が起きた。金融サービスの停止が続く中で、MASが求める原因調査の結果と再開の見通しが注目される。年末に域内を行き来する駐在員や出張者にとっても、決済サービスの停止に備えた支払い手段の確保が課題になりそうだ。</p>",
+  "dataFigure": "12月5日",
+  "dataLabel": "同社が説明するサービス停止の開始日",
+  "dataSource": "CNA、2026年12月15日",
+  "sources": [
+    {
+      "name": "CNA",
+      "title": "Instarem, Amaze card users frustrated by lack of updates as suspension enters second week",
+      "url": "https://www.channelnewsasia.com/singapore/instarem-amaze-card-suspended-refunds-6717466",
+      "date": "2026-12-15"
+    },
+    {
+      "name": "The MileLion",
+      "title": "Instarem outage: The longest hour",
+      "url": "https://milelion.com/2026/12/09/instarem-outage-the-longest-hour/",
+      "date": "2026-12-09"
+    },
+    {
+      "name": "Fintech News Singapore",
+      "title": "Instarem PayNow refunds",
+      "url": "https://fintechnews.sg/143758/payments/instarem-paynow-refunds/",
+      "date": "2026-12-10"
+    }
+  ],
+  "seoTitle": "決済インスタレム停止2週目、返金を開始",
+  "seoDescription": "シンガポールの越境決済インスタレムの送金・カード停止が2週目に。同社は12月15日に返金開始を告知したが原因と再開時期は未公表。MASが原因調査を求める。",
+  "tags": [
+    "シンガポール",
+    "インスタレム",
+    "Instarem",
+    "ニウム",
+    "Nium",
+    "Amaze",
+    "MAS",
+    "PayNow"
+  ],
+  "publishAt": "2026-12-16T17:20:00+09:00",
+  "articleType": "news",
+  "language": "ja",
+  "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/singapore-instarem-suspension-second-week-refunds-mas.png"
+}
