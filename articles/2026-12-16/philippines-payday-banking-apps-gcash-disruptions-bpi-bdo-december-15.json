@@ -1,0 +1,47 @@
+{
+ "slug": "philippines-payday-banking-apps-gcash-disruptions-bpi-bdo-december-15",
+ "title": "フィリピンでBPIやBDOのアプリが不調 年内最後の給料日、5行以上とGCashに影響",
+ "country": "フィリピン",
+ "category": "IT・スタートアップ",
+ "lead": "クリスマス前の最後の給料日となった12月15日、フィリピンでは少なくとも5つの銀行と電子マネーのGCashで、アプリやオンライン送金が止まったり不安定になったりした。BPIは「取引の集中」を理由に挙げた。決済のデジタル化が進むなかで、繁忙日のシステムの余力が問われている。",
+ "summaryHtml": "<ul><li>12月15日（火）は月2回払いの給与の支給日で、多くの人にとってクリスマス前の最後の給料日だった。</li><li>BPIは同日朝、アプリとオンラインバンキングが使えないと告知し、理由を取引量の多さとした。復旧の時刻は示さなかった。</li><li>BDOは同日夜にアプリとウェブサイトが止まり、午後8時に再開したと発表した。</li><li>Security Bankの他行送金、Chinabank・PNB・UnionBankのアプリ、GCashの銀行口座からの入金でも、停止や不安定さが告知された。</li><li>BSPは16日朝の時点で公にコメントしていない。</li></ul>",
+ "bodyHtml": "<h3>給料日に重なった不調</h3><p>フィリピン紙フィルスター（Philstar）によると、15日は月2回払いの会社員の給料日で、多くの人にとってクリスマス前の最後の給与支給日だった。この日、少なくとも5行と電子マネー大手GCashが、公式ページでアプリやオンライン送金の不調を告知した。</p><p>アヤラ系のバンク・オブ・ザ・フィリピン・アイランズ（BPI）は15日朝、アプリとオンラインバンキングが一時使えないと発表した。理由は取引量の多さ（high transaction volumes）とし、復旧の見通しは示さなかった。急ぎの顧客には、デビットカードやクレジットカード、ATM、現金入金機、支店を使うよう案内した。BPIは同じ日に、対象のカードをApple Payに登録できるサービスを始めていた。GMAニュースはアプリの停止をApple Pay対応の開始に続くものとして伝えたが、BPIが示した理由は取引の集中であり、両者の関係は明らかにされていない。フィルスターによると、BPIは16日朝の掲載時点で復旧を発表していない。</p><p>BDOユニバンク（BDO Unibank）は15日夜、BDO Onlineアプリ、BDO Payアプリ、ウェブサイトが止まったと告知し、その後午後8時に再開したと発表した。フィルスターによると、セキュリティ・バンク（Security Bank）ではInstaPay、QR Ph、PESONetによる他行宛ての送金が使えなくなり、チャイナバンク（China Banking Corp.）、PNB、ユニオンバンク（UnionBank of the Philippines）はアプリが断続的になると告知した。PNBは16日朝に通常に戻ったとしている。GCashは、銀行口座からの入金と本人確認が断続的になると利用者に知らせた。</p><h3>計画停止と、公式発表のない苦情</h3><p>メトロバンク（Metrobank）は、事前に知らせていた保守のため、15日午後11時から16日午前8時までアプリとオンラインサイトを止めた。RCBCとイーストウエスト銀行（EastWest Bank）についてはSNSで利用者の苦情が出たが、両行からの公式発表はない。中央銀行のフィリピン中央銀行（BSP）は16日朝の時点で、公にコメントしていない。停止した時間や影響を受けた利用者の数は、どの銀行も明らかにしていない。</p><h3>繁忙日の処理能力が課題に</h3><p>フィリピンでは給与の受け取りや送金、買い物の支払いを銀行アプリや電子マネーで済ませる人が増えており、給料日や年末商戦には取引が一度に集まる。今回のように複数の金融機関で同じ日に不調が重なると、店頭での支払いや送金の遅れが広がりやすい。現地で従業員の給与振込や取引先への支払いを行う日系企業にとっても、支給日をまたぐ資金の動きに影響しうる。BSPが今回の事態にどう対応するか、各行が繁忙日に向けた処理能力の増強や告知の仕方を見直すかが注目される。</p>",
+ "dataFigure": "5行以上",
+ "dataLabel": "12月15日にアプリや送金の不調を告知した銀行の数（ほかにGCash）",
+ "dataSource": "Philstar.com、2026年12月16日",
+ "sources": [
+  {
+   "name": "Philstar.com",
+   "title": "Banking apps, GCash hit by disruptions on last payday before Christmas",
+   "url": "https://www.philstar.com/business/2026/12/16/2577214/banking-apps-gcash-hit-disruptions-last-payday-christmas",
+   "date": "2026-12-16"
+  },
+  {
+   "name": "GMA News",
+   "title": "BPI app, online banking services go down after Apple Pay rollout",
+   "url": "https://www.gmanetwork.com/news/money/companies/1012668/bpi-app-online-banking-services-go-down-after-apple-pay-rollout/story/",
+   "date": "2026-12-15"
+  },
+  {
+   "name": "GMA News",
+   "title": "BDO's online services down for brief period",
+   "url": "https://www.gmanetwork.com/news/money/companies/1012734/bdo-s-online-services-down/story/",
+   "date": "2026-12-15"
+  }
+ ],
+ "seoTitle": "比、給料日に銀行アプリやGCashが不調",
+ "seoDescription": "フィリピンで12月15日の給料日に、BPIやBDOなど少なくとも5行とGCashのアプリや送金が停止・不安定に。BPIは取引の集中を理由に挙げた。BSPは16日朝時点でコメントしていない。",
+ "tags": [
+  "フィリピン",
+  "BPI",
+  "BDOユニバンク",
+  "GCash",
+  "デジタルバンキング",
+  "システム障害",
+  "Apple Pay"
+ ],
+ "publishAt": "2026-12-16T19:50:00+09:00",
+ "articleType": "news",
+ "language": "ja",
+ "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/philippines-payday-banking-apps-gcash-disruptions-bpi-bdo-december-15.png"
+}
