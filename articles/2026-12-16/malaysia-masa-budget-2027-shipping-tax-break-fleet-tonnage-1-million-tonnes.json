@@ -1,0 +1,61 @@
+{
+  "slug": "malaysia-masa-budget-2027-shipping-tax-break-fleet-tonnage-1-million-tonnes",
+  "title": "マレーシア船主協会、登録船腹は2027年に100万トン超増加へ 予算の税優遇で",
+  "country": "マレーシア",
+  "category": "貿易・物流",
+  "articleType": "news",
+  "lead": "マレーシア船主協会（MASA）の会長は、2027年度予算で決まった海運会社向けの税優遇により、国の登録船腹が2027年に100万トン超増えるとの見通しを示した。外国籍にしている船をマレーシア籍に戻す動きを見込む。運賃の高止まりと船不足が続くなかでの見通しである。",
+  "summaryHtml": "<ul><li>2027年度予算で、条件を満たす海運会社の所得税の全額免除が賦課年度2027〜2036年に延長された。</li><li>船の購入・建造の融資にかかる印紙税は、1億リンギ以下の融資で上限2,000リンギとなる。2027年1月1日以降の契約が対象。</li><li>MASA会長によると、登録船腹は920万〜930万トンで数年横ばい。2027年に100万トン超の増加を見込む。</li><li>国内の大手船主の1社は、船隊の半分超をシンガポールなど外国に登録している。</li><li>2025年の国内航行免許のうち外国籍船向けは50.8%で、2021年の36%から上昇した。</li></ul>",
+  "bodyHtml": "<h3>10年の税免除で「国籍回帰」を見込む</h3><p>マレーシア国営ベルナマ通信によると、マレーシア船主協会（Malaysian Shipowners' Association、MASA）のモハメド・サフワン・オスマン（Mohamed Safwan Othman）会長は、2027年度予算の税優遇で国内の海運会社が外国籍船と競いやすくなると述べた。アンワル・イブラヒム（Anwar Ibrahim）首相兼財務相は10月9日の予算案の説明で、条件を満たす海運会社の所得税の全額免除を、賦課年度2027〜2036年に延長すると発表していた。</p><p>免除を受けるには、船1隻ごとに国内で年25万リンギ（約970万円）以上の運営費を使い、平均月給1.5万リンギ（約58万円）のマレーシア国民を4人以上雇う必要がある。船の購入・建造の融資にかかる印紙税は、1億リンギ（約38.8億円）以下の融資で上限2,000リンギ（約7.8万円）、それを超える融資で上限5,000リンギとなる。2027年1月1日以降に結ぶ契約が対象である。ベルナマの試算では、標準税率0.5%の場合、1億リンギの融資の印紙税は50万リンギから2,000リンギに下がる。</p><h3>登録船腹は900万トン台で横ばい</h3><p>モハメド・サフワン会長によると、国の登録船腹は920万〜930万トンで、税や事業費、融資の難しさから数年間伸びていない。国内最大級の船主の1社は、船隊の半分超をシンガポールなど外国に登録しているという。同会長は、税優遇と戦略物資の輸送へのマレーシア籍船の参加拡大で、2027年に100万トン超の増加を見込む。国営電力テナガ・ナショナル（Tenaga Nasional、TNB）が進める石炭輸送の入札は早ければ2027年1月に決まり、50万トン近い上積みにつながる可能性があるとした。MASAは免除期間を20年に延ばすことや、船舶向けの長期融資の仕組みの設立も求めている。</p><p>運輸統計によると、国内航行免許のうち外国籍船向けは2021年の1,312件から2025年に2,380件へ81.4%増え、全体に占める割合は36%から50.8%に上がった。国内の輸送でも外国籍船への依存が強まっていたことになる。</p><h3>荷主には船不足と運賃高が続く</h3><p>マレーシア海運協会（SAM）のウイ・リアン・ヒン（Ooi Lean Hin）会長は、2026年はイランでの戦争と大型台風で港の混雑が起き、実質的な輸送能力が約15%減ったと述べた。傭船料は高い水準からさらに約10%上がり、新造船の引き渡しは2029〜2030年までずれ込んでいるという。マレーシアに拠点を置く日系の荷主や物流会社にとって、国内の船の確保は当面の課題であり続けるとみられる。税優遇が実際の船籍の移転につながるかどうかが注目される。</p>",
+  "dataFigure": "100万トン超",
+  "dataLabel": "2027年に見込む登録船腹の増加（MASA会長）",
+  "dataSource": "Bernama、2026年12月16日",
+  "chart": {
+    "bars": [
+      {
+        "label": "2021年",
+        "value": 36,
+        "display": "36%"
+      },
+      {
+        "label": "2025年",
+        "value": 50.8,
+        "display": "50.8%"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "name": "Bernama",
+      "title": "Timely Incentives To Drive Fleet Expansion After Bumper Year For Shipping",
+      "url": "https://bernamabiz.com/news.php?id=2648638",
+      "date": "2026-12-16"
+    },
+    {
+      "name": "Malay Mail",
+      "title": "Malaysia wants its ships back: Can Budget 2027 tax breaks bring fleets home?",
+      "url": "https://www.malaymail.com/news/money/2026/12/16/malaysia-wants-its-ships-back-can-budget-2027-tax-breaks-bring-fleets-home/247345",
+      "date": "2026-12-16"
+    },
+    {
+      "name": "The Star",
+      "title": "10-year tax break to boost Malaysian shipping",
+      "url": "https://www.thestar.com.my/news/nation/2026/10/13/10-year-tax-break-to-boost-malaysian-shipping",
+      "date": "2026-10-13"
+    }
+  ],
+  "seoTitle": "マレーシア登録船腹、2027年に増加へ",
+  "seoDescription": "マレーシア船主協会は2027年度予算の税優遇で、登録船腹が2027年に100万トン超増えると見込む。外国籍船の国籍回帰や石炭輸送の入札が追い風。",
+  "tags": [
+    "マレーシア",
+    "海運",
+    "MASA",
+    "2027年度予算",
+    "税優遇",
+    "TNB",
+    "船籍"
+  ],
+  "publishAt": "2026-12-16T18:40:00+09:00",
+  "language": "ja",
+  "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/malaysia-masa-budget-2027-shipping-tax-break-fleet-tonnage-1-million-tonnes.png"
+}

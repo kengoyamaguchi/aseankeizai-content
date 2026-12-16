@@ -1,0 +1,60 @@
+{
+  "slug": "vietnam-beverage-forum-beer-excise-70-percent-2027-transition-period",
+  "title": "ベトナム飲料業界、増税前に経過措置を要望 ビールの特別消費税は2027年に70%",
+  "country": "ベトナム",
+  "category": "消費・小売",
+  "articleType": "news",
+  "lead": "ベトナムの飲料業界が12月15日にハノイでフォーラムを開き、2027年から始まる増税と新しい規制に経過期間を設けるよう求めた。ビールの特別消費税は65%から70%に上がり、2031年に90%に達する。加糖飲料への課税と容器のデポジット制度の試行も同じ年に始まる。",
+  "summaryHtml": "<ul><li>ベトナム商工会議所（VCCI）の代表は、新しい税と規制の影響を総合的に評価し、適切な経過期間を設けるよう求めた。</li><li>ビールの特別消費税は2027年に65%から70%へ上がり、その後は毎年5ポイントずつ上がって2031年に90%となる。</li><li>糖分が100ミリリットルあたり5グラムを超える飲料には、2027年に8%、2028年に10%の特別消費税がかかる。</li><li>VCCIとベトナム・ビール酒類飲料協会（VBA）の調査では、2025年末の飲料メーカーは2,200社超、2025年の納税は約60兆ドン。</li><li>容器のデポジット返金制度を2027年に試行する。</li></ul>",
+  "bodyHtml": "<h3>税負担の増加を前に業界が声</h3><p>ベトナムの英字メディアVnExpress InternationalとViệt Nam Newsによると、12月15日に初めてのベトナム飲料産業フォーラム（Vietnam Beverage Industry Forum 2026）が開かれた。VCCIの代表のチュオン・ドゥック・チョン（Trương Đức Trọng）氏は、新しい税と規制が業界に与える影響を総合的に評価し、企業に適切な経過期間を与えるよう求めた。</p><p>VnExpressによると、ビールの特別消費税は現在の65%から2027年に70%へ上がり、その後は毎年5ポイントずつ上がって2031年に90%となる。糖分が100ミリリットルあたり5グラムを超える清涼飲料には、2027年に8%の特別消費税が新たにかかり、2028年に10%へ上がる。ベトナム税務コンサルタント協会のグエン・ティ・クック（Nguyễn Thị Cúc）会長は、ビールだけで年50兆ドン（約3,050億円）の特別消費税を納めていると述べた。</p><h3>雇用と税収への貢献を強調</h3><p>VCCIとVBAがまとめた調査（Vietnam beverage 2025-2026）によると、2025年末の飲料メーカーは2,200社を超え、全34の省・市にある。直接の雇用は4万8,000人超、関連する産業を含めると100万人超の雇用を支えている。飲料企業の従業員の平均月収は過去5年で1,600万ドン（約9.8万円）と、全国平均の2倍、製造業全体の1,100万ドン（約6.7万円）より45%高い。2025年の納税は約60兆ドン（約3,660億円）で、国の税収の約2%にあたる。国産飲料に10億ドンを使うと、6億6,600万ドンの付加価値が生まれるとも試算した。業界は、税率の引き上げが雇用や国内の調達先に波及することへの懸念を示した形である。調査は、偽造品や密輸品も業界の大きな課題に挙げた。</p><h3>デポジット制度の試行と日系企業への影響</h3><p>Việt Nam Newsによると、農業環境省環境局のホー・キエン・チュン（Hồ Kiên Trung）副局長は、VBAや一部のメーカーと組んで、容器のデポジット返金制度を2027年に試行すると述べた。製造者に回収・リサイクルの責任を課す拡大生産者責任（EPR）の運用強化の一環である。ベトナムでビールや清涼飲料を製造・販売する日系企業や、小売・外食の事業者にとって、2027年は税と容器の両面で費用が増える年になるとみられる。低アルコールや低糖の商品を広げる動きが強まるかどうかも注目される。</p>",
+  "dataFigure": "70%",
+  "dataLabel": "2027年のビールの特別消費税率（現行は65%）",
+  "dataSource": "VnExpress International、2026年12月15日",
+  "chart": {
+    "bars": [
+      {
+        "label": "現行",
+        "value": 65,
+        "display": "65%"
+      },
+      {
+        "label": "2027年",
+        "value": 70,
+        "display": "70%"
+      },
+      {
+        "label": "2031年",
+        "value": 90,
+        "display": "90%"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "name": "VnExpress International",
+      "title": "Vietnam's beverage workers earn over $600 a month, twice national average",
+      "url": "https://e.vnexpress.net/news/business/economy/vietnam-s-beverage-workers-earn-over-600-a-month-twice-national-average-5156692.html",
+      "date": "2026-12-15"
+    },
+    {
+      "name": "Việt Nam News",
+      "title": "Beverage industry faces new demands for sustainable growth",
+      "url": "https://vietnamnews.vn/economy/1806646/beverage-industry-faces-new-demands-for-sustainable-growth.html",
+      "date": "2026-12-15"
+    }
+  ],
+  "seoTitle": "ベトナムのビール税、2027年に70%",
+  "seoDescription": "ベトナム飲料業界がフォーラムで増税の経過措置を要望。ビールの特別消費税は2027年に70%、2031年に90%へ。加糖飲料課税とデポジット制度も始まる。",
+  "tags": [
+    "ベトナム",
+    "ビール",
+    "特別消費税",
+    "加糖飲料",
+    "VCCI",
+    "VBA",
+    "デポジット制度"
+  ],
+  "publishAt": "2026-12-16T18:30:00+09:00",
+  "language": "ja",
+  "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/vietnam-beverage-forum-beer-excise-70-percent-2027-transition-period.png"
+}

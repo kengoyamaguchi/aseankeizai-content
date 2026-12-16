@@ -1,7 +1,209 @@
 {
-  "generatedAt": "2026-12-16T14:31:12+09:00",
+  "generatedAt": "2026-12-16T15:32:58+09:00",
   "site": "東南アジア経済新聞",
   "articles": [
+    {
+      "slug": "malaysia-masa-budget-2027-shipping-tax-break-fleet-tonnage-1-million-tonnes",
+      "title": "マレーシア船主協会、登録船腹は2027年に100万トン超増加へ 予算の税優遇で",
+      "country": "マレーシア",
+      "category": "貿易・物流",
+      "articleType": "news",
+      "lead": "マレーシア船主協会（MASA）の会長は、2027年度予算で決まった海運会社向けの税優遇により、国の登録船腹が2027年に100万トン超増えるとの見通しを示した。外国籍にしている船をマレーシア籍に戻す動きを見込む。運賃の高止まりと船不足が続くなかでの見通しである。",
+      "summaryHtml": "<ul><li>2027年度予算で、条件を満たす海運会社の所得税の全額免除が賦課年度2027〜2036年に延長された。</li><li>船の購入・建造の融資にかかる印紙税は、1億リンギ以下の融資で上限2,000リンギとなる。2027年1月1日以降の契約が対象。</li><li>MASA会長によると、登録船腹は920万〜930万トンで数年横ばい。2027年に100万トン超の増加を見込む。</li><li>国内の大手船主の1社は、船隊の半分超をシンガポールなど外国に登録している。</li><li>2025年の国内航行免許のうち外国籍船向けは50.8%で、2021年の36%から上昇した。</li></ul>",
+      "bodyHtml": "<h3>10年の税免除で「国籍回帰」を見込む</h3><p>マレーシア国営ベルナマ通信によると、マレーシア船主協会（Malaysian Shipowners' Association、MASA）のモハメド・サフワン・オスマン（Mohamed Safwan Othman）会長は、2027年度予算の税優遇で国内の海運会社が外国籍船と競いやすくなると述べた。アンワル・イブラヒム（Anwar Ibrahim）首相兼財務相は10月9日の予算案の説明で、条件を満たす海運会社の所得税の全額免除を、賦課年度2027〜2036年に延長すると発表していた。</p><p>免除を受けるには、船1隻ごとに国内で年25万リンギ（約970万円）以上の運営費を使い、平均月給1.5万リンギ（約58万円）のマレーシア国民を4人以上雇う必要がある。船の購入・建造の融資にかかる印紙税は、1億リンギ（約38.8億円）以下の融資で上限2,000リンギ（約7.8万円）、それを超える融資で上限5,000リンギとなる。2027年1月1日以降に結ぶ契約が対象である。ベルナマの試算では、標準税率0.5%の場合、1億リンギの融資の印紙税は50万リンギから2,000リンギに下がる。</p><h3>登録船腹は900万トン台で横ばい</h3><p>モハメド・サフワン会長によると、国の登録船腹は920万〜930万トンで、税や事業費、融資の難しさから数年間伸びていない。国内最大級の船主の1社は、船隊の半分超をシンガポールなど外国に登録しているという。同会長は、税優遇と戦略物資の輸送へのマレーシア籍船の参加拡大で、2027年に100万トン超の増加を見込む。国営電力テナガ・ナショナル（Tenaga Nasional、TNB）が進める石炭輸送の入札は早ければ2027年1月に決まり、50万トン近い上積みにつながる可能性があるとした。MASAは免除期間を20年に延ばすことや、船舶向けの長期融資の仕組みの設立も求めている。</p><p>運輸統計によると、国内航行免許のうち外国籍船向けは2021年の1,312件から2025年に2,380件へ81.4%増え、全体に占める割合は36%から50.8%に上がった。国内の輸送でも外国籍船への依存が強まっていたことになる。</p><h3>荷主には船不足と運賃高が続く</h3><p>マレーシア海運協会（SAM）のウイ・リアン・ヒン（Ooi Lean Hin）会長は、2026年はイランでの戦争と大型台風で港の混雑が起き、実質的な輸送能力が約15%減ったと述べた。傭船料は高い水準からさらに約10%上がり、新造船の引き渡しは2029〜2030年までずれ込んでいるという。マレーシアに拠点を置く日系の荷主や物流会社にとって、国内の船の確保は当面の課題であり続けるとみられる。税優遇が実際の船籍の移転につながるかどうかが注目される。</p>",
+      "dataFigure": "100万トン超",
+      "dataLabel": "2027年に見込む登録船腹の増加（MASA会長）",
+      "dataSource": "Bernama、2026年12月16日",
+      "chart": {
+        "bars": [
+          {
+            "label": "2021年",
+            "value": 36,
+            "display": "36%"
+          },
+          {
+            "label": "2025年",
+            "value": 50.8,
+            "display": "50.8%"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "name": "Bernama",
+          "title": "Timely Incentives To Drive Fleet Expansion After Bumper Year For Shipping",
+          "url": "https://bernamabiz.com/news.php?id=2648638",
+          "date": "2026-12-16"
+        },
+        {
+          "name": "Malay Mail",
+          "title": "Malaysia wants its ships back: Can Budget 2027 tax breaks bring fleets home?",
+          "url": "https://www.malaymail.com/news/money/2026/12/16/malaysia-wants-its-ships-back-can-budget-2027-tax-breaks-bring-fleets-home/247345",
+          "date": "2026-12-16"
+        },
+        {
+          "name": "The Star",
+          "title": "10-year tax break to boost Malaysian shipping",
+          "url": "https://www.thestar.com.my/news/nation/2026/10/13/10-year-tax-break-to-boost-malaysian-shipping",
+          "date": "2026-10-13"
+        }
+      ],
+      "seoTitle": "マレーシア登録船腹、2027年に増加へ",
+      "seoDescription": "マレーシア船主協会は2027年度予算の税優遇で、登録船腹が2027年に100万トン超増えると見込む。外国籍船の国籍回帰や石炭輸送の入札が追い風。",
+      "tags": [
+        "マレーシア",
+        "海運",
+        "MASA",
+        "2027年度予算",
+        "税優遇",
+        "TNB",
+        "船籍"
+      ],
+      "publishAt": "2026-12-16T18:40:00+09:00",
+      "language": "ja",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/malaysia-masa-budget-2027-shipping-tax-break-fleet-tonnage-1-million-tonnes.png"
+    },
+    {
+      "slug": "vietnam-beverage-forum-beer-excise-70-percent-2027-transition-period",
+      "title": "ベトナム飲料業界、増税前に経過措置を要望 ビールの特別消費税は2027年に70%",
+      "country": "ベトナム",
+      "category": "消費・小売",
+      "articleType": "news",
+      "lead": "ベトナムの飲料業界が12月15日にハノイでフォーラムを開き、2027年から始まる増税と新しい規制に経過期間を設けるよう求めた。ビールの特別消費税は65%から70%に上がり、2031年に90%に達する。加糖飲料への課税と容器のデポジット制度の試行も同じ年に始まる。",
+      "summaryHtml": "<ul><li>ベトナム商工会議所（VCCI）の代表は、新しい税と規制の影響を総合的に評価し、適切な経過期間を設けるよう求めた。</li><li>ビールの特別消費税は2027年に65%から70%へ上がり、その後は毎年5ポイントずつ上がって2031年に90%となる。</li><li>糖分が100ミリリットルあたり5グラムを超える飲料には、2027年に8%、2028年に10%の特別消費税がかかる。</li><li>VCCIとベトナム・ビール酒類飲料協会（VBA）の調査では、2025年末の飲料メーカーは2,200社超、2025年の納税は約60兆ドン。</li><li>容器のデポジット返金制度を2027年に試行する。</li></ul>",
+      "bodyHtml": "<h3>税負担の増加を前に業界が声</h3><p>ベトナムの英字メディアVnExpress InternationalとViệt Nam Newsによると、12月15日に初めてのベトナム飲料産業フォーラム（Vietnam Beverage Industry Forum 2026）が開かれた。VCCIの代表のチュオン・ドゥック・チョン（Trương Đức Trọng）氏は、新しい税と規制が業界に与える影響を総合的に評価し、企業に適切な経過期間を与えるよう求めた。</p><p>VnExpressによると、ビールの特別消費税は現在の65%から2027年に70%へ上がり、その後は毎年5ポイントずつ上がって2031年に90%となる。糖分が100ミリリットルあたり5グラムを超える清涼飲料には、2027年に8%の特別消費税が新たにかかり、2028年に10%へ上がる。ベトナム税務コンサルタント協会のグエン・ティ・クック（Nguyễn Thị Cúc）会長は、ビールだけで年50兆ドン（約3,050億円）の特別消費税を納めていると述べた。</p><h3>雇用と税収への貢献を強調</h3><p>VCCIとVBAがまとめた調査（Vietnam beverage 2025-2026）によると、2025年末の飲料メーカーは2,200社を超え、全34の省・市にある。直接の雇用は4万8,000人超、関連する産業を含めると100万人超の雇用を支えている。飲料企業の従業員の平均月収は過去5年で1,600万ドン（約9.8万円）と、全国平均の2倍、製造業全体の1,100万ドン（約6.7万円）より45%高い。2025年の納税は約60兆ドン（約3,660億円）で、国の税収の約2%にあたる。国産飲料に10億ドンを使うと、6億6,600万ドンの付加価値が生まれるとも試算した。業界は、税率の引き上げが雇用や国内の調達先に波及することへの懸念を示した形である。調査は、偽造品や密輸品も業界の大きな課題に挙げた。</p><h3>デポジット制度の試行と日系企業への影響</h3><p>Việt Nam Newsによると、農業環境省環境局のホー・キエン・チュン（Hồ Kiên Trung）副局長は、VBAや一部のメーカーと組んで、容器のデポジット返金制度を2027年に試行すると述べた。製造者に回収・リサイクルの責任を課す拡大生産者責任（EPR）の運用強化の一環である。ベトナムでビールや清涼飲料を製造・販売する日系企業や、小売・外食の事業者にとって、2027年は税と容器の両面で費用が増える年になるとみられる。低アルコールや低糖の商品を広げる動きが強まるかどうかも注目される。</p>",
+      "dataFigure": "70%",
+      "dataLabel": "2027年のビールの特別消費税率（現行は65%）",
+      "dataSource": "VnExpress International、2026年12月15日",
+      "chart": {
+        "bars": [
+          {
+            "label": "現行",
+            "value": 65,
+            "display": "65%"
+          },
+          {
+            "label": "2027年",
+            "value": 70,
+            "display": "70%"
+          },
+          {
+            "label": "2031年",
+            "value": 90,
+            "display": "90%"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "name": "VnExpress International",
+          "title": "Vietnam's beverage workers earn over $600 a month, twice national average",
+          "url": "https://e.vnexpress.net/news/business/economy/vietnam-s-beverage-workers-earn-over-600-a-month-twice-national-average-5156692.html",
+          "date": "2026-12-15"
+        },
+        {
+          "name": "Việt Nam News",
+          "title": "Beverage industry faces new demands for sustainable growth",
+          "url": "https://vietnamnews.vn/economy/1806646/beverage-industry-faces-new-demands-for-sustainable-growth.html",
+          "date": "2026-12-15"
+        }
+      ],
+      "seoTitle": "ベトナムのビール税、2027年に70%",
+      "seoDescription": "ベトナム飲料業界がフォーラムで増税の経過措置を要望。ビールの特別消費税は2027年に70%、2031年に90%へ。加糖飲料課税とデポジット制度も始まる。",
+      "tags": [
+        "ベトナム",
+        "ビール",
+        "特別消費税",
+        "加糖飲料",
+        "VCCI",
+        "VBA",
+        "デポジット制度"
+      ],
+      "publishAt": "2026-12-16T18:30:00+09:00",
+      "language": "ja",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/vietnam-beverage-forum-beer-excise-70-percent-2027-transition-period.png"
+    },
+    {
+      "slug": "indonesia-biznet-gio-cloud-ransomware-outage-data-loss-risk",
+      "title": "インドネシアのBiznet Gio、ランサムウェアでクラウド障害 データ全量復旧できない恐れ",
+      "country": "インドネシア",
+      "category": "IT・スタートアップ",
+      "articleType": "news",
+      "lead": "インドネシアのクラウド事業者Biznet Gio Cloudで12月14日、ランサムウェア攻撃による大規模な障害が起きた。最高経営責任者（CEO）は攻撃を認め、データを100%は復旧できないかもしれないと述べた。現地のクラウドを使う企業にとって、事業継続の備えを見直す材料になる。",
+      "summaryHtml": "<ul><li>Biznet Gio Cloudは12月14日午前6時45分（西部インドネシア時間）、インフラの一部で不審な動きを検知した。初期調査で、ランサムウェア攻撃とみられることが分かった。</li><li>オブジェクトストレージ、仮想サーバー、バックアップなどのサービスが止まり、サーバー管理や社内のバックアップの基盤も被害を受けた。</li><li>同社は国際通信を遮断して被害の拡大を防ぎ、ノードごとに復旧を進めている。</li><li>運営会社PT Biznet Gio NusantaraのCEOは、データを100%は復旧できないかもしれないと述べた。</li><li>同社は規定に沿って利用者に補償する方針を示した。</li></ul>",
+      "bodyHtml": "<h3>検知から国際通信の遮断まで</h3><p>経済メディアのカタデータとCNBCインドネシアによると、Biznet Gio Cloudは12月15日午前10時（西部インドネシア時間）に更新したインスタグラムのストーリーズで出した公式発表で、14日からの大規模障害の原因がランサムウェア攻撃だったと明らかにした。異常は14日午前6時45分にオブジェクトストレージの基盤で見つかり、7時45分には企業向けのGIO Enterprise Cloud（GEC）でも障害が確認された。複数のサーバーが同時に攻撃を受けたため、同社は9時30分に国際通信を遮断した。10時には、攻撃が仮想サーバーNEO Liteの2つのクラスターに及んでいることを確認した。</p><p>直接の影響を受けたのは、ジャカルタと西ジャワのオブジェクトストレージ、NEO Lite（一部）、西ジャワのGEC、専用サーバーやウェブホスティング（一部）、バックアップのサービスなどである。国際通信の制限により、GPUサービスなども間接的に影響を受けた。国内の回線からは各自のインフラに接続できるとしている。</p><h3>バックアップ基盤も被害、CEOはデータの全量復旧が難しい可能性に言及</h3><p>CNBCインドネシアによると、運営会社PT Biznet Gio Nusantaraのドンディ・バペディヤント（Dondy Bappedyanto）CEOは、自身のThreadsで攻撃を認め、復旧作業を続けていると説明した。そのうえで、データを100%は復旧できないかもしれないと述べた。攻撃はサーバー管理の基盤や社内のバックアップの仕組みにも及び、復旧作業を難しくしている。</p><p>カタデータによると、同社は14日夜にDNSサービスを、同日深夜にオブジェクトストレージを再稼働させた（一般からの接続は制限）。15日未明には、NEO Liteの2つ目のクラスターが再びつながった。同社は、影響を受けたサービスでは利用者のデータが失われる可能性があるとしつつ、範囲と復旧の見込みはまだ確認できていないとしている。利用者には規定に沿って補償する方針である。報道では、データが外部に流出したかどうか、攻撃者や身代金の要求の有無、影響を受けた顧客の数は明らかにされていない。</p><h3>現地クラウドを使う企業への示唆</h3><p>今回は、利用者のデータだけでなく、事業者自身のバックアップ基盤も攻撃を受けた点が重い。日系企業も含め、契約先のクラウドが止まった場合の代替手段や、別の場所・別の事業者に置いたバックアップの有無を点検する動きが広がるとみられる。当局の対応や、同社が示す最終的な被害の範囲が今後の焦点となる。</p>",
+      "dataFigure": "06:45",
+      "dataLabel": "12月14日に異常を検知した時刻（西部インドネシア時間）",
+      "dataSource": "Katadata、2026年12月15日",
+      "sources": [
+        {
+          "name": "Katadata",
+          "title": "Layanan Biznet Gio Cloud Lumpuh Diserang Ransomware, Waswas Data Pelanggan",
+          "url": "https://katadata.co.id/digital/teknologi/6b20c2fc71022/layanan-biznet-gio-cloud-lumpuh-diserang-ransomware-waswas-data-pelanggan",
+          "date": "2026-12-15"
+        },
+        {
+          "name": "CNBC Indonesia",
+          "title": "Biznet Gio Cloud Down 2 Hari, CEO Akhirnya Ngaku Kena Ransomware",
+          "url": "https://www.cnbcindonesia.com/tech/20261215133512-37-794352/biznet-gio-cloud-down-2-hari-ceo-akhirnya-ngaku-kena-ransomware",
+          "date": "2026-12-15"
+        }
+      ],
+      "seoTitle": "Biznet Gio、ランサムウェアで障害",
+      "seoDescription": "インドネシアのクラウド事業者Biznet Gio Cloudがランサムウェア攻撃で大規模障害。CEOはデータを100%は復旧できない恐れを認めた。補償の方針も示した。",
+      "tags": [
+        "インドネシア",
+        "Biznet Gio",
+        "ランサムウェア",
+        "クラウド",
+        "サイバー攻撃",
+        "データセンター"
+      ],
+      "publishAt": "2026-12-16T18:20:00+09:00",
+      "language": "ja",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/indonesia-biznet-gio-cloud-ransomware-outage-data-loss-risk.png"
+    },
+    {
+      "slug": "thailand-cabinet-50-percent-export-duty-iron-copper-aluminium-scrap-one-year",
+      "title": "タイ閣議、鉄・銅・アルミのスクラップ輸出に50%の関税 1年間の時限措置",
+      "country": "タイ",
+      "category": "貿易・物流",
+      "articleType": "news",
+      "lead": "タイ閣議は、鉄鋼・銅・アルミニウムのスクラップ3種の輸出に、法律の上限である50%の輸出関税を課す財務省案を承認した。期間は1年。国内の再生原料の不足を和らげ、輸入スクラップを選別して有害な残りかすを国内に残す業者の動機をそぐ狙いである。",
+      "summaryHtml": "<ul><li>閣議が財務省の提案を承認し、鉄・鋼、銅、アルミニウムのスクラップの輸出に50%の輸出関税を課す。法律が認める上限の税率である。</li><li>期間は1年の時限措置で、官報掲載日の翌日に施行する。施行日はまだ示されていない。</li><li>ステンレスのスクラップと、そのほかの金属のスクラップは対象外。</li><li>3種の輸出量は2024〜2026年の平均で年約142万トン。国内の供給は産業の需要に足りていないという。</li><li>タイ工業連盟（FTI）の要望や、電子ごみ対策の委員会の決議に沿った措置と説明している。</li></ul>",
+      "bodyHtml": "<h3>上限税率で国内に原料をとどめる</h3><p>英字紙ネーションとタイ語経済紙タンセタキットによると、タイ関税局のパントン・ロイクンナンタ（Phantong Loykulnanta、พันธ์ทอง ลอยกุลนันท์）局長は、閣議が財務省の提案どおり、スクラップ3種への輸出関税を承認したと明らかにした。対象は鉄・鋼のスクラップ、銅のスクラップ、アルミニウムのスクラップで、税率は法律が認める上限の50%である。ステンレスのスクラップと、そのほかの金属のスクラップは対象から外した。措置は1年の時限で、官報に掲載された日の翌日から効力を持つ。両紙の記事には閣議の日付と施行日は書かれていない。</p><p>関税局によると、3種の輸出量は2024〜2026年の平均で年約142万トンにのぼる。一方で国内で集められるスクラップは産業の需要に届いていない。輸出の費用を引き上げて海外への販売を抑え、国内での再利用を促すのが第一の目的である。政府はこれを、経済政策の柱の一つである「Stabilize Today」（目先の安定）の施策に位置づけ、タイ工業連盟（FTI）が求めていた再生原料不足への対応でもあるとしている。</p><h3>電子ごみ・有害廃棄物の対策を兼ねる</h3><p>もう一つの目的は環境対策である。輸入したスクラップから価値のある金属だけを取り出して輸出し、残りの廃棄物をタイ国内に置き去りにする業者があり、汚染や健康被害の原因になってきた。輸出に関税をかければ、スクラップを輸入して選別し、再輸出する商売の採算は悪くなる。関税局は、基準を満たさない選別拠点としてタイが使われることを防ぎ、産業廃棄物の不法投棄の危険を減らせるとみている。措置は電子ごみ対策の委員会と国家環境委員会の決議にも沿うという。</p><p>関税局は外国貿易局、公害管理局、工場局、工業経済局、財政政策局と協議して税率を決め、通関の仕組みも準備したと説明している。パントン局長は、この措置は貿易を制限するものではないとしたうえで、循環型経済の秩序と均衡を取り戻すためだと強調した。</p><h3>日系企業への影響と今後の焦点</h3><p>タイで電炉や非鉄の加工、自動車部品の生産を手がける日系企業にとっては、国内でスクラップを調達しやすくなる可能性がある。反対に、スクラップを集めて海外に売るリサイクル業者や商社の取引は、税負担で採算が大きく変わるとみられる。対象となる品目の細かい区分（関税分類番号）や施行日は、官報の告示で確かめる必要がある。1年後に延長されるかどうかも注目される。</p>",
+      "dataFigure": "50%",
+      "dataLabel": "鉄・銅・アルミのスクラップにかける輸出関税率",
+      "dataSource": "タイ関税局（The Nation、2026年12月16日）",
+      "sources": [
+        {
+          "name": "The Nation",
+          "title": "Thailand to tax scrap metal exports at 50% to curb toxic waste",
+          "url": "https://www.nationthailand.com/business/economy/40074696",
+          "date": "2026-12-16"
+        },
+        {
+          "name": "Thansettakij（ฐานเศรษฐกิจ）",
+          "title": "ครม. ไฟเขียวเก็บอากรขาออกเศษโลหะ 3 กลุ่ม เต็มเพดาน 50% สกัดขยะพิษ",
+          "url": "https://www.thansettakij.com/economy/675980",
+          "date": "2026-12-16"
+        }
+      ],
+      "seoTitle": "タイ、金属スクラップ輸出に50%関税",
+      "seoDescription": "タイ閣議が鉄・銅・アルミのスクラップ輸出に法定上限50%の輸出関税を承認。期間は1年。国内の原料不足と有害廃棄物の問題に対応する。",
+      "tags": [
+        "タイ",
+        "スクラップ",
+        "輸出関税",
+        "関税局",
+        "タイ工業連盟",
+        "電子ごみ",
+        "循環型経済"
+      ],
+      "publishAt": "2026-12-16T18:10:00+09:00",
+      "language": "ja",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/thailand-cabinet-50-percent-export-duty-iron-copper-aluminium-scrap-one-year.png"
+    },
     {
       "slug": "indonesia-pack-bumanik-morowali-nickel-mine-79-million-rights-issue",
       "title": "インドネシアのPACK、ニッケル鉱山を7,900万ドルで買収へ 増資は最大4.63億ドル",
@@ -22652,68 +22854,6 @@
       "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/indonesia-rupiah-record-low-18414-dec-2-2026-bond-inflows-nov-26-8-trillion.png"
     },
     {
-      "slug": "malaysia-fbm-klci-expands-to-50-stocks-dec-21-2026-20-new-constituents",
-      "language": "ja",
-      "title": "FBM KLCI、12月21日に50銘柄へ拡大 新規20社を発表 時価総額カバー率は70.5%に",
-      "country": "マレーシア",
-      "category": "金融・市場",
-      "articleType": "news",
-      "lead": "ブルサ・マレーシアとFTSEラッセルは12月3日、マレーシアの代表株価指数FBM KLCIの構成銘柄を12月21日に30から50へ増やすと発表した。新規の20社にはシメ・ダービー、トップ・グローブ、KPJヘルスケアなどが入る。本市場の時価総額に占める比率は約58.8%から約70.5%に高まる。",
-      "summaryHtml": "<ul><li>ブルサ・マレーシア（Bursa Malaysia Bhd）とFTSEラッセル（FTSE Russell）が12月3日、共同声明でFBM KLCIの構成銘柄を2026年12月21日に30から50へ増やすと発表した。</li><li>新規の20社には、Eco-Shop Marketing、IJM、KPJ Healthcare、Sime Darby、Top Glove、Westports Holdingsなどが入る。</li><li>拡大後の指数は本市場の時価総額の約70.5%を占める。従来の30銘柄では約58.8%だった。</li><li>新規20社は、最終的な指数ウェートの50%で12月に組み入れる。残りの50%は2027年6月の定期見直しで反映する。既存の30銘柄は従来のウェートのままである。</li><li>FBM Mid 70指数は70から50銘柄に減らし、FBMMCAPに改称する。同じ12月21日付である。</li></ul>",
-      "bodyHtml": "<h3>何が決まったのか</h3><p>マレー・メール（Malay Mail、ベルナマ配信）によると、ブルサ・マレーシアとFTSEラッセルは12月3日の共同声明で、FBM KLCIの構成銘柄を12月21日付で30から50に増やすと明らかにした。今回発表された20社は第1段階にあたる。ブルサ・マレーシアのファド・モハメド（Fad'l Mohamed）最高経営責任者（CEO）は、8月の発表時に、拡大後の指数はマレーシア経済をより広く映すと述べていた（ザ・スター、The Star）。拡大後の指数は、本市場（メインマーケット）の時価総額の約70.5%を占める。従来の30銘柄の構成では約58.8%だった。FBM KLCIの銘柄数の見直しは、100銘柄から30銘柄に絞った2009年7月以来で、2026年8月にザ・スターが初の大幅な改定と報じていた。</p><p>新規の20社は、Eco-Shop Marketing、IJM Corporation、KPJ Healthcare、Sime Darby、Top Glove Corporation、Alliance Bank Malaysia、Dialog Group、Frontken Corporation、Gas Malaysia、IGB Real Estate Investment Trust、Inari Amertron、Malayan Cement、Malaysian Pacific Industries、QL Resources、Sime Darby Property、Sunway Construction Group、TIME dotCom、United Plantations、Vitrox Corporation、Westports Holdingsである。これらの20社は、シーアイエムビー・リサーチ（CIMB Research）が11月25日に予想した顔ぶれと同じである。控えの候補（リザーブリスト）には、Bursa Malaysia、Genting Malaysia、Sunway REIT、UWC、Yinsonの5社が入った。</p><h3>2段階で組み入れ、Mid 70は50銘柄に</h3><p>新規の20社は、最終的な指数ウェートの50%で12月21日に組み入れ、残る50%は2027年6月の定期見直しで反映する。ザ・スターは、2027年6月21日に100%になると伝えている。既存の30銘柄は従来のウェートのままである。段階的に組み入れる目的は、売買が一時に集中するのを避け、運用側の入れ替えを円滑にすることだと、8月の記事は説明している。同じ見直しで、FTSE Bursa Malaysia Mid 70指数は70から50銘柄に減り、FTSE Bursa Malaysia Mid Cap Index（FBMMCAP）に改称される。Mid 70から外れる25社のうち20社は拡大後のFBM KLCIに移り、残る5社はAirAsia Group、Hap Seng Consolidated、Oriental Holdings、Tanco Holdings、Zetrix AIである。FBMMCAPには、MTT Shipping and Logistics、NationGate Holdings、SkyeChip、Southern Cable Group、TMK Chemicalの5社が新たに加わる。</p><h3>市場への影響と日系投資家の視点</h3><p>11月25日のザ・スターによると、CIMBリサーチは、新規20社が12月時点の指数に占める割合を合計で約8.9%と試算した。また、拡大により金融サービスの比率が約43%から約36.6%に下がり、これまで指数に入っていなかった技術や、消費、不動産、エネルギーの比重が高まるとみる。個別では、メイバンク（Malayan Banking）が12.9%から10.8%、パブリック・バンク（Public Bank）が11.4%から9.5%、CIMBグループが10.2%から8.5%、テナガ・ナショナル（Tenaga Nasional）が10.1%から8.4%に下がる試算である。ただし、同社は、FBM KLCIに連動する運用資金（パッシブ運用）の規模が限られるため、短期の影響は小幅にとどまる可能性があるとも指摘している。これらは12月の発表前に出た試算であり、実際の株価や資金の動きは12月21日以降に分かる。</p><p>日本の投資家にとっては、マレーシアの株式を市場全体の代表として見るときの物差しが変わることを意味する。銀行や公益に偏っていた指数に、医療、素材、物流、技術関連が加わり、現地で事業をする日系企業にとっては、取引先や競合の上場企業が指数に入るかどうかが、資金調達や知名度に影響する可能性がある。2027年6月の見直しで、残りのウェートがどう反映されるかが次の焦点となる。</p>",
-      "dataFigure": "70.5%",
-      "dataLabel": "拡大後のFBM KLCIが占める本市場の時価総額比率（従来の30銘柄は58.8%）",
-      "dataSource": "ブルサ・マレーシアとFTSEラッセルの共同声明（マレー・メール配信）、2026年12月3日",
-      "chart": {
-        "bars": [
-          {
-            "label": "従来30銘柄",
-            "value": 58.8,
-            "display": "58.8%"
-          },
-          {
-            "label": "50銘柄",
-            "value": 70.5,
-            "display": "70.5%"
-          }
-        ]
-      },
-      "sources": [
-        {
-          "name": "Malay Mail（ベルナマ配信）",
-          "title": "Eco-Shop, KPJ Healthcare, Top Glove among 20 companies joining expanded Bursa Malaysia index on Dec 21",
-          "url": "https://www.malaymail.com/news/money/2026/12/03/eco-shop-kpj-healthcare-top-glove-among-20-companies-joining-expanded-bursa-malaysia-index-on-dec-21/245810",
-          "date": "2026-12-03"
-        },
-        {
-          "name": "The Star",
-          "title": "Additions to FBM KLCI expansion identified",
-          "url": "https://www.thestar.com.my/business/business-news/2026/11/25/additions-to-fbm-klci-expansion-identified",
-          "date": "2026-11-25"
-        },
-        {
-          "name": "The Star",
-          "title": "FBM KLCI to broaden to 50 constituent stocks",
-          "url": "https://www.thestar.com.my/business/business-news/2026/08/21/fbm-klci-to-broaden-to-50-constituent-stocks",
-          "date": "2026-08-21"
-        }
-      ],
-      "seoTitle": "FBM KLCI、12月21日に50銘柄へ 新規20社を発表",
-      "seoDescription": "ブルサ・マレーシアとFTSEラッセルが12月3日、FBM KLCIを12月21日に30から50銘柄へ拡大すると発表。新規20社にはシメ・ダービーやトップ・グローブが入り、カバー率は約70.5%に。",
-      "tags": [
-        "マレーシア",
-        "FBM KLCI",
-        "ブルサ・マレーシア",
-        "FTSEラッセル",
-        "Sime Darby",
-        "Top Glove",
-        "KPJ Healthcare",
-        "CIMBリサーチ"
-      ],
-      "publishAt": "2026-12-03T21:00:00+09:00",
-      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/malaysia-fbm-klci-expands-to-50-stocks-dec-21-2026-20-new-constituents.png"
-    },
-    {
       "slug": "philippines-ppp-center-20-projects-p818-billion-award-before-marcos-term-end",
       "title": "フィリピンPPP庁、マルコス政権の任期内に20件・8,180億ペソの官民連携案件の発注を目指す",
       "country": "フィリピン",
@@ -22784,6 +22924,68 @@
       ],
       "language": "ja",
       "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/philippines-ppp-center-20-projects-p818-billion-award-before-marcos-term-end.png"
+    },
+    {
+      "slug": "malaysia-fbm-klci-expands-to-50-stocks-dec-21-2026-20-new-constituents",
+      "language": "ja",
+      "title": "FBM KLCI、12月21日に50銘柄へ拡大 新規20社を発表 時価総額カバー率は70.5%に",
+      "country": "マレーシア",
+      "category": "金融・市場",
+      "articleType": "news",
+      "lead": "ブルサ・マレーシアとFTSEラッセルは12月3日、マレーシアの代表株価指数FBM KLCIの構成銘柄を12月21日に30から50へ増やすと発表した。新規の20社にはシメ・ダービー、トップ・グローブ、KPJヘルスケアなどが入る。本市場の時価総額に占める比率は約58.8%から約70.5%に高まる。",
+      "summaryHtml": "<ul><li>ブルサ・マレーシア（Bursa Malaysia Bhd）とFTSEラッセル（FTSE Russell）が12月3日、共同声明でFBM KLCIの構成銘柄を2026年12月21日に30から50へ増やすと発表した。</li><li>新規の20社には、Eco-Shop Marketing、IJM、KPJ Healthcare、Sime Darby、Top Glove、Westports Holdingsなどが入る。</li><li>拡大後の指数は本市場の時価総額の約70.5%を占める。従来の30銘柄では約58.8%だった。</li><li>新規20社は、最終的な指数ウェートの50%で12月に組み入れる。残りの50%は2027年6月の定期見直しで反映する。既存の30銘柄は従来のウェートのままである。</li><li>FBM Mid 70指数は70から50銘柄に減らし、FBMMCAPに改称する。同じ12月21日付である。</li></ul>",
+      "bodyHtml": "<h3>何が決まったのか</h3><p>マレー・メール（Malay Mail、ベルナマ配信）によると、ブルサ・マレーシアとFTSEラッセルは12月3日の共同声明で、FBM KLCIの構成銘柄を12月21日付で30から50に増やすと明らかにした。今回発表された20社は第1段階にあたる。ブルサ・マレーシアのファド・モハメド（Fad'l Mohamed）最高経営責任者（CEO）は、8月の発表時に、拡大後の指数はマレーシア経済をより広く映すと述べていた（ザ・スター、The Star）。拡大後の指数は、本市場（メインマーケット）の時価総額の約70.5%を占める。従来の30銘柄の構成では約58.8%だった。FBM KLCIの銘柄数の見直しは、100銘柄から30銘柄に絞った2009年7月以来で、2026年8月にザ・スターが初の大幅な改定と報じていた。</p><p>新規の20社は、Eco-Shop Marketing、IJM Corporation、KPJ Healthcare、Sime Darby、Top Glove Corporation、Alliance Bank Malaysia、Dialog Group、Frontken Corporation、Gas Malaysia、IGB Real Estate Investment Trust、Inari Amertron、Malayan Cement、Malaysian Pacific Industries、QL Resources、Sime Darby Property、Sunway Construction Group、TIME dotCom、United Plantations、Vitrox Corporation、Westports Holdingsである。これらの20社は、シーアイエムビー・リサーチ（CIMB Research）が11月25日に予想した顔ぶれと同じである。控えの候補（リザーブリスト）には、Bursa Malaysia、Genting Malaysia、Sunway REIT、UWC、Yinsonの5社が入った。</p><h3>2段階で組み入れ、Mid 70は50銘柄に</h3><p>新規の20社は、最終的な指数ウェートの50%で12月21日に組み入れ、残る50%は2027年6月の定期見直しで反映する。ザ・スターは、2027年6月21日に100%になると伝えている。既存の30銘柄は従来のウェートのままである。段階的に組み入れる目的は、売買が一時に集中するのを避け、運用側の入れ替えを円滑にすることだと、8月の記事は説明している。同じ見直しで、FTSE Bursa Malaysia Mid 70指数は70から50銘柄に減り、FTSE Bursa Malaysia Mid Cap Index（FBMMCAP）に改称される。Mid 70から外れる25社のうち20社は拡大後のFBM KLCIに移り、残る5社はAirAsia Group、Hap Seng Consolidated、Oriental Holdings、Tanco Holdings、Zetrix AIである。FBMMCAPには、MTT Shipping and Logistics、NationGate Holdings、SkyeChip、Southern Cable Group、TMK Chemicalの5社が新たに加わる。</p><h3>市場への影響と日系投資家の視点</h3><p>11月25日のザ・スターによると、CIMBリサーチは、新規20社が12月時点の指数に占める割合を合計で約8.9%と試算した。また、拡大により金融サービスの比率が約43%から約36.6%に下がり、これまで指数に入っていなかった技術や、消費、不動産、エネルギーの比重が高まるとみる。個別では、メイバンク（Malayan Banking）が12.9%から10.8%、パブリック・バンク（Public Bank）が11.4%から9.5%、CIMBグループが10.2%から8.5%、テナガ・ナショナル（Tenaga Nasional）が10.1%から8.4%に下がる試算である。ただし、同社は、FBM KLCIに連動する運用資金（パッシブ運用）の規模が限られるため、短期の影響は小幅にとどまる可能性があるとも指摘している。これらは12月の発表前に出た試算であり、実際の株価や資金の動きは12月21日以降に分かる。</p><p>日本の投資家にとっては、マレーシアの株式を市場全体の代表として見るときの物差しが変わることを意味する。銀行や公益に偏っていた指数に、医療、素材、物流、技術関連が加わり、現地で事業をする日系企業にとっては、取引先や競合の上場企業が指数に入るかどうかが、資金調達や知名度に影響する可能性がある。2027年6月の見直しで、残りのウェートがどう反映されるかが次の焦点となる。</p>",
+      "dataFigure": "70.5%",
+      "dataLabel": "拡大後のFBM KLCIが占める本市場の時価総額比率（従来の30銘柄は58.8%）",
+      "dataSource": "ブルサ・マレーシアとFTSEラッセルの共同声明（マレー・メール配信）、2026年12月3日",
+      "chart": {
+        "bars": [
+          {
+            "label": "従来30銘柄",
+            "value": 58.8,
+            "display": "58.8%"
+          },
+          {
+            "label": "50銘柄",
+            "value": 70.5,
+            "display": "70.5%"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "name": "Malay Mail（ベルナマ配信）",
+          "title": "Eco-Shop, KPJ Healthcare, Top Glove among 20 companies joining expanded Bursa Malaysia index on Dec 21",
+          "url": "https://www.malaymail.com/news/money/2026/12/03/eco-shop-kpj-healthcare-top-glove-among-20-companies-joining-expanded-bursa-malaysia-index-on-dec-21/245810",
+          "date": "2026-12-03"
+        },
+        {
+          "name": "The Star",
+          "title": "Additions to FBM KLCI expansion identified",
+          "url": "https://www.thestar.com.my/business/business-news/2026/11/25/additions-to-fbm-klci-expansion-identified",
+          "date": "2026-11-25"
+        },
+        {
+          "name": "The Star",
+          "title": "FBM KLCI to broaden to 50 constituent stocks",
+          "url": "https://www.thestar.com.my/business/business-news/2026/08/21/fbm-klci-to-broaden-to-50-constituent-stocks",
+          "date": "2026-08-21"
+        }
+      ],
+      "seoTitle": "FBM KLCI、12月21日に50銘柄へ 新規20社を発表",
+      "seoDescription": "ブルサ・マレーシアとFTSEラッセルが12月3日、FBM KLCIを12月21日に30から50銘柄へ拡大すると発表。新規20社にはシメ・ダービーやトップ・グローブが入り、カバー率は約70.5%に。",
+      "tags": [
+        "マレーシア",
+        "FBM KLCI",
+        "ブルサ・マレーシア",
+        "FTSEラッセル",
+        "Sime Darby",
+        "Top Glove",
+        "KPJ Healthcare",
+        "CIMBリサーチ"
+      ],
+      "publishAt": "2026-12-03T21:00:00+09:00",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/malaysia-fbm-klci-expands-to-50-stocks-dec-21-2026-20-new-constituents.png"
     },
     {
       "slug": "thailand-gasohol-e10-up-0-75-baht-dec-3-oil-fuel-fund-deficit",
