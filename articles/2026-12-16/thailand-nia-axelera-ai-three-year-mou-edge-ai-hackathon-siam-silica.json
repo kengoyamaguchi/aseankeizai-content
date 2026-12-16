@@ -1,0 +1,42 @@
+{
+  "slug": "thailand-nia-axelera-ai-three-year-mou-edge-ai-hackathon-siam-silica",
+  "language": "ja",
+  "title": "タイ国立イノベーション庁、蘭Axelera AIと3年の覚書 エッジAIのハッカソンと人材育成",
+  "country": "タイ",
+  "category": "IT・スタートアップ",
+  "articleType": "news",
+  "lead": "タイの国立イノベーション庁（NIA）は12月14日、オランダのエッジAI用チップ設計会社 Axelera AI と3年間の覚書を結んだ。全国規模のハッカソンや研修を通じて人材を育てる内容で、データセンター誘致に偏らない半導体・AI戦略「Siam Silica」の一環と位置づけられる。",
+  "summaryHtml": "<ul><li>NIA（National Innovation Agency、สำนักงานนวัตกรรมแห่งชาติ）と Axelera AI B.V.（本社オランダ・アイントホーフェン）が12月14日、高等教育・科学・研究・イノベーション省で3年間の覚書に署名した。</li><li>柱は、NIA 主導の全国エッジAIハッカソン、同社チップ（Metis、Europa）と開発キット Voyager SDK の提供、学生・職員向けの研修、産業での実用化、商用化のための AI Co-Lab の設置検討の5つである。</li><li>プログラムや大会に参加するスタートアップは、成果物の知的財産を保持する。</li><li>主宰したヨッチャナン・ウォンサワット副首相兼高等教育相は、Siam Silica の核心はインフラ投資の誘致だけでなく人的資本への投資だと述べた。</li><li>ハッカソンの日程、基板の数、バーツ建ての金額は出典では示されていない。</li></ul>",
+  "bodyHtml": "<h3>覚書の中身：5つの取り組み</h3><p>タイ語紙カーオソッド（Khaosod）によると、NIA と Axelera AI B.V. は12月14日、高等教育・科学・研究・イノベーション省で署名式を開いた。テーマはエッジAI（端末や現場の機器の近くでAIを動かす技術）の教育とイノベーションで、期間は3年である。署名したのは NIA のクリットパカー・ブンフアン所長とスパチャイ・パトゥムナクン高等教育・科学・研究・イノベーション省事務次官で、Axelera AI の代表と協定を結んだ。式には同社のアジア地域の販売担当ディレクター、ニコラス・シルベストリ氏が参加した。式は、ヨッチャナン・ウォンサワット（Yodchanan Wongsawat）副首相兼高等教育・科学・研究・イノベーション相が主宰した。</p><p>覚書が掲げる取り組みは5つある。第1に、NIA が主軸となり、Axelera AI の専門家と全国エッジAIハッカソンを開く。第2に、同社のプロセッサ（Metis、Europa）と開発キット Voyager SDK を、開発の主要な基盤として提供する。第3に、学生や職員の能力向上のため、知識や教材、技術文書を提供する。第4に、製造、農業、医療、運輸、セキュリティなどで安全で国情に合ったエッジAIのサービスを展開し、のちに ASEAN へ広げる。第5に、ハッカソンの成果を商用化するための AI Co-Lab イノベーションセンターの設置を検討する。プログラムや大会に参加するスタートアップは、成果物の知的財産を保持し続ける。</p><h3>Siam Silica：誘致の次は人材</h3><p>英字ニュースサイトのタイランド・ビジネス・ニュース（Thailand Business News）によると、ヨッチャナン氏は、Siam Silica の核心はデータセンターなどのインフラ投資を呼び込むことだけでなく、人的資本に投資することだと述べた。カーオソッドによると、同氏は特定の国の技術に一本化せず、複数の国の半導体メーカーと組む考えも示した。カーオソッドによると、同氏は2026年6月にオランダを訪れ、Axelera AI の経営陣と、フォトニック（光）チップや国内の半導体エコシステムの開発の可能性を話し合っていた。タイランド・ビジネス・ニュースは、この訪問でアイントホーフェン工科大学（TU/e）や ASML とも会ったと書く。</p><p>同サイトは、この覚書には工場の建設や学習用サーバーの調達は含まれず、教育と試作の場を開くものだと整理する。Axelera AI の Europa は熱設計電力（TDP）45ワットで629 TOPS（1秒あたり629兆回の演算）の性能とされ、工場の画像認識など、クラウドの応答を待てない機器向けの基板と同サイトは位置づける。大規模な学習用のサーバーの代わりになるものではないという。</p><h3>今後の焦点</h3><p>出典は、ハッカソンの日程、基板の数、バーツ建ての金額をいずれも示していない（タイランド・ビジネス・ニュースは、いずれも公表されていないと書く）。計画の規模は今後の発表を待つ必要がある。日系企業との関わりは今回の発表には出ていない。タイで検査や自動化にエッジAIを使う製造業にとっては、人材の供給に関わる動きとみられる。AI Co-Lab の設置が決まるかどうかも注目される。</p>",
+  "dataFigure": "3年",
+  "dataLabel": "NIAとAxelera AIの覚書の期間",
+  "dataSource": "Khaosod、Thailand Business News、2026年12月14日",
+  "sources": [
+    {
+      "name": "Khaosod（ข่าวสด）",
+      "title": "ยศชนัน ลุย Siam Silica ผนึกกำลัง ‘อว. – NIA’ ร่วม Axelera AI ยักษ์ใหญ่เนเธอร์แลนด์",
+      "url": "https://www.khaosod.co.th/politics/news_10502927",
+      "date": "2026-12-14"
+    },
+    {
+      "name": "Thailand Business News",
+      "title": "Thailand Opens Dutch Edge-Chip Lane Under Siam Silica",
+      "url": "https://www.thailand-business-news.com/news/345629-thailand-opens-dutch-edge-chip-lane-under-siam-silica",
+      "date": "2026-12-14"
+    }
+  ],
+  "seoTitle": "タイNIA、蘭Axelera AIとエッジAI覚書",
+  "seoDescription": "タイ国立イノベーション庁がオランダのAxelera AIと3年間の覚書を締結。全国エッジAIハッカソンや研修、AI Co-Labの設置検討を盛り込み、Siam Silica戦略の人材面を担う。",
+  "tags": [
+    "タイ",
+    "NIA",
+    "国立イノベーション庁",
+    "Axelera AI",
+    "エッジAI",
+    "Siam Silica",
+    "ヨッチャナン・ウォンサワット",
+    "ハッカソン"
+  ],
+  "publishAt": "2026-12-16T21:10:00+09:00",
+  "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/thailand-nia-axelera-ai-three-year-mou-edge-ai-hackathon-siam-silica.png"
+}
