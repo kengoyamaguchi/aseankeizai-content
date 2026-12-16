@@ -1,0 +1,72 @@
+{
+  "slug": "philippines-erc-gea-all-2027-cut-59-percent-0-0151-peso-kwh",
+  "title": "フィリピンERC、2027年の再エネ賦課金を59%下げ 1kWh当たり0.0151ペソに",
+  "country": "フィリピン",
+  "category": "エネルギー・環境",
+  "articleType": "news",
+  "lead": "フィリピンのエネルギー規制委員会（ERC）は、再エネ入札の費用を電気料金に上乗せする賦課金「GEA-All」の2027年の水準を1kWh当たり0.0151ペソとし、現行から約59%下げた。2027年1月の請求分から適用する。今月の固定価格買い取りの賦課金に続く引き下げとなる。",
+  "summaryHtml": "<ul><li>ERC は12月14日付の決定で、2027年の GEA-All を1kWh当たり0.0151ペソとした。現行は0.0371ペソで、下げ幅は約59%。</li><li>申請者の国営送電公社（TransCo）が求めた0.0208ペソより約27%低い。</li><li>月200kWhを使う世帯の負担は3.02ペソで、TransCo 案の4.16ペソを下回る。</li><li>2026年の取りすぎ分3億3,253万ペソを2027年の計算で需要家に戻す。</li><li>GEA-All の徴収は、エネルギー非常事態のため5月から止まっている。</li></ul>",
+  "bodyHtml": "<h3>入札で決まった料金が市場価格を下回る</h3><p>GEA-All（グリーンエネルギー・オークション・アローワンス）は、政府の再エネ入札（GEA）で落札した発電事業者に約束した料金と、電力市場で回収できる額との差を埋めるため、送電網につながる需要家から一律に集める賦課金である。基金は国営送電公社（National Transmission Corp.、TransCo）が管理する。</p><p>フィリピンの業界紙パワー・フィリピンズ（Power Philippines）などによると、エネルギー規制委員会（Energy Regulatory Commission、ERC）は12月14日付の決定で、2027年の GEA-All を1kWh当たり0.0151ペソと定めた。現行の0.0371ペソから59.3%の引き下げで、TransCo が申請した0.0208ペソと比べても27.4%低い。月200kWhを使う世帯では、負担は3.02ペソとなる。</p><p>今回の計算には、GEA の第1・2・4回入札で資格を得た太陽光・風力の14件（合計約339MW）を入れた。これらの平均の契約料金は1kWh当たり4.44ペソで、市場での回収見込みの5.38ペソを下回る。この差から5億7,173万ペソ（約14億円）の「マイナスの料金差」が生じ、需要家から集める額をさらに押し下げた。2026年に取りすぎた3億3,253万ペソ（約8.3億円）も、2027年の計算で需要家に戻す。</p><h3>徴収の停止と監査の強化</h3><p>フィリピン・スター（PhilStar）によると、GEA-All の徴収はエネルギー非常事態のため5月から止まっており、12月まで停止が続く。ERC は、基金の残高で翌年も停止を続けられるかを調べている。ERC は、電気料金の請求書に GEA-All を別の行で示すことや、集めた分を遅れずに全額納めることも求めた。ERC のフランシス・サトゥルニノ・フアン（Francis Saturnino C. Juan）委員長は、需要家から集める1ペソごとに正当性と管理が必要だとの趣旨を述べた。</p><p>ビジネスワールド（BusinessWorld）によると、ERC は今月はじめ、固定価格買い取り制度の賦課金（FIT-All）も39.66%下げ、1kWh当たり0.1478ペソとした。電気料金の上乗せ分を軽くする決定が続いている。</p><h3>日系企業への影響と見通し</h3><p>GEA-All は1kWh当たりの金額が小さく、単独で電気料金を大きく動かすものではない。ただし、フィリピンで工場や商業施設を持つ日系企業にとって、FIT-All に続いて賦課金の引き下げが続くことは、電力コストの面で小さいながら追い風とみられる。入札で決まった再エネの料金が市場の回収見込みを下回ったことは、再エネの調達コストの低下を示す材料として注目される。今後は、徴収の停止が2027年も続くかどうかと、GEA の次の入札の結果が焦点になる。</p>",
+  "dataFigure": "59%",
+  "dataLabel": "2027年のGEA-Allの引き下げ幅（現行比）",
+  "dataSource": "フィリピン・エネルギー規制委員会（PhilStar ほか）、2026年12月15〜16日",
+  "chart": {
+    "bars": [
+      {
+        "label": "現行",
+        "value": 0.0371,
+        "display": "0.0371"
+      },
+      {
+        "label": "申請",
+        "value": 0.0208,
+        "display": "0.0208"
+      },
+      {
+        "label": "決定",
+        "value": 0.0151,
+        "display": "0.0151"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "name": "PhilStar",
+      "title": "ERC cuts green energy charge for 2027",
+      "url": "https://www.philstar.com/business/2026/12/16/2577039/erc-cuts-green-energy-charge-2027",
+      "date": "2026-12-16"
+    },
+    {
+      "name": "BusinessWorld",
+      "title": "Electricity bills to reflect lower GEA-All charge",
+      "url": "https://bworldonline.com/top-stories/2026/12/15/801371/electricity-bills-to-reflect-lower-gea-all-charge/",
+      "date": "2026-12-15"
+    },
+    {
+      "name": "Power Philippines",
+      "title": "ERC cuts 2027 green energy charge by 59%",
+      "url": "https://powerphilippines.com/erc-cuts-2027-green-energy-charge-by-59/",
+      "date": "2026-12-15"
+    },
+    {
+      "name": "Context.ph",
+      "title": "ERC approves lower GEA-All rate for 2027",
+      "url": "https://context.ph/2026/12/15/erc-approves-lower-gea-all-rate-for-2027/",
+      "date": "2026-12-15"
+    }
+  ],
+  "seoTitle": "フィリピン再エネ賦課金、2027年は59%下げ",
+  "seoDescription": "フィリピンERCは2027年の再エネ入札賦課金GEA-Allを1kWh当たり0.0151ペソとし、現行から約59%下げた。2027年1月の請求分から適用。",
+  "tags": [
+    "フィリピン",
+    "ERC",
+    "GEA-All",
+    "グリーンエネルギー・オークション",
+    "TransCo",
+    "電気料金",
+    "再生可能エネルギー"
+  ],
+  "publishAt": "2026-12-16T14:30:00+09:00",
+  "language": "ja",
+  "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/philippines-erc-gea-all-2027-cut-59-percent-0-0151-peso-kwh.png"
+}

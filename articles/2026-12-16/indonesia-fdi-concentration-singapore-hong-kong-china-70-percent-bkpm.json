@@ -1,0 +1,76 @@
+{
+  "slug": "indonesia-fdi-concentration-singapore-hong-kong-china-70-percent-bkpm",
+  "title": "インドネシアの外国投資、星港中の3か国・地域で約7割 投資省「依存が強すぎる」",
+  "country": "インドネシア",
+  "category": "経済",
+  "articleType": "news",
+  "lead": "インドネシア投資・川下化省（BKPM）の幹部は、2026年1〜9月の外国直接投資がシンガポール、香港、中国の3か国・地域で約7割を占め、出資元への依存が強すぎるとの認識を示した。日本は5位の26億ドル（約4,160億円）。2027年は半導体や医療機器などで出資元を広げる。",
+  "summaryHtml": "<ul><li>BKPM のイクサン・ズルカルナエン次官が12月15日、外国投資が少数の国・地域に偏っていると述べた。</li><li>1〜9月の外国投資はシンガポールが140億ドル（29.6%）、香港が128億ドル（27.2%）、中国が50億ドル（10.5%）。</li><li>米国は34億ドル（7.1%）で4位、日本は26億ドル（5.6%）で5位。</li><li>分野でも、製錬所に関わる基礎金属に偏っている。</li><li>2027年は半導体、航空宇宙、港湾・物流、医療機器、医薬品などを優先する。</li></ul>",
+  "bodyHtml": "<h3>上位3か国・地域で67%</h3><p>インドネシアの経済紙コンタン（Kontan）によると、投資・川下化省（BKPM）のイクサン・ズルカルナエン（Ichsan Zulkarnaen）投資計画担当次官は12月15日、ジャカルタで、外国からの投資がシンガポール、香港、中国に依存しすぎていると述べた。2026年1〜9月の外国投資は、シンガポールが140億ドル（約2.2兆円）で全体の29.6%、香港が128億ドル（約2兆円）で27.2%、中国が50億ドル（約8,000億円）で10.5%を占め、3か国・地域を合わせると67.3%にのぼる。米国は34億ドル（約5,440億円、7.1%）で4位、日本は26億ドル（約4,160億円、5.6%）で5位だった。</p><p>国営通信アンタラ（Antara）は、経済調整省の次官が14日に、香港からの投資は1〜9月に128億ドルで2位、外国投資の約27%を占めると説明したと伝えており、コンタンの数字と合う。イクサン氏は、主要な出資国のどれかが政治や外部の打撃を受けたとき、インドネシアには衝撃を和らげる余地がないと指摘した。分野でも、ニッケルなどの製錬所に関わる基礎金属に投資が偏っているという。</p><h3>2027年は輸出型と中・高技術を優先</h3><p>BKPM は2027年、輸出型の産業、中・高技術の産業、環境や海洋資源を生かした経済を優先する。具体的には、半導体、航空宇宙、港湾・物流、医療機器、医薬品を挙げ、中小零細企業の供給網も強めるとした。アンタラによると、7〜9月期の投資実績は528.7兆ルピア（約4.6兆円）で、雇用は74万5,634人、ジャワ島外の比率は51.4%だった。工業団地での建設の前倒しを認める許可の仕組みも、投資を早く着工につなげる手段として挙げた。</p><h3>日系企業への影響と見通し</h3><p>シンガポールや香港からの投資には、地域の統括会社や投資会社を経由した第三国の資金も含まれるとみられ、国別の順位は最終的な出資者の姿をそのまま示すものではない。そのうえで、政府が出資元の分散を政策として掲げたことは、日本を含む新たな出資元への誘致が強まることを意味する。優先分野の半導体や医療機器、物流は日系企業の関心も高く、2027年の優遇策や許可の手続きの具体化が注目される。</p>",
+  "dataFigure": "67.3%",
+  "dataLabel": "シンガポール・香港・中国の外国投資に占める比率（1〜9月）",
+  "dataSource": "インドネシア投資・川下化省（Kontan）、2026年12月15日",
+  "chart": {
+    "bars": [
+      {
+        "label": "シンガポール",
+        "value": 29.6,
+        "display": "29.6%"
+      },
+      {
+        "label": "香港",
+        "value": 27.2,
+        "display": "27.2%"
+      },
+      {
+        "label": "中国",
+        "value": 10.5,
+        "display": "10.5%"
+      },
+      {
+        "label": "米国",
+        "value": 7.1,
+        "display": "7.1%"
+      },
+      {
+        "label": "日本",
+        "value": 5.6,
+        "display": "5.6%"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "name": "Kontan",
+      "title": "BKPM: Investasi RI Terlalu Bergantung pada Singapura, Hong Kong dan China",
+      "url": "https://nasional.kontan.co.id/news/bkpm-investasi-ri-terlalu-bergantung-pada-singapura-hong-kong-dan-china",
+      "date": "2026-12-15"
+    },
+    {
+      "name": "Antara",
+      "title": "BKPM: Kinerja investasi 2026 terjaga di tengah tantangan global",
+      "url": "https://www.antaranews.com/berita/5921864/bkpm-kinerja-investasi-2026-terjaga-di-tengah-tantangan-global",
+      "date": "2026-12-15"
+    },
+    {
+      "name": "Antara",
+      "title": "Pemerintah: Investasi Hong Kong di RI capai 12,8 miliar dolar AS",
+      "url": "https://www.antaranews.com/berita/5919471/pemerintah-investasi-hong-kong-di-ri-capai-128-miliar-dolar-as",
+      "date": "2026-12-14"
+    }
+  ],
+  "seoTitle": "インドネシア外資、3か国・地域で約7割",
+  "seoDescription": "インドネシアの1〜9月の外国投資は、シンガポール、香港、中国で約67%。投資省は依存が強すぎるとして出資元を広げる方針。日本は26億ドルで5位。",
+  "tags": [
+    "インドネシア",
+    "外国直接投資",
+    "BKPM",
+    "投資・川下化省",
+    "シンガポール",
+    "香港",
+    "日本"
+  ],
+  "publishAt": "2026-12-16T14:50:00+09:00",
+  "language": "ja",
+  "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/indonesia-fdi-concentration-singapore-hong-kong-china-70-percent-bkpm.png"
+}

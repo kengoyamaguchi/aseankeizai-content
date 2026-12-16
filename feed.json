@@ -1,7 +1,634 @@
 {
-  "generatedAt": "2026-12-16T10:46:54+09:00",
+  "generatedAt": "2026-12-16T11:33:25+09:00",
   "site": "東南アジア経済新聞",
   "articles": [
+    {
+      "slug": "singapore-sia-group-november-2026-passengers-3-6-million-load-factor-down",
+      "title": "SIAグループ、11月の旅客は2%増の360万人 搭乗率は2ポイント低下の85.3%",
+      "country": "シンガポール",
+      "category": "観光・航空",
+      "articleType": "news",
+      "lead": "シンガポール航空（SIA）グループの11月の旅客数は前年同月比2.0%増の360万人だった。座席の供給が需要を上回り、搭乗率は2.0ポイント下がって85.3%となった。欧州向けの電子商取引の貨物が減り、貨物輸送量は3.6%減った。",
+      "summaryHtml": "<ul><li>グループの旅客輸送量（RPK）は0.5%増、座席供給は2.9%増で、搭乗率は85.3%に下がった。</li><li>旅客数は360万人で2.0%増。シンガポール航空は約236万人、スクートは約124万人。</li><li>シンガポール航空単体の搭乗率は83.6%（前年86.4%）、スクートは91.8%（同90.7%）。</li><li>貨物輸送量は3.6%減り、貨物搭載率は57.8%に下がった。</li><li>11月には札幌（千歳）への季節便を再開した。</li></ul>",
+      "bodyHtml": "<h3>供給の伸びが需要を上回る</h3><p>シンガポール航空（Singapore Airlines、SIA）の発表と英字紙ストレーツ・タイムズ（The Straits Times）によると、SIA と格安航空子会社スクート（Scoot）を合わせたグループの11月の旅客輸送量（RPK）は前年同月比0.5%増、座席供給は2.9%増だった。供給の伸びが需要を上回り、搭乗率は2.0ポイント低下の85.3%となった。</p><p>旅客数は合計360万人で2.0%増えた。SIA は235万9,700人（1.4%増）、スクートは123万9,500人（3.2%増）。SIA 単体の供給は4.3%増えた一方、スクートは2.2%減らした。搭乗率は SIA が83.6%（前年同月86.4%）に下がり、スクートは91.8%（同90.7%）に上がった。</p><h3>欧州路線の搭乗率低下と貨物の減少</h3><p>SIA の地域別の搭乗率では、欧州が71.7%で6.0ポイント下がり、南西太平洋（85.3%、3.3ポイント低下）、東アジア（89.3%、1.6ポイント低下）、米州（87.8%、1.3ポイント低下）も下がった。西アジア・アフリカは88.2%で2.6ポイント上がった。これらの地域では旅客は伸びたが、供給の伸びがそれを上回った。</p><p>貨物は輸送量が3.6%減り、供給は0.3%増えたため、貨物搭載率は2.4ポイント低下の57.8%となった。SIA は、2026年11月に欧州連合（EU）が通関の手数料を導入したことで、欧州向けの電子商取引の需要が弱まったことを理由の一つに挙げた。</p><h3>日本路線と見通し</h3><p>SIA は11月、札幌（千歳）への季節便を再開し、オーストラリアのウェスタン・シドニー国際空港への毎日運航も始めた。11月末の旅客路線網は35か国・地域の139都市である。東アジアの搭乗率は89.3%と、地域別で最も高い水準を保っている。供給を増やしたなかで搭乗率をどこまで保てるかと、欧州向け貨物の回復が今後の注目点である。</p>",
+      "dataFigure": "85.3%",
+      "dataLabel": "SIAグループの11月の旅客搭乗率",
+      "dataSource": "シンガポール航空、2026年12月15日",
+      "chart": {
+        "bars": [
+          {
+            "label": "SIA前年",
+            "value": 86.4,
+            "display": "86.4%"
+          },
+          {
+            "label": "SIA",
+            "value": 83.6,
+            "display": "83.6%"
+          },
+          {
+            "label": "スクート前",
+            "value": 90.7,
+            "display": "90.7%"
+          },
+          {
+            "label": "スクート",
+            "value": 91.8,
+            "display": "91.8%"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "name": "Singapore Airlines",
+          "title": "November 2026 Operating Statistics",
+          "url": "https://www.singaporeair.com/en_UK/sg/about-us/information-for-investors/operating-statistics/operating-statistics-nov26/",
+          "date": "2026-12-15"
+        },
+        {
+          "name": "The Straits Times",
+          "title": "SIA Group passenger traffic rises 0.5% in November but cargo loads decline",
+          "url": "https://www.straitstimes.com/business/sia-passenger-traffic-rises-0-5-in-november-but-cargo-loads-decline",
+          "date": "2026-12-15"
+        }
+      ],
+      "seoTitle": "SIAグループ11月、旅客2%増も搭乗率低下",
+      "seoDescription": "シンガポール航空グループの11月の旅客は2.0%増の360万人。座席供給が需要を上回り搭乗率は85.3%に低下。欧州向け電子商取引の不振で貨物は3.6%減。",
+      "tags": [
+        "シンガポール",
+        "シンガポール航空",
+        "Singapore Airlines",
+        "スクート",
+        "Scoot",
+        "搭乗率",
+        "航空貨物"
+      ],
+      "publishAt": "2026-12-16T15:40:00+09:00",
+      "language": "ja",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/singapore-sia-group-november-2026-passengers-3-6-million-load-factor-down.png"
+    },
+    {
+      "slug": "malaysia-cbip-lim-chai-beng-takeover-offer-rm1-35-delisting",
+      "title": "パーム油設備メーカーCBIP、社長が1株1.35リンギで公開買い付け 非上場化も視野",
+      "country": "マレーシア",
+      "category": "企業・産業",
+      "articleType": "news",
+      "lead": "マレーシアのパーム油の搾油設備メーカーCBインダストリアル・プロダクト（CBIP）の社長が、持ち分を33%に高めたことで義務的公開買い付けの基準を超え、残りの株を1株1.35リンギ（約52円）で買い付ける。共同保有者と合わせた持ち分が90%以上になれば、上場を廃止する方針だ。",
+      "summaryHtml": "<ul><li>リム・チャイ・ベン社長は12月15日、相対取引で460万株を469万リンギで取得した。</li><li>直接の持ち分は32.04%から33%に上がり、義務的公開買い付けの基準を超えた。</li><li>買い付け価格は現金で1株1.35リンギ。14日の終値1.10リンギを22.7%上回る。</li><li>対象は残りの約2億314万株で、総額は約2億7,424万リンギ。共同保有者は既に56%を持つ。</li><li>持ち分が90%以上になれば、上場の維持はせず上場廃止の手続きをとる。</li></ul>",
+      "bodyHtml": "<h3>持ち分33%で買い付けの義務</h3><p>英字紙ザ・スター（The Star）と経済紙ジ・エッジ（The Edge Malaysia）によると、CBインダストリアル・プロダクト・ホールディング（CB Industrial Product Holding Bhd、CBIP）のリム・チャイ・ベン（Datuk Lim Chai Beng）社長は12月15日、相対取引で同社株460万株（1%）を469万リンギ（約1.8億円）、1株1.02リンギで買った。直接の持ち分は32.04%から33%に上がり、マレーシアの規則で義務的公開買い付けが必要になる水準を超えた。</p><p>リム氏は、条件を付けない公開買い付けを行う。価格は現金で1株1.35リンギ（約52円）で、12月14日の終値1.10リンギを22.7%上回る。代理人は RHB インベストメント・バンク（RHB Investment Bank Bhd）が務める。</p><h3>共同保有者で56%、上場廃止の可能性</h3><p>リム氏と共同保有者を合わせた持ち分は56%で、買い付けの対象は残りの2億314万株（44%）、総額は2億7,424万リンギ（約106億円）となる。共同保有者が既に50%超を持つため、応募の下限は設けない。持ち分が90%以上になった場合は、上場の維持に必要な株主の分散を回復させず、上場廃止の手続きをとるとしている。</p><p>CBIP は、パーム油の搾油工場の設備を中心に手がける。大株主側が株を買い集めて非上場にすることで、市場の評価に左右されずに経営を進める狙いがあるとみられる。ただし、少数株主が応募するかどうかは、提示価格への評価によって変わる。</p><h3>日系企業への影響と見通し</h3><p>マレーシアのパーム油産業は、食品や化学、バイオ燃料など幅広い業種の原料の供給源であり、日系企業も原料の調達や合弁を通じて関わっている。今回の買い付けは経営権の大きな変化を伴うものではないが、上場廃止となれば開示される情報が減ることになる。取引先の資本構成の変化には目を配る必要がある。買い付けの書類の公表と、応募の状況が今後の焦点である。</p>",
+      "dataFigure": "1.35リンギ",
+      "dataLabel": "公開買い付けの価格（1株）",
+      "dataSource": "ザ・スター、2026年12月16日",
+      "sources": [
+        {
+          "name": "The Star",
+          "title": "CBIP's Lim makes RM1.35 per share takeover offer",
+          "url": "https://www.thestar.com.my/business/business-news/2026/12/16/cbips-lim-makes-rm135-per-share-takeover-offer",
+          "date": "2026-12-16"
+        },
+        {
+          "name": "The Edge Malaysia",
+          "title": "Genting, CB Industrial, Gamuda, Scientex, SNS Network, Apollo Food, Chin Hin, HCK & Landmarks",
+          "url": "https://theedgemalaysia.com/node/829881",
+          "date": "2026-12-15"
+        }
+      ],
+      "seoTitle": "マレーシアCBIP、社長が1.35リンギでTOB",
+      "seoDescription": "マレーシアのパーム油設備メーカーCBIPの社長が持ち分を33%に高め、残りの株を1株1.35リンギで買い付ける。持ち分が90%以上になれば上場を廃止する方針。",
+      "tags": [
+        "マレーシア",
+        "CBIP",
+        "CB Industrial Product",
+        "リム・チャイ・ベン",
+        "公開買い付け",
+        "パーム油",
+        "上場廃止"
+      ],
+      "publishAt": "2026-12-16T15:30:00+09:00",
+      "language": "ja",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/malaysia-cbip-lim-chai-beng-takeover-offer-rm1-35-delisting.png"
+    },
+    {
+      "slug": "thailand-airport-rail-link-srtet-operator-february-2027-957-million-baht",
+      "title": "タイ国鉄、エアポート・レール・リンクの運行を2027年2月から子会社に 予算9億5,760万バーツ",
+      "country": "タイ",
+      "category": "不動産・インフラ",
+      "articleType": "news",
+      "lead": "タイ国鉄（SRT）の理事会は15日、バンコクのスワンナプーム空港と都心を結ぶエアポート・レール・リンクの運行と保守を、2027年2月から子会社に任せる予算9億5,760万バーツ（約45億円）を承認した。CPグループ系の運行会社との契約は1月末で終わる。",
+      "summaryHtml": "<ul><li>SRT の理事会は12月15日、子会社 SRTET に2027年2月1日〜9月30日の8か月間、運行と保守を任せる予算を承認した。</li><li>予算の総額は9億5,760万バーツ。うち運行が2億6,800万バーツ、車両・信号の保守などが5億4,959万バーツ。</li><li>CPグループ系のアジア・エラ・ワンの運行契約は2027年1月31日に終わる。</li><li>職員の枠は354人で、既存の職員の約80%が応募の意向を示している。</li><li>引き継ぎは2027年1月に段階的に行い、運行を止めない方針。</li></ul>",
+      "bodyHtml": "<h3>8か月の運行を子会社に委託</h3><p>英字紙ザ・ネーション（The Nation）、経済紙タンセタキット（Thansettakij）、通信社インフォクエスト（InfoQuest）によると、タイ国鉄（State Railway of Thailand、SRT）の理事会は12月15日、エアポート・レール・リンクの運行と保守を子会社の SRT 電車会社（S.R.T. Electrified Train Company Limited、SRTET）に任せる予算を承認した。期間は2027年2月1日から9月30日までの8か月である。</p><p>予算の総額は9億5,760万バーツ（約45億円）である。インフォクエストによると、内訳は運行が2億6,800万バーツ（約12.6億円）、車両・信号の保守と部品、清掃が5億4,959万バーツ（約25.8億円）、水道・電気が1億4,001万バーツ（約6.6億円）。運行担当の調達の手続きは12月中にまとめ、その後に理事会の承認にかける。</p><h3>CP系の運行会社から国鉄側へ</h3><p>現在の運行は、CPグループ（Charoen Pokphand Group）系のアジア・エラ・ワン（Asia Era One）が担っており、その契約は2027年1月31日に終わる。ザ・ネーションは、同社の撤退の申し出を国鉄が確認したためと伝えている。タンセタキットによると、今回の措置は、国鉄が民間に代わって運行することを原則として認めた閣議決定に基づく。</p><p>職員の枠は354人で、今の運行会社と同じ人数とした。既存の職員の約80%が応募の意向を示しており、残りは外部から採用して1月中に研修を始める。引き継ぎは2027年1月に段階的に行う。国鉄は、運行は途切れずに続くとしている。</p><h3>利用者と日系企業への影響</h3><p>エアポート・レール・リンクは、スワンナプーム空港とバンコク都心を結び、出張者や旅行者の足として使われている。運行会社が替わっても路線と運行は続く見通しで、利用者への直接の影響は限られるとみられる。ただし、保守の体制が替わる時期にあたるため、引き継ぎ後の運行の安定が注目される。引き継ぎ後の運行体制と、10月以降の運行の扱いが今後の焦点になる。</p>",
+      "dataFigure": "9.576億バーツ",
+      "dataLabel": "SRTETへの8か月の運行・保守の予算",
+      "dataSource": "タイ国鉄理事会（The Nation、InfoQuest）、2026年12月15日",
+      "chart": {
+        "bars": [
+          {
+            "label": "保守",
+            "value": 549.59,
+            "display": "5.50億"
+          },
+          {
+            "label": "運行",
+            "value": 268,
+            "display": "2.68億"
+          },
+          {
+            "label": "水・電気",
+            "value": 140.01,
+            "display": "1.40億"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "name": "The Nation",
+          "title": "Thailand's Airport Rail Link to change operators in February 2027",
+          "url": "https://www.nationthailand.com/news/general/40074680",
+          "date": "2026-12-15"
+        },
+        {
+          "name": "Thansettakij",
+          "title": "บอร์ดรฟท.เคาะ รฟฟท.จ้างเดินรถไฟฟ้าแอร์พอร์ตลิงก์ 957 ล้าน",
+          "url": "https://www.thansettakij.com/economy/megaproject/675944",
+          "date": "2026-12-15"
+        },
+        {
+          "name": "InfoQuest",
+          "title": "บอร์ดการรถไฟฯ เคาะงบกว่า 900 ลบ.จ้าง รฟฟท.เดินรถแอร์พอร์ตลิงค์ช่วง ก.พ.-ก.ย.70",
+          "url": "https://www.infoquest.co.th/2026/694135",
+          "date": "2026-12-15"
+        }
+      ],
+      "seoTitle": "タイ空港鉄道、2月から国鉄子会社が運行",
+      "seoDescription": "タイ国鉄はエアポート・レール・リンクの運行を2027年2月から子会社SRTETに任せる予算9億5,760万バーツを承認した。CP系の運行契約は1月末で終了。",
+      "tags": [
+        "タイ",
+        "タイ国鉄",
+        "エアポート・レール・リンク",
+        "SRTET",
+        "CPグループ",
+        "アジア・エラ・ワン",
+        "スワンナプーム空港"
+      ],
+      "publishAt": "2026-12-16T15:20:00+09:00",
+      "language": "ja",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/thailand-airport-rail-link-srtet-operator-february-2027-957-million-baht.png"
+    },
+    {
+      "slug": "philippines-acen-areit-stake-sale-4-79-percent-6-57-billion-pesos",
+      "title": "アヤラ系ACEN、AREIT株4.79%の売却を承認 評価額65.7億ペソを再エネ投資に",
+      "country": "フィリピン",
+      "category": "企業・産業",
+      "articleType": "news",
+      "lead": "フィリピンのアヤラ・グループの再エネ大手ACENは、グループの不動産投資信託AREITの株式約4.79%を売る方針を取締役会の執行委員会で承認した。14日の終値による評価額は65.7億ペソ（約164億円）で、国内の再エネ事業の資金に充てる。負債が膨らむなか、保有資産を投資に回す。",
+      "summaryHtml": "<ul><li>ACEN は子会社を通じて持つ AREIT の普通株約1億9,911万株について、最大100%の売却を承認した。</li><li>この株は AREIT の発行済み株式の約4.79%で、12月14日の終値による評価額は65.7億ペソ。</li><li>売値と買い手は開示されておらず、時期や段階などの条件は経営陣に任された。</li><li>同時に、分散型の太陽光・蓄電池事業 ACEN ON に最大3億5,000万ペソを投じることも承認した。</li><li>ACEN の9月末の純負債資本倍率は109.59%で、前年末の89.65%から上がった。</li></ul>",
+      "bodyHtml": "<h3>工業用地の対価で得た株を手放す</h3><p>ビジネスワールド（BusinessWorld）とフィリピン・スター（PhilStar）によると、ACEN（ACEN Corp.）の取締役会の執行委員会は、子会社のブエンディア・クリスティアナ・ホールディングス（Buendia Christiana Holdings Corp.）が持つ AREIT（AREIT, Inc.）の普通株199,109,438株について、最大100%を売ることを承認した。AREIT の発行済み株式の約4.79%にあたる。</p><p>評価額は12月14日の終値で計算して65.7億ペソ（約164億円）である。デイリー・トリビューン（Daily Tribune）は約65.5億ペソと伝えており、媒体によって数字に小さな差がある。売値と買い手は明らかにされておらず、売る時期や段階を含む最終的な条件は経営陣に任された。現時点では売却の承認であり、売却が成立したわけではない。</p><p>この株は、ACEN が2024年にザンバレス州の工業用地276ヘクタールを AREIT に現物出資し、その対価として受け取った67.7億ペソ（約169億円）分の株である。ACEN は2026年1〜9月に、AREIT から3億7,235万ペソ（約9.3億円）の現金配当を受けていた。AREIT の筆頭株主は不動産大手のアヤラ・ランド（Ayala Land, Inc.）で、58.43%を持つ。</p><h3>負債の増加と資金の手当て</h3><p>ACEN は売却の目的を、国内を中心とする再エネ事業の資金計画の一部と説明している。同時に、分散型の太陽光と蓄電池の事業 ACEN ON に最大3億5,000万ペソ（約8.8億円）を投資し、6,000万ペソ（約1.5億円）の回転資金を設けることも承認した。</p><p>ビジネスワールドによると、ACEN の9月末の連結の有利子負債は1,986.1億ペソ（約5,000億円）で、前年末から22.1%増えた。純負債は1,798.1億ペソ（約4,500億円）、純負債資本倍率は109.59%で、前年末の89.65%から上がった。7〜9月期の親会社に帰属する純損益は6億925万ペソ（約15億円）の赤字だった。フィリピン・スターは、ACEN が開発の初期段階にある太陽光・風力のサービス契約を少なくとも12件返上したと伝えている。</p><h3>今後の見通し</h3><p>再エネの開発は設備投資が先行し、収益化までに時間がかかる。グループ内の資産を現金化して投資の資金に回す動きは、借り入れに頼る度合いを抑える狙いとみられる。売却先がアヤラ・グループ内か外部の投資家か、市場で段階的に売るのかによって、AREIT の株主構成への影響は変わる。フィリピンで再エネや電力の調達を検討する日系企業にとっては、国内最大級の再エネ事業者の資金繰りと案件の絞り込みの行方が注目される。</p>",
+      "dataFigure": "4.79%",
+      "dataLabel": "ACENが売却を承認したAREIT株の比率",
+      "dataSource": "ACEN の開示（BusinessWorld、PhilStar）、2026年12月15〜16日",
+      "sources": [
+        {
+          "name": "BusinessWorld",
+          "title": "ACEN eyes sale of AREIT stake worth P6.57B to fund RE projects",
+          "url": "https://bworldonline.com/corporate/2026/12/15/801382/acen-eyes-sale-of-areit-stake-worth-p6-57b-to-fund-re-projects/",
+          "date": "2026-12-15"
+        },
+        {
+          "name": "PhilStar",
+          "title": "ACEN moves to exit AREIT",
+          "url": "https://www.philstar.com/business/2026/12/16/2577043/acen-moves-exit-areit",
+          "date": "2026-12-16"
+        },
+        {
+          "name": "Daily Tribune",
+          "title": "ACEN greenlights sale of entire AREIT stake",
+          "url": "https://tribune.net.ph/2026/12/15/acen-greenlights-sale-of-entire-areit-stake",
+          "date": "2026-12-16"
+        }
+      ],
+      "seoTitle": "ACEN、AREIT株4.79%売却を承認",
+      "seoDescription": "アヤラ系の再エネ大手ACENは、AREIT株約4.79%（評価額65.7億ペソ）の売却を承認した。国内の再エネ事業の資金に充てる。純負債資本倍率は109.59%に上昇。",
+      "tags": [
+        "フィリピン",
+        "ACEN",
+        "AREIT",
+        "アヤラ",
+        "Ayala Land",
+        "再生可能エネルギー",
+        "REIT"
+      ],
+      "publishAt": "2026-12-16T15:10:00+09:00",
+      "language": "ja",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/philippines-acen-areit-stake-sale-4-79-percent-6-57-billion-pesos.png"
+    },
+    {
+      "slug": "vietnam-techcombank-one-nexus-ai-platform-306-billion-dong-contract",
+      "title": "テクコムバンク、AI基盤でOne Nexusと3,060億ドン超の契約を承認 関連当事者取引",
+      "country": "ベトナム",
+      "category": "IT・スタートアップ",
+      "articleType": "news",
+      "lead": "ベトナムの民間銀行大手テクコムバンクの取締役会は、AI企業One Nexusとの5年間で3,060億ドン（約19億円）超の契約を承認した。エージェント型AIとデータ基盤を導入する。銀行は開示で、内部者の関連当事者との取引だと説明している。",
+      "summaryHtml": "<ul><li>テクコムバンクの取締役会は12月14日、One Nexus との契約を承認した。総額は5年で3,060億ドン超。</li><li>内訳はソフトウェアが1,650億ドン超、技術基盤と運用が1,415億ドン。</li><li>導入するのは、データを連携させる基盤とエージェント型AIの基盤である。</li><li>銀行は開示で、内部者の関連当事者との取引だとしている。実行には社内の調達手続きが要る。</li><li>One Nexus は2025年設立で、CEO は2026年5月から銀行のAI変革部門の責任者も務める。</li></ul>",
+      "bodyHtml": "<h3>5年契約でエージェント型AIを導入</h3><p>Vnエクスプレス（VnExpress）とZニュース（Znews）によると、テクコムバンク（Techcombank）の取締役会は12月14日、AIプラットフォーム・ワン・ネクサス（CTCP AI Platform One Nexus）との契約を承認した。総額は5年で3,060億ドン（約19億円）超で、うちソフトウェアが1,650億ドン（約10億円）超、技術基盤と運用が1,415億ドン（約8.6億円）である。Zニュースは、税込みで約3,070億ドンとしている。</p><p>銀行は、複数のデータを連携させる基盤（Federated Data Platform）と、エージェント型AIの基盤（Agentic AI Platform）を導入する。エージェント型AIは、人の指示を受けて複数の作業を自ら組み立てて進めるAIを指す。Zニュースによると、契約の実行の前に、銀行の社内の調達手続きを経る必要がある。</p><h3>関連当事者取引として開示</h3><p>銀行は開示で、この契約を銀行の内部者の関連当事者との取引だと説明した。One Nexus は2025年にダナンで設立され、資本金は300億ドン（約1.8億円）。ワン・マウント・グループ（One Mount Group）が99%を持つ。CEO のファム・ヒ・ヒエウ（Phạm Hy Hiếu）氏は米カーネギーメロン大学で博士号を取り、グーグル・ブレイン（Google Brain）やオープンAI（OpenAI）で研究に携わった。2026年5月からはテクコムバンクのAI変革部門の責任者も務めている。</p><p>Vnエクスプレスは、銀行がこの取引を内部者の関連当事者との取引として開示したと伝えている。ヒエウ氏が One Nexus の CEO とテクコムバンクのAI変革部門の責任者を兼ねていることも、同紙とZニュースが報じている。Zニュースによると、取締役会は、この相手からの調達が社内規程に沿って権限のある機関に承認されたとしている。</p><h3>銀行のIT投資の拡大と見通し</h3><p>Vnエクスプレスによると、テクコムバンクの2025年の技術・インフラへの支出は3兆8,000億ドン（約232億円）で、前年より約30%多かった。今回の契約はその中で大きな比重を占めるものではないが、AIを業務の中核に組み込む方針を示すものといえる。</p><p>ベトナムの銀行では、デジタル化とAIの活用をめぐる競争が強まっている。ベトナムで現地の銀行と取引する日系企業や、金融向けのIT事業を手がける日系企業にとっても、現地銀行のAI投資の規模と、その調達の進め方が注目される。今後は、導入の時期や、どの業務にAIを使うかの具体策が焦点となる。</p>",
+      "dataFigure": "3,060億ドン",
+      "dataLabel": "One Nexusとの5年契約の総額（超）",
+      "dataSource": "テクコムバンクの開示（VnExpress、Znews）、2026年12月15日",
+      "sources": [
+        {
+          "name": "VnExpress",
+          "title": "Techcombank chi 300 tỷ cho công ty AI do Phạm Hy Hiếu làm CEO",
+          "url": "https://vnexpress.net/techcombank-chi-300-ty-cho-cong-ty-ai-do-pham-hy-hieu-lam-ceo-5156334.html",
+          "date": "2026-12-15"
+        },
+        {
+          "name": "Znews",
+          "title": "Techcombank rót hơn 300 tỷ vào công ty AI do TS Phạm Hy Hiếu điều hành",
+          "url": "https://znews.vn/techcombank-rot-hon-300-ty-vao-cong-ty-ai-do-ts-pham-hy-hieu-dieu-hanh-post1703571.html",
+          "date": "2026-12-15"
+        }
+      ],
+      "seoTitle": "テクコムバンク、AI基盤に3,060億ドン超",
+      "seoDescription": "ベトナムのテクコムバンクは、AI企業One Nexusとの5年で3,060億ドン超の契約を承認した。エージェント型AIとデータ基盤を導入する。関連当事者取引として開示。",
+      "tags": [
+        "ベトナム",
+        "テクコムバンク",
+        "Techcombank",
+        "One Nexus",
+        "エージェント型AI",
+        "ファム・ヒ・ヒエウ",
+        "One Mount"
+      ],
+      "publishAt": "2026-12-16T15:00:00+09:00",
+      "language": "ja",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/vietnam-techcombank-one-nexus-ai-platform-306-billion-dong-contract.png"
+    },
+    {
+      "slug": "indonesia-fdi-concentration-singapore-hong-kong-china-70-percent-bkpm",
+      "title": "インドネシアの外国投資、星港中の3か国・地域で約7割 投資省「依存が強すぎる」",
+      "country": "インドネシア",
+      "category": "経済",
+      "articleType": "news",
+      "lead": "インドネシア投資・川下化省（BKPM）の幹部は、2026年1〜9月の外国直接投資がシンガポール、香港、中国の3か国・地域で約7割を占め、出資元への依存が強すぎるとの認識を示した。日本は5位の26億ドル（約4,160億円）。2027年は半導体や医療機器などで出資元を広げる。",
+      "summaryHtml": "<ul><li>BKPM のイクサン・ズルカルナエン次官が12月15日、外国投資が少数の国・地域に偏っていると述べた。</li><li>1〜9月の外国投資はシンガポールが140億ドル（29.6%）、香港が128億ドル（27.2%）、中国が50億ドル（10.5%）。</li><li>米国は34億ドル（7.1%）で4位、日本は26億ドル（5.6%）で5位。</li><li>分野でも、製錬所に関わる基礎金属に偏っている。</li><li>2027年は半導体、航空宇宙、港湾・物流、医療機器、医薬品などを優先する。</li></ul>",
+      "bodyHtml": "<h3>上位3か国・地域で67%</h3><p>インドネシアの経済紙コンタン（Kontan）によると、投資・川下化省（BKPM）のイクサン・ズルカルナエン（Ichsan Zulkarnaen）投資計画担当次官は12月15日、ジャカルタで、外国からの投資がシンガポール、香港、中国に依存しすぎていると述べた。2026年1〜9月の外国投資は、シンガポールが140億ドル（約2.2兆円）で全体の29.6%、香港が128億ドル（約2兆円）で27.2%、中国が50億ドル（約8,000億円）で10.5%を占め、3か国・地域を合わせると67.3%にのぼる。米国は34億ドル（約5,440億円、7.1%）で4位、日本は26億ドル（約4,160億円、5.6%）で5位だった。</p><p>国営通信アンタラ（Antara）は、経済調整省の次官が14日に、香港からの投資は1〜9月に128億ドルで2位、外国投資の約27%を占めると説明したと伝えており、コンタンの数字と合う。イクサン氏は、主要な出資国のどれかが政治や外部の打撃を受けたとき、インドネシアには衝撃を和らげる余地がないと指摘した。分野でも、ニッケルなどの製錬所に関わる基礎金属に投資が偏っているという。</p><h3>2027年は輸出型と中・高技術を優先</h3><p>BKPM は2027年、輸出型の産業、中・高技術の産業、環境や海洋資源を生かした経済を優先する。具体的には、半導体、航空宇宙、港湾・物流、医療機器、医薬品を挙げ、中小零細企業の供給網も強めるとした。アンタラによると、7〜9月期の投資実績は528.7兆ルピア（約4.6兆円）で、雇用は74万5,634人、ジャワ島外の比率は51.4%だった。工業団地での建設の前倒しを認める許可の仕組みも、投資を早く着工につなげる手段として挙げた。</p><h3>日系企業への影響と見通し</h3><p>シンガポールや香港からの投資には、地域の統括会社や投資会社を経由した第三国の資金も含まれるとみられ、国別の順位は最終的な出資者の姿をそのまま示すものではない。そのうえで、政府が出資元の分散を政策として掲げたことは、日本を含む新たな出資元への誘致が強まることを意味する。優先分野の半導体や医療機器、物流は日系企業の関心も高く、2027年の優遇策や許可の手続きの具体化が注目される。</p>",
+      "dataFigure": "67.3%",
+      "dataLabel": "シンガポール・香港・中国の外国投資に占める比率（1〜9月）",
+      "dataSource": "インドネシア投資・川下化省（Kontan）、2026年12月15日",
+      "chart": {
+        "bars": [
+          {
+            "label": "シンガポール",
+            "value": 29.6,
+            "display": "29.6%"
+          },
+          {
+            "label": "香港",
+            "value": 27.2,
+            "display": "27.2%"
+          },
+          {
+            "label": "中国",
+            "value": 10.5,
+            "display": "10.5%"
+          },
+          {
+            "label": "米国",
+            "value": 7.1,
+            "display": "7.1%"
+          },
+          {
+            "label": "日本",
+            "value": 5.6,
+            "display": "5.6%"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "name": "Kontan",
+          "title": "BKPM: Investasi RI Terlalu Bergantung pada Singapura, Hong Kong dan China",
+          "url": "https://nasional.kontan.co.id/news/bkpm-investasi-ri-terlalu-bergantung-pada-singapura-hong-kong-dan-china",
+          "date": "2026-12-15"
+        },
+        {
+          "name": "Antara",
+          "title": "BKPM: Kinerja investasi 2026 terjaga di tengah tantangan global",
+          "url": "https://www.antaranews.com/berita/5921864/bkpm-kinerja-investasi-2026-terjaga-di-tengah-tantangan-global",
+          "date": "2026-12-15"
+        },
+        {
+          "name": "Antara",
+          "title": "Pemerintah: Investasi Hong Kong di RI capai 12,8 miliar dolar AS",
+          "url": "https://www.antaranews.com/berita/5919471/pemerintah-investasi-hong-kong-di-ri-capai-128-miliar-dolar-as",
+          "date": "2026-12-14"
+        }
+      ],
+      "seoTitle": "インドネシア外資、3か国・地域で約7割",
+      "seoDescription": "インドネシアの1〜9月の外国投資は、シンガポール、香港、中国で約67%。投資省は依存が強すぎるとして出資元を広げる方針。日本は26億ドルで5位。",
+      "tags": [
+        "インドネシア",
+        "外国直接投資",
+        "BKPM",
+        "投資・川下化省",
+        "シンガポール",
+        "香港",
+        "日本"
+      ],
+      "publishAt": "2026-12-16T14:50:00+09:00",
+      "language": "ja",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/indonesia-fdi-concentration-singapore-hong-kong-china-70-percent-bkpm.png"
+    },
+    {
+      "slug": "malaysia-gamuda-q1-fy2027-net-profit-20-percent-order-book-rm65-billion",
+      "title": "ガムダ、8〜10月期の純利益20%増 建設の受注残は過去最高の650億リンギ",
+      "country": "マレーシア",
+      "category": "不動産・インフラ",
+      "articleType": "news",
+      "lead": "マレーシアの建設大手ガムダは、2026年8〜10月期（2027年7月期の第1四半期）の純利益が前年同期比約20%増の2億5,730万リンギ（約100億円）だったと発表した。建設の受注残は過去最高の650億リンギ（約2.5兆円）に達し、オーストラリアと台湾の受注が利益を押し上げた。",
+      "summaryHtml": "<ul><li>8〜10月期の純利益は2億5,730万リンギで、前年同期比約20%増。売上高は39%増の53.5億リンギ。</li><li>建設部門の売上高は44%増の44億リンギ、税引き前利益は64%増の3億2,000万リンギ。</li><li>建設の受注残は過去最高の650億リンギ。不動産の未計上の販売額は70億リンギ。</li><li>オーストラリアで駅の工事と再エネ案件、台湾で鉄道の契約を新たに受注した。</li><li>格付け会社 RAM レーティングスが格付けを AA2 に引き上げた。</li></ul>",
+      "bodyHtml": "<h3>海外の建設が利益をけん引</h3><p>ガムダ（Gamuda Bhd）の発表と、マレーシアの経済紙ジ・エッジ（The Edge Malaysia）、英字紙ザ・スター（The Star）によると、2026年8〜10月期の純利益は2億5,730万リンギ（約100億円）で、前年同期から約20%増えた。売上高は39%増の53.5億リンギ（約2,080億円）だった。</p><p>伸びの中心は建設部門で、売上高は44%増の44億リンギ（約1,710億円）、税引き前利益は64%増の3億2,000万リンギ（約124億円）となった。会社は、オーストラリアで駅の工事と再生可能エネルギーの案件、台湾で鉄道路線の契約を追加で受注したとし、海外の利益率が上がったと説明している。中間配当は1株5センで、前年と同じである。</p><h3>受注残は過去最高に</h3><p>建設の受注残は過去最高の650億リンギ（約2.5兆円）に達した。不動産部門の未計上の販売額は70億リンギ（約2,720億円）ある。格付け会社の RAM レーティングス（RAM Ratings）は、ガムダの格付けを AA2 に引き上げた。</p><p>会社は、国内と海外の案件が着実に進んだとしている。受注残の大きさは、今後数年の売上高の土台になるとみられる。</p><h3>日系企業への影響と見通し</h3><p>マレーシアでは、データセンターや交通インフラなどの建設需要が続いている。ガムダのような地場の大手ゼネコンの受注の動きは、建設資材や設備、エンジニアリングを手がける日系企業にとって、現地の建設市場の勢いを見る目安となる。一方、海外案件の比重が高まるほど、為替や人件費、工期の管理が利益を左右しやすくなる。受注残を利益に変えていけるかどうかが、今後の注目点である。</p>",
+      "dataFigure": "650億リンギ",
+      "dataLabel": "建設の受注残（過去最高）",
+      "dataSource": "ガムダの発表、2026年12月15日",
+      "sources": [
+        {
+          "name": "Gamuda Berhad",
+          "title": "GAMUDA ENGINEERING QUARTERLY EARNINGS SURGE 64% ON 44% REVENUE GROWTH",
+          "url": "https://gamuda.listedcompany.com/misc/Press_Release-Gamuda_Financial_Results_Q1FY27.pdf",
+          "date": "2026-12-15"
+        },
+        {
+          "name": "The Edge Malaysia",
+          "title": "Genting, CB Industrial, Gamuda, Scientex, SNS Network, Apollo Food, Chin Hin, HCK & Landmarks",
+          "url": "https://theedgemalaysia.com/node/829881",
+          "date": "2026-12-15"
+        },
+        {
+          "name": "The Star",
+          "title": "Trading ideas: Genting, CB Industrial, Chin Hin, ES Sunlogy, Landmarks, Bintai Kinden, Gamuda, Scientex, Apollo, Johan, Marine & General, SNS Network",
+          "url": "https://www.thestar.com.my/business/business-news/2026/12/16/trading-ideas-genting-cb-industrial-chin-hin-es-sunlogy-landmarks-bintai-kinden-gamuda-scientex-apollo-johan-marine--general-sns-network",
+          "date": "2026-12-16"
+        }
+      ],
+      "seoTitle": "ガムダ、受注残が過去最高650億リンギ",
+      "seoDescription": "マレーシアの建設大手ガムダの8〜10月期の純利益は約20%増の2億5,730万リンギ。建設の受注残は過去最高の650億リンギで、豪州と台湾の受注が寄与した。",
+      "tags": [
+        "マレーシア",
+        "ガムダ",
+        "Gamuda",
+        "建設",
+        "受注残",
+        "RAM Ratings",
+        "オーストラリア",
+        "台湾"
+      ],
+      "publishAt": "2026-12-16T14:40:00+09:00",
+      "language": "ja",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/malaysia-gamuda-q1-fy2027-net-profit-20-percent-order-book-rm65-billion.png"
+    },
+    {
+      "slug": "philippines-erc-gea-all-2027-cut-59-percent-0-0151-peso-kwh",
+      "title": "フィリピンERC、2027年の再エネ賦課金を59%下げ 1kWh当たり0.0151ペソに",
+      "country": "フィリピン",
+      "category": "エネルギー・環境",
+      "articleType": "news",
+      "lead": "フィリピンのエネルギー規制委員会（ERC）は、再エネ入札の費用を電気料金に上乗せする賦課金「GEA-All」の2027年の水準を1kWh当たり0.0151ペソとし、現行から約59%下げた。2027年1月の請求分から適用する。今月の固定価格買い取りの賦課金に続く引き下げとなる。",
+      "summaryHtml": "<ul><li>ERC は12月14日付の決定で、2027年の GEA-All を1kWh当たり0.0151ペソとした。現行は0.0371ペソで、下げ幅は約59%。</li><li>申請者の国営送電公社（TransCo）が求めた0.0208ペソより約27%低い。</li><li>月200kWhを使う世帯の負担は3.02ペソで、TransCo 案の4.16ペソを下回る。</li><li>2026年の取りすぎ分3億3,253万ペソを2027年の計算で需要家に戻す。</li><li>GEA-All の徴収は、エネルギー非常事態のため5月から止まっている。</li></ul>",
+      "bodyHtml": "<h3>入札で決まった料金が市場価格を下回る</h3><p>GEA-All（グリーンエネルギー・オークション・アローワンス）は、政府の再エネ入札（GEA）で落札した発電事業者に約束した料金と、電力市場で回収できる額との差を埋めるため、送電網につながる需要家から一律に集める賦課金である。基金は国営送電公社（National Transmission Corp.、TransCo）が管理する。</p><p>フィリピンの業界紙パワー・フィリピンズ（Power Philippines）などによると、エネルギー規制委員会（Energy Regulatory Commission、ERC）は12月14日付の決定で、2027年の GEA-All を1kWh当たり0.0151ペソと定めた。現行の0.0371ペソから59.3%の引き下げで、TransCo が申請した0.0208ペソと比べても27.4%低い。月200kWhを使う世帯では、負担は3.02ペソとなる。</p><p>今回の計算には、GEA の第1・2・4回入札で資格を得た太陽光・風力の14件（合計約339MW）を入れた。これらの平均の契約料金は1kWh当たり4.44ペソで、市場での回収見込みの5.38ペソを下回る。この差から5億7,173万ペソ（約14億円）の「マイナスの料金差」が生じ、需要家から集める額をさらに押し下げた。2026年に取りすぎた3億3,253万ペソ（約8.3億円）も、2027年の計算で需要家に戻す。</p><h3>徴収の停止と監査の強化</h3><p>フィリピン・スター（PhilStar）によると、GEA-All の徴収はエネルギー非常事態のため5月から止まっており、12月まで停止が続く。ERC は、基金の残高で翌年も停止を続けられるかを調べている。ERC は、電気料金の請求書に GEA-All を別の行で示すことや、集めた分を遅れずに全額納めることも求めた。ERC のフランシス・サトゥルニノ・フアン（Francis Saturnino C. Juan）委員長は、需要家から集める1ペソごとに正当性と管理が必要だとの趣旨を述べた。</p><p>ビジネスワールド（BusinessWorld）によると、ERC は今月はじめ、固定価格買い取り制度の賦課金（FIT-All）も39.66%下げ、1kWh当たり0.1478ペソとした。電気料金の上乗せ分を軽くする決定が続いている。</p><h3>日系企業への影響と見通し</h3><p>GEA-All は1kWh当たりの金額が小さく、単独で電気料金を大きく動かすものではない。ただし、フィリピンで工場や商業施設を持つ日系企業にとって、FIT-All に続いて賦課金の引き下げが続くことは、電力コストの面で小さいながら追い風とみられる。入札で決まった再エネの料金が市場の回収見込みを下回ったことは、再エネの調達コストの低下を示す材料として注目される。今後は、徴収の停止が2027年も続くかどうかと、GEA の次の入札の結果が焦点になる。</p>",
+      "dataFigure": "59%",
+      "dataLabel": "2027年のGEA-Allの引き下げ幅（現行比）",
+      "dataSource": "フィリピン・エネルギー規制委員会（PhilStar ほか）、2026年12月15〜16日",
+      "chart": {
+        "bars": [
+          {
+            "label": "現行",
+            "value": 0.0371,
+            "display": "0.0371"
+          },
+          {
+            "label": "申請",
+            "value": 0.0208,
+            "display": "0.0208"
+          },
+          {
+            "label": "決定",
+            "value": 0.0151,
+            "display": "0.0151"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "name": "PhilStar",
+          "title": "ERC cuts green energy charge for 2027",
+          "url": "https://www.philstar.com/business/2026/12/16/2577039/erc-cuts-green-energy-charge-2027",
+          "date": "2026-12-16"
+        },
+        {
+          "name": "BusinessWorld",
+          "title": "Electricity bills to reflect lower GEA-All charge",
+          "url": "https://bworldonline.com/top-stories/2026/12/15/801371/electricity-bills-to-reflect-lower-gea-all-charge/",
+          "date": "2026-12-15"
+        },
+        {
+          "name": "Power Philippines",
+          "title": "ERC cuts 2027 green energy charge by 59%",
+          "url": "https://powerphilippines.com/erc-cuts-2027-green-energy-charge-by-59/",
+          "date": "2026-12-15"
+        },
+        {
+          "name": "Context.ph",
+          "title": "ERC approves lower GEA-All rate for 2027",
+          "url": "https://context.ph/2026/12/15/erc-approves-lower-gea-all-rate-for-2027/",
+          "date": "2026-12-15"
+        }
+      ],
+      "seoTitle": "フィリピン再エネ賦課金、2027年は59%下げ",
+      "seoDescription": "フィリピンERCは2027年の再エネ入札賦課金GEA-Allを1kWh当たり0.0151ペソとし、現行から約59%下げた。2027年1月の請求分から適用。",
+      "tags": [
+        "フィリピン",
+        "ERC",
+        "GEA-All",
+        "グリーンエネルギー・オークション",
+        "TransCo",
+        "電気料金",
+        "再生可能エネルギー"
+      ],
+      "publishAt": "2026-12-16T14:30:00+09:00",
+      "language": "ja",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/philippines-erc-gea-all-2027-cut-59-percent-0-0151-peso-kwh.png"
+    },
+    {
+      "slug": "vietnam-finance-minister-citigroup-international-bond-advice-miami",
+      "title": "ベトナム財務相、シティに国際債の発行時期の助言を要請 2030年までの投資適格取得も",
+      "country": "ベトナム",
+      "category": "金融・市場",
+      "articleType": "news",
+      "lead": "ベトナムのゴー・バン・トゥアン財務相は14日、米マイアミで米シティグループの幹部と会談し、有利な条件で国際債を発行できる時期についての助言と、2030年より前に全格付け会社から投資適格を得るための支援を求めた。シティは2010年のベトナムの国際債で政府に助言した。",
+      "summaryHtml": "<ul><li>財務相は12月14日、G20首脳会議の場外でシティグループの幹部と会談した。</li><li>国際資本市場の動向の提供、国際債の発行時期の助言、2030年より前の投資適格の取得への支援を求めた。</li><li>2026〜2030年の社会全体の投資需要は約1兆4,800億ドルで、GDPの約40%にあたると説明した。</li><li>同じ日に米輸出入銀行の幹部とも会い、レアアースや半導体、米国産LNGの輸入への融資を話し合った。</li><li>発行を決めたわけではなく、助言を求めた段階である。</li></ul>",
+      "bodyHtml": "<h3>格上げを受けて米銀に助言を求める</h3><p>財務省系の財政時報（Thời báo Tài chính Việt Nam）とVnエクスプレス（VnExpress）によると、ゴー・バン・トゥアン（Ngô Văn Tuấn）財務相は12月14日（現地時間）、米マイアミで開かれたG20首脳会議の場外で、シティグループ（Citigroup）の公共部門の銀行業務と政府渉外の責任者と会談した。財務相は、世界の資本市場の動向を伝えること、有利な条件で国際債を出せる時期を助言すること、2030年より前にすべての格付け会社から投資適格を得られるよう支援することを求めた。</p><p>シティグループは、2010年のベトナムの国際債で助言銀行団に入っていた。Vnエクスプレスによると、ベトナムは格付けの引き上げを受けており、日本の格付投資情報センター（R&amp;I）は10月に投資適格の水準に上げた。今回の会談は、発行の準備に向けた情報収集の段階とみられる。シティグループ側は、格上げと資本調達で財務省との協力を続けると答えた。</p><h3>5年で約1兆4,800億ドルの投資需要</h3><p>財務相は、2026〜2030年の社会全体の投資需要が約3京8,500兆ドン、ドル換算で約1兆4,800億ドル（約237兆円）にのぼり、GDPの約40%にあたると説明した。2021〜2025年の約2.2倍の規模で、80%超を国内の資金でまかない、外資も2.2倍超に増やす計画である。投資の効率を示すICOR（追加の資本と成長の比率）は、前の期間の約6.43から4.5〜4.8に下げることを目指す。</p><p>同じ日に財務相は、米輸出入銀行（Export-Import Bank of the United States）のサラ・ウィッテン（Sarah Whitten）上級副総裁とも会談した。レアアース、半導体、平和利用の原子力、航空・鉄道インフラ、衛星・宇宙の供給網への融資を話し合い、同行側は米国産LNGのベトナム向け輸出への融資を支持した。</p><h3>日系企業への影響と見通し</h3><p>国際債の発行が実現すれば、ベトナム国債がドル建ての指標となり、現地の企業や銀行が海外で資金を調達する際の金利の目安ができる。ベトナムでインフラや製造業に投資する日系企業にとっても、資金調達の環境が整う材料として注目される。一方で、発行の時期や規模は決まっておらず、世界の金利の動きと格付けの行方を見て判断するとみられる。</p>",
+      "dataFigure": "1.48兆ドル",
+      "dataLabel": "2026〜2030年の社会全体の投資需要",
+      "dataSource": "ベトナム財務省（財政時報、VnExpress）、2026年12月15日",
+      "sources": [
+        {
+          "name": "Thời báo Tài chính Việt Nam",
+          "title": "Bộ trưởng Ngô Văn Tuấn làm việc với lãnh đạo Citigroup và US EXIMBANK bên lề G20",
+          "url": "https://thoibaotaichinhvietnam.vn/bo-truong-ngo-van-tuan-lam-viec-voi-lanh-dao-citigroup-va-us-eximbank-ben-le-g20-208515.html",
+          "date": "2026-12-15"
+        },
+        {
+          "name": "VnExpress",
+          "title": "Việt Nam đề nghị Citigroup tư vấn khả năng phát hành trái phiếu quốc tế",
+          "url": "https://vnexpress.net/viet-nam-de-nghi-citigroup-tu-van-kha-nang-phat-hanh-trai-phieu-quoc-te-5156353.html",
+          "date": "2026-12-15"
+        }
+      ],
+      "seoTitle": "ベトナム、シティに国際債の発行時期を相談",
+      "seoDescription": "ベトナムの財務相は米シティグループの幹部と会談し、国際債の発行時期の助言と2030年より前の投資適格取得への支援を求めた。2026〜2030年の投資需要は約1兆4,800億ドル。",
+      "tags": [
+        "ベトナム",
+        "国際債",
+        "シティグループ",
+        "Citigroup",
+        "財務省",
+        "ゴー・バン・トゥアン",
+        "米輸出入銀行",
+        "投資適格"
+      ],
+      "publishAt": "2026-12-16T14:20:00+09:00",
+      "language": "ja",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/vietnam-finance-minister-citigroup-international-bond-advice-miami.png"
+    },
+    {
+      "slug": "singapore-sicc-dyson-chemi-con-capacitor-damages-95-million-pounds",
+      "title": "シンガポール国際商事裁判所、ダイソンの請求を一部認容 コンデンサ不良で約9,500万ポンド",
+      "country": "シンガポール",
+      "category": "企業・産業",
+      "articleType": "news",
+      "lead": "シンガポール国際商事裁判所（SICC）は、コンデンサの製造工程を無断で変えたとして、シンガポール・ケミコンに英ダイソンのマレーシア製造子会社への約9,500万ポンド（約203億円）の賠償を命じた。判決は9月18日付で、CNA が12月15日に報じた。部品は山形県米沢市の工場で作られていた。",
+      "summaryHtml": "<ul><li>SICC は、シンガポール・ケミコン（SCC）がダイソン・マニュファクチャリングとの供給契約に違反したと認定した。</li><li>賠償額は約9,500万ポンドで、ダイソンの請求の1億5,500万ポンド超を下回った。CNA は約1億5,900万Sドルと換算している。</li><li>SCC は2021年9月、含浸槽の液の交換・清掃を1日1回から週1回に変え、2023年7月までダイソンに知らせていなかった。</li><li>判決文によると、部品はケミコン山形の米沢市の工場で作られていた。</li><li>判決は2026年9月18日付で、CNA が12月15日に報じた。費用と利息の扱いは決まっていない。</li></ul>",
+      "bodyHtml": "<h3>工程の変更を知らせず契約違反と認定</h3><p>シンガポールの裁判所の判決（eLitigation）とシンガポールの放送局 CNA によると、シンガポール国際商事裁判所（Singapore International Commercial Court、SICC）は、シンガポール・ケミコン（Singapore Chemi-Con (Pte) Ltd、SCC）が、英家電大手ダイソンのマレーシアの製造会社ダイソン・マニュファクチャリング（Dyson Manufacturing Sdn Bhd）との契約に違反したと認定した。判決は2026年9月18日付で、CNA が12月15日に報じた。</p><p>判決によると、SCC は2021年9月20日、コンデンサの製造で使う含浸槽の液の交換と清掃を、1日1回から週1回に変えた。ダイソンにはこの変更を2023年7月まで知らせていなかった。CNA は、社内記録では変更の目的が費用の削減だったと伝えている。ダイソンは2022年9月ごろに社内試験で異常を把握し、2023年1月ごろには苦情の急増をつかんだ。2023年5月に対象の製品を隔離し、調達を止めた。判決文によると、部品はケミコン山形（Chemi-Con Yamagata Corporation）の山形県米沢市の工場で作られていた。</p><h3>賠償は請求の約6割</h3><p>賠償額は約9,500万ポンド（約203億円）で、ダイソンが求めた1億5,500万ポンド（約332億円）超を下回った。CNA は約1億5,900万Sドル（約196億円）と換算している。CNA によると、内訳はアフターサービスの費用が約6,360万ポンド（約136億円）、逸失利益が約2,530万ポンド（約54億円）で、逸失利益の請求額は約4,910万ポンドだった。裁判所は過去の修理件数を20%減らして算定した。</p><p>SCC は、ダイソンの使い方が仕様を超えていたことや、損害の拡大を防がなかったことを主張したが、裁判所は退けた。一方で、部品が仕様の耐久の要件を満たしていなかったことは、ダイソンが立証していないと判断した。費用と利息の扱いは、当事者の意見を聞いて決めることになっている。</p><h3>日系部品メーカーへの示唆</h3><p>審理では、日本ケミコン（Nippon Chemi-Con Corporation）の社員も証人として証言した。電子部品の供給契約では、工程を変える際に顧客へ知らせる義務が品質管理の要となる。今回の判決は、海外の大手顧客に部品を納める日系メーカーにとって、工程変更の通知と記録の管理の重みを示す事例として注目される。</p>",
+      "dataFigure": "9,500万ポンド",
+      "dataLabel": "SICCが命じた賠償額（約）",
+      "dataSource": "シンガポール国際商事裁判所の判決（2026年9月18日）、CNA（同12月15日）",
+      "sources": [
+        {
+          "name": "CNA",
+          "title": "Dyson wins S$159 million in damages over defective vacuum cleaner components",
+          "url": "https://www.channelnewsasia.com/singapore/dyson-vacuum-cleaner-damager-component-6717766",
+          "date": "2026-12-15"
+        },
+        {
+          "name": "Supreme Court of Singapore (eLitigation)",
+          "title": "Dyson Manufacturing Sdn Bhd v Singapore Chemi-Con (Pte) Ltd [2026] SGHC(I) 21",
+          "url": "https://www.elitigation.sg/gd/s/2026_SGHCI_21",
+          "date": "2026-09-18"
+        }
+      ],
+      "seoTitle": "ダイソン、シンガポール・ケミコンに勝訴",
+      "seoDescription": "シンガポール国際商事裁判所は、コンデンサの工程を無断で変えたとしてシンガポール・ケミコンに約9,500万ポンドの賠償を命じた。部品は米沢市の工場製。",
+      "tags": [
+        "シンガポール",
+        "ダイソン",
+        "Dyson",
+        "シンガポール・ケミコン",
+        "日本ケミコン",
+        "SICC",
+        "コンデンサ"
+      ],
+      "publishAt": "2026-12-16T14:10:00+09:00",
+      "language": "ja",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/singapore-sicc-dyson-chemi-con-capacitor-damages-95-million-pounds.png"
+    },
+    {
+      "slug": "indonesia-subsidised-fuel-price-hike-up-to-30-percent-2027-report-den-response",
+      "title": "インドネシア補助金付き燃料、2027年に最大30%値上げ案と報道 DENは配り方の見直しを強調",
+      "country": "インドネシア",
+      "category": "エネルギー・環境",
+      "articleType": "news",
+      "lead": "インドネシア政府が補助金付きのガソリンと軽油を2027年に最大30%値上げすることを検討していると、ロイターが関係者の話として報じた。国家エネルギー評議会（DEN）は、議論の中心は補助金の配り方の見直しで、直ちに値上げすることが主眼ではないと反応し、国営プルタミナ系も指示は受けていないとした。",
+      "summaryHtml": "<ul><li>ロイターは関係者3人の話として、政府が2027年に補助金付き燃料を最大30%上げることを検討していると報じた。Kontan が転載した。</li><li>案の一つは、ペルタライトと軽油の補助金を1リットル当たり2,000ルピア減らすもので、ガソリンは約20%、軽油は最大30%上がる。</li><li>2026年のエネルギー補助金は800兆ルピアを超える可能性があるとされる。</li><li>DEN 委員は12月15日、検討しているのは補助金の配り方の見直しで、どの方式も決まっていないと述べた。</li><li>プルタミナ・パトラ・ニアガの社長は、政府からの指示はまだ受けていないとした。</li></ul>",
+      "bodyHtml": "<h3>報道で初めて値上げ幅が示される</h3><p>インドネシアの経済紙コンタン（Kontan）が転載したロイターの報道によると、政府は2027年に補助金付き燃料を最大30%引き上げることを検討している。事情を知る3人の話として伝えたもので、政府は正式に発表していない。案の一つは、ガソリンのペルタライト（Pertalite、RON90）と軽油の補助金を1リットル当たり2,000ルピア（約17円）減らすもので、ガソリンは約20%、補助金付き軽油は最大30%値上がりし、2027年1月からの実施もありうるという。3キロのLPGの価格も見直しの対象とされる。</p><p>報道によると、2026年のエネルギー補助金は原油高とルピア安で800兆ルピア（約7兆円）を超える可能性がある。2026年10月の価格をもとにした財務省の試算では、ペルタライトの販売価格1リットル1万ルピア（約87円）は経済価格の約半分、軽油のビオソーラー（Biosolar）の6,800ルピア（約59円）は3分の1に満たない。プラボウォ（Prabowo Subianto）大統領は前の週に関係閣僚らと案を話し合ったとされるが、最終判断は明らかでない。財務省と経済調整省は、情報を受けていないと答えた。</p><p>本紙は11月30日に DEN の試算を、12月11日に年末までの価格据え置きを伝えた。今回の報道で、値上げ幅の具体的な数字が初めて出た形になる。</p><h3>DENとプルタミナは「未決定」</h3><p>コンタンによると、DEN のサティヤ・ウィディヤ・ユダ（Satya Widya Yudha）委員は12月15日、いま話し合っているのは補助金を本当に必要な人に届けるための配り方の見直しであり、直ちに値上げすることが主眼ではないと述べた。個人単位で補助する案では、国家社会経済単一データ（DTSEN）で対象者を特定する。品目単位の補助を続けるなら、大統領規則の改正が要る。どの方式もまだ決まっていないという。</p><p>国営通信アンタラ（Antara）によると、プルタミナの販売子会社プルタミナ・パトラ・ニアガ（Pertamina Patra Niaga）のマルス・エガ・レゴウォ・プトラ（Mars Ega Legowo Putra）社長は15日、政府からの指示はまだ受けていないと述べ、価格は規制する政府が決めると説明した。</p><h3>日系企業への影響と見通し</h3><p>ペルタライトはガソリン販売の8割超、ビオソーラーは軽油の約94%を占める。値上げが実施されれば、トラック輸送の費用や物価を通じて、インドネシアで製造・物流・小売を営む日系企業のコストと消費の動向に響くとみられる。経済学者の試算では、燃料価格の10%の上昇で翌年のインフレ率が少なくとも0.48ポイント上がる。政府が値上げと対象の絞り込みのどちらを選ぶか、1月の価格の発表が焦点となる。</p>",
+      "dataFigure": "最大30%",
+      "dataLabel": "補助金付き燃料の値上げ幅の案（報道）",
+      "dataSource": "ロイター（Kontan の転載）、2026年12月15日",
+      "sources": [
+        {
+          "name": "Kontan",
+          "title": "Pemerintah akan Naikkan Harga BBM Subsidi hingga 30% Tahun Depan?",
+          "url": "https://industri.kontan.co.id/news/pemerintah-akan-naikkan-harga-bbm-subsidi-hingga-30-tahun-depan",
+          "date": "2026-12-15"
+        },
+        {
+          "name": "Kontan",
+          "title": "DEN Tanggapi Isu Kenaikan Harga BBM Subsidi Hingga 30% pada 2027",
+          "url": "https://nasional.kontan.co.id/news/den-tanggapi-isu-kenaikan-harga-bbm-subsidi-hingga-30-pada-2027",
+          "date": "2026-12-15"
+        },
+        {
+          "name": "Antara",
+          "title": "Pertamina Patra Niaga tanggapi isu kenaikan harga BBM pada 2027",
+          "url": "https://www.antaranews.com/video/5922917/pertamina-patra-niaga-tanggapi-isu-kenaikan-harga-bbm-pada-2027",
+          "date": "2026-12-15"
+        }
+      ],
+      "seoTitle": "インドネシア燃料、最大30%値上げ案と報道",
+      "seoDescription": "インドネシア政府が補助金付き燃料を2027年に最大30%値上げする案を検討とロイターが報道。DENは補助金の対象の絞り込みを議論中で、値上げは未決定と反応した。",
+      "tags": [
+        "インドネシア",
+        "補助金付き燃料",
+        "ペルタライト",
+        "国家エネルギー評議会",
+        "プルタミナ",
+        "プラボウォ",
+        "インフレ"
+      ],
+      "publishAt": "2026-12-16T14:00:00+09:00",
+      "language": "ja",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/indonesia-subsidised-fuel-price-hike-up-to-30-percent-2027-report-den-response.png"
+    },
+    {
+      "slug": "thailand-japanese-business-visa-exemption-30-days-extended-2027",
+      "title": "タイ閣議、日本人ビジネス客の30日ビザ免除を2027年末まで延長 7分野の投資呼び込み",
+      "country": "タイ",
+      "category": "政治・政策",
+      "articleType": "news",
+      "lead": "タイ政府は15日の閣議で、日本人の短期商用の入国に認めている30日間のビザ免除を1年延長し、2027年12月31日までとした。現行の措置は2026年末で切れる予定だった。在タイの日系企業は6,000社を超え、出張者に新たなビザ取得の負担が生じずに済む。",
+      "summaryHtml": "<ul><li>12月15日の閣議で、日本人ビジネス客への特別な30日ビザ免除を2027年1月1日〜12月31日に延長した。外務省の提案。</li><li>対象は日本の旅券を持ち、短期の商用で入国する人。商用であることを示す書類が必要とされる。</li><li>観光向けの一般のビザ免除とは別の制度で、2024年1月に始まった。</li><li>ビザ手数料が入らないことによる歳入減は、年約3,000万バーツの見込み。</li><li>EV、デジタル経済、医療、バイオ、宇宙、スマート農業、クリーンエネルギーの7分野で日本からの投資を呼び込む狙い。</li></ul>",
+      "bodyHtml": "<h3>年末の期限切れを前に1年延長</h3><p>タイの英字紙ザ・ネーション（The Nation）とタイガー（Thaiger）によると、タイ政府は12月15日の閣議で、日本人ビジネス客に認めている30日間のビザ免除を1年延長した。期間は2027年1月1日から12月31日までで、外務省が提案した。この特別措置は2023年12月12日に閣議で了承され、2024年1月1日に始まったもので、2026年12月31日に期限を迎える予定だった。</p><p>対象は、日本の旅券や渡航文書を持ち、短期の商用で入国する人である。タイガーによると、面談の予定、招聘状、関係機関の証明書など、商用であることを示せる必要がある。観光を目的とする一般の30日ビザ免除とは別の制度で、延長の手続きも別に要る。閣議は内務省告示の案も承認し、内務省と入国管理局に関係規則の改正を指示した。治安・経済の機関は運用を見て、国益を損なう場合は閣議に取り消しを勧告できる。</p><h3>7分野で日本の投資を呼び込む</h3><p>政府は、電気自動車（EV）、デジタル経済、医療、バイオ、宇宙、スマート農業、クリーンエネルギーの7分野で、日本からの投資を呼び込む狙いを示した。ザ・ネーションによると、ラリダー副政府報道官（Lalida Persvivatana）は、日本との経済関係を重視していると述べた。在タイの日系企業は6,000社を超え、在留日本人は7万人を上回る。日本は長年にわたり、累計で最大の対タイ投資国である。</p><p>ビザ免除により、商用ビザ（Non-Immigrant B）の手数料2,000バーツ（約9,400円）が入らなくなる。政府は歳入減を年約3,000万バーツ（約1.4億円）と見込む。タイガーは、対象となる渡航を年およそ1万5,000回としている。日本側も、タイ旅券を持つ人の15日間のビザ免除を2027年6月まで延長している。</p><h3>日系企業への影響と見通し</h3><p>延長が決まらなければ、1月から日本からの短期出張にビザの取得が必要になるところだった。本社からの出張や、技術者の短期派遣、商談の多い日系企業にとっては、手続きと費用の負担が避けられる。一方、措置はあくまで1年の延長で、2028年以降の扱いは改めて判断される。運用の見直しや、対象分野での具体的な投資の動きが今後の注目点となる。</p>",
+      "dataFigure": "30日",
+      "dataLabel": "日本人ビジネス客のビザ免除の滞在日数",
+      "dataSource": "タイ政府（The Nation、Thaiger）、2026年12月15日",
+      "sources": [
+        {
+          "name": "The Nation",
+          "title": "Thailand renews visa waiver to draw Japanese investment in 7 sectors",
+          "url": "https://www.nationthailand.com/business/economy/40074667",
+          "date": "2026-12-15"
+        },
+        {
+          "name": "Thaiger",
+          "title": "Japanese business travellers keep 30-day visa-free entry to Thailand in 2027",
+          "url": "https://thethaiger.com/news/business/thailand-extends-visa-exemption-japanese-business-travellers-2027",
+          "date": "2026-12-15"
+        }
+      ],
+      "seoTitle": "タイ、日本人商用ビザ免除を2027年末まで延長",
+      "seoDescription": "タイ政府は日本人ビジネス客の30日ビザ免除を1年延長し、2027年12月31日までとした。在タイ日系企業は6,000社超。7分野で日本の投資を呼び込む狙い。",
+      "tags": [
+        "タイ",
+        "ビザ免除",
+        "日本",
+        "日系企業",
+        "閣議",
+        "出張",
+        "入国管理"
+      ],
+      "publishAt": "2026-12-16T13:50:00+09:00",
+      "language": "ja",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/thailand-japanese-business-visa-exemption-30-days-extended-2027.png"
+    },
     {
       "slug": "singapore-new-private-home-sales-november-2026-388-units-down-77-percent",
       "title": "シンガポール、11月の民間住宅の新規販売は388戸で前月比77%減 新規発売ゼロ",
@@ -21252,68 +21879,6 @@
       "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/indonesia-rupiah-record-low-18414-dec-2-2026-bond-inflows-nov-26-8-trillion.png"
     },
     {
-      "slug": "malaysia-fbm-klci-expands-to-50-stocks-dec-21-2026-20-new-constituents",
-      "language": "ja",
-      "title": "FBM KLCI、12月21日に50銘柄へ拡大 新規20社を発表 時価総額カバー率は70.5%に",
-      "country": "マレーシア",
-      "category": "金融・市場",
-      "articleType": "news",
-      "lead": "ブルサ・マレーシアとFTSEラッセルは12月3日、マレーシアの代表株価指数FBM KLCIの構成銘柄を12月21日に30から50へ増やすと発表した。新規の20社にはシメ・ダービー、トップ・グローブ、KPJヘルスケアなどが入る。本市場の時価総額に占める比率は約58.8%から約70.5%に高まる。",
-      "summaryHtml": "<ul><li>ブルサ・マレーシア（Bursa Malaysia Bhd）とFTSEラッセル（FTSE Russell）が12月3日、共同声明でFBM KLCIの構成銘柄を2026年12月21日に30から50へ増やすと発表した。</li><li>新規の20社には、Eco-Shop Marketing、IJM、KPJ Healthcare、Sime Darby、Top Glove、Westports Holdingsなどが入る。</li><li>拡大後の指数は本市場の時価総額の約70.5%を占める。従来の30銘柄では約58.8%だった。</li><li>新規20社は、最終的な指数ウェートの50%で12月に組み入れる。残りの50%は2027年6月の定期見直しで反映する。既存の30銘柄は従来のウェートのままである。</li><li>FBM Mid 70指数は70から50銘柄に減らし、FBMMCAPに改称する。同じ12月21日付である。</li></ul>",
-      "bodyHtml": "<h3>何が決まったのか</h3><p>マレー・メール（Malay Mail、ベルナマ配信）によると、ブルサ・マレーシアとFTSEラッセルは12月3日の共同声明で、FBM KLCIの構成銘柄を12月21日付で30から50に増やすと明らかにした。今回発表された20社は第1段階にあたる。ブルサ・マレーシアのファド・モハメド（Fad'l Mohamed）最高経営責任者（CEO）は、8月の発表時に、拡大後の指数はマレーシア経済をより広く映すと述べていた（ザ・スター、The Star）。拡大後の指数は、本市場（メインマーケット）の時価総額の約70.5%を占める。従来の30銘柄の構成では約58.8%だった。FBM KLCIの銘柄数の見直しは、100銘柄から30銘柄に絞った2009年7月以来で、2026年8月にザ・スターが初の大幅な改定と報じていた。</p><p>新規の20社は、Eco-Shop Marketing、IJM Corporation、KPJ Healthcare、Sime Darby、Top Glove Corporation、Alliance Bank Malaysia、Dialog Group、Frontken Corporation、Gas Malaysia、IGB Real Estate Investment Trust、Inari Amertron、Malayan Cement、Malaysian Pacific Industries、QL Resources、Sime Darby Property、Sunway Construction Group、TIME dotCom、United Plantations、Vitrox Corporation、Westports Holdingsである。これらの20社は、シーアイエムビー・リサーチ（CIMB Research）が11月25日に予想した顔ぶれと同じである。控えの候補（リザーブリスト）には、Bursa Malaysia、Genting Malaysia、Sunway REIT、UWC、Yinsonの5社が入った。</p><h3>2段階で組み入れ、Mid 70は50銘柄に</h3><p>新規の20社は、最終的な指数ウェートの50%で12月21日に組み入れ、残る50%は2027年6月の定期見直しで反映する。ザ・スターは、2027年6月21日に100%になると伝えている。既存の30銘柄は従来のウェートのままである。段階的に組み入れる目的は、売買が一時に集中するのを避け、運用側の入れ替えを円滑にすることだと、8月の記事は説明している。同じ見直しで、FTSE Bursa Malaysia Mid 70指数は70から50銘柄に減り、FTSE Bursa Malaysia Mid Cap Index（FBMMCAP）に改称される。Mid 70から外れる25社のうち20社は拡大後のFBM KLCIに移り、残る5社はAirAsia Group、Hap Seng Consolidated、Oriental Holdings、Tanco Holdings、Zetrix AIである。FBMMCAPには、MTT Shipping and Logistics、NationGate Holdings、SkyeChip、Southern Cable Group、TMK Chemicalの5社が新たに加わる。</p><h3>市場への影響と日系投資家の視点</h3><p>11月25日のザ・スターによると、CIMBリサーチは、新規20社が12月時点の指数に占める割合を合計で約8.9%と試算した。また、拡大により金融サービスの比率が約43%から約36.6%に下がり、これまで指数に入っていなかった技術や、消費、不動産、エネルギーの比重が高まるとみる。個別では、メイバンク（Malayan Banking）が12.9%から10.8%、パブリック・バンク（Public Bank）が11.4%から9.5%、CIMBグループが10.2%から8.5%、テナガ・ナショナル（Tenaga Nasional）が10.1%から8.4%に下がる試算である。ただし、同社は、FBM KLCIに連動する運用資金（パッシブ運用）の規模が限られるため、短期の影響は小幅にとどまる可能性があるとも指摘している。これらは12月の発表前に出た試算であり、実際の株価や資金の動きは12月21日以降に分かる。</p><p>日本の投資家にとっては、マレーシアの株式を市場全体の代表として見るときの物差しが変わることを意味する。銀行や公益に偏っていた指数に、医療、素材、物流、技術関連が加わり、現地で事業をする日系企業にとっては、取引先や競合の上場企業が指数に入るかどうかが、資金調達や知名度に影響する可能性がある。2027年6月の見直しで、残りのウェートがどう反映されるかが次の焦点となる。</p>",
-      "dataFigure": "70.5%",
-      "dataLabel": "拡大後のFBM KLCIが占める本市場の時価総額比率（従来の30銘柄は58.8%）",
-      "dataSource": "ブルサ・マレーシアとFTSEラッセルの共同声明（マレー・メール配信）、2026年12月3日",
-      "chart": {
-        "bars": [
-          {
-            "label": "従来30銘柄",
-            "value": 58.8,
-            "display": "58.8%"
-          },
-          {
-            "label": "50銘柄",
-            "value": 70.5,
-            "display": "70.5%"
-          }
-        ]
-      },
-      "sources": [
-        {
-          "name": "Malay Mail（ベルナマ配信）",
-          "title": "Eco-Shop, KPJ Healthcare, Top Glove among 20 companies joining expanded Bursa Malaysia index on Dec 21",
-          "url": "https://www.malaymail.com/news/money/2026/12/03/eco-shop-kpj-healthcare-top-glove-among-20-companies-joining-expanded-bursa-malaysia-index-on-dec-21/245810",
-          "date": "2026-12-03"
-        },
-        {
-          "name": "The Star",
-          "title": "Additions to FBM KLCI expansion identified",
-          "url": "https://www.thestar.com.my/business/business-news/2026/11/25/additions-to-fbm-klci-expansion-identified",
-          "date": "2026-11-25"
-        },
-        {
-          "name": "The Star",
-          "title": "FBM KLCI to broaden to 50 constituent stocks",
-          "url": "https://www.thestar.com.my/business/business-news/2026/08/21/fbm-klci-to-broaden-to-50-constituent-stocks",
-          "date": "2026-08-21"
-        }
-      ],
-      "seoTitle": "FBM KLCI、12月21日に50銘柄へ 新規20社を発表",
-      "seoDescription": "ブルサ・マレーシアとFTSEラッセルが12月3日、FBM KLCIを12月21日に30から50銘柄へ拡大すると発表。新規20社にはシメ・ダービーやトップ・グローブが入り、カバー率は約70.5%に。",
-      "tags": [
-        "マレーシア",
-        "FBM KLCI",
-        "ブルサ・マレーシア",
-        "FTSEラッセル",
-        "Sime Darby",
-        "Top Glove",
-        "KPJ Healthcare",
-        "CIMBリサーチ"
-      ],
-      "publishAt": "2026-12-03T21:00:00+09:00",
-      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/malaysia-fbm-klci-expands-to-50-stocks-dec-21-2026-20-new-constituents.png"
-    },
-    {
       "slug": "philippines-ppp-center-20-projects-p818-billion-award-before-marcos-term-end",
       "title": "フィリピンPPP庁、マルコス政権の任期内に20件・8,180億ペソの官民連携案件の発注を目指す",
       "country": "フィリピン",
@@ -21384,6 +21949,68 @@
       ],
       "language": "ja",
       "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/philippines-ppp-center-20-projects-p818-billion-award-before-marcos-term-end.png"
+    },
+    {
+      "slug": "malaysia-fbm-klci-expands-to-50-stocks-dec-21-2026-20-new-constituents",
+      "language": "ja",
+      "title": "FBM KLCI、12月21日に50銘柄へ拡大 新規20社を発表 時価総額カバー率は70.5%に",
+      "country": "マレーシア",
+      "category": "金融・市場",
+      "articleType": "news",
+      "lead": "ブルサ・マレーシアとFTSEラッセルは12月3日、マレーシアの代表株価指数FBM KLCIの構成銘柄を12月21日に30から50へ増やすと発表した。新規の20社にはシメ・ダービー、トップ・グローブ、KPJヘルスケアなどが入る。本市場の時価総額に占める比率は約58.8%から約70.5%に高まる。",
+      "summaryHtml": "<ul><li>ブルサ・マレーシア（Bursa Malaysia Bhd）とFTSEラッセル（FTSE Russell）が12月3日、共同声明でFBM KLCIの構成銘柄を2026年12月21日に30から50へ増やすと発表した。</li><li>新規の20社には、Eco-Shop Marketing、IJM、KPJ Healthcare、Sime Darby、Top Glove、Westports Holdingsなどが入る。</li><li>拡大後の指数は本市場の時価総額の約70.5%を占める。従来の30銘柄では約58.8%だった。</li><li>新規20社は、最終的な指数ウェートの50%で12月に組み入れる。残りの50%は2027年6月の定期見直しで反映する。既存の30銘柄は従来のウェートのままである。</li><li>FBM Mid 70指数は70から50銘柄に減らし、FBMMCAPに改称する。同じ12月21日付である。</li></ul>",
+      "bodyHtml": "<h3>何が決まったのか</h3><p>マレー・メール（Malay Mail、ベルナマ配信）によると、ブルサ・マレーシアとFTSEラッセルは12月3日の共同声明で、FBM KLCIの構成銘柄を12月21日付で30から50に増やすと明らかにした。今回発表された20社は第1段階にあたる。ブルサ・マレーシアのファド・モハメド（Fad'l Mohamed）最高経営責任者（CEO）は、8月の発表時に、拡大後の指数はマレーシア経済をより広く映すと述べていた（ザ・スター、The Star）。拡大後の指数は、本市場（メインマーケット）の時価総額の約70.5%を占める。従来の30銘柄の構成では約58.8%だった。FBM KLCIの銘柄数の見直しは、100銘柄から30銘柄に絞った2009年7月以来で、2026年8月にザ・スターが初の大幅な改定と報じていた。</p><p>新規の20社は、Eco-Shop Marketing、IJM Corporation、KPJ Healthcare、Sime Darby、Top Glove Corporation、Alliance Bank Malaysia、Dialog Group、Frontken Corporation、Gas Malaysia、IGB Real Estate Investment Trust、Inari Amertron、Malayan Cement、Malaysian Pacific Industries、QL Resources、Sime Darby Property、Sunway Construction Group、TIME dotCom、United Plantations、Vitrox Corporation、Westports Holdingsである。これらの20社は、シーアイエムビー・リサーチ（CIMB Research）が11月25日に予想した顔ぶれと同じである。控えの候補（リザーブリスト）には、Bursa Malaysia、Genting Malaysia、Sunway REIT、UWC、Yinsonの5社が入った。</p><h3>2段階で組み入れ、Mid 70は50銘柄に</h3><p>新規の20社は、最終的な指数ウェートの50%で12月21日に組み入れ、残る50%は2027年6月の定期見直しで反映する。ザ・スターは、2027年6月21日に100%になると伝えている。既存の30銘柄は従来のウェートのままである。段階的に組み入れる目的は、売買が一時に集中するのを避け、運用側の入れ替えを円滑にすることだと、8月の記事は説明している。同じ見直しで、FTSE Bursa Malaysia Mid 70指数は70から50銘柄に減り、FTSE Bursa Malaysia Mid Cap Index（FBMMCAP）に改称される。Mid 70から外れる25社のうち20社は拡大後のFBM KLCIに移り、残る5社はAirAsia Group、Hap Seng Consolidated、Oriental Holdings、Tanco Holdings、Zetrix AIである。FBMMCAPには、MTT Shipping and Logistics、NationGate Holdings、SkyeChip、Southern Cable Group、TMK Chemicalの5社が新たに加わる。</p><h3>市場への影響と日系投資家の視点</h3><p>11月25日のザ・スターによると、CIMBリサーチは、新規20社が12月時点の指数に占める割合を合計で約8.9%と試算した。また、拡大により金融サービスの比率が約43%から約36.6%に下がり、これまで指数に入っていなかった技術や、消費、不動産、エネルギーの比重が高まるとみる。個別では、メイバンク（Malayan Banking）が12.9%から10.8%、パブリック・バンク（Public Bank）が11.4%から9.5%、CIMBグループが10.2%から8.5%、テナガ・ナショナル（Tenaga Nasional）が10.1%から8.4%に下がる試算である。ただし、同社は、FBM KLCIに連動する運用資金（パッシブ運用）の規模が限られるため、短期の影響は小幅にとどまる可能性があるとも指摘している。これらは12月の発表前に出た試算であり、実際の株価や資金の動きは12月21日以降に分かる。</p><p>日本の投資家にとっては、マレーシアの株式を市場全体の代表として見るときの物差しが変わることを意味する。銀行や公益に偏っていた指数に、医療、素材、物流、技術関連が加わり、現地で事業をする日系企業にとっては、取引先や競合の上場企業が指数に入るかどうかが、資金調達や知名度に影響する可能性がある。2027年6月の見直しで、残りのウェートがどう反映されるかが次の焦点となる。</p>",
+      "dataFigure": "70.5%",
+      "dataLabel": "拡大後のFBM KLCIが占める本市場の時価総額比率（従来の30銘柄は58.8%）",
+      "dataSource": "ブルサ・マレーシアとFTSEラッセルの共同声明（マレー・メール配信）、2026年12月3日",
+      "chart": {
+        "bars": [
+          {
+            "label": "従来30銘柄",
+            "value": 58.8,
+            "display": "58.8%"
+          },
+          {
+            "label": "50銘柄",
+            "value": 70.5,
+            "display": "70.5%"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "name": "Malay Mail（ベルナマ配信）",
+          "title": "Eco-Shop, KPJ Healthcare, Top Glove among 20 companies joining expanded Bursa Malaysia index on Dec 21",
+          "url": "https://www.malaymail.com/news/money/2026/12/03/eco-shop-kpj-healthcare-top-glove-among-20-companies-joining-expanded-bursa-malaysia-index-on-dec-21/245810",
+          "date": "2026-12-03"
+        },
+        {
+          "name": "The Star",
+          "title": "Additions to FBM KLCI expansion identified",
+          "url": "https://www.thestar.com.my/business/business-news/2026/11/25/additions-to-fbm-klci-expansion-identified",
+          "date": "2026-11-25"
+        },
+        {
+          "name": "The Star",
+          "title": "FBM KLCI to broaden to 50 constituent stocks",
+          "url": "https://www.thestar.com.my/business/business-news/2026/08/21/fbm-klci-to-broaden-to-50-constituent-stocks",
+          "date": "2026-08-21"
+        }
+      ],
+      "seoTitle": "FBM KLCI、12月21日に50銘柄へ 新規20社を発表",
+      "seoDescription": "ブルサ・マレーシアとFTSEラッセルが12月3日、FBM KLCIを12月21日に30から50銘柄へ拡大すると発表。新規20社にはシメ・ダービーやトップ・グローブが入り、カバー率は約70.5%に。",
+      "tags": [
+        "マレーシア",
+        "FBM KLCI",
+        "ブルサ・マレーシア",
+        "FTSEラッセル",
+        "Sime Darby",
+        "Top Glove",
+        "KPJ Healthcare",
+        "CIMBリサーチ"
+      ],
+      "publishAt": "2026-12-03T21:00:00+09:00",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/malaysia-fbm-klci-expands-to-50-stocks-dec-21-2026-20-new-constituents.png"
     },
     {
       "slug": "thailand-gasohol-e10-up-0-75-baht-dec-3-oil-fuel-fund-deficit",

@@ -1,0 +1,48 @@
+{
+  "slug": "malaysia-gamuda-q1-fy2027-net-profit-20-percent-order-book-rm65-billion",
+  "title": "ガムダ、8〜10月期の純利益20%増 建設の受注残は過去最高の650億リンギ",
+  "country": "マレーシア",
+  "category": "不動産・インフラ",
+  "articleType": "news",
+  "lead": "マレーシアの建設大手ガムダは、2026年8〜10月期（2027年7月期の第1四半期）の純利益が前年同期比約20%増の2億5,730万リンギ（約100億円）だったと発表した。建設の受注残は過去最高の650億リンギ（約2.5兆円）に達し、オーストラリアと台湾の受注が利益を押し上げた。",
+  "summaryHtml": "<ul><li>8〜10月期の純利益は2億5,730万リンギで、前年同期比約20%増。売上高は39%増の53.5億リンギ。</li><li>建設部門の売上高は44%増の44億リンギ、税引き前利益は64%増の3億2,000万リンギ。</li><li>建設の受注残は過去最高の650億リンギ。不動産の未計上の販売額は70億リンギ。</li><li>オーストラリアで駅の工事と再エネ案件、台湾で鉄道の契約を新たに受注した。</li><li>格付け会社 RAM レーティングスが格付けを AA2 に引き上げた。</li></ul>",
+  "bodyHtml": "<h3>海外の建設が利益をけん引</h3><p>ガムダ（Gamuda Bhd）の発表と、マレーシアの経済紙ジ・エッジ（The Edge Malaysia）、英字紙ザ・スター（The Star）によると、2026年8〜10月期の純利益は2億5,730万リンギ（約100億円）で、前年同期から約20%増えた。売上高は39%増の53.5億リンギ（約2,080億円）だった。</p><p>伸びの中心は建設部門で、売上高は44%増の44億リンギ（約1,710億円）、税引き前利益は64%増の3億2,000万リンギ（約124億円）となった。会社は、オーストラリアで駅の工事と再生可能エネルギーの案件、台湾で鉄道路線の契約を追加で受注したとし、海外の利益率が上がったと説明している。中間配当は1株5センで、前年と同じである。</p><h3>受注残は過去最高に</h3><p>建設の受注残は過去最高の650億リンギ（約2.5兆円）に達した。不動産部門の未計上の販売額は70億リンギ（約2,720億円）ある。格付け会社の RAM レーティングス（RAM Ratings）は、ガムダの格付けを AA2 に引き上げた。</p><p>会社は、国内と海外の案件が着実に進んだとしている。受注残の大きさは、今後数年の売上高の土台になるとみられる。</p><h3>日系企業への影響と見通し</h3><p>マレーシアでは、データセンターや交通インフラなどの建設需要が続いている。ガムダのような地場の大手ゼネコンの受注の動きは、建設資材や設備、エンジニアリングを手がける日系企業にとって、現地の建設市場の勢いを見る目安となる。一方、海外案件の比重が高まるほど、為替や人件費、工期の管理が利益を左右しやすくなる。受注残を利益に変えていけるかどうかが、今後の注目点である。</p>",
+  "dataFigure": "650億リンギ",
+  "dataLabel": "建設の受注残（過去最高）",
+  "dataSource": "ガムダの発表、2026年12月15日",
+  "sources": [
+    {
+      "name": "Gamuda Berhad",
+      "title": "GAMUDA ENGINEERING QUARTERLY EARNINGS SURGE 64% ON 44% REVENUE GROWTH",
+      "url": "https://gamuda.listedcompany.com/misc/Press_Release-Gamuda_Financial_Results_Q1FY27.pdf",
+      "date": "2026-12-15"
+    },
+    {
+      "name": "The Edge Malaysia",
+      "title": "Genting, CB Industrial, Gamuda, Scientex, SNS Network, Apollo Food, Chin Hin, HCK & Landmarks",
+      "url": "https://theedgemalaysia.com/node/829881",
+      "date": "2026-12-15"
+    },
+    {
+      "name": "The Star",
+      "title": "Trading ideas: Genting, CB Industrial, Chin Hin, ES Sunlogy, Landmarks, Bintai Kinden, Gamuda, Scientex, Apollo, Johan, Marine & General, SNS Network",
+      "url": "https://www.thestar.com.my/business/business-news/2026/12/16/trading-ideas-genting-cb-industrial-chin-hin-es-sunlogy-landmarks-bintai-kinden-gamuda-scientex-apollo-johan-marine--general-sns-network",
+      "date": "2026-12-16"
+    }
+  ],
+  "seoTitle": "ガムダ、受注残が過去最高650億リンギ",
+  "seoDescription": "マレーシアの建設大手ガムダの8〜10月期の純利益は約20%増の2億5,730万リンギ。建設の受注残は過去最高の650億リンギで、豪州と台湾の受注が寄与した。",
+  "tags": [
+    "マレーシア",
+    "ガムダ",
+    "Gamuda",
+    "建設",
+    "受注残",
+    "RAM Ratings",
+    "オーストラリア",
+    "台湾"
+  ],
+  "publishAt": "2026-12-16T14:40:00+09:00",
+  "language": "ja",
+  "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/malaysia-gamuda-q1-fy2027-net-profit-20-percent-order-book-rm65-billion.png"
+}

@@ -1,0 +1,47 @@
+{
+  "slug": "indonesia-subsidised-fuel-price-hike-up-to-30-percent-2027-report-den-response",
+  "title": "インドネシア補助金付き燃料、2027年に最大30%値上げ案と報道 DENは配り方の見直しを強調",
+  "country": "インドネシア",
+  "category": "エネルギー・環境",
+  "articleType": "news",
+  "lead": "インドネシア政府が補助金付きのガソリンと軽油を2027年に最大30%値上げすることを検討していると、ロイターが関係者の話として報じた。国家エネルギー評議会（DEN）は、議論の中心は補助金の配り方の見直しで、直ちに値上げすることが主眼ではないと反応し、国営プルタミナ系も指示は受けていないとした。",
+  "summaryHtml": "<ul><li>ロイターは関係者3人の話として、政府が2027年に補助金付き燃料を最大30%上げることを検討していると報じた。Kontan が転載した。</li><li>案の一つは、ペルタライトと軽油の補助金を1リットル当たり2,000ルピア減らすもので、ガソリンは約20%、軽油は最大30%上がる。</li><li>2026年のエネルギー補助金は800兆ルピアを超える可能性があるとされる。</li><li>DEN 委員は12月15日、検討しているのは補助金の配り方の見直しで、どの方式も決まっていないと述べた。</li><li>プルタミナ・パトラ・ニアガの社長は、政府からの指示はまだ受けていないとした。</li></ul>",
+  "bodyHtml": "<h3>報道で初めて値上げ幅が示される</h3><p>インドネシアの経済紙コンタン（Kontan）が転載したロイターの報道によると、政府は2027年に補助金付き燃料を最大30%引き上げることを検討している。事情を知る3人の話として伝えたもので、政府は正式に発表していない。案の一つは、ガソリンのペルタライト（Pertalite、RON90）と軽油の補助金を1リットル当たり2,000ルピア（約17円）減らすもので、ガソリンは約20%、補助金付き軽油は最大30%値上がりし、2027年1月からの実施もありうるという。3キロのLPGの価格も見直しの対象とされる。</p><p>報道によると、2026年のエネルギー補助金は原油高とルピア安で800兆ルピア（約7兆円）を超える可能性がある。2026年10月の価格をもとにした財務省の試算では、ペルタライトの販売価格1リットル1万ルピア（約87円）は経済価格の約半分、軽油のビオソーラー（Biosolar）の6,800ルピア（約59円）は3分の1に満たない。プラボウォ（Prabowo Subianto）大統領は前の週に関係閣僚らと案を話し合ったとされるが、最終判断は明らかでない。財務省と経済調整省は、情報を受けていないと答えた。</p><p>本紙は11月30日に DEN の試算を、12月11日に年末までの価格据え置きを伝えた。今回の報道で、値上げ幅の具体的な数字が初めて出た形になる。</p><h3>DENとプルタミナは「未決定」</h3><p>コンタンによると、DEN のサティヤ・ウィディヤ・ユダ（Satya Widya Yudha）委員は12月15日、いま話し合っているのは補助金を本当に必要な人に届けるための配り方の見直しであり、直ちに値上げすることが主眼ではないと述べた。個人単位で補助する案では、国家社会経済単一データ（DTSEN）で対象者を特定する。品目単位の補助を続けるなら、大統領規則の改正が要る。どの方式もまだ決まっていないという。</p><p>国営通信アンタラ（Antara）によると、プルタミナの販売子会社プルタミナ・パトラ・ニアガ（Pertamina Patra Niaga）のマルス・エガ・レゴウォ・プトラ（Mars Ega Legowo Putra）社長は15日、政府からの指示はまだ受けていないと述べ、価格は規制する政府が決めると説明した。</p><h3>日系企業への影響と見通し</h3><p>ペルタライトはガソリン販売の8割超、ビオソーラーは軽油の約94%を占める。値上げが実施されれば、トラック輸送の費用や物価を通じて、インドネシアで製造・物流・小売を営む日系企業のコストと消費の動向に響くとみられる。経済学者の試算では、燃料価格の10%の上昇で翌年のインフレ率が少なくとも0.48ポイント上がる。政府が値上げと対象の絞り込みのどちらを選ぶか、1月の価格の発表が焦点となる。</p>",
+  "dataFigure": "最大30%",
+  "dataLabel": "補助金付き燃料の値上げ幅の案（報道）",
+  "dataSource": "ロイター（Kontan の転載）、2026年12月15日",
+  "sources": [
+    {
+      "name": "Kontan",
+      "title": "Pemerintah akan Naikkan Harga BBM Subsidi hingga 30% Tahun Depan?",
+      "url": "https://industri.kontan.co.id/news/pemerintah-akan-naikkan-harga-bbm-subsidi-hingga-30-tahun-depan",
+      "date": "2026-12-15"
+    },
+    {
+      "name": "Kontan",
+      "title": "DEN Tanggapi Isu Kenaikan Harga BBM Subsidi Hingga 30% pada 2027",
+      "url": "https://nasional.kontan.co.id/news/den-tanggapi-isu-kenaikan-harga-bbm-subsidi-hingga-30-pada-2027",
+      "date": "2026-12-15"
+    },
+    {
+      "name": "Antara",
+      "title": "Pertamina Patra Niaga tanggapi isu kenaikan harga BBM pada 2027",
+      "url": "https://www.antaranews.com/video/5922917/pertamina-patra-niaga-tanggapi-isu-kenaikan-harga-bbm-pada-2027",
+      "date": "2026-12-15"
+    }
+  ],
+  "seoTitle": "インドネシア燃料、最大30%値上げ案と報道",
+  "seoDescription": "インドネシア政府が補助金付き燃料を2027年に最大30%値上げする案を検討とロイターが報道。DENは補助金の対象の絞り込みを議論中で、値上げは未決定と反応した。",
+  "tags": [
+    "インドネシア",
+    "補助金付き燃料",
+    "ペルタライト",
+    "国家エネルギー評議会",
+    "プルタミナ",
+    "プラボウォ",
+    "インフレ"
+  ],
+  "publishAt": "2026-12-16T14:00:00+09:00",
+  "language": "ja",
+  "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/indonesia-subsidised-fuel-price-hike-up-to-30-percent-2027-report-den-response.png"
+}

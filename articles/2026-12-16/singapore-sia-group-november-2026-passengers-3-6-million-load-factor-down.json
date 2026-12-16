@@ -1,0 +1,65 @@
+{
+  "slug": "singapore-sia-group-november-2026-passengers-3-6-million-load-factor-down",
+  "title": "SIAグループ、11月の旅客は2%増の360万人 搭乗率は2ポイント低下の85.3%",
+  "country": "シンガポール",
+  "category": "観光・航空",
+  "articleType": "news",
+  "lead": "シンガポール航空（SIA）グループの11月の旅客数は前年同月比2.0%増の360万人だった。座席の供給が需要を上回り、搭乗率は2.0ポイント下がって85.3%となった。欧州向けの電子商取引の貨物が減り、貨物輸送量は3.6%減った。",
+  "summaryHtml": "<ul><li>グループの旅客輸送量（RPK）は0.5%増、座席供給は2.9%増で、搭乗率は85.3%に下がった。</li><li>旅客数は360万人で2.0%増。シンガポール航空は約236万人、スクートは約124万人。</li><li>シンガポール航空単体の搭乗率は83.6%（前年86.4%）、スクートは91.8%（同90.7%）。</li><li>貨物輸送量は3.6%減り、貨物搭載率は57.8%に下がった。</li><li>11月には札幌（千歳）への季節便を再開した。</li></ul>",
+  "bodyHtml": "<h3>供給の伸びが需要を上回る</h3><p>シンガポール航空（Singapore Airlines、SIA）の発表と英字紙ストレーツ・タイムズ（The Straits Times）によると、SIA と格安航空子会社スクート（Scoot）を合わせたグループの11月の旅客輸送量（RPK）は前年同月比0.5%増、座席供給は2.9%増だった。供給の伸びが需要を上回り、搭乗率は2.0ポイント低下の85.3%となった。</p><p>旅客数は合計360万人で2.0%増えた。SIA は235万9,700人（1.4%増）、スクートは123万9,500人（3.2%増）。SIA 単体の供給は4.3%増えた一方、スクートは2.2%減らした。搭乗率は SIA が83.6%（前年同月86.4%）に下がり、スクートは91.8%（同90.7%）に上がった。</p><h3>欧州路線の搭乗率低下と貨物の減少</h3><p>SIA の地域別の搭乗率では、欧州が71.7%で6.0ポイント下がり、南西太平洋（85.3%、3.3ポイント低下）、東アジア（89.3%、1.6ポイント低下）、米州（87.8%、1.3ポイント低下）も下がった。西アジア・アフリカは88.2%で2.6ポイント上がった。これらの地域では旅客は伸びたが、供給の伸びがそれを上回った。</p><p>貨物は輸送量が3.6%減り、供給は0.3%増えたため、貨物搭載率は2.4ポイント低下の57.8%となった。SIA は、2026年11月に欧州連合（EU）が通関の手数料を導入したことで、欧州向けの電子商取引の需要が弱まったことを理由の一つに挙げた。</p><h3>日本路線と見通し</h3><p>SIA は11月、札幌（千歳）への季節便を再開し、オーストラリアのウェスタン・シドニー国際空港への毎日運航も始めた。11月末の旅客路線網は35か国・地域の139都市である。東アジアの搭乗率は89.3%と、地域別で最も高い水準を保っている。供給を増やしたなかで搭乗率をどこまで保てるかと、欧州向け貨物の回復が今後の注目点である。</p>",
+  "dataFigure": "85.3%",
+  "dataLabel": "SIAグループの11月の旅客搭乗率",
+  "dataSource": "シンガポール航空、2026年12月15日",
+  "chart": {
+    "bars": [
+      {
+        "label": "SIA前年",
+        "value": 86.4,
+        "display": "86.4%"
+      },
+      {
+        "label": "SIA",
+        "value": 83.6,
+        "display": "83.6%"
+      },
+      {
+        "label": "スクート前",
+        "value": 90.7,
+        "display": "90.7%"
+      },
+      {
+        "label": "スクート",
+        "value": 91.8,
+        "display": "91.8%"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "name": "Singapore Airlines",
+      "title": "November 2026 Operating Statistics",
+      "url": "https://www.singaporeair.com/en_UK/sg/about-us/information-for-investors/operating-statistics/operating-statistics-nov26/",
+      "date": "2026-12-15"
+    },
+    {
+      "name": "The Straits Times",
+      "title": "SIA Group passenger traffic rises 0.5% in November but cargo loads decline",
+      "url": "https://www.straitstimes.com/business/sia-passenger-traffic-rises-0-5-in-november-but-cargo-loads-decline",
+      "date": "2026-12-15"
+    }
+  ],
+  "seoTitle": "SIAグループ11月、旅客2%増も搭乗率低下",
+  "seoDescription": "シンガポール航空グループの11月の旅客は2.0%増の360万人。座席供給が需要を上回り搭乗率は85.3%に低下。欧州向け電子商取引の不振で貨物は3.6%減。",
+  "tags": [
+    "シンガポール",
+    "シンガポール航空",
+    "Singapore Airlines",
+    "スクート",
+    "Scoot",
+    "搭乗率",
+    "航空貨物"
+  ],
+  "publishAt": "2026-12-16T15:40:00+09:00",
+  "language": "ja",
+  "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/singapore-sia-group-november-2026-passengers-3-6-million-load-factor-down.png"
+}

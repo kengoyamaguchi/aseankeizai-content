@@ -1,0 +1,41 @@
+{
+  "slug": "vietnam-techcombank-one-nexus-ai-platform-306-billion-dong-contract",
+  "title": "テクコムバンク、AI基盤でOne Nexusと3,060億ドン超の契約を承認 関連当事者取引",
+  "country": "ベトナム",
+  "category": "IT・スタートアップ",
+  "articleType": "news",
+  "lead": "ベトナムの民間銀行大手テクコムバンクの取締役会は、AI企業One Nexusとの5年間で3,060億ドン（約19億円）超の契約を承認した。エージェント型AIとデータ基盤を導入する。銀行は開示で、内部者の関連当事者との取引だと説明している。",
+  "summaryHtml": "<ul><li>テクコムバンクの取締役会は12月14日、One Nexus との契約を承認した。総額は5年で3,060億ドン超。</li><li>内訳はソフトウェアが1,650億ドン超、技術基盤と運用が1,415億ドン。</li><li>導入するのは、データを連携させる基盤とエージェント型AIの基盤である。</li><li>銀行は開示で、内部者の関連当事者との取引だとしている。実行には社内の調達手続きが要る。</li><li>One Nexus は2025年設立で、CEO は2026年5月から銀行のAI変革部門の責任者も務める。</li></ul>",
+  "bodyHtml": "<h3>5年契約でエージェント型AIを導入</h3><p>Vnエクスプレス（VnExpress）とZニュース（Znews）によると、テクコムバンク（Techcombank）の取締役会は12月14日、AIプラットフォーム・ワン・ネクサス（CTCP AI Platform One Nexus）との契約を承認した。総額は5年で3,060億ドン（約19億円）超で、うちソフトウェアが1,650億ドン（約10億円）超、技術基盤と運用が1,415億ドン（約8.6億円）である。Zニュースは、税込みで約3,070億ドンとしている。</p><p>銀行は、複数のデータを連携させる基盤（Federated Data Platform）と、エージェント型AIの基盤（Agentic AI Platform）を導入する。エージェント型AIは、人の指示を受けて複数の作業を自ら組み立てて進めるAIを指す。Zニュースによると、契約の実行の前に、銀行の社内の調達手続きを経る必要がある。</p><h3>関連当事者取引として開示</h3><p>銀行は開示で、この契約を銀行の内部者の関連当事者との取引だと説明した。One Nexus は2025年にダナンで設立され、資本金は300億ドン（約1.8億円）。ワン・マウント・グループ（One Mount Group）が99%を持つ。CEO のファム・ヒ・ヒエウ（Phạm Hy Hiếu）氏は米カーネギーメロン大学で博士号を取り、グーグル・ブレイン（Google Brain）やオープンAI（OpenAI）で研究に携わった。2026年5月からはテクコムバンクのAI変革部門の責任者も務めている。</p><p>Vnエクスプレスは、銀行がこの取引を内部者の関連当事者との取引として開示したと伝えている。ヒエウ氏が One Nexus の CEO とテクコムバンクのAI変革部門の責任者を兼ねていることも、同紙とZニュースが報じている。Zニュースによると、取締役会は、この相手からの調達が社内規程に沿って権限のある機関に承認されたとしている。</p><h3>銀行のIT投資の拡大と見通し</h3><p>Vnエクスプレスによると、テクコムバンクの2025年の技術・インフラへの支出は3兆8,000億ドン（約232億円）で、前年より約30%多かった。今回の契約はその中で大きな比重を占めるものではないが、AIを業務の中核に組み込む方針を示すものといえる。</p><p>ベトナムの銀行では、デジタル化とAIの活用をめぐる競争が強まっている。ベトナムで現地の銀行と取引する日系企業や、金融向けのIT事業を手がける日系企業にとっても、現地銀行のAI投資の規模と、その調達の進め方が注目される。今後は、導入の時期や、どの業務にAIを使うかの具体策が焦点となる。</p>",
+  "dataFigure": "3,060億ドン",
+  "dataLabel": "One Nexusとの5年契約の総額（超）",
+  "dataSource": "テクコムバンクの開示（VnExpress、Znews）、2026年12月15日",
+  "sources": [
+    {
+      "name": "VnExpress",
+      "title": "Techcombank chi 300 tỷ cho công ty AI do Phạm Hy Hiếu làm CEO",
+      "url": "https://vnexpress.net/techcombank-chi-300-ty-cho-cong-ty-ai-do-pham-hy-hieu-lam-ceo-5156334.html",
+      "date": "2026-12-15"
+    },
+    {
+      "name": "Znews",
+      "title": "Techcombank rót hơn 300 tỷ vào công ty AI do TS Phạm Hy Hiếu điều hành",
+      "url": "https://znews.vn/techcombank-rot-hon-300-ty-vao-cong-ty-ai-do-ts-pham-hy-hieu-dieu-hanh-post1703571.html",
+      "date": "2026-12-15"
+    }
+  ],
+  "seoTitle": "テクコムバンク、AI基盤に3,060億ドン超",
+  "seoDescription": "ベトナムのテクコムバンクは、AI企業One Nexusとの5年で3,060億ドン超の契約を承認した。エージェント型AIとデータ基盤を導入する。関連当事者取引として開示。",
+  "tags": [
+    "ベトナム",
+    "テクコムバンク",
+    "Techcombank",
+    "One Nexus",
+    "エージェント型AI",
+    "ファム・ヒ・ヒエウ",
+    "One Mount"
+  ],
+  "publishAt": "2026-12-16T15:00:00+09:00",
+  "language": "ja",
+  "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/vietnam-techcombank-one-nexus-ai-platform-306-billion-dong-contract.png"
+}

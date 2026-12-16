@@ -1,0 +1,41 @@
+{
+  "slug": "singapore-sicc-dyson-chemi-con-capacitor-damages-95-million-pounds",
+  "title": "シンガポール国際商事裁判所、ダイソンの請求を一部認容 コンデンサ不良で約9,500万ポンド",
+  "country": "シンガポール",
+  "category": "企業・産業",
+  "articleType": "news",
+  "lead": "シンガポール国際商事裁判所（SICC）は、コンデンサの製造工程を無断で変えたとして、シンガポール・ケミコンに英ダイソンのマレーシア製造子会社への約9,500万ポンド（約203億円）の賠償を命じた。判決は9月18日付で、CNA が12月15日に報じた。部品は山形県米沢市の工場で作られていた。",
+  "summaryHtml": "<ul><li>SICC は、シンガポール・ケミコン（SCC）がダイソン・マニュファクチャリングとの供給契約に違反したと認定した。</li><li>賠償額は約9,500万ポンドで、ダイソンの請求の1億5,500万ポンド超を下回った。CNA は約1億5,900万Sドルと換算している。</li><li>SCC は2021年9月、含浸槽の液の交換・清掃を1日1回から週1回に変え、2023年7月までダイソンに知らせていなかった。</li><li>判決文によると、部品はケミコン山形の米沢市の工場で作られていた。</li><li>判決は2026年9月18日付で、CNA が12月15日に報じた。費用と利息の扱いは決まっていない。</li></ul>",
+  "bodyHtml": "<h3>工程の変更を知らせず契約違反と認定</h3><p>シンガポールの裁判所の判決（eLitigation）とシンガポールの放送局 CNA によると、シンガポール国際商事裁判所（Singapore International Commercial Court、SICC）は、シンガポール・ケミコン（Singapore Chemi-Con (Pte) Ltd、SCC）が、英家電大手ダイソンのマレーシアの製造会社ダイソン・マニュファクチャリング（Dyson Manufacturing Sdn Bhd）との契約に違反したと認定した。判決は2026年9月18日付で、CNA が12月15日に報じた。</p><p>判決によると、SCC は2021年9月20日、コンデンサの製造で使う含浸槽の液の交換と清掃を、1日1回から週1回に変えた。ダイソンにはこの変更を2023年7月まで知らせていなかった。CNA は、社内記録では変更の目的が費用の削減だったと伝えている。ダイソンは2022年9月ごろに社内試験で異常を把握し、2023年1月ごろには苦情の急増をつかんだ。2023年5月に対象の製品を隔離し、調達を止めた。判決文によると、部品はケミコン山形（Chemi-Con Yamagata Corporation）の山形県米沢市の工場で作られていた。</p><h3>賠償は請求の約6割</h3><p>賠償額は約9,500万ポンド（約203億円）で、ダイソンが求めた1億5,500万ポンド（約332億円）超を下回った。CNA は約1億5,900万Sドル（約196億円）と換算している。CNA によると、内訳はアフターサービスの費用が約6,360万ポンド（約136億円）、逸失利益が約2,530万ポンド（約54億円）で、逸失利益の請求額は約4,910万ポンドだった。裁判所は過去の修理件数を20%減らして算定した。</p><p>SCC は、ダイソンの使い方が仕様を超えていたことや、損害の拡大を防がなかったことを主張したが、裁判所は退けた。一方で、部品が仕様の耐久の要件を満たしていなかったことは、ダイソンが立証していないと判断した。費用と利息の扱いは、当事者の意見を聞いて決めることになっている。</p><h3>日系部品メーカーへの示唆</h3><p>審理では、日本ケミコン（Nippon Chemi-Con Corporation）の社員も証人として証言した。電子部品の供給契約では、工程を変える際に顧客へ知らせる義務が品質管理の要となる。今回の判決は、海外の大手顧客に部品を納める日系メーカーにとって、工程変更の通知と記録の管理の重みを示す事例として注目される。</p>",
+  "dataFigure": "9,500万ポンド",
+  "dataLabel": "SICCが命じた賠償額（約）",
+  "dataSource": "シンガポール国際商事裁判所の判決（2026年9月18日）、CNA（同12月15日）",
+  "sources": [
+    {
+      "name": "CNA",
+      "title": "Dyson wins S$159 million in damages over defective vacuum cleaner components",
+      "url": "https://www.channelnewsasia.com/singapore/dyson-vacuum-cleaner-damager-component-6717766",
+      "date": "2026-12-15"
+    },
+    {
+      "name": "Supreme Court of Singapore (eLitigation)",
+      "title": "Dyson Manufacturing Sdn Bhd v Singapore Chemi-Con (Pte) Ltd [2026] SGHC(I) 21",
+      "url": "https://www.elitigation.sg/gd/s/2026_SGHCI_21",
+      "date": "2026-09-18"
+    }
+  ],
+  "seoTitle": "ダイソン、シンガポール・ケミコンに勝訴",
+  "seoDescription": "シンガポール国際商事裁判所は、コンデンサの工程を無断で変えたとしてシンガポール・ケミコンに約9,500万ポンドの賠償を命じた。部品は米沢市の工場製。",
+  "tags": [
+    "シンガポール",
+    "ダイソン",
+    "Dyson",
+    "シンガポール・ケミコン",
+    "日本ケミコン",
+    "SICC",
+    "コンデンサ"
+  ],
+  "publishAt": "2026-12-16T14:10:00+09:00",
+  "language": "ja",
+  "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/singapore-sicc-dyson-chemi-con-capacitor-damages-95-million-pounds.png"
+}
