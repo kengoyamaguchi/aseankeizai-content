@@ -1,0 +1,31 @@
+{
+  "name": "aseankeizai-site",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "prepare-content": "node scripts/prepare-content.mjs",
+    "predev": "node scripts/prepare-content.mjs",
+    "dev": "next dev",
+    "prebuild": "node scripts/prepare-content.mjs",
+    "build": "next build",
+    "start": "next start",
+    "lint": "eslint",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "next": "16.5.2",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "resend": "^6.45.0",
+    "sanitize-html": "^2.18.2"
+  },
+  "devDependencies": {
+    "@types/node": "^20",
+    "@types/react": "^19",
+    "@types/react-dom": "^19",
+    "@types/sanitize-html": "^2.16.2",
+    "eslint": "^10",
+    "eslint-config-next": "16.5.2",
+    "typescript": "^5"
+  }
+}

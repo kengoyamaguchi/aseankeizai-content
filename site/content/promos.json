@@ -1,0 +1,38 @@
+{
+  "note": "自社広告（PR 枠）。slots の場所ごとに1件以上を書く。複数あれば表示のたびに1件を選ぶ。startsAt/endsAt（JST の ISO 時刻）で掲載期間を決められる。画像は public/promos/ に置く。差し替えはこのファイルを直して push するだけ。",
+  "slots": {
+    "article": [
+      {
+        "id": "vri-academy-article",
+        "label": "PR",
+        "title": "東南アジア進出を学ぶ VRI Academy",
+        "text": "現地の制度・市場・人材の基礎を、実務家の講義で短期間に身につける。",
+        "cta": "講座を見る",
+        "url": "https://www.vriacademy.com/ja?utm_source=aseankeizai&utm_medium=pr&utm_campaign=article",
+        "image": null
+      }
+    ],
+    "sidebar": [
+      {
+        "id": "vri-academy-sidebar",
+        "label": "PR",
+        "title": "VRI Academy",
+        "text": "東南アジアビジネスの実務講座",
+        "cta": "詳しく",
+        "url": "https://www.vriacademy.com/ja?utm_source=aseankeizai&utm_medium=pr&utm_campaign=sidebar",
+        "image": null
+      }
+    ],
+    "mobile-bottom": [
+      {
+        "id": "vri-academy-mobile",
+        "label": "PR",
+        "title": "東南アジア進出を学ぶ VRI Academy",
+        "text": "",
+        "cta": "見る",
+        "url": "https://www.vriacademy.com/ja?utm_source=aseankeizai&utm_medium=pr&utm_campaign=mobile",
+        "image": null
+      }
+    ]
+  }
+}

@@ -1,0 +1,44 @@
+/* 一覧 */
+.list { list-style: none; margin: 0; padding: 0; }
+.dayHeader { margin: 24px 0 4px; padding-bottom: 4px; border-bottom: 2px solid var(--navy); font-weight: 700; color: var(--navy); }
+.item { display: grid; grid-template-columns: 3.5em 1fr; gap: 12px; padding: 14px 0; border-bottom: 1px solid var(--line); }
+.time { color: var(--muted); font-variant-numeric: tabular-nums; padding-top: 2px; }
+.country { display: inline-block; font-size: 12px; color: #fff; background: var(--red); padding: 1px 6px; border-radius: 2px; margin-bottom: 4px; }
+.itemTitle { font-size: 17px; line-height: 1.5; margin: 0 0 4px; font-family: var(--font-serif), serif; }
+.itemTitle a { color: var(--ink); }
+.itemLead { margin: 0; color: var(--muted); font-size: 14px; line-height: 1.7; }
+.pager { display: flex; justify-content: space-between; align-items: center; margin: 24px 0; }
+
+/* 数字の囲みとグラフ */
+.dataBox { margin: 24px 0; padding: 16px 20px; border: 1px solid var(--line); border-left: 4px solid var(--gold); background: #fbfaf6; }
+.dataFigure { display: flex; align-items: baseline; gap: 12px; flex-wrap: wrap; margin-bottom: 8px; }
+.dataFigure strong { font-size: 32px; color: var(--navy); }
+.chart { width: 100%; height: auto; margin: 8px 0; }
+.dataBox figcaption { font-size: 12px; color: var(--muted); }
+
+/* 自社広告 */
+.promo a { display: flex; flex-direction: column; gap: 4px; padding: 14px 16px; border: 1px solid var(--line); background: #fff; color: var(--ink); text-decoration: none; }
+.promo a:hover { border-color: var(--gold); }
+.promoLabel { align-self: flex-start; font-size: 11px; color: var(--muted); border: 1px solid var(--muted); padding: 0 4px; }
+.promoText { font-size: 13px; color: var(--muted); }
+.promoCta { font-size: 13px; color: var(--red); font-weight: 700; }
+.promoImage { width: 100%; height: auto; }
+.promo-article { margin: 32px 0; }
+.promo-sidebar { margin-bottom: 24px; }
+.promo-mobile-bottom { display: none; }
+@media (max-width: 760px) {
+  .promo-sidebar { display: none; }
+  .promo-mobile-bottom { display: block; position: fixed; left: 0; right: 0; bottom: 0; z-index: 10; }
+  .promo-mobile-bottom a { flex-direction: row; align-items: center; padding: 8px 12px; border-width: 1px 0 0; }
+}
+
+/* 購読欄 */
+.subscribe { padding: 20px; background: var(--navy); color: #fff; }
+.subscribe .note { color: #d9dde8; }
+.subscribeCompact { margin: 0; }
+.subscribeTitle { font-weight: 700; margin: 0 0 8px; }
+.subscribeRow { display: flex; gap: 8px; }
+.subscribeRow input[type="email"] { flex: 1; padding: 8px 10px; border: 1px solid var(--line); font-size: 15px; min-width: 0; }
+.subscribeRow button { padding: 8px 16px; background: var(--red); color: #fff; border: 0; font-weight: 700; cursor: pointer; }
+.honeypot { position: absolute; left: -9999px; width: 1px; height: 1px; }
+.note { font-size: 12px; color: var(--muted); margin: 8px 0 0; }

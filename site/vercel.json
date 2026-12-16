@@ -1,0 +1,18 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "ignoreCommand": "git diff --quiet HEAD^ HEAD -- ../articles ../images ../trade-shows ../taxonomy.json ../config/publish_from.txt .",
+  "schedules": {
+    "digest-daily": {
+      "schedule": "0 7 * * *",
+      "timezone": "Asia/Tokyo",
+      "path": "/api/digest/daily/",
+      "requestMethod": "POST"
+    },
+    "digest-weekly": {
+      "schedule": "5 7 * * 1",
+      "timezone": "Asia/Tokyo",
+      "path": "/api/digest/weekly/",
+      "requestMethod": "POST"
+    }
+  }
+}
