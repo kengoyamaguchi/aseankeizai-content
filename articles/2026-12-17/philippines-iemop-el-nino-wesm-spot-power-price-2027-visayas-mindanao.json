@@ -1,0 +1,67 @@
+{
+  "slug": "philippines-iemop-el-nino-wesm-spot-power-price-2027-visayas-mindanao",
+  "title": "比卸電力のスポット価格、2027年はビサヤ・ミンダナオで1kWh11〜12ペソ見通し",
+  "country": "フィリピン",
+  "category": "エネルギー・環境",
+  "articleType": "news",
+  "lead": "フィリピンの卸電力市場（WESM）を運営するIEMOPは12月16日、エルニーニョのもとで2027年のスポット価格がビサヤとミンダナオで1kWhあたり11〜12ペソ（約28〜30円）になるとの見通しを示した。水力の発電量の減少で供給の余裕が細り、ビサヤでは夏に電力不足の警報が出る見通しだ。",
+  "summaryHtml": "<ul><li>IEMOPのカチョ氏は12月16日、2027年のWESM価格がビサヤ・ミンダナオで1kWhあたり11〜12ペソになるとの見通しを示した。ルソンは9ペソの見通し。</li><li>地域別の上限価格（SPC）が無ければ、ビサヤでは18〜20ペソに達していた可能性があるという。</li><li>エルニーニョは2027年前半まで続く見通しで、ミンダナオの水力発電が夏に大きく減るおそれがある。</li><li>11月のWESM価格は1kWhあたり7.42ペソで、前月から15.6%下がった。</li><li>2027年夏もビサヤの系統で電力不足の警報が出る見通し。</li></ul>",
+  "bodyHtml": "<h3>エルニーニョで2027年も高値圏</h3><p>経済紙ビジネスワールド（BusinessWorld）、ビジネスミラー（BusinessMirror）、政府系のフィリピン通信（PNA）によると、卸電力市場の運営会社IEMOP（Independent Electricity Market Operator of the Philippines）のイシドロ・カチョ（Isidro Cacho Jr.）氏は12月16日、記者向けの会合で、2027年のWESMの価格見通しを示した。ビサヤとミンダナオでは1kWhあたり11〜12ペソ（約28〜30円）、ルソンは9ペソ前後になるという。</p><p>背景にはエルニーニョがある。ビジネスワールドによると、エルニーニョは強まりながら2027年前半まで続く見通しで、水力の発電量が落ちるおそれがある。ミンダナオでは700メガワット（MW）の水力が、夏には600〜700MW減るのが通例だという。PNAによると、2027年夏もビサヤの系統では電力不足を知らせる黄色・赤色の警報が出る見通しである。ビジネスワールドによると、フィリピン全体では今年、赤色の警報が56回、黄色が137回出た。</p><h3>地域別の上限価格が上振れを抑える</h3><p>エネルギー規制委員会（ERC）は2026年8月、全国一律の上限に代えて、ビサヤとミンダナオに地域別の上限価格（SPC）を導入した。72時間の移動平均が約12.41ペソを超えると発動し、価格を抑える仕組みである。WESM価格は8月の18〜19ペソ前後から12ペソ前後に下がった。カチョ氏は、SPCが無ければビサヤの価格は18〜20ペソ程度に達していた可能性があると説明した。ビジネスワールドは19〜20ペソ、ビジネスミラーは18〜20ペソと伝えており、数字に幅がある。</p><p>足元では価格が落ち着いている。11月のWESM価格は1kWhあたり7.42ペソで、10月の8.79ペソから15.6%下がった。地域別ではルソンが6.38ペソ、ビサヤが9.86ペソ、ミンダナオが9.88ペソで、ルソンとの差が目立つ。</p><h3>蓄電池と新規電源が鍵、工場の電力費に影響</h3><p>供給面では、蓄電池（BESS）約200MWが稼働する見込みで、うち100MW超はパナイ島とネグロス島で試運転中である。エネルギー省は発電・蓄電の62事業、計4.2ギガワットの手続きを急いでおり、2028年までに10ギガワットを追加する目標を掲げる。</p><p>セブやミンダナオに工場や拠点を持つ日系企業にとって、卸電力の価格は電気料金や自家発電の採算に直結する。エルニーニョの影響がどこまで強まるか、新しい電源と蓄電池が夏の需要期までに間に合うかが焦点となる。</p>",
+  "dataFigure": "11〜12ペソ",
+  "dataLabel": "2027年のビサヤ・ミンダナオのWESM価格見通し（1kWhあたり）",
+  "dataSource": "BusinessWorld、BusinessMirror、2026年12月16日",
+  "chart": {
+    "bars": [
+      {
+        "label": "ルソン",
+        "value": 6.38,
+        "display": "6.38ペソ"
+      },
+      {
+        "label": "ビサヤ",
+        "value": 9.86,
+        "display": "9.86ペソ"
+      },
+      {
+        "label": "ミンダナオ",
+        "value": 9.88,
+        "display": "9.88ペソ"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "name": "BusinessWorld",
+      "title": "El Niño to keep spot power prices above P10/kWh",
+      "url": "https://bworldonline.com/top-stories/2026/12/16/801667/el-nino-to-keep-spot-power-prices-above-p10-kwh/",
+      "date": "2026-12-16"
+    },
+    {
+      "name": "BusinessMirror",
+      "title": "Softer electricity spot prices seen on new capacity, SPC",
+      "url": "https://businessmirror.com.ph/2026/12/16/softer-electricity-spot-prices-seen-on-new-capacity-spc/",
+      "date": "2026-12-16"
+    },
+    {
+      "name": "Philippine News Agency",
+      "title": "IEMOP exec forecasts sustained electricity price cap implementation",
+      "url": "https://www.pna.gov.ph/article/iemop-exec-forecasts-sustained-electricity-price-cap-implementation",
+      "date": "2026-12-16"
+    }
+  ],
+  "seoTitle": "比卸電力、2027年は11〜12ペソ見通し",
+  "seoDescription": "フィリピンの卸電力市場を運営するIEMOPは、エルニーニョで2027年のスポット価格がビサヤ・ミンダナオで1kWh11〜12ペソになると予想。上限価格が上振れを抑える。",
+  "tags": [
+    "フィリピン",
+    "IEMOP",
+    "WESM",
+    "卸電力",
+    "エルニーニョ",
+    "ビサヤ",
+    "ミンダナオ",
+    "ERC"
+  ],
+  "publishAt": "2026-12-17T06:20:00+09:00",
+  "language": "ja",
+  "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/philippines-iemop-el-nino-wesm-spot-power-price-2027-visayas-mindanao.png"
+}

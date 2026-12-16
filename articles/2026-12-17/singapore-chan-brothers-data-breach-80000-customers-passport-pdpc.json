@@ -1,0 +1,41 @@
+{
+  "slug": "singapore-chan-brothers-data-breach-80000-customers-passport-pdpc",
+  "title": "シンガポールの旅行会社チャン・ブラザーズ、顧客約8万人の旅券情報など流出の恐れ",
+  "country": "シンガポール",
+  "category": "観光・航空",
+  "articleType": "news",
+  "lead": "シンガポールの旅行会社チャン・ブラザーズは12月16日、外部委託先のサーバーへの不正アクセスで、顧客約8万人の旅券情報や連絡先が流出した恐れがあると公表した。個人情報保護委員会（PDPC）が調査している。同国では空港運営会社などで個人データの流出が相次いでいる。",
+  "summaryHtml": "<ul><li>チャン・ブラザーズ・トラベルとチャンズ・ワールド・ホリデーズの顧客約8万人の個人データが、サイバー攻撃で流出した恐れがある。</li><li>予約関連のシステムを支える外部委託先のサーバーに不正アクセスがあった。発見は12月10日。</li><li>対象は旅券の情報、メールアドレス、電話番号で、クレジットカードと銀行口座の情報は含まれない。</li><li>PDPCが調査し、サイバーセキュリティ庁（CSA）も同社に助言している。</li></ul>",
+  "bodyHtml": "<h3>委託先のサーバーに不正アクセス</h3><p>シンガポールのニュース局CNAと英字紙ストレーツ・タイムズ（The Straits Times）によると、旅行会社チャン・ブラザーズ・グループ（Chan Brothers Group）は12月16日、傘下のチャン・ブラザーズ・トラベル（Chan Brothers Travel）とチャンズ・ワールド・ホリデーズ（Chan's World Holidays）の顧客約8万人の個人データが、サイバー攻撃で流出した恐れがあると公表した。予約関連のシステムを支える外部委託先のサーバーに不正アクセスがあった。委託先の名前は明らかにしていない。</p><p>同社は12月10日に異常を見つけ、12月15日付で顧客にメールで知らせた。ストレーツ・タイムズによると、同社はメールで顧客に謝罪した。旅行の手配などのサービスには影響が出ていない。</p><h3>旅券情報を含み、カード情報は対象外</h3><p>流出した恐れがあるのは、旅券の情報、メールアドレス、連絡先の電話番号である。クレジットカードと銀行口座の情報は含まれないとしている。CNAによると外国の旅券を持つ顧客は約5%で、ストレーツ・タイムズによると約95%は国内の旅券の保有者だと同社が確認した。</p><p>個人情報保護委員会（PDPC）が調査しており、ストレーツ・タイムズによると、サイバーセキュリティ庁（CSA）も被害を抑える対策について助言するため同社に連絡した。同社は2019年にも、500人超の顧客データが公開状態になったとしてPDPCの調査を受け、2020年に警告を受けている。</p><h3>流出が相次ぐ中で委託先の管理が課題に</h3><p>シンガポールでは12月に入り、チャンギ空港グループが旅客約170万人分の予約・旅券情報の流出を公表したほか、自動車売買サイトでも会員データへの不正アクセスが明らかになった。今回は自社ではなく委託先のシステムが狙われた。旅券情報は、なりすましや詐欺に悪用される恐れがあり、受け取ったメールや電話への注意が必要になる。</p><p>現地で顧客データを扱う日系の旅行・サービス企業にとっても、委託先のセキュリティ管理や、流出時に顧客へ知らせる手順を見直す材料になるとみられる。PDPCの調査結果と、同社が講じる再発防止策が注目される。</p>",
+  "dataFigure": "約8万人",
+  "dataLabel": "個人データが流出した恐れのあるチャン・ブラザーズの顧客数",
+  "dataSource": "CNA、The Straits Times、2026年12月16日",
+  "sources": [
+    {
+      "name": "CNA",
+      "title": "Personal data of about 80,000 Chan Brothers customers compromised in cybersecurity incident",
+      "url": "https://www.channelnewsasia.com/singapore/chan-brothers-80-thousand-customers-affected-data-breach-6719566",
+      "date": "2026-12-16"
+    },
+    {
+      "name": "The Straits Times",
+      "title": "Personal data of about 80,000 customers of Chan Brothers Group exposed after data breach",
+      "url": "https://www.straitstimes.com/singapore/chan-brothers-hit-by-data-breach-pdpc-probing-incident-which-potentially-exposed-customers-details",
+      "date": "2026-12-16"
+    }
+  ],
+  "seoTitle": "チャン・ブラザーズ、約8万人分流出か",
+  "seoDescription": "シンガポールの旅行会社チャン・ブラザーズが、委託先サーバーへの不正アクセスで顧客約8万人の旅券情報などが流出した恐れがあると公表。PDPCが調査している。",
+  "tags": [
+    "シンガポール",
+    "チャン・ブラザーズ",
+    "Chan Brothers",
+    "個人データ",
+    "情報流出",
+    "PDPC",
+    "サイバー攻撃"
+  ],
+  "publishAt": "2026-12-17T06:40:00+09:00",
+  "language": "ja",
+  "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/singapore-chan-brothers-data-breach-80000-customers-passport-pdpc.png"
+}

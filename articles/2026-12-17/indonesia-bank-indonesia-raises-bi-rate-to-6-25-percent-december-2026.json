@@ -1,0 +1,66 @@
+{
+  "slug": "indonesia-bank-indonesia-raises-bi-rate-to-6-25-percent-december-2026",
+  "title": "インドネシア中銀、政策金利を6.25%に引き上げ 2会合連続でルピア安定を優先",
+  "country": "インドネシア",
+  "category": "金融・市場",
+  "articleType": "news",
+  "lead": "インドネシア銀行（中央銀行）は12月16日、政策金利のBIレートを0.25ポイント引き上げ6.25%とした。11月に続く2会合連続の利上げである。ルピアの安定を強めるとともに、2027年の物価上昇率を目標内に抑えるための先手の対応と説明した。",
+  "summaryHtml": "<ul><li>インドネシア銀行は12月15〜16日の理事会で、BIレートを6.00%から6.25%に引き上げた。</li><li>翌日物の預金金利は5.50%、貸出金利は7.00%に、それぞれ0.25ポイント上げた。</li><li>理由は、世界の不確実性の中でのルピアの安定と、2027年の物価上昇率を目標の2.5±1%に収めるための先手の対応。</li><li>ルピアは12月15日に1ドル＝1万8,415ルピアで、11月末より0.14%安かった。</li><li>中銀の成長率予測は2026年が4.9〜5.7%、2027年が5.2〜6.0%。</li></ul>",
+  "bodyHtml": "<h3>2会合連続の0.25ポイント利上げ</h3><p>インドネシア銀行（Bank Indonesia）の発表と経済紙コンタン（Kontan）、国営アンタラ通信によると、中銀は12月15〜16日の理事会で政策金利のBIレートを0.25ポイント引き上げ、6.25%とした。11月17〜18日の会合で6.00%に上げたのに続く、2会合連続の利上げである。翌日物の預金ファシリティ金利は5.50%、貸出ファシリティ金利は7.00%で、いずれも0.25ポイント上げた。</p><p>デスリー・ダマヤンティ（Destry Damayanti）総裁は、世界の不確実性が続く中でルピアの安定を一段と強めることを第一の理由に挙げた。あわせて、2027年の消費者物価上昇率を目標の2.5±1%に収めるための先手の措置だと説明した。ルピアは12月15日時点で1ドル＝1万8,415ルピアと、11月末に比べ0.14%安い水準にある。</p><h3>物価は鈍化、資本は純流入も株式からは流出</h3><p>足元の物価はむしろ落ち着いている。11月の消費者物価は前年同月比3.01%で、10月の3.23%から鈍化した。コア物価は2.41%である。それでも利上げに踏み切ったのは、通貨安が輸入物価を通じて来年の物価を押し上げるのを防ぐ狙いとみられる。</p><p>資本の動きを見ると、10〜12月期（12月14日まで）は50.9億ドル（約8,100億円）の純流入だった一方、株式市場からは13.1億ドルが流出した。11月末の外貨準備は1,479億ドルで、輸入の5.2か月分にあたる。中銀は2026年の成長率を4.9〜5.7%、2027年を5.2〜6.0%と予測し、11月の銀行貸出の伸びは前年同月比13.79%だった。</p><h3>借り入れ負担と外貨の手当てに影響</h3><p>今回の決定では、クレジットカードの最低返済額（請求額の5%）などの措置を2027年6月30日まで延長することも決めた。輸出企業が裏付け書類なしで外貨を買える仕組みは2027年2月の導入を目指す。</p><p>現地で事業を営む日系企業にとっては、ルピア建ての借り入れ金利の上昇が設備投資や運転資金の負担に響く可能性がある。一方で、通貨の安定が進めば、輸入部材の調達コストや本社への送金の見通しは立てやすくなる。物価が鈍化する中での利上げが景気をどこまで冷やすか、次回以降の会合で追加の利上げに動くかが注目される。</p>",
+  "dataFigure": "6.25%",
+  "dataLabel": "インドネシア銀行の政策金利（BIレート、12月16日決定）",
+  "dataSource": "インドネシア銀行、2026年12月16日",
+  "chart": {
+    "bars": [
+      {
+        "label": "11月",
+        "value": 6,
+        "display": "6.00%"
+      },
+      {
+        "label": "12月",
+        "value": 6.25,
+        "display": "6.25%"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "name": "Bank Indonesia",
+      "title": "BI-Rate Naik 25 bps menjadi 6,25%: Memperkuat Stabilitas, Mendukung Pertumbuhan Ekonomi",
+      "url": "https://www.bi.go.id/id/publikasi/ruang-media/news-release/Pages/sp_2827126.aspx",
+      "date": "2026-12-16"
+    },
+    {
+      "name": "Kontan",
+      "title": "Bank Indonesia Naikkan BI-Rate Jadi 6,25% pada RDG Desember 2026",
+      "url": "https://nasional.kontan.co.id/news/bank-indonesia-naikkan-bi-rate-jadi-625-pada-rdg-desember-2026",
+      "date": "2026-12-16"
+    },
+    {
+      "name": "ANTARA",
+      "title": "BI naikkan BI-Rate 25 bps jadi 6,25 persen pada RDG Desember 2026",
+      "url": "https://www.antaranews.com/berita/5923646/bi-naikkan-bi-rate-25-bps-jadi-625-persen-pada-rdg-desember-2026",
+      "date": "2026-12-16"
+    },
+    {
+      "name": "Kontan",
+      "title": "Rupiah Kian Lemah, Bank Indonesia Kerek BI-Rate Jadi 6% pada RDG November 2026",
+      "url": "https://nasional.kontan.co.id/news/rupiah-kian-lemah-bank-indonesia-kerek-bi-rate-jadi-6-pada-rdg-november-2026",
+      "date": "2026-11-18"
+    }
+  ],
+  "seoTitle": "インドネシア中銀、政策金利6.25%に",
+  "seoDescription": "インドネシア銀行は12月16日、政策金利を0.25ポイント上げ6.25%とした。2会合連続の利上げで、ルピアの安定と2027年の物価目標の達成を理由に挙げた。",
+  "tags": [
+    "インドネシア",
+    "インドネシア銀行",
+    "BIレート",
+    "利上げ",
+    "ルピア",
+    "デスリー・ダマヤンティ"
+  ],
+  "publishAt": "2026-12-17T05:00:00+09:00",
+  "language": "ja",
+  "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/indonesia-bank-indonesia-raises-bi-rate-to-6-25-percent-december-2026.png"
+}

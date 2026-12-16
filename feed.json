@@ -1,7 +1,587 @@
 {
-  "generatedAt": "2026-12-16T20:26:45+09:00",
+  "generatedAt": "2026-12-17T03:09:07+09:00",
   "site": "東南アジア経済新聞",
   "articles": [
+    {
+      "slug": "singapore-chan-brothers-data-breach-80000-customers-passport-pdpc",
+      "title": "シンガポールの旅行会社チャン・ブラザーズ、顧客約8万人の旅券情報など流出の恐れ",
+      "country": "シンガポール",
+      "category": "観光・航空",
+      "articleType": "news",
+      "lead": "シンガポールの旅行会社チャン・ブラザーズは12月16日、外部委託先のサーバーへの不正アクセスで、顧客約8万人の旅券情報や連絡先が流出した恐れがあると公表した。個人情報保護委員会（PDPC）が調査している。同国では空港運営会社などで個人データの流出が相次いでいる。",
+      "summaryHtml": "<ul><li>チャン・ブラザーズ・トラベルとチャンズ・ワールド・ホリデーズの顧客約8万人の個人データが、サイバー攻撃で流出した恐れがある。</li><li>予約関連のシステムを支える外部委託先のサーバーに不正アクセスがあった。発見は12月10日。</li><li>対象は旅券の情報、メールアドレス、電話番号で、クレジットカードと銀行口座の情報は含まれない。</li><li>PDPCが調査し、サイバーセキュリティ庁（CSA）も同社に助言している。</li></ul>",
+      "bodyHtml": "<h3>委託先のサーバーに不正アクセス</h3><p>シンガポールのニュース局CNAと英字紙ストレーツ・タイムズ（The Straits Times）によると、旅行会社チャン・ブラザーズ・グループ（Chan Brothers Group）は12月16日、傘下のチャン・ブラザーズ・トラベル（Chan Brothers Travel）とチャンズ・ワールド・ホリデーズ（Chan's World Holidays）の顧客約8万人の個人データが、サイバー攻撃で流出した恐れがあると公表した。予約関連のシステムを支える外部委託先のサーバーに不正アクセスがあった。委託先の名前は明らかにしていない。</p><p>同社は12月10日に異常を見つけ、12月15日付で顧客にメールで知らせた。ストレーツ・タイムズによると、同社はメールで顧客に謝罪した。旅行の手配などのサービスには影響が出ていない。</p><h3>旅券情報を含み、カード情報は対象外</h3><p>流出した恐れがあるのは、旅券の情報、メールアドレス、連絡先の電話番号である。クレジットカードと銀行口座の情報は含まれないとしている。CNAによると外国の旅券を持つ顧客は約5%で、ストレーツ・タイムズによると約95%は国内の旅券の保有者だと同社が確認した。</p><p>個人情報保護委員会（PDPC）が調査しており、ストレーツ・タイムズによると、サイバーセキュリティ庁（CSA）も被害を抑える対策について助言するため同社に連絡した。同社は2019年にも、500人超の顧客データが公開状態になったとしてPDPCの調査を受け、2020年に警告を受けている。</p><h3>流出が相次ぐ中で委託先の管理が課題に</h3><p>シンガポールでは12月に入り、チャンギ空港グループが旅客約170万人分の予約・旅券情報の流出を公表したほか、自動車売買サイトでも会員データへの不正アクセスが明らかになった。今回は自社ではなく委託先のシステムが狙われた。旅券情報は、なりすましや詐欺に悪用される恐れがあり、受け取ったメールや電話への注意が必要になる。</p><p>現地で顧客データを扱う日系の旅行・サービス企業にとっても、委託先のセキュリティ管理や、流出時に顧客へ知らせる手順を見直す材料になるとみられる。PDPCの調査結果と、同社が講じる再発防止策が注目される。</p>",
+      "dataFigure": "約8万人",
+      "dataLabel": "個人データが流出した恐れのあるチャン・ブラザーズの顧客数",
+      "dataSource": "CNA、The Straits Times、2026年12月16日",
+      "sources": [
+        {
+          "name": "CNA",
+          "title": "Personal data of about 80,000 Chan Brothers customers compromised in cybersecurity incident",
+          "url": "https://www.channelnewsasia.com/singapore/chan-brothers-80-thousand-customers-affected-data-breach-6719566",
+          "date": "2026-12-16"
+        },
+        {
+          "name": "The Straits Times",
+          "title": "Personal data of about 80,000 customers of Chan Brothers Group exposed after data breach",
+          "url": "https://www.straitstimes.com/singapore/chan-brothers-hit-by-data-breach-pdpc-probing-incident-which-potentially-exposed-customers-details",
+          "date": "2026-12-16"
+        }
+      ],
+      "seoTitle": "チャン・ブラザーズ、約8万人分流出か",
+      "seoDescription": "シンガポールの旅行会社チャン・ブラザーズが、委託先サーバーへの不正アクセスで顧客約8万人の旅券情報などが流出した恐れがあると公表。PDPCが調査している。",
+      "tags": [
+        "シンガポール",
+        "チャン・ブラザーズ",
+        "Chan Brothers",
+        "個人データ",
+        "情報流出",
+        "PDPC",
+        "サイバー攻撃"
+      ],
+      "publishAt": "2026-12-17T06:40:00+09:00",
+      "language": "ja",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/singapore-chan-brothers-data-breach-80000-customers-passport-pdpc.png"
+    },
+    {
+      "slug": "thailand-dip-trademark-fast-track-registration-six-months",
+      "title": "タイ知的財産局、商標のFast Trackを刷新 出願から6か月で登録完了へ",
+      "country": "タイ",
+      "category": "企業・産業",
+      "articleType": "news",
+      "lead": "タイ商務省の知的財産局は、商標登録の迅速審査（Fast Track）を見直し、条件を満たす出願は6か月以内に登録まで終える仕組みに改めた。従来の手続きは平均で10.5か月を超えていた。タイで商標を取る日系企業などにとって、事業の立ち上げを早める材料になる。",
+      "summaryHtml": "<ul><li>知的財産局は、最初の審査結果を3〜6か月で出すだけだった従来のFast Trackを改めた。</li><li>新しい仕組みでは、認められた出願は4か月以内に公告され、異議が無ければ6か月以内に登録が完了する。</li><li>条件は、電子出願と通知のメール受け取り、区分2つ・商品役務20品目以内を推奨リストから選ぶこと、書類を出願時にそろえること。</li><li>急ぎの案件向けの特別のFast Trackは残し、3か月以内に最初の審査結果を出す。</li><li>開始日はまだ公表されていない。</li></ul>",
+      "bodyHtml": "<h3>出願から登録完了まで6か月に</h3><p>タイの経済紙タンセタキット（Thansettakij）と英字紙ネーション（The Nation）によると、タイ商務省の知的財産局（DIP）は、商標登録の迅速審査の仕組みを見直した。これまでのFirst Action Fast Trackは、出願から3〜6か月で最初の審査結果を出すことを約束するだけで、登録までの期間は短くならなかった。タンセタキットによると、通常の手続きでは登録までに平均10.5か月超かかっていた。</p><p>新しい仕組みでは、登録官が認めた出願は出願から4か月以内に公告される。公告の期間に異議が出なければ、出願から6か月以内に登録が完了する。この6か月には、出願人が登録料を払うまでの期間は含まれない。ジッティマー・シーターポーン（Jittima Srithaporn）局長のもとで進める行動計画DIP Oneの一環と位置づけている。</p><h3>使える条件は3つ</h3><p>新しいFast Trackを使うには、3つの条件を満たす必要がある。第1に、電子出願（e-Filing）で出し、知的財産局からの通知をメールで受け取ること。第2に、区分は2つまで、指定する商品・役務は合計20品目以内とし、局のサイトにある推奨リストから選ぶこと。第3に、出願の時点で必要書類をすべてそろえ、後から補正しないことである。条件を満たさない出願は通常の手続きで審査される。</p><p>食品医薬品局（FDA）の許可や製品規格の認証に審査結果の証明が要る場合など、急ぎの案件向けの特別のFast Trackは残す。こちらは出願から3か月以内に最初の審査結果を出す。</p><h3>進出企業の実務に影響</h3><p>タイでは、商標の審査結果が食品医薬品局（FDA）の許可や製品規格の認証の手続きで求められる場合がある。登録までの期間が読めるようになれば、日系の食品・化粧品メーカーや小売企業が商品の発売時期を決めやすくなるとみられる。一方で、推奨リスト外の商品名や3区分以上にまたがる出願は対象外となるため、どの出願を迅速審査に回すかの選別が必要になる。開始日はまだ示されておらず、運用の詳細の公表が待たれる。</p>",
+      "dataFigure": "6か月",
+      "dataLabel": "新しいFast Trackで商標登録が完了するまでの期間（出願から）",
+      "dataSource": "Thansettakij、The Nation、2026年12月16日",
+      "chart": {
+        "bars": [
+          {
+            "label": "従来平均",
+            "value": 10.5,
+            "display": "10.5か月超"
+          },
+          {
+            "label": "新制度",
+            "value": 6,
+            "display": "6か月以内"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "name": "Thansettakij",
+          "title": "กรมทรัพย์สินฯ ปรับโฉม Fast Track จดทะเบียนเครื่องหมายการค้าเหลือ 6 เดือน",
+          "url": "https://www.thansettakij.com/economy/675994",
+          "date": "2026-12-16"
+        },
+        {
+          "name": "The Nation",
+          "title": "Thailand Cuts Fast-Track Trademark Registration to Six Months to Boost Businesses",
+          "url": "https://www.nationthailand.com/business/trade/40074706",
+          "date": "2026-12-16"
+        }
+      ],
+      "seoTitle": "タイ、商標登録を6か月に短縮",
+      "seoDescription": "タイ知的財産局が商標のFast Trackを見直し、条件を満たす出願は6か月以内に登録完了とする。従来は平均10.5か月超。電子出願などが条件。",
+      "tags": [
+        "タイ",
+        "知的財産局",
+        "商標",
+        "Fast Track",
+        "タイ商務省",
+        "電子出願"
+      ],
+      "publishAt": "2026-12-17T06:30:00+09:00",
+      "language": "ja",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/thailand-dip-trademark-fast-track-registration-six-months.png"
+    },
+    {
+      "slug": "philippines-iemop-el-nino-wesm-spot-power-price-2027-visayas-mindanao",
+      "title": "比卸電力のスポット価格、2027年はビサヤ・ミンダナオで1kWh11〜12ペソ見通し",
+      "country": "フィリピン",
+      "category": "エネルギー・環境",
+      "articleType": "news",
+      "lead": "フィリピンの卸電力市場（WESM）を運営するIEMOPは12月16日、エルニーニョのもとで2027年のスポット価格がビサヤとミンダナオで1kWhあたり11〜12ペソ（約28〜30円）になるとの見通しを示した。水力の発電量の減少で供給の余裕が細り、ビサヤでは夏に電力不足の警報が出る見通しだ。",
+      "summaryHtml": "<ul><li>IEMOPのカチョ氏は12月16日、2027年のWESM価格がビサヤ・ミンダナオで1kWhあたり11〜12ペソになるとの見通しを示した。ルソンは9ペソの見通し。</li><li>地域別の上限価格（SPC）が無ければ、ビサヤでは18〜20ペソに達していた可能性があるという。</li><li>エルニーニョは2027年前半まで続く見通しで、ミンダナオの水力発電が夏に大きく減るおそれがある。</li><li>11月のWESM価格は1kWhあたり7.42ペソで、前月から15.6%下がった。</li><li>2027年夏もビサヤの系統で電力不足の警報が出る見通し。</li></ul>",
+      "bodyHtml": "<h3>エルニーニョで2027年も高値圏</h3><p>経済紙ビジネスワールド（BusinessWorld）、ビジネスミラー（BusinessMirror）、政府系のフィリピン通信（PNA）によると、卸電力市場の運営会社IEMOP（Independent Electricity Market Operator of the Philippines）のイシドロ・カチョ（Isidro Cacho Jr.）氏は12月16日、記者向けの会合で、2027年のWESMの価格見通しを示した。ビサヤとミンダナオでは1kWhあたり11〜12ペソ（約28〜30円）、ルソンは9ペソ前後になるという。</p><p>背景にはエルニーニョがある。ビジネスワールドによると、エルニーニョは強まりながら2027年前半まで続く見通しで、水力の発電量が落ちるおそれがある。ミンダナオでは700メガワット（MW）の水力が、夏には600〜700MW減るのが通例だという。PNAによると、2027年夏もビサヤの系統では電力不足を知らせる黄色・赤色の警報が出る見通しである。ビジネスワールドによると、フィリピン全体では今年、赤色の警報が56回、黄色が137回出た。</p><h3>地域別の上限価格が上振れを抑える</h3><p>エネルギー規制委員会（ERC）は2026年8月、全国一律の上限に代えて、ビサヤとミンダナオに地域別の上限価格（SPC）を導入した。72時間の移動平均が約12.41ペソを超えると発動し、価格を抑える仕組みである。WESM価格は8月の18〜19ペソ前後から12ペソ前後に下がった。カチョ氏は、SPCが無ければビサヤの価格は18〜20ペソ程度に達していた可能性があると説明した。ビジネスワールドは19〜20ペソ、ビジネスミラーは18〜20ペソと伝えており、数字に幅がある。</p><p>足元では価格が落ち着いている。11月のWESM価格は1kWhあたり7.42ペソで、10月の8.79ペソから15.6%下がった。地域別ではルソンが6.38ペソ、ビサヤが9.86ペソ、ミンダナオが9.88ペソで、ルソンとの差が目立つ。</p><h3>蓄電池と新規電源が鍵、工場の電力費に影響</h3><p>供給面では、蓄電池（BESS）約200MWが稼働する見込みで、うち100MW超はパナイ島とネグロス島で試運転中である。エネルギー省は発電・蓄電の62事業、計4.2ギガワットの手続きを急いでおり、2028年までに10ギガワットを追加する目標を掲げる。</p><p>セブやミンダナオに工場や拠点を持つ日系企業にとって、卸電力の価格は電気料金や自家発電の採算に直結する。エルニーニョの影響がどこまで強まるか、新しい電源と蓄電池が夏の需要期までに間に合うかが焦点となる。</p>",
+      "dataFigure": "11〜12ペソ",
+      "dataLabel": "2027年のビサヤ・ミンダナオのWESM価格見通し（1kWhあたり）",
+      "dataSource": "BusinessWorld、BusinessMirror、2026年12月16日",
+      "chart": {
+        "bars": [
+          {
+            "label": "ルソン",
+            "value": 6.38,
+            "display": "6.38ペソ"
+          },
+          {
+            "label": "ビサヤ",
+            "value": 9.86,
+            "display": "9.86ペソ"
+          },
+          {
+            "label": "ミンダナオ",
+            "value": 9.88,
+            "display": "9.88ペソ"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "name": "BusinessWorld",
+          "title": "El Niño to keep spot power prices above P10/kWh",
+          "url": "https://bworldonline.com/top-stories/2026/12/16/801667/el-nino-to-keep-spot-power-prices-above-p10-kwh/",
+          "date": "2026-12-16"
+        },
+        {
+          "name": "BusinessMirror",
+          "title": "Softer electricity spot prices seen on new capacity, SPC",
+          "url": "https://businessmirror.com.ph/2026/12/16/softer-electricity-spot-prices-seen-on-new-capacity-spc/",
+          "date": "2026-12-16"
+        },
+        {
+          "name": "Philippine News Agency",
+          "title": "IEMOP exec forecasts sustained electricity price cap implementation",
+          "url": "https://www.pna.gov.ph/article/iemop-exec-forecasts-sustained-electricity-price-cap-implementation",
+          "date": "2026-12-16"
+        }
+      ],
+      "seoTitle": "比卸電力、2027年は11〜12ペソ見通し",
+      "seoDescription": "フィリピンの卸電力市場を運営するIEMOPは、エルニーニョで2027年のスポット価格がビサヤ・ミンダナオで1kWh11〜12ペソになると予想。上限価格が上振れを抑える。",
+      "tags": [
+        "フィリピン",
+        "IEMOP",
+        "WESM",
+        "卸電力",
+        "エルニーニョ",
+        "ビサヤ",
+        "ミンダナオ",
+        "ERC"
+      ],
+      "publishAt": "2026-12-17T06:20:00+09:00",
+      "language": "ja",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/philippines-iemop-el-nino-wesm-spot-power-price-2027-visayas-mindanao.png"
+    },
+    {
+      "slug": "thailand-cabinet-excise-tax-liquid-dietary-supplements-14-percent",
+      "title": "タイ閣議、液体の栄養補助食品に物品税 炭酸入り14%・加糖10%・果汁3%",
+      "country": "タイ",
+      "category": "政治・政策",
+      "articleType": "news",
+      "lead": "タイ政府は12月15日の閣議で、液体の栄養補助食品に物品税の区分を新たに設けることを承認した。一部の機能性飲料が登録を飲料から栄養補助食品に変え、税負担に差が生じていたためで、税率は既存の機能性飲料にそろえる。飲料・食品メーカーの商品区分の判断に影響しそうだ。",
+      "summaryHtml": "<ul><li>12月15日の閣議で、液体の栄養補助食品に物品税の新しい区分を設けることを承認した。</li><li>対象は容量100ミリリットル以上の液体の栄養補助食品。</li><li>従価税は、炭酸入りが14%、甘味料や香料を加えたものが10%、果汁・野菜汁入りが3%。</li><li>3区分とも、糖分の量に応じて1リットルあたり0〜5バーツの甘さ税もかかる。</li><li>物品税局長は、税収の増加が目的ではないと説明した。施行日は示されていない。</li></ul>",
+      "bodyHtml": "<h3>機能性飲料との税負担の差をなくす</h3><p>タイのニュースサイト、タイパブリカ（Thaipublica）と英字紙バンコク・ポスト（Bangkok Post）によると、タイ政府は12月15日の閣議で、液体の栄養補助食品に物品税の新しい区分を設けることを承認した。きっかけは、一部の機能性飲料（ファンクショナル・ドリンク）が、食品としての登録を飲料から栄養補助食品に切り替え、物品税の負担に差が生じていたことである。すでに課税されている機能性飲料との公平を保ち、徴税の効率を高める狙いがある。</p><h3>税率は3区分、甘さ税も上乗せ</h3><p>タイパブリカによると、対象は容量が100ミリリットル以上の液体の栄養補助食品である。価格に応じた従価税の税率は3つに分かれる。二酸化炭素を加えたものや炭酸にする処理をしたものは14%、砂糖などの甘味料や香料を加えたものは10%、果汁や野菜汁を含むものは3%となる。</p><p>3区分とも、現行の飲料と同じく、糖分の量に応じて1リットルあたり0〜5バーツ（約0〜24円）の甘さ税もかかる。物品税局のポンチャイ・ティラウェート（Pornchai Thiraveja）局長は、税率はいま機能性飲料にかけている率と同じで、税収を増やすことを狙ったものではないと説明した。施行日や税収の見込みは明らかにされていない。</p><h3>メーカーは商品区分の見直しが必要に</h3><p>今回の改正で、栄養補助食品として登録していた液体製品も課税の対象となるため、各社は自社製品がどの区分に当たるかを確かめ、価格設定を見直す必要が出てくるとみられる。関連法令の公布と施行日、移行期間の有無が今後の注目点となる。</p>",
+      "dataFigure": "14%",
+      "dataLabel": "炭酸入りの液体栄養補助食品にかける物品税率（従価税）",
+      "dataSource": "Thaipublica、2026年12月15日",
+      "chart": {
+        "bars": [
+          {
+            "label": "炭酸入り",
+            "value": 14,
+            "display": "14%"
+          },
+          {
+            "label": "加糖",
+            "value": 10,
+            "display": "10%"
+          },
+          {
+            "label": "果汁入り",
+            "value": 3,
+            "display": "3%"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "name": "Thaipublica",
+          "title": "ครม. เห็นชอบเพิ่มพิกัดอัตราภาษีผลิตภัณฑ์เสริมอาหารในรูปแบบของเหลว",
+          "url": "https://thaipublica.org/2026/12/cabinet-approves-liquid-dietary-supplement-tax/",
+          "date": "2026-12-15"
+        },
+        {
+          "name": "Bangkok Post",
+          "title": "Cabinet okays tax on dietary liquid supplements",
+          "url": "https://www.bangkokpost.com/business/general/3373255/cabinet-okays-tax-on-dietary-liquid-supplements",
+          "date": "2026-12-16"
+        }
+      ],
+      "seoTitle": "タイ、液体の栄養補助食品に物品税",
+      "seoDescription": "タイ閣議が液体の栄養補助食品に物品税の区分を新設。炭酸入り14%、加糖10%、果汁入り3%で、登録を変えた機能性飲料との税負担の差をなくす。",
+      "tags": [
+        "タイ",
+        "物品税",
+        "物品税局",
+        "栄養補助食品",
+        "機能性飲料",
+        "甘さ税"
+      ],
+      "publishAt": "2026-12-17T06:10:00+09:00",
+      "language": "ja",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/thailand-cabinet-excise-tax-liquid-dietary-supplements-14-percent.png"
+    },
+    {
+      "slug": "singapore-silicon-box-umc-panel-level-packaging-ai-chips-collaboration",
+      "title": "シリコン・ボックスと台湾UMC、AI半導体のパネル実装の商用化で協力",
+      "country": "シンガポール",
+      "category": "IT・スタートアップ",
+      "articleType": "news",
+      "lead": "シンガポールの半導体パッケージング企業シリコン・ボックスと台湾の受託製造大手UMCは12月16日、AI向け半導体のパネルレベル・パッケージングの商用化で協力すると発表した。技術協力は両社のシンガポールのチームが進めており、同国の先端パッケージングの集積を厚くする動きとなる。",
+      "summaryHtml": "<ul><li>シリコン・ボックスとUMCは12月16日、次世代のAIインフラやチップレット製品向けに、パネルレベル・パッケージングの商用化で協力すると発表した。</li><li>両社は、シリコン・ボックスのパネルサイズの配線基板と、UMCのシリコンブリッジ・深溝キャパシタ技術の統合を実証した。</li><li>シリコン・ボックスは2023年以降、インターポーザー不要の製品を20億個出荷したとしている。</li><li>UMCは2001年にシンガポールに進出し、同国は台湾以外で最大の拠点となっている。</li></ul>",
+      "bodyHtml": "<h3>パネルサイズでAIチップを統合</h3><p>シリコン・ボックス（Silicon Box）の発表と経済紙ビジネス・タイムズ（The Business Times）によると、同社と台湾の半導体受託製造大手、聯華電子（United Microelectronics Corporation、UMC）は12月16日、パネルレベル・パッケージングの商用化で協力すると発表した。対象は次世代のAIインフラやチップレット（小さな半導体を組み合わせる方式）の製品である。</p><p>両社は最初の節目として、シリコン・ボックスのパネルサイズの再配線層（RDL）インターポーザーと、UMCのシリコンブリッジ、深溝キャパシタ（DTC）の技術を組み合わせられることを実証した。円形のウエハーではなく大きな四角いパネルの上で複数のチップをつなぐことで、AI向けの大型チップを効率よく組み立てる狙いがある。発表文で、UMCの上級副社長GC Hung氏は、ウエハーレベルの統合と電力供給の知見をパネルレベルに広げると述べた。</p><h3>両社ともシンガポールに主力拠点</h3><p>シリコン・ボックスは2021年の設立で、インターポーザーを使わない自社の方式「SiPlet-F」の製品を2023年以降に20億個出荷したとしている。最高経営責任者（CEO）は共同創業者のBJハン（BJ Han）氏である。UMCは稼働中の工場が12あり、月産能力は12インチ換算で40万枚超、従業員は約2万人にのぼる。</p><p>ビジネス・タイムズによると、UMCは2001年にシンガポールに進出し、同国は台湾以外で最大の拠点である。シリコン・ボックスの主力工場はUMCのシンガポールの拠点の近くにあり、UMCの広報は、技術協力は両社のシンガポールのチームが進めていると説明した。発表に投資額は含まれていない。</p><h3>先端パッケージングの集積に追い風</h3><p>AI向け半導体では、チップそのものに加えて、複数のチップを1つにまとめるパッケージングの能力が不足しているとされる。シンガポールに製造と開発の拠点を持つ2社が組むことで、同国が先端パッケージングの拠点としての存在感を高めるとみられる。半導体の材料や製造装置を手がける日系企業にとっても、パネルの大型化に伴う新たな需要が生まれる可能性があり、量産の時期と規模が注目される。</p>",
+      "dataFigure": "20億個",
+      "dataLabel": "シリコン・ボックスが2023年以降に出荷したSiPlet-F製品の数",
+      "dataSource": "Silicon Box、2026年12月16日",
+      "sources": [
+        {
+          "name": "Silicon Box",
+          "title": "UMC and Silicon Box Collaborate to Advance Panel Level Packaging Solution for AI Chip Integration",
+          "url": "https://silicon-box.com/umc-and-silicon-box-collaborate-to-advance-panel-level-packaging-solution-for-ai-chip-integration",
+          "date": "2026-12-16"
+        },
+        {
+          "name": "The Business Times",
+          "title": "Singapore's Silicon Box teams up with Taiwan's UMC to advance panel-level packaging solutions",
+          "url": "https://www.businesstimes.com.sg/startups-tech/technology/singapores-silicon-box-teams-taiwans-umc-advance-panel-level-packaging-solutions",
+          "date": "2026-12-16"
+        }
+      ],
+      "seoTitle": "シリコン・ボックスとUMCが提携",
+      "seoDescription": "シンガポールのシリコン・ボックスと台湾UMCが、AI半導体向けのパネルレベル・パッケージングの商用化で協力。技術協力は両社のシンガポールのチームが進める。",
+      "tags": [
+        "シンガポール",
+        "シリコン・ボックス",
+        "Silicon Box",
+        "UMC",
+        "聯華電子",
+        "半導体",
+        "先端パッケージング",
+        "チップレット"
+      ],
+      "publishAt": "2026-12-17T06:00:00+09:00",
+      "language": "ja",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/singapore-silicon-box-umc-panel-level-packaging-ai-chips-collaboration.png"
+    },
+    {
+      "slug": "malaysia-top-glove-q1-fy2027-net-profit-106-million-ringgit-thailand-vietnam",
+      "title": "トップグローブ、9〜11月期純利益が約3倍の1億643万リンギ タイ・越で増産",
+      "country": "マレーシア",
+      "category": "企業・産業",
+      "articleType": "news",
+      "lead": "マレーシアの手袋大手トップグローブの2026年9〜11月期決算は、純利益が1億643万リンギ（約41億円）と前年同期のほぼ3倍になった。2027年8月期は販売数量の20%増を目指し、人件費と燃料費が安いタイとベトナムで天然ゴム手袋の生産を広げる。",
+      "summaryHtml": "<ul><li>2027年8月期第1四半期（9〜11月）の純利益は1億643万リンギで、前年同期の3,858万リンギからほぼ3倍になった。</li><li>売上高は12.3億リンギで、前年同期の8億8,357万リンギから増えた。</li><li>2027年8月期の販売数量は20%増の約580億枚を目指す。</li><li>タイでは天然ゴム手袋の生産能力を年30億枚超に増やし、1本目のラインを2027年4月に動かす。</li><li>ベトナムではPVC手袋のラインを天然ゴム手袋に切り替え、2027年2月末から3月初めに動かす。</li></ul>",
+      "bodyHtml": "<h3>販売数量の回復で大幅増益</h3><p>国営ベルナマ通信（Bernama）とその配信を載せたマレー・メール（Malay Mail）によると、ゴム手袋大手のトップグローブ（Top Glove Corporation）の2027年8月期第1四半期（2026年9〜11月）の純利益は1億643万リンギ（約41億円）だった。前年同期の3,858万リンギからほぼ3倍に増えた。売上高は12.3億リンギ（約480億円）で、前年同期の8億8,357万リンギを上回った。</p><p>会社の発表を伝えたティップランクス（TipRanks）によると、販売数量は前年同期比18%増、前期比で10%増えた。同社の株主に帰属する純利益は1億700万リンギで、前年同期比172%増としている。ベルナマの数字とはわずかに異なる。リム・ウィーチャイ（Lim Wee Chai）執行会長は、手袋業界はより健全で持続的な成長の局面に入ったとの見方を示した。</p><h3>タイとベトナムで天然ゴム手袋を増産</h3><p>同社は2027年8月期の販売数量を20%増の約580億枚とする目標を掲げた。リム・ジンフェン（Lim Jin Feng）共同社長は、四半期ごとの販売数量が5〜10%ずつ増えるとみている。</p><p>増産の軸はマレーシアの外に置く。タイでは天然ゴム手袋の生産能力を年30億枚超に高める計画で、生産ラインを14本入れ、1本目を2027年4月に動かす。ベトナムではPVC手袋のラインを天然ゴム手袋に切り替え、まず2本を2027年2月末から3月初めに稼働させる。ウン・ヨンリン（Ng Yong Lin）共同社長は、両国を選んだ理由として、最低賃金がマレーシアより低いこと、タイのバイオマスやベトナムの石炭といった燃料がマレーシアの天然ガスより30〜40%安いことを挙げた。</p><h3>ガス料金の上昇と生産拠点の分散</h3><p>マレーシアでは2027年1月に天然ガスの料金が9%上がる見込みで、同社は生産費が約1%上がるとみる。自動化やAIの活用、生産量の拡大で吸収し、一部の製品では平均販売価格を見直す可能性もあるとしている。</p><p>手袋の生産でマレーシアからタイ、ベトナムへ拠点を広げる動きは、エネルギー費と人件費の差が製造業の立地に影響していることを示す。医療・食品向けに手袋を調達する日系企業にとっては、供給元の国が変わることで品質管理や原産地の確認の手間が増える可能性がある。新しいラインが予定どおりに立ち上がるかが今後の焦点となる。</p>",
+      "dataFigure": "1億643万リンギ",
+      "dataLabel": "トップグローブの2026年9〜11月期の純利益",
+      "dataSource": "Bernama、2026年12月16日",
+      "chart": {
+        "bars": [
+          {
+            "label": "前年同期",
+            "value": 38.58,
+            "display": "3,858万"
+          },
+          {
+            "label": "今期",
+            "value": 106.43,
+            "display": "1億643万"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "name": "Bernama",
+          "title": "Top Glove Sets 20 Pct Sales Volume Growth In FY2027",
+          "url": "https://www.bernama.com/en/news.php?id=2648870",
+          "date": "2026-12-16"
+        },
+        {
+          "name": "Malay Mail",
+          "title": "Top Glove finds its groove again, quarterly profit nearly triples to RM106m",
+          "url": "https://www.malaymail.com/news/money/2026/12/16/top-glove-finds-its-groove-again-quarterly-profit-nearly-triples-to-rm106m/247406",
+          "date": "2026-12-16"
+        },
+        {
+          "name": "TipRanks",
+          "title": "Top Glove PATAMI Surges 172% Year on Year to RM107 Million in 1QFY2027",
+          "url": "https://www.tipranks.com/news/company-announcements/top-glove-patami-surges-172-year-on-year-to-rm107-million-in-1qfy2027",
+          "date": "2026-12-16"
+        }
+      ],
+      "seoTitle": "トップグローブ、純利益約3倍に",
+      "seoDescription": "マレーシアの手袋大手トップグローブの9〜11月期純利益は1億643万リンギと前年同期のほぼ3倍。2027年8月期は販売数量20%増を目指し、タイとベトナムで増産する。",
+      "tags": [
+        "マレーシア",
+        "トップグローブ",
+        "Top Glove",
+        "ゴム手袋",
+        "決算",
+        "リム・ウィーチャイ"
+      ],
+      "publishAt": "2026-12-17T05:50:00+09:00",
+      "language": "ja",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/malaysia-top-glove-q1-fy2027-net-profit-106-million-ringgit-thailand-vietnam.png"
+    },
+    {
+      "slug": "vietnam-danang-approves-13-projects-136-trillion-dong-thaco-4-8-billion",
+      "title": "ダナン市、13事業に投資承認 総額136兆ドン超 チュオンハイは48億ドルの工業区を提案",
+      "country": "ベトナム",
+      "category": "不動産・インフラ",
+      "articleType": "news",
+      "lead": "ベトナム中部のダナン市は12月15日、2050年までの総合計画の調整の公表に合わせ、13事業に投資の承認と証書を交付した。総額は136兆ドン（約8,300億円）を超える。別に7事業と約265兆ドンの覚書を結び、三菱UFJ銀行も国際金融センターの推進で加わった。",
+      "summaryHtml": "<ul><li>ダナン市は12月15日、総合計画の公表と投資誘致の会議を開き、13事業に投資方針の承認と投資登録証を交付した。総額は136兆ドン超。</li><li>承認事業には、リエンチエウ港（12.8兆ドン）、自由貿易区のインフラ、WHAダナン工業団地、イオンモール・ダナン・ホアスアン（4.38兆ドン）が含まれる。</li><li>別に7事業と覚書を結び、総額は約265兆ドン。三菱UFJ銀行は国際金融センターの推進で協力する。</li><li>自動車大手チュオンハイ（Thaco）は、約800ヘクタールの重工業区を検討する覚書を結んだ。投資額は48億ドル。</li></ul>",
+      "bodyHtml": "<h3>承認13件は港湾、自由貿易区、商業施設が柱</h3><p>投資専門紙ジ・インベスター（The Investor）とダンチ（Dan Tri）によると、ダナン市は12月15日、2050年までのダナン市総合計画（2075年までの展望）の調整の公表と2026年の投資誘致を兼ねた会議を開いた。市は13事業に投資方針の承認と投資登録証を交付し、総額は136兆ドン（約8,300億円）を超える。ジ・インベスターの換算では52.3億ドルにあたる。分野は都市開発、港湾・物流、工業団地と自由貿易区のインフラ、製造、商業サービス、観光・夜間経済にわたる。</p><p>最大の案件は、The Sunrise Bay社のダフオック国際都市区の54.79兆ドンである。物流面では、ダナン港湾会社（Danang Port JSC）によるリエンチエウ港の12.8兆ドン（約780億円）が承認された。自由貿易区では、VSIPダナンの7号区のインフラ（3.53兆ドン）と、Kita Group傘下の6号区（3.35兆ドン）が入った。WHAのダナン工業団地も2.71兆ドンで承認を受けた。日系では、イオンモールベトナムのイオンモール・ダナン・ホアスアン（4.38兆ドン、約270億円）が含まれる。</p><h3>覚書7件は約265兆ドン、三菱UFJ銀行も参加</h3><p>市は別に7事業と覚書を結び、総額は264兆8,240億ドン（約1.6兆円）にのぼる。目立つのは、自動車大手チュオンハイ（Truong Hai、Thaco）の重工業区である。タムホア・チュライ港湾物流工業区で約800ヘクタールを整備する構想で、投資額は48億ドル（約7,700億円）、整備期間は2027〜2032年。洋上風力の設備製造、エネルギー貯蔵設備、水素・アンモニアなどのグリーン燃料、10万トン級の船が着ける港を段階的に立ち上げるとしている。造船の稼働時期は、VnExpressが2029年第1四半期、ダンチが同年第4四半期と伝えており、報道で食い違いがある。</p><p>金融では、三菱UFJ銀行（MUFG Bank）が、国際投資家とのつなぎ役やダナン国際金融センターの推進で市と協力する。スタンダード・チャータード銀行も資本市場やグリーン金融での協力に署名した。このほかハイネケン・ベトナム（Heineken Vietnam）の観光・文化分野の協力、最大50億ドルのガス火力発電の構想などが並んだ。</p><h3>国際金融センターと港湾が日系企業の焦点に</h3><p>ダナンでは国際金融センター（VIFC-DN）の整備が進んでおり、邦銀がその推進に名を連ねたことは、日系の金融・サービス業の進出を後押しする材料になるとみられる。リエンチエウ港や自由貿易区のインフラが整えば、中部の製造・物流拠点としての使い勝手も上がる。覚書の段階の案件は今後の認可手続きを経る必要があり、着工の時期と資金の手当てが注目される。</p>",
+      "dataFigure": "136兆ドン超",
+      "dataLabel": "ダナン市が12月15日に承認した13事業の投資総額",
+      "dataSource": "The Investor、Dan Tri、2026年12月15〜16日",
+      "sources": [
+        {
+          "name": "The Investor",
+          "title": "Central Vietnam hub Danang awards investment approvals, signs deals worth over $15 bln",
+          "url": "https://theinvestor.vn/central-vietnam-hub-danang-awards-investment-approvals-signs-deals-worth-over-15-bln-d20690.html",
+          "date": "2026-12-16"
+        },
+        {
+          "name": "Dan Tri",
+          "title": "Đà Nẵng đón 13 dự án hơn 136.000 tỷ đồng, Thaco tính làm tổ hợp 4,8 tỷ USD",
+          "url": "https://dantri.com.vn/kinh-doanh/da-nang-don-13-du-an-hon-136000-ty-dong-thaco-tinh-lam-to-hop-48-ty-usd-20261215133738453.htm",
+          "date": "2026-12-15"
+        },
+        {
+          "name": "VnExpress",
+          "title": "Thaco đề xuất làm khu công nghiệp 4,8 tỷ USD ở Đà Nẵng",
+          "url": "https://vnexpress.net/thaco-de-xuat-lam-khu-cong-nghiep-4-8-ty-usd-o-da-nang-5156335.html",
+          "date": "2026-12-15"
+        }
+      ],
+      "seoTitle": "ダナン、13事業に136兆ドン超を承認",
+      "seoDescription": "ダナン市は12月15日、13事業に総額136兆ドン超の投資を承認し、7事業と約265兆ドンの覚書を結んだ。Thacoの48億ドルの工業区やMUFGの協力を含む。",
+      "tags": [
+        "ベトナム",
+        "ダナン",
+        "Thaco",
+        "チュオンハイ",
+        "三菱UFJ銀行",
+        "イオンモール",
+        "リエンチエウ港",
+        "国際金融センター"
+      ],
+      "publishAt": "2026-12-17T05:40:00+09:00",
+      "language": "ja",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/vietnam-danang-approves-13-projects-136-trillion-dong-thaco-4-8-billion.png"
+    },
+    {
+      "slug": "philippines-ayala-sells-imi-stake-to-motherson-9-66-billion-pesos-delisting",
+      "title": "アヤラ、電子機器受託製造IMIの51.86%を印マザーサンに売却 最大96.6億ペソ",
+      "country": "フィリピン",
+      "category": "企業・産業",
+      "articleType": "news",
+      "lead": "フィリピンの財閥アヤラは12月16日、電子機器受託製造（EMS）の上場子会社IMIの株式51.86%を、インドの自動車部品大手サンバルダナ・マザーサンの子会社に最大96.6億ペソ（約240億円）で売る契約を結んだ。マザーサンは全株の取得と上場廃止をめざす。",
+      "summaryHtml": "<ul><li>アヤラの完全子会社が、IMIの普通株11.5億株（発行済み株式の51.86%）をマザーサンの子会社に最大96.6億ペソで売る契約を結んだ。</li><li>1株の価格は基準7.74ペソで、条件を満たせば最大8.37ペソまで上乗せされる。</li><li>マザーサンは強制公開買い付けで最大100%を取得し、フィリピン証券取引所での上場廃止をめざす。</li><li>アヤラの手取りは85億〜92.3億ペソの見込みで、売却後はIMIの株を持たなくなる。</li><li>規制当局とフィリピン競争委員会の承認が前提となる。</li></ul>",
+      "bodyHtml": "<h3>アヤラはIMIから完全撤退</h3><p>経済紙ビジネスワールド（BusinessWorld）とビジネスミラー（BusinessMirror）によると、アヤラ（Ayala Corp.）の完全子会社AC Industrial Technology Holdingsは12月16日、インテグレーテッド・マイクロエレクトロニクス（Integrated Micro-Electronics、IMI）の普通株11.5億株を、インドのサンバルダナ・マザーサン・インターナショナル（Samvardhana Motherson International）傘下のMotherson Global Investmentsに売る株式売買契約を結んだ。発行済み普通株の51.86%にあたり、代金は最大96.6億ペソ（約240億円）となる。</p><p>アヤラ本体が直接持つ128万株（0.06%）も公開買い付けに応じる。売却が完了すれば、アヤラはIMIの株を直接にも間接にも持たなくなる。アヤラの手取りは85億〜92.3億ペソ（約210億〜230億円）の見込みで、中核事業や新規事業への投資、債務の管理などに充てるとしている。</p><h3>マザーサンは全株取得と上場廃止へ</h3><p>1株の価格は基準が7.74ペソで、条件を満たせば最大0.63ペソ上乗せされ、上限は8.37ペソとなる。IMIの開示によると、マザーサンは最大100%を取得したうえで、フィリピン証券取引所での上場廃止を目指す。契約でまとまったのは発行済み株の約75%で、全株を買った場合の総額は基準価格で172.2億ペソ（約430億円）、上限価格で186.2億ペソにのぼる。取引は規制当局の承認、強制公開買い付けの実施、フィリピン競争委員会の承認が前提で、完了までは両社は別々に運営される。IMIの現経営陣は続投する。</p><p>IMIは1980年設立で、2010年に上場した。5か国に11工場を持ち、自動車、産業機器、パワーエレクトロニクス、通信、医療向けにEMSを提供している。ビジネスワールドによると、2026年1〜9月期の株主帰属純利益は2,228万ドルで前年同期比50.2%増、売上高は7億319万ドルで6.1%減だった。マザーサンはインド・ノイダに本社を置き、47か国に475超の拠点を持つ。</p><h3>フィリピンのEMS産業と日系の取引先への影響</h3><p>IMIは自動車、産業機器、医療などの分野にEMSを提供している。自動車部品の世界大手の傘下に入ることで、車載分野での受注の拡大が見込まれる一方、上場廃止後は経営の情報開示が減る。IMIに製造を委託している取引先にとっては、調達方針や工場の配置が変わるかどうかが今後の焦点となる。</p>",
+      "dataFigure": "51.86%",
+      "dataLabel": "アヤラがマザーサンに売るIMIの株式の比率",
+      "dataSource": "BusinessWorld、2026年12月16日",
+      "sources": [
+        {
+          "name": "BusinessWorld",
+          "title": "Ayala to exit IMI as India's Motherson moves for full takeover",
+          "url": "https://bworldonline.com/corporate/2026/12/16/801708/ayala-to-exit-imi-as-indias-motherson-moves-for-full-takeover/",
+          "date": "2026-12-16"
+        },
+        {
+          "name": "BusinessMirror",
+          "title": "Ayala to give up controlling stake in electronics maker",
+          "url": "https://businessmirror.com.ph/2026/12/16/ayala-to-give-up-controlling-stake-in-electronics-maker/",
+          "date": "2026-12-16"
+        }
+      ],
+      "seoTitle": "アヤラ、IMI株51.86%を印社に売却",
+      "seoDescription": "フィリピンのアヤラが電子機器受託製造IMIの株式51.86%を印マザーサンに最大96.6億ペソで売却。マザーサンは全株取得と上場廃止をめざす。",
+      "tags": [
+        "フィリピン",
+        "アヤラ",
+        "IMI",
+        "Integrated Micro-Electronics",
+        "マザーサン",
+        "Motherson",
+        "EMS",
+        "上場廃止"
+      ],
+      "publishAt": "2026-12-17T05:30:00+09:00",
+      "language": "ja",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/philippines-ayala-sells-imi-stake-to-motherson-9-66-billion-pesos-delisting.png"
+    },
+    {
+      "slug": "indonesia-bahlil-urges-inpex-masela-lng-fid-tokyo-19-8-billion",
+      "title": "インドネシアのバリル相、INPEXにマセラLNGの早期投資決定を要請 東京で会談",
+      "country": "インドネシア",
+      "category": "エネルギー・環境",
+      "articleType": "news",
+      "lead": "インドネシアのバリル・エネルギー鉱物資源相は12月15日、東京でINPEXのマセラ事業会社の経営陣と会い、液化天然ガス（LNG）事業の最終投資決定（FID）を早めるよう求めた。投資額は198億ドル（約3.2兆円）にのぼる国家戦略事業で、日系企業が操業者を務める。",
+      "summaryHtml": "<ul><li>バリル・エネルギー鉱物資源相は12月15日、東京でINPEX Masela, Ltd.の経営陣と会談し、FIDをできるだけ早く下すよう求めた。</li><li>マセラ事業の投資額は198億ドル（約364兆ルピア）で、うちCO2の回収・貯留（CCS）に10.9億ドルを充てる。</li><li>生産能力はLNGが年950万トン、パイプラインのガスが日量1億5,000万立方フィート。</li><li>2026年10月に基本設計を終え、2027年4月に設計・調達・建設の入札を予定する。</li><li>建設のピークには最大1万2,000人の雇用を見込む。</li></ul>",
+      "bodyHtml": "<h3>FIDの前倒しを日本で直接要請</h3><p>インドネシアのエネルギー鉱物資源省の12月16日の発表と経済紙コンタン（Kontan）によると、バリル・ラハダリア（Bahlil Lahadalia）エネルギー鉱物資源相は15日、東京でINPEX Masela, Ltd.の経営陣と会談した。相は、主要施設の建設に予定どおり入れるよう、FIDをできるだけ早く下すことを求めた。発表は技術的な準備が順調に進んでいるとしているが、FIDの具体的な時期は示していない。INPEX側の発言や、会談に出た経営陣の名前も明らかにしていない。</p><h3>投資額198億ドル、年950万トンのLNG</h3><p>マセラ鉱区はアラフラ海にあり、タニンバル諸島から約170キロ離れている。埋蔵量は18.54兆立方フィートとされる。発表によると、総投資額は198億ドル（約3.2兆円、約364兆ルピア）で、このうち10.9億ドル（約1,700億円）をCO2の回収・貯留（CCS）に充てる。操業費は148億ドルを見込む。生産能力はLNGが年950万トン、パイプラインのガスが日量1億5,000万立方フィートで、国内向けのLNGは予備を含め年約500万トンになる見通しだ。</p><p>操業者はINPEX Masela, Ltd.で、国営石油会社プルタミナ（Pertamina）と、ペトロナス（Petronas）とENIが参画している。生産分与契約の期限は2055年である。事業は2026年7月にプラボウォ大統領が起工し、8月に陸上LNG設備の初期工事が始まった。10月11日には基本設計（FEED）が完了し、11月から金融機関への打診を進めている。2027年4月には設計・調達・建設・据え付け（EPCI）の入札を予定する。</p><h3>国の収入と雇用、日本企業の受注にも関心</h3><p>政府は、事業期間を通じた国の収入を最大378.5億ドル、間接税を64.3億ドルと見積もる。雇用は建設のピークで最大1万2,000人、操業時に850人を見込む。</p><p>政府が閣僚を東京に送ってまで決定を急がせたことは、事業を早期に軌道に乗せたい姿勢の表れとみられる。FIDに至れば、2027年の入札を通じて日本のプラント・エンジニアリング企業や機器メーカーにも受注の機会が広がる可能性がある。INPEXがいつ投資を決めるか、資金調達の枠組みがどう固まるかが今後の焦点となる。</p>",
+      "dataFigure": "198億ドル",
+      "dataLabel": "マセラLNG事業の総投資額",
+      "dataSource": "インドネシア・エネルギー鉱物資源省、2026年12月16日",
+      "sources": [
+        {
+          "name": "Kementerian ESDM",
+          "title": "Bahlil ke Tokyo Dorong Percepatan FID Masela, Proyek Rp364 Triliun Siap Buka 12.000 Lapangan Kerja",
+          "url": "https://www.esdm.go.id/id/media-center/arsip-berita/bahlil-ke-tokyo-dorong-percepatan-fid-masela-proyek-rp364-triliun-siap-buka-12000-lapangan-kerja",
+          "date": "2026-12-16"
+        },
+        {
+          "name": "Kontan",
+          "title": "Bahlil Pastikan Proyek Blok Masela Segera Masuk Tahap Konstruksi Utama",
+          "url": "https://industri.kontan.co.id/news/bahlil-pastikan-proyek-blok-masela-segera-masuk-tahap-konstruksi-utama",
+          "date": "2026-12-16"
+        }
+      ],
+      "seoTitle": "バリル相、INPEXにマセラFID要請",
+      "seoDescription": "インドネシアのバリル・エネルギー鉱物資源相が東京でINPEXのマセラ事業会社と会談し、198億ドルのLNG事業の最終投資決定を早めるよう求めた。",
+      "tags": [
+        "インドネシア",
+        "INPEX",
+        "マセラ",
+        "LNG",
+        "バリル・ラハダリア",
+        "最終投資決定",
+        "プルタミナ"
+      ],
+      "publishAt": "2026-12-17T05:20:00+09:00",
+      "language": "ja",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/indonesia-bahlil-urges-inpex-masela-lng-fid-tokyo-19-8-billion.png"
+    },
+    {
+      "slug": "vietnam-aeon-additional-2-billion-dollars-investment-by-2030-total-4-billion",
+      "title": "イオン、ベトナムに2030年までに約20億ドル追加投資 累計は約40億ドルに",
+      "country": "ベトナム",
+      "category": "消費・小売",
+      "articleType": "news",
+      "lead": "イオンは、ベトナムへの投資を2030年までにさらに約20億ドル（約3,200億円）積み増す計画を明らかにした。これまでの累計とほぼ同額で、合計は約40億ドルになる。5年の中期計画では東南アジアへの投資の約6割をベトナムに振り向け、商業施設の出店とベトナム製品の調達を広げる。",
+      "summaryHtml": "<ul><li>イオンのベトナムへの投資は累計で約20億ドル。2030年までにほぼ同額を追加し、累計は約40億ドルになる見込み。</li><li>5年の中期計画で、東南アジア向け投資の約6割をベトナムに充てる。</li><li>2026年はダナン、ハイズオン、タインホア、ハロンの4か所にショッピングセンターを開き、進出以来で最も速い出店となった。</li><li>2027年はニンビン省フーリーとドンタップ省ミトーにショッピングセンター、ハノイに百貨店と小型スーパーを開く予定。</li><li>過去10年にイオンの販売網を通じて約50億ドルのベトナム製品が輸出された。</li></ul>",
+      "bodyHtml": "<h3>累計投資を約40億ドルへ、東南アジア投資の6割をベトナムに</h3><p>ベトナムの有力紙VnExpressとトゥオイチェー（Tuoi Tre）によると、イオン（Aeon）はベトナム事業について、2030年までに約20億ドル（約3,200億円）を追加で投じる計画を示した。これまでのベトナムへの投資額は累計で約20億ドルで、計画どおりなら累計は約40億ドル（約6,400億円）に達する。トゥオイチェーは追加分を約52兆ドンと伝えている。5年の中期計画では、東南アジア全体に向ける投資の約60%をベトナムに充てるとしており、同社にとって域内で最も重い市場であることがうかがえる。</p><p>イオンは2008年にベトナム市場の調査を始めた。2026年はダナン、ハイズオン、タインホア、ハロンの4か所でショッピングセンターを開業し、進出以来で最も速いペースとなった。2027年は北部ニンビン省のフーリー（Phu Ly）と南部ドンタップ省のミトー（My Tho）にショッピングセンターを開くほか、ハノイのタイホータイ（Tay Ho Tay）地区で百貨店と小型スーパーを1店ずつ開く予定である。フーリーの事業費は約9,400億ドン（約57億円）とされる。</p><h3>雇用と調達、ベトナム製品の輸出窓口にも</h3><p>同社はベトナムのグループ各社で約1万3,000人を雇用し、このうちイオンベトナムが約7,000人を占める。報道によると、ショッピングセンター1か所でテナントや取引先を含め3,000〜4,000人の雇用が生まれるという。</p><p>調達面の比重も大きい。百貨店とスーパーで扱う商品の約90%はベトナム産で、過去10年にイオンの販売網を通じて約50億ドル（約8,000億円）のベトナム製品が海外に輸出された。トゥオイチェーによると、輸出の約6割が衣料、2割超が食品である。2030年までにベトナム製のプライベートブランド事業を約4倍に広げる目標を掲げ、最も力を入れるのは食品だという。</p><h3>地方都市への出店競争と取引先への波及</h3><p>2026〜2027年の出店先を見ると、ダナン、ハロン、タインホア、ミトーなど、ホーチミン市とハノイ以外の地方都市が中心になっている。所得の伸びに合わせて地方都市で商業施設の需要を取り込む狙いとみられ、出店先の選び方は他の外資系小売の戦略にも影響しそうだ。</p><p>日系の食品・日用品メーカーや物流企業にとっては、出店に伴う納入先の拡大に加え、プライベートブランドの製造委託や輸出向けの調達で取引の機会が広がる可能性がある。どの都市でどの規模の施設を開くか、2028年以降の具体的な出店計画が今後の注目点となる。</p>",
+      "dataFigure": "約40億ドル",
+      "dataLabel": "2030年までのイオンのベトナムへの累計投資（見込み）",
+      "dataSource": "VnExpress、Tuoi Tre、2026年12月15〜16日",
+      "chart": {
+        "bars": [
+          {
+            "label": "これまで",
+            "value": 2,
+            "display": "約20億ドル"
+          },
+          {
+            "label": "2030年",
+            "value": 4,
+            "display": "約40億ドル"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "name": "VnExpress International",
+          "title": "Japan's largest retailer Aeon set to double Vietnam investment to $4B",
+          "url": "https://e.vnexpress.net/news/business/companies/japan-s-largest-retailer-aeon-set-to-double-vietnam-investment-to-4b-5156240.html",
+          "date": "2026-12-15"
+        },
+        {
+          "name": "Tuoi Tre",
+          "title": "Rót thêm 2 tỉ USD vào Việt Nam, nhà bán lẻ Nhật muốn nâng cấp chuỗi cung ứng",
+          "url": "https://tuoitre.vn/rot-them-2-ti-usd-vao-viet-nam-nha-ban-le-nhat-muon-nang-cap-chuoi-cung-ung-100261216154854912.htm",
+          "date": "2026-12-16"
+        },
+        {
+          "name": "VnExpress",
+          "title": "Aeon dự kiến rót thêm 2 tỷ USD vào Việt Nam",
+          "url": "https://vnexpress.net/aeon-du-kien-rot-them-2-ty-usd-vao-viet-nam-5156015.html",
+          "date": "2026-12-14"
+        }
+      ],
+      "seoTitle": "イオン、ベトナムに約20億ドル追加投資",
+      "seoDescription": "イオンはベトナムへの投資を2030年までに約20億ドル積み増し、累計約40億ドルとする計画。東南アジア投資の約6割をベトナムに充て、出店とベトナム製品の調達を広げる。",
+      "tags": [
+        "ベトナム",
+        "イオン",
+        "Aeon",
+        "イオンモール",
+        "ショッピングセンター",
+        "プライベートブランド"
+      ],
+      "publishAt": "2026-12-17T05:10:00+09:00",
+      "language": "ja",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/vietnam-aeon-additional-2-billion-dollars-investment-by-2030-total-4-billion.png"
+    },
+    {
+      "slug": "indonesia-bank-indonesia-raises-bi-rate-to-6-25-percent-december-2026",
+      "title": "インドネシア中銀、政策金利を6.25%に引き上げ 2会合連続でルピア安定を優先",
+      "country": "インドネシア",
+      "category": "金融・市場",
+      "articleType": "news",
+      "lead": "インドネシア銀行（中央銀行）は12月16日、政策金利のBIレートを0.25ポイント引き上げ6.25%とした。11月に続く2会合連続の利上げである。ルピアの安定を強めるとともに、2027年の物価上昇率を目標内に抑えるための先手の対応と説明した。",
+      "summaryHtml": "<ul><li>インドネシア銀行は12月15〜16日の理事会で、BIレートを6.00%から6.25%に引き上げた。</li><li>翌日物の預金金利は5.50%、貸出金利は7.00%に、それぞれ0.25ポイント上げた。</li><li>理由は、世界の不確実性の中でのルピアの安定と、2027年の物価上昇率を目標の2.5±1%に収めるための先手の対応。</li><li>ルピアは12月15日に1ドル＝1万8,415ルピアで、11月末より0.14%安かった。</li><li>中銀の成長率予測は2026年が4.9〜5.7%、2027年が5.2〜6.0%。</li></ul>",
+      "bodyHtml": "<h3>2会合連続の0.25ポイント利上げ</h3><p>インドネシア銀行（Bank Indonesia）の発表と経済紙コンタン（Kontan）、国営アンタラ通信によると、中銀は12月15〜16日の理事会で政策金利のBIレートを0.25ポイント引き上げ、6.25%とした。11月17〜18日の会合で6.00%に上げたのに続く、2会合連続の利上げである。翌日物の預金ファシリティ金利は5.50%、貸出ファシリティ金利は7.00%で、いずれも0.25ポイント上げた。</p><p>デスリー・ダマヤンティ（Destry Damayanti）総裁は、世界の不確実性が続く中でルピアの安定を一段と強めることを第一の理由に挙げた。あわせて、2027年の消費者物価上昇率を目標の2.5±1%に収めるための先手の措置だと説明した。ルピアは12月15日時点で1ドル＝1万8,415ルピアと、11月末に比べ0.14%安い水準にある。</p><h3>物価は鈍化、資本は純流入も株式からは流出</h3><p>足元の物価はむしろ落ち着いている。11月の消費者物価は前年同月比3.01%で、10月の3.23%から鈍化した。コア物価は2.41%である。それでも利上げに踏み切ったのは、通貨安が輸入物価を通じて来年の物価を押し上げるのを防ぐ狙いとみられる。</p><p>資本の動きを見ると、10〜12月期（12月14日まで）は50.9億ドル（約8,100億円）の純流入だった一方、株式市場からは13.1億ドルが流出した。11月末の外貨準備は1,479億ドルで、輸入の5.2か月分にあたる。中銀は2026年の成長率を4.9〜5.7%、2027年を5.2〜6.0%と予測し、11月の銀行貸出の伸びは前年同月比13.79%だった。</p><h3>借り入れ負担と外貨の手当てに影響</h3><p>今回の決定では、クレジットカードの最低返済額（請求額の5%）などの措置を2027年6月30日まで延長することも決めた。輸出企業が裏付け書類なしで外貨を買える仕組みは2027年2月の導入を目指す。</p><p>現地で事業を営む日系企業にとっては、ルピア建ての借り入れ金利の上昇が設備投資や運転資金の負担に響く可能性がある。一方で、通貨の安定が進めば、輸入部材の調達コストや本社への送金の見通しは立てやすくなる。物価が鈍化する中での利上げが景気をどこまで冷やすか、次回以降の会合で追加の利上げに動くかが注目される。</p>",
+      "dataFigure": "6.25%",
+      "dataLabel": "インドネシア銀行の政策金利（BIレート、12月16日決定）",
+      "dataSource": "インドネシア銀行、2026年12月16日",
+      "chart": {
+        "bars": [
+          {
+            "label": "11月",
+            "value": 6,
+            "display": "6.00%"
+          },
+          {
+            "label": "12月",
+            "value": 6.25,
+            "display": "6.25%"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "name": "Bank Indonesia",
+          "title": "BI-Rate Naik 25 bps menjadi 6,25%: Memperkuat Stabilitas, Mendukung Pertumbuhan Ekonomi",
+          "url": "https://www.bi.go.id/id/publikasi/ruang-media/news-release/Pages/sp_2827126.aspx",
+          "date": "2026-12-16"
+        },
+        {
+          "name": "Kontan",
+          "title": "Bank Indonesia Naikkan BI-Rate Jadi 6,25% pada RDG Desember 2026",
+          "url": "https://nasional.kontan.co.id/news/bank-indonesia-naikkan-bi-rate-jadi-625-pada-rdg-desember-2026",
+          "date": "2026-12-16"
+        },
+        {
+          "name": "ANTARA",
+          "title": "BI naikkan BI-Rate 25 bps jadi 6,25 persen pada RDG Desember 2026",
+          "url": "https://www.antaranews.com/berita/5923646/bi-naikkan-bi-rate-25-bps-jadi-625-persen-pada-rdg-desember-2026",
+          "date": "2026-12-16"
+        },
+        {
+          "name": "Kontan",
+          "title": "Rupiah Kian Lemah, Bank Indonesia Kerek BI-Rate Jadi 6% pada RDG November 2026",
+          "url": "https://nasional.kontan.co.id/news/rupiah-kian-lemah-bank-indonesia-kerek-bi-rate-jadi-6-pada-rdg-november-2026",
+          "date": "2026-11-18"
+        }
+      ],
+      "seoTitle": "インドネシア中銀、政策金利6.25%に",
+      "seoDescription": "インドネシア銀行は12月16日、政策金利を0.25ポイント上げ6.25%とした。2会合連続の利上げで、ルピアの安定と2027年の物価目標の達成を理由に挙げた。",
+      "tags": [
+        "インドネシア",
+        "インドネシア銀行",
+        "BIレート",
+        "利上げ",
+        "ルピア",
+        "デスリー・ダマヤンティ"
+      ],
+      "publishAt": "2026-12-17T05:00:00+09:00",
+      "language": "ja",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/indonesia-bank-indonesia-raises-bi-rate-to-6-25-percent-december-2026.png"
+    },
     {
       "slug": "thailand-nia-axelera-ai-three-year-mou-edge-ai-hackathon-siam-silica",
       "language": "ja",
@@ -23478,68 +24058,6 @@
       "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/indonesia-rupiah-record-low-18414-dec-2-2026-bond-inflows-nov-26-8-trillion.png"
     },
     {
-      "slug": "malaysia-fbm-klci-expands-to-50-stocks-dec-21-2026-20-new-constituents",
-      "language": "ja",
-      "title": "FBM KLCI、12月21日に50銘柄へ拡大 新規20社を発表 時価総額カバー率は70.5%に",
-      "country": "マレーシア",
-      "category": "金融・市場",
-      "articleType": "news",
-      "lead": "ブルサ・マレーシアとFTSEラッセルは12月3日、マレーシアの代表株価指数FBM KLCIの構成銘柄を12月21日に30から50へ増やすと発表した。新規の20社にはシメ・ダービー、トップ・グローブ、KPJヘルスケアなどが入る。本市場の時価総額に占める比率は約58.8%から約70.5%に高まる。",
-      "summaryHtml": "<ul><li>ブルサ・マレーシア（Bursa Malaysia Bhd）とFTSEラッセル（FTSE Russell）が12月3日、共同声明でFBM KLCIの構成銘柄を2026年12月21日に30から50へ増やすと発表した。</li><li>新規の20社には、Eco-Shop Marketing、IJM、KPJ Healthcare、Sime Darby、Top Glove、Westports Holdingsなどが入る。</li><li>拡大後の指数は本市場の時価総額の約70.5%を占める。従来の30銘柄では約58.8%だった。</li><li>新規20社は、最終的な指数ウェートの50%で12月に組み入れる。残りの50%は2027年6月の定期見直しで反映する。既存の30銘柄は従来のウェートのままである。</li><li>FBM Mid 70指数は70から50銘柄に減らし、FBMMCAPに改称する。同じ12月21日付である。</li></ul>",
-      "bodyHtml": "<h3>何が決まったのか</h3><p>マレー・メール（Malay Mail、ベルナマ配信）によると、ブルサ・マレーシアとFTSEラッセルは12月3日の共同声明で、FBM KLCIの構成銘柄を12月21日付で30から50に増やすと明らかにした。今回発表された20社は第1段階にあたる。ブルサ・マレーシアのファド・モハメド（Fad'l Mohamed）最高経営責任者（CEO）は、8月の発表時に、拡大後の指数はマレーシア経済をより広く映すと述べていた（ザ・スター、The Star）。拡大後の指数は、本市場（メインマーケット）の時価総額の約70.5%を占める。従来の30銘柄の構成では約58.8%だった。FBM KLCIの銘柄数の見直しは、100銘柄から30銘柄に絞った2009年7月以来で、2026年8月にザ・スターが初の大幅な改定と報じていた。</p><p>新規の20社は、Eco-Shop Marketing、IJM Corporation、KPJ Healthcare、Sime Darby、Top Glove Corporation、Alliance Bank Malaysia、Dialog Group、Frontken Corporation、Gas Malaysia、IGB Real Estate Investment Trust、Inari Amertron、Malayan Cement、Malaysian Pacific Industries、QL Resources、Sime Darby Property、Sunway Construction Group、TIME dotCom、United Plantations、Vitrox Corporation、Westports Holdingsである。これらの20社は、シーアイエムビー・リサーチ（CIMB Research）が11月25日に予想した顔ぶれと同じである。控えの候補（リザーブリスト）には、Bursa Malaysia、Genting Malaysia、Sunway REIT、UWC、Yinsonの5社が入った。</p><h3>2段階で組み入れ、Mid 70は50銘柄に</h3><p>新規の20社は、最終的な指数ウェートの50%で12月21日に組み入れ、残る50%は2027年6月の定期見直しで反映する。ザ・スターは、2027年6月21日に100%になると伝えている。既存の30銘柄は従来のウェートのままである。段階的に組み入れる目的は、売買が一時に集中するのを避け、運用側の入れ替えを円滑にすることだと、8月の記事は説明している。同じ見直しで、FTSE Bursa Malaysia Mid 70指数は70から50銘柄に減り、FTSE Bursa Malaysia Mid Cap Index（FBMMCAP）に改称される。Mid 70から外れる25社のうち20社は拡大後のFBM KLCIに移り、残る5社はAirAsia Group、Hap Seng Consolidated、Oriental Holdings、Tanco Holdings、Zetrix AIである。FBMMCAPには、MTT Shipping and Logistics、NationGate Holdings、SkyeChip、Southern Cable Group、TMK Chemicalの5社が新たに加わる。</p><h3>市場への影響と日系投資家の視点</h3><p>11月25日のザ・スターによると、CIMBリサーチは、新規20社が12月時点の指数に占める割合を合計で約8.9%と試算した。また、拡大により金融サービスの比率が約43%から約36.6%に下がり、これまで指数に入っていなかった技術や、消費、不動産、エネルギーの比重が高まるとみる。個別では、メイバンク（Malayan Banking）が12.9%から10.8%、パブリック・バンク（Public Bank）が11.4%から9.5%、CIMBグループが10.2%から8.5%、テナガ・ナショナル（Tenaga Nasional）が10.1%から8.4%に下がる試算である。ただし、同社は、FBM KLCIに連動する運用資金（パッシブ運用）の規模が限られるため、短期の影響は小幅にとどまる可能性があるとも指摘している。これらは12月の発表前に出た試算であり、実際の株価や資金の動きは12月21日以降に分かる。</p><p>日本の投資家にとっては、マレーシアの株式を市場全体の代表として見るときの物差しが変わることを意味する。銀行や公益に偏っていた指数に、医療、素材、物流、技術関連が加わり、現地で事業をする日系企業にとっては、取引先や競合の上場企業が指数に入るかどうかが、資金調達や知名度に影響する可能性がある。2027年6月の見直しで、残りのウェートがどう反映されるかが次の焦点となる。</p>",
-      "dataFigure": "70.5%",
-      "dataLabel": "拡大後のFBM KLCIが占める本市場の時価総額比率（従来の30銘柄は58.8%）",
-      "dataSource": "ブルサ・マレーシアとFTSEラッセルの共同声明（マレー・メール配信）、2026年12月3日",
-      "chart": {
-        "bars": [
-          {
-            "label": "従来30銘柄",
-            "value": 58.8,
-            "display": "58.8%"
-          },
-          {
-            "label": "50銘柄",
-            "value": 70.5,
-            "display": "70.5%"
-          }
-        ]
-      },
-      "sources": [
-        {
-          "name": "Malay Mail（ベルナマ配信）",
-          "title": "Eco-Shop, KPJ Healthcare, Top Glove among 20 companies joining expanded Bursa Malaysia index on Dec 21",
-          "url": "https://www.malaymail.com/news/money/2026/12/03/eco-shop-kpj-healthcare-top-glove-among-20-companies-joining-expanded-bursa-malaysia-index-on-dec-21/245810",
-          "date": "2026-12-03"
-        },
-        {
-          "name": "The Star",
-          "title": "Additions to FBM KLCI expansion identified",
-          "url": "https://www.thestar.com.my/business/business-news/2026/11/25/additions-to-fbm-klci-expansion-identified",
-          "date": "2026-11-25"
-        },
-        {
-          "name": "The Star",
-          "title": "FBM KLCI to broaden to 50 constituent stocks",
-          "url": "https://www.thestar.com.my/business/business-news/2026/08/21/fbm-klci-to-broaden-to-50-constituent-stocks",
-          "date": "2026-08-21"
-        }
-      ],
-      "seoTitle": "FBM KLCI、12月21日に50銘柄へ 新規20社を発表",
-      "seoDescription": "ブルサ・マレーシアとFTSEラッセルが12月3日、FBM KLCIを12月21日に30から50銘柄へ拡大すると発表。新規20社にはシメ・ダービーやトップ・グローブが入り、カバー率は約70.5%に。",
-      "tags": [
-        "マレーシア",
-        "FBM KLCI",
-        "ブルサ・マレーシア",
-        "FTSEラッセル",
-        "Sime Darby",
-        "Top Glove",
-        "KPJ Healthcare",
-        "CIMBリサーチ"
-      ],
-      "publishAt": "2026-12-03T21:00:00+09:00",
-      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/malaysia-fbm-klci-expands-to-50-stocks-dec-21-2026-20-new-constituents.png"
-    },
-    {
       "slug": "philippines-ppp-center-20-projects-p818-billion-award-before-marcos-term-end",
       "title": "フィリピンPPP庁、マルコス政権の任期内に20件・8,180億ペソの官民連携案件の発注を目指す",
       "country": "フィリピン",
@@ -23610,6 +24128,68 @@
       ],
       "language": "ja",
       "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/philippines-ppp-center-20-projects-p818-billion-award-before-marcos-term-end.png"
+    },
+    {
+      "slug": "malaysia-fbm-klci-expands-to-50-stocks-dec-21-2026-20-new-constituents",
+      "language": "ja",
+      "title": "FBM KLCI、12月21日に50銘柄へ拡大 新規20社を発表 時価総額カバー率は70.5%に",
+      "country": "マレーシア",
+      "category": "金融・市場",
+      "articleType": "news",
+      "lead": "ブルサ・マレーシアとFTSEラッセルは12月3日、マレーシアの代表株価指数FBM KLCIの構成銘柄を12月21日に30から50へ増やすと発表した。新規の20社にはシメ・ダービー、トップ・グローブ、KPJヘルスケアなどが入る。本市場の時価総額に占める比率は約58.8%から約70.5%に高まる。",
+      "summaryHtml": "<ul><li>ブルサ・マレーシア（Bursa Malaysia Bhd）とFTSEラッセル（FTSE Russell）が12月3日、共同声明でFBM KLCIの構成銘柄を2026年12月21日に30から50へ増やすと発表した。</li><li>新規の20社には、Eco-Shop Marketing、IJM、KPJ Healthcare、Sime Darby、Top Glove、Westports Holdingsなどが入る。</li><li>拡大後の指数は本市場の時価総額の約70.5%を占める。従来の30銘柄では約58.8%だった。</li><li>新規20社は、最終的な指数ウェートの50%で12月に組み入れる。残りの50%は2027年6月の定期見直しで反映する。既存の30銘柄は従来のウェートのままである。</li><li>FBM Mid 70指数は70から50銘柄に減らし、FBMMCAPに改称する。同じ12月21日付である。</li></ul>",
+      "bodyHtml": "<h3>何が決まったのか</h3><p>マレー・メール（Malay Mail、ベルナマ配信）によると、ブルサ・マレーシアとFTSEラッセルは12月3日の共同声明で、FBM KLCIの構成銘柄を12月21日付で30から50に増やすと明らかにした。今回発表された20社は第1段階にあたる。ブルサ・マレーシアのファド・モハメド（Fad'l Mohamed）最高経営責任者（CEO）は、8月の発表時に、拡大後の指数はマレーシア経済をより広く映すと述べていた（ザ・スター、The Star）。拡大後の指数は、本市場（メインマーケット）の時価総額の約70.5%を占める。従来の30銘柄の構成では約58.8%だった。FBM KLCIの銘柄数の見直しは、100銘柄から30銘柄に絞った2009年7月以来で、2026年8月にザ・スターが初の大幅な改定と報じていた。</p><p>新規の20社は、Eco-Shop Marketing、IJM Corporation、KPJ Healthcare、Sime Darby、Top Glove Corporation、Alliance Bank Malaysia、Dialog Group、Frontken Corporation、Gas Malaysia、IGB Real Estate Investment Trust、Inari Amertron、Malayan Cement、Malaysian Pacific Industries、QL Resources、Sime Darby Property、Sunway Construction Group、TIME dotCom、United Plantations、Vitrox Corporation、Westports Holdingsである。これらの20社は、シーアイエムビー・リサーチ（CIMB Research）が11月25日に予想した顔ぶれと同じである。控えの候補（リザーブリスト）には、Bursa Malaysia、Genting Malaysia、Sunway REIT、UWC、Yinsonの5社が入った。</p><h3>2段階で組み入れ、Mid 70は50銘柄に</h3><p>新規の20社は、最終的な指数ウェートの50%で12月21日に組み入れ、残る50%は2027年6月の定期見直しで反映する。ザ・スターは、2027年6月21日に100%になると伝えている。既存の30銘柄は従来のウェートのままである。段階的に組み入れる目的は、売買が一時に集中するのを避け、運用側の入れ替えを円滑にすることだと、8月の記事は説明している。同じ見直しで、FTSE Bursa Malaysia Mid 70指数は70から50銘柄に減り、FTSE Bursa Malaysia Mid Cap Index（FBMMCAP）に改称される。Mid 70から外れる25社のうち20社は拡大後のFBM KLCIに移り、残る5社はAirAsia Group、Hap Seng Consolidated、Oriental Holdings、Tanco Holdings、Zetrix AIである。FBMMCAPには、MTT Shipping and Logistics、NationGate Holdings、SkyeChip、Southern Cable Group、TMK Chemicalの5社が新たに加わる。</p><h3>市場への影響と日系投資家の視点</h3><p>11月25日のザ・スターによると、CIMBリサーチは、新規20社が12月時点の指数に占める割合を合計で約8.9%と試算した。また、拡大により金融サービスの比率が約43%から約36.6%に下がり、これまで指数に入っていなかった技術や、消費、不動産、エネルギーの比重が高まるとみる。個別では、メイバンク（Malayan Banking）が12.9%から10.8%、パブリック・バンク（Public Bank）が11.4%から9.5%、CIMBグループが10.2%から8.5%、テナガ・ナショナル（Tenaga Nasional）が10.1%から8.4%に下がる試算である。ただし、同社は、FBM KLCIに連動する運用資金（パッシブ運用）の規模が限られるため、短期の影響は小幅にとどまる可能性があるとも指摘している。これらは12月の発表前に出た試算であり、実際の株価や資金の動きは12月21日以降に分かる。</p><p>日本の投資家にとっては、マレーシアの株式を市場全体の代表として見るときの物差しが変わることを意味する。銀行や公益に偏っていた指数に、医療、素材、物流、技術関連が加わり、現地で事業をする日系企業にとっては、取引先や競合の上場企業が指数に入るかどうかが、資金調達や知名度に影響する可能性がある。2027年6月の見直しで、残りのウェートがどう反映されるかが次の焦点となる。</p>",
+      "dataFigure": "70.5%",
+      "dataLabel": "拡大後のFBM KLCIが占める本市場の時価総額比率（従来の30銘柄は58.8%）",
+      "dataSource": "ブルサ・マレーシアとFTSEラッセルの共同声明（マレー・メール配信）、2026年12月3日",
+      "chart": {
+        "bars": [
+          {
+            "label": "従来30銘柄",
+            "value": 58.8,
+            "display": "58.8%"
+          },
+          {
+            "label": "50銘柄",
+            "value": 70.5,
+            "display": "70.5%"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "name": "Malay Mail（ベルナマ配信）",
+          "title": "Eco-Shop, KPJ Healthcare, Top Glove among 20 companies joining expanded Bursa Malaysia index on Dec 21",
+          "url": "https://www.malaymail.com/news/money/2026/12/03/eco-shop-kpj-healthcare-top-glove-among-20-companies-joining-expanded-bursa-malaysia-index-on-dec-21/245810",
+          "date": "2026-12-03"
+        },
+        {
+          "name": "The Star",
+          "title": "Additions to FBM KLCI expansion identified",
+          "url": "https://www.thestar.com.my/business/business-news/2026/11/25/additions-to-fbm-klci-expansion-identified",
+          "date": "2026-11-25"
+        },
+        {
+          "name": "The Star",
+          "title": "FBM KLCI to broaden to 50 constituent stocks",
+          "url": "https://www.thestar.com.my/business/business-news/2026/08/21/fbm-klci-to-broaden-to-50-constituent-stocks",
+          "date": "2026-08-21"
+        }
+      ],
+      "seoTitle": "FBM KLCI、12月21日に50銘柄へ 新規20社を発表",
+      "seoDescription": "ブルサ・マレーシアとFTSEラッセルが12月3日、FBM KLCIを12月21日に30から50銘柄へ拡大すると発表。新規20社にはシメ・ダービーやトップ・グローブが入り、カバー率は約70.5%に。",
+      "tags": [
+        "マレーシア",
+        "FBM KLCI",
+        "ブルサ・マレーシア",
+        "FTSEラッセル",
+        "Sime Darby",
+        "Top Glove",
+        "KPJ Healthcare",
+        "CIMBリサーチ"
+      ],
+      "publishAt": "2026-12-03T21:00:00+09:00",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/malaysia-fbm-klci-expands-to-50-stocks-dec-21-2026-20-new-constituents.png"
     },
     {
       "slug": "thailand-gasohol-e10-up-0-75-baht-dec-3-oil-fuel-fund-deficit",
@@ -36098,308 +36678,6 @@
       "publishAt": "2026-11-17T07:00:00+09:00",
       "language": "ja",
       "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/indonesia-ftse-russell-removes-14-stocks-december-2026-rupiah-bi-meeting.png"
-    },
-    {
-      "slug": "thailand-bot-q3-2026-ai-exports-data-center-investment-tourism",
-      "title": "タイ中銀、7〜9月期は前期比で改善 AI関連輸出とデータセンター投資が支え",
-      "country": "タイ",
-      "category": "経済",
-      "articleType": "analysis",
-      "lead": "タイ中央銀行は10月30日、2026年7〜9月期の景気が前期より改善したと発表した。AI関連の輸出とデータセンター投資が支えた一方、観光客の減少や消費の慎重化も指摘した。民間調査は横ばいと評価しており、見方が分かれている。",
-      "summaryHtml": "<ul><li>タイ中銀は7〜9月期の景気が前期比で改善したとし、電子機器を中心とする輸出と、データセンター向けの民間投資の伸びを挙げた（BOT報道発表42/2026）。</li><li>外国人観光客は近距離市場を中心に減少し、観光収入は滞在の長期化で横ばいだった。</li><li>SCB経済情報センター（SCB EIC）は7〜9月期をほぼ横ばいとみており、洪水で2026年の成長率が約0.1ポイント下押しされると試算する。</li><li>家計債務の対GDP比は4〜6月期に85.2%と6年超ぶりの低水準だが、同センターは家計の改善を示すとは言い切れないとみる。</li></ul>",
-      "bodyHtml": "<h3>AIサイクルが輸出と投資を押し上げ</h3><p>タイ中央銀行（Bank of Thailand、BOT）が10月30日に公表した報道発表（No. 42/2026）によると、2026年7〜9月期の景気は前期から改善した。金を除く財輸出は、世界的なAIサイクルを背景に電子機器が主導して拡大が続いた。民間投資も大きく伸び、データセンター向けのデータ処理機器の輸入が増えたことが押し上げ要因として挙げられた。製造業の生産も増加し、家計消費はほぼすべての項目で前期より増えた。電気自動車（EV）の販売で耐久財が伸び、非耐久財やサービスは政府の支援策が下支えした。</p><p>経常収支は、4〜6月期の赤字から貿易収支の改善で黒字に転じた。ただし、この発表文には成長率や物価上昇率などの数値は本文になく、数字は添付の統計表に掲載されている。</p><h3>観光と消費に陰り、民間調査は横ばいと評価</h3><p>観光は鈍かった。中銀は、近距離市場を中心に外国人観光客が減ったと説明する。9月は夏休みの終了に加え、原油高に伴う旅行費用の上昇が需要を抑えた。観光収入は滞在期間が長くなったため、7〜9月期は横ばいだった。9月の民間消費は、生活費の高さから消費者が慎重になり、ホテルや飲食などのサービスで勢いが弱まった。9月の政府支出は、中央政府と国営企業の支出が減って縮小した。</p><p>SCB EIC（SCB Economic Intelligence Center）は10月下旬、7〜9月期の経済はほぼ横ばいだったと評価した（Pattaya Mail）。9月下旬から10月の洪水で2026年の成長率が約0.1ポイント下押しされ、生鮮食品の値上がりで物価が一時的に上がる可能性があるという。失業率は7〜9月期の最初の2カ月に上昇し、若年層の失業率は全体の2倍超だった。同センターは、成長が電子機器とデジタル分野に集中しており、景気回復の二極化（K字型）が強まりかねないと指摘する。中銀の評価と民間調査の見方が分かれる点は、統計の公表後に確認する必要がある。</p><h3>日系企業への影響と今後の焦点</h3><p>タイでは自動車・電機・電子部品を中心に日系企業の生産拠点が多く、AI関連の電子機器やデータセンター向け需要は部品・設備メーカーに追い風になるとみられる。一方、観光やサービス、国内向けの消費財では、燃料高と生活費の上昇が逆風となる。</p><p>中銀は今後の注視点として、AIサイクルの持続性、地政学リスクと保護主義、観光の回復、洪水とエルニーニョの影響を挙げた。SCB EICは、政策金利が2027年末まで1%にとどまると予想し、物価上昇率は2026年末から2027年初めに政府目標の1〜3%の上限に達するか超える可能性があるとみている。</p>",
-      "dataFigure": "85.2%",
-      "dataLabel": "家計債務の対GDP比（4〜6月期）",
-      "dataSource": "SCB経済情報センター（SCB EIC）、2026年10月",
-      "sources": [
-        {
-          "name": "Bank of Thailand",
-          "title": "Press Release on the Economic and Monetary Conditions for September and Q3/2026",
-          "url": "https://www.bot.or.th/en/news-and-media/news/news-20261030.html",
-          "date": "2026-10-30"
-        },
-        {
-          "name": "Pattaya Mail",
-          "title": "Thailand's Q3 economy stalls under flood pressure and rising household costs",
-          "url": "https://www.pattayamail.com/thailandnews/thailands-q3-economy-stalls-under-flood-pressure-and-rising-household-costs-569569",
-          "date": "2026-10-24"
-        }
-      ],
-      "seoTitle": "タイ中銀、7〜9月期は前期比で改善",
-      "seoDescription": "タイ中央銀行は2026年7〜9月期の景気が前期より改善したと発表。AI関連輸出とデータセンター投資が支え、観光は鈍化。SCB EICの見方との違いと日系企業への影響を整理。",
-      "tags": [
-        "タイ",
-        "タイ中央銀行",
-        "AI関連輸出",
-        "データセンター",
-        "SCB EIC",
-        "観光",
-        "洪水"
-      ],
-      "publishAt": "2026-11-17T02:30:00+09:00",
-      "language": "ja",
-      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/thailand-bot-q3-2026-ai-exports-data-center-investment-tourism.png"
-    },
-    {
-      "slug": "malaysia-world-bank-sme-financing-quality-growth-forecast-5-1-percent",
-      "title": "世銀、マレーシアSME金融は「量から質」へ 2026年成長率は5.1%に上方修正",
-      "country": "マレーシア",
-      "category": "企業・産業",
-      "articleType": "analysis",
-      "lead": "世界銀行は11月11日、マレーシアの中小企業（SME）金融を扱う経済報告書を公表し、融資の量より質を高める必要性を指摘した。同行は10月、AI関連の輸出と投資を背景に、2026年の成長率予測を5.1%へ引き上げている。",
-      "summaryHtml": "<ul><li>世界銀行は2026年のマレーシア成長率予測を、4月の約4.4%から5.1%に引き上げた。2027年は4.7%を見込む（Malay Mail）。</li><li>AI関連製品が2026年初めの輸出成長の70%超を占め、AI関連を除く成長は弱いとされる。</li><li>11月11日公表の報告書は、企業の38%が融資枠を持ち、融資承認率は2015年の約68%から2024年に86%へ上昇したと指摘。</li><li>経済相のAkmal Nasrullah Mohd Nasir氏は、担保として機械設備や売掛金も考慮すべきだと述べた。</li></ul>",
-      "bodyHtml": "<h3>成長予測の上方修正を支えるAI関連需要</h3><p>世界銀行は10月6日に公表した東アジア・大洋州の経済アップデートで、マレーシアの2026年の成長率予測を5.1%、2027年を4.7%とした。Malay Mail（Bernama配信）によると、4月の予測から0.7ポイントの引き上げで、東アジア・大洋州地域の2026〜2027年の4.5%を上回る。背景には、AI関連の投資と輸出を通じた外需がある。AI関連製品は2026年初めのマレーシアの輸出成長の70%超を占めたという。</p><p>一方、同行はAI関連を除くと成長が弱く、経済がAI分野に大きく依存していると指摘する。AI投資の反転や減速が最大の下振れリスクで、資産価格の見直しに伴う新興国からの資本流出や、世界貿易の減速が波及経路になりうる。米国の成長が1ポイント減速すれば、マレーシアの成長率は0.8ポイント下がるとの試算も示した。エルニーニョによる農業被害や、エネルギー価格の高止まりもリスクに挙げた。</p><h3>SME金融は量から質へ</h3><p>11月11日には、第33回マレーシア経済モニター「量から質へ：マレーシアの生産的なSMEへの資金供給」が発表された。Malay Mailによると、報告書は、融資を受けた企業の割合が約38%、融資承認率が2015年の約68%から2024年に86%へ上がった一方、SMEは固定資産投資の約3分の2を内部資金で賄い、外部資金は銀行借入に偏っていて、株式やリスクマネーが乏しいと指摘した。課題は融資を受けられるかどうかだけでなく、生産性向上や技術導入、海外展開といった投資に見合う資金が供給されているかだと整理している。</p><p>経済相のAkmal Nasrullah Mohd Nasir氏は、同報告書の提言を踏まえ、不動産中心の担保が融資の壁になりうるとして、機械設備や売掛金など他の資産も考慮すべきだと述べた。融資制度の透明性を高める必要性にも言及し、第13次マレーシア計画が掲げる生産性と競争力の向上に結びつけた。</p><h3>日系企業への影響と注目点</h3><p>マレーシアに進出する日系企業のうち、現地の中小企業を取引先とする製造業やサービス業にとっては、担保の範囲拡大や資金調達の多様化が実現すれば、取引先の設備投資や自動化が進みやすくなるとみられる。ただし、今回の内容は提言と政府の方針表明の段階で、具体的な制度変更の時期や内容はまだ示されていない。</p><p>マレーシアの2026年4〜6月期のGDPは6.0%増、7〜9月期の速報値は5.3%だったとMalay Mailは伝えている。成長の下支えとなっているAI関連需要の持続性と、それ以外の分野への波及が、今後の見通しを左右する。</p>",
-      "dataFigure": "5.1%",
-      "dataLabel": "世界銀行による2026年のマレーシア成長率予測",
-      "dataSource": "世界銀行、2026年10月6日",
-      "chart": {
-        "bars": [
-          {
-            "label": "4月予測",
-            "value": 4.4,
-            "display": "約4.4%"
-          },
-          {
-            "label": "10月予測",
-            "value": 5.1,
-            "display": "5.1%"
-          },
-          {
-            "label": "27年予測",
-            "value": 4.7,
-            "display": "4.7%"
-          }
-        ]
-      },
-      "sources": [
-        {
-          "name": "Malay Mail（Bernama）",
-          "title": "World Bank lifts Malaysia's 2026 growth forecast to 5.1pc on AI investment wave",
-          "url": "https://malaymail.com/news/malaysia/2026/10/06/world-bank-lifts-malaysias-2026-growth-forecast-to-51pc-on-ai-investment-wave/237919",
-          "date": "2026-10-06"
-        },
-        {
-          "name": "Malay Mail（Bernama）",
-          "title": "Malaysia's economy resilient despite global risks, World Bank calls for decisive reforms",
-          "url": "https://www.malaymail.com/news/money/2026/11/11/malaysias-economy-resilient-despite-global-risks-world-bank-calls-for-decisive-reforms/242869",
-          "date": "2026-11-11"
-        },
-        {
-          "name": "Malay Mail",
-          "title": "Funding Malaysia's SMEs is about quality and not quantity, says economy minister",
-          "url": "https://www.malaymail.com/amp/news/malaysia/2026/11/11/funding-malaysias-smes-is-about-quality-and-not-quantity-says-economy-minister/242866",
-          "date": "2026-11-11"
-        }
-      ],
-      "seoTitle": "世銀、マレーシア成長率を5.1%に上方修正",
-      "seoDescription": "世界銀行はマレーシアの2026年成長率予測を5.1%に引き上げ、11月にはSME金融を量から質へ転換する必要性を指摘した。AI依存のリスクと日系企業への影響を解説。",
-      "tags": [
-        "マレーシア",
-        "世界銀行",
-        "中小企業金融",
-        "AI関連輸出",
-        "Akmal Nasrullah Mohd Nasir",
-        "第13次マレーシア計画"
-      ],
-      "publishAt": "2026-11-17T02:00:00+09:00",
-      "language": "ja",
-      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/malaysia-world-bank-sme-financing-quality-growth-forecast-5-1-percent.png"
-    },
-    {
-      "slug": "philippines-gdp-q3-2026-2-1-percent-bsp-rate-hike-december",
-      "title": "フィリピン7〜9月GDP2.1%増に減速、中銀は12月にも追加利上げの見方",
-      "country": "フィリピン",
-      "category": "金融・市場",
-      "articleType": "news",
-      "lead": "フィリピン統計庁（PSA）は11月9日、2026年7〜9月期のGDP成長率が前年同期比2.1%だったと発表した。市場予想の3.1%を下回った。中央銀行は物価高を受け利上げ局面にあり、12月の会合で追加利上げが見込まれている。",
-      "summaryHtml": "<ul><li>7〜9月期のGDP成長率は2.1%で、4〜6月期の2.4%、前年同期の4.0%から鈍化した。1〜9月は2.5%（GMA News）。</li><li>家計消費は2.4%で、4〜6月期の2.9%から減速。公共建設は6四半期連続で減少した。</li><li>中央銀行（BSP）は8月に0.25ポイント、10月に0.5ポイント利上げし、政策金利は5.5%になった。10月の物価上昇率は7.8%（The Philippine Star）。</li><li>HSBCは12月に0.25ポイントの利上げで打ち止めを予想し、バンク・オブ・アメリカは2027年2月も含め6%までの引き上げを見込む。</li></ul>",
-      "bodyHtml": "<h3>消費と投資が弱含み</h3><p>PSA（Philippine Statistics Authority）によると、2026年7〜9月期のGDPは前年同期比2.1%の成長だった。4〜6月期は2.4%（当初の2.3%から上方改定）、前年同期は4.0%で、1〜9月の累計は2.5%にとどまる（GMA News）。The Philippine Starは、市場予想の3.1%を下回ったと伝えている。</p><p>内訳をみると、家計消費は2.4%と4〜6月期の2.9%から減速した。GMA Newsによると、食料とエネルギーの価格高騰が支出を圧迫した。公共建設は6四半期連続で減少したが、減少幅は33.4%から15.1%に縮小した。耐久設備投資は7.8%減だった。農林水産業は台風と南西モンスーンの影響で4.8%減、鉱工業は横ばい、サービス業は3.7%増だった。一方、輸出は8.6%増で、AI関連需要を背景に電子機器輸出が19.4%伸びた。なお、投資全体の伸び率は報道によって数字が異なるため、ここでは項目別の数字のみを示す。</p><p>経済企画長官のArsenio Balisacan氏は、減速の要因として食料・エネルギー価格の高騰、農業の混乱、投資の弱さの3点を挙げた（GMA News）。同氏はまた、金融環境の引き締まりが投資の重荷になったと述べた（The Philippine Star）。</p><h3>利上げ局面にある中央銀行</h3><p>中央銀行（Bangko Sentral ng Pilipinas、BSP）は8月に政策金利を0.25ポイント引き上げて5%とし、10月にはさらに0.5ポイント引き上げて5.5%とした（The Philippine Star、11月9日）。10月の物価上昇率は7.8%に加速した。BSPの年内最後の金融政策決定会合は12月17日である。</p><p>The Philippine Starの11月11日付の記事によると、エコノミストの間では12月の追加利上げ予想が多い。HSBCのAris Dacanay氏は0.25ポイントの利上げが最後になるとみる。バンク・オブ・アメリカは12月と2027年2月に各0.25ポイントを引き上げ、6%に達すると予想する。フィリピン諸島銀行（BPI）のEmilio Neri Jr.氏は、利上げの打ち止めが早すぎれば物価の高止まりを招きかねないと警告した。通年の成長率予想はHSBCが3.2%、バンク・オブ・アメリカが2.5%と開きがある。</p><h3>日系企業への影響と今後の見通し</h3><p>高金利と物価高が続けば、ペソ建て借入のコストが上がり、現地の消費財・小売向けの事業では販売の鈍化が続くおそれがある。一方、電子機器の輸出は堅調で、製造拠点を置く日系の電機・電子メーカーには需要面で追い風が続くとみられる。公共建設の減少が続けば、建設資材や設備を扱う企業の受注にも影響が出る可能性がある。</p><p>バンク・オブ・アメリカは、物価上昇率が2027年にかけて5.2%まで低下しても、BSPの目標である2〜4%を2027年後半まで上回ると予想している。12月17日の会合に向けて、10〜11月の物価統計と政策当局の発言が注目される。</p>",
-      "dataFigure": "2.1%",
-      "dataLabel": "7〜9月期のGDP成長率（前年同期比）",
-      "dataSource": "フィリピン統計庁（PSA）、2026年11月9日",
-      "chart": {
-        "bars": [
-          {
-            "label": "25年7-9",
-            "value": 4.0,
-            "display": "4.0%"
-          },
-          {
-            "label": "26年4-6",
-            "value": 2.4,
-            "display": "2.4%"
-          },
-          {
-            "label": "26年7-9",
-            "value": 2.1,
-            "display": "2.1%"
-          }
-        ]
-      },
-      "sources": [
-        {
-          "name": "The Philippine Star",
-          "title": "Philippine economy slows to 2.1% in Q3",
-          "url": "https://www.philstar.com/business/2026/11/09/2568963/philippine-economy-slows-21-q3",
-          "date": "2026-11-09"
-        },
-        {
-          "name": "GMA News",
-          "title": "PH economic growth slows to 2.1% in Q3 2026",
-          "url": "https://www.gmanetwork.com/news/money/economy/1008794/ph-economic-growth-slows-to-2-1-in-q3-2026/story/",
-          "date": "2026-11-09"
-        },
-        {
-          "name": "The Philippine Star",
-          "title": "Economists see more BSP rate hikes",
-          "url": "https://www.philstar.com/nation/2026/11/11/2569250/economists-see-more-bsp-rate-hikes",
-          "date": "2026-11-11"
-        }
-      ],
-      "seoTitle": "フィリピン7〜9月GDP2.1%増に減速",
-      "seoDescription": "フィリピンの2026年7〜9月期GDPは2.1%増で市場予想3.1%を下回った。中銀は12月17日の会合で追加利上げが見込まれる。消費・投資の内訳と日系企業への影響を整理。",
-      "tags": [
-        "フィリピン",
-        "GDP成長率",
-        "BSP",
-        "利上げ",
-        "Arsenio Balisacan",
-        "フィリピン統計庁",
-        "HSBC"
-      ],
-      "publishAt": "2026-11-17T01:30:00+09:00",
-      "language": "ja",
-      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/philippines-gdp-q3-2026-2-1-percent-bsp-rate-hike-december.png"
-    },
-    {
-      "slug": "indonesia-gdp-q3-2026-5-47-percent-investment-government-spending",
-      "title": "インドネシア7〜9月GDP5.47%増、投資と政府支出が牽引 純輸出の下押しは縮小",
-      "country": "インドネシア",
-      "category": "経済",
-      "articleType": "news",
-      "lead": "インドネシア中央統計局（BPS）は11月5日、2026年7〜9月期のGDP成長率が前年同期比5.47%だったと発表した。4〜6月期の5.29%から加速し、投資と政府消費が支えた。純輸出の押し下げ幅も縮小した。",
-      "summaryHtml": "<ul><li>7〜9月期のGDP成長率は前年同期比5.47%で、4〜6月期の5.29%を上回った。1〜9月は5.45%（The Jakarta Post）。</li><li>支出別では、政府消費が8.95%、投資が6.06%、家計消費が5.04%、輸出が4.59%の伸びだった（インドネシア銀行）。</li><li>純輸出の成長率への寄与は7〜9月期にマイナス0.28ポイントで、1〜3月期のマイナス1.01ポイントから縮小した。</li><li>インドネシア銀行は2026年通年の成長率を4.9〜5.7%と見込んでいる。</li></ul>",
-      "bodyHtml": "<h3>政府消費と投資が成長を押し上げ</h3><p>BPS（Badan Pusat Statistik）が11月5日に発表した2026年7〜9月期のGDPは、前年同期比5.47%の成長だった。インドネシア銀行（Bank Indonesia）の報道発表によると、4〜6月期は5.29%で、成長はわずかに加速した。The Jakarta Postは、1〜9月の累計成長率を5.45%と伝えている。</p><p>同行によると、支出別で最も伸びたのは政府消費の8.95%である。公務員の給与・手当の増額に加え、無料栄養給食（MBG）事業を含む物品・サービス支出が寄与した。投資は6.06%で、自動車関連が先導し、公共・民間の投資が伸びた。家計消費は5.04%、輸出は4.59%だった。産業別では全部門がプラス成長で、製造業と商業の寄与が大きかった。地域別ではバリ・ヌサトゥンガラ地域が最も高い伸びを示した。</p><h3>純輸出の下押しは縮小</h3><p>The Jakarta Postによると、純輸出（輸出から輸入を引いた額）は2026年に入って成長の重荷となってきたが、7〜9月期の寄与はマイナス0.28ポイントと、4〜6月期のマイナス0.9ポイント、1〜3月期のマイナス1.01ポイントから縮小した。同紙は、2月に中東で武力衝突が起きたあとの原油高で、年初に貿易赤字となったと説明している。BPSのEdy Mahmud氏は、中国、米国、マレーシア、シンガポール、ベトナム、韓国といった主要な貿易相手国の成長が続いていると述べた。</p><p>同紙は、消費と企業投資の伸びが前の3カ月から鈍化したとも伝えているが、具体的な数字は示していない。インドネシア銀行の発表は前年同期比のみで、前期の内訳は示していないため、ここでは両者の違いを確認できていない。</p><h3>見通しと日系企業への影響</h3><p>インドネシア銀行は2026年通年の成長率を4.9〜5.7%の範囲と見込んでいる。1〜9月の累計5.45%を踏まえれば、通年でも5%台半ば程度になる可能性があるが、予測の幅は広く、年末の外需や原油価格の動向に左右される。</p><p>日系企業にとっては、投資の伸びを自動車関連が先導した点が注目される。自動車・部品メーカーにとっては追い風になるとみられる。一方、成長を最も押し上げたのは政府消費で、給与増額やMBG事業といった財政支出への依存が高い。財政の持続性や、家計消費が5%程度にとどまる点は、消費財メーカーや小売業の需要見通しを考えるうえで確認すべき材料である。</p>",
-      "dataFigure": "5.47%",
-      "dataLabel": "7〜9月期のGDP成長率（前年同期比）",
-      "dataSource": "インドネシア中央統計局（BPS）、2026年11月5日",
-      "chart": {
-        "bars": [
-          {
-            "label": "政府消費",
-            "value": 8.95,
-            "display": "8.95%"
-          },
-          {
-            "label": "投資",
-            "value": 6.06,
-            "display": "6.06%"
-          },
-          {
-            "label": "家計消費",
-            "value": 5.04,
-            "display": "5.04%"
-          },
-          {
-            "label": "輸出",
-            "value": 4.59,
-            "display": "4.59%"
-          }
-        ]
-      },
-      "sources": [
-        {
-          "name": "Bank Indonesia",
-          "title": "Indonesia's Economy Grows 5.47 percent in Third Quarter of 2026",
-          "url": "https://www.bi.go.id/en/iru/highlight-news/Pages/Indonesia’s-Economy-Grows-5.47-percent-in-Third-Quarter-of-2026.aspx",
-          "date": "2026-11-05"
-        },
-        {
-          "name": "The Jakarta Post",
-          "title": "RI posts strong GDP growth on better trade balance",
-          "url": "https://www.thejakartapost.com/business/2026/11/05/ri-posts-strong-gdp-growth-on-better-trade-balance",
-          "date": "2026-11-05"
-        }
-      ],
-      "seoTitle": "インドネシア7〜9月GDP5.47%増",
-      "seoDescription": "インドネシアの2026年7〜9月期GDPは前年同期比5.47%増。政府消費8.95%、投資6.06%が牽引し、純輸出の押し下げ幅は縮小。通年見通しと日系企業への影響を解説。",
-      "tags": [
-        "インドネシア",
-        "GDP成長率",
-        "BPS",
-        "インドネシア銀行",
-        "無料栄養給食",
-        "Edy Mahmud"
-      ],
-      "publishAt": "2026-11-17T01:00:00+09:00",
-      "language": "ja",
-      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/indonesia-gdp-q3-2026-5-47-percent-investment-government-spending.png"
-    },
-    {
-      "slug": "vietnam-q4-growth-12-5-percent-needed-10-percent-target-2026",
-      "title": "ベトナム、通年10%成長へ10〜12月期は12.5%必要 電気料金2%下げも模索",
-      "country": "ベトナム",
-      "category": "政治・政策",
-      "articleType": "news",
-      "lead": "ベトナム政府は2026年の成長率目標10%の達成に、10〜12月期で約12.5%の成長が必要との認識を国会で示した。7〜9月期は9.95%だった。公共投資の執行加速や電気料金の引き下げなど、需要と物価の両面で対策を急ぐ。",
-      "summaryHtml": "<ul><li>全国の7〜9月期の成長率は9.95%、1〜9月は9.01%だった（VietNamNet）。</li><li>副首相のNguyen Van Thang氏は10月31日の国会で、通年10%の達成には10〜12月期に約12.5%が必要だと説明した（VietnamPlus）。</li><li>公共投資の執行率は9月末で約63%、10月29日時点で75%超。全額執行すれば10〜12月期の成長を約2.5ポイント押し上げうるという。</li><li>物価対策として、国営電力会社EVNの小売電気料金を2027年3月末までに約2%下げる方向で検討し、ガソリンの特別消費税も7%からゼロにする計画。</li><li>ホーチミン市の製造業では、需要の弱さと借入コストの高さが主な課題に挙がっている。</li></ul>",
-      "bodyHtml": "<h3>目標達成に必要な伸びは12.5%</h3><p>VietNamNetによると、2026年7〜9月期の全国のGDP成長率は前年同期比9.95%、1〜9月期は9.01%だった。ホーチミン市は7〜9月期が9.86%、ハノイ市は10.02%である。政府は2026年の成長率目標を10%としており、10月5日付の政府決議312号（312/NQ-CP）は、目標達成に向けた10〜12月期の全国成長率を12.5%とするシナリオを示した。同紙は、これらの数字は予測ではなくシナリオ上の目標値だと位置づけている。</p><p>地方別の必要成長率はさらに高い。同紙によれば、10〜12月期はホーチミン市で13.23%、ハノイ市で16.55%に達する。副首相のNguyen Van Thang氏は10月31日の国会で、12.5%は大きな課題だが不可能ではないとの認識を示した（VietnamPlus）。</p><h3>公共投資の加速と物価対策</h3><p>政府が頼みとするのは公共投資である。VietNamNetは、9月末までの公共投資の執行率が年間計画の62.9%で、前年同期より12.9ポイント高いと伝えた。VietnamPlusによると、10月29日時点では75%超に達した。副首相は、計画を全額執行できれば10〜12月期の成長率を約2.5ポイント、通年では約1.7ポイント押し上げられるとの見方を示している。一方、8つの地方で前払い金の未精算が比較的多いことも課題として挙げられた。</p><p>物価面では、1〜9月の消費者物価上昇率が平均4.52%と、通年目標の約4.5%をわずかに上回っている（VietNamNet）。このためEVN（Vietnam Electricity）に費用を見直させ、2027年3月末までに小売電気料金を約2%下げる余地を探る。11月から年末にかけてガソリンの特別消費税を7%からゼロにする計画もあり、両方で物価上昇率を目標内に収める余地が約0.07ポイント生まれるとされる（VietNamNet、11月2日）。</p><h3>重荷となる内需と資金調達</h3><p>懸念材料も多い。VietNamNetによると、ホーチミン市の工業企業の調査では、需要の弱さを課題に挙げた企業が45.9%、借入コストの高さを挙げた企業が37.8%あった。銀行の預貸率は2026年半ばで約115%とされ、新規貸出金利は2桁に近づいている。燃料価格は8月平均から約11〜21%上昇し、ホルムズ海峡の航行制限やディーゼル不足が背景にあると同紙は伝える。建設用砂の供給も、主要インフラ事業の需要の約3分の2にとどまるという。</p><p>対外面では、VietnamPlusによると、副首相は7〜9月期に米国が追加で12.5%の関税を課し、対米輸出の約70%に影響したと説明した。</p><h3>日系企業への影響と今後の見通し</h3><p>日系企業にとっては、公共事業の加速が建設・資材・物流の需要を押し上げる一方、借入コストや燃料費の上昇が収益を圧迫する構図になる。電気料金の引き下げが実現すれば、製造拠点のコスト負担はやや和らぐとみられる。ただし、2%の引き下げ幅は限定的で、効果は年末までの執行の進み具合に左右される。10〜12月期に12.5%という水準は、1〜9月の9.01%と比べても大きな上積みを要するため、目標の達成可否は、公共投資の執行率と民間需要の回復が焦点になる。</p>",
-      "dataFigure": "12.5%",
-      "dataLabel": "通年10%成長に必要な10〜12月期の成長率",
-      "dataSource": "ベトナム副首相の国会での説明、2026年10月31日",
-      "chart": {
-        "bars": [
-          {
-            "label": "7-9月",
-            "value": 9.95,
-            "display": "9.95%"
-          },
-          {
-            "label": "1-9月",
-            "value": 9.01,
-            "display": "9.01%"
-          },
-          {
-            "label": "10-12月",
-            "value": 12.5,
-            "display": "12.5%"
-          }
-        ]
-      },
-      "sources": [
-        {
-          "name": "VietNamNet",
-          "title": "Vietnam's economy races toward ambitious Q4 growth target amid mounting pressures",
-          "url": "https://vietnamnet.vn/en/vn-economy-races-toward-ambitious-q4-growth-target-amid-mounting-pressures-2566796.html",
-          "date": "2026-10-21"
-        },
-        {
-          "name": "VietnamPlus（VNA）",
-          "title": "Government steps up measures to boost growth, control inflation",
-          "url": "https://en.vietnamplus.vn/government-steps-up-measures-to-boost-growth-control-inflation-post354630.vnp",
-          "date": "2026-10-31"
-        },
-        {
-          "name": "VietNamNet",
-          "title": "Vietnam may cut electricity prices by 2% through March 2027",
-          "url": "https://vietnamnet.vn/en/vietnam-may-cut-electricity-prices-by-2-through-march-2027-2570652.html",
-          "date": "2026-11-02"
-        }
-      ],
-      "seoTitle": "ベトナム、10〜12月期に12.5%成長が必要",
-      "seoDescription": "ベトナム政府は通年10%成長の達成に10〜12月期で約12.5%が必要と説明。7〜9月期は9.95%。公共投資の加速や電気料金2%引き下げなど対策と日系企業への影響を整理する。",
-      "tags": [
-        "ベトナム",
-        "GDP成長率",
-        "政府決議312号",
-        "EVN",
-        "公共投資",
-        "Nguyen Van Thang",
-        "電気料金"
-      ],
-      "publishAt": "2026-11-17T00:30:00+09:00",
-      "language": "ja",
-      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/vietnam-q4-growth-12-5-percent-needed-10-percent-target-2026.png"
     }
   ]
 }

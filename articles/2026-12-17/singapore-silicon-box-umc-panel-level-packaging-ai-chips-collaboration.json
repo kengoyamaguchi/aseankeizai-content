@@ -1,0 +1,42 @@
+{
+  "slug": "singapore-silicon-box-umc-panel-level-packaging-ai-chips-collaboration",
+  "title": "シリコン・ボックスと台湾UMC、AI半導体のパネル実装の商用化で協力",
+  "country": "シンガポール",
+  "category": "IT・スタートアップ",
+  "articleType": "news",
+  "lead": "シンガポールの半導体パッケージング企業シリコン・ボックスと台湾の受託製造大手UMCは12月16日、AI向け半導体のパネルレベル・パッケージングの商用化で協力すると発表した。技術協力は両社のシンガポールのチームが進めており、同国の先端パッケージングの集積を厚くする動きとなる。",
+  "summaryHtml": "<ul><li>シリコン・ボックスとUMCは12月16日、次世代のAIインフラやチップレット製品向けに、パネルレベル・パッケージングの商用化で協力すると発表した。</li><li>両社は、シリコン・ボックスのパネルサイズの配線基板と、UMCのシリコンブリッジ・深溝キャパシタ技術の統合を実証した。</li><li>シリコン・ボックスは2023年以降、インターポーザー不要の製品を20億個出荷したとしている。</li><li>UMCは2001年にシンガポールに進出し、同国は台湾以外で最大の拠点となっている。</li></ul>",
+  "bodyHtml": "<h3>パネルサイズでAIチップを統合</h3><p>シリコン・ボックス（Silicon Box）の発表と経済紙ビジネス・タイムズ（The Business Times）によると、同社と台湾の半導体受託製造大手、聯華電子（United Microelectronics Corporation、UMC）は12月16日、パネルレベル・パッケージングの商用化で協力すると発表した。対象は次世代のAIインフラやチップレット（小さな半導体を組み合わせる方式）の製品である。</p><p>両社は最初の節目として、シリコン・ボックスのパネルサイズの再配線層（RDL）インターポーザーと、UMCのシリコンブリッジ、深溝キャパシタ（DTC）の技術を組み合わせられることを実証した。円形のウエハーではなく大きな四角いパネルの上で複数のチップをつなぐことで、AI向けの大型チップを効率よく組み立てる狙いがある。発表文で、UMCの上級副社長GC Hung氏は、ウエハーレベルの統合と電力供給の知見をパネルレベルに広げると述べた。</p><h3>両社ともシンガポールに主力拠点</h3><p>シリコン・ボックスは2021年の設立で、インターポーザーを使わない自社の方式「SiPlet-F」の製品を2023年以降に20億個出荷したとしている。最高経営責任者（CEO）は共同創業者のBJハン（BJ Han）氏である。UMCは稼働中の工場が12あり、月産能力は12インチ換算で40万枚超、従業員は約2万人にのぼる。</p><p>ビジネス・タイムズによると、UMCは2001年にシンガポールに進出し、同国は台湾以外で最大の拠点である。シリコン・ボックスの主力工場はUMCのシンガポールの拠点の近くにあり、UMCの広報は、技術協力は両社のシンガポールのチームが進めていると説明した。発表に投資額は含まれていない。</p><h3>先端パッケージングの集積に追い風</h3><p>AI向け半導体では、チップそのものに加えて、複数のチップを1つにまとめるパッケージングの能力が不足しているとされる。シンガポールに製造と開発の拠点を持つ2社が組むことで、同国が先端パッケージングの拠点としての存在感を高めるとみられる。半導体の材料や製造装置を手がける日系企業にとっても、パネルの大型化に伴う新たな需要が生まれる可能性があり、量産の時期と規模が注目される。</p>",
+  "dataFigure": "20億個",
+  "dataLabel": "シリコン・ボックスが2023年以降に出荷したSiPlet-F製品の数",
+  "dataSource": "Silicon Box、2026年12月16日",
+  "sources": [
+    {
+      "name": "Silicon Box",
+      "title": "UMC and Silicon Box Collaborate to Advance Panel Level Packaging Solution for AI Chip Integration",
+      "url": "https://silicon-box.com/umc-and-silicon-box-collaborate-to-advance-panel-level-packaging-solution-for-ai-chip-integration",
+      "date": "2026-12-16"
+    },
+    {
+      "name": "The Business Times",
+      "title": "Singapore's Silicon Box teams up with Taiwan's UMC to advance panel-level packaging solutions",
+      "url": "https://www.businesstimes.com.sg/startups-tech/technology/singapores-silicon-box-teams-taiwans-umc-advance-panel-level-packaging-solutions",
+      "date": "2026-12-16"
+    }
+  ],
+  "seoTitle": "シリコン・ボックスとUMCが提携",
+  "seoDescription": "シンガポールのシリコン・ボックスと台湾UMCが、AI半導体向けのパネルレベル・パッケージングの商用化で協力。技術協力は両社のシンガポールのチームが進める。",
+  "tags": [
+    "シンガポール",
+    "シリコン・ボックス",
+    "Silicon Box",
+    "UMC",
+    "聯華電子",
+    "半導体",
+    "先端パッケージング",
+    "チップレット"
+  ],
+  "publishAt": "2026-12-17T06:00:00+09:00",
+  "language": "ja",
+  "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/singapore-silicon-box-umc-panel-level-packaging-ai-chips-collaboration.png"
+}
