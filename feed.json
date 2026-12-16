@@ -1,7 +1,289 @@
 {
-  "generatedAt": "2026-12-16T11:33:25+09:00",
+  "generatedAt": "2026-12-16T12:34:20+09:00",
   "site": "東南アジア経済新聞",
   "articles": [
+    {
+      "slug": "vietnam-quang-ninh-tourism-2026-23-million-visitors-2027-target-24-5-million",
+      "title": "クアンニン省、2026年の来訪者は約2,300万人の見込み 2027年は2,450万人が目標",
+      "country": "ベトナム",
+      "category": "観光・航空",
+      "lead": "ベトナム北部のクアンニン省の2026年の来訪者は、約2,300万人と年間計画の102.3%に達する見込みだと、ベトナムプラスが伝えた。2027年は2,450万人、観光収入98兆ドン（約5,980億円）を目標に掲げる。年末年始とテトの催しで需要をつなぐ。",
+      "summaryHtml": "<ul><li>ベトナムプラスによると、クアンニン省の2026年の来訪者は約2,300万人の見込みで、計画の102.3%、前年比8.8%増。うち外国人は約600万人で33%増。</li><li>観光収入は70兆2,710億ドン（約4,290億円）の見込みで、計画の102.5%、前年比23.2%増（ベトナムプラス）。</li><li>2027年の目標は、来訪者2,450万人（うち外国人650万人）、観光収入98兆ドン（約5,980億円）。</li><li>年末年始は12月31日夜のカウントダウン（約3万人の来場見込み）や、12月30日からの特産品フェアを開く。</li><li>テトは2027年2月5日の音楽ショーや、2月6日朝の年初の観光客を迎える行事を予定する。</li></ul>",
+      "bodyHtml": "<h3>2026年は計画を上回る見込み</h3><p>ベトナム通信社（VNA）系のベトナムプラス（VietnamPlus）によると、クアンニン省の2026年の来訪者は約2,300万人の見込みで、年間計画の102.3%、前年比8.8%増となる。うち外国人は約600万人で、33%増える見込みである。観光収入は70兆2,710億ドン（約4,290億円）で、計画の102.5%、前年比23.2%増とされる。同紙は360件超の催しや販促を実施したと伝え、うち全国・国際規模は19件で、「ハロン・カーニバル2026」、「Y-Fest 2026」、観客約10万人の音楽ショーなどが含まれる。</p><p>数字の位置づけには注意が要る。ベトナムの有力紙ダイビエウ・ニャンザン（Đại biểu Nhân dân）は11月16日の記事で、同じ水準（来訪者2,300万人超、国際客600万人超、収入70兆2,710億ドン）を年間の目標として伝え、1〜10月の実績を来訪者2,030万人（年計画の88.33%）、収入61兆3,240億ドン（同87.27%）としていた。12月のベトナムプラスは、これらを年末の推計値として示している。</p><h3>2027年は収入で4割近い伸びを目標に</h3><p>2027年の目標は、来訪者2,450万人、うち外国人650万人、観光収入98兆ドン（約5,980億円）である。省の域内総生産（GRDP）の12%成長という目標に観光が寄与する位置づけだと、ベトナムプラスは伝える。2026年の見込みと比べると、来訪者はおよそ6.5%増、外国人は約8.3%増にとどまるが、観光収入は約39%増と大きい。この計算は当編集部によるもので、出典に書かれた数字ではない。客数よりも、1人あたりの消費額を引き上げることが前提になるとみられる。</p><p>年末年始の催しとして、省は2026年12月31日21時35分から2027年1月1日0時5分まで、ハロン区の30/10広場でカウントダウンを開く。来場は約3万人の見込みで、計画は12月4日付の省人民委員会の文書に基づくと、バオ・ヴァンホア（Báo Văn hóa）は伝える。12月30日〜1月4日には、地域の特産品（OCOP）のフェアが200ブースで開かれ、秋冬の観光刺激策は2027年1〜2月に実施する。</p><h3>テトの催しと日系企業への影響</h3><p>テト（旧正月）は2027年2月5日（旧暦の大晦日）の夜に音楽ショーを開き、2月5〜10日には光と3Dマッピングの演出や、昔のテト市場を再現した空間を設ける。2月6日午前8時には、ハロン国際クルーズ港やヴァンドン国際空港など8か所で、年初の観光客を迎える行事を行う。</p><p>今回の出典に、日系企業や日本からの来訪者に関する記述はない。ハノイを拠点に北部で事業を行う日系の旅行・ホテル・小売の関係者にとっては、同省が外国人客の伸びと客単価の上昇を掲げていることが、需要の見通しを考える材料になる。観光収入の目標を達成できるかは、年明けのカウントダウンとテトの客足が、一つの手がかりになるとみられる。</p>",
+      "dataFigure": "2,300万人",
+      "dataLabel": "クアンニン省の2026年の来訪者数（見込み）",
+      "dataSource": "ベトナムプラス（VNA）、2026年12月16日",
+      "chart": {
+        "bars": [
+          {
+            "label": "2026年",
+            "value": 23,
+            "display": "2,300万人"
+          },
+          {
+            "label": "2027年目標",
+            "value": 24.5,
+            "display": "2,450万人"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "name": "VietnamPlus",
+          "title": "Quang Ninh taps festivals to extend tourism boom into 2027",
+          "url": "https://en.vietnamplus.vn/quang-ninh-taps-festivals-to-extend-tourism-boom-into-2027-post357249.vnp",
+          "date": "2026-12-16"
+        },
+        {
+          "name": "Báo Đại biểu Nhân dân",
+          "title": "Du lịch Quảng Ninh nỗ lực cán mốc 6 triệu khách quốc tế",
+          "url": "https://daibieunhandan.vn/du-lich-quang-ninh-no-luc-can-moc-6-trieu-khach-quoc-te-10443676.html",
+          "date": "2026-11-16"
+        },
+        {
+          "name": "Báo Văn hóa",
+          "title": "Quảng Ninh đón năm mới 2027 với đại tiệc countdown quy mô 30.000 người",
+          "url": "https://baovanhoa.vn/quang-ninh-don-nam-moi-2027-voi-dai-tiec-countdown-quy-mo-30-000-nguoi.html",
+          "date": "2026-12-08"
+        }
+      ],
+      "seoTitle": "クアンニン省、2026年の来訪者は約2,300万人の見込み",
+      "seoDescription": "ベトナム北部クアンニン省の2026年の来訪者は約2,300万人の見込み。2027年は2,450万人、観光収入98兆ドンを目標に掲げる。",
+      "tags": [
+        "ベトナム",
+        "クアンニン省",
+        "ハロン湾",
+        "観光",
+        "テト",
+        "カウントダウン",
+        "外国人客"
+      ],
+      "publishAt": "2026-12-16T16:30:00+09:00",
+      "articleType": "news",
+      "language": "ja",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/vietnam-quang-ninh-tourism-2026-23-million-visitors-2027-target-24-5-million.png"
+    },
+    {
+      "slug": "singapore-amogy-ammonia-to-power-pilot-equinix-jurong-island-2028",
+      "title": "米Amogy、シンガポールでアンモニア発電の実証へ エクイニクスが支援、2028年稼働めざす",
+      "country": "シンガポール",
+      "category": "エネルギー・環境",
+      "lead": "米アモギー（Amogy）は12月15日、シンガポールでアンモニアから電力をつくる実証を行うと発表した。データセンター大手エクイニクス（Equinix）が資金を支援し、2028年の稼働をめざす。データセンターの電源を低炭素化する手段の一つになる。",
+      "summaryHtml": "<ul><li>アモギーは12月15日、エクイニクスの資金支援を受け、シンガポールでアンモニア発電の実証を行うと発表した。稼働目標は2028年。</li><li>現地でアンモニアを水素と窒素に分解し、水素から電力をつくる。データセンターの主電源または予備電源に使える可能性があるという。</li><li>エクイニクスは2028年までにシンガポールのクリーンエネルギー転換と技術革新へ900万シンガポールドル（約11億円）超を投じる約束で、この実証はその枠内の一つ。実証単独の費用と発電容量は出典にない。</li><li>シンガポールのグリーン・データセンター・ロードマップは、低炭素アンモニアを認めている（アモギーの発表）。</li><li>アモギーの出資者には三菱商事が含まれる。実証への関与は出典に書かれていない。</li></ul>",
+      "bodyHtml": "<h3>アンモニアを現地で水素に分解して発電</h3><p>データセンター専門メディアのデータセンター・ダイナミクス（Datacenter Dynamics、DCD）、アモギーの発表文（有償配信）、ビジネス・タイムズ（The Business Times）の転載記事によると、米ブルックリンに本社を置くアモギー（Amogy Inc.）は12月15日、シンガポールでアンモニアを電力にする実証を行うと発表した。資金はエクイニクスが支援する。場所はジュロン島で、稼働は2028年を目標とする。</p><p>仕組みは、現地でアンモニアを水素と窒素に分解し、水素から電力をつくるものである。DCDは、触媒を使って分解し、水素を燃料電池やエンジンで電力に変えると説明する。データセンターの主電源か予備電源に使える可能性がある。DCDによると、エクイニクスにとってアンモニア発電への支援は初めてである。アモギーの発表文によると、同社のアンモニア分解モジュールは、韓国のサムスン重工業で工場受け入れ試験の段階にある。</p><p>実証の受け入れ先の書き方は、出典で異なる。ビジネス・タイムズは、研究開発機関のA*STARが受け入れると書く。アモギーの発表文は、A*STARがジュロン島で運営する試験設備（LCT3）で進めている、アンモニアから水素をつくる既存の協業の延長に実証を位置づけている。資金の約束額も表記が分かれ、DCDは900万シンガポールドル、アモギーの発表文とビジネス・タイムズは900万シンガポールドル超と書く。この金額は、エクイニクスが2028年までにシンガポールのクリーンエネルギー転換と技術革新に投じる総額であり、実証の費用ではない。</p><h3>制度の後押しと課題</h3><p>アモギーの発表文によると、シンガポールのグリーン・データセンター・ロードマップは、低炭素アンモニアを環境に配慮した電源の経路として認めている。データセンターの新規容量を募る第2回の募集（DC-CFA2）では、対象となるデータセンターが容量の少なくとも50%を、条件を満たす環境配慮型の電源でまかなう必要がある。対象の書き方は、発表文が「支援対象のデータセンター」、ビジネス・タイムズが「新設の容量」と異なる。</p><p>DCDは課題も挙げる。大きなエネルギー需要、触媒の性能の限界、用途によっては水素の純度が足りなくなるリスクである。DCDによると、データセンター分野でアンモニアの分解を使う動きは、これまで少なかった。出典はいずれも企業の発表に近く、シンガポールの当局（エネルギー市場庁や経済開発庁）の発表は今回確認できなかった。</p><h3>日系企業にとっての意味</h3><p>アモギーの発表文は、出資者に三菱商事（Mitsubishi Corporation）を挙げる。ただし、今回の実証への三菱商事の関与は、どの出典にも書かれていない。シンガポールでは、データセンターの電力を低炭素化する手段が制度面でも整いつつある。日本の商社や電力・エネルギー企業が、アンモニアの調達や分解の事業でどう関わるかは今後の注目点である。実証の規模や発電容量が公表されていないため、現時点では商用化の見通しを判断する材料は乏しい。</p>",
+      "dataFigure": "2028年",
+      "dataLabel": "アンモニア発電の実証の稼働目標",
+      "dataSource": "Amogy発表、データセンター・ダイナミクス、ビジネス・タイムズ、2026年12月15日",
+      "sources": [
+        {
+          "name": "Datacenter Dynamics",
+          "title": "Equinix backs Amogy ammonia-to-power pilot project at Jurong Island in Singapore",
+          "url": "https://www.datacenterdynamics.com/en/news/equinix-backs-amogy-ammonia-to-power-pilot-project-at-jurong-island-in-singapore/",
+          "date": "2026-12-15"
+        },
+        {
+          "name": "Amogy（GlobeNewswire配信、Yahoo Finance掲載）",
+          "title": "Amogy to Pilot Ammonia-to-Power Solution in Singapore, Supported by Equinix Funding",
+          "url": "https://finance.yahoo.com/energy/articles/amogy-pilot-ammonia-power-solution-130000947.html",
+          "date": "2026-12-15"
+        },
+        {
+          "name": "The Business Times（Longbridge転載）",
+          "title": "Equinix-backed Amogy aims to deliver ammonia-based hydrogen power in Singapore by 2028",
+          "url": "https://longbridge.com/en/news/308742054",
+          "date": "2026-12-15"
+        }
+      ],
+      "seoTitle": "アモギー、シンガポールでアンモニア発電の実証へ",
+      "seoDescription": "米アモギーはシンガポールでアンモニアを使う発電の実証を行うと発表した。エクイニクスが資金支援し、2028年稼働が目標。データセンター電源の低炭素化をめざす。",
+      "tags": [
+        "シンガポール",
+        "Amogy",
+        "Equinix",
+        "アンモニア",
+        "データセンター",
+        "ジュロン島",
+        "A*STAR",
+        "三菱商事"
+      ],
+      "publishAt": "2026-12-16T16:20:00+09:00",
+      "articleType": "news",
+      "language": "ja",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/singapore-amogy-ammonia-to-power-pilot-equinix-jurong-island-2028.png"
+    },
+    {
+      "slug": "philippines-sra-refined-sugar-import-85000-tons-sugar-order-3",
+      "title": "フィリピン砂糖庁、精製糖8.5万トンの輸入を承認 減産で緩衝在庫が不足",
+      "country": "フィリピン",
+      "category": "貿易・物流",
+      "lead": "フィリピンの砂糖規制庁（SRA）は、2026〜27年度の精製糖について、最大8.5万トンの輸入を認めた。害虫とエルニーニョによる減産で、2か月分の緩衝在庫を下回ったためである。輸入糖の到着期限は2027年1月15日で、市場への放出には理事会の承認が要る。",
+      "summaryHtml": "<ul><li>SRAは12月11日付の砂糖令第3号（Sugar Order No. 3）で、精製糖の輸入を最大8万5,000トンまで認めた。到着期限は2027年1月15日。</li><li>精製糖の在庫は11月8日時点で15万4,245.55トンで、2か月分の需要17万988.28トンに対し1万6,742.73トン足りない（デイリー・トリビューン）。</li><li>11月8日時点の精製糖の国内生産は1万92トンで、前年同期から約48.5%減った（フィリピン・スター）。</li><li>減産の要因は、赤条斑介殻虫（RSSI）の被害、エルニーニョ、生産コストの上昇とされる。</li><li>輸入糖は「区分C」（保留糖）とし、国内に放出するにはSRA理事会の承認が必要。1袋（50キロ）あたり33ペソ（約83円）の通関手数料がかかる。</li></ul>",
+      "bodyHtml": "<h3>緩衝在庫を割り込み、初回の輸入枠を開く</h3><p>マニラ・ブレティン（Manila Bulletin）、デイリー・トリビューン（Daily Tribune）、フィリピン・スター（Philstar）によると、砂糖規制庁（Sugar Regulatory Administration、SRA）は12月11日付の砂糖令第3号で、2026〜27年度の精製糖について最大8万5,000トンの輸入を認めた。目的は、精製糖の2か月分の緩衝在庫を保つことである。到着は2027年1月15日までとする。</p><p>デイリー・トリビューンによると、精製糖の在庫は11月8日時点で15万4,245.55トンで、2か月分の需要17万988.28トンに1万6,742.73トン足りない。SRAは緊急に必要な輸入量を9万7,499.54トンと見積もったうえで、初回の枠を8万5,000トンに抑えた。</p><h3>減産の中身と、輸入糖の扱い</h3><p>フィリピン・スターによると、11月8日時点の精製糖の国内生産は1万92トンで、前年同期の1万9,603トンから約48.5%減った。年間の見通しも下がっている。デイリー・トリビューンによると、生糖は約166万トンで前年度の185万トンから10.15%減、精製糖は65万トンで前年度の68万9,808トンから5.77%減である。フィリピン・スターは生糖の減少率を10%と書き、報道ごとに丸め方が異なる。要因は、赤条斑介殻虫の被害、エルニーニョ、生産コストの上昇で、三つの報道は一致している。</p><p>輸入糖は「区分C」（保留糖）に分類され、将来の再分類や処分の対象となる。市場に出すには、SRA理事会の承認が要ると、マニラ・ブレティンとデイリー・トリビューンは伝える。通関手数料は1袋（50キロ）あたり33ペソで、マニラ・ブレティンは総額で約5,600万ペソ（約1.4億円）の収入を見込む。履行保証金は1袋あたり100ペソ（約250円）で、これを書くのはフィリピン・スターだけである。</p><p>輸入できる業者の条件は、報道で書き方が分かれる。デイリー・トリビューンは、SRAの認可を受け、良好な状態にある国際砂糖商社に限るとし、マニラ・ブレティンとフィリピン・スターは、2025〜26年度の購入制度や砂糖令の参加者を挙げる。細目は確認できないため、ここでは認可を受けた商社が対象という範囲にとどめる。割り当てを受けた業者は、2027年12月31日までに産業用の需要家か消費者に流通させる義務を負い、無許可の輸入は農業経済破壊防止法（RA 12022）による密輸として訴追されうるとデイリー・トリビューンは伝える。</p><h3>業界の反応と見通し</h3><p>デイリー・トリビューンによると、フィリピン製糖業者協会（PSMA）は、輸入糖を早く放出すれば国内価格が下がり、サトウキビ農家と製糖会社の経営に響くと警告した。再分類や放出は、確認された最新の需給データに基づく場合に限るべきだと求めている。</p><p>フィリピンで砂糖を原料に使う日系の食品・飲料メーカーにとっては、輸入糖がいつ、どの条件で市場に出るかが調達コストの見通しに関わるとみられる。ただし、今回の三つの報道に日系企業への言及はない。当面の焦点は、1月15日までの輸入糖の到着と、SRA理事会が区分Cの糖をいつ放出するかである。</p>",
+      "dataFigure": "8.5万トン",
+      "dataLabel": "SRAが承認した精製糖の輸入上限",
+      "dataSource": "フィリピン砂糖規制庁（マニラ・ブレティンほか）、2026年12月14〜15日",
+      "chart": {
+        "bars": [
+          {
+            "label": "在庫",
+            "value": 15.42,
+            "display": "15.4万t"
+          },
+          {
+            "label": "2か月需要",
+            "value": 17.1,
+            "display": "17.1万t"
+          },
+          {
+            "label": "輸入上限",
+            "value": 8.5,
+            "display": "8.5万t"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "name": "Manila Bulletin",
+          "title": "SRA approves 85,000-MT sugar imports as output drops on pests, El Niño",
+          "url": "https://mb.com.ph/2026/12/14/sra-approves-85000-mt-sugar-imports-as-output-drops-on-pests-el-nino",
+          "date": "2026-12-14"
+        },
+        {
+          "name": "Daily Tribune",
+          "title": "Sugar output woes spur 85,000-MT import plan",
+          "url": "https://tribune.net.ph/2026/12/14/sugar-output-woes-spur-85000-mt-import-plan",
+          "date": "2026-12-14"
+        },
+        {
+          "name": "Philstar.com",
+          "title": "SRA OKs 85,000 MT sugar imports",
+          "url": "https://www.philstar.com/business/2026/12/15/2576834/sra-oks-85000-mt-sugar-imports/amp/",
+          "date": "2026-12-15"
+        }
+      ],
+      "seoTitle": "比砂糖庁、精製糖8.5万トンの輸入を承認",
+      "seoDescription": "フィリピンの砂糖規制庁は精製糖を最大8.5万トン輸入する枠を認めた。減産で緩衝在庫が不足。到着期限は2027年1月15日、放出は理事会の承認制。",
+      "tags": [
+        "フィリピン",
+        "砂糖規制庁",
+        "SRA",
+        "精製糖",
+        "砂糖輸入",
+        "エルニーニョ",
+        "PSMA"
+      ],
+      "publishAt": "2026-12-16T16:10:00+09:00",
+      "articleType": "news",
+      "language": "ja",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/philippines-sra-refined-sugar-import-85000-tons-sugar-order-3.png"
+    },
+    {
+      "slug": "thailand-cabinet-approves-old-car-trade-in-ev-motorcycle-subsidy-2027",
+      "title": "タイ閣議、旧車の買い替えと電動バイクの補助を承認 総額128億バーツ",
+      "country": "タイ",
+      "category": "消費・小売",
+      "lead": "タイ政府は12月15日の閣議で、旧車の買い替え補助と電動バイクの購入補助を承認した。両制度の予算は合わせて128億バーツ（約602億円）で、受け付けは2027年1月4日に始まる。12月13日時点で未確認だった閣議の結果が確定した。",
+      "summaryHtml": "<ul><li>閣議は12月15日、旧車の買い替え補助（予算60億バーツ、約282億円、最大15万台）と電動バイクの補助（68億バーツ、約320億円、最大40万台）を承認した。</li><li>旧車は政府が1台4万バーツ（約18.8万円）を補助し、参加メーカー各社も最低4万バーツを上乗せする。最低でも合計8万バーツ（約37.6万円）の値引きになる。</li><li>旧車は2012年以前に登録した四輪車で、新車は国内生産のピックアップか、ピックアップ派生の多目的車（PPV）に限る（ネーション・タイランド）。</li><li>電動バイクは1台1万7,000バーツ（約8万円）で、既存の補助1万バーツ（約4.7万円）と合わせて最大2万7,000バーツ（約12.7万円）になる。</li><li>販売店での受け付けは2027年1月4日に始まり、新車の登録期限は2027年9月30日とされる。</li></ul>",
+      "bodyHtml": "<h3>閣議が確定させた枠と条件</h3><p>ネーション・タイランド（Nation Thailand）とタイランド・ビジネス・ニュース（Thailand Business News）によると、タイ閣議は12月15日、政府の景気・生活支援策「ヘルプ・タイズ・プラス（Help Thais Plus）」の一部として、旧車の買い替え補助と電動バイクの補助を承認した。両制度の予算は合わせて128億バーツ（約602億円）で、物品税局（財務省）が運営する。12月13日の本紙記事では、閣議の結果が確認できていなかった。</p><p>旧車の買い替えは、政府が1台につき4万バーツ（約18.8万円）を補助し、参加メーカー6社が各社最低4万バーツを上乗せする。値引きは最低で8万バーツ（約37.6万円）となる。予算は60億バーツ（約282億円）で、最大15万台である。対象はタイ国籍で20歳以上の個人で、1人1台。旧車は2012年以前に登録した四輪車で、自動車税を納めていることが条件になる。ネーションは車種を四輪車とだけ書くが、タイランド・ビジネス・ニュースはセダン、バン、ピックアップを挙げ、排ガス基準のユーロ1〜3への適合も条件とする。解体時の上乗せ額も、同紙は5,000〜25,000バーツ（約2.4万〜11.8万円）と明記し、ネーションは査定額に応じた支払いとだけ書く。</p><p>新車は国内で生産したピックアップか、ピックアップ派生のPPVで、B20対応のエンジン車でCO2排出量が1キロあたり185グラム以下のもの、または電気自動車（BEV）、ハイブリッド車（HEV）、プラグインハイブリッド車（PHEV）である（ネーション）。</p><p>電動バイクは、旧車の下取りが不要で、1台1万7,000バーツ（約8万円）を補助する。予算は68億バーツ（約320億円）、最大40万台で、第1期20万台（2027年1〜3月）、第2期20万台（4〜9月）に分ける。国内で生産または組み立てた新品のBEVが対象で、電池はリチウムイオン、電圧48ボルト以上、容量3キロワット時以上または1回の充電で75キロ以上走れるものとされる（ネーション）。</p><h3>融資と財源、世論</h3><p>ネーションによると、電動化したピックアップとPPVには、政府貯蓄銀行（GSB）の低利融資が用意される。閣議はタイ信用保証公社に対し、両制度の分割払い融資を支える保証の仕組みをつくるよう指示した。タイランド・ビジネス・ニュースは、通常より低い水準の保証条件を求めたが、最終の審査は貸し手が決めると書く。</p><p>財源について、ネーションは、4,000億バーツ（約1兆8,800億円）の緊急借入枠から支出すると伝える。背景には、エネルギー輸入の膨らみがある。同紙によると、エネルギー輸入額は2025年1〜9月の約1兆バーツ（約4.7兆円）から、2026年の同期間には1.5兆バーツ（約7兆500億円）に増えた。財務次官のラバロン・サンシット（Lavaron Sangsnit）氏らは、2011年のファーストカー政策のように需要を人為的にふくらませない設計だと説明した。一方、国立開発行政研究院（NIDA）の調査（12月7〜9日、回答1,310人）では、買い替え制度に「強く反対」が42.52%、電動バイク制度に43.21%だった。12月14日の本紙記事によると、反対は合計で買い替え制度が58.9%、電動バイク制度が59.1%だった。</p><h3>日系メーカーへの影響と今後</h3><p>参加メーカーについて、今回の二つの出典に社名はない。12月8日にザ・タイガー（Thaiger）が報じた6社には、トヨタ自動車、いすゞ、三菱自動車、日産の日系4社が含まれていた。閣議後の参加メーカーが同じかどうかは、今回の出典では確認できない。対象が国産のピックアップとPPVに絞られたことは、これらの車種を手がける日系メーカーの年明けの販売に影響するとみられる。</p><p>受け付けは1月4日に始まる。ネーションは、新車の登録期限を2027年9月30日と書き、タイランド・ビジネス・ニュースはこの日を支出の終わりと書く。運用の細目や、保証・融資の条件が今後どう固まるかが注目される。</p>",
+      "dataFigure": "128億バーツ",
+      "dataLabel": "旧車買い替えと電動バイク補助の合計予算",
+      "dataSource": "ネーション・タイランド、タイランド・ビジネス・ニュース、2026年12月15日",
+      "chart": {
+        "bars": [
+          {
+            "label": "旧車",
+            "value": 60,
+            "display": "60億バーツ"
+          },
+          {
+            "label": "電動バイク",
+            "value": 68,
+            "display": "68億バーツ"
+          },
+          {
+            "label": "合計",
+            "value": 128,
+            "display": "128億バーツ"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "name": "Nation Thailand",
+          "title": "Thailand offers THB80,000 vehicle trade-in and THB27,000 e-motorcycle discounts",
+          "url": "https://www.nationthailand.com/news/policy/40074676",
+          "date": "2026-12-15"
+        },
+        {
+          "name": "Thailand Business News",
+          "title": "Cabinet Approves 80,000-Baht Trade-In and Solar Subsidy Scheme",
+          "url": "https://www.thailand-business-news.com/news/345814-cabinet-approves-80000-baht-trade-in-and-solar-subsidy-scheme",
+          "date": "2026-12-15"
+        }
+      ],
+      "seoTitle": "タイ閣議、旧車買い替えと電動バイク補助を承認",
+      "seoDescription": "タイ閣議は12月15日、旧車の買い替え補助と電動バイク補助を承認した。予算は計128億バーツ。受け付けは2027年1月4日から。",
+      "tags": [
+        "タイ",
+        "旧車買い替え",
+        "電動バイク",
+        "物品税局",
+        "政府貯蓄銀行",
+        "ピックアップ",
+        "ヘルプ・タイズ・プラス"
+      ],
+      "publishAt": "2026-12-16T16:00:00+09:00",
+      "articleType": "news",
+      "language": "ja",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/thailand-cabinet-approves-old-car-trade-in-ev-motorcycle-subsidy-2027.png"
+    },
+    {
+      "slug": "philippines-2027-budget-bicam-agreement-7-2-trillion-pesos",
+      "title": "フィリピン2027年度予算、両院協議会が7.2兆ペソで合意 12月23日に批准へ",
+      "country": "フィリピン",
+      "category": "政治・政策",
+      "lead": "フィリピンの上下両院協議会は12月15日未明、2027年度予算案を7.2兆ペソ（約18兆円）で合意した。12月23日の両院での批准を経て、大統領の署名に進む見通しである。鉄道・地下鉄や外国援助案件の配分も固まった。",
+      "summaryHtml": "<ul><li>両院協議会（bicam）は12月15日未明、3日にわたる協議の末、2027年度予算案を7.2兆ペソ（約18兆円）で合意した。</li><li>協議報告書への署名は12月21日、両院の批准は12月23日を目標とし、その後マルコス大統領に送られる。</li><li>教育は9,159.9億ペソ（約2.3兆円）、公共事業道路省（DPWH）は6,490.6億ペソ（約1.6兆円）となった。</li><li>コンテクスト（Context.ph）によると、南北通勤鉄道に938.4億ペソ（約2,350億円）、メトロ・マニラ地下鉄の第1期に455.5億ペソ（約1,140億円）を配分した。</li><li>フィリピン・スター（Philstar）によると、市民団体の一部が協議から退席し、議員に反対票を呼びかけた。</li></ul>",
+      "bodyHtml": "<h3>3日間の協議で7.2兆ペソに</h3><p>GMAニュースによると、両院協議会（bicam）は12月15日（火）午前3時27分に休会し、2027年度予算案で合意した。合意額は7.2兆ペソ（約18兆円）である。協議は上院のJV・エヘルシト（JV Ejercito）財政委員長と、下院のミカエラ・スアンシング（Mikaela Suansing）歳出委員長らが率い、3日にわたって続いた。12月14日の本紙記事で伝えたとおり、このとき争点が少なくとも5件残っており、12月23日の批准をめざしていた。</p><p>日程について、コンテクストとフィリピン・スターは、協議報告書への署名を12月21日、両院での批准を12月23日としている。GMAニュースは批准を12月23日とし、その後マルコス大統領に送られ、大統領は年内の署名を見込むと伝える。大統領はこの予算案を緊急法案に認定済みである。</p><p>主な配分は次のとおりである（コンテクストの数字）。教育は9,159.9億ペソ（約2.3兆円）で、うち学校給食は247.9億ペソ（約620億円）。公共事業道路省（DPWH）は6,490.6億ペソ（約1.6兆円）で、下院案より50.5億ペソ少なく、上院の第3読会案より423.3億ペソ多い。保健省（DOH）は2,844.9億ペソ（約7,110億円）、社会福祉開発省（DSWD）は2,706.7億ペソ（約6,770億円）、農務省系は1,808.2億ペソ（約4,520億円）である。</p><h3>鉄道・外国援助案件・書類不備の扱い</h3><p>コンテクストによると、運輸部門は2,220.8億ペソ（約5,550億円）で、このうち南北通勤鉄道（NSCR）が938.4億ペソ（約2,350億円）、メトロ・マニラ地下鉄の第1期が455.5億ペソ（約1,140億円）である。これらの数字は、今回開いた3件の出典のうちコンテクストにだけ載っている。</p><p>未プログラム歳出（財源が確保されたときに支出する枠）は1,119.8億ペソ（約2,800億円）で、このうち外国援助案件に750.4億ペソ（約1,880億円）、預金保険公社（PDIC）の基金の補填に271.1億ペソ（約680億円）、LRT-1の旅客補助に10億ペソ（約25億円）を充てる。外国援助案件は個別に明記されたという。</p><p>書類がそろわないDPWHの事業約3億1,800万ペソ（約8億円）の扱いは、出典で異なる。コンテクストは、スアンシング氏の動議でイサベラ州のトゥマウイニ川多目的事業（国家灌漑庁の予算内）に振り替えたと伝え、フィリピン・スターはエヘルシト氏の説明として事業を削除したと伝える。コンテクストによると、DPWHのジョバンニ・ロペス（Giovanni Lopez）長官は、資金を放出する前に書類を再確認すると述べた。</p><h3>批判と今後の日程</h3><p>フィリピン・スターによると、人民予算連合（People's Budget Coalition）を含む市民団体は、12月14日（月）の審議から退席した。議員の裁量が入る事業費が高い水準で残ったとして、議員に反対票を投じるよう呼びかけている。調査団体ベターガブ・PH（BetterGov.PH）の分析では、上院の第3読会案は、下院が加えた3,078件の事業を削り、新たに1,066件を入れた。最終案にどれだけ残ったかは、今回の出典では分からない。</p><p>日系企業にとっては、鉄道・地下鉄の予算が確保されたことで、工事の発注や工程が進む条件がそろった形で、建設・商社関連の受注に関わる材料として注目される。ただし、事業ごとの予算の執行は、書類の確認や外国援助案件の個別明記といった今回の条件に左右されるとみられる。当面は、12月21日の署名、12月23日の批准、年内の大統領署名の三つの節目が焦点となる。</p>",
+      "dataFigure": "7.2兆ペソ",
+      "dataLabel": "2027年度予算案の合意額（両院協議会）",
+      "dataSource": "GMAニュース、コンテクスト、フィリピン・スター、2026年12月15日",
+      "sources": [
+        {
+          "name": "GMA News Online",
+          "title": "Bicam approves P7.2-trillion budget for 2027",
+          "url": "https://www.gmanetwork.com/news/topstories/nation/1012641/bicam-approves-p7-2-trillion-budget-for-2027/story/",
+          "date": "2026-12-15"
+        },
+        {
+          "name": "Context.ph",
+          "title": "Bicam approves P7.2-trillion 2027 budget with tighter safeguards",
+          "url": "https://context.ph/2026/12/15/bicam-approves-p7-2-trillion-2027-budget-with-tighter-safeguards/",
+          "date": "2026-12-15"
+        },
+        {
+          "name": "Philstar.com",
+          "title": "Bicam approves P7.2-T budget, retains billions in aid flagged as 'pork'",
+          "url": "https://www.philstar.com/headlines/2026/12/15/2576982/bicam-approves-p72-t-budget-retains-billions-aid-flagged-pork",
+          "date": "2026-12-15"
+        }
+      ],
+      "seoTitle": "比2027年度予算、両院協議会が7.2兆ペソで合意",
+      "seoDescription": "フィリピンの両院協議会は2027年度予算案を7.2兆ペソで合意した。12月23日に批准へ。教育9,159.9億ペソ、鉄道・地下鉄の配分も固まった。",
+      "tags": [
+        "フィリピン",
+        "2027年度予算",
+        "両院協議会",
+        "JV・エヘルシト",
+        "ミカエラ・スアンシング",
+        "DPWH",
+        "南北通勤鉄道"
+      ],
+      "publishAt": "2026-12-16T15:50:00+09:00",
+      "articleType": "news",
+      "language": "ja",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/philippines-2027-budget-bicam-agreement-7-2-trillion-pesos.png"
+    },
     {
       "slug": "singapore-sia-group-november-2026-passengers-3-6-million-load-factor-down",
       "title": "SIAグループ、11月の旅客は2%増の360万人 搭乗率は2ポイント低下の85.3%",
@@ -21879,6 +22161,68 @@
       "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/indonesia-rupiah-record-low-18414-dec-2-2026-bond-inflows-nov-26-8-trillion.png"
     },
     {
+      "slug": "malaysia-fbm-klci-expands-to-50-stocks-dec-21-2026-20-new-constituents",
+      "language": "ja",
+      "title": "FBM KLCI、12月21日に50銘柄へ拡大 新規20社を発表 時価総額カバー率は70.5%に",
+      "country": "マレーシア",
+      "category": "金融・市場",
+      "articleType": "news",
+      "lead": "ブルサ・マレーシアとFTSEラッセルは12月3日、マレーシアの代表株価指数FBM KLCIの構成銘柄を12月21日に30から50へ増やすと発表した。新規の20社にはシメ・ダービー、トップ・グローブ、KPJヘルスケアなどが入る。本市場の時価総額に占める比率は約58.8%から約70.5%に高まる。",
+      "summaryHtml": "<ul><li>ブルサ・マレーシア（Bursa Malaysia Bhd）とFTSEラッセル（FTSE Russell）が12月3日、共同声明でFBM KLCIの構成銘柄を2026年12月21日に30から50へ増やすと発表した。</li><li>新規の20社には、Eco-Shop Marketing、IJM、KPJ Healthcare、Sime Darby、Top Glove、Westports Holdingsなどが入る。</li><li>拡大後の指数は本市場の時価総額の約70.5%を占める。従来の30銘柄では約58.8%だった。</li><li>新規20社は、最終的な指数ウェートの50%で12月に組み入れる。残りの50%は2027年6月の定期見直しで反映する。既存の30銘柄は従来のウェートのままである。</li><li>FBM Mid 70指数は70から50銘柄に減らし、FBMMCAPに改称する。同じ12月21日付である。</li></ul>",
+      "bodyHtml": "<h3>何が決まったのか</h3><p>マレー・メール（Malay Mail、ベルナマ配信）によると、ブルサ・マレーシアとFTSEラッセルは12月3日の共同声明で、FBM KLCIの構成銘柄を12月21日付で30から50に増やすと明らかにした。今回発表された20社は第1段階にあたる。ブルサ・マレーシアのファド・モハメド（Fad'l Mohamed）最高経営責任者（CEO）は、8月の発表時に、拡大後の指数はマレーシア経済をより広く映すと述べていた（ザ・スター、The Star）。拡大後の指数は、本市場（メインマーケット）の時価総額の約70.5%を占める。従来の30銘柄の構成では約58.8%だった。FBM KLCIの銘柄数の見直しは、100銘柄から30銘柄に絞った2009年7月以来で、2026年8月にザ・スターが初の大幅な改定と報じていた。</p><p>新規の20社は、Eco-Shop Marketing、IJM Corporation、KPJ Healthcare、Sime Darby、Top Glove Corporation、Alliance Bank Malaysia、Dialog Group、Frontken Corporation、Gas Malaysia、IGB Real Estate Investment Trust、Inari Amertron、Malayan Cement、Malaysian Pacific Industries、QL Resources、Sime Darby Property、Sunway Construction Group、TIME dotCom、United Plantations、Vitrox Corporation、Westports Holdingsである。これらの20社は、シーアイエムビー・リサーチ（CIMB Research）が11月25日に予想した顔ぶれと同じである。控えの候補（リザーブリスト）には、Bursa Malaysia、Genting Malaysia、Sunway REIT、UWC、Yinsonの5社が入った。</p><h3>2段階で組み入れ、Mid 70は50銘柄に</h3><p>新規の20社は、最終的な指数ウェートの50%で12月21日に組み入れ、残る50%は2027年6月の定期見直しで反映する。ザ・スターは、2027年6月21日に100%になると伝えている。既存の30銘柄は従来のウェートのままである。段階的に組み入れる目的は、売買が一時に集中するのを避け、運用側の入れ替えを円滑にすることだと、8月の記事は説明している。同じ見直しで、FTSE Bursa Malaysia Mid 70指数は70から50銘柄に減り、FTSE Bursa Malaysia Mid Cap Index（FBMMCAP）に改称される。Mid 70から外れる25社のうち20社は拡大後のFBM KLCIに移り、残る5社はAirAsia Group、Hap Seng Consolidated、Oriental Holdings、Tanco Holdings、Zetrix AIである。FBMMCAPには、MTT Shipping and Logistics、NationGate Holdings、SkyeChip、Southern Cable Group、TMK Chemicalの5社が新たに加わる。</p><h3>市場への影響と日系投資家の視点</h3><p>11月25日のザ・スターによると、CIMBリサーチは、新規20社が12月時点の指数に占める割合を合計で約8.9%と試算した。また、拡大により金融サービスの比率が約43%から約36.6%に下がり、これまで指数に入っていなかった技術や、消費、不動産、エネルギーの比重が高まるとみる。個別では、メイバンク（Malayan Banking）が12.9%から10.8%、パブリック・バンク（Public Bank）が11.4%から9.5%、CIMBグループが10.2%から8.5%、テナガ・ナショナル（Tenaga Nasional）が10.1%から8.4%に下がる試算である。ただし、同社は、FBM KLCIに連動する運用資金（パッシブ運用）の規模が限られるため、短期の影響は小幅にとどまる可能性があるとも指摘している。これらは12月の発表前に出た試算であり、実際の株価や資金の動きは12月21日以降に分かる。</p><p>日本の投資家にとっては、マレーシアの株式を市場全体の代表として見るときの物差しが変わることを意味する。銀行や公益に偏っていた指数に、医療、素材、物流、技術関連が加わり、現地で事業をする日系企業にとっては、取引先や競合の上場企業が指数に入るかどうかが、資金調達や知名度に影響する可能性がある。2027年6月の見直しで、残りのウェートがどう反映されるかが次の焦点となる。</p>",
+      "dataFigure": "70.5%",
+      "dataLabel": "拡大後のFBM KLCIが占める本市場の時価総額比率（従来の30銘柄は58.8%）",
+      "dataSource": "ブルサ・マレーシアとFTSEラッセルの共同声明（マレー・メール配信）、2026年12月3日",
+      "chart": {
+        "bars": [
+          {
+            "label": "従来30銘柄",
+            "value": 58.8,
+            "display": "58.8%"
+          },
+          {
+            "label": "50銘柄",
+            "value": 70.5,
+            "display": "70.5%"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "name": "Malay Mail（ベルナマ配信）",
+          "title": "Eco-Shop, KPJ Healthcare, Top Glove among 20 companies joining expanded Bursa Malaysia index on Dec 21",
+          "url": "https://www.malaymail.com/news/money/2026/12/03/eco-shop-kpj-healthcare-top-glove-among-20-companies-joining-expanded-bursa-malaysia-index-on-dec-21/245810",
+          "date": "2026-12-03"
+        },
+        {
+          "name": "The Star",
+          "title": "Additions to FBM KLCI expansion identified",
+          "url": "https://www.thestar.com.my/business/business-news/2026/11/25/additions-to-fbm-klci-expansion-identified",
+          "date": "2026-11-25"
+        },
+        {
+          "name": "The Star",
+          "title": "FBM KLCI to broaden to 50 constituent stocks",
+          "url": "https://www.thestar.com.my/business/business-news/2026/08/21/fbm-klci-to-broaden-to-50-constituent-stocks",
+          "date": "2026-08-21"
+        }
+      ],
+      "seoTitle": "FBM KLCI、12月21日に50銘柄へ 新規20社を発表",
+      "seoDescription": "ブルサ・マレーシアとFTSEラッセルが12月3日、FBM KLCIを12月21日に30から50銘柄へ拡大すると発表。新規20社にはシメ・ダービーやトップ・グローブが入り、カバー率は約70.5%に。",
+      "tags": [
+        "マレーシア",
+        "FBM KLCI",
+        "ブルサ・マレーシア",
+        "FTSEラッセル",
+        "Sime Darby",
+        "Top Glove",
+        "KPJ Healthcare",
+        "CIMBリサーチ"
+      ],
+      "publishAt": "2026-12-03T21:00:00+09:00",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/malaysia-fbm-klci-expands-to-50-stocks-dec-21-2026-20-new-constituents.png"
+    },
+    {
       "slug": "philippines-ppp-center-20-projects-p818-billion-award-before-marcos-term-end",
       "title": "フィリピンPPP庁、マルコス政権の任期内に20件・8,180億ペソの官民連携案件の発注を目指す",
       "country": "フィリピン",
@@ -21949,68 +22293,6 @@
       ],
       "language": "ja",
       "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/philippines-ppp-center-20-projects-p818-billion-award-before-marcos-term-end.png"
-    },
-    {
-      "slug": "malaysia-fbm-klci-expands-to-50-stocks-dec-21-2026-20-new-constituents",
-      "language": "ja",
-      "title": "FBM KLCI、12月21日に50銘柄へ拡大 新規20社を発表 時価総額カバー率は70.5%に",
-      "country": "マレーシア",
-      "category": "金融・市場",
-      "articleType": "news",
-      "lead": "ブルサ・マレーシアとFTSEラッセルは12月3日、マレーシアの代表株価指数FBM KLCIの構成銘柄を12月21日に30から50へ増やすと発表した。新規の20社にはシメ・ダービー、トップ・グローブ、KPJヘルスケアなどが入る。本市場の時価総額に占める比率は約58.8%から約70.5%に高まる。",
-      "summaryHtml": "<ul><li>ブルサ・マレーシア（Bursa Malaysia Bhd）とFTSEラッセル（FTSE Russell）が12月3日、共同声明でFBM KLCIの構成銘柄を2026年12月21日に30から50へ増やすと発表した。</li><li>新規の20社には、Eco-Shop Marketing、IJM、KPJ Healthcare、Sime Darby、Top Glove、Westports Holdingsなどが入る。</li><li>拡大後の指数は本市場の時価総額の約70.5%を占める。従来の30銘柄では約58.8%だった。</li><li>新規20社は、最終的な指数ウェートの50%で12月に組み入れる。残りの50%は2027年6月の定期見直しで反映する。既存の30銘柄は従来のウェートのままである。</li><li>FBM Mid 70指数は70から50銘柄に減らし、FBMMCAPに改称する。同じ12月21日付である。</li></ul>",
-      "bodyHtml": "<h3>何が決まったのか</h3><p>マレー・メール（Malay Mail、ベルナマ配信）によると、ブルサ・マレーシアとFTSEラッセルは12月3日の共同声明で、FBM KLCIの構成銘柄を12月21日付で30から50に増やすと明らかにした。今回発表された20社は第1段階にあたる。ブルサ・マレーシアのファド・モハメド（Fad'l Mohamed）最高経営責任者（CEO）は、8月の発表時に、拡大後の指数はマレーシア経済をより広く映すと述べていた（ザ・スター、The Star）。拡大後の指数は、本市場（メインマーケット）の時価総額の約70.5%を占める。従来の30銘柄の構成では約58.8%だった。FBM KLCIの銘柄数の見直しは、100銘柄から30銘柄に絞った2009年7月以来で、2026年8月にザ・スターが初の大幅な改定と報じていた。</p><p>新規の20社は、Eco-Shop Marketing、IJM Corporation、KPJ Healthcare、Sime Darby、Top Glove Corporation、Alliance Bank Malaysia、Dialog Group、Frontken Corporation、Gas Malaysia、IGB Real Estate Investment Trust、Inari Amertron、Malayan Cement、Malaysian Pacific Industries、QL Resources、Sime Darby Property、Sunway Construction Group、TIME dotCom、United Plantations、Vitrox Corporation、Westports Holdingsである。これらの20社は、シーアイエムビー・リサーチ（CIMB Research）が11月25日に予想した顔ぶれと同じである。控えの候補（リザーブリスト）には、Bursa Malaysia、Genting Malaysia、Sunway REIT、UWC、Yinsonの5社が入った。</p><h3>2段階で組み入れ、Mid 70は50銘柄に</h3><p>新規の20社は、最終的な指数ウェートの50%で12月21日に組み入れ、残る50%は2027年6月の定期見直しで反映する。ザ・スターは、2027年6月21日に100%になると伝えている。既存の30銘柄は従来のウェートのままである。段階的に組み入れる目的は、売買が一時に集中するのを避け、運用側の入れ替えを円滑にすることだと、8月の記事は説明している。同じ見直しで、FTSE Bursa Malaysia Mid 70指数は70から50銘柄に減り、FTSE Bursa Malaysia Mid Cap Index（FBMMCAP）に改称される。Mid 70から外れる25社のうち20社は拡大後のFBM KLCIに移り、残る5社はAirAsia Group、Hap Seng Consolidated、Oriental Holdings、Tanco Holdings、Zetrix AIである。FBMMCAPには、MTT Shipping and Logistics、NationGate Holdings、SkyeChip、Southern Cable Group、TMK Chemicalの5社が新たに加わる。</p><h3>市場への影響と日系投資家の視点</h3><p>11月25日のザ・スターによると、CIMBリサーチは、新規20社が12月時点の指数に占める割合を合計で約8.9%と試算した。また、拡大により金融サービスの比率が約43%から約36.6%に下がり、これまで指数に入っていなかった技術や、消費、不動産、エネルギーの比重が高まるとみる。個別では、メイバンク（Malayan Banking）が12.9%から10.8%、パブリック・バンク（Public Bank）が11.4%から9.5%、CIMBグループが10.2%から8.5%、テナガ・ナショナル（Tenaga Nasional）が10.1%から8.4%に下がる試算である。ただし、同社は、FBM KLCIに連動する運用資金（パッシブ運用）の規模が限られるため、短期の影響は小幅にとどまる可能性があるとも指摘している。これらは12月の発表前に出た試算であり、実際の株価や資金の動きは12月21日以降に分かる。</p><p>日本の投資家にとっては、マレーシアの株式を市場全体の代表として見るときの物差しが変わることを意味する。銀行や公益に偏っていた指数に、医療、素材、物流、技術関連が加わり、現地で事業をする日系企業にとっては、取引先や競合の上場企業が指数に入るかどうかが、資金調達や知名度に影響する可能性がある。2027年6月の見直しで、残りのウェートがどう反映されるかが次の焦点となる。</p>",
-      "dataFigure": "70.5%",
-      "dataLabel": "拡大後のFBM KLCIが占める本市場の時価総額比率（従来の30銘柄は58.8%）",
-      "dataSource": "ブルサ・マレーシアとFTSEラッセルの共同声明（マレー・メール配信）、2026年12月3日",
-      "chart": {
-        "bars": [
-          {
-            "label": "従来30銘柄",
-            "value": 58.8,
-            "display": "58.8%"
-          },
-          {
-            "label": "50銘柄",
-            "value": 70.5,
-            "display": "70.5%"
-          }
-        ]
-      },
-      "sources": [
-        {
-          "name": "Malay Mail（ベルナマ配信）",
-          "title": "Eco-Shop, KPJ Healthcare, Top Glove among 20 companies joining expanded Bursa Malaysia index on Dec 21",
-          "url": "https://www.malaymail.com/news/money/2026/12/03/eco-shop-kpj-healthcare-top-glove-among-20-companies-joining-expanded-bursa-malaysia-index-on-dec-21/245810",
-          "date": "2026-12-03"
-        },
-        {
-          "name": "The Star",
-          "title": "Additions to FBM KLCI expansion identified",
-          "url": "https://www.thestar.com.my/business/business-news/2026/11/25/additions-to-fbm-klci-expansion-identified",
-          "date": "2026-11-25"
-        },
-        {
-          "name": "The Star",
-          "title": "FBM KLCI to broaden to 50 constituent stocks",
-          "url": "https://www.thestar.com.my/business/business-news/2026/08/21/fbm-klci-to-broaden-to-50-constituent-stocks",
-          "date": "2026-08-21"
-        }
-      ],
-      "seoTitle": "FBM KLCI、12月21日に50銘柄へ 新規20社を発表",
-      "seoDescription": "ブルサ・マレーシアとFTSEラッセルが12月3日、FBM KLCIを12月21日に30から50銘柄へ拡大すると発表。新規20社にはシメ・ダービーやトップ・グローブが入り、カバー率は約70.5%に。",
-      "tags": [
-        "マレーシア",
-        "FBM KLCI",
-        "ブルサ・マレーシア",
-        "FTSEラッセル",
-        "Sime Darby",
-        "Top Glove",
-        "KPJ Healthcare",
-        "CIMBリサーチ"
-      ],
-      "publishAt": "2026-12-03T21:00:00+09:00",
-      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/malaysia-fbm-klci-expands-to-50-stocks-dec-21-2026-20-new-constituents.png"
     },
     {
       "slug": "thailand-gasohol-e10-up-0-75-baht-dec-3-oil-fuel-fund-deficit",

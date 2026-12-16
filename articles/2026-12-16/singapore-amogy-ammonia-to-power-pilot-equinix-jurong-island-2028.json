@@ -1,0 +1,48 @@
+{
+  "slug": "singapore-amogy-ammonia-to-power-pilot-equinix-jurong-island-2028",
+  "title": "米Amogy、シンガポールでアンモニア発電の実証へ エクイニクスが支援、2028年稼働めざす",
+  "country": "シンガポール",
+  "category": "エネルギー・環境",
+  "lead": "米アモギー（Amogy）は12月15日、シンガポールでアンモニアから電力をつくる実証を行うと発表した。データセンター大手エクイニクス（Equinix）が資金を支援し、2028年の稼働をめざす。データセンターの電源を低炭素化する手段の一つになる。",
+  "summaryHtml": "<ul><li>アモギーは12月15日、エクイニクスの資金支援を受け、シンガポールでアンモニア発電の実証を行うと発表した。稼働目標は2028年。</li><li>現地でアンモニアを水素と窒素に分解し、水素から電力をつくる。データセンターの主電源または予備電源に使える可能性があるという。</li><li>エクイニクスは2028年までにシンガポールのクリーンエネルギー転換と技術革新へ900万シンガポールドル（約11億円）超を投じる約束で、この実証はその枠内の一つ。実証単独の費用と発電容量は出典にない。</li><li>シンガポールのグリーン・データセンター・ロードマップは、低炭素アンモニアを認めている（アモギーの発表）。</li><li>アモギーの出資者には三菱商事が含まれる。実証への関与は出典に書かれていない。</li></ul>",
+  "bodyHtml": "<h3>アンモニアを現地で水素に分解して発電</h3><p>データセンター専門メディアのデータセンター・ダイナミクス（Datacenter Dynamics、DCD）、アモギーの発表文（有償配信）、ビジネス・タイムズ（The Business Times）の転載記事によると、米ブルックリンに本社を置くアモギー（Amogy Inc.）は12月15日、シンガポールでアンモニアを電力にする実証を行うと発表した。資金はエクイニクスが支援する。場所はジュロン島で、稼働は2028年を目標とする。</p><p>仕組みは、現地でアンモニアを水素と窒素に分解し、水素から電力をつくるものである。DCDは、触媒を使って分解し、水素を燃料電池やエンジンで電力に変えると説明する。データセンターの主電源か予備電源に使える可能性がある。DCDによると、エクイニクスにとってアンモニア発電への支援は初めてである。アモギーの発表文によると、同社のアンモニア分解モジュールは、韓国のサムスン重工業で工場受け入れ試験の段階にある。</p><p>実証の受け入れ先の書き方は、出典で異なる。ビジネス・タイムズは、研究開発機関のA*STARが受け入れると書く。アモギーの発表文は、A*STARがジュロン島で運営する試験設備（LCT3）で進めている、アンモニアから水素をつくる既存の協業の延長に実証を位置づけている。資金の約束額も表記が分かれ、DCDは900万シンガポールドル、アモギーの発表文とビジネス・タイムズは900万シンガポールドル超と書く。この金額は、エクイニクスが2028年までにシンガポールのクリーンエネルギー転換と技術革新に投じる総額であり、実証の費用ではない。</p><h3>制度の後押しと課題</h3><p>アモギーの発表文によると、シンガポールのグリーン・データセンター・ロードマップは、低炭素アンモニアを環境に配慮した電源の経路として認めている。データセンターの新規容量を募る第2回の募集（DC-CFA2）では、対象となるデータセンターが容量の少なくとも50%を、条件を満たす環境配慮型の電源でまかなう必要がある。対象の書き方は、発表文が「支援対象のデータセンター」、ビジネス・タイムズが「新設の容量」と異なる。</p><p>DCDは課題も挙げる。大きなエネルギー需要、触媒の性能の限界、用途によっては水素の純度が足りなくなるリスクである。DCDによると、データセンター分野でアンモニアの分解を使う動きは、これまで少なかった。出典はいずれも企業の発表に近く、シンガポールの当局（エネルギー市場庁や経済開発庁）の発表は今回確認できなかった。</p><h3>日系企業にとっての意味</h3><p>アモギーの発表文は、出資者に三菱商事（Mitsubishi Corporation）を挙げる。ただし、今回の実証への三菱商事の関与は、どの出典にも書かれていない。シンガポールでは、データセンターの電力を低炭素化する手段が制度面でも整いつつある。日本の商社や電力・エネルギー企業が、アンモニアの調達や分解の事業でどう関わるかは今後の注目点である。実証の規模や発電容量が公表されていないため、現時点では商用化の見通しを判断する材料は乏しい。</p>",
+  "dataFigure": "2028年",
+  "dataLabel": "アンモニア発電の実証の稼働目標",
+  "dataSource": "Amogy発表、データセンター・ダイナミクス、ビジネス・タイムズ、2026年12月15日",
+  "sources": [
+    {
+      "name": "Datacenter Dynamics",
+      "title": "Equinix backs Amogy ammonia-to-power pilot project at Jurong Island in Singapore",
+      "url": "https://www.datacenterdynamics.com/en/news/equinix-backs-amogy-ammonia-to-power-pilot-project-at-jurong-island-in-singapore/",
+      "date": "2026-12-15"
+    },
+    {
+      "name": "Amogy（GlobeNewswire配信、Yahoo Finance掲載）",
+      "title": "Amogy to Pilot Ammonia-to-Power Solution in Singapore, Supported by Equinix Funding",
+      "url": "https://finance.yahoo.com/energy/articles/amogy-pilot-ammonia-power-solution-130000947.html",
+      "date": "2026-12-15"
+    },
+    {
+      "name": "The Business Times（Longbridge転載）",
+      "title": "Equinix-backed Amogy aims to deliver ammonia-based hydrogen power in Singapore by 2028",
+      "url": "https://longbridge.com/en/news/308742054",
+      "date": "2026-12-15"
+    }
+  ],
+  "seoTitle": "アモギー、シンガポールでアンモニア発電の実証へ",
+  "seoDescription": "米アモギーはシンガポールでアンモニアを使う発電の実証を行うと発表した。エクイニクスが資金支援し、2028年稼働が目標。データセンター電源の低炭素化をめざす。",
+  "tags": [
+    "シンガポール",
+    "Amogy",
+    "Equinix",
+    "アンモニア",
+    "データセンター",
+    "ジュロン島",
+    "A*STAR",
+    "三菱商事"
+  ],
+  "publishAt": "2026-12-16T16:20:00+09:00",
+  "articleType": "news",
+  "language": "ja",
+  "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/singapore-amogy-ammonia-to-power-pilot-equinix-jurong-island-2028.png"
+}
