@@ -1,7 +1,241 @@
 {
-  "generatedAt": "2026-12-16T13:57:38+09:00",
+  "generatedAt": "2026-12-16T14:31:12+09:00",
   "site": "東南アジア経済新聞",
   "articles": [
+    {
+      "slug": "indonesia-pack-bumanik-morowali-nickel-mine-79-million-rights-issue",
+      "title": "インドネシアのPACK、ニッケル鉱山を7,900万ドルで買収へ 増資は最大4.63億ドル",
+      "country": "インドネシア",
+      "category": "企業・産業",
+      "articleType": "news",
+      "lead": "インドネシア上場のPACK（アバディ・ヌサンタラ・ヒジャウ・インベスタマ）は、中スラウェシ州モロワリのニッケル鉱石の採掘会社を7,900万ドル（約126億円）で買収する計画を開示した。最大4.63億ドル（約741億円）の株主割当増資も予定し、承認は臨時株主総会で諮られる予定だ。",
+      "summaryHtml": "<ul><li>PACKは子会社を通じて、ニッケル鉱石の採掘会社PT Bukit Makmur Istindo Nikeltama（Bumanik）の株式100%を7,900万ドルで買収する計画である。</li><li>Bumanikはモロワリに4,778ヘクタールの採掘権を持つ。取引額はPACKの連結資本の26.40%にあたる重要取引で、自己資金と銀行借入で賄う。</li><li>株主割当増資は最大1,000億株、最大4.63億ドルを調達する。使途は最大株主PT Eco Energi Perkasaへの債務返済、Denway Development Limited（DDL）の株式取得、運転資金である。</li><li>DDL株の取得額は3.24億ドル（約518億円）。売り手は、PACKの最終支配者とされるDeng Weiming氏が間接的に保有する企業で、関連当事者取引として独立株主の承認が要る。</li><li>臨時株主総会について、CNBC Indonesiaは12月16日の開催と書く一方、12月5〜6日付のBisnis.comとKatadataは12月11日への延期を報じていた。12月11日以降の経緯は確認できていない。</li></ul>",
+      "bodyHtml": "<h3>ニッケル鉱山の取得と大型増資</h3><p>インドネシアの経済紙CNBC Indonesiaによると、PACK（PT Abadi Nusantara Hijau Investama Tbk）は子会社のPT Gemilang Padma RayaとPT Daya Unggul Rayaを通じ、PT Bukit Makmur Istindo Nikeltama（Bumanik）の株式100%を7,900万ドル（約126億円）で取得する予定である。BumanikはPT Merlot Grup Indonesiaが保有しており、PACKはPure Venture Capital Limitedの保有株も取得する。Bumanikはスラウェシのモロワリでニッケル鉱石を採掘し、採掘権の面積は4,778ヘクタール。取引額は2026年8月31日時点のPACKの連結資本の26.40%に相当し、同社は重要取引と位置づけている。資金は手元資金と銀行借入で賄い、株主割当増資の資金は使わない。</p><p>株主割当増資（PMHMETD II）は最大1,000億株で、最大4.63億ドルを調達する。使途は、最大株主PT Eco Energi Perkasa（Deng氏の投資会社）に対する債務の元本返済、DDL株の取得、運転資金とされる。CNBC Indonesiaは、取引の金額換算に2026年8月31日の1ドル＝1万7,703ルピアを使っている。</p><h3>関連当事者取引と株主の構成</h3><p>増資資金で買うDenway Development Limited（DDL）の株式は、香港のHanking (Indonesia) Mining Limitedから、発行済み株式10,000株の100%を3.24億ドル（約518億円）で取得するものである（DDLが何を保有する会社かは、CNBC Indonesiaの記事に記載がない）。売り手は、中国系実業家のDeng Weiming氏が中国の関連企業を通じて間接的に全株を保有しており、同氏はPACKの最終支配者とされる。このため関連当事者取引にあたり、PACKは独立株主の承認を得るとしている。2026年10月末の株主構成は、Deng氏の投資会社であるPT Eco Energi Perkasaが38.54%、実業家のHaji Isam（H Samsudin Andi Arsyad）氏が20.02%である。</p><h3>総会の日程と今後の注目点</h3><p>これらの計画は株主総会の承認が前提で、実施が確定したものではない。総会の日程には食い違いがある。CNBC Indonesiaは12月16日の総会で承認を求める予定と書いている（延期や12月11日には触れていない）。一方、12月5〜6日付の記事でBisnis.comとKatadataは、金融サービス庁（OJK）が事業目的の変更、重要取引、株主割当増資、関連会社との取引の4議題について追加の情報と説明を求めたため、総会が当初の11月30日から12月8日、さらに12月11日へ延期されたと報じた。12月11日の総会の結果や、11日から16日への再延期の有無は、今回確認した出典には記されていない。</p><p>日系企業の関与は出典に書かれていない。株主総会の承認と当局の対応が、計画の実現時期を左右するとみられる。</p>",
+      "dataFigure": "7,900万ドル",
+      "dataLabel": "PACKがBumanik買収に支払う額（約126億円）",
+      "dataSource": "CNBC Indonesia、2026年12月15日",
+      "chart": {
+        "bars": [
+          {
+            "label": "鉱山買収",
+            "value": 79,
+            "display": "7,900万ドル"
+          },
+          {
+            "label": "DDL取得",
+            "value": 324,
+            "display": "3.24億ドル"
+          },
+          {
+            "label": "最大増資",
+            "value": 463,
+            "display": "4.63億ドル"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "name": "CNBC Indonesia",
+          "title": "Emiten Haji Isam (PACK) Duet Bareng Taipan China Caplok Tambang Nikel",
+          "url": "https://www.cnbcindonesia.com/market/20261215123916-17-794320/emiten-haji-isam--pack--duet-bareng-taipan-china-caplok-tambang-nikel",
+          "date": "2026-12-15"
+        },
+        {
+          "name": "Bisnis.com",
+          "title": "Emiten Haji Isam (PACK) Ungkap Alasan RUPSLB Mundur ke 11 Desember 2026",
+          "url": "https://market.bisnis.com/read/20261205/192/2027053/emiten-haji-isam-pack-ungkap-alasan-rupslb-mundur-ke-11-desember-2026",
+          "date": "2026-12-05"
+        },
+        {
+          "name": "Katadata",
+          "title": "RUPSLB Emiten Haji Isam (PACK) Kembali Ditunda, Terganjal Rencana Rights Issue",
+          "url": "https://katadata.co.id/finansial/bursa/6b14cca0c208b/rupslb-emiten-haji-isam-pack-kembali-ditunda-terganjal-rencana-rights-issue",
+          "date": "2026-12-06"
+        }
+      ],
+      "seoTitle": "PACK、ニッケル鉱山を7,900万ドルで買収へ",
+      "seoDescription": "インドネシアのPACKがモロワリのニッケル鉱山Bumanikを7,900万ドル（約126億円）で買収する計画。最大4.63億ドルの株主割当増資も予定し、株主総会の承認が前提。",
+      "tags": [
+        "インドネシア",
+        "PACK",
+        "Bumanik",
+        "ニッケル",
+        "モロワリ",
+        "株主割当増資",
+        "Haji Isam",
+        "Deng Weiming"
+      ],
+      "publishAt": "2026-12-16T18:00:00+09:00",
+      "language": "ja",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/indonesia-pack-bumanik-morowali-nickel-mine-79-million-rights-issue.png"
+    },
+    {
+      "slug": "philippines-vista-land-settles-p3-17-billion-bond-dec-15-philratings-downgrade",
+      "title": "ビスタランド、延滞社債31.7億ペソを15日に決済と開示 格付けは21段階下げ",
+      "country": "フィリピン",
+      "category": "金融・市場",
+      "articleType": "news",
+      "lead": "フィリピンの住宅開発大手ビスタランドは、12月7日に満期を迎えた社債31.7億ペソ（約79億円）を、猶予期間の最終日の15日に決済したと開示した。格付け会社PhilRatingsは13日、同社の60億ペソの債券発行の格付けを21段階引き下げている。",
+      "summaryHtml": "<ul><li>ビスタランドは12月16日の取引所への開示で、31.7億ペソの社債を株主からの立替金で12月15日に決済したと説明した。</li><li>PDTC（フィリピン預託振替会社）の関係者によると、支払銀行への入金は15日17時44分で、決済システムの締め切りの1分前だった。同日夕方の時点では、全額の送金は確認されていなかった。</li><li>PhilRatingsは13日、60億ペソの債券発行の格付けを最上位のPRS AaaからPRS Ca-へ21段階引き下げた。見通しは「ネガティブ」である。</li><li>PhilRatingsは理由に、株主立替金の資金が口座に反映されていないこと、他のビラー系グループ企業に関連するガバナンスと評判のリスク、開示の遅れ、純損失を挙げた。</li><li>12月29日に満期を迎える企業ノート82億ペソ（約205億円）と、2027年7月満期の米ドル債4億2,000万ドル（約672億円）が残っている。</li></ul>",
+      "bodyHtml": "<h3>猶予期間の最終日に決済</h3><p>ビスタランド（Vista Land and Lifescapes）は12月9〜10日付の開示（出典により日付が異なる）で、12月7日が満期の社債の元利金31.7億ペソを期日に払えなかったと明らかにした。会社は、遅れは株主からの資金移動の処理のタイミングによるもので、資金が用意できなかったためではないと説明し、5営業日の猶予期間内にあるため債務不履行（デフォルト）は発生していないと主張していた。この経緯は、12月11日付の記事で伝えた。</p><p>その後の動きを、フィリピンのニュースサイトInsiderPHとAstig.phが伝えている。ビスタランドは12月16日にフィリピン証券取引所（PSE）へ出した開示で、株主からの立替金（shareholder advances）で資金を調達し、12月15日に31.7億ペソの個人向け社債を決済したと説明した。株主の名前は明らかにしていない。遅延利息を払ったかどうかも、開示からは分からない（Astig.phが同国メディアRapplerの報道を引用）。</p><p>InsiderPHは15日夜の記事で、PDTCの関係者の話として、支払銀行のチャイナバンク（China Banking Corp.）が資金を受け取ったのは15日の17時44分で、リアルタイム決済システム（RTGS）の締め切り17時45分の1分前だったと報じた。同じ記事によると、15日夕方の時点でPDTCは全額の送金を確認できておらず、債権者の銀行の一つは18時20分に「入金はまだない」と述べ、別の銀行は18時40分に、入金が始まったが元本ではなく利息分に見えると述べた。会社の16日の開示は「決済した」としており、15日夕方の報道とは時点が異なる。全額が着金したかどうかは、今回確認した出典では第三者による裏付けがない。</p><h3>格付けは21段階の引き下げ</h3><p>PhilRatingsは12月13日、ビスタランドの60億ペソの債券発行の格付けをPRS AaaからPRS Ca-へ引き下げ、見通しをネガティブとした。PhilRatingsの定義では、PRS Caは支払いが滞る可能性が現時点で非常に高い水準を意味する。PhilRatingsが挙げた理由は、12月7日満期の債券が支払われなかったこと、株主立替金で払うとした資金が会社の口座にまだ反映されていないと知ったこと、確定的な時間表や進捗報告を受けていないこと、他のビラー系グループ企業に関連するガバナンスと評判のリスクと開示の遅れ、そして一時的な利益を除いた2025年と2026年1〜9月の純損失である。会社は、猶予期間内のため債務不履行の事象は起きていないとの立場を示している。</p><h3>残る返済と今後の注目点</h3><p>InsiderPHによると、12月29日に満期を迎える企業ノート82億ペソについて、経営陣は地場銀行からの借り換えの枠を確保し、大部分をカバーしたと説明している。さらに2027年7月には、4億2,000万ドル（約268.7億ペソ）の米ドル建て債が満期を迎える。Astig.phはPhilRatingsが支払い状況が明確になった段階で、改めて格付けの措置を取る方針と伝えている。ただし、これは同サイトが別の報道を引用したもので、出典を直接確認したものではない。年末の返済を予定どおり終えられるかが、国内の社債市場や不動産セクターの信用に対する見方を左右するとみられる。フィリピンで不動産や建設に関わる日系企業は、取引先や発注元の資金繰りの動向として注視する必要がある。</p>",
+      "dataFigure": "21段階",
+      "dataLabel": "PhilRatingsの格下げ幅（PRS Aaa→PRS Ca-）",
+      "dataSource": "PhilRatings、2026年12月13日",
+      "sources": [
+        {
+          "name": "InsiderPH",
+          "title": "Vista Land confirms missed P3-B bond coupon, vows Dec. 15 payment",
+          "url": "https://insiderph.com/vista-land-confirms-missed-p3-b-bond-coupon-vows-dec-15-payment",
+          "date": "2026-12-10"
+        },
+        {
+          "name": "InsiderPH",
+          "title": "PhilRatings downgrades Vista Land bonds 21 notches to 'near default'",
+          "url": "https://insiderph.com/philratings-downgrades-vista-land-bonds-21-notches-to-near-default",
+          "date": "2026-12-13"
+        },
+        {
+          "name": "InsiderPH",
+          "title": "Vista Land makes last-minute bond payment, barely beating cutoff",
+          "url": "https://insiderph.com/vista-land-makes-last-minute-bond-payment-barely-beating-cutoff",
+          "date": "2026-12-15"
+        },
+        {
+          "name": "Astig.ph",
+          "title": "Vista Land settles its overdue P3.17-billion bond with shareholder advances",
+          "url": "https://astig.ph/vista-land-settles-p3-17-billion-bond-shareholder-advances-2026/",
+          "date": "2026-12-16"
+        }
+      ],
+      "seoTitle": "ビスタランド、延滞社債を決済と開示",
+      "seoDescription": "ビスタランドは満期を過ぎた社債31.7億ペソ（約79億円）を12月15日に決済したと開示。PhilRatingsは21段階の格下げ。12月29日には82億ペソの返済が控える。",
+      "tags": [
+        "フィリピン",
+        "ビスタランド",
+        "Vista Land",
+        "PhilRatings",
+        "社債",
+        "格下げ",
+        "PDTC"
+      ],
+      "publishAt": "2026-12-16T17:50:00+09:00",
+      "language": "ja",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/philippines-vista-land-settles-p3-17-billion-bond-dec-15-philratings-downgrade.png"
+    },
+    {
+      "slug": "vietnam-danang-vsap-lab-advanced-semiconductor-packaging-opens-1-8-trillion-dong",
+      "title": "ダナンで先端半導体パッケージング研究所が開所 総投資1.8兆ドン（約110億円）",
+      "country": "ベトナム",
+      "category": "企業・産業",
+      "articleType": "news",
+      "lead": "ベトナム中部ダナンで2026年12月15日、先端半導体パッケージングの研究・試作施設「VSAP Lab」の第1期が開所した。総投資額は1.8兆ドン（約110億円）、設計能力は年1,000万個で、自動車やAIチップ向けの初契約も結んだ。",
+      "summaryHtml": "<ul><li>レ・ミン・フン首相が出席し、12月15日にダナンで VSAP Lab（Vietnam Semiconductor Advanced Packaging Laboratory）の第1期が開所した。</li><li>総投資額は1.8兆ドンで、ドル換算は6,910万ドル（約110億円）と報じられた。設計能力は年1,000万個。</li><li>敷地は2,288平方メートル、延べ床面積は5,700平方メートルを超える。研究部門と製造部門を備える。</li><li>研究部門はファンアウト型ウエハーレベル実装（FOWLP）や2.5D・3D集積などを扱い、製造部門は実ウエハーでの試作を担う。</li><li>国内外のパートナーと、自動車、スマートウェアラブル、AIチップ向けの初契約を結んだ。相手先は公表されていない。</li></ul>",
+      "bodyHtml": "<h3>研究と試作を一体で行う拠点</h3><p>ベトナム国営通信（VNA）の英字媒体VietnamPlusなどによると、ダナンで12月15日に開かれた開所式には、レ・ミン・フン（Le Minh Hung）首相が出席した。事業主体は VSAP Lab JSC で、総投資額は1.8兆ドン。各紙は6,910万ドルと伝え、約110億円にあたる。一方、アジアのテクノロジー媒体TNGlobalは6,800万ドルと書いており、ドル換算の数字は出典で少し異なる。ドン建ての総額はどの出典でも一致している。</p><p>施設は敷地2,288平方メートル、延べ床面積5,700平方メートル超である。研究部門ではFOWLP（ファンアウト型ウエハーレベル実装）、2.5D・3D集積、シリコン・インターポーザー、シリコン・ブリッジの研究開発と試作を行う。製造部門は実ウエハーを使った試作生産を担い、リソグラフィー、ウエハー接合、国際認証を受けた試験・計測装置を備える。設計能力は年1,000万個とされる。</p><h3>初契約は自動車・ウェアラブル・AIチップ</h3><p>VSAP Lab JSC は、国内外のパートナーと先端パッケージングの初の契約を結んだと説明している。分野は自動車、スマートウェアラブル機器、AIチップで、相手先の名前は明らかにされていない。TNGlobalによると、試作の供給期間を短縮してベトナムのチップ設計企業を支えること、人材育成と技術移転の拠点になること、海外在住のベトナム人専門家とつなぐことが狙いである。同社のグエン・ティ・ビック・イェン（Nguyen Thi Bich Yen）氏は、VietnamPlusなどでは同社の代表、TNGlobalでは議長と紹介されている。</p><h3>背景と今後の注目点</h3><p>パッケージングは、製造したチップを組み立て、基板や他のチップとつなぐ工程である。今回の施設は研究と試作に重点を置いており、量産を担う工場とは性格が異なる。出典には、第2期の規模や時期、日系企業の参加についての記述はない。国内の設計企業が試作の供給を受けられるようになるか、初契約が量産の受注につながるかが、今後の注目点とみられる。ベトナムで半導体の後工程や車載向けの調達先を探す日系企業にとっては、国内の試作拠点の動きとして注視する価値がある。</p>",
+      "dataFigure": "1.8兆ドン",
+      "dataLabel": "VSAP Lab第1期の総投資額（約110億円）",
+      "dataSource": "VietnamPlus、2026年12月15日",
+      "sources": [
+        {
+          "name": "VietnamPlus",
+          "title": "PM attends inauguration of first phase of advanced semiconductor packaging lab in Da Nang",
+          "url": "https://en.vietnamplus.vn/pm-attends-inauguration-of-first-phase-of-advanced-semiconductor-packaging-lab-in-da-nang-post357211.vnp",
+          "date": "2026-12-15"
+        },
+        {
+          "name": "VietNamNet",
+          "title": "Vietnam opens $69 million advanced chip packaging lab in Da Nang",
+          "url": "https://vietnamnet.vn/en/vietnam-opens-69-million-advanced-chip-packaging-lab-in-da-nang-2585379.html",
+          "date": "2026-12-15"
+        },
+        {
+          "name": "Tuoi Tre News",
+          "title": "Vietnam's PM attends inauguration of first phase of advanced semiconductor packaging lab in Da Nang",
+          "url": "https://news.tuoitre.vn/vietnams-pm-attends-inauguration-of-first-phase-of-advanced-semiconductor-packaging-lab-in-da-nang-10326121511032665.htm",
+          "date": "2026-12-15"
+        },
+        {
+          "name": "TNGlobal",
+          "title": "Vietnam opens first phase of $68M chip packaging lab in Danang city",
+          "url": "https://technode.global/2026/12/15/vietnam-opens-first-phase-of-68m-chip-packaging-lab-in-danang-city/",
+          "date": "2026-12-15"
+        }
+      ],
+      "seoTitle": "ダナンに先端半導体の研究拠点が開所",
+      "seoDescription": "ダナンで先端半導体パッケージングの研究・試作施設VSAP Labの第1期が開所。総投資1.8兆ドン（約110億円）、設計能力は年1,000万個。自動車やAIチップ向けの初契約も。",
+      "tags": [
+        "ベトナム",
+        "ダナン",
+        "VSAP Lab",
+        "半導体",
+        "先端パッケージング",
+        "FOWLP",
+        "レ・ミン・フン"
+      ],
+      "publishAt": "2026-12-16T17:40:00+09:00",
+      "language": "ja",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/vietnam-danang-vsap-lab-advanced-semiconductor-packaging-opens-1-8-trillion-dong.png"
+    },
+    {
+      "slug": "singapore-november-2026-marine-fuel-sales-4-97-million-tonnes-down-6-5-percent",
+      "title": "シンガポールの11月バンカー販売は497万トン 前月比6.5%減、10月の年初来最高から反落",
+      "country": "シンガポール",
+      "category": "貿易・物流",
+      "articleType": "news",
+      "lead": "シンガポールの2026年11月の舶用燃料（バンカー）販売量は497万トンで、前月比6.5%減、前年同月比3.1%増だった。10月は年初来の最高水準だったが、低硫黄・高硫黄の燃料油がともに減って反落した。一方、バイオ混合燃料は58.1%増えた。",
+      "summaryHtml": "<ul><li>11月の販売量は497万トンで、10月の531万トンから6.5%減った。前年同月比では3.1%増（ロイター）。</li><li>低硫黄の残渣燃料は240万トンで前月比7.1%減、高硫黄燃料は202万トンで8%減だった。</li><li>バイオ混合燃料は8万5,600トンで58.1%増。LNG燃料は3万6,200トンで27.7%減った。</li><li>代替燃料の割合は、10月の約2%から11月は2.4%に上がった。</li><li>バンカー補給のための寄港は3,843回。11月のコンテナ取扱量は377万TEUで4.7%減った。</li></ul>",
+      "bodyHtml": "<h3>10月の年初来最高から反落</h3><p>ロイター通信の報道によると、シンガポールの11月の舶用燃料販売量は497万トンで、10月に比べて6.5%減った。前年同月比では3.1%増である。ロイターは、シンガポール海事港湾庁（MPA）のデータに基づくと伝えている。10月の販売量は531万トンで、9月から12.3%増え、2026年の年初来の最高水準だった（Hydrocarbon Processingの11月16日付の記事）。11月はその水準から落ち着いた形だが、それでも500万トンに近い高さを保った。</p><h3>燃料の種類別では化石燃料が減り、バイオは増加</h3><p>種類別では、低硫黄の残渣燃料（240万トン）が7.1%減、高硫黄燃料（202万トン）が8%減だった。舶用ガスオイルは42万1,800トンで、横ばいからわずかな増加にとどまった。代替燃料では、バイオ混合燃料が10月の5万4,200トンから8万5,600トンへ増え、58.1%の伸びとなった。LNG燃料は3万6,200トンで27.7%減った。代替燃料の割合は10月の約2%から2.4%へ上がった。ただし量は全体の数%にすぎず、総量の減少を補うほどの規模ではない。</p><h3>港湾活動の減速と今後の見方</h3><p>バンカー補給のための寄港は3,843回で、10月の4,000回超を下回った。11月のコンテナ取扱量は377万TEUで、10月の396万TEUから4.7%減少している。バンカーの販売量は、船舶の寄港や海運需要を映す指標のひとつとされる。シンガポールは世界でも有数のバンカー補給拠点であり、日本の海運会社や商社、燃料の取引会社にとっても、補給の需要や調達環境を見るうえで注目される数字である。</p><p>留意点として、数字の中心はロイターの配信記事で、MPAの月次統計ファイルの原本は今回確認していない。12月の動きは、年末の補給需要と、代替燃料の購入が続くかどうかが注目される。</p>",
+      "dataFigure": "497万トン",
+      "dataLabel": "シンガポールの11月バンカー販売量（前月比6.5%減）",
+      "dataSource": "ロイター（Baird Maritime配信）、2026年12月14日",
+      "chart": {
+        "bars": [
+          {
+            "label": "10月",
+            "value": 531,
+            "display": "531万トン"
+          },
+          {
+            "label": "11月",
+            "value": 497,
+            "display": "497万トン"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "name": "Baird Maritime（ロイター配信）",
+          "title": "Singapore sees November marine fuel volumes ease from October surge",
+          "url": "https://www.bairdmaritime.com/shipping/tankers/singapore-sees-november-marine-fuel-volumes-ease-from-october-surge",
+          "date": "2026-12-14"
+        },
+        {
+          "name": "The Daily Guardian（ロイター配信）",
+          "title": "Singapore's marine fuel sales ease in Nov but hold near 5 million tons",
+          "url": "https://thedailyguardian.com/world/singapores-marine-fuel-sales-ease-in-nov-but-hold-near-5-million-tons-783512/",
+          "date": "2026-12-14"
+        },
+        {
+          "name": "Hydrocarbon Processing",
+          "title": "Singapore's marine fuel sales hit year-to-date high in October on robust demand",
+          "url": "https://hydrocarbonprocessing.com/news/2026/11/singapores-marine-fuel-sales-hit-year-to-date-high-in-october-on-robust-demand/",
+          "date": "2026-11-16"
+        }
+      ],
+      "seoTitle": "シンガポール11月バンカー販売497万トン",
+      "seoDescription": "シンガポールの11月の舶用燃料販売は497万トンで前月比6.5%減、前年同月比3.1%増。10月の年内最高から反落した一方、バイオ混合燃料は58.1%増えた。",
+      "tags": [
+        "シンガポール",
+        "バンカー",
+        "舶用燃料",
+        "MPA",
+        "海事港湾庁",
+        "バイオ燃料",
+        "LNG燃料"
+      ],
+      "publishAt": "2026-12-16T17:30:00+09:00",
+      "language": "ja",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/singapore-november-2026-marine-fuel-sales-4-97-million-tonnes-down-6-5-percent.png"
+    },
     {
       "slug": "singapore-instarem-suspension-second-week-refunds-mas",
       "title": "シンガポールの決済インスタレム、停止が2週目に 残高の返金を開始",
@@ -22418,6 +22652,68 @@
       "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/indonesia-rupiah-record-low-18414-dec-2-2026-bond-inflows-nov-26-8-trillion.png"
     },
     {
+      "slug": "malaysia-fbm-klci-expands-to-50-stocks-dec-21-2026-20-new-constituents",
+      "language": "ja",
+      "title": "FBM KLCI、12月21日に50銘柄へ拡大 新規20社を発表 時価総額カバー率は70.5%に",
+      "country": "マレーシア",
+      "category": "金融・市場",
+      "articleType": "news",
+      "lead": "ブルサ・マレーシアとFTSEラッセルは12月3日、マレーシアの代表株価指数FBM KLCIの構成銘柄を12月21日に30から50へ増やすと発表した。新規の20社にはシメ・ダービー、トップ・グローブ、KPJヘルスケアなどが入る。本市場の時価総額に占める比率は約58.8%から約70.5%に高まる。",
+      "summaryHtml": "<ul><li>ブルサ・マレーシア（Bursa Malaysia Bhd）とFTSEラッセル（FTSE Russell）が12月3日、共同声明でFBM KLCIの構成銘柄を2026年12月21日に30から50へ増やすと発表した。</li><li>新規の20社には、Eco-Shop Marketing、IJM、KPJ Healthcare、Sime Darby、Top Glove、Westports Holdingsなどが入る。</li><li>拡大後の指数は本市場の時価総額の約70.5%を占める。従来の30銘柄では約58.8%だった。</li><li>新規20社は、最終的な指数ウェートの50%で12月に組み入れる。残りの50%は2027年6月の定期見直しで反映する。既存の30銘柄は従来のウェートのままである。</li><li>FBM Mid 70指数は70から50銘柄に減らし、FBMMCAPに改称する。同じ12月21日付である。</li></ul>",
+      "bodyHtml": "<h3>何が決まったのか</h3><p>マレー・メール（Malay Mail、ベルナマ配信）によると、ブルサ・マレーシアとFTSEラッセルは12月3日の共同声明で、FBM KLCIの構成銘柄を12月21日付で30から50に増やすと明らかにした。今回発表された20社は第1段階にあたる。ブルサ・マレーシアのファド・モハメド（Fad'l Mohamed）最高経営責任者（CEO）は、8月の発表時に、拡大後の指数はマレーシア経済をより広く映すと述べていた（ザ・スター、The Star）。拡大後の指数は、本市場（メインマーケット）の時価総額の約70.5%を占める。従来の30銘柄の構成では約58.8%だった。FBM KLCIの銘柄数の見直しは、100銘柄から30銘柄に絞った2009年7月以来で、2026年8月にザ・スターが初の大幅な改定と報じていた。</p><p>新規の20社は、Eco-Shop Marketing、IJM Corporation、KPJ Healthcare、Sime Darby、Top Glove Corporation、Alliance Bank Malaysia、Dialog Group、Frontken Corporation、Gas Malaysia、IGB Real Estate Investment Trust、Inari Amertron、Malayan Cement、Malaysian Pacific Industries、QL Resources、Sime Darby Property、Sunway Construction Group、TIME dotCom、United Plantations、Vitrox Corporation、Westports Holdingsである。これらの20社は、シーアイエムビー・リサーチ（CIMB Research）が11月25日に予想した顔ぶれと同じである。控えの候補（リザーブリスト）には、Bursa Malaysia、Genting Malaysia、Sunway REIT、UWC、Yinsonの5社が入った。</p><h3>2段階で組み入れ、Mid 70は50銘柄に</h3><p>新規の20社は、最終的な指数ウェートの50%で12月21日に組み入れ、残る50%は2027年6月の定期見直しで反映する。ザ・スターは、2027年6月21日に100%になると伝えている。既存の30銘柄は従来のウェートのままである。段階的に組み入れる目的は、売買が一時に集中するのを避け、運用側の入れ替えを円滑にすることだと、8月の記事は説明している。同じ見直しで、FTSE Bursa Malaysia Mid 70指数は70から50銘柄に減り、FTSE Bursa Malaysia Mid Cap Index（FBMMCAP）に改称される。Mid 70から外れる25社のうち20社は拡大後のFBM KLCIに移り、残る5社はAirAsia Group、Hap Seng Consolidated、Oriental Holdings、Tanco Holdings、Zetrix AIである。FBMMCAPには、MTT Shipping and Logistics、NationGate Holdings、SkyeChip、Southern Cable Group、TMK Chemicalの5社が新たに加わる。</p><h3>市場への影響と日系投資家の視点</h3><p>11月25日のザ・スターによると、CIMBリサーチは、新規20社が12月時点の指数に占める割合を合計で約8.9%と試算した。また、拡大により金融サービスの比率が約43%から約36.6%に下がり、これまで指数に入っていなかった技術や、消費、不動産、エネルギーの比重が高まるとみる。個別では、メイバンク（Malayan Banking）が12.9%から10.8%、パブリック・バンク（Public Bank）が11.4%から9.5%、CIMBグループが10.2%から8.5%、テナガ・ナショナル（Tenaga Nasional）が10.1%から8.4%に下がる試算である。ただし、同社は、FBM KLCIに連動する運用資金（パッシブ運用）の規模が限られるため、短期の影響は小幅にとどまる可能性があるとも指摘している。これらは12月の発表前に出た試算であり、実際の株価や資金の動きは12月21日以降に分かる。</p><p>日本の投資家にとっては、マレーシアの株式を市場全体の代表として見るときの物差しが変わることを意味する。銀行や公益に偏っていた指数に、医療、素材、物流、技術関連が加わり、現地で事業をする日系企業にとっては、取引先や競合の上場企業が指数に入るかどうかが、資金調達や知名度に影響する可能性がある。2027年6月の見直しで、残りのウェートがどう反映されるかが次の焦点となる。</p>",
+      "dataFigure": "70.5%",
+      "dataLabel": "拡大後のFBM KLCIが占める本市場の時価総額比率（従来の30銘柄は58.8%）",
+      "dataSource": "ブルサ・マレーシアとFTSEラッセルの共同声明（マレー・メール配信）、2026年12月3日",
+      "chart": {
+        "bars": [
+          {
+            "label": "従来30銘柄",
+            "value": 58.8,
+            "display": "58.8%"
+          },
+          {
+            "label": "50銘柄",
+            "value": 70.5,
+            "display": "70.5%"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "name": "Malay Mail（ベルナマ配信）",
+          "title": "Eco-Shop, KPJ Healthcare, Top Glove among 20 companies joining expanded Bursa Malaysia index on Dec 21",
+          "url": "https://www.malaymail.com/news/money/2026/12/03/eco-shop-kpj-healthcare-top-glove-among-20-companies-joining-expanded-bursa-malaysia-index-on-dec-21/245810",
+          "date": "2026-12-03"
+        },
+        {
+          "name": "The Star",
+          "title": "Additions to FBM KLCI expansion identified",
+          "url": "https://www.thestar.com.my/business/business-news/2026/11/25/additions-to-fbm-klci-expansion-identified",
+          "date": "2026-11-25"
+        },
+        {
+          "name": "The Star",
+          "title": "FBM KLCI to broaden to 50 constituent stocks",
+          "url": "https://www.thestar.com.my/business/business-news/2026/08/21/fbm-klci-to-broaden-to-50-constituent-stocks",
+          "date": "2026-08-21"
+        }
+      ],
+      "seoTitle": "FBM KLCI、12月21日に50銘柄へ 新規20社を発表",
+      "seoDescription": "ブルサ・マレーシアとFTSEラッセルが12月3日、FBM KLCIを12月21日に30から50銘柄へ拡大すると発表。新規20社にはシメ・ダービーやトップ・グローブが入り、カバー率は約70.5%に。",
+      "tags": [
+        "マレーシア",
+        "FBM KLCI",
+        "ブルサ・マレーシア",
+        "FTSEラッセル",
+        "Sime Darby",
+        "Top Glove",
+        "KPJ Healthcare",
+        "CIMBリサーチ"
+      ],
+      "publishAt": "2026-12-03T21:00:00+09:00",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/malaysia-fbm-klci-expands-to-50-stocks-dec-21-2026-20-new-constituents.png"
+    },
+    {
       "slug": "philippines-ppp-center-20-projects-p818-billion-award-before-marcos-term-end",
       "title": "フィリピンPPP庁、マルコス政権の任期内に20件・8,180億ペソの官民連携案件の発注を目指す",
       "country": "フィリピン",
@@ -22488,68 +22784,6 @@
       ],
       "language": "ja",
       "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/philippines-ppp-center-20-projects-p818-billion-award-before-marcos-term-end.png"
-    },
-    {
-      "slug": "malaysia-fbm-klci-expands-to-50-stocks-dec-21-2026-20-new-constituents",
-      "language": "ja",
-      "title": "FBM KLCI、12月21日に50銘柄へ拡大 新規20社を発表 時価総額カバー率は70.5%に",
-      "country": "マレーシア",
-      "category": "金融・市場",
-      "articleType": "news",
-      "lead": "ブルサ・マレーシアとFTSEラッセルは12月3日、マレーシアの代表株価指数FBM KLCIの構成銘柄を12月21日に30から50へ増やすと発表した。新規の20社にはシメ・ダービー、トップ・グローブ、KPJヘルスケアなどが入る。本市場の時価総額に占める比率は約58.8%から約70.5%に高まる。",
-      "summaryHtml": "<ul><li>ブルサ・マレーシア（Bursa Malaysia Bhd）とFTSEラッセル（FTSE Russell）が12月3日、共同声明でFBM KLCIの構成銘柄を2026年12月21日に30から50へ増やすと発表した。</li><li>新規の20社には、Eco-Shop Marketing、IJM、KPJ Healthcare、Sime Darby、Top Glove、Westports Holdingsなどが入る。</li><li>拡大後の指数は本市場の時価総額の約70.5%を占める。従来の30銘柄では約58.8%だった。</li><li>新規20社は、最終的な指数ウェートの50%で12月に組み入れる。残りの50%は2027年6月の定期見直しで反映する。既存の30銘柄は従来のウェートのままである。</li><li>FBM Mid 70指数は70から50銘柄に減らし、FBMMCAPに改称する。同じ12月21日付である。</li></ul>",
-      "bodyHtml": "<h3>何が決まったのか</h3><p>マレー・メール（Malay Mail、ベルナマ配信）によると、ブルサ・マレーシアとFTSEラッセルは12月3日の共同声明で、FBM KLCIの構成銘柄を12月21日付で30から50に増やすと明らかにした。今回発表された20社は第1段階にあたる。ブルサ・マレーシアのファド・モハメド（Fad'l Mohamed）最高経営責任者（CEO）は、8月の発表時に、拡大後の指数はマレーシア経済をより広く映すと述べていた（ザ・スター、The Star）。拡大後の指数は、本市場（メインマーケット）の時価総額の約70.5%を占める。従来の30銘柄の構成では約58.8%だった。FBM KLCIの銘柄数の見直しは、100銘柄から30銘柄に絞った2009年7月以来で、2026年8月にザ・スターが初の大幅な改定と報じていた。</p><p>新規の20社は、Eco-Shop Marketing、IJM Corporation、KPJ Healthcare、Sime Darby、Top Glove Corporation、Alliance Bank Malaysia、Dialog Group、Frontken Corporation、Gas Malaysia、IGB Real Estate Investment Trust、Inari Amertron、Malayan Cement、Malaysian Pacific Industries、QL Resources、Sime Darby Property、Sunway Construction Group、TIME dotCom、United Plantations、Vitrox Corporation、Westports Holdingsである。これらの20社は、シーアイエムビー・リサーチ（CIMB Research）が11月25日に予想した顔ぶれと同じである。控えの候補（リザーブリスト）には、Bursa Malaysia、Genting Malaysia、Sunway REIT、UWC、Yinsonの5社が入った。</p><h3>2段階で組み入れ、Mid 70は50銘柄に</h3><p>新規の20社は、最終的な指数ウェートの50%で12月21日に組み入れ、残る50%は2027年6月の定期見直しで反映する。ザ・スターは、2027年6月21日に100%になると伝えている。既存の30銘柄は従来のウェートのままである。段階的に組み入れる目的は、売買が一時に集中するのを避け、運用側の入れ替えを円滑にすることだと、8月の記事は説明している。同じ見直しで、FTSE Bursa Malaysia Mid 70指数は70から50銘柄に減り、FTSE Bursa Malaysia Mid Cap Index（FBMMCAP）に改称される。Mid 70から外れる25社のうち20社は拡大後のFBM KLCIに移り、残る5社はAirAsia Group、Hap Seng Consolidated、Oriental Holdings、Tanco Holdings、Zetrix AIである。FBMMCAPには、MTT Shipping and Logistics、NationGate Holdings、SkyeChip、Southern Cable Group、TMK Chemicalの5社が新たに加わる。</p><h3>市場への影響と日系投資家の視点</h3><p>11月25日のザ・スターによると、CIMBリサーチは、新規20社が12月時点の指数に占める割合を合計で約8.9%と試算した。また、拡大により金融サービスの比率が約43%から約36.6%に下がり、これまで指数に入っていなかった技術や、消費、不動産、エネルギーの比重が高まるとみる。個別では、メイバンク（Malayan Banking）が12.9%から10.8%、パブリック・バンク（Public Bank）が11.4%から9.5%、CIMBグループが10.2%から8.5%、テナガ・ナショナル（Tenaga Nasional）が10.1%から8.4%に下がる試算である。ただし、同社は、FBM KLCIに連動する運用資金（パッシブ運用）の規模が限られるため、短期の影響は小幅にとどまる可能性があるとも指摘している。これらは12月の発表前に出た試算であり、実際の株価や資金の動きは12月21日以降に分かる。</p><p>日本の投資家にとっては、マレーシアの株式を市場全体の代表として見るときの物差しが変わることを意味する。銀行や公益に偏っていた指数に、医療、素材、物流、技術関連が加わり、現地で事業をする日系企業にとっては、取引先や競合の上場企業が指数に入るかどうかが、資金調達や知名度に影響する可能性がある。2027年6月の見直しで、残りのウェートがどう反映されるかが次の焦点となる。</p>",
-      "dataFigure": "70.5%",
-      "dataLabel": "拡大後のFBM KLCIが占める本市場の時価総額比率（従来の30銘柄は58.8%）",
-      "dataSource": "ブルサ・マレーシアとFTSEラッセルの共同声明（マレー・メール配信）、2026年12月3日",
-      "chart": {
-        "bars": [
-          {
-            "label": "従来30銘柄",
-            "value": 58.8,
-            "display": "58.8%"
-          },
-          {
-            "label": "50銘柄",
-            "value": 70.5,
-            "display": "70.5%"
-          }
-        ]
-      },
-      "sources": [
-        {
-          "name": "Malay Mail（ベルナマ配信）",
-          "title": "Eco-Shop, KPJ Healthcare, Top Glove among 20 companies joining expanded Bursa Malaysia index on Dec 21",
-          "url": "https://www.malaymail.com/news/money/2026/12/03/eco-shop-kpj-healthcare-top-glove-among-20-companies-joining-expanded-bursa-malaysia-index-on-dec-21/245810",
-          "date": "2026-12-03"
-        },
-        {
-          "name": "The Star",
-          "title": "Additions to FBM KLCI expansion identified",
-          "url": "https://www.thestar.com.my/business/business-news/2026/11/25/additions-to-fbm-klci-expansion-identified",
-          "date": "2026-11-25"
-        },
-        {
-          "name": "The Star",
-          "title": "FBM KLCI to broaden to 50 constituent stocks",
-          "url": "https://www.thestar.com.my/business/business-news/2026/08/21/fbm-klci-to-broaden-to-50-constituent-stocks",
-          "date": "2026-08-21"
-        }
-      ],
-      "seoTitle": "FBM KLCI、12月21日に50銘柄へ 新規20社を発表",
-      "seoDescription": "ブルサ・マレーシアとFTSEラッセルが12月3日、FBM KLCIを12月21日に30から50銘柄へ拡大すると発表。新規20社にはシメ・ダービーやトップ・グローブが入り、カバー率は約70.5%に。",
-      "tags": [
-        "マレーシア",
-        "FBM KLCI",
-        "ブルサ・マレーシア",
-        "FTSEラッセル",
-        "Sime Darby",
-        "Top Glove",
-        "KPJ Healthcare",
-        "CIMBリサーチ"
-      ],
-      "publishAt": "2026-12-03T21:00:00+09:00",
-      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/malaysia-fbm-klci-expands-to-50-stocks-dec-21-2026-20-new-constituents.png"
     },
     {
       "slug": "thailand-gasohol-e10-up-0-75-baht-dec-3-oil-fuel-fund-deficit",

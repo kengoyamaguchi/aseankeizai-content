@@ -1,0 +1,53 @@
+{
+  "slug": "vietnam-danang-vsap-lab-advanced-semiconductor-packaging-opens-1-8-trillion-dong",
+  "title": "ダナンで先端半導体パッケージング研究所が開所 総投資1.8兆ドン（約110億円）",
+  "country": "ベトナム",
+  "category": "企業・産業",
+  "articleType": "news",
+  "lead": "ベトナム中部ダナンで2026年12月15日、先端半導体パッケージングの研究・試作施設「VSAP Lab」の第1期が開所した。総投資額は1.8兆ドン（約110億円）、設計能力は年1,000万個で、自動車やAIチップ向けの初契約も結んだ。",
+  "summaryHtml": "<ul><li>レ・ミン・フン首相が出席し、12月15日にダナンで VSAP Lab（Vietnam Semiconductor Advanced Packaging Laboratory）の第1期が開所した。</li><li>総投資額は1.8兆ドンで、ドル換算は6,910万ドル（約110億円）と報じられた。設計能力は年1,000万個。</li><li>敷地は2,288平方メートル、延べ床面積は5,700平方メートルを超える。研究部門と製造部門を備える。</li><li>研究部門はファンアウト型ウエハーレベル実装（FOWLP）や2.5D・3D集積などを扱い、製造部門は実ウエハーでの試作を担う。</li><li>国内外のパートナーと、自動車、スマートウェアラブル、AIチップ向けの初契約を結んだ。相手先は公表されていない。</li></ul>",
+  "bodyHtml": "<h3>研究と試作を一体で行う拠点</h3><p>ベトナム国営通信（VNA）の英字媒体VietnamPlusなどによると、ダナンで12月15日に開かれた開所式には、レ・ミン・フン（Le Minh Hung）首相が出席した。事業主体は VSAP Lab JSC で、総投資額は1.8兆ドン。各紙は6,910万ドルと伝え、約110億円にあたる。一方、アジアのテクノロジー媒体TNGlobalは6,800万ドルと書いており、ドル換算の数字は出典で少し異なる。ドン建ての総額はどの出典でも一致している。</p><p>施設は敷地2,288平方メートル、延べ床面積5,700平方メートル超である。研究部門ではFOWLP（ファンアウト型ウエハーレベル実装）、2.5D・3D集積、シリコン・インターポーザー、シリコン・ブリッジの研究開発と試作を行う。製造部門は実ウエハーを使った試作生産を担い、リソグラフィー、ウエハー接合、国際認証を受けた試験・計測装置を備える。設計能力は年1,000万個とされる。</p><h3>初契約は自動車・ウェアラブル・AIチップ</h3><p>VSAP Lab JSC は、国内外のパートナーと先端パッケージングの初の契約を結んだと説明している。分野は自動車、スマートウェアラブル機器、AIチップで、相手先の名前は明らかにされていない。TNGlobalによると、試作の供給期間を短縮してベトナムのチップ設計企業を支えること、人材育成と技術移転の拠点になること、海外在住のベトナム人専門家とつなぐことが狙いである。同社のグエン・ティ・ビック・イェン（Nguyen Thi Bich Yen）氏は、VietnamPlusなどでは同社の代表、TNGlobalでは議長と紹介されている。</p><h3>背景と今後の注目点</h3><p>パッケージングは、製造したチップを組み立て、基板や他のチップとつなぐ工程である。今回の施設は研究と試作に重点を置いており、量産を担う工場とは性格が異なる。出典には、第2期の規模や時期、日系企業の参加についての記述はない。国内の設計企業が試作の供給を受けられるようになるか、初契約が量産の受注につながるかが、今後の注目点とみられる。ベトナムで半導体の後工程や車載向けの調達先を探す日系企業にとっては、国内の試作拠点の動きとして注視する価値がある。</p>",
+  "dataFigure": "1.8兆ドン",
+  "dataLabel": "VSAP Lab第1期の総投資額（約110億円）",
+  "dataSource": "VietnamPlus、2026年12月15日",
+  "sources": [
+    {
+      "name": "VietnamPlus",
+      "title": "PM attends inauguration of first phase of advanced semiconductor packaging lab in Da Nang",
+      "url": "https://en.vietnamplus.vn/pm-attends-inauguration-of-first-phase-of-advanced-semiconductor-packaging-lab-in-da-nang-post357211.vnp",
+      "date": "2026-12-15"
+    },
+    {
+      "name": "VietNamNet",
+      "title": "Vietnam opens $69 million advanced chip packaging lab in Da Nang",
+      "url": "https://vietnamnet.vn/en/vietnam-opens-69-million-advanced-chip-packaging-lab-in-da-nang-2585379.html",
+      "date": "2026-12-15"
+    },
+    {
+      "name": "Tuoi Tre News",
+      "title": "Vietnam's PM attends inauguration of first phase of advanced semiconductor packaging lab in Da Nang",
+      "url": "https://news.tuoitre.vn/vietnams-pm-attends-inauguration-of-first-phase-of-advanced-semiconductor-packaging-lab-in-da-nang-10326121511032665.htm",
+      "date": "2026-12-15"
+    },
+    {
+      "name": "TNGlobal",
+      "title": "Vietnam opens first phase of $68M chip packaging lab in Danang city",
+      "url": "https://technode.global/2026/12/15/vietnam-opens-first-phase-of-68m-chip-packaging-lab-in-danang-city/",
+      "date": "2026-12-15"
+    }
+  ],
+  "seoTitle": "ダナンに先端半導体の研究拠点が開所",
+  "seoDescription": "ダナンで先端半導体パッケージングの研究・試作施設VSAP Labの第1期が開所。総投資1.8兆ドン（約110億円）、設計能力は年1,000万個。自動車やAIチップ向けの初契約も。",
+  "tags": [
+    "ベトナム",
+    "ダナン",
+    "VSAP Lab",
+    "半導体",
+    "先端パッケージング",
+    "FOWLP",
+    "レ・ミン・フン"
+  ],
+  "publishAt": "2026-12-16T17:40:00+09:00",
+  "language": "ja",
+  "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/vietnam-danang-vsap-lab-advanced-semiconductor-packaging-opens-1-8-trillion-dong.png"
+}
