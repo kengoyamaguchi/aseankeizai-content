@@ -43,3 +43,4 @@ next-env.d.ts
 # 記事データと画像はビルドの前に作る（正はリポジトリ直下）
 /generated/
 /public/images/
+/public/wp-content/
