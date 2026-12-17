@@ -1,7 +1,187 @@
 {
-  "generatedAt": "2026-12-17T11:29:58+09:00",
+  "generatedAt": "2026-12-17T12:32:38+09:00",
   "site": "東南アジア経済新聞",
   "articles": [
+    {
+      "slug": "philippines-da-warns-rice-onion-retail-overpricing-maypajo-market",
+      "title": "フィリピン農業省、輸入米とタマネギの小売価格に警告 米は1kg60ペソで妥当額を上回る",
+      "country": "フィリピン",
+      "category": "消費・小売",
+      "articleType": "news",
+      "lead": "フィリピン農業省のティウ・ラウレル長官（Francisco Tiu Laurel Jr.）は、視察したカローカン市の市場で輸入米が1kg60ペソ（約150円）、タマネギが160ペソ（約400円）で売られていたと指摘した。同省は小売業者に過剰な上乗せをけん制している。",
+      "summaryHtml": "<ul><li>農業省のティウ・ラウレル長官がカローカン市のマイパホ市場（Maypajo Market）を視察し、輸入米が1kg60ペソ、タマネギが160ペソで売られていると述べた。</li><li>農業省が妥当とみる輸入米の小売価格は54〜55ペソ、タマネギは120〜130ペソ。一部の米小売業者の上乗せ幅は10〜11ペソで、同省が妥当とみる約5ペソの約2倍だという。</li><li>国産タマネギは冷蔵施設に十分な在庫があり、農業省は業者が供給を絞って高値を保っている可能性を懸念している。</li><li>対応として、理由開示命令の発出を検討し、貿易産業省と連携し、国家捜査局（NBI）や警察の動員もありうるとした。</li><li>豚肉・魚・野菜は前年より安い。価格が小幅に上がる可能性があるのは12月23〜24日と30〜31日とした。</li></ul>",
+      "bodyHtml": "<h3>農業省が示した価格の目安</h3><p>フィリピン・デイリー・インクワイアラー（Philippine Daily Inquirer）、フィリピン・スター（Philstar）、デイリー・トリビューン（Daily Tribune）の報道によると、ティウ・ラウレル長官はカローカン市のマイパホ市場を視察し、輸入米の小売価格が1kgあたり60ペソ（約150円）だったと述べた。農業省が妥当とみる水準は54〜55ペソ（約135〜138円）で、インクワイアラーとフィリピン・スターは「54ペソ前後」と書いている。一部の米小売業者の上乗せ幅は1kgあたり10〜11ペソ（約25〜28円）で、農業省が妥当とみる約5ペソ（約13円）のほぼ2倍にあたるという（インクワイアラー、トリビューン）。</p><p>タマネギは1kgあたり160ペソ（約400円）で売られており、農業省が妥当とする120〜130ペソ（約300〜325円）を上回る。国産のタマネギは全国の冷蔵施設に相当量の在庫が残っており、農業省は、業者が供給を絞って高値を保とうとしている可能性を懸念している。これは同省の懸念であり、事実として確認されたものではない。</p><h3>想定される対応</h3><p>農業省は、価格を下げない業者に対し、理由開示命令（show-cause order）を出すことを検討している。公正な価格慣行の取り締まりでは、貿易産業省（DTI）と連携し、国家捜査局（NBI）や警察の動員もありうるとした。フィリピン・スターとトリビューンによると、値下げに応じない小売店の近くで、1kg20ペソ（約50円）の補助米を売る選択肢にも触れた。長官は、必要とあれば強い措置を取る姿勢を示した。</p><h3>年末の価格見通し</h3><p>すべての食品が高いわけではない。豚肉、魚、野菜は前年より安く、鶏肉はほぼ横ばいという（インクワイアラー）。インクワイアラーによると、ガルンゴン（アジ類の魚）は1kg240ペソ（約600円）で、前年12月の300ペソ（約750円）を下回る。前年比の変化率は報じられていない。長官は、価格が小幅に上がる可能性がある時期として、12月23〜24日と30〜31日を挙げた。トリビューンによると、燃料費や輸送費の上昇が消費者の購買力を弱め、一部の農産物の需要を押し下げている可能性にも言及した。</p><h3>事業者への影響</h3><p>年末商戦の最中に、農業省が小売価格の目安を示して取り締まりの手段を挙げたことで、スーパーや市場で米やタマネギを扱う事業者は、仕入れ値と売値の説明を求められる場面が増えるとみられる。フィリピンで食品の小売や卸に関わる日系企業にとっては、価格の監視が強まる局面として注意が要る。国内では、統計庁が2026年10〜12月期のもみ生産を前年同期比7.6%減と予測しており、コメの需給は引き続き注目される。</p>",
+      "dataFigure": "60ペソ",
+      "dataLabel": "輸入米の市場での小売価格（1kgあたり）",
+      "dataSource": "フィリピン農業省長官の発言（Inquirer、2026年12月17日）",
+      "sources": [
+        {
+          "name": "Philippine Daily Inquirer",
+          "title": "Rice, onion overpricing flagged by agri chief",
+          "url": "https://business.inquirer.net/626860/rice-onion-overpricing-flagged-by-agri-chief",
+          "date": "2026-12-17"
+        },
+        {
+          "name": "Philstar",
+          "title": "DA chief warns rice, onion traders vs profiteering",
+          "url": "https://www.philstar.com/headlines/2026/12/17/2577352/da-chief-warns-rice-onion-traders-vs-profiteering",
+          "date": "2026-12-17"
+        },
+        {
+          "name": "Daily Tribune",
+          "title": "DA flags steep prices despite ample stocks",
+          "url": "https://tribune.net.ph/2026/12/16/da-flags-steep-prices-despite-ample-stocks",
+          "date": "2026-12-16"
+        }
+      ],
+      "seoTitle": "比農業省、米とタマネギの小売価格に警告",
+      "seoDescription": "フィリピン農業省の長官が、カローカン市の市場で輸入米が1kg60ペソ、タマネギが160ペソと指摘した。小売業者に過剰な上乗せをけん制している。",
+      "tags": [
+        "フィリピン農業省",
+        "ティウ・ラウレル",
+        "コメ",
+        "タマネギ",
+        "小売価格",
+        "貿易産業省",
+        "NBI"
+      ],
+      "publishAt": "2026-12-17T13:30:00+09:00",
+      "language": "ja",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/philippines-da-warns-rice-onion-retail-overpricing-maypajo-market.png"
+    },
+    {
+      "slug": "philippines-psa-palay-q4-2026-forecast-6-33-million-tons-down-7-6-percent",
+      "title": "フィリピン統計庁、10〜12月のコメ収穫を7.6%減の633万トンと予測 エルニーニョで",
+      "country": "フィリピン",
+      "category": "経済",
+      "articleType": "news",
+      "lead": "フィリピン統計庁（PSA）は、2026年10〜12月期のパライ（もみ）の生産量が633万トンと、前年同期の685万トンから7.6%減る見通しを示した。エルニーニョなどの影響で収穫面積が減る。コメの価格や輸入の動向を左右する材料になる。",
+      "summaryHtml": "<ul><li>PSAが11月1日時点の立ち毛（収穫前の作物）の調査から予測した2026年10〜12月期のパライ生産量は633万トンで、前年同期（685万トン）を7.6%下回る。</li><li>10月1日時点の予測（647万トン）からも2.2%引き下げた。</li><li>収穫面積は157万ヘクタールで、前年（171万ヘクタール）より8.1%少ない。単収は1ヘクタールあたり4.02トンと、前年（4.00トン）をわずかに上回る。</li><li>農業省のデータでは、エルニーニョによる農業被害は12月14日時点で109.2億ペソ（約273億円）で、うちコメが44.3億ペソ（約111億円）。</li><li>エルニーニョは2027年1〜3月期まで続くと、国家気象局（PAGASA）は見込んでいる（フィリピン・スター）。</li></ul>",
+      "bodyHtml": "<h3>予測の中身</h3><p>フィリピン紙フィリピン・スター（Philstar）、マニラ・ブレチン（Manila Bulletin）、GMAニュースがPSAの発表として伝えた。2026年10〜12月期のパライ生産量の予測は633万トンで、前年同期の実績685万トンを7.6%下回る。10月1日時点の予測は647万トンで、今回はそこから2.2%引き下げた。</p><p>減産の中心は収穫面積である。予測の収穫面積は157万ヘクタールで、前年の171万ヘクタールから8.1%減る。単収は1ヘクタールあたり4.02トンで、前年の4.00トンより0.5%高く、面積の減少を補うには至らない。すでに収穫を終えた面積は約100万ヘクタール（全体の63.7%）で、この分の推計収量はフィリピン・スターが441.2万トン、マニラ・ブレチンが412万トンと伝えており、数字が食い違う。いずれもPSAの原表では確認していない。</p><h3>エルニーニョの被害と通年の見通し</h3><p>農業省のデータによると、エルニーニョによる農業被害は12月14日時点で109.2億ペソ（約273億円）に達した。うちコメは44.3億ペソ（約111億円）で、生産の損失は14万7,365トンという（マニラ・ブレチン）。フィリピン・スターは被害額を「約110億ペソ」と伝えている。</p><p>通年の見通しについて、フィリピン・スターは、農業省が2026年の国内のパライ生産を少なくとも約100万トン減の約1,860万トンと見ていると報じた。マニラ・ブレチンも、今年の生産は約100万トン減ると広く予想されていると伝える。国家気象局（PAGASA）は、エルニーニョが2027年1〜3月期まで続くと見込む（フィリピン・スター）。マニラ・ブレチンは、予測どおりなら2011年の594万トン以来の低い10〜12月期になると指摘している。</p><h3>輸入と物価への波及</h3><p>マニラ・ブレチンによると、植物産業局（BPI）のデータでは、コメの輸入量は11月19日時点で過去最高の485万トンに達している。国内の生産が細れば、輸入への依存がさらに高まるとみられる。</p><p>フィリピンで食品の製造や小売、コメの取引に関わる日系企業にとっては、調達コストと輸入政策の両面で、今後の収穫実績と政府の対応が注目される。ただし、PSAの予測は11月1日時点の調査に基づくもので、最終的な収穫実績は今後変わりうる。</p>",
+      "dataFigure": "633万トン",
+      "dataLabel": "2026年10〜12月期のパライ生産量予測",
+      "dataSource": "フィリピン統計庁（PSA）、Philstar 2026年12月16日",
+      "chart": {
+        "bars": [
+          {
+            "label": "前年同期",
+            "value": 685,
+            "display": "685万トン"
+          },
+          {
+            "label": "10月予測",
+            "value": 647,
+            "display": "647万トン"
+          },
+          {
+            "label": "今回予測",
+            "value": 633,
+            "display": "633万トン"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "name": "Philstar",
+          "title": "Palay harvest likely to slump in Q4",
+          "url": "https://www.philstar.com/business/2026/12/16/2577034/palay-harvest-likely-slump-q4",
+          "date": "2026-12-16"
+        },
+        {
+          "name": "Manila Bulletin",
+          "title": "Palay harvest may hit 15-year low in Q4 as El Niño takes toll",
+          "url": "https://mb.com.ph/2026/12/15/palay-harvest-may-hit-15-year-low-in-q4-as-el-nino-takes-toll",
+          "date": "2026-12-15"
+        },
+        {
+          "name": "GMA News",
+          "title": "Palay production may decline in Q4 — PSA",
+          "url": "https://www.gmanetwork.com/news/money/economy/1012786/palay-production-may-decline-in-q4-psa/story/",
+          "date": "2026-12-16"
+        }
+      ],
+      "seoTitle": "比のコメ収穫、10〜12月は7.6%減予測",
+      "seoDescription": "フィリピン統計庁は2026年10〜12月期のパライ生産を633万トンと予測した。前年同期比7.6%減で、エルニーニョによる収穫面積の減少が響く。",
+      "tags": [
+        "フィリピン統計庁",
+        "PSA",
+        "パライ",
+        "コメ",
+        "エルニーニョ",
+        "農業省",
+        "PAGASA"
+      ],
+      "publishAt": "2026-12-17T13:20:00+09:00",
+      "language": "ja",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/philippines-psa-palay-q4-2026-forecast-6-33-million-tons-down-7-6-percent.png"
+    },
+    {
+      "slug": "vietnam-thien-long-board-assesses-kokuyo-tender-offer-65-percent",
+      "title": "ティエンロン取締役会、コクヨ子会社の公開買い付けを評価 株主に独立判断促す",
+      "country": "ベトナム",
+      "category": "企業・産業",
+      "articleType": "news",
+      "lead": "ベトナム文具大手ティエンロン・グループ（Thiên Long Group、TLG）の取締役会は12月15日に報じられた決議で、コクヨ傘下のシンガポール子会社による公開買い付けを、公開性と透明性があり法令に沿うと評価した。成立すればコクヨ側の持ち分は46.82%から65.01%に上がる。",
+      "summaryHtml": "<ul><li>コクヨ傘下のシンガポール法人Synergy Investing Asia（シナジー・インベスティング・アジア）が、TLG株17,558,422株（18.19%）を1株75,327ドン（約460円）で公開買い付けする。総額は約1兆3,230億ドン（約81億円）。</li><li>買い付け予定の全株を取得すると、コクヨ側の持ち分は11月6日に譲渡を受けた46.82%から65.01%に上がる。</li><li>TLG取締役会は決議（12月15日報道）で、公開買い付けを公開・透明で法令に沿うと評価し、日本側との研究開発や製品の高度化での協力に有利になりうるとした。ただし将来の効果を約束するものではなく、株主は独立して判断するよう求めた。</li><li>12月7日の臨時株主総会で、取締役9人のうち会長を含む5人が解任され、日本側株主の代表5人が2027年1月1日から就く。</li><li>12月14日の終値54,700ドンに対し、買い付け価格は37.7%高い。</li></ul>",
+      "bodyHtml": "<h3>買い付けの概要と取締役会の評価</h3><p>TinNhanhChungKhoanなどベトナム紙の報道によると、買い手はコクヨ傘下のSynergy Investing Asia Pte. Ltd.である。TLG株17,558,422株（18.19%）を1株75,327ドン（約460円）で買い付ける計画で、総額は約1兆3,230億ドン（約81億円）になる。コクヨ側は11月6日に、投資会社Thiên Long An Thịnh（ティエンロン・アン・ティン）から約4,520万株（46.82%）の譲渡を受けており、今回の買い付けが全部成立すれば持ち分は65.01%になる。</p><p>TLGの取締役会は、12月15日に報じられた決議で、この公開買い付けを公開・透明で法令に沿うものと評価した。外資の持ち株比率の上限には影響しないとの見解も示した。成立した場合は、日本側パートナーとの研究開発や設計、製品の高度化での協力を広げる好条件になりうるとし、グローバルな視点と現地の事情を組み合わせる「グローカリゼーション」戦略にも資するとした。もっとも、この評価は現時点の情報に基づくもので、将来の効果を約束するものではないと断っている。株主と投資家には、提案と関連情報を総合的に検討し、自ら独立して判断するよう求めた。買い手のSynergyには、取引の前に所管当局での公開買い付けの手続きを終えるよう求めている。</p><h3>経営体制の変化と買い付けの時期</h3><p>12月7日の臨時株主総会では、取締役9人のうち会長を含む5人が解任された。後任には日本側株主の代表5人が選ばれ、2027年1月1日から就く（Báo Pháp Luật）。買い付けの具体的な開始日と終了日は、確認できた報道に示されていない。TinNhanhChungKhoanによると、12月7日の総会での説明として、手続きの完了後、2027年1〜3月期に約30日間実施する見通しという。応募が買い付け予定の株数を超える場合は、応募比率に応じて按分する。</p><h3>株価との差と業績</h3><p>12月14日の終値は54,700ドン（約334円）で、買い付け価格はこれを37.7%上回る。報道によっては約43%高とする記述もあるが、基準とした株価が異なるとみられる。TLGの2026年7〜9月期の純売上は1兆2,677億ドン（約77億円）で前年同期比7%増、税引き後利益は1,074億ドン（約6.6億円）で41.1%増だった。1〜9月の累計は、純売上が3兆6,213億ドン（約221億円）で11.9%増、税引き後利益が4,222億ドン（約26億円）で11.8%増だった。</p><h3>日系企業にとっての意味</h3><p>日本企業が東南アジアの有力な現地メーカーの経営権を握る事例として、今後の展開が注目される。買い付けが成立すれば、TLGは日本側の影響が強い経営体制になるとみられる。ベトナムで文具や事務用品を扱う日系企業にとっては、競合や取引先の勢力図が変わる可能性がある。ただし、当局の手続きの進み方や株主の応募の状況は未確定で、成立するかどうかはまだ分からない。</p>",
+      "dataFigure": "65.01%",
+      "dataLabel": "買い付け成立時のコクヨ側のTLG持ち分",
+      "dataSource": "ティエンロン取締役会の評価（TinNhanhChungKhoan、2026年12月15日）",
+      "chart": {
+        "bars": [
+          {
+            "label": "現在",
+            "value": 46.82,
+            "display": "46.82%"
+          },
+          {
+            "label": "買付分",
+            "value": 18.19,
+            "display": "18.19%"
+          },
+          {
+            "label": "成立後",
+            "value": 65.01,
+            "display": "65.01%"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "name": "Tin nhanh chứng khoán",
+          "title": "HĐQT Thiên Long (TLG) đánh giá về thương vụ đối tác Nhật muốn nắm cổ phần chi phối 65,01%",
+          "url": "https://www.tinnhanhchungkhoan.vn/hdqt-thien-long-tlg-danh-gia-ve-thuong-vu-doi-tac-nhat-muon-nam-co-phan-chi-phoi-6501-post403272.html",
+          "date": "2026-12-15"
+        },
+        {
+          "name": "CafeF",
+          "title": "Doanh nghiệp Nhật gom mạnh cổ phiếu, Tập đoàn Thiên Long nói gì?",
+          "url": "https://cafef.vn/doanh-nghiep-nhat-gom-manh-co-phieu-tap-doan-thien-long-noi-gi-188261215165034097.chn",
+          "date": "2026-12-15"
+        },
+        {
+          "name": "Báo Pháp Luật Việt Nam",
+          "title": "Công ty con của Kokuyo chi khoảng 1.323 tỷ đồng chào mua công khai cổ phiếu Thiên Long (TLG)",
+          "url": "https://doanhnhan.baophapluat.vn/cong-ty-con-cua-kokuyo-chi-khoang-1-323-ty-dong-chao-mua-cong-khai-co-phieu-thien-long-tlg.html",
+          "date": "2026-12-09"
+        }
+      ],
+      "seoTitle": "ティエンロン、コクヨ子会社の買付を評価",
+      "seoDescription": "ベトナム文具大手ティエンロンの取締役会が、コクヨ傘下の子会社による公開買い付けを評価した。成立すればコクヨ側の持ち分は46.82%から65.01%に上がる。",
+      "tags": [
+        "ティエンロン",
+        "Thiên Long",
+        "コクヨ",
+        "Kokuyo",
+        "公開買い付け",
+        "ベトナム",
+        "文具",
+        "TLG"
+      ],
+      "publishAt": "2026-12-17T13:10:00+09:00",
+      "language": "ja",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/vietnam-thien-long-board-assesses-kokuyo-tender-offer-65-percent.png"
+    },
     {
       "slug": "vietnam-labour-productivity-doubles-2010-2024-income-lags-nso-ilo",
       "title": "ベトナムの労働生産性、2010〜24年に2倍超 実質所得は74%増にとどまる",
@@ -24916,6 +25096,68 @@
       "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/indonesia-rupiah-record-low-18414-dec-2-2026-bond-inflows-nov-26-8-trillion.png"
     },
     {
+      "slug": "malaysia-fbm-klci-expands-to-50-stocks-dec-21-2026-20-new-constituents",
+      "language": "ja",
+      "title": "FBM KLCI、12月21日に50銘柄へ拡大 新規20社を発表 時価総額カバー率は70.5%に",
+      "country": "マレーシア",
+      "category": "金融・市場",
+      "articleType": "news",
+      "lead": "ブルサ・マレーシアとFTSEラッセルは12月3日、マレーシアの代表株価指数FBM KLCIの構成銘柄を12月21日に30から50へ増やすと発表した。新規の20社にはシメ・ダービー、トップ・グローブ、KPJヘルスケアなどが入る。本市場の時価総額に占める比率は約58.8%から約70.5%に高まる。",
+      "summaryHtml": "<ul><li>ブルサ・マレーシア（Bursa Malaysia Bhd）とFTSEラッセル（FTSE Russell）が12月3日、共同声明でFBM KLCIの構成銘柄を2026年12月21日に30から50へ増やすと発表した。</li><li>新規の20社には、Eco-Shop Marketing、IJM、KPJ Healthcare、Sime Darby、Top Glove、Westports Holdingsなどが入る。</li><li>拡大後の指数は本市場の時価総額の約70.5%を占める。従来の30銘柄では約58.8%だった。</li><li>新規20社は、最終的な指数ウェートの50%で12月に組み入れる。残りの50%は2027年6月の定期見直しで反映する。既存の30銘柄は従来のウェートのままである。</li><li>FBM Mid 70指数は70から50銘柄に減らし、FBMMCAPに改称する。同じ12月21日付である。</li></ul>",
+      "bodyHtml": "<h3>何が決まったのか</h3><p>マレー・メール（Malay Mail、ベルナマ配信）によると、ブルサ・マレーシアとFTSEラッセルは12月3日の共同声明で、FBM KLCIの構成銘柄を12月21日付で30から50に増やすと明らかにした。今回発表された20社は第1段階にあたる。ブルサ・マレーシアのファド・モハメド（Fad'l Mohamed）最高経営責任者（CEO）は、8月の発表時に、拡大後の指数はマレーシア経済をより広く映すと述べていた（ザ・スター、The Star）。拡大後の指数は、本市場（メインマーケット）の時価総額の約70.5%を占める。従来の30銘柄の構成では約58.8%だった。FBM KLCIの銘柄数の見直しは、100銘柄から30銘柄に絞った2009年7月以来で、2026年8月にザ・スターが初の大幅な改定と報じていた。</p><p>新規の20社は、Eco-Shop Marketing、IJM Corporation、KPJ Healthcare、Sime Darby、Top Glove Corporation、Alliance Bank Malaysia、Dialog Group、Frontken Corporation、Gas Malaysia、IGB Real Estate Investment Trust、Inari Amertron、Malayan Cement、Malaysian Pacific Industries、QL Resources、Sime Darby Property、Sunway Construction Group、TIME dotCom、United Plantations、Vitrox Corporation、Westports Holdingsである。これらの20社は、シーアイエムビー・リサーチ（CIMB Research）が11月25日に予想した顔ぶれと同じである。控えの候補（リザーブリスト）には、Bursa Malaysia、Genting Malaysia、Sunway REIT、UWC、Yinsonの5社が入った。</p><h3>2段階で組み入れ、Mid 70は50銘柄に</h3><p>新規の20社は、最終的な指数ウェートの50%で12月21日に組み入れ、残る50%は2027年6月の定期見直しで反映する。ザ・スターは、2027年6月21日に100%になると伝えている。既存の30銘柄は従来のウェートのままである。段階的に組み入れる目的は、売買が一時に集中するのを避け、運用側の入れ替えを円滑にすることだと、8月の記事は説明している。同じ見直しで、FTSE Bursa Malaysia Mid 70指数は70から50銘柄に減り、FTSE Bursa Malaysia Mid Cap Index（FBMMCAP）に改称される。Mid 70から外れる25社のうち20社は拡大後のFBM KLCIに移り、残る5社はAirAsia Group、Hap Seng Consolidated、Oriental Holdings、Tanco Holdings、Zetrix AIである。FBMMCAPには、MTT Shipping and Logistics、NationGate Holdings、SkyeChip、Southern Cable Group、TMK Chemicalの5社が新たに加わる。</p><h3>市場への影響と日系投資家の視点</h3><p>11月25日のザ・スターによると、CIMBリサーチは、新規20社が12月時点の指数に占める割合を合計で約8.9%と試算した。また、拡大により金融サービスの比率が約43%から約36.6%に下がり、これまで指数に入っていなかった技術や、消費、不動産、エネルギーの比重が高まるとみる。個別では、メイバンク（Malayan Banking）が12.9%から10.8%、パブリック・バンク（Public Bank）が11.4%から9.5%、CIMBグループが10.2%から8.5%、テナガ・ナショナル（Tenaga Nasional）が10.1%から8.4%に下がる試算である。ただし、同社は、FBM KLCIに連動する運用資金（パッシブ運用）の規模が限られるため、短期の影響は小幅にとどまる可能性があるとも指摘している。これらは12月の発表前に出た試算であり、実際の株価や資金の動きは12月21日以降に分かる。</p><p>日本の投資家にとっては、マレーシアの株式を市場全体の代表として見るときの物差しが変わることを意味する。銀行や公益に偏っていた指数に、医療、素材、物流、技術関連が加わり、現地で事業をする日系企業にとっては、取引先や競合の上場企業が指数に入るかどうかが、資金調達や知名度に影響する可能性がある。2027年6月の見直しで、残りのウェートがどう反映されるかが次の焦点となる。</p>",
+      "dataFigure": "70.5%",
+      "dataLabel": "拡大後のFBM KLCIが占める本市場の時価総額比率（従来の30銘柄は58.8%）",
+      "dataSource": "ブルサ・マレーシアとFTSEラッセルの共同声明（マレー・メール配信）、2026年12月3日",
+      "chart": {
+        "bars": [
+          {
+            "label": "従来30銘柄",
+            "value": 58.8,
+            "display": "58.8%"
+          },
+          {
+            "label": "50銘柄",
+            "value": 70.5,
+            "display": "70.5%"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "name": "Malay Mail（ベルナマ配信）",
+          "title": "Eco-Shop, KPJ Healthcare, Top Glove among 20 companies joining expanded Bursa Malaysia index on Dec 21",
+          "url": "https://www.malaymail.com/news/money/2026/12/03/eco-shop-kpj-healthcare-top-glove-among-20-companies-joining-expanded-bursa-malaysia-index-on-dec-21/245810",
+          "date": "2026-12-03"
+        },
+        {
+          "name": "The Star",
+          "title": "Additions to FBM KLCI expansion identified",
+          "url": "https://www.thestar.com.my/business/business-news/2026/11/25/additions-to-fbm-klci-expansion-identified",
+          "date": "2026-11-25"
+        },
+        {
+          "name": "The Star",
+          "title": "FBM KLCI to broaden to 50 constituent stocks",
+          "url": "https://www.thestar.com.my/business/business-news/2026/08/21/fbm-klci-to-broaden-to-50-constituent-stocks",
+          "date": "2026-08-21"
+        }
+      ],
+      "seoTitle": "FBM KLCI、12月21日に50銘柄へ 新規20社を発表",
+      "seoDescription": "ブルサ・マレーシアとFTSEラッセルが12月3日、FBM KLCIを12月21日に30から50銘柄へ拡大すると発表。新規20社にはシメ・ダービーやトップ・グローブが入り、カバー率は約70.5%に。",
+      "tags": [
+        "マレーシア",
+        "FBM KLCI",
+        "ブルサ・マレーシア",
+        "FTSEラッセル",
+        "Sime Darby",
+        "Top Glove",
+        "KPJ Healthcare",
+        "CIMBリサーチ"
+      ],
+      "publishAt": "2026-12-03T21:00:00+09:00",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/malaysia-fbm-klci-expands-to-50-stocks-dec-21-2026-20-new-constituents.png"
+    },
+    {
       "slug": "philippines-ppp-center-20-projects-p818-billion-award-before-marcos-term-end",
       "title": "フィリピンPPP庁、マルコス政権の任期内に20件・8,180億ペソの官民連携案件の発注を目指す",
       "country": "フィリピン",
@@ -24986,68 +25228,6 @@
       ],
       "language": "ja",
       "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/philippines-ppp-center-20-projects-p818-billion-award-before-marcos-term-end.png"
-    },
-    {
-      "slug": "malaysia-fbm-klci-expands-to-50-stocks-dec-21-2026-20-new-constituents",
-      "language": "ja",
-      "title": "FBM KLCI、12月21日に50銘柄へ拡大 新規20社を発表 時価総額カバー率は70.5%に",
-      "country": "マレーシア",
-      "category": "金融・市場",
-      "articleType": "news",
-      "lead": "ブルサ・マレーシアとFTSEラッセルは12月3日、マレーシアの代表株価指数FBM KLCIの構成銘柄を12月21日に30から50へ増やすと発表した。新規の20社にはシメ・ダービー、トップ・グローブ、KPJヘルスケアなどが入る。本市場の時価総額に占める比率は約58.8%から約70.5%に高まる。",
-      "summaryHtml": "<ul><li>ブルサ・マレーシア（Bursa Malaysia Bhd）とFTSEラッセル（FTSE Russell）が12月3日、共同声明でFBM KLCIの構成銘柄を2026年12月21日に30から50へ増やすと発表した。</li><li>新規の20社には、Eco-Shop Marketing、IJM、KPJ Healthcare、Sime Darby、Top Glove、Westports Holdingsなどが入る。</li><li>拡大後の指数は本市場の時価総額の約70.5%を占める。従来の30銘柄では約58.8%だった。</li><li>新規20社は、最終的な指数ウェートの50%で12月に組み入れる。残りの50%は2027年6月の定期見直しで反映する。既存の30銘柄は従来のウェートのままである。</li><li>FBM Mid 70指数は70から50銘柄に減らし、FBMMCAPに改称する。同じ12月21日付である。</li></ul>",
-      "bodyHtml": "<h3>何が決まったのか</h3><p>マレー・メール（Malay Mail、ベルナマ配信）によると、ブルサ・マレーシアとFTSEラッセルは12月3日の共同声明で、FBM KLCIの構成銘柄を12月21日付で30から50に増やすと明らかにした。今回発表された20社は第1段階にあたる。ブルサ・マレーシアのファド・モハメド（Fad'l Mohamed）最高経営責任者（CEO）は、8月の発表時に、拡大後の指数はマレーシア経済をより広く映すと述べていた（ザ・スター、The Star）。拡大後の指数は、本市場（メインマーケット）の時価総額の約70.5%を占める。従来の30銘柄の構成では約58.8%だった。FBM KLCIの銘柄数の見直しは、100銘柄から30銘柄に絞った2009年7月以来で、2026年8月にザ・スターが初の大幅な改定と報じていた。</p><p>新規の20社は、Eco-Shop Marketing、IJM Corporation、KPJ Healthcare、Sime Darby、Top Glove Corporation、Alliance Bank Malaysia、Dialog Group、Frontken Corporation、Gas Malaysia、IGB Real Estate Investment Trust、Inari Amertron、Malayan Cement、Malaysian Pacific Industries、QL Resources、Sime Darby Property、Sunway Construction Group、TIME dotCom、United Plantations、Vitrox Corporation、Westports Holdingsである。これらの20社は、シーアイエムビー・リサーチ（CIMB Research）が11月25日に予想した顔ぶれと同じである。控えの候補（リザーブリスト）には、Bursa Malaysia、Genting Malaysia、Sunway REIT、UWC、Yinsonの5社が入った。</p><h3>2段階で組み入れ、Mid 70は50銘柄に</h3><p>新規の20社は、最終的な指数ウェートの50%で12月21日に組み入れ、残る50%は2027年6月の定期見直しで反映する。ザ・スターは、2027年6月21日に100%になると伝えている。既存の30銘柄は従来のウェートのままである。段階的に組み入れる目的は、売買が一時に集中するのを避け、運用側の入れ替えを円滑にすることだと、8月の記事は説明している。同じ見直しで、FTSE Bursa Malaysia Mid 70指数は70から50銘柄に減り、FTSE Bursa Malaysia Mid Cap Index（FBMMCAP）に改称される。Mid 70から外れる25社のうち20社は拡大後のFBM KLCIに移り、残る5社はAirAsia Group、Hap Seng Consolidated、Oriental Holdings、Tanco Holdings、Zetrix AIである。FBMMCAPには、MTT Shipping and Logistics、NationGate Holdings、SkyeChip、Southern Cable Group、TMK Chemicalの5社が新たに加わる。</p><h3>市場への影響と日系投資家の視点</h3><p>11月25日のザ・スターによると、CIMBリサーチは、新規20社が12月時点の指数に占める割合を合計で約8.9%と試算した。また、拡大により金融サービスの比率が約43%から約36.6%に下がり、これまで指数に入っていなかった技術や、消費、不動産、エネルギーの比重が高まるとみる。個別では、メイバンク（Malayan Banking）が12.9%から10.8%、パブリック・バンク（Public Bank）が11.4%から9.5%、CIMBグループが10.2%から8.5%、テナガ・ナショナル（Tenaga Nasional）が10.1%から8.4%に下がる試算である。ただし、同社は、FBM KLCIに連動する運用資金（パッシブ運用）の規模が限られるため、短期の影響は小幅にとどまる可能性があるとも指摘している。これらは12月の発表前に出た試算であり、実際の株価や資金の動きは12月21日以降に分かる。</p><p>日本の投資家にとっては、マレーシアの株式を市場全体の代表として見るときの物差しが変わることを意味する。銀行や公益に偏っていた指数に、医療、素材、物流、技術関連が加わり、現地で事業をする日系企業にとっては、取引先や競合の上場企業が指数に入るかどうかが、資金調達や知名度に影響する可能性がある。2027年6月の見直しで、残りのウェートがどう反映されるかが次の焦点となる。</p>",
-      "dataFigure": "70.5%",
-      "dataLabel": "拡大後のFBM KLCIが占める本市場の時価総額比率（従来の30銘柄は58.8%）",
-      "dataSource": "ブルサ・マレーシアとFTSEラッセルの共同声明（マレー・メール配信）、2026年12月3日",
-      "chart": {
-        "bars": [
-          {
-            "label": "従来30銘柄",
-            "value": 58.8,
-            "display": "58.8%"
-          },
-          {
-            "label": "50銘柄",
-            "value": 70.5,
-            "display": "70.5%"
-          }
-        ]
-      },
-      "sources": [
-        {
-          "name": "Malay Mail（ベルナマ配信）",
-          "title": "Eco-Shop, KPJ Healthcare, Top Glove among 20 companies joining expanded Bursa Malaysia index on Dec 21",
-          "url": "https://www.malaymail.com/news/money/2026/12/03/eco-shop-kpj-healthcare-top-glove-among-20-companies-joining-expanded-bursa-malaysia-index-on-dec-21/245810",
-          "date": "2026-12-03"
-        },
-        {
-          "name": "The Star",
-          "title": "Additions to FBM KLCI expansion identified",
-          "url": "https://www.thestar.com.my/business/business-news/2026/11/25/additions-to-fbm-klci-expansion-identified",
-          "date": "2026-11-25"
-        },
-        {
-          "name": "The Star",
-          "title": "FBM KLCI to broaden to 50 constituent stocks",
-          "url": "https://www.thestar.com.my/business/business-news/2026/08/21/fbm-klci-to-broaden-to-50-constituent-stocks",
-          "date": "2026-08-21"
-        }
-      ],
-      "seoTitle": "FBM KLCI、12月21日に50銘柄へ 新規20社を発表",
-      "seoDescription": "ブルサ・マレーシアとFTSEラッセルが12月3日、FBM KLCIを12月21日に30から50銘柄へ拡大すると発表。新規20社にはシメ・ダービーやトップ・グローブが入り、カバー率は約70.5%に。",
-      "tags": [
-        "マレーシア",
-        "FBM KLCI",
-        "ブルサ・マレーシア",
-        "FTSEラッセル",
-        "Sime Darby",
-        "Top Glove",
-        "KPJ Healthcare",
-        "CIMBリサーチ"
-      ],
-      "publishAt": "2026-12-03T21:00:00+09:00",
-      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/malaysia-fbm-klci-expands-to-50-stocks-dec-21-2026-20-new-constituents.png"
     },
     {
       "slug": "thailand-gasohol-e10-up-0-75-baht-dec-3-oil-fuel-fund-deficit",
@@ -37001,188 +37181,6 @@
       "publishAt": "2026-11-17T15:00:00+09:00",
       "language": "ja",
       "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/thailand-nesdc-q3-2026-gdp-2-9-percent-2026-forecast-raised-2-5-percent.png"
-    },
-    {
-      "slug": "vietnam-seafood-exports-10-months-2026-10-5-billion-dollars-china-top-market",
-      "title": "ベトナムの水産物輸出、1〜10月は105億ドルで12%増 中国が首位市場に",
-      "country": "ベトナム",
-      "category": "貿易・物流",
-      "articleType": "news",
-      "lead": "ベトナムの水産物輸出は2026年1〜10月に約105億ドル（約1.7兆円）となり、前年同期比で12%超増えた。中国が首位市場となり、年間120億ドルの過去最高が視野に入るが、米国の追加関税やコスト高が重荷である。",
-      "summaryHtml": "<ul><li>1〜10月の水産物輸出は約105億ドル（約1.7兆円）で、12%超の増加（ベトナム通信社、11月16日付）。</li><li>エビは42億ドル（約6,700億円）で9%増、パンガシウス（ナマズ類）は約20億ドルで11%増、カニ類は32%超増えた。</li><li>中国向けが30%増の26億ドル（約4,100億円）で首位。米国、日本を上回った。</li><li>年間120億ドルには、11〜12月に月平均7億7,000万ドル程度が必要。10月単月は13億ドルだった。</li></ul>",
-      "bodyHtml": "<h3>中国向けが伸びを支える</h3><p>ベトナム通信社（VNA）によると、2026年1〜10月の水産物輸出は約105億ドル（約1.7兆円）に達し、前年同期比で12%超増えた。品目別では、エビが42億ドル（約6,700億円）で9%増、パンガシウスが約20億ドル（約3,200億円）で11%増。カニ類とワタリガニ類は32%超と最も速く伸びた。市場別では、中国が30%増の26億ドル（約4,100億円）で、米国と日本を上回って首位となった。東南アジア諸国連合（ASEAN）向けは7億ドル（約1,100億円）を超え、23%増えた。中国とASEANの2市場で、1〜10月の輸出の増加分の67%を占める。</p><p>この動きは数カ月前から続いている。ベトナムのメディアVietNamNetによると、1〜7月の輸出額は68億5,000万ドル（約1.1兆円）で12.7%増。中国（香港を含む）向けは34.5%増の約17億4,000万ドル（約2,800億円）だった一方、米国向けは10億5,000万ドル超（約1,700億円）でわずか0.3%増にとどまっていた。</p><h3>年間120億ドルは射程、米国の関税が重荷</h3><p>VNAは、年間120億ドル（約1.9兆円）の過去最高の達成は「可能な水準にある」としている。そのためには11〜12月の2カ月で月平均約7億7,000万ドル（約1,200億円）が必要で、10月単月は13億ドル（約2,100億円）だった。農林水産業の輸出目標740億ドル（約11.8兆円）の達成には、水産物が月約10億ドル（約1,600億円）を保つ必要があるとの見方も、10月30日付のVNAの記事に出ていた。</p><p>一方、リスクもある。VietNamNetによると、米通商代表部（USTR）は7月23日、米国の通商法301条に基づく関税率をベトナムに12.5%と発表した。エクアドル、インド、インドネシアは10%で、ベトナムは不利になる。特に、白脚エビ（バナメイ）やツナ缶、通常の冷凍品への影響が大きいとされる。同紙は、公式の変更は発表されていないとも伝えた。VNAの11月16日付の記事では、技術的な壁、労働・環境・トレーサビリティー（追跡可能性）の規制が負担になっている。エビの生産コストはエクアドルやインドを20〜30%上回る。輸出企業は約1,500社、うち約1,100社が加工工場を持つが、手頃な資金の調達に苦労しているという。ホー・クオック・ズン（Ho Quoc Dung）副首相は金利の引き下げに取り組む姿勢を示した。</p><h3>日本市場と日系企業の視点</h3><p>VNAは、日本について、高付加価値の深加工品に向く市場と位置づけたが、金額や伸び率は示していない。8月10日付のVietNamNetは、日本向けの伸びを2.6%と伝えていた。ベトナム水産輸出・加工協会（VASEP）のグエン・ホアイ・ナム（Nguyen Hoai Nam）事務局長は、既存の主要市場での地位を守りつつ、新たな成長の柱をつくる必要があると述べている。中国やASEANへの重心移動が進む中で、日本の輸入企業や商社は、調達先の価格や供給の安定性を見直す機会になるとみられる。今後は、11〜12月の輸出額が120億ドルに届くか、米国の関税が実際の取引条件にどう影響するかが注目される。</p><p>円換算は、日本銀行が公表した11月16日17時時点のドル円（約159.5円）で算出した。</p>",
-      "dataFigure": "105億ドル",
-      "dataLabel": "ベトナムの水産物輸出額（2026年1〜10月、前年同期比12%超増）",
-      "dataSource": "ベトナム通信社、2026年11月16日",
-      "sources": [
-        {
-          "name": "VietnamPlus（ベトナム通信社）",
-          "title": "Vietnamese seafood exports close in on 12 bln USD record",
-          "url": "https://en.vietnamplus.vn/vietnamese-seafood-exports-close-in-on-12-bln-usd-record-post355469.vnp",
-          "date": "2026-11-16"
-        },
-        {
-          "name": "VietnamPlus（ベトナム通信社）",
-          "title": "Vietnam's seafood exporters chase 12 bln USD record as year-end demand builds",
-          "url": "https://en.vietnamplus.vn/vietnams-seafood-exporters-chase-12-bln-usd-record-as-year-end-demand-builds-post354550.vnp",
-          "date": "2026-10-30"
-        },
-        {
-          "name": "VietNamNet",
-          "title": "Vietnam's seafood exports near record $12 billion but hurdles mount",
-          "url": "https://vietnamnet.vn/en/vietnam-s-seafood-exports-near-record-12-billion-but-hurdles-mount-2543851.html",
-          "date": "2026-08-10"
-        },
-        {
-          "name": "日本銀行",
-          "title": "東京市場の為替相場（2026年11月16日）",
-          "url": "https://www.boj.or.jp/statistics/market/forex/fxdaily/fxlist/fx261116.pdf",
-          "date": "2026-11-16"
-        }
-      ],
-      "seoTitle": "ベトナム水産物輸出、1〜10月は105億ドル",
-      "seoDescription": "ベトナムの2026年1〜10月の水産物輸出は約105億ドルで12%超増。中国が首位市場に。年間120億ドルの過去最高は視野に入るが、米国の関税が重荷。",
-      "tags": [
-        "ベトナム",
-        "水産物輸出",
-        "VASEP",
-        "エビ",
-        "パンガシウス",
-        "中国",
-        "米国関税"
-      ],
-      "publishAt": "2026-11-17T12:30:00+09:00",
-      "language": "ja",
-      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/vietnam-seafood-exports-10-months-2026-10-5-billion-dollars-china-top-market.png"
-    },
-    {
-      "slug": "malaysia-data-centre-us-ai-chip-curbs-concern-mida-rm95-8-billion",
-      "title": "マレーシアのデータセンター、米AI半導体規制の懸念が影 上期承認は約3.7兆円",
-      "country": "マレーシア",
-      "category": "IT・スタートアップ",
-      "articleType": "analysis",
-      "lead": "マレーシアのデータセンター建設に、米国のAI半導体の輸出許可厳格化への懸念が影を落としている。建設セクターは売られたが、証券会社は米ハイパースケーラー向けの影響を限定的とみる。中国系顧客向けの案件には不透明感が残る。",
-      "summaryHtml": "<ul><li>米国が先端AI半導体の輸出許可を厳しくするとの懸念で、マレーシアの建設セクターが急落した（TNGlobal、11月16日付）。</li><li>RHB証券は短中期の影響を「管理可能」とみる。UOBケイ・ヒアン証券は、規制の狙いは中国系企業へのチップ流入を防ぐことだとする。</li><li>2026年上期に承認されたデータセンター・クラウド分野の投資は958億リンギ（約3.7兆円）で、承認総額の約44%を占める（MIDA）。</li><li>グーグルは11月4日、2027〜28年に150億ドル（約2.4兆円）を投じる計画を発表した。</li></ul>",
-      "bodyHtml": "<h3>規制懸念で建設セクターが売られる</h3><p>アジアのテック系メディアTNGlobalは11月16日、マレーシアのデータセンター見通しについて、米国によるAI半導体の輸出規制強化への懸念が出ても、アナリストは強気を保っていると報じた。懸念の中心は、エヌビディア（Nvidia）のGPUなど先端AI半導体の許可要件が厳しくなることで、この懸念が建設セクターの急な売りにつながった。UOBケイ・ヒアン証券（UOB Kay Hian）によると、規制の主な狙いは、中国系企業の入手を阻み、マレーシアなどを経由してチップが中国に渡るのを防ぐことだという。同証券とRHB投資銀行（RHB Investment Bank）は、同日、建設セクターへの判断を据え置いた。</p><p>両社の見方では、自社でデータセンターを運営する米国のハイパースケーラー（大手クラウド事業者）は、チップの入手が比較的途切れにくい。グーグルは自社開発のTPUを拡大しており、マイクロソフトも2027年からMaiaを増やす計画だという。RHBは、短中期の影響は「管理可能」と評価している。一方、中国関連の顧客向けのコロケーション（設備貸し）型データセンターは不確実性が高い。RHBの集計では、2026年にこれまでジョホール州で発注された非住宅の大型契約の上位20件のうち10件が、中国系のデータセンター事業者向けで、地場の請負業者が受注したのはそのうち2件にとどまる。UOBケイ・ヒアンは、中国系のコロケーション案件で遅れが出る可能性を排除できないとしている。</p><h3>過去の規制案では大型案件の中止なし</h3><p>TNGlobalによると、バイデン前政権が2025年1月に導入した「AI拡散枠組み」は同年5月に撤回された。この枠組み案ではマレーシアは第2グループに入り、2年間のGPU輸入が5万個に制限され、事業者が保有する計算能力のうちマレーシアに置けるのは最大7%とされた。ただ、その期間に米ハイパースケーラーの主要案件が中止されたり、大きく縮小されたりした例はなかったという。</p><p>投資の規模は大きい。マレーシア投資開発庁（MIDA）の発表では、2026年上期の承認投資額は2,185億リンギで前年同期比11.7%増。うちデータセンター・クラウドは958億リンギ（約234億ドル、約3.7兆円）で、約44%を占めた。TNGlobalは、2026年6月末時点で61件、電力需要8,350メガワットのデータセンター案件があり、完成済みは42件（5,650メガワット）、開発中は19件（約2,700メガワット）と伝えている。UOBケイ・ヒアンの集計では、同社がカバーする企業の2026年下期の受注は、これまでに118億リンギ（約4,600億円）を超えた。</p><p>米大手の投資計画も続く。EdgeProp（11月6日付）によると、グーグル（Google）は11月4日、2027年と2028年に150億ドル（約2.4兆円、約610億リンギ）を投じる計画を発表した。スンガイブローのエルミナ・ビジネスパークの拡張に加え、プンチャック・アラム、スレンダ、ポートディクソンに新しい3カ所のデータセンター用地を設ける。テナガ・ナショナル（TNB）や再生可能エネルギー事業者と組み、1ギガワット超のクリーンエネルギーも系統に加える計画である。ネグリセンビラン州の貯水池と浄水場にも1億6,000万ドル（約255億円）を充てる。新キャンパスの開業時期や用地ごとの配分は示されていない。</p><h3>日系企業への影響と今後の焦点</h3><p>データセンター向けには、建設のほか、電気・空調設備、部材、物流など幅広い調達が生じる。マレーシアで関連の設備や部材を扱う日系企業は、米系の案件が中心であれば直接の影響は限られるとみられるが、中国系顧客向けの案件に関わる場合は、工期や支払いの遅れに注意する必要がある。TNGlobalが挙げる主なリスクは、米ハイパースケーラーのAI設備投資の大幅な減速、輸出管理のさらなる厳格化、案件の遅れ、電力インフラの制約である。今後は、米国の規制の内容と対象の範囲、中国系案件の進捗、電力供給の整備が注目される。</p><p>円換算は、日本銀行が公表した11月16日17時時点のドル円（約159.5円）で算出した。リンギは、TNGlobalが示したドル換算（958億リンギ＝約234億ドル）の比率で換算した。</p>",
-      "dataFigure": "958億RM",
-      "dataLabel": "2026年上期のデータセンター・クラウド分野の承認投資額（約3.7兆円）",
-      "dataSource": "マレーシア投資開発庁（MIDA）、2026年8月28日",
-      "chart": {
-        "bars": [
-          {
-            "label": "完成済み",
-            "value": 5650,
-            "display": "5,650MW"
-          },
-          {
-            "label": "開発中",
-            "value": 2700,
-            "display": "約2,700MW"
-          }
-        ]
-      },
-      "sources": [
-        {
-          "name": "TNGlobal",
-          "title": "Malaysia data center prospects remain resilient despite AI chip curbs concerns",
-          "url": "https://technode.global/2026/11/16/malaysia-data-center-prospects-remain-resilient-despite-ai-chip-curbs-concerns/",
-          "date": "2026-11-16"
-        },
-        {
-          "name": "MIDA",
-          "title": "1H2026 Investment Performance Media Release",
-          "url": "https://www.mida.gov.my/wp-content/uploads/2026/08/FINAL_1H2026_Investment-Performance_Media-Release_MIDA.pdf",
-          "date": "2026-08-28"
-        },
-        {
-          "name": "EdgeProp",
-          "title": "Google plans US$15b Malaysia investment, names three new data centre sites",
-          "url": "https://www.edgeprop.my/content/1918167/google-plans-us15b-malaysia-investment-names-three-new-data-centre-sites",
-          "date": "2026-11-06"
-        },
-        {
-          "name": "日本銀行",
-          "title": "東京市場の為替相場（2026年11月16日）",
-          "url": "https://www.boj.or.jp/statistics/market/forex/fxdaily/fxlist/fx261116.pdf",
-          "date": "2026-11-16"
-        }
-      ],
-      "seoTitle": "マレーシアのデータセンターと米AIチップ規制",
-      "seoDescription": "米国のAI半導体輸出規制強化への懸念でマレーシアの建設セクターが急落。上期のデータセンター承認投資は958億リンギ。グーグルの150億ドル計画も整理する。",
-      "tags": [
-        "マレーシア",
-        "データセンター",
-        "AI半導体",
-        "MIDA",
-        "RHB投資銀行",
-        "UOBケイ・ヒアン",
-        "グーグル",
-        "ジョホール州"
-      ],
-      "publishAt": "2026-11-17T12:00:00+09:00",
-      "language": "ja",
-      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/malaysia-data-centre-us-ai-chip-curbs-concern-mida-rm95-8-billion.png"
-    },
-    {
-      "slug": "vietnam-long-thanh-airport-orat-trial-commercial-flights-december-24",
-      "title": "ベトナム新空港ロンタイン、12月24日開港へ 週366便で始動 全面リハーサルを実施",
-      "country": "ベトナム",
-      "category": "不動産・インフラ",
-      "articleType": "news",
-      "lead": "ベトナム南部ドンナイ省のロンタイン国際空港で11月、開港前の全面的な旅客リハーサルが行われた。運営するベトナム空港総公社（ACV）は12月24日0時からの商業運航開始を予定し、当初は週最大366便で始動する計画である。",
-      "summaryHtml": "<ul><li>ロンタイン国際空港で、職員ら50人が模擬旅客となる運用準備（ORAT）の試験が行われた（ベトナム通信社、11月16日付）。</li><li>商業運航の開始は12月24日0時の予定。運営するACVがドンナイ省人民委員会に通知した。</li><li>当初の運航計画は週最大366便で、内訳は国内線322便、国際線44便。</li><li>空港は面積5,000ヘクタールで、ホーチミン市から約40キロ。第1期の年間旅客能力は2,500万人、最終は1億人の計画である。</li></ul>",
-      "bodyHtml": "<h3>出入国から車いす対応まで、模擬旅客で検証</h3><p>ベトナム通信社（VNA）の11月16日付の報道によると、ロンタイン（Long Thanh）国際空港では、運営会社のベトナム空港総公社（Airports Corporation of Vietnam、ACV）が、開港前の最終段階にあたる運用準備（ORAT、Operational Readiness and Airport Transfer）の試験を行った。空港職員や関係部署の50人が旅客役となり、国内線の出発、国際線の出発、国際線の到着の3つの想定で、チェックイン、搭乗券の確認、保安検査、出入国審査、検疫、税関の流れを確かめた。旅客や手荷物のデータの流れ、搭乗口の管理システム、場内放送も点検した。別の試験では、車いすの利用者など移動に制約のある旅客に対し、エレベーターやトイレ、案内表示、優先カウンター、専用動線が機能するかを確認している。</p><p>ORATは通常5つの段階に分かれ、ロンタイン空港では建設や機器の設置と並行して進められてきた。同記事によると、試験運用は9月下旬に始まっており、開港までに規模を広げた試験がさらに予定されている。</p><h3>初期は週366便、国内線が約9割</h3><p>ACVがドンナイ省人民委員会に送った通知によると、商業運航は12月24日0時に始まる予定である。当初の運航は週最大366便で、国内線が322便、国際線が44便。1日あたりでは平均約52便となる（本紙試算）。国内線が約9割を占め、国際線は約1割にとどまる計画である。ベトナム航空（Vietnam Airlines）はハノイ線と複数の国際線を、ベトジェット（Vietjet Air）は国内の主要な経済・観光拠点を結ぶ路線を予定し、国内の航空会社は段階的に就航する（The Star、VietNamNet）。発着枠と運航スケジュールは、既存のタンソンニャット国際空港との調整を踏まえて決める方針で、ACVは、多くの外国航空会社が就航に関心を示していると説明している。</p><p>The Starによると、同空港は面積が5,000ヘクタールで、ホーチミン市から約40キロ離れたドンナイ省にある。面積でベトナム最大の空港で、第1期の旅客能力は年間2,500万人、完成時には年間1億人を見込む。</p><h3>日系企業への影響と今後の焦点</h3><p>ホーチミン市圏で事業を行う企業にとって、空港が市中心部から約40キロ離れる点は、出張や貨物の動線を見直す要因になるとみられる。国際線の拡大が緩やかなら、当面は既存のタンソンニャット空港との使い分けが続く可能性もある。開港日に向けては、追加のリハーサルの結果、タンソンニャット空港との発着枠の配分、外国航空会社の就航発表、空港へのアクセス手段の整備が注目される。出典はいずれも開港予定日や便数を計画として伝えており、日程が変わる可能性は残る。</p>",
-      "dataFigure": "12月24日",
-      "dataLabel": "ロンタイン国際空港の商業運航開始予定日（0時）",
-      "dataSource": "ベトナム通信社、2026年11月16日",
-      "chart": {
-        "bars": [
-          {
-            "label": "国内線",
-            "value": 322,
-            "display": "322便"
-          },
-          {
-            "label": "国際線",
-            "value": 44,
-            "display": "44便"
-          }
-        ]
-      },
-      "sources": [
-        {
-          "name": "VietnamPlus（ベトナム通信社）",
-          "title": "Long Thanh airport runs first full passenger trials ahead of commercial launch",
-          "url": "https://en.vietnamplus.vn/long-thanh-airport-runs-first-full-passenger-trials-ahead-of-commercial-launch-post355485.vnp",
-          "date": "2026-11-16"
-        },
-        {
-          "name": "The Star",
-          "title": "Vietnam's largest airport, Long Thanh to open on Dec 24 with up to 366 flights a week",
-          "url": "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/11/01/vietnam039s-largest-airport-long-thanh-to-open-on-dec-24-with-up-to-366-flights-a-week",
-          "date": "2026-11-01"
-        },
-        {
-          "name": "VietNamNet",
-          "title": "Long Thanh airport set to begin commercial operations on December 24",
-          "url": "https://vietnamnet.vn/en/long-thanh-airport-set-to-begin-commercial-operations-on-december-24-2570114.html",
-          "date": "2026-10-31"
-        }
-      ],
-      "seoTitle": "ロンタイン空港、12月24日開港へ",
-      "seoDescription": "ベトナム南部のロンタイン国際空港が12月24日に商業運航を開始する予定。50人の模擬旅客による全面リハーサルを実施。当初は週366便の計画。",
-      "tags": [
-        "ベトナム",
-        "ロンタイン国際空港",
-        "ACV",
-        "ベトナム航空",
-        "ベトジェット",
-        "タンソンニャット空港",
-        "ドンナイ省"
-      ],
-      "publishAt": "2026-11-17T11:30:00+09:00",
-      "language": "ja",
-      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/vietnam-long-thanh-airport-orat-trial-commercial-flights-december-24.png"
     }
   ]
 }
