@@ -1,7 +1,250 @@
 {
-  "generatedAt": "2026-12-17T10:25:30+09:00",
+  "generatedAt": "2026-12-17T10:37:41+09:00",
   "site": "東南アジア経済新聞",
   "articles": [
+    {
+      "slug": "vietnam-petroleum-business-decree-draft-cut-intermediaries-pham-gia-tuc",
+      "title": "ベトナム、石油事業の新政令案を年内に提出へ 政令83号を置き換え中間業者を削減",
+      "country": "ベトナム",
+      "category": "エネルギー・環境",
+      "articleType": "news",
+      "lead": "ベトナム政府は12月15日、石油事業を定める政令83/2014号に代わる新しい政令の案を詰める会議を開いた。ファム・ザー・トゥック常任副首相は不要な中間業者の削減を指示し、商工省は12月中に政府へ案を出す。ガソリン流通の構造が変わる見通しで、年末とテトの供給と価格の安定が焦点となる。",
+      "summaryHtml": "<ul><li>12月15日、常任副首相が石油事業の新政令案を仕上げる会議を開き、商工省に12月中の政府への提出を求めた。</li><li>案は石油事業を供給源の確保と流通の2段に整理し、流通は消費者向けの小売網と結びつける方向である。</li><li>副首相は、流通業者の間で転売が繰り返される現状を改め、不要な中間業者を減らすよう求めた。</li><li>どのような状況でも供給不足を起こさないことを条件とし、商工省と財務省に年末とテト向けの価格安定策の準備を指示した。</li></ul>",
+      "bodyHtml": "<h3>政令83号に代わる新しい枠組み</h3><p>ベトナムの有力紙VnExpressと国営英字紙ベトナム・ニュース（Viet Nam News）によると、ファム・ザー・トゥック（Phạm Gia Túc）常任副首相は12月15日、石油事業に関する新しい政令の案を仕上げる会議を開いた。現行の政令83/2014/NĐ-CPとその改正を置き換えるもので、商工省（Bộ Công Thương）は12月中に政府へ案を提出し、公布の審議にかけるよう求められた。政令はまだ公布されていない。</p><p>会議で報告したグエン・ベト・ソン（Nguyễn Việt Sơn）商工次官によると、案は石油の事業を供給源の確保（tạo nguồn）と流通（phân phối）の2段で組み立てる。流通は、消費者に直接売る小売網と結びつける方向とした。供給源を担う元売り業者には、調達力、設備、備蓄の要件を設け、事業を組み直すための移行期間を置く。</p><h3>多段の転売を改め、中間コストを抑える</h3><p>副首相は、これまでの市場では石油が何段階もの業者を経て売買され、流通業者の間で転売が繰り返されてきたと指摘した。こうした取引は、品質や価格、仕入れ元の管理を難しくしていたという。副首相は、財務力や設備、実質的な備蓄を持つ元売りを中心に体制をすっきりさせ、不要な中間段階をできるだけ減らすよう求めた。流通のコストを下げ、消費者の買値の上昇を防ぐ狙いがある。</p><p>一方で、副首相は、どのような条件でも供給不足を起こさないことを最も重要な目標に挙げた。ベトナム・ニュースは、副首相が石油の価格は生産コストや消費者物価に響くと述べ、国が価格を管理・調整する手段を持ち続ける必要を示したと伝えた。流通業者どうしの売買を認めるかどうかについては、商工省が選択肢を詰め、正式な意見を出す。</p><h3>年末・テトの価格対策と今後の焦点</h3><p>石油価格安定基金については、商工省が財務省、司法省と協力して運用の仕組みを見直し、法の空白を生まないよう扱う。商工省と財務省には、年末とテト（旧正月）に向けて、必要になればすぐに使える価格安定の手段を用意するよう指示した。商工省は、売買や入出庫、在庫の情報をつなぐデータベースの構築や、電子インボイスの活用も提案した。</p><p>ベトナム石油協会のブイ・ゴック・バオ（Bùi Ngọc Bảo）会長は、企業がすでに投じた倉庫や輸送手段、供給網を考慮し、特に山間部や遠隔地への供給を確保する具体策が要ると述べた。新しい政令で流通業者の数や取引の形が変われば、ベトナムで燃料を調達する日系の製造業や物流企業にとっても、仕入れ先や価格の決まり方に影響が出る可能性がある。移行期間の長さや、流通業者どうしの売買の扱いがどう決まるかが注目される。</p>",
+      "dataFigure": "2段階",
+      "dataLabel": "新政令案が定める石油事業の段階（供給源の確保と流通）",
+      "dataSource": "VnExpress、2026年12月16日",
+      "sources": [
+        {
+          "name": "VnExpress",
+          "title": "Phó thủ tướng yêu cầu giảm tối đa khâu trung gian kinh doanh xăng dầu",
+          "url": "https://vnexpress.net/pho-thu-tuong-yeu-cau-giam-toi-da-khau-trung-gian-kinh-doanh-xang-dau-5156556.html",
+          "date": "2026-12-16"
+        },
+        {
+          "name": "Viet Nam News",
+          "title": "Amended decree on petroleum business to be issued",
+          "url": "https://vietnamnews.vn/economy/1806705/amended-decree-on-petroleum-business-to-be-issued.html",
+          "date": "2026-12-16"
+        }
+      ],
+      "seoTitle": "越、石油事業の新政令案 中間業者を削減",
+      "seoDescription": "ベトナムのファム・ザー・トゥック常任副首相は12月15日、政令83号に代わる石油事業の新政令案の会議を開き、不要な中間業者の削減を指示。商工省は12月中に案を出す。",
+      "tags": [
+        "ベトナム",
+        "石油",
+        "ガソリン",
+        "政令83号",
+        "ファム・ザー・トゥック",
+        "商工省",
+        "価格安定基金"
+      ],
+      "publishAt": "2026-12-17T12:30:00+09:00",
+      "language": "ja",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/vietnam-petroleum-business-decree-draft-cut-intermediaries-pham-gia-tuc.png"
+    },
+    {
+      "slug": "malaysia-bans-bottled-vape-liquids-jan-2027-liquid-nicotine-poisons-list",
+      "title": "マレーシア、ボトル入り電子たばこ液の販売を2027年1月に禁止 ニコチンは毒物リストから除外",
+      "country": "マレーシア",
+      "category": "消費・小売",
+      "articleType": "news",
+      "lead": "マレーシア保健省は12月16日、ボトル入りの電子たばこ（ベイプ）用の補充液の販売を2027年1月1日から禁じると発表した。薬物の混入を防ぐためという。同時に液体ニコチンを毒物リストから外し、2024年の喫煙製品管理法で一本化して規制する。小売業者の団体は6か月の猶予を求めている。",
+      "summaryHtml": "<ul><li>保健省は、ボトル入りのベイプ補充液の販売を2027年1月1日から禁止すると発表した。液体があらかじめ入った機器は対象外。</li><li>理由として、ボトル入りの液体は薬物や禁止物質を混ぜられるおそれが高いことを挙げた。</li><li>ドゥルケフリ保健相は12月15日付の命令で、液体・ゲル状のニコチンを毒物リストから外した。</li><li>5月の高等裁判所の判決で毒物法と喫煙製品管理法の二重規制になっていたのを解消する。</li><li>小売業者の団体MRECAは、在庫処分のため少なくとも6か月の猶予を求めた。</li></ul>",
+      "bodyHtml": "<h3>補充液のボトル販売を禁止</h3><p>マレーシアのニュースサイト、フリー・マレーシア・トゥデイ（FMT）と医療専門サイトのコードブルー（CodeBlue）によると、保健省は12月16日、電子たばこ（ベイプ）の液体のうち、ボトルに入れて別売りされる補充液の販売を2027年1月1日から禁止すると発表した。液体があらかじめ入った機器は対象にならない。保健省は声明で、ボトル入りの補充液は薬物や禁止物質を混ぜられる危険が高いと説明した。</p><p>マレーシアのベイプ市場は、液体を詰め替えて使う開放型と、液体が機器と一体になった閉鎖型・使い捨て型に分かれる。今回の措置は開放型の補充液の流通を絞るものとなる。ドゥルケフリ・アフマド（Dzulkefly Ahmad）保健相は1月に、合成薬物の摂取に使われる懸念から、詰め替え型を手始めにベイプを段階的に無くしていく考えを示していた。ただし、全国的なベイプの禁止の時期は示されていない。</p><h3>液体ニコチンは毒物リストから外し一本化</h3><p>同時に保健相は、毒物委員会との協議を経た12月15日付の命令で、ベイプに使う液体やゲル状のニコチンを毒物法（Poisons Act 1952）の毒物リストから外し、官報で公示した。高等裁判所は2026年5月、液体ニコチンは毒物リストに含めるべきだと判断し、政府は控訴したものの8月に取り下げていた。この結果、液体ニコチンは毒物法と、2024年に制定された公衆衛生のための喫煙製品管理法（Act 852）の両方で規制される状態にあった。</p><p>保健省は、同じ物質を2つの法律で規制すると不確実さが生じ、取り締まりも難しくなると説明した。今後は喫煙製品管理法の下で、製品の登録、包装・表示の要件、未成年への販売・広告の禁止などを通じて管理する。保健省は、ニコチンは依存性があり健康を害しうる物質で、法令を守った製品でも健康上の危険が無いわけではないとも強調した。</p><h3>小売業者は猶予を要求、市民団体の調査では違反の疑いも</h3><p>FMTによると、小売業者の団体であるマレーシア電子たばこ小売協会（MRECA）のアドズワン・マナス（Adzwan Manas）会長は、加盟店は現行の規則に従って仕入れた在庫を抱えており、在庫を処分するために少なくとも6か月の猶予が必要だと訴えた。書面での正式な通知を受けていないとも主張し、販売できる製品や在庫の扱いについて書面の指針を求めた。一方、コードブルーによると、マレーシアたばこ規制評議会（MCTC）などが12月2〜5日に7州とクアラルンプールの55店舗を調べた調査では、49店（89.1%）で法令順守に疑いのある点が記録された。</p><p>禁止まで残り約2週間しかなく、猶予の有無や対象製品の線引きが早期に示されるかが焦点となる。マレーシアで小売や物流を手がける企業にとっては、規制の対象品目が変わることで、取り扱い品目や在庫管理の見直しが必要になる場合もありそうだ。</p>",
+      "dataFigure": "1月1日",
+      "dataLabel": "ボトル入りベイプ補充液の販売禁止が始まる日（2027年）",
+      "dataSource": "マレーシア保健省（CodeBlue、2026年12月16日）",
+      "sources": [
+        {
+          "name": "CodeBlue",
+          "title": "Health Minister Exempts Liquid Nicotine From Poisons List",
+          "url": "https://codeblue.galencentre.org/2026/12/health-minister-exempts-liquid-nicotine-from-poisons-list/",
+          "date": "2026-12-16"
+        },
+        {
+          "name": "Free Malaysia Today",
+          "title": "Bottled vape liquids banned from Jan 1 to curb drug use",
+          "url": "https://www.freemalaysiatoday.com/category/nation/2026/12/16/bottled-vape-liquids-banned-from-jan-1-to-curb-drug-use",
+          "date": "2026-12-16"
+        },
+        {
+          "name": "Free Malaysia Today",
+          "title": "Vape retailers seek 6 months' grace period before liquid ban",
+          "url": "https://www.freemalaysiatoday.com/category/nation/2026/12/16/vape-retailers-seek-6-months-grace-period-before-liquid-ban",
+          "date": "2026-12-16"
+        }
+      ],
+      "seoTitle": "マレーシア、ボトル入りベイプ液を販売禁止",
+      "seoDescription": "マレーシア保健省は、ボトル入りの電子たばこ補充液の販売を2027年1月1日から禁止すると発表。液体ニコチンは毒物リストから外し、喫煙製品管理法で規制を一本化する。",
+      "tags": [
+        "マレーシア",
+        "電子たばこ",
+        "ベイプ",
+        "保健省",
+        "ドゥルケフリ・アフマド",
+        "Act 852",
+        "毒物法"
+      ],
+      "publishAt": "2026-12-17T12:20:00+09:00",
+      "language": "ja",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/malaysia-bans-bottled-vape-liquids-jan-2027-liquid-nicotine-poisons-list.png"
+    },
+    {
+      "slug": "thailand-consumer-confidence-november-2026-52-5-utcc",
+      "title": "タイの11月消費者信頼感指数は52.5に上昇 企業景況感は40.5に低下",
+      "country": "タイ",
+      "category": "経済",
+      "articleType": "news",
+      "lead": "タイ商工会議所大学（UTCC）が発表した11月の消費者信頼感指数は52.5で、10月の50.9から上がった。4つの指標がそろって上がったのは3か月ぶり。燃料価格の低下や農産物価格の上昇、観光の繁忙期が支えた。一方、タイ商工会議所の景況感指数は3か月続けて下がり、家計と企業の見方が分かれている。",
+      "summaryHtml": "<ul><li>11月の消費者信頼感指数（CCI）は52.5で、10月の50.9から上昇した。</li><li>経済全般は45.5、雇用機会は50.4、将来の所得は61.7で、4つの指標は平均1.5ポイント上がった。</li><li>国内の小売燃料価格の低下、農産物価格の上昇、観光の繁忙期、政府の景気対策が押し上げた。</li><li>タイ商工会議所の景況感指数は40.5で、3か月連続で低下した。</li><li>UTCCは2027年の成長率を2.5〜3%と予測する。</li></ul>",
+      "bodyHtml": "<h3>4指標がそろって改善</h3><p>英字紙ネーション（The Nation）とバンコク・ポスト（Bangkok Post）によると、タイ商工会議所大学（University of the Thai Chamber of Commerce、UTCC）の経済ビジネス予測センターがまとめた11月の消費者信頼感指数（CCI）は52.5だった。10月の50.9から上がった。</p><p>ネーションによると、内訳は経済全般の信頼感が45.5、雇用機会が50.4、将来の所得見通しが61.7で、4つの指標は平均で1.5ポイント上がり、そろって改善したのは3か月ぶりとなる。生計費に関する信頼感も4か月ぶりに改善した。UTCCのタナワット・ポンウィチャイ（Thanavath Phonvichai）学長は、住宅や自動車、旅行といった高額の支出に踏み切る消費者が増えていると説明し、モーターショーでの車の予約が前年より5割以上増えたことを例に挙げた。</p><h3>燃料安、農産物高、観光が支え</h3><p>UTCCが挙げた要因は主に4つある。第1に、国内の小売燃料価格が下がった。バイオ燃料E20やB20の普及策も後押しした。第2に、天然ゴム、パーム油、コメ、サトウキビ、キャッサバなどの農産物価格が上がり、地方の購買力が高まった。ゴムシートは1kg当たり80バーツ（約380円）近くまで上がり、農家が採液を再開しているという。第3に、年末の祭りやコンサート、音楽フェスティバルなどで観光が繁忙期に入った。第4に、人工知能（AI）やIT機器、電気自動車の需要を背景に、2026年の輸出は約20%伸びると見込む。</p><h3>企業の景況感は弱く、来年は2.5〜3%成長を予測</h3><p>家計の気分が上向く一方、企業の見方は厳しい。タイ商工会議所の景況感指数は11月に40.5となり、3か月続けて下がった。現状は34.9から34.7へ、先行きは46.8から46.3へ下がった。バンコクや中部、北部の事業者は、国内の購買力の弱さ、家計債務の重さ、資金繰りの厳しさに直面している。タナワット学長は、中小企業向けの融資が17四半期続けて縮んでいると指摘した。政治の安定に対する信頼感も4か月続けて下がった。</p><p>UTCCは2026年の成長率予測を2.5%（2.5〜3%の範囲）に据え置き、2027年は2.5〜3%と予測する。5%を超える成長には、国内総生産（GDP）に対する投資の比率を約23%から30%以上へ引き上げる必要があるとし、政府に現金給付よりもインフラや官民連携、外国直接投資に力を入れるよう求めた。原油価格が1バレル80ドルを超えて上がることや、通商摩擦、国内政治の不透明さを下振れのリスクに挙げている。消費の持ち直しが企業の売り上げにつながるかは、12月の景況感調査が試金石になるとみられる。タイで消費者向けの事業を手がける日系企業にとっては、家計の需要が回復しつつも企業の投資意欲は弱いという、ちぐはぐな状況が続くことになりそうだ。</p>",
+      "dataFigure": "52.5",
+      "dataLabel": "タイの11月の消費者信頼感指数（UTCC）",
+      "dataSource": "タイ商工会議所大学（The Nation、2026年12月15日）",
+      "chart": {
+        "bars": [
+          {
+            "label": "10月",
+            "value": 50.9,
+            "display": "50.9"
+          },
+          {
+            "label": "11月",
+            "value": 52.5,
+            "display": "52.5"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "name": "The Nation",
+          "title": "Thai Consumer Confidence Rebounds in November as UTCC Projects 2.5–3% Growth in 2027",
+          "url": "https://www.nationthailand.com/business/economy/40074671",
+          "date": "2026-12-15"
+        },
+        {
+          "name": "Bangkok Post",
+          "title": "Consumer confidence up in November amid cheaper energy",
+          "url": "https://www.bangkokpost.com/business/general/3373095/consumer-confidence-up-in-november-amid-cheaper-energy",
+          "date": "2026-12-16"
+        }
+      ],
+      "seoTitle": "タイ11月消費者信頼感、52.5に改善",
+      "seoDescription": "タイ商工会議所大学の11月の消費者信頼感指数は52.5と10月の50.9から上がった。燃料安や農産物高が支えた。企業景況感は40.5に低下した。",
+      "tags": [
+        "タイ",
+        "消費者信頼感指数",
+        "タイ商工会議所大学",
+        "UTCC",
+        "タナワット・ポンウィチャイ",
+        "景況感"
+      ],
+      "publishAt": "2026-12-17T12:10:00+09:00",
+      "language": "ja",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/thailand-consumer-confidence-november-2026-52-5-utcc.png"
+    },
+    {
+      "slug": "vietnam-us-fruit-vegetable-imports-top-1-billion-dollars-jan-nov-2026",
+      "title": "ベトナムの米国産青果輸入、1〜11月に初の10億ドル超 前年同期比72.5%増",
+      "country": "ベトナム",
+      "category": "貿易・物流",
+      "articleType": "news",
+      "lead": "ベトナムが2026年1〜11月に米国から輸入した果物・野菜は10.2億ドル（約1,630億円）となり、初めて10億ドルを超えた。前年同期比72.5%増で、すでに2025年通年を上回った。米国は中国に次ぐ2位の供給国となった。",
+      "summaryHtml": "<ul><li>税関総局の統計で、1〜11月の米国からの果物・野菜の輸入は10.2億ドル、前年同期比72.5%増だった。</li><li>前年同期は5.935億ドル、2025年通年は9.005億ドル、2024年通年は約5.44億ドルだった。</li><li>米国は輸入全体の30.7%を占め、中国に次ぐ2位の供給国になった。</li><li>同じ期間の米国向けの果物・野菜の輸出は約6.19億ドルで、ベトナム側の入超は約4億ドルだった。</li></ul>",
+      "bodyHtml": "<h3>2年でほぼ倍増</h3><p>ベトナムの有力紙VnExpressと国営英字紙ベトナム・ニュース（Viet Nam News）が税関総局（Cục Hải quan）の統計として伝えたところによると、2026年1〜11月の米国からの果物・野菜の輸入額は10.2億ドル（約1,630億円）だった。前年同期の5.935億ドル（約950億円）から72.5%増えた（ベトナム・ニュースは約72%増と表記）。</p><p>通年でみると、2024年は約5.44億ドル、2025年は9.005億ドルで、2025年は前年比で約66%増えていた。2026年は11月までで2025年通年を約1.2億ドル上回り、2年でほぼ倍の規模になった。ベトナム・ニュースは、米国産の果物・野菜の輸入としては過去最高だとしている。</p><h3>輸入全体の3割を米国が占める</h3><p>同じ期間のベトナムの果物・野菜の輸入総額は33.3億ドル（約5,330億円）で、米国産はその30.7%を占めた。供給国としては中国に次ぐ2位である。ベトナム・ニュースによると、米国からの輸入で1品目群が10億ドルを超えたのは、果物・野菜を含めて5品目群あった。</p><p>逆方向では、ベトナムから米国への果物・野菜の輸出は約6.19億ドルだった。両国間の果物・野菜の貿易額は約16.4億ドルで、ベトナム側の入超は約4億ドルとなった（VnExpressは約4.05億ドル、ベトナム・ニュースは約4.01億ドルと、わずかに異なる）。</p><h3>小売の店頭で値下がり、販促も強化</h3><p>VnExpressによると、11月の市場調査では、米国産のネクタリンが前年同期より15〜20%、リンゴが5〜10%安くなった。かつては主に飲食店やホテルが使っていた米国産の赤や紫のジャガイモも、スーパーや食品店に並ぶようになったという。11月には米農務省のスティーブン・バーデン（Stephen Alexander Vaden）副長官が、企業43社と業界団体など37団体を率いて訪越した。米農務省（USDA）は、農業分野で米国がベトナムに送った貿易促進団として過去最大としている。</p><p>米国産の果物・野菜は、販促の強化と値下がりを背景に、ベトナムの店頭での存在感を一段と高めるとみられる。ベトナムで食品の輸入や小売を手がける日系企業にとっては、調達先の選択肢が広がる一方、米国産との価格競争が強まることも考えられる。</p>",
+      "dataFigure": "10.2億ドル",
+      "dataLabel": "ベトナムの米国からの果物・野菜の輸入額（2026年1〜11月）",
+      "dataSource": "ベトナム税関総局（VnExpress、2026年12月15日）",
+      "chart": {
+        "bars": [
+          {
+            "label": "2024年",
+            "value": 5.44,
+            "display": "5.44億ドル"
+          },
+          {
+            "label": "2025年",
+            "value": 9.005,
+            "display": "9.005億ドル"
+          },
+          {
+            "label": "1-11月",
+            "value": 10.2,
+            "display": "10.2億ドル"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "name": "VnExpress",
+          "title": "Việt Nam lần đầu chi hơn 1 tỷ USD nhập rau quả Mỹ",
+          "url": "https://vnexpress.net/viet-nam-lan-dau-chi-hon-1-ty-usd-nhap-rau-qua-my-5156414.html",
+          "date": "2026-12-15"
+        },
+        {
+          "name": "Viet Nam News",
+          "title": "Việt Nam spends more than US$1 billion on fruit and vegetable imports from the US",
+          "url": "https://vietnamnews.vn/economy/1806664/viet-nam-spends-more-than-us-1-billion-on-fruit-and-vegetable-imports-from-the-us.html",
+          "date": "2026-12-15"
+        }
+      ],
+      "seoTitle": "越の米国産青果輸入、初の10億ドル超",
+      "seoDescription": "ベトナムの1〜11月の米国からの果物・野菜の輸入は10.2億ドルと前年同期比72.5%増え、初めて10億ドルを超えた。米国は中国に次ぐ2位の供給国に。",
+      "tags": [
+        "ベトナム",
+        "米国",
+        "果物",
+        "野菜",
+        "税関総局",
+        "農産物輸入",
+        "米越貿易協定"
+      ],
+      "publishAt": "2026-12-17T12:00:00+09:00",
+      "language": "ja",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/vietnam-us-fruit-vegetable-imports-top-1-billion-dollars-jan-nov-2026.png"
+    },
+    {
+      "slug": "indonesia-fresh-durian-export-protocol-china-gacc-barantin",
+      "title": "インドネシア、中国向け生鮮ドリアン輸出で検疫議定書に署名 市場シェア5〜10%狙う",
+      "country": "インドネシア",
+      "category": "貿易・物流",
+      "articleType": "news",
+      "lead": "インドネシア検疫庁（Barantin）は12月14日、中国海関総署（GACC）と生鮮ドリアンの輸出に関する検疫・食品安全の議定書に北京で署名した。冷凍に続いて生鮮でも中国市場に出せる道が開く。年80億ドル規模とされる中国の需要の5〜10%を取り、年6.4兆〜12.8兆ルピアの外貨を稼ぐことを目指す。",
+      "summaryHtml": "<ul><li>Barantinのアブドゥル・カディル・カルディン長官とGACCの孫梅君署長が、生鮮ドリアンの輸出に関する議定書に署名した。</li><li>冷凍ドリアンの議定書に続くもので、インドネシアは生鮮でも中国へ輸出できるようになる。</li><li>中国のドリアン需要は年約80億ドルで、インドネシアはその5〜10%の獲得を目指す。</li><li>中国の2024年のドリアン輸入は約156万トン、68.3億ドルで、タイとベトナムが98.5%を占めた。</li><li>輸出には農園と選果場の登録、検疫証明書の添付などが必要で、Barantinが保証者となる。</li></ul>",
+      "bodyHtml": "<h3>冷凍に続き生鮮でも対中輸出へ</h3><p>国営アンタラ通信（ANTARA）と有力紙メディア・インドネシア（Media Indonesia）によると、インドネシア検疫庁（Badan Karantina Indonesia、Barantin）のアブドゥル・カディル・カルディン（Abdul Kadir Karding）長官は12月14日、北京で中国海関総署（GACC）の孫梅君（Sun Meijun）署長と、インドネシア産の生鮮ドリアンを中国へ輸出するための検疫・食品安全の議定書に署名した。インドネシアはすでに冷凍ドリアンの議定書を結んでおり、今回は生鮮品に対象を広げるものとなる。</p><p>アンタラ通信によると、中国は世界最大のドリアン消費国で、年間の需要は約80億ドル（約1.28兆円）に上る。インドネシアはこのうち5〜10%のシェアを取り、年6.4兆〜12.8兆ルピア（約560億〜1,110億円）の外貨収入につなげることを目指す。</p><h3>タイ・ベトナムの寡占に割って入れるか</h3><p>中国の税関統計によると、中国の2024年のドリアン輸入は約156万トン、68.3億ドル（約1.09兆円）で、前年比9.4%増えた。タイとベトナムの2か国で98.5%を占め、ベトナムのシェアは38%だった。インドネシアの冷凍ドリアンの対中輸出は、2026年1〜4月で4,077トン、3,775億ルピア（約33億円）にとどまる。</p><p>インドネシアの出荷は現在、中部スラウェシ州のパリギやポソが中心で、政府はスマトラ、ジャワ、カリマンタンなどの品種にも広げる計画だ。中央統計局（BPS）によると、2024年の国内のドリアン生産量は196万トンと5年で最も多かった。プラボウォ・スビアント（Prabowo Subianto）大統領は、傷みやすい果物を直接空輸できるよう、国内の空港を国際空港に格上げするよう指示したという。</p><h3>厳しい検疫が条件、初出荷は登録の後</h3><p>メディア・インドネシアによると、輸出には、農園の登録と適正農業規範（GAP）の実施、検疫対象の病害虫が無いこと、選果場の登録、出荷ごとのBarantinの植物検疫証明書の添付、残留農薬や重金属の基準を満たすことなどが求められる。GACCに登録された農園と選果場の一覧が公表された後に、初めての出荷を準備する段取りだ。</p><p>GACCはBarantinを品質の保証者に指定した。カルディン長官は、1件の違反でインドネシア全体の市場が閉ざされかねないとして、検疫を厳しく運用する考えを示した。先行するタイやベトナムに比べて産地の整備や物流は途上にあり、品質を保ったまま安定して出荷できるかが課題となりそうだ。中国の輸入検疫が厳しさを増す中で、果物の輸出先や調達先を探る日系の商社や食品企業にとっても、東南アジアの産地の顔ぶれの変化は注目される。</p>",
+      "dataFigure": "5〜10%",
+      "dataLabel": "インドネシアが目指す中国のドリアン市場でのシェア",
+      "dataSource": "ANTARA、2026年12月15日",
+      "sources": [
+        {
+          "name": "ANTARA",
+          "title": "RI aims to boost fresh durian exports to China after safety protocol",
+          "url": "https://en.antaranews.com/news/450029/ri-aims-to-boost-fresh-durian-exports-to-china-after-safety-protocol",
+          "date": "2026-12-15"
+        },
+        {
+          "name": "Media Indonesia",
+          "title": "Durian Segar Indonesia mulai Diekspor ke Tiongkok",
+          "url": "https://mediaindonesia.com/ekonomi/967316/durian-segar-indonesia-mulai-diekspor-ke-tiongkok",
+          "date": "2026-12-14"
+        }
+      ],
+      "seoTitle": "インドネシア、中国向け生鮮ドリアン輸出へ",
+      "seoDescription": "インドネシア検疫庁は12月14日、中国海関総署と生鮮ドリアンの輸出に関する議定書に署名。年80億ドル規模の中国需要の5〜10%の獲得を目指す。",
+      "tags": [
+        "インドネシア",
+        "ドリアン",
+        "中国",
+        "検疫庁",
+        "Barantin",
+        "中国海関総署",
+        "農産物輸出"
+      ],
+      "publishAt": "2026-12-17T11:50:00+09:00",
+      "language": "ja",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/indonesia-fresh-durian-export-protocol-china-gacc-barantin.png"
+    },
     {
       "slug": "malaysia-toll-50-percent-discount-christmas-chinese-new-year-rm38-6-million",
       "title": "マレーシア、クリスマスと旧正月に有料道路を50%割引 補償費は約3,860万リンギ",
@@ -24506,68 +24749,6 @@
       "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/indonesia-rupiah-record-low-18414-dec-2-2026-bond-inflows-nov-26-8-trillion.png"
     },
     {
-      "slug": "malaysia-fbm-klci-expands-to-50-stocks-dec-21-2026-20-new-constituents",
-      "language": "ja",
-      "title": "FBM KLCI、12月21日に50銘柄へ拡大 新規20社を発表 時価総額カバー率は70.5%に",
-      "country": "マレーシア",
-      "category": "金融・市場",
-      "articleType": "news",
-      "lead": "ブルサ・マレーシアとFTSEラッセルは12月3日、マレーシアの代表株価指数FBM KLCIの構成銘柄を12月21日に30から50へ増やすと発表した。新規の20社にはシメ・ダービー、トップ・グローブ、KPJヘルスケアなどが入る。本市場の時価総額に占める比率は約58.8%から約70.5%に高まる。",
-      "summaryHtml": "<ul><li>ブルサ・マレーシア（Bursa Malaysia Bhd）とFTSEラッセル（FTSE Russell）が12月3日、共同声明でFBM KLCIの構成銘柄を2026年12月21日に30から50へ増やすと発表した。</li><li>新規の20社には、Eco-Shop Marketing、IJM、KPJ Healthcare、Sime Darby、Top Glove、Westports Holdingsなどが入る。</li><li>拡大後の指数は本市場の時価総額の約70.5%を占める。従来の30銘柄では約58.8%だった。</li><li>新規20社は、最終的な指数ウェートの50%で12月に組み入れる。残りの50%は2027年6月の定期見直しで反映する。既存の30銘柄は従来のウェートのままである。</li><li>FBM Mid 70指数は70から50銘柄に減らし、FBMMCAPに改称する。同じ12月21日付である。</li></ul>",
-      "bodyHtml": "<h3>何が決まったのか</h3><p>マレー・メール（Malay Mail、ベルナマ配信）によると、ブルサ・マレーシアとFTSEラッセルは12月3日の共同声明で、FBM KLCIの構成銘柄を12月21日付で30から50に増やすと明らかにした。今回発表された20社は第1段階にあたる。ブルサ・マレーシアのファド・モハメド（Fad'l Mohamed）最高経営責任者（CEO）は、8月の発表時に、拡大後の指数はマレーシア経済をより広く映すと述べていた（ザ・スター、The Star）。拡大後の指数は、本市場（メインマーケット）の時価総額の約70.5%を占める。従来の30銘柄の構成では約58.8%だった。FBM KLCIの銘柄数の見直しは、100銘柄から30銘柄に絞った2009年7月以来で、2026年8月にザ・スターが初の大幅な改定と報じていた。</p><p>新規の20社は、Eco-Shop Marketing、IJM Corporation、KPJ Healthcare、Sime Darby、Top Glove Corporation、Alliance Bank Malaysia、Dialog Group、Frontken Corporation、Gas Malaysia、IGB Real Estate Investment Trust、Inari Amertron、Malayan Cement、Malaysian Pacific Industries、QL Resources、Sime Darby Property、Sunway Construction Group、TIME dotCom、United Plantations、Vitrox Corporation、Westports Holdingsである。これらの20社は、シーアイエムビー・リサーチ（CIMB Research）が11月25日に予想した顔ぶれと同じである。控えの候補（リザーブリスト）には、Bursa Malaysia、Genting Malaysia、Sunway REIT、UWC、Yinsonの5社が入った。</p><h3>2段階で組み入れ、Mid 70は50銘柄に</h3><p>新規の20社は、最終的な指数ウェートの50%で12月21日に組み入れ、残る50%は2027年6月の定期見直しで反映する。ザ・スターは、2027年6月21日に100%になると伝えている。既存の30銘柄は従来のウェートのままである。段階的に組み入れる目的は、売買が一時に集中するのを避け、運用側の入れ替えを円滑にすることだと、8月の記事は説明している。同じ見直しで、FTSE Bursa Malaysia Mid 70指数は70から50銘柄に減り、FTSE Bursa Malaysia Mid Cap Index（FBMMCAP）に改称される。Mid 70から外れる25社のうち20社は拡大後のFBM KLCIに移り、残る5社はAirAsia Group、Hap Seng Consolidated、Oriental Holdings、Tanco Holdings、Zetrix AIである。FBMMCAPには、MTT Shipping and Logistics、NationGate Holdings、SkyeChip、Southern Cable Group、TMK Chemicalの5社が新たに加わる。</p><h3>市場への影響と日系投資家の視点</h3><p>11月25日のザ・スターによると、CIMBリサーチは、新規20社が12月時点の指数に占める割合を合計で約8.9%と試算した。また、拡大により金融サービスの比率が約43%から約36.6%に下がり、これまで指数に入っていなかった技術や、消費、不動産、エネルギーの比重が高まるとみる。個別では、メイバンク（Malayan Banking）が12.9%から10.8%、パブリック・バンク（Public Bank）が11.4%から9.5%、CIMBグループが10.2%から8.5%、テナガ・ナショナル（Tenaga Nasional）が10.1%から8.4%に下がる試算である。ただし、同社は、FBM KLCIに連動する運用資金（パッシブ運用）の規模が限られるため、短期の影響は小幅にとどまる可能性があるとも指摘している。これらは12月の発表前に出た試算であり、実際の株価や資金の動きは12月21日以降に分かる。</p><p>日本の投資家にとっては、マレーシアの株式を市場全体の代表として見るときの物差しが変わることを意味する。銀行や公益に偏っていた指数に、医療、素材、物流、技術関連が加わり、現地で事業をする日系企業にとっては、取引先や競合の上場企業が指数に入るかどうかが、資金調達や知名度に影響する可能性がある。2027年6月の見直しで、残りのウェートがどう反映されるかが次の焦点となる。</p>",
-      "dataFigure": "70.5%",
-      "dataLabel": "拡大後のFBM KLCIが占める本市場の時価総額比率（従来の30銘柄は58.8%）",
-      "dataSource": "ブルサ・マレーシアとFTSEラッセルの共同声明（マレー・メール配信）、2026年12月3日",
-      "chart": {
-        "bars": [
-          {
-            "label": "従来30銘柄",
-            "value": 58.8,
-            "display": "58.8%"
-          },
-          {
-            "label": "50銘柄",
-            "value": 70.5,
-            "display": "70.5%"
-          }
-        ]
-      },
-      "sources": [
-        {
-          "name": "Malay Mail（ベルナマ配信）",
-          "title": "Eco-Shop, KPJ Healthcare, Top Glove among 20 companies joining expanded Bursa Malaysia index on Dec 21",
-          "url": "https://www.malaymail.com/news/money/2026/12/03/eco-shop-kpj-healthcare-top-glove-among-20-companies-joining-expanded-bursa-malaysia-index-on-dec-21/245810",
-          "date": "2026-12-03"
-        },
-        {
-          "name": "The Star",
-          "title": "Additions to FBM KLCI expansion identified",
-          "url": "https://www.thestar.com.my/business/business-news/2026/11/25/additions-to-fbm-klci-expansion-identified",
-          "date": "2026-11-25"
-        },
-        {
-          "name": "The Star",
-          "title": "FBM KLCI to broaden to 50 constituent stocks",
-          "url": "https://www.thestar.com.my/business/business-news/2026/08/21/fbm-klci-to-broaden-to-50-constituent-stocks",
-          "date": "2026-08-21"
-        }
-      ],
-      "seoTitle": "FBM KLCI、12月21日に50銘柄へ 新規20社を発表",
-      "seoDescription": "ブルサ・マレーシアとFTSEラッセルが12月3日、FBM KLCIを12月21日に30から50銘柄へ拡大すると発表。新規20社にはシメ・ダービーやトップ・グローブが入り、カバー率は約70.5%に。",
-      "tags": [
-        "マレーシア",
-        "FBM KLCI",
-        "ブルサ・マレーシア",
-        "FTSEラッセル",
-        "Sime Darby",
-        "Top Glove",
-        "KPJ Healthcare",
-        "CIMBリサーチ"
-      ],
-      "publishAt": "2026-12-03T21:00:00+09:00",
-      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/malaysia-fbm-klci-expands-to-50-stocks-dec-21-2026-20-new-constituents.png"
-    },
-    {
       "slug": "philippines-ppp-center-20-projects-p818-billion-award-before-marcos-term-end",
       "title": "フィリピンPPP庁、マルコス政権の任期内に20件・8,180億ペソの官民連携案件の発注を目指す",
       "country": "フィリピン",
@@ -24638,6 +24819,68 @@
       ],
       "language": "ja",
       "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/philippines-ppp-center-20-projects-p818-billion-award-before-marcos-term-end.png"
+    },
+    {
+      "slug": "malaysia-fbm-klci-expands-to-50-stocks-dec-21-2026-20-new-constituents",
+      "language": "ja",
+      "title": "FBM KLCI、12月21日に50銘柄へ拡大 新規20社を発表 時価総額カバー率は70.5%に",
+      "country": "マレーシア",
+      "category": "金融・市場",
+      "articleType": "news",
+      "lead": "ブルサ・マレーシアとFTSEラッセルは12月3日、マレーシアの代表株価指数FBM KLCIの構成銘柄を12月21日に30から50へ増やすと発表した。新規の20社にはシメ・ダービー、トップ・グローブ、KPJヘルスケアなどが入る。本市場の時価総額に占める比率は約58.8%から約70.5%に高まる。",
+      "summaryHtml": "<ul><li>ブルサ・マレーシア（Bursa Malaysia Bhd）とFTSEラッセル（FTSE Russell）が12月3日、共同声明でFBM KLCIの構成銘柄を2026年12月21日に30から50へ増やすと発表した。</li><li>新規の20社には、Eco-Shop Marketing、IJM、KPJ Healthcare、Sime Darby、Top Glove、Westports Holdingsなどが入る。</li><li>拡大後の指数は本市場の時価総額の約70.5%を占める。従来の30銘柄では約58.8%だった。</li><li>新規20社は、最終的な指数ウェートの50%で12月に組み入れる。残りの50%は2027年6月の定期見直しで反映する。既存の30銘柄は従来のウェートのままである。</li><li>FBM Mid 70指数は70から50銘柄に減らし、FBMMCAPに改称する。同じ12月21日付である。</li></ul>",
+      "bodyHtml": "<h3>何が決まったのか</h3><p>マレー・メール（Malay Mail、ベルナマ配信）によると、ブルサ・マレーシアとFTSEラッセルは12月3日の共同声明で、FBM KLCIの構成銘柄を12月21日付で30から50に増やすと明らかにした。今回発表された20社は第1段階にあたる。ブルサ・マレーシアのファド・モハメド（Fad'l Mohamed）最高経営責任者（CEO）は、8月の発表時に、拡大後の指数はマレーシア経済をより広く映すと述べていた（ザ・スター、The Star）。拡大後の指数は、本市場（メインマーケット）の時価総額の約70.5%を占める。従来の30銘柄の構成では約58.8%だった。FBM KLCIの銘柄数の見直しは、100銘柄から30銘柄に絞った2009年7月以来で、2026年8月にザ・スターが初の大幅な改定と報じていた。</p><p>新規の20社は、Eco-Shop Marketing、IJM Corporation、KPJ Healthcare、Sime Darby、Top Glove Corporation、Alliance Bank Malaysia、Dialog Group、Frontken Corporation、Gas Malaysia、IGB Real Estate Investment Trust、Inari Amertron、Malayan Cement、Malaysian Pacific Industries、QL Resources、Sime Darby Property、Sunway Construction Group、TIME dotCom、United Plantations、Vitrox Corporation、Westports Holdingsである。これらの20社は、シーアイエムビー・リサーチ（CIMB Research）が11月25日に予想した顔ぶれと同じである。控えの候補（リザーブリスト）には、Bursa Malaysia、Genting Malaysia、Sunway REIT、UWC、Yinsonの5社が入った。</p><h3>2段階で組み入れ、Mid 70は50銘柄に</h3><p>新規の20社は、最終的な指数ウェートの50%で12月21日に組み入れ、残る50%は2027年6月の定期見直しで反映する。ザ・スターは、2027年6月21日に100%になると伝えている。既存の30銘柄は従来のウェートのままである。段階的に組み入れる目的は、売買が一時に集中するのを避け、運用側の入れ替えを円滑にすることだと、8月の記事は説明している。同じ見直しで、FTSE Bursa Malaysia Mid 70指数は70から50銘柄に減り、FTSE Bursa Malaysia Mid Cap Index（FBMMCAP）に改称される。Mid 70から外れる25社のうち20社は拡大後のFBM KLCIに移り、残る5社はAirAsia Group、Hap Seng Consolidated、Oriental Holdings、Tanco Holdings、Zetrix AIである。FBMMCAPには、MTT Shipping and Logistics、NationGate Holdings、SkyeChip、Southern Cable Group、TMK Chemicalの5社が新たに加わる。</p><h3>市場への影響と日系投資家の視点</h3><p>11月25日のザ・スターによると、CIMBリサーチは、新規20社が12月時点の指数に占める割合を合計で約8.9%と試算した。また、拡大により金融サービスの比率が約43%から約36.6%に下がり、これまで指数に入っていなかった技術や、消費、不動産、エネルギーの比重が高まるとみる。個別では、メイバンク（Malayan Banking）が12.9%から10.8%、パブリック・バンク（Public Bank）が11.4%から9.5%、CIMBグループが10.2%から8.5%、テナガ・ナショナル（Tenaga Nasional）が10.1%から8.4%に下がる試算である。ただし、同社は、FBM KLCIに連動する運用資金（パッシブ運用）の規模が限られるため、短期の影響は小幅にとどまる可能性があるとも指摘している。これらは12月の発表前に出た試算であり、実際の株価や資金の動きは12月21日以降に分かる。</p><p>日本の投資家にとっては、マレーシアの株式を市場全体の代表として見るときの物差しが変わることを意味する。銀行や公益に偏っていた指数に、医療、素材、物流、技術関連が加わり、現地で事業をする日系企業にとっては、取引先や競合の上場企業が指数に入るかどうかが、資金調達や知名度に影響する可能性がある。2027年6月の見直しで、残りのウェートがどう反映されるかが次の焦点となる。</p>",
+      "dataFigure": "70.5%",
+      "dataLabel": "拡大後のFBM KLCIが占める本市場の時価総額比率（従来の30銘柄は58.8%）",
+      "dataSource": "ブルサ・マレーシアとFTSEラッセルの共同声明（マレー・メール配信）、2026年12月3日",
+      "chart": {
+        "bars": [
+          {
+            "label": "従来30銘柄",
+            "value": 58.8,
+            "display": "58.8%"
+          },
+          {
+            "label": "50銘柄",
+            "value": 70.5,
+            "display": "70.5%"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "name": "Malay Mail（ベルナマ配信）",
+          "title": "Eco-Shop, KPJ Healthcare, Top Glove among 20 companies joining expanded Bursa Malaysia index on Dec 21",
+          "url": "https://www.malaymail.com/news/money/2026/12/03/eco-shop-kpj-healthcare-top-glove-among-20-companies-joining-expanded-bursa-malaysia-index-on-dec-21/245810",
+          "date": "2026-12-03"
+        },
+        {
+          "name": "The Star",
+          "title": "Additions to FBM KLCI expansion identified",
+          "url": "https://www.thestar.com.my/business/business-news/2026/11/25/additions-to-fbm-klci-expansion-identified",
+          "date": "2026-11-25"
+        },
+        {
+          "name": "The Star",
+          "title": "FBM KLCI to broaden to 50 constituent stocks",
+          "url": "https://www.thestar.com.my/business/business-news/2026/08/21/fbm-klci-to-broaden-to-50-constituent-stocks",
+          "date": "2026-08-21"
+        }
+      ],
+      "seoTitle": "FBM KLCI、12月21日に50銘柄へ 新規20社を発表",
+      "seoDescription": "ブルサ・マレーシアとFTSEラッセルが12月3日、FBM KLCIを12月21日に30から50銘柄へ拡大すると発表。新規20社にはシメ・ダービーやトップ・グローブが入り、カバー率は約70.5%に。",
+      "tags": [
+        "マレーシア",
+        "FBM KLCI",
+        "ブルサ・マレーシア",
+        "FTSEラッセル",
+        "Sime Darby",
+        "Top Glove",
+        "KPJ Healthcare",
+        "CIMBリサーチ"
+      ],
+      "publishAt": "2026-12-03T21:00:00+09:00",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/malaysia-fbm-klci-expands-to-50-stocks-dec-21-2026-20-new-constituents.png"
     },
     {
       "slug": "thailand-gasohol-e10-up-0-75-baht-dec-3-oil-fuel-fund-deficit",
