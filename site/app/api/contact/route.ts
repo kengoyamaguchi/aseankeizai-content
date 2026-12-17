@@ -56,9 +56,9 @@ export async function POST(request: Request) {
       message,
     ].join("\n"),
     }))
-    .catch((e: Error) => ({ error: { name: e.message } }));
+    .catch((e: Error) => ({ error: { name: "exception", message: e.message } }));
   if (sent.error) {
-    console.error("contact: send failed", sent.error.name);
+    console.error("contact: send failed", sent.error.name, sent.error.message);
     return NextResponse.json({ error: "送信できませんでした。時間をおいてお試しください。" }, { status: 502 });
   }
   return NextResponse.json({ ok: true });

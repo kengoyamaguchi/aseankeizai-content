@@ -103,9 +103,9 @@ export async function POST(request: Request) {
         attachments: [...attachments, { filename: "answers.json", content: Buffer.from(json, "utf8") }],
       }),
     )
-    .catch((e: Error) => ({ error: { name: e.message } }));
+    .catch((e: Error) => ({ error: { name: "exception", message: e.message } }));
   if (sent.error) {
-    console.error("partner-interview: send failed", sent.error.name);
+    console.error("partner-interview: send failed", sent.error.name, sent.error.message);
     return fail("We could not send your answers. Please try again later.", 502);
   }
   return NextResponse.json({ ok: true });
