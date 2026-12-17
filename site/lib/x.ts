@@ -5,7 +5,7 @@ import { absoluteUrl, articlePath } from "./site";
 // X（旧 Twitter）への投稿。X の開発者サイトで作ったアプリの鍵を、Vercel の環境変数に置く（リポジトリには置かない）
 //   X_API_KEY / X_API_SECRET             アプリの Consumer Key と Secret
 //   X_ACCESS_TOKEN / X_ACCESS_SECRET     投稿するアカウントの Access Token と Secret（読み書きの権限で発行する）
-//   X_DAILY_LIMIT                        （任意）1日に投稿する本数の上限。既定は15本（X の無料枠に収まるように）
+//   投稿の本数の上限（無料枠に収める）は app/api/x-post/route.ts を参照
 // 写真は投稿に貼らず、記事の URL を付けて X に OGP（og:image）を読ませ、大きな画像付きのカードで出す
 
 const env = () => ({
@@ -44,7 +44,7 @@ function oauthHeader(method: string, url: string) {
 }
 
 export async function postToX(text: string): Promise<string> {
-  const url = "https://api.x.com/2/tweets";
+  const url = `${process.env.X_API_BASE ?? "https://api.x.com"}/2/tweets`; // X_API_BASE は手元の試験用
   const res = await fetch(url, {
     method: "POST",
     headers: { authorization: oauthHeader("POST", url), "content-type": "application/json" },
