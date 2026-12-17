@@ -1,0 +1,43 @@
+{
+  "slug": "malaysia-miti-data-centre-pue-1-4-1-7-renewable-30-percent-water-wue-2-2",
+  "title": "マレーシア、データセンターに再エネ30%以上など基準 MITIが上院で書面回答",
+  "country": "マレーシア",
+  "category": "IT・スタートアップ",
+  "lead": "マレーシアの投資・貿易・産業省（MITI）は、12月16日付の報道によると上院への書面回答で、データセンターが満たすべき電力・水の基準を明らかにした。電力使用効率（PUE）は1.4〜1.7の範囲、再生可能エネルギーは30%以上とし、優遇措置の受給企業には年次の順守報告を求める。",
+  "summaryHtml": "<ul><li>MITIは上院議員フッシン・イスマイル（Hussin Ismail）氏の質問に書面で答え、データセンターの電力使用効率（PUE）を1.4〜1.7の範囲、再生可能エネルギーの比率を30%以上とすると説明した。</li><li>水は国家水道サービス委員会（SPAN）の指針に沿い、再生水を優先する。貯水槽は2日分以上、水使用効率（WUE）は最大2.2立方メートル／メガワット時とする。</li><li>優遇制度はDigital Ecosystem Acceleration SchemeとMalaysia Digitalの2つで、熟練した現地人材、省エネ・グリーン技術の基準への適合、現地ベンダーの関与が付与の条件となる。</li><li>MIDAとMDECが受給企業を監視し、受給企業は毎年、順守報告を出す。</li></ul>",
+  "bodyHtml": "<h3>電力と水の基準を数字で示す</h3><p>マレーシア国営ベルナマ通信（Bernama）とザ・サン（The Sun Malaysia）によると、投資・貿易・産業省（MITI）は、12月16日付の報道によると、上院（Dewan Negara）のフッシン・イスマイル議員の質問に書面で答えた。質問は、データセンター投資の経済効果を、高技能の雇用、技術移転、地場企業の関与、エネルギーと水の使用、投資家への優遇の面からどう評価するかを尋ねるものだった。</p><p>回答によると、電力使用効率（Power Usage Effectiveness、PUE）は1.4〜1.7の範囲が必要で、再生可能エネルギーは少なくとも30%を使う。自家発電所の整備も奨励する。PUEはデータセンター全体の消費電力をIT機器の消費電力で割った値で、1に近いほど効率が高い。回答は範囲を示しており、上限か目安かといった運用の細部は出典に書かれていない。</p><p>水については、国家水道サービス委員会（SPAN）のデータセンター開発向け給水ガイドラインに沿い、再生水の利用を優先する。貯水槽は最低2日分の供給量を確保し、水使用効率（WUE）は最大2.2立方メートル／メガワット時とする。</p><h3>優遇の条件と監視の仕組み</h3><p>MITIによると、データセンター向けの優遇措置は、Digital Ecosystem Acceleration SchemeとMalaysia Digitalの2制度である。付与の条件には、熟練した現地人材、省エネ・グリーン技術の基準への適合、現地ベンダーの関与が挙げられた。判断にあたっては費用対効果の分析を行うと説明している。</p><p>マレーシア投資開発庁（MIDA）とマレーシア・デジタル経済公社（MDEC）が受給企業を定期的に監視し、受給企業は毎年、順守報告を提出する。投資の約束、高技能雇用、地域経済への貢献が履行されているかを確かめる。</p><h3>今後の焦点</h3><p>出典は、これらの基準が新設なのか既存の方針の確認なのか、新設・既存の施設のどちらに適用されるか、施行日、違反時の扱いを示していない。水の基準は、ザ・サンがSPANの指針と書いている。2つの出典はいずれもベルナマ通信の配信に基づくため、回答文書そのものは今回確認できていない。マレーシアでデータセンターの建設や利用を検討する日本企業にとっては、電力・水の基準と年次の報告義務を、立地や設計、コストの前提として確かめておく必要がありそうだ。2制度ごとの具体的な要件や給付の内容は出典に書かれておらず、MIDAやMDECの案内が今後の確認先となる。</p>",
+  "dataFigure": "再エネ30%以上",
+  "dataLabel": "データセンターに求める再生可能エネルギーの比率",
+  "dataSource": "投資・貿易・産業省（MITI）の上院への書面回答、2026年12月16日",
+  "sources": [
+    {
+      "name": "BERNAMA",
+      "title": "Data Centres Required To Meet PUE, 30 Pct Renewable Energy Targets - MITI",
+      "url": "https://www.bernama.com/en/news.php?id=2648966",
+      "date": "2026-12-16"
+    },
+    {
+      "name": "The Sun Malaysia",
+      "title": "Data centres required to meet PUE, 30 percent renewable energy targets – MITI",
+      "url": "https://thesun.my/news/malaysia-news/people-issues/data-centres-required-to-meet-pue-30-percent-renewable-energy-targets-miti/",
+      "date": "2026-12-16"
+    }
+  ],
+  "seoTitle": "マレーシア、データセンターの電力・水の基準",
+  "seoDescription": "マレーシアのMITIが上院への書面回答で、データセンターのPUE1.4〜1.7、再エネ30%以上、水使用効率の上限などの基準と、優遇措置の条件を示した。",
+  "tags": [
+    "マレーシア",
+    "データセンター",
+    "MITI",
+    "PUE",
+    "再生可能エネルギー",
+    "SPAN",
+    "MIDA",
+    "MDEC",
+    "Malaysia Digital"
+  ],
+  "publishAt": "2026-12-17T15:10:00+09:00",
+  "articleType": "news",
+  "language": "ja",
+  "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/malaysia-miti-data-centre-pue-1-4-1-7-renewable-30-percent-water-wue-2-2.png"
+}

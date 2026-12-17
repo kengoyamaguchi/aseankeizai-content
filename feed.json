@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T14:06:04+09:00",
+  "generatedAt": "2026-12-17T14:28:12+09:00",
   "site": "東南アジア経済新聞",
   "articles": [
     {
@@ -164,6 +164,98 @@
       "publishAt": "2026-12-17T15:10:00+09:00",
       "language": "ja",
       "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/singapore-canada-economic-partnership-framework-signed-ottawa-nuclear-talks.png"
+    },
+    {
+      "slug": "malaysia-miti-data-centre-pue-1-4-1-7-renewable-30-percent-water-wue-2-2",
+      "title": "マレーシア、データセンターに再エネ30%以上など基準 MITIが上院で書面回答",
+      "country": "マレーシア",
+      "category": "IT・スタートアップ",
+      "lead": "マレーシアの投資・貿易・産業省（MITI）は、12月16日付の報道によると上院への書面回答で、データセンターが満たすべき電力・水の基準を明らかにした。電力使用効率（PUE）は1.4〜1.7の範囲、再生可能エネルギーは30%以上とし、優遇措置の受給企業には年次の順守報告を求める。",
+      "summaryHtml": "<ul><li>MITIは上院議員フッシン・イスマイル（Hussin Ismail）氏の質問に書面で答え、データセンターの電力使用効率（PUE）を1.4〜1.7の範囲、再生可能エネルギーの比率を30%以上とすると説明した。</li><li>水は国家水道サービス委員会（SPAN）の指針に沿い、再生水を優先する。貯水槽は2日分以上、水使用効率（WUE）は最大2.2立方メートル／メガワット時とする。</li><li>優遇制度はDigital Ecosystem Acceleration SchemeとMalaysia Digitalの2つで、熟練した現地人材、省エネ・グリーン技術の基準への適合、現地ベンダーの関与が付与の条件となる。</li><li>MIDAとMDECが受給企業を監視し、受給企業は毎年、順守報告を出す。</li></ul>",
+      "bodyHtml": "<h3>電力と水の基準を数字で示す</h3><p>マレーシア国営ベルナマ通信（Bernama）とザ・サン（The Sun Malaysia）によると、投資・貿易・産業省（MITI）は、12月16日付の報道によると、上院（Dewan Negara）のフッシン・イスマイル議員の質問に書面で答えた。質問は、データセンター投資の経済効果を、高技能の雇用、技術移転、地場企業の関与、エネルギーと水の使用、投資家への優遇の面からどう評価するかを尋ねるものだった。</p><p>回答によると、電力使用効率（Power Usage Effectiveness、PUE）は1.4〜1.7の範囲が必要で、再生可能エネルギーは少なくとも30%を使う。自家発電所の整備も奨励する。PUEはデータセンター全体の消費電力をIT機器の消費電力で割った値で、1に近いほど効率が高い。回答は範囲を示しており、上限か目安かといった運用の細部は出典に書かれていない。</p><p>水については、国家水道サービス委員会（SPAN）のデータセンター開発向け給水ガイドラインに沿い、再生水の利用を優先する。貯水槽は最低2日分の供給量を確保し、水使用効率（WUE）は最大2.2立方メートル／メガワット時とする。</p><h3>優遇の条件と監視の仕組み</h3><p>MITIによると、データセンター向けの優遇措置は、Digital Ecosystem Acceleration SchemeとMalaysia Digitalの2制度である。付与の条件には、熟練した現地人材、省エネ・グリーン技術の基準への適合、現地ベンダーの関与が挙げられた。判断にあたっては費用対効果の分析を行うと説明している。</p><p>マレーシア投資開発庁（MIDA）とマレーシア・デジタル経済公社（MDEC）が受給企業を定期的に監視し、受給企業は毎年、順守報告を提出する。投資の約束、高技能雇用、地域経済への貢献が履行されているかを確かめる。</p><h3>今後の焦点</h3><p>出典は、これらの基準が新設なのか既存の方針の確認なのか、新設・既存の施設のどちらに適用されるか、施行日、違反時の扱いを示していない。水の基準は、ザ・サンがSPANの指針と書いている。2つの出典はいずれもベルナマ通信の配信に基づくため、回答文書そのものは今回確認できていない。マレーシアでデータセンターの建設や利用を検討する日本企業にとっては、電力・水の基準と年次の報告義務を、立地や設計、コストの前提として確かめておく必要がありそうだ。2制度ごとの具体的な要件や給付の内容は出典に書かれておらず、MIDAやMDECの案内が今後の確認先となる。</p>",
+      "dataFigure": "再エネ30%以上",
+      "dataLabel": "データセンターに求める再生可能エネルギーの比率",
+      "dataSource": "投資・貿易・産業省（MITI）の上院への書面回答、2026年12月16日",
+      "sources": [
+        {
+          "name": "BERNAMA",
+          "title": "Data Centres Required To Meet PUE, 30 Pct Renewable Energy Targets - MITI",
+          "url": "https://www.bernama.com/en/news.php?id=2648966",
+          "date": "2026-12-16"
+        },
+        {
+          "name": "The Sun Malaysia",
+          "title": "Data centres required to meet PUE, 30 percent renewable energy targets – MITI",
+          "url": "https://thesun.my/news/malaysia-news/people-issues/data-centres-required-to-meet-pue-30-percent-renewable-energy-targets-miti/",
+          "date": "2026-12-16"
+        }
+      ],
+      "seoTitle": "マレーシア、データセンターの電力・水の基準",
+      "seoDescription": "マレーシアのMITIが上院への書面回答で、データセンターのPUE1.4〜1.7、再エネ30%以上、水使用効率の上限などの基準と、優遇措置の条件を示した。",
+      "tags": [
+        "マレーシア",
+        "データセンター",
+        "MITI",
+        "PUE",
+        "再生可能エネルギー",
+        "SPAN",
+        "MIDA",
+        "MDEC",
+        "Malaysia Digital"
+      ],
+      "publishAt": "2026-12-17T15:10:00+09:00",
+      "articleType": "news",
+      "language": "ja",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/malaysia-miti-data-centre-pue-1-4-1-7-renewable-30-percent-water-wue-2-2.png"
+    },
+    {
+      "slug": "philippines-ppa-sta-clara-offshore-wind-port-ppp-11-17-billion-pesos",
+      "title": "比港湾庁、バタンガス州の洋上風力港をPPPで整備へ 事業費は110億〜170億ペソ",
+      "country": "フィリピン",
+      "category": "不動産・インフラ",
+      "lead": "フィリピン港湾庁（PPA）は、バタンガス州サンタクララ港を洋上風力向けの港に整備する事業で、官民連携（PPP）での実施を検討している。事業費は110億〜170億ペソ（約275億〜425億円）。先行するカマリネス・ノルテ州の港は、民間の関心が乏しく港湾庁が自ら着工した。",
+      "summaryHtml": "<ul><li>港湾庁のジェイ・ダニエル・サンティアゴ（Jay Daniel Santiago）総支配人は、サンタクララ港の洋上風力港で民間の参加を受け入れ、PPPで進める考えを示した。</li><li>事業費は110億〜170億ペソ（約275億〜425億円）で、フィリピンスターによると、総支配人は港湾庁が単独で賄うのは難しい可能性があるとみている。</li><li>先行するカマリネス・ノルテ州のパンブハン（Pambuhan）港は、民間の関心が低くリスクが高いとして港湾庁が先に投資し、初期段階は約23億ペソ（約58億円）。</li><li>エネルギー省は洋上風力のサービス契約を92件、計68ギガワット分与えており、洋上風力だけの初の入札（3,300メガワット）も控える。</li></ul>",
+      "bodyHtml": "<h3>港湾庁は「2か所目」でPPPを選ぶ</h3><p>フィリピンスター（The Philippine Star）、コンテクスト・ピーエイチ（Context.ph）、パワー・フィリピンズ（Power Philippines）によると、フィリピン港湾庁（Philippine Ports Authority、PPA）はバタンガス州のサンタクララ港（Port of Sta. Clara）を洋上風力向けの港として整備する事業で、官民連携（PPP）を検討している。事業費は110億〜170億ペソ（約275億〜425億円）。ジェイ・ダニエル・サンティアゴ総支配人は、記者団への説明で、この港では民間の参加を受け入れ、PPPとして開く考えを述べた。フィリピンスターによると、同氏は、地方に開発事業があるため、港湾庁の資金を1つの事業に集中させたくないと述べた。同紙は、港湾庁が単独で事業費を賄うのは難しい可能性があると同氏がみている、とも書く。また同氏は、採算の検討は済ませており、港湾庁はこの事業から収益を得られると述べた（報道では、どの港についての発言かは明示されていない）。</p><p>この港は、洋上風力向けの港としては2か所目となる。1か所目は、カマリネス・ノルテ州メルセデスのパンブハン港で、港湾庁は民間の関心が乏しかったため、先に自ら投資した。サンティアゴ総支配人は、民間はリスクを理由に参加しなかったと説明している。コンテクスト・ピーエイチは、更地に新設する事業のリスクが民間の関心を抑えたと伝えている。</p><h3>先行するパンブハン港の費用と進み具合</h3><p>パンブハン港の初期段階の資金は約23億ペソ（約58億円）。フィリピンスターによると、港湾庁は2027年にも同額の約23億ペソを第2段階に投じる計画で、全体では少なくとも70億ペソ（約175億円）を見込む。コンテクスト・ピーエイチは3段階の総額を約70億ペソとしており、「少なくとも」と「約」の表現が出典で分かれている。同誌によると、第1段階は2.9ヘクタールの用地に整備し、仮設の進入路は430.88メートルである。パワー・フィリピンズは、エネルギー省と港湾庁が11月に起工式を行い、一部は2028年に稼働する見込みで、第2段階はその翌年の予定と伝えている（同記事は経済紙ビジネスワールドの記事を転載したもの）。</p><p>フィリピンスターによると、港湾庁は2025年に過去最高の53.3億ペソ（約133億円）の配当を国庫に納めている。</p><h3>洋上風力の開発は入札の段階へ</h3><p>パワー・フィリピンズによると、エネルギー省（DOE）は洋上風力のサービス契約を92件、合計68ギガワット分与えている。世界銀行の2022年の報告書は、国内の洋上風力の潜在力を178ギガワット超とみる。エネルギー省の第5回グリーンエネルギー入札は洋上風力だけを対象とする初の入札で、3,300メガワットを2028〜2030年に供給する枠が出る。</p><h3>今後の焦点</h3><p>サンタクララ港のPPPの入札時期や、民間に求める条件は、今回の出典には示されていない。港湾の整備は風車の部材の搬入・組み立ての拠点になるため、洋上風力の開発を進める事業者や、港湾・建設に関わる企業にとっては、民間の参画条件や発注の時期が注目点になるとみられる。なお、一次情報である港湾庁やエネルギー省の発表は今回確認できておらず、上記は報道に基づく。</p>",
+      "dataFigure": "110〜170億ペソ",
+      "dataLabel": "サンタクララ港の洋上風力港の事業費",
+      "dataSource": "The Philippine Star、2026年12月17日",
+      "sources": [
+        {
+          "name": "The Philippine Star",
+          "title": "PPA prepares P11 billion PPP for Batangas offshore wind",
+          "url": "https://www.philstar.com/business/2026/12/17/2577282/ppa-prepares-p11-billion-ppp-batangas-offshore-wind",
+          "date": "2026-12-17"
+        },
+        {
+          "name": "Power Philippines",
+          "title": "Philippines opens Batangas offshore wind port to private investors",
+          "url": "https://powerphilippines.com/philippines-opens-batangas-offshore-wind-port-to-private-investors/",
+          "date": "2026-12-16"
+        },
+        {
+          "name": "Context.ph",
+          "title": "PPA eyes PPP for Batangas offshore wind port, draws lessons from Camarines Norte project",
+          "url": "https://context.ph/2026/12/15/ppa-eyes-ppp-for-batangas-offshore-wind-port-draws-lessons-from-camarines-norte-project/",
+          "date": "2026-12-15"
+        }
+      ],
+      "seoTitle": "比港湾庁、洋上風力港をPPPで整備へ",
+      "seoDescription": "フィリピン港湾庁がバタンガス州サンタクララ港を洋上風力向けの港に整備し、PPPを検討。事業費は110億〜170億ペソ。先行するパンブハン港の費用も整理する。",
+      "tags": [
+        "フィリピン",
+        "フィリピン港湾庁",
+        "PPA",
+        "洋上風力",
+        "サンタクララ港",
+        "バタンガス",
+        "パンブハン",
+        "PPP",
+        "エネルギー省"
+      ],
+      "publishAt": "2026-12-17T15:00:00+09:00",
+      "articleType": "news",
+      "language": "ja",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/philippines-ppa-sta-clara-offshore-wind-port-ppp-11-17-billion-pesos.png"
     },
     {
       "slug": "philippines-da-warns-rice-onion-retail-overpricing-maypajo-market",
@@ -25259,6 +25351,68 @@
       "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/indonesia-rupiah-record-low-18414-dec-2-2026-bond-inflows-nov-26-8-trillion.png"
     },
     {
+      "slug": "malaysia-fbm-klci-expands-to-50-stocks-dec-21-2026-20-new-constituents",
+      "language": "ja",
+      "title": "FBM KLCI、12月21日に50銘柄へ拡大 新規20社を発表 時価総額カバー率は70.5%に",
+      "country": "マレーシア",
+      "category": "金融・市場",
+      "articleType": "news",
+      "lead": "ブルサ・マレーシアとFTSEラッセルは12月3日、マレーシアの代表株価指数FBM KLCIの構成銘柄を12月21日に30から50へ増やすと発表した。新規の20社にはシメ・ダービー、トップ・グローブ、KPJヘルスケアなどが入る。本市場の時価総額に占める比率は約58.8%から約70.5%に高まる。",
+      "summaryHtml": "<ul><li>ブルサ・マレーシア（Bursa Malaysia Bhd）とFTSEラッセル（FTSE Russell）が12月3日、共同声明でFBM KLCIの構成銘柄を2026年12月21日に30から50へ増やすと発表した。</li><li>新規の20社には、Eco-Shop Marketing、IJM、KPJ Healthcare、Sime Darby、Top Glove、Westports Holdingsなどが入る。</li><li>拡大後の指数は本市場の時価総額の約70.5%を占める。従来の30銘柄では約58.8%だった。</li><li>新規20社は、最終的な指数ウェートの50%で12月に組み入れる。残りの50%は2027年6月の定期見直しで反映する。既存の30銘柄は従来のウェートのままである。</li><li>FBM Mid 70指数は70から50銘柄に減らし、FBMMCAPに改称する。同じ12月21日付である。</li></ul>",
+      "bodyHtml": "<h3>何が決まったのか</h3><p>マレー・メール（Malay Mail、ベルナマ配信）によると、ブルサ・マレーシアとFTSEラッセルは12月3日の共同声明で、FBM KLCIの構成銘柄を12月21日付で30から50に増やすと明らかにした。今回発表された20社は第1段階にあたる。ブルサ・マレーシアのファド・モハメド（Fad'l Mohamed）最高経営責任者（CEO）は、8月の発表時に、拡大後の指数はマレーシア経済をより広く映すと述べていた（ザ・スター、The Star）。拡大後の指数は、本市場（メインマーケット）の時価総額の約70.5%を占める。従来の30銘柄の構成では約58.8%だった。FBM KLCIの銘柄数の見直しは、100銘柄から30銘柄に絞った2009年7月以来で、2026年8月にザ・スターが初の大幅な改定と報じていた。</p><p>新規の20社は、Eco-Shop Marketing、IJM Corporation、KPJ Healthcare、Sime Darby、Top Glove Corporation、Alliance Bank Malaysia、Dialog Group、Frontken Corporation、Gas Malaysia、IGB Real Estate Investment Trust、Inari Amertron、Malayan Cement、Malaysian Pacific Industries、QL Resources、Sime Darby Property、Sunway Construction Group、TIME dotCom、United Plantations、Vitrox Corporation、Westports Holdingsである。これらの20社は、シーアイエムビー・リサーチ（CIMB Research）が11月25日に予想した顔ぶれと同じである。控えの候補（リザーブリスト）には、Bursa Malaysia、Genting Malaysia、Sunway REIT、UWC、Yinsonの5社が入った。</p><h3>2段階で組み入れ、Mid 70は50銘柄に</h3><p>新規の20社は、最終的な指数ウェートの50%で12月21日に組み入れ、残る50%は2027年6月の定期見直しで反映する。ザ・スターは、2027年6月21日に100%になると伝えている。既存の30銘柄は従来のウェートのままである。段階的に組み入れる目的は、売買が一時に集中するのを避け、運用側の入れ替えを円滑にすることだと、8月の記事は説明している。同じ見直しで、FTSE Bursa Malaysia Mid 70指数は70から50銘柄に減り、FTSE Bursa Malaysia Mid Cap Index（FBMMCAP）に改称される。Mid 70から外れる25社のうち20社は拡大後のFBM KLCIに移り、残る5社はAirAsia Group、Hap Seng Consolidated、Oriental Holdings、Tanco Holdings、Zetrix AIである。FBMMCAPには、MTT Shipping and Logistics、NationGate Holdings、SkyeChip、Southern Cable Group、TMK Chemicalの5社が新たに加わる。</p><h3>市場への影響と日系投資家の視点</h3><p>11月25日のザ・スターによると、CIMBリサーチは、新規20社が12月時点の指数に占める割合を合計で約8.9%と試算した。また、拡大により金融サービスの比率が約43%から約36.6%に下がり、これまで指数に入っていなかった技術や、消費、不動産、エネルギーの比重が高まるとみる。個別では、メイバンク（Malayan Banking）が12.9%から10.8%、パブリック・バンク（Public Bank）が11.4%から9.5%、CIMBグループが10.2%から8.5%、テナガ・ナショナル（Tenaga Nasional）が10.1%から8.4%に下がる試算である。ただし、同社は、FBM KLCIに連動する運用資金（パッシブ運用）の規模が限られるため、短期の影響は小幅にとどまる可能性があるとも指摘している。これらは12月の発表前に出た試算であり、実際の株価や資金の動きは12月21日以降に分かる。</p><p>日本の投資家にとっては、マレーシアの株式を市場全体の代表として見るときの物差しが変わることを意味する。銀行や公益に偏っていた指数に、医療、素材、物流、技術関連が加わり、現地で事業をする日系企業にとっては、取引先や競合の上場企業が指数に入るかどうかが、資金調達や知名度に影響する可能性がある。2027年6月の見直しで、残りのウェートがどう反映されるかが次の焦点となる。</p>",
+      "dataFigure": "70.5%",
+      "dataLabel": "拡大後のFBM KLCIが占める本市場の時価総額比率（従来の30銘柄は58.8%）",
+      "dataSource": "ブルサ・マレーシアとFTSEラッセルの共同声明（マレー・メール配信）、2026年12月3日",
+      "chart": {
+        "bars": [
+          {
+            "label": "従来30銘柄",
+            "value": 58.8,
+            "display": "58.8%"
+          },
+          {
+            "label": "50銘柄",
+            "value": 70.5,
+            "display": "70.5%"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "name": "Malay Mail（ベルナマ配信）",
+          "title": "Eco-Shop, KPJ Healthcare, Top Glove among 20 companies joining expanded Bursa Malaysia index on Dec 21",
+          "url": "https://www.malaymail.com/news/money/2026/12/03/eco-shop-kpj-healthcare-top-glove-among-20-companies-joining-expanded-bursa-malaysia-index-on-dec-21/245810",
+          "date": "2026-12-03"
+        },
+        {
+          "name": "The Star",
+          "title": "Additions to FBM KLCI expansion identified",
+          "url": "https://www.thestar.com.my/business/business-news/2026/11/25/additions-to-fbm-klci-expansion-identified",
+          "date": "2026-11-25"
+        },
+        {
+          "name": "The Star",
+          "title": "FBM KLCI to broaden to 50 constituent stocks",
+          "url": "https://www.thestar.com.my/business/business-news/2026/08/21/fbm-klci-to-broaden-to-50-constituent-stocks",
+          "date": "2026-08-21"
+        }
+      ],
+      "seoTitle": "FBM KLCI、12月21日に50銘柄へ 新規20社を発表",
+      "seoDescription": "ブルサ・マレーシアとFTSEラッセルが12月3日、FBM KLCIを12月21日に30から50銘柄へ拡大すると発表。新規20社にはシメ・ダービーやトップ・グローブが入り、カバー率は約70.5%に。",
+      "tags": [
+        "マレーシア",
+        "FBM KLCI",
+        "ブルサ・マレーシア",
+        "FTSEラッセル",
+        "Sime Darby",
+        "Top Glove",
+        "KPJ Healthcare",
+        "CIMBリサーチ"
+      ],
+      "publishAt": "2026-12-03T21:00:00+09:00",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/malaysia-fbm-klci-expands-to-50-stocks-dec-21-2026-20-new-constituents.png"
+    },
+    {
       "slug": "philippines-ppp-center-20-projects-p818-billion-award-before-marcos-term-end",
       "title": "フィリピンPPP庁、マルコス政権の任期内に20件・8,180億ペソの官民連携案件の発注を目指す",
       "country": "フィリピン",
@@ -25329,68 +25483,6 @@
       ],
       "language": "ja",
       "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/philippines-ppp-center-20-projects-p818-billion-award-before-marcos-term-end.png"
-    },
-    {
-      "slug": "malaysia-fbm-klci-expands-to-50-stocks-dec-21-2026-20-new-constituents",
-      "language": "ja",
-      "title": "FBM KLCI、12月21日に50銘柄へ拡大 新規20社を発表 時価総額カバー率は70.5%に",
-      "country": "マレーシア",
-      "category": "金融・市場",
-      "articleType": "news",
-      "lead": "ブルサ・マレーシアとFTSEラッセルは12月3日、マレーシアの代表株価指数FBM KLCIの構成銘柄を12月21日に30から50へ増やすと発表した。新規の20社にはシメ・ダービー、トップ・グローブ、KPJヘルスケアなどが入る。本市場の時価総額に占める比率は約58.8%から約70.5%に高まる。",
-      "summaryHtml": "<ul><li>ブルサ・マレーシア（Bursa Malaysia Bhd）とFTSEラッセル（FTSE Russell）が12月3日、共同声明でFBM KLCIの構成銘柄を2026年12月21日に30から50へ増やすと発表した。</li><li>新規の20社には、Eco-Shop Marketing、IJM、KPJ Healthcare、Sime Darby、Top Glove、Westports Holdingsなどが入る。</li><li>拡大後の指数は本市場の時価総額の約70.5%を占める。従来の30銘柄では約58.8%だった。</li><li>新規20社は、最終的な指数ウェートの50%で12月に組み入れる。残りの50%は2027年6月の定期見直しで反映する。既存の30銘柄は従来のウェートのままである。</li><li>FBM Mid 70指数は70から50銘柄に減らし、FBMMCAPに改称する。同じ12月21日付である。</li></ul>",
-      "bodyHtml": "<h3>何が決まったのか</h3><p>マレー・メール（Malay Mail、ベルナマ配信）によると、ブルサ・マレーシアとFTSEラッセルは12月3日の共同声明で、FBM KLCIの構成銘柄を12月21日付で30から50に増やすと明らかにした。今回発表された20社は第1段階にあたる。ブルサ・マレーシアのファド・モハメド（Fad'l Mohamed）最高経営責任者（CEO）は、8月の発表時に、拡大後の指数はマレーシア経済をより広く映すと述べていた（ザ・スター、The Star）。拡大後の指数は、本市場（メインマーケット）の時価総額の約70.5%を占める。従来の30銘柄の構成では約58.8%だった。FBM KLCIの銘柄数の見直しは、100銘柄から30銘柄に絞った2009年7月以来で、2026年8月にザ・スターが初の大幅な改定と報じていた。</p><p>新規の20社は、Eco-Shop Marketing、IJM Corporation、KPJ Healthcare、Sime Darby、Top Glove Corporation、Alliance Bank Malaysia、Dialog Group、Frontken Corporation、Gas Malaysia、IGB Real Estate Investment Trust、Inari Amertron、Malayan Cement、Malaysian Pacific Industries、QL Resources、Sime Darby Property、Sunway Construction Group、TIME dotCom、United Plantations、Vitrox Corporation、Westports Holdingsである。これらの20社は、シーアイエムビー・リサーチ（CIMB Research）が11月25日に予想した顔ぶれと同じである。控えの候補（リザーブリスト）には、Bursa Malaysia、Genting Malaysia、Sunway REIT、UWC、Yinsonの5社が入った。</p><h3>2段階で組み入れ、Mid 70は50銘柄に</h3><p>新規の20社は、最終的な指数ウェートの50%で12月21日に組み入れ、残る50%は2027年6月の定期見直しで反映する。ザ・スターは、2027年6月21日に100%になると伝えている。既存の30銘柄は従来のウェートのままである。段階的に組み入れる目的は、売買が一時に集中するのを避け、運用側の入れ替えを円滑にすることだと、8月の記事は説明している。同じ見直しで、FTSE Bursa Malaysia Mid 70指数は70から50銘柄に減り、FTSE Bursa Malaysia Mid Cap Index（FBMMCAP）に改称される。Mid 70から外れる25社のうち20社は拡大後のFBM KLCIに移り、残る5社はAirAsia Group、Hap Seng Consolidated、Oriental Holdings、Tanco Holdings、Zetrix AIである。FBMMCAPには、MTT Shipping and Logistics、NationGate Holdings、SkyeChip、Southern Cable Group、TMK Chemicalの5社が新たに加わる。</p><h3>市場への影響と日系投資家の視点</h3><p>11月25日のザ・スターによると、CIMBリサーチは、新規20社が12月時点の指数に占める割合を合計で約8.9%と試算した。また、拡大により金融サービスの比率が約43%から約36.6%に下がり、これまで指数に入っていなかった技術や、消費、不動産、エネルギーの比重が高まるとみる。個別では、メイバンク（Malayan Banking）が12.9%から10.8%、パブリック・バンク（Public Bank）が11.4%から9.5%、CIMBグループが10.2%から8.5%、テナガ・ナショナル（Tenaga Nasional）が10.1%から8.4%に下がる試算である。ただし、同社は、FBM KLCIに連動する運用資金（パッシブ運用）の規模が限られるため、短期の影響は小幅にとどまる可能性があるとも指摘している。これらは12月の発表前に出た試算であり、実際の株価や資金の動きは12月21日以降に分かる。</p><p>日本の投資家にとっては、マレーシアの株式を市場全体の代表として見るときの物差しが変わることを意味する。銀行や公益に偏っていた指数に、医療、素材、物流、技術関連が加わり、現地で事業をする日系企業にとっては、取引先や競合の上場企業が指数に入るかどうかが、資金調達や知名度に影響する可能性がある。2027年6月の見直しで、残りのウェートがどう反映されるかが次の焦点となる。</p>",
-      "dataFigure": "70.5%",
-      "dataLabel": "拡大後のFBM KLCIが占める本市場の時価総額比率（従来の30銘柄は58.8%）",
-      "dataSource": "ブルサ・マレーシアとFTSEラッセルの共同声明（マレー・メール配信）、2026年12月3日",
-      "chart": {
-        "bars": [
-          {
-            "label": "従来30銘柄",
-            "value": 58.8,
-            "display": "58.8%"
-          },
-          {
-            "label": "50銘柄",
-            "value": 70.5,
-            "display": "70.5%"
-          }
-        ]
-      },
-      "sources": [
-        {
-          "name": "Malay Mail（ベルナマ配信）",
-          "title": "Eco-Shop, KPJ Healthcare, Top Glove among 20 companies joining expanded Bursa Malaysia index on Dec 21",
-          "url": "https://www.malaymail.com/news/money/2026/12/03/eco-shop-kpj-healthcare-top-glove-among-20-companies-joining-expanded-bursa-malaysia-index-on-dec-21/245810",
-          "date": "2026-12-03"
-        },
-        {
-          "name": "The Star",
-          "title": "Additions to FBM KLCI expansion identified",
-          "url": "https://www.thestar.com.my/business/business-news/2026/11/25/additions-to-fbm-klci-expansion-identified",
-          "date": "2026-11-25"
-        },
-        {
-          "name": "The Star",
-          "title": "FBM KLCI to broaden to 50 constituent stocks",
-          "url": "https://www.thestar.com.my/business/business-news/2026/08/21/fbm-klci-to-broaden-to-50-constituent-stocks",
-          "date": "2026-08-21"
-        }
-      ],
-      "seoTitle": "FBM KLCI、12月21日に50銘柄へ 新規20社を発表",
-      "seoDescription": "ブルサ・マレーシアとFTSEラッセルが12月3日、FBM KLCIを12月21日に30から50銘柄へ拡大すると発表。新規20社にはシメ・ダービーやトップ・グローブが入り、カバー率は約70.5%に。",
-      "tags": [
-        "マレーシア",
-        "FBM KLCI",
-        "ブルサ・マレーシア",
-        "FTSEラッセル",
-        "Sime Darby",
-        "Top Glove",
-        "KPJ Healthcare",
-        "CIMBリサーチ"
-      ],
-      "publishAt": "2026-12-03T21:00:00+09:00",
-      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/malaysia-fbm-klci-expands-to-50-stocks-dec-21-2026-20-new-constituents.png"
     },
     {
       "slug": "thailand-gasohol-e10-up-0-75-baht-dec-3-oil-fuel-fund-deficit",
