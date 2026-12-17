@@ -1,0 +1,54 @@
+{
+  "slug": "singapore-admiralty-ec-site-sole-bid-sim-lian-208-million-428-psf-ppr",
+  "title": "シンガポールのEC用地入札、応札はシムリアンの1件 単価は10月より48%安",
+  "country": "シンガポール",
+  "category": "不動産・インフラ",
+  "articleType": "news",
+  "lead": "シンガポール北部センバワンのエグゼクティブ・コンドミニアム（EC）用地の入札が12月17日に締め切られ、応札はシムリアン・グループの1件だけだった。入札額は2.08億Sドルで、単価は10月の別の用地の最高額より約48%低い。13件の応札を集めた10月の入札から一転し、開発会社の慎重な姿勢が表れた。",
+  "summaryHtml": "<ul><li>アドミラルティ・ウォークのEC用地の入札は12月17日に締め切られ、応札はシムリアン・ランドとシムリアン・デベロップメントの共同1件だけだった。</li><li>入札額は2.08億Sドルで、容積率を加味した1平方フィートあたり約428Sドル。</li><li>10月のキャンベラ・ドライブの用地は13件の応札で最高825Sドルを付けており、今回はこれより約48%低い。</li><li>用地は99年の借地権で、約450戸の住宅を建てられる。</li></ul>",
+  "bodyHtml": "<h3>アナリストの予想を大きく下回る</h3><p>英字紙ストレーツ・タイムズ（The Straits Times）が転載したビジネス・タイムズ（The Business Times）の記事と、経済誌エッジ・シンガポール（The Edge Singapore）によると、北部センバワン地区のアドミラルティ・ウォーク（Admiralty Walk）のEC用地の入札が12月17日に締め切られた。応札はシムリアン・ランド（Sim Lian Land）とシムリアン・デベロップメント（Sim Lian Development）の共同による1件だけで、入札額は2億800万Sドル（約256億円）だった。</p><p>容積率を加味した延べ床面積1平方フィートあたりの単価は約428Sドル（約5.3万円）となる。ビジネス・タイムズが12月16日に聞いたアナリストの多くは、2〜6件の応札で700〜800Sドルを予想していた。用地の面積は1万2,893.3平方メートルで、容積率は3.5、最大延べ床面積は4万5,127平方メートル。99年の借地権で、約450戸の住宅を建てられる。</p><h3>10月の入札から一転</h3><p>10月に締め切られたキャンベラ・ドライブ（Canberra Drive）のEC用地の入札では13件の応札が集まり、最高額は1平方フィートあたり825Sドル（約10.1万円）と記録を更新していた。今回の単価はこれより約48%低い。エッジ・シンガポールによると、不動産仲介会社シンガポール・リアルターズ（Singapore Realtors Inc、SRI）のモハン・サンドラセゲラン（Mohan Sandrasegeran）調査・データ分析部門長は、落札されれば2016年8月のアンカーベール・レーン（Anchorvale Lane）の約355Sドル（約4.4万円）以来、10年超ぶりの低いEC用地の単価になると述べた。</p><p>ECは購入できる世帯の月収に上限がある住宅で、政府は5月、最低居住期間を5年から10年に延ばし、代金の後払いの制度を廃止するなどの見直しをした。8月には世帯月収の上限を1万6,000Sドル（約197万円）から1万8,000Sドル（約221万円）に引き上げた。今回はその後2件目のEC用地の入札となる。エッジ・シンガポールによると、ERAは不振の理由として、用地の魅力の弱さや北部でのECの供給の多さに加え、初回購入者の優先期間が延びて販売期間が長くなる見込みを挙げた。</p><h3>落札するかは住宅開発庁が判断</h3><p>エッジ・シンガポールによると、ERAシンガポール（ERA Singapore）のユージン・リム（Eugene Lim）キー・エグゼクティブ・オフィサーは、住宅開発庁（HDB）が落札の判断で、応札が1社だけでこの価格であることを考慮しうると述べた。ビジネス・タイムズも、今回の入札が落札に至るか疑問視されていると伝えている。HDBの判断はまだ示されていない。シンガポールの住宅開発に参加する日系の不動産会社にとっても、政府の用地売却の価格の動きは事業の採算を考える材料となり、HDBの決定と次の入札の結果が注目される。</p>",
+  "dataFigure": "約48%安",
+  "dataLabel": "10月のEC用地の最高単価との比較",
+  "dataSource": "ビジネス・タイムズ（ストレーツ・タイムズ転載）、エッジ・シンガポール、2026年12月17日",
+  "chart": {
+    "bars": [
+      {
+        "label": "10月",
+        "value": 825,
+        "display": "825Sドル"
+      },
+      {
+        "label": "今回",
+        "value": 428.2,
+        "display": "428Sドル"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "name": "The Straits Times（The Business Times）",
+      "title": "Sim Lian jolts EC market with low $428 psf ppr sole bid for Admiralty Walk site at $208 million",
+      "url": "https://www.straitstimes.com/business/property/sim-lian-jolts-ec-market-with-low-428-psf-ppr-sole-bid-for-admiralty-walk-site-at-208-million",
+      "date": "2026-12-17"
+    },
+    {
+      "name": "The Edge Singapore",
+      "title": "At $208 mil or $428 psf ppr, Sim Lian Group is sole bidder for Admiralty Drive EC GLS site",
+      "url": "https://www.theedgesingapore.com/cityandcountry/gls-sites/208-mil-or-428-psf-ppr-sim-lian-group-sole-bidder-admiralty-drive-ec-gls",
+      "date": "2026-12-17"
+    }
+  ],
+  "seoTitle": "シンガポールEC用地、応札1件で単価48%安",
+  "seoDescription": "シンガポール・センバワンのEC用地入札で応札はシムリアン・グループの1件のみ。入札額2.08億Sドルで、単価は10月の最高額より約48%低かった。",
+  "tags": [
+    "シンガポール",
+    "エグゼクティブ・コンドミニアム",
+    "シムリアン",
+    "Sim Lian",
+    "住宅開発庁",
+    "政府用地売却"
+  ],
+  "publishAt": "2026-12-18T02:50:00+09:00",
+  "language": "ja",
+  "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/singapore-admiralty-ec-site-sole-bid-sim-lian-208-million-428-psf-ppr.png"
+}

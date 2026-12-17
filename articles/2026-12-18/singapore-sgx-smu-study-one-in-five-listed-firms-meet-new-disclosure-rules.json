@@ -1,0 +1,60 @@
+{
+  "slug": "singapore-sgx-smu-study-one-in-five-listed-firms-meet-new-disclosure-rules",
+  "title": "シンガポール上場527社、新開示ルールを満たすのは2割 SGXとSMUが調査",
+  "country": "シンガポール",
+  "category": "金融・市場",
+  "articleType": "news",
+  "lead": "シンガポール取引所（SGX）とシンガポール経営大学（SMU）は12月17日、SGXに一次上場する527社の年次報告書と企業サイトを調べ、新たに義務となる4項目の開示をすべて満たす会社は約2割にとどまると発表した。時価総額の大きい会社ほど対応が進んでおり、中小型株の対応の遅れが目立つ。",
+  "summaryHtml": "<ul><li>SGXとSMUは、2026年5月31日までに公表された527社の2025年度の年次報告書を評価した。</li><li>役員報酬の業績指標、配当方針、IRサイト、投資家との対話の4項目をすべて開示していたのは約5社に1社。</li><li>時価総額10億Sドル超の会社では63%が満たした一方、3億Sドル未満では7%にとどまった。</li><li>新ルールは2027年1月1日以降に始まる会計年度の年次報告書から適用される（エッジ・シンガポール）。</li></ul>",
+  "bodyHtml": "<h3>4項目の開示、満たすのは約2割</h3><p>英字紙ストレーツ・タイムズ（The Straits Times）と経済誌エッジ・シンガポール（The Edge Singapore）によると、SGXの規制部門SGXレグコ（SGX RegCo）とシンガポール経営大学（Singapore Management University、SMU）は12月17日、上場会社の開示状況の調査結果を公表した。対象は、2026年5月31日までに公表されたSGXに一次上場する527社（上場投資信託と重複上場を除く）の2025年度の年次報告書と企業サイトである。</p><p>SGXレグコは、メインボードとカタリストのすべての上場会社に、役員報酬の重要業績評価指標（KPI）の明示、配当方針、IRサイトの設置、投資家との対話の説明の4項目の開示を求める。調査では、4項目をすべて満たしていたのは約5社に1社だった。報酬のKPIを明示していたのは約55%、配当方針を記載していたのは39%、IRサイトを設けていたのは92%だった。</p><h3>時価総額で大きな差</h3><p>対応には規模による差が大きい。時価総額10億Sドル（約1,230億円）超の会社では63%が4項目をすべて満たしたが、3億Sドル（約370億円）未満の会社では7%にとどまった。ストレーツ・タイムズによると、主要株価指数STIを構成する30社では81%が満たしていた。エッジ・シンガポールによると、3億〜10億Sドルの会社では34%で、ヘルスケアの34社では4項目すべてを開示した会社はなかった。</p><p>中身にも課題がある。報酬が業績に連動すると述べた会社は96%に上ったが、各指標の比重まで開示したのは2%だった。配当方針でも、算式を示したのは26%、資本還元の枠組みを説明したのは3%にとどまった。投資家との対話の種類を説明した会社は45%、頻度まで示したのは23%だった。SGXレグコのタン・ブン・ジン（Tan Boon Gin）最高経営責任者は、今回の報告書を今後の進捗を測る基準にすると説明した。</p><h3>市場の底上げ策の一環</h3><p>エッジ・シンガポールによると、新ルールはSGXレグコが9月23日に発表したもので、2027年1月1日以降に始まる会計年度の年次報告書から開示が必要になる。開示の底上げで、上場会社に対する投資家の評価を高める狙いがあるとみられる。現地株に投資する日本の機関投資家や、シンガポールに上場する会社と取引する日系企業にとっても、報酬や配当の方針の開示が比較の材料として重みを増しそうだ。</p>",
+  "dataFigure": "約5社に1社",
+  "dataLabel": "4項目の開示をすべて満たした上場会社の割合",
+  "dataSource": "SGXレグコ、SMU（ストレーツ・タイムズ、2026年12月17日）",
+  "chart": {
+    "bars": [
+      {
+        "label": "10億超",
+        "value": 63,
+        "display": "63%"
+      },
+      {
+        "label": "3〜10億",
+        "value": 34,
+        "display": "34%"
+      },
+      {
+        "label": "3億未満",
+        "value": 7,
+        "display": "7%"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "name": "The Straits Times",
+      "title": "Only 1 in 5 companies listed on SGX meet enhanced disclosure requirements: Study",
+      "url": "https://www.straitstimes.com/business/companies-markets/only-1-in-5-sgx-listed-companies-meet-enhanced-disclosure-requirements-sgx-smu-study",
+      "date": "2026-12-17"
+    },
+    {
+      "name": "The Edge Singapore",
+      "title": "Small companies lag behind large companies in disclosing remuneration and dividend policies, says SGX RegCo and SMU",
+      "url": "https://www.theedgesingapore.com/news/environmental-social-and-governance/small-companies-lag-behind-large-companies-disclosing",
+      "date": "2026-12-17"
+    }
+  ],
+  "seoTitle": "SGX上場社、新開示基準を満たすのは2割",
+  "seoDescription": "SGXとシンガポール経営大学の調査で、上場527社のうち新たに義務となる4項目の開示をすべて満たすのは約5社に1社。時価総額で対応に大きな差がある。",
+  "tags": [
+    "シンガポール",
+    "SGX",
+    "SGXレグコ",
+    "シンガポール経営大学",
+    "情報開示",
+    "配当方針",
+    "役員報酬"
+  ],
+  "publishAt": "2026-12-18T02:40:00+09:00",
+  "language": "ja",
+  "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/singapore-sgx-smu-study-one-in-five-listed-firms-meet-new-disclosure-rules.png"
+}

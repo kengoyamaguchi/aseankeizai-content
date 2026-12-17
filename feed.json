@@ -1,7 +1,561 @@
 {
-  "generatedAt": "2026-12-17T17:27:39+09:00",
+  "generatedAt": "2026-12-18T00:35:16+09:00",
   "site": "東南アジア経済新聞",
   "articles": [
+    {
+      "slug": "singapore-admiralty-ec-site-sole-bid-sim-lian-208-million-428-psf-ppr",
+      "title": "シンガポールのEC用地入札、応札はシムリアンの1件 単価は10月より48%安",
+      "country": "シンガポール",
+      "category": "不動産・インフラ",
+      "articleType": "news",
+      "lead": "シンガポール北部センバワンのエグゼクティブ・コンドミニアム（EC）用地の入札が12月17日に締め切られ、応札はシムリアン・グループの1件だけだった。入札額は2.08億Sドルで、単価は10月の別の用地の最高額より約48%低い。13件の応札を集めた10月の入札から一転し、開発会社の慎重な姿勢が表れた。",
+      "summaryHtml": "<ul><li>アドミラルティ・ウォークのEC用地の入札は12月17日に締め切られ、応札はシムリアン・ランドとシムリアン・デベロップメントの共同1件だけだった。</li><li>入札額は2.08億Sドルで、容積率を加味した1平方フィートあたり約428Sドル。</li><li>10月のキャンベラ・ドライブの用地は13件の応札で最高825Sドルを付けており、今回はこれより約48%低い。</li><li>用地は99年の借地権で、約450戸の住宅を建てられる。</li></ul>",
+      "bodyHtml": "<h3>アナリストの予想を大きく下回る</h3><p>英字紙ストレーツ・タイムズ（The Straits Times）が転載したビジネス・タイムズ（The Business Times）の記事と、経済誌エッジ・シンガポール（The Edge Singapore）によると、北部センバワン地区のアドミラルティ・ウォーク（Admiralty Walk）のEC用地の入札が12月17日に締め切られた。応札はシムリアン・ランド（Sim Lian Land）とシムリアン・デベロップメント（Sim Lian Development）の共同による1件だけで、入札額は2億800万Sドル（約256億円）だった。</p><p>容積率を加味した延べ床面積1平方フィートあたりの単価は約428Sドル（約5.3万円）となる。ビジネス・タイムズが12月16日に聞いたアナリストの多くは、2〜6件の応札で700〜800Sドルを予想していた。用地の面積は1万2,893.3平方メートルで、容積率は3.5、最大延べ床面積は4万5,127平方メートル。99年の借地権で、約450戸の住宅を建てられる。</p><h3>10月の入札から一転</h3><p>10月に締め切られたキャンベラ・ドライブ（Canberra Drive）のEC用地の入札では13件の応札が集まり、最高額は1平方フィートあたり825Sドル（約10.1万円）と記録を更新していた。今回の単価はこれより約48%低い。エッジ・シンガポールによると、不動産仲介会社シンガポール・リアルターズ（Singapore Realtors Inc、SRI）のモハン・サンドラセゲラン（Mohan Sandrasegeran）調査・データ分析部門長は、落札されれば2016年8月のアンカーベール・レーン（Anchorvale Lane）の約355Sドル（約4.4万円）以来、10年超ぶりの低いEC用地の単価になると述べた。</p><p>ECは購入できる世帯の月収に上限がある住宅で、政府は5月、最低居住期間を5年から10年に延ばし、代金の後払いの制度を廃止するなどの見直しをした。8月には世帯月収の上限を1万6,000Sドル（約197万円）から1万8,000Sドル（約221万円）に引き上げた。今回はその後2件目のEC用地の入札となる。エッジ・シンガポールによると、ERAは不振の理由として、用地の魅力の弱さや北部でのECの供給の多さに加え、初回購入者の優先期間が延びて販売期間が長くなる見込みを挙げた。</p><h3>落札するかは住宅開発庁が判断</h3><p>エッジ・シンガポールによると、ERAシンガポール（ERA Singapore）のユージン・リム（Eugene Lim）キー・エグゼクティブ・オフィサーは、住宅開発庁（HDB）が落札の判断で、応札が1社だけでこの価格であることを考慮しうると述べた。ビジネス・タイムズも、今回の入札が落札に至るか疑問視されていると伝えている。HDBの判断はまだ示されていない。シンガポールの住宅開発に参加する日系の不動産会社にとっても、政府の用地売却の価格の動きは事業の採算を考える材料となり、HDBの決定と次の入札の結果が注目される。</p>",
+      "dataFigure": "約48%安",
+      "dataLabel": "10月のEC用地の最高単価との比較",
+      "dataSource": "ビジネス・タイムズ（ストレーツ・タイムズ転載）、エッジ・シンガポール、2026年12月17日",
+      "chart": {
+        "bars": [
+          {
+            "label": "10月",
+            "value": 825,
+            "display": "825Sドル"
+          },
+          {
+            "label": "今回",
+            "value": 428.2,
+            "display": "428Sドル"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "name": "The Straits Times（The Business Times）",
+          "title": "Sim Lian jolts EC market with low $428 psf ppr sole bid for Admiralty Walk site at $208 million",
+          "url": "https://www.straitstimes.com/business/property/sim-lian-jolts-ec-market-with-low-428-psf-ppr-sole-bid-for-admiralty-walk-site-at-208-million",
+          "date": "2026-12-17"
+        },
+        {
+          "name": "The Edge Singapore",
+          "title": "At $208 mil or $428 psf ppr, Sim Lian Group is sole bidder for Admiralty Drive EC GLS site",
+          "url": "https://www.theedgesingapore.com/cityandcountry/gls-sites/208-mil-or-428-psf-ppr-sim-lian-group-sole-bidder-admiralty-drive-ec-gls",
+          "date": "2026-12-17"
+        }
+      ],
+      "seoTitle": "シンガポールEC用地、応札1件で単価48%安",
+      "seoDescription": "シンガポール・センバワンのEC用地入札で応札はシムリアン・グループの1件のみ。入札額2.08億Sドルで、単価は10月の最高額より約48%低かった。",
+      "tags": [
+        "シンガポール",
+        "エグゼクティブ・コンドミニアム",
+        "シムリアン",
+        "Sim Lian",
+        "住宅開発庁",
+        "政府用地売却"
+      ],
+      "publishAt": "2026-12-18T02:50:00+09:00",
+      "language": "ja",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/singapore-admiralty-ec-site-sole-bid-sim-lian-208-million-428-psf-ppr.png"
+    },
+    {
+      "slug": "singapore-sgx-smu-study-one-in-five-listed-firms-meet-new-disclosure-rules",
+      "title": "シンガポール上場527社、新開示ルールを満たすのは2割 SGXとSMUが調査",
+      "country": "シンガポール",
+      "category": "金融・市場",
+      "articleType": "news",
+      "lead": "シンガポール取引所（SGX）とシンガポール経営大学（SMU）は12月17日、SGXに一次上場する527社の年次報告書と企業サイトを調べ、新たに義務となる4項目の開示をすべて満たす会社は約2割にとどまると発表した。時価総額の大きい会社ほど対応が進んでおり、中小型株の対応の遅れが目立つ。",
+      "summaryHtml": "<ul><li>SGXとSMUは、2026年5月31日までに公表された527社の2025年度の年次報告書を評価した。</li><li>役員報酬の業績指標、配当方針、IRサイト、投資家との対話の4項目をすべて開示していたのは約5社に1社。</li><li>時価総額10億Sドル超の会社では63%が満たした一方、3億Sドル未満では7%にとどまった。</li><li>新ルールは2027年1月1日以降に始まる会計年度の年次報告書から適用される（エッジ・シンガポール）。</li></ul>",
+      "bodyHtml": "<h3>4項目の開示、満たすのは約2割</h3><p>英字紙ストレーツ・タイムズ（The Straits Times）と経済誌エッジ・シンガポール（The Edge Singapore）によると、SGXの規制部門SGXレグコ（SGX RegCo）とシンガポール経営大学（Singapore Management University、SMU）は12月17日、上場会社の開示状況の調査結果を公表した。対象は、2026年5月31日までに公表されたSGXに一次上場する527社（上場投資信託と重複上場を除く）の2025年度の年次報告書と企業サイトである。</p><p>SGXレグコは、メインボードとカタリストのすべての上場会社に、役員報酬の重要業績評価指標（KPI）の明示、配当方針、IRサイトの設置、投資家との対話の説明の4項目の開示を求める。調査では、4項目をすべて満たしていたのは約5社に1社だった。報酬のKPIを明示していたのは約55%、配当方針を記載していたのは39%、IRサイトを設けていたのは92%だった。</p><h3>時価総額で大きな差</h3><p>対応には規模による差が大きい。時価総額10億Sドル（約1,230億円）超の会社では63%が4項目をすべて満たしたが、3億Sドル（約370億円）未満の会社では7%にとどまった。ストレーツ・タイムズによると、主要株価指数STIを構成する30社では81%が満たしていた。エッジ・シンガポールによると、3億〜10億Sドルの会社では34%で、ヘルスケアの34社では4項目すべてを開示した会社はなかった。</p><p>中身にも課題がある。報酬が業績に連動すると述べた会社は96%に上ったが、各指標の比重まで開示したのは2%だった。配当方針でも、算式を示したのは26%、資本還元の枠組みを説明したのは3%にとどまった。投資家との対話の種類を説明した会社は45%、頻度まで示したのは23%だった。SGXレグコのタン・ブン・ジン（Tan Boon Gin）最高経営責任者は、今回の報告書を今後の進捗を測る基準にすると説明した。</p><h3>市場の底上げ策の一環</h3><p>エッジ・シンガポールによると、新ルールはSGXレグコが9月23日に発表したもので、2027年1月1日以降に始まる会計年度の年次報告書から開示が必要になる。開示の底上げで、上場会社に対する投資家の評価を高める狙いがあるとみられる。現地株に投資する日本の機関投資家や、シンガポールに上場する会社と取引する日系企業にとっても、報酬や配当の方針の開示が比較の材料として重みを増しそうだ。</p>",
+      "dataFigure": "約5社に1社",
+      "dataLabel": "4項目の開示をすべて満たした上場会社の割合",
+      "dataSource": "SGXレグコ、SMU（ストレーツ・タイムズ、2026年12月17日）",
+      "chart": {
+        "bars": [
+          {
+            "label": "10億超",
+            "value": 63,
+            "display": "63%"
+          },
+          {
+            "label": "3〜10億",
+            "value": 34,
+            "display": "34%"
+          },
+          {
+            "label": "3億未満",
+            "value": 7,
+            "display": "7%"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "name": "The Straits Times",
+          "title": "Only 1 in 5 companies listed on SGX meet enhanced disclosure requirements: Study",
+          "url": "https://www.straitstimes.com/business/companies-markets/only-1-in-5-sgx-listed-companies-meet-enhanced-disclosure-requirements-sgx-smu-study",
+          "date": "2026-12-17"
+        },
+        {
+          "name": "The Edge Singapore",
+          "title": "Small companies lag behind large companies in disclosing remuneration and dividend policies, says SGX RegCo and SMU",
+          "url": "https://www.theedgesingapore.com/news/environmental-social-and-governance/small-companies-lag-behind-large-companies-disclosing",
+          "date": "2026-12-17"
+        }
+      ],
+      "seoTitle": "SGX上場社、新開示基準を満たすのは2割",
+      "seoDescription": "SGXとシンガポール経営大学の調査で、上場527社のうち新たに義務となる4項目の開示をすべて満たすのは約5社に1社。時価総額で対応に大きな差がある。",
+      "tags": [
+        "シンガポール",
+        "SGX",
+        "SGXレグコ",
+        "シンガポール経営大学",
+        "情報開示",
+        "配当方針",
+        "役員報酬"
+      ],
+      "publishAt": "2026-12-18T02:40:00+09:00",
+      "language": "ja",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/singapore-sgx-smu-study-one-in-five-listed-firms-meet-new-disclosure-rules.png"
+    },
+    {
+      "slug": "indonesia-european-parliament-approves-ieu-cepa-ipa-471-votes-jan-2027",
+      "title": "欧州議会、インドネシアとのCEPAを賛成471で承認 2027年1月の暫定適用へ前進",
+      "country": "インドネシア",
+      "category": "貿易・物流",
+      "articleType": "news",
+      "lead": "欧州議会は12月16日、インドネシア・EU包括的経済連携協定（IEU-CEPA）と投資保護協定を本会議で承認した。インドネシア政府は2027年1月1日の暫定適用をめざしており、EU側の議会手続きが終わったことで関税撤廃の開始が近づいた。EU向けに輸出する現地の日系製造業にも関わる。",
+      "summaryHtml": "<ul><li>欧州議会は12月16日のストラスブールの本会議で、IEU-CEPAを賛成471、反対91、棄権80で承認した。</li><li>投資保護協定（IPA）は賛成528、反対75、棄権40で承認された。</li><li>インドネシアは大統領規則2026年第122号と第123号で両協定を批准している。</li><li>インドネシアの報道によると、双方の正式な通知の交換を経て、2027年1月1日から暫定適用となる見通し。</li></ul>",
+      "bodyHtml": "<h3>欧州議会が2協定を承認</h3><p>欧州議会の発表と、国営アンタラ通信（Antara）、経済メディアのCNBCインドネシアの報道によると、欧州議会は12月16日、フランスのストラスブールで開いた本会議で、インドネシアとEUの包括的経済連携協定（IEU-CEPA）を賛成471、反対91、棄権80で承認した。あわせて投資保護協定（IPA）も賛成528、反対75、棄権40で承認した。欧州議会は、EU理事会が両協定を正式に締結できるようになったとしている。</p><p>インドネシア側は大統領規則（Perpres）2026年第122号と第123号で批准を済ませた。アンタラ通信とCNBCインドネシアによると、双方が外交経路で正式な通知を交わしたうえで、2027年1月1日から暫定的に適用される見通しだ。欧州議会の発表自体は適用の開始日に触れていない。</p><h3>「10年の交渉の節目」</h3><p>アイルランガ・ハルタルト（Airlangga Hartarto）経済担当調整相は、議会の承認を10年にわたる交渉の節目だと評価し、世界経済の先行きが不透明ななかで企業に信頼の合図を送るものだと述べた。製造業、農水産の加工品、環境関連産業、デジタル経済でEU市場への参入が広がることに期待を示し、投資保護協定については、資源の川下産業やクリーンエネルギー、技術の分野で欧州からの投資を呼び込めるとした。中小零細企業を含む事業者に恩恵が行き渡るよう、各省で連携して実施するという。</p><p>アンタラ通信の英語版によると、経済担当調整省のスシウィジョノ・ムギアルソ（Susiwijono Moegiarso）官房長は16日、ゼロ関税を1月1日から始めることをめざすと述べた。例えばインドネシア産の履物には現在EUで平均約17%の関税がかかっており、これがゼロになる見込みだという。同氏によると、インドネシアがEUの一般特恵関税（GSP）を受けられる資格は2026年12月末で切れるため、協定の適用が予定どおり始まるかどうかは輸出企業の関税負担に直結する。</p><h3>日系の輸出拠点にも追い風</h3><p>インドネシアの拠点から欧州に製品を輸出している日系企業にとっても、関税の撤廃は価格競争力を高める材料になるとみられる。一方、適用には双方の通知の交換が必要で、品目ごとの関税の撤廃の日程や原産地規則の運用は今後の詳細の公表を待つ必要がある。年明けの適用が予定どおり実現するか、通知の交換の時期が当面の焦点となる。</p>",
+      "dataFigure": "賛成471",
+      "dataLabel": "欧州議会のIEU-CEPA承認の賛成票（反対91、棄権80）",
+      "dataSource": "欧州議会、2026年12月16日の本会議",
+      "chart": {
+        "bars": [
+          {
+            "label": "CEPA賛成",
+            "value": 471,
+            "display": "471"
+          },
+          {
+            "label": "CEPA反対",
+            "value": 91,
+            "display": "91"
+          },
+          {
+            "label": "IPA賛成",
+            "value": 528,
+            "display": "528"
+          },
+          {
+            "label": "IPA反対",
+            "value": 75,
+            "display": "75"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "name": "European Parliament",
+          "title": "More trade with Indonesia, less dependence on China",
+          "url": "https://www.europarl.europa.eu/news/en/press-room/20261210IPR49335/more-trade-with-indonesia-less-dependence-on-china",
+          "date": "2026-12-16"
+        },
+        {
+          "name": "Antara",
+          "title": "Parlemen Eropa setujui IEU-CEPA dan IPA, resmi berlaku 1 Januari 2027",
+          "url": "https://www.antaranews.com/berita/5926382",
+          "date": "2026-12-17"
+        },
+        {
+          "name": "CNBC Indonesia",
+          "title": "Parlemen EU Sahkan Perjanjian Dagang RI-Eropa, Berlaku 1 Januari 2027!",
+          "url": "https://www.cnbcindonesia.com/news/20261217080815-4-794947/parlemen-eu-sahkan-perjanjian-dagang-ri-eropa-berlaku-1-januari-2027",
+          "date": "2026-12-17"
+        },
+        {
+          "name": "Antara",
+          "title": "Indonesia targets January 1 rollout for zero-percent IEU-CEPA tariffs",
+          "url": "https://en.antaranews.com/news/450365/indonesia-targets-january-1-rollout-for-zero-percent-ieu-cepa-tariffs",
+          "date": "2026-12-17"
+        }
+      ],
+      "seoTitle": "欧州議会、対インドネシアCEPAを承認",
+      "seoDescription": "欧州議会が12月16日、インドネシア・EU包括的経済連携協定を賛成471で、投資保護協定を賛成528で承認した。2027年1月1日の暫定適用をめざす。",
+      "tags": [
+        "インドネシア",
+        "EU",
+        "IEU-CEPA",
+        "欧州議会",
+        "投資保護協定",
+        "アイルランガ・ハルタルト",
+        "GSP"
+      ],
+      "publishAt": "2026-12-18T02:30:00+09:00",
+      "language": "ja",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/indonesia-european-parliament-approves-ieu-cepa-ipa-471-votes-jan-2027.png"
+    },
+    {
+      "slug": "vietnam-fuel-prices-cut-dec-17-2026-diesel-down-1617-dong",
+      "title": "ベトナム、ガソリン・軽油を一斉値下げ 軽油は1リットル1,617ドン安の2万2,188ドン",
+      "country": "ベトナム",
+      "category": "エネルギー・環境",
+      "articleType": "news",
+      "lead": "ベトナムの商工省と財務省は12月17日、ガソリンと軽油などの小売上限価格を同日15時から一斉に引き下げた。軽油は1リットル1,617ドン下がり2万2,188ドンとなった。軽油の国際価格の平均が前の期間より8%余り下がったことなどを反映した。物流や製造のコストを和らげる材料となる。",
+      "summaryHtml": "<ul><li>12月17日15時から、E5RON92ガソリンは586ドン安の1リットル1万7,342ドン、E10RON95-IIIは689ドン安の1万8,044ドンを上限とした。</li><li>軽油（0.05S）は1,617ドン安の2万2,188ドン、重油は955ドン安の1キロ1万7,408ドンとなった。</li><li>価格安定基金は軽油に1リットル200ドンを積み立て、全品目で取り崩しはなかった。</li><li>12月10〜17日の国際価格の平均は、軽油が前の期間より8.25%、ガソリン（RON92）が3.73%下がった。</li></ul>",
+      "bodyHtml": "<h3>軽油の下げ幅が最大</h3><p>経済誌ベトナム・エコノミー（VnEconomy）、国営通信系のベトナムプラス（VietnamPlus）、共産党機関紙ニャンザン（Nhân Dân）によると、商工省と財務省は12月17日、ガソリンなどの小売上限価格の調整を発表し、同日15時から適用した。バイオ燃料を混ぜたE5RON92ガソリンは1リットル586ドン下がり1万7,342ドン（約106円）、E10RON95-IIIは689ドン下がり1万8,044ドンを上限とした。</p><p>下げ幅が最も大きかったのは軽油（0.05S）で、1,617ドン安い2万2,188ドン（約135円）となった。重油（180CST 3.5S）は1キロあたり955ドン下がり1万7,408ドンとなった。価格安定基金については、軽油に1リットルあたり200ドンを積み立て、ガソリンと重油には積み立ても取り崩しもしない。全品目で基金の取り崩しはなかった。</p><h3>国際価格の下落を反映</h3><p>VnEconomyが伝えた商工省の数字では、12月10日から17日までの国際価格の平均は、前の期間と比べてRON92が3.73%、RON95が4.48%、軽油が8.25%、重油が6.35%下がった。軽油の下落率がガソリンの約2倍に達したことが、今回の下げ幅の差につながった。</p><p>ベトナムでは燃料の小売価格を政府が定期的に見直しており、今回は12月10日の前回調整から1週間での見直しとなった。今回の調整で、価格安定基金を取り崩さずに値下げできたことになる。</p><h3>物流費や物価に追い風</h3><p>軽油はトラック輸送や建設機械、漁業などで広く使われ、値下げは物流費や製造コストの低下につながるとみられる。ベトナムに生産拠点を置く日系の製造業や物流会社にとっても、輸送費の負担が和らぐ材料となる。年末からテト（旧正月）にかけては人や物の移動が増える時期で、燃料価格の下落が物価の安定にどこまで効くかが注目される。一方、国際価格は週ごとの振れが大きく、次回以降の調整の方向は国際市場の動き次第となる。</p>",
+      "dataFigure": "1,617ドン",
+      "dataLabel": "軽油1リットルあたりの値下げ幅",
+      "dataSource": "ベトナム商工省・財務省（VnEconomy、2026年12月17日）",
+      "chart": {
+        "bars": [
+          {
+            "label": "RON92",
+            "value": 3.73,
+            "display": "-3.73%"
+          },
+          {
+            "label": "RON95",
+            "value": 4.48,
+            "display": "-4.48%"
+          },
+          {
+            "label": "軽油",
+            "value": 8.25,
+            "display": "-8.25%"
+          },
+          {
+            "label": "重油",
+            "value": 6.35,
+            "display": "-6.35%"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "name": "VnEconomy",
+          "title": "Giá xăng dầu đồng loạt giảm mạnh",
+          "url": "https://vneconomy.vn/gia-xang-dau-dong-loat-giam-manh-1310901.htm",
+          "date": "2026-12-17"
+        },
+        {
+          "name": "VietnamPlus",
+          "title": "Giá xăng dầu hôm nay 17/12: E10 còn 18.044 đồng/lít",
+          "url": "https://www.vietnamplus.vn/gia-xang-dau-dong-loat-giam-e10-con-18044-dong-va-dau-diesel-ve-muc-22188-dong-post1155171.vnp",
+          "date": "2026-12-17"
+        },
+        {
+          "name": "Nhân Dân",
+          "title": "Giá xăng dầu đồng loạt giảm mạnh từ 15 giờ ngày 17/12",
+          "url": "https://nhandan.vn/gia-xang-dau-dong-loat-giam-manh-tu-15-gio-ngay-1712-post1011154.html",
+          "date": "2026-12-17"
+        }
+      ],
+      "seoTitle": "ベトナム燃料値下げ、軽油1,617ドン安",
+      "seoDescription": "ベトナム商工省と財務省が12月17日、ガソリンと軽油の小売上限価格を一斉に引き下げた。軽油は1,617ドン安の2万2,188ドン。国際価格の下落を反映した。",
+      "tags": [
+        "ベトナム",
+        "ガソリン",
+        "軽油",
+        "商工省",
+        "財務省",
+        "価格安定基金",
+        "燃料価格"
+      ],
+      "publishAt": "2026-12-18T02:20:00+09:00",
+      "language": "ja",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/vietnam-fuel-prices-cut-dec-17-2026-diesel-down-1617-dong.png"
+    },
+    {
+      "slug": "malaysia-anwar-sarawak-gas-distribution-settled-petronas-petros-commercial-talks",
+      "title": "マレーシア首相、サラワクのガス流通は「決着」 ペトロナスとペトロスの商業条件が残る",
+      "country": "マレーシア",
+      "category": "エネルギー・環境",
+      "articleType": "news",
+      "lead": "マレーシアのアンワル首相は12月17日、サラワク州の天然ガス流通をめぐる連邦と州の対立について、政策面の主な争点は決着したと述べた。残るのは国営ペトロナスと州営ペトロスの商業的な条件で、首相は年内の決着を望んでいる。州内でガスを使う企業の契約の先行きに関わる。",
+      "summaryHtml": "<ul><li>アンワル首相は12月17日、編集幹部との年末の会見で、サラワク州のガス流通の主な政策面の争点は決着したと述べた。州による川下部門の管理も含む。</li><li>上流の既存の契約上の義務も決着し、残るのはペトロナスとペトロスの商業的な事項だとした。</li><li>首相は年内の決着を望み、必要ならあと数週間かかる可能性にも触れた（ベルナマ）。</li><li>フリー・マレーシア・トゥデイによると、連邦裁判所の元判事が約6か月、両社の協議を仲介している。</li></ul>",
+      "bodyHtml": "<h3>政策面は決着、残るは商業条件</h3><p>マレーシアの国営通信ベルナマ（Bernama）とニュースサイトのフリー・マレーシア・トゥデイ（FMT）によると、アンワル・イブラヒム（Anwar Ibrahim）首相は12月17日、首相公邸で開いた報道機関の編集幹部との年末の会見で、サラワク州の天然ガス流通をめぐる主な政策面の対立は決着したと述べた。州が川下部門を管理することも含まれる。上流部門の既存の契約上の義務についても決着したという。</p><p>残るのは、国営石油会社ペトロナス（Petroliam Nasional Bhd、Petronas）と州営のペトロリアム・サラワク（Petroleum Sarawak Bhd、Petros）の間の商業的な事項である。首相は「Remaining are commercial decisions」（残るのは商業上の判断だ）と述べた。両社は決着に向けた仕組みを設けており、協議は順調に進んでいるという。</p><h3>年内決着を望むが、延びる可能性も</h3><p>ベルナマによると、首相は年内の決着を望みつつ、必要ならあと数週間かかる可能性もあると述べた。FMTは交渉の期限を12月31日と伝えている。FMTによると、連邦裁判所の元判事が約6か月にわたり両社の協議を手助けしているが、氏名は明らかにされていない。ペトロナスとサラワク州政府は、それぞれ連邦裁判所に権限の明確化を求める申し立てをしている。</p><p>FMTによると、役割の分担は、海上をペトロナス、陸上をペトロスとする方向で、12月4日にはファディラ・ユソフ（Fadillah Yusof）副首相が協議は最終段階に近いと述べていた。首相はまた、ビントゥル港のサラワク州への移管に伴う18億リンギ（約700億円）の支払いを、マレーシア協定1963（MA63）の履行の例に挙げた。</p><h3>州内のガス利用企業に影響</h3><p>連邦と州の対立は、資源の権限をめぐる長年の争点で、今回の発言で政策面の整理は一歩進んだ形だ。ペトロスが州内のガス流通を担う形が固まれば、州内でガスを買う企業の契約相手や価格の決め方が変わる可能性がある。商業条件の中身や合意の時期はまだ示されておらず、ガス関連の事業を手がける日系企業にとっても、両社の合意内容が注目される。</p>",
+      "dataFigure": "12月31日",
+      "dataLabel": "ペトロナスとペトロスの交渉の期限（FMTの報道）",
+      "dataSource": "フリー・マレーシア・トゥデイ、2026年12月17日",
+      "sources": [
+        {
+          "name": "Bernama",
+          "title": "Sarawak Gas Distribution Issues Settled, Petros-Petronas Commercial Matters Under Negotiation - Anwar",
+          "url": "https://www.bernama.com/en/news.php?id=2649401",
+          "date": "2026-12-17"
+        },
+        {
+          "name": "Free Malaysia Today",
+          "title": "Ex-Federal Court judge appointed to mediate Petronas-Petros talks",
+          "url": "https://www.freemalaysiatoday.com/category/nation/2026/12/17/ex-federal-court-judge-appointed-to-mediate-petronas-petros-talks",
+          "date": "2026-12-17"
+        }
+      ],
+      "seoTitle": "サラワクのガス流通、首相が決着と説明",
+      "seoDescription": "マレーシアのアンワル首相が、サラワク州のガス流通の政策面の争点は決着したと述べた。ペトロナスと州営ペトロスの商業条件の交渉が残り、年内の決着を望む。",
+      "tags": [
+        "マレーシア",
+        "ペトロナス",
+        "ペトロス",
+        "サラワク",
+        "天然ガス",
+        "アンワル・イブラヒム",
+        "MA63"
+      ],
+      "publishAt": "2026-12-18T02:10:00+09:00",
+      "language": "ja",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/malaysia-anwar-sarawak-gas-distribution-settled-petronas-petros-commercial-talks.png"
+    },
+    {
+      "slug": "thailand-fti-industrial-confidence-index-november-2026-91-4-outlook-100-8",
+      "title": "タイの11月産業景況感指数は91.4に上昇 3か月先の見通しは100.8で100超え",
+      "country": "タイ",
+      "category": "経済",
+      "articleType": "news",
+      "lead": "タイ工業連盟（FTI）は12月17日、11月の産業景況感指数が91.4と10月の89.9から上がったと発表した。3か月先の見通しの指数は100.8となり、改善を示す100を上回った。年末に向けた在庫の積み増しやバーツ安が支えた一方、電気料金の引き上げ案など費用の重荷も残る。",
+      "summaryHtml": "<ul><li>FTIが48業種1,343社に聞いた11月の産業景況感指数は91.4で、10月の89.9から上がった。</li><li>3か月先の見通しは100.8と、10月の98.5から上がり100を超えた。新華社は2024年3月以来の高さと伝えた。</li><li>企業の懸念の首位はエネルギー価格（76.4%）で、価格競争を挙げた企業は60.8%に増えた。</li><li>FTIは、2027年1〜4月の電気料金の引き上げ案で、中・大企業の負担が4か月で約250億バーツ増えると試算した。</li></ul>",
+      "bodyHtml": "<h3>見通しの指数が100を上回る</h3><p>英字紙ザ・ネーション（The Nation）と新華社（Xinhua）によると、タイ工業連盟（Federation of Thai Industries、FTI）は12月17日、11月の産業景況感指数（TISI）を発表した。11月1〜24日に48業種の1,343社を調べたもので、指数は91.4と10月の89.9から上がった。3か月先の見通しを示す指数は100.8と、10月の98.5から上がった。100を上回ると、企業が先行きの改善を見込んでいることを示す。新華社は、見通しの指数が2024年3月以来の高さになったと伝えた。</p><p>業種別では26業種で上がり、22業種で下がった。企業の規模別では、大企業の指数が101.1、見通しが107.9と高く、中企業は89.4と98.7、小企業は84.4と96.4にとどまった。地域別では中部が98.4、東部が96.1と高く、東北部は77.3と低い。</p><h3>年末の在庫積み増しとバーツ安が支え</h3><p>FTIは改善の理由として、取引先が年末を前に在庫を積み増したこと、電子機器やテクノロジー製品の需要、データセンターをめぐる規則が明確になったことを挙げた。バーツ安で輸出企業の収入が押し上げられたことや、輸入電気自動車（EV）の物品税が2027年1月1日から上がることも挙げた。米国とイランの緊張が和らいで原油価格が下がったことも追い風となった。</p><p>一方、企業が最も懸念するのはエネルギー価格で、76.4%が挙げた。価格競争を挙げた企業も60.8%に増えた。FTIは、2027年1〜4月の電気料金について、中・大企業向けを1ユニット3.86バーツから4.73バーツへ22.5%上げる案が実施されれば、負担が4か月で約250億バーツ（約1,180億円）増えると試算した。米国の先端AI半導体の輸出規制が11月19日からタイにも適用されたことや、共同負担型の消費促進策「タイ・チュアイ・タイ・プラス」が11月30日に終わったことも、先行きのリスクに挙げた。</p><h3>FTIは費用の軽減策を要望</h3><p>FTIは政府に対し、従業員福祉基金の徴収をさらに2年延ばすなど生産費用を下げる策、国産品の調達目標の設定、タイ中央銀行と連携した中小企業向けの資金の仲介を求めた。中小企業振興庁（OSMEP）とは、3,000社の育成と45億バーツ（約210億円）の経済効果を目標とするAI研修を2027年1月に始める。</p><p>見通しの指数が100を超えたことで、製造業の心理は底を打ちつつあるとみられる。ただ大企業と中小企業の差は大きく、電気料金の決定次第で費用の負担は重くなる。タイに工場を置く日系の製造業にとっても、2027年初めの電気料金の行方が収益を左右する焦点となる。</p>",
+      "dataFigure": "100.8",
+      "dataLabel": "11月の産業景況感の3か月先の見通し指数",
+      "dataSource": "タイ工業連盟（ザ・ネーション、2026年12月17日）",
+      "chart": {
+        "bars": [
+          {
+            "label": "10月",
+            "value": 89.9,
+            "display": "89.9"
+          },
+          {
+            "label": "11月",
+            "value": 91.4,
+            "display": "91.4"
+          },
+          {
+            "label": "見通し10月",
+            "value": 98.5,
+            "display": "98.5"
+          },
+          {
+            "label": "見通し11月",
+            "value": 100.8,
+            "display": "100.8"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "name": "The Nation",
+          "title": "Thai Industrial Confidence Rises to 91.4 as Outlook Index Tops 100 For First Time",
+          "url": "https://www.nationthailand.com/business/manufacturing/40074741",
+          "date": "2026-12-17"
+        },
+        {
+          "name": "Xinhua",
+          "title": "Thailand's industrial confidence rises in November",
+          "url": "https://english.news.cn/20261217/764c04a554d543d586d81be63bdf1908/c.html",
+          "date": "2026-12-17"
+        }
+      ],
+      "seoTitle": "タイ産業景況感91.4、見通し100.8",
+      "seoDescription": "タイ工業連盟の11月の産業景況感指数は91.4に上昇し、3か月先の見通しは100.8と100を上回った。エネルギー価格と電気料金の引き上げ案が懸念材料。",
+      "tags": [
+        "タイ",
+        "タイ工業連盟",
+        "FTI",
+        "産業景況感指数",
+        "電気料金",
+        "中小企業"
+      ],
+      "publishAt": "2026-12-18T02:00:00+09:00",
+      "language": "ja",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/thailand-fti-industrial-confidence-index-november-2026-91-4-outlook-100-8.png"
+    },
+    {
+      "slug": "thailand-pttep-five-greenfield-gas-projects-malaysia-sarawak-2028-2029",
+      "title": "タイ石油開発大手PTTEP、マレーシア沖で新規5ガス田を開発へ 2028年から生産",
+      "country": "タイ",
+      "category": "エネルギー・環境",
+      "articleType": "news",
+      "lead": "タイの石油・ガス開発大手PTTEPは12月17日、マレーシア沖で見つけた5つのガス田について、最終投資決定を終えて開発段階に入ると発表した。2028〜29年に順次生産を始める。タイのエネルギー大手が海外のガス資源の確保を進める動きとして注目される。",
+      "summaryHtml": "<ul><li>PTTEPは12月17日、マレーシア沖の5つの未開発ガス田が最終投資決定（FID）を終え、開発段階に移ると発表した。</li><li>ババドン（Babadon）は2028年、ナンカ（Nangka）とパプリカ（Paprika）は2029年に、それぞれ日量約6,000万立方フィートの生産を始める見込み。</li><li>テジャ（Teja）とペプルト（Pepulut）は2029年に合計で日量約1.8億立方フィートの生産を見込む。両田の操業者はシェルで、PTTEPの持ち分は間接保有。</li><li>投資額は公表していない。PTTEPはマレーシアで11の生産物分与契約を持つ。</li></ul>",
+      "bodyHtml": "<h3>マレーシア沖の5ガス田が開発段階に</h3><p>PTTエクスプロレーション・アンド・プロダクション（PTT Exploration and Production、PTTEP）の12月17日の発表と英字紙ザ・ネーション（The Nation）によると、同社がマレーシアで関わる5つの未開発ガス田が最終投資決定（FID）を終え、開発段階に入った。PTTEPはマレーシアで11件の生産物分与契約（PSC）を持ち、探鉱の成果を生産につなげる段階に移る。</p><p>5つのうち、SK438とSK405B鉱区にまたがるババドンは2028年に日量約6,000万立方フィートのガス生産を始める見込みだ。SK417鉱区のナンカとSK410B鉱区のパプリカは、2029年にそれぞれ日量約6,000万立方フィートの生産を始める。SK408鉱区のテジャとペプルトは、2029年に合計で日量約1億8,000万立方フィートを見込む。</p><h3>操業者と出資の構成</h3><p>SK417ではPTTEPの子会社が80%を持って操業者を務め、残る20%をマレーシア国営ペトロナスの子会社ペトロナス・カリガリ（PETRONAS Carigali）が持つ。SK410BではPTTEPの子会社が35.7%を持つ操業者で、KUFPECとペトロナス・カリガリが参加する。SK405BもPTTEP系の子会社が49.5%を持つ操業者で、ペトロナス・カリガリとMOECOが参加する。</p><p>一方、テジャとペプルトのSK408鉱区は、サラワク・シェル（Sarawak Shell）が操業者で、ペトロナス・カリガリ、トタルエナジーズ（TotalEnergies）、アズールビスタ・リソーシズ（Azurvista Resources）が参加する。PTTEPはアズールビスタを通じて間接的に9.998%を持つ。業界誌ワールド・オイル（World Oil）は12月3日、SK408の参加企業がテジャとペプルトのFIDを決めたと伝えていた。今回の発表は、PTTEPが関わる5件をまとめて開発段階に入ったと示した点が新しい。</p><h3>遠隔操作の設備で排出を抑える</h3><p>開発期間は2〜3年で、遠隔操作の井戸元プラットフォームと海底パイプラインを使う。日常的なガスの焼却（フレアリング）はせず、設備の電力は風力と太陽光でまかなう計画だ。投資額は発表されていない。カニタ・サートワッタユ（Kanita Sartwattayu）最高経営責任者は、マレーシアを同社の主要な戦略投資地域の一つと位置づけた。</p><p>PTTEPは2026年初めにも、SK405B鉱区の2つの油田でFIDを決めており、マレーシアでの開発案件を着実に積み増している。タイのエネルギー大手が近隣国で資源の確保を進める動きとみられる。プラットフォームや海底パイプラインの調達が始まれば、海洋設備を手がける日系企業にも受注の機会が生じる可能性があり、2028年以降の生産開始に向けた発注の動きが注目される。</p>",
+      "dataFigure": "5ガス田",
+      "dataLabel": "PTTEPが開発に入るマレーシア沖の未開発ガス田",
+      "dataSource": "PTTEP、2026年12月17日",
+      "sources": [
+        {
+          "name": "PTTEP",
+          "title": "PTTEP prepares to develop five more greenfield projects in Malaysia, building on exploration success to strengthen long-term growth",
+          "url": "https://www.pttep.com/en/newsroom/press-releases/1252/pttep-prepares-to-develop-five-more-greenfield-projects-in-malaysia-building-on-exploration-success-to-strengthen-long-term-growth",
+          "date": "2026-12-17"
+        },
+        {
+          "name": "The Nation",
+          "title": "PTTEP begins development of five more petroleum fields off Malaysia",
+          "url": "https://www.nationthailand.com/business/corporate/40074749",
+          "date": "2026-12-17"
+        },
+        {
+          "name": "World Oil",
+          "title": "TotalEnergies, partners approve Teja and Pepulut gas development offshore Malaysia",
+          "url": "https://worldoil.com/news/2026/12/3/totalenergies-partners-approve-teja-and-pepulut-gas-development-offshore-malaysia/",
+          "date": "2026-12-03"
+        }
+      ],
+      "seoTitle": "PTTEP、マレーシア沖で5ガス田開発へ",
+      "seoDescription": "タイのPTTEPが、マレーシア沖の未開発ガス田5つで最終投資決定を終え開発段階に入ると発表した。2028〜29年に順次生産を始める。",
+      "tags": [
+        "タイ",
+        "PTTEP",
+        "マレーシア",
+        "天然ガス",
+        "ペトロナス",
+        "MOECO"
+      ],
+      "publishAt": "2026-12-18T01:50:00+09:00",
+      "language": "ja",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/thailand-pttep-five-greenfield-gas-projects-malaysia-sarawak-2028-2029.png"
+    },
+    {
+      "slug": "philippines-doe-semirara-coal-tender-san-miguel-consortium-sole-qualified-bidder",
+      "title": "比セミララ炭鉱の入札、サンミゲル系連合だけが資格審査を通過 DMCIマイニングは落選",
+      "country": "フィリピン",
+      "category": "エネルギー・環境",
+      "articleType": "news",
+      "lead": "フィリピンのエネルギー省は12月17日付の通知で、セミララ島などの石炭開発契約の入札で、サンミゲル系の企業連合だけが財務提案の開封に進めると決めた。DMCIマイニングと、エルダイト・ユニバーサル・パワーなど3社の連合は資格審査を通らなかった。現在の運営会社であるDMCI系から運営が移る可能性が高まった。",
+      "summaryHtml": "<ul><li>エネルギー省の12月17日付の通知で、サンミゲル・グローバル・パワー傘下の3社と、鉱業・建設の請負会社デルタ・アースムービングの連合が、セミララ島とカガヤン州の一部の2区画で唯一の資格審査の通過者となった。</li><li>DMCIマイニングと、インドネシアのペトロシアなど3社の連合は、ともに審査を通らなかった。</li><li>3区画の石炭埋蔵量は計約2.07億トン（ビジネスワールド）。財務提案を開く日程は報道で食い違う。</li><li>現在の運営会社セミララ・マイニング・アンド・パワーは入札を見送り、控訴裁判所で入札条件を争っている。</li></ul>",
+      "bodyHtml": "<h3>サンミゲル系の連合が唯一の通過者</h3><p>経済紙ビジネスワールド（BusinessWorld）、ビジネスミラー（BusinessMirror）、インクワイアラー（Inquirer）によると、エネルギー省（DOE）は12月17日付の通知で、石炭の開発・生産契約の入札で財務提案の開封に進める入札者を1組に絞った。サンミゲル・グローバル・パワー（San Miguel Global Power Holdings Corp.、SMGP）傘下のリマイ・パワー（Limay Power, Inc.）、マリタ・パワー（Malita Power, Inc.）、SMCパワージェン（SMC Powergen, Inc.）と、鉱業・建設の請負会社デルタ・アースムービング（Delta Earthmoving, Inc.）の連合である。対象はアンティケ州のセミララ島の区画と、カガヤン州の一部の区画の2つで、通知にはシャロン・ガリン（Sharon Garin）エネルギー相が署名した。</p><p>インクワイアラーは、サンミゲル・グループを率いるラモン・アン（Ramon Ang）氏が炭鉱を引き継ぐ見通しだと報じた。ただし財務提案はまだ開かれておらず、落札が決まったわけではない。エネルギー省は最終的な日程を示していない（ビジネスワールド）が、インクワイアラーは翌週に開封すると報じた。</p><h3>DMCIマイニングなど2者が落選</h3><p>ビジネスワールドによると、DMCIマイニング（DMCI Mining Corp.）と、エルダイト・ユニバーサル・パワー（Erudite Universal Power, Inc.）、デスコ（Desco, Inc.）、インドネシアのペトロシア（PT Petrosea Tbk）の連合は、ともに資格審査を通らなかった。インクワイアラーによると、不適格とした理由は示されていない。ビジネスワールドによると、サンミゲル系の連合はイサベラ州の区画にも応札したが審査を通らず、第3の区画には通過者がいなかった。同紙は3区画の石炭埋蔵量を計約2億700万トンとしている。</p><p>現在セミララ島で炭鉱を運営するセミララ・マイニング・アンド・パワー（SMPC）はDMCIグループの会社で、今回の入札には参加しなかった。争点は、DMCIグループの関連会社が入札した場合にSMPCが採掘資産を政府に引き渡すとする入札条件である。DMCIマイニングはこの規則について、法的な根拠がなく執行できないと主張している。SMPCは控訴裁判所に入札の差し止めを求めたが、控訴裁は12月11日に一時差し止め命令の申し立てを退けた。SMPCは再考を求めており、本訴は続いている。現行の契約は2027年7月14日に切れる。</p><h3>主力の炭鉱の行方、電力供給と投資環境に影響</h3><p>ビジネスミラーによると、セミララ島の炭鉱はDMCIグループの主力事業である。運営会社が代われば、石炭を使う発電所の燃料調達にも影響が及ぶ可能性がある。ビジネスワールドによると、グローバリンクス証券（Globalinks Securities）のアルセ（Toby Allan C. Arce）氏は、通過者が1組だけでは価格の競争が働きにくく、不適格の理由をより透明にすれば入札への信頼が高まると述べた。資産の引き渡しの規則や審査の透明性は、フィリピンの資源分野に投資する外資系企業にとっても判断材料となるため、財務提案の開封と裁判の行方が注目される。</p>",
+      "dataFigure": "約2.07億トン",
+      "dataLabel": "入札対象3区画の石炭埋蔵量",
+      "dataSource": "ビジネスワールド、2026年12月17日",
+      "sources": [
+        {
+          "name": "BusinessWorld",
+          "title": "San Miguel-led consortium sole qualified bidder for 2 coal contracts",
+          "url": "https://bworldonline.com/corporate/2026/12/17/802052/san-miguel-led-consortium-sole-qualified-bidder-for-2-coal-contracts/",
+          "date": "2026-12-17"
+        },
+        {
+          "name": "BusinessMirror",
+          "title": "DOE: San Miguel-led group eligible for coal deal auction",
+          "url": "https://businessmirror.com.ph/2026/12/17/doe-san-miguel-led-group-eligible-for-coal-deal-auction/",
+          "date": "2026-12-17"
+        },
+        {
+          "name": "Inquirer",
+          "title": "Ramon Ang slated for Semirara coal takeover",
+          "url": "https://business.inquirer.net/626961/ramon-ang-slated-for-semirara-coal-takeover",
+          "date": "2026-12-17"
+        }
+      ],
+      "seoTitle": "セミララ炭鉱入札、サンミゲル系のみ通過",
+      "seoDescription": "フィリピンのエネルギー省が、セミララ島などの石炭開発契約の入札でサンミゲル系の企業連合だけを資格審査の通過者とした。DMCIマイニングなどは落選した。",
+      "tags": [
+        "フィリピン",
+        "セミララ",
+        "サンミゲル",
+        "DMCIマイニング",
+        "エネルギー省",
+        "石炭",
+        "ペトロシア"
+      ],
+      "publishAt": "2026-12-18T01:40:00+09:00",
+      "language": "ja",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/philippines-doe-semirara-coal-tender-san-miguel-consortium-sole-qualified-bidder.png"
+    },
+    {
+      "slug": "indonesia-idx-free-float-15-percent-sanction-relief-83-issuers",
+      "title": "インドネシア取引所、浮動株15%未達の83社に制裁を猶予 基準と期限は据え置き",
+      "country": "インドネシア",
+      "category": "金融・市場",
+      "articleType": "news",
+      "lead": "インドネシア証券取引所（IDX）は、2027年3月に浮動株の期限を迎え、基準を満たしていない上場83社に、制裁を猶予する方針を決めた。基準と期限は変えず、達成計画の公表と四半期ごとの報告を条件に運用を緩める。短期間の大量の売り出しを避け、市場への衝撃を和らげる狙いとみられる。",
+      "summaryHtml": "<ul><li>IDXは12月15日付の取締役会決定で、2027年3月に浮動株の期限を迎える83社に、制裁を猶予する書簡を送った。</li><li>上場規則I-Aは改正せず、15%の基準と期限はそのまま。変えたのは制裁の運用だけ。</li><li>猶予の条件は、達成計画をIDXに出して公表し、3か月ごとに進捗を報告・公表すること。</li><li>猶予の期間について、CNBCインドネシアとカタデータは2027年末まで制裁しないと伝えた。</li></ul>",
+      "bodyHtml": "<h3>規則は変えず、制裁の運用だけを緩める</h3><p>経済メディアのCNBCインドネシア、デティック・ファイナンス（detikFinance）、カタデータ（Katadata）の12月17日の報道によると、インドネシア証券取引所（Bursa Efek Indonesia、IDX）は12月15日付の取締役会決定（Kep-00182/BEI/12-2026）を出し、浮動株比率の基準を満たしていない上場83社に制裁の猶予を伝える書簡を送った。IDXのジェフリー・ヘンドリク（Jeffrey Hendrik）社長は、上場規則I-Aの改正はしておらず、出したのは決定書だと説明した。15%という基準も、段階的な期限も変わらない。</p><p>期限は時価総額で分かれる。2026年3月31日時点で時価総額が5兆ルピア（約440億円）以上の会社のうち、浮動株が12.5%未満の会社は2027年3月31日までに12.5%、2028年3月31日までに15%を求められる。12.5%以上15%未満の会社は2027年3月31日までに15%とする。5兆ルピア未満の会社の期限は2029年3月31日である。</p><h3>達成計画の公表が条件</h3><p>猶予を受けるには、浮動株を増やす達成計画（ロードマップ）をIDXに出し、公表する必要がある。IDXが計画を妥当と認めれば、会社は3か月ごとに進捗を報告し、これも公表する。IDXは2027年3月31日時点の月次の株主名簿の報告をもとに、制裁か指導かを判断する。</p><p>猶予の期間は報道で書き方が分かれた。CNBCインドネシアとカタデータは、計画を公表している間は2027年末まで制裁しないと伝えた。デティックは、猶予は2027年9月までで、12月までに達成できなければ制裁すると書いている。制裁の中身はまだ決まっていない。</p><h3>退出策と市場の吸収力</h3><p>金融サービス庁（OJK）で資本市場などの監督を担う長官のハサン・ファウジ（Hasan Fawzi）氏は、市場の吸収力を考えた退出策に触れ、問題のある発行体には自主的な上場廃止の選択肢もあるとした。一方、インドネシア上場企業協会（AEI）の代表は、浮動株の要件を満たしていない上場会社が400社近くあるとして、3月の目標の達成に疑問を示した。</p><p>今回の決定で、短期間に大量の株を売り出す必要は薄れ、需給が崩れる懸念はひとまず和らぐとみられる。インドネシアの上場子会社を持つ日系企業や、現地株に投資する機関投資家にとっては、親会社による売り出しや第三者割当の時期をどう組むかが課題となりそうだ。各社の達成計画が公表されれば、どの程度の株が市場に出てくるかが注目される。</p>",
+      "dataFigure": "83社",
+      "dataLabel": "制裁の猶予を受けた上場会社の数",
+      "dataSource": "CNBCインドネシア、カタデータ、2026年12月17日",
+      "sources": [
+        {
+          "name": "CNBC Indonesia",
+          "title": "BEI Revisi Sanksi Free Float 15%, 83 Emiten Dapat Kelonggaran",
+          "url": "https://www.cnbcindonesia.com/market/20261217141321-17-795106/bei-revisi-sanksi-free-float-15-83-emiten-dapat-kelonggaran",
+          "date": "2026-12-17"
+        },
+        {
+          "name": "detikFinance",
+          "title": "BEI Longgarkan Sanksi Emiten yang Belum Penuhi Free Float 15%",
+          "url": "https://finance.detik.com/bursa-dan-valas/d-8802214/bei-longgarkan-sanksi-emiten-yang-belum-penuhi-free-float-15",
+          "date": "2026-12-17"
+        },
+        {
+          "name": "Katadata",
+          "title": "BEI Tunda Sanksi 83 Emiten Tak Penuhi Free Float 15% hingga Desember 2027",
+          "url": "https://katadata.co.id/finansial/bursa/6b239920c0d32/bei-tunda-sanksi-83-emiten-tak-penuhi-free-float-15-hingga-desember-2027",
+          "date": "2026-12-17"
+        }
+      ],
+      "seoTitle": "インドネシア取引所、浮動株で83社猶予",
+      "seoDescription": "インドネシア証券取引所が浮動株比率15%を満たせない上場83社に制裁を猶予。基準と期限は据え置き、達成計画の公表と四半期ごとの報告を条件とする。",
+      "tags": [
+        "インドネシア",
+        "インドネシア証券取引所",
+        "IDX",
+        "浮動株",
+        "金融サービス庁",
+        "OJK",
+        "上場規則"
+      ],
+      "publishAt": "2026-12-18T01:30:00+09:00",
+      "language": "ja",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/indonesia-idx-free-float-15-percent-sanction-relief-83-issuers.png"
+    },
+    {
+      "slug": "malaysia-nestle-sells-ice-cream-business-froneri-rm1-8-billion",
+      "title": "ネスレ・マレーシア、アイスクリーム事業をフロネリに18億リンギで売却へ",
+      "country": "マレーシア",
+      "category": "企業・産業",
+      "articleType": "news",
+      "lead": "ネスレ・マレーシアは12月17日、アイスクリーム事業をフロネリの現地法人に現金18億リンギ（約700億円）で売る株式売買契約を結んだ。2月に表明した売却検討が価格つきの契約に進んだ。完了は2027年7〜9月期の見込みで、同社はミロやネスカフェなど中核のブランドに経営資源を絞る。",
+      "summaryHtml": "<ul><li>ネスレ・マレーシアは12月17日、アイスクリーム事業をフロネリ・ホールディングス・マレーシアに売る契約を結んだ。対価は現金18億リンギで、完了後に調整がある。</li><li>売却するのは同社と完全子会社2社が手がけるアイスクリーム事業。</li><li>買い手のフロネリは、スイスのネスレ本社と投資会社PAIパートナーズの合弁会社。</li><li>完了には利害関係のない株主の承認と、中国の国家市場監督管理総局の承認などが必要で、2027年7〜9月期の完了を見込む。</li></ul>",
+      "bodyHtml": "<h3>2月の検討表明から契約へ</h3><p>マレーシアの国営通信ベルナマ（Bernama）と英字紙ザ・スター（The Star）によると、ネスレ・マレーシア（Nestle (Malaysia) Bhd）は12月17日、フロネリ・ホールディングス・マレーシア（Froneri Holdings Malaysia Sdn Bhd）との間でアイスクリーム事業の株式売買契約を結んだ。対価は現金18億リンギ（約700億円）で、取引の完了後に金額の調整がある。売却の対象は、ネスレ・マレーシアと完全子会社のネスレ・プロダクツ（Nestle Products Sdn Bhd）、ネスレ・マニュファクチャリング・マレーシア（Nestle Manufacturing (Malaysia) Sdn Bhd）が営むアイスクリーム事業である。</p><p>同社は2026年2月19日に事業の売却を検討していると公表していた。今回の契約で、価格と相手が固まったことになる。会社側は一回限りの取引と位置づけ、資本の効率を高め、残す事業に集中することが狙いだと説明している。ザ・スターによると、アイスクリーム事業は親会社にとって「no longer forms part of the core strategic focus」（中核の戦略分野ではなくなった）とされた。</p><h3>買い手は本社とPAIの合弁</h3><p>買い手のフロネリは、スイスのネスレ本社（Nestle SA）と投資会社PAIパートナーズ（PAI Partners）の合弁会社である。ネスレ本社が世界で進めるアイスクリーム事業の切り離しの流れに、マレーシアの上場子会社も加わる形だ。業界紙ジャスト・フード（Just Food）は、ネスレ本社がフロネリの45.4%を持つと伝えている。同紙によると、ネスレは影響を受ける工場や従業員についてはコメントしなかった。</p><p>取引の完了には、利害関係のない株主による臨時株主総会での承認、中国の国家市場監督管理総局（SAMR）の承認、そのほかの条件を満たす必要がある。完了は2027年7〜9月期を見込む。</p><h3>中核事業への集中</h3><p>売却で得る資金は、ミロやマギー、ネスカフェ、キットカットなど、同社が残す主力ブランドへの投資に回るとみられる。事業の持ち主が代わることで、流通や原料の取引先との契約が見直される可能性もあるとみられ、現地で食品や包装資材を扱う日系企業にとっても、完了までの手続きと新しい経営の方針が注目される。</p>",
+      "dataFigure": "18億リンギ",
+      "dataLabel": "アイスクリーム事業の売却額（現金）",
+      "dataSource": "ベルナマ、ザ・スター、2026年12月17日",
+      "sources": [
+        {
+          "name": "Bernama",
+          "title": "Nestle Malaysia To Sell Ice Cream Business For RM1.8 Bln",
+          "url": "https://www.bernama.com/en/news.php?id=2649252",
+          "date": "2026-12-17"
+        },
+        {
+          "name": "The Star",
+          "title": "Nestle Malaysia to sell ice cream business for RM1.8bil",
+          "url": "https://www.thestar.com.my/business/business-news/2026/12/17/nestle-malaysia-to-sell-ice-cream-business-for-rm18bil",
+          "date": "2026-12-17"
+        },
+        {
+          "name": "Just Food",
+          "title": "Nestlé sells Malaysia ice-cream assets under Froneri agreement",
+          "url": "https://www.just-food.com/news/nestle-sells-malaysia-ice-cream/",
+          "date": "2026-12-17"
+        }
+      ],
+      "seoTitle": "ネスレ・マレーシア、冷菓事業を売却",
+      "seoDescription": "ネスレ・マレーシアがアイスクリーム事業をネスレ本社とPAIの合弁フロネリに現金18億リンギで売る契約を結んだ。完了は2027年7〜9月期の見込み。",
+      "tags": [
+        "マレーシア",
+        "ネスレ",
+        "Nestle Malaysia",
+        "フロネリ",
+        "Froneri",
+        "アイスクリーム",
+        "PAIパートナーズ"
+      ],
+      "publishAt": "2026-12-18T01:20:00+09:00",
+      "language": "ja",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/malaysia-nestle-sells-ice-cream-business-froneri-rm1-8-billion.png"
+    },
     {
       "slug": "indonesia-bsu-wage-subsidy-2026-rp600000-10-5-million-workers-received",
       "title": "インドネシアの賃金補助金、1,050万人に1人60万ルピア 財務省は7.147兆ルピアを払い出し",
@@ -37407,126 +37961,6 @@
       "publishAt": "2026-11-18T06:50:00+09:00",
       "language": "ja",
       "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/singapore-us-ai-chip-export-license-rule-five-countries-nov-2026.png"
-    },
-    {
-      "slug": "indonesia-bca-household-spending-oct-2026-down-2-9-percent",
-      "title": "インドネシア、10月の家計支出は2.9%減 BCA調べ 消費者信頼感は上昇も",
-      "country": "インドネシア",
-      "category": "消費・小売",
-      "articleType": "analysis",
-      "lead": "インドネシアのBCA（Bank Central Asia）のチーフエコノミストは11月16日、同行の顧客データで10月の家計支出が2.9%減ったと述べた。企業の売上入金の伸びも8月の9.4%から10月は7%に鈍っている。一方、中央銀行の調査では10月の消費者信頼感は上昇しており、指標の見方が分かれる。",
-      "summaryHtml": "<ul><li>BCAのデービッド・スマル（David Sumual）チーフエコノミストは11月16日の講演で、約3,400万人の顧客データによる家計支出が10月に2.9%減ったと述べた。2026年の4〜6月期と7〜9月期は比較的安定していた（Kontan）。</li><li>約30万社のデータによる企業の売上入金は、前年同月比で8月が9.4%、9月が8.4%、10月が7%と鈍っている。金融業を除くと9月が11.5%、10月が11.3%だった（Kontan）。</li><li>インドネシア銀行（中央銀行）の調査では、10月の消費者信頼感指数は119.9で、9月の118.1から上昇した（Bank Indonesia）。</li><li>スマル氏は、企業や消費者が年末まで様子見の姿勢を取っている可能性を挙げた（Kontan）。</li></ul>",
-      "bodyHtml": "<h3>BCAのデータが示す10月の変化</h3><p>Kontanによると、BCAのデービッド・スマル・チーフエコノミストは11月16日、「インドネシア経済見通し2027」の全国セミナーで、同行のビッグデータの分析を紹介した。約3,400万人の顧客による家計支出は、2026年の4〜6月期と7〜9月期は比較的安定していたが、10月に2.9%減った。記事は何と比べた減少かを示していない。BCAの顧客に限ったデータで、国全体の消費を表すものではない点にも注意が必要である。</p><p>企業側の動きも鈍っている。BCAが整理した約30万社の売上入金は、前年同月比で8月が9.4%、9月が8.4%、10月が7%と、8月から2か月続けて伸びが小さくなった。金融業を除いた伸びは9月の11.5%から10月は11.3%とほぼ横ばいである。スマル氏は、受け取りの面では下向きの傾向があるとの見方を示した。</p><h3>ほかの指標はまちまち</h3><p>同じセミナーでスマル氏が挙げた指標は、強いものと弱いものが混在する。商用車の販売は10月に24.4%増え、9月の36.9%増から鈍った。セメント販売は9月に3%増で、8月の4%増から伸びが縮んだ。資本財の輸入は9月に1.3%増にとどまり、8月の10.6%増から大きく減速した。一方、製造業の購買担当者景気指数（PMI）は10月に54で、9月の52.4から上がった。運転資金貸出は9月に11.9%増、投資向け貸出は23.2%増、政府の資本支出は27.1%増だった。</p><p>自動車は、販売台数が2桁の伸びでも、競争の激化と電気自動車（EV）の参入で価格が下がり、金額ベースではほぼ横ばいだという。販売台数だけを見ると消費の実態を取り違えかねない例である。</p><h3>消費者信頼感との食い違い</h3><p>一方、インドネシア銀行（Bank Indonesia）が11月9日に公表した10月の消費者調査では、消費者信頼感指数が119.9となり、9月の118.1から上がった。現況指数は107.5から109.1へ、期待指数は128.7から130.7へ、それぞれ上昇した。100を超えており、楽観的な水準である。</p><p>信頼感の調査は人々の気持ちを、BCAのデータは実際の支払いを見ており、測っているものが違う。気持ちが上向いても、実際の支出が追いつかないことは起こり得る。小売では、Trading Economicsによると8月の小売売上高は前年同月比1.3%増で、食品・飲料・たばこが2.6%増となった一方、衣料は12.4%減った。品目による差が大きい。</p><h3>日系企業への影響と今後の見通し</h3><p>インドネシアで消費財や小売、自動車を扱う日系企業にとっては、年末商戦に向けた需要の読みが課題になる。BCAのデータだけで消費の落ち込みを断定することはできないが、11月以降の動きが同じ傾向を示すかどうかは、在庫や販促の計画に影響し得る。スマル氏が指摘した様子見の姿勢が年末まで続くのか、それとも年明けに解消するのかが注目される。政府統計の小売売上高や、インドネシア銀行の次回の消費者調査が、BCAのデータを裏づけるかどうかが当面の確認点である。</p>",
-      "dataFigure": "-2.9%",
-      "dataLabel": "BCA顧客データによる10月の家計支出",
-      "dataSource": "BCAのデービッド・スマル氏の発言をKontanが報道、2026年11月17日",
-      "chart": {
-        "bars": [
-          {
-            "label": "8月",
-            "value": 9.4,
-            "display": "9.4%"
-          },
-          {
-            "label": "9月",
-            "value": 8.4,
-            "display": "8.4%"
-          },
-          {
-            "label": "10月",
-            "value": 7,
-            "display": "7%"
-          }
-        ]
-      },
-      "sources": [
-        {
-          "name": "Kontan",
-          "title": "Big Data BCA Ungkap Sinyal Bahaya, Penerimaan Dunia Usaha Lambat, Belanja Minus 2,9%",
-          "url": "https://nasional.kontan.co.id/news/big-data-bca-ungkap-sinyal-bahaya-penerimaan-dunia-usaha-lambat-belanja-minus-29",
-          "date": "2026-11-17"
-        },
-        {
-          "name": "Kontan",
-          "title": "Jelang Akhir Tahun, Penerimaan Dunia Usaha dan Belanja Masyarakat Kompak Turun",
-          "url": "https://nasional.kontan.co.id/news/jelang-akhir-tahun-penerimaan-dunia-usaha-dan-belanja-masyarakat-kompak-turun",
-          "date": "2026-11-17"
-        },
-        {
-          "name": "Bank Indonesia",
-          "title": "Survei Konsumen Oktober 2026（報道発表）",
-          "url": "https://www.bi.go.id/id/publikasi/ruang-media/news-release/Pages/sp_2824526.aspx",
-          "date": "2026-11-09"
-        },
-        {
-          "name": "Trading Economics",
-          "title": "Indonesia Retail Sales Growth at 5-Month High",
-          "url": "https://tradingeconomics.com/indonesia/retail-sales-annual/news/590680",
-          "date": "2026-10-09"
-        }
-      ],
-      "seoTitle": "インドネシア、10月の家計支出2.9%減",
-      "seoDescription": "BCAの顧客データで10月のインドネシアの家計支出は2.9%減。企業の売上入金の伸びも7%に鈍化した。一方で消費者信頼感は119.9に上昇。指標の食い違いを整理する。",
-      "tags": [
-        "インドネシア",
-        "BCA",
-        "David Sumual",
-        "家計支出",
-        "消費者信頼感指数",
-        "インドネシア銀行",
-        "Kontan"
-      ],
-      "publishAt": "2026-11-17T19:30:00+09:00",
-      "language": "ja",
-      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/indonesia-bca-household-spending-oct-2026-down-2-9-percent.png"
-    },
-    {
-      "slug": "thailand-us-reciprocal-trade-joint-statement-manila-nov-17-2026-not-final-deal",
-      "title": "タイ、米国との相互貿易の共同声明に17日署名へ 最終合意は1〜2か月後の見通し",
-      "country": "タイ",
-      "category": "貿易・物流",
-      "articleType": "news",
-      "lead": "タイのアヌティン首相と米国のトランプ大統領は11月17日、マニラで相互貿易協定（ART）をめぐる共同声明に署名する予定である。声明は最終合意ではなく、関税率などの中身は明らかにされていない。タイに生産拠点を持つ日系企業にとっても、対米輸出の条件が固まる時期が焦点になる。",
-      "summaryHtml": "<ul><li>アヌティン首相とトランプ大統領は11月17日午後7時半（フィリピン時間、バンコクでは午後6時半）、マニラで共同声明に署名する予定である。タイのスパジー商務相が時刻を説明した（The Nation）。</li><li>声明は相互貿易協定（ART）の交渉の進展を示すもので、協定そのものの署名ではない。関税率や対象品目は声明では公表されない（The Thaiger、The Nation）。</li><li>アヌティン首相は11月5日、米国の関税が19%前後になるとの見通しを示していた。タイ側の期待で、確定した数字ではない（The Thaiger）。</li><li>最終合意の文言づくりと両国の国内手続きには1〜2か月かかる見通しで、その間は現行の関税が続く（Thailand Business News）。</li></ul>",
-      "bodyHtml": "<h3>署名されるのは「進展を示す声明」</h3><p>The Nationによると、アヌティン・チャーンウィーラクン（Anutin Charnvirakul）首相とドナルド・トランプ（Donald Trump）米大統領は、17日にフィリピンで開かれる米国とASEANの特別首脳会議の機会に会い、共同声明に署名する。商務省のスパジー（Suphajee Suthumpun）商務相が、署名は現地時間の午後7時半になると説明した。ただし、この文書は相互貿易協定の交渉がどこまで進んだかを示すもので、協定の本体は同じ場で署名されない。</p><p>The Thaigerによれば、閣議は11月10日に声明案を承認している。シハサック（Sihasak Phuangketkeow）外相は15日、声明は大まかな条件で合意したことを確認するもので、交渉は満足できる段階に達していると述べた。一方で、声明には関税率などの具体的な中身は書かれない見通しである。本紙は署名の前にこの記事を書いており、署名の結果は確認していない。</p><h3>関税の数字は確定していない</h3><p>関税をめぐっては、数字の出どころを分けて見る必要がある。アヌティン首相は5日、協定のもとで米国がタイ製品にかける関税は19%前後になるとの見通しを示した。これはタイ側の期待であり、声明で確認された数字ではない。The Thaigerはこのほか、タイ製品に対して7月24日から通商法301条に基づく12.5%の関税がかかり、約2,120品目が対象外になっていると伝えている。12.5%と19%がどう関係するのかは、開いた出典からは確認できなかった。</p><p>2025年10月に両首脳が発表した枠組みでは、タイは米国製品の約99%について関税を撤廃することで合意した。今回の交渉の焦点は、タイが米国の製品をどれだけ買うか、米国にどれだけ投資するか、サービス分野をどこまで開くかである。商務省は、声明が通商法301条に基づく過剰生産能力関連の措置など、今後の米国の関税で有利な扱いにつながることを期待している。ただし、The Nationは、この点を確定した成果ではなくタイ側の期待として伝えている。</p><h3>最終合意までの道のりと日系企業への影響</h3><p>Thailand Business Newsによると、法的な文言の調整や承認には1〜2か月かかる見通しで、その間は現行の関税がそのまま続く。The Nationによれば、タイ国内では法務担当者が案文を詰めたあと閣議の承認を受け、国会での審議と意見募集を経る。協定の中身は、その過程で公開される。</p><p>タイは自動車や電機の生産拠点として日系企業が多く進出している。米国向けに輸出している企業にとっては、最終的な関税率と除外品目が確定するまで、価格や調達の計画を固めにくい状況が続くとみられる。また、ASEANの近隣国の関税条件と比べて、タイの優位性がどう変わるかも注目される。ただ、どの企業やどの品目にどれだけの影響が出るかは、出典に数字がなく、現時点では分からない。今後の焦点は、声明の公表内容と、最終合意の文言がいつ示されるかである。</p>",
-      "dataFigure": "11月17日",
-      "dataLabel": "タイと米国が相互貿易の共同声明に署名する予定の日（マニラ）",
-      "dataSource": "タイ商務省の説明をThe Nationが報道、2026年11月16日",
-      "sources": [
-        {
-          "name": "The Nation",
-          "title": "Anutin and Trump set to sign joint trade statement in the Philippines on Nov 17",
-          "url": "https://www.nationthailand.com/business/trade/40073549",
-          "date": "2026-11-16"
-        },
-        {
-          "name": "The Thaiger",
-          "title": "US tariff deal done, Thailand says, Manila signing due",
-          "url": "https://thethaiger.com/news/business/us-tariff-deal-done-thailand-says-manila-signing-due",
-          "date": "2026-11-16"
-        },
-        {
-          "name": "Thailand Business News",
-          "title": "Thailand Business News Morning Briefing Tuesday 17 November 2026",
-          "url": "https://www.thailand-business-news.com/news/340738-thailand-business-news-morning-briefing-tuesday-17-november-2026",
-          "date": "2026-11-17"
-        }
-      ],
-      "seoTitle": "タイ・米国、相互貿易の共同声明に署名へ",
-      "seoDescription": "タイのアヌティン首相とトランプ米大統領が11月17日、マニラで相互貿易協定の共同声明に署名する予定。最終合意ではなく、関税率は未公表。日系企業への影響を整理する。",
-      "tags": [
-        "タイ",
-        "米国",
-        "相互貿易協定",
-        "アヌティン首相",
-        "トランプ大統領",
-        "通商法301条",
-        "スパジー商務相",
-        "シーハサック外相"
-      ],
-      "publishAt": "2026-11-17T19:00:00+09:00",
-      "language": "ja",
-      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/thailand-us-reciprocal-trade-joint-statement-manila-nov-17-2026-not-final-deal.png"
     }
   ]
 }

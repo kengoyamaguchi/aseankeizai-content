@@ -1,0 +1,77 @@
+{
+  "slug": "indonesia-european-parliament-approves-ieu-cepa-ipa-471-votes-jan-2027",
+  "title": "欧州議会、インドネシアとのCEPAを賛成471で承認 2027年1月の暫定適用へ前進",
+  "country": "インドネシア",
+  "category": "貿易・物流",
+  "articleType": "news",
+  "lead": "欧州議会は12月16日、インドネシア・EU包括的経済連携協定（IEU-CEPA）と投資保護協定を本会議で承認した。インドネシア政府は2027年1月1日の暫定適用をめざしており、EU側の議会手続きが終わったことで関税撤廃の開始が近づいた。EU向けに輸出する現地の日系製造業にも関わる。",
+  "summaryHtml": "<ul><li>欧州議会は12月16日のストラスブールの本会議で、IEU-CEPAを賛成471、反対91、棄権80で承認した。</li><li>投資保護協定（IPA）は賛成528、反対75、棄権40で承認された。</li><li>インドネシアは大統領規則2026年第122号と第123号で両協定を批准している。</li><li>インドネシアの報道によると、双方の正式な通知の交換を経て、2027年1月1日から暫定適用となる見通し。</li></ul>",
+  "bodyHtml": "<h3>欧州議会が2協定を承認</h3><p>欧州議会の発表と、国営アンタラ通信（Antara）、経済メディアのCNBCインドネシアの報道によると、欧州議会は12月16日、フランスのストラスブールで開いた本会議で、インドネシアとEUの包括的経済連携協定（IEU-CEPA）を賛成471、反対91、棄権80で承認した。あわせて投資保護協定（IPA）も賛成528、反対75、棄権40で承認した。欧州議会は、EU理事会が両協定を正式に締結できるようになったとしている。</p><p>インドネシア側は大統領規則（Perpres）2026年第122号と第123号で批准を済ませた。アンタラ通信とCNBCインドネシアによると、双方が外交経路で正式な通知を交わしたうえで、2027年1月1日から暫定的に適用される見通しだ。欧州議会の発表自体は適用の開始日に触れていない。</p><h3>「10年の交渉の節目」</h3><p>アイルランガ・ハルタルト（Airlangga Hartarto）経済担当調整相は、議会の承認を10年にわたる交渉の節目だと評価し、世界経済の先行きが不透明ななかで企業に信頼の合図を送るものだと述べた。製造業、農水産の加工品、環境関連産業、デジタル経済でEU市場への参入が広がることに期待を示し、投資保護協定については、資源の川下産業やクリーンエネルギー、技術の分野で欧州からの投資を呼び込めるとした。中小零細企業を含む事業者に恩恵が行き渡るよう、各省で連携して実施するという。</p><p>アンタラ通信の英語版によると、経済担当調整省のスシウィジョノ・ムギアルソ（Susiwijono Moegiarso）官房長は16日、ゼロ関税を1月1日から始めることをめざすと述べた。例えばインドネシア産の履物には現在EUで平均約17%の関税がかかっており、これがゼロになる見込みだという。同氏によると、インドネシアがEUの一般特恵関税（GSP）を受けられる資格は2026年12月末で切れるため、協定の適用が予定どおり始まるかどうかは輸出企業の関税負担に直結する。</p><h3>日系の輸出拠点にも追い風</h3><p>インドネシアの拠点から欧州に製品を輸出している日系企業にとっても、関税の撤廃は価格競争力を高める材料になるとみられる。一方、適用には双方の通知の交換が必要で、品目ごとの関税の撤廃の日程や原産地規則の運用は今後の詳細の公表を待つ必要がある。年明けの適用が予定どおり実現するか、通知の交換の時期が当面の焦点となる。</p>",
+  "dataFigure": "賛成471",
+  "dataLabel": "欧州議会のIEU-CEPA承認の賛成票（反対91、棄権80）",
+  "dataSource": "欧州議会、2026年12月16日の本会議",
+  "chart": {
+    "bars": [
+      {
+        "label": "CEPA賛成",
+        "value": 471,
+        "display": "471"
+      },
+      {
+        "label": "CEPA反対",
+        "value": 91,
+        "display": "91"
+      },
+      {
+        "label": "IPA賛成",
+        "value": 528,
+        "display": "528"
+      },
+      {
+        "label": "IPA反対",
+        "value": 75,
+        "display": "75"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "name": "European Parliament",
+      "title": "More trade with Indonesia, less dependence on China",
+      "url": "https://www.europarl.europa.eu/news/en/press-room/20261210IPR49335/more-trade-with-indonesia-less-dependence-on-china",
+      "date": "2026-12-16"
+    },
+    {
+      "name": "Antara",
+      "title": "Parlemen Eropa setujui IEU-CEPA dan IPA, resmi berlaku 1 Januari 2027",
+      "url": "https://www.antaranews.com/berita/5926382",
+      "date": "2026-12-17"
+    },
+    {
+      "name": "CNBC Indonesia",
+      "title": "Parlemen EU Sahkan Perjanjian Dagang RI-Eropa, Berlaku 1 Januari 2027!",
+      "url": "https://www.cnbcindonesia.com/news/20261217080815-4-794947/parlemen-eu-sahkan-perjanjian-dagang-ri-eropa-berlaku-1-januari-2027",
+      "date": "2026-12-17"
+    },
+    {
+      "name": "Antara",
+      "title": "Indonesia targets January 1 rollout for zero-percent IEU-CEPA tariffs",
+      "url": "https://en.antaranews.com/news/450365/indonesia-targets-january-1-rollout-for-zero-percent-ieu-cepa-tariffs",
+      "date": "2026-12-17"
+    }
+  ],
+  "seoTitle": "欧州議会、対インドネシアCEPAを承認",
+  "seoDescription": "欧州議会が12月16日、インドネシア・EU包括的経済連携協定を賛成471で、投資保護協定を賛成528で承認した。2027年1月1日の暫定適用をめざす。",
+  "tags": [
+    "インドネシア",
+    "EU",
+    "IEU-CEPA",
+    "欧州議会",
+    "投資保護協定",
+    "アイルランガ・ハルタルト",
+    "GSP"
+  ],
+  "publishAt": "2026-12-18T02:30:00+09:00",
+  "language": "ja",
+  "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/indonesia-european-parliament-approves-ieu-cepa-ipa-471-votes-jan-2027.png"
+}
