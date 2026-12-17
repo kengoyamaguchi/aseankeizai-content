@@ -1,35 +1,46 @@
-import ranking from "@/generated/ranking.json";
+import legacy from "@/generated/ranking.json";
 import { articleBySlug, type Article } from "@/lib/content";
-import { articlePath, formatMd } from "@/lib/site";
+import { articlePath, formatMd, formatMdHm } from "@/lib/site";
+import { topViewed, type RankWindow } from "@/lib/views";
 import { RankingTabs } from "./RankingTabs";
 
-// 「よく読まれている記事」。旧サイトが WordPress の中で数えていた閲覧数の、最後の集計（legacy/ranking.json）を出す。
-// 新サイトで閲覧数を数えるようになったら、ここを差し替える
-const WINDOWS = [
+// 「よく読まれている記事」。記事ページの閲覧数（lib/views.ts）で、5分ごとに並べ替わる。
+// 数え始めて間もなく、ある期間の記事が足りないときは、旧サイトの最後の集計で残りを埋める
+const WINDOWS: { key: RankWindow; label: string }[] = [
   { key: "day", label: "24時間" },
   { key: "week", label: "週間" },
   { key: "month", label: "月間" },
-] as const;
+];
+const SHOW = 10;
 
-function list(key: string): Article[] {
-  const slugs = (ranking.lists as Record<string, string[]>)[key] ?? [];
-  return slugs
-    .map((s) => articleBySlug(s))
-    .filter((r) => r.article && r.state === "visible")
-    .map((r) => r.article!);
+function visible(slugs: string[]): Article[] {
+  const seen = new Set<string>();
+  const out: Article[] = [];
+  for (const s of slugs) {
+    if (seen.has(s)) continue;
+    seen.add(s);
+    const r = articleBySlug(s);
+    if (r.article && r.state === "visible") out.push(r.article);
+    if (out.length >= SHOW) break;
+  }
+  return out;
 }
 
-export function Ranking() {
+export async function Ranking() {
+  const live = await topViewed();
+  const old = legacy.lists as Record<string, string[]>;
+  const lists = WINDOWS.map((w) => visible([...(live?.lists[w.key].map((r) => r.slug) ?? []), ...(old[w.key] ?? [])]));
+  const updated = live ? `${formatMdHm(live.updatedAt)} 更新` : legacy.updated;
   return (
     <section className="ranking">
       <div className="ranking-head">
         <h2>よく読まれている記事</h2>
-        <span className="ranking-time">{ranking.updated}</span>
+        <span className="ranking-time">{updated}</span>
       </div>
-      <RankingTabs windows={WINDOWS.map((w) => ({ key: w.key, label: w.label }))}>
+      <RankingTabs windows={WINDOWS}>
         {WINDOWS.map((w, wi) => (
           <ol key={w.key} className={`ranking-list${wi === 0 ? "" : " is-hidden"}`} data-win={w.key}>
-            {list(w.key).map((a, i) => (
+            {lists[wi].map((a, i) => (
               <li key={a.slug}>
                 <span className="rank">{String(i + 1).padStart(2, "0")}</span>
                 <span className="rank-body">

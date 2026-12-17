@@ -631,3 +631,88 @@ html { -webkit-text-size-adjust: 100%; }
 
 /* 新サイトの部品（CSS Modules）が使う色の名前を、テーマの色に合わせる */
 :root { --muted: var(--ink-4); --line: var(--rule); --bg: var(--paper); --gold: #B8913A; }
+
+/* ===== 見た目の調整（2026-12-17）=====
+   ・一覧：サムネイルと文字の高さをそろえる（見出し2行・要約2行で切り、写真は行の高さいっぱいに）
+   ・ヘッダー：ロゴを一回り小さくし、ロゴと検索窓を1行に。日付の帯は1行に収める */
+
+/* 日付の帯 */
+.databar .wrap { flex-wrap: nowrap; white-space: nowrap; min-height: 32px; }
+.databar .note { overflow: hidden; text-overflow: ellipsis; min-width: 0; }
+@media (max-width: 900px) { .databar .note { display: none; } }
+@media (max-width: 480px) {
+  .databar { font-size: 11px; }
+  .databar .wrap { gap: 10px; }
+  .databar .links { gap: 12px; }
+}
+
+/* 題字：ロゴと検索窓を同じ行に、上下中央でそろえる */
+.masthead > .wrap,
+.masthead .wrap { display: flex; align-items: center; flex-wrap: nowrap; gap: 24px; padding-top: 14px; padding-bottom: 14px; }
+.masthead .tagline { display: none; }
+.masthead .title.is-logo img { width: 230px; max-width: none; }
+.masthead > .wrap > .sbd-search { margin-left: auto; margin-top: 0; width: auto; flex: 0 1 560px; min-width: 0; }
+.sbd-search-box { height: 40px; flex-wrap: nowrap; border-radius: 999px; padding: 0 4px 0 14px; gap: 0; }
+.sbd-search input[type="search"] { flex: 1 1 auto; min-width: 0; width: auto; font-size: 14px; }
+.sbd-search-pick { flex: 0 0 auto; width: auto; }
+.sbd-search select { width: auto; max-width: 150px; }
+.sbd-search-sep { display: block; }
+@media (max-width: 860px) {
+  .sbd-search .is-cat { display: none; } /* 狭い幅ではカテゴリーの選択を省く */
+}
+@media (max-width: 640px) {
+  .masthead > .wrap, .masthead .wrap { flex-wrap: wrap; gap: 10px; padding-top: 12px; padding-bottom: 12px; }
+  .masthead .title.is-logo img { width: 180px; }
+  .masthead > .wrap > .sbd-search { flex: 1 1 100%; }
+  .sbd-search-pick, .sbd-search-sep { display: none; }
+  .sbd-search input[type="search"] { font-size: 16px; } /* iPhone で入力時に拡大されないよう 16px */
+}
+
+/* 一覧（.stream）：左に文字、右に写真。写真は16:9で、行ごとの高さをそろえる */
+.stream li { display: grid; grid-template-columns: minmax(0, 1fr) 208px; gap: 20px; align-items: center; padding: 18px 0; }
+.stream li:first-child { padding-top: 18px; }
+.stream li .entry-body { order: 0; }
+.stream li .thumb { order: 0; grid-column: 2; grid-row: 1; width: 100%; aspect-ratio: 16 / 9; overflow: hidden; background: var(--tint); border: 1px solid var(--rule); }
+.stream li .thumb img { width: 100%; height: 100%; aspect-ratio: auto; object-fit: cover; }
+.stream li .entry-body { grid-column: 1; grid-row: 1; }
+.stream li:not(:has(.thumb)) { grid-template-columns: 1fr; }
+.stream h3 { font-size: 18px; font-weight: 700; line-height: 1.5; display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 2; overflow: hidden; }
+.stream p.summary { font-size: 13px; line-height: 1.75; display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 2; overflow: hidden; }
+.entry-meta { line-height: 1.4; min-height: 19px; }
+.stream li.sumo-ad-li { display: none; }
+@media (max-width: 980px) { .stream li.sumo-ad-li { display: flex; } }
+@media (max-width: 720px) {
+  .stream li { grid-template-columns: minmax(0, 1fr) 120px; gap: 14px; padding: 14px 0; align-items: start; }
+  .stream h3 { font-size: 15.5px; line-height: 1.55; -webkit-line-clamp: 3; }
+  .stream p.summary { display: none; } /* スマホは見出しと写真だけにして、1件の高さを詰める */
+  .stream li .thumb { margin-top: 2px; }
+}
+
+/* トップニュースの小さい4本：写真と見出しの高さをそろえる */
+.fp-sub { grid-template-columns: 128px minmax(0, 1fr); gap: 14px; align-items: center; }
+.fp-sub-thumb { align-self: center; }
+.fp-sub h3 { font-size: 15px; line-height: 1.5; display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 3; overflow: hidden; }
+.fp-lead { align-items: center; }
+.fp-lead h3 { font-size: 23px; }
+.fp-lead .summary { display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 4; overflow: hidden; }
+/* 国別ニュースの箱 */
+.fp-box-top { grid-template-columns: 120px minmax(0, 1fr); align-items: center; }
+.fp-box-title { font-size: 14.5px; display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 3; overflow: hidden; }
+.fp-box-list li a { display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 2; overflow: hidden; }
+@media (max-width: 760px) {
+  .fp-lead-thumb { display: block; } /* 新しい記事の写真はイラストなので、スマホでも出す */
+  .fp-lead h3 { font-size: 20px; }
+  .fp-sub, .fp-box-top { grid-template-columns: 120px minmax(0, 1fr); }
+}
+
+/* あわせて読みたい：見出しの行数をそろえる */
+.related-title { display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 3; overflow: hidden; }
+
+/* 一覧の途中の大相撲（スマホ・タブレットだけ） */
+.stream li.sumo-ad-li { grid-template-columns: 1fr; justify-items: center; }
+.sumo-ad--feed img { display: block; width: 300px; max-width: 100%; height: auto; }
+/* 日時・国・分野は1行に収め、行の高さをそろえる */
+.entry-meta { flex-wrap: nowrap; white-space: nowrap; overflow: hidden; }
+/* トップの小さい4本は幅が狭いので、日時と国だけを出す */
+.fp-sub .entry-meta .cat { display: none; }
+.fp-sub { grid-template-columns: 116px minmax(0, 1fr); }

@@ -3,12 +3,13 @@ import promos from "@/content/promos.json";
 // 自社広告（PR 枠）。旧サイトと同じ場所・同じ見た目。広告と分かるよう、必ず「PR」と出す
 type Img = { src: string; src2x?: string; width: number; height: number };
 type PromoItem = { id: string; url: string; alt: string; image: Img; mobile?: Img; startsAt?: string; endsAt?: string };
-export type PromoSlot = "top" | "side" | "article-inline" | "article-side" | "sp-bottom";
+export type PromoSlot = "top" | "side" | "feed" | "article-inline" | "article-side" | "sp-bottom";
 
 // 旧サイトの class 名。大相撲は sumo-ad、VRITIMES は vria-ad
 const CLASS: Record<PromoSlot, string> = {
   top: "sumo-ad sumo-ad--top",
   side: "sumo-ad sumo-ad--side",
+  feed: "sumo-ad sumo-ad--feed",
   "article-inline": "vria-ad vria-ad--inline",
   "article-side": "vria-ad vria-ad--side",
   "sp-bottom": "vria-ad vria-ad--sp-bottom",

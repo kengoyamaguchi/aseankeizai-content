@@ -6,8 +6,18 @@
         "id": "sumo-bangkok-top",
         "url": "https://sumobangkok.com/?utm_source=aseankeizai&utm_medium=banner&utm_campaign=sumo_bangkok_2027&utm_content=top",
         "alt": "大相撲バンコク公演 2027年6月11〜13日 One Bangkok Forum",
-        "image": { "src": "/ads/sumo-bangkok_728x90.png", "src2x": "/ads/sumo-bangkok_728x90_2x.png", "width": 728, "height": 90 },
-        "mobile": { "src": "/ads/sumo-bangkok_320x100.png", "src2x": "/ads/sumo-bangkok_320x100_2x.png", "width": 320, "height": 100 }
+        "image": {
+          "src": "/ads/sumo-bangkok_728x90.png",
+          "src2x": "/ads/sumo-bangkok_728x90_2x.png",
+          "width": 728,
+          "height": 90
+        },
+        "mobile": {
+          "src": "/ads/sumo-bangkok_320x100.png",
+          "src2x": "/ads/sumo-bangkok_320x100_2x.png",
+          "width": 320,
+          "height": 100
+        }
       }
     ],
     "side": [
@@ -15,7 +25,12 @@
         "id": "sumo-bangkok-side",
         "url": "https://sumobangkok.com/?utm_source=aseankeizai&utm_medium=banner&utm_campaign=sumo_bangkok_2027&utm_content=sidebar",
         "alt": "大相撲バンコク公演 2027年6月11〜13日 One Bangkok Forum",
-        "image": { "src": "/ads/sumo-bangkok_300x600.png", "src2x": "/ads/sumo-bangkok_300x600_2x.png", "width": 300, "height": 600 }
+        "image": {
+          "src": "/ads/sumo-bangkok_300x600.png",
+          "src2x": "/ads/sumo-bangkok_300x600_2x.png",
+          "width": 300,
+          "height": 600
+        }
       }
     ],
     "article-inline": [
@@ -23,8 +38,18 @@
         "id": "vritimes-inline",
         "url": "https://vritimes.jp/?utm_source=aseankeizai&utm_medium=banner&utm_campaign=vritimes_pr&utm_content=inline",
         "alt": "VRITIMES 東南アジアの現地記者へ、プレスリリースを直接配信。海外プレスリリース配信、1ヶ国1配信3,500円〜（税抜）",
-        "image": { "src": "/ads/vritimes_640x160.png", "src2x": "/ads/vritimes_640x160@2x.png", "width": 640, "height": 160 },
-        "mobile": { "src": "/ads/vritimes_320x100.png", "src2x": "/ads/vritimes_320x100@2x.png", "width": 320, "height": 100 }
+        "image": {
+          "src": "/ads/vritimes_640x160.png",
+          "src2x": "/ads/vritimes_640x160@2x.png",
+          "width": 640,
+          "height": 160
+        },
+        "mobile": {
+          "src": "/ads/vritimes_320x100.png",
+          "src2x": "/ads/vritimes_320x100@2x.png",
+          "width": 320,
+          "height": 100
+        }
       }
     ],
     "article-side": [
@@ -32,7 +57,12 @@
         "id": "vritimes-side",
         "url": "https://vritimes.jp/?utm_source=aseankeizai&utm_medium=banner&utm_campaign=vritimes_pr&utm_content=sidebar",
         "alt": "VRITIMES 東南アジアの現地記者へ、プレスリリースを直接配信。自社の記者ネットワーク4,500人、12ヶ国へ配信",
-        "image": { "src": "/ads/vritimes_300x600.png", "src2x": "/ads/vritimes_300x600@2x.png", "width": 300, "height": 600 }
+        "image": {
+          "src": "/ads/vritimes_300x600.png",
+          "src2x": "/ads/vritimes_300x600@2x.png",
+          "width": 300,
+          "height": 600
+        }
       }
     ],
     "sp-bottom": [
@@ -40,7 +70,25 @@
         "id": "vritimes-sp-bottom",
         "url": "https://vritimes.jp/?utm_source=aseankeizai&utm_medium=banner&utm_campaign=vritimes_pr&utm_content=sp_bottom",
         "alt": "VRITIMES 東南アジアの現地記者へ、プレスリリースを直接配信。",
-        "image": { "src": "/ads/vritimes_300x250.png", "src2x": "/ads/vritimes_300x250@2x.png", "width": 300, "height": 250 }
+        "image": {
+          "src": "/ads/vritimes_300x250.png",
+          "src2x": "/ads/vritimes_300x250@2x.png",
+          "width": 300,
+          "height": 250
+        }
+      }
+    ],
+    "feed": [
+      {
+        "id": "sumo-bangkok-feed",
+        "url": "https://sumobangkok.com/?utm_source=aseankeizai&utm_medium=banner&utm_campaign=sumo_bangkok_2027&utm_content=infeed",
+        "alt": "大相撲バンコク公演 2027年6月11〜13日 One Bangkok Forum",
+        "image": {
+          "src": "/ads/sumo-bangkok_300x250.png",
+          "src2x": "/ads/sumo-bangkok_300x250_2x.png",
+          "width": 300,
+          "height": 250
+        }
       }
     ]
   }

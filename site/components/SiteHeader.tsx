@@ -46,8 +46,8 @@ export function SiteHeader() {
                   ))}
                 </select>
               </span>
-              <span className="sbd-search-sep" />
-              <span className="sbd-search-pick">
+              <span className="sbd-search-sep is-cat" />
+              <span className="sbd-search-pick is-cat">
                 <select name="category" aria-label="カテゴリーで絞る" defaultValue="">
                   <option value="">カテゴリー：すべて</option>
                   {topicCategories.map((c) => (

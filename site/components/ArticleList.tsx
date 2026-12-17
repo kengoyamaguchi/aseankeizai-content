@@ -43,7 +43,7 @@ function ListItem({ a, ad }: { a: Article; ad: boolean }) {
     <>
       {ad && (
         <li className="sumo-ad-li">
-          <Promo slot="side" />
+          <Promo slot="feed" />
         </li>
       )}
       <li>

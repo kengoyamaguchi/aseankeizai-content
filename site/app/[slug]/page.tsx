@@ -6,6 +6,7 @@ import { DataBox } from "@/components/DataChart";
 import { Promo } from "@/components/Promo";
 import { Sidebar } from "@/components/Sidebar";
 import { SubscribeForm } from "@/components/SubscribeForm";
+import { ViewBeacon } from "@/components/ViewBeacon";
 import { articleBySlug, categorySlug, countrySlug, recentSlugs, relatedArticles } from "@/lib/content";
 import { cleanArticleHtml, cleanLegacyHtml } from "@/lib/sanitize";
 import { absoluteUrl, articlePath, formatDateTime, PUBLISHER, SITE_NAME, SITE_URL } from "@/lib/site";
@@ -192,6 +193,7 @@ export default async function ArticlePage({ params }: Props) {
         )}
       </div>
       <Sidebar variant="article" />
+      <ViewBeacon slug={a.slug} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
     </main>
   );
