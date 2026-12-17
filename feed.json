@@ -1,7 +1,109 @@
 {
-  "generatedAt": "2026-12-17T15:27:30+09:00",
+  "generatedAt": "2026-12-17T17:27:39+09:00",
   "site": "東南アジア経済新聞",
   "articles": [
+    {
+      "slug": "indonesia-bsu-wage-subsidy-2026-rp600000-10-5-million-workers-received",
+      "title": "インドネシアの賃金補助金、1,050万人に1人60万ルピア 財務省は7.147兆ルピアを払い出し",
+      "country": "インドネシア",
+      "category": "経済",
+      "lead": "インドネシア労働省は12月17日、低所得の雇用者に1人60万ルピア（約5,200円）を配る賃金補助金（BSU）を、16日までに1,050万人が受け取ったと発表した。財務省は約1,191万人分、7.147兆ルピア（約620億円）を払い出しており、年末の消費を下支えする。",
+      "summaryHtml": "<ul><li>労働省によると、2026年の賃金補助金は12月16日時点で1,050万人が国営銀行と郵便会社を通じて受け取った。対象は1,220万人。</li><li>1人60万ルピアを一括で支給する。国営銀行など5行は12月10〜11日に支給し、郵便会社の窓口では14日から支給が続いている。</li><li>財務省は12月の記者会見で、1,191万2,363人分、計7.147兆ルピアを払い出したと説明した。</li><li>対象は、2026年8月まで労働者社会保障に加入し、月給350万ルピア以下（最低賃金がこれを上回る地域はその額）の雇用者。</li><li>税務総局長は、補助金は所得税の課税対象ではなく、源泉徴収はないと述べた。</li></ul>",
+      "bodyHtml": "<h3>労働省「1,050万人が受け取り済み」</h3><p>国営アンタラ通信によると、労働省のインダ・アンゴロ・プトゥリ（Indah Anggoro Putri）労使関係・労働社会保障総局長は12月17日、2026年の賃金補助金（Bantuan Subsidi Upah、BSU）について、12月16日時点で1,050万人が受け取ったと明らかにした。支給額は1人60万ルピア（約5,200円）で、対象者は1,220万人。国営銀行のBNI、BRI、バンク・マンディリ（Bank Mandiri）、BTN、BSIを通じた支給は12月10〜11日に済み、国営郵便会社ポス・インドネシア（PT Pos Indonesia）の窓口での支給は14日に始まって現在も続いている。根拠は2026年労働大臣規則第18号である。</p><p>これに先立ち、財務省のトリ・ブディアント（Tri Budhianto）国庫総局長は12月の国家予算の定例会見（APBN KiTa）で、1,191万2,363人分、計7.147兆ルピア（約620億円）を払い出したと説明していた。地元紙コラン・ジャカルタ（Koran Jakarta）がアンタラ通信の配信として12月15日に伝えた。財務省の数字は予算からの払い出し、労働省の数字は労働者の手元に届いた人数で、段階が異なる。労働者への支給は労働省の手順に沿って段階的に進む。</p><h3>対象は月給350万ルピア以下の雇用者</h3><p>受給の条件は、国民番号（NIK）を持つインドネシア国民であること、2026年8月まで労働者社会保障（BPJS Ketenagakerjaan）の加入が有効であること、月給が350万ルピア（約3万円）以下であることの3つである。県・市の最低賃金（UMK）が350万ルピアを超える地域では、その最低賃金を10万ルピア単位に切り上げた額が上限になる。対象者のデータは社会保障機関から抽出し、労働省が照合する。</p><p>税の扱いについては、ビモ・ウィジャヤント（Bimo Wijayanto）税務総局長が、補助金は所得税法上の課税対象ではないとして、支給時に所得税を源泉徴収しないと述べた。</p><h3>年末商戦の消費を下支え</h3><p>補助金は、クリスマスと新年を前にした時期に低所得の雇用者へ現金を届ける形になる。1人あたりの額は大きくないものの、1,000万人規模に一度に配られるため、食品や日用品など身近な消費の下支えになるとみられる。現地で消費財や小売、二輪車などを手がける日系企業にとっては、年末の販売動向を見るうえで材料の一つになる。</p><p>一方、財務省が示した約1,191万人と、労働省が示す対象者1,220万人との差について、今回の出典では説明がない。郵便会社を通じた支給がいつ終わるかも示されていない。残る対象者への支給の進み具合と、年明けに公表される消費関連の統計が注目される。</p>",
+      "dataFigure": "1,050万人",
+      "dataLabel": "賃金補助金を受け取った雇用者（12月16日時点）",
+      "dataSource": "インドネシア労働省（アンタラ通信、2026年12月17日）",
+      "sources": [
+        {
+          "name": "ANTARA",
+          "title": "Kemnaker: Pencairan BSU 2026 kepada pekerja masih berlangsung",
+          "url": "https://www.antaranews.com/berita/5924978",
+          "date": "2026-12-17"
+        },
+        {
+          "name": "Koran Jakarta",
+          "title": "Cair! BSU 2026 Sudah Mulai Disalurkan ke 11,9 Juta Penerima",
+          "url": "https://koran-jakarta.com/2026-12-15/cair-bsu-2026-sudah-mulai-disalurkan-ke-119-juta-penerima",
+          "date": "2026-12-15"
+        }
+      ],
+      "seoTitle": "インドネシア賃金補助金、1,050万人が受給",
+      "seoDescription": "インドネシア労働省は、1人60万ルピアの賃金補助金を12月16日までに1,050万人が受け取ったと発表。財務省は約1,191万人分、7.147兆ルピアを払い出した。",
+      "tags": [
+        "インドネシア",
+        "賃金補助金",
+        "BSU",
+        "労働省",
+        "財務省",
+        "BPJS Ketenagakerjaan",
+        "個人消費"
+      ],
+      "publishAt": "2026-12-17T18:40:00+09:00",
+      "articleType": "news",
+      "language": "ja",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/indonesia-bsu-wage-subsidy-2026-rp600000-10-5-million-workers-received.png"
+    },
+    {
+      "slug": "philippines-bsp-hikes-policy-rate-5-75-percent-fifth-straight-dec-17-2026",
+      "title": "フィリピン中銀、政策金利を5.75%に引き上げ 5会合連続、4月から累計150bp",
+      "country": "フィリピン",
+      "category": "金融・市場",
+      "lead": "フィリピン中央銀行（BSP）は12月17日、政策金利を0.25ポイント引き上げて5.75%とした。利上げは5会合連続で、4月からの引き上げ幅は累計150ベーシスポイント（bp）になる。高止まりする基調インフレの抑え込みを優先した。",
+      "summaryHtml": "<ul><li>BSPの金融委員会は年内最後の会合で、翌日物リバースレポ金利を5.50%から5.75%に上げた。</li><li>翌日物預金金利は5.25%、翌日物貸出金利は6.25%になった。</li><li>利上げは5会合連続で、4月からの累計は150ベーシスポイント（bp）。10月は50bpの大幅利上げだった。</li><li>BSPは、11月のコアインフレ率が5.4%と高く、エネルギーと食料の値上がりが他の品目に広がっていると説明した。</li></ul>",
+      "bodyHtml": "<h3>年内最後の会合で0.25ポイント上げ</h3><p>フィリピン中央銀行（Bangko Sentral ng Pilipinas、BSP）の金融委員会（Monetary Board）は12月17日、政策金利である翌日物リバースレポ金利を25bp引き上げ、5.50%から5.75%にした。上下の金利も同じ幅で上がり、翌日物預金金利は5.25%、翌日物貸出金利は6.25%となった。地元紙ビジネスワールド（BusinessWorld）によると、5.75%は2024年10月に6%だったとき以来の高さである。</p><p>利上げは4月に始まり、今回で5会合連続になる。フィリピン・スター（The Philippine Star）によると、4月からの引き上げ幅は累計150bpに達した。前回10月の会合では、2023年2月以来となる50bpの大幅利上げに踏み切っていた。今回の25bpは市場の予想どおりで、ビジネスワールドの調査ではエコノミスト22人中19人が25bpの利上げを見込んでいた。</p><h3>基調インフレの広がりを警戒</h3><p>BSPは声明で、11月のコアインフレ率が5.4%と10月と同じ水準にとどまり、前年同月を3ポイント上回ったと指摘した。エネルギーと食料の値上がりがほかの財やサービスに波及しているとし、今回の利上げで総合インフレ率を目標に戻し、インフレ期待を安定させるとした。一方で、原油価格の見通しが改善すればインフレを和らげうるとし、今後の財政措置が成長を下支えするとの見方も示した。引き締めは「慎重な」ものだとしつつ、物価の上振れリスクには引き続き警戒する姿勢である。</p><p>4月以降の利上げは、物価高を抑えるために続いてきた。前回の大幅利上げに比べて今回は幅を縮めており、物価の上振れを警戒しつつも、景気への配慮をにじませた判断とみられる。</p><h3>日系企業の資金調達コストに影響</h3><p>政策金利の上昇は、銀行の貸出金利を通じて企業の借入コストを押し上げる。フィリピンで現地借入をする日系の製造業や不動産、消費関連の企業にとっては、運転資金や設備投資の調達条件が一段と厳しくなる可能性がある。一方、内外の金利差が広がればペソの下支えにつながりうるため、輸入原材料に頼る企業にとっては為替面で一定の緩和要因になるとみられる。</p><p>今回の出典では、次回の会合日や、BSPの新しいインフレ見通しは示されていない。2027年に入ってからも利上げを続けるのか、据え置きに転じるのかは、エネルギーと食料の価格動向と、コアインフレ率の鈍化の度合いが左右するとみられる。年明けに公表される12月の物価統計が注目される。</p>",
+      "dataFigure": "5.75%",
+      "dataLabel": "フィリピン中銀の政策金利（12月17日の決定後）",
+      "dataSource": "フィリピン中央銀行の発表（The Philippine Star、2026年12月17日）",
+      "chart": {
+        "bars": [
+          {
+            "label": "決定前",
+            "value": 5.5,
+            "display": "5.50%"
+          },
+          {
+            "label": "決定後",
+            "value": 5.75,
+            "display": "5.75%"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "name": "The Philippine Star",
+          "title": "Bangko Sentral ends year with 25-point rate hike to 5.75%",
+          "url": "https://www.philstar.com/business/2026/12/17/2577470/bangko-sentral-ends-year-25-point-rate-hike-575",
+          "date": "2026-12-17"
+        },
+        {
+          "name": "BusinessWorld",
+          "title": "BSP caps 2026 with fifth straight rate hike",
+          "url": "https://bworldonline.com/top-stories/2026/12/17/801912/bsp-caps-2026-with-fifth-straight-rate-hike/",
+          "date": "2026-12-17"
+        },
+        {
+          "name": "RTTNews",
+          "title": "Philippine Central Bank Lifts Key Rates By 25 Bps",
+          "url": "https://www.rttnews.com/3723905/philippine-central-bank-lifts-key-rates-by-25-bps.aspx",
+          "date": "2026-12-17"
+        }
+      ],
+      "seoTitle": "フィリピン中銀、政策金利5.75%に利上げ",
+      "seoDescription": "フィリピン中央銀行は12月17日、政策金利を0.25ポイント上げ5.75%とした。5会合連続の利上げで、4月からの累計は150bp。コアインフレ率5.4%の高止まりに対応した。",
+      "tags": [
+        "フィリピン",
+        "フィリピン中央銀行",
+        "BSP",
+        "政策金利",
+        "利上げ",
+        "インフレ",
+        "金融委員会"
+      ],
+      "publishAt": "2026-12-17T18:30:00+09:00",
+      "articleType": "news",
+      "language": "ja",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/philippines-bsp-hikes-policy-rate-5-75-percent-fifth-straight-dec-17-2026.png"
+    },
     {
       "slug": "thailand-egco-completes-linden-cogen-stake-50-percent-new-jersey",
       "title": "タイ発電大手EGCO、米リンデン・コジェンの持ち分を50%に 12%の追加取得が完了",
@@ -37425,88 +37527,6 @@
       "publishAt": "2026-11-17T19:00:00+09:00",
       "language": "ja",
       "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/thailand-us-reciprocal-trade-joint-statement-manila-nov-17-2026-not-final-deal.png"
-    },
-    {
-      "slug": "vietnam-assembly-amends-commerce-competition-consumer-laws-july-2027",
-      "title": "ベトナム国会、商業法など4法を改正 消費者データの同意取得を明確化",
-      "country": "ベトナム",
-      "category": "政治・政策",
-      "articleType": "news",
-      "lead": "ベトナム国会は11月13日、商業法、競争法、対外貿易管理法、消費者権利保護法の4法を一括で改正する法律を可決した。原産地証明書の発給体制や、消費者の情報を扱う際の同意取得のルールが変わる。施行は2027年7月1日である。",
-      "summaryHtml": "<ul><li>国会は11月13日、商業法、競争法、対外貿易管理法、消費者権利保護法を改正する法律を、代議員460人のうち458人の賛成で可決した（VietnamPlus）。</li><li>施行は2027年7月1日で、商業法の一部規定の廃止は2028年1月1日に施行される。</li><li>輸出品の原産地証明は省・市の人民委員会が担い、工商省が全国をつなぐ電子システムを運営する（Vietnam Briefing）。</li><li>事業者は、消費者の情報の収集・利用について、目的と範囲ごとに明確な同意を得る必要がある。</li></ul>",
-      "bodyHtml": "<h3>4法を一括改正、施行は2027年7月</h3><p>VietnamPlusによると、ベトナム国会は11月13日、商業法（Law on Commerce）、競争法（Law on Competition）、対外貿易管理法（Law on Foreign Trade Management）、消費者権利保護法（Law on Protection of Consumer Rights）の一部条文を改正する法律を可決した。賛成は代議員460人のうち458人だった。工商相のLe Manh Hungが採決の前に政府報告を行った。改正の大半は2027年7月1日に施行され、商業法の一部規定を廃止する部分は2028年1月1日に施行される。Vietnam Briefingは、立法資料では6つの行政手続きの廃止と11の簡素化が挙げられ、新たな手続きは加わらないと伝えている。</p><h3>原産地証明、競争法、消費者情報で変わる点</h3><p>輸出企業に関わるのは、原産地証明書（C/O）の仕組みである。両紙によると、輸出品の原産地は省・市の人民委員会が証明し、工商省が基準の設定と、発給機関をつなぐ中央の電子システムの運営を担う。条約に基づく輸入品の原産地証明は財務省が扱う。Vietnam Briefingは、輸出企業が品目や仕向け国ごとに、どの機関が発給するかを確認すべきだと助言している。</p><p>競争法では、違反に対する処分の時効が整理され、競争制限的な合意、市場支配的地位の濫用、経済集中の違反などは5年、そのほかの違反は1年とされた。Vietnam Briefingによれば、市場の画定では無料のデジタルサービスや複数の利用者層をつなぐプラットフォームなども考慮できるようになる。支配的地位の目安である市場シェア30%は維持され、個別企業の市場支配力の判断には最低10%のシェアが加わる（同誌がベトナム商工会議所の説明として伝えた内容）。</p><p>消費者保護の面では、事業者は消費者から情報を収集・利用する目的と範囲ごとに、明確な同意を得なければならない。消費者は同意を撤回でき、取引に不要な情報の提供を求められることもない。複数の地方にまたがる案件やデジタルプラットフォームが絡む案件は、省レベルの機関と関係省庁が調整する。国家による独占については、期間と範囲が明確にされ、対象の商品・サービスの一覧は国家投資ポータルに掲載される。国防・安全保障分野の独占品目は、国防相と公安相が定める（VietnamPlus）。</p><h3>日系企業が確認すべき点</h3><p>ベトナムで輸出や小売、ネット販売を手がける日系企業にとっては、施行までの約7カ月の準備期間に確認することがいくつかある。まず、経済連携協定の優遇税率を使う輸出では、C/Oの発給機関が変わらないかを、品目と仕向け国ごとに確かめる必要がある。会員登録、決済、ポイントプログラムの入力画面は、同意の取得方法を見直すべきとVietnam Briefingは指摘する。また、2028年1月1日より前に結ばれた契約は、当事者が別段の合意をしない限り、原則として締結時の法律が適用される。細則は工商省が策定する予定だが、時期は示されていない。実際の運用は、細則の内容を見て判断する必要があるとみられる。</p>",
-      "dataFigure": "2027年7月",
-      "dataLabel": "商業法など4法の改正法の施行時期（7月1日）",
-      "dataSource": "ベトナム国会が2026年11月13日に可決（VietnamPlus報道）",
-      "sources": [
-        {
-          "name": "VietnamPlus",
-          "title": "Law amendments expected to streamline business procedures, strengthen consumer protection",
-          "url": "https://en.vietnamplus.vn/law-amendments-expected-to-streamline-business-procedures-strengthen-consumer-protection-post355377.vnp",
-          "date": "2026-11-13"
-        },
-        {
-          "name": "Vietnam Briefing",
-          "title": "Vietnam Amends Four Laws on Trade, Commerce, Competition, and Consumer Protection",
-          "url": "https://www.vietnam-briefing.com/news/vietnam-amends-laws-commerce-trade-competition-consumer-protection-effective-2027.html",
-          "date": "2026-11-16"
-        }
-      ],
-      "seoTitle": "ベトナム、商業法など4法改正 2027年7月施行",
-      "seoDescription": "ベトナム国会が商業法、競争法、対外貿易管理法、消費者権利保護法を改正。原産地証明の発給体制と消費者情報の同意取得が変わり、施行は2027年7月1日。",
-      "tags": [
-        "ベトナム",
-        "商業法",
-        "競争法",
-        "原産地証明書",
-        "消費者権利保護法",
-        "Le Manh Hung",
-        "国会"
-      ],
-      "publishAt": "2026-11-17T16:00:00+09:00",
-      "language": "ja",
-      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/vietnam-assembly-amends-commerce-competition-consumer-laws-july-2027.png"
-    },
-    {
-      "slug": "philippines-psei-lowest-since-may-2020-inflation-7-8-percent-stagflation",
-      "title": "フィリピン株価指数PSEi、2020年5月以来の安値 スタグフレーション懸念",
-      "country": "フィリピン",
-      "category": "金融・市場",
-      "articleType": "news",
-      "lead": "フィリピン証券取引所の主要株価指数PSEiは11月16日、2%安の5,481.88で取引を終え、2020年5月以来の低い終値となった。10月のインフレ率が7.8%に高まり、成長減速と物価高が並存するスタグフレーションへの懸念が広がった。ペソも1ドル=63.94ペソに下げた。",
-      "summaryHtml": "<ul><li>PSEiは11月16日に111.61ポイント（2%）安の5,481.88で終え、2020年5月18日の5,479.35以来の低い終値となった（Daily Tribune）。</li><li>全業種の指数が下げ、鉱業・石油が3.69%安で最大だった。外国人投資家は1億5,580万ペソ（約3.9億円）の売り越しだった。</li><li>ペソは前週末比22センタボ安の1ドル=63.94ペソ。10月のインフレ率は7.8%（9月は7.2%）、7〜9月期のGDPは2.1%増に減速した。</li><li>2TradeAsia.comは12月17日にフィリピン中央銀行（BSP）が0.25ポイントの利上げをするとみる。国際収支統計は11月19日に発表される。</li></ul>",
-      "bodyHtml": "<h3>PSEiは約6年半ぶりの低水準、全業種が下落</h3><p>Daily Tribuneによると、11月16日のPSEiは前週末比111.61ポイント（2%）安の5,481.88で取引を終えた。2020年5月18日（5,479.35）以来の低い終値で、新型コロナ禍の水準に戻った。The Manila Timesは、前週末（13日）の終値は5,593.49で、週間では168.46ポイント（2.92%）下落したと伝えている。前の週は1.4%上昇していた。</p><p>16日の売買代金は64.9億ペソ（約161億円）で、年初来の1日平均（62.4億ペソ）を上回った。外国人投資家は1億5,580万ペソ（約3.9億円）の売り越しだった。全業種の指数が下げ、鉱業・石油は3.69%安と最も大きく下落した。値上がりしたのは構成銘柄のうち5銘柄にとどまり、最も上げたのはアヤラ・コーポレーション（Ayala Corp.）の1.70%高だった。ペソは前週末の1ドル=63.72ペソから22センタボ（0.35%）安の63.94ペソで引けた。</p><h3>背景は物価高と成長減速、米国の利上げ観測</h3><p>Daily Tribuneは、スタグフレーション懸念と、米国の追加利上げ観測を売りの背景に挙げた。10月のインフレ率は7.8%で、9月の7.2%から加速した。The Manila Timesによれば、7〜9月期のGDPは前年同期比2.1%増で、4〜6月期の2.4%から鈍った。なお、Daily Tribuneは同じ記事の中でGDP成長率を5.4%と記しているが、7〜9月期の2.1%という数字と食い違う。本稿はThe Manila Timesの2.1%を採用した。</p><p>海外要因も重なった。Daily Tribuneによると、米国の10月の消費者物価は前月比0.4%上昇（予想は0.3%）で、12月の米利上げ観測が強まり、ドル高が進んだ。ブレント原油は、ホルムズ海峡でのタンカー関連の事案が報じられたことで1バレル95.89ドル（約1.5万円）に上昇した。RCBC（Rizal Commercial Banking Corp.）のMichael Ricafortチーフエコノミストは、大手上場企業の一部で純利益が前年を下回っていることと、企業幹部がスタグフレーションのリスクに言及していることを指摘した。Regina Capitalのセールス責任者Luis Limlinganは、BSPの追加の引き締め余地が限られるとの懸念が投資家心理を抑えたと述べた。</p><h3>今後の確認点と日系企業への影響</h3><p>The Manila Timesによると、オンライン証券の2TradeAsia.comは、スタグフレーションを「リスク」から基本シナリオに引き上げ、守りの姿勢を保っている。BSPが12月17日に0.25ポイントの利上げをするとみており、来年の追加利上げが示唆されれば指数は5,500を再び試す可能性があるとしていた。実際には16日の終値が5,500を割り込んだ。同社はまた、MSCI指数の見直しに伴う売り圧力が11月27日にかけて続くと予想する。11月19日には国際収支統計が発表される。第49回ASEAN首脳会議がフィリピンで開かれており、市場心理を支える可能性があるとも指摘している。</p><p>日系企業にとっては、ペソ安が続けばドル建ての部材や設備の調達費が上がり、利上げが続けば現地での資金調達コストも重くなるとみられる。インフレ率7.8%の下で、個人消費の勢いが保たれるかどうかも注目される。本稿は市況の報告であり、個別銘柄の売買を勧めるものではない。</p><p>本稿の円換算は、日銀が公表した11月11日の東京市場17時時点のドル円（約158.9円）と、16日のペソ相場（1ドル=63.94ペソ）から算出した（1ペソ=約2.49円）。</p>",
-      "dataFigure": "5,481.88",
-      "dataLabel": "PSEi終値（2020年5月以来の安値）",
-      "dataSource": "フィリピン証券取引所の終値をDaily Tribuneが報道、2026年11月16日",
-      "sources": [
-        {
-          "name": "Daily Tribune",
-          "title": "Market rout sends PSEi back to pandemic-era depths",
-          "url": "https://tribune.net.ph/2026/11/16/market-rout-sends-psei-back-to-pandemic-era-depths",
-          "date": "2026-11-16"
-        },
-        {
-          "name": "The Manila Times",
-          "title": "PSEi faces downside on stagflation fears",
-          "url": "https://www.manilatimes.net/2026/11/16/business/top-business/psei-faces-downside-on-stagflation-fears/2470387",
-          "date": "2026-11-16"
-        }
-      ],
-      "seoTitle": "PSEi、2020年5月以来の安値 5,481.88",
-      "seoDescription": "フィリピンのPSEiが11月16日に2%安の5,481.88となり、2020年5月以来の安値。インフレ7.8%と成長減速によるスタグフレーション懸念とペソ安を整理する。",
-      "tags": [
-        "フィリピン",
-        "PSEi",
-        "スタグフレーション",
-        "ペソ",
-        "BSP",
-        "Michael Ricafort",
-        "2TradeAsia"
-      ],
-      "publishAt": "2026-11-17T15:30:00+09:00",
-      "language": "ja",
-      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/philippines-psei-lowest-since-may-2020-inflation-7-8-percent-stagflation.png"
     }
   ]
 }

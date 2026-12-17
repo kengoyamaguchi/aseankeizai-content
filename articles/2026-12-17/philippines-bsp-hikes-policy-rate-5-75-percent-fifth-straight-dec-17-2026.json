@@ -1,0 +1,61 @@
+{
+  "slug": "philippines-bsp-hikes-policy-rate-5-75-percent-fifth-straight-dec-17-2026",
+  "title": "フィリピン中銀、政策金利を5.75%に引き上げ 5会合連続、4月から累計150bp",
+  "country": "フィリピン",
+  "category": "金融・市場",
+  "lead": "フィリピン中央銀行（BSP）は12月17日、政策金利を0.25ポイント引き上げて5.75%とした。利上げは5会合連続で、4月からの引き上げ幅は累計150ベーシスポイント（bp）になる。高止まりする基調インフレの抑え込みを優先した。",
+  "summaryHtml": "<ul><li>BSPの金融委員会は年内最後の会合で、翌日物リバースレポ金利を5.50%から5.75%に上げた。</li><li>翌日物預金金利は5.25%、翌日物貸出金利は6.25%になった。</li><li>利上げは5会合連続で、4月からの累計は150ベーシスポイント（bp）。10月は50bpの大幅利上げだった。</li><li>BSPは、11月のコアインフレ率が5.4%と高く、エネルギーと食料の値上がりが他の品目に広がっていると説明した。</li></ul>",
+  "bodyHtml": "<h3>年内最後の会合で0.25ポイント上げ</h3><p>フィリピン中央銀行（Bangko Sentral ng Pilipinas、BSP）の金融委員会（Monetary Board）は12月17日、政策金利である翌日物リバースレポ金利を25bp引き上げ、5.50%から5.75%にした。上下の金利も同じ幅で上がり、翌日物預金金利は5.25%、翌日物貸出金利は6.25%となった。地元紙ビジネスワールド（BusinessWorld）によると、5.75%は2024年10月に6%だったとき以来の高さである。</p><p>利上げは4月に始まり、今回で5会合連続になる。フィリピン・スター（The Philippine Star）によると、4月からの引き上げ幅は累計150bpに達した。前回10月の会合では、2023年2月以来となる50bpの大幅利上げに踏み切っていた。今回の25bpは市場の予想どおりで、ビジネスワールドの調査ではエコノミスト22人中19人が25bpの利上げを見込んでいた。</p><h3>基調インフレの広がりを警戒</h3><p>BSPは声明で、11月のコアインフレ率が5.4%と10月と同じ水準にとどまり、前年同月を3ポイント上回ったと指摘した。エネルギーと食料の値上がりがほかの財やサービスに波及しているとし、今回の利上げで総合インフレ率を目標に戻し、インフレ期待を安定させるとした。一方で、原油価格の見通しが改善すればインフレを和らげうるとし、今後の財政措置が成長を下支えするとの見方も示した。引き締めは「慎重な」ものだとしつつ、物価の上振れリスクには引き続き警戒する姿勢である。</p><p>4月以降の利上げは、物価高を抑えるために続いてきた。前回の大幅利上げに比べて今回は幅を縮めており、物価の上振れを警戒しつつも、景気への配慮をにじませた判断とみられる。</p><h3>日系企業の資金調達コストに影響</h3><p>政策金利の上昇は、銀行の貸出金利を通じて企業の借入コストを押し上げる。フィリピンで現地借入をする日系の製造業や不動産、消費関連の企業にとっては、運転資金や設備投資の調達条件が一段と厳しくなる可能性がある。一方、内外の金利差が広がればペソの下支えにつながりうるため、輸入原材料に頼る企業にとっては為替面で一定の緩和要因になるとみられる。</p><p>今回の出典では、次回の会合日や、BSPの新しいインフレ見通しは示されていない。2027年に入ってからも利上げを続けるのか、据え置きに転じるのかは、エネルギーと食料の価格動向と、コアインフレ率の鈍化の度合いが左右するとみられる。年明けに公表される12月の物価統計が注目される。</p>",
+  "dataFigure": "5.75%",
+  "dataLabel": "フィリピン中銀の政策金利（12月17日の決定後）",
+  "dataSource": "フィリピン中央銀行の発表（The Philippine Star、2026年12月17日）",
+  "chart": {
+    "bars": [
+      {
+        "label": "決定前",
+        "value": 5.5,
+        "display": "5.50%"
+      },
+      {
+        "label": "決定後",
+        "value": 5.75,
+        "display": "5.75%"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "name": "The Philippine Star",
+      "title": "Bangko Sentral ends year with 25-point rate hike to 5.75%",
+      "url": "https://www.philstar.com/business/2026/12/17/2577470/bangko-sentral-ends-year-25-point-rate-hike-575",
+      "date": "2026-12-17"
+    },
+    {
+      "name": "BusinessWorld",
+      "title": "BSP caps 2026 with fifth straight rate hike",
+      "url": "https://bworldonline.com/top-stories/2026/12/17/801912/bsp-caps-2026-with-fifth-straight-rate-hike/",
+      "date": "2026-12-17"
+    },
+    {
+      "name": "RTTNews",
+      "title": "Philippine Central Bank Lifts Key Rates By 25 Bps",
+      "url": "https://www.rttnews.com/3723905/philippine-central-bank-lifts-key-rates-by-25-bps.aspx",
+      "date": "2026-12-17"
+    }
+  ],
+  "seoTitle": "フィリピン中銀、政策金利5.75%に利上げ",
+  "seoDescription": "フィリピン中央銀行は12月17日、政策金利を0.25ポイント上げ5.75%とした。5会合連続の利上げで、4月からの累計は150bp。コアインフレ率5.4%の高止まりに対応した。",
+  "tags": [
+    "フィリピン",
+    "フィリピン中央銀行",
+    "BSP",
+    "政策金利",
+    "利上げ",
+    "インフレ",
+    "金融委員会"
+  ],
+  "publishAt": "2026-12-17T18:30:00+09:00",
+  "articleType": "news",
+  "language": "ja",
+  "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/philippines-bsp-hikes-policy-rate-5-75-percent-fifth-straight-dec-17-2026.png"
+}
