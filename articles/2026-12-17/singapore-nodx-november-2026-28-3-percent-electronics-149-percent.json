@@ -1,0 +1,66 @@
+{
+  "slug": "singapore-nodx-november-2026-28-3-percent-electronics-149-percent",
+  "title": "シンガポールの11月非石油地場輸出は28.3%増 電子149.2%増、非電子は10.2%減",
+  "country": "シンガポール",
+  "category": "貿易・物流",
+  "articleType": "news",
+  "lead": "シンガポール企業庁の統計によると、11月の非石油地場輸出（NODX）は前年同月比28.3%増だった。10月の79.8%増から伸びが鈍り、市場予想の51.1%増も下回った。AI関連の需要で電子製品は149.2%増と伸びを強めた一方、医薬品などの非電子製品は10.2%減と前年割れに転じた。",
+  "summaryHtml": "<ul><li>11月のNODXは前年同月比28.3%増。10月の79.8%増から減速し、ブルームバーグの市場予想（51.1%増）を下回った。</li><li>電子製品は149.2%増（10月は73.7%増）。集積回路が116.7%増、ディスク媒体製品が356%増、パソコンが161.6%増だった。</li><li>非電子製品は10.2%減（10月は81.9%増）。医薬品が80.5%減、ポンプが73.3%減と落ち込んだ。</li><li>上位10市場のうち8市場向けが増え、韓国向けは193.9%増。一方で米国向けは34.3%減、EU向けは16.3%減だった。</li><li>1〜11月の累計では前年同期比33%増。</li></ul>",
+  "bodyHtml": "<h3>伸びは鈍化、電子と非電子で明暗</h3><p>シンガポール企業庁（Enterprise Singapore）が12月17日に公表した統計によると、同国の輸出の実力を示す非石油地場輸出（NODX）は、11月に前年同月比28.3%増となった。プラスは続いたものの、10月の79.8%増から伸び率は大きく縮み、経済紙ビジネス・タイムズ（The Business Times）が伝えたブルームバーグの市場予想（51.1%増）にも届かなかった。</p><p>中身を見ると、電子製品と非電子製品の差がはっきりしている。電子製品は149.2%増と、10月の73.7%増から伸びをさらに強めた。品目別では集積回路（IC）が116.7%増、ディスク媒体製品が356%増、パソコンが161.6%増だった。ビジネス・タイムズは、AI（人工知能）関連の需要が続いていることが電子製品の伸びを支えたと伝えている。これに対し非電子製品は10.2%減で、81.9%増だった10月から一転して前年を下回った。医薬品が80.5%減、ポンプが73.3%減と大きく落ち込み、全体の伸びを押し下げた。</p><h3>韓国・台湾向けが急増、米国とEU向けは減少</h3><p>仕向け地別では、上位10市場のうち8市場向けが前年を上回った。韓国向けは193.9%増と、10月の12.1%増から急伸した。台湾向けは93.9%増、香港向けは61.6%増、中国本土向けは53.7%増、マレーシア向けは25.4%増と、いずれも10月に続いて増えた。インド（53.9%増）、インドネシア（43.9%増）、タイ（22.2%増）向けは、10月の減少から増加に転じた。</p><p>一方、米国向けは34.3%減、EU向けは16.3%減と、10月の増加からともに減少に転じた。アジアの半導体・電子機器の供給網に向けた出荷が伸びる一方、欧米向けが細った形である。モノの貿易総額は前年同月比53%増で、輸出は50.8%増、輸入は55.4%増だった。1〜11月の累計では、NODXは前年同期比33%増となっている。</p><h3>医薬品の振れと日系企業への含意</h3><p>シンガポールの医薬品輸出は、大型工場の生産や出荷の時期によって月ごとの振れが大きい。11月の非電子製品の落ち込みは医薬品の影響が大きく、一時的な要因を含むとみられる。ただ、電子製品の伸びがAI関連の特定の品目に偏っている点は、需要が鈍ったときの反動の大きさにもつながりうる。</p><p>シンガポールに半導体の後工程や電子部品、精密機器の拠点を置く日系企業にとっては、AI向けの受注が引き続き追い風となっている。一方で、米国向けの出荷が10月の増加から減少に転じたことは、米国の関税や輸出管理をめぐる動きと合わせて注視が必要だ。12月分と通年の実績が、2027年の輸出見通しを占う材料として注目される。</p>",
+  "dataFigure": "28.3%",
+  "dataLabel": "11月の非石油地場輸出（NODX）の前年同月比伸び率",
+  "dataSource": "シンガポール企業庁（The Business Times の報道）、2026年12月17日",
+  "chart": {
+    "bars": [
+      {
+        "label": "10月",
+        "value": 79.8,
+        "display": "79.8%"
+      },
+      {
+        "label": "市場予想",
+        "value": 51.1,
+        "display": "51.1%"
+      },
+      {
+        "label": "11月",
+        "value": 28.3,
+        "display": "28.3%"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "name": "The Business Times",
+      "title": "Singapore key exports chart smaller-than-expected 28.3% rise in November as non-electronics contract",
+      "url": "https://www.businesstimes.com.sg/singapore/singapore-key-exports-chart-smaller-expected-28-3-rise-november-non-electronics-contract",
+      "date": "2026-12-17"
+    },
+    {
+      "name": "Red Hot Singapore（CNA 配信）",
+      "title": "Singapore's non-oil exports rise 28.3% in November as AI-related demand fuels electronics growth",
+      "url": "https://www.redhot.sg/singapore-s-non-oil-exports-rise-28-3-in-november-as-ai-related-demand-fuels-electronics-growth-751288.html",
+      "date": "2026-12-17"
+    },
+    {
+      "name": "Longbridge",
+      "title": "Singapore key exports chart smaller-than-expected 28.3% rise in November as non-electronics contract",
+      "url": "https://longbridge.com/en/news/308985885",
+      "date": "2026-12-17"
+    }
+  ],
+  "seoTitle": "シンガポール11月NODX28.3%増 電子が急伸",
+  "seoDescription": "シンガポールの11月の非石油地場輸出は前年同月比28.3%増と10月から減速し、市場予想を下回った。AI需要で電子は149.2%増、医薬品の落ち込みで非電子は10.2%減。",
+  "tags": [
+    "シンガポール",
+    "NODX",
+    "非石油地場輸出",
+    "シンガポール企業庁",
+    "Enterprise Singapore",
+    "半導体",
+    "AI"
+  ],
+  "publishAt": "2026-12-17T12:40:00+09:00",
+  "language": "ja",
+  "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/singapore-nodx-november-2026-28-3-percent-electronics-149-percent.png"
+}
