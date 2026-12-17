@@ -94,6 +94,12 @@ writeFileSync(
   existsSync(join(LEGACY, "wp-ids.json")) ? readFileSync(join(LEGACY, "wp-ids.json")) : "{}",
 );
 
+// よく読まれている記事：旧サイトの最後の集計
+writeFileSync(
+  join(OUT, "ranking.json"),
+  existsSync(join(LEGACY, "ranking.json")) ? readFileSync(join(LEGACY, "ranking.json")) : '{"updated":"","lists":{}}',
+);
+
 const eventsPath = join(ROOT, "trade-shows", "events.json");
 writeFileSync(join(OUT, "events.json"), existsSync(eventsPath) ? readFileSync(eventsPath) : '{"events":[]}');
 

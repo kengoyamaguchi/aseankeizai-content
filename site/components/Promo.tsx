@@ -1,18 +1,18 @@
 import promos from "@/content/promos.json";
-import styles from "./ui.module.css";
 
-type PromoItem = {
-  id: string;
-  label: string;
-  title: string;
-  text: string;
-  cta: string;
-  url: string;
-  image: string | null;
-  startsAt?: string;
-  endsAt?: string;
+// 自社広告（PR 枠）。旧サイトと同じ場所・同じ見た目。広告と分かるよう、必ず「PR」と出す
+type Img = { src: string; src2x?: string; width: number; height: number };
+type PromoItem = { id: string; url: string; alt: string; image: Img; mobile?: Img; startsAt?: string; endsAt?: string };
+export type PromoSlot = "top" | "side" | "article-inline" | "article-side" | "sp-bottom";
+
+// 旧サイトの class 名。大相撲は sumo-ad、VRITIMES は vria-ad
+const CLASS: Record<PromoSlot, string> = {
+  top: "sumo-ad sumo-ad--top",
+  side: "sumo-ad sumo-ad--side",
+  "article-inline": "vria-ad vria-ad--inline",
+  "article-side": "vria-ad vria-ad--side",
+  "sp-bottom": "vria-ad vria-ad--sp-bottom",
 };
-export type PromoSlot = "article" | "sidebar" | "mobile-bottom";
 
 function pick(slot: PromoSlot): PromoItem | undefined {
   const now = Date.now();
@@ -24,19 +24,31 @@ function pick(slot: PromoSlot): PromoItem | undefined {
   return items[Math.floor(now / 300_000) % items.length];
 }
 
-/** 自社広告の枠。広告であることが分かるよう、必ず「PR」と出す */
-export function Promo({ slot }: { slot: PromoSlot }) {
+const srcSet = (i: Img) => (i.src2x ? `${i.src} 1x, ${i.src2x} 2x` : undefined);
+
+export function Promo({ slot, className = "" }: { slot: PromoSlot; className?: string }) {
   const p = pick(slot);
   if (!p) return null;
+  const pr = slot.startsWith("article") || slot === "sp-bottom" ? "vria-ad__pr" : "sumo-ad__pr";
   return (
-    <aside className={`${styles.promo} ${styles[`promo-${slot}`]}`} aria-label="広告">
-      <a href={p.url} rel="sponsored noopener" target="_blank" data-promo-id={p.id}>
-        <span className={styles.promoLabel}>{p.label || "PR"}</span>
-        {p.image && <img src={p.image} alt="" className={styles.promoImage} loading="lazy" />}
-        <strong>{p.title}</strong>
-        {p.text && <span className={styles.promoText}>{p.text}</span>}
-        <span className={styles.promoCta}>{p.cta} →</span>
+    <div className={`${CLASS[slot]} ${className}`.trim()}>
+      <span className={pr}>PR</span>
+      <a href={p.url} target="_blank" rel="noopener sponsored" data-promo-id={p.id}>
+        <picture>
+          {p.mobile && (
+            <source media="(max-width: 767px)" srcSet={srcSet(p.mobile) ?? p.mobile.src} width={p.mobile.width} height={p.mobile.height} />
+          )}
+          <img
+            src={p.image.src}
+            srcSet={srcSet(p.image)}
+            width={p.image.width}
+            height={p.image.height}
+            alt={p.alt}
+            loading={slot === "top" ? undefined : "lazy"}
+            decoding="async"
+          />
+        </picture>
       </a>
-    </aside>
+    </div>
   );
 }

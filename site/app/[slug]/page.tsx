@@ -1,10 +1,11 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
-import { ArticleList } from "@/components/ArticleList";
+import { EntryMeta } from "@/components/ArticleList";
 import { DataBox } from "@/components/DataChart";
 import { Promo } from "@/components/Promo";
 import { Sidebar } from "@/components/Sidebar";
+import { SubscribeForm } from "@/components/SubscribeForm";
 import { articleBySlug, categorySlug, countrySlug, recentSlugs, relatedArticles } from "@/lib/content";
 import { cleanArticleHtml, cleanLegacyHtml } from "@/lib/sanitize";
 import { absoluteUrl, articlePath, formatDateTime, PUBLISHER, SITE_NAME, SITE_URL } from "@/lib/site";
@@ -84,8 +85,8 @@ export default async function ArticlePage({ params }: Props) {
   ];
 
   return (
-    <div className="container layout">
-      <main>
+    <main className="wrap has-side">
+      <div className="main-col">
         <article className="article">
           <nav className="breadcrumb" aria-label="パンくず">
             <Link href="/">{SITE_NAME}</Link>
@@ -103,12 +104,15 @@ export default async function ArticlePage({ params }: Props) {
             )}
           </nav>
           <h1>{a.title}</h1>
-          <div className="meta">
+          <p className="byline">
+            {a.country && <span className="country">{a.country}</span>}
+            {a.category && `${a.category} `}
             <time dateTime={a.publishAt}>{formatDateTime(a.publishAt)}</time>
-            {a.updatedAt && <span>更新 {formatDateTime(a.updatedAt)}</span>}
-            {a.articleType !== "news" && <span>{a.articleType === "analysis" ? "解説" : "基礎解説"}</span>}
-          </div>
-          {a.heroImage && <img className="hero" src={a.heroImage} alt="" width={1200} height={630} />}
+            {a.updatedAt && <span className="updated">更新 {formatDateTime(a.updatedAt)}</span>}
+            {a.articleType !== "news" && <span className="updated">{a.articleType === "analysis" ? "解説" : "基礎解説"}</span>}
+          </p>
+          {/* 旧記事のアイキャッチは見出しを書いた画像なので出さない。新しい記事はイラストを出す */}
+          {a.heroImage && !a.legacy && <img className="hero" src={a.heroImage} alt="" width={1200} height={630} />}
           {a.legacy ? (
             // 旧サイトの記事は、リード・含意・出典まで WordPress の本文に入っている
             <div className="body legacy" dangerouslySetInnerHTML={{ __html: cleanLegacyHtml(a.bodyHtml) }} />
@@ -123,6 +127,14 @@ export default async function ArticlePage({ params }: Props) {
               <div className="body" dangerouslySetInnerHTML={{ __html: cleanArticleHtml(a.bodyHtml) }} />
             </>
           )}
+
+          {/* 旧サイトと同じく、本文のあとに購読の呼びかけと VRITIMES のバナー */}
+          <SubscribeForm
+            cta
+            title={a.country ? `${a.country}のニュースを、毎朝メールで` : "東南アジアのニュースを、毎朝メールで"}
+            lead={`この記事のような${a.country ?? "東南アジア"}のビジネスニュースを、日本語で無料でお届けします。毎朝か週1回かを選べます。`}
+          />
+          <Promo slot="article-inline" />
 
           {a.corrections && a.corrections.length > 0 && (
             <section className="corrections">
@@ -163,17 +175,24 @@ export default async function ArticlePage({ params }: Props) {
           </ul>
         </article>
 
-        <Promo slot="article" />
-
         {related.length > 0 && (
-          <section>
-            <h2 className="page-title">あわせて読みたい</h2>
-            <ArticleList articles={related} showLead={false} />
+          <section className="related">
+            <h2 className="related-head">あわせて読みたい</h2>
+            <ul className="related-list">
+              {related.map((r) => (
+                <li key={r.slug}>
+                  <Link href={articlePath(r.slug)}>
+                    <EntryMeta a={r} />
+                    <span className="related-title">{r.title}</span>
+                  </Link>
+                </li>
+              ))}
+            </ul>
           </section>
         )}
-      </main>
-      <Sidebar />
+      </div>
+      <Sidebar variant="article" />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
-    </div>
+    </main>
   );
 }

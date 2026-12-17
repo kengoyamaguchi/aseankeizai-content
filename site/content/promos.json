@@ -1,37 +1,46 @@
 {
-  "note": "自社広告（PR 枠）。slots の場所ごとに1件以上を書く。複数あれば表示のたびに1件を選ぶ。startsAt/endsAt（JST の ISO 時刻）で掲載期間を決められる。画像は public/promos/ に置く。差し替えはこのファイルを直して push するだけ。",
+  "note": "自社広告（PR 枠）。旧サイトと同じ5か所。場所ごとに1件以上を書き、複数あれば表示のたびに1件を選ぶ。startsAt/endsAt（ISO の時刻）で掲載期間を決められる。画像は public/ads/ に置く。差し替えはこのファイルを直して push するだけ。",
   "slots": {
-    "article": [
+    "top": [
       {
-        "id": "vri-academy-article",
-        "label": "PR",
-        "title": "東南アジア進出を学ぶ VRI Academy",
-        "text": "現地の制度・市場・人材の基礎を、実務家の講義で短期間に身につける。",
-        "cta": "講座を見る",
-        "url": "https://www.vriacademy.com/ja?utm_source=aseankeizai&utm_medium=pr&utm_campaign=article",
-        "image": null
+        "id": "sumo-bangkok-top",
+        "url": "https://sumobangkok.com/?utm_source=aseankeizai&utm_medium=banner&utm_campaign=sumo_bangkok_2027&utm_content=top",
+        "alt": "大相撲バンコク公演 2027年6月11〜13日 One Bangkok Forum",
+        "image": { "src": "/ads/sumo-bangkok_728x90.png", "src2x": "/ads/sumo-bangkok_728x90_2x.png", "width": 728, "height": 90 },
+        "mobile": { "src": "/ads/sumo-bangkok_320x100.png", "src2x": "/ads/sumo-bangkok_320x100_2x.png", "width": 320, "height": 100 }
       }
     ],
-    "sidebar": [
+    "side": [
       {
-        "id": "vri-academy-sidebar",
-        "label": "PR",
-        "title": "VRI Academy",
-        "text": "東南アジアビジネスの実務講座",
-        "cta": "詳しく",
-        "url": "https://www.vriacademy.com/ja?utm_source=aseankeizai&utm_medium=pr&utm_campaign=sidebar",
-        "image": null
+        "id": "sumo-bangkok-side",
+        "url": "https://sumobangkok.com/?utm_source=aseankeizai&utm_medium=banner&utm_campaign=sumo_bangkok_2027&utm_content=sidebar",
+        "alt": "大相撲バンコク公演 2027年6月11〜13日 One Bangkok Forum",
+        "image": { "src": "/ads/sumo-bangkok_300x600.png", "src2x": "/ads/sumo-bangkok_300x600_2x.png", "width": 300, "height": 600 }
       }
     ],
-    "mobile-bottom": [
+    "article-inline": [
       {
-        "id": "vri-academy-mobile",
-        "label": "PR",
-        "title": "東南アジア進出を学ぶ VRI Academy",
-        "text": "",
-        "cta": "見る",
-        "url": "https://www.vriacademy.com/ja?utm_source=aseankeizai&utm_medium=pr&utm_campaign=mobile",
-        "image": null
+        "id": "vritimes-inline",
+        "url": "https://vritimes.jp/?utm_source=aseankeizai&utm_medium=banner&utm_campaign=vritimes_pr&utm_content=inline",
+        "alt": "VRITIMES 東南アジアの現地記者へ、プレスリリースを直接配信。海外プレスリリース配信、1ヶ国1配信3,500円〜（税抜）",
+        "image": { "src": "/ads/vritimes_640x160.png", "src2x": "/ads/vritimes_640x160@2x.png", "width": 640, "height": 160 },
+        "mobile": { "src": "/ads/vritimes_320x100.png", "src2x": "/ads/vritimes_320x100@2x.png", "width": 320, "height": 100 }
+      }
+    ],
+    "article-side": [
+      {
+        "id": "vritimes-side",
+        "url": "https://vritimes.jp/?utm_source=aseankeizai&utm_medium=banner&utm_campaign=vritimes_pr&utm_content=sidebar",
+        "alt": "VRITIMES 東南アジアの現地記者へ、プレスリリースを直接配信。自社の記者ネットワーク4,500人、12ヶ国へ配信",
+        "image": { "src": "/ads/vritimes_300x600.png", "src2x": "/ads/vritimes_300x600@2x.png", "width": 300, "height": 600 }
+      }
+    ],
+    "sp-bottom": [
+      {
+        "id": "vritimes-sp-bottom",
+        "url": "https://vritimes.jp/?utm_source=aseankeizai&utm_medium=banner&utm_campaign=vritimes_pr&utm_content=sp_bottom",
+        "alt": "VRITIMES 東南アジアの現地記者へ、プレスリリースを直接配信。",
+        "image": { "src": "/ads/vritimes_300x250.png", "src2x": "/ads/vritimes_300x250@2x.png", "width": 300, "height": 250 }
       }
     ]
   }

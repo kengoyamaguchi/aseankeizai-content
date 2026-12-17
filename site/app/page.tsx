@@ -1,4 +1,4 @@
-import { HomeList } from "@/components/HomeList";
+import { FrontPage } from "@/components/FrontPage";
 import { PUBLISHER, SITE_NAME, SITE_URL } from "@/lib/site";
 
 // 5分ごとに作り直す。その時点で公開時刻を過ぎた記事だけが出る
@@ -12,8 +12,9 @@ export default function Home() {
       parentOrganization: { "@type": "Organization", name: PUBLISHER } },
   ];
   return (
-    <HomeList page={1}>
+    <>
+      <FrontPage />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
-    </HomeList>
+    </>
   );
 }
