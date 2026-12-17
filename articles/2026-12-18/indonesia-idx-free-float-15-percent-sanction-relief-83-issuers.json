@@ -1,0 +1,47 @@
+{
+  "slug": "indonesia-idx-free-float-15-percent-sanction-relief-83-issuers",
+  "title": "インドネシア取引所、浮動株15%未達の83社に制裁を猶予 基準と期限は据え置き",
+  "country": "インドネシア",
+  "category": "金融・市場",
+  "articleType": "news",
+  "lead": "インドネシア証券取引所（IDX）は、2027年3月に浮動株の期限を迎え、基準を満たしていない上場83社に、制裁を猶予する方針を決めた。基準と期限は変えず、達成計画の公表と四半期ごとの報告を条件に運用を緩める。短期間の大量の売り出しを避け、市場への衝撃を和らげる狙いとみられる。",
+  "summaryHtml": "<ul><li>IDXは12月15日付の取締役会決定で、2027年3月に浮動株の期限を迎える83社に、制裁を猶予する書簡を送った。</li><li>上場規則I-Aは改正せず、15%の基準と期限はそのまま。変えたのは制裁の運用だけ。</li><li>猶予の条件は、達成計画をIDXに出して公表し、3か月ごとに進捗を報告・公表すること。</li><li>猶予の期間について、CNBCインドネシアとカタデータは2027年末まで制裁しないと伝えた。</li></ul>",
+  "bodyHtml": "<h3>規則は変えず、制裁の運用だけを緩める</h3><p>経済メディアのCNBCインドネシア、デティック・ファイナンス（detikFinance）、カタデータ（Katadata）の12月17日の報道によると、インドネシア証券取引所（Bursa Efek Indonesia、IDX）は12月15日付の取締役会決定（Kep-00182/BEI/12-2026）を出し、浮動株比率の基準を満たしていない上場83社に制裁の猶予を伝える書簡を送った。IDXのジェフリー・ヘンドリク（Jeffrey Hendrik）社長は、上場規則I-Aの改正はしておらず、出したのは決定書だと説明した。15%という基準も、段階的な期限も変わらない。</p><p>期限は時価総額で分かれる。2026年3月31日時点で時価総額が5兆ルピア（約440億円）以上の会社のうち、浮動株が12.5%未満の会社は2027年3月31日までに12.5%、2028年3月31日までに15%を求められる。12.5%以上15%未満の会社は2027年3月31日までに15%とする。5兆ルピア未満の会社の期限は2029年3月31日である。</p><h3>達成計画の公表が条件</h3><p>猶予を受けるには、浮動株を増やす達成計画（ロードマップ）をIDXに出し、公表する必要がある。IDXが計画を妥当と認めれば、会社は3か月ごとに進捗を報告し、これも公表する。IDXは2027年3月31日時点の月次の株主名簿の報告をもとに、制裁か指導かを判断する。</p><p>猶予の期間は報道で書き方が分かれた。CNBCインドネシアとカタデータは、計画を公表している間は2027年末まで制裁しないと伝えた。デティックは、猶予は2027年9月までで、12月までに達成できなければ制裁すると書いている。制裁の中身はまだ決まっていない。</p><h3>退出策と市場の吸収力</h3><p>金融サービス庁（OJK）で資本市場などの監督を担う長官のハサン・ファウジ（Hasan Fawzi）氏は、市場の吸収力を考えた退出策に触れ、問題のある発行体には自主的な上場廃止の選択肢もあるとした。一方、インドネシア上場企業協会（AEI）の代表は、浮動株の要件を満たしていない上場会社が400社近くあるとして、3月の目標の達成に疑問を示した。</p><p>今回の決定で、短期間に大量の株を売り出す必要は薄れ、需給が崩れる懸念はひとまず和らぐとみられる。インドネシアの上場子会社を持つ日系企業や、現地株に投資する機関投資家にとっては、親会社による売り出しや第三者割当の時期をどう組むかが課題となりそうだ。各社の達成計画が公表されれば、どの程度の株が市場に出てくるかが注目される。</p>",
+  "dataFigure": "83社",
+  "dataLabel": "制裁の猶予を受けた上場会社の数",
+  "dataSource": "CNBCインドネシア、カタデータ、2026年12月17日",
+  "sources": [
+    {
+      "name": "CNBC Indonesia",
+      "title": "BEI Revisi Sanksi Free Float 15%, 83 Emiten Dapat Kelonggaran",
+      "url": "https://www.cnbcindonesia.com/market/20261217141321-17-795106/bei-revisi-sanksi-free-float-15-83-emiten-dapat-kelonggaran",
+      "date": "2026-12-17"
+    },
+    {
+      "name": "detikFinance",
+      "title": "BEI Longgarkan Sanksi Emiten yang Belum Penuhi Free Float 15%",
+      "url": "https://finance.detik.com/bursa-dan-valas/d-8802214/bei-longgarkan-sanksi-emiten-yang-belum-penuhi-free-float-15",
+      "date": "2026-12-17"
+    },
+    {
+      "name": "Katadata",
+      "title": "BEI Tunda Sanksi 83 Emiten Tak Penuhi Free Float 15% hingga Desember 2027",
+      "url": "https://katadata.co.id/finansial/bursa/6b239920c0d32/bei-tunda-sanksi-83-emiten-tak-penuhi-free-float-15-hingga-desember-2027",
+      "date": "2026-12-17"
+    }
+  ],
+  "seoTitle": "インドネシア取引所、浮動株で83社猶予",
+  "seoDescription": "インドネシア証券取引所が浮動株比率15%を満たせない上場83社に制裁を猶予。基準と期限は据え置き、達成計画の公表と四半期ごとの報告を条件とする。",
+  "tags": [
+    "インドネシア",
+    "インドネシア証券取引所",
+    "IDX",
+    "浮動株",
+    "金融サービス庁",
+    "OJK",
+    "上場規則"
+  ],
+  "publishAt": "2026-12-18T01:30:00+09:00",
+  "language": "ja",
+  "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/indonesia-idx-free-float-15-percent-sanction-relief-83-issuers.png"
+}
