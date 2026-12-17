@@ -8,7 +8,7 @@ export async function GET(request: Request) {
   const data = readToken(token);
   if (!data) return NextResponse.redirect(`${SITE_URL}/newsletter/?status=expired`, 303);
 
-  const id = segmentId(data.plan);
+  const id = await segmentId(data.plan);
   if (!id) return NextResponse.redirect(`${SITE_URL}/newsletter/?status=error`, 303);
 
   const client = resend();

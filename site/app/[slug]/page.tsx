@@ -35,7 +35,10 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
       title: a.seoTitle || a.title,
       description: a.seoDescription,
       url,
-      images: a.heroImage ? [{ url: a.heroImage, width: 1200, height: 630 }] : undefined,
+      // X・Facebook などで共有したときの画像。記事のイラストが無ければサイトのロゴ画像
+      images: [{ url: a.heroImage ?? "/brand/og-default.png", width: 1200, height: 630, alt: a.title }],
+      siteName: SITE_NAME,
+      locale: "ja_JP",
       publishedTime: a.publishAt,
       modifiedTime: a.updatedAt,
     },

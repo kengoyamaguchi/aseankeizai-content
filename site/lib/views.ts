@@ -10,7 +10,7 @@ const URL_ = process.env.KV_REST_API_URL ?? process.env.UPSTASH_REDIS_REST_URL;
 const TOKEN = process.env.KV_REST_API_TOKEN ?? process.env.UPSTASH_REDIS_REST_TOKEN;
 export const viewsEnabled = Boolean(URL_ && TOKEN);
 
-type Cmd = (string | number)[];
+export type Cmd = (string | number)[];
 
 function jst(d: Date) {
   const t = new Date(d.getTime() + 9 * 3600_000);
@@ -19,7 +19,7 @@ function jst(d: Date) {
   return { day, hour: `${day}${p(t.getUTCHours())}` };
 }
 
-async function pipeline(cmds: Cmd[], cache?: { revalidate: number }) {
+export async function pipeline(cmds: Cmd[], cache?: { revalidate: number }) {
   const res = await fetch(`${URL_}/pipeline`, {
     method: "POST",
     headers: { authorization: `Bearer ${TOKEN}`, "content-type": "application/json" },

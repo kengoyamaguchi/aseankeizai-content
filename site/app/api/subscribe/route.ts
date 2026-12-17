@@ -9,7 +9,7 @@ export async function POST(request: Request) {
   if (body.website) return NextResponse.json({ ok: true });
   if (!isEmail(body.email)) return NextResponse.json({ error: "メールアドレスの形が正しくありません。" }, { status: 400 });
   const plan: Plan = body.plan === "weekly" ? "weekly" : "daily";
-  if (!segmentId(plan)) return NextResponse.json({ error: "現在、登録を受け付けていません。" }, { status: 503 });
+  if (!(await segmentId(plan))) return NextResponse.json({ error: "現在、登録を受け付けていません。" }, { status: 503 });
 
   const link = `${SITE_URL}/api/subscribe/confirm/?token=${makeToken(body.email, plan)}`;
   const { error } = await resend().emails.send({

@@ -13,6 +13,18 @@
       "timezone": "Asia/Tokyo",
       "path": "/api/digest/weekly/",
       "requestMethod": "POST"
+    },
+    "x-post": {
+      "schedule": "*/10 * * * *",
+      "timezone": "Asia/Tokyo",
+      "path": "/api/x-post/",
+      "requestMethod": "POST"
+    },
+    "sitemap-submit": {
+      "schedule": "15 */2 * * *",
+      "timezone": "Asia/Tokyo",
+      "path": "/api/sitemap-submit/",
+      "requestMethod": "POST"
     }
   }
 }

@@ -1,6 +1,6 @@
 import { NextResponse } from "next/server";
 import { articlesPublishedBetween, countries, type Article } from "@/lib/content";
-import { escapeHtml, fromAddress, resend, segmentId, type Plan } from "@/lib/mail";
+import { escapeHtml, fromAddress, resend, segmentId, senderAddress, type Plan } from "@/lib/mail";
 import { absoluteUrl, articlePath, jstDateKey, SITE_NAME, SITE_URL, PUBLISHER } from "@/lib/site";
 
 // Vercel Schedules から呼ばれる新着まとめメール（vercel.json の schedules）。
@@ -18,7 +18,7 @@ export async function POST(request: Request, { params }: { params: Promise<{ pla
   const { plan: p } = await params;
   if (p !== "daily" && p !== "weekly") return new Response("Not found", { status: 404 });
   const plan: Plan = p;
-  const segment = segmentId(plan);
+  const segment = await segmentId(plan);
   if (!segment) return NextResponse.json({ skipped: `segment for ${plan} is not set` });
 
   const to = new Date();
@@ -77,7 +77,7 @@ ${sections}
 <p style="font-size:12px;color:#5d6470;line-height:1.7">
 このメールは${SITE_NAME}のメール配信に登録された方にお送りしています。<br>
 配信の停止は<a href="{{{RESEND_UNSUBSCRIBE_URL}}}" style="color:#5d6470">こちら</a>から。<br>
-送信者：${PUBLISHER}　${escapeHtml(process.env.SENDER_ADDRESS ?? "")}<br>
+送信者：${PUBLISHER}　${escapeHtml(senderAddress())}<br>
 お問い合わせ：<a href="${SITE_URL}/contact/" style="color:#5d6470">${SITE_URL}/contact/</a>
 </p></div></body></html>`;
 }
