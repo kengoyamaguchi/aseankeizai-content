@@ -1,7 +1,149 @@
 {
-  "generatedAt": "2026-12-17T14:28:12+09:00",
+  "generatedAt": "2026-12-17T15:27:30+09:00",
   "site": "東南アジア経済新聞",
   "articles": [
+    {
+      "slug": "thailand-egco-completes-linden-cogen-stake-50-percent-new-jersey",
+      "title": "タイ発電大手EGCO、米リンデン・コジェンの持ち分を50%に 12%の追加取得が完了",
+      "country": "タイ",
+      "category": "エネルギー・環境",
+      "lead": "タイの発電大手EGCOグループは、米ニュージャージー州のガス火力コージェネ発電所「リンデン・コジェン」の持ち分12%の追加取得を12月15日に完了し、保有比率を50%に引き上げたと発表した。米国での持ち分出力は1,800メガワットを超えた。",
+      "summaryHtml": "<ul><li>EGCOの完全子会社EGCOリンデンIIが、リンデン・トップコの株式12%を追加で取得し、保有比率は50%になった。代金の支払いと株式の移転は12月15日に完了した。</li><li>リンデン・コジェンは出力約980メガワットの天然ガス火力のコージェネ発電所で、ニューヨークとニュージャージーの電力市場に売電する。</li><li>6号機は天然ガスと水素を混ぜて燃やせる。</li><li>EGCOの米国での持ち分出力は1,800メガワット超となった。取得額と売り手は公表されていない。</li></ul>",
+      "bodyHtml": "<h3>10月の契約から2か月で完了</h3><p>タイの発電大手EGCOグループ（Electricity Generating Public Company Limited）は12月17日、完全子会社のEGCOリンデンII（EGCO Linden II, LLC）を通じて、米国のリンデン・トップコ（Linden TopCo LLC）の株式12%を追加で取得し、保有比率を50%に引き上げたと発表した。代金の支払いと株式の移転は12月15日に完了した。追加の12%で50%になったことから、取得前の保有比率は38%だった計算になる。取得額と売り手は公表していない。</p><p>英字紙ネーション（The Nation）によると、EGCOリンデンIIは10月15日にこの追加取得の株式売買契約に署名していた。当時は、契約の条件が満たされた時点で完了するとしていた。経済紙タンセタキット（Thansettakij）も12月17日、取引の完了を伝えた。</p><h3>ニューヨーク向けのガス火力、水素の混焼も</h3><p>リンデン・トップコが保有するリンデン・コジェン（Linden Cogen）は、ニュージャージー州にある出力約980メガワットの天然ガス火力のコージェネレーション（熱電併給）発電所である。電力・容量・補助サービスを、ニューヨーク州の系統運用機関の市場（NYISO Zone J、ニューヨーク市）と、ニュージャージー州の市場（PJM PSEG）に売る。ネーションによると、1〜5号機（約800メガワット）がニューヨーク向け、6号機（180メガワット）がニュージャージー向けである。EGCOは、6号機が天然ガスと水素を混ぜて燃やせると説明している。</p><p>タワチャイ・サムランワニット（Tawatchai Sumranwanich）社長は発表で、持ち分を50%に高めることで、発電所の運営でのEGCOの役割が大きくなると述べた。</p><h3>米国での事業を広げるEGCO</h3><p>今回の完了で、提携先の持ち分を除いたEGCOの米国での持ち分出力は1,800メガワットを超えた。ネーションは10月時点で1,600メガワット超としていた。EGCOは米国でガス火力と再生可能エネルギーの両方に投資している。</p><p>タイの発電大手は、国内の電力需要の伸びが限られるなか、海外の発電所への出資で収益源を広げている。米東部の大都市圏向けの電源で持ち分を高めたことは、EGCOの海外事業の比重を一段と高めるとみられる。今後は、追加取得による利益への影響や、水素の混焼の活用が注目される。</p>",
+      "dataFigure": "50%",
+      "dataLabel": "EGCOのリンデン・トップコの保有比率（追加取得後）",
+      "dataSource": "EGCOグループ、2026年12月17日",
+      "sources": [
+        {
+          "name": "EGCO Group",
+          "title": "EGCO Group Completes Linden Cogen Stake Acquisition in the US, Increasing its Ownership Interest to 50%",
+          "url": "https://www.egco.com/en/newsroom/press-releases/620/egco-group-completes-linden-cogen-stake-acquisition-in-the-us-increasing-its-ownership-interest-to-50",
+          "date": "2026-12-17"
+        },
+        {
+          "name": "Thansettakij",
+          "title": "EGCO ปิดดีลซื้อหุ้นโรงไฟฟ้าสหรัฐฯ เพิ่ม 12% ดันถือ Linden Cogen แตะ 50%",
+          "url": "https://www.thansettakij.com/economy/energy/676031",
+          "date": "2026-12-17"
+        },
+        {
+          "name": "The Nation",
+          "title": "EGCO signs October 15 deal to raise US plant stake to 50%",
+          "url": "https://www.nationthailand.com/business/corporate/40072472",
+          "date": "2026-10-19"
+        }
+      ],
+      "seoTitle": "EGCO、米リンデン・コジェンの持ち分50%に",
+      "seoDescription": "タイの発電大手EGCOが、米ニュージャージー州のガス火力発電所リンデン・コジェンの持ち分12%の追加取得を12月15日に完了し50%に。米国の持ち分出力は1,800メガワット超。",
+      "tags": [
+        "タイ",
+        "EGCO",
+        "リンデン・コジェン",
+        "米国",
+        "ガス火力",
+        "水素",
+        "M&A"
+      ],
+      "publishAt": "2026-12-17T16:50:00+09:00",
+      "articleType": "news",
+      "language": "ja",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/thailand-egco-completes-linden-cogen-stake-50-percent-new-jersey.png"
+    },
+    {
+      "slug": "vietnam-national-tourism-promotion-programme-2026-2035-wef-top-40",
+      "title": "ベトナム、2035年までの国家観光プロモーション計画を承認 WEF指数で上位40か国めざす",
+      "country": "ベトナム",
+      "category": "観光・航空",
+      "lead": "ベトナム政府は12月16日、2026〜2035年の国家観光プロモーション計画を承認した。2035年に世界経済フォーラム（WEF）の観光開発指数で上位40か国に入り、重点市場からの外国人客を年平均約10%増やす目標を掲げた。北東アジアと東南アジアを重点市場に置く。",
+      "summaryHtml": "<ul><li>ファム・ティ・タイン・チャ副首相が12月16日、首相決定2462号に署名し、同日に施行した。</li><li>2035年にWEFの観光開発指数で上位40か国に入ることを目標とし、目標市場・潜在市場からの外国人客を年平均約10%増やす。</li><li>目標市場でのベトナム観光への関心・検索と、公式デジタル広報の閲覧数をそれぞれ35%増やす。</li><li>2030年までに中部で国際旅行見本市を開き、国際的な見本市を毎年少なくとも1つ国内で開く。</li><li>重点は北東アジアと東南アジア、遠方の市場は欧州・北米・豪州、新しい市場は中東・南アジア・インドとした。</li></ul>",
+      "bodyHtml": "<h3>10年間の売り込みの方針を一本化</h3><p>政府電子新聞（Báo Điện tử Chính phủ）によると、ファム・ティ・タイン・チャ（Phạm Thị Thanh Trà）副首相は12月16日、2026〜2035年の国家観光プロモーション計画（Chương trình xúc tiến du lịch quốc gia giai đoạn 2026 - 2035）を承認する首相決定2462/QĐ-TTgに署名した。決定は署名日に施行された。計画は、ベトナムを「質が高く、安全で、魅力的な」旅行先として打ち出し、支払い能力が高く長く滞在する旅行者を呼び込むことを掲げる。</p><p>数値目標は、2035年に世界経済フォーラム（WEF）の観光開発指数で上位40か国に入ることである。あわせて、プロモーションを行う目標市場・潜在市場からの外国人客を年平均約10%増やすとした。目標市場でのベトナム観光への関心・検索と、公式のデジタル広報チャンネルの閲覧数は、計画の開始時に比べてそれぞれ35%増やす。35%の目標をいつまでに達成するかは、今回の報道では示されていない。</p><h3>見本市の誘致とデジタル広報を重視</h3><p>計画は、2030年までに中部で国際旅行見本市を1つ開き、世界に影響力のある国際旅行見本市を毎年少なくとも1つ国内で開く目標を盛り込んだ。大手のデジタル基盤を使った国のプロモーションを年10〜15件行い、すべての地方が計画に参加する。柱は、制度と管理能力の強化、市場ごとのプロモーション、国の観光ブランドづくり、広報、宣伝物の制作、官民の連携と資金の確保の6つである。市場のプロモーションでは、MICE（会議・報奨旅行・国際会議・展示会）、クルーズ、ゴルフ、高級リゾートの専門見本市への参加や、新しい航空路線の就航などと組み合わせた宣伝も挙げた。</p><h3>重点は北東アジアと東南アジア</h3><p>市場は3つに分けた。重点・潜在市場として北東アジアと東南アジアを優先し、消費額が大きく滞在が長い遠方の市場として欧州・北米・豪州を、新しい市場として中東・南アジア・インドを挙げた。具体的な対象国は市場調査に基づいて毎年見直すとしており、日本の名前は今回の報道には出ていない。予算額や主管の省も示されていない。</p><p>北東アジアが重点に入ったことで、日本からの送客を担う旅行会社や航空会社、ホテルやMICEの事業者にとっては、ベトナム側の見本市や共同プロモーションの機会が増える可能性がある。中部での国際見本市の開催地や時期、毎年の国家プロモーション計画で日本がどう位置づけられるかが注目される。</p>",
+      "dataFigure": "40か国以内",
+      "dataLabel": "2035年のWEF観光開発指数の目標順位",
+      "dataSource": "ベトナム政府電子新聞、2026年12月17日",
+      "sources": [
+        {
+          "name": "Báo Điện tử Chính phủ",
+          "title": "Phê duyệt Chương trình xúc tiến du lịch quốc gia giai đoạn 2026 - 2035",
+          "url": "https://baochinhphu.vn/phe-duyet-chuong-trinh-xuc-tien-du-lich-quoc-gia-giai-doan-2026-2035-102261217102032476.htm",
+          "date": "2026-12-17"
+        },
+        {
+          "name": "Báo Công Thương",
+          "title": "Định vị hình ảnh du lịch Việt Nam: Chất lượng cao, an toàn, hấp dẫn",
+          "url": "https://congthuong.vn/dinh-vi-hinh-anh-du-lich-viet-nam-chat-luong-cao-an-toan-hap-dan-485541.html",
+          "date": "2026-12-17"
+        },
+        {
+          "name": "Báo Đầu Tư",
+          "title": "Đưa Việt Nam trở thành điểm đến tổ chức các sự kiện xúc tiến du lịch quốc tế lớn",
+          "url": "https://baodautu.vn/dua-viet-nam-tro-thanh-diem-den-to-chuc-cac-su-kien-xuc-tien-du-lich-quoc-te-lon-d760526.html",
+          "date": "2026-12-17"
+        }
+      ],
+      "seoTitle": "ベトナム、国家観光プロモーション計画を承認",
+      "seoDescription": "ベトナムが2026〜2035年の国家観光プロモーション計画を承認。2035年にWEF観光開発指数で上位40か国、外国人客の年平均約10%増を目標に、北東アジアと東南アジアを重点市場に置く。",
+      "tags": [
+        "ベトナム",
+        "観光",
+        "国家観光プロモーション計画",
+        "ファム・ティ・タイン・チャ",
+        "世界経済フォーラム",
+        "MICE",
+        "インバウンド"
+      ],
+      "publishAt": "2026-12-17T16:40:00+09:00",
+      "articleType": "news",
+      "language": "ja",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/vietnam-national-tourism-promotion-programme-2026-2035-wef-top-40.png"
+    },
+    {
+      "slug": "indonesia-tapioca-flour-price-triples-2026-industry-minister-bapanas-cassava",
+      "title": "インドネシアのタピオカ粉、1キロ最大2万3,000ルピアに 工業相が供給確保を要請",
+      "country": "インドネシア",
+      "category": "消費・小売",
+      "lead": "インドネシアでタピオカ粉の価格が年初の1キロ約8,000ルピア（約70円）から、12月初めには1万8,000〜2万3,000ルピアに上がった。工業相は関係省庁に供給と価格の安定を求め、国家食料庁は原料キャッサバの供給減が主な原因と説明した。",
+      "summaryHtml": "<ul><li>工業省のデータでは、タピオカ粉は2026年初めの1キロ約8,000ルピアから、12月初めに1万8,000〜2万3,000ルピアへ、約125〜187.5%上がった。</li><li>25キロ袋は約18万ルピアから57万5,000ルピアへ、約219.4%上がった。</li><li>ムハマド・サルムジ工業相は12月15日の書面声明で、十分な在庫、円滑な流通、使う側の産業に見合う価格の3点を優先すべきだとした。</li><li>国家食料庁は、天候と収穫時期のずれによるキャッサバの供給減が主な原因だとし、上流から下流までの需給の把握と地方の価格監視を強めるとした。</li></ul>",
+      "bodyHtml": "<h3>年初から3倍近くに上昇</h3><p>経済メディアのデティック・ファイナンス（detikFinance）とリプタン6（Liputan6）が12月15日に伝えた工業省のデータによると、タピオカ粉（tepung tapioka）の価格は2026年初めには1キロ約8,000ルピア（約70円）だったが、12月初めには1万8,000〜2万3,000ルピア（約157〜200円）になった。上昇率は約125〜187.5%で、両紙は「3倍近く」と表現している。業務用の25キロ袋では、年初の約18万ルピア（約1,570円）が57万5,000ルピア（約5,000円）となり、約219.4%上がった。いずれも工業省が示した範囲の数字で、日々の実勢価格ではない。</p><p>打撃を受けているのは、タピオカ粉を主原料とするクルプック（揚げせんべい）、プントルやバッソ（肉団子）などの小規模の食品業者である。工業省は、運転資金の限られた中小の業者ほど影響が大きいとみる。製紙など、タピオカ粉を補助材料に使う産業にも影響が及ぶ可能性がある。原料費の上昇は利益を削り、生産量の減少や需要に応じきれない事態につながりうると同省は指摘している。</p><h3>工業相は「在庫と価格」の両立を求める</h3><p>ムハマド・サルムジ（Muhammad Sarmuji）工業相は12月15日の書面声明で、関係省庁と関係者に解決策を一緒に探すよう求めた。優先すべき点として、原料の十分な確保、流通の円滑化、使う側の産業が競争力を保てる価格の3つを挙げ、「要は在庫があり、価格が産業の必要に合うことだ」と述べた。根拠として、政府と地方政府が国内産業向けの天然資源の確保と供給を保証すると定めた工業に関する2014年法律第3号を示した。同省はキャッサバ（キャッサバ芋）の供給・加工・流通の上流から、粉を使う下流の産業までの連携と、キャッサバ農家と加工業者、使う側の利益の均衡も求めている。</p><h3>食料庁は原料キャッサバの不足を原因に</h3><p>CNBCインドネシアによると、国家食料庁（Bapanas）のヘルマワン（Hermawan）副長官（供給・安定化担当）は12月17日、主な原因は天候と、産地ごとに収穫の時期がそろわないことによる、加工向けキャッサバの供給減だと説明した。キャッサバはタピオカ粉の生産費で最も大きい項目のため、原料の量の変化がそのまま粉の価格に表れるという。同庁は、関係省庁と組んで上流から下流までの需給と生産を把握し、地方の食料担当部局とともに価格の監視を強め、キャッサバの増産も支える方針である。同メディアは、政府が2025年に加工向けキャッサバの最低買取価格を定め、タピオカ粉の輸入を制限した経緯も伝えている。</p><h3>食品メーカーの原料費に波及も</h3><p>タピオカ粉は菓子、麺、練り製品、飲料のトッピングなどに広く使われる。現地で食品・飲料を製造する日系企業や、外食・小売を手がける企業にとっても、仕入れ価格の上昇や調達先の見直しが課題になる可能性がある。今回の出典では、価格の上昇がいつまで続くかや、輸入制限を見直すかどうかは示されていない。関係省庁の協議の結果と、次の収穫期にキャッサバの供給が戻るかが注目される。</p>",
+      "dataFigure": "約125〜187.5%",
+      "dataLabel": "タピオカ粉の価格上昇率（2026年初め→12月初め）",
+      "dataSource": "インドネシア工業省のデータ（detikFinance、2026年12月15日）",
+      "sources": [
+        {
+          "name": "detikFinance",
+          "title": "Pengusaha Pentol hingga Bakso Mumet, Tepung Tapioka Naik Rp 23.000/Kg",
+          "url": "https://finance.detik.com/industri/d-8799864/pengusaha-pentol-hingga-bakso-mumet-tepung-tapioka-naik-rp-23-000-kg",
+          "date": "2026-12-15"
+        },
+        {
+          "name": "Liputan6",
+          "title": "Harga Tepung Tapioka Melonjak 3 Kali Lipat, Industri Bakso Menjerit",
+          "url": "https://www.liputan6.com/bisnis/read/8354864/harga-tepung-tapioka-melonjak-3-kali-lipat-industri-bakso-menjerit",
+          "date": "2026-12-15"
+        },
+        {
+          "name": "CNBC Indonesia",
+          "title": "Tepung Tapioka Tiba-Tiba Langka & Mahal, Bapanas Ungkap Biang Keroknya",
+          "url": "https://www.cnbcindonesia.com/news/20261217101325-4-794995/tepung-tapioka-tiba-tiba-langka-mahal-bapanas-ungkap-biang-keroknya",
+          "date": "2026-12-17"
+        }
+      ],
+      "seoTitle": "インドネシアのタピオカ粉が高騰 工業相が要請",
+      "seoDescription": "インドネシアのタピオカ粉が年初の1キロ約8,000ルピアから1万8,000〜2万3,000ルピアへ上昇。工業相は供給確保を求め、国家食料庁はキャッサバの供給減を原因に挙げた。",
+      "tags": [
+        "インドネシア",
+        "タピオカ粉",
+        "キャッサバ",
+        "工業省",
+        "ムハマド・サルムジ",
+        "国家食料庁",
+        "Bapanas",
+        "食品"
+      ],
+      "publishAt": "2026-12-17T16:30:00+09:00",
+      "articleType": "news",
+      "language": "ja",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/indonesia-tapioca-flour-price-triples-2026-industry-minister-bapanas-cassava.png"
+    },
     {
       "slug": "malaysia-asb-fy2026-income-distribution-6-sen-seven-year-high",
       "title": "マレーシアのASB、2026年度の分配は1口6セン 7年ぶり高水準で総額113億リンギ",
@@ -119,6 +261,49 @@
       "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/thailand-fti-smart-electronics-data-center-local-content-41-5-percent.png"
     },
     {
+      "slug": "malaysia-miti-data-centre-pue-1-4-1-7-renewable-30-percent-water-wue-2-2",
+      "title": "マレーシア、データセンターに再エネ30%以上など基準 MITIが上院で書面回答",
+      "country": "マレーシア",
+      "category": "IT・スタートアップ",
+      "lead": "マレーシアの投資・貿易・産業省（MITI）は、12月16日付の報道によると上院への書面回答で、データセンターが満たすべき電力・水の基準を明らかにした。電力使用効率（PUE）は1.4〜1.7の範囲、再生可能エネルギーは30%以上とし、優遇措置の受給企業には年次の順守報告を求める。",
+      "summaryHtml": "<ul><li>MITIは上院議員フッシン・イスマイル（Hussin Ismail）氏の質問に書面で答え、データセンターの電力使用効率（PUE）を1.4〜1.7の範囲、再生可能エネルギーの比率を30%以上とすると説明した。</li><li>水は国家水道サービス委員会（SPAN）の指針に沿い、再生水を優先する。貯水槽は2日分以上、水使用効率（WUE）は最大2.2立方メートル／メガワット時とする。</li><li>優遇制度はDigital Ecosystem Acceleration SchemeとMalaysia Digitalの2つで、熟練した現地人材、省エネ・グリーン技術の基準への適合、現地ベンダーの関与が付与の条件となる。</li><li>MIDAとMDECが受給企業を監視し、受給企業は毎年、順守報告を出す。</li></ul>",
+      "bodyHtml": "<h3>電力と水の基準を数字で示す</h3><p>マレーシア国営ベルナマ通信（Bernama）とザ・サン（The Sun Malaysia）によると、投資・貿易・産業省（MITI）は、12月16日付の報道によると、上院（Dewan Negara）のフッシン・イスマイル議員の質問に書面で答えた。質問は、データセンター投資の経済効果を、高技能の雇用、技術移転、地場企業の関与、エネルギーと水の使用、投資家への優遇の面からどう評価するかを尋ねるものだった。</p><p>回答によると、電力使用効率（Power Usage Effectiveness、PUE）は1.4〜1.7の範囲が必要で、再生可能エネルギーは少なくとも30%を使う。自家発電所の整備も奨励する。PUEはデータセンター全体の消費電力をIT機器の消費電力で割った値で、1に近いほど効率が高い。回答は範囲を示しており、上限か目安かといった運用の細部は出典に書かれていない。</p><p>水については、国家水道サービス委員会（SPAN）のデータセンター開発向け給水ガイドラインに沿い、再生水の利用を優先する。貯水槽は最低2日分の供給量を確保し、水使用効率（WUE）は最大2.2立方メートル／メガワット時とする。</p><h3>優遇の条件と監視の仕組み</h3><p>MITIによると、データセンター向けの優遇措置は、Digital Ecosystem Acceleration SchemeとMalaysia Digitalの2制度である。付与の条件には、熟練した現地人材、省エネ・グリーン技術の基準への適合、現地ベンダーの関与が挙げられた。判断にあたっては費用対効果の分析を行うと説明している。</p><p>マレーシア投資開発庁（MIDA）とマレーシア・デジタル経済公社（MDEC）が受給企業を定期的に監視し、受給企業は毎年、順守報告を提出する。投資の約束、高技能雇用、地域経済への貢献が履行されているかを確かめる。</p><h3>今後の焦点</h3><p>出典は、これらの基準が新設なのか既存の方針の確認なのか、新設・既存の施設のどちらに適用されるか、施行日、違反時の扱いを示していない。水の基準は、ザ・サンがSPANの指針と書いている。2つの出典はいずれもベルナマ通信の配信に基づくため、回答文書そのものは今回確認できていない。マレーシアでデータセンターの建設や利用を検討する日本企業にとっては、電力・水の基準と年次の報告義務を、立地や設計、コストの前提として確かめておく必要がありそうだ。2制度ごとの具体的な要件や給付の内容は出典に書かれておらず、MIDAやMDECの案内が今後の確認先となる。</p>",
+      "dataFigure": "再エネ30%以上",
+      "dataLabel": "データセンターに求める再生可能エネルギーの比率",
+      "dataSource": "投資・貿易・産業省（MITI）の上院への書面回答、2026年12月16日",
+      "sources": [
+        {
+          "name": "BERNAMA",
+          "title": "Data Centres Required To Meet PUE, 30 Pct Renewable Energy Targets - MITI",
+          "url": "https://www.bernama.com/en/news.php?id=2648966",
+          "date": "2026-12-16"
+        },
+        {
+          "name": "The Sun Malaysia",
+          "title": "Data centres required to meet PUE, 30 percent renewable energy targets – MITI",
+          "url": "https://thesun.my/news/malaysia-news/people-issues/data-centres-required-to-meet-pue-30-percent-renewable-energy-targets-miti/",
+          "date": "2026-12-16"
+        }
+      ],
+      "seoTitle": "マレーシア、データセンターの電力・水の基準",
+      "seoDescription": "マレーシアのMITIが上院への書面回答で、データセンターのPUE1.4〜1.7、再エネ30%以上、水使用効率の上限などの基準と、優遇措置の条件を示した。",
+      "tags": [
+        "マレーシア",
+        "データセンター",
+        "MITI",
+        "PUE",
+        "再生可能エネルギー",
+        "SPAN",
+        "MIDA",
+        "MDEC",
+        "Malaysia Digital"
+      ],
+      "publishAt": "2026-12-17T15:10:00+09:00",
+      "articleType": "news",
+      "language": "ja",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/malaysia-miti-data-centre-pue-1-4-1-7-renewable-30-percent-water-wue-2-2.png"
+    },
+    {
       "slug": "singapore-canada-economic-partnership-framework-signed-ottawa-nuclear-talks",
       "title": "シンガポールとカナダ、経済連携枠組みを交わす 原子力協力協定の交渉も実質妥結",
       "country": "シンガポール",
@@ -164,49 +349,6 @@
       "publishAt": "2026-12-17T15:10:00+09:00",
       "language": "ja",
       "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/singapore-canada-economic-partnership-framework-signed-ottawa-nuclear-talks.png"
-    },
-    {
-      "slug": "malaysia-miti-data-centre-pue-1-4-1-7-renewable-30-percent-water-wue-2-2",
-      "title": "マレーシア、データセンターに再エネ30%以上など基準 MITIが上院で書面回答",
-      "country": "マレーシア",
-      "category": "IT・スタートアップ",
-      "lead": "マレーシアの投資・貿易・産業省（MITI）は、12月16日付の報道によると上院への書面回答で、データセンターが満たすべき電力・水の基準を明らかにした。電力使用効率（PUE）は1.4〜1.7の範囲、再生可能エネルギーは30%以上とし、優遇措置の受給企業には年次の順守報告を求める。",
-      "summaryHtml": "<ul><li>MITIは上院議員フッシン・イスマイル（Hussin Ismail）氏の質問に書面で答え、データセンターの電力使用効率（PUE）を1.4〜1.7の範囲、再生可能エネルギーの比率を30%以上とすると説明した。</li><li>水は国家水道サービス委員会（SPAN）の指針に沿い、再生水を優先する。貯水槽は2日分以上、水使用効率（WUE）は最大2.2立方メートル／メガワット時とする。</li><li>優遇制度はDigital Ecosystem Acceleration SchemeとMalaysia Digitalの2つで、熟練した現地人材、省エネ・グリーン技術の基準への適合、現地ベンダーの関与が付与の条件となる。</li><li>MIDAとMDECが受給企業を監視し、受給企業は毎年、順守報告を出す。</li></ul>",
-      "bodyHtml": "<h3>電力と水の基準を数字で示す</h3><p>マレーシア国営ベルナマ通信（Bernama）とザ・サン（The Sun Malaysia）によると、投資・貿易・産業省（MITI）は、12月16日付の報道によると、上院（Dewan Negara）のフッシン・イスマイル議員の質問に書面で答えた。質問は、データセンター投資の経済効果を、高技能の雇用、技術移転、地場企業の関与、エネルギーと水の使用、投資家への優遇の面からどう評価するかを尋ねるものだった。</p><p>回答によると、電力使用効率（Power Usage Effectiveness、PUE）は1.4〜1.7の範囲が必要で、再生可能エネルギーは少なくとも30%を使う。自家発電所の整備も奨励する。PUEはデータセンター全体の消費電力をIT機器の消費電力で割った値で、1に近いほど効率が高い。回答は範囲を示しており、上限か目安かといった運用の細部は出典に書かれていない。</p><p>水については、国家水道サービス委員会（SPAN）のデータセンター開発向け給水ガイドラインに沿い、再生水の利用を優先する。貯水槽は最低2日分の供給量を確保し、水使用効率（WUE）は最大2.2立方メートル／メガワット時とする。</p><h3>優遇の条件と監視の仕組み</h3><p>MITIによると、データセンター向けの優遇措置は、Digital Ecosystem Acceleration SchemeとMalaysia Digitalの2制度である。付与の条件には、熟練した現地人材、省エネ・グリーン技術の基準への適合、現地ベンダーの関与が挙げられた。判断にあたっては費用対効果の分析を行うと説明している。</p><p>マレーシア投資開発庁（MIDA）とマレーシア・デジタル経済公社（MDEC）が受給企業を定期的に監視し、受給企業は毎年、順守報告を提出する。投資の約束、高技能雇用、地域経済への貢献が履行されているかを確かめる。</p><h3>今後の焦点</h3><p>出典は、これらの基準が新設なのか既存の方針の確認なのか、新設・既存の施設のどちらに適用されるか、施行日、違反時の扱いを示していない。水の基準は、ザ・サンがSPANの指針と書いている。2つの出典はいずれもベルナマ通信の配信に基づくため、回答文書そのものは今回確認できていない。マレーシアでデータセンターの建設や利用を検討する日本企業にとっては、電力・水の基準と年次の報告義務を、立地や設計、コストの前提として確かめておく必要がありそうだ。2制度ごとの具体的な要件や給付の内容は出典に書かれておらず、MIDAやMDECの案内が今後の確認先となる。</p>",
-      "dataFigure": "再エネ30%以上",
-      "dataLabel": "データセンターに求める再生可能エネルギーの比率",
-      "dataSource": "投資・貿易・産業省（MITI）の上院への書面回答、2026年12月16日",
-      "sources": [
-        {
-          "name": "BERNAMA",
-          "title": "Data Centres Required To Meet PUE, 30 Pct Renewable Energy Targets - MITI",
-          "url": "https://www.bernama.com/en/news.php?id=2648966",
-          "date": "2026-12-16"
-        },
-        {
-          "name": "The Sun Malaysia",
-          "title": "Data centres required to meet PUE, 30 percent renewable energy targets – MITI",
-          "url": "https://thesun.my/news/malaysia-news/people-issues/data-centres-required-to-meet-pue-30-percent-renewable-energy-targets-miti/",
-          "date": "2026-12-16"
-        }
-      ],
-      "seoTitle": "マレーシア、データセンターの電力・水の基準",
-      "seoDescription": "マレーシアのMITIが上院への書面回答で、データセンターのPUE1.4〜1.7、再エネ30%以上、水使用効率の上限などの基準と、優遇措置の条件を示した。",
-      "tags": [
-        "マレーシア",
-        "データセンター",
-        "MITI",
-        "PUE",
-        "再生可能エネルギー",
-        "SPAN",
-        "MIDA",
-        "MDEC",
-        "Malaysia Digital"
-      ],
-      "publishAt": "2026-12-17T15:10:00+09:00",
-      "articleType": "news",
-      "language": "ja",
-      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/malaysia-miti-data-centre-pue-1-4-1-7-renewable-30-percent-water-wue-2-2.png"
     },
     {
       "slug": "philippines-ppa-sta-clara-offshore-wind-port-ppp-11-17-billion-pesos",
@@ -25351,68 +25493,6 @@
       "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/indonesia-rupiah-record-low-18414-dec-2-2026-bond-inflows-nov-26-8-trillion.png"
     },
     {
-      "slug": "malaysia-fbm-klci-expands-to-50-stocks-dec-21-2026-20-new-constituents",
-      "language": "ja",
-      "title": "FBM KLCI、12月21日に50銘柄へ拡大 新規20社を発表 時価総額カバー率は70.5%に",
-      "country": "マレーシア",
-      "category": "金融・市場",
-      "articleType": "news",
-      "lead": "ブルサ・マレーシアとFTSEラッセルは12月3日、マレーシアの代表株価指数FBM KLCIの構成銘柄を12月21日に30から50へ増やすと発表した。新規の20社にはシメ・ダービー、トップ・グローブ、KPJヘルスケアなどが入る。本市場の時価総額に占める比率は約58.8%から約70.5%に高まる。",
-      "summaryHtml": "<ul><li>ブルサ・マレーシア（Bursa Malaysia Bhd）とFTSEラッセル（FTSE Russell）が12月3日、共同声明でFBM KLCIの構成銘柄を2026年12月21日に30から50へ増やすと発表した。</li><li>新規の20社には、Eco-Shop Marketing、IJM、KPJ Healthcare、Sime Darby、Top Glove、Westports Holdingsなどが入る。</li><li>拡大後の指数は本市場の時価総額の約70.5%を占める。従来の30銘柄では約58.8%だった。</li><li>新規20社は、最終的な指数ウェートの50%で12月に組み入れる。残りの50%は2027年6月の定期見直しで反映する。既存の30銘柄は従来のウェートのままである。</li><li>FBM Mid 70指数は70から50銘柄に減らし、FBMMCAPに改称する。同じ12月21日付である。</li></ul>",
-      "bodyHtml": "<h3>何が決まったのか</h3><p>マレー・メール（Malay Mail、ベルナマ配信）によると、ブルサ・マレーシアとFTSEラッセルは12月3日の共同声明で、FBM KLCIの構成銘柄を12月21日付で30から50に増やすと明らかにした。今回発表された20社は第1段階にあたる。ブルサ・マレーシアのファド・モハメド（Fad'l Mohamed）最高経営責任者（CEO）は、8月の発表時に、拡大後の指数はマレーシア経済をより広く映すと述べていた（ザ・スター、The Star）。拡大後の指数は、本市場（メインマーケット）の時価総額の約70.5%を占める。従来の30銘柄の構成では約58.8%だった。FBM KLCIの銘柄数の見直しは、100銘柄から30銘柄に絞った2009年7月以来で、2026年8月にザ・スターが初の大幅な改定と報じていた。</p><p>新規の20社は、Eco-Shop Marketing、IJM Corporation、KPJ Healthcare、Sime Darby、Top Glove Corporation、Alliance Bank Malaysia、Dialog Group、Frontken Corporation、Gas Malaysia、IGB Real Estate Investment Trust、Inari Amertron、Malayan Cement、Malaysian Pacific Industries、QL Resources、Sime Darby Property、Sunway Construction Group、TIME dotCom、United Plantations、Vitrox Corporation、Westports Holdingsである。これらの20社は、シーアイエムビー・リサーチ（CIMB Research）が11月25日に予想した顔ぶれと同じである。控えの候補（リザーブリスト）には、Bursa Malaysia、Genting Malaysia、Sunway REIT、UWC、Yinsonの5社が入った。</p><h3>2段階で組み入れ、Mid 70は50銘柄に</h3><p>新規の20社は、最終的な指数ウェートの50%で12月21日に組み入れ、残る50%は2027年6月の定期見直しで反映する。ザ・スターは、2027年6月21日に100%になると伝えている。既存の30銘柄は従来のウェートのままである。段階的に組み入れる目的は、売買が一時に集中するのを避け、運用側の入れ替えを円滑にすることだと、8月の記事は説明している。同じ見直しで、FTSE Bursa Malaysia Mid 70指数は70から50銘柄に減り、FTSE Bursa Malaysia Mid Cap Index（FBMMCAP）に改称される。Mid 70から外れる25社のうち20社は拡大後のFBM KLCIに移り、残る5社はAirAsia Group、Hap Seng Consolidated、Oriental Holdings、Tanco Holdings、Zetrix AIである。FBMMCAPには、MTT Shipping and Logistics、NationGate Holdings、SkyeChip、Southern Cable Group、TMK Chemicalの5社が新たに加わる。</p><h3>市場への影響と日系投資家の視点</h3><p>11月25日のザ・スターによると、CIMBリサーチは、新規20社が12月時点の指数に占める割合を合計で約8.9%と試算した。また、拡大により金融サービスの比率が約43%から約36.6%に下がり、これまで指数に入っていなかった技術や、消費、不動産、エネルギーの比重が高まるとみる。個別では、メイバンク（Malayan Banking）が12.9%から10.8%、パブリック・バンク（Public Bank）が11.4%から9.5%、CIMBグループが10.2%から8.5%、テナガ・ナショナル（Tenaga Nasional）が10.1%から8.4%に下がる試算である。ただし、同社は、FBM KLCIに連動する運用資金（パッシブ運用）の規模が限られるため、短期の影響は小幅にとどまる可能性があるとも指摘している。これらは12月の発表前に出た試算であり、実際の株価や資金の動きは12月21日以降に分かる。</p><p>日本の投資家にとっては、マレーシアの株式を市場全体の代表として見るときの物差しが変わることを意味する。銀行や公益に偏っていた指数に、医療、素材、物流、技術関連が加わり、現地で事業をする日系企業にとっては、取引先や競合の上場企業が指数に入るかどうかが、資金調達や知名度に影響する可能性がある。2027年6月の見直しで、残りのウェートがどう反映されるかが次の焦点となる。</p>",
-      "dataFigure": "70.5%",
-      "dataLabel": "拡大後のFBM KLCIが占める本市場の時価総額比率（従来の30銘柄は58.8%）",
-      "dataSource": "ブルサ・マレーシアとFTSEラッセルの共同声明（マレー・メール配信）、2026年12月3日",
-      "chart": {
-        "bars": [
-          {
-            "label": "従来30銘柄",
-            "value": 58.8,
-            "display": "58.8%"
-          },
-          {
-            "label": "50銘柄",
-            "value": 70.5,
-            "display": "70.5%"
-          }
-        ]
-      },
-      "sources": [
-        {
-          "name": "Malay Mail（ベルナマ配信）",
-          "title": "Eco-Shop, KPJ Healthcare, Top Glove among 20 companies joining expanded Bursa Malaysia index on Dec 21",
-          "url": "https://www.malaymail.com/news/money/2026/12/03/eco-shop-kpj-healthcare-top-glove-among-20-companies-joining-expanded-bursa-malaysia-index-on-dec-21/245810",
-          "date": "2026-12-03"
-        },
-        {
-          "name": "The Star",
-          "title": "Additions to FBM KLCI expansion identified",
-          "url": "https://www.thestar.com.my/business/business-news/2026/11/25/additions-to-fbm-klci-expansion-identified",
-          "date": "2026-11-25"
-        },
-        {
-          "name": "The Star",
-          "title": "FBM KLCI to broaden to 50 constituent stocks",
-          "url": "https://www.thestar.com.my/business/business-news/2026/08/21/fbm-klci-to-broaden-to-50-constituent-stocks",
-          "date": "2026-08-21"
-        }
-      ],
-      "seoTitle": "FBM KLCI、12月21日に50銘柄へ 新規20社を発表",
-      "seoDescription": "ブルサ・マレーシアとFTSEラッセルが12月3日、FBM KLCIを12月21日に30から50銘柄へ拡大すると発表。新規20社にはシメ・ダービーやトップ・グローブが入り、カバー率は約70.5%に。",
-      "tags": [
-        "マレーシア",
-        "FBM KLCI",
-        "ブルサ・マレーシア",
-        "FTSEラッセル",
-        "Sime Darby",
-        "Top Glove",
-        "KPJ Healthcare",
-        "CIMBリサーチ"
-      ],
-      "publishAt": "2026-12-03T21:00:00+09:00",
-      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/malaysia-fbm-klci-expands-to-50-stocks-dec-21-2026-20-new-constituents.png"
-    },
-    {
       "slug": "philippines-ppp-center-20-projects-p818-billion-award-before-marcos-term-end",
       "title": "フィリピンPPP庁、マルコス政権の任期内に20件・8,180億ペソの官民連携案件の発注を目指す",
       "country": "フィリピン",
@@ -25483,6 +25563,68 @@
       ],
       "language": "ja",
       "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/philippines-ppp-center-20-projects-p818-billion-award-before-marcos-term-end.png"
+    },
+    {
+      "slug": "malaysia-fbm-klci-expands-to-50-stocks-dec-21-2026-20-new-constituents",
+      "language": "ja",
+      "title": "FBM KLCI、12月21日に50銘柄へ拡大 新規20社を発表 時価総額カバー率は70.5%に",
+      "country": "マレーシア",
+      "category": "金融・市場",
+      "articleType": "news",
+      "lead": "ブルサ・マレーシアとFTSEラッセルは12月3日、マレーシアの代表株価指数FBM KLCIの構成銘柄を12月21日に30から50へ増やすと発表した。新規の20社にはシメ・ダービー、トップ・グローブ、KPJヘルスケアなどが入る。本市場の時価総額に占める比率は約58.8%から約70.5%に高まる。",
+      "summaryHtml": "<ul><li>ブルサ・マレーシア（Bursa Malaysia Bhd）とFTSEラッセル（FTSE Russell）が12月3日、共同声明でFBM KLCIの構成銘柄を2026年12月21日に30から50へ増やすと発表した。</li><li>新規の20社には、Eco-Shop Marketing、IJM、KPJ Healthcare、Sime Darby、Top Glove、Westports Holdingsなどが入る。</li><li>拡大後の指数は本市場の時価総額の約70.5%を占める。従来の30銘柄では約58.8%だった。</li><li>新規20社は、最終的な指数ウェートの50%で12月に組み入れる。残りの50%は2027年6月の定期見直しで反映する。既存の30銘柄は従来のウェートのままである。</li><li>FBM Mid 70指数は70から50銘柄に減らし、FBMMCAPに改称する。同じ12月21日付である。</li></ul>",
+      "bodyHtml": "<h3>何が決まったのか</h3><p>マレー・メール（Malay Mail、ベルナマ配信）によると、ブルサ・マレーシアとFTSEラッセルは12月3日の共同声明で、FBM KLCIの構成銘柄を12月21日付で30から50に増やすと明らかにした。今回発表された20社は第1段階にあたる。ブルサ・マレーシアのファド・モハメド（Fad'l Mohamed）最高経営責任者（CEO）は、8月の発表時に、拡大後の指数はマレーシア経済をより広く映すと述べていた（ザ・スター、The Star）。拡大後の指数は、本市場（メインマーケット）の時価総額の約70.5%を占める。従来の30銘柄の構成では約58.8%だった。FBM KLCIの銘柄数の見直しは、100銘柄から30銘柄に絞った2009年7月以来で、2026年8月にザ・スターが初の大幅な改定と報じていた。</p><p>新規の20社は、Eco-Shop Marketing、IJM Corporation、KPJ Healthcare、Sime Darby、Top Glove Corporation、Alliance Bank Malaysia、Dialog Group、Frontken Corporation、Gas Malaysia、IGB Real Estate Investment Trust、Inari Amertron、Malayan Cement、Malaysian Pacific Industries、QL Resources、Sime Darby Property、Sunway Construction Group、TIME dotCom、United Plantations、Vitrox Corporation、Westports Holdingsである。これらの20社は、シーアイエムビー・リサーチ（CIMB Research）が11月25日に予想した顔ぶれと同じである。控えの候補（リザーブリスト）には、Bursa Malaysia、Genting Malaysia、Sunway REIT、UWC、Yinsonの5社が入った。</p><h3>2段階で組み入れ、Mid 70は50銘柄に</h3><p>新規の20社は、最終的な指数ウェートの50%で12月21日に組み入れ、残る50%は2027年6月の定期見直しで反映する。ザ・スターは、2027年6月21日に100%になると伝えている。既存の30銘柄は従来のウェートのままである。段階的に組み入れる目的は、売買が一時に集中するのを避け、運用側の入れ替えを円滑にすることだと、8月の記事は説明している。同じ見直しで、FTSE Bursa Malaysia Mid 70指数は70から50銘柄に減り、FTSE Bursa Malaysia Mid Cap Index（FBMMCAP）に改称される。Mid 70から外れる25社のうち20社は拡大後のFBM KLCIに移り、残る5社はAirAsia Group、Hap Seng Consolidated、Oriental Holdings、Tanco Holdings、Zetrix AIである。FBMMCAPには、MTT Shipping and Logistics、NationGate Holdings、SkyeChip、Southern Cable Group、TMK Chemicalの5社が新たに加わる。</p><h3>市場への影響と日系投資家の視点</h3><p>11月25日のザ・スターによると、CIMBリサーチは、新規20社が12月時点の指数に占める割合を合計で約8.9%と試算した。また、拡大により金融サービスの比率が約43%から約36.6%に下がり、これまで指数に入っていなかった技術や、消費、不動産、エネルギーの比重が高まるとみる。個別では、メイバンク（Malayan Banking）が12.9%から10.8%、パブリック・バンク（Public Bank）が11.4%から9.5%、CIMBグループが10.2%から8.5%、テナガ・ナショナル（Tenaga Nasional）が10.1%から8.4%に下がる試算である。ただし、同社は、FBM KLCIに連動する運用資金（パッシブ運用）の規模が限られるため、短期の影響は小幅にとどまる可能性があるとも指摘している。これらは12月の発表前に出た試算であり、実際の株価や資金の動きは12月21日以降に分かる。</p><p>日本の投資家にとっては、マレーシアの株式を市場全体の代表として見るときの物差しが変わることを意味する。銀行や公益に偏っていた指数に、医療、素材、物流、技術関連が加わり、現地で事業をする日系企業にとっては、取引先や競合の上場企業が指数に入るかどうかが、資金調達や知名度に影響する可能性がある。2027年6月の見直しで、残りのウェートがどう反映されるかが次の焦点となる。</p>",
+      "dataFigure": "70.5%",
+      "dataLabel": "拡大後のFBM KLCIが占める本市場の時価総額比率（従来の30銘柄は58.8%）",
+      "dataSource": "ブルサ・マレーシアとFTSEラッセルの共同声明（マレー・メール配信）、2026年12月3日",
+      "chart": {
+        "bars": [
+          {
+            "label": "従来30銘柄",
+            "value": 58.8,
+            "display": "58.8%"
+          },
+          {
+            "label": "50銘柄",
+            "value": 70.5,
+            "display": "70.5%"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "name": "Malay Mail（ベルナマ配信）",
+          "title": "Eco-Shop, KPJ Healthcare, Top Glove among 20 companies joining expanded Bursa Malaysia index on Dec 21",
+          "url": "https://www.malaymail.com/news/money/2026/12/03/eco-shop-kpj-healthcare-top-glove-among-20-companies-joining-expanded-bursa-malaysia-index-on-dec-21/245810",
+          "date": "2026-12-03"
+        },
+        {
+          "name": "The Star",
+          "title": "Additions to FBM KLCI expansion identified",
+          "url": "https://www.thestar.com.my/business/business-news/2026/11/25/additions-to-fbm-klci-expansion-identified",
+          "date": "2026-11-25"
+        },
+        {
+          "name": "The Star",
+          "title": "FBM KLCI to broaden to 50 constituent stocks",
+          "url": "https://www.thestar.com.my/business/business-news/2026/08/21/fbm-klci-to-broaden-to-50-constituent-stocks",
+          "date": "2026-08-21"
+        }
+      ],
+      "seoTitle": "FBM KLCI、12月21日に50銘柄へ 新規20社を発表",
+      "seoDescription": "ブルサ・マレーシアとFTSEラッセルが12月3日、FBM KLCIを12月21日に30から50銘柄へ拡大すると発表。新規20社にはシメ・ダービーやトップ・グローブが入り、カバー率は約70.5%に。",
+      "tags": [
+        "マレーシア",
+        "FBM KLCI",
+        "ブルサ・マレーシア",
+        "FTSEラッセル",
+        "Sime Darby",
+        "Top Glove",
+        "KPJ Healthcare",
+        "CIMBリサーチ"
+      ],
+      "publishAt": "2026-12-03T21:00:00+09:00",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/malaysia-fbm-klci-expands-to-50-stocks-dec-21-2026-20-new-constituents.png"
     },
     {
       "slug": "thailand-gasohol-e10-up-0-75-baht-dec-3-oil-fuel-fund-deficit",
@@ -37365,77 +37507,6 @@
       "publishAt": "2026-11-17T15:30:00+09:00",
       "language": "ja",
       "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/philippines-psei-lowest-since-may-2020-inflation-7-8-percent-stagflation.png"
-    },
-    {
-      "slug": "thailand-nesdc-q3-2026-gdp-2-9-percent-2026-forecast-raised-2-5-percent",
-      "title": "タイ7〜9月期GDPは2.9%増 NESDCは2026年見通しを2.5%に引き上げ",
-      "country": "タイ",
-      "category": "経済",
-      "articleType": "news",
-      "lead": "タイの国家経済社会開発評議会（NESDC）は11月16日、2026年7〜9月期の実質GDPが前年同期比2.9%増だったと発表した。輸出と投資が伸び、2026年通年の見通しは2.5%に引き上げられた。一方、10〜12月期は減速する見通しである。",
-      "summaryHtml": "<ul><li>NESDCは2026年7〜9月期の実質GDPを前年同期比2.9%増と発表した。4〜6月期は2.4%で、1〜9月期の累計は2.8%である（The Nation）。</li><li>財の輸出は23.6%増の約1,064億ドル（約16.9兆円）、総投資は11.8%増だった。AI・データセンター関連の電子部品が輸出を押し上げた。</li><li>2026年通年の成長率見通しは2.5%に引き上げられ、2027年は2.0〜3.0%と予測された。</li><li>外国人観光客は5.0%減の706万人。10〜12月期は民間投資の鈍化と前年の高い比較水準で減速する見通しである（The Star）。</li></ul>",
-      "bodyHtml": "<h3>輸出と投資が牽引、成長率は前年同期比2.9%</h3><p>タイ国家経済社会開発評議会（National Economic and Social Development Council、NESDC）は11月16日、2026年7〜9月期の実質GDP成長率が前年同期比2.9%だったと発表した。4〜6月期の2.4%から加速し、1〜9月期の累計は2.8%となった。季節調整済みの前期比は0.3%増である（The Nation）。The Starによると、ロイターの事前調査の中央値は前年同期比3.0%、前期比0.7%で、結果はいずれも予想をやや下回った。</p><p>需要項目では輸出と投資が目立つ。The Nationによれば、財の輸出は23.6%増の約1,064億ドル（約16.9兆円）で、NESDCは21四半期で最も強い伸びとした。コンピューター部品、通信機器、集積回路などAI・データセンター関連が主導した。総投資は11.8%増と55四半期ぶりの高い伸びで、民間投資は16.2%増、機械・設備投資は20.5%増だった。公共投資は1.7%増と持ち直したが、政府消費は1.6%減った。民間消費は2.5%増（4〜6月期は2.1%）で、自動車などの耐久財が12.6%増えた。</p><p>生産面では、製造業が3.7%増と16四半期ぶりの高い伸びとなり、4〜6月期の1.6%から加速した。農業は1.3%増で、ゴム、米、キャッサバの価格上昇により農家所得指数は14.3%上昇した。一方、外国人観光客は5.0%減の706万人だったが、観光サービス収入は11.7%増えた。The Starは、製造業生産指数の改定が成長率に大きく影響したと伝えている。</p><h3>2026年見通しは2.5%に引き上げ、2027年は2.0〜3.0%</h3><p>NESDCは2026年通年の成長率見通しを2.5%に引き上げた。2025年は2.4%である。従来の見通しは、Thai PBS Worldが2.2%、The Starが2〜2.5%のレンジの上限と伝えており、出典によって説明が異なる。The Starによると、2026年のドル建て輸出の伸びは20.4%（従来15.1%）、外国人観光客は3,100万人を見込む。物価上昇率は2.0%、経常収支は対GDP比0.6%の黒字とされた。2027年の成長率は2.0〜3.0%（中央値2.5%）で、輸出は8.6%増、観光客は3,300万人を想定する。</p><p>7〜9月期の経常収支は14億ドル（約2,200億円）の黒字に転じた。失業率は1.02%で、4〜6月期の0.95%から上昇した。The Starは、10〜12月期の成長が民間投資の伸びの鈍化と前年の高い比較水準から減速する見通しだと伝えている。Thai PBS Worldによれば、NESDCは中東情勢、米国の保護主義、農業の水管理と農家所得、外国人観光客の信頼の弱さ、財政余地の制約をリスクに挙げた。</p><h3>日系企業への影響</h3><p>タイには自動車、電機、電子部品を中心に日系企業の生産拠点が多い。AI関連の電子機器やデータセンター向けの輸出・設備投資が伸びていることは、部品・設備メーカーには追い風になるとみられる。一方で、成長は輸出と民間投資に偏っており、観光客数は減り、民間消費の伸びは2.5%にとどまった。内需向けの消費財やサービスを手がける企業にとっては、需要の回復が限定的である点が注目される。10〜12月期に減速するとの見方もあり、2026年の見通し引き上げが来年も続くかどうかは、AI関連の需要と投資の持続性に左右されるとみられる。</p><p>本稿の円換算は、日銀が公表した11月11日の東京市場17時時点のドル円（約158.9円）で算出した。</p>",
-      "dataFigure": "2.9%",
-      "dataLabel": "7〜9月期の実質GDP成長率（前年同期比）",
-      "dataSource": "タイ国家経済社会開発評議会（NESDC）、2026年11月16日",
-      "chart": {
-        "bars": [
-          {
-            "label": "4-6月期",
-            "value": 2.4,
-            "display": "2.4%"
-          },
-          {
-            "label": "7-9月期",
-            "value": 2.9,
-            "display": "2.9%"
-          },
-          {
-            "label": "1-9月期",
-            "value": 2.8,
-            "display": "2.8%"
-          },
-          {
-            "label": "2026予測",
-            "value": 2.5,
-            "display": "2.5%"
-          }
-        ]
-      },
-      "sources": [
-        {
-          "name": "The Nation",
-          "title": "Thai GDP grows 2.9% in Q3 as exports and investment surge",
-          "url": "https://www.nationthailand.com/business/economy/40073554",
-          "date": "2026-11-16"
-        },
-        {
-          "name": "Thai PBS World",
-          "title": "NESDC raises 2026 GDP growth forecast to 2.5% after strong third quarter",
-          "url": "https://www.thaipbsworld.com/economy/572808",
-          "date": "2026-11-16"
-        },
-        {
-          "name": "The Star",
-          "title": "Thailand's 3Q GDP expands 2.9%, growth set to ease in 4Q",
-          "url": "https://www.thestar.com.my/business/business-news/2026/11/17/thailands-3q-gdp-expands-29-growth-set-to-ease-in-4q",
-          "date": "2026-11-17"
-        }
-      ],
-      "seoTitle": "タイ7〜9月期GDP2.9%増 見通し2.5%に",
-      "seoDescription": "NESDCが7〜9月期の実質GDPを前年同期比2.9%増と発表。輸出は23.6%増、2026年見通しは2.5%に引き上げ。観光客減と10〜12月期の減速見通しを整理する。",
-      "tags": [
-        "タイ",
-        "NESDC",
-        "GDP成長率",
-        "AI関連輸出",
-        "データセンター",
-        "Danucha Pichayanan",
-        "外国人観光客"
-      ],
-      "publishAt": "2026-11-17T15:00:00+09:00",
-      "language": "ja",
-      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/thailand-nesdc-q3-2026-gdp-2-9-percent-2026-forecast-raised-2-5-percent.png"
     }
   ]
 }
