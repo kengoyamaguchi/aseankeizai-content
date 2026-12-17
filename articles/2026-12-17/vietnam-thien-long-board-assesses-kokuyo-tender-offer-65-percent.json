@@ -1,0 +1,67 @@
+{
+ "slug": "vietnam-thien-long-board-assesses-kokuyo-tender-offer-65-percent",
+ "title": "ティエンロン取締役会、コクヨ子会社の公開買い付けを評価 株主に独立判断促す",
+ "country": "ベトナム",
+ "category": "企業・産業",
+ "articleType": "news",
+ "lead": "ベトナム文具大手ティエンロン・グループ（Thiên Long Group、TLG）の取締役会は12月15日に報じられた決議で、コクヨ傘下のシンガポール子会社による公開買い付けを、公開性と透明性があり法令に沿うと評価した。成立すればコクヨ側の持ち分は46.82%から65.01%に上がる。",
+ "summaryHtml": "<ul><li>コクヨ傘下のシンガポール法人Synergy Investing Asia（シナジー・インベスティング・アジア）が、TLG株17,558,422株（18.19%）を1株75,327ドン（約460円）で公開買い付けする。総額は約1兆3,230億ドン（約81億円）。</li><li>買い付け予定の全株を取得すると、コクヨ側の持ち分は11月6日に譲渡を受けた46.82%から65.01%に上がる。</li><li>TLG取締役会は決議（12月15日報道）で、公開買い付けを公開・透明で法令に沿うと評価し、日本側との研究開発や製品の高度化での協力に有利になりうるとした。ただし将来の効果を約束するものではなく、株主は独立して判断するよう求めた。</li><li>12月7日の臨時株主総会で、取締役9人のうち会長を含む5人が解任され、日本側株主の代表5人が2027年1月1日から就く。</li><li>12月14日の終値54,700ドンに対し、買い付け価格は37.7%高い。</li></ul>",
+ "bodyHtml": "<h3>買い付けの概要と取締役会の評価</h3><p>TinNhanhChungKhoanなどベトナム紙の報道によると、買い手はコクヨ傘下のSynergy Investing Asia Pte. Ltd.である。TLG株17,558,422株（18.19%）を1株75,327ドン（約460円）で買い付ける計画で、総額は約1兆3,230億ドン（約81億円）になる。コクヨ側は11月6日に、投資会社Thiên Long An Thịnh（ティエンロン・アン・ティン）から約4,520万株（46.82%）の譲渡を受けており、今回の買い付けが全部成立すれば持ち分は65.01%になる。</p><p>TLGの取締役会は、12月15日に報じられた決議で、この公開買い付けを公開・透明で法令に沿うものと評価した。外資の持ち株比率の上限には影響しないとの見解も示した。成立した場合は、日本側パートナーとの研究開発や設計、製品の高度化での協力を広げる好条件になりうるとし、グローバルな視点と現地の事情を組み合わせる「グローカリゼーション」戦略にも資するとした。もっとも、この評価は現時点の情報に基づくもので、将来の効果を約束するものではないと断っている。株主と投資家には、提案と関連情報を総合的に検討し、自ら独立して判断するよう求めた。買い手のSynergyには、取引の前に所管当局での公開買い付けの手続きを終えるよう求めている。</p><h3>経営体制の変化と買い付けの時期</h3><p>12月7日の臨時株主総会では、取締役9人のうち会長を含む5人が解任された。後任には日本側株主の代表5人が選ばれ、2027年1月1日から就く（Báo Pháp Luật）。買い付けの具体的な開始日と終了日は、確認できた報道に示されていない。TinNhanhChungKhoanによると、12月7日の総会での説明として、手続きの完了後、2027年1〜3月期に約30日間実施する見通しという。応募が買い付け予定の株数を超える場合は、応募比率に応じて按分する。</p><h3>株価との差と業績</h3><p>12月14日の終値は54,700ドン（約334円）で、買い付け価格はこれを37.7%上回る。報道によっては約43%高とする記述もあるが、基準とした株価が異なるとみられる。TLGの2026年7〜9月期の純売上は1兆2,677億ドン（約77億円）で前年同期比7%増、税引き後利益は1,074億ドン（約6.6億円）で41.1%増だった。1〜9月の累計は、純売上が3兆6,213億ドン（約221億円）で11.9%増、税引き後利益が4,222億ドン（約26億円）で11.8%増だった。</p><h3>日系企業にとっての意味</h3><p>日本企業が東南アジアの有力な現地メーカーの経営権を握る事例として、今後の展開が注目される。買い付けが成立すれば、TLGは日本側の影響が強い経営体制になるとみられる。ベトナムで文具や事務用品を扱う日系企業にとっては、競合や取引先の勢力図が変わる可能性がある。ただし、当局の手続きの進み方や株主の応募の状況は未確定で、成立するかどうかはまだ分からない。</p>",
+ "dataFigure": "65.01%",
+ "dataLabel": "買い付け成立時のコクヨ側のTLG持ち分",
+ "dataSource": "ティエンロン取締役会の評価（TinNhanhChungKhoan、2026年12月15日）",
+ "chart": {
+  "bars": [
+   {
+    "label": "現在",
+    "value": 46.82,
+    "display": "46.82%"
+   },
+   {
+    "label": "買付分",
+    "value": 18.19,
+    "display": "18.19%"
+   },
+   {
+    "label": "成立後",
+    "value": 65.01,
+    "display": "65.01%"
+   }
+  ]
+ },
+ "sources": [
+  {
+   "name": "Tin nhanh chứng khoán",
+   "title": "HĐQT Thiên Long (TLG) đánh giá về thương vụ đối tác Nhật muốn nắm cổ phần chi phối 65,01%",
+   "url": "https://www.tinnhanhchungkhoan.vn/hdqt-thien-long-tlg-danh-gia-ve-thuong-vu-doi-tac-nhat-muon-nam-co-phan-chi-phoi-6501-post403272.html",
+   "date": "2026-12-15"
+  },
+  {
+   "name": "CafeF",
+   "title": "Doanh nghiệp Nhật gom mạnh cổ phiếu, Tập đoàn Thiên Long nói gì?",
+   "url": "https://cafef.vn/doanh-nghiep-nhat-gom-manh-co-phieu-tap-doan-thien-long-noi-gi-188261215165034097.chn",
+   "date": "2026-12-15"
+  },
+  {
+   "name": "Báo Pháp Luật Việt Nam",
+   "title": "Công ty con của Kokuyo chi khoảng 1.323 tỷ đồng chào mua công khai cổ phiếu Thiên Long (TLG)",
+   "url": "https://doanhnhan.baophapluat.vn/cong-ty-con-cua-kokuyo-chi-khoang-1-323-ty-dong-chao-mua-cong-khai-co-phieu-thien-long-tlg.html",
+   "date": "2026-12-09"
+  }
+ ],
+ "seoTitle": "ティエンロン、コクヨ子会社の買付を評価",
+ "seoDescription": "ベトナム文具大手ティエンロンの取締役会が、コクヨ傘下の子会社による公開買い付けを評価した。成立すればコクヨ側の持ち分は46.82%から65.01%に上がる。",
+ "tags": [
+  "ティエンロン",
+  "Thiên Long",
+  "コクヨ",
+  "Kokuyo",
+  "公開買い付け",
+  "ベトナム",
+  "文具",
+  "TLG"
+ ],
+ "publishAt": "2026-12-17T13:10:00+09:00",
+ "language": "ja",
+ "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/vietnam-thien-long-board-assesses-kokuyo-tender-offer-65-percent.png"
+}
