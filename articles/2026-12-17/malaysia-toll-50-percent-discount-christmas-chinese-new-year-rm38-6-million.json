@@ -1,0 +1,55 @@
+{
+  "slug": "malaysia-toll-50-percent-discount-christmas-chinese-new-year-rm38-6-million",
+  "title": "マレーシア、クリスマスと旧正月に有料道路を50%割引 補償費は約3,860万リンギ",
+  "country": "マレーシア",
+  "category": "不動産・インフラ",
+  "articleType": "news",
+  "lead": "マレーシア政府は12月16日の閣議で、クリスマスと2027年の旧正月に高速道路などの通行料を50%割り引く措置を決めた。割引で減る運営会社の収入を政府が補い、補償費は計約3,860万リンギ（約15億円）に上る。年末年始の物流や旅行の計画に影響する。",
+  "summaryHtml": "<ul><li>12月16日の閣議で承認され、アレクサンダー・ナンタ・リンギ公共事業相が発表した。</li><li>クリスマスの割引は12月23日午前0時から24日午後11時59分までの2日間。旧正月は2027年2月4日と5日。</li><li>クリスマスはクラス1の自家用車が全料金所で対象となり、ペナン橋ではクラス2の車両も対象。PLUSのBSI料金所とリンケドゥア（第2リンク）のタンジュン・クパン料金所は対象外。</li><li>高速道路の運営会社への補償費は計約3,860万リンギで、クリスマス分が2,013万リンギ、旧正月分が1,847万リンギ。</li><li>対象車両はクリスマスが340万台超、旧正月が320万台と見込まれている。</li></ul>",
+  "bodyHtml": "<h3>2回の祝日に50%割引</h3><p>マレーシアの英字紙ザ・スター（The Star）と国営ベルナマ通信配信の記事によると、アンワル・イブラヒム（Anwar Ibrahim）首相が議長を務める12月16日の閣議が、祝日の有料道路の割引を承認した。アレクサンダー・ナンタ・リンギ（Alexander Nanta Linggi）公共事業相が声明で発表した。割引率は50%である。</p><p>クリスマスの割引は12月23日午前0時（ザ・スターは0時1分と記載）から12月24日午後11時59分までの2日間。クラス1の自家用車が全料金所で対象となるほか、ペナン橋ではクラス2の車両も割引になる。一方、北南高速道路（PLUS）のバングナン・スルタン・イスカンダル（BSI）料金所と、マレーシア・シンガポール第2リンク（リンケドゥア、Linkedua）のタンジュン・クパン（Tanjung Kupang）料金所は対象から外れた。旧正月の割引は2027年2月4日と5日の2日間だが、対象の車種や料金所、除外の有無は、確認できた2件の報道に書かれていない。</p><h3>補償費は計約3,860万リンギ</h3><p>割引で通行料収入が減る高速道路の運営会社には、政府が補償する。補償費は計約3,860万リンギ（約15億円、1リンギ＝38.8円で計算）で、内訳はクリスマス分が2,013万リンギ（約7.8億円）、旧正月分が1,847万リンギ（約7.2億円）である。対象となる車両は、クリスマスが340万台超、旧正月が320万台と見込まれている。補償の対象となる運営会社の名称は、両紙とも挙げていない。</p><h3>物流・旅行の計画で押さえる点</h3><p>政府は利用者に、移動時間の目安を示す「トラベル・タイム・アドバイザリー（TTA）」の日程を見て早めに計画を立てることや、タッチ・エン・ゴー（Touch 'n Go）カードか電子財布の残高を確保することを呼びかけている。割引で交通量が集中する時間帯は渋滞が起きやすいとみられ、年末の商品の配送や出張、観光の日程を組む企業は、23〜24日の移動を避けるかどうかを事前に判断する必要がある。旧正月の割引の詳しい条件は、確認できた報道からは分からず、今後の発表が待たれる。</p>",
+  "dataFigure": "50%",
+  "dataLabel": "クリスマスと旧正月の有料道路の割引率",
+  "dataSource": "マレーシア公共事業相の発表、The Star、2026年12月16日",
+  "chart": {
+    "bars": [
+      {
+        "label": "クリスマス",
+        "value": 20.13,
+        "display": "2,013万"
+      },
+      {
+        "label": "旧正月",
+        "value": 18.47,
+        "display": "1,847万"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "name": "The Star",
+      "title": "50% toll discount for Christmas and Chinese New Year, says Works Minister",
+      "url": "https://www.thestar.com.my/news/nation/2026/12/16/50-toll-discount-for-christmas-and-chinese-new-year-says-works-minister",
+      "date": "2026-12-16"
+    },
+    {
+      "name": "Malaysia Dateline（Bernama配信）",
+      "title": "Diskaun tol 50 peratus sempena Krismas, Tahun Baharu Cina 2027",
+      "url": "https://www.malaysiadateline.com/diskaun-tol-50-peratus-sempena-krismas-tahun-baharu-cina-2027/",
+      "date": "2026-12-16"
+    }
+  ],
+  "seoTitle": "マレーシア、祝日に有料道路50%割引",
+  "seoDescription": "マレーシア政府は12月16日、クリスマスと旧正月に有料道路を50%割引すると決めた。運営会社への補償費は計約3,860万リンギ。対象外の料金所もある。",
+  "tags": [
+    "マレーシア",
+    "有料道路",
+    "公共事業省",
+    "PLUS",
+    "リンケドゥア",
+    "アンワル首相",
+    "旧正月"
+  ],
+  "publishAt": "2026-12-17T11:10:00+09:00",
+  "language": "ja",
+  "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/malaysia-toll-50-percent-discount-christmas-chinese-new-year-rm38-6-million.png"
+}

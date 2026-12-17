@@ -1,7 +1,138 @@
 {
-  "generatedAt": "2026-12-17T08:25:36+09:00",
+  "generatedAt": "2026-12-17T10:25:30+09:00",
   "site": "東南アジア経済新聞",
   "articles": [
+    {
+      "slug": "malaysia-toll-50-percent-discount-christmas-chinese-new-year-rm38-6-million",
+      "title": "マレーシア、クリスマスと旧正月に有料道路を50%割引 補償費は約3,860万リンギ",
+      "country": "マレーシア",
+      "category": "不動産・インフラ",
+      "articleType": "news",
+      "lead": "マレーシア政府は12月16日の閣議で、クリスマスと2027年の旧正月に高速道路などの通行料を50%割り引く措置を決めた。割引で減る運営会社の収入を政府が補い、補償費は計約3,860万リンギ（約15億円）に上る。年末年始の物流や旅行の計画に影響する。",
+      "summaryHtml": "<ul><li>12月16日の閣議で承認され、アレクサンダー・ナンタ・リンギ公共事業相が発表した。</li><li>クリスマスの割引は12月23日午前0時から24日午後11時59分までの2日間。旧正月は2027年2月4日と5日。</li><li>クリスマスはクラス1の自家用車が全料金所で対象となり、ペナン橋ではクラス2の車両も対象。PLUSのBSI料金所とリンケドゥア（第2リンク）のタンジュン・クパン料金所は対象外。</li><li>高速道路の運営会社への補償費は計約3,860万リンギで、クリスマス分が2,013万リンギ、旧正月分が1,847万リンギ。</li><li>対象車両はクリスマスが340万台超、旧正月が320万台と見込まれている。</li></ul>",
+      "bodyHtml": "<h3>2回の祝日に50%割引</h3><p>マレーシアの英字紙ザ・スター（The Star）と国営ベルナマ通信配信の記事によると、アンワル・イブラヒム（Anwar Ibrahim）首相が議長を務める12月16日の閣議が、祝日の有料道路の割引を承認した。アレクサンダー・ナンタ・リンギ（Alexander Nanta Linggi）公共事業相が声明で発表した。割引率は50%である。</p><p>クリスマスの割引は12月23日午前0時（ザ・スターは0時1分と記載）から12月24日午後11時59分までの2日間。クラス1の自家用車が全料金所で対象となるほか、ペナン橋ではクラス2の車両も割引になる。一方、北南高速道路（PLUS）のバングナン・スルタン・イスカンダル（BSI）料金所と、マレーシア・シンガポール第2リンク（リンケドゥア、Linkedua）のタンジュン・クパン（Tanjung Kupang）料金所は対象から外れた。旧正月の割引は2027年2月4日と5日の2日間だが、対象の車種や料金所、除外の有無は、確認できた2件の報道に書かれていない。</p><h3>補償費は計約3,860万リンギ</h3><p>割引で通行料収入が減る高速道路の運営会社には、政府が補償する。補償費は計約3,860万リンギ（約15億円、1リンギ＝38.8円で計算）で、内訳はクリスマス分が2,013万リンギ（約7.8億円）、旧正月分が1,847万リンギ（約7.2億円）である。対象となる車両は、クリスマスが340万台超、旧正月が320万台と見込まれている。補償の対象となる運営会社の名称は、両紙とも挙げていない。</p><h3>物流・旅行の計画で押さえる点</h3><p>政府は利用者に、移動時間の目安を示す「トラベル・タイム・アドバイザリー（TTA）」の日程を見て早めに計画を立てることや、タッチ・エン・ゴー（Touch 'n Go）カードか電子財布の残高を確保することを呼びかけている。割引で交通量が集中する時間帯は渋滞が起きやすいとみられ、年末の商品の配送や出張、観光の日程を組む企業は、23〜24日の移動を避けるかどうかを事前に判断する必要がある。旧正月の割引の詳しい条件は、確認できた報道からは分からず、今後の発表が待たれる。</p>",
+      "dataFigure": "50%",
+      "dataLabel": "クリスマスと旧正月の有料道路の割引率",
+      "dataSource": "マレーシア公共事業相の発表、The Star、2026年12月16日",
+      "chart": {
+        "bars": [
+          {
+            "label": "クリスマス",
+            "value": 20.13,
+            "display": "2,013万"
+          },
+          {
+            "label": "旧正月",
+            "value": 18.47,
+            "display": "1,847万"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "name": "The Star",
+          "title": "50% toll discount for Christmas and Chinese New Year, says Works Minister",
+          "url": "https://www.thestar.com.my/news/nation/2026/12/16/50-toll-discount-for-christmas-and-chinese-new-year-says-works-minister",
+          "date": "2026-12-16"
+        },
+        {
+          "name": "Malaysia Dateline（Bernama配信）",
+          "title": "Diskaun tol 50 peratus sempena Krismas, Tahun Baharu Cina 2027",
+          "url": "https://www.malaysiadateline.com/diskaun-tol-50-peratus-sempena-krismas-tahun-baharu-cina-2027/",
+          "date": "2026-12-16"
+        }
+      ],
+      "seoTitle": "マレーシア、祝日に有料道路50%割引",
+      "seoDescription": "マレーシア政府は12月16日、クリスマスと旧正月に有料道路を50%割引すると決めた。運営会社への補償費は計約3,860万リンギ。対象外の料金所もある。",
+      "tags": [
+        "マレーシア",
+        "有料道路",
+        "公共事業省",
+        "PLUS",
+        "リンケドゥア",
+        "アンワル首相",
+        "旧正月"
+      ],
+      "publishAt": "2026-12-17T11:10:00+09:00",
+      "language": "ja",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/malaysia-toll-50-percent-discount-christmas-chinese-new-year-rm38-6-million.png"
+    },
+    {
+      "slug": "thailand-foreign-arrivals-29-49-million-dec-12-2026-down-4-15-percent",
+      "title": "タイの外国人客、12日までに2,949万人で4.15%減 減少率は4.48%から縮小",
+      "country": "タイ",
+      "category": "観光・航空",
+      "articleType": "news",
+      "lead": "タイ観光スポーツ省の速報によると、2026年1月1日〜12月12日の外国人旅行者は累計2,949万591人で、前年同期より4.15%少ない。11月28日時点の4.48%減から減少幅は縮んだ。年末の最盛期に入り、12月6〜12日の週は約70万人に達した。",
+      "summaryHtml": "<ul><li>1月1日〜12月12日の外国人旅行者は累計2,949万591人で、前年同期比4.15%減。</li><li>外国人旅行者の消費額は約1.44兆バーツ（約6.8兆円）で、前年同期比2.64%減。</li><li>12月6〜12日の週の入国者は70万690人で、前週より1万1,955人（1.74%）増えた。1日平均は10万99人。</li><li>国別の累計は中国が462万人超、マレーシアが368万人、インドが224万人。上位5市場で全体の45.32%を占める。</li><li>観光スポーツ省は12月13〜19日も伸びが加速するとみている。</li></ul>",
+      "bodyHtml": "<h3>減少幅は11月末から縮小</h3><p>英字紙ネーション（The Nation）によると、タイ観光スポーツ省（Ministry of Tourism and Sports）は12月15日、2026年1月1日〜12月12日の外国人旅行者の速報値を公表した。累計は2,949万591人で、前年同期より4.15%少ない。外国人旅行者の消費額は約1.44兆バーツ（約6.8兆円、1バーツ＝4.7円で計算）で、前年同期比2.64%減だった。</p><p>経済紙タンセタキット（Thansettakij）の過去の週次統計と並べると、累計の減少率は10月31日時点の4.59%減、11月21日時点の4.62%減、11月28日時点の4.48%減と推移し、今回の4.15%減まで縮んだ。11月28日時点の累計は2,810万1,166人だったため、その後の2週間（11月29日〜12月12日）で約139万人が加わった計算になる。1日平均では約9万9,000人である。なお、タイの年間目標や通年の着地見通しは、今回開いた出典には書かれていない。</p><h3>最盛期の入り口で週次は70万人台</h3><p>12月6〜12日の週の入国者は70万690人で、前の週より1万1,955人（1.74%）増えた。1日平均は10万99人と、10万人の大台に乗った。11月22〜28日の週は65万7,846人（1日平均9万3,978人）だったので、2週間前と比べると約6.5%多い。ネーションは、冬の学校休暇や観光の最盛期の始まり、パタヤ近郊で開かれた音楽祭トゥモローランド・タイランド（Tomorrowland Thailand）が押し上げ要因になったと伝えている。</p><p>市場別では、マレーシアからの旅行者が週9万4,160人で、前週より32.76%増えた。増加分は2万3,237人で、ほかの国・地域の合計は1万1,282人減っている。同紙は、マレーシアのクダ州の学校休暇とスランゴール州の祝日が背景にあると説明する。距離別では、短距離市場が39万546人（1.38%増）、長距離市場が31万144人（2.18%増）だった。長距離ではスウェーデン、ノルウェー、デンマークなど北欧が増加を主導し、フランス、ドイツ、英国、スイスも伸びた。</p><h3>累計は中国が首位、年末の見通し</h3><p>累計の国別では、中国が462万人超で首位、マレーシアが368万人、インドが224万人で続く。上位5市場の合計は全体の45.32%にあたる。国・地域に偏りがある構造は変わっておらず、短距離のアジア市場と、北欧など長距離市場の動きがそれぞれ全体の増減を左右している。</p><p>観光スポーツ省は、12月13〜19日の週は年末休暇に向けて、外国人旅行者の伸びが一段と速くなるとみている。長距離市場の需要が支えとなり、コペンハーゲンとクラビを結ぶ直行便の就航、インドからタイへの増便、マレーシアと英国の学校休暇も追い風になるという。ただし、数字は速報値で、週ごとの変動も大きい。年末にかけて累計の減少率がどこまで縮むかが、ホテルや小売、航空など日系企業を含む観光関連の事業者にとって当面の注目点になるとみられる。</p>",
+      "dataFigure": "2,949万人",
+      "dataLabel": "2026年1月1日〜12月12日の外国人旅行者（前年同期比4.15%減）",
+      "dataSource": "タイ観光スポーツ省の速報、The Nation、2026年12月16日",
+      "chart": {
+        "bars": [
+          {
+            "label": "10/31",
+            "value": 4.59,
+            "display": "4.59%減"
+          },
+          {
+            "label": "11/21",
+            "value": 4.62,
+            "display": "4.62%減"
+          },
+          {
+            "label": "11/28",
+            "value": 4.48,
+            "display": "4.48%減"
+          },
+          {
+            "label": "12/12",
+            "value": 4.15,
+            "display": "4.15%減"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "name": "The Nation",
+          "title": "Thailand records 29.49m foreign tourist arrivals by Dec 12",
+          "url": "https://www.nationthailand.com/news/tourism/40074691",
+          "date": "2026-12-16"
+        },
+        {
+          "name": "Thansettakij",
+          "title": "外国人旅行者の累計（1月1日〜11月28日）週次統計の記事",
+          "url": "https://www.thansettakij.com/business/tourism/674918",
+          "date": "2026-11-30"
+        },
+        {
+          "name": "Thansettakij",
+          "title": "外国人旅行者の累計（1月1日〜11月21日）週次統計の記事",
+          "url": "https://www.thansettakij.com/business/tourism/674464",
+          "date": "2026-11-24"
+        },
+        {
+          "name": "Thansettakij",
+          "title": "外国人旅行者の累計（1月1日〜10月31日）週次統計の記事",
+          "url": "https://www.thansettakij.com/business/672777",
+          "date": "2026-11-02"
+        }
+      ],
+      "seoTitle": "タイの外国人客2,949万人 4.15%減",
+      "seoDescription": "タイの外国人旅行者は1月1日〜12月12日で累計2,949万人、前年同期比4.15%減。11月28日時点の4.48%減から縮小。12月6〜12日の週は70万人。",
+      "tags": [
+        "タイ",
+        "外国人旅行者",
+        "観光スポーツ省",
+        "マレーシア",
+        "中国人観光客",
+        "トゥモローランド"
+      ],
+      "publishAt": "2026-12-17T11:00:00+09:00",
+      "language": "ja",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/thailand-foreign-arrivals-29-49-million-dec-12-2026-down-4-15-percent.png"
+    },
     {
       "slug": "malaysia-irb-mytax-tax-agent-online-appointment-mandatory-july-2027",
       "title": "マレーシア内国歳入庁、税務代理人の選任を2027年7月1日からMyTaxで義務化",
@@ -36708,52 +36839,6 @@
       "publishAt": "2026-11-17T11:00:00+09:00",
       "language": "ja",
       "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/singapore-nodx-october-2026-79-8-percent-ai-electronics-ships-pharma.png"
-    },
-    {
-      "slug": "indonesia-nickel-ore-quota-2027-further-cut-bahlil-price-15800",
-      "title": "インドネシア、2027年のニッケル鉱石生産枠を一段と削減へ 価格は1トン約1.58万ドル",
-      "country": "インドネシア",
-      "category": "エネルギー・環境",
-      "articleType": "analysis",
-      "lead": "インドネシア政府が、2027年のニッケル鉱石の生産枠をさらに絞る方向を示している。ニッケル価格が1トン約1万5,800ドルまで下がり、供給過剰が意識されているためである。具体的な枠の数量は、11月初めの時点で示されていない。",
-      "summaryHtml": "<ul><li>エネルギー・鉱物資源省は、生産計画（RKAB）を通じた供給管理をニッケルでも進め、2027年の鉱石枠を2026年より絞る方向を示した（S&P Global、Indonesia Business Post）。</li><li>2026年の改定後の枠は約2.9億〜3億トンで、当初の2.6億〜2.7億トンから引き上げられていた。2027年の数量は未発表である。</li><li>ニッケル価格は1トン約15,800ドルまで下がり、政府の基準価格を約5%下回っている。</li><li>世界の需要は年約350万トンで、在庫に表れた過剰は約75万〜80万トンと、出典によって数字が異なる。</li></ul>",
-      "bodyHtml": "<h3>供給管理をニッケルにも広げる</h3><p>S&P Globalによると、インドネシアのバフリル・ラハダリア（Bahlil Lahadalia）エネルギー・鉱物資源相は11月2日、石炭で行ってきたRKAB（年間の事業計画・予算）による供給管理を、ニッケルでも進めるべきだと述べた。同相は、増産を控えるよう事業者に求め、価格が低い局面で産出を増やせば、買い手が安く買って在庫を積み、価格が戻った段階で売る余地が生まれると警告した。Indonesia Business Postは、同相が5日にも、価格が下がっている中で産出を抑える考えを示したと伝えている。</p><p>2027年の枠について、数量はまだ示されていない。S&P Globalによると、鉱物・石炭総局のTri Winarno局長は10月29日、世界の市場環境と国内の製錬所の需要を踏まえて決めると説明した。Indonesia Business Postは、同省鉱物事業開発局のCecep Mochammad Yasin局長が、割り当ては製錬所の原料需要を満たすためではなく、国内製錬所の最適な稼働水準を基準にすると述べたと伝えた。</p><h3>価格下落と供給過剰が背景</h3><p>ニッケルの価格は1トン約15,800ドル（約251万円）まで下がり、16,000ドル（約254万円）を割り込んだ。S&P Globalによると、政府の鉱物基準価格（HPM）を約5%下回り、鉱山事業者の収益を圧迫している。世界の需要は年約350万トンで、ロンドン金属取引所（LME）と上海先物取引所の在庫に表れた過剰は、S&P Globalが約75万トン、Indonesia Business Postが約80万トンと伝えており、数字に差がある。</p><p>2026年の鉱石生産枠は、S&P Globalによると、当初の2億6,000万〜2億7,000万トンから約2億9,000万〜3億トンに引き上げられていた。Indonesia Business Postは、中国の上海金属網（SMM）の推計として、改定後の枠を約2億9,500万〜3億ウェットトンと伝えている。同紙はさらに、華友コバルト（Huayou）や青山集団（Tsingshan）が最大5割の減産を検討していると報じているが、本紙はこの点を確認できていない。</p><p>輸出の面では、S&P Globalのデータで、1月1日から11月2日までのニッケル製品の純輸出が1,080万トン、うち中国向けが440万トンだった。2025年通年は1,560万トン、うち中国向けが480万トンである。加工ニッケルの輸出額は8月までで259億6,000万ドル（約4.1兆円）に達している。</p><h3>日系企業への影響と見通し</h3><p>政府は、ニッケルの加工を中間材から最終製品へ広げる下流化を目指しており、鉱石の供給抑制はその方針と結びついている。枠が絞られれば、価格の下支え要因になるとみられる一方、ニッケルを使うステンレスや電池材料の調達企業にとっては、調達コストが上がる可能性がある。インドネシアで製錬や加工に関わる日系企業も、2027年のRKAB承認の時期と数量が、操業計画の前提になる。</p><p>同相は、抗議が多く出ることは承知していると述べたとIndonesia Business Postは伝えており、業界の反発が強まる可能性がある。今後は、2027年の枠の発表時期と数量、事業者の減産の動き、価格が政府の基準価格に戻るかが注目される。</p><p>本稿の円換算は、日銀が公表した11月11日の東京市場17時時点のドル円（約158.9円）で算出した。</p>",
-      "dataFigure": "15,800ドル",
-      "dataLabel": "ニッケルの価格（1トン、11月初め）",
-      "dataSource": "S&P Global、2026年11月2日",
-      "sources": [
-        {
-          "name": "S&P Global",
-          "title": "Indonesia signals further nickel ore quota cuts as global surplus weighs on prices",
-          "url": "https://www.spglobal.com/energy/en/news-research/latest-news/metals/110226-indonesia-signals-further-nickel-ore-quota-cuts-as-global-surplus-weighs-on-prices",
-          "date": "2026-11-02"
-        },
-        {
-          "name": "Indonesia Business Post",
-          "title": "Energy and Mineral Resources Ministry signals nickel quota cuts for 2027, below 300 million tonnes",
-          "url": "https://indonesiabusinesspost.com/7768/energy-and-resources/energy-and-mineral-resources-ministry-signals-nickel-quota-cuts-for-2027-below-300-million-tonnes",
-          "date": "2026-11-06"
-        },
-        {
-          "name": "日本銀行",
-          "title": "東京市場の為替相場（2026年11月11日）",
-          "url": "https://www.boj.or.jp/statistics/market/forex/fxdaily/fxlist/fx261111.pdf",
-          "date": "2026-11-11"
-        }
-      ],
-      "seoTitle": "インドネシア、27年ニッケル鉱石枠を削減へ",
-      "seoDescription": "インドネシアが2027年のニッケル鉱石の生産枠を絞る方向。価格は1トン約15,800ドルまで下がり、供給過剰が背景。2026年の枠、輸出動向、日系企業への影響を解説する。",
-      "tags": [
-        "インドネシア",
-        "ニッケル",
-        "RKAB",
-        "Bahlil Lahadalia",
-        "エネルギー・鉱物資源省",
-        "下流化"
-      ],
-      "publishAt": "2026-11-17T08:30:00+09:00",
-      "language": "ja",
-      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/indonesia-nickel-ore-quota-2027-further-cut-bahlil-price-15800.png"
     }
   ]
 }
