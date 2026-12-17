@@ -1,5 +1,5 @@
 import { NextResponse } from "next/server";
-import { fromAddress, isEmail, makeToken, resend, segmentId, type Plan } from "@/lib/mail";
+import { fromAddress, isEmail, makeToken, resend, segmentId, topicId, type Plan } from "@/lib/mail";
 import { SITE_NAME, SITE_URL } from "@/lib/site";
 
 /** 購読の申し込み。ここでは登録せず、確認メールを送るだけ（二重の確認） */
@@ -9,7 +9,7 @@ export async function POST(request: Request) {
   if (body.website) return NextResponse.json({ ok: true });
   if (!isEmail(body.email)) return NextResponse.json({ error: "メールアドレスの形が正しくありません。" }, { status: 400 });
   const plan: Plan = body.plan === "weekly" ? "weekly" : "daily";
-  if (!(await segmentId(plan))) return NextResponse.json({ error: "現在、登録を受け付けていません。" }, { status: 503 });
+  if (!(await segmentId()) || !(await topicId(plan))) return NextResponse.json({ error: "現在、登録を受け付けていません。" }, { status: 503 });
 
   const link = `${SITE_URL}/api/subscribe/confirm/?token=${makeToken(body.email, plan)}`;
   const { error } = await resend().emails.send({

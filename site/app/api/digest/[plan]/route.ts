@@ -1,6 +1,6 @@
 import { NextResponse } from "next/server";
 import { articlesPublishedBetween, countries, type Article } from "@/lib/content";
-import { escapeHtml, fromAddress, resend, segmentId, senderAddress, type Plan } from "@/lib/mail";
+import { escapeHtml, fromAddress, resend, segmentId, senderAddress, topicId, type Plan } from "@/lib/mail";
 import { absoluteUrl, articlePath, jstDateKey, SITE_NAME, SITE_URL, PUBLISHER } from "@/lib/site";
 
 // Vercel Schedules から呼ばれる新着まとめメール（vercel.json の schedules）。
@@ -18,8 +18,9 @@ export async function POST(request: Request, { params }: { params: Promise<{ pla
   const { plan: p } = await params;
   if (p !== "daily" && p !== "weekly") return new Response("Not found", { status: 404 });
   const plan: Plan = p;
-  const segment = await segmentId(plan);
-  if (!segment) return NextResponse.json({ skipped: `segment for ${plan} is not set` });
+  const segment = await segmentId();
+  const topic = await topicId(plan);
+  if (!segment || !topic) return NextResponse.json({ skipped: `segment or topic for ${plan} is not ready` });
 
   const to = new Date();
   const from = new Date(to.getTime() - (plan === "daily" ? 1 : 7) * 86400_000);
@@ -39,6 +40,7 @@ export async function POST(request: Request, { params }: { params: Promise<{ pla
   const { data, error } = await client.broadcasts.create({
     name,
     segmentId: segment,
+    topicId: topic, // この配信を「受け取る」にした人だけに送る
     from: fromAddress(),
     subject,
     previewText: articles[0].lead.slice(0, 90),
