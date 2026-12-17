@@ -1,14 +1,10 @@
-import { ArticleList } from "@/components/ArticleList";
-import { Sidebar } from "@/components/Sidebar";
-import { SubscribeForm } from "@/components/SubscribeForm";
-import { publishedArticles, PAGE_SIZE } from "@/lib/content";
-import { SITE_NAME, SITE_URL, PUBLISHER } from "@/lib/site";
+import { HomeList } from "@/components/HomeList";
+import { PUBLISHER, SITE_NAME, SITE_URL } from "@/lib/site";
 
 // 5分ごとに作り直す。その時点で公開時刻を過ぎた記事だけが出る
 export const revalidate = 300;
 
 export default function Home() {
-  const articles = publishedArticles().slice(0, PAGE_SIZE * 2);
   const jsonLd = [
     { "@context": "https://schema.org", "@type": "WebSite", name: SITE_NAME, url: `${SITE_URL}/`,
       potentialAction: { "@type": "SearchAction", target: `${SITE_URL}/search/?q={q}`, "query-input": "required name=q" } },
@@ -16,16 +12,8 @@ export default function Home() {
       parentOrganization: { "@type": "Organization", name: PUBLISHER } },
   ];
   return (
-    <div className="container layout">
-      <main>
-        <h1 className="page-title">新着ニュース</h1>
-        <ArticleList articles={articles} />
-        <div style={{ marginTop: 32 }}>
-          <SubscribeForm />
-        </div>
-      </main>
-      <Sidebar />
+    <HomeList page={1}>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
-    </div>
+    </HomeList>
   );
 }

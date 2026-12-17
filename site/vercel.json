@@ -1,6 +1,6 @@
 {
   "$schema": "https://openapi.vercel.sh/vercel.json",
-  "ignoreCommand": "git diff --quiet HEAD^ HEAD -- ../articles ../images ../trade-shows ../taxonomy.json ../config/publish_from.txt .",
+  "ignoreCommand": "git diff --quiet HEAD^ HEAD -- ../articles ../images ../trade-shows ../taxonomy.json .",
   "schedules": {
     "digest-daily": {
       "schedule": "0 7 * * *",

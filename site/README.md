@@ -5,7 +5,7 @@
 ## 仕組み
 - `npm run build` の前に `scripts/prepare-content.mjs` が `../articles`・`../taxonomy.json`・`../trade-shows`・`../images` を `generated/` と `public/images/` に用意する（どちらも git には入れない）。
 - 記事は `publishAt` を過ぎたものだけを出す。トップ・一覧・記事・RSS・サイトマップは5分ごとに作り直す（ISR）ので、予約記事は公開時刻から最大約5分で出る。
-- `config/publish_from.txt` より前の記事（WordPress でも公開しなかった下書き）は出さない。
+- `config/publish_from.txt` は使わない。リポジトリにある記事はすべて出す（取り下げたものを除く）。
 - 取り下げは記事 JSON に `"withdrawn": true` を足して main に送る（ページは 404、一覧・RSS・サイトマップから消える）。
 - 全記事を止めるときは Vercel の環境変数 `PUBLISH_PAUSE` に ISO 時刻を入れて再デプロイ（それより後の記事を出さない）。
 - 自社広告は `content/promos.json` を直して main に送る。

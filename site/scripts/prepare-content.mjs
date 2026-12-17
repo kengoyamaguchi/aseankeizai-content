@@ -36,11 +36,7 @@ for (const a of articles) {
 }
 articles.sort((x, y) => (x.publishAt < y.publishAt ? 1 : -1));
 
-// WordPress 時代に「この時刻より前の記事は公開しない」と決めていた線。新サイトでも引き継ぐ
-const publishFromPath = join(ROOT, "config", "publish_from.txt");
-const publishFrom = existsSync(publishFromPath) ? readFileSync(publishFromPath, "utf8").trim() : null;
-
-writeFileSync(join(OUT, "articles.json"), JSON.stringify({ publishFrom, articles }));
+writeFileSync(join(OUT, "articles.json"), JSON.stringify({ articles }));
 writeFileSync(join(OUT, "taxonomy.json"), readFileSync(join(ROOT, "taxonomy.json")));
 const eventsPath = join(ROOT, "trade-shows", "events.json");
 writeFileSync(join(OUT, "events.json"), existsSync(eventsPath) ? readFileSync(eventsPath) : '{"events":[]}');
@@ -49,4 +45,4 @@ const imgOut = join(SITE, "public", "images");
 rmSync(imgOut, { recursive: true, force: true });
 cpSync(join(ROOT, "images"), imgOut, { recursive: true });
 
-console.log(`prepare-content: 記事 ${articles.length} 本、公開開始 ${publishFrom ?? "（指定なし）"}`);
+console.log(`prepare-content: 記事 ${articles.length} 本`);

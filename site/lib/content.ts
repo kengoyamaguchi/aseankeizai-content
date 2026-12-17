@@ -34,8 +34,7 @@ export type Article = {
 
 export type Term = { name: string; slug: string };
 
-const all = (data as { publishFrom: string | null; articles: Article[] }).articles;
-const publishFrom = (data as { publishFrom: string | null }).publishFrom;
+const all = (data as { articles: Article[] }).articles;
 
 export const countries: Term[] = taxonomy.countries.map(({ name, slug }) => ({ name, slug }));
 export const categories: Term[] = taxonomy.categories.map(({ name, slug }) => ({ name, slug }));
@@ -64,16 +63,13 @@ function cutoff(): number {
   return Number.isNaN(pause) ? now : Math.min(now, pause);
 }
 
-const publishFromMs = publishFrom ? Date.parse(publishFrom) : -Infinity;
-
 export type ArticleState = "visible" | "scheduled" | "withdrawn" | "missing";
 
 export function stateOf(a: Article | undefined, at = cutoff()): ArticleState {
   if (!a) return "missing";
   if (a.withdrawn) return "withdrawn";
-  const t = Date.parse(a.publishAt);
-  if (t < publishFromMs) return "missing"; // WordPress でも公開しなかった下書き
-  return t <= at ? "visible" : "scheduled";
+  // WordPress 時代の publish_from より前の記事も、新サイトではすべて出す
+  return Date.parse(a.publishAt) <= at ? "visible" : "scheduled";
 }
 
 /** 今の時刻で表示してよい記事。新しい順 */
