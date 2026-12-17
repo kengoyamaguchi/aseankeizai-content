@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import { TermPage } from "@/components/TermPage";
-import { termBySlug } from "@/lib/content";
+import { termBySlug, termLabel } from "@/lib/content";
 
 export const revalidate = 300;
 // 初回アクセスで作り、以後5分ごとに作り直す
@@ -14,7 +14,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const { slug, n } = await params;
   const term = termBySlug(slug);
   return term
-    ? { title: `${term.name}のニュース（${n}ページ目）`, alternates: { canonical: `/category/${term.slug}/page/${n}/` } }
+    ? { title: `${termLabel(term)}（${n}ページ目）`, alternates: { canonical: `/category/${term.slug}/page/${n}/` } }
     : {};
 }
 

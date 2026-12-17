@@ -15,8 +15,9 @@ export type Article = {
   seoDescription: string;
   summaryHtml: string;
   bodyHtml: string;
-  country: string;
-  category: string;
+  /** 旧サイトのまとめ記事などは国・分野が無いことがある */
+  country: string | null;
+  category: string | null;
   articleType: "news" | "analysis" | "explainer";
   tags: string[];
   sources: Source[];
@@ -30,23 +31,29 @@ export type Article = {
   updatedAt?: string;
   corrections?: Correction[];
   withdrawn?: boolean;
+  /** WordPress から移した旧記事（本文は WordPress の HTML のまま） */
+  legacy?: boolean;
 };
 
-export type Term = { name: string; slug: string };
+/** name は記事 JSON の値、slug は URL（WordPress と同じ）、label は画面の表示名 */
+export type Term = { name: string; slug: string; label?: string; digest?: boolean };
 
 const all = (data as { articles: Article[] }).articles;
 
-export const countries: Term[] = taxonomy.countries.map(({ name, slug }) => ({ name, slug }));
-export const categories: Term[] = taxonomy.categories.map(({ name, slug }) => ({ name, slug }));
+export const countries: Term[] = taxonomy.countries;
+/** 分野。朝・週間のまとめ（digest）を含む */
+export const categories: Term[] = taxonomy.categories;
+export const topicCategories = categories.filter((c) => !c.digest);
+export const termLabel = (t: Term) => t.label ?? t.name;
 
 const countrySlugByName = new Map(countries.map((c) => [c.name, c.slug]));
 const categorySlugByName = new Map(categories.map((c) => [c.name, c.slug]));
 
-export function countrySlug(name: string) {
-  return countrySlugByName.get(name);
+export function countrySlug(name: string | null) {
+  return name ? countrySlugByName.get(name) : undefined;
 }
-export function categorySlug(name: string) {
-  return categorySlugByName.get(name);
+export function categorySlug(name: string | null) {
+  return name ? categorySlugByName.get(name) : undefined;
 }
 export function termBySlug(slug: string): (Term & { kind: "country" | "category" }) | undefined {
   const c = countries.find((t) => t.slug === slug);

@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { Noto_Sans_JP, Noto_Serif_JP } from "next/font/google";
-import { countries, categories } from "@/lib/content";
+import { countries, termLabel, topicCategories } from "@/lib/content";
 import { SITE_DESCRIPTION, SITE_NAME, SITE_URL } from "@/lib/site";
 import { Promo } from "@/components/Promo";
 import "./globals.css";
@@ -49,13 +49,17 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
                   {c.name}
                 </Link>
               ))}
+              <Link href="/category/weekly/">週間まとめ</Link>
+              <Link href="/companies/">企業図鑑</Link>
+              <Link href="/glossary/">用語集</Link>
               <Link href="/trade-shows/">展示会</Link>
               <Link href="/newsletter/">ニュースレター</Link>
+              <Link href="/request/">ご要望</Link>
             </nav>
             <nav className="nav sub" aria-label="分野">
-              {categories.map((c) => (
+              {topicCategories.map((c) => (
                 <Link key={c.slug} href={`/category/${c.slug}/`}>
-                  {c.name}
+                  {termLabel(c)}
                 </Link>
               ))}
             </nav>

@@ -1,6 +1,6 @@
 import Link from "next/link";
 import type { Article } from "@/lib/content";
-import { countrySlug } from "@/lib/content";
+import { categorySlug, countrySlug } from "@/lib/content";
 import { articlePath, formatDay, formatTime } from "@/lib/site";
 import styles from "./ui.module.css";
 
@@ -19,9 +19,14 @@ export function ArticleList({ articles, showLead = true }: { articles: Article[]
                 {formatTime(a.publishAt)}
               </time>
               <div>
-                <Link href={`/category/${countrySlug(a.country)}/`} className={styles.country}>
-                  {a.country}
-                </Link>
+                {(a.country || a.category) && (
+                  <Link
+                    href={`/category/${a.country ? countrySlug(a.country) : categorySlug(a.category)}/`}
+                    className={styles.country}
+                  >
+                    {a.country ?? a.category}
+                  </Link>
+                )}
                 <h2 className={styles.itemTitle}>
                   <Link href={articlePath(a.slug)}>{a.title}</Link>
                 </h2>

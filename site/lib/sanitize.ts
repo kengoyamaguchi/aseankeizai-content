@@ -20,3 +20,35 @@ export function cleanArticleHtml(html: string): string {
     allowedSchemesAppliedToAttributes: ["href"],
   });
 }
+
+// 旧サイト（WordPress）から移した本文・固定ページ用。見出し・表・定義リストと class を許す。
+// スクリプトやイベント属性、style、フォームは消す
+export function cleanLegacyHtml(html: string): string {
+  return sanitizeHtml(html, {
+    allowedTags: [
+      "p", "ul", "ol", "li", "h2", "h3", "h4", "strong", "em", "b", "i", "a", "br", "hr", "span", "div",
+      "dl", "dt", "dd", "time", "blockquote", "figure", "figcaption", "img", "small", "sup", "sub",
+      "table", "thead", "tbody", "tr", "th", "td", "caption",
+    ],
+    allowedAttributes: {
+      "*": ["class", "id"],
+      a: ["href", "rel", "target"],
+      img: ["src", "alt", "width", "height", "loading"],
+      time: ["datetime"],
+      th: ["colspan", "rowspan", "scope"],
+      td: ["colspan", "rowspan"],
+    },
+    allowedSchemes: ["https", "http", "mailto"],
+    transformTags: {
+      a: (tagName, attribs) => {
+        const href = (attribs.href ?? "").replace(/^https:\/\/aseankeizai\.jp(?=\/)/, "");
+        const external = /^https?:\/\//.test(href);
+        const out: Record<string, string> = external
+          ? { href, rel: "nofollow noopener", target: "_blank" }
+          : { href };
+        if (attribs.class) out.class = attribs.class;
+        return { tagName, attribs: out };
+      },
+    },
+  });
+}

@@ -12,7 +12,7 @@ export function GET() {
     .slice(0, 30)
     .map((a) => {
       const url = absoluteUrl(articlePath(a.slug));
-      return `<item><title>${esc(a.title)}</title><link>${url}</link><guid isPermaLink="true">${url}</guid><pubDate>${new Date(a.publishAt).toUTCString()}</pubDate><category>${esc(a.country)}</category><category>${esc(a.category)}</category><description>${esc(a.lead)}</description></item>`;
+      return `<item><title>${esc(a.title)}</title><link>${url}</link><guid isPermaLink="true">${url}</guid><pubDate>${new Date(a.publishAt).toUTCString()}</pubDate>${[a.country, a.category].filter(Boolean).map((c) => `<category>${esc(c as string)}</category>`).join("")}<description>${esc(a.lead)}</description></item>`;
     })
     .join("");
   const xml = `<?xml version="1.0" encoding="UTF-8"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>${SITE_NAME}</title><link>${SITE_URL}/</link><description>${esc(SITE_DESCRIPTION)}</description><language>ja</language><atom:link href="${SITE_URL}/feed/" rel="self" type="application/rss+xml"/>${items}</channel></rss>`;

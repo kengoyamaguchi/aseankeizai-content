@@ -1,4 +1,20 @@
 import type { NextConfig } from "next";
+import { existsSync, readFileSync } from "node:fs";
+
+// 分野の URL は WordPress の slug（economy, policy …）。taxonomy.json の slug（politics-policy …）からは転送する
+const wpCats: { name: string; slug: string }[] = existsSync("../legacy/categories.json")
+  ? JSON.parse(readFileSync("../legacy/categories.json", "utf8"))
+  : [];
+const taxonomy: { categories: { name: string; slug: string }[] } = JSON.parse(readFileSync("../taxonomy.json", "utf8"));
+const categoryRedirects = taxonomy.categories.flatMap((c) => {
+  const wp = wpCats.find((w) => w.name === c.name);
+  return wp && wp.slug !== c.slug
+    ? [
+        { source: `/category/${c.slug}`, destination: `/category/${wp.slug}/`, permanent: true },
+        { source: `/category/${c.slug}/:rest+`, destination: `/category/${wp.slug}/:rest+/`, permanent: true },
+      ]
+    : [];
+});
 
 const nextConfig: NextConfig = {
   // WordPress と同じく URL の末尾にスラッシュを付ける（検索順位と外部リンクを保つ）
@@ -13,6 +29,7 @@ const nextConfig: NextConfig = {
       { source: "/:file(wp-sitemap-.*\\.xml)", destination: "/sitemap.xml", permanent: true },
       // 記事ごとのコメントフィードは記事へ
       { source: "/:slug/feed", destination: "/:slug/", permanent: true },
+      ...categoryRedirects,
     ];
   },
   async headers() {

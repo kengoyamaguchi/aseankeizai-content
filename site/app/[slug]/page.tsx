@@ -6,7 +6,7 @@ import { DataBox } from "@/components/DataChart";
 import { Promo } from "@/components/Promo";
 import { Sidebar } from "@/components/Sidebar";
 import { articleBySlug, categorySlug, countrySlug, recentSlugs, relatedArticles } from "@/lib/content";
-import { cleanArticleHtml } from "@/lib/sanitize";
+import { cleanArticleHtml, cleanLegacyHtml } from "@/lib/sanitize";
 import { absoluteUrl, articlePath, formatDateTime, PUBLISHER, SITE_NAME, SITE_URL } from "@/lib/site";
 
 // 公開時刻を過ぎた予約記事は、次の作り直し（最大5分）で表示に替わる
@@ -60,7 +60,7 @@ export default async function ArticlePage({ params }: Props) {
       datePublished: a.publishAt,
       dateModified: a.updatedAt ?? a.publishAt,
       mainEntityOfPage: absoluteUrl(articlePath(a.slug)),
-      articleSection: [a.country, a.category],
+      articleSection: [a.country, a.category].filter(Boolean),
       keywords: a.tags.join(","),
       author: { "@type": "Organization", name: SITE_NAME, url: `${SITE_URL}/about/` },
       publisher: {
@@ -75,8 +75,10 @@ export default async function ArticlePage({ params }: Props) {
       "@type": "BreadcrumbList",
       itemListElement: [
         { "@type": "ListItem", position: 1, name: SITE_NAME, item: `${SITE_URL}/` },
-        { "@type": "ListItem", position: 2, name: a.country, item: absoluteUrl(`/category/${cSlug}/`) },
-        { "@type": "ListItem", position: 3, name: a.title },
+        ...(a.country
+          ? [{ "@type": "ListItem", position: 2, name: a.country, item: absoluteUrl(`/category/${cSlug}/`) }]
+          : []),
+        { "@type": "ListItem", position: a.country ? 3 : 2, name: a.title },
       ],
     },
   ];
@@ -86,8 +88,19 @@ export default async function ArticlePage({ params }: Props) {
       <main>
         <article className="article">
           <nav className="breadcrumb" aria-label="パンくず">
-            <Link href="/">{SITE_NAME}</Link> › <Link href={`/category/${cSlug}/`}>{a.country}</Link> ›{" "}
-            <Link href={`/category/${kSlug}/`}>{a.category}</Link>
+            <Link href="/">{SITE_NAME}</Link>
+            {a.country && (
+              <>
+                {" › "}
+                <Link href={`/category/${cSlug}/`}>{a.country}</Link>
+              </>
+            )}
+            {a.category && kSlug && (
+              <>
+                {" › "}
+                <Link href={`/category/${kSlug}/`}>{a.category}</Link>
+              </>
+            )}
           </nav>
           <h1>{a.title}</h1>
           <div className="meta">
@@ -96,13 +109,20 @@ export default async function ArticlePage({ params }: Props) {
             {a.articleType !== "news" && <span>{a.articleType === "analysis" ? "解説" : "基礎解説"}</span>}
           </div>
           {a.heroImage && <img className="hero" src={a.heroImage} alt="" width={1200} height={630} />}
-          <p className="lead">{a.lead}</p>
-          <section className="summary">
-            <h2>要点</h2>
-            <div dangerouslySetInnerHTML={{ __html: cleanArticleHtml(a.summaryHtml) }} />
-          </section>
-          <DataBox article={a} />
-          <div className="body" dangerouslySetInnerHTML={{ __html: cleanArticleHtml(a.bodyHtml) }} />
+          {a.legacy ? (
+            // 旧サイトの記事は、リード・含意・出典まで WordPress の本文に入っている
+            <div className="body legacy" dangerouslySetInnerHTML={{ __html: cleanLegacyHtml(a.bodyHtml) }} />
+          ) : (
+            <>
+              <p className="lead">{a.lead}</p>
+              <section className="summary">
+                <h2>要点</h2>
+                <div dangerouslySetInnerHTML={{ __html: cleanArticleHtml(a.summaryHtml) }} />
+              </section>
+              <DataBox article={a} />
+              <div className="body" dangerouslySetInnerHTML={{ __html: cleanArticleHtml(a.bodyHtml) }} />
+            </>
+          )}
 
           {a.corrections && a.corrections.length > 0 && (
             <section className="corrections">
@@ -117,6 +137,7 @@ export default async function ArticlePage({ params }: Props) {
             </section>
           )}
 
+          {a.sources.length > 0 && (
           <section className="sources">
             <h2>出典</h2>
             <ul>
@@ -131,6 +152,7 @@ export default async function ArticlePage({ params }: Props) {
               ))}
             </ul>
           </section>
+          )}
 
           <ul className="tags">
             {a.tags.map((t) => (

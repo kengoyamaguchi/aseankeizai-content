@@ -1,0 +1,74 @@
+[
+ {
+  "name": "IT・スタートアップ",
+  "slug": "tech"
+ },
+ {
+  "name": "インドネシア",
+  "slug": "indonesia"
+ },
+ {
+  "name": "エネルギー・環境",
+  "slug": "energy"
+ },
+ {
+  "name": "シンガポール",
+  "slug": "singapore"
+ },
+ {
+  "name": "タイ",
+  "slug": "thailand"
+ },
+ {
+  "name": "フィリピン",
+  "slug": "philippines"
+ },
+ {
+  "name": "ベトナム",
+  "slug": "vietnam"
+ },
+ {
+  "name": "まとめ",
+  "slug": "morning"
+ },
+ {
+  "name": "マレーシア",
+  "slug": "malaysia"
+ },
+ {
+  "name": "不動産・インフラ",
+  "slug": "property"
+ },
+ {
+  "name": "企業・産業",
+  "slug": "business"
+ },
+ {
+  "name": "政治・政策",
+  "slug": "policy"
+ },
+ {
+  "name": "消費・小売",
+  "slug": "retail"
+ },
+ {
+  "name": "経済",
+  "slug": "economy"
+ },
+ {
+  "name": "観光・航空",
+  "slug": "travel"
+ },
+ {
+  "name": "貿易・物流",
+  "slug": "trade"
+ },
+ {
+  "name": "週間ASEAN経済ニュースまとめ",
+  "slug": "weekly"
+ },
+ {
+  "name": "金融・市場",
+  "slug": "finance"
+ }
+]
