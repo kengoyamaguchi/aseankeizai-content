@@ -1,0 +1,54 @@
+{
+  "slug": "thailand-dip-trademark-fast-track-registration-six-months",
+  "title": "タイ知的財産局、商標のFast Trackを刷新 出願から6か月で登録完了へ",
+  "country": "タイ",
+  "category": "企業・産業",
+  "articleType": "news",
+  "lead": "タイ商務省の知的財産局は、商標登録の迅速審査（Fast Track）を見直し、条件を満たす出願は6か月以内に登録まで終える仕組みに改めた。従来の手続きは平均で10.5か月を超えていた。タイで商標を取る日系企業などにとって、事業の立ち上げを早める材料になる。",
+  "summaryHtml": "<ul><li>知的財産局は、最初の審査結果を3〜6か月で出すだけだった従来のFast Trackを改めた。</li><li>新しい仕組みでは、認められた出願は4か月以内に公告され、異議が無ければ6か月以内に登録が完了する。</li><li>条件は、電子出願と通知のメール受け取り、区分2つ・商品役務20品目以内を推奨リストから選ぶこと、書類を出願時にそろえること。</li><li>急ぎの案件向けの特別のFast Trackは残し、3か月以内に最初の審査結果を出す。</li><li>開始日はまだ公表されていない。</li></ul>",
+  "bodyHtml": "<h3>出願から登録完了まで6か月に</h3><p>タイの経済紙タンセタキット（Thansettakij）と英字紙ネーション（The Nation）によると、タイ商務省の知的財産局（DIP）は、商標登録の迅速審査の仕組みを見直した。これまでのFirst Action Fast Trackは、出願から3〜6か月で最初の審査結果を出すことを約束するだけで、登録までの期間は短くならなかった。タンセタキットによると、通常の手続きでは登録までに平均10.5か月超かかっていた。</p><p>新しい仕組みでは、登録官が認めた出願は出願から4か月以内に公告される。公告の期間に異議が出なければ、出願から6か月以内に登録が完了する。この6か月には、出願人が登録料を払うまでの期間は含まれない。ジッティマー・シーターポーン（Jittima Srithaporn）局長のもとで進める行動計画DIP Oneの一環と位置づけている。</p><h3>使える条件は3つ</h3><p>新しいFast Trackを使うには、3つの条件を満たす必要がある。第1に、電子出願（e-Filing）で出し、知的財産局からの通知をメールで受け取ること。第2に、区分は2つまで、指定する商品・役務は合計20品目以内とし、局のサイトにある推奨リストから選ぶこと。第3に、出願の時点で必要書類をすべてそろえ、後から補正しないことである。条件を満たさない出願は通常の手続きで審査される。</p><p>食品医薬品局（FDA）の許可や製品規格の認証に審査結果の証明が要る場合など、急ぎの案件向けの特別のFast Trackは残す。こちらは出願から3か月以内に最初の審査結果を出す。</p><h3>進出企業の実務に影響</h3><p>タイでは、商標の審査結果が食品医薬品局（FDA）の許可や製品規格の認証の手続きで求められる場合がある。登録までの期間が読めるようになれば、日系の食品・化粧品メーカーや小売企業が商品の発売時期を決めやすくなるとみられる。一方で、推奨リスト外の商品名や3区分以上にまたがる出願は対象外となるため、どの出願を迅速審査に回すかの選別が必要になる。開始日はまだ示されておらず、運用の詳細の公表が待たれる。</p>",
+  "dataFigure": "6か月",
+  "dataLabel": "新しいFast Trackで商標登録が完了するまでの期間（出願から）",
+  "dataSource": "Thansettakij、The Nation、2026年12月16日",
+  "chart": {
+    "bars": [
+      {
+        "label": "従来平均",
+        "value": 10.5,
+        "display": "10.5か月超"
+      },
+      {
+        "label": "新制度",
+        "value": 6,
+        "display": "6か月以内"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "name": "Thansettakij",
+      "title": "กรมทรัพย์สินฯ ปรับโฉม Fast Track จดทะเบียนเครื่องหมายการค้าเหลือ 6 เดือน",
+      "url": "https://www.thansettakij.com/economy/675994",
+      "date": "2026-12-16"
+    },
+    {
+      "name": "The Nation",
+      "title": "Thailand Cuts Fast-Track Trademark Registration to Six Months to Boost Businesses",
+      "url": "https://www.nationthailand.com/business/trade/40074706",
+      "date": "2026-12-16"
+    }
+  ],
+  "seoTitle": "タイ、商標登録を6か月に短縮",
+  "seoDescription": "タイ知的財産局が商標のFast Trackを見直し、条件を満たす出願は6か月以内に登録完了とする。従来は平均10.5か月超。電子出願などが条件。",
+  "tags": [
+    "タイ",
+    "知的財産局",
+    "商標",
+    "Fast Track",
+    "タイ商務省",
+    "電子出願"
+  ],
+  "publishAt": "2026-12-17T06:30:00+09:00",
+  "language": "ja",
+  "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/thailand-dip-trademark-fast-track-registration-six-months.png"
+}

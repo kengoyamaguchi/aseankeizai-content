@@ -1,0 +1,67 @@
+{
+  "slug": "indonesia-grab-electric-vehicles-over-42000-triple-end-2025",
+  "title": "グラブ・インドネシア、電動車両が4.2万台超に 2025年末の約3倍",
+  "country": "インドネシア",
+  "category": "企業・産業",
+  "articleType": "news",
+  "lead": "配車大手グラブ（Grab）のインドネシア法人は、同社のサービスで走る電動の二輪・四輪が4.2万台を超え、2025年末の約3倍になったと明らかにした。充電や電池交換の拠点も増やしているが、運転手の収入への効果は同社の試算にとどまる。",
+  "summaryHtml": "<ul><li>グラブ・インドネシアのネネン・グナディ（Neneng Goenadi）CEOは12月14日（月）、ジャカルタでの発表の場で、同社のエコシステムの電動車両が4.2万台を超えたと述べた。二輪と四輪の合計である。</li><li>台数は2025年末の約3倍。Metro TV は、2026年5月時点で約2.8万台、2025年は約1.4万台だったと伝える。</li><li>走行距離は約6億7,200万km、ガソリンの節約は約2,380万リットルと推計している。温室効果ガスの削減量は約5.6万トンとされる。</li><li>四輪用の稼働中の充電コネクタは1,252基、二輪用の急速充電は750か所、四輪用の充電拠点は4か所。Kontan は電池交換拠点が1,700か所超あると報じる。</li><li>運転手のコスト削減や収入増の数字は、グラブの推定である。</li></ul>",
+  "bodyHtml": "<h3>台数は約半年で約1.5倍に</h3><p>Metro TV、Kontan、コラン・ジャカルタ（Koran Jakarta）によると、グラブ・インドネシアのネネン・グナディCEOは12月14日（月）、ジャカルタで開いた「Langkah Hijau Grab untuk Indonesia」と題した発表の場で、同社のエコシステムで走る電動車両が4.2万台を超えたと明らかにした。二輪と四輪の合計で、コラン・ジャカルタは2026年11月までの数字として伝えている。台数は2025年末の約3倍にあたる。</p><p>Metro TV は、2026年5月時点で約2.8万台、2025年は約1.4万台だったと書く。この数字を並べると、5月から11月までの約半年で、約2.8万台から4.2万台超へ約1.5倍になった計算である。コラン・ジャカルタは、事業を展開する都市を13都市と伝えている。</p><h3>充電・電池交換網とコストの試算</h3><p>設備は、四輪用の稼働中の充電コネクタが1,252基、アルヴァ（Alva）ブランドの二輪用急速充電が750か所、四輪専用の充電拠点が4か所である。Kontan はこのほか、電池交換の拠点が1,700か所超、整備拠点が50か所超あると報じている。</p><p>電動車両による走行距離は約6億7,200万km、ガソリンの節約量は約2,380万リットルとされるが、いずれも推計値である。温室効果ガスの削減量は、Metro TV が5万5,849トン、コラン・ジャカルタが約5万6,000トンと伝えており、ここでは約5.6万トンと表記した。Kontan によると、グラブはエネルギー費と運行費が二輪で最大27%、四輪で最大59%減ると見込み、運転手の純収入は二輪で56%超、四輪で60〜70%増える可能性があるとしている。これらの数字は第三者の検証を受けたものではなく、グラブ自身の試算である点に注意が必要である。</p><h3>日系企業にとっての意味</h3><p>3紙の記事には、電動車両の車種やメーカーごとの内訳は出てこない。このため日系の二輪・四輪メーカーの販売にどう影響するかは、出典からは読み取れない。ただ、配車事業者が自社の運転手の車両を電動に切り替えると、車両の調達、充電や電池交換のインフラ、整備の分野で新しい取引や競争が生まれるとみられる。今後は、台数の伸びが続くか、運転手の収入の改善が実際に確認されるかが焦点となる。</p>",
+  "dataFigure": "4.2万台超",
+  "dataLabel": "グラブ・インドネシアの電動車両台数（二輪・四輪の合計）",
+  "dataSource": "Kontan・Koran Jakarta、2026年12月15日",
+  "chart": {
+    "bars": [
+      {
+        "label": "2025年",
+        "value": 1.4,
+        "display": "約1.4万"
+      },
+      {
+        "label": "26年5月",
+        "value": 2.8,
+        "display": "約2.8万"
+      },
+      {
+        "label": "26年11月",
+        "value": 4.2,
+        "display": "4.2万超"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "name": "Kontan",
+      "title": "Grab Perluas Armada Kendaraan Listrik, Mitra Pengemudi Bisa Hemat Biaya Operasional",
+      "url": "https://industri.kontan.co.id/news/grab-perluas-armada-kendaraan-listrik-mitra-pengemudi-bisa-hemat-biaya-operasional",
+      "date": "2026-12-15"
+    },
+    {
+      "name": "Metro TV News",
+      "title": "Grab Catat 42 Ribu Kendaraan Listrik, Naik Tiga Kali Lipat",
+      "url": "https://www.metrotvnews.com/read/NP6CPAMZ-grab-catat-42-ribu-kendaraan-listrik-naik-tiga-kali-lipat",
+      "date": "2026-12-14"
+    },
+    {
+      "name": "Koran Jakarta",
+      "title": "Gunakan Kendaraan Listrik, Grab Kini Hemat 23,8 Juta Liter Bensin",
+      "url": "https://koran-jakarta.com/2026-12-15/gunakan-kendaraan-listrik-grab-kini-hemat-238-juta-liter-bensin",
+      "date": "2026-12-15"
+    }
+  ],
+  "seoTitle": "グラブ・インドネシア、電動車両4.2万台超",
+  "seoDescription": "グラブ・インドネシアの電動の二輪・四輪が4.2万台を超え、2025年末の約3倍に。充電・電池交換の拠点も拡大。運転手の収入効果は同社の試算。",
+  "tags": [
+    "インドネシア",
+    "グラブ",
+    "Grab",
+    "ネネン・グナディ",
+    "電動車両",
+    "EV",
+    "充電",
+    "配車"
+  ],
+  "publishAt": "2026-12-17T07:10:00+09:00",
+  "language": "ja",
+  "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/indonesia-grab-electric-vehicles-over-42000-triple-end-2025.png"
+}

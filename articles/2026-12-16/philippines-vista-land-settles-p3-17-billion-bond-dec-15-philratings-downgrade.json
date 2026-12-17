@@ -1,0 +1,53 @@
+{
+  "slug": "philippines-vista-land-settles-p3-17-billion-bond-dec-15-philratings-downgrade",
+  "title": "ビスタランド、延滞社債31.7億ペソを15日に決済と開示 格付けは21段階下げ",
+  "country": "フィリピン",
+  "category": "金融・市場",
+  "articleType": "news",
+  "lead": "フィリピンの住宅開発大手ビスタランドは、12月7日に満期を迎えた社債31.7億ペソ（約79億円）を、猶予期間の最終日の15日に決済したと開示した。格付け会社PhilRatingsは13日、同社の60億ペソの債券発行の格付けを21段階引き下げている。",
+  "summaryHtml": "<ul><li>ビスタランドは12月16日の取引所への開示で、31.7億ペソの社債を株主からの立替金で12月15日に決済したと説明した。</li><li>PDTC（フィリピン預託振替会社）の関係者によると、支払銀行への入金は15日17時44分で、決済システムの締め切りの1分前だった。同日夕方の時点では、全額の送金は確認されていなかった。</li><li>PhilRatingsは13日、60億ペソの債券発行の格付けを最上位のPRS AaaからPRS Ca-へ21段階引き下げた。見通しは「ネガティブ」である。</li><li>PhilRatingsは理由に、株主立替金の資金が口座に反映されていないこと、他のビラー系グループ企業に関連するガバナンスと評判のリスク、開示の遅れ、純損失を挙げた。</li><li>12月29日に満期を迎える企業ノート82億ペソ（約205億円）と、2027年7月満期の米ドル債4億2,000万ドル（約672億円）が残っている。</li></ul>",
+  "bodyHtml": "<h3>猶予期間の最終日に決済</h3><p>ビスタランド（Vista Land and Lifescapes）は12月9〜10日付の開示（出典により日付が異なる）で、12月7日が満期の社債の元利金31.7億ペソを期日に払えなかったと明らかにした。会社は、遅れは株主からの資金移動の処理のタイミングによるもので、資金が用意できなかったためではないと説明し、5営業日の猶予期間内にあるため債務不履行（デフォルト）は発生していないと主張していた。この経緯は、12月11日付の記事で伝えた。</p><p>その後の動きを、フィリピンのニュースサイトInsiderPHとAstig.phが伝えている。ビスタランドは12月16日にフィリピン証券取引所（PSE）へ出した開示で、株主からの立替金（shareholder advances）で資金を調達し、12月15日に31.7億ペソの個人向け社債を決済したと説明した。株主の名前は明らかにしていない。遅延利息を払ったかどうかも、開示からは分からない（Astig.phが同国メディアRapplerの報道を引用）。</p><p>InsiderPHは15日夜の記事で、PDTCの関係者の話として、支払銀行のチャイナバンク（China Banking Corp.）が資金を受け取ったのは15日の17時44分で、リアルタイム決済システム（RTGS）の締め切り17時45分の1分前だったと報じた。同じ記事によると、15日夕方の時点でPDTCは全額の送金を確認できておらず、債権者の銀行の一つは18時20分に「入金はまだない」と述べ、別の銀行は18時40分に、入金が始まったが元本ではなく利息分に見えると述べた。会社の16日の開示は「決済した」としており、15日夕方の報道とは時点が異なる。全額が着金したかどうかは、今回確認した出典では第三者による裏付けがない。</p><h3>格付けは21段階の引き下げ</h3><p>PhilRatingsは12月13日、ビスタランドの60億ペソの債券発行の格付けをPRS AaaからPRS Ca-へ引き下げ、見通しをネガティブとした。PhilRatingsの定義では、PRS Caは支払いが滞る可能性が現時点で非常に高い水準を意味する。PhilRatingsが挙げた理由は、12月7日満期の債券が支払われなかったこと、株主立替金で払うとした資金が会社の口座にまだ反映されていないと知ったこと、確定的な時間表や進捗報告を受けていないこと、他のビラー系グループ企業に関連するガバナンスと評判のリスクと開示の遅れ、そして一時的な利益を除いた2025年と2026年1〜9月の純損失である。会社は、猶予期間内のため債務不履行の事象は起きていないとの立場を示している。</p><h3>残る返済と今後の注目点</h3><p>InsiderPHによると、12月29日に満期を迎える企業ノート82億ペソについて、経営陣は地場銀行からの借り換えの枠を確保し、大部分をカバーしたと説明している。さらに2027年7月には、4億2,000万ドル（約268.7億ペソ）の米ドル建て債が満期を迎える。Astig.phはPhilRatingsが支払い状況が明確になった段階で、改めて格付けの措置を取る方針と伝えている。ただし、これは同サイトが別の報道を引用したもので、出典を直接確認したものではない。年末の返済を予定どおり終えられるかが、国内の社債市場や不動産セクターの信用に対する見方を左右するとみられる。フィリピンで不動産や建設に関わる日系企業は、取引先や発注元の資金繰りの動向として注視する必要がある。</p>",
+  "dataFigure": "21段階",
+  "dataLabel": "PhilRatingsの格下げ幅（PRS Aaa→PRS Ca-）",
+  "dataSource": "PhilRatings、2026年12月13日",
+  "sources": [
+    {
+      "name": "InsiderPH",
+      "title": "Vista Land confirms missed P3-B bond coupon, vows Dec. 15 payment",
+      "url": "https://insiderph.com/vista-land-confirms-missed-p3-b-bond-coupon-vows-dec-15-payment",
+      "date": "2026-12-10"
+    },
+    {
+      "name": "InsiderPH",
+      "title": "PhilRatings downgrades Vista Land bonds 21 notches to 'near default'",
+      "url": "https://insiderph.com/philratings-downgrades-vista-land-bonds-21-notches-to-near-default",
+      "date": "2026-12-13"
+    },
+    {
+      "name": "InsiderPH",
+      "title": "Vista Land makes last-minute bond payment, barely beating cutoff",
+      "url": "https://insiderph.com/vista-land-makes-last-minute-bond-payment-barely-beating-cutoff",
+      "date": "2026-12-15"
+    },
+    {
+      "name": "Astig.ph",
+      "title": "Vista Land settles its overdue P3.17-billion bond with shareholder advances",
+      "url": "https://astig.ph/vista-land-settles-p3-17-billion-bond-shareholder-advances-2026/",
+      "date": "2026-12-16"
+    }
+  ],
+  "seoTitle": "ビスタランド、延滞社債を決済と開示",
+  "seoDescription": "ビスタランドは満期を過ぎた社債31.7億ペソ（約79億円）を12月15日に決済したと開示。PhilRatingsは21段階の格下げ。12月29日には82億ペソの返済が控える。",
+  "tags": [
+    "フィリピン",
+    "ビスタランド",
+    "Vista Land",
+    "PhilRatings",
+    "社債",
+    "格下げ",
+    "PDTC"
+  ],
+  "publishAt": "2026-12-16T17:50:00+09:00",
+  "language": "ja",
+  "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/philippines-vista-land-settles-p3-17-billion-bond-dec-15-philratings-downgrade.png"
+}

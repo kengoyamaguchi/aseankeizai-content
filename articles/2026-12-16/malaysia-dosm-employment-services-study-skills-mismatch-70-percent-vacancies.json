@@ -1,0 +1,66 @@
+{
+ "slug": "malaysia-dosm-employment-services-study-skills-mismatch-70-percent-vacancies",
+ "title": "マレーシア統計局の雇用調査、重要な欠員がある企業の約7割がスキル不足で採用難",
+ "country": "マレーシア",
+ "category": "経済",
+ "lead": "マレーシア統計局（DOSM）は12月15日、「雇用サービス調査2025」を公表した。重要な欠員を抱える雇用主の7割近くが、技能の不足や不一致で人を採れずにいる。働き手の側も8割超が学歴や技能に合う仕事を探しにくいと答えた。",
+ "summaryHtml": "<ul><li>DOSMが12月15日に「雇用サービス調査（マレーシア、2025年）」を公表した。</li><li>重要な欠員があると答えた雇用主は20.5%で、そのうち7割近くが技能の不足や不一致で候補者を見つけにくいと回答した。</li><li>採用の課題は、業界内の賃金競争が38.9%、適任者が見つからないが37.1%、国内の働き手を集めにくいが24.0%だった。</li><li>基礎的なプログラミング・自動化の訓練を受けた人は14.2%で、必要と答えた34.8%を大きく下回った。</li><li>労働市場情報（LMI）を参考にした人は12.6%にとどまり、87.4%は使ったことがない。</li></ul>",
+ "bodyHtml": "<h3>欠員の多くは技能のずれが原因</h3><p>国営ベルナマ通信（Bernama）と英字紙スター（The Star）によると、DOSMは雇用サービス調査（Employment Services Study, Malaysia, 2025）の結果を12月15日に公表した。重要な欠員があると答えた雇用主は全体の20.5%で、その7割近くが、技能の不足や不一致のために候補者探しに苦労している。働き手の側でも、8割超が学歴や技能に合う仕事を見つけにくいと答えた。</p><p>雇用主が挙げた採用上の課題は、同じ業界内での賃金競争が38.9%、適した候補者が見つからないが37.1%、国内の労働者を引きつけにくいが24.0%だった。DOSMは、働き手の技能と産業の実際の需要をどう合わせるかという、仕事のマッチングの課題が浮かんだとしている。</p><h3>デジタル技能の訓練が追いつかない</h3><p>将来の仕事に向けた訓練でも差が出た。基礎的なプログラミングと自動化の訓練を受けた回答者は14.2%で、必要だと答えた34.8%の半分に満たない。ECとデジタルマーケティングでは、受講が21.5%、必要が33.8%だった。DOSMは、技術の進歩と産業の需要に合わせて、技能の向上や学び直しの機会を広げる必要があるとした。</p><p>仕事探しでは、働き手の7割近くが求人サイトやSNSを使った。利用率は政府の求人サイトMyFutureJobsが85.6%で最も高く、JobStreetの80.1%、Indeedの48.4%が続く。一方、労働市場情報（LMI）を参考にしたのは12.6%で、87.4%は使ったことがない。DOSMは、キャリア相談や訓練、職業紹介の利用拡大と、技能を基準にした求人と求職の組み合わせを進めるべきだとし、政府、雇用主、民間の職業紹介業者、訓練機関、教育機関の連携を求めた。</p><h3>日系企業の採用にも影響</h3><p>調査で賃金競争が採用課題の首位に挙がったことは、技能を持つ人材の確保に賃金面の負担が伴うことを示している。製造業やサービス業で現地採用を進める日系企業にとっても、デジタル技能を持つ人材の不足は採用費や賃金の上昇につながりうる。自社での訓練や、政府の求人サイトの活用を含めた採用の工夫が求められそうだ。今回の調査結果が、政府の技能訓練や職業紹介の施策にどう反映されるかが注目される。</p>",
+ "dataFigure": "約7割",
+ "dataLabel": "重要な欠員がある雇用主のうち、技能の不足・不一致で採用に苦労する割合",
+ "dataSource": "マレーシア統計局（Bernama、The Star経由）、2026年12月15日",
+ "chart": {
+  "bars": [
+   {
+    "label": "賃金競争",
+    "value": 38.9,
+    "display": "38.9%"
+   },
+   {
+    "label": "適任者なし",
+    "value": 37.1,
+    "display": "37.1%"
+   },
+   {
+    "label": "国内人材",
+    "value": 24,
+    "display": "24.0%"
+   }
+  ]
+ },
+ "sources": [
+  {
+   "name": "Bernama",
+   "title": "Skills Mismatch Hinders Filling Of Critical Vacancies – DOSM",
+   "url": "https://www.bernama.com/en/general/news.php?id=2648353",
+   "date": "2026-12-15"
+  },
+  {
+   "name": "The Star",
+   "title": "Skills mismatch hinders filling of critical vacancies, says Statistics Department",
+   "url": "https://www.thestar.com.my/news/nation/2026/12/15/skills-mismatch-hinders-filling-of-critical-vacancies-says-statistics-department",
+   "date": "2026-12-15"
+  },
+  {
+   "name": "New Straits Times",
+   "title": "Skills mismatch leaves employers struggling to hire: Statistics Department",
+   "url": "https://www.nst.com.my/business/economy/2026/12/1599709/skills-mismatch-leaves-employers-struggling-hire-statistics",
+   "date": "2026-12-15"
+  }
+ ],
+ "seoTitle": "マレーシア、欠員企業の7割がスキル不足",
+ "seoDescription": "マレーシア統計局の雇用サービス調査2025で、重要な欠員を抱える雇用主の7割近くが技能の不足・不一致で採用に苦労。賃金競争が採用課題の首位で、デジタル技能の訓練も不足。",
+ "tags": [
+  "マレーシア",
+  "マレーシア統計局",
+  "DOSM",
+  "雇用",
+  "スキル不足",
+  "人材",
+  "MyFutureJobs"
+ ],
+ "publishAt": "2026-12-16T20:10:00+09:00",
+ "articleType": "news",
+ "language": "ja",
+ "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/malaysia-dosm-employment-services-study-skills-mismatch-70-percent-vacancies.png"
+}

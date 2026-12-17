@@ -1,0 +1,61 @@
+{
+  "slug": "singapore-november-2026-marine-fuel-sales-4-97-million-tonnes-down-6-5-percent",
+  "title": "シンガポールの11月バンカー販売は497万トン 前月比6.5%減、10月の年初来最高から反落",
+  "country": "シンガポール",
+  "category": "貿易・物流",
+  "articleType": "news",
+  "lead": "シンガポールの2026年11月の舶用燃料（バンカー）販売量は497万トンで、前月比6.5%減、前年同月比3.1%増だった。10月は年初来の最高水準だったが、低硫黄・高硫黄の燃料油がともに減って反落した。一方、バイオ混合燃料は58.1%増えた。",
+  "summaryHtml": "<ul><li>11月の販売量は497万トンで、10月の531万トンから6.5%減った。前年同月比では3.1%増（ロイター）。</li><li>低硫黄の残渣燃料は240万トンで前月比7.1%減、高硫黄燃料は202万トンで8%減だった。</li><li>バイオ混合燃料は8万5,600トンで58.1%増。LNG燃料は3万6,200トンで27.7%減った。</li><li>代替燃料の割合は、10月の約2%から11月は2.4%に上がった。</li><li>バンカー補給のための寄港は3,843回。11月のコンテナ取扱量は377万TEUで4.7%減った。</li></ul>",
+  "bodyHtml": "<h3>10月の年初来最高から反落</h3><p>ロイター通信の報道によると、シンガポールの11月の舶用燃料販売量は497万トンで、10月に比べて6.5%減った。前年同月比では3.1%増である。ロイターは、シンガポール海事港湾庁（MPA）のデータに基づくと伝えている。10月の販売量は531万トンで、9月から12.3%増え、2026年の年初来の最高水準だった（Hydrocarbon Processingの11月16日付の記事）。11月はその水準から落ち着いた形だが、それでも500万トンに近い高さを保った。</p><h3>燃料の種類別では化石燃料が減り、バイオは増加</h3><p>種類別では、低硫黄の残渣燃料（240万トン）が7.1%減、高硫黄燃料（202万トン）が8%減だった。舶用ガスオイルは42万1,800トンで、横ばいからわずかな増加にとどまった。代替燃料では、バイオ混合燃料が10月の5万4,200トンから8万5,600トンへ増え、58.1%の伸びとなった。LNG燃料は3万6,200トンで27.7%減った。代替燃料の割合は10月の約2%から2.4%へ上がった。ただし量は全体の数%にすぎず、総量の減少を補うほどの規模ではない。</p><h3>港湾活動の減速と今後の見方</h3><p>バンカー補給のための寄港は3,843回で、10月の4,000回超を下回った。11月のコンテナ取扱量は377万TEUで、10月の396万TEUから4.7%減少している。バンカーの販売量は、船舶の寄港や海運需要を映す指標のひとつとされる。シンガポールは世界でも有数のバンカー補給拠点であり、日本の海運会社や商社、燃料の取引会社にとっても、補給の需要や調達環境を見るうえで注目される数字である。</p><p>留意点として、数字の中心はロイターの配信記事で、MPAの月次統計ファイルの原本は今回確認していない。12月の動きは、年末の補給需要と、代替燃料の購入が続くかどうかが注目される。</p>",
+  "dataFigure": "497万トン",
+  "dataLabel": "シンガポールの11月バンカー販売量（前月比6.5%減）",
+  "dataSource": "ロイター（Baird Maritime配信）、2026年12月14日",
+  "chart": {
+    "bars": [
+      {
+        "label": "10月",
+        "value": 531,
+        "display": "531万トン"
+      },
+      {
+        "label": "11月",
+        "value": 497,
+        "display": "497万トン"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "name": "Baird Maritime（ロイター配信）",
+      "title": "Singapore sees November marine fuel volumes ease from October surge",
+      "url": "https://www.bairdmaritime.com/shipping/tankers/singapore-sees-november-marine-fuel-volumes-ease-from-october-surge",
+      "date": "2026-12-14"
+    },
+    {
+      "name": "The Daily Guardian（ロイター配信）",
+      "title": "Singapore's marine fuel sales ease in Nov but hold near 5 million tons",
+      "url": "https://thedailyguardian.com/world/singapores-marine-fuel-sales-ease-in-nov-but-hold-near-5-million-tons-783512/",
+      "date": "2026-12-14"
+    },
+    {
+      "name": "Hydrocarbon Processing",
+      "title": "Singapore's marine fuel sales hit year-to-date high in October on robust demand",
+      "url": "https://hydrocarbonprocessing.com/news/2026/11/singapores-marine-fuel-sales-hit-year-to-date-high-in-october-on-robust-demand/",
+      "date": "2026-11-16"
+    }
+  ],
+  "seoTitle": "シンガポール11月バンカー販売497万トン",
+  "seoDescription": "シンガポールの11月の舶用燃料販売は497万トンで前月比6.5%減、前年同月比3.1%増。10月の年内最高から反落した一方、バイオ混合燃料は58.1%増えた。",
+  "tags": [
+    "シンガポール",
+    "バンカー",
+    "舶用燃料",
+    "MPA",
+    "海事港湾庁",
+    "バイオ燃料",
+    "LNG燃料"
+  ],
+  "publishAt": "2026-12-16T17:30:00+09:00",
+  "language": "ja",
+  "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/singapore-november-2026-marine-fuel-sales-4-97-million-tonnes-down-6-5-percent.png"
+}

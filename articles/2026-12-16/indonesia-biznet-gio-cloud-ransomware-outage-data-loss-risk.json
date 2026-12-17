@@ -1,0 +1,40 @@
+{
+  "slug": "indonesia-biznet-gio-cloud-ransomware-outage-data-loss-risk",
+  "title": "インドネシアのBiznet Gio、ランサムウェアでクラウド障害 データ全量復旧できない恐れ",
+  "country": "インドネシア",
+  "category": "IT・スタートアップ",
+  "articleType": "news",
+  "lead": "インドネシアのクラウド事業者Biznet Gio Cloudで12月14日、ランサムウェア攻撃による大規模な障害が起きた。最高経営責任者（CEO）は攻撃を認め、データを100%は復旧できないかもしれないと述べた。現地のクラウドを使う企業にとって、事業継続の備えを見直す材料になる。",
+  "summaryHtml": "<ul><li>Biznet Gio Cloudは12月14日午前6時45分（西部インドネシア時間）、インフラの一部で不審な動きを検知した。初期調査で、ランサムウェア攻撃とみられることが分かった。</li><li>オブジェクトストレージ、仮想サーバー、バックアップなどのサービスが止まり、サーバー管理や社内のバックアップの基盤も被害を受けた。</li><li>同社は国際通信を遮断して被害の拡大を防ぎ、ノードごとに復旧を進めている。</li><li>運営会社PT Biznet Gio NusantaraのCEOは、データを100%は復旧できないかもしれないと述べた。</li><li>同社は規定に沿って利用者に補償する方針を示した。</li></ul>",
+  "bodyHtml": "<h3>検知から国際通信の遮断まで</h3><p>経済メディアのカタデータとCNBCインドネシアによると、Biznet Gio Cloudは12月15日午前10時（西部インドネシア時間）に更新したインスタグラムのストーリーズで出した公式発表で、14日からの大規模障害の原因がランサムウェア攻撃だったと明らかにした。異常は14日午前6時45分にオブジェクトストレージの基盤で見つかり、7時45分には企業向けのGIO Enterprise Cloud（GEC）でも障害が確認された。複数のサーバーが同時に攻撃を受けたため、同社は9時30分に国際通信を遮断した。10時には、攻撃が仮想サーバーNEO Liteの2つのクラスターに及んでいることを確認した。</p><p>直接の影響を受けたのは、ジャカルタと西ジャワのオブジェクトストレージ、NEO Lite（一部）、西ジャワのGEC、専用サーバーやウェブホスティング（一部）、バックアップのサービスなどである。国際通信の制限により、GPUサービスなども間接的に影響を受けた。国内の回線からは各自のインフラに接続できるとしている。</p><h3>バックアップ基盤も被害、CEOはデータの全量復旧が難しい可能性に言及</h3><p>CNBCインドネシアによると、運営会社PT Biznet Gio Nusantaraのドンディ・バペディヤント（Dondy Bappedyanto）CEOは、自身のThreadsで攻撃を認め、復旧作業を続けていると説明した。そのうえで、データを100%は復旧できないかもしれないと述べた。攻撃はサーバー管理の基盤や社内のバックアップの仕組みにも及び、復旧作業を難しくしている。</p><p>カタデータによると、同社は14日夜にDNSサービスを、同日深夜にオブジェクトストレージを再稼働させた（一般からの接続は制限）。15日未明には、NEO Liteの2つ目のクラスターが再びつながった。同社は、影響を受けたサービスでは利用者のデータが失われる可能性があるとしつつ、範囲と復旧の見込みはまだ確認できていないとしている。利用者には規定に沿って補償する方針である。報道では、データが外部に流出したかどうか、攻撃者や身代金の要求の有無、影響を受けた顧客の数は明らかにされていない。</p><h3>現地クラウドを使う企業への示唆</h3><p>今回は、利用者のデータだけでなく、事業者自身のバックアップ基盤も攻撃を受けた点が重い。日系企業も含め、契約先のクラウドが止まった場合の代替手段や、別の場所・別の事業者に置いたバックアップの有無を点検する動きが広がるとみられる。当局の対応や、同社が示す最終的な被害の範囲が今後の焦点となる。</p>",
+  "dataFigure": "06:45",
+  "dataLabel": "12月14日に異常を検知した時刻（西部インドネシア時間）",
+  "dataSource": "Katadata、2026年12月15日",
+  "sources": [
+    {
+      "name": "Katadata",
+      "title": "Layanan Biznet Gio Cloud Lumpuh Diserang Ransomware, Waswas Data Pelanggan",
+      "url": "https://katadata.co.id/digital/teknologi/6b20c2fc71022/layanan-biznet-gio-cloud-lumpuh-diserang-ransomware-waswas-data-pelanggan",
+      "date": "2026-12-15"
+    },
+    {
+      "name": "CNBC Indonesia",
+      "title": "Biznet Gio Cloud Down 2 Hari, CEO Akhirnya Ngaku Kena Ransomware",
+      "url": "https://www.cnbcindonesia.com/tech/20261215133512-37-794352/biznet-gio-cloud-down-2-hari-ceo-akhirnya-ngaku-kena-ransomware",
+      "date": "2026-12-15"
+    }
+  ],
+  "seoTitle": "Biznet Gio、ランサムウェアで障害",
+  "seoDescription": "インドネシアのクラウド事業者Biznet Gio Cloudがランサムウェア攻撃で大規模障害。CEOはデータを100%は復旧できない恐れを認めた。補償の方針も示した。",
+  "tags": [
+    "インドネシア",
+    "Biznet Gio",
+    "ランサムウェア",
+    "クラウド",
+    "サイバー攻撃",
+    "データセンター"
+  ],
+  "publishAt": "2026-12-16T18:20:00+09:00",
+  "language": "ja",
+  "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/indonesia-biznet-gio-cloud-ransomware-outage-data-loss-risk.png"
+}
