@@ -1,0 +1,55 @@
+{
+  "slug": "malaysia-asb-fy2026-income-distribution-6-sen-seven-year-high",
+  "title": "マレーシアのASB、2026年度の分配は1口6セン 7年ぶり高水準で総額113億リンギ",
+  "country": "マレーシア",
+  "category": "金融・市場",
+  "articleType": "news",
+  "lead": "マレーシアの国営投資会社PNB傘下のASNBは12月17日、投資信託アマナ・サハム・ブミプトラ（ASB）の2026年度の分配を1口6センと発表した。前年度から0.25セン増え、7年ぶりの高い水準となる。総額は約113億リンギで、約1,190万人の受益者に配る。",
+  "summaryHtml": "<ul><li>ASNBはASBの2026年12月期の分配を1口6センとした。2025年度の5.75センから0.25セン増え、7年ぶりの高水準となる。</li><li>分配総額の見込みは113億リンギ（約4,380億円）で、受益者は約1,190万人。スター紙は2025年度の総額を102億リンギとしている。</li><li>ザカート（イスラム教の喜捨）を差し引く方式を選んだ受益者は、2.57%の控除後で1口5.85センを受け取る。</li><li>2026年11月時点の運用は国内が約68.5%、海外が31.5%。海外比率は2025年12月の26.4%から上がった。</li><li>PNBグループの運用資産は前年比6.7%増の3,882億リンギ（約15兆1,000億円）で、2027年に4,000億リンギをめざす。</li></ul>",
+  "bodyHtml": "<h3>7年ぶりの高い分配</h3><p>マレーシア紙ザ・スター（The Star）と経済紙ジ・エッジ（The Edge Malaysia）によると、国営投資会社プルモダラン・ナショナル（Permodalan Nasional Bhd、PNB）傘下で投資信託を運用するアマナ・サハム・ナショナル（Amanah Saham Nasional Bhd、ASNB）は12月17日、ASBの2026年12月31日終了の会計年度の分配を1口6センと発表した。エッジによると前年度は5.75センで、0.25セン上がった。両紙とも7年ぶりの高水準と伝えている。</p><p>分配総額の見込みは113億リンギ（約4,380億円）で、約1,190万人の受益者に行き渡る。スター紙は前年度の総額を102億リンギ（約3,960億円）としている。ザカートを差し引く方式を選んだイスラム教徒の受益者は、6センから2.57%を控除した1口5.85センを受け取る。控除の方式の呼び名は、スター紙とエッジ紙で異なる。</p><h3>海外比率を引き上げ</h3><p>スター紙によると、ASBは2026年11月時点で資産の約68.5%を国内、31.5%を海外で運用している。海外の比率は2025年12月の26.4%から5ポイント余り上がった。同紙は、地政学的な緊張や世界的な債券利回りの上昇、市場の変動が大きいなかでの結果だとする。PNBのラジャ・アルシャド（Raja Tan Sri Arshad Raja Tun Uda）会長は声明で、均衡の取れた運用が「ポートフォリオの耐性を強めた」と述べた。リザル・リックマン・ラムリ（Datuk Rizal Rickman Ramli）社長兼グループ最高経営責任者は、市場の逆風が大きいなかで7年ぶりの高い分配を実現したと述べた。スター紙によると、PNBグループは競争力のある運用成果と資金流入の強化に引き続き取り組む方針である。</p><h3>グループの運用資産と今後</h3><p>PNBグループの運用資産は2026年11月時点で3,882億リンギ（約15兆1,000億円）と、前年から6.7%増えた。2027年までに4,000億リンギ（約15兆5,000億円）に乗せる目標に向けて進んでいるという。</p><p>ASBはブミプトラ（マレー系などの先住民族）向けの投資信託で、受益者は1,000万人を超える。年末に支払われる分配金は、家計の可処分所得を下支えするとみられる。マレーシアで消費関連の事業を手がける日系企業にとっても、年末から旧正月にかけての消費の動きを見るうえで参考になる。分配金の支払い時期は、両紙とも伝えていない。</p>",
+  "dataFigure": "6セン",
+  "dataLabel": "ASBの2026年度の1口あたり分配",
+  "dataSource": "ASNB、The Star・The Edge Malaysia 2026年12月17日",
+  "chart": {
+    "bars": [
+      {
+        "label": "25年度",
+        "value": 5.75,
+        "display": "5.75セン"
+      },
+      {
+        "label": "26年度",
+        "value": 6,
+        "display": "6セン"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "name": "The Star",
+      "title": "Amanah Saham Bumiputera declares income distribution of 6 sen per unit",
+      "url": "https://www.thestar.com.my/business/business-news/2026/12/17/amanah-saham-bumiputera-declares-income-distribution-of-6-sen-per-unit",
+      "date": "2026-12-17"
+    },
+    {
+      "name": "The Edge Malaysia",
+      "title": "ASB declares highest income distribution in seven years at six sen per unit",
+      "url": "https://theedgemalaysia.com/node/830104",
+      "date": "2026-12-17"
+    }
+  ],
+  "seoTitle": "マレーシアASB、分配1口6セン 7年ぶり高水準",
+  "seoDescription": "マレーシアのASNBは投資信託ASBの2026年度の分配を1口6センと発表した。前年度から0.25セン増の7年ぶり高水準で、総額約113億リンギを約1,190万人に配る。",
+  "tags": [
+    "マレーシア",
+    "ASB",
+    "ASNB",
+    "PNB",
+    "投資信託",
+    "分配金",
+    "ブミプトラ"
+  ],
+  "publishAt": "2026-12-17T15:30:00+09:00",
+  "language": "ja",
+  "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/malaysia-asb-fy2026-income-distribution-6-sen-seven-year-high.png"
+}

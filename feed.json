@@ -1,7 +1,170 @@
 {
-  "generatedAt": "2026-12-17T12:32:38+09:00",
+  "generatedAt": "2026-12-17T14:06:04+09:00",
   "site": "東南アジア経済新聞",
   "articles": [
+    {
+      "slug": "malaysia-asb-fy2026-income-distribution-6-sen-seven-year-high",
+      "title": "マレーシアのASB、2026年度の分配は1口6セン 7年ぶり高水準で総額113億リンギ",
+      "country": "マレーシア",
+      "category": "金融・市場",
+      "articleType": "news",
+      "lead": "マレーシアの国営投資会社PNB傘下のASNBは12月17日、投資信託アマナ・サハム・ブミプトラ（ASB）の2026年度の分配を1口6センと発表した。前年度から0.25セン増え、7年ぶりの高い水準となる。総額は約113億リンギで、約1,190万人の受益者に配る。",
+      "summaryHtml": "<ul><li>ASNBはASBの2026年12月期の分配を1口6センとした。2025年度の5.75センから0.25セン増え、7年ぶりの高水準となる。</li><li>分配総額の見込みは113億リンギ（約4,380億円）で、受益者は約1,190万人。スター紙は2025年度の総額を102億リンギとしている。</li><li>ザカート（イスラム教の喜捨）を差し引く方式を選んだ受益者は、2.57%の控除後で1口5.85センを受け取る。</li><li>2026年11月時点の運用は国内が約68.5%、海外が31.5%。海外比率は2025年12月の26.4%から上がった。</li><li>PNBグループの運用資産は前年比6.7%増の3,882億リンギ（約15兆1,000億円）で、2027年に4,000億リンギをめざす。</li></ul>",
+      "bodyHtml": "<h3>7年ぶりの高い分配</h3><p>マレーシア紙ザ・スター（The Star）と経済紙ジ・エッジ（The Edge Malaysia）によると、国営投資会社プルモダラン・ナショナル（Permodalan Nasional Bhd、PNB）傘下で投資信託を運用するアマナ・サハム・ナショナル（Amanah Saham Nasional Bhd、ASNB）は12月17日、ASBの2026年12月31日終了の会計年度の分配を1口6センと発表した。エッジによると前年度は5.75センで、0.25セン上がった。両紙とも7年ぶりの高水準と伝えている。</p><p>分配総額の見込みは113億リンギ（約4,380億円）で、約1,190万人の受益者に行き渡る。スター紙は前年度の総額を102億リンギ（約3,960億円）としている。ザカートを差し引く方式を選んだイスラム教徒の受益者は、6センから2.57%を控除した1口5.85センを受け取る。控除の方式の呼び名は、スター紙とエッジ紙で異なる。</p><h3>海外比率を引き上げ</h3><p>スター紙によると、ASBは2026年11月時点で資産の約68.5%を国内、31.5%を海外で運用している。海外の比率は2025年12月の26.4%から5ポイント余り上がった。同紙は、地政学的な緊張や世界的な債券利回りの上昇、市場の変動が大きいなかでの結果だとする。PNBのラジャ・アルシャド（Raja Tan Sri Arshad Raja Tun Uda）会長は声明で、均衡の取れた運用が「ポートフォリオの耐性を強めた」と述べた。リザル・リックマン・ラムリ（Datuk Rizal Rickman Ramli）社長兼グループ最高経営責任者は、市場の逆風が大きいなかで7年ぶりの高い分配を実現したと述べた。スター紙によると、PNBグループは競争力のある運用成果と資金流入の強化に引き続き取り組む方針である。</p><h3>グループの運用資産と今後</h3><p>PNBグループの運用資産は2026年11月時点で3,882億リンギ（約15兆1,000億円）と、前年から6.7%増えた。2027年までに4,000億リンギ（約15兆5,000億円）に乗せる目標に向けて進んでいるという。</p><p>ASBはブミプトラ（マレー系などの先住民族）向けの投資信託で、受益者は1,000万人を超える。年末に支払われる分配金は、家計の可処分所得を下支えするとみられる。マレーシアで消費関連の事業を手がける日系企業にとっても、年末から旧正月にかけての消費の動きを見るうえで参考になる。分配金の支払い時期は、両紙とも伝えていない。</p>",
+      "dataFigure": "6セン",
+      "dataLabel": "ASBの2026年度の1口あたり分配",
+      "dataSource": "ASNB、The Star・The Edge Malaysia 2026年12月17日",
+      "chart": {
+        "bars": [
+          {
+            "label": "25年度",
+            "value": 5.75,
+            "display": "5.75セン"
+          },
+          {
+            "label": "26年度",
+            "value": 6,
+            "display": "6セン"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "name": "The Star",
+          "title": "Amanah Saham Bumiputera declares income distribution of 6 sen per unit",
+          "url": "https://www.thestar.com.my/business/business-news/2026/12/17/amanah-saham-bumiputera-declares-income-distribution-of-6-sen-per-unit",
+          "date": "2026-12-17"
+        },
+        {
+          "name": "The Edge Malaysia",
+          "title": "ASB declares highest income distribution in seven years at six sen per unit",
+          "url": "https://theedgemalaysia.com/node/830104",
+          "date": "2026-12-17"
+        }
+      ],
+      "seoTitle": "マレーシアASB、分配1口6セン 7年ぶり高水準",
+      "seoDescription": "マレーシアのASNBは投資信託ASBの2026年度の分配を1口6センと発表した。前年度から0.25セン増の7年ぶり高水準で、総額約113億リンギを約1,190万人に配る。",
+      "tags": [
+        "マレーシア",
+        "ASB",
+        "ASNB",
+        "PNB",
+        "投資信託",
+        "分配金",
+        "ブミプトラ"
+      ],
+      "publishAt": "2026-12-17T15:30:00+09:00",
+      "language": "ja",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/malaysia-asb-fy2026-income-distribution-6-sen-seven-year-high.png"
+    },
+    {
+      "slug": "thailand-fti-smart-electronics-data-center-local-content-41-5-percent",
+      "title": "タイ工業連盟、データセンターの国産調達比率を41.5%に引き上げる案 電子産業の3案",
+      "country": "タイ",
+      "category": "IT・スタートアップ",
+      "articleType": "news",
+      "lead": "タイ工業連盟（FTI）は、官民合同経済委員会に示したスマートエレクトロニクス分野の具体策で、新規データセンター投資の国産調達比率を31.5%から41.5%に高める案を打ち出した。投資恩典や政府調達の価格優遇と結びつける。日本を含む海外の先端企業の誘致も掲げた。",
+      "summaryHtml": "<ul><li>FTIは12月14日の官民合同経済委員会（議長はアヌティン首相）に、スマートエレクトロニクスの即効策を3つ示した。市場価値を2030年までに5,000億バーツ（約2兆3,500億円）押し上げる目標を掲げる。</li><li>案1は、新規データセンター投資の国産調達比率を2027年に31.5%から41.5%へ高める（用地・サーバー・GPUを除く）。投資委員会（BOI）の恩典を国産品の比率と連動させ、政府調達で価格優遇を設ける。</li><li>電力公社3社に5〜10年先の調達計画の公表を求め、変圧器やケーブル、蓄電池などの国産比率を定める。国内生産額は2027年に230億バーツ（約1,080億円）増えるとみる。</li><li>案2は、2027年に先端電子のサプライチェーンへ150億〜200億バーツの新規投資を呼び込む。台湾、中国、米国、日本、欧州の企業を対象とする。</li><li>案3は、省エネラベル5の国産家電への買い替えを2027年に試行する。</li></ul>",
+      "bodyHtml": "<h3>データセンターの国産比率を10ポイント上げる</h3><p>タイ紙ザ・ネーション（The Nation）と経済紙タンセタキット（ฐานเศรษฐกิจ）によると、FTIは12月14日の官民合同経済委員会（กรอ.）の第3回会合で、スマートエレクトロニクス分野の「クイック・ビッグ・ウィン」3案を示した。2025年の電気・電子産業の生産額は約5兆バーツ（約23兆5,000億円）に上るが、国内で生まれる付加価値は約10%にとどまる。案はこの比率を高めることをねらう。</p><p>柱は、新規データセンター投資での国産調達比率を、31.5%から2027年に41.5%へ高める案である。用地とサーバー・GPUは計算から除く。投資委員会の追加の恩典（5年、6年、7年）を国産品の比率と結びつけ、政府調達ではタイ工業規格（TIS）への適合を求めたうえで、メイド・イン・タイランド（MiT）認証品に5%、TIS認証品に10%の価格優遇を設ける。対象はまず11品目とする。電力公社3社には5〜10年先の調達計画を公表させ、変圧器、スイッチギア、ケーブル、メーター、制御盤、蓄電池（BESS）の国産比率を定める。これにより2027年の国内生産額が230億バーツ（約1,080億円）増えると見込む。タイ英字ニュースサイトのタイガー（Thaiger）も、財務相の説明として同じ比率と金額を伝えている。</p><h3>日本も誘致の対象に</h3><p>案2は、2027年に先端電子のサプライチェーンへ150億〜200億バーツ（約705億〜940億円）の新規投資を呼び込む計画である。既存品ではハードディスク駆動装置（HDD）やプリント基板（PCB・PCBA）、新規ではAIサーバーラック、太陽光インバーター、スイッチギア、変圧器、炭化ケイ素（SiC）のパワー半導体を優先する。投資委員会を通じ、台湾、中国、米国、日本、欧州の先端企業を誘う。案3は、古い家電を省エネラベル5のMiT認証品に買い替える試行を2027年に始め、家電の国内生産額を19億バーツ（約89億円）押し上げる案である。</p><h3>提案段階、調達の条件に注目</h3><p>委員会は案を推進・点検する作業部会を設けることで一致し、国家経済社会開発評議会（NESDC）が閣議に報告する。進捗は3か月ごとに委員会に報告される。ただし、いずれも閣議決定された政策ではなく、FTIの提案の段階である。12月14日の会合では7産業全体の目標が示されており、今回の案はその電子分野の具体策にあたる。</p><p>タイでデータセンター向けの電力機器や部材を手がける日系メーカーにとっては、国産比率が恩典や政府調達の条件に組み込まれれば、現地生産の比率が受注を左右する可能性がある。輸入品に頼る事業者は調達の見直しを迫られるとみられ、対象11品目の中身と認証の運用が注目される。</p>",
+      "dataFigure": "41.5%",
+      "dataLabel": "新規データセンター投資の国産調達比率の目標（2027年、FTI案）",
+      "dataSource": "タイ工業連盟（FTI）、The Nation 2026年12月17日",
+      "chart": {
+        "bars": [
+          {
+            "label": "現状",
+            "value": 31.5,
+            "display": "31.5%"
+          },
+          {
+            "label": "27年目標",
+            "value": 41.5,
+            "display": "41.5%"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "name": "The Nation",
+          "title": "Thailand targets THB500bn smart electronics boost through three major initiatives",
+          "url": "https://www.nationthailand.com/business/tech/40074726",
+          "date": "2026-12-17"
+        },
+        {
+          "name": "ฐานเศรษฐกิจ（Thansettakij）",
+          "title": "เปิด 3 ควิกวิน ‘สมาร์ทอิเล็กทรอนิกส์’ ส.อ.ท. กางแผนปั๊มมูลค่าตลาดโต 5 แสนล้าน",
+          "url": "https://www.thansettakij.com/economy/676015",
+          "date": "2026-12-17"
+        },
+        {
+          "name": "Thaiger",
+          "title": "Thailand sets 2030 economic targets of 3% growth and top-20 competitiveness",
+          "url": "https://thethaiger.com/news/business/thailand-2030-economic-targets-growth-competitiveness",
+          "date": "2026-12-15"
+        }
+      ],
+      "seoTitle": "タイ、DC国産調達41.5%案 FTIが提示",
+      "seoDescription": "タイ工業連盟は新規データセンター投資の国産調達比率を31.5%から41.5%に高める案を示した。BOI恩典や政府調達の価格優遇と連動させ、日本など海外企業の誘致も掲げる。",
+      "tags": [
+        "タイ工業連盟",
+        "FTI",
+        "データセンター",
+        "国産調達",
+        "BOI",
+        "官民合同経済委員会",
+        "スマートエレクトロニクス"
+      ],
+      "publishAt": "2026-12-17T15:20:00+09:00",
+      "language": "ja",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/thailand-fti-smart-electronics-data-center-local-content-41-5-percent.png"
+    },
+    {
+      "slug": "singapore-canada-economic-partnership-framework-signed-ottawa-nuclear-talks",
+      "title": "シンガポールとカナダ、経済連携枠組みを交わす 原子力協力協定の交渉も実質妥結",
+      "country": "シンガポール",
+      "category": "政治・政策",
+      "articleType": "news",
+      "lead": "シンガポールのウォン首相とカナダのカーニー首相は12月16日、オタワで会談し、経済連携枠組みを交わした。エネルギー安全保障や新興技術、供給網で協力を広げる。原子力協力協定の交渉の実質妥結も確認し、シンガポールは2027年にオタワへ高等弁務官事務所を置く。",
+      "summaryHtml": "<ul><li>ウォン首相とカーニー首相が12月16日、オタワで「カナダ・シンガポール経済連携枠組み（EPF）」を交わした。シンガポール首相によるカナダへの2国間訪問は1995年以来となる。</li><li>枠組みは新興技術、エネルギー安全保障、食料安全保障、相互の投資と企業交流、持続可能な金融、供給網の強靱化とペーパーレス貿易、公務員の協力などを対象とする。</li><li>両首脳は供給網の強靱化に関する共同声明を出し、2国間の供給網協力協定をめざすことで一致した。</li><li>量子科学技術と持続可能な金融に関する協力文書も交わされた。両首脳は原子力協力協定の交渉が実質的に妥結したことを歓迎した。二重課税防止協定の改定交渉の妥結も歓迎した。</li><li>ウォン首相は、2027年にオタワへ常駐の高等弁務官事務所を開く意向を伝えた。</li></ul>",
+      "bodyHtml": "<h3>枠組みの中身</h3><p>シンガポール紙ストレーツ・タイムズ（The Straits Times）と、シンガポール外務省の発表に基づく報道によると、ローレンス・ウォン（Lawrence Wong）首相とマーク・カーニー（Mark Carney）首相は12月16日の会談で、経済連携枠組みを交わした。ウォン首相は12月14〜15日の米マイアミでのG20首脳会議に続き、16〜17日にカナダを訪れた。カナダ首相府によると、シンガポール首相による2国間訪問は1995年以来である。</p><p>枠組みは、新興技術、エネルギー安全保障、食料安全保障を柱に、相互の投資と企業交流、持続可能な金融、供給網の強靱化とペーパーレス貿易、公務員の協力までを対象とする。ストレーツ・タイムズによると、カナダは農産物・水産物の供給国、シンガポールは医薬品・医療製品の生産と流通の拠点として位置づけられた。</p><h3>供給網と原子力</h3><p>両首脳は供給網の強靱化に関する共同声明で、必須物資の貿易に不要な障壁を設けないよう努めるとし、2国間の供給網協力協定をめざすことで一致した。国境をまたぐペーパーレス貿易の協議も歓迎した。</p><p>量子科学技術に関する協力覚書と、持続可能な金融に関する覚書も交わされた。原子力の平和利用での協力を進める原子力協力協定については、交渉が実質的に妥結したと確認した。協定への署名はまだ伝えられておらず、今後の手続きが注目される。二重課税防止協定の改定交渉が妥結したことも歓迎した。</p><h3>日系企業への意味と今後</h3><p>カナダ首相府は、実質妥結したASEANとカナダの自由貿易協定（ACAFTA）の署名が、シンガポールがASEAN議長国を務める2027年に見込まれるとしている。シンガポールは東南アジアからカナダへの最大の直接投資国でもある。シンガポールに地域統括拠点を置き、北米との取引を持つ日系企業にとっては、供給網協力や二重課税防止協定の改定の中身が今後の関心事になる。ウォン首相は、2027年にオタワへ常駐の高等弁務官事務所を開く意向をカーニー首相に伝えた。具体的な協定の条文や発効時期は、今後の発表を待つ必要がある。</p>",
+      "dataFigure": "1995年以来",
+      "dataLabel": "シンガポール首相のカナダへの2国間訪問",
+      "dataSource": "カナダ首相府、2026年12月9日",
+      "sources": [
+        {
+          "name": "The Straits Times",
+          "title": "S'pore, Canada to do more in energy security, emerging tech under new framework to grow economic ties",
+          "url": "https://www.straitstimes.com/singapore/politics/spore-canada-to-do-more-in-energy-security-emerging-tech-under-new-framework-to-grow-economic-ties",
+          "date": "2026-12-17"
+        },
+        {
+          "name": "INDiplomacy（シンガポール外務省の発表に基づく）",
+          "title": "Singapore and Canada Establish Economic Partnership Framework During PM Wong's Visit to Ottawa",
+          "url": "https://indiplomacy.com/2026/12/17/singapore-and-canada-establish-economic-partnership-framework-during-pm-wongs-visit-to-ottawa/",
+          "date": "2026-12-17"
+        },
+        {
+          "name": "Prime Minister of Canada",
+          "title": "Prime Minister Carney to welcome Prime Minister of Singapore Lawrence Wong to Canada",
+          "url": "https://www.pm.gc.ca/en/node/54749",
+          "date": "2026-12-09"
+        }
+      ],
+      "seoTitle": "星・カナダが経済連携枠組み 原子力も妥結",
+      "seoDescription": "シンガポールのウォン首相とカナダのカーニー首相が12月16日、オタワで経済連携枠組みを交わした。供給網や新興技術で協力し、原子力協力協定の交渉も実質妥結した。",
+      "tags": [
+        "シンガポール",
+        "カナダ",
+        "ローレンス・ウォン",
+        "マーク・カーニー",
+        "経済連携枠組み",
+        "原子力協力協定",
+        "ACAFTA"
+      ],
+      "publishAt": "2026-12-17T15:10:00+09:00",
+      "language": "ja",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/singapore-canada-economic-partnership-framework-signed-ottawa-nuclear-talks.png"
+    },
     {
       "slug": "philippines-da-warns-rice-onion-retail-overpricing-maypajo-market",
       "title": "フィリピン農業省、輸入米とタマネギの小売価格に警告 米は1kg60ペソで妥当額を上回る",
@@ -25096,68 +25259,6 @@
       "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/indonesia-rupiah-record-low-18414-dec-2-2026-bond-inflows-nov-26-8-trillion.png"
     },
     {
-      "slug": "malaysia-fbm-klci-expands-to-50-stocks-dec-21-2026-20-new-constituents",
-      "language": "ja",
-      "title": "FBM KLCI、12月21日に50銘柄へ拡大 新規20社を発表 時価総額カバー率は70.5%に",
-      "country": "マレーシア",
-      "category": "金融・市場",
-      "articleType": "news",
-      "lead": "ブルサ・マレーシアとFTSEラッセルは12月3日、マレーシアの代表株価指数FBM KLCIの構成銘柄を12月21日に30から50へ増やすと発表した。新規の20社にはシメ・ダービー、トップ・グローブ、KPJヘルスケアなどが入る。本市場の時価総額に占める比率は約58.8%から約70.5%に高まる。",
-      "summaryHtml": "<ul><li>ブルサ・マレーシア（Bursa Malaysia Bhd）とFTSEラッセル（FTSE Russell）が12月3日、共同声明でFBM KLCIの構成銘柄を2026年12月21日に30から50へ増やすと発表した。</li><li>新規の20社には、Eco-Shop Marketing、IJM、KPJ Healthcare、Sime Darby、Top Glove、Westports Holdingsなどが入る。</li><li>拡大後の指数は本市場の時価総額の約70.5%を占める。従来の30銘柄では約58.8%だった。</li><li>新規20社は、最終的な指数ウェートの50%で12月に組み入れる。残りの50%は2027年6月の定期見直しで反映する。既存の30銘柄は従来のウェートのままである。</li><li>FBM Mid 70指数は70から50銘柄に減らし、FBMMCAPに改称する。同じ12月21日付である。</li></ul>",
-      "bodyHtml": "<h3>何が決まったのか</h3><p>マレー・メール（Malay Mail、ベルナマ配信）によると、ブルサ・マレーシアとFTSEラッセルは12月3日の共同声明で、FBM KLCIの構成銘柄を12月21日付で30から50に増やすと明らかにした。今回発表された20社は第1段階にあたる。ブルサ・マレーシアのファド・モハメド（Fad'l Mohamed）最高経営責任者（CEO）は、8月の発表時に、拡大後の指数はマレーシア経済をより広く映すと述べていた（ザ・スター、The Star）。拡大後の指数は、本市場（メインマーケット）の時価総額の約70.5%を占める。従来の30銘柄の構成では約58.8%だった。FBM KLCIの銘柄数の見直しは、100銘柄から30銘柄に絞った2009年7月以来で、2026年8月にザ・スターが初の大幅な改定と報じていた。</p><p>新規の20社は、Eco-Shop Marketing、IJM Corporation、KPJ Healthcare、Sime Darby、Top Glove Corporation、Alliance Bank Malaysia、Dialog Group、Frontken Corporation、Gas Malaysia、IGB Real Estate Investment Trust、Inari Amertron、Malayan Cement、Malaysian Pacific Industries、QL Resources、Sime Darby Property、Sunway Construction Group、TIME dotCom、United Plantations、Vitrox Corporation、Westports Holdingsである。これらの20社は、シーアイエムビー・リサーチ（CIMB Research）が11月25日に予想した顔ぶれと同じである。控えの候補（リザーブリスト）には、Bursa Malaysia、Genting Malaysia、Sunway REIT、UWC、Yinsonの5社が入った。</p><h3>2段階で組み入れ、Mid 70は50銘柄に</h3><p>新規の20社は、最終的な指数ウェートの50%で12月21日に組み入れ、残る50%は2027年6月の定期見直しで反映する。ザ・スターは、2027年6月21日に100%になると伝えている。既存の30銘柄は従来のウェートのままである。段階的に組み入れる目的は、売買が一時に集中するのを避け、運用側の入れ替えを円滑にすることだと、8月の記事は説明している。同じ見直しで、FTSE Bursa Malaysia Mid 70指数は70から50銘柄に減り、FTSE Bursa Malaysia Mid Cap Index（FBMMCAP）に改称される。Mid 70から外れる25社のうち20社は拡大後のFBM KLCIに移り、残る5社はAirAsia Group、Hap Seng Consolidated、Oriental Holdings、Tanco Holdings、Zetrix AIである。FBMMCAPには、MTT Shipping and Logistics、NationGate Holdings、SkyeChip、Southern Cable Group、TMK Chemicalの5社が新たに加わる。</p><h3>市場への影響と日系投資家の視点</h3><p>11月25日のザ・スターによると、CIMBリサーチは、新規20社が12月時点の指数に占める割合を合計で約8.9%と試算した。また、拡大により金融サービスの比率が約43%から約36.6%に下がり、これまで指数に入っていなかった技術や、消費、不動産、エネルギーの比重が高まるとみる。個別では、メイバンク（Malayan Banking）が12.9%から10.8%、パブリック・バンク（Public Bank）が11.4%から9.5%、CIMBグループが10.2%から8.5%、テナガ・ナショナル（Tenaga Nasional）が10.1%から8.4%に下がる試算である。ただし、同社は、FBM KLCIに連動する運用資金（パッシブ運用）の規模が限られるため、短期の影響は小幅にとどまる可能性があるとも指摘している。これらは12月の発表前に出た試算であり、実際の株価や資金の動きは12月21日以降に分かる。</p><p>日本の投資家にとっては、マレーシアの株式を市場全体の代表として見るときの物差しが変わることを意味する。銀行や公益に偏っていた指数に、医療、素材、物流、技術関連が加わり、現地で事業をする日系企業にとっては、取引先や競合の上場企業が指数に入るかどうかが、資金調達や知名度に影響する可能性がある。2027年6月の見直しで、残りのウェートがどう反映されるかが次の焦点となる。</p>",
-      "dataFigure": "70.5%",
-      "dataLabel": "拡大後のFBM KLCIが占める本市場の時価総額比率（従来の30銘柄は58.8%）",
-      "dataSource": "ブルサ・マレーシアとFTSEラッセルの共同声明（マレー・メール配信）、2026年12月3日",
-      "chart": {
-        "bars": [
-          {
-            "label": "従来30銘柄",
-            "value": 58.8,
-            "display": "58.8%"
-          },
-          {
-            "label": "50銘柄",
-            "value": 70.5,
-            "display": "70.5%"
-          }
-        ]
-      },
-      "sources": [
-        {
-          "name": "Malay Mail（ベルナマ配信）",
-          "title": "Eco-Shop, KPJ Healthcare, Top Glove among 20 companies joining expanded Bursa Malaysia index on Dec 21",
-          "url": "https://www.malaymail.com/news/money/2026/12/03/eco-shop-kpj-healthcare-top-glove-among-20-companies-joining-expanded-bursa-malaysia-index-on-dec-21/245810",
-          "date": "2026-12-03"
-        },
-        {
-          "name": "The Star",
-          "title": "Additions to FBM KLCI expansion identified",
-          "url": "https://www.thestar.com.my/business/business-news/2026/11/25/additions-to-fbm-klci-expansion-identified",
-          "date": "2026-11-25"
-        },
-        {
-          "name": "The Star",
-          "title": "FBM KLCI to broaden to 50 constituent stocks",
-          "url": "https://www.thestar.com.my/business/business-news/2026/08/21/fbm-klci-to-broaden-to-50-constituent-stocks",
-          "date": "2026-08-21"
-        }
-      ],
-      "seoTitle": "FBM KLCI、12月21日に50銘柄へ 新規20社を発表",
-      "seoDescription": "ブルサ・マレーシアとFTSEラッセルが12月3日、FBM KLCIを12月21日に30から50銘柄へ拡大すると発表。新規20社にはシメ・ダービーやトップ・グローブが入り、カバー率は約70.5%に。",
-      "tags": [
-        "マレーシア",
-        "FBM KLCI",
-        "ブルサ・マレーシア",
-        "FTSEラッセル",
-        "Sime Darby",
-        "Top Glove",
-        "KPJ Healthcare",
-        "CIMBリサーチ"
-      ],
-      "publishAt": "2026-12-03T21:00:00+09:00",
-      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/malaysia-fbm-klci-expands-to-50-stocks-dec-21-2026-20-new-constituents.png"
-    },
-    {
       "slug": "philippines-ppp-center-20-projects-p818-billion-award-before-marcos-term-end",
       "title": "フィリピンPPP庁、マルコス政権の任期内に20件・8,180億ペソの官民連携案件の発注を目指す",
       "country": "フィリピン",
@@ -25228,6 +25329,68 @@
       ],
       "language": "ja",
       "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/philippines-ppp-center-20-projects-p818-billion-award-before-marcos-term-end.png"
+    },
+    {
+      "slug": "malaysia-fbm-klci-expands-to-50-stocks-dec-21-2026-20-new-constituents",
+      "language": "ja",
+      "title": "FBM KLCI、12月21日に50銘柄へ拡大 新規20社を発表 時価総額カバー率は70.5%に",
+      "country": "マレーシア",
+      "category": "金融・市場",
+      "articleType": "news",
+      "lead": "ブルサ・マレーシアとFTSEラッセルは12月3日、マレーシアの代表株価指数FBM KLCIの構成銘柄を12月21日に30から50へ増やすと発表した。新規の20社にはシメ・ダービー、トップ・グローブ、KPJヘルスケアなどが入る。本市場の時価総額に占める比率は約58.8%から約70.5%に高まる。",
+      "summaryHtml": "<ul><li>ブルサ・マレーシア（Bursa Malaysia Bhd）とFTSEラッセル（FTSE Russell）が12月3日、共同声明でFBM KLCIの構成銘柄を2026年12月21日に30から50へ増やすと発表した。</li><li>新規の20社には、Eco-Shop Marketing、IJM、KPJ Healthcare、Sime Darby、Top Glove、Westports Holdingsなどが入る。</li><li>拡大後の指数は本市場の時価総額の約70.5%を占める。従来の30銘柄では約58.8%だった。</li><li>新規20社は、最終的な指数ウェートの50%で12月に組み入れる。残りの50%は2027年6月の定期見直しで反映する。既存の30銘柄は従来のウェートのままである。</li><li>FBM Mid 70指数は70から50銘柄に減らし、FBMMCAPに改称する。同じ12月21日付である。</li></ul>",
+      "bodyHtml": "<h3>何が決まったのか</h3><p>マレー・メール（Malay Mail、ベルナマ配信）によると、ブルサ・マレーシアとFTSEラッセルは12月3日の共同声明で、FBM KLCIの構成銘柄を12月21日付で30から50に増やすと明らかにした。今回発表された20社は第1段階にあたる。ブルサ・マレーシアのファド・モハメド（Fad'l Mohamed）最高経営責任者（CEO）は、8月の発表時に、拡大後の指数はマレーシア経済をより広く映すと述べていた（ザ・スター、The Star）。拡大後の指数は、本市場（メインマーケット）の時価総額の約70.5%を占める。従来の30銘柄の構成では約58.8%だった。FBM KLCIの銘柄数の見直しは、100銘柄から30銘柄に絞った2009年7月以来で、2026年8月にザ・スターが初の大幅な改定と報じていた。</p><p>新規の20社は、Eco-Shop Marketing、IJM Corporation、KPJ Healthcare、Sime Darby、Top Glove Corporation、Alliance Bank Malaysia、Dialog Group、Frontken Corporation、Gas Malaysia、IGB Real Estate Investment Trust、Inari Amertron、Malayan Cement、Malaysian Pacific Industries、QL Resources、Sime Darby Property、Sunway Construction Group、TIME dotCom、United Plantations、Vitrox Corporation、Westports Holdingsである。これらの20社は、シーアイエムビー・リサーチ（CIMB Research）が11月25日に予想した顔ぶれと同じである。控えの候補（リザーブリスト）には、Bursa Malaysia、Genting Malaysia、Sunway REIT、UWC、Yinsonの5社が入った。</p><h3>2段階で組み入れ、Mid 70は50銘柄に</h3><p>新規の20社は、最終的な指数ウェートの50%で12月21日に組み入れ、残る50%は2027年6月の定期見直しで反映する。ザ・スターは、2027年6月21日に100%になると伝えている。既存の30銘柄は従来のウェートのままである。段階的に組み入れる目的は、売買が一時に集中するのを避け、運用側の入れ替えを円滑にすることだと、8月の記事は説明している。同じ見直しで、FTSE Bursa Malaysia Mid 70指数は70から50銘柄に減り、FTSE Bursa Malaysia Mid Cap Index（FBMMCAP）に改称される。Mid 70から外れる25社のうち20社は拡大後のFBM KLCIに移り、残る5社はAirAsia Group、Hap Seng Consolidated、Oriental Holdings、Tanco Holdings、Zetrix AIである。FBMMCAPには、MTT Shipping and Logistics、NationGate Holdings、SkyeChip、Southern Cable Group、TMK Chemicalの5社が新たに加わる。</p><h3>市場への影響と日系投資家の視点</h3><p>11月25日のザ・スターによると、CIMBリサーチは、新規20社が12月時点の指数に占める割合を合計で約8.9%と試算した。また、拡大により金融サービスの比率が約43%から約36.6%に下がり、これまで指数に入っていなかった技術や、消費、不動産、エネルギーの比重が高まるとみる。個別では、メイバンク（Malayan Banking）が12.9%から10.8%、パブリック・バンク（Public Bank）が11.4%から9.5%、CIMBグループが10.2%から8.5%、テナガ・ナショナル（Tenaga Nasional）が10.1%から8.4%に下がる試算である。ただし、同社は、FBM KLCIに連動する運用資金（パッシブ運用）の規模が限られるため、短期の影響は小幅にとどまる可能性があるとも指摘している。これらは12月の発表前に出た試算であり、実際の株価や資金の動きは12月21日以降に分かる。</p><p>日本の投資家にとっては、マレーシアの株式を市場全体の代表として見るときの物差しが変わることを意味する。銀行や公益に偏っていた指数に、医療、素材、物流、技術関連が加わり、現地で事業をする日系企業にとっては、取引先や競合の上場企業が指数に入るかどうかが、資金調達や知名度に影響する可能性がある。2027年6月の見直しで、残りのウェートがどう反映されるかが次の焦点となる。</p>",
+      "dataFigure": "70.5%",
+      "dataLabel": "拡大後のFBM KLCIが占める本市場の時価総額比率（従来の30銘柄は58.8%）",
+      "dataSource": "ブルサ・マレーシアとFTSEラッセルの共同声明（マレー・メール配信）、2026年12月3日",
+      "chart": {
+        "bars": [
+          {
+            "label": "従来30銘柄",
+            "value": 58.8,
+            "display": "58.8%"
+          },
+          {
+            "label": "50銘柄",
+            "value": 70.5,
+            "display": "70.5%"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "name": "Malay Mail（ベルナマ配信）",
+          "title": "Eco-Shop, KPJ Healthcare, Top Glove among 20 companies joining expanded Bursa Malaysia index on Dec 21",
+          "url": "https://www.malaymail.com/news/money/2026/12/03/eco-shop-kpj-healthcare-top-glove-among-20-companies-joining-expanded-bursa-malaysia-index-on-dec-21/245810",
+          "date": "2026-12-03"
+        },
+        {
+          "name": "The Star",
+          "title": "Additions to FBM KLCI expansion identified",
+          "url": "https://www.thestar.com.my/business/business-news/2026/11/25/additions-to-fbm-klci-expansion-identified",
+          "date": "2026-11-25"
+        },
+        {
+          "name": "The Star",
+          "title": "FBM KLCI to broaden to 50 constituent stocks",
+          "url": "https://www.thestar.com.my/business/business-news/2026/08/21/fbm-klci-to-broaden-to-50-constituent-stocks",
+          "date": "2026-08-21"
+        }
+      ],
+      "seoTitle": "FBM KLCI、12月21日に50銘柄へ 新規20社を発表",
+      "seoDescription": "ブルサ・マレーシアとFTSEラッセルが12月3日、FBM KLCIを12月21日に30から50銘柄へ拡大すると発表。新規20社にはシメ・ダービーやトップ・グローブが入り、カバー率は約70.5%に。",
+      "tags": [
+        "マレーシア",
+        "FBM KLCI",
+        "ブルサ・マレーシア",
+        "FTSEラッセル",
+        "Sime Darby",
+        "Top Glove",
+        "KPJ Healthcare",
+        "CIMBリサーチ"
+      ],
+      "publishAt": "2026-12-03T21:00:00+09:00",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/malaysia-fbm-klci-expands-to-50-stocks-dec-21-2026-20-new-constituents.png"
     },
     {
       "slug": "thailand-gasohol-e10-up-0-75-baht-dec-3-oil-fuel-fund-deficit",
