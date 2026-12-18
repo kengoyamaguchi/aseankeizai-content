@@ -1,0 +1,41 @@
+{
+  "slug": "singapore-senoko-2-5-billion-gas-turbines-sembcorp-micron-700mw-ppa",
+  "title": "シンガポールのセノコ、ガス発電2基に最大25億Sドル センバコープはマイクロンに最大700MW",
+  "country": "シンガポール",
+  "category": "エネルギー・環境",
+  "articleType": "news",
+  "lead": "シンガポールの電力大手センバコープ・インダストリーズは12月18日、関連会社のセノコ・エナジーが最大25億Sドル（約3,080億円）を投じてガス火力発電設備2基を新設すると発表した。同日、子会社が米半導体大手マイクロンの現地法人と最大700MWの長期の電力供給契約を結んだことも明らかにした。半導体など製造業の電力需要の伸びに備える動きだ。",
+  "summaryHtml": "<ul><li>セノコ・エナジーは北部の既存発電所に複合サイクル・ガスタービン（CCGT）2基を新設する。総発電容量は約1ギガワットで、2030年の商業運転をめざす。</li><li>投資額は最大25億Sドルで、株主の追加出資なしにセノコが全額を賄う。経済開発庁（EDB）が支援する。</li><li>センバコープの完全子会社センバコープ・パワーは、マイクロンの現地法人に2028〜2042年に最大700MWの電力を直接供給する契約を結んだ。規制当局の承認が条件。</li><li>セノコはシンガポールの電力需要の約5分の1を供給している。</li></ul>",
+  "bodyHtml": "<h3>北部の発電所に約1ギガワットを上乗せ</h3><p>経済紙ビジネス・タイムズ（The Business Times）によると、センバコープ・インダストリーズ（Sembcorp Industries）の関連会社セノコ・エナジー（Senoko Energy）は、シンガポール北部の既存の発電所に複合サイクル・ガスタービン（CCGT）2基を新設する。総発電容量は約1ギガワット、商業運転の開始は2030年を目標とする。事業には経済開発庁（EDB）の支援がつく。</p><p>投資額は最大25億Sドル（約3,080億円）と見積もられ、株主から追加の出資を受けずにセノコが全額を賄う。新設分の相当部分についてはすでに長期の引き取り先を確保しており、投資を支える安定した資金の流れになるとセンバコープは説明している。セノコは現在、シンガポールの電力需要の約5分の1を供給する大手の発電会社だ。</p><h3>マイクロンへの供給は2件目の長期契約</h3><p>センバコープは同じ日に別の発表を出し、完全子会社のセンバコープ・パワー（Sembcorp Power）が、米マイクロン・テクノロジーの子会社マイクロン・セミコンダクター・アジア・オペレーションズ（Micron Semiconductor Asia Operations）と長期の電力購入契約（PPA）を結んだと明らかにした。期間は2028〜2042年で、最大700MWの電力を直接供給する。規制当局の承認が条件となる。</p><p>シンガポールの経済誌ジ・エッジ・シンガポール（The Edge Singapore）によると、両社の長期契約はこれが2件目。1件目は2023年に最大450MWで結び、今年1月に最大600MWへ広げていた。センバコープは、今回の契約は期間を通じて利益の押し上げ要因になるとみる一方、ガスタービンの新設は2026・2027年度の、マイクロンとの契約は2026年度の、1株利益と1株当たり有形純資産への影響は大きくないとしている。</p><h3>半導体の電力需要と脱炭素の両立が課題</h3><p>シンガポールでは、半導体や先端製造業の工場の拡張で電力需要が伸びている。センバコープは、新設の設備が産業や先端製造業を含む電力需要の伸びに応えると説明しており、既存の発電所の敷地を生かした増設は、供給力を早く積み増す手段とみられる。マイクロンのような大口の需要家が10年を超える長期契約で電力を確保する動きは、ほかの製造業にも広がる可能性がある。</p><p>シンガポールで工場や拠点を構える日系の製造業にとっても、電力の供給力と価格は立地を判断するうえで重要な要素だ。2030年に向けた新設電源の建設の進み具合と、大口需要家向けの長期契約の条件が注目される。</p>",
+  "dataFigure": "25億Sドル",
+  "dataLabel": "セノコ・エナジーのガスタービン2基の投資額（上限）",
+  "dataSource": "The Business Times、2026年12月18日",
+  "sources": [
+    {
+      "name": "The Business Times",
+      "title": "Sembcorp to invest up to S$2.5 billion in new gas turbines; inks power supply deal with Micron",
+      "url": "https://www.businesstimes.com.sg/companies-markets/sembcorp-invest-s2-5-billion-new-gas-turbines-inks-power-supply-deal-micron",
+      "date": "2026-12-18"
+    },
+    {
+      "name": "The Edge Singapore",
+      "title": "Sembcorp secures 2nd long-term PPA with Micron; associate Senoko to invest $2.5 bil for expansion",
+      "url": "https://www.theedgesingapore.com/news/contracts/sembcorp-secures-2nd-long-term-ppa-micron-associate-senoko-invest-25-bil-expansion",
+      "date": "2026-12-18"
+    }
+  ],
+  "seoTitle": "セノコ、ガス発電に最大25億Sドル",
+  "seoDescription": "シンガポールのセノコ・エナジーが最大25億Sドルでガス発電2基を新設、2030年稼働へ。センバコープはマイクロンと最大700MWの長期電力供給契約を結んだ。",
+  "tags": [
+    "シンガポール",
+    "センバコープ",
+    "Sembcorp",
+    "セノコ・エナジー",
+    "マイクロン",
+    "ガス火力",
+    "電力購入契約"
+  ],
+  "publishAt": "2026-12-18T13:00:00+09:00",
+  "language": "ja",
+  "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/singapore-senoko-2-5-billion-gas-turbines-sembcorp-micron-700mw-ppa.png"
+}
