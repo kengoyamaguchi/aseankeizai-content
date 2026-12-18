@@ -1,7 +1,255 @@
 {
-  "generatedAt": "2026-12-18T00:35:16+09:00",
+  "generatedAt": "2026-12-18T10:10:24+09:00",
   "site": "東南アジア経済新聞",
   "articles": [
+    {
+      "slug": "malaysia-anwar-2027-growth-external-risks-no-slowdown-in-orders",
+      "title": "マレーシアのアンワル首相、2027年の外部リスクに慎重 「受注の減速はない」と説明",
+      "country": "マレーシア",
+      "category": "経済",
+      "articleType": "news",
+      "lead": "マレーシアのアンワル首相は12月17日、国内外の報道機関の編集長への年末の説明会で、2027年の成長への外部リスクに慎重な姿勢を示しつつ、受注の減速はまだ見られないと述べた。国営ベルナマ通信は、外部のリスクとして米国の半導体規制とAI関連資産をめぐる懸念を挙げた。生活費の対策も続けるとした。",
+      "summaryHtml": "<ul><li>アンワル首相は、当面は慎重に見ているとしたうえで、受注は続いており減速はないと述べた。</li><li>この問題はシンガポールのウォン首相と最初に話し合った大きな議題の一つで、閣議や近隣国とも協議したと説明した。</li><li>米グーグルの150億ドルの投資について、同社幹部との話し合いを根拠に、約束は続くとの見方を示した。</li><li>燃料補助金は年400億リンギに上り、2027年は児童・生徒1人200リンギの支援に10億リンギを追加で充てる。</li></ul>",
+      "bodyHtml": "<h3>受注の減速は見られず</h3><p>国営ベルナマ通信（Bernama）によると、財務相を兼ねるアンワル・イブラヒム（Anwar Ibrahim）首相は12月17日、行政首都プトラジャヤで開いた年末の説明会で、2027年の成長に対する外部のリスクについて話した。ベルナマは、米国の半導体（マイクロチップ）の規制と、AI関連の資産をめぐる懸念が念頭にあると伝えている。</p><p>首相は、当面はかなり慎重に見ているとしながらも、受注は残っており、減速は見られないと述べた。この問題は、シンガポールのローレンス・ウォン（Lawrence Wong）首相との協議で最初に取り上げた大きな議題の一つだったという。両国のやりとりでは慌てたり、反射的に反応したりはしていないとし、閣議や地域の各国とも話し合ったと説明した。関係閣僚には、警戒を怠らず、関係する企業との対話を続けるよう伝えた。</p><p>米グーグル（Google）がマレーシアで進める150億ドル（約2兆4,000億円）の投資にも触れた。ベルナマによると、首相は同社のルース・ポラット（Ruth Porat）社長兼最高投資責任者との話し合いを踏まえ、既存の約束はそのまま続くとの見方を示した。</p><h3>燃料補助金は年400億リンギ</h3><p>英字紙ザ・スター（The Star）によると、首相は同じ説明会で、生活費の負担を和らげる対策を続ける考えを示した。燃料補助金は年400億リンギ（約1兆5,500億円）に上り、今年の公務員の昇給には180億リンギ（約6,980億円）を充てた。2027年は児童・生徒1人あたり200リンギの支援に10億リンギ（約388億円）を追加で配分し、大学進学の準備課程にあたるフォーム6の生徒には2,500リンギを支給する。経済成長の恩恵がまだ多くの国民に十分届いていないことも認めた。</p><h3>半導体・データセンターの日系企業も注視</h3><p>マレーシアは半導体の後工程やデータセンターの投資を集めており、米国の規制や、AI関連資産をめぐる懸念の影響を受けやすい。首相が受注の減速を否定したことで、政府は当面、大きな対策を打たずに様子を見るとみられる。ただ、首相は2027年の成長率の数字を示しておらず、外部環境の変化が受注に表れるかどうかが今後の焦点となる。マレーシアで電子部品やデータセンター関連の事業を手がける日系企業にとっても、米国の規制の行方と、政府と企業の対話の中身が注目される。</p>",
+      "dataFigure": "400億リンギ",
+      "dataLabel": "マレーシアの燃料補助金（年間）",
+      "dataSource": "ザ・スター（ベルナマ）、2026年12月17日",
+      "sources": [
+        {
+          "name": "Bernama",
+          "title": "Malaysia Cautious Over External Risks To 2027 Growth, Yet To See Slowdown In Orders – Anwar",
+          "url": "https://www.bernama.com/en/news.php?id=2649425",
+          "date": "2026-12-17"
+        },
+        {
+          "name": "The Star",
+          "title": "Govt to continue addressing cost-of-living pressures, says Anwar",
+          "url": "https://www.thestar.com.my/news/nation/2026/12/17/govt-to-continue-addressing-cost-of-living-pressures-says-anwar",
+          "date": "2026-12-17"
+        }
+      ],
+      "seoTitle": "アンワル首相、受注の減速はないと説明",
+      "seoDescription": "マレーシアのアンワル首相は年末の説明会で、2027年の外部リスクに慎重な姿勢を示しつつ受注の減速はないと述べた。燃料補助金は年400億リンギ。",
+      "tags": [
+        "マレーシア",
+        "アンワル首相",
+        "半導体",
+        "グーグル",
+        "燃料補助金",
+        "ウォン首相"
+      ],
+      "publishAt": "2026-12-18T11:20:00+09:00",
+      "language": "ja",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/malaysia-anwar-2027-growth-external-risks-no-slowdown-in-orders.png"
+    },
+    {
+      "slug": "vietnam-deputy-pm-study-suspending-exit-bans-for-tax-debtors-until-mid-2028",
+      "title": "ベトナム副首相、税滞納者の出国差し止めを2028年6月まで止める案の検討を指示",
+      "country": "ベトナム",
+      "category": "政治・政策",
+      "articleType": "news",
+      "lead": "ベトナムのグエン・ヴァン・タン副首相は12月17日、税を滞納した人の出国差し止めを、2028年6月末まで適用しない案を検討するよう財務省に指示した。企業の法定代表者も対象になる制度で、テト（旧正月）を前に、在外ベトナム人の帰国への影響も指摘されている。財務省は12月中に政府へ報告する。",
+      "summaryHtml": "<ul><li>副首相は関係省庁との会議で、財務省と司法省に出国差し止めの一時停止を検討するよう求めた。期間は国会決議63号の実施期間の2028年6月末まで。</li><li>適用する滞納額の基準を上げ、元本の税額で判断する案や、納税の保証制度も検討する。</li><li>今の基準は、世帯事業主が5,000万ドン、企業が5億ドンで、いずれも120日以上の滞納が対象。</li><li>公安省と組んで、差し止めと解除の情報を国民の電子身分証アプリとリアルタイムで照合できるようにする。</li></ul>",
+      "bodyHtml": "<h3>決議63号の期間中は適用しない案</h3><p>大手紙トゥオイチェー（Tuổi Trẻ）とVnExpressによると、グエン・ヴァン・タン（Nguyễn Văn Thắng）副首相は12月17日朝、税の滞納者に対する出国差し止めについて関係省庁との会議を開いた。副首相は、財務省が司法省と組み、国会決議63号の実施期間中、つまり2028年6月末まで、差し止めの措置を一時的に適用しない案を検討するよう指示した。財務省は12月中に政府へ報告し、決議63号を実施する政府決議の草案とあわせて閣僚の意見を求める。</p><p>決議63号は、国会が2026年11月下旬に採択したもので、営業許可税（lệ phí môn bài）と延滞金の特別な処理を定めている。今回決まったのは検討の指示で、差し止めの停止が決まったわけではない。</p><h3>基準額の引き上げや保証制度も検討</h3><p>副首相は、適用する滞納額の基準を引き上げ、元本の税額を基準にする案や、納税の保証制度の検討も求めた。公安省と組んで、国民の電子身分証アプリ「VNeID」との連携を仕上げ、差し止めと解除の情報をリアルタイムで照合できるようにする。偽造やなりすましによる事業登録を見分ける仕組みもつくる。外務省には、在外公館を通じて帰国前の在外ベトナム人に情報を届けるよう求めた。</p><p>トゥオイチェーによると、政令252/2026号による今の基準は、個人事業主や世帯事業主が5,000万ドン（約30万円）、企業や協同組合が5億ドン（約305万円）で、いずれも120日以上滞納した場合に出国を差し止める。企業の場合は、法定代表者や実質的な支配者が対象になる。VnExpressによると、10月23日時点で、休眠したまま閉鎖の手続きを済ませていない税コードが250万件を超える。</p><h3>日系企業の法定代表者にも関わる制度</h3><p>出典は外国人の扱いに触れていないが、企業の法定代表者が対象となるため、日本人が法定代表者を務める日系企業にも関わる可能性がある。取引先の未払いや手続きの遅れで納税が滞れば、出国を止められるおそれがある。基準額の引き上げや一時停止が実現すれば、こうした事態の心配は和らぐとみられる。ただ、制度の行方は12月中の財務省の報告と政府の判断にかかっており、在越の日系企業は、納税の状況を確かめつつ決定を見守る必要がある。</p>",
+      "dataFigure": "5億ドン",
+      "dataLabel": "企業の出国差し止めの滞納額の基準（120日以上）",
+      "dataSource": "トゥオイチェー、2026年12月17日",
+      "sources": [
+        {
+          "name": "Tuổi Trẻ",
+          "title": "Phó Thủ tướng: Nghiên cứu việc tạm dừng áp dụng biện pháp tạm hoãn xuất cảnh",
+          "url": "https://tuoitre.vn/pho-thu-tuong-nghien-cuu-viec-tam-dung-ap-dung-bien-phap-tam-hoan-xuat-canh-100261217140214469.htm",
+          "date": "2026-12-17"
+        },
+        {
+          "name": "VnExpress",
+          "title": "Nghiên cứu dừng biện pháp hoãn xuất cảnh đến giữa năm 2028",
+          "url": "https://vnexpress.net/nghien-cuu-dung-bien-phap-hoan-xuat-canh-den-giua-nam-2028-5157203.html",
+          "date": "2026-12-17"
+        },
+        {
+          "name": "Tuổi Trẻ",
+          "title": "Tạm hoãn xuất cảnh: Cần sớm tháo gỡ để kiều bào yên tâm về quê đón Tết",
+          "url": "https://tuoitre.vn/tam-hoan-xuat-canh-can-som-thao-go-de-kieu-bao-yen-tam-ve-que-don-tet-100261217182006525.htm",
+          "date": "2026-12-17"
+        }
+      ],
+      "seoTitle": "越、税滞納者の出国差し止め停止を検討",
+      "seoDescription": "ベトナムの副首相が、税滞納者の出国差し止めを2028年6月末まで適用しない案の検討を財務省に指示。基準額の引き上げや保証制度も検討する。",
+      "tags": [
+        "ベトナム",
+        "出国差し止め",
+        "グエン・ヴァン・タン副首相",
+        "財務省",
+        "国会決議63号",
+        "税務"
+      ],
+      "publishAt": "2026-12-18T11:10:00+09:00",
+      "language": "ja",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/vietnam-deputy-pm-study-suspending-exit-bans-for-tax-debtors-until-mid-2028.png"
+    },
+    {
+      "slug": "indonesia-erablue-cdh-investments-up-to-10-percent-1000-stores-2030",
+      "title": "インドネシアの家電チェーン「エラブルー」、CDHが最大10%出資 2030年に1,000店超へ",
+      "country": "インドネシア",
+      "category": "消費・小売",
+      "articleType": "news",
+      "lead": "インドネシアのエラジャヤ・グループは12月17日、傘下の家電小売チェーン、エラブルー（Erablue）に投資会社CDHインベストメンツが新株の引き受けで最大10%を出資すると明らかにした。開業から4年で404店まで広げ、累積損失も解消した。資金は出店と物流の強化に充て、2030年までに全国1,000店超をめざす。",
+      "summaryHtml": "<ul><li>CDHインベストメンツが運用するファンドが、エラブルーの新株を引き受けて最大10%を持つ。出資額は公表していない。</li><li>取引は2027年1〜3月期に完了する見込みで、CDHは監査役会に1人を送る。</li><li>エラブルーの店舗は2026年11月末で404店と、1年前より236店増えた。1〜11月の既存店売上高は11%伸びた。</li><li>2027年1〜3月期に約500店、2030年までに1,000店超を目標とし、将来の上場の可能性にも触れた。</li></ul>",
+      "bodyHtml": "<h3>新株の引き受けで資本を厚く</h3><p>エラブルー（PT Era Blu Elektronik）は、インドネシアの携帯電話・家電販売大手エラジャヤ（Erajaya）グループのエラジャヤ・デジタル（PT Erafone Artha Retailindo）と、ベトナムの小売大手モバイルワールド系のDMX（Dien May Xanh Investment JSC）が設立した家電チェーンである。エラジャヤの発表によると、CDHインベストメンツ（CDH Investments）が運用するファンドが新株を引き受け、エラブルーの株式を最大10%持つ。出資額は明らかにしていない。</p><p>取引は通常の前提条件が満たされれば、2027年1〜3月期に完了する見込みだ。CDHはエラブルーの監査役会（Board of Commissioners）に1人を指名する。新株の発行による出資のため、払い込まれる資金はすべてエラブルーに入る。使い道は、既存の地域と新しい地域への出店、物流と倉庫の能力の拡大、技術・システム・人材への投資とした。CDHはこれまでに、モバイルワールドの持株会社と、その傘下の食品スーパー「バックホアサイン（Bach Hoa Xanh）」にも出資している。</p><h3>4年で404店、累積損失を解消</h3><p>エラブルーは2022年に1号店を開いた。2026年11月末の店舗数は404店で、1年前より236店多い。2026年1〜11月の既存店売上高の伸びは11%だった。新しい店の多くは開業から数か月で利払い・税引き前利益（EBIT）が黒字になるといい、2026年4〜6月期には累積損失を解消した。</p><p>目標は、2027年1〜3月期に約500店、2030年までに全国で1,000店超とする。エラブルー、エラジャヤ・デジタル、DMXの社員を対象にした持株制度については、エラジャヤの発表は導入するとし、地元経済紙コンタン（Kontan）は導入を検討していると伝えた。エラジャヤは「将来の上場の可能性」に触れ、コンタンは新規株式公開（IPO）の可能性と書いている。</p><h3>家電小売の競争に新たな資金</h3><p>エラジャヤは、インドネシアをアジアで有望な消費市場の一つと位置づける。エラブルーは、DMXの実績ある小売の運営モデルと、エラジャヤ・デジタルの国内の販売網を組み合わせて店を増やしてきた。外部の投資家を迎えて資本を厚くすることで、出店の速度をさらに上げるとみられる。</p><p>店舗網の拡大は、インドネシアでテレビや冷蔵庫、エアコンなどを販売する日系の家電メーカーにとって、販路の広がりにつながる。一方で、量販チェーンの交渉力が強まれば、仕入れ条件をめぐる競争が厳しくなる可能性もある。取引の完了と、2027年初めの500店の達成が次の焦点となる。</p>",
+      "dataFigure": "404店",
+      "dataLabel": "エラブルーの店舗数（2026年11月末）",
+      "dataSource": "エラジャヤ、2026年12月17日",
+      "sources": [
+        {
+          "name": "Erajaya",
+          "title": "CDH Investments Dukung Ekspansi Erablue, Bergabung sebagai Pemegang Saham Baru bersama Erajaya Digital dan DMX",
+          "url": "https://erajaya.com/news/cdh-investments-dukung-ekspansi-erablue-bergabung-sebagai-pemegang-saham-baru-bersama-erajaya-digital-dan-dmx",
+          "date": "2026-12-17"
+        },
+        {
+          "name": "Kontan",
+          "title": "Erablue Gandeng CDH Investments, Targetkan 1.000 Gerai pada 2030",
+          "url": "https://industri.kontan.co.id/news/erablue-gandeng-cdh-investments-targetkan-1000-gerai-pada-2030",
+          "date": "2026-12-17"
+        }
+      ],
+      "seoTitle": "エラブルーにCDHが最大10%出資",
+      "seoDescription": "インドネシアの家電チェーン、エラブルーにCDHインベストメンツが最大10%出資。店舗は404店に増え累積損失を解消し、2030年までに1,000店超をめざす。",
+      "tags": [
+        "インドネシア",
+        "エラブルー",
+        "Erablue",
+        "エラジャヤ",
+        "CDHインベストメンツ",
+        "モバイルワールド",
+        "家電小売"
+      ],
+      "publishAt": "2026-12-18T11:00:00+09:00",
+      "language": "ja",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/indonesia-erablue-cdh-investments-up-to-10-percent-1000-stores-2030.png"
+    },
+    {
+      "slug": "vietnam-kim-long-motor-hue-ev-battery-plant-130-million-usd-byd-battery",
+      "title": "ベトナムのキムロン・モーター、フエに1.3億ドルの車載電池工場 BYD系が技術協力",
+      "country": "ベトナム",
+      "category": "企業・産業",
+      "articleType": "news",
+      "lead": "ベトナムのバス・トラック大手キムロン・モーターは12月17日、中部フエ市で1億3,000万ドル（約208億円）を投じた車載電池工場を開いた。中国BYDの電池部門が技術協力し、第1期の年産能力は3GWh。電動の商用車の部品を国内でつくる体制づくりが進む。",
+      "summaryHtml": "<ul><li>キムロン・モーター・フエの電池工場は投資額1億3,000万ドルで、2026年1月27日の着工から11か月で開所した。</li><li>第1期は4.4ヘクタール、年産3GWhで、トラックやバス、電動バン向けの駆動用電池をつくる。</li><li>第2期は10ヘクタールに広げて乗用車向けの電池ラインを加え、年産能力を合計6GWhにする。</li><li>BYDの電池部門の基準でモジュールとパックを組み立て、社長は現地調達率90%をめざすと述べた。</li></ul>",
+      "bodyHtml": "<h3>着工から11か月で開所</h3><p>ベトナム政府の電子新聞（Báo Chính phủ）と大手ニュースサイトのVnExpressによると、キムロン・モーター・フエ（Kim Long Motor Huế）は12月17日朝、フエ市で車載電池工場の開所式を開いた。投資額は1億3,000万ドル（約208億円）。2026年1月27日に着工し、約11か月で完成した。着工の直前には、中国の電気自動車（EV）大手BYDの電池部門であるBYDバッテリー（BYD BATTERY）と戦略協力の協定を結んでいた。</p><p>第1期は敷地4.4ヘクタール、年産能力3GWhで、トラックやバス、マイクロバス、電動バンを動かす電池をつくる。第2期では敷地を10ヘクタールに広げて乗用車向けの電池ラインを加え、年産能力を合計6GWhにする計画だ。第2期の完成時期は示されていない。</p><h3>BYDの基準でモジュールとパックを組み立て</h3><p>工場は、BYDバッテリーの基準に沿って、電池のモジュールとパックの組み立て、検査と品質の確認を行う。製品は、セルを直接パックに組み込む方式のリン酸鉄リチウム（LFP）電池「ブレード」で、満充電まで18分。政府の電子新聞によると、セルは最大1万2,000回の充放電に耐え、大型トラックで150万キロメートルの走行に相当するという。</p><p>ダオ・ヴィエト・アイン（Đào Viết Ánh）社長は、工場を長期の発展戦略の重要な節目と位置づけ、現地調達率90%をめざすと述べた。輸出先として、タイ、フィリピン、コスタリカ、ミャンマーの名前が挙がっている。</p><h3>商用車の電動化で部品の国内調達が進む</h3><p>ベトナムでは、都市のバスや配送用のトラックで電動化が進みつつある。電池は車両の費用の大きな部分を占めるため、国内で組み立てられるようになれば、車両の価格や納期で有利になるとみられる。両紙は、BYDの電池部門が中国の外で工場づくりに技術協力するのは初めてだと伝えている。</p><p>ベトナムで商用車や部品を手がける日系企業にとっては、中国系の電池技術を取り込んだ地場メーカーが電動の商用車で存在感を高めることになり、競争の構図の変化が注目される。第2期の時期と、乗用車向けの電池の供給先が次の焦点となる。</p>",
+      "dataFigure": "3GWh",
+      "dataLabel": "キムロン・モーター・フエの電池工場の第1期の年産能力",
+      "dataSource": "ベトナム政府電子新聞、2026年12月17日",
+      "chart": {
+        "bars": [
+          {
+            "label": "第1期",
+            "value": 3,
+            "display": "3GWh"
+          },
+          {
+            "label": "第2期後",
+            "value": 6,
+            "display": "6GWh"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "name": "Báo Chính phủ",
+          "title": "Khánh thành nhà máy sản xuất pin xe điện 130 triệu USD tại Huế",
+          "url": "https://baochinhphu.vn/khanh-thanh-nha-may-san-xuat-pin-xe-dien-130-trieu-usd-tai-hue-102261217145114551.htm",
+          "date": "2026-12-17"
+        },
+        {
+          "name": "VnExpress",
+          "title": "Huế có nhà máy pin xe điện 130 triệu USD",
+          "url": "https://vnexpress.net/hue-co-nha-may-pin-xe-dien-130-trieu-usd-5157282.html",
+          "date": "2026-12-17"
+        }
+      ],
+      "seoTitle": "キムロン、フエに1.3億ドルの電池工場",
+      "seoDescription": "ベトナムのキムロン・モーターがフエ市に1億3,000万ドルの車載電池工場を開所。BYDの電池部門が技術協力し、第1期の年産能力は3GWh、第2期で6GWhに。",
+      "tags": [
+        "ベトナム",
+        "キムロン・モーター",
+        "Kim Long Motor",
+        "BYDバッテリー",
+        "車載電池",
+        "フエ",
+        "電気バス"
+      ],
+      "publishAt": "2026-12-18T10:50:00+09:00",
+      "language": "ja",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/vietnam-kim-long-motor-hue-ev-battery-plant-130-million-usd-byd-battery.png"
+    },
+    {
+      "slug": "philippines-hd-hyundai-subic-shipyard-orion-jade-naming-first-vessel",
+      "title": "HD現代のスービック造船所、初の建造船オリオン・ジェイド命名 2029年から年10隻",
+      "country": "フィリピン",
+      "category": "企業・産業",
+      "articleType": "news",
+      "lead": "韓国HD現代重工業のフィリピン法人は12月17日、スービック湾の造船所で初めて建造した11万5,000載貨重量トンのタンカー、オリオン・ジェイド（Orion Jade）の命名式を開いた。マルコス大統領が出席した。2019年に韓進重工業の現地法人が破綻して止まった大型造船が、本格的に動き出した。",
+      "summaryHtml": "<ul><li>HD現代重工業フィリピン（HHIP）が建造したオリオン・ジェイドは全長250メートル、11万5,000載貨重量トンで、4隻シリーズの1隻目。</li><li>2025年9月に建造を始め、2026年7月28日に進水した。2隻目のオリオン・スターは11月に完成した。</li><li>造船所は2027年に6隻、2028年に8隻、2029年から年10隻を造る計画で、従業員を約4,000人から7,000人に増やす。</li><li>フィリピンは2025年に世界6位の造船国で、約64万総トンの商船を建造した。</li></ul>",
+      "bodyHtml": "<h3>旧韓進の造船所で初の命名式</h3><p>政府系のフィリピン通信（PNA）や比GMAニュースによると、HD現代重工業フィリピン（HD Hyundai Heavy Industries Philippines、HHIP）は12月17日、サンバレス州のスービック湾自由港にある造船所で、初めて建造した船オリオン・ジェイド（Orion Jade）の命名式を開いた。マルコス大統領が出席した。船は全長250メートル、11万5,000載貨重量トンのタンカーである。船種について、PNAは原油タンカー、比経済紙ビジネスミラー（BusinessMirror）は石油製品船と伝えており、報道によって表記が分かれる。</p><p>建造は2025年9月に始まり、2026年7月28日に進水した。4隻シリーズの1隻目で、ビジネスミラーは船舶データベースの情報として、発注者を韓国の海運会社シド・シッピング（Cido Shipping）と伝えた。同紙によると、2隻目のオリオン・スター（Orion Star）は11月に完成した。HHIPは2024年5月に、旧韓進重工業の現地法人（HHIC-Phil）が使っていた造船所を借りた。同社の破綻から5年後のことだった。</p><h3>2029年から年10隻、従業員は7,000人へ</h3><p>GMAによると、造船所は2027年に6隻、2028年に8隻を造り、2029年からは年10隻に増やす計画だ。従業員は現在約4,000人で、生産の拡大に合わせて7,000人に増やす。ビジネスミラーは、HHIPが日本の日新海運（Nisshin Shipping）向けにLR2型タンカー4隻のシリーズも建造しており、引き渡しは2027〜2028年の予定だと伝えた。</p><p>政府の資料によると、フィリピンは2025年に世界6位の造船国で、約64万総トンの商船を建造した。海事産業庁（MARINA）に登録した造船・修繕の事業者は2026年6月時点で134社と、過去5年で最も多い。業界の雇用は2025年11月時点で1万1,000人を超え、その7割が熟練工である。</p><h3>優遇策で造船の集積を狙う</h3><p>マルコス大統領は式典で、条件を満たす造船所は法人所得税の免除期間や資本設備の免税輸入の恩典を受けられると説明した。そのうえで、承認や認証の手続きを簡素にするよう求め、海事産業庁と運輸省に業界の競争力を高めるよう指示した。大統領は、政府の取り組みだけでは目標は実現しないとも述べ、民間の投資を呼びかけた。</p><p>スービックの造船所は、韓進の現地法人の破綻で操業が止まり、HHIPが借りるまで約5年かかった。大型船の量産が軌道に乗れば、鋼材や部品、修繕の需要が地元に生まれるとみられる。日本の船主がフィリピンの造船所に発注する例が増えれば、日本の海運会社や舶用機器メーカーにとっても、韓国・中国以外の発注先の選択肢が広がることが注目される。</p>",
+      "dataFigure": "年10隻",
+      "dataLabel": "スービック造船所の2029年からの建造計画",
+      "dataSource": "GMAニュース、2026年12月17日",
+      "chart": {
+        "bars": [
+          {
+            "label": "2027年",
+            "value": 6,
+            "display": "6隻"
+          },
+          {
+            "label": "2028年",
+            "value": 8,
+            "display": "8隻"
+          },
+          {
+            "label": "2029年〜",
+            "value": 10,
+            "display": "10隻"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "name": "Philippine News Agency",
+          "title": "Marcos sees more jobs, investments from revived Subic shipyard",
+          "url": "https://www.pna.gov.ph/article/marcos-sees-more-jobs-investments-from-revived-subic-shipyard",
+          "date": "2026-12-17"
+        },
+        {
+          "name": "GMA News Online",
+          "title": "Orion Jade, 1st-ever built oil tanker in Subic shipyard, officially named",
+          "url": "https://www.gmanetwork.com/news/money/companies/1012955/orion-jade-1st-ever-built-oil-tanker-in-subic-shipyard-officially-named/story/",
+          "date": "2026-12-17"
+        },
+        {
+          "name": "BusinessMirror",
+          "title": "'Orion Jade' marks revival of shipbuilding in Subic",
+          "url": "https://businessmirror.com.ph/2026/12/17/orion-jade-marks-revival-of-shipbuilding-in-subic/",
+          "date": "2026-12-17"
+        }
+      ],
+      "seoTitle": "スービック造船所、初の建造船を命名",
+      "seoDescription": "HD現代重工業のフィリピン法人がスービック湾の造船所で初めて建造したタンカー、オリオン・ジェイドを命名。2029年から年10隻の建造をめざす。",
+      "tags": [
+        "フィリピン",
+        "HD現代重工業",
+        "HHIP",
+        "スービック",
+        "造船",
+        "マルコス大統領",
+        "日新海運"
+      ],
+      "publishAt": "2026-12-18T10:40:00+09:00",
+      "language": "ja",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/philippines-hd-hyundai-subic-shipyard-orion-jade-naming-first-vessel.png"
+    },
     {
       "slug": "singapore-admiralty-ec-site-sole-bid-sim-lian-208-million-428-psf-ppr",
       "title": "シンガポールのEC用地入札、応札はシムリアンの1件 単価は10月より48%安",
@@ -37731,236 +37979,6 @@
       "publishAt": "2026-11-18T11:20:00+09:00",
       "language": "ja",
       "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/thailand-boi-q3-2026-actual-investment-260-billion-baht-japan-roadshow.png"
-    },
-    {
-      "slug": "malaysia-public-ev-chargers-7341-target-30000-2030-ev-levy-study",
-      "title": "マレーシアの公共EV充電器7,341基 2030年目標の約24% 政府はEV課徴金も検討",
-      "country": "マレーシア",
-      "category": "エネルギー・環境",
-      "articleType": "analysis",
-      "lead": "マレーシアの公共EV充電器は9月末時点で7,341基となり、2030年の目標3万基の約24%にとどまる。シム・ツェーツィン投資貿易産業副大臣は11月16日の下院で、整備は民間主導とし、EV課徴金を促進策の一つとして検討していると述べた。",
-      "summaryHtml": "<ul><li>投資貿易産業省のシム・ツェーツィン（Sim Tze Tzin）副大臣は11月16日の下院で、9月30日時点の公共EV充電器が全国で7,341基と答弁した。内訳は交流（AC）4,992基、直流（DC）急速2,349基（The Star、Malay Mail）。</li><li>政府の目標は2030年までに3万基で、現状はその約24.5%に当たる（paultan.org）。</li><li>4か月前の6,416基から925基増えた（paultan.org）。</li><li>整備は主に民間の充電事業者（CPO）の投資による。現在20社が設置を進めている。政府は設置場所を義務づけない方針である（Malay Mail）。</li><li>EV課徴金は促進策の一つとして検討中で、税率や時期は示されていない。変電所の増強にはTNBとの協力が必要とされた（Malay Mail）。</li></ul>",
-      "bodyHtml": "<h3>7,341基の現在地</h3><p>The StarとMalay Mailによると、シム副大臣は11月16日、下院の質疑で、9月30日時点の公共EV充電器が全国で7,341基だと明らかにした。内訳は交流（AC）充電器が4,992基、直流（DC）急速充電器が2,349基である。高速道路沿いのサービスエリア、待避所、ガソリンスタンドには、148基のDC充電器が稼働している。paultan.orgは、4か月前の6,416基から925基増えたと伝えている。</p><p>政府が掲げる2030年までに3万基という目標に対し、現状は約24.5%である。本紙の試算では、残る約2万2,700基を2030年末までに設置するには、2026年10月から約51か月で月に約440基のペースが要る。直近の増加は4か月で925基、月に約230基であり、目標の達成にはおよそ2倍のペースが必要になる。この試算は、目標の期限を2030年末と仮定し、増加ペースを今回の2時点の差から単純に求めたもので、実際の見通しを示すものではない。</p><h3>民間主導の整備と課題</h3><p>シム副大臣は、整備は主に民間の充電事業者（CPO）の投資によるものだと述べた。民間投資家は、需要、設置費用、設置場所の電力供給の準備状況といった採算性を見て判断するため、需要の薄い地方や小さな町には届きにくいとみられる。Malay Mailによると、現在20社のCPOが設置を進めている。政府は設置場所を義務づけず、民間の参入を促す立場である。質疑では、議員から地方や小さな町への普及策と、地方や高速道路での航続距離への不安について質問が出た。</p><p>The Starによれば、政府は州政府、地方自治体、施設の所有者、電力会社、業界と協力し、有料道路の料金所、連邦道路、商業地、観光地などへの設置を促している。事業所や商業施設、公共施設には、交流充電器の設置を促す。電力の面では、エネルギー委員会、テナガ・ナショナル（Tenaga Nasional、TNB）、地方自治体、充電事業者の調整を強める。シム副大臣は、変電所がなければ拡大はできないと述べ、変電所は費用と建設の時間がかかるため、すぐには整備できないと説明した（Malay Mail）。</p><h3>EV課徴金の検討と日系企業への影響</h3><p>Malay Mailによると、政府は充電網の整備を早める方法の一つとして、EVへの課徴金を検討している。副大臣は、さまざまな側面を調べる必要があり、実施前の段階だと述べた。課徴金の税率、対象、時期は、記事には示されていない。EVの購入や保有にどのような負担が加わるかは、制度の詳細が公表されてから確認することになる。</p><p>マレーシアでEVを販売する自動車メーカーや、充電設備、部品、電力関連の事業を営む日系企業にとっては、充電網の整備ペースと、課徴金の有無が事業計画に関わる。民間主導の方針は、需要の見込める都市部や幹線道路での拡大を後押しする一方、地方での空白が残る可能性もある。変電所の増強と課徴金の設計が、今後の整備の速度を左右する焦点として注目される。</p>",
-      "dataFigure": "7,341基",
-      "dataLabel": "マレーシアの公共EV充電器（9月30日時点、目標3万基）",
-      "dataSource": "マレーシア投資貿易産業省副大臣の下院答弁（The Star報道）、2026年11月16日",
-      "chart": {
-        "bars": [
-          {
-            "label": "約4か月前",
-            "value": 6416,
-            "display": "6,416基"
-          },
-          {
-            "label": "9月末",
-            "value": 7341,
-            "display": "7,341基"
-          },
-          {
-            "label": "2030目標",
-            "value": 30000,
-            "display": "30,000基"
-          }
-        ]
-      },
-      "sources": [
-        {
-          "name": "The Star",
-          "title": "Private sector drives EV charging expansion as nationwide tally hits 7,341 units",
-          "url": "https://www.thestar.com.my/news/nation/2026/11/16/private-sector-drives-ev-charging-expansion-as-nationwide-tally-hits-7341-units",
-          "date": "2026-11-16"
-        },
-        {
-          "name": "Malay Mail",
-          "title": "EV levy among options being considered to speed up charging network rollout, says Miti",
-          "url": "https://www.malaymail.com/news/malaysia/2026/11/16/ev-levy-among-options-being-considered-to-speed-up-charging-network-rollout-says-miti/243485",
-          "date": "2026-11-16"
-        },
-        {
-          "name": "paultan.org",
-          "title": "Malaysia now has 7,341 public EV chargers, 24% of target",
-          "url": "https://paultan.org/2026/11/16/malaysia-now-has-7341-public-ev-chargers-24-of-target/",
-          "date": "2026-11-16"
-        }
-      ],
-      "seoTitle": "マレーシアの公共EV充電器7,341基 目標の24%",
-      "seoDescription": "マレーシアの公共EV充電器は9月末で7,341基、2030年目標3万基の約24%。政府は民間主導を維持しつつEV課徴金を検討中。必要な整備ペースを試算し、日系企業への影響を整理する。",
-      "tags": [
-        "マレーシア",
-        "EV充電器",
-        "シム・ツェーツィン",
-        "投資貿易産業省",
-        "TNB",
-        "EV課徴金",
-        "充電事業者",
-        "NIMP2030"
-      ],
-      "publishAt": "2026-11-18T08:20:00+09:00",
-      "language": "ja",
-      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/malaysia-public-ev-chargers-7341-target-30000-2030-ev-levy-study.png"
-    },
-    {
-      "slug": "philippines-meralco-november-2026-rate-up-0-49-peso-per-kwh",
-      "title": "フィリピンのメラルコ、11月の電気料金を0.49ペソ引き上げ 2か月連続の値上げ",
-      "country": "フィリピン",
-      "category": "エネルギー・環境",
-      "articleType": "news",
-      "lead": "フィリピンの電力大手メラルコ（Meralco、マニラ電力会社）は11月13日、11月の電気料金を1キロワット時あたり0.4895ペソ（約1.2円）引き上げると発表した。卸電力市場の価格上昇や通貨ペソ安、中東情勢が響き、10月に続く値上げとなる。",
-      "summaryHtml": "<ul><li>メラルコは11月13日、家庭向けの総合料金を1キロワット時あたり0.4895ペソ引き上げ、10月の15.0615ペソ（約37.6円）から15.5510ペソ（約38.9円）にすると発表した（The Manila Times、Daily Tribune）。</li><li>月200キロワット時を使う家庭の負担は約98ペソ（約245円）増える（The Manila Times、Daily Tribune）。</li><li>発電費は0.4344ペソ上がった。メラルコは、供給費用の上昇、ペソ安、中東危機を背景に挙げた（Daily Tribune）。</li><li>卸電力市場（WESM）の費用は、ルソン島の需要が10月の気温上昇で約769メガワット増え、4.3946ペソ上がった（The Manila Times）。</li><li>家庭向けには、1月から6月分の払い戻しとして、1キロワット時あたり0.1733ペソを6か月かけて還元する（The Manila Times）。</li></ul>",
-      "bodyHtml": "<h3>値上げの内訳</h3><p>The Manila TimesとDaily Tribuneによると、メラルコは11月13日、11月の電気料金を1キロワット時あたり0.4895ペソ引き上げると発表した。家庭向けの総合料金は10月の15.0615ペソから15.5510ペソ（約38.9円）になる。月200キロワット時を使う家庭では、請求額が約98ペソ（約245円）増える計算である。円換算は2026年11月17日時点の参考レート（1ペソ＝約2.5円）による。</p><p>最大の押し上げ要因は発電費で、0.4344ペソ上がった。メラルコは、供給費用の上昇、ペソ安、中東危機を理由に挙げている。卸電力市場の費用は4.3946ペソと大きく上昇した。ルソン島の平均需要が、10月の気温の高さで約769メガワット増えたためである。ただし、メラルコの電力調達に占める卸市場の割合は約3%にとどまり、約73%は電力供給契約、約24%はファースト・ガス（First Gas）／プライム・コアジェン（Prime CoreGen）が占める（The Manila Times）。調達の大半が契約に基づくため、市場価格の急騰の影響は限られているとみられる。</p><p>このほか、送電費は0.1721ペソ上がった。エネルギー規制委員会（ERC）が、送電会社NGCPの許容収入の引き上げを認めたことを反映した。一方、電力供給契約に基づく費用は、稼働の増加で0.2769ペソ下がり、予備市場の停止（10月14日開始）で補助サービス費も0.1641ペソ下がった。税などの調整は、付加価値税が免除される国産天然ガスの利用が減り0.2165ペソの上昇となった（The Manila Times）。</p><h3>10月からの流れ</h3><p>context.phによると、10月の値上げ幅は0.3191ペソで、9月の14.7424ペソ（約36.8円）から15.0615ペソに上がった。それ以前は値下げが続いていた。10月は、中東情勢に絡む液化天然ガス（LNG）高とペソ安が、燃料費の約89%がドル建てというファースト・ガスなどの費用を押し上げた。11月の上昇は、10月の0.3191ペソを上回る。</p><h3>負担軽減策と日系企業への影響</h3><p>家庭向けには、2026年1月から6月分の払い戻しが11月から始まる。1キロワット時あたり0.1733ペソを6か月かけて還元するもので、すでに実施中の2件の払い戻し（合計1.0139ペソ）に加わる。Daily Tribuneによると、月200キロワット時以下の世帯の電気の供給停止猶予は12月まで続く。ただし、5〜7月分を期限内に支払うことが条件である。</p><p>今回の発表は家庭向けの総合料金が中心で、事業者向けの料金体系は今回確認した報道には示されていない。フィリピンで工場や店舗、オフィスを運営する日系企業にとっては、電力コストの上昇が続くかどうかが収益に響き得るため、月ごとの料金発表を確認する必要がある。ペソ安と燃料価格、天候による需要の変動が重なれば、12月以降も料金が動く可能性がある。為替と中東情勢の行方が注目される。</p>",
-      "dataFigure": "15.55ペソ",
-      "dataLabel": "メラルコの11月の家庭向け総合料金（1キロワット時）",
-      "dataSource": "メラルコの発表（The Manila Times報道）、2026年11月13日",
-      "chart": {
-        "bars": [
-          {
-            "label": "9月",
-            "value": 14.7424,
-            "display": "14.74ペソ"
-          },
-          {
-            "label": "10月",
-            "value": 15.0615,
-            "display": "15.06ペソ"
-          },
-          {
-            "label": "11月",
-            "value": 15.551,
-            "display": "15.55ペソ"
-          }
-        ]
-      },
-      "sources": [
-        {
-          "name": "The Manila Times",
-          "title": "Meralco power rates higher in November",
-          "url": "https://www.manilatimes.net/2026/11/14/news/national/meralco-power-rates-higher-in-november/2469652/amp",
-          "date": "2026-11-14"
-        },
-        {
-          "name": "Daily Tribune",
-          "title": "Heat, higher demand push up Meralco November bill",
-          "url": "https://tribune.net.ph/2026/11/13/heat-higher-demand-push-up-meralco-november-bill",
-          "date": "2026-11-13"
-        },
-        {
-          "name": "context.ph",
-          "title": "Meralco raises October electricity rates by ₱0.32 per kWh after consecutive price cuts",
-          "url": "https://context.ph/2026/10/13/meralco-raises-october-electricity-rates-by-%e2%82%b10-32-per-kwh-after-consecutive-price-cuts/",
-          "date": "2026-10-13"
-        }
-      ],
-      "seoTitle": "メラルコ、11月電気料金を0.49ペソ値上げ",
-      "seoDescription": "フィリピンの電力大手メラルコが11月の電気料金を1キロワット時あたり0.4895ペソ引き上げると発表。家庭向けは15.55ペソ。200キロワット時の世帯で約98ペソの負担増となる。",
-      "tags": [
-        "フィリピン",
-        "メラルコ",
-        "Meralco",
-        "電気料金",
-        "WESM",
-        "ペソ安",
-        "ERC",
-        "NGCP"
-      ],
-      "publishAt": "2026-11-18T07:50:00+09:00",
-      "language": "ja",
-      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/philippines-meralco-november-2026-rate-up-0-49-peso-per-kwh.png"
-    },
-    {
-      "slug": "malaysia-finance-bill-2026-sme-tax-cut-personal-relief-rm12000",
-      "title": "マレーシア、財政法案を国会に提出 中小企業税率を1ポイント下げ個人控除は拡大",
-      "country": "マレーシア",
-      "category": "政治・政策",
-      "articleType": "news",
-      "lead": "マレーシア政府は11月16日、2027年度予算の税制措置を実施するための2026年財政法案を下院に提出した。中小企業の法人税率を1ポイント下げ、個人の基礎的な所得控除を9,000リンギから1万2,000リンギ（約47万円）に引き上げる内容である。",
-      "summaryHtml": "<ul><li>リュー・チントン（Liew Chin Tong）副財務相は11月16日、既存5法を改正する2026年財政法案を下院に提出した。2027年度予算の税制措置を実施するために必要な改正だと説明した（The Star）。</li><li>個人の所得控除（所得税法46条1項a）は9,000リンギ（約35万円）から1万2,000リンギ（約47万円）に上がる。2027課税年度から適用される（The Star）。</li><li>払込資本金250万リンギ以下、事業総収入5,000万リンギ以下のマレーシア企業は、課税所得の最初の15万リンギに対する税率が15%から14%に、次の45万リンギは17%から16%に下がる（The Star）。</li><li>授乳用品、産後ケア、AIソフトウェアの利用料、ペット関連支出なども控除の対象に加わる（The Star）。</li><li>法案は今会期中に第2読会と第3読会に進む見通しである（The Star）。</li></ul>",
-      "bodyHtml": "<h3>法案の位置づけ</h3><p>The Starによると、2026年財政法案は11月16日、リュー・チントン副財務相が下院（Dewan Rakyat）に提出した。5つの既存法を改正する法案で、同副財務相は、10月に公表された2027年度予算の税制措置を政府が実施するために必要な改正だと説明した。今会期中に第2読会、第3読会へ進む見通しで、可決されれば予算の減税策が法的に裏づけられる。同日には、税の徴収管理と執行に関する別の法案も第1読会にかけられた。</p><h3>企業向けの税率引き下げ</h3><p>日系の中小企業に関わりが深いのが、中小企業向けの法人税率の引き下げである。対象は、払込資本金が250万リンギ（約9,700万円）以下で、事業総収入が5,000万リンギ（約19.5億円）以下のマレーシア企業だ。課税所得のうち最初の15万リンギ（約584万円）への税率は15%から14%、次の45万リンギへの税率は17%から16%になる。The Sunによると、アンワル首相兼財務相は予算の発表時に、中小企業の所得税率を1ポイント下げると述べた。同紙は、約30万社が最大6,000リンギ（約23万円）の追加所得を得ると伝えている。</p><p>簡単な試算では、課税所得が60万リンギ（約2,335万円）の企業は、最初の15万リンギで1,500リンギ、次の45万リンギで4,500リンギ、合計6,000リンギの税負担が減る。The Sunの6,000リンギという数字は、この上限に当たるとみられる。ただし、これは筆者の試算であり、対象となる企業の要件は個別に確認する必要がある。</p><h3>個人の控除拡大と外国人の住宅購入</h3><p>個人向けでは、所得税法46条1項aの個人控除が9,000リンギから1万2,000リンギへ3,000リンギ（約12万円）上がる。2027課税年度から適用される。教育控除は証書、ディプロマ、学士、修士、博士の各課程に加え、技術・職業訓練にも広がる。授乳用品は最大1,000リンギ（約3.9万円）、産後ケアのサービスは最大3,000リンギを控除できる。生活関連の控除には、AIソフトウェアやアプリの利用料、ペットの引き取り、ワクチン、去勢・避妊の費用が加わり、スポーツ用品ではスポーツシューズが300リンギ（約1.2万円）を上限に対象となる。駐在員を含む個人納税者にとって、課税所得の計算に影響する項目である。</p><p>印紙税法の改正では、マレーシア国民でも永住者でもない外国の企業や個人が買う居住用不動産に8%の印紙税を課す規定が盛り込まれた。The Starは、この規定が2026年1月1日以降に締結された売買契約に適用されると伝えている。不動産の取得を検討する日系企業や駐在員は、契約日と適用条件を確認しておきたい。</p><h3>今後の見通し</h3><p>法案は今会期中の第2読会、第3読会で審議される見通しで、審議の過程で条文が修正される可能性もある。税の徴収管理と執行に関する法案の中身は、今回確認した報道では詳しく分からない。進出企業にとっては、減税の適用要件や、徴収・執行の強化が実務に与える影響を、成立後の細則で確かめる段階が続くと考えられる。なお、円換算は2026年11月17日時点の参考レート（1リンギ＝約38.9円）で行った。</p>",
-      "dataFigure": "14%",
-      "dataLabel": "中小企業の課税所得15万リンギまでの法人税率（従来15%）",
-      "dataSource": "マレーシア2026年財政法案、The Star、2026年11月16日",
-      "sources": [
-        {
-          "name": "The Star",
-          "title": "Finance Bill proposes higher personal tax relief, lower rates for small businesses",
-          "url": "https://www.thestar.com.my/news/nation/2026/11/16/finance-bill-proposes-higher-personal-tax-relief-lower-rates-for-small-businesses",
-          "date": "2026-11-16"
-        },
-        {
-          "name": "The Star",
-          "title": "Finance Ministry to table two bills on Monday",
-          "url": "https://www.thestar.com.my/news/nation/2026/11/16/finance-ministry-to-table-two-bills-on-monday",
-          "date": "2026-11-16"
-        },
-        {
-          "name": "The Sun",
-          "title": "Budget 2027 cuts SME income tax rates to boost local businesses",
-          "url": "https://thesun.my/budget-2027/budget-2027-cuts-sme-income-tax-rates-to-boost-local-businesses/",
-          "date": "2026-10-09"
-        }
-      ],
-      "seoTitle": "マレーシア財政法案、中小企業税率を1ポイント下げ",
-      "seoDescription": "マレーシア政府が11月16日に2026年財政法案を下院へ提出。中小企業の法人税率を1ポイント下げ、個人控除を1万2,000リンギに拡大する。外国人の住宅購入への印紙税規定も含む。",
-      "tags": [
-        "マレーシア",
-        "財政法案",
-        "2027年度予算",
-        "中小企業税制",
-        "リュー・チントン",
-        "アンワル首相",
-        "個人所得控除",
-        "印紙税"
-      ],
-      "publishAt": "2026-11-18T07:20:00+09:00",
-      "language": "ja",
-      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/malaysia-finance-bill-2026-sme-tax-cut-personal-relief-rm12000.png"
-    },
-    {
-      "slug": "singapore-us-ai-chip-export-license-rule-five-countries-nov-2026",
-      "title": "米のAI半導体輸出規制、シンガポールなど5か国に許可制 同国政府は影響を精査",
-      "country": "シンガポール",
-      "category": "IT・スタートアップ",
-      "articleType": "news",
-      "lead": "米商務省は11月16日、シンガポールやマレーシアなど5か国向けの先端半導体の輸出に許可を求める暫定最終規則を発表した。シンガポール政府は規則の詳細を精査し、同国企業が「信頼されたアクセス」を得る方法を米国と協議する考えを示した。",
-      "summaryHtml": "<ul><li>米商務省産業安全保障局（BIS）は11月16日、インドネシア、マレーシア、シンガポール、タイ、ブラジル向けの先端半導体の輸出、再輸出、域内移転に許可を求める暫定最終規則を発表した（AsiaOne、TechNode）。</li><li>米国に本社を置く企業、または最終親会社が米国本社の企業は、報告要件を満たせば許可が不要になる（TechNode）。</li><li>シンガポール政府は共同声明で、規則の詳細を精査し、影響を受ける企業や米当局と協議すると表明した（AsiaOne、TechNode）。</li><li>声明は、同国との関係を利用して他国の法令や輸出管理を回避する企業を容認しない立場も示した（AsiaOne）。</li><li>タイは中継拠点になることを避けるため企業を精査する方針で、インドネシアは影響を検討中。マレーシアは11月13日に、輸入された半導体が再輸出されたかを税関に確認していると説明した（Fortune）。</li></ul>",
-      "bodyHtml": "<h3>規則の骨子</h3><p>AsiaOneとTechNodeによると、米商務省産業安全保障局（Bureau of Industry and Security）が11月16日に発表したのは「暫定最終規則（interim final rule）」である。インドネシア、マレーシア、シンガポール、タイ、ブラジルの5か国に対し、先端半導体を輸出、再輸出、または国内で移転する際に許可が必要になる。なお、Fortuneはブラジルに触れておらず、4か国として伝えている。対象国の数え方は報道によって異なる。</p><p>米国本社の企業や、最終親会社が米国本社の企業には、報告要件を満たすことを条件に許可の義務がかからないとTechNodeは伝える。Fortuneによれば、中国に本社を置く企業へ大量の計算能力を提供する大規模データセンターにも、世界のどこにあっても許可が求められる。施行時期や罰則など細部は、今回確認した報道には示されていない。</p><h3>シンガポール政府の対応</h3><p>シンガポールのデジタル開発・情報省（MDDI）など2省庁は17日、共同声明を出した。声明は、規則の詳細を慎重に検討していること、影響を受ける企業と対話して事業への影響を見極めていること、米当局と規則の範囲や運用を協議していることを述べた。そのうえで、シンガポール企業に「信頼されたアクセス」を認める方法を探るとした。</p><p>同時に、シンガポールを法の支配に支えられた信頼される国際ビジネス拠点と位置づけ、同国との関係を利用した他国の法令違反や輸出管理の回避は容認しないと強調した。正当な企業が先端半導体と計算資源を使い続けられる環境を守り、同国の法令に違反する者には対処する。Fortuneは、背景に、同国拠点のクラウド事業者を経由して中国企業へ先端半導体が流れたとの疑いを指摘する報道があると伝える。この事業者は米当局の調査に協力しているとし、不正を否定している。</p><h3>周辺国とデータセンター事業者の受け止め</h3><p>周辺国の反応は分かれる。Fortuneによると、タイのキリダ商務副大臣は、同国は中継拠点になることを望まず、特にデータセンターを精査すると述べた。インドネシアは規則を検討し、データセンター部門を含む影響について業界の意見を聞いている。マレーシア投資貿易産業省は13日、持ち込まれた半導体が再輸出されたか、再輸出された場合に法令に沿っていたかを税関に確認していると説明した。</p><p>データセンター大手のデジタル・リアルティ（Digital Realty）のアジア太平洋地域責任者、セレーヌ・ナー（Serene Nah）氏は17日、同社のイノベーションラボ開設の場で、まだ暫定規則であり許可の詳細は明らかでないと話した。同社の幹部は、AI需要は強いままで、土地と電力が安いため、アマゾン・ウェブ・サービス（AWS）、グーグル、マイクロソフトも東南アジアでの建設を続けるとみている。ナー氏は、企業がアジア本部をシンガポールに置いたまま、データセンターの運営は域内の他国に置く可能性にも触れた。</p><h3>日系企業への影響と今後の見通し</h3><p>東南アジアでデータセンターや半導体関連の事業を営む日系企業、あるいは現地のクラウドを使う日系企業にとって、調達や契約の条件が変わる可能性がある。許可の対象や審査の基準、米国企業の例外の範囲は現時点で不明であり、影響の大きさは細則の公表を待たなければ判断できない。当面は、シンガポール政府と米国の協議の行方や、インドネシア、マレーシア、タイの対応が注目される。取引先のデータセンターや調達ルートがどの国にあるかを点検しておくことが、実務上の第一歩になるとみられる。</p>",
-      "dataFigure": "5か国",
-      "dataLabel": "米国の先端半導体輸出で許可が必要になる国の数",
-      "dataSource": "米商務省産業安全保障局の暫定最終規則（AsiaOne報道）、2026年11月16日",
-      "sources": [
-        {
-          "name": "AsiaOne",
-          "title": "US chip export control: Singapore assessing impact of new measures aimed at curbing China's access",
-          "url": "https://www.asiaone.com/singapore/us-export-control-ai-chips-singapore-impact",
-          "date": "2026-11-17"
-        },
-        {
-          "name": "TNGlobal",
-          "title": "Singapore studies impacts of new US chip export controls",
-          "url": "https://technode.global/2026/11/17/singapore-studies-impacts-of-new-us-chip-export-controls/",
-          "date": "2026-11-17"
-        },
-        {
-          "name": "Fortune",
-          "title": "Singapore defends status as a 'trusted business hub' after the U.S. proposes extending AI chip controls to Southeast Asia",
-          "url": "https://fortune.com/2026/11/17/sg-us-ai-chip-controls-southeast-asia/",
-          "date": "2026-11-17"
-        }
-      ],
-      "seoTitle": "米AI半導体規制、シンガポールなど5か国に許可制",
-      "seoDescription": "米商務省が11月16日、シンガポール、マレーシアなど5か国向けの先端半導体輸出に許可を求める暫定規則を発表。シンガポール政府は影響を精査する。日系企業への影響を整理。",
-      "tags": [
-        "シンガポール",
-        "米商務省",
-        "BIS",
-        "AI半導体",
-        "輸出管理",
-        "データセンター",
-        "Digital Realty",
-        "MDDI"
-      ],
-      "publishAt": "2026-11-18T06:50:00+09:00",
-      "language": "ja",
-      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/singapore-us-ai-chip-export-license-rule-five-countries-nov-2026.png"
     }
   ]
 }

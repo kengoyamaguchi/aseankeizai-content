@@ -1,0 +1,66 @@
+{
+  "slug": "philippines-hd-hyundai-subic-shipyard-orion-jade-naming-first-vessel",
+  "title": "HD現代のスービック造船所、初の建造船オリオン・ジェイド命名 2029年から年10隻",
+  "country": "フィリピン",
+  "category": "企業・産業",
+  "articleType": "news",
+  "lead": "韓国HD現代重工業のフィリピン法人は12月17日、スービック湾の造船所で初めて建造した11万5,000載貨重量トンのタンカー、オリオン・ジェイド（Orion Jade）の命名式を開いた。マルコス大統領が出席した。2019年に韓進重工業の現地法人が破綻して止まった大型造船が、本格的に動き出した。",
+  "summaryHtml": "<ul><li>HD現代重工業フィリピン（HHIP）が建造したオリオン・ジェイドは全長250メートル、11万5,000載貨重量トンで、4隻シリーズの1隻目。</li><li>2025年9月に建造を始め、2026年7月28日に進水した。2隻目のオリオン・スターは11月に完成した。</li><li>造船所は2027年に6隻、2028年に8隻、2029年から年10隻を造る計画で、従業員を約4,000人から7,000人に増やす。</li><li>フィリピンは2025年に世界6位の造船国で、約64万総トンの商船を建造した。</li></ul>",
+  "bodyHtml": "<h3>旧韓進の造船所で初の命名式</h3><p>政府系のフィリピン通信（PNA）や比GMAニュースによると、HD現代重工業フィリピン（HD Hyundai Heavy Industries Philippines、HHIP）は12月17日、サンバレス州のスービック湾自由港にある造船所で、初めて建造した船オリオン・ジェイド（Orion Jade）の命名式を開いた。マルコス大統領が出席した。船は全長250メートル、11万5,000載貨重量トンのタンカーである。船種について、PNAは原油タンカー、比経済紙ビジネスミラー（BusinessMirror）は石油製品船と伝えており、報道によって表記が分かれる。</p><p>建造は2025年9月に始まり、2026年7月28日に進水した。4隻シリーズの1隻目で、ビジネスミラーは船舶データベースの情報として、発注者を韓国の海運会社シド・シッピング（Cido Shipping）と伝えた。同紙によると、2隻目のオリオン・スター（Orion Star）は11月に完成した。HHIPは2024年5月に、旧韓進重工業の現地法人（HHIC-Phil）が使っていた造船所を借りた。同社の破綻から5年後のことだった。</p><h3>2029年から年10隻、従業員は7,000人へ</h3><p>GMAによると、造船所は2027年に6隻、2028年に8隻を造り、2029年からは年10隻に増やす計画だ。従業員は現在約4,000人で、生産の拡大に合わせて7,000人に増やす。ビジネスミラーは、HHIPが日本の日新海運（Nisshin Shipping）向けにLR2型タンカー4隻のシリーズも建造しており、引き渡しは2027〜2028年の予定だと伝えた。</p><p>政府の資料によると、フィリピンは2025年に世界6位の造船国で、約64万総トンの商船を建造した。海事産業庁（MARINA）に登録した造船・修繕の事業者は2026年6月時点で134社と、過去5年で最も多い。業界の雇用は2025年11月時点で1万1,000人を超え、その7割が熟練工である。</p><h3>優遇策で造船の集積を狙う</h3><p>マルコス大統領は式典で、条件を満たす造船所は法人所得税の免除期間や資本設備の免税輸入の恩典を受けられると説明した。そのうえで、承認や認証の手続きを簡素にするよう求め、海事産業庁と運輸省に業界の競争力を高めるよう指示した。大統領は、政府の取り組みだけでは目標は実現しないとも述べ、民間の投資を呼びかけた。</p><p>スービックの造船所は、韓進の現地法人の破綻で操業が止まり、HHIPが借りるまで約5年かかった。大型船の量産が軌道に乗れば、鋼材や部品、修繕の需要が地元に生まれるとみられる。日本の船主がフィリピンの造船所に発注する例が増えれば、日本の海運会社や舶用機器メーカーにとっても、韓国・中国以外の発注先の選択肢が広がることが注目される。</p>",
+  "dataFigure": "年10隻",
+  "dataLabel": "スービック造船所の2029年からの建造計画",
+  "dataSource": "GMAニュース、2026年12月17日",
+  "chart": {
+    "bars": [
+      {
+        "label": "2027年",
+        "value": 6,
+        "display": "6隻"
+      },
+      {
+        "label": "2028年",
+        "value": 8,
+        "display": "8隻"
+      },
+      {
+        "label": "2029年〜",
+        "value": 10,
+        "display": "10隻"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "name": "Philippine News Agency",
+      "title": "Marcos sees more jobs, investments from revived Subic shipyard",
+      "url": "https://www.pna.gov.ph/article/marcos-sees-more-jobs-investments-from-revived-subic-shipyard",
+      "date": "2026-12-17"
+    },
+    {
+      "name": "GMA News Online",
+      "title": "Orion Jade, 1st-ever built oil tanker in Subic shipyard, officially named",
+      "url": "https://www.gmanetwork.com/news/money/companies/1012955/orion-jade-1st-ever-built-oil-tanker-in-subic-shipyard-officially-named/story/",
+      "date": "2026-12-17"
+    },
+    {
+      "name": "BusinessMirror",
+      "title": "'Orion Jade' marks revival of shipbuilding in Subic",
+      "url": "https://businessmirror.com.ph/2026/12/17/orion-jade-marks-revival-of-shipbuilding-in-subic/",
+      "date": "2026-12-17"
+    }
+  ],
+  "seoTitle": "スービック造船所、初の建造船を命名",
+  "seoDescription": "HD現代重工業のフィリピン法人がスービック湾の造船所で初めて建造したタンカー、オリオン・ジェイドを命名。2029年から年10隻の建造をめざす。",
+  "tags": [
+    "フィリピン",
+    "HD現代重工業",
+    "HHIP",
+    "スービック",
+    "造船",
+    "マルコス大統領",
+    "日新海運"
+  ],
+  "publishAt": "2026-12-18T10:40:00+09:00",
+  "language": "ja",
+  "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/philippines-hd-hyundai-subic-shipyard-orion-jade-naming-first-vessel.png"
+}
