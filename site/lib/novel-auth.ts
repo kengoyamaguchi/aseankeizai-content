@@ -79,6 +79,9 @@ export function readLoginToken(token: string | undefined): LoginLink | null {
 }
 
 // ---- Resend ----
+// Resend の API は1秒に数回までしか呼べない（超えると rate_limit_exceeded）。
+// 登録の処理は呼び出しが続くので、間を空けて呼び、断られたら少し待って呼び直す。
+// また、Resend への記録に失敗しても、メールのリンクを押した人（アドレスの持ち主だと確かめられた人）には続きを読ませる。
 
 const NOVEL_TOPIC = { name: "小説の新作のお知らせ", description: "東南アジア経済新聞の小説の新しい作品や話の公開をお知らせします" };
 // 連絡先のプロパティ（Resend では先に作っておく必要がある）。すべて文字列
@@ -94,21 +97,33 @@ export const PROPS = [
 ] as const;
 const cache: { topic?: string; props?: boolean } = {};
 
+const sleep = (ms: number) => new Promise((r) => setTimeout(r, ms));
+let lastCall = 0;
+type ApiResult<T> = { data: T | null; error: { name: string; message: string } | null };
+/** Resend の呼び出し。前の呼び出しから 550ms 空け、回数の上限で断られたら1秒待って2回まで呼び直す */
+async function api<T>(label: string, fn: () => Promise<ApiResult<T>>): Promise<ApiResult<T>> {
+  for (let attempt = 0; ; attempt++) {
+    const wait = lastCall + 550 - Date.now();
+    if (wait > 0) await sleep(wait);
+    lastCall = Date.now();
+    const res = await fn();
+    if (!res.error) return res;
+    const limited = res.error.name === "rate_limit_exceeded" || /rate limit|too many/i.test(res.error.message);
+    if (!limited || attempt >= 2) {
+      console.error(`novel ${label}:`, res.error.name, res.error.message);
+      return res;
+    }
+    await sleep(1000);
+  }
+}
+
 async function novelTopicId(): Promise<string | undefined> {
   if (cache.topic) return cache.topic;
   const client = resend();
-  const list = await client.topics.list();
-  if (list.error) {
-    console.error("novel topic: list failed", list.error.name, list.error.message);
-    return undefined;
-  }
+  const list = await api("topics.list", () => client.topics.list());
   let id = list.data?.data.find((t) => t.name === NOVEL_TOPIC.name)?.id;
-  if (!id) {
-    const created = await client.topics.create({ ...NOVEL_TOPIC, defaultSubscription: "opt_out" });
-    if (created.error) {
-      console.error("novel topic: create failed", created.error.name, created.error.message);
-      return undefined;
-    }
+  if (!id && !list.error) {
+    const created = await api("topics.create", () => client.topics.create({ ...NOVEL_TOPIC, defaultSubscription: "opt_out" }));
     id = created.data?.id;
   }
   cache.topic = id;
@@ -118,22 +133,17 @@ async function novelTopicId(): Promise<string | undefined> {
 async function ensureProperties(): Promise<boolean> {
   if (cache.props) return true;
   const client = resend();
-  const list = await client.contactProperties.list();
-  if (list.error) {
-    console.error("novel props: list failed", list.error.name, list.error.message);
-    return false;
-  }
+  const list = await api("contactProperties.list", () => client.contactProperties.list());
+  if (list.error) return false;
   const have = new Set((list.data?.data ?? []).map((p) => p.key));
+  let ok = true;
   for (const key of PROPS) {
     if (have.has(key)) continue;
-    const created = await client.contactProperties.create({ key, type: "string", fallbackValue: "" });
-    if (created.error) {
-      console.error("novel props: create failed", key, created.error.name, created.error.message);
-      return false;
-    }
+    const created = await api(`contactProperties.create ${key}`, () => client.contactProperties.create({ key, type: "string" }));
+    if (created.error) ok = false;
   }
-  cache.props = true;
-  return true;
+  cache.props = ok;
+  return ok;
 }
 
 /** 登録が使えるか（Resend の設定があるか） */
@@ -141,68 +151,74 @@ export const canRegister = () => Boolean(process.env.RESEND_API_KEY);
 
 /**
  * ログイン用リンクを押したときに呼ぶ。連絡先を作り（あれば更新し）、小説のお知らせを「受け取る」にする。
- * ニュースレターを選んでいれば、その配信も「受け取る」にする。既に3つの質問に答えている人なら 2 を返す
+ * ニュースレターを選んでいれば、その配信も「受け取る」にする。既に3つの質問に答えている人なら step 2 を返す。
+ * 記録の一部に失敗しても読ませる（失敗はログに残す）
  */
 export async function registerReader(l: LoginLink): Promise<{ ok: boolean; step: 1 | 2 }> {
   const client = resend();
   const segment = await segmentId();
   const topic = await novelTopicId();
   const props = await ensureProperties();
-  if (!segment || !topic || !props) return { ok: false, step: 1 };
-  const topics: { id: string; subscription: "opt_in" }[] = [{ id: topic, subscription: "opt_in" }];
+  const topics: { id: string; subscription: "opt_in" }[] = topic ? [{ id: topic, subscription: "opt_in" }] : [];
   if (l.newsletter !== "none") {
     const nl = await topicId(l.newsletter);
     if (nl) topics.push({ id: nl, subscription: "opt_in" });
   }
-
-  const existing = await client.contacts.get({ email: l.email });
-  const had = existing.data;
-  const prop = (k: string) => {
-    const v = had?.properties?.[k]?.value;
-    return v === undefined || v === null || v === "" ? undefined : String(v);
-  };
   const consent = {
     novel_consent_at: new Date().toISOString(),
     novel_consent_page: l.page.slice(0, 200),
     novel_consent_version: CONSENT_VERSION,
     novel_newsletter: l.newsletter,
   };
+
+  const existing = await api("contacts.get", () => client.contacts.get({ email: l.email }));
+  const had = existing.data;
+  const prop = (k: string) => {
+    const v = had?.properties?.[k]?.value;
+    return v === undefined || v === null || v === "" ? undefined : String(v);
+  };
+
   if (!had) {
-    const created = await client.contacts.create({ email: l.email, unsubscribed: false, segments: [{ id: segment }], topics, properties: consent });
-    if (created.error) {
-      console.error("novel register: create failed", created.error.name, created.error.message);
-      return { ok: false, step: 1 };
-    }
+    const base = { email: l.email, unsubscribed: false, ...(segment ? { segments: [{ id: segment }] } : {}), ...(topics.length ? { topics } : {}) };
+    let created = await api("contacts.create", () => client.contacts.create(props ? { ...base, properties: consent } : base));
+    // プロパティや Topic が原因で断られたときは、メールアドレスだけで作り直し、残りはあとから足す
+    if (created.error) created = await api("contacts.create (plain)", () => client.contacts.create({ email: l.email, unsubscribed: false }));
+    if (created.error) return { ok: true, step: 1 };
+    if (props) await api("contacts.update consent", () => client.contacts.update({ email: l.email, properties: consent }));
+    if (segment) await api("segments.add", () => client.contacts.segments.add({ email: l.email, segmentId: segment }));
+    if (topics.length) await api("topics.update", () => client.contacts.topics.update({ email: l.email, topics }));
     return { ok: true, step: 1 };
   }
+
   // 既にいる人（ニュースレターの購読者や、別の端末で登録した人）。同意の記録は最初のものを残す
   const first = prop("novel_consent_at");
-  const updated = await client.contacts.update({
-    email: l.email,
-    unsubscribed: false,
-    properties: first ? { novel_newsletter: l.newsletter === "none" ? (prop("novel_newsletter") ?? "none") : l.newsletter } : consent,
-  });
-  await client.contacts.segments.add({ email: l.email, segmentId: segment });
-  const t = await client.contacts.topics.update({ email: l.email, topics });
-  if (updated.error || t.error) {
-    console.error("novel register: update failed", updated.error?.message, t.error?.message);
-    return { ok: false, step: 1 };
-  }
+  await api("contacts.update", () =>
+    client.contacts.update({
+      email: l.email,
+      unsubscribed: false,
+      ...(props
+        ? { properties: first ? { novel_newsletter: l.newsletter === "none" ? (prop("novel_newsletter") ?? "none") : l.newsletter } : consent }
+        : {}),
+    }),
+  );
+  if (segment) await api("segments.add", () => client.contacts.segments.add({ email: l.email, segmentId: segment }));
+  if (topics.length) await api("topics.update", () => client.contacts.topics.update({ email: l.email, topics }));
   return { ok: true, step: prop("novel_profile_at") ? 2 : 1 };
 }
 
 /** 3つの質問の回答を連絡先に残す */
 export async function saveProfile(email: string, p: { problems: string[]; industry: string; role: string }) {
   if (!(await ensureProperties())) return false;
-  const { error } = await resend().contacts.update({
-    email,
-    properties: {
-      novel_problems: p.problems.join("、"),
-      novel_industry: p.industry,
-      novel_role: p.role,
-      novel_profile_at: new Date().toISOString(),
-    },
-  });
-  if (error) console.error("novel profile: update failed", error.name, error.message);
+  const { error } = await api("contacts.update profile", () =>
+    resend().contacts.update({
+      email,
+      properties: {
+        novel_problems: p.problems.join("、"),
+        novel_industry: p.industry,
+        novel_role: p.role,
+        novel_profile_at: new Date().toISOString(),
+      },
+    }),
+  );
   return !error;
 }
