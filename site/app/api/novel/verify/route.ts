@@ -1,0 +1,24 @@
+import { cookies } from "next/headers";
+import { NextResponse } from "next/server";
+import { canRegister, cookieOptions, READER_COOKIE, readerCookie, readLoginToken, readReader, registerReader } from "@/lib/novel-auth";
+import { SITE_URL } from "@/lib/site";
+
+/** ログイン用リンク。署名と期限を確かめ、Resend に登録してから Cookie を渡し、読んでいたページへ戻す */
+export async function GET(request: Request) {
+  const link = readLoginToken(new URL(request.url).searchParams.get("token") ?? "");
+  if (!link) return NextResponse.redirect(`${SITE_URL}/novel/?status=expired`, 303);
+
+  let step: 1 | 2 = 1;
+  if (canRegister()) {
+    const result = await registerReader(link);
+    if (!result.ok) return NextResponse.redirect(`${SITE_URL}/novel/?status=error`, 303);
+    step = result.step;
+  }
+  // 同じ端末で既に3つの質問に答えていれば、それを引き継ぐ
+  const current = readReader((await cookies()).get(READER_COOKIE)?.value);
+  if (current?.email === link.email && current.step === 2) step = 2;
+
+  const res = NextResponse.redirect(`${SITE_URL}${link.returnTo}?login=1#novel-body`, 303);
+  res.cookies.set(READER_COOKIE, readerCookie({ email: link.email, step }), cookieOptions);
+  return res;
+}

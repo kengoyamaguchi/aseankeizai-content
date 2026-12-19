@@ -716,3 +716,164 @@ html { -webkit-text-size-adjust: 100%; }
 /* トップの小さい4本は幅が狭いので、日時と国だけを出す */
 .fp-sub .entry-meta .cat { display: none; }
 .fp-sub { grid-template-columns: 116px minmax(0, 1fr); }
+
+/* ==== 小説（/novel/） ==== */
+.novel-btn {
+  display: inline-flex; align-items: center; justify-content: center; min-height: 46px; padding: 0 22px;
+  border: 1px solid var(--navy); color: var(--navy); background: #fff; font-weight: 700; font-size: 14.5px;
+  line-height: 1.4; text-decoration: none; cursor: pointer; font-family: inherit;
+}
+.novel-btn:hover { color: var(--navy); background: var(--tint-blue); }
+.novel-btn-main { background: var(--navy); color: #fff; }
+.novel-btn-main:hover { background: #0d2647; color: #fff; }
+.novel-btn.is-off { border-color: var(--rule); color: var(--ink-4); cursor: default; }
+.novel-btn:disabled { opacity: .6; cursor: default; }
+.novel-actions { display: flex; flex-wrap: wrap; gap: 10px; margin: 16px 0 8px; align-items: center; }
+.novel-kicker { margin: 0 0 4px; font-size: 12.5px; color: var(--red); font-weight: 700; letter-spacing: .04em; }
+.novel-kicker a { color: inherit; }
+.novel-catch { font-family: var(--serif); font-size: 17px; font-weight: 600; color: var(--ink-2); margin: 0 0 10px; }
+.novel-band-note { font-size: 12.5px; color: var(--ink-4); margin: 6px 0 0; }
+.novel-progress { display: inline-flex; align-items: center; gap: 8px; font-size: 12px; color: var(--ink-4); }
+.novel-progress-bar { width: 120px; height: 6px; background: var(--rule); display: inline-block; }
+.novel-progress-bar span { display: block; height: 100%; background: var(--navy); }
+
+/* トップページの帯 */
+.novel-band { margin: 0 0 40px; }
+.novel-band-inner { display: grid; grid-template-columns: 150px 1fr; gap: 22px; padding: 20px; background: var(--tint); border-top: 3px solid var(--red); }
+.novel-band-cover img, .novel-feature-cover img { display: block; width: 100%; height: auto; border: 1px solid var(--rule); }
+.novel-band h3 { margin: 0 0 6px; font-family: var(--serif); font-size: 26px; line-height: 1.3; }
+.novel-band h3 a { color: var(--ink); }
+.novel-band-text { margin: 0; font-size: 14px; line-height: 1.85; color: var(--ink-3); }
+@media (max-width: 600px) {
+  .novel-band-inner { grid-template-columns: 96px 1fr; gap: 14px; padding: 14px; }
+  .novel-band-text { display: none; }
+  .novel-band h3 { font-size: 22px; }
+}
+
+/* 一覧・作品ページ */
+.novel-hub-head h1, .novel-feature h1 { font-family: var(--serif); font-size: 32px; margin: 10px 0 6px; line-height: 1.3; }
+.novel-hub-head p { color: var(--ink-3); max-width: 720px; margin: 0 0 20px; }
+.novel-status { padding: 12px 16px; background: #fff4f4; border: 1px solid var(--red); color: var(--ink); margin: 0 0 20px; }
+.novel-feature { display: grid; grid-template-columns: 220px 1fr; gap: 30px; padding: 28px; background: var(--tint); border-top: 3px solid var(--red); margin: 20px 0 36px; }
+.novel-feature h2 { font-family: var(--serif); font-size: 30px; margin: 0 0 6px; line-height: 1.3; }
+.novel-feature h2 a { color: var(--ink); }
+.novel-feature-body > p { margin: 0 0 10px; }
+@media (max-width: 700px) {
+  .novel-feature { grid-template-columns: 1fr; padding: 18px; gap: 16px; }
+  .novel-feature-cover { max-width: 160px; }
+}
+.novel-cards { list-style: none; margin: 0 0 36px; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(180px, 1fr)); gap: 18px; }
+.novel-cards a, .novel-card-soon { display: flex; flex-direction: column; gap: 4px; color: var(--ink); }
+.novel-cards img { width: 100%; height: auto; border: 1px solid var(--rule); }
+.novel-card-soon { justify-content: center; align-items: center; min-height: 180px; border: 1px dashed var(--rule); color: var(--ink-4); }
+.novel-card-title { font-family: var(--serif); font-weight: 700; font-size: 16px; }
+.novel-card-meta { font-size: 12px; color: var(--ink-4); }
+.novel-hub-foot { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; margin-bottom: 40px; }
+.novel-ads { padding: 20px; border: 1px solid var(--ink); }
+.novel-ads h2 { margin: 0 0 8px; font-size: 17px; }
+.novel-ads p { font-size: 14px; color: var(--ink-3); }
+@media (max-width: 760px) { .novel-hub-foot { grid-template-columns: 1fr; } }
+
+.novel-work-grid { display: grid; grid-template-columns: minmax(0, 1fr) 320px; gap: 44px; align-items: start; }
+@media (max-width: 980px) { .novel-work-grid { display: block; } .novel-work-grid .sidebar { position: static; margin-top: 34px; } }
+.novel-toc { margin-bottom: 40px; }
+.novel-vol { border-bottom: 1px solid var(--rule); }
+.novel-vol summary { display: flex; justify-content: space-between; gap: 10px; padding: 14px 4px; cursor: pointer; list-style: none; }
+.novel-vol summary::-webkit-details-marker { display: none; }
+.novel-vol summary::after { content: "＋"; color: var(--ink-4); }
+.novel-vol[open] summary::after { content: "－"; }
+.novel-vol-title { font-family: var(--serif); font-weight: 700; font-size: 17px; }
+.novel-vol-meta { margin-left: auto; font-size: 12px; color: var(--ink-4); align-self: center; }
+.novel-vol ol { list-style: none; margin: 0 0 12px; padding: 0; columns: 2; column-gap: 28px; }
+.novel-vol li { break-inside: avoid; }
+.novel-vol li a { display: flex; gap: 10px; align-items: baseline; padding: 7px 4px; color: var(--ink); font-size: 14.5px; border-bottom: 1px dotted var(--rule); }
+.novel-ep-no { flex: none; width: 3.6em; color: var(--navy); font-weight: 700; font-size: 13px; }
+.novel-ep-title { flex: 1; }
+.novel-lock { display: inline-flex; align-items: center; gap: 3px; font-size: 11px; color: var(--red); white-space: nowrap; }
+@media (max-width: 600px) { .novel-vol ol { columns: 1; } }
+.novel-chars dl { margin: 0 0 28px; }
+.novel-chars div { padding: 10px 0; border-bottom: 1px solid var(--rule); }
+.novel-chars dt { font-weight: 700; }
+.novel-kana { font-weight: 400; font-size: 12px; color: var(--ink-4); }
+.novel-chars dd { margin: 2px 0 0; font-size: 13.5px; color: var(--ink-3); line-height: 1.75; }
+.novel-fiction { font-size: 12px; color: var(--ink-4); margin: 24px 0; }
+
+/* 各話のページ */
+.novel-page { max-width: 680px; }
+.novel-page-head { border-bottom: 1px solid var(--rule); padding: 8px 0 16px; margin-bottom: 26px; }
+.novel-page-head h1 { font-family: var(--serif); font-size: 28px; line-height: 1.45; margin: 4px 0 10px; }
+.novel-pages-meter { display: flex; align-items: center; gap: 12px; font-size: 13px; color: var(--ink-4); }
+.novel-pages-count { font-weight: 700; color: var(--ink); font-variant-numeric: tabular-nums; }
+.novel-pages-bar { display: inline-flex; gap: 4px; }
+.novel-pages-bar span { width: 26px; height: 4px; background: var(--rule); }
+.novel-pages-bar span.is-on { background: var(--navy); }
+.novel-text { font-family: var(--serif); font-size: 17px; line-height: 2.1; color: var(--ink); }
+.novel-text p { margin: 0 0 1.2em; text-indent: 1em; }
+.novel-text p.sep { text-align: center; text-indent: 0; margin: 2.2em 0; color: var(--ink-4); }
+.novel-text p.end { text-align: right; text-indent: 0; margin-top: 2.4em; color: var(--ink-3); }
+.novel-text h1 { display: none; } /* 話の題はページの見出しに出す */
+.novel-text h2 { font-family: var(--sans); font-size: 13px; font-weight: 700; color: var(--ink-3); letter-spacing: .06em; margin: 0 0 1.6em; padding-left: 10px; border-left: 3px solid var(--red); }
+.novel-text p.sep + h2 { margin-top: 0; }
+.novel-text figure.illust { margin: 2em 0; text-align: center; }
+.novel-text figure.illust img { width: 100%; height: auto; display: block; }
+.novel-loading { min-height: 50vh; color: var(--ink-4); padding: 40px 0; }
+.novel-pager { display: grid; grid-template-columns: 1fr 2fr; gap: 12px; margin: 34px 0 14px; }
+.novel-pager .novel-btn { min-height: 54px; }
+.novel-pager .novel-btn-main { font-size: 16px; }
+.novel-pagenums { display: flex; flex-wrap: wrap; justify-content: center; gap: 6px; margin: 0 0 30px; }
+.novel-pagenums a, .novel-pagenums span { min-width: 44px; height: 44px; display: inline-flex; align-items: center; justify-content: center; border: 1px solid var(--rule); color: var(--ink); }
+.novel-pagenums span[aria-current] { background: var(--navy); border-color: var(--navy); color: #fff; font-weight: 700; }
+.novel-after { margin: 26px 0; }
+.novel-end-note { font-family: var(--serif); font-size: 16px; padding: 16px; background: var(--tint); }
+.novel-share { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; margin: 0 0 26px; }
+.novel-share-label { font-size: 13px; font-weight: 700; margin-right: 4px; }
+.novel-share a, .novel-share button { min-height: 40px; padding: 0 14px; display: inline-flex; align-items: center; border: 1px solid var(--rule); background: #fff; color: var(--ink); font-size: 13px; font-family: inherit; cursor: pointer; }
+.novel-news h2 { font-size: 15px; margin: 0 0 8px; padding-bottom: 6px; border-bottom: 2px solid var(--ink); }
+.novel-news ul { list-style: none; margin: 0; padding: 0; }
+.novel-news li a { display: block; padding: 10px 0; border-bottom: 1px solid var(--rule); color: var(--ink); font-size: 14.5px; line-height: 1.6; }
+.novel-news-more { font-size: 13px; margin: 10px 0 0; }
+.novel-side-work { display: grid; grid-template-columns: 72px 1fr; gap: 12px; padding-bottom: 16px; border-bottom: 1px solid var(--rule); margin-bottom: 18px; }
+.novel-side-cover img { width: 72px; height: 72px; object-fit: cover; display: block; }
+.novel-side-title { margin: 0; font-family: var(--serif); font-weight: 700; font-size: 16px; }
+.novel-side-title a { color: var(--ink); }
+.novel-side-meta { margin: 2px 0 0; font-size: 12px; color: var(--ink-4); line-height: 1.6; }
+.novel-side-toc { margin-bottom: 24px; }
+.novel-side-toc h2 { font-size: 14px; margin: 0 0 6px; padding-bottom: 6px; border-bottom: 2px solid var(--ink); }
+.novel-side-toc ol { list-style: none; margin: 0; padding: 0; }
+.novel-side-toc li a { display: block; padding: 7px 8px; font-size: 13.5px; color: var(--ink); border-bottom: 1px solid var(--rule); line-height: 1.5; }
+.novel-side-toc li.is-current a { background: var(--tint); font-weight: 700; }
+.novel-side-all { display: inline-block; margin-top: 8px; font-size: 13px; font-weight: 700; }
+.novel-sticky { display: none; }
+@media (max-width: 720px) {
+  .novel-page-head h1 { font-size: 23px; }
+  .novel-text { font-size: 16.5px; line-height: 2.0; }
+  .novel-sticky {
+    display: grid; grid-template-columns: 1fr auto 1.6fr; align-items: center; gap: 10px;
+    position: sticky; bottom: 0; z-index: 20; margin: 0 -20px; padding: 8px 12px calc(8px + env(safe-area-inset-bottom));
+    background: rgba(255, 255, 255, .97); border-top: 1px solid var(--rule);
+  }
+  .novel-sticky a, .novel-sticky .is-off { min-height: 46px; display: flex; align-items: center; justify-content: center; border: 1px solid var(--navy); color: var(--navy); font-weight: 700; }
+  .novel-sticky .is-off { border-color: var(--rule); color: var(--ink-4); }
+  .novel-sticky a.is-main { background: var(--navy); color: #fff; font-size: 16px; }
+  .novel-sticky-count { font-size: 12px; color: var(--ink-4); font-variant-numeric: tabular-nums; }
+}
+
+/* 登録の画面 */
+.novel-gate { padding: 22px; background: var(--tint); border: 1px solid var(--rule); margin: 0 0 10px; }
+.novel-gate h2 { font-size: 18px; line-height: 1.5; margin: 0 0 8px; }
+.novel-gate p { margin: 0 0 12px; font-size: 14px; }
+.novel-gate-hook { font-family: var(--serif); font-size: 16px !important; font-weight: 600; color: var(--red); }
+.novel-label, .novel-qlabel, .novel-q legend { display: block; font-size: 13px; font-weight: 700; margin: 0 0 6px; padding: 0; }
+.novel-input { width: 100%; min-height: 46px; padding: 0 12px; border: 1px solid #b6b1a6; background: #fff; font-size: 16px; font-family: inherit; }
+.novel-nl { border: 0; margin: 12px 0; padding: 0; display: flex; flex-wrap: wrap; gap: 6px 16px; align-items: center; font-size: 13.5px; }
+.novel-check { display: inline-flex; align-items: center; gap: 8px; min-height: 40px; }
+.novel-check input { width: 18px; height: 18px; }
+.novel-nl-plan { display: inline-flex; gap: 12px; color: var(--ink-3); }
+.novel-gate .novel-btn-main { width: 100%; margin-top: 4px; min-height: 52px; font-size: 16px; }
+.novel-gate-error { color: var(--red); font-weight: 700; }
+.novel-gate-terms { margin: 12px 0 0; padding-left: 1.1em; font-size: 12px; color: var(--ink-3); line-height: 1.7; }
+.novel-gate-note { font-size: 12px !important; color: var(--ink-3); }
+.novel-q { border: 0; margin: 0 0 16px; padding: 0; }
+.novel-chips { display: flex; flex-wrap: wrap; gap: 6px; }
+.novel-chip { min-height: 40px; padding: 0 12px; border: 1px solid #b6b1a6; background: #fff; color: var(--ink); font-size: 13.5px; font-family: inherit; cursor: pointer; }
+.novel-chip[aria-pressed="true"] { background: var(--navy); border-color: var(--navy); color: #fff; font-weight: 700; }

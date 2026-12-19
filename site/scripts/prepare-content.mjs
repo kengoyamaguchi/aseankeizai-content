@@ -111,7 +111,42 @@ const upOut = join(SITE, "public", "wp-content", "uploads");
 rmSync(upOut, { recursive: true, force: true });
 if (existsSync(join(LEGACY, "uploads"))) cpSync(join(LEGACY, "uploads"), upOut, { recursive: true });
 
+// 6. 小説（../novels/<作品>/）。各話の HTML を <!--nextpage--> でページに分け、挿絵の場所をサイトの URL に替える
+//   generated/novels.json … 作品・各話・ページの本文（本文はサーバーだけで読む。登録が要るページは API から渡す）
+//   public/novels/<作品>/ … 挿絵・表紙
+const NOVELS = join(ROOT, "novels");
+const novelsOut = join(SITE, "public", "novels");
+rmSync(novelsOut, { recursive: true, force: true });
+const works = [];
+if (existsSync(NOVELS)) {
+  for (const slug of readdirSync(NOVELS).sort()) {
+    const dir = join(NOVELS, slug);
+    if (!existsSync(join(dir, "work.json"))) continue;
+    const work = readJson(join(dir, "work.json"));
+    if (work.slug !== slug) throw new Error(`novels/${slug}/work.json の slug がフォルダ名と違います`);
+    const imgBase = `/novels/${slug}/images/`;
+    work.episodes = work.episodes.map((e) => {
+      const html = readFileSync(join(dir, "episodes", `${e.file}.html`), "utf8")
+        .replace(/(<img\b[^>]*\bsrc=")images\//g, `$1${imgBase}`);
+      const pages = html.split(/\s*<!--nextpage-->\s*/).map((p) => p.trim()).filter(Boolean);
+      if (pages.length !== e.pages) throw new Error(`novels/${slug}/${e.file}: ページ数が work.json（${e.pages}）と違います（${pages.length}）`);
+      // 場所（h2 の「2013年4月　シンガポール」）は、関連ニュースの国を決めるのに使う
+      const places = [...html.matchAll(/<h2[^>]*>([^<]*)<\/h2>/g)].map((m) => m[1].trim());
+      return { ...e, places, pages };
+    });
+    for (const g of work.gates ?? []) {
+      const ep = work.episodes.find((e) => e.file === g.file);
+      if (!ep || g.page < 1 || g.page > ep.pages.length) throw new Error(`novels/${slug}: 登録の位置 ${g.file} ${g.page} がありません`);
+    }
+    for (const k of ["cover", "thumb", "banner"]) if (work[k]) work[k] = imgBase + work[k];
+    cpSync(join(dir, "images"), join(novelsOut, slug, "images"), { recursive: true });
+    works.push(work);
+  }
+}
+writeFileSync(join(OUT, "novels.json"), JSON.stringify({ works }));
+
 console.log(
   `prepare-content: 記事 ${articles.length} 本（うち旧サイトから ${legacyCount} 本）、` +
-    `固定ページ ${pages.pages.length}、企業 ${pages.companies.length}、用語 ${pages.glossary.length}`,
+    `固定ページ ${pages.pages.length}、企業 ${pages.companies.length}、用語 ${pages.glossary.length}、` +
+    `小説 ${works.length} 作品（${works.reduce((n, w) => n + w.episodes.length, 0)} 話）`,
 );
