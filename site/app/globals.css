@@ -877,3 +877,10 @@ html { -webkit-text-size-adjust: 100%; }
 .novel-chips { display: flex; flex-wrap: wrap; gap: 6px; }
 .novel-chip { min-height: 40px; padding: 0 12px; border: 1px solid #b6b1a6; background: #fff; color: var(--ink); font-size: 13.5px; font-family: inherit; cursor: pointer; }
 .novel-chip[aria-pressed="true"] { background: var(--navy); border-color: var(--navy); color: #fff; font-weight: 700; }
+
+/* 巻のあらすじ */
+.novel-vol-synopsis { margin: 0 4px 12px; padding: 12px 14px; background: var(--tint); font-size: 14px; line-height: 1.85; color: var(--ink-2); }
+.novel-recap { margin: 0 0 18px; border: 1px solid var(--rule); background: var(--tint); }
+.novel-recap summary { padding: 10px 14px; font-size: 13px; font-weight: 700; cursor: pointer; color: var(--ink-2); }
+.novel-recap p { margin: 0; padding: 0 14px 14px; font-size: 14px; line-height: 1.85; color: var(--ink-2); }
+.novel-vol-lead { margin: 0 0 26px; font-size: 13.5px; line-height: 1.85; color: var(--ink-3); border-left: 3px solid var(--rule); padding-left: 12px; }

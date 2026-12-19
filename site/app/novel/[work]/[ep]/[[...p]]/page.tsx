@@ -107,6 +107,16 @@ export default async function EpisodePage({ params }: Props) {
             )}
           </header>
 
+          {e.episode === 1 && page === 1 && vol.recap && (
+            <details className="novel-recap" open>
+              <summary>前巻までのあらすじ</summary>
+              <p>{vol.recap}</p>
+            </details>
+          )}
+          {e.episode === 1 && page === 1 && vol.synopsis && (
+            <p className="novel-vol-lead">{`第${vol.volume}巻「${vol.title}」　`}{vol.synopsis}</p>
+          )}
+
           {need === 0 ? (
             <div className="novel-text" dangerouslySetInnerHTML={{ __html: e.pages[page - 1] }} />
           ) : (

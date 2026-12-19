@@ -17,6 +17,8 @@ export type Episode = {
   places: string[];
   pages: string[];
 };
+/** 巻のあらすじ（目次に出す）と、その巻の前までのあらすじ（第2巻以降の第1話の頭に出す） */
+export type VolumeInfo = { volume: number; synopsis: string; recap?: string };
 export type Work = {
   slug: string;
   title: string;
@@ -30,6 +32,7 @@ export type Work = {
   fiction: string;
   sponsor?: { name: string; url?: string };
   gates: Gate[];
+  volumes?: VolumeInfo[];
   episodes: Episode[];
 };
 
@@ -70,11 +73,16 @@ export function prevPage(w: Work, e: Episode, page: number): { e: Episode; page:
   return i > 0 ? { e: w.episodes[i - 1], page: w.episodes[i - 1].pages.length } : null;
 }
 
-/** 巻ごとにまとめる */
+/** 巻ごとにまとめる（あらすじがあれば添える） */
 export function volumes(w: Work) {
-  const out: { volume: number; title: string; episodes: Episode[] }[] = [];
+  const out: { volume: number; title: string; synopsis?: string; recap?: string; episodes: Episode[] }[] = [];
   for (const e of w.episodes) {
-    const v = out.find((x) => x.volume === e.volume) ?? out[out.push({ volume: e.volume, title: e.volumeTitle, episodes: [] }) - 1];
+    let v = out.find((x) => x.volume === e.volume);
+    if (!v) {
+      const info = w.volumes?.find((x) => x.volume === e.volume);
+      v = { volume: e.volume, title: e.volumeTitle, synopsis: info?.synopsis, recap: info?.recap, episodes: [] };
+      out.push(v);
+    }
     v.episodes.push(e);
   }
   return out;

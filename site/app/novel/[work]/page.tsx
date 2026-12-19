@@ -74,6 +74,7 @@ export default async function WorkPage({ params }: Props) {
                   <span className="novel-vol-title">第{v.volume}巻　{v.title}</span>
                   <span className="novel-vol-meta">全{v.episodes.length}話</span>
                 </summary>
+                {v.synopsis && <p className="novel-vol-synopsis">{v.synopsis}</p>}
                 <ol>
                   {v.episodes.map((e) => {
                     const lock = requiredStep(w, e, e.pages.length) > 0;
