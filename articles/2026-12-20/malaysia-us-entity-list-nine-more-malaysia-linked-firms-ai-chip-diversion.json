@@ -1,0 +1,41 @@
+{
+  "slug": "malaysia-us-entity-list-nine-more-malaysia-linked-firms-ai-chip-diversion",
+  "title": "米商務省、マレーシア関連9社を輸出規制リストに追加 AI半導体の迂回を警戒",
+  "country": "マレーシア",
+  "category": "貿易・物流",
+  "articleType": "news",
+  "lead": "米商務省産業安全保障局（BIS）は、マレーシア関連の9社を輸出規制の対象となるエンティティー・リストに加えた。先端半導体が中国のAI開発に流れるおそれを理由に挙げた。11月に追加された7事業体に続く措置で、データセンターの誘致を進めるマレーシアでは、取引先の確認がいっそう重くなる。",
+  "summaryHtml": "<ul><li>BISは12か国・地域の47事業体をエンティティー・リストに加え、12月18日に効力が生じた。</li><li>マレーシアの欄には、アオラニ・クラウドやノバゲート・クラウドなど9社が載った。</li><li>理由は、先端コンピューティング品目が中国のAI研究開発に迂回されるおそれと、輸出管理の確認での回避的な対応である。</li><li>リスト入りした企業には米輸出管理規則の対象品目すべてに許可が必要となり、申請は原則として認められない。</li><li>既存のメガスピードの登録は、マレーシア法人としてジョホール州などの住所に改められた。</li></ul>",
+  "bodyHtml": "<h3>12か国・地域の47事業体を追加</h3><p>マレーシアのニュースサイト、マレーシアキニ（Malaysiakini）とフリー・マレーシア・トゥデー（Free Malaysia Today）によると、米商務省産業安全保障局（Bureau of Industry and Security、BIS）は、輸出規制の対象となるエンティティー・リストに12か国・地域の47事業体を加えた。効力は12月18日に生じ、米官報（Federal Register）には12月22日に掲載される予定という。</p><p>マレーシアの欄に載ったのは、アオラニ・クラウド（Aolani Cloud Sdn Bhd）、CHKトレーディング（CHK Trading Sdn Bhd）、コスモス・インターナショナル・コンサルタンシー（Cosmos International Consultancy）、フュージョン・デジタル（Fusion Digital Sdn Bhd）、ガンマ・イルハム（Gamma Ilham Sdn Bhd）、グレーターヒート（Greaterheat Pte Ltd）、ノバゲート・クラウド（Novagate Cloud Sdn Bhd）、タイタンAIテック（Titan AI Tech Pte Ltd）、Zデータ・コンピュティリティ（ZData Computility）の9社である。このうちグレーターヒートとタイタンAIテックは、シンガポールの欄にも載った。</p><h3>先端半導体の迂回のおそれを理由に</h3><p>BISは、先端コンピューティング技術が中国のAI研究開発に迂回されるおそれを理由に挙げた。マレーシアキニによると、米国の輸出管理当局による確認の際に、一部の企業が回避的または誤解を招く対応をしたことも挙げている。リストに載った企業には、米輸出管理規則（EAR）の対象となるすべての品目の輸出に許可が必要となり、申請は原則として却下される。</p><p>リスト入りは米当局の行政上の措置で、違法行為を認定したものではない。マレーシアキニによると、アオラニ・クラウドの最高経営責任者は、密輸への関与の指摘を否定している。</p><h3>メガスピードの登録を修正</h3><p>BISは既存の登録も改めた。これまでマレーシアの欄にあった「PTメガスピード・インターナショナル」を「メガスピード・インターナショナル（Megaspeed International Sdn Bhd）」に改め、ジョホール州のイスカンダル・プテリとジョホールバル、セランゴール州のクランの住所を加えた。MSフュージョン（MSFusion Sdn Bhd）の登録も修正した。</p><p>投資貿易産業省（MITI）は11月24日、マレーシア投資開発庁（MIDA）の記録をもとに、メガスピード・インターナショナルはマレーシアの法人ではなく、国内のデータセンターの運営者でも入居者でもないと説明していた。今回の修正は、この説明との食い違いを生んでいる。MIDAは当時、国内のデータセンター事業者に、リスト入りした7事業体へのサービス提供をしないよう指示するとしていた。今回の追加について、政府の新たな対応は2つの報道とも伝えていない。</p><h3>日系企業への影響</h3><p>マレーシアはデータセンターやAI関連の投資を集めてきたが、11月に続く追加で、米国の輸出規制の目がいっそう厳しくなった。データセンター向けの設備や部品、クラウドサービスを扱う日系企業にとっては、取引先や最終利用者がリストに載っていないかを確かめる作業の重みが増すとみられる。マレーシア政府が国内のデータセンター事業者にどのような追加の指示を出すかが注目される。</p>",
+  "dataFigure": "9社",
+  "dataLabel": "米エンティティー・リストに新たに載ったマレーシア関連の企業",
+  "dataSource": "米商務省産業安全保障局（Malaysiakini・Free Malaysia Today が報道）、2026年12月18日発効",
+  "sources": [
+    {
+      "name": "Malaysiakini",
+      "title": "US blacklists nine more Malaysia-linked entities over suspected AI chip diversion",
+      "url": "https://www.malaysiakini.com/news/916817-us-blacklists-nine-more-malaysia-linked-entities-over-suspected-ai-chip-diversion",
+      "date": "2026-12-19"
+    },
+    {
+      "name": "Free Malaysia Today",
+      "title": "US blacklists Megaspeed Indonesia",
+      "url": "https://www.freemalaysiatoday.com/category/highlight/2026/12/19/us-blacklists-megaspeed-indonesia",
+      "date": "2026-12-19"
+    }
+  ],
+  "seoTitle": "米、マレーシア関連9社を輸出規制リストに追加",
+  "seoDescription": "米商務省はAI半導体が中国に迂回されるおそれを理由に、マレーシア関連の9社をエンティティー・リストに加えた。11月に追加された7事業体に続く措置で、12月18日に発効した。",
+  "tags": [
+    "マレーシア",
+    "米商務省",
+    "BIS",
+    "エンティティー・リスト",
+    "輸出管理",
+    "AI半導体",
+    "データセンター"
+  ],
+  "publishAt": "2026-12-20T08:20:00+09:00",
+  "language": "ja",
+  "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/malaysia-us-entity-list-nine-more-malaysia-linked-firms-ai-chip-diversion.png"
+}

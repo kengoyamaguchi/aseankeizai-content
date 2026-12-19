@@ -1,0 +1,59 @@
+{
+  "slug": "malaysia-november-vehicle-sales-down-6-percent-68092-units-import-rules",
+  "title": "マレーシアの11月新車販売、6%減の6万8,092台 輸入許可の見直しで完成車輸入が減少",
+  "country": "マレーシア",
+  "category": "消費・小売",
+  "articleType": "news",
+  "lead": "マレーシア自動車協会（MAA）によると、11月の新車販売は6万8,092台で前年同月を6%下回った。輸入許可（AP）の要件が見直され、完成車の輸入が減ったことが響いた。1〜11月の累計は2%増の74万1,505台で、MAAは年末の販促で12月は持ち直すとみる。",
+  "summaryHtml": "<ul><li>11月の新車販売は6万8,092台で、前年同月の7万2,509台から6%、前月の7万519台から3%減った。</li><li>乗用車は6%減の6万3,086台、商用車は4%減の5,006台だった。</li><li>MAAは、輸入許可の要件の見直しで完成車（CBU）の輸入が減ったことを理由に挙げ、一時的な調整と説明した。</li><li>1〜11月の累計は74万1,505台で、前年同期の72万7,836台から2%増えた。</li><li>11月の生産台数は6%増の6万6,893台だった。</li></ul>",
+  "bodyHtml": "<h3>完成車の輸入が細る</h3><p>マレーシアの英字紙ニュー・ストレーツ・タイムズ（New Straits Times）と自動車情報サイトのカーリスト（Carlist.my）によると、マレーシア自動車協会（Malaysian Automotive Association、MAA）は12月18日、11月の新車販売台数を6万8,092台と発表した。前年同月の7万2,509台から6%減り、10月の7万519台からも3%減った。</p><p>内訳は、乗用車が6万3,086台（前年同月は6万7,308台）で6%減、商用車が5,006台（同5,201台）で4%減だった。MAAは、輸入許可（Approved Permit、AP）の要件が見直され、海外で組み立てた完成車（CBU）の輸入が減ったことが落ち込みの理由だと説明した。この見直しは、部品を輸入して国内で組み立てるCKD方式、とくに電気自動車（EV）の国内組み立てを促す政府の施策の一部で、MAAは「一時的な移行の調整」としている。</p><h3>累計は2%増、生産は伸びる</h3><p>1〜11月の累計販売は74万1,505台で、前年同期の72万7,836台を2%上回った。乗用車は3%増の69万3,548台、商用車は11%減の4万7,957台だった。</p><p>生産は堅調だった。11月の生産台数は6万6,893台と前年同月比6%増え、このうち乗用車は8%増の6万3,820台、商用車は21%減の3,073台だった。1〜11月の生産は2%増の69万6,515台となった。完成車の輸入が減る一方、国内での組み立てが販売を支える構図がうかがえる。</p><h3>日系ブランドへの影響</h3><p>MAAは、年末の販売促進で12月の販売は持ち直すとみている。輸入許可の見直しは、完成車の輸入に頼るブランドほど影響が大きく、国内に組立拠点を持つメーカーには相対的に追い風になるとみられる。マレーシアで現地生産を進めてきた日系の自動車メーカーにとっては、輸入車との競争の条件が変わる可能性がある。</p><p>EVの国内組み立てを促す政策が進めば、部品の現地調達や電池関連の供給網づくりの需要も高まるとみられる。12月の販売が持ち直し、通年の販売台数がどこまで伸びるかが注目される。</p>",
+  "dataFigure": "6万8,092台",
+  "dataLabel": "マレーシアの11月の新車販売台数",
+  "dataSource": "マレーシア自動車協会（NST・Carlist.my が報道）、2026年12月18日",
+  "chart": {
+    "bars": [
+      {
+        "label": "25年11月",
+        "value": 72509,
+        "display": "72,509台"
+      },
+      {
+        "label": "26年10月",
+        "value": 70519,
+        "display": "70,519台"
+      },
+      {
+        "label": "26年11月",
+        "value": 68092,
+        "display": "68,092台"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "name": "New Straits Times",
+      "title": "Malaysia's vehicle sales fall 6pct in November amid revised import rules",
+      "url": "https://www.nst.com.my/business/corporate/2026/12/1601822/malaysias-vehicle-sales-fall-6pct-november-amid-revised-import",
+      "date": "2026-12-18"
+    },
+    {
+      "name": "Carlist.my",
+      "title": "Malaysia's vehicle sales drop 6% YoY in November 2026, with 68,092 units sold",
+      "url": "https://www.carlist.my/news/malaysia-s-vehicle-sales-drop-6-yoy-in-november-2026-with-68-092-units-sold-154218/154218",
+      "date": "2026-12-18"
+    }
+  ],
+  "seoTitle": "マレーシア11月新車販売6%減、6万8,092台",
+  "seoDescription": "マレーシア自動車協会によると、11月の新車販売は前年同月比6%減の6万8,092台。輸入許可の要件の見直しで完成車の輸入が減った。1〜11月は2%増の74万1,505台。",
+  "tags": [
+    "マレーシア",
+    "マレーシア自動車協会",
+    "MAA",
+    "新車販売",
+    "輸入許可",
+    "電気自動車"
+  ],
+  "publishAt": "2026-12-20T08:40:00+09:00",
+  "language": "ja",
+  "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/malaysia-november-vehicle-sales-down-6-percent-68092-units-import-rules.png"
+}

@@ -1,7 +1,228 @@
 {
-  "generatedAt": "2026-12-20T05:55:45+09:00",
+  "generatedAt": "2026-12-20T07:35:12+09:00",
   "site": "東南アジア経済新聞",
   "articles": [
+    {
+      "slug": "vietnam-mb-bank-raises-1-875-billion-usd-international-loans-2025-2026",
+      "title": "ベトナムの軍隊商業銀行MB、海外32機関から11.75億ドル調達 2年で18.75億ドルに",
+      "country": "ベトナム",
+      "category": "金融・市場",
+      "articleType": "news",
+      "lead": "ベトナムの軍隊商業銀行（MB）は、2026年に海外の32の金融機関から中長期資金11.75億ドル（約1,880億円）を調達し、引き出しを終えた。2025年からの2年間の調達は18.75億ドルとなる。みずほ銀行などがアレンジャーに加わり、貿易金融などに充てる。",
+      "summaryHtml": "<ul><li>MBは2026年に中長期資金11.75億ドルを調達・引き出しし、2025〜26年の合計は18.75億ドルになった。</li><li>2026年の取引には欧州、米国、東アジア、東南アジア、中央アジアの32機関が参加し、初めてMBに融資する機関も含まれる。</li><li>形態は二国間融資、クラブディール、シンジケートローンを組み合わせた。</li><li>ANZ、みずほ銀行、OCBC、スタンダード・チャータード、UOB、ウェルズ・ファーゴなどがアレンジャーを務めた。</li><li>2025年と2026年のシンジケートローンはいずれも応募が目標を上回り、当初計画より融資額を増やした。</li></ul>",
+      "bodyHtml": "<h3>32機関が参加、初めての貸し手も</h3><p>ベトナムの国営通信社系メディアのVietnamPlusと経済サイトのCafeFが12月19日に伝えたところによると、軍隊商業銀行（Ngân hàng TMCP Quân đội、MB）は2026年に海外の金融市場から中長期資金11.75億ドル（約1,880億円）を調達し、引き出しまで終えた。2025〜2026年の2年間の調達額は合計18.75億ドル（約3,000億円）となる。</p><p>MBによると、2026年の取引には欧州、米国、東アジア、東南アジア、中央アジアの32の金融機関が参加した。長く取引のある機関に加え、初めてMBに融資する機関もあった。調達は、二国間融資、複数行によるクラブディール、シンジケートローンを組み合わせ、時期、規模、期間を資金需要に合わせて選んだという。</p><p>資金の取りまとめには、ANZ、キャセイ・ユナイテッド銀行（Cathay United Bank）、CTBC銀行、LBBW、メイバンク（Maybank）、みずほ銀行（Mizuho Bank）、OCBC、スタンダード・チャータード銀行、UOB、ウェルズ・ファーゴ（Wells Fargo）が加わった。2025年と2026年のシンジケートローンはいずれも応募額が目標を上回り、当初の計画より融資額を増やせたとしている。</p><h3>貿易金融とサプライチェーン金融に充てる</h3><p>MBは、調達先を広げて中長期の資金基盤を厚くし、与信の伸びの目標を支えるとしている。調達した資金は、国家の重点事業や企業向けの融資、とくに貿易金融とサプライチェーン金融に振り向ける。</p><h3>日系企業への意味</h3><p>今回の調達に邦銀のみずほ銀行がアレンジャーとして名を連ねたことは、邦銀がベトナムの大手行への外貨融資に関わる例の一つといえる。</p><p>MBの外貨資金が厚くなれば、輸出入を手がける企業の貿易金融や、日系企業と取引するベトナムの部品メーカー・取引先向けのサプライチェーン金融の供給が増えるとみられる。ベトナムの銀行による海外からの資金調達が今後も続くか、その条件がどう変わるかが注目される。</p>",
+      "dataFigure": "18.75億ドル",
+      "dataLabel": "MBが2025〜2026年に海外から調達した中長期資金",
+      "dataSource": "軍隊商業銀行MB（VietnamPlus・CafeF が報道）、2026年12月19日",
+      "sources": [
+        {
+          "name": "VietnamPlus",
+          "title": "MB huy động thành công 1,875 tỷ USD vốn từ thị trường quốc tế",
+          "url": "https://www.vietnamplus.vn/mb-huy-dong-thanh-cong-1875-ty-usd-von-tu-thi-truong-quoc-te-post1155556.vnp",
+          "date": "2026-12-19"
+        },
+        {
+          "name": "CafeF",
+          "title": "MB huy động thành công 1,875 tỷ USD vốn trung và dài hạn từ thị trường quốc tế giai đoạn 2025–2026",
+          "url": "https://cafef.vn/mb-huy-dong-thanh-cong-1875-ty-usd-von-trung-va-dai-han-tu-thi-truong-quoc-te-giai-doan-20252026-188261219094543095.chn",
+          "date": "2026-12-19"
+        }
+      ],
+      "seoTitle": "ベトナムMB、海外から2年で18.75億ドル調達",
+      "seoDescription": "ベトナムの軍隊商業銀行MBは2026年に海外32機関から中長期資金11.75億ドルを調達し、2025年からの合計は18.75億ドルとなった。みずほ銀行などが取りまとめた。",
+      "tags": [
+        "ベトナム",
+        "軍隊商業銀行",
+        "MB",
+        "シンジケートローン",
+        "みずほ銀行",
+        "貿易金融"
+      ],
+      "publishAt": "2026-12-20T08:50:00+09:00",
+      "language": "ja",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/vietnam-mb-bank-raises-1-875-billion-usd-international-loans-2025-2026.png"
+    },
+    {
+      "slug": "malaysia-november-vehicle-sales-down-6-percent-68092-units-import-rules",
+      "title": "マレーシアの11月新車販売、6%減の6万8,092台 輸入許可の見直しで完成車輸入が減少",
+      "country": "マレーシア",
+      "category": "消費・小売",
+      "articleType": "news",
+      "lead": "マレーシア自動車協会（MAA）によると、11月の新車販売は6万8,092台で前年同月を6%下回った。輸入許可（AP）の要件が見直され、完成車の輸入が減ったことが響いた。1〜11月の累計は2%増の74万1,505台で、MAAは年末の販促で12月は持ち直すとみる。",
+      "summaryHtml": "<ul><li>11月の新車販売は6万8,092台で、前年同月の7万2,509台から6%、前月の7万519台から3%減った。</li><li>乗用車は6%減の6万3,086台、商用車は4%減の5,006台だった。</li><li>MAAは、輸入許可の要件の見直しで完成車（CBU）の輸入が減ったことを理由に挙げ、一時的な調整と説明した。</li><li>1〜11月の累計は74万1,505台で、前年同期の72万7,836台から2%増えた。</li><li>11月の生産台数は6%増の6万6,893台だった。</li></ul>",
+      "bodyHtml": "<h3>完成車の輸入が細る</h3><p>マレーシアの英字紙ニュー・ストレーツ・タイムズ（New Straits Times）と自動車情報サイトのカーリスト（Carlist.my）によると、マレーシア自動車協会（Malaysian Automotive Association、MAA）は12月18日、11月の新車販売台数を6万8,092台と発表した。前年同月の7万2,509台から6%減り、10月の7万519台からも3%減った。</p><p>内訳は、乗用車が6万3,086台（前年同月は6万7,308台）で6%減、商用車が5,006台（同5,201台）で4%減だった。MAAは、輸入許可（Approved Permit、AP）の要件が見直され、海外で組み立てた完成車（CBU）の輸入が減ったことが落ち込みの理由だと説明した。この見直しは、部品を輸入して国内で組み立てるCKD方式、とくに電気自動車（EV）の国内組み立てを促す政府の施策の一部で、MAAは「一時的な移行の調整」としている。</p><h3>累計は2%増、生産は伸びる</h3><p>1〜11月の累計販売は74万1,505台で、前年同期の72万7,836台を2%上回った。乗用車は3%増の69万3,548台、商用車は11%減の4万7,957台だった。</p><p>生産は堅調だった。11月の生産台数は6万6,893台と前年同月比6%増え、このうち乗用車は8%増の6万3,820台、商用車は21%減の3,073台だった。1〜11月の生産は2%増の69万6,515台となった。完成車の輸入が減る一方、国内での組み立てが販売を支える構図がうかがえる。</p><h3>日系ブランドへの影響</h3><p>MAAは、年末の販売促進で12月の販売は持ち直すとみている。輸入許可の見直しは、完成車の輸入に頼るブランドほど影響が大きく、国内に組立拠点を持つメーカーには相対的に追い風になるとみられる。マレーシアで現地生産を進めてきた日系の自動車メーカーにとっては、輸入車との競争の条件が変わる可能性がある。</p><p>EVの国内組み立てを促す政策が進めば、部品の現地調達や電池関連の供給網づくりの需要も高まるとみられる。12月の販売が持ち直し、通年の販売台数がどこまで伸びるかが注目される。</p>",
+      "dataFigure": "6万8,092台",
+      "dataLabel": "マレーシアの11月の新車販売台数",
+      "dataSource": "マレーシア自動車協会（NST・Carlist.my が報道）、2026年12月18日",
+      "chart": {
+        "bars": [
+          {
+            "label": "25年11月",
+            "value": 72509,
+            "display": "72,509台"
+          },
+          {
+            "label": "26年10月",
+            "value": 70519,
+            "display": "70,519台"
+          },
+          {
+            "label": "26年11月",
+            "value": 68092,
+            "display": "68,092台"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "name": "New Straits Times",
+          "title": "Malaysia's vehicle sales fall 6pct in November amid revised import rules",
+          "url": "https://www.nst.com.my/business/corporate/2026/12/1601822/malaysias-vehicle-sales-fall-6pct-november-amid-revised-import",
+          "date": "2026-12-18"
+        },
+        {
+          "name": "Carlist.my",
+          "title": "Malaysia's vehicle sales drop 6% YoY in November 2026, with 68,092 units sold",
+          "url": "https://www.carlist.my/news/malaysia-s-vehicle-sales-drop-6-yoy-in-november-2026-with-68-092-units-sold-154218/154218",
+          "date": "2026-12-18"
+        }
+      ],
+      "seoTitle": "マレーシア11月新車販売6%減、6万8,092台",
+      "seoDescription": "マレーシア自動車協会によると、11月の新車販売は前年同月比6%減の6万8,092台。輸入許可の要件の見直しで完成車の輸入が減った。1〜11月は2%増の74万1,505台。",
+      "tags": [
+        "マレーシア",
+        "マレーシア自動車協会",
+        "MAA",
+        "新車販売",
+        "輸入許可",
+        "電気自動車"
+      ],
+      "publishAt": "2026-12-20T08:40:00+09:00",
+      "language": "ja",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/malaysia-november-vehicle-sales-down-6-percent-68092-units-import-rules.png"
+    },
+    {
+      "slug": "indonesia-2027-stimulus-rp31-7-trillion-6-percent-growth-target",
+      "title": "インドネシア、2027年に31.7兆ルピアの景気対策 6%成長へ購買力を下支え",
+      "country": "インドネシア",
+      "category": "経済",
+      "articleType": "news",
+      "lead": "インドネシア政府は2027年に約31.7兆ルピア（約2,760億円）の景気対策を用意する。経済担当調整省のドラジャド副大臣が12月18日に明らかにした。雇用、税、社会保障・住宅の3分野で家計の購買力を支え、国際機関の予測を上回る6%成長を狙う。",
+      "summaryHtml": "<ul><li>2027年の景気対策は約31.7兆ルピアで、雇用、税、社会保障・住宅の3分野に振り向ける。</li><li>雇用ではインターンシップ15万人、職業訓練30万人の枠を設け、解雇された労働者への給付を手厚くする。</li><li>税では月給1,000万ルピア以下の労働者の所得税を政府が負担し、非課税所得の上限の引き上げも検討する。</li><li>自営業者の労災・死亡保険の保険料を50%割り引き、住宅の付加価値税の政府負担と固定金利6%の補助住宅ローンを続ける。</li><li>政府は2027年の成長率6%を目標とし、国際機関の予測は5.3〜5.4%にとどまる。</li></ul>",
+      "bodyHtml": "<h3>3分野で家計を支える</h3><p>経済担当調整省のドラジャド・ハリ・ウィボウォ副大臣（Dradjad Hari Wibowo）は12月18日、ジャカルタで開かれたセミナー「インドネシア経済見通し2027（Indonesia Economic Outlook 2027）」で、2027年に約31.7兆ルピア（約2,760億円）の景気対策を実施すると述べた。インドネシアの経済メディア、カタダタ（Katadata）とコンタン（Kontan）が伝えた。</p><p>対策は雇用、税、社会保障・住宅の3分野に分かれる。雇用では、15万人分のインターンシップと30万人分の職業訓練を用意し、解雇された労働者への給付を厚くする。税では、月給1,000万ルピア（約8.7万円）以下の労働者を対象に、所得税（所得税法21条）を政府が肩代わりする。社会保障・住宅では、自営業者の労災保険（JKK）と死亡保険（JKM）の保険料を50%割り引くほか、住宅購入時の付加価値税（PPN）の政府負担と、固定金利6%の補助住宅ローン（KPR）を続ける。</p><p>非課税所得（PTKP）の扱いについて、ドラジャド氏は廃止ではなく引き上げを計画していると強調した。カタダタによると、同氏は「PTKPを引き上げる計画だ」と述べた。引き上げ幅や時期は示していない。コンタンは、宝飾品産業向けの優遇策も含まれると伝えている。</p><h3>6%目標と国際機関の予測の差</h3><p>政府は2027年の経済成長率の目標を6%に置く。ドラジャド氏は、国際機関の予測が5.3〜5.4%にとどまることを認めたうえで、目標は達成できるとの見方を示した。根拠として、2026年7〜9月期の成長率が5.47%だったことや、投資の実行額が約1,500兆ルピア（約13兆円）と7.6%増えたことを挙げた。</p><p>短期の対策とは別に、零細・中小企業向け融資（KUR）303兆ルピア（約2.6兆円）の実行、25の貿易協定による市場の拡大、天然資源の輸出代金（石油・ガスを除く）を12か月間100%国内に留める義務なども、成長を支える柱に位置づけた。</p><h3>日系企業への影響</h3><p>中間層の所得税の負担軽減や住宅関連の優遇が続けば、二輪車・自動車、住宅設備、日用品などを手がける日系企業の国内販売の下支えになるとみられる。補助住宅ローンの固定金利6%がどこまで住宅需要を支えるかも注目される。</p><p>一方、対策の開始時期や項目ごとの予算の内訳は明らかになっていない。非課税所得の引き上げ幅を含め、今後示される具体的な制度設計が、家計の手取りと消費にどこまで効くかを左右しそうだ。</p>",
+      "dataFigure": "31.7兆ルピア",
+      "dataLabel": "インドネシア政府の2027年の景気対策の規模",
+      "dataSource": "経済担当調整省のドラジャド副大臣（Katadata・Kontan が報道）、2026年12月18日",
+      "sources": [
+        {
+          "name": "Katadata",
+          "title": "Pemerintah Siapkan Stimulus Rp 31,7 Triliun di 2027 untuk Jaga Daya Beli",
+          "url": "https://katadata.co.id/finansial/keuangan/6b253236d9a15/pemerintah-siapkan-stimulus-rp-31-7-triliun-di-2027-untuk-jaga-daya-beli",
+          "date": "2026-12-18"
+        },
+        {
+          "name": "Kontan",
+          "title": "Kejar Pertumbuhan Ekonomi 6% di 2027, Pemerintah Gelontorkan Stimulus Rp 31,7 Triliun",
+          "url": "https://nasional.kontan.co.id/news/kejar-pertumbuhan-ekonomi-6-di-2027-pemerintah-gelontorkan-stimulus-rp-317-triliun",
+          "date": "2026-12-18"
+        }
+      ],
+      "seoTitle": "インドネシア、2027年に31.7兆ルピアの景気対策",
+      "seoDescription": "インドネシア政府は2027年に約31.7兆ルピアの景気対策を実施する。雇用・税・社会保障と住宅の3分野で購買力を支え、6%成長を目指す。",
+      "tags": [
+        "インドネシア",
+        "経済担当調整省",
+        "景気対策",
+        "所得税",
+        "補助住宅ローン",
+        "経済成長率"
+      ],
+      "publishAt": "2026-12-20T08:30:00+09:00",
+      "language": "ja",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/indonesia-2027-stimulus-rp31-7-trillion-6-percent-growth-target.png"
+    },
+    {
+      "slug": "malaysia-us-entity-list-nine-more-malaysia-linked-firms-ai-chip-diversion",
+      "title": "米商務省、マレーシア関連9社を輸出規制リストに追加 AI半導体の迂回を警戒",
+      "country": "マレーシア",
+      "category": "貿易・物流",
+      "articleType": "news",
+      "lead": "米商務省産業安全保障局（BIS）は、マレーシア関連の9社を輸出規制の対象となるエンティティー・リストに加えた。先端半導体が中国のAI開発に流れるおそれを理由に挙げた。11月に追加された7事業体に続く措置で、データセンターの誘致を進めるマレーシアでは、取引先の確認がいっそう重くなる。",
+      "summaryHtml": "<ul><li>BISは12か国・地域の47事業体をエンティティー・リストに加え、12月18日に効力が生じた。</li><li>マレーシアの欄には、アオラニ・クラウドやノバゲート・クラウドなど9社が載った。</li><li>理由は、先端コンピューティング品目が中国のAI研究開発に迂回されるおそれと、輸出管理の確認での回避的な対応である。</li><li>リスト入りした企業には米輸出管理規則の対象品目すべてに許可が必要となり、申請は原則として認められない。</li><li>既存のメガスピードの登録は、マレーシア法人としてジョホール州などの住所に改められた。</li></ul>",
+      "bodyHtml": "<h3>12か国・地域の47事業体を追加</h3><p>マレーシアのニュースサイト、マレーシアキニ（Malaysiakini）とフリー・マレーシア・トゥデー（Free Malaysia Today）によると、米商務省産業安全保障局（Bureau of Industry and Security、BIS）は、輸出規制の対象となるエンティティー・リストに12か国・地域の47事業体を加えた。効力は12月18日に生じ、米官報（Federal Register）には12月22日に掲載される予定という。</p><p>マレーシアの欄に載ったのは、アオラニ・クラウド（Aolani Cloud Sdn Bhd）、CHKトレーディング（CHK Trading Sdn Bhd）、コスモス・インターナショナル・コンサルタンシー（Cosmos International Consultancy）、フュージョン・デジタル（Fusion Digital Sdn Bhd）、ガンマ・イルハム（Gamma Ilham Sdn Bhd）、グレーターヒート（Greaterheat Pte Ltd）、ノバゲート・クラウド（Novagate Cloud Sdn Bhd）、タイタンAIテック（Titan AI Tech Pte Ltd）、Zデータ・コンピュティリティ（ZData Computility）の9社である。このうちグレーターヒートとタイタンAIテックは、シンガポールの欄にも載った。</p><h3>先端半導体の迂回のおそれを理由に</h3><p>BISは、先端コンピューティング技術が中国のAI研究開発に迂回されるおそれを理由に挙げた。マレーシアキニによると、米国の輸出管理当局による確認の際に、一部の企業が回避的または誤解を招く対応をしたことも挙げている。リストに載った企業には、米輸出管理規則（EAR）の対象となるすべての品目の輸出に許可が必要となり、申請は原則として却下される。</p><p>リスト入りは米当局の行政上の措置で、違法行為を認定したものではない。マレーシアキニによると、アオラニ・クラウドの最高経営責任者は、密輸への関与の指摘を否定している。</p><h3>メガスピードの登録を修正</h3><p>BISは既存の登録も改めた。これまでマレーシアの欄にあった「PTメガスピード・インターナショナル」を「メガスピード・インターナショナル（Megaspeed International Sdn Bhd）」に改め、ジョホール州のイスカンダル・プテリとジョホールバル、セランゴール州のクランの住所を加えた。MSフュージョン（MSFusion Sdn Bhd）の登録も修正した。</p><p>投資貿易産業省（MITI）は11月24日、マレーシア投資開発庁（MIDA）の記録をもとに、メガスピード・インターナショナルはマレーシアの法人ではなく、国内のデータセンターの運営者でも入居者でもないと説明していた。今回の修正は、この説明との食い違いを生んでいる。MIDAは当時、国内のデータセンター事業者に、リスト入りした7事業体へのサービス提供をしないよう指示するとしていた。今回の追加について、政府の新たな対応は2つの報道とも伝えていない。</p><h3>日系企業への影響</h3><p>マレーシアはデータセンターやAI関連の投資を集めてきたが、11月に続く追加で、米国の輸出規制の目がいっそう厳しくなった。データセンター向けの設備や部品、クラウドサービスを扱う日系企業にとっては、取引先や最終利用者がリストに載っていないかを確かめる作業の重みが増すとみられる。マレーシア政府が国内のデータセンター事業者にどのような追加の指示を出すかが注目される。</p>",
+      "dataFigure": "9社",
+      "dataLabel": "米エンティティー・リストに新たに載ったマレーシア関連の企業",
+      "dataSource": "米商務省産業安全保障局（Malaysiakini・Free Malaysia Today が報道）、2026年12月18日発効",
+      "sources": [
+        {
+          "name": "Malaysiakini",
+          "title": "US blacklists nine more Malaysia-linked entities over suspected AI chip diversion",
+          "url": "https://www.malaysiakini.com/news/916817-us-blacklists-nine-more-malaysia-linked-entities-over-suspected-ai-chip-diversion",
+          "date": "2026-12-19"
+        },
+        {
+          "name": "Free Malaysia Today",
+          "title": "US blacklists Megaspeed Indonesia",
+          "url": "https://www.freemalaysiatoday.com/category/highlight/2026/12/19/us-blacklists-megaspeed-indonesia",
+          "date": "2026-12-19"
+        }
+      ],
+      "seoTitle": "米、マレーシア関連9社を輸出規制リストに追加",
+      "seoDescription": "米商務省はAI半導体が中国に迂回されるおそれを理由に、マレーシア関連の9社をエンティティー・リストに加えた。11月に追加された7事業体に続く措置で、12月18日に発効した。",
+      "tags": [
+        "マレーシア",
+        "米商務省",
+        "BIS",
+        "エンティティー・リスト",
+        "輸出管理",
+        "AI半導体",
+        "データセンター"
+      ],
+      "publishAt": "2026-12-20T08:20:00+09:00",
+      "language": "ja",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/malaysia-us-entity-list-nine-more-malaysia-linked-firms-ai-chip-diversion.png"
+    },
+    {
+      "slug": "vietnam-long-thanh-airport-opening-delay-october-2027-ministry-report",
+      "title": "ベトナム建設省、ロンタイン空港の開業を2027年10月に延ばす案を政府に報告",
+      "country": "ベトナム",
+      "category": "観光・航空",
+      "articleType": "news",
+      "lead": "ベトナム建設省は、南部ドンナイ省のロンタイン国際空港の商業運航を2027年10月に遅らせる空港公社ACVの案を妥当とし、政府に報告した。当初は2026年12月24日の開業を予定していた。国内線から先に移し、国際線は各社の現地調査を経て移転の計画を固める。",
+      "summaryHtml": "<ul><li>建設省は、ロンタイン空港の運航開始を2027年10月にずらすACVの案を妥当と評価し、政府に報告した。</li><li>当初の計画は2026年12月24日の商業運航開始で、約1年遅れる。</li><li>最大の第3構成事業の一部が2026年中に終わらないことが主な理由である。</li><li>国内線は2027〜28年冬ダイヤに合わせて2027年10月から運航する案で、国際線は完成後に航空会社などの調査を経て移転計画をまとめる。</li><li>建設省は、国際線の移転の時期や配分比率が示されていないとして、航空局に案を詰めるよう指示した。</li></ul>",
+      "bodyHtml": "<h3>国内線は2027年冬ダイヤから</h3><p>ベトナム政府の電子紙バオチンフー（Báo Chính phủ）とベトナムの大手ニュースサイト、VnExpressによると、建設省（Bộ Xây dựng）はこのほど、ロンタイン国際空港（Sân bay quốc tế Long Thành）の運航準備と、開業時期の延期について政府に報告した。事業主体のベトナム空港公社（Airports Corporation of Vietnam、ACV）は12月4日付の報告で、商業運航の開始を2027年10月にずらす案を出していた。</p><p>当初の計画では、2026年12月24日に商業運航を始める予定だった。ACVによると、ACVが事業主体を務める第3構成事業（Dự án thành phần 3）の一部が2026年中に完成しない。第3構成事業は空港で最大の事業で、総投資額は99兆ドン（約6,040億円）を超え、滑走路、誘導路、駐機場、旅客ターミナル、貨物ターミナルなどを含む。</p><p>新しい案では、国内線を2027〜28年冬ダイヤに合わせて2027年10月から運航する。国際線は、残りの工事を終えて第1期の検収を受けたあと、ACVが航空会社、国際航空運送協会（IATA）、物流・商業・サービス企業、外交機関を招いて現地を調査してもらい、その結果をもとにタンソンニャット空港（Tân Sơn Nhất）からの移転計画をつくる。</p><h3>建設省は移転の工程の詰めを求める</h3><p>建設省は、延期によって工事の仕上げや試験運用、法的手続きに時間を確保でき、ホーチミン市とロンタインを結ぶ交通や、4つ星以上の乗り継ぎホテル、医療サービスなど周辺の環境も整えられると評価した。国際線について、航空会社に即時の移転を迫らない点も妥当とした。</p><p>一方で、ACVの案には、国際線の移転の節目、両空港の便の配分比率、移転を終える時期が示されていないと指摘した。建設省はベトナム航空局（CAAV）に、航空会社の意見や各空港の能力を踏まえて、ACVと案を詰めるよう指示する。ACVには、サービス料金、新路線の支援、増便、賃料、宣伝、貨物輸送の育成などを含む優遇策の一括案を急いでつくるよう求めた。優遇策は公開・透明で、差別のないものとする。</p><h3>航空・物流の計画に影響</h3><p>ロンタイン空港はドンナイ省の約5,000ヘクタールに建設され、3期の総投資額は約160億ドル（約2.6兆円）にのぼる。2021年初めに着工した第1期の設計能力は、旅客が年2,500万人、貨物が年120万トンである。</p><p>開業の時期をめぐっては、外国の航空会社34社が2027〜28年冬ダイヤ以降の移転を求め、ベトナム航空、ベトジェット（Vietjet Air）、ベトラベル航空（Vietravel Airlines）の国内3社も運航開始の延期を求めていた。今回の報告は、その要望に沿う形となった。ただし政府の最終決定ではなく、移転の工程や優遇策の中身はこれから詰める段階である。</p><p>日本との路線を持つ航空会社や、ホーチミン市周辺に拠点を置く日系の物流企業にとっては、少なくとも2027年秋まではタンソンニャット空港を前提とした運用が続く見通しとなる。国際線の移転の時期が決まるまでには時間がかかるとみられ、優遇策の内容とあわせて今後の発表が注目される。</p>",
+      "dataFigure": "2027年10月",
+      "dataLabel": "ロンタイン空港の国内線運航開始の新たな案",
+      "dataSource": "ベトナム建設省の政府への報告（Báo Chính phủ・VnExpress が報道）、2026年12月18日",
+      "sources": [
+        {
+          "name": "Báo Chính phủ",
+          "title": "Bộ Xây dựng nói về đề xuất lùi mốc khai thác Sân bay Long Thành sang năm 2027",
+          "url": "https://baochinhphu.vn/bo-xay-dung-noi-ve-de-xuat-lui-moc-khai-thac-san-bay-long-thanh-sang-nam-2027-102261218185431799.htm",
+          "date": "2026-12-18"
+        },
+        {
+          "name": "VnExpress",
+          "title": "Đề xuất khai thác sân bay Long Thành từ tháng 10/2027",
+          "url": "https://vnexpress.net/de-xuat-khai-thac-san-bay-long-thanh-tu-thang-10-2027-5157750.html",
+          "date": "2026-12-18"
+        }
+      ],
+      "seoTitle": "ロンタイン空港、開業を2027年10月に延期する案",
+      "seoDescription": "ベトナム建設省は、ロンタイン国際空港の商業運航を2027年10月に遅らせるACVの案を妥当とし政府に報告した。当初は2026年12月24日に開業する予定だった。",
+      "tags": [
+        "ベトナム",
+        "ロンタイン国際空港",
+        "Long Thanh",
+        "ベトナム空港公社",
+        "ACV",
+        "建設省",
+        "タンソンニャット空港"
+      ],
+      "publishAt": "2026-12-20T08:10:00+09:00",
+      "language": "ja",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/vietnam-long-thanh-airport-opening-delay-october-2027-ministry-report.png"
+    },
     {
       "slug": "philippines-bsp-consumer-confidence-q4-2026-minus-33-8-percent",
       "title": "フィリピンの消費者信頼感、10〜12月期はマイナス33.8% 家計の物価予想は5.3%",
@@ -38186,126 +38407,6 @@
       "publishAt": "2026-11-20T08:00:00+09:00",
       "language": "ja",
       "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/thailand-loi-krathong-2026-domestic-trips-1-83-million-forecast.png"
-    },
-    {
-      "slug": "philippines-bsp-draft-risk-weights-retail-msme-basel-iii-nov-2026",
-      "title": "フィリピン中銀、個人・中小向け融資の資本負担を軽くする案 住宅ローンは担保比率で差",
-      "country": "フィリピン",
-      "category": "金融・市場",
-      "articleType": "analysis",
-      "lead": "フィリピン中央銀行（BSP）は、バーゼルIIIに沿った自己資本規制の更新案で、適格な個人向け融資のリスクウェイトを現行の100%から75%に下げる案をまとめた。中小企業向けも軽くする一方、借入比率の高い融資の負担は重くする。",
-      "summaryHtml": "<ul><li>BSPは、バーゼルIII基準に沿って銀行の自己資本規制を更新する通達案をまとめた。案であり、施行時期や意見募集の期限は報道に書かれていない（The Philippine Star）。</li><li>個人ローン、給与ローン、自動車ローンのうち適格なものは、リスクウェイトを現行の一般的な100%から75%に下げる案である。対象は借り手の残高合計が300万ペソ（約750万円）以下で、貸出先が十分に分散していることが条件となる（同）。</li><li>直近12か月、残高を期日どおり全額返済したカード利用者向けは45%を提案する。中小企業向けの適格なカード債権も45%、その他の正常な中小企業向け貸出は75%である（同）。</li><li>自己居住用の適格な住宅ローンは、現行の50%から、担保掛け目（LTV）が60%未満なら30%、100%超なら70%までの幅とする案で、不動産担保の認定価値を鑑定額の60%までとする上限は外す案である（同）。</li></ul>",
-      "bodyHtml": "<h3>リスクウェイトを細かく分ける見直し</h3><p>The Philippine Starによると、BSPの通達案は、バーゼルIII基準への更新の一環として、貸出の区分を、より細かくリスクに敏感なものにする。リスクウェイトとは、貸出残高のうち自己資本規制の計算に入れる割合である。低いほど、銀行が積む資本は少なくて済む。今回の案は決定ではなく、記事には施行時期も意見募集の期限も書かれていない。</p><h3>個人・中小企業は軽く、住宅は担保比率で差</h3><p>個人向けでは、個人ローン、給与ローン、自動車ローンの適格な分を75%とする。対象は借り手の残高合計が300万ペソ以下の貸出で、貸出先が十分に分散していることを条件とする。カードは、過去12か月の残高を期日どおり全額返済してきた利用者向けを45%とする案である。中小企業向けは、適格なカード債権を45%、その他の正常な貸出を75%とする。現行規則でも、条件を満たして分散された中小企業向けの貸出群には75%が適用されており、それ以外の中小企業向けは一般に100%の企業向けウェイトである。</p><p>住宅ローンは逆に、借入比率で差をつける。自己居住用の適格な住宅ローンは現行50%だが、案ではLTVが60%未満なら30%、100%超なら70%とする。借入比率の高い融資には高い資本負担がかかる。不動産担保については、認定する担保価値を鑑定額の60%までに抑えている現行の上限をなくす案も含まれる。</p><h3>緩和が続く流れの中で</h3><p>BSPは今年、貸出を後押しする規則の見直しを重ねてきた。Manila Bulletinによると、2月11日に出した通達で、信託・受託口座に対する準備預金の要件を0%にし、抵当証書や動産抵当証書の発行に対する準備の義務も外した。2025年2月には、ユニバーサル銀行・商業銀行の準備預金比率を200ベーシスポイント引き下げて5%にした。4月には、給与ベースの個人ローンの返済期間を5年までとする上限を、返済能力などを見て決める方式に改める案を示し、意見募集の期限は4月20日だった。同紙は、居住者向けの消費者ローンが1月に21.3%の伸びとなり、12月の21.5%から鈍ったと伝えている。</p><p>今回の案が実現すれば、個人・中小向けの貸出を増やす余地が銀行に生まれる可能性がある。ただし、住宅ローンは借入比率の高い融資ほど資本負担が増えるため、銀行が融資の条件を見直すかが注目される。フィリピンで個人・中小向けの金融や販売金融に関わる日系企業は、取引銀行の与信姿勢の変化を確認しておく必要がある。最終的な数字は、意見募集を経て変わる可能性がある。</p><p>円換算は、本紙の直近の記事と同じ1ペソ＝約2.49円で算出した。</p>",
-      "dataFigure": "75%",
-      "dataLabel": "適格な個人向け融資に提案されたリスクウェイト（現行は一般に100%）",
-      "dataSource": "The Philippine Star、2026年11月19日（BSPの通達案）",
-      "chart": {
-        "bars": [
-          {
-            "label": "現行一般",
-            "value": 100,
-            "display": "100%"
-          },
-          {
-            "label": "個人向け",
-            "value": 75,
-            "display": "75%"
-          },
-          {
-            "label": "カード",
-            "value": 45,
-            "display": "45%"
-          }
-        ]
-      },
-      "sources": [
-        {
-          "name": "The Philippine Star",
-          "title": "BSP eyes lower capital charges for consumer, MSME loans",
-          "url": "https://www.philstar.com/business/2026/11/19/2571081/bsp-eyes-lower-capital-charges-consumer-msme-loans",
-          "date": "2026-11-19"
-        },
-        {
-          "name": "Manila Bulletin",
-          "title": "BSP cuts bank 'safety buffers' to make lending, investing easier",
-          "url": "https://mb.com.ph/2026/02/12/bsp-cuts-bank-safety-buffers-to-make-lending-investing-easier",
-          "date": "2026-02-12"
-        },
-        {
-          "name": "Manila Bulletin",
-          "title": "BSP shifts from 5-year loan cap to risk-based lending framework",
-          "url": "https://mb.com.ph/2026/04/10/bsp-shifts-from-5-year-loan-cap-to-risk-based-lending-framework",
-          "date": "2026-04-10"
-        }
-      ],
-      "seoTitle": "比中銀、個人・中小向け融資の資本負担軽減案",
-      "seoDescription": "フィリピン中央銀行はバーゼルIII対応の更新案で、適格な個人向け融資のリスクウェイトを100%から75%に下げる案を示した。中小向けも軽くし、住宅ローンは担保比率で差をつける。",
-      "tags": [
-        "フィリピン",
-        "BSP",
-        "バーゼルIII",
-        "リスクウェイト",
-        "中小企業融資",
-        "住宅ローン",
-        "自己資本規制"
-      ],
-      "publishAt": "2026-11-20T07:30:00+09:00",
-      "language": "ja",
-      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/philippines-bsp-draft-risk-weights-retail-msme-basel-iii-nov-2026.png"
-    },
-    {
-      "slug": "thailand-agriculture-ministry-us-farm-access-review-nov-2026",
-      "title": "タイ農業省、米国産農産品の市場開放の影響を精査 19日に省内会合、豚肉と飼料に懸念",
-      "country": "タイ",
-      "category": "貿易・物流",
-      "articleType": "news",
-      "lead": "タイのスリヤ農業・協同組合相は、17日の米タイ共同声明を受け、米国産農産品の市場開放が国内に与える影響を省内で精査させる。19日に会合を開く。トランプ米大統領は、タイが約26億ドル（約414億円）の米農産品を追加購入すると主張している。",
-      "summaryHtml": "<ul><li>米国のトランプ大統領とタイのアヌティン首相（Anutin Charnvirakul）は11月17日、ASEAN首脳会議の合間にマニラで貿易に関する共同声明に署名した（AFP）。</li><li>トランプ氏は、タイが約26億ドルの米農産品を追加購入し、自動車、医療機器、医薬品、エタノール、鶏肉の非関税障壁を取り除くと表明した。豚肉、トウモロコシ、大豆への言及はない（AFP、Feedstuffs）。</li><li>スリヤ農業・協同組合相（Suriya Jungrungreangkit）は傘下の全機関に影響評価を命じ、省は19日に会合を開く。懸念品目は豚肉、飼料、エネルギー作物である（The Nation）。</li><li>スパチー副首相兼商務相（Suphajee Suthumpun）は18日、タイは米国製品の関税をすべて撤廃したわけではないと述べた（同）。</li><li>最終合意までには公聴会、国会審議、法令の改正といった国内手続きが残る（同）。</li></ul>",
-      "bodyHtml": "<h3>共同声明の中身と、数字の食い違い</h3><p>AFPによると、トランプ米大統領とアヌティン首相は17日、第49回ASEAN首脳会議に合わせてマニラで貿易に関する共同声明に署名した。トランプ氏は、タイが約26億ドルの米農産品を追加で購入し、米国製品への関税をすべて撤廃し、自動車、医療機器、医薬品、エタノール、鶏肉に関する非関税障壁を大幅に取り除くと述べた。これは米側の説明である。Feedstuffsも同じ内容を伝えており、豚肉、トウモロコシ、大豆は挙げられていない。一方、The Nationは26億ドルを年間の商業購入の見込みと書く。AFPとFeedstuffsは期間を示しておらず、確認した出典だけでは「年間」かどうかは判断できない。関税の範囲も、トランプ氏の「すべて」に対し、2025年10月の枠組みでは米国製品の99%とされていた（Feedstuffs）。</p><h3>農業省が懸念する品目</h3><p>The Nationによると、スリヤ農業・協同組合相は傘下の全機関に、米国産農産品への市場開放の影響を評価するよう命じた。省は19日に会合を開く。懸念として挙がるのは豚肉、飼料、エネルギー作物である。タイは従来、成長促進剤を使った米国産豚肉に反対してきたという。同紙が17日の署名前に報じた記事では、米国がタイに求める5項目の一つが農業分野で、米農務省食品安全検査局（FSIS）が認定した食肉・家禽の輸入許可の迅速化、ラクトパミンの規制、蒸留穀物かす（DDGS）に関する規則の見直しが含まれていた。タイ側が譲れない線として、スパチー副首相兼商務相は、成長促進剤を使った豚肉の衛生・植物検疫基準、安全保障、投資を挙げている。</p><h3>関税の行方と日系企業への影響</h3><p>The Nationの事前報道は、これらの交渉が米国の提案する19%の相互関税とセットで進んでいると伝えた。AFPは、2025年の枠組みが19%の基本関税を想定していたと書き、7月には強制労働の調査の一環として、タイからの輸入に12.5%の関税が課されたと報じる。調査は約60の国・地域が対象である。スパチー副首相は、米国がタイ最大の輸出市場で、2025年の輸出額は2兆3,700億バーツ（約11兆円）、約125万人の雇用に結びつくと説明した（The Nation）。AFPによれば、昨年のタイの対米貿易黒字は717億ドル（約11兆4,000億円）で、米側のデータによる。</p><p>日系企業にとっては、タイを拠点に米国向けへ出荷する製造業ほど、最終的な関税率が採算に響くとみられる。農産品の市場開放は、食品、飼料、畜産に関わる企業の調達や競争環境を変える可能性もある。ただし、品目別の関税や数量は公表されておらず、トランプ氏の説明と、タイが国内手続きを経て確定する内容が一致するかは今後の焦点である。アヌティン首相は最終合意が近く整うと述べたとAFPは伝えている。</p><p>円換算は、本紙の直近の記事と同じく、日本銀行が公表した11月17日の円相場（1ドル＝約159.3円）と、1バーツ＝約4.7円を用いた。</p>",
-      "dataFigure": "26億ドル",
-      "dataLabel": "トランプ氏が示したタイの米農産品の追加購入額（約414億円）",
-      "dataSource": "AFP（Kuwait Times転載）、2026年11月17日",
-      "sources": [
-        {
-          "name": "The Nation",
-          "title": "Thailand sets Nov 19 review of US farm import plan worth US$2.6bn a year",
-          "url": "https://www.nationthailand.com/business/trade/40073659",
-          "date": "2026-11-19"
-        },
-        {
-          "name": "AFP（Kuwait Times）",
-          "title": "US, Thailand ink trade statement",
-          "url": "https://kuwaittimes.com/article/53853/business/us-thailand-ink-trade-statement/",
-          "date": "2026-11-17"
-        },
-        {
-          "name": "Feedstuffs",
-          "title": "U.S. and Thailand advance trade agreement",
-          "url": "https://www.feedstuffs.com/policy/u-s-and-thailand-advance-trade-agreement",
-          "date": "2026-11-17"
-        },
-        {
-          "name": "The Nation",
-          "title": "Thailand weighs five US demands tied to 19% tariff ahead of Nov 17 statement",
-          "url": "https://www.nationthailand.com/business/trade/40073584",
-          "date": "2026-11-17"
-        }
-      ],
-      "seoTitle": "タイ農業省、米農産品の開放影響を精査",
-      "seoDescription": "タイ農業省は17日の米タイ共同声明を受け、米国産農産品の市場開放の影響を19日に協議する。豚肉や飼料が懸念。26億ドル購入の数字の食い違いも整理した。",
-      "tags": [
-        "タイ",
-        "米タイ共同声明",
-        "アヌティン首相",
-        "スリヤ農業相",
-        "スパチー副首相",
-        "相互関税",
-        "豚肉",
-        "農産品"
-      ],
-      "publishAt": "2026-11-20T07:00:00+09:00",
-      "language": "ja",
-      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/thailand-agriculture-ministry-us-farm-access-review-nov-2026.png"
     }
   ]
 }
