@@ -11,9 +11,12 @@ export async function GET(request: Request) {
 
   let step: 1 | 2 = 1;
   if (canRegister()) {
-    const result = await registerReader(link);
-    if (!result.ok) return NextResponse.redirect(to("/novel/?status=error"), 303);
-    step = result.step;
+    // Resend への記録に失敗しても、リンクを押した人には読ませる（失敗はログに残る）
+    try {
+      step = (await registerReader(link)).step;
+    } catch (e) {
+      console.error("novel verify: register failed", e);
+    }
   }
   // 同じ端末で既に3つの質問に答えていれば、それを引き継ぐ
   const current = readReader((await cookies()).get(READER_COOKIE)?.value);

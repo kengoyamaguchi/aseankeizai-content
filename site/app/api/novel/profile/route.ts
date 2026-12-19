@@ -16,8 +16,13 @@ export async function POST(request: Request) {
   if (problems.length === 0 || !industry || !role) {
     return NextResponse.json({ error: "3つの質問すべてに答えてください。" }, { status: 400 });
   }
-  if (canRegister() && !(await saveProfile(reader.email, { problems, industry, role }))) {
-    return NextResponse.json({ error: "保存できませんでした。時間をおいてお試しください。" }, { status: 502 });
+  // 保存に失敗しても読ませる（失敗はログに残る。読者を止めないことを優先する）
+  if (canRegister()) {
+    try {
+      if (!(await saveProfile(reader.email, { problems, industry, role }))) console.error("novel profile: not saved", reader.email.split("@")[1]);
+    } catch (e) {
+      console.error("novel profile: save failed", e);
+    }
   }
   const res = NextResponse.json({ ok: true });
   res.cookies.set(READER_COOKIE, readerCookie({ email: reader.email, step: 2 }), cookieOptions);
