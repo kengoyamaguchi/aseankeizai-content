@@ -1,0 +1,47 @@
+{
+  "slug": "indonesia-ojk-suspends-supra-sekuritas-2-years-dssa-trading-idx-halt",
+  "language": "ja",
+  "title": "インドネシアOJK、スプラ証券の仲介業務を2年凍結 DSSA株の取引巡り",
+  "country": "インドネシア",
+  "category": "金融・市場",
+  "articleType": "news",
+  "lead": "インドネシア金融サービス庁（OJK）は12月18日、スプラ証券（Supra Sekuritas Indonesia）の証券売買仲介業務を2年間凍結する処分を発表した。DSSA株の取引の検査で、海外顧客の注文の扱いや内部統制に問題があったとした。インドネシア証券取引所は同日、同社の取引を止めた。",
+  "summaryHtml": "<ul><li>OJKは12月18日付の発表で、スプラ証券の証券売買仲介業務を2年間凍結した。</li><li>DSSA（ディアン・スワスティカ・セントサ）株の取引の監督・検査の結果で、海外顧客の注文サービスに関する規則の不遵守、2024〜2026年の内部統制の弱さ、承認を得ない取締役の職務代行を挙げた。</li><li>個人3人にも免許の取り消しまたは停止を命じ、うち2人には5〜10年の就任・顧客化の禁止を科した。</li><li>インドネシア証券取引所は同日の後場から、追って通知するまで同社の取引を停止した。</li><li>OJKはほかの関係者の検査も続けるとしている。</li></ul>",
+  "bodyHtml": "<h3>会社単位で2年の業務凍結</h3><p>OJKの12月18日付の報道発表によると、処分のきっかけはDSSA（PT Dian Swastatika Sentosa Tbk）株の取引に関する監督と検査だ。OJKは、スプラ証券が海外顧客の売買注文の受け付けに関する規則（POJK 8/2023）を守っていなかったこと、2024年から2026年にかけて内部統制が弱かったこと、OJKの承認を得ないまま職務代行の取締役のもとで証券売買仲介業者（PPE）の業務を続けたことを認定した。</p><p>処分は会社と個人の両方に及ぶ。会社にはPPE業務の2年間の凍結を命じた。個人では、1人の引受・投資運用の担当者の免許（WPEE・WMI）を取り消し、資本市場、デリバティブ、カーボン取引所の分野で10年間、役職や顧客になることを禁じた。証券仲介の担当者1人は免許（WPPE）の取り消しと5年間の禁止、社長の職務を代行していた1人は免許の6か月の停止とした。発表文には罰金などの金額は書かれていない。</p><h3>取引所は即日停止</h3><p>経済紙コンタン（Kontan）とCNBCインドネシアによると、インドネシア証券取引所（BEI）は12月18日の第2セッションから、スプラ証券（会員コードSS）の取引を「追って通知があるまで」止めた。取引所規則に基づく措置だという。</p><h3>取引の監視を強める当局</h3><p>今回の処分は、海外の顧客から注文を受ける経路の管理に焦点を当てた点が特徴で、外国人の売買を仲介する証券会社には、顧客確認や内部統制の手続きを見直す動きが広がるとみられる。</p><p>インドネシアの株式に投資する日本の投資家や、現地で証券業を営む日系の金融機関にとっても、海外からの注文の扱いに関する規則の運用が厳しくなる可能性がある点は注目される。OJKは他の関係者についても検査を続けるとしており、処分がほかの証券会社に広がるかが焦点になる。</p>",
+  "dataFigure": "2年",
+  "dataLabel": "OJKがスプラ証券の仲介業務を凍結する期間",
+  "dataSource": "インドネシア金融サービス庁（OJK）、2026年12月18日",
+  "sources": [
+    {
+      "name": "OJK",
+      "title": "OJK Sanksi PT Supra Sekuritas Indonesia dan Pihak Terkait",
+      "url": "https://ojk.go.id/id/berita-dan-kegiatan/siaran-pers/Pages/OJK-Sanksi-PT-Supra-Sekuritas-Indonesia-dan-Pihak-Terkait.aspx",
+      "date": "2026-12-18"
+    },
+    {
+      "name": "Kontan",
+      "title": "BEI Bekukan Aktivitas Perdagangan Supra Sekuritas Indonesia Mulai 18 Desember 2026",
+      "url": "https://investasi.kontan.co.id/news/bei-bekukan-aktivitas-perdagangan-supra-sekuritas-indonesia-mulai-18-desember-2026",
+      "date": "2026-12-18"
+    },
+    {
+      "name": "CNBC Indonesia",
+      "title": "OJK Bekukan Supra Sekuritas Gegara Transaksi Saham DSSA",
+      "url": "https://www.cnbcindonesia.com/market/20261218201958-17-795552/ojk-bekukan-supra-sekuritas-gegara-transaksi-saham-dssa",
+      "date": "2026-12-18"
+    }
+  ],
+  "seoTitle": "OJK、スプラ証券の業務を2年凍結",
+  "seoDescription": "インドネシア金融サービス庁はDSSA株の取引の検査を受け、スプラ証券の証券売買仲介業務を2年間凍結した。取引所も同日、同社の取引を止めた。",
+  "tags": [
+    "インドネシア",
+    "OJK",
+    "金融サービス庁",
+    "スプラ証券",
+    "Supra Sekuritas",
+    "DSSA",
+    "インドネシア証券取引所"
+  ],
+  "publishAt": "2026-12-19T22:20:00+09:00",
+  "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/indonesia-ojk-suspends-supra-sekuritas-2-years-dssa-trading-idx-halt.png"
+}

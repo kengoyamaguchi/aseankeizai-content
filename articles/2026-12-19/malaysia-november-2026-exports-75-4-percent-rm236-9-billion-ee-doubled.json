@@ -1,0 +1,60 @@
+{
+  "slug": "malaysia-november-2026-exports-75-4-percent-rm236-9-billion-ee-doubled",
+  "language": "ja",
+  "title": "マレーシアの11月輸出、75.4%増の2,369億リンギ 電気・電子製品が倍増",
+  "country": "マレーシア",
+  "category": "貿易・物流",
+  "articleType": "news",
+  "lead": "マレーシア統計局（DOSM）が12月18日に公表した11月の貿易統計で、輸出は前年同月比75.4%増の2,369億リンギ（約9.2兆円）となった。電気・電子製品の輸出が前年同月の約2倍に膨らみ、貿易黒字は420億リンギ（約1.6兆円）に広がった。",
+  "summaryHtml": "<ul><li>11月の輸出は2,369億リンギで前年同月比75.4%増、輸入は1,949億リンギで51.3%増だった。</li><li>貿易黒字は420億リンギで、前年同月の62億リンギから大きく増えた。総貿易額は4,318億リンギで63.6%増。</li><li>電気・電子製品の輸出は1,227.2億リンギで、前年同月の587.9億リンギの約2倍になった。</li><li>輸出の増加を主導したのは米国、シンガポール、台湾、中国向けだった。</li><li>ケナンガ投資銀行は2026年の輸出の伸びの予想を40%から42%に引き上げた。</li></ul>",
+  "bodyHtml": "<h3>輸出の8割が国内生産品</h3><p>マレーシア統計局（Department of Statistics Malaysia、DOSM）によると、11月の輸出2,369億リンギ（約9.2兆円）のうち、国内で生産した品の輸出は1,878億リンギで78.4%増え、全体の79.3%を占めた。再輸出は491億リンギで65%増えた。輸入は1,949億リンギ（約7.6兆円）で51.3%増。輸入の内訳では、中間財が1,081億リンギで62.8%増と伸びが大きく、資本財は19.4%増、消費財は9.7%増にとどまった。</p><p>英字紙ザ・スター（The Star）によると、品目別では電気・電子製品が1,227.2億リンギ（約4.8兆円）と、前年同月の587.9億リンギから約2倍になった。石油製品は179億リンギで前年同月の90.1億リンギからほぼ倍増し、光学・科学機器は32.6%増、機械・設備・部品は30.3%増、パーム油・パーム油製品は28.4%増だった。</p><h3>1〜11月の黒字は3,175億リンギ</h3><p>ザ・スターによると、1〜11月の総貿易額は3.8兆リンギで36%増え、貿易黒字は3,175億リンギと136.1%増えた。国営ベルナマ通信（Bernama）によると、ケナンガ投資銀行（Kenanga Investment Bank）は、1〜11月の輸出が累計で40.7%増えたことを受け、2026年の輸出の伸びの予想を40%から42%に引き上げた。同行はリスクとして、AI関連の投資の鈍化と米国の貿易政策の不透明感を挙げた。MBSB投資銀行（MBSB Investment Bank）は、2027年は貿易の伸びが鈍るとみている。</p><h3>AI需要の波に乗る供給網</h3><p>輸出の伸びは、データセンター向けの半導体やサーバー関連の需要に支えられているとみられる。輸入で中間財が大きく伸びたことは、部品を輸入して組み立て、輸出する流れが強まっていることを示す。マレーシアで電子部品を生産する日系企業にとっては、受注の追い風が続く一方、前年の水準が高くなる2027年には伸び率が落ちる可能性がある。米国の関税の行方とAI投資の勢いが、来年の貿易を左右する焦点となる。次の12月分の統計は2027年1月20日に公表される予定だ。</p>",
+  "dataFigure": "75.4%",
+  "dataLabel": "11月の輸出の前年同月比の伸び",
+  "dataSource": "マレーシア統計局、2026年12月18日",
+  "chart": {
+    "bars": [
+      {
+        "label": "前年11月",
+        "value": 587.9,
+        "display": "587.9億"
+      },
+      {
+        "label": "今年11月",
+        "value": 1227.2,
+        "display": "1,227.2億"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "name": "Department of Statistics Malaysia",
+      "title": "Malaysia External Trade Statistics, November 2026",
+      "url": "https://www.dosm.gov.my/portal-main/release-content/monthly-external-trade-statistics-nov2026",
+      "date": "2026-12-18"
+    },
+    {
+      "name": "The Star",
+      "title": "Malaysia records 75% surge in exports in November",
+      "url": "https://www.thestar.com.my/business/business-news/2026/12/18/malaysia-records-75-surge-in-exports-in-november",
+      "date": "2026-12-18"
+    },
+    {
+      "name": "Bernama",
+      "title": "Kenanga Investment Raises Malaysia's 2026 Export Growth Forecast To 42 Pct",
+      "url": "https://www.bernama.com/en/news.php?id=2649703",
+      "date": "2026-12-18"
+    }
+  ],
+  "seoTitle": "マレーシア11月輸出75.4%増",
+  "seoDescription": "マレーシアの11月の輸出は前年同月比75.4%増の2,369億リンギ（約9.2兆円）。電気・電子製品が約2倍に伸び、貿易黒字は420億リンギに広がった。",
+  "tags": [
+    "マレーシア",
+    "貿易統計",
+    "マレーシア統計局",
+    "DOSM",
+    "電気・電子製品",
+    "ケナンガ投資銀行"
+  ],
+  "publishAt": "2026-12-19T22:40:00+09:00",
+  "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/malaysia-november-2026-exports-75-4-percent-rm236-9-billion-ee-doubled.png"
+}

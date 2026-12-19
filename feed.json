@@ -1,7 +1,308 @@
 {
-  "generatedAt": "2026-12-19T19:27:49+09:00",
+  "generatedAt": "2026-12-19T21:33:40+09:00",
   "site": "東南アジア経済新聞",
   "articles": [
+    {
+      "slug": "singapore-seedly-myrepublic-moneymax-data-breaches-pdpc-warns",
+      "language": "ja",
+      "title": "シンガポールでSeedlyとMyRepublicが情報流出 PDPCは執行強化を警告",
+      "country": "シンガポール",
+      "category": "IT・スタートアップ",
+      "articleType": "news",
+      "lead": "シンガポールで、個人金融サイトのSeedlyと通信会社MyRepublicが12月中旬に不正アクセスを受け、顧客の個人情報が流出したと公表した。質屋大手のMoneyMaxも不正アクセスを開示した。個人情報保護委員会（PDPC）は、対策を怠る組織にはより厳しい執行で臨むと警告した。",
+      "summaryHtml": "<ul><li>Seedlyは12月15日に不正アクセスを見つけ、利用者の氏名・メールアドレス・電話番号が流出したと12月18日に公表した。過去の家計簿機能の利用者は、口座残高や取引記録が流出したおそれがある。</li><li>MyRepublicは12月14日に顧客サポートのシステムへの不正アクセスを確認した。氏名、身分証番号（NRIC/FIN）、電話番号、メールアドレスが流出した。</li><li>SGX上場の質屋MoneyMaxは12月16日に不正アクセスを把握し、12月18日に取引所に届け出た。個人データが見られたかは調査中としている。</li><li>PDPCは、最新の勧告があるのに対策を取らない組織はより厳しい執行を覚悟すべきだと述べた。</li><li>サイバーセキュリティ庁（CSA）は11月、9月以降の月平均のインシデント報告が1〜8月の3倍だと述べていた。</li></ul>",
+      "bodyHtml": "<h3>家計簿のデータが残っていた</h3><p>個人金融の情報サイト、シードリー（Seedly）が自社サイトで公表した声明によると、同社は12月15日に不正アクセスを見つけ、同日中に封じ込めた。対象者すべての氏名、メールアドレス、電話番号が流出した。以前に提供していた家計簿の機能で銀行や保険会社の口座を連携していた利用者は、口座の名称・種類・残高、取引の日付・金額・内容が流出したおそれがあり、口座番号やマスク済みのカード番号が含まれた可能性もある。パスワードが流出した形跡はないとしている。</p><p>英字紙ストレーツ・タイムズ（The Straits Times）によると、影響を受けた人数は明らかになっていない。Seedlyはアプリの終了を2025年に告知し、家計簿のデータは2026年3月31日以降に削除すると説明していた。同社は銀行・保険会社との連携を止め、PDPCに届け出た。CSAは12月19日に対策の助言を送ったとしている。</p><h3>通信と質屋でも</h3><p>同紙によると、通信会社マイリパブリック（MyRepublic）は12月14日午前に顧客サポートのシステムへの不正アクセスを確認し、同日中に封じ込めた。流出したのは現在と過去の顧客の氏名、国民・外国人の身分証番号（NRIC/FIN）、電話番号、メールアドレスで、20人未満は提出した書類も流出した。決済カードや銀行の情報、パスワードは含まれないとしている。PDPCへの届け出は12月17日だった。</p><p>シンガポールのニュース局CNAによると、シンガポール取引所（SGX）に上場する質屋のマネーマックス（MoneyMax）は、12月16日に不正アクセスを把握したと取引所に届け出た。該当するサーバーを切り離し、外部の専門家を起用して、個人データが閲覧されたかを調べている。事業への重大な影響はないとしている。</p><h3>当局は執行の強化を示唆</h3><p>ストレーツ・タイムズによると、PDPCは12月19日、最新の勧告があるのに対策を取らない組織は、より厳しい執行を受けると考えるべきだと述べた。対応が難しい組織には、データベースをネットにつながない状態にするか、持っている個人データを減らすよう促した。CSAは11月の声明で、9月以降の月平均のインシデント報告が1〜8月の3倍に増えたとしていた。</p><p>今回の例は、サービスを終えた後も古いデータが残っていたことや、顧客サポートの窓口が狙われたことを示している。シンガポールに拠点を置く日系企業にとっても、使わなくなった顧客データの削除や、委託先を含む窓口のシステムの点検を急ぐ必要が高まっているとみられる。PDPCが今後どのような処分を出すかが注目される。</p>",
+      "dataFigure": "3倍",
+      "dataLabel": "9月以降の月平均のインシデント報告（1〜8月比）",
+      "dataSource": "シンガポール・サイバーセキュリティ庁の11月の声明（ストレーツ・タイムズ、CNA、2026年12月19日報道）",
+      "sources": [
+        {
+          "name": "Seedly",
+          "title": "Statement from Seedly on a cybersecurity incident",
+          "url": "https://seedly.sg/posts/statement-from-seedly-on-a-cybersecurity-incident",
+          "date": "2026-12-18"
+        },
+        {
+          "name": "The Straits Times",
+          "title": "Seedly hit by data breach; some users' financial account details, personal information exposed",
+          "url": "https://www.straitstimes.com/singapore/seedly-hit-by-data-breach-some-users-financial-account-details-personal-information-exposed",
+          "date": "2026-12-19"
+        },
+        {
+          "name": "The Straits Times",
+          "title": "Personal info of MyRepublic customers exposed in cybersecurity breach; no payment data affected",
+          "url": "https://www.straitstimes.com/singapore/personal-info-of-some-myrepublic-customers-accessed-in-security-breach",
+          "date": "2026-12-19"
+        },
+        {
+          "name": "CNA",
+          "title": "MoneyMax, Beyond The Vines among latest Singapore businesses to report cybersecurity incidents",
+          "url": "https://www.channelnewsasia.com/singapore/moneymax-beyond-vines-angra-wines-spirits-cybersecurity-6726696",
+          "date": "2026-12-19"
+        }
+      ],
+      "seoTitle": "シンガポールで情報流出相次ぐ",
+      "seoDescription": "シンガポールでSeedlyとMyRepublicが不正アクセスによる個人情報の流出を公表し、MoneyMaxも不正アクセスを開示した。PDPCは対策を怠る組織への執行強化を警告した。",
+      "tags": [
+        "シンガポール",
+        "Seedly",
+        "MyRepublic",
+        "MoneyMax",
+        "個人情報保護委員会",
+        "PDPC",
+        "サイバーセキュリティ"
+      ],
+      "publishAt": "2026-12-19T22:50:00+09:00",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/singapore-seedly-myrepublic-moneymax-data-breaches-pdpc-warns.png"
+    },
+    {
+      "slug": "malaysia-november-2026-exports-75-4-percent-rm236-9-billion-ee-doubled",
+      "language": "ja",
+      "title": "マレーシアの11月輸出、75.4%増の2,369億リンギ 電気・電子製品が倍増",
+      "country": "マレーシア",
+      "category": "貿易・物流",
+      "articleType": "news",
+      "lead": "マレーシア統計局（DOSM）が12月18日に公表した11月の貿易統計で、輸出は前年同月比75.4%増の2,369億リンギ（約9.2兆円）となった。電気・電子製品の輸出が前年同月の約2倍に膨らみ、貿易黒字は420億リンギ（約1.6兆円）に広がった。",
+      "summaryHtml": "<ul><li>11月の輸出は2,369億リンギで前年同月比75.4%増、輸入は1,949億リンギで51.3%増だった。</li><li>貿易黒字は420億リンギで、前年同月の62億リンギから大きく増えた。総貿易額は4,318億リンギで63.6%増。</li><li>電気・電子製品の輸出は1,227.2億リンギで、前年同月の587.9億リンギの約2倍になった。</li><li>輸出の増加を主導したのは米国、シンガポール、台湾、中国向けだった。</li><li>ケナンガ投資銀行は2026年の輸出の伸びの予想を40%から42%に引き上げた。</li></ul>",
+      "bodyHtml": "<h3>輸出の8割が国内生産品</h3><p>マレーシア統計局（Department of Statistics Malaysia、DOSM）によると、11月の輸出2,369億リンギ（約9.2兆円）のうち、国内で生産した品の輸出は1,878億リンギで78.4%増え、全体の79.3%を占めた。再輸出は491億リンギで65%増えた。輸入は1,949億リンギ（約7.6兆円）で51.3%増。輸入の内訳では、中間財が1,081億リンギで62.8%増と伸びが大きく、資本財は19.4%増、消費財は9.7%増にとどまった。</p><p>英字紙ザ・スター（The Star）によると、品目別では電気・電子製品が1,227.2億リンギ（約4.8兆円）と、前年同月の587.9億リンギから約2倍になった。石油製品は179億リンギで前年同月の90.1億リンギからほぼ倍増し、光学・科学機器は32.6%増、機械・設備・部品は30.3%増、パーム油・パーム油製品は28.4%増だった。</p><h3>1〜11月の黒字は3,175億リンギ</h3><p>ザ・スターによると、1〜11月の総貿易額は3.8兆リンギで36%増え、貿易黒字は3,175億リンギと136.1%増えた。国営ベルナマ通信（Bernama）によると、ケナンガ投資銀行（Kenanga Investment Bank）は、1〜11月の輸出が累計で40.7%増えたことを受け、2026年の輸出の伸びの予想を40%から42%に引き上げた。同行はリスクとして、AI関連の投資の鈍化と米国の貿易政策の不透明感を挙げた。MBSB投資銀行（MBSB Investment Bank）は、2027年は貿易の伸びが鈍るとみている。</p><h3>AI需要の波に乗る供給網</h3><p>輸出の伸びは、データセンター向けの半導体やサーバー関連の需要に支えられているとみられる。輸入で中間財が大きく伸びたことは、部品を輸入して組み立て、輸出する流れが強まっていることを示す。マレーシアで電子部品を生産する日系企業にとっては、受注の追い風が続く一方、前年の水準が高くなる2027年には伸び率が落ちる可能性がある。米国の関税の行方とAI投資の勢いが、来年の貿易を左右する焦点となる。次の12月分の統計は2027年1月20日に公表される予定だ。</p>",
+      "dataFigure": "75.4%",
+      "dataLabel": "11月の輸出の前年同月比の伸び",
+      "dataSource": "マレーシア統計局、2026年12月18日",
+      "chart": {
+        "bars": [
+          {
+            "label": "前年11月",
+            "value": 587.9,
+            "display": "587.9億"
+          },
+          {
+            "label": "今年11月",
+            "value": 1227.2,
+            "display": "1,227.2億"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "name": "Department of Statistics Malaysia",
+          "title": "Malaysia External Trade Statistics, November 2026",
+          "url": "https://www.dosm.gov.my/portal-main/release-content/monthly-external-trade-statistics-nov2026",
+          "date": "2026-12-18"
+        },
+        {
+          "name": "The Star",
+          "title": "Malaysia records 75% surge in exports in November",
+          "url": "https://www.thestar.com.my/business/business-news/2026/12/18/malaysia-records-75-surge-in-exports-in-november",
+          "date": "2026-12-18"
+        },
+        {
+          "name": "Bernama",
+          "title": "Kenanga Investment Raises Malaysia's 2026 Export Growth Forecast To 42 Pct",
+          "url": "https://www.bernama.com/en/news.php?id=2649703",
+          "date": "2026-12-18"
+        }
+      ],
+      "seoTitle": "マレーシア11月輸出75.4%増",
+      "seoDescription": "マレーシアの11月の輸出は前年同月比75.4%増の2,369億リンギ（約9.2兆円）。電気・電子製品が約2倍に伸び、貿易黒字は420億リンギに広がった。",
+      "tags": [
+        "マレーシア",
+        "貿易統計",
+        "マレーシア統計局",
+        "DOSM",
+        "電気・電子製品",
+        "ケナンガ投資銀行"
+      ],
+      "publishAt": "2026-12-19T22:40:00+09:00",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/malaysia-november-2026-exports-75-4-percent-rm236-9-billion-ee-doubled.png"
+    },
+    {
+      "slug": "vietnam-hateco-deep-c-song-chanh-3-port-quang-ninh-groundbreaking",
+      "language": "ja",
+      "title": "ベトナム・クアンニン省でソンチャイン3港に着工 投資額3兆8,228億ドン",
+      "country": "ベトナム",
+      "category": "貿易・物流",
+      "articleType": "news",
+      "lead": "ベトナムのハテコ・グループ（Hateco）を中心とする企業連合は12月18日、北部クアンニン省でソンチャイン3港の起工式を開いた。工業団地開発のディープC（DEEP C）も式に加わった。総投資額は約3兆8,228億ドン（約233億円）で、2028年1〜3月期に一部の稼働をめざす。工業団地と港を結び、北部の物流の受け皿を広げる。",
+      "summaryHtml": "<ul><li>ソンチャイン3港はクアンニン省クアンイエン沿岸経済区に建設し、面積は約124.65ヘクタール、総投資額は約3兆8,228億ドン。</li><li>全体で6バース、全長約1,560メートル、5万重量トン級の船に対応し、年間の取扱能力は約1,200万トンを計画する。</li><li>第1期は3バースで年約600万トン、2028年1〜3月期の稼働予定。第2期は2030年、第3期は2035年の1〜3月期。</li><li>同じ日に、隣接するバクティエンフォン工業団地の港湾も事業を始めた。液体貨物と一般貨物のバースを備える。</li></ul>",
+      "bodyHtml": "<h3>3段階で年1,200万トン</h3><p>ベトナム共産党機関紙ニャンザン（Nhân Dân）と商工省系のコントゥオン（Công Thương）紙によると、ソンチャイン3港（Cảng Sông Chanh 3）は、ハテコ・グループ（Hateco Group）、バクティエンフォン工業団地の運営会社、香港のインフラ・アジア・インベストメント（Infra Asia Investment）の3社の連合が出資する。総投資額は約3兆8,228億ドン（約233億円）で、報道では約1.5億ドルと伝えられた。</p><p>計画では、全体で6バース、全長約1,560メートルを整え、5万重量トン級までの船を受け入れる。年間の取扱能力は約1,200万トンだ。第1期は3バース（約780メートル）で年約600万トンを扱い、2028年1〜3月期の稼働を予定する。第2期は2030年1〜3月期、第3期は2035年1〜3月期とされる。第3期の中身は報道に示されていない。</p><h3>工業団地と港を一体で運営</h3><p>英字紙ベトナム・インベストメント・レビュー（VIR）によると、起工式と同じ日に、バクティエンフォン工業団地の港湾も事業を始めた。液体貨物（LPG、LNG、石油製品、化学品）向けの350メートルのバースで年約250万トン、コンテナやばら積みの一般貨物向けの3バース（計860メートル）で年約750万トンを扱う計画で、航路の水深はいずれも9.5メートルとされる。</p><p>ディープCはベルギー系の工業団地開発会社で、1997年からベトナムで事業を行い、ハイフォンとクアンニンで5つの工業団地、計約3,400ヘクタールを運営している。式にはハテコのホアン・ディン・トゥアン（Hoàng Đình Tuấn）社長、ディープCのブルーノ・ジャスパート（Bruno Jaspaert）最高経営責任者らが出席した。</p><h3>北部の製造拠点の物流を補う</h3><p>北部のハイフォンとクアンニンには電子部品や自動車部品の工場が集まり、日系企業も多く進出している。工業団地の隣に港を持てば、部材の輸入と製品の輸出の陸送を短くでき、物流の費用と時間を減らす効果が見込まれる。一方で、北部には既存の港湾も多く、どれだけの船会社や荷主を呼び込めるかが今後の焦点となる。第1期の稼働まで約2年あり、工事の進み具合が注目される。</p>",
+      "dataFigure": "1,200万トン",
+      "dataLabel": "ソンチャイン3港の計画上の年間取扱能力",
+      "dataSource": "ニャンザン、2026年12月18日",
+      "sources": [
+        {
+          "name": "Nhân Dân",
+          "title": "Gần 150 triệu USD đầu tư dự án Cảng sông Chanh 3",
+          "url": "https://nhandan.vn/gan-150-trieu-usd-dau-tu-du-an-cang-song-chanh-3-post1011385.html",
+          "date": "2026-12-18"
+        },
+        {
+          "name": "Báo Công Thương",
+          "title": "Khởi công Cảng Sông Chanh 3, triển khai hệ thống cảng Bắc Tiền Phong",
+          "url": "https://congthuong.vn/khoi-cong-cang-song-chanh-3-trien-khai-he-thong-cang-bac-tien-phong-485752.html",
+          "date": "2026-12-18"
+        },
+        {
+          "name": "Vietnam Investment Review",
+          "title": "Hateco and DEEP C join forces to develop strategic port cluster",
+          "url": "https://vir.com.vn/hateco-and-deep-c-join-forces-to-develop-strategic-port-cluster-167558.html",
+          "date": "2026-12-18"
+        }
+      ],
+      "seoTitle": "クアンニン省でソンチャイン3港に着工",
+      "seoDescription": "ハテコ・グループなどの連合がベトナム北部クアンニン省でソンチャイン3港に着工した。総投資額は約3兆8,228億ドン（約233億円）、年間取扱能力は約1,200万トンを計画する。",
+      "tags": [
+        "ベトナム",
+        "ハテコ",
+        "Hateco",
+        "ディープC",
+        "DEEP C",
+        "クアンニン省",
+        "港湾"
+      ],
+      "publishAt": "2026-12-19T22:30:00+09:00",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/vietnam-hateco-deep-c-song-chanh-3-port-quang-ninh-groundbreaking.png"
+    },
+    {
+      "slug": "indonesia-ojk-suspends-supra-sekuritas-2-years-dssa-trading-idx-halt",
+      "language": "ja",
+      "title": "インドネシアOJK、スプラ証券の仲介業務を2年凍結 DSSA株の取引巡り",
+      "country": "インドネシア",
+      "category": "金融・市場",
+      "articleType": "news",
+      "lead": "インドネシア金融サービス庁（OJK）は12月18日、スプラ証券（Supra Sekuritas Indonesia）の証券売買仲介業務を2年間凍結する処分を発表した。DSSA株の取引の検査で、海外顧客の注文の扱いや内部統制に問題があったとした。インドネシア証券取引所は同日、同社の取引を止めた。",
+      "summaryHtml": "<ul><li>OJKは12月18日付の発表で、スプラ証券の証券売買仲介業務を2年間凍結した。</li><li>DSSA（ディアン・スワスティカ・セントサ）株の取引の監督・検査の結果で、海外顧客の注文サービスに関する規則の不遵守、2024〜2026年の内部統制の弱さ、承認を得ない取締役の職務代行を挙げた。</li><li>個人3人にも免許の取り消しまたは停止を命じ、うち2人には5〜10年の就任・顧客化の禁止を科した。</li><li>インドネシア証券取引所は同日の後場から、追って通知するまで同社の取引を停止した。</li><li>OJKはほかの関係者の検査も続けるとしている。</li></ul>",
+      "bodyHtml": "<h3>会社単位で2年の業務凍結</h3><p>OJKの12月18日付の報道発表によると、処分のきっかけはDSSA（PT Dian Swastatika Sentosa Tbk）株の取引に関する監督と検査だ。OJKは、スプラ証券が海外顧客の売買注文の受け付けに関する規則（POJK 8/2023）を守っていなかったこと、2024年から2026年にかけて内部統制が弱かったこと、OJKの承認を得ないまま職務代行の取締役のもとで証券売買仲介業者（PPE）の業務を続けたことを認定した。</p><p>処分は会社と個人の両方に及ぶ。会社にはPPE業務の2年間の凍結を命じた。個人では、1人の引受・投資運用の担当者の免許（WPEE・WMI）を取り消し、資本市場、デリバティブ、カーボン取引所の分野で10年間、役職や顧客になることを禁じた。証券仲介の担当者1人は免許（WPPE）の取り消しと5年間の禁止、社長の職務を代行していた1人は免許の6か月の停止とした。発表文には罰金などの金額は書かれていない。</p><h3>取引所は即日停止</h3><p>経済紙コンタン（Kontan）とCNBCインドネシアによると、インドネシア証券取引所（BEI）は12月18日の第2セッションから、スプラ証券（会員コードSS）の取引を「追って通知があるまで」止めた。取引所規則に基づく措置だという。</p><h3>取引の監視を強める当局</h3><p>今回の処分は、海外の顧客から注文を受ける経路の管理に焦点を当てた点が特徴で、外国人の売買を仲介する証券会社には、顧客確認や内部統制の手続きを見直す動きが広がるとみられる。</p><p>インドネシアの株式に投資する日本の投資家や、現地で証券業を営む日系の金融機関にとっても、海外からの注文の扱いに関する規則の運用が厳しくなる可能性がある点は注目される。OJKは他の関係者についても検査を続けるとしており、処分がほかの証券会社に広がるかが焦点になる。</p>",
+      "dataFigure": "2年",
+      "dataLabel": "OJKがスプラ証券の仲介業務を凍結する期間",
+      "dataSource": "インドネシア金融サービス庁（OJK）、2026年12月18日",
+      "sources": [
+        {
+          "name": "OJK",
+          "title": "OJK Sanksi PT Supra Sekuritas Indonesia dan Pihak Terkait",
+          "url": "https://ojk.go.id/id/berita-dan-kegiatan/siaran-pers/Pages/OJK-Sanksi-PT-Supra-Sekuritas-Indonesia-dan-Pihak-Terkait.aspx",
+          "date": "2026-12-18"
+        },
+        {
+          "name": "Kontan",
+          "title": "BEI Bekukan Aktivitas Perdagangan Supra Sekuritas Indonesia Mulai 18 Desember 2026",
+          "url": "https://investasi.kontan.co.id/news/bei-bekukan-aktivitas-perdagangan-supra-sekuritas-indonesia-mulai-18-desember-2026",
+          "date": "2026-12-18"
+        },
+        {
+          "name": "CNBC Indonesia",
+          "title": "OJK Bekukan Supra Sekuritas Gegara Transaksi Saham DSSA",
+          "url": "https://www.cnbcindonesia.com/market/20261218201958-17-795552/ojk-bekukan-supra-sekuritas-gegara-transaksi-saham-dssa",
+          "date": "2026-12-18"
+        }
+      ],
+      "seoTitle": "OJK、スプラ証券の業務を2年凍結",
+      "seoDescription": "インドネシア金融サービス庁はDSSA株の取引の検査を受け、スプラ証券の証券売買仲介業務を2年間凍結した。取引所も同日、同社の取引を止めた。",
+      "tags": [
+        "インドネシア",
+        "OJK",
+        "金融サービス庁",
+        "スプラ証券",
+        "Supra Sekuritas",
+        "DSSA",
+        "インドネシア証券取引所"
+      ],
+      "publishAt": "2026-12-19T22:20:00+09:00",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/indonesia-ojk-suspends-supra-sekuritas-2-years-dssa-trading-idx-halt.png"
+    },
+    {
+      "slug": "vietnam-sumitomo-corporation-haiphong-lng-power-1600mw-proposal",
+      "language": "ja",
+      "title": "住友商事、ベトナム・ハイフォンでLNG火力160万キロワットを提案",
+      "country": "ベトナム",
+      "category": "エネルギー・環境",
+      "articleType": "news",
+      "lead": "住友商事は12月17日、ベトナム北部のハイフォン市に、出力1,600メガワット（160万キロワット）の液化天然ガス（LNG）火力発電所への投資を提案した。市は作業部会を設けて詳細を詰める。投資額と立地はまだ明らかになっていない。",
+      "summaryHtml": "<ul><li>住友商事の幹部が12月17日、ハイフォン市人民委員会のド・タイン・チュン委員長と会い、1,600メガワットのLNG火力への投資を提案した。</li><li>立地、投資の形、共同出資者、ガスタービンの技術、資金計画、実施時期などを話し合った。投資額と立地は公表されていない。</li><li>市の機関紙によると、燃料はPVガスがハイフォンに計画するLNG受け入れ基地から調達する案で、住友商事は国の電力計画の見直しへの盛り込みを求めた。</li><li>市と住友商事は合同の作業部会を設けることで合意した。</li></ul>",
+      "bodyHtml": "<h3>提案の段階、投資額は未公表</h3><p>ハイフォン市の機関紙バオ・ハイフォン（Báo Hải Phòng）によると、住友商事（Sumitomo Corporation）の国際エネルギー部門の幹部、ジュン・ミナセ（Jun Minase）氏が12月17日午後、ハイフォン市人民委員会のド・タイン・チュン（Đỗ Thành Trung）委員長と会い、出力1,600メガワット（160万キロワット）のLNG火力発電所への投資を提案した。発電した電力は国の送電網に送る。</p><p>会合では、立地、投資の形、共同出資者、出力、燃料、ガスタービンの技術、運転の方法、資金計画、実施の時期を話し合った。英字紙ジ・インベスター（The Investor）とグオイ・クアンサット（Người Quan Sát）は、投資額と具体的な立地は明らかにされていないと伝えた。いずれも提案の段階で、投資の決定や当局の承認ではない。</p><h3>燃料はPVガスの受け入れ基地から</h3><p>バオ・ハイフォンによると、燃料の再ガス化したLNGは、国営ガス会社PVガス（PV GAS）がハイフォンに建設を計画する受け入れ基地から調達する案だ。住友商事は、計画を市の計画と国の電力計画の見直しに盛り込むよう求めた。市と住友商事は合同の作業部会を設けて詳細を詰めることで合意した。バオ・ハイフォンによると、この案はペトロベトナムがハイフォンで計画する総出力約5,000メガワットのガス・電力事業群の一部となる。</p><p>ジ・インベスターによると、ハイフォンではビングループ（Vingroup）が2025年9月に4,800メガワットのLNG火力に着工しており、投資額は178兆ドン（約1.1兆円）とされる。住友商事の案は、北部の電力需要の伸びを見込んだ新たな候補となる。</p><h3>日系の発電事業の実績を足場に</h3><p>グオイ・クアンサットによると、住友商事はベトナムで発電事業3件、合計2,000メガワット超を手がけてきた。ジ・インベスターは、同社が南部カインホア省のヴァンフォン1（事業費25.8億ドル、約4,130億円）にも関わると伝えている。</p><p>ベトナムの電力計画では、北部の電力不足への対応としてLNG火力の比重が高まっている。ただ、LNG火力は燃料の調達契約や電力の買い取り価格の条件が固まらないと資金をつけにくく、各地の案件で協議が長引いてきた。住友商事の案も、国の電力計画に組み込まれるかと、受け入れ基地の整備の時期が実現の鍵になるとみられる。北部に工場を持つ日系製造業にとっては、電力の安定供給につながるかが注目される。</p>",
+      "dataFigure": "1,600MW",
+      "dataLabel": "住友商事がハイフォン市に提案したLNG火力の出力",
+      "dataSource": "バオ・ハイフォン、2026年12月17日",
+      "sources": [
+        {
+          "name": "Báo Hải Phòng",
+          "title": "Chủ tịch UBND thành phố Đỗ Thành Trung làm việc với Tập đoàn Sumitomo",
+          "url": "https://baohaiphong.vn/chu-tich-ubnd-thanh-pho-do-thanh-trung-lam-viec-voi-tap-doan-sumitomo-561194.html",
+          "date": "2026-12-17"
+        },
+        {
+          "name": "The Investor",
+          "title": "Sumitomo eyes 1,600-MW LNG power plant in northern Vietnam",
+          "url": "https://theinvestor.vn/sumitomo-eyes-1600-mw-lng-power-plant-in-northern-vietnam-d20718.html",
+          "date": "2026-12-18"
+        },
+        {
+          "name": "Người Quan Sát",
+          "title": "Tập đoàn Nhật Bản đề xuất dự án điện LNG 1.600 MW tại Hải Phòng",
+          "url": "https://nguoiquansat.vn/tap-doan-nhat-ban-de-xuat-du-an-dien-lng-1-600-mw-tai-hai-phong-334163.html",
+          "date": "2026-12-18"
+        }
+      ],
+      "seoTitle": "住友商事、ハイフォンでLNG火力提案",
+      "seoDescription": "住友商事がベトナム北部ハイフォン市に1,600メガワットのLNG火力発電所への投資を提案した。燃料はPVガスの受け入れ基地から調達する案で、市は作業部会を設ける。",
+      "tags": [
+        "ベトナム",
+        "住友商事",
+        "Sumitomo Corporation",
+        "ハイフォン",
+        "LNG火力",
+        "PVガス",
+        "電力計画"
+      ],
+      "publishAt": "2026-12-19T22:10:00+09:00",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/vietnam-sumitomo-corporation-haiphong-lng-power-1600mw-proposal.png"
+    },
+    {
+      "slug": "indonesia-suzuyo-gtra-stake-27-4-percent-rp249-billion-logistics",
+      "language": "ja",
+      "title": "鈴与、インドネシアのトラック輸送GTRAに出資 既存株27.4%を取得へ",
+      "country": "インドネシア",
+      "category": "貿易・物流",
+      "articleType": "news",
+      "lead": "静岡の物流大手、鈴与は12月17日、インドネシアの上場トラック輸送会社グラハプリマ・スクセスマンディリ（GTRA）の株式を取得する契約を結んだ。既存株の27.4%の買い取りと新株の引き受けを合わせ、総額は約3,400億ルピア（約30億円）。倉庫と輸送を組み合わせた一貫物流を狙う。",
+      "summaryHtml": "<ul><li>鈴与はGTRAの既存株27.4%（5億1,905万8,750株）を1株480ルピアで、既存株主2社から買い取る条件付きの契約を結んだ。総額は約2,491億ルピア。</li><li>別に、既存株主に割り当てない新株の発行で約909億ルピアを引き受ける契約も結んだ。</li><li>両契約の合計は約3,400億ルピアで、手続きが終われば鈴与の持ち分は約34%になると報じられた。</li><li>経営の支配はGTRAの現オーナーに残ると報じられた。</li><li>GTRAの輸送・配送と鈴与の倉庫事業を組み合わせ、保管から配送までのサービスを目指す。</li></ul>",
+      "bodyHtml": "<h3>2つの契約で約3,400億ルピア</h3><p>インドネシアの経済紙インベスター・デイリー（Investor.id）とIDXチャンネル（IDX Channel）によると、鈴与（Suzuyo &amp; Co., Ltd.）は12月17日、ジャカルタ証券取引所に上場するトラック輸送会社グラハプリマ・スクセスマンディリ（PT Grahaprima Suksesmandiri Tbk、GTRA）の株式について2つの契約を結んだ。GTRAが12月18日に取引所へ開示した。</p><p>1つ目は既存株の条件付き売買契約だ。鈴与はGTRAの株主であるアディカ・エカ・プトラ（PT Adika Eka Putra）とトリムルティ・アディナタ・ペルカサ（PT Trimulti Adinata Perkasa）から、それぞれ2億5,952万9,375株、計5億1,905万8,750株を1株480ルピア（約4.2円）で買う。発行済み株式の27.4%にあたり、総額は約2,491億ルピア（約21.7億円）になる。</p><p>2つ目は、既存株主に引受権を与えない新株発行（PMTHMETD）の条件付き引受契約で、金額は約909億ルピア（約7.9億円）。CNBCインドネシアによると、調達した資金は借入の返済と事業の拡大に充てる。2つの契約を合わせると約3,400億ルピアで、取引の完了後に鈴与の持ち分は約34%になると、CNBCインドネシアなどが報じた。いずれの契約も、条件が満たされるまで株式は移らない。新株の株数と価格は、開いた出典には示されていない。</p><h3>支配はオーナーに残し、倉庫と輸送を結ぶ</h3><p>報道によると、GTRAの経営の支配はロニー・セニャヤ（Ronny Senjaya）氏に残る。CNBCインドネシアによると、今回の取引でGTRAの支配権は変わらない。</p><p>CNBCインドネシアによると、両社はGTRAの輸送・配送網と鈴与の倉庫・物流事業を組み合わせ、保管から配送まで一体で請け負うサービスを目指す。GTRAは2026年中に875台、2027年上半期に約400台の車両を増やす計画だという。具体的な事業の開始時期は示されていない。</p><h3>日系物流の現地での基盤づくり</h3><p>鈴与は静岡市清水区に本社を置き、1801年に創業した。インドネシアでは日系の製造業や小売業が倉庫から配送までを一括で任せられる物流会社を求めており、上場する輸送会社への出資は、車両と運転手を自前で抱えずに配送網を広げる手段になるとみられる。新株の引き受けで得た資金が借入の返済に回ることから、GTRAの財務の改善にもつながると考えられる。</p><p>今後は、契約の前提となる条件がいつ満たされ、株式の移転が完了するかが焦点となる。インドネシアに進出する日系企業にとっては、日系の物流会社が現地の輸送会社と組む選択肢が増える点が注目される。</p>",
+      "dataFigure": "27.4%",
+      "dataLabel": "鈴与が既存株主から買い取るGTRA株の比率",
+      "dataSource": "インベスター・デイリー（GTRAの開示）、2026年12月18日",
+      "sources": [
+        {
+          "name": "Investor.id",
+          "title": "Raksasa Jepang Masuk GTRA",
+          "url": "https://investor.id/market/466318/raksasa-jepang-masuk-gtra",
+          "date": "2026-12-18"
+        },
+        {
+          "name": "IDX Channel",
+          "title": "Suzuyo Akuisisi 27,4 Persen Saham GTRA Senilai Rp249,14 Miliar",
+          "url": "https://www.idxchannel.com/market-news/suzuyo-akuisisi-274-persen-saham-gtra-senilai-rp24914-miliar",
+          "date": "2026-12-18"
+        },
+        {
+          "name": "CNBC Indonesia",
+          "title": "Jadi Awal Kolaborasi Strategis, Suzuyo Akuisisi 34% Saham GTRA",
+          "url": "https://www.cnbcindonesia.com/market/20261219103749-17-795605/jadi-awal-kolaborasi-strategis-suzuyo-akuisisi-34-saham-gtra",
+          "date": "2026-12-19"
+        }
+      ],
+      "seoTitle": "鈴与、インドネシアのGTRAに出資",
+      "seoDescription": "鈴与がインドネシアのトラック輸送会社GTRAの既存株27.4%を約2,491億ルピア（約21.7億円）で取得する契約を結んだ。新株の引き受けと合わせ総額約3,400億ルピア。",
+      "tags": [
+        "インドネシア",
+        "鈴与",
+        "Suzuyo",
+        "GTRA",
+        "グラハプリマ・スクセスマンディリ",
+        "物流",
+        "日系企業"
+      ],
+      "publishAt": "2026-12-19T22:00:00+09:00",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/indonesia-suzuyo-gtra-stake-27-4-percent-rp249-billion-logistics.png"
+    },
     {
       "slug": "philippines-sm-supermalls-2027-outlook-dwell-time-new-malls-election",
       "language": "ja",
@@ -37735,157 +38036,6 @@
       "publishAt": "2026-11-20T07:00:00+09:00",
       "language": "ja",
       "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/thailand-agriculture-ministry-us-farm-access-review-nov-2026.png"
-    },
-    {
-      "slug": "thailand-online-travel-agencies-register-airfare-new-year-2026",
-      "title": "タイ運輸省、オンライン旅行大手に国内登録を要請へ 年末年始の航空運賃高騰を受け",
-      "country": "タイ",
-      "category": "観光・航空",
-      "articleType": "news",
-      "lead": "タイ運輸省は11月17日、年末年始の航空運賃の高騰を抑えるため、Agodaなどオンライン予約大手との協議を急ぐと明らかにした。タイでの登録と法令順守を求める方針で、ジェット燃料の35%上昇も背景にある。",
-      "summaryHtml": "<ul><li>パッタラポン・パッタラプラシット運輸副大臣（Phattrapong Phattraprasit）は11月17日、年末年始の航空運賃の高騰を抑えるため、オンライン予約業者との協議を急ぐと述べた（The Nation）。</li><li>Expedia、Agoda、Booking.com、Trip.comに、タイでの登録とタイの法令順守を求める。これまで同意したのはTravelokaだけである（The Nation）。</li><li>ロイクラトンとイーペンの時期には新しい規制が間に合わない。年末年始までには解決できるとみている（The Nation）。</li><li>チェンマイ往復のオンライン提示価格は2万8,000〜3万バーツ（約13.2万〜14.1万円）に達した。航空会社は、高額の表示は満席の便だと説明している（The Nation）。</li><li>ジェット燃料の価格は35%上昇した。パタヤの観光団体は、一部の運賃が30〜40%上がったと話す（The Nation、The Thaiger）。</li></ul>",
-      "bodyHtml": "<h3>オンライン予約業者に登録を求める</h3><p>The Nationによると、パッタラポン運輸副大臣は17日、バンコクの政府庁舎で記者団に対し、年末年始の航空運賃を抑えるため、オンライン予約業者との協議を急ぐと説明した。きっかけは、チェンマイ行きのイーペン祭り期間の便が満席になり、オンライン上の往復運賃の提示が最大3万バーツ（約14.1万円）に達したことである。16日にはタイ民間航空局（CAAT）、タイ国際航空、航空会社協会の代表が会合を開いた。</p><p>運輸省は、Expedia、Agoda、Booking.com、Trip.comに対し、タイで登録し、タイの法令を守る合意を求める考えである。登録すれば価格の監視がしやすくなり、代金を払ったのに航空券が届かなかった場合などに、損害の回復を求めて法的措置を取れる。この種の合意に署名したのは、現時点でTravelokaだけだという。また、ある航空会社の航空券を不当に高い価格で売ったとされる旅行会社を調べており、ブラックリスト入りを求める方針である。チェンマイ空港では、離着陸の時間制限が祭りの期間の輸送力を下げたため、午前4時から午前1時までの追加便を認める協議も進む。ただし、新しい規制はロイクラトンとイーペンには間に合わず、副大臣は年末年始の問題は解決できると自信を示した。</p><h3>運賃の水準とコスト高の背景</h3><p>副大臣によると、チェンマイ往復のオンライン提示価格は2万8,000〜3万バーツ（約13.2万〜14.1万円）だった。航空会社は、自社の運賃はそれより低く、高額の表示は満席の便だと説明したという。片道の運賃は1,000〜5,000バーツ（約4,700〜2万3,500円）、往復は約1万バーツ（約4.7万円）で、CAAT（民間航空局）の価格の枠内だが、副大臣はそれでも高いとみている。現行の運賃の上限は、フルサービスの航空会社が1キロメートル当たり13バーツ（約61円）、格安航空会社が9.40バーツ（約44円）である。ジェット燃料の価格は35%上昇した。バーツの円換算は1バーツ＝約4.7円とした。</p><p>観光の側からも負担増の声が出ている。The Thaigerによると、チョンブリー県観光連盟のタネート会長は17日、国際情勢による旅行費用の上昇で、一部の航空運賃が30〜40%上がり、パタヤの事業者が国内客と近隣地域の客に軸足を移していると話した。観光スポーツ省の推計では、観光客数は全国で約4%減っている。</p><h3>観光目標と日系企業への示唆</h3><p>The Nationは18日、タイが2026年の外国人客の目標を3,150万人に上方修正したと伝えた。従来の予測は3,120万人で、達成しても2025年の3,297万人を約4.5%下回る。スラサック観光スポーツ相（Surasak Phancharoenworakul）は、中東の戦争がエネルギー価格を押し上げ、観光業のコストと旅行者の支出に重しになっていると述べた。タイ国政府観光庁（TAT）は11〜12月に計600万人の受け入れを目指す。</p><p>日系企業の出張や駐在員の年末年始の帰国では、オンライン予約サイトを使う人も多いとみられ、運賃や予約の確実性に影響が出る可能性がある。登録制度が実際に機能するか、外資系の予約大手がどう対応するかは、確認した出典では明らかになっていない。年末年始に向けた運輸省の対応が注目される。</p>",
-      "dataFigure": "3万バーツ",
-      "dataLabel": "チェンマイ往復のオンライン提示価格の上限（約14.1万円）",
-      "dataSource": "The Nation、2026年11月17日",
-      "sources": [
-        {
-          "name": "The Nation",
-          "title": "Transport Ministry steps up talks to curb New Year airfare hikes",
-          "url": "https://www.nationthailand.com/news/tourism/40073594",
-          "date": "2026-11-17"
-        },
-        {
-          "name": "The Nation",
-          "title": "Thailand targets 31.5m foreign arrivals to support 3% GDP growth in 2026",
-          "url": "https://www.nationthailand.com/news/tourism/40073622",
-          "date": "2026-11-18"
-        },
-        {
-          "name": "The Thaiger",
-          "title": "Pattaya shifts focus to domestic tourists as airfares surge",
-          "url": "https://thethaiger.com/news/pattaya/pattaya-tourism-domestic-tourists-rising-airfares",
-          "date": "2026-11-18"
-        }
-      ],
-      "seoTitle": "タイ運輸省、予約大手に国内登録を要請へ",
-      "seoDescription": "タイ運輸省は年末年始の航空運賃の高騰を抑えるため、Agodaなどオンライン予約大手にタイでの登録を求める方針。チェンマイ往復は最大3万バーツの提示も。",
-      "tags": [
-        "タイ",
-        "航空運賃",
-        "運輸省",
-        "Agoda",
-        "Booking.com",
-        "Traveloka",
-        "チェンマイ",
-        "タイ民間航空局"
-      ],
-      "publishAt": "2026-11-19T20:30:00+09:00",
-      "language": "ja",
-      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/thailand-online-travel-agencies-register-airfare-new-year-2026.png"
-    },
-    {
-      "slug": "malaysia-china-trade-investment-dialogue-shenzhen-apec-anwar-nov-2026",
-      "title": "アンワル首相が深圳で貿易投資対話 新エネルギーやデジタル、医療機器が議題に",
-      "country": "マレーシア",
-      "category": "貿易・物流",
-      "articleType": "news",
-      "lead": "マレーシアのアンワル首相は11月18日、中国・深圳でマレーシア・中国の貿易投資対話に臨み、貿易の拡大と投資の誘致を優先課題に挙げた。中国は17年連続で最大の貿易相手国で、2025年の貿易額は約20兆円に上る。",
-      "summaryHtml": "<ul><li>アンワル・イブラヒム首相（Anwar Ibrahim）は11月18日、APEC首脳週間に合わせて深圳で開いた「マレーシア・中国貿易投資ハイレベル対話」であいさつし、貿易の拡大、投資の誘致、各国との友好関係の維持を優先課題に挙げた（The Star）。</li><li>対話には、ジョハリ・アブドル・ガニ投資・貿易・産業相とマレーシア投資開発庁（MIDA）のテンク・ザフルル・アブドル・アジズ会長が出席した（The Star）。</li><li>議題は、新エネルギー・電池材料、スマート機器・デジタル、医療技術、先端製造、自動化、金融サービス、物流などだった（The Star）。</li><li>中国は17年連続でマレーシア最大の貿易相手国。2025年の二国間貿易は5,415億4,000万リンギット（約20兆円）だった（Bernama）。</li><li>首相は20日に習近平国家主席と会談する予定である（Bernama）。</li></ul>",
-      "bodyHtml": "<h3>対話で取り上げた分野と企業</h3><p>The Star（Bernama配信）によると、アンワル首相は18日、APEC CEOサミット2026の会場近くで開かれた貿易投資対話で歓迎のあいさつをした。首相は、貿易の拡大、投資の誘致、すべての国との友好関係の維持が同国の優先課題だと述べ、特定の陣営に偏らない中立の姿勢が経済と投資を支えるとの考えを示した。同紙は、対話で扱った分野と企業名を挙げている。新エネルギー・電池材料ではEVE Energy、Shenzhen Senior Technology、Capchem、Tinci、XTC New Energy、スマート機器・デジタルではXiaomi、Honor、Tencent、医療技術ではMindrayである。先端製造、自動化、金融サービス、物流も議題に上った。</p><p>中国側からは、Plastech China、Eternal Asia、広東省の輸出入会社GDIE、Kingfa Sci. & Tech.の4社が、マレーシアからの調達を求めているという。対象は高付加価値の製造品、特殊化学品、ポリマー、デジタルサービス、パーム油関連製品である。首相は、こうした取り組みが輸出機会の拡大や新市場の開拓、企業や中小企業のサプライチェーンへの参加を後押しすると語った。投資額や契約の金額は、確認した出典には示されていない。</p><h3>貿易の規模と首相の日程</h3><p>Bernamaによると、中国は17年連続でマレーシア最大の貿易相手国である。2025年の二国間貿易は5,415億4,000万リンギット（Bernamaの換算で1,268億1,000万ドル、約20兆円）に達した。円換算は、日本銀行が公表した11月17日の円相場（1ドル＝約159.3円）による。</p><p>首相は、マニラでの第49回ASEAN首脳会議からそのまま深圳に入り、3日間の日程でAPEC首脳週間に出席している。18日にCEOサミットで演説し、19日には地域の連結性、デジタル化、AI、持続可能で包摂的な成長を巡る首脳の議論に加わる。20日には習近平国家主席と個別に会談し、その後帰国する予定である。ニュージーランドのクリストファー・ラクソン首相（Christopher Luxon）とも会談する。</p><h3>日系企業への影響</h3><p>マレーシアに進出する日系企業にとっては、電池材料や電子機器の中国企業が同国との結びつきを強めれば、取引先にも競合にもなりうる存在が増えることになり、事業環境に影響が及ぶ可能性がある。電池や電子機器の分野では、現地調達先の選択肢が広がる一方、価格競争が強まることも考えられる。ただし、今回の対話で具体的な投資案件や協定が示されたわけではなく、実際の動きは今後の発表を待つ必要がある。20日の首脳会談の内容にも注目が集まるとみられる。</p>",
-      "dataFigure": "5,415億RM",
-      "dataLabel": "2025年のマレーシア・中国の貿易総額（約20兆円）",
-      "dataSource": "Bernama、2026年11月18日",
-      "sources": [
-        {
-          "name": "The Star",
-          "title": "Malaysia focuses on trade expansion, friendly relations to drive economic growth",
-          "url": "https://www.thestar.com.my/business/business-news/2026/11/18/malaysia-focuses-on-trade-expansion-friendly-relations-to-drive-economic-growth",
-          "date": "2026-11-18"
-        },
-        {
-          "name": "Bernama",
-          "title": "Anwar Arrives In Shenzhen For 33rd APEC Economic Leaders' Week",
-          "url": "https://www.bernama.com/en/general/news.php?id=2635838",
-          "date": "2026-11-18"
-        }
-      ],
-      "seoTitle": "アンワル首相、深圳で中国と貿易投資対話",
-      "seoDescription": "マレーシアのアンワル首相は11月18日、深圳でマレーシア・中国の貿易投資対話に出席した。新エネルギーやデジタルが議題に。2025年の貿易額は約20兆円。",
-      "tags": [
-        "マレーシア",
-        "アンワル首相",
-        "APEC",
-        "MIDA",
-        "マレーシア・中国貿易",
-        "電池材料",
-        "サプライチェーン"
-      ],
-      "publishAt": "2026-11-19T20:00:00+09:00",
-      "language": "ja",
-      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/malaysia-china-trade-investment-dialogue-shenzhen-apec-anwar-nov-2026.png"
-    },
-    {
-      "slug": "vietnam-vnr500-2026-top-500-revenue-10400-trillion-dong-nine-fold",
-      "title": "ベトナム大手500社「VNR500」2026年版 売上高は20年で約9倍の約65兆円に",
-      "country": "ベトナム",
-      "category": "企業・産業",
-      "articleType": "news",
-      "lead": "ベトナムの大手500社番付「VNR500」の2026年版が11月17日に発表された。20回目で、500社の売上高合計は2007年の約7.5兆円相当から、約65兆円（10,400兆ドン）へ、ほぼ9倍に増えた。",
-      "summaryHtml": "<ul><li>ベトナム・レポート（Vietnam Report）とネット紙VietNamNetが11月17日、「VNR500」2026年版を発表した。20回目で、式典は2027年1月8日にハノイで開く（Vietnam+）。</li><li>500社の売上高合計は、2007年の1,200兆ドン（現在のレートで約7.5兆円）から10,400兆ドン（約65兆円）に増え、ほぼ9倍になった。名目GDPは同じ期間に約7.6倍だった（Vietnam+、Tạp chí Kinh tế - Tài chính）。</li><li>2026年1〜9月の調査では、71.4%の企業が増収、67.9%が増益と答えた。平均の自己資本利益率（ROE）は18.8%で、2025年を上回った（Vietnam+）。</li><li>業種別の売上高は金融が約2,085兆ドン（約13兆円）で最大。電力、鉱物・石油が続く（Thị trường Tài chính Tiền tệ）。</li><li>総合の上位10社には、サムスン電子ベトナム太原、ペトロベトナム、ベトナム電力公社（EVN）などが並んだ（Vietnam+）。</li></ul>",
-      "bodyHtml": "<h3>20年で売上は約9倍に</h3><p>VNR500は、ベトナム・レポートがVietNamNetと2007年から発表している、国内の大手企業500社の番付である。Vietnam+によると、20回の発表で延べ2,725社が登場し、20年間ずっと入り続けた企業は73社にとどまる。500社の売上高合計は、2007年の1,200兆ドン（現在のレートで約7.5兆円）から、今回は10,400兆ドン（約65兆円）に増えた。ほぼ9倍である。Tạp chí Kinh tế - Tài chính（経済財政誌）は、同じ期間に名目GDPが約7.6倍になったと伝えている。毎年顔ぶれが入れ替わる500社の合計であり、GDPとの単純な比較には注意が要るが、大手企業が経済全体の伸びをやや上回って拡大してきたことは読み取れる。円換算は、11月19日のベトナムの参考レート（1ドル＝25,646ドン）と、日本銀行が公表した11月17日の円相場（1ドル＝約159.3円）で計算した。</p><h3>調査にみる業績と、基幹産業の存在感</h3><p>Vietnam+によれば、2026年1〜9月の調査で、71.4%の企業が増収、67.9%が増益、68.6%が前年より多くの受注を得たと回答した。平均の総資産利益率（ROA）は6.7%、売上高利益率（ROS）は8.3%、ROEは18.8%で、いずれも2025年より改善した。Thị trường Tài chính Tiền tệ（金融通貨市場紙）は、ROAが6.1%から6.7%、ROSが7.3%から8.3%、ROEが13.3%から18.8%に上がったと伝え、これは全社の平均で、銀行だけの数字ではないと断っている。一方、62.5%の企業は運営コストが上昇したと答えた。今後の重点としては、デジタル転換（65.5%）、グリーン経済への投資（58.2%）、グローバル・バリューチェーンへの参加強化（50.9%）が挙がった。出典によって、同じ割合を「重点」とも「機会」とも説明しており、設問の正確な文言は確認できていない。</p><p>業種別の売上高では、金融が約2,085兆ドン（約13兆円）で最大だった。電力が1,918兆ドン（約11.9兆円）、鉱物・石油が1,760兆ドン（約10.9兆円）で続く。</p><h3>上位の顔ぶれと日系企業への示唆</h3><p>Vietnam+が掲げた総合の上位10社は、サムスン電子ベトナム太原（Samsung Electronics Vietnam Thai Nguyen）、ペトロベトナム（Petrovietnam、正式名称はVietnam National Industry – Energy Group）、ベトナム電力公社（EVN）、ビングループ（Vingroup）、ペトロリメックス（Petrolimex）、ベトテル（Viettel）、ベトナム投資開発銀行（BIDV）、農業農村開発銀行（Agribank）、ベトナム工商銀行（VietinBank）、ホアファット（Hoa Phat）である。同記事は順位の番号を付けておらず、ここでは掲載順に従った。民間企業ではビングループ、ホアファット、モバイルワールド（Mobile World Investment Corporation）などが上位に入り、VPバンク（VPBank）、テクコムバンク（Techcombank）、HDバンク（HDBank）、ACBの4行も含まれた。</p><p>外資系のサムスンが先頭に載った点は、ベトナムの産業が外国直接投資に支えられている姿を映すとみられる。日系企業にとっては、取引先にも競合にもなりうる大手の動向や、金融・電力・エネルギーといった基幹産業の規模をつかむ目安になる。ただし、集計の方法や対象とする決算期は、確認した出典に詳しく書かれていない。順位や金額は参考値として扱うのが妥当である。</p>",
-      "dataFigure": "約9倍",
-      "dataLabel": "VNR500の大手500社の売上高合計の伸び（2007年比、2026年版）",
-      "dataSource": "Vietnam+、2026年11月18日",
-      "chart": {
-        "bars": [
-          {
-            "label": "2007年",
-            "value": 1200,
-            "display": "1,200兆"
-          },
-          {
-            "label": "2026年",
-            "value": 10400,
-            "display": "10,400兆"
-          }
-        ]
-      },
-      "sources": [
-        {
-          "name": "Vietnam+",
-          "title": "Vietnam's 500 largest enterprises announced",
-          "url": "https://en.vietnamplus.vn/vietnams-500-largest-enterprises-announced-post355642.vnp",
-          "date": "2026-11-18"
-        },
-        {
-          "name": "Thị trường Tài chính Tiền tệ",
-          "title": "Ngân hàng tiếp tục giữ vị trí nổi bật trong Top 500 doanh nghiệp lớn nhất Việt Nam",
-          "url": "https://thitruongtaichinhtiente.vn/ngan-hang-tiep-tuc-giu-vi-tri-noi-bat-trong-top-500-doanh-nghiep-lon-nhat-viet-nam-87108.html",
-          "date": "2026-11-17"
-        },
-        {
-          "name": "Tạp chí Kinh tế - Tài chính",
-          "title": "VNR500: Kiến tạo giá trị dài hạn, nâng cao sức cạnh tranh quốc gia",
-          "url": "https://thuehaiquan.tapchikinhtetaichinh.vn/vnr500-kien-tao-gia-tri-dai-han-nang-cao-suc-canh-tranh-quoc-gia-172770.html",
-          "date": "2026-11-17"
-        }
-      ],
-      "seoTitle": "VNR500 2026年版、売上は20年で約9倍",
-      "seoDescription": "ベトナムの大手500社番付VNR500の2026年版が発表された。売上高合計は2007年比でほぼ9倍の約65兆円。上位の顔ぶれと日系企業への示唆を整理する。",
-      "tags": [
-        "ベトナム",
-        "VNR500",
-        "ベトナム・レポート",
-        "サムスン電子ベトナム",
-        "ペトロベトナム",
-        "ビングループ",
-        "ホアファット",
-        "大手企業ランキング"
-      ],
-      "publishAt": "2026-11-19T19:30:00+09:00",
-      "language": "ja",
-      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/vietnam-vnr500-2026-top-500-revenue-10400-trillion-dong-nine-fold.png"
     }
   ]
 }

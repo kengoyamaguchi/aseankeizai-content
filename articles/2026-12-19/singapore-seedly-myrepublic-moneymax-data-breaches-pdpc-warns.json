@@ -1,0 +1,53 @@
+{
+  "slug": "singapore-seedly-myrepublic-moneymax-data-breaches-pdpc-warns",
+  "language": "ja",
+  "title": "シンガポールでSeedlyとMyRepublicが情報流出 PDPCは執行強化を警告",
+  "country": "シンガポール",
+  "category": "IT・スタートアップ",
+  "articleType": "news",
+  "lead": "シンガポールで、個人金融サイトのSeedlyと通信会社MyRepublicが12月中旬に不正アクセスを受け、顧客の個人情報が流出したと公表した。質屋大手のMoneyMaxも不正アクセスを開示した。個人情報保護委員会（PDPC）は、対策を怠る組織にはより厳しい執行で臨むと警告した。",
+  "summaryHtml": "<ul><li>Seedlyは12月15日に不正アクセスを見つけ、利用者の氏名・メールアドレス・電話番号が流出したと12月18日に公表した。過去の家計簿機能の利用者は、口座残高や取引記録が流出したおそれがある。</li><li>MyRepublicは12月14日に顧客サポートのシステムへの不正アクセスを確認した。氏名、身分証番号（NRIC/FIN）、電話番号、メールアドレスが流出した。</li><li>SGX上場の質屋MoneyMaxは12月16日に不正アクセスを把握し、12月18日に取引所に届け出た。個人データが見られたかは調査中としている。</li><li>PDPCは、最新の勧告があるのに対策を取らない組織はより厳しい執行を覚悟すべきだと述べた。</li><li>サイバーセキュリティ庁（CSA）は11月、9月以降の月平均のインシデント報告が1〜8月の3倍だと述べていた。</li></ul>",
+  "bodyHtml": "<h3>家計簿のデータが残っていた</h3><p>個人金融の情報サイト、シードリー（Seedly）が自社サイトで公表した声明によると、同社は12月15日に不正アクセスを見つけ、同日中に封じ込めた。対象者すべての氏名、メールアドレス、電話番号が流出した。以前に提供していた家計簿の機能で銀行や保険会社の口座を連携していた利用者は、口座の名称・種類・残高、取引の日付・金額・内容が流出したおそれがあり、口座番号やマスク済みのカード番号が含まれた可能性もある。パスワードが流出した形跡はないとしている。</p><p>英字紙ストレーツ・タイムズ（The Straits Times）によると、影響を受けた人数は明らかになっていない。Seedlyはアプリの終了を2025年に告知し、家計簿のデータは2026年3月31日以降に削除すると説明していた。同社は銀行・保険会社との連携を止め、PDPCに届け出た。CSAは12月19日に対策の助言を送ったとしている。</p><h3>通信と質屋でも</h3><p>同紙によると、通信会社マイリパブリック（MyRepublic）は12月14日午前に顧客サポートのシステムへの不正アクセスを確認し、同日中に封じ込めた。流出したのは現在と過去の顧客の氏名、国民・外国人の身分証番号（NRIC/FIN）、電話番号、メールアドレスで、20人未満は提出した書類も流出した。決済カードや銀行の情報、パスワードは含まれないとしている。PDPCへの届け出は12月17日だった。</p><p>シンガポールのニュース局CNAによると、シンガポール取引所（SGX）に上場する質屋のマネーマックス（MoneyMax）は、12月16日に不正アクセスを把握したと取引所に届け出た。該当するサーバーを切り離し、外部の専門家を起用して、個人データが閲覧されたかを調べている。事業への重大な影響はないとしている。</p><h3>当局は執行の強化を示唆</h3><p>ストレーツ・タイムズによると、PDPCは12月19日、最新の勧告があるのに対策を取らない組織は、より厳しい執行を受けると考えるべきだと述べた。対応が難しい組織には、データベースをネットにつながない状態にするか、持っている個人データを減らすよう促した。CSAは11月の声明で、9月以降の月平均のインシデント報告が1〜8月の3倍に増えたとしていた。</p><p>今回の例は、サービスを終えた後も古いデータが残っていたことや、顧客サポートの窓口が狙われたことを示している。シンガポールに拠点を置く日系企業にとっても、使わなくなった顧客データの削除や、委託先を含む窓口のシステムの点検を急ぐ必要が高まっているとみられる。PDPCが今後どのような処分を出すかが注目される。</p>",
+  "dataFigure": "3倍",
+  "dataLabel": "9月以降の月平均のインシデント報告（1〜8月比）",
+  "dataSource": "シンガポール・サイバーセキュリティ庁の11月の声明（ストレーツ・タイムズ、CNA、2026年12月19日報道）",
+  "sources": [
+    {
+      "name": "Seedly",
+      "title": "Statement from Seedly on a cybersecurity incident",
+      "url": "https://seedly.sg/posts/statement-from-seedly-on-a-cybersecurity-incident",
+      "date": "2026-12-18"
+    },
+    {
+      "name": "The Straits Times",
+      "title": "Seedly hit by data breach; some users' financial account details, personal information exposed",
+      "url": "https://www.straitstimes.com/singapore/seedly-hit-by-data-breach-some-users-financial-account-details-personal-information-exposed",
+      "date": "2026-12-19"
+    },
+    {
+      "name": "The Straits Times",
+      "title": "Personal info of MyRepublic customers exposed in cybersecurity breach; no payment data affected",
+      "url": "https://www.straitstimes.com/singapore/personal-info-of-some-myrepublic-customers-accessed-in-security-breach",
+      "date": "2026-12-19"
+    },
+    {
+      "name": "CNA",
+      "title": "MoneyMax, Beyond The Vines among latest Singapore businesses to report cybersecurity incidents",
+      "url": "https://www.channelnewsasia.com/singapore/moneymax-beyond-vines-angra-wines-spirits-cybersecurity-6726696",
+      "date": "2026-12-19"
+    }
+  ],
+  "seoTitle": "シンガポールで情報流出相次ぐ",
+  "seoDescription": "シンガポールでSeedlyとMyRepublicが不正アクセスによる個人情報の流出を公表し、MoneyMaxも不正アクセスを開示した。PDPCは対策を怠る組織への執行強化を警告した。",
+  "tags": [
+    "シンガポール",
+    "Seedly",
+    "MyRepublic",
+    "MoneyMax",
+    "個人情報保護委員会",
+    "PDPC",
+    "サイバーセキュリティ"
+  ],
+  "publishAt": "2026-12-19T22:50:00+09:00",
+  "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/singapore-seedly-myrepublic-moneymax-data-breaches-pdpc-warns.png"
+}
