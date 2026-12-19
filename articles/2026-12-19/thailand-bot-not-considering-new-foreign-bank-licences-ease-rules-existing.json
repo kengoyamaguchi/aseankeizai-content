@@ -1,0 +1,46 @@
+{
+  "slug": "thailand-bot-not-considering-new-foreign-bank-licences-ease-rules-existing",
+  "title": "タイ中銀、外国銀行の新規免許は「検討していない」 既存10行の規制緩和を優先",
+  "country": "タイ",
+  "category": "金融・市場",
+  "articleType": "news",
+  "lead": "タイ中央銀行（BOT）は、外国の商業銀行に新たな免許を与えることは現時点で検討していないと説明した。新規の参入よりも、国内で営業する外国銀行10行の業務の制限を緩める見直しを優先する。財務相も、新規免許はまだ中銀と話し合っていないと述べた。",
+  "summaryHtml": "<ul><li>中銀の報道官は、外国の商業銀行への追加の免許付与を現在は検討していないと説明した。</li><li>中銀は、すでに営業する外国銀行の業務を妨げる規制の見直しを進めている。</li><li>エクニティ副首相兼財務相は、追加免許について中銀や関係機関とまだ協議していないと述べた。</li><li>タイで営業する外国銀行は、撤退が続いて10行に減っている。</li></ul>",
+  "bodyHtml": "<h3>新規免許の報道を打ち消す</h3><p>タイ英字紙ネーション（The Nation）によると、中銀の報道官チャヤワディー・チャイアナン（Chayawadee Chaianant）氏は12月18日に伝えられた発言で、外国の商業銀行に追加の免許を与えることは現時点で検討していないと説明した。中銀は国内の金融業界を定期的に点検しており、その際には既存の金融機関と新たな参入候補の両方を考慮しているという。英字紙バンコク・ポスト（Bangkok Post）も19日付で、中銀が新規免許の検討を否定し、既存の外国銀行への規制緩和を優先すると報じた。</p><p>ネーションは12月16日、中銀で金融機関政策を担当するウィパウィン・プロムブン（Wipawin Promboon）補佐総裁の話として、中銀が外国銀行への新規免許を検討していると伝えていた。同氏は、営業する外国銀行が10行では少なすぎると述べ、欧州やASEANの銀行から参入の打診が続いていると説明していた。今回の中銀の説明は、この報道を受けたものだ。</p><h3>既存の外国銀行の制限を見直し</h3><p>中銀は、タイの商業銀行が扱える業務を広げられるかどうかと、すでに営業する外国銀行の業務を妨げている規制の両方を見直している。目的は競争を促し、銀行が顧客の需要の変化に対応しやすくすることにある。外国銀行は国際取引や国をまたいで事業をする企業への対応に強みを持つ一方、支店網やATM網に制限を受けてきた。ウィパウィン補佐総裁は16日の報道で、最初の規制の変更を2026年末から2027年初めに段階的に出す見込みだと述べていた。</p><p>エクニティ・ニティタンプラパット（Ekniti Nitithanprapas）副首相兼財務相は、追加免許の可能性について中銀などとまだ協議していないと述べた。商業銀行の規制や業務範囲の見直しは、金融機関を監督する中銀の役割だとの考えも示した。</p><h3>日系企業の取引銀行にも影響</h3><p>タイには日系の銀行も進出しており、外国銀行の支店やATMの制限が緩めば、日系企業の資金決済や現地での金融サービスの選択肢が広がる可能性がある。新規の参入は当面見込みにくくなった一方、既存の外国銀行への規制緩和の中身と時期が今後の焦点となる。</p>",
+  "dataFigure": "10行",
+  "dataLabel": "タイで営業する外国銀行の数",
+  "dataSource": "タイ中央銀行（ネーション紙経由）、2026年12月18日",
+  "sources": [
+    {
+      "name": "The Nation",
+      "title": "Bank of Thailand has no current plans to license more foreign banks",
+      "url": "https://www.nationthailand.com/business/banking-finance/40074790",
+      "date": "2026-12-18"
+    },
+    {
+      "name": "Bangkok Post",
+      "title": "Foreign bank rules under review",
+      "url": "https://www.bangkokpost.com/business/general/3375080/foreign-bank-rules-under-review",
+      "date": "2026-12-19"
+    },
+    {
+      "name": "The Nation",
+      "title": "Bank of Thailand considers licences for more foreign banks",
+      "url": "https://www.nationthailand.com/business/banking-finance/40074694",
+      "date": "2026-12-16"
+    }
+  ],
+  "seoTitle": "タイ中銀、外銀の新規免許「検討せず」",
+  "seoDescription": "タイ中央銀行は外国の商業銀行への新規免許を現時点で検討していないと説明。国内で営業する外国銀行10行の業務の制限を緩める見直しを優先する。財務相も協議はまだと述べた。",
+  "tags": [
+    "タイ",
+    "タイ中央銀行",
+    "BOT",
+    "外国銀行",
+    "銀行免許",
+    "エクニティ財務相"
+  ],
+  "publishAt": "2026-12-19T17:40:00+09:00",
+  "language": "ja",
+  "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/thailand-bot-not-considering-new-foreign-bank-licences-ease-rules-existing.png"
+}

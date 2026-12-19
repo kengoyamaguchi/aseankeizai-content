@@ -1,0 +1,40 @@
+{
+  "slug": "malaysia-bursa-malaysia-consultation-malaysian-depository-receipts-feb-2027",
+  "title": "ブルサ・マレーシア、預託証券MDRの導入へ意見公募 締め切りは2027年2月12日",
+  "country": "マレーシア",
+  "category": "金融・市場",
+  "articleType": "news",
+  "lead": "マレーシアの証券取引所ブルサ・マレーシアは12月18日、海外に上場する株などを裏付けとする「マレーシア預託証券（MDR）」を導入するため、規則改正案の意見公募を始めた。国内の投資家がリンギで海外の銘柄に投資できる仕組みで、締め切りは2027年2月12日。",
+  "summaryHtml": "<ul><li>ブルサ・マレーシアは12月18日、MDRの導入に向けた規則改正案を公表し、意見を募り始めた。</li><li>MDRは証券会社や投資銀行が発行し、海外に上場する証券の持ち分を表す。メイン市場でリンギ建てで売買する。</li><li>発行体の承認を得ない形（スポンサーなし）で、全額を担保して発行する。</li><li>意見の締め切りは2027年2月12日。</li></ul>",
+  "bodyHtml": "<h3>海外銘柄をリンギで売買</h3><p>マレーシアの英字紙ザ・スター（The Star）がベルナマ通信の配信として伝えたところによると、ブルサ・マレーシア（Bursa Malaysia）は12月18日、マレーシア預託証券（Malaysian Depository Receipts、MDR）の導入に向けた規則改正案を公表し、意見公募を始めた。ブルサのウェブサイトには、意見公募の文書（2026年第4号）が同日付で掲載され、締め切りは2027年2月12日とされている。</p><p>ブルサの説明では、MDRは証券会社や投資銀行が発行し、海外で上場する証券の持ち分を表す証券だ。投資家はメイン市場でMDRをリンギ建てで売買することで、裏付けとなる海外の証券に投資できる。改正案では、MDRは裏付けの証券の発行体の承認を得ない「スポンサーなし」の形で、全額を担保して発行し、メイン市場に上場させる。</p><h3>上場規則など3つの規則を改正</h3><p>改正の対象は、メイン市場の上場規則、ブルサ・マレーシア証券の規則と指令、ブルサ・マレーシア預託機関の規則の3つ。上場規則では、MDRの発行体と裏付けの証券の適格基準、保管の仕組み、商品の特徴、上場後の開示義務などの枠組みを定める。既存のマーケットメイク（値付け）の制度をMDRにも広げ、預託機関の規則も改めて、MDRの償還や、裏付けの証券の企業行動に応じたMDRの単位の調整をできるようにする。</p><p>ブルサは、今回の枠組みが2026〜2030年の資本市場マスタープランの方針に沿い、投資の選択肢を広げるものだと説明した。新しい投資商品を育てて市場を活発にし、マレーシアを地域の投資の入り口に位置づける狙いもあるという。投資家、MDRの発行を考える金融機関、業界団体などから意見を募る。</p><h3>金融機関に新たな商品の機会</h3><p>MDRが導入されれば、マレーシアの証券会社や投資銀行にとって、海外の銘柄を国内向けに組成する新しい事業の機会になるとみられる。マレーシアで証券業務を手がける日系の金融機関にとっても、発行体の適格基準や開示義務の中身が注目点となる。意見公募の後、最終的な規則と導入の時期が焦点になる。</p>",
+  "dataFigure": "2月12日",
+  "dataLabel": "MDR導入の規則改正案への意見の締め切り（2027年）",
+  "dataSource": "ブルサ・マレーシア、2026年12月18日",
+  "sources": [
+    {
+      "name": "Bursa Malaysia",
+      "title": "Public Consultation（Consultation Paper No.4/2026: Proposed Rule Amendments in relation to the Introduction of Unsponsored Malaysian Depository Receipts）",
+      "url": "https://www.bursamalaysia.com/regulation/public_consultation",
+      "date": "2026-12-18"
+    },
+    {
+      "name": "The Star",
+      "title": "Bursa Malaysia seeks public feedback on proposed rule amendments",
+      "url": "https://www.thestar.com.my/business/business-news/2026/12/18/bursa-malaysia-seeks-public-feedback-on-proposed-rule-amendments",
+      "date": "2026-12-18"
+    }
+  ],
+  "seoTitle": "ブルサ、預託証券MDR導入へ意見公募",
+  "seoDescription": "ブルサ・マレーシアが海外上場の証券を裏付けとするマレーシア預託証券（MDR）の導入に向けた規則改正案を公表。リンギで海外銘柄に投資できる仕組み。締め切りは2027年2月12日。",
+  "tags": [
+    "マレーシア",
+    "ブルサ・マレーシア",
+    "Bursa Malaysia",
+    "預託証券",
+    "MDR",
+    "資本市場"
+  ],
+  "publishAt": "2026-12-19T18:00:00+09:00",
+  "language": "ja",
+  "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/malaysia-bursa-malaysia-consultation-malaysian-depository-receipts-feb-2027.png"
+}

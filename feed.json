@@ -1,7 +1,290 @@
 {
-  "generatedAt": "2026-12-18T11:32:26+09:00",
+  "generatedAt": "2026-12-19T15:28:55+09:00",
   "site": "東南アジア経済新聞",
   "articles": [
+    {
+      "slug": "malaysia-bursa-malaysia-consultation-malaysian-depository-receipts-feb-2027",
+      "title": "ブルサ・マレーシア、預託証券MDRの導入へ意見公募 締め切りは2027年2月12日",
+      "country": "マレーシア",
+      "category": "金融・市場",
+      "articleType": "news",
+      "lead": "マレーシアの証券取引所ブルサ・マレーシアは12月18日、海外に上場する株などを裏付けとする「マレーシア預託証券（MDR）」を導入するため、規則改正案の意見公募を始めた。国内の投資家がリンギで海外の銘柄に投資できる仕組みで、締め切りは2027年2月12日。",
+      "summaryHtml": "<ul><li>ブルサ・マレーシアは12月18日、MDRの導入に向けた規則改正案を公表し、意見を募り始めた。</li><li>MDRは証券会社や投資銀行が発行し、海外に上場する証券の持ち分を表す。メイン市場でリンギ建てで売買する。</li><li>発行体の承認を得ない形（スポンサーなし）で、全額を担保して発行する。</li><li>意見の締め切りは2027年2月12日。</li></ul>",
+      "bodyHtml": "<h3>海外銘柄をリンギで売買</h3><p>マレーシアの英字紙ザ・スター（The Star）がベルナマ通信の配信として伝えたところによると、ブルサ・マレーシア（Bursa Malaysia）は12月18日、マレーシア預託証券（Malaysian Depository Receipts、MDR）の導入に向けた規則改正案を公表し、意見公募を始めた。ブルサのウェブサイトには、意見公募の文書（2026年第4号）が同日付で掲載され、締め切りは2027年2月12日とされている。</p><p>ブルサの説明では、MDRは証券会社や投資銀行が発行し、海外で上場する証券の持ち分を表す証券だ。投資家はメイン市場でMDRをリンギ建てで売買することで、裏付けとなる海外の証券に投資できる。改正案では、MDRは裏付けの証券の発行体の承認を得ない「スポンサーなし」の形で、全額を担保して発行し、メイン市場に上場させる。</p><h3>上場規則など3つの規則を改正</h3><p>改正の対象は、メイン市場の上場規則、ブルサ・マレーシア証券の規則と指令、ブルサ・マレーシア預託機関の規則の3つ。上場規則では、MDRの発行体と裏付けの証券の適格基準、保管の仕組み、商品の特徴、上場後の開示義務などの枠組みを定める。既存のマーケットメイク（値付け）の制度をMDRにも広げ、預託機関の規則も改めて、MDRの償還や、裏付けの証券の企業行動に応じたMDRの単位の調整をできるようにする。</p><p>ブルサは、今回の枠組みが2026〜2030年の資本市場マスタープランの方針に沿い、投資の選択肢を広げるものだと説明した。新しい投資商品を育てて市場を活発にし、マレーシアを地域の投資の入り口に位置づける狙いもあるという。投資家、MDRの発行を考える金融機関、業界団体などから意見を募る。</p><h3>金融機関に新たな商品の機会</h3><p>MDRが導入されれば、マレーシアの証券会社や投資銀行にとって、海外の銘柄を国内向けに組成する新しい事業の機会になるとみられる。マレーシアで証券業務を手がける日系の金融機関にとっても、発行体の適格基準や開示義務の中身が注目点となる。意見公募の後、最終的な規則と導入の時期が焦点になる。</p>",
+      "dataFigure": "2月12日",
+      "dataLabel": "MDR導入の規則改正案への意見の締め切り（2027年）",
+      "dataSource": "ブルサ・マレーシア、2026年12月18日",
+      "sources": [
+        {
+          "name": "Bursa Malaysia",
+          "title": "Public Consultation（Consultation Paper No.4/2026: Proposed Rule Amendments in relation to the Introduction of Unsponsored Malaysian Depository Receipts）",
+          "url": "https://www.bursamalaysia.com/regulation/public_consultation",
+          "date": "2026-12-18"
+        },
+        {
+          "name": "The Star",
+          "title": "Bursa Malaysia seeks public feedback on proposed rule amendments",
+          "url": "https://www.thestar.com.my/business/business-news/2026/12/18/bursa-malaysia-seeks-public-feedback-on-proposed-rule-amendments",
+          "date": "2026-12-18"
+        }
+      ],
+      "seoTitle": "ブルサ、預託証券MDR導入へ意見公募",
+      "seoDescription": "ブルサ・マレーシアが海外上場の証券を裏付けとするマレーシア預託証券（MDR）の導入に向けた規則改正案を公表。リンギで海外銘柄に投資できる仕組み。締め切りは2027年2月12日。",
+      "tags": [
+        "マレーシア",
+        "ブルサ・マレーシア",
+        "Bursa Malaysia",
+        "預託証券",
+        "MDR",
+        "資本市場"
+      ],
+      "publishAt": "2026-12-19T18:00:00+09:00",
+      "language": "ja",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/malaysia-bursa-malaysia-consultation-malaysian-depository-receipts-feb-2027.png"
+    },
+    {
+      "slug": "singapore-instarem-amaze-shut-down-jan-31-2027-nium-exits-consumer",
+      "title": "シンガポールのインスタレム、2027年1月31日で個人向け終了 アメイズカードも",
+      "country": "シンガポール",
+      "category": "金融・市場",
+      "articleType": "news",
+      "lead": "シンガポールの決済会社ニウムは、傘下の越境送金サービス「インスタレム」の個人向け事業を2027年1月31日で終えると発表した。カード「アメイズ」も終わる。12月2日から続くサービス停止のなかでの発表で、残高は期限までに手数料なしで全額返す。",
+      "summaryHtml": "<ul><li>インスタレムの個人向けサービスは、アメイズカードを含めて2027年1月31日に終了する。</li><li>ニウムのプラジット・ナヌ最高経営責任者（CEO）は、個人と法人の2つの事業を運営する複雑さを理由に挙げた。</li><li>中小企業の顧客はニウムに移る。残高は期限までに無料で全額返金し、インスタポイントは現金にして返す。</li><li>12月2日からの停止で、送金とカードが使えない状態が2週間以上続いていた。</li></ul>",
+      "bodyHtml": "<h3>個人向けから撤退を発表</h3><p>シンガポールのフィンテック専門メディア、フィンテック・ニュース・シンガポール（Fintech News Singapore）によると、決済会社ニウム（Nium）の創業者で最高経営責任者のプラジット・ナヌ（Prajit Nanu）氏は、越境送金サービス「インスタレム（Instarem）」とカード「アメイズ（amaze）」の終了を発表した。インスタレムは個人向けサービスを2027年1月31日に終える。ナヌ氏は、個人と法人という性格の異なる2つの事業を運営する複雑さを理由に挙げた。</p><p>インスタレムは2019年にニウムへ発展した事業で、ニウムが企業向けの国際決済の基盤事業を広げるなかで、会社全体に占める比重が下がっていた。中小企業の顧客はニウムの企業向けの基盤に移る。シンガポールのポイント活用の情報サイト、ザ・マイルライオン（The MileLion）が引用したナヌ氏の説明では、ニウムは2026年に入って、製品全体の戦略見直しの一環として個人向け事業の閉鎖を検討していたという。</p><h3>残高は無料で全額返金</h3><p>インスタレムは、残る顧客の残高を2027年1月31日までに手数料なしで全額返すとしている。交換できるインスタポイントは現金に換えて返す。利用者はアプリを更新すれば、終了日まで口座と取引履歴を閲覧できる。シンガポールの利用者は、返金を受けるため個人の身分証番号を即時送金サービス「PayNow」に登録しておく必要がある。顧客への義務を果たし終えるまで、終了日の後もサポート窓口は開けておく。</p><p>ザ・マイルライオンによると、同社は約3万人への返金を済ませたと説明しており、残りの多くは残高が1シンガポールドル未満か、PayNowに身分証番号を登録していない利用者だという。</p><h3>停止との関係は明言せず</h3><p>サービスは12月2日夜、1時間の計画的な保守として止まったまま、送金とカードが使えない状態が2週間以上続いた。ニウムもインスタレムも、今回の停止と個人向けからの撤退の決定を明確には結びつけていない。ザ・マイルライオンが引用した同社の説明では、停止の根本原因の調査は続いており、これまでに不正な取引の報告は受けていないという。同サイトは、停止が撤退の時期を早めたとの見方を示している。</p><p>シンガポールでは、利用者が多い越境送金サービスの停止と撤退が続けて起きたことで、決済事業者の障害への備えや利用者への説明のあり方に関心が集まるとみられる。シンガポールで暮らす日本人の利用者も、残高の返金とPayNowの登録を確かめる必要がある。</p>",
+      "dataFigure": "1月31日",
+      "dataLabel": "インスタレムの個人向けサービスの終了日（2027年）",
+      "dataSource": "フィンテック・ニュース・シンガポール、2026年12月19日",
+      "sources": [
+        {
+          "name": "Fintech News Singapore",
+          "title": "Nium's Prajit Nanu Confirms Instarem, Amaze Will Shut Down on 31 Jan 2027",
+          "url": "https://fintechnews.sg/144233/payments/instarem-shut-down/",
+          "date": "2026-12-19"
+        },
+        {
+          "name": "The MileLion",
+          "title": "RIP: Amaze and Instarem shutting down permanently",
+          "url": "https://milelion.com/2026/12/18/rip-amaze-and-instarem-shutting-down-permanently/",
+          "date": "2026-12-18"
+        },
+        {
+          "name": "Fintech News Singapore",
+          "title": "Instarem Outage Hits Two Weeks With No Updates on Recovery",
+          "url": "https://fintechnews.sg/144083/payments/instarem-outage-two-weeks/",
+          "date": "2026-12-16"
+        }
+      ],
+      "seoTitle": "インスタレム、1月31日に個人向け終了",
+      "seoDescription": "シンガポールのニウムが越境送金インスタレムの個人向け事業とアメイズカードを2027年1月31日で終えると発表。残高は無料で全額返金。12月2日からの停止が続くなかでの発表。",
+      "tags": [
+        "シンガポール",
+        "インスタレム",
+        "Instarem",
+        "ニウム",
+        "Nium",
+        "アメイズ",
+        "PayNow"
+      ],
+      "publishAt": "2026-12-19T17:50:00+09:00",
+      "language": "ja",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/singapore-instarem-amaze-shut-down-jan-31-2027-nium-exits-consumer.png"
+    },
+    {
+      "slug": "thailand-bot-not-considering-new-foreign-bank-licences-ease-rules-existing",
+      "title": "タイ中銀、外国銀行の新規免許は「検討していない」 既存10行の規制緩和を優先",
+      "country": "タイ",
+      "category": "金融・市場",
+      "articleType": "news",
+      "lead": "タイ中央銀行（BOT）は、外国の商業銀行に新たな免許を与えることは現時点で検討していないと説明した。新規の参入よりも、国内で営業する外国銀行10行の業務の制限を緩める見直しを優先する。財務相も、新規免許はまだ中銀と話し合っていないと述べた。",
+      "summaryHtml": "<ul><li>中銀の報道官は、外国の商業銀行への追加の免許付与を現在は検討していないと説明した。</li><li>中銀は、すでに営業する外国銀行の業務を妨げる規制の見直しを進めている。</li><li>エクニティ副首相兼財務相は、追加免許について中銀や関係機関とまだ協議していないと述べた。</li><li>タイで営業する外国銀行は、撤退が続いて10行に減っている。</li></ul>",
+      "bodyHtml": "<h3>新規免許の報道を打ち消す</h3><p>タイ英字紙ネーション（The Nation）によると、中銀の報道官チャヤワディー・チャイアナン（Chayawadee Chaianant）氏は12月18日に伝えられた発言で、外国の商業銀行に追加の免許を与えることは現時点で検討していないと説明した。中銀は国内の金融業界を定期的に点検しており、その際には既存の金融機関と新たな参入候補の両方を考慮しているという。英字紙バンコク・ポスト（Bangkok Post）も19日付で、中銀が新規免許の検討を否定し、既存の外国銀行への規制緩和を優先すると報じた。</p><p>ネーションは12月16日、中銀で金融機関政策を担当するウィパウィン・プロムブン（Wipawin Promboon）補佐総裁の話として、中銀が外国銀行への新規免許を検討していると伝えていた。同氏は、営業する外国銀行が10行では少なすぎると述べ、欧州やASEANの銀行から参入の打診が続いていると説明していた。今回の中銀の説明は、この報道を受けたものだ。</p><h3>既存の外国銀行の制限を見直し</h3><p>中銀は、タイの商業銀行が扱える業務を広げられるかどうかと、すでに営業する外国銀行の業務を妨げている規制の両方を見直している。目的は競争を促し、銀行が顧客の需要の変化に対応しやすくすることにある。外国銀行は国際取引や国をまたいで事業をする企業への対応に強みを持つ一方、支店網やATM網に制限を受けてきた。ウィパウィン補佐総裁は16日の報道で、最初の規制の変更を2026年末から2027年初めに段階的に出す見込みだと述べていた。</p><p>エクニティ・ニティタンプラパット（Ekniti Nitithanprapas）副首相兼財務相は、追加免許の可能性について中銀などとまだ協議していないと述べた。商業銀行の規制や業務範囲の見直しは、金融機関を監督する中銀の役割だとの考えも示した。</p><h3>日系企業の取引銀行にも影響</h3><p>タイには日系の銀行も進出しており、外国銀行の支店やATMの制限が緩めば、日系企業の資金決済や現地での金融サービスの選択肢が広がる可能性がある。新規の参入は当面見込みにくくなった一方、既存の外国銀行への規制緩和の中身と時期が今後の焦点となる。</p>",
+      "dataFigure": "10行",
+      "dataLabel": "タイで営業する外国銀行の数",
+      "dataSource": "タイ中央銀行（ネーション紙経由）、2026年12月18日",
+      "sources": [
+        {
+          "name": "The Nation",
+          "title": "Bank of Thailand has no current plans to license more foreign banks",
+          "url": "https://www.nationthailand.com/business/banking-finance/40074790",
+          "date": "2026-12-18"
+        },
+        {
+          "name": "Bangkok Post",
+          "title": "Foreign bank rules under review",
+          "url": "https://www.bangkokpost.com/business/general/3375080/foreign-bank-rules-under-review",
+          "date": "2026-12-19"
+        },
+        {
+          "name": "The Nation",
+          "title": "Bank of Thailand considers licences for more foreign banks",
+          "url": "https://www.nationthailand.com/business/banking-finance/40074694",
+          "date": "2026-12-16"
+        }
+      ],
+      "seoTitle": "タイ中銀、外銀の新規免許「検討せず」",
+      "seoDescription": "タイ中央銀行は外国の商業銀行への新規免許を現時点で検討していないと説明。国内で営業する外国銀行10行の業務の制限を緩める見直しを優先する。財務相も協議はまだと述べた。",
+      "tags": [
+        "タイ",
+        "タイ中央銀行",
+        "BOT",
+        "外国銀行",
+        "銀行免許",
+        "エクニティ財務相"
+      ],
+      "publishAt": "2026-12-19T17:40:00+09:00",
+      "language": "ja",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/thailand-bot-not-considering-new-foreign-bank-licences-ease-rules-existing.png"
+    },
+    {
+      "slug": "malaysia-imf-article-iv-2027-growth-4-6-percent-fiscal-deficit-3-percent-2028",
+      "title": "IMF、マレーシアの2027年成長率を4.6%と予測 輸出好調の翌年は減速",
+      "country": "マレーシア",
+      "category": "経済",
+      "articleType": "news",
+      "lead": "国際通貨基金（IMF）は、マレーシアの2027年の経済成長率を4.6%と予測した。輸出が非常に強かった2026年からは減速する。財政赤字は2028年から国内総生産（GDP）比3.0%に下がる見通しで、補助金の的を絞るなどの改革を求めた。",
+      "summaryHtml": "<ul><li>IMFは12月7〜18日の協議を終え、2027年の成長率を4.6%と予測した。</li><li>エネルギーの純輸出国として中東発のエネルギー高の恩恵を受け、世界的なテクノロジー需要も成長を支えた。</li><li>2027年のインフレ率は2%前後にとどまる見通しで、現在の金融政策の姿勢は適切とした。</li><li>財政赤字はGDP比で2025年の3.7%から2026年に3.6%前後へ縮み、2028年から3.0%になる見通し。</li></ul>",
+      "bodyHtml": "<h3>2026年の高成長から減速</h3><p>マレーシア国営ベルナマ通信（Bernama）によると、IMFアジア太平洋局で地域研究課長を務めるアラスデア・スコット（Alasdair Scott）氏は12月18日、2027年の4条協議（Article IV）の訪問を終えて声明を出し、マレーシアの2027年の成長率を4.6%前後と予測した。IMFの調査団は12月7日から18日まで、マレーシア当局などと協議した。</p><p>声明は、輸出が非常に強く伸びた1年のあとで成長が緩やかになるとみる。2026年の成長率について、ベルナマは5.4%、地元ニュースサイトのフリー・マレーシア・トゥデイ（FMT）は5.6%と伝えており、報道で数字が食い違う。いずれも、マレーシアが中東発のエネルギー危機と世界の不確実性に耐えたと評価した点は同じだ。エネルギーの純輸出国としてエネルギー価格の上昇の恩恵を受け、世界的なテクノロジー需要も幅広い分野の成長を支えた。生産性の向上、外需の拡大、投資案件の実施の加速があれば、成長率はさらに高まりうるとした。</p><h3>インフレは2%前後、財政再建は継続</h3><p>インフレ率は2025年から緩やかに上がったものの、2027年は2%前後にとどまる見通しだ。スコット氏は、現在の金融政策の姿勢は適切で、為替相場の柔軟性が外からのショックへの調整を助けると述べた。</p><p>財政では、赤字のGDP比が2021年の6.4%から2025年に3.7%へ下がった。2026年は燃料補助金の費用が増えたにもかかわらず、3.6%前後に縮む見込み。IMFの基本シナリオでは、赤字は2028年から3.0%に下がり、連邦政府の債務は2030年まで、財政責任法（Public Finance and Fiscal Responsibility Act）が目標とするGDP比60%をわずかに下回る水準で推移する。補助金と給付の的を絞ること、税の基盤を広げること、2026年政府調達法の完全な実施を求めた。</p><h3>賃金の高いサービス業の雇用が課題</h3><p>声明は、成長の果実を広く行き渡らせるため、賃金の高いサービス業の雇用を生むことを優先課題に挙げた。第13次マレーシア計画（2026〜2030年）のもとで、産業と結びついた教育・訓練、デジタルとAIの技能、労働市場のマッチングを改善する改革が助けになるとした。</p><p>マレーシアに製造拠点を置く日系企業にとって、2027年は外需の勢いが落ちる前提で計画を立てる必要がありそうだ。燃料補助金の見直しなど財政改革の進み方は、物価や事業コストにも影響するため注目される。</p>",
+      "dataFigure": "4.6%",
+      "dataLabel": "IMFが予測するマレーシアの2027年の経済成長率",
+      "dataSource": "IMF（ベルナマ通信経由）、2026年12月18日",
+      "chart": {
+        "bars": [
+          {
+            "label": "2021年",
+            "value": 6.4,
+            "display": "6.4%"
+          },
+          {
+            "label": "2025年",
+            "value": 3.7,
+            "display": "3.7%"
+          },
+          {
+            "label": "2026年",
+            "value": 3.6,
+            "display": "3.6%"
+          },
+          {
+            "label": "2028年",
+            "value": 3,
+            "display": "3.0%"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "name": "Bernama",
+          "title": "Malaysia's Economy Remains Resilient, Set To Grow 4.6 Pct In 2027 – IMF",
+          "url": "https://www.bernama.com/en/market/news.php?id=2649761",
+          "date": "2026-12-18"
+        },
+        {
+          "name": "The Star",
+          "title": "Malaysia's economy remains resilient, set to grow 4.6% in 2027 - IMF",
+          "url": "https://www.thestar.com.my/business/business-news/2026/12/18/malaysia039s-economy-remains-resilient-set-to-grow-46-in-2027---imf",
+          "date": "2026-12-18"
+        },
+        {
+          "name": "Free Malaysia Today",
+          "title": "IMF projects slower growth rate of 4.6% in 2027",
+          "url": "https://www.freemalaysiatoday.com/category/nation/2026/12/18/imf-projects-slower-growth-rate-of-4-6-in-2027",
+          "date": "2026-12-18"
+        }
+      ],
+      "seoTitle": "IMF、マレーシア27年成長率4.6%予測",
+      "seoDescription": "IMFはマレーシアの2027年の成長率を4.6%と予測。輸出が好調だった2026年から減速する。インフレは2%前後、財政赤字は2028年からGDP比3.0%の見通し。",
+      "tags": [
+        "マレーシア",
+        "IMF",
+        "国際通貨基金",
+        "経済成長率",
+        "財政赤字",
+        "4条協議"
+      ],
+      "publishAt": "2026-12-19T17:30:00+09:00",
+      "language": "ja",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/malaysia-imf-article-iv-2027-growth-4-6-percent-fiscal-deficit-3-percent-2028.png"
+    },
+    {
+      "slug": "vietnam-sun-phuquoc-airways-hcmc-narita-feb-26-2027-ticket-sales",
+      "title": "サン・フーコック航空、ホーチミン〜成田線を2月26日就航 片道2万8,840円から",
+      "country": "ベトナム",
+      "category": "観光・航空",
+      "articleType": "news",
+      "lead": "ベトナムのサン・フーコック航空は12月18日、ホーチミン市と成田を結ぶ直行便の航空券の販売を始めた。2027年2月26日に就航し、毎日1往復を運航する。同社初の日本路線で、日越間の出張や観光の選択肢が広がる。",
+      "summaryHtml": "<ul><li>サン・フーコック航空は12月18日、ホーチミン市〜成田線の航空券を発売した。初便は2027年2月26日。</li><li>機材はエアバスA321neoで毎日1往復。ホーチミン市を深夜0時45分に出て、成田に朝8時30分に着く。</li><li>成田発の片道運賃は2万8,840円から。発売を記念してエコノミーライトの基本運賃を10%割り引く。</li><li>同日、フーコック〜釜山線（2027年3月28日就航）の販売も始めた。</li></ul>",
+      "bodyHtml": "<h3>同社初の日本路線</h3><p>ベトナムの複合企業サン・グループ（Sun Group）傘下のサン・フーコック航空（Sun PhuQuoc Airways）は12月18日、ホーチミン市と成田空港を結ぶ直行便の航空券の販売を始めた。初便は2027年2月26日で、往復とも同じ日に飛ぶ。同社にとって初めての日本路線で、北東アジアへの路線網を広げる一歩と位置づける。日本での販売総代理店には、インターアビエーション・ジャパン（InterAviation Japan）を指名した。</p><p>機材はエアバスA321neoで、毎日1往復する。9G470便はホーチミン市を0時45分に出発して成田に8時30分に着き、9G471便は成田を10時に出てホーチミン市に15時05分に着く（いずれも現地時間）。夜にホーチミン市を出て朝に成田に着くため、到着した日から仕事や観光の予定を組める。</p><h3>運賃と発売記念の割引</h3><p>同社の発表によると、成田発ホーチミン市行きの片道運賃は税・諸費用込みで2万8,840円から。ベトナムの日刊紙トゥオイチェー（Tuoi Tre）は、ホーチミン市発の片道の販売促進運賃を439万ドン（約2万6,800円）からと伝えた。発売を記念し、2026年12月18日から2027年1月18日までの予約は、エコノミーライトの基本運賃を往復とも10%割り引く。受託手荷物は23キロまで1個、機内持ち込みは7キロまで1個で、機内食も付く（運賃の条件による）。</p><p>同社はグループのリゾートや観光施設と組み合わせた「空のリゾート」を掲げるフルサービスの航空会社で、国内線と乗り継げば、日本からフーコック島やダナンにも行きやすくなる。発表は、日本に住み、学び、働くベトナム人が約70万人いることにも触れ、家族の行き来の需要も見込む。</p><h3>韓国線も拡大</h3><p>トゥオイチェーによると、同社は同じ日にフーコック〜釜山線の販売も始めた。2027年3月28日に就航し、毎日1往復する。釜山はソウルに続き、同社がフーコックと直接結ぶ韓国で2つ目の都市になる。</p><p>ホーチミン市に拠点を置く日系企業にとって、深夜発・朝着の便が加わることは、出張の日程を組みやすくする材料になるとみられる。新しい航空会社の参入で、日越路線の運賃や便数がどう動くかが注目される。</p>",
+      "dataFigure": "2万8,840円",
+      "dataLabel": "成田〜ホーチミン市線の片道運賃の最低額（税・諸費用込み）",
+      "dataSource": "サン・フーコック航空、2026年12月18日",
+      "sources": [
+        {
+          "name": "Viet Nam News（Media OutReach配信の発表）",
+          "title": "Sun PhuQuoc Airways opens ticket sales for direct Narita–Ho Chi Minh City flights, with fares starting from JPY 28,840 one-way",
+          "url": "https://vietnamnews.vn/media-outreach/1806896/sun-phuquoc-airways-opens-ticket-sales-for-direct-narita-ho-chi-minh-city-flights-with-fares-starting-from-jpy-28-840-one-way.html",
+          "date": "2026-12-18"
+        },
+        {
+          "name": "Tuoi Tre News",
+          "title": "Vietnam Morning Monitor: Man arrested after fatally hitting his mother with car, Sun PhuQuoc Airways to launch Tokyo, Busan flights",
+          "url": "https://news.tuoitre.vn/vietnam-morning-monitor-man-arrested-after-fatally-hitting-his-mother-with-car-sun-phuquoc-airways-to-launch-tokyo-busan-flights-103261218212733779.htm",
+          "date": "2026-12-19"
+        }
+      ],
+      "seoTitle": "サン・フーコック航空、成田線2月就航",
+      "seoDescription": "ベトナムのサン・フーコック航空がホーチミン市〜成田線の航空券を発売。2027年2月26日就航、A321neoで毎日1往復。片道2万8,840円から。同社初の日本路線。",
+      "tags": [
+        "ベトナム",
+        "サン・フーコック航空",
+        "Sun PhuQuoc Airways",
+        "サン・グループ",
+        "成田空港",
+        "ホーチミン市"
+      ],
+      "publishAt": "2026-12-19T17:20:00+09:00",
+      "language": "ja",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/vietnam-sun-phuquoc-airways-hcmc-narita-feb-26-2027-ticket-sales.png"
+    },
+    {
+      "slug": "philippines-bop-november-2026-record-surplus-4-24-billion-gir-100-billion",
+      "title": "フィリピンの11月国際収支、42.4億ドルの黒字 月間で過去最大",
+      "country": "フィリピン",
+      "category": "経済",
+      "articleType": "news",
+      "lead": "フィリピンの2026年11月の国際収支は42.4億ドルの黒字となり、月間で過去最大を記録した。10月の赤字から一転し、総外貨準備も1,000億ドル台を回復した。原油安による輸入額の減少が支えとなり、ペソ相場の安定に向けた材料となりそうだ。",
+      "summaryHtml": "<ul><li>11月の国際収支は42.4億ドルの黒字で、月間の黒字としては過去最大。10月は15億ドルの赤字、前年同月は2.25億ドルの赤字だった。</li><li>1〜11月の累計は63.4億ドルの赤字に縮小したが、前年同期の48.3億ドルの赤字よりは大きい。</li><li>総外貨準備は11月末に1,005.2億ドルで、前月比2.6%増。輸入の6.2か月分にあたる。</li><li>中央銀行は通年の国際収支の赤字見通しを92億ドルに縮小した（ビジネスミラー紙）。</li></ul>",
+      "bodyHtml": "<h3>10月の赤字から一転</h3><p>フィリピンの日刊紙フィリピン・スター（The Philippine Star）によると、フィリピン中央銀行（Bangko Sentral ng Pilipinas、BSP）の統計で、2026年11月の国際収支は42.4億ドル（約6,780億円）の黒字だった。月間の黒字としては過去最大で、10月の15億ドルの赤字、2025年11月の2.25億ドルの赤字から大きく改善した。民間銀行RCBC（Rizal Commercial Banking Corporation）のチーフエコノミスト、マイケル・リカフォート（Michael Ricafort）氏は、1997年に統計を取り始めて以来の最高だと述べた。</p><p>11月の黒字で、1〜11月の累計赤字は63.4億ドル（約1兆140億円）に縮んだ。ただし前年同期の48.3億ドルの赤字は上回っている。中銀は年初からの赤字の要因として、モノの貿易赤字と海外ポートフォリオ投資の純流出を挙げ、海外就労者の送金、政府の外貨建て借り入れ、サービス貿易、直接投資の流入が一部を相殺したと説明した。</p><h3>原油安と外貨建て国債が支え</h3><p>リカフォート氏は、世界の原油価格が大きく下がり、原油の輸入額と貿易赤字が減ったことが11月の改善の一因だとみる。12.6億ドルの個人向けドル建て債（リテール・ドル債）の発行も対外収支を支えたという。経済紙ビジネスミラー（BusinessMirror）は、11月に原油価格が20%近く下がったと伝えた。</p><p>総外貨準備（GIR）は11月末に1,005.2億ドル（約16兆800億円）と、10月末の979.5億ドルから2.6%増え、1,000億ドルの大台を回復した。中銀は増加の要因を、政府の中銀への外貨預金の純増、外貨準備の運用、海外投資の収益と説明した。それでも2025年11月末の1,112.5億ドルより9.7%少ない。外貨準備は輸入とサービス・一次所得の支払いの6.2か月分、残存期間ベースの短期対外債務の約3.3倍にあたる。</p><h3>通年の赤字見通しを縮小</h3><p>ビジネスミラーによると、中銀は2026年通年の国際収支の赤字見通しを107億ドルから92億ドルに、2027年を110億ドルから85億ドルに縮めた。リカフォート氏は、原油安が今後数か月も国際収支と外貨準備を支えうるとみる。</p><p>フィリピンに進出する日系企業にとって、外貨準備の積み増しと国際収支の改善は、ペソ相場の急な変動を抑える材料になるとみられる。一方で累計ではなお赤字が続いており、原油価格と海外送金の動きが年末から2027年にかけての焦点となる。</p>",
+      "dataFigure": "42.4億ドル",
+      "dataLabel": "2026年11月の国際収支の黒字額（月間で過去最大）",
+      "dataSource": "フィリピン中央銀行（フィリピン・スター紙経由）、2026年12月19日",
+      "sources": [
+        {
+          "name": "The Philippine Star",
+          "title": "BOP swings to record-high $4.24 billion surplus in November",
+          "url": "https://www.philstar.com/business/2026/12/19/2577715/bop-swings-record-high-424-billion-surplus-november",
+          "date": "2026-12-19"
+        },
+        {
+          "name": "BusinessMirror",
+          "title": "$4.2-B November BOP surplus trims 11-month BOP deficit",
+          "url": "https://businessmirror.com.ph/2026/12/19/4-2-b-november-bop-surplus-trims-11-month-bop-deficit/",
+          "date": "2026-12-19"
+        }
+      ],
+      "seoTitle": "フィリピン11月国際収支、42.4億ドル黒字",
+      "seoDescription": "フィリピンの2026年11月の国際収支は42.4億ドルの黒字で月間の過去最大。総外貨準備は1,005.2億ドルと1,000億ドル台を回復。原油安が支え、中銀は通年の赤字見通しを縮小した。",
+      "tags": [
+        "フィリピン",
+        "国際収支",
+        "フィリピン中央銀行",
+        "BSP",
+        "外貨準備",
+        "原油価格"
+      ],
+      "publishAt": "2026-12-19T17:10:00+09:00",
+      "language": "ja",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/philippines-bop-november-2026-record-surplus-4-24-billion-gir-100-billion.png"
+    },
     {
       "slug": "indonesia-astra-agro-lestari-10-methane-capture-facilities-2030",
       "title": "インドネシアのアストラ・アグロ、2030年までにメタン回収設備10基 パーム油の排出削減",
@@ -37454,857 +37737,6 @@
       "publishAt": "2026-11-19T15:30:00+09:00",
       "language": "ja",
       "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/thailand-japan-semiconductor-roundtable-tokyo-rapidus-sony-nov-2026.png"
-    },
-    {
-      "slug": "singapore-paynow-generation-2-roadmap-sgqr-plus-2027-2028",
-      "title": "シンガポール、PayNow第2世代の工程表を公表 2027年にQR相互運用、高額決済も試行",
-      "country": "シンガポール",
-      "category": "金融・市場",
-      "articleType": "news",
-      "lead": "シンガポール通貨庁（MAS）と銀行協会（ABS）は11月18日、即時決済システムPayNowの第2世代に向けた実施工程表を公表した。2027年にQRコードの相互運用を限定導入し、同年後半には高額決済の試行も始める。",
-      "summaryHtml": "<ul><li>MASとシンガポール銀行協会（ABS）は11月18日、報告書PayNow Generation 2と実施工程表を発表した。決済をより簡単、安全で利用しやすくすることが狙いである（MAS）。</li><li>2027年にQRコードの相互運用SGQR+を限定導入する。利用者は対応するQRの種類を確認せず、好みのアプリで加盟店に支払えるようになる（MAS）。</li><li>2027年末までに、ECの決済画面から決済アプリへ移るディープリンクの共通標準と中央機能を整える。高額決済は同年後半に政府機関1つと限定導入し、決済は即時に確認される（MAS）。</li><li>2028年にはSGQR+の対象に域内のQRネットワークを加え、加盟店向けの紛争、返金、詐欺・スキャムのルールを段階的に導入する。データを使ったサービスも2028年以降に始められる（MAS）。</li><li>取引の上限額などの具体的な数値は、公表資料に示されていない（MAS）。</li></ul>",
-      "bodyHtml": "<h3>QR決済とEC決済の使い勝手を変える</h3><p>MASによると、報告書は第1段階で見つかった課題を埋める位置づけで、利用者、小規模加盟店、居住者、訪問客、決済事業者、マーケットプレイス、政府機関などへの聞き取りを踏まえた。工程表の目玉の1つがSGQR+である。2027年に限定導入し、利用者は店頭でどのQR方式に対応しているかを気にせず、好みのアプリで支払える。2028年には、域内のQRネットワークを加え、対象を広げる。ガン・キムヨン副首相（Gan Kim Yong）は、11月18日のシンガポール・フィンテック・フェスティバルの演説で、居住者と訪問客がSGQR+のどのラベルでも自分のQRアプリで支払える仕組みだと説明した。ECでは、決済画面から決済アプリへ直接移るディープリンクの共通技術標準と中央機能を2027年末までに用意し、QRの画面保存などの手間を省く。2028年に対応先を順次増やす。</p><h3>高額決済、加盟店ルール、データ項目</h3><p>高額決済は、2027年後半に政府機関1つと限定導入し、即時に決済が確認される仕組みにする。2028年には他の政府機関に広げる。2027年末からは、より多くの構造化された決済情報を運べる拡張データ項目も導入する。個人から加盟店への決済（P2M）の紛争、返金、詐欺・スキャムに関するルールは2028年から段階的に設け、シンガポール決済ネットワーク（SPaN）が監督する。データを使ったサービスも、2028年以降に始められる。MASは、将来の決済基盤の設計図となるFuture Payment Rails Blueprintも作る。目的は、運営コストの低下、新商品の市場投入の迅速化、国の決済基盤の耐障害性の向上、適時の革新である。</p><h3>AIエージェント決済への備えと日系企業への影響</h3><p>MASは、AIエージェントによる決済を含む新しい決済に必要な機能について、SPaNやBanking Computer Servicesなどと検討する。ごく少額で高頻度、大量の決済を経済的に処理できるかの試験や、定期払い・非接触決済向けのトークン化された決済用認証情報の検討も続ける。演説では、事業者や政府機関向けにプログラム可能な決済の仕組みも触れられた。</p><p>シンガポールで店舗やECを運営する日系企業にとっては、複数のQR方式を使い分ける手間が減り、決済画面の離脱も抑えられる可能性がある。一方、P2Mのルールは紛争や返金の責任の分担に関わるため、加盟店側の運用の見直しにつながるとみられる。ただ、導入範囲や期日の細部、費用負担は公表資料からは確認できない。2027年の限定導入の対象と、2028年のルール導入の具体的な内容が、当面の注目点になる。</p>",
-      "dataFigure": "2027年末",
-      "dataLabel": "ディープリンクの共通標準や拡張データ項目などの導入時期",
-      "dataSource": "シンガポール通貨庁（MAS）・銀行協会、2026年11月18日",
-      "sources": [
-        {
-          "name": "シンガポール通貨庁（MAS）",
-          "title": "MAS and ABS Set Out PayNow Generation 2 Implementation Roadmap",
-          "url": "https://www.mas.gov.sg/news/media-releases/2026/mas-and-abs-set-out-paynow-generation-2-implementation-roadmap",
-          "date": "2026-11-18"
-        },
-        {
-          "name": "シンガポール通貨庁（MAS）",
-          "title": "Ministerial Keynote by DPM Gan Kim Yong at the Singapore FinTech Festival 2026",
-          "url": "https://www.mas.gov.sg/news/speeches/2026/ministerial-keynote-by-dpm-at-singapore-fintech-festival-2026",
-          "date": "2026-11-18"
-        }
-      ],
-      "seoTitle": "シンガポール、PayNow第2世代の工程表を公表",
-      "seoDescription": "MASと銀行協会は11月18日、PayNow第2世代の工程表を公表した。2027年にQRの相互運用SGQR+を限定導入し、同年後半に高額決済も試行する。",
-      "tags": [
-        "シンガポール",
-        "PayNow",
-        "MAS",
-        "シンガポール銀行協会",
-        "SGQR+",
-        "QRコード決済",
-        "即時決済",
-        "ガン・キムヨン副首相"
-      ],
-      "publishAt": "2026-11-19T13:00:00+09:00",
-      "language": "ja",
-      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/singapore-paynow-generation-2-roadmap-sgqr-plus-2027-2028.png"
-    },
-    {
-      "slug": "philippines-japan-strategic-petroleum-reserve-moc-pnoc-nov-2026",
-      "title": "フィリピンと日本、戦略石油備蓄の協力覚書に署名 日本企業の貯蔵事業参画も検討",
-      "country": "フィリピン",
-      "category": "エネルギー・環境",
-      "articleType": "news",
-      "lead": "フィリピンのエネルギー省は11月17日、日本と戦略石油備蓄の整備に関する協力覚書に署名したと発表した。備蓄施設の整備や資金手当てを探り、日本企業が国営石油会社PNOC主導の貯蔵事業に参加する可能性も検討する。",
-      "summaryHtml": "<ul><li>フィリピンのエネルギー省（DOE）は11月17日、日本と戦略石油備蓄の整備に関する協力覚書（MOC）に署名したと発表した。署名者は報道では示されていない（Manila Times）。</li><li>備蓄の整備、管理、放出の枠組みを定める。国営石油会社PNOC（Philippine National Oil Company）主導の貯蔵事業に、日本企業が参加する可能性も探る（Manila Times）。</li><li>技術協力には、日本のJOGMEC、JICA、東アジア・アセアン経済研究センター（ERIA）の既存の取り組みを活用する（Manila Times）。</li><li>高市早苗首相（Sanae Takaichi）はASEAN首脳会議に合わせたAZEC首脳会合で、日本が提案する構想を「アジア版の国際エネルギー機関（IEA）に相当するもの」として進める意向を示した（Manila Times）。</li><li>備蓄の量や費用は公表されていない（Manila Times）。</li></ul>",
-      "bodyHtml": "<h3>覚書の枠組み</h3><p>Manila Timesによると、DOEは11月17日（火曜日）に、日本との協力覚書への署名を発表した。目的は、世界的な石油供給の途絶に備え、同国の戦略石油備蓄の整備を進めることである。覚書は、同国の燃料の需給や市場の状況、緊急時の対応の必要性を踏まえ、備蓄を築き、管理し、放出するための枠組みを示す。両国は貯蔵インフラを検討し、PNOCが主導する備蓄事業への日本企業の参加も探る。実現可能性調査が進んでいる備蓄施設の整備と、資金面の手当ての特定も対象になる。技術面ではJOGMEC、JICA、ERIAの既存の取り組みを使い、人材育成、石油安全保障の評価、政策づくり、知識の交換を進める。署名した当事者名は記事に書かれていない。</p><h3>5月の日比合意からの流れ</h3><p>背景には、中東情勢の緊張に伴うエネルギー危機がある。GMA Newsによると、日本の経済産業省とフィリピンのDOEは5月28日、マルコス大統領の訪日を受けて共同声明を出し、同国の戦略石油備蓄計画を日本が支援すると表明した。計画には新しい貯蔵施設の建設が含まれる。日本はさらに、ERIAによる資金調達の工程表づくりを皮切りに、ASEAN全体での共同備蓄も支援するとした。実現可能性調査や能力構築では、ERIA、JOGMEC、国際協力銀行（JBIC）、日本の商社やエンジニアリング会社と連携する方針で、中東などの産油国にも働きかける。これに先立つ4月には、マルコス氏が高市氏主催のAZECプラス・オンライン首脳会合で、共同備蓄の地域調査を呼びかけていた。</p><h3>地域の枠組みづくりと日系企業への影響</h3><p>Manila Timesによると、日本はこの構想をASEAN首脳に提案しており、フィリピンが主導する共同備蓄の枠組みと調整する。高市氏は、日本が進める構想をアジア版IEAに当たるものとして推進する考えを示し、中東の産油国とアジアの消費国の協力を強める提案にも触れた。シャロン・ガリン・エネルギー長官（Sharon Garin）は、石油備蓄と緊急時の供給放出を調整するタスクフォースを歓迎した。同長官は、何に署名するかの最終判断は首脳会合に委ねられるとも述べており、記事だけでは、覚書と地域の枠組みの関係の全体像は確認できない。</p><p>日系企業にとっては、商社やエンジニアリング会社、エネルギー企業が、貯蔵施設の建設や運営、資金の仕組みづくりに関わる余地が出てくる可能性がある。ただし、備蓄量、費用、事業の発注時期は示されておらず、実現可能性調査の結果を待つ必要がある。今後は、調査の進み具合と、PNOC主導の事業への日本企業の参加条件、地域の共同備蓄の枠組みの具体化が注目される。</p>",
-      "dataFigure": "11/17",
-      "dataLabel": "比エネルギー省が日本との備蓄協力覚書の署名を発表した日",
-      "dataSource": "Manila Times、2026年11月18日",
-      "sources": [
-        {
-          "name": "Manila Times",
-          "title": "PH, Japan sign oil reserves pact",
-          "url": "https://www.manilatimes.net/2026/11/18/business/top-business/ph-japan-sign-oil-reserves-pact/2472378",
-          "date": "2026-11-18"
-        },
-        {
-          "name": "GMA News Online",
-          "title": "Japan backs PH strategic petroleum reserve program (joint statement)",
-          "url": "https://www.gmanetwork.com/news/topstories/nation/989371/japan-oil-stockpile/story/",
-          "date": "2026-05-28"
-        }
-      ],
-      "seoTitle": "フィリピンと日本、戦略石油備蓄で協力覚書に署名",
-      "seoDescription": "フィリピンのエネルギー省は11月17日、日本と戦略石油備蓄の整備に関する協力覚書に署名したと発表した。日本企業が貯蔵事業に参加する可能性も検討する。",
-      "tags": [
-        "フィリピン",
-        "戦略石油備蓄",
-        "協力覚書",
-        "高市早苗首相",
-        "シャロン・ガリン",
-        "JOGMEC",
-        "PNOC",
-        "AZEC"
-      ],
-      "publishAt": "2026-11-19T12:30:00+09:00",
-      "language": "ja",
-      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/philippines-japan-strategic-petroleum-reserve-moc-pnoc-nov-2026.png"
-    },
-    {
-      "slug": "vietnam-ai360-2026-ai-law-implementation-2030-public-services",
-      "title": "ベトナムAIフォーラム、実運用への移行が焦点 2030年に公共サービス全面でAI導入目標",
-      "country": "ベトナム",
-      "category": "IT・スタートアップ",
-      "articleType": "news",
-      "lead": "ハノイで11月18日に開かれたAIフォーラムAI360 2026で、業界団体は2026年をAIが実運用に入る年と位置づけた。AI法は3月に施行済みで、2030年までにオンライン公共サービスの全面でAIを組み込む目標も紹介された。",
-      "summaryHtml": "<ul><li>11月18日にハノイで開かれたAI360 2026で、ベトナムソフトウェア・ITサービス協会（Vinasa）のグエン・ヴァン・コア会長（Nguyễn Văn Khoa）は、現在の重点は実施にあると述べた（VnExpress）。</li><li>AI法は2025年12月10日に成立し、2026年3月1日に施行された。VnExpressは8月に国家AI戦略が承認されたとも伝えている（Allen &amp; Gledhill、VnExpress）。</li><li>2030年までの目標として、オンライン公共サービスの100%にAIを組み込み、競争力のあるベトナムのAIブランドを少なくとも10つ育てることが挙げられた（VnExpress）。</li><li>会場で紹介されたEYのCEO調査（10月公表）では、99%が過去12カ月で生産性の大幅な向上を報告した。一方、AIコストをリアルタイムで把握しROIを測れる組織は16%だった（VnExpress）。</li><li>AI法は高・中・低リスクに分類し、高リスクには事前の適合性評価を求める。外国の提供者にはベトナム国内の連絡窓口が必要になる（Allen &amp; Gledhill）。</li></ul>",
-      "bodyHtml": "<h3>法と戦略が整い、論点は実施へ</h3><p>VnExpressによると、Vinasaのコア会長は、AI法が道を開き、戦略が方向性を示したため、現在の重点は実施にあると述べた。2026年はベトナムのAIが実運用に入る年だとも語り、国内のIT企業には明確な規則と管理された試験の仕組みがあることが好機になるとの見方を示した。科学技術省デジタル技術・AI局のチャン・アイン・トゥ副局長（Trần Anh Tú）は、AIの需要を、利用者、必要な成果物、受け入れ基準を持つ明確な課題に落とし込むことで、行政機関がサービスを発注・調達できるようになると述べた。国内のAI企業が国家のAI開発の中核であり、研究機関や大学、他企業との連携が必要だとも述べている。会場では、取り組みを実際の課題と目標、指標から始めること、データ、連携、研修、運用まで含めた費用を把握することの重要性も強調された。</p><h3>企業が直面するコストと法対応</h3><p>EY Vietnam（EYベトナム）のグエン・ヴィエット・ロン副CEO（Nguyễn Việt Long）は、AIが生産性を高める一方、投資対効果の測定とコスト管理が難しいと指摘した。同氏が紹介したEYのCEO調査（10月公表）では、99%が過去12カ月で生産性の大幅な向上を報告し、48%がその成果を成長と革新に再投資すると答えた。その一方で、AIコストをリアルタイムで完全に追跡し、ROIを確信をもって測れる組織は16%にとどまる。82%の経営層がトークン使用に伴うコストを懸念し、98%がトークンコストを理由にAIの進め方を見直した。予算や上限に対してトークンを積極的に追跡しているのは64%である。この調査の対象が世界か同国かは、記事からは判別できない。</p><p>法対応の面では、法律事務所Allen &amp; Gledhillによると、AI法は2025年12月10日に国会で成立し、2026年3月1日に施行された。AIシステムを高・中・低リスクに分け、人命や権利などに重大な害を及ぼしうる高リスクには、導入前と大きな変更後の適合性評価、リスク管理、記録の保存を求める。外国の提供者はベトナムに連絡窓口を置く必要がある。AIとのやり取りであることの明示や、AI生成の音声・画像・動画への機械可読な表示も、提供者の義務になる。施行前から稼働していたシステムの移行期間は、医療、教育、金融が18カ月、その他の分野が12カ月である。施行日から数えると、その他の分野は2027年3月ごろ、医療・教育・金融は同年9月ごろが目安になるとみられる（本紙の計算）。</p><h3>日系企業への影響と今後の見通し</h3><p>ベトナムでAIを使ったサービスを提供する日系企業や、顧客対応、製造、金融の現場でAIを使う進出企業は、自社のシステムがどのリスク区分に当たるかの確認が必要になるとみられる。外国の提供者に連絡窓口が求められる点は、日本のAIサービス事業者が同国に展開する際の手続きに関わる。行政側が課題を定義して調達する方針を示したことで、公共分野の案件が増える可能性もあるが、具体的な発注規模は今回の報道では確認できない。今後は、AI法の詳細な運用規則や罰則の細則、移行期間の終わりに向けた各社の対応が注目される。</p>",
-      "dataFigure": "100%",
-      "dataLabel": "2030年までにAIを組み込むオンライン公共サービスの目標比率",
-      "dataSource": "VnExpress、2026年11月18日",
-      "sources": [
-        {
-          "name": "VnExpress",
-          "title": "Việt Nam đẩy mạnh đưa AI vào hoạt động thực tế",
-          "url": "https://vnexpress.net/viet-nam-day-manh-dua-ai-vao-hoat-dong-thuc-te-5146217.html",
-          "date": "2026-11-18"
-        },
-        {
-          "name": "Allen & Gledhill",
-          "title": "Vietnam's new Law on Artificial Intelligence: Risk-based regulatory framework in force 1 March 2026",
-          "url": "https://www.allenandgledhill.com/sg/publication/articles/32667/s-new-law-on-artificial-intelligence-risk-based-regulatory-framework-in-force-1-march-2026",
-          "date": "2026-03"
-        }
-      ],
-      "seoTitle": "ベトナムAI360、AI法施行後の実運用が焦点",
-      "seoDescription": "ハノイのAIフォーラムAI360 2026で、業界団体は実運用への移行を強調した。AI法は3月に施行済みで、2030年にオンライン公共サービスの全面AI対応を目指す。",
-      "tags": [
-        "ベトナム",
-        "AI法",
-        "AI360 2026",
-        "Vinasa",
-        "EY Vietnam",
-        "国家AI戦略",
-        "ハノイ",
-        "科学技術省"
-      ],
-      "publishAt": "2026-11-19T12:00:00+09:00",
-      "language": "ja",
-      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/vietnam-ai360-2026-ai-law-implementation-2030-public-services.png"
-    },
-    {
-      "slug": "singapore-national-ai-missions-financial-services-fintech-festival-2026",
-      "title": "シンガポール、金融向け国家AIミッション3分野を発表 詐欺対策やAI自律決済を試験",
-      "country": "シンガポール",
-      "category": "IT・スタートアップ",
-      "articleType": "news",
-      "lead": "シンガポールのガン・キムヨン副首相は11月18日、フィンテック祭で金融サービス向けの国家AIミッション3分野を示した。詐欺対策、中小企業の融資、AIエージェントの安全な決済が柱で、合成データや試験環境が順次用意される。",
-      "summaryHtml": "<ul><li>ガン・キムヨン副首相（Gan Kim Yong、通貨庁MAS議長）は11月18日、シンガポール・フィンテック・フェスティバル（18〜20日）で、金融サービス向けの国家AIミッション3分野を示した。金融犯罪対策、中小企業の融資アクセス改善、AIエージェントの安全な取引である（MAS、TNGlobal）。</li><li>金融犯罪では、5行が取引データを持ち寄る実証がすでに進む。MASは来年初めに、業界横断の詐欺検知基盤の設計調査を始める（MAS）。</li><li>MASと金融の未来研究所（Future of Finance Institute、FFI）は、合成データでAIを開発・検証するAI Innovation Arenaを始める。当面は詐欺検知が対象で、関心表明を募る（TNGlobal）。</li><li>FFIは、AIエージェントが一定の権限と上限のもとでデジタルマネーを使って取引するAgentic Money Sandboxを設ける。初期の用途はエージェント主導の決済と資金管理である（TNGlobal）。</li><li>立ち上げ時の参加金融機関はDBS、OCBC、スタンダードチャータード、UOBである。資金額や開始期限は示されていない（TNGlobal）。</li></ul>",
-      "bodyHtml": "<h3>3つのミッションの中身</h3><p>MASが公表したガン副首相の演説によると、金融サービス向けの国家AIミッションは3つある。1つ目の金融犯罪対策では、5行が取引データを持ち寄って検証する実証がすでに進んでいる。MASは来年初めに、業界横断の詐欺検知ユーティリティの設計調査を始める予定で、当初の対象はシンガポール国内の口座とデータである。2つ目は、実績の乏しい企業を含む中小企業の融資アクセスの改善である。AI企業を招いて合成データで解決策を開発・検証してもらい、金融機関と政府機関がデータを提供し、中小企業の意見も聞くという。3つ目は、AIエージェントが定められた権限と上限の範囲で取引できるようにする取り組みで、契約条件が満たされると自動で支払われる決済や、利用者に代わる購入などを管理された環境で試す。演説は目的を限定したマネー（purpose bound money）を重点分野に挙げた。</p><h3>試験環境と推進体制</h3><p>TNGlobalによると、MASとFFIが始めるAI Innovation Arenaは、AIを作り、試すための合成データを提供する。技術企業、AI研究所、ソリューション提供企業、研究機関から関心表明を受け付け、将来はほかのミッションにも広げる可能性がある。FFIはAgentic Money Sandboxのほか、シンガポール科学技術研究庁（A*STAR）の先端知能・計算研究所と音声のテキスト化AIを実際の試験運用に移す。用途の例は、オペレーショナルリスク管理のためのリアルタイムのコンプライアンス監視である。人材面では、AI Singaporeと金融分野向けの育成を進め、見習いプログラムも含める。演説によると、2026年に設けられた国家AI評議会（議長はローレンス・ウォン首相、Lawrence Wong）が金融を含む重要分野のAI活用を後押しし、FFIが産業界、研究者、政府機関の調整やガイドライン作りを担う。</p><h3>日系企業への影響と今後の見通し</h3><p>シンガポールで金融サービスや決済事業を手がける日系企業にとって、詐欺検知の業界共通基盤やAIエージェント決済の規則づくりは、事業環境に関わるとみられる。AI Innovation Arenaの関心表明は技術企業などに開かれているが、日系のAI・フィンテック企業の参加資格など細かな条件は、確認した資料には記載がない。資金額も開始日も示されておらず、実際の規模や進み方は今後の発表を待つ必要がある。来年初めに始まる詐欺検知基盤の設計調査と、Agentic Money Sandboxの運用開始が、当面の注目点になる。</p>",
-      "dataFigure": "5行",
-      "dataLabel": "不正対策の実証で取引データを持ち寄る銀行の数",
-      "dataSource": "シンガポール通貨庁（MAS）、2026年11月18日",
-      "sources": [
-        {
-          "name": "シンガポール通貨庁（MAS）",
-          "title": "Ministerial Keynote by DPM Gan Kim Yong at the Singapore FinTech Festival 2026",
-          "url": "https://www.mas.gov.sg/news/speeches/2026/ministerial-keynote-by-dpm-at-singapore-fintech-festival-2026",
-          "date": "2026-11-18"
-        },
-        {
-          "name": "TNGlobal",
-          "title": "Singapore launches initiatives to support National AI Missions for financial services",
-          "url": "https://technode.global/2026/11/18/singapore-launches-initiatives-to-support-national-ai-missions-for-financial-services/",
-          "date": "2026-11-18"
-        }
-      ],
-      "seoTitle": "シンガポール、金融向け国家AIミッション3分野を発表",
-      "seoDescription": "シンガポールは11月18日、金融向けの国家AIミッションとして詐欺対策、中小企業融資、AIエージェントの安全な決済の3分野を示し、試験環境を設けると発表した。",
-      "tags": [
-        "シンガポール",
-        "MAS",
-        "ガン・キムヨン副首相",
-        "Future of Finance Institute",
-        "AIエージェント",
-        "詐欺対策",
-        "DBS",
-        "シンガポール・フィンテック・フェスティバル"
-      ],
-      "publishAt": "2026-11-19T11:30:00+09:00",
-      "language": "ja",
-      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/singapore-national-ai-missions-financial-services-fintech-festival-2026.png"
-    },
-    {
-      "slug": "philippines-us-trade-deal-trump-marcos-nov-2026-tariff-12-5-percent",
-      "title": "トランプ氏、比と貿易合意成立と表明 詳細は非公表 追加関税12.5%の扱いが焦点",
-      "country": "フィリピン",
-      "category": "政治・政策",
-      "articleType": "news",
-      "lead": "トランプ米大統領は11月18日、マニラでのマルコス大統領主催の昼食会で、フィリピンと非常に大きな貿易合意を取りまとめたと述べた。関税率などの条件は米比とも示しておらず、比側は経済協力の分野で理解に達したと説明している。",
-      "summaryHtml": "<ul><li>トランプ米大統領は11月18日、マニラのマラカニアン宮殿でマルコス大統領が開いた昼食会で、フィリピンと「非常に大きな貿易合意」を結んだと述べた。双方にとって公正な合意だとも語った（Free Malaysia Today配信のロイター電、Philstar）。</li><li>合意の条件、関税率、金額は米比とも明らかにしていない。トランプ氏はSNSで、米国の農家とエネルギー分野に利益になると述べた（Free Malaysia Today）。</li><li>比大統領府は「経済協力の分野で理解に達した」と説明し、貿易合意には触れていない。通商担当者が約束を具体策に落とし込む（Free Malaysia Today）。</li><li>ロムアルデス駐米大使は、米側が食料とエネルギー調達の多角化を提案したと述べ、何かに署名したかとの問いにはないと答えた（Free Malaysia Today）。</li><li>比の輸出品には7月24日から米国の追加関税12.5%がかかっている。相互関税の下では19%だった（Philstar）。</li></ul>",
-      "bodyHtml": "<h3>詳細が出ない合意</h3><p>ロイター電を配信したFree Malaysia Todayによると、トランプ氏は11月18日、マラカニアン宮殿でのフェルディナンド・マルコス・ジュニア大統領（Ferdinand Marcos Jr.）主催の昼食会で合意に言及した。Philstarは、同氏が合意を事前には予想されていなかったが非常に速く成立したものと説明したと伝えている。両紙とも、条件は公表されていないとしている。トランプ氏はSNSで米農家とエネルギー分野に利益があると述べたが、これにも具体的な内容はなかった。Philstarによると、二国間会談では原子力分野で大規模な協力をする可能性にも触れ、計画中のアラスカ州のパイプラインのガスを比に供給する考えも示した。</p><h3>比側は経済協力の理解と表現</h3><p>比大統領府の声明は、経済協力の分野で理解に達したとし、貿易合意という言葉は使っていないという（Free Malaysia Today）。通商担当者が約束を具体的な取り組みにする作業を進める。ロムアルデス駐米大使（Jose Manuel Romualdez）は、米側が食料とエネルギーの調達先の多角化を提案したと述べた。Philstarは、米国主導の重要技術・鉱物のサプライチェーン構想Pax Silicaに関する合意が今回の訪問中には署名されないことを、マルコス氏と米大使が会談の冒頭に確認したと伝えている。現時点で文書として確認できる合意はなく、トランプ氏の発言と比側の説明の間には温度差があるように見える。なお、Philstarはホワイトハウスのこの件に関するSNS投稿を火曜日と記しており、18日の昼食会での発言との前後関係は、これらの報道だけでは判然としない。</p><h3>焦点は追加関税12.5%の行方</h3><p>Philstarによると、比の輸出品には7月24日から追加の米関税12.5%がかかっている。強制労働で作られた製品の輸入を禁止する措置を比が導入し、効果的に執行していないと米政府が判断したためで、米最高裁が従来の相互関税を無効とする判断を出した後にかかっていた10%の課税に代わるものである。相互関税の下では比の税率は19%だった。8月には比政府が、強制労働由来品の輸入禁止を導入した国に米国が適用する10%への引き下げを交渉していると説明していた。通商相のクリスティーナ・ロケ氏（Cristina Roque）は会談で関税を取り上げ、結果を後で公表するとしていたが、Philstarはその結果を伝えていない。今回の合意でこの税率がどうなるかは、現時点で確認できない。</p><h3>日系企業への影響と今後の見通し</h3><p>フィリピンから米国向けに製品を輸出する日系の製造業にとって、米関税の水準は採算を左右する。ただ、今回は税率が変わるかどうかを判断できる材料がなく、比側の説明も経済協力にとどまる。トランプ氏が挙げた農業とエネルギーが合意の中身になるかも、確認できる範囲では分からない。合意文書や米政府の関税措置の公表を待つ必要がある。今後は、米比の通商当局が詰める具体策と、12.5%の追加関税の扱いが注目される。</p>",
-      "dataFigure": "12.5%",
-      "dataLabel": "米国が比輸出品に上乗せしている追加関税（7月24日から）",
-      "dataSource": "Philstar、2026年11月18日",
-      "chart": {
-        "bars": [
-          {
-            "label": "相互関税",
-            "value": 19,
-            "display": "19%"
-          },
-          {
-            "label": "最高裁後",
-            "value": 10,
-            "display": "10%"
-          },
-          {
-            "label": "7/24〜",
-            "value": 12.5,
-            "display": "12.5%"
-          },
-          {
-            "label": "交渉目標",
-            "value": 10,
-            "display": "10%"
-          }
-        ]
-      },
-      "sources": [
-        {
-          "name": "Free Malaysia Today（ロイター配信）",
-          "title": "Trump says US wraps up 'very big trade deal' with Philippines",
-          "url": "https://www.freemalaysiatoday.com/category/business/2026/11/18/trump-says-us-wraps-up-very-big-trade-deal-with-philippines",
-          "date": "2026-11-18"
-        },
-        {
-          "name": "Philstar",
-          "title": "Trump says US, Philippines sealed 'biggest' trade deal",
-          "url": "https://www.philstar.com/headlines/2026/11/18/2570994/trump-says-us-philippines-sealed-biggest-trade-deal",
-          "date": "2026-11-18"
-        }
-      ],
-      "seoTitle": "トランプ氏、フィリピンと「貿易合意」表明 詳細は非公表",
-      "seoDescription": "トランプ米大統領は11月18日、フィリピンと「非常に大きな貿易合意」を結んだと述べた。関税率など条件は非公表で、比側は経済協力の理解と説明している。",
-      "tags": [
-        "フィリピン",
-        "トランプ大統領",
-        "マルコス大統領",
-        "米比貿易合意",
-        "追加関税",
-        "Pax Silica",
-        "ロムアルデス駐米大使",
-        "クリスティーナ・ロケ"
-      ],
-      "publishAt": "2026-11-19T11:00:00+09:00",
-      "language": "ja",
-      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/philippines-us-trade-deal-trump-marcos-nov-2026-tariff-12-5-percent.png"
-    },
-    {
-      "slug": "singapore-mas-bundesbank-project-simbolon-cbdc-eur-sgd-settlement-test",
-      "title": "シンガポールとドイツの中銀、ユーロ・Sドル決済をCBDCで接続試験 DBSとドイツ銀行が参加",
-      "country": "シンガポール",
-      "category": "金融・市場",
-      "articleType": "news",
-      "lead": "シンガポール金融管理局（MAS）とドイツ連邦銀行は11月16日、両国の中銀デジタル通貨を使い、ユーロとシンガポールドルの為替取引を同時に決済する接続試験に成功したと発表した。国境をまたぐ資金決済の効率化を探る取り組みである。",
-      "summaryHtml": "<ul><li>MASとドイツ連邦銀行（Deutsche Bundesbank）は11月16日、デジタル資産の決済基盤どうしを接続する試験を実施したと発表した（MAS）。</li><li>試験は「Project Simbolon」と呼ばれ、2025年11月13日に両中銀が結んだ覚書に基づく最初の主要な成果である（MAS）。</li><li>DBS銀行とドイツ銀行（Deutsche Bank）が参加し、技術提供はPartiorが担った。ユーロとシンガポールドルの為替取引を、ホールセール型の中銀デジタル通貨（CBDC）で同時決済（PvP）する形を試した（MAS）。</li><li>ゼロ知識証明の技術で、両中銀の台帳を直接つながなくても決済条件の充足を確認できたという（MAS）。</li><li>証券決済の短縮化と、日中の為替スワップへの応用も検討した。詳細な報告書は後日、両中銀のサイトで公表される（MAS、Ledger Insights）。</li></ul>",
-      "bodyHtml": "<h3>何を試したのか</h3><p>MASの11月16日付の発表によると、MASとドイツ連邦銀行は、それぞれのデジタル資産決済ソリューションの試験環境を接続し、通貨や稼働時間の違いを越えたホールセール決済が可能かを確かめた。試験では、ユーロとシンガポールドルの為替取引について、ホールセール型のCBDCを使った同時決済（Payment versus Payment、PvP）を実施した。PvPは、取引の両側の資金を同時に受け渡す仕組みで、片方だけが支払われる決済リスクを減らせる。参加した市中銀行はDBSとドイツ銀行で、技術面はPartiorが担当した。</p><h3>台帳を直接つながない仕組み</h3><p>MASによると、試験ではゼロ知識証明の技術を使い、各環境が決済条件の充足を検証した。両中銀の台帳の間に直接の技術的な統合はない。Ledger Insightsは、各当事者が資金をエスクロー（預託）したことを証明する方式で、共通の台帳も信頼できる仲介者も要らなかったと伝えている。同紙によれば、計画は1年以上前に始まり、用途として、証券決済の期間を短くするためにPvPの稼働時間を延ばす場合と、一時的な通貨需要に応える日中の為替スワップの2つを試した。MASは、シンガポールとドイツの市場で、証券取引を含む資金調達や日中流動性の需要にこの仕組みが応えられるかも検討したと述べている。</p><h3>位置づけと今後</h3><p>Project Simbolonは、MASが2022年5月に始めたProject Guardianを支える取り組みでもある。ドイツ連邦銀行は2024年11月からGuardianの政策当局者グループに加わっている。MASのLeong Sing Chiong副専務理事（市場・開発担当）は、市場のトークン化が進めば金融インフラは国境を越えて連携する必要があると述べた。ドイツ連邦銀行のSabine Mauderer第1副総裁は、世界の為替取引の決済リスクをなくす道を開くものだと位置づけた。両中銀は今後、決済性能の最適化や、広く使う場合の法律・規制・運営・ガバナンスの論点を調べる。</p><h3>日系企業への視点</h3><p>今回は試験環境での検証であり、実際の商用サービスの開始時期は示されていない。ただ、シンガポールに地域の財務拠点を置く日系企業や、同国で為替・決済業務を手がける日系金融機関にとって、将来は通貨をまたぐ決済の時間が短くなる可能性がある。実務に影響するまでには、規制の整備や参加行の拡大が必要とみられる。後日公表される報告書の内容が注目される。</p>",
-      "dataFigure": "EUR/SGD",
-      "dataLabel": "中銀デジタル通貨で同時決済を試験した通貨ペア",
-      "dataSource": "シンガポール金融管理局、2026年11月16日",
-      "sources": [
-        {
-          "name": "MAS",
-          "title": "MAS and Deutsche Bundesbank Advance Cross-Border Digital Asset Settlement Connectivity",
-          "url": "https://www.mas.gov.sg/news/media-releases/2026/mas-and-deutsche-bundesbank-advance-cross-border-digital-asset-settlement-connectivity",
-          "date": "2026-11-16"
-        },
-        {
-          "name": "Ledger Insights",
-          "title": "Bundesbank, MAS test cross-border FX settlement using wholesale CBDCs",
-          "url": "https://www.ledgerinsights.com/bundesbank-mas-test-cross-border-fx-settlement-using-wholesale-cbdcs/",
-          "date": "2026-11-16"
-        }
-      ],
-      "seoTitle": "シンガポールとドイツ、CBDCでユーロ・Sドル決済試験",
-      "seoDescription": "MASとドイツ連邦銀行は11月16日、中銀デジタル通貨でユーロとシンガポールドルを同時決済する接続試験の成功を発表した。DBSとドイツ銀行が参加した。",
-      "tags": [
-        "シンガポール",
-        "MAS",
-        "Project Simbolon",
-        "CBDC",
-        "DBS",
-        "ドイツ連邦銀行",
-        "Partior"
-      ],
-      "publishAt": "2026-11-19T08:00:00+09:00",
-      "language": "ja",
-      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/singapore-mas-bundesbank-project-simbolon-cbdc-eur-sgd-settlement-test.png"
-    },
-    {
-      "slug": "indonesia-bank-indonesia-bi-rate-6-percent-hike-nov-2026",
-      "title": "インドネシア中銀、政策金利を6.00%に引き上げ 市場予想は据え置き 5月以降で計1.25ポイント",
-      "country": "インドネシア",
-      "category": "金融・市場",
-      "articleType": "news",
-      "lead": "インドネシア銀行（中央銀行、BI）は11月18日、政策金利のBI Rateを0.25ポイント引き上げ、6.00%にすると決めた。ブルームバーグの調査では据え置きが中央値で、市場には意外感が出た。5月以降の利上げ幅は計1.25ポイントになる。",
-      "summaryHtml": "<ul><li>インドネシア銀行（Bank Indonesia、BI）は11月17〜18日の理事会で、BI Rateを5.75%から6.00%へ0.25ポイント引き上げた。預金ファシリティ金利は5.25%、貸出ファシリティ金利は6.75%に、それぞれ0.25ポイント上がった（CNN Indonesia、Bloomberg Technoz）。</li><li>ブルームバーグが11月17日時点でまとめた32人の経済学者・アナリストの調査では、中央値は5.75%の据え置きで、6.00%への引き上げを予想したのは11人だった（Bloomberg Technoz）。</li><li>2026年の利上げは5月、6月に続く3回目で、5月以降の累計は1.25ポイントとなった。政策金利は2024年12月以来の高さだという（CNN Indonesia、Vibiznews）。</li><li>BIは理由として、ルピア相場の安定、インフレ圧力への先回り、ルピア建てのNDF（DNDF）を使った為替ヘッジの優遇策の強化を挙げた（CNN Indonesia）。</li><li>10月のインフレ率は前年同月比3.23%で、9月の3.28%から低下した。BIは2026年の成長率見通し4.9〜5.7%を維持した（Vibiznews）。</li></ul>",
-      "bodyHtml": "<h3>市場予想を覆す利上げ</h3><p>CNN IndonesiaやBloomberg Technozによると、BIは11月17〜18日に開いた理事会で、政策金利のBI Rateを0.25ポイント引き上げて6.00%とした。Destry Damayanti総裁が記者会見で発表した。預金ファシリティ金利は5.25%、貸出ファシリティ金利は6.75%と、いずれも同じ幅で上がった。Bloomberg Technozが伝えた事前調査（32人、11月17日時点）の中央値は5.75%の据え置きで、利上げ予想は11人にとどまった。Vibiznewsは、市場は金利が変わらないと見ていたため「予想外」の決定だったと評している。</p><h3>3回目の利上げ、背景はルピアと外部環境</h3><p>CNN Indonesiaによると、2026年の利上げは5月、6月に続く3回目で、5月と6月の2回で計1ポイント、4.75%から5.75%へ上げていた。今回を加えた累計は1.25ポイントで、Vibiznewsは2024年12月以来の高い水準としている。BIが挙げた理由は、外部からの圧力が強まる中でのルピア相場の安定、インフレ圧力への備え、DNDFを使ったヘッジ促進策の強化である。この策は海外からの資金流入を呼び込み、短期金融市場と為替市場を厚くする狙いがあるという。Kumparanは、中東の戦争に伴う世界の市場の変動が大きいことも背景に挙げている。インフレ率の目標は2026年、2027年とも2.5%±1%である。</p><p>Vibiznewsは、10月のインフレ率が前年同月比3.23%と9月の3.28%から鈍ったと伝えた。目標レンジの上限である3.5%よりは低い。同紙はまた、BIが12月にも米連邦準備制度理事会（FRB）が再び利上げすると見ていることを理由の一つに挙げたとしているが、この点は他の報道では確認できていない。利上げに先立ち、BIは預金ファシリティ金利の引き上げ、預金準備率の引き下げ、為替の追加ヘッジ優遇も実施していたという。2026年の成長率見通し（4.9〜5.7%）は据え置かれた。</p><h3>日系企業への影響と今後の注目点</h3><p>金利上昇は、ルピアで借り入れる日系の製造・販売会社や、現地金融機関経由で資金調達する企業の利払い負担に影響するとみられる。自動車や家電のローンを使う消費者の需要にも波及する可能性がある。一方、ルピアの安定は、ドル建てで原材料を調達する企業の為替コストを抑える面がある。BIは今回、金利以外の手段も併用して通貨防衛を図っている。次回以降の追加利上げの有無や、ルピアの動きが注目される。なお、今回の報道は為替水準を確認できる形で伝えておらず、市場の反応は確認できていない。</p>",
-      "dataFigure": "6.00%",
-      "dataLabel": "インドネシア銀行の政策金利（BI Rate）",
-      "dataSource": "インドネシア銀行、CNN Indonesia、2026年11月18日",
-      "chart": {
-        "bars": [
-          {
-            "label": "5月前",
-            "value": 4.75,
-            "display": "4.75%"
-          },
-          {
-            "label": "6月後",
-            "value": 5.75,
-            "display": "5.75%"
-          },
-          {
-            "label": "11/18",
-            "value": 6.0,
-            "display": "6.00%"
-          }
-        ]
-      },
-      "sources": [
-        {
-          "name": "CNN Indonesia",
-          "title": "Bank Indonesia Naikkan Suku Bunga Jadi 6 Persen per November 2026",
-          "url": "https://www.cnnindonesia.com/ekonomi/20261118141048-78-1428544/bank-indonesia-naikkan-suku-bunga-jadi-6-persen-per-november-2026",
-          "date": "2026-11-18"
-        },
-        {
-          "name": "Bloomberg Technoz",
-          "title": "BI Naikkan Suku Bunga Jadi 6%",
-          "url": "https://www.bloombergtechnoz.com/detail-news/128078/bi-naikkan-suku-bunga-jadi-6",
-          "date": "2026-11-18"
-        },
-        {
-          "name": "Vibiznews",
-          "title": "Bank Indonesia Kejutkan Pasar dengan Kenaikan Suku Bunga Sebesar 25Bps",
-          "url": "https://vibiznews.com/index.php/2026/11/18/bank-indonesia-kejutkan-pasar-dengan-kenaikan-suku-bunga-sebesar-25bps/",
-          "date": "2026-11-18"
-        },
-        {
-          "name": "Kumparan",
-          "title": "Bank Indonesia Naikkan Suku Bunga Jadi 6 Persen pada November 2026",
-          "url": "https://kumparan.com/kumparanbisnis/bank-indonesia-naikkan-suku-bunga-jadi-6-persen-pada-november-2026-28b3WPTnkQY",
-          "date": "2026-11-18"
-        }
-      ],
-      "seoTitle": "インドネシア中銀、政策金利6.00%に利上げ",
-      "seoDescription": "インドネシア銀行は11月18日、政策金利を0.25ポイント上げ6.00%にした。市場予想の中央値は据え置き。5月以降の累計は1.25ポイントで、ルピア安定が狙いだ。",
-      "tags": [
-        "インドネシア",
-        "インドネシア銀行",
-        "BI Rate",
-        "利上げ",
-        "ルピア",
-        "DNDF",
-        "Destry Damayanti"
-      ],
-      "publishAt": "2026-11-19T07:30:00+09:00",
-      "language": "ja",
-      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/indonesia-bank-indonesia-bi-rate-6-percent-hike-nov-2026.png"
-    },
-    {
-      "slug": "philippines-rice-imports-oct-2026-4-49-million-tons-vietnam-top-supplier",
-      "title": "フィリピンのコメ輸入、10月末で449万トン 通年500万トン見通し、最大の供給国はベトナム",
-      "country": "フィリピン",
-      "category": "貿易・物流",
-      "articleType": "news",
-      "lead": "フィリピンのコメ輸入が、10月29日時点で449万トンに達した。農務省は2026年の輸入を約500万トンと見込む。最大の供給国はベトナムで、1〜10月は279万トンと半数を超える。エルニーニョ現象による国内生産の落ち込みと、コメ価格の高騰が背景にある。",
-      "summaryHtml": "<ul><li>農務省植物産業局（BPI）のデータでは、フィリピンのコメ輸入は10月29日時点で449万トンに達し、2025年通年の339万トンをすでに上回った（The Philippine Star、11月18日付）。</li><li>1〜10月の供給国は、ベトナムが279万トンで半数超、タイが66万6,201トン、ミャンマーが50万5,740トンだった（同）。</li><li>農務省は2026年の輸入を約500万トンと見込む。エルニーニョ現象で国内のもみ生産は、少なくとも100万トン減るとの見通しである（同）。</li><li>2024年の過去最高について、Philstarは448万トン、Context.phは481万トンと伝えており、出典間で数字が食い違う。</li><li>10月のコメの物価上昇率は前年同月比20.7%で、2024年7月以来の高さだった（比統計局、The Philippine Star）。</li></ul>",
-      "bodyHtml": "<h3>輸入の現状：過去最高の水準に接近</h3><p>The Philippine Starによると、農務省植物産業局（Bureau of Plant Industry、BPI）のデータで、フィリピンへのコメの到着量は10月29日時点で449万トンとなった。1〜10月の輸入量は、2025年通年の339万トンをすでに超えている。2024年の過去最高について、同紙は、エルニーニョ現象があった年の448万トンに近いと書く。他方、Context.phが10月7日に伝えた記事は、2024年の記録を481万トンとしており、2紙で数字が食い違う。このため、今回の水準が過去最高かどうかは、出典によって判断が分かれる。Context.phの記事時点（9月24日）の到着量は398万トンだった。農務省は、2026年の輸入が約500万トンに達し、記録を上回る見通しだと説明している。</p><h3>供給国：ベトナムが半数超、タイ・カンボジアにも波及</h3><p>1〜10月の国別では、ベトナムが279万トンと全体の半数を超え、最大の供給国である。次いでタイが66万6,201トン、ミャンマーが50万5,740トンだった。同紙が引くUSDA（米農務省）の報告によると、フィリピンの買い付けがタイとカンボジアのコメ輸出を押し上げている。タイの域内向け出荷は、フィリピンとマレーシア向けを中心に増えた。カンボジアのコメ輸出は急増し、フィリピンは精米の主要な輸出先になったという。ベトナムなどの輸出国にとっては、フィリピンの需要が相場や出荷計画を左右する場面が増えているとみられる。</p><h3>背景：エルニーニョと国内の被害</h3><p>エルニーニョ現象の高温と少雨で、国内のもみ生産は今年少なくとも100万トン減る見通しである。Context.phによると、農務省のアーネル・デ・メサ（Arnel de Mesa）次官補は、輸入拡大は乾燥期の供給を確保するために必要な措置で、輸入量の抑制より安定供給を優先する方針だと説明した。同記事は、現象が2026年後半から2027年前半まで続く見通しで、フィリピン気象庁（PAGASA）が11月から4月に乾燥の影響が最も強まると警告していると伝えている。Starによると、11月11日時点の農業被害は99億9,000万ペソ（約250億円）で、トウモロコシが56.4%、コメが36.54%を占め、減産量は28万8,424トンと推計される。</p><p>コメの国内価格も上がっている。比統計局（PSA）によると、10月のコメの物価上昇率は20.7%で、9月の20.3%から加速した。2024年7月の20.9%以来の高さである。</p><h3>日系企業への視点と注意点</h3><p>日系の食品メーカーや外食、商社にとって、主食の価格高は家計の購買力を圧迫し、フィリピン国内の消費に影響する可能性がある。ベトナムやタイからの積み出しが増えることで、海運・港湾の取扱量や運賃にも影響が出るかもしれない。ただ、輸入の規制や関税の変更など、政府の追加措置は今回の出典では確認できておらず、今後の政策動向を見る必要がある。2024年の記録の数字が出典で食い違う点にも留意したい。なお、円換算は2026年11月17日時点の参考レート（1ペソ＝約2.5円）による。</p>",
-      "dataFigure": "449万トン",
-      "dataLabel": "1〜10月（10月29日時点）のコメ輸入量",
-      "dataSource": "農務省植物産業局（BPI）、The Philippine Star、2026年11月18日",
-      "chart": {
-        "bars": [
-          {
-            "label": "ベトナム",
-            "value": 279,
-            "display": "279万トン"
-          },
-          {
-            "label": "タイ",
-            "value": 66.6,
-            "display": "66.6万トン"
-          },
-          {
-            "label": "ミャンマー",
-            "value": 50.6,
-            "display": "50.6万トン"
-          }
-        ]
-      },
-      "sources": [
-        {
-          "name": "The Philippine Star",
-          "title": "Rice imports near record-high levels",
-          "url": "https://www.philstar.com/business/2026/11/18/2570786/rice-imports-near-record-high-levels",
-          "date": "2026-11-18"
-        },
-        {
-          "name": "Context.ph",
-          "title": "Rice imports set to exceed 5 million MT, surpassing 2024 record",
-          "url": "https://context.ph/2026/10/07/rice-imports-set-to-exceed-5-million-mt-surpassing-2024-record/",
-          "date": "2026-10-07"
-        },
-        {
-          "name": "The Philippine Star",
-          "title": "Inflation heats up to 7.8% in October",
-          "url": "https://www.philstar.com/business/2026/11/06/2568143/inflation-heats-78-october",
-          "date": "2026-11-06"
-        }
-      ],
-      "seoTitle": "フィリピンのコメ輸入、10月末で449万トン",
-      "seoDescription": "フィリピンのコメ輸入は10月29日時点で449万トンに達し、農務省は通年で約500万トンと見込む。最大の供給国はベトナムで279万トン。エルニーニョで国内生産が減る見通し。",
-      "tags": [
-        "フィリピン",
-        "コメ輸入",
-        "ベトナム",
-        "エルニーニョ",
-        "農務省",
-        "BPI",
-        "タイ"
-      ],
-      "publishAt": "2026-11-18T20:20:00+09:00",
-      "language": "ja",
-      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/philippines-rice-imports-oct-2026-4-49-million-tons-vietnam-top-supplier.png"
-    },
-    {
-      "slug": "philippines-bloomberry-q3-2026-ebitda-up-64-percent-nine-month-net-loss",
-      "title": "フィリピンのカジノ大手Bloomberry、7〜9月は赤字縮小 EBITDAは64%増の31億ペソ",
-      "country": "フィリピン",
-      "category": "企業・産業",
-      "articleType": "news",
-      "lead": "フィリピンのカジノリゾート大手Bloomberry Resortsの7〜9月期は、EBITDAが前年同期比64%増の31億ペソ（約78億円）に伸び、純損失は4億4,520万ペソ（約11億円）に縮んだ。ただ1〜9月は前年の借り換え益が消え、9億1,550万ペソ（約23億円）の純損失に転じた。",
-      "summaryHtml": "<ul><li>Bloomberry Resorts Corp.（ブルームベリー・リゾーツ）の7〜9月期のEBITDAは31億ペソ（約78億円）で64%増だった。純損失は4億4,520万ペソ（約11億円）で、前年同期の17億ペソ（約43億円）から縮んだ（The Philippine Star、Daily Tribune）。</li><li>総ゲーミング収入（GGR）は153億ペソ（約383億円）で5%増だった。VIPと電子ゲーミング機で、カジノ側が賭け金から勝ち分として残す割合（ホールド率）が上がったことが寄与した。賭け量は安定していた（同）。</li><li>1〜9月の純損益は9億1,550万ペソ（約23億円）の赤字で、前年の1億6,010万ペソ（約4億円）の黒字から転じた。前年は借り換えによる約29億ペソ（約73億円）の一時益があった（The Philippine Star）。</li><li>1〜9月のEBITDAは96億ペソ（約240億円）で8%増、純収入は409億ペソ（約1,023億円）で3%増だった（Daily Tribune）。</li><li>9月末の負債は1,074億ペソ（約2,685億円）、現金は303億ペソ（約758億円）だった（InsiderPH）。</li></ul>",
-      "bodyHtml": "<h3>決算の中身：7〜9月は改善、1〜9月は赤字</h3><p>The Philippine Starによると、Bloomberry Resorts Corp.（ブルームベリー・リゾーツ）の2026年7〜9月期は、EBITDA（利払い・税・償却前利益）が31億ペソで前年同期比64%増となった。純収入はDaily Tribuneによると9%増の138億ペソ（約345億円）、GGRは5%増の153億ペソだった。現金営業費用は1%減の106億ペソ（約265億円）に抑えた。純損失は4億4,520万ペソに縮まり、前年同期の17億ペソから大きく改善した。一方、1〜9月累計では9億1,550万ペソの純損失となり、前年の1億6,010万ペソの純利益から赤字に転じた。差の大きな理由は一時要因である。前年の1〜3月期には、400億ペソ（約1,000億円）のシンジケートローンの借り換えに伴う約29億ペソの非現金の一時益があった。2026年1〜3月期には、済州島のカジノ（Jeju Sun）のライセンス売却に伴う4億300万ペソ（約10億円）の益が入った。</p><h3>要因：ホールド率の上昇とコスト抑制</h3><p>増収の主因は、VIPと電子ゲーミング機（EGM）のホールド率の上昇である。ゲーミングの取扱量は安定していた。ホールド率は短期的に振れやすい指標で、7〜9月の改善がどこまで続くかは、賭け量の動きとあわせて注目される。費用面では、売上原価、広告・販促費、外部サービス費、光熱費が減った。InsiderPHによると、借り換えにより1〜9月の支払利息は5億1,850万ペソ（約13億円）減った。1〜9月のEBITDAは96億ペソで、7〜9月の64%増に比べると伸び率は8%と小さい。</p><h3>拠点別の動きと財務</h3><p>InsiderPHによると、パラニャーケ市のSolaire Resort Entertainment Cityの営業利益は60%増の20億ペソ（約50億円）、ケソン市のSolaire Resort Quezon Cityは55%増の12億ペソ（約30億円）だった。ケソン市では、VIPの収入が4倍超の5億7,110万ペソ（約14億円）に増えた一方、通常のテーブルは19%減った。Daily Tribuneの記事には拠点別の数字がなく、数字はInsiderPHに基づく。9月末の負債は1,074億ペソ（約2,685億円）、現金は303億ペソ（約758億円）だった。エンリケ・ラゾン・ジュニア（Enrique Razon Jr.）会長兼CEOは、銀行借入金利の低下が追い風になったとする一方、指標金利が上がれば今後の債務の負担に響く可能性があるとの認識を示した。10〜12月期は、収入の拡大とコスト構造の最適化に取り組むという。</p><h3>見方：1社の決算を業界全体に広げない</h3><p>同社はフィリピンの統合型リゾート運営の主要企業で、観光・娯楽消費の動きを映す材料の一つになる。ただ、今回の改善はホールド率とコスト削減によるところが大きく、賭け量は安定していたとされ、大きく増えたわけではない。フィリピンでは家計消費が減速し、インフレが続いており、娯楽支出の先行きには不透明感が残る。なお、円換算は2026年11月17日時点の参考レート（1ペソ＝約2.5円）による。</p>",
-      "dataFigure": "+64%",
-      "dataLabel": "7〜9月期のEBITDA伸び率（31億ペソ、前年同期比）",
-      "dataSource": "Bloomberry Resorts、The Philippine Star、2026年11月18日",
-      "chart": {
-        "bars": [
-          {
-            "label": "前年純損失",
-            "value": 17,
-            "display": "17億ペソ"
-          },
-          {
-            "label": "今期純損失",
-            "value": 4.452,
-            "display": "4.5億ペソ"
-          }
-        ]
-      },
-      "sources": [
-        {
-          "name": "The Philippine Star",
-          "title": "Bloomberry swings to net loss in January - September",
-          "url": "https://www.philstar.com/business/2026/11/18/2570774/bloomberry-swings-net-loss-january-september",
-          "date": "2026-11-18"
-        },
-        {
-          "name": "Daily Tribune",
-          "title": "Bloomberry 3Q earnings jumps 64% to P3.1B",
-          "url": "https://tribune.net.ph/2026/11/16/bloomberry-3q-earnings-jumps-64-to-p31b",
-          "date": "2026-11-17"
-        },
-        {
-          "name": "InsiderPH",
-          "title": "Bloomberry cuts Q3 losses as Solaire casino earnings jump 64%",
-          "url": "https://insiderph.com/bloomberry-cuts-q3-losses-as-solaire-casino-earnings-jump-64",
-          "date": "2026-11-16"
-        }
-      ],
-      "seoTitle": "フィリピンBloomberry、7〜9月は赤字縮小",
-      "seoDescription": "フィリピンのカジノリゾート大手Bloomberryの7〜9月期はEBITDAが64%増の31億ペソ、純損失は4億4,520万ペソに縮小した。1〜9月は前年の一時益が消え、赤字に転じた。",
-      "tags": [
-        "フィリピン",
-        "Bloomberry Resorts",
-        "Solaire",
-        "エンリケ・ラゾン",
-        "カジノ",
-        "EBITDA",
-        "統合型リゾート"
-      ],
-      "publishAt": "2026-11-18T19:50:00+09:00",
-      "language": "ja",
-      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/philippines-bloomberry-q3-2026-ebitda-up-64-percent-nine-month-net-loss.png"
-    },
-    {
-      "slug": "vietnam-international-arrivals-jan-oct-2026-19-5-million-up-13-8-percent",
-      "title": "ベトナムの訪越外国人客、1〜10月は1,950万人で13.8%増 年間目標まで550万人",
-      "country": "ベトナム",
-      "category": "観光・航空",
-      "articleType": "news",
-      "lead": "ベトナムの2026年1〜10月の訪越外国人客は約1,950万人と前年同期比13.8%増え、年間目標2,500万人の78%に達した。欧州やロシアが大きく伸びた一方、韓国は減った。残る2か月で550万人を積み増す必要があり、当局は近隣市場の開拓を地方に促している。",
-      "summaryHtml": "<ul><li>ベトナム国家観光局（VNAT）によると、1〜10月の訪越外国人客は1,950万人で、前年同期比13.8%増だった。年間目標2,500万人の約78%にあたる（VIR）。</li><li>地域別では、欧州が322万人で51.5%増、アジアが1,460万人で7.3%増。国・地域別では、中国が約440万人で首位、韓国が340万人で6.3%減、ロシアが125万人で150%増だった（VIR）。</li><li>日本からの訪問客は75万7,500人だった。台湾は107万人、米国は80万8,700人、フィリピンは57万9,200人で52.4%増だった（VIR）。</li><li>累計の伸び率は、1〜8月の14.4%、1〜9月の14.5%から、1〜10月は13.8%に鈍った（VietnamPlus）。</li><li>文化・スポーツ・観光省は、地方に対し目標の見直しと、近隣のアジア市場の開拓を求めた。ホーチミン市などは夜間経済や買い物の企画で滞在の長期化を狙う（VietnamPlus）。</li></ul>",
-      "bodyHtml": "<h3>数字の全体像：目標の78%、残りは550万人</h3><p>VIR（Vietnam Investment Review）が伝えたベトナム国家観光局（Vietnam National Authority of Tourism、VNAT）の集計によると、2026年1〜10月の訪越外国人客は1,950万人で、前年同期比13.8%増となった。2026年の目標は2,500万人で、達成率は約78%である。残る11〜12月の2か月で550万人を積み上げる必要がある。VietnamPlusによると、累計の伸び率は1〜8月の14.4%（1,590万人）、1〜9月の14.5%（1,768万人）から、1〜10月は13.8%にやや鈍った。目標に届くかは、年末商戦期の訪問客の動きを見て判断することになる。</p><h3>市場別の明暗：欧州・ロシアが伸び、韓国は減少</h3><p>地域別では、アジアが1,460万人（全体の約75%）で7.3%増にとどまる一方、欧州は322万人（16.5%）で51.5%増え、増加分は約109万人に上った。米州は104万人で18.1%増、オセアニアは60万2,700人で21.5%増だった。国・地域別では、中国が約440万人で最大の市場となり、全体の22.6%を占める（VietnamPlus）。韓国は340万人と2位だが、6.3%減った。ロシアは125万人で150%増と急伸し、台湾は107万人、米国は80万8,700人だった。カンボジアは78万7,100人で43.2%増、フィリピンは57万9,200人で52.4%増、シンガポールは28.9%増、インドネシアは27.1%増と、東南アジアの近隣国からの伸びも目立つ。日本は75万7,500人だったが、増減率は今回の出典で確認できていない。</p><h3>当局と業界の動き：近隣市場と夜間消費</h3><p>VietnamPlusによると、文化・スポーツ・観光省は、各地方に対し目標を見直し、成長計画を調整するよう求めた。重点は、北東アジア、東南アジア、インド、アジア太平洋の近隣市場である。旅行会社ヴィナグループ・トラベル（VinaGroup Travel）のグエン・ミン・マン（Nguyen Minh Man）副社長（Deputy General Director）は、航空路線の拡充、大規模な割引セール、付加価値税の還付が、ホーチミン市とハノイの魅力を高めていると述べた。夜の商品を増やせば滞在が長くなり、消費額も増えるとの見方である。ホーチミン市観光局のファム・フイ・ビン（Pham Huy Binh）局長は、年末の催しで観光支出を押し上げ、市を観光・買い物・夜間エンターテインメントの地域拠点に位置づける考えを示した。同市は、ベンタイン地区などで、ヘリコプター遊覧、ディナークルーズ、サイゴン川の花火といった夜間の商品を打ち出している。</p><h3>日系企業への視点</h3><p>日系のホテル、旅行、航空、小売、飲食にとって、訪越客の市場構成の変化は需要を読む手がかりになる。韓国が減る一方で欧州やロシア、東南アジア近隣国が増えており、客層によって好む宿泊・買い物・移動が異なるため、販促や人員配置の見直しが課題になるとみられる。今回の数字はVNATの1〜10月の集計に基づくもので、11〜12月の動向によって年間の着地は変わり得る。</p>",
-      "dataFigure": "1,950万人",
-      "dataLabel": "1〜10月の訪越外国人客数（前年同期比13.8%増）",
-      "dataSource": "ベトナム国家観光局（VNAT）、VIR、2026年11月4日",
-      "chart": {
-        "bars": [
-          {
-            "label": "中国",
-            "value": 440,
-            "display": "約440万人"
-          },
-          {
-            "label": "韓国",
-            "value": 340,
-            "display": "340万人"
-          },
-          {
-            "label": "ロシア",
-            "value": 125,
-            "display": "125万人"
-          },
-          {
-            "label": "台湾",
-            "value": 107,
-            "display": "107万人"
-          },
-          {
-            "label": "米国",
-            "value": 80.87,
-            "display": "80.9万人"
-          },
-          {
-            "label": "日本",
-            "value": 75.75,
-            "display": "75.8万人"
-          }
-        ]
-      },
-      "sources": [
-        {
-          "name": "VIR（Vietnam Investment Review）",
-          "title": "Vietnam welcomes 19.5 million international visitors in 10 months",
-          "url": "https://vir.com.vn/vietnam-welcomes-195-million-international-visitors-in-10-months-164407.html",
-          "date": "2026-11-04"
-        },
-        {
-          "name": "VietnamPlus",
-          "title": "International arrivals to Vietnam rise by 13.8% in first 10 months of 2026",
-          "url": "https://en.vietnamplus.vn/international-arrivals-to-vietnam-rise-by-138-in-first-10-months-of-2026-post355080.vnp",
-          "date": "2026-11-16"
-        },
-        {
-          "name": "VietnamPlus",
-          "title": "Vietnam's tourism sector steps up efforts to meet 2026 targets",
-          "url": "https://en.vietnamplus.vn/vietnams-tourism-sector-steps-up-efforts-to-meet-2026-targets-post355480.vnp",
-          "date": "2026-11-16"
-        }
-      ],
-      "seoTitle": "ベトナム訪問外国人、1〜10月は1,950万人で13.8%増",
-      "seoDescription": "ベトナムの1〜10月の訪越外国人客は1,950万人で13.8%増。年間目標2,500万人の78%に到達。欧州とロシアが急伸し、韓国は6.3%減った。残り2か月で550万人が必要。",
-      "tags": [
-        "ベトナム",
-        "訪越外国人客",
-        "VNAT",
-        "インバウンド",
-        "ホーチミン市",
-        "文化・スポーツ・観光省",
-        "観光"
-      ],
-      "publishAt": "2026-11-18T19:20:00+09:00",
-      "language": "ja",
-      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/vietnam-international-arrivals-jan-oct-2026-19-5-million-up-13-8-percent.png"
-    },
-    {
-      "slug": "philippines-bmi-household-consumption-2027-2-8-percent-inflation-7-8-percent",
-      "title": "フィリピンの2027年家計消費は2.8%増どまり BMI予測 10月インフレは7.8%",
-      "country": "フィリピン",
-      "category": "消費・小売",
-      "articleType": "news",
-      "lead": "フィッチ・ソリューションズ傘下の調査会社BMIは、フィリピンの2027年の実質家計消費が前年比2.8%増にとどまるとの予測を示した。7〜9月期の消費は2.4%増に減速し、10月のインフレ率は7.8%と約4年ぶりの高さである。消費者は価格に敏感で、選別的な買い方を強めるとみられる。",
-      "summaryHtml": "<ul><li>BMIは、フィリピンの2027年の実質家計消費が前年比2.8%増の14.2兆ペソ（約35兆5,000億円）になると予測した。コロナ禍前の水準を27.2%上回る規模である（The Philippine Star、11月18日付）。</li><li>同社は2027年のGDP成長率を4.5%、インフレ率を5.4%（2026年は5.9%）と見込む。ペソは2027年に1ドル＝62.7ペソ（2026年平均は61.2ペソ）まで下落するとみる（同）。</li><li>7〜9月期の家計消費は2.4%増で、4〜6月期の2.9%から減速した（GMA News）。BMIによると、1〜9月の平均は2.8%で、前年同期の4.8%を下回る（The Philippine Star）。</li><li>10月のインフレ率は7.8%で、2023年2月以来の高水準だった。運輸は20.1%上昇し、1〜10月の平均は5.6%と政府目標の2〜4%を上回る（The Philippine Star）。</li><li>中央銀行（BSP）の調査では、消費者信頼感指数は7〜9月期にマイナス29.8と、4〜6月期のマイナス42.0から改善したが、マイナス圏にとどまる（Daily Tribune）。</li></ul>",
-      "bodyHtml": "<h3>BMIの見通し：2027年も回復は緩やか</h3><p>The Philippine Starによると、フィッチ・ソリューションズ傘下の調査会社BMIは11月17日に公表した報告書で、フィリピンの2027年の実質家計消費を前年比2.8%増、14.2兆ペソ（約35兆5,000億円）と予測した。コロナ禍前の水準を27.2%上回る規模だが、2026年1〜9月の平均の伸び（2.8%）と同じ水準にとどまる。消費の勢いが2027年に大きく戻るとは見ていない、とみられる。BMIは2027年のGDP成長率を4.5%、インフレ率を5.4%と予測する。2026年のインフレ率予測は5.9%である。ペソは2026年平均の1ドル＝61.2ペソから、2027年は62.7ペソに弱含むとみる。</p><p>BMIは見通しを慎重ながら前向きと位置づけ、消費者は必需品を優先し、価値の高い選択肢を探しながら購入先を選別するようになるとみている。支えとして、雇用機会の増加と、賃金が生活費より速く伸びる点を挙げた。一方で、家計債務とその返済負担が消費の伸びを抑える可能性があるとする。</p><h3>足元の消費：物価高が重しに</h3><p>政府統計では、7〜9月期の家計消費は前年同期比2.4%増で、4〜6月期の2.9%から減速した。GMA Newsによると、同期のGDP成長率は2.1%だった。経済計画開発省のアルセニオ・バリサカン（Arsenio Balisacan）長官は、減速の要因として、食料・エネルギー価格の高さ、農業の混乱、投資の弱さを挙げた。BMIによると、家計消費の伸びは7〜9月期で前年同期の4%から縮み、1〜9月の平均は前年の4.8%から2.8%に下がった。</p><p>物価は上振れている。比統計局（PSA）によると、10月のインフレ率は7.8%で、9月の7.2%、前年同月の1.7%から上昇した。2023年2月の8.6%以来の高さである。運輸が20.1%（9月は14.6%）、住居・水道・光熱が9.3%上昇した。食料は6.4%と9月の6.8%から鈍化したが、コメは20.7%上がった。PSAのデニス・マパ（Dennis Mapa）統計官は、エネルギー、食料、旅客運賃の面で今後も課題が続くと述べ、エルニーニョ現象が農産物の供給と食料価格に影響するとの見方も示した。中銀は直近の会合で政策金利を0.5ポイント引き上げて5.50%とした。チャイナバンク・リサーチ（Chinabank Research）は、11月のインフレ率が8%をやや超えてピークをつけ、12月に0.25ポイントの追加利上げもあり得るとみる。</p><h3>消費者信頼感は底打ちも低水準</h3><p>BSPの消費者期待調査（7〜9月期）では、現状の信頼感指数はマイナス29.8と、4〜6月期のマイナス42.0から改善した。Daily Tribuneによると、次の四半期の指数はマイナス0.8（前回はマイナス16.3）、12か月先の指数はプラス9.1（同0.2）で、先行きへの見方は持ち直している。家計は収入増や雇用の安定を期待する一方、貯蓄を増やして日常の支出を減らす姿勢も示した。BMIは、信頼感が弱い背景として、ガソリンや食料の値上がり、景気の弱さ、失業の増加、ペソ安に加え、物価対策が十分でないとの受け止めを挙げている。</p><h3>日系企業への視点と注意点</h3><p>日系の食品・日用品メーカーや小売、耐久消費財の販売会社にとって、2027年も価格への敏感さが続くと、BMIはみている。販売価格の設計、容量や価格帯の見直し、値ごろ感を打ち出す販促が焦点になるとみられる。ペソ安は輸入原材料や部材の調達コストを押し上げる要因として注目される。他方、BMIは、ペソ安が海外からの送金のペソ換算額を押し上げる点を指摘している。同社によると、送金の約4割は米国からである。見通しはエネルギー価格、ペソ、エルニーニョ次第で変わり得るため、実績データの確認が欠かせない。なお、円換算は2026年11月17日時点の参考レート（1ペソ＝約2.5円）による。</p>",
-      "dataFigure": "2.8%",
-      "dataLabel": "2027年の実質家計消費の伸び（BMI予測、前年比）",
-      "dataSource": "BMI、The Philippine Star、2026年11月18日",
-      "chart": {
-        "bars": [
-          {
-            "label": "25/7-9月",
-            "value": 4.0,
-            "display": "4.0%"
-          },
-          {
-            "label": "26/4-6月",
-            "value": 2.9,
-            "display": "2.9%"
-          },
-          {
-            "label": "26/7-9月",
-            "value": 2.4,
-            "display": "2.4%"
-          },
-          {
-            "label": "27年予測",
-            "value": 2.8,
-            "display": "2.8%"
-          }
-        ]
-      },
-      "sources": [
-        {
-          "name": "The Philippine Star",
-          "title": "Inflation, weak confidence to temper Philippines consumption",
-          "url": "https://www.philstar.com/business/2026/11/18/2570777/inflation-weak-confidence-temper-philippines-consumption",
-          "date": "2026-11-18"
-        },
-        {
-          "name": "The Philippine Star",
-          "title": "Inflation heats up to 7.8% in October",
-          "url": "https://www.philstar.com/business/2026/11/06/2568143/inflation-heats-78-october",
-          "date": "2026-11-06"
-        },
-        {
-          "name": "GMA News",
-          "title": "PH economic growth slows to 2.1% in Q3 2026",
-          "url": "https://www.gmanetwork.com/news/money/economy/1008794/ph-economic-growth-slows-to-2-1-in-q3-2026/story/",
-          "date": "2026-11-09"
-        },
-        {
-          "name": "Daily Tribune",
-          "title": "Firms, households turn less pessimistic on economy",
-          "url": "https://tribune.net.ph/2026/09/26/firms-households-turn-less-pessimistic-on-economy",
-          "date": "2026-09-26"
-        }
-      ],
-      "seoTitle": "フィリピンの家計消費、2027年は2.8%増 BMI予測",
-      "seoDescription": "BMIはフィリピンの2027年の家計消費を2.8%増と予測した。7〜9月期は2.4%増に減速し、10月のインフレ率は7.8%。消費者信頼感は改善したがマイナス圏にとどまる。",
-      "tags": [
-        "フィリピン",
-        "BMI",
-        "家計消費",
-        "インフレ",
-        "消費者信頼感",
-        "BSP",
-        "ペソ",
-        "フィッチ・ソリューションズ"
-      ],
-      "publishAt": "2026-11-18T18:50:00+09:00",
-      "language": "ja",
-      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/philippines-bmi-household-consumption-2027-2-8-percent-inflation-7-8-percent.png"
-    },
-    {
-      "slug": "malaysia-mida-approved-investments-9m-2026-rm350-billion-up-20-7-percent",
-      "title": "マレーシアの1〜9月承認投資、20.7%増の3,504億リンギット データセンターが35%を占める",
-      "country": "マレーシア",
-      "category": "経済",
-      "articleType": "news",
-      "lead": "マレーシア投資開発庁（MIDA）は11月17日、2026年1〜9月の承認投資額が3,504億リンギット（約13.7兆円）で前年同期比20.7%増だったと発表した。外資が4割増えた一方、国内投資は微減で、データセンター・クラウドが全体の35.2%を占めた。",
-      "summaryHtml": "<ul><li>MIDAは11月17日、1〜9月の承認投資額が3,504億リンギット（約13.7兆円、859億ドル）で、前年同期の2,903億リンギットから20.7%増えたと発表した。案件は4,387件、見込み雇用は15万2,090人である（MIDA）。</li><li>外国投資は2,123億リンギットで40.7%増、国内投資は1,381億リンギットで1.0%減だった。外資が全体の60.6%を占める（MIDA）。</li><li>データセンター・クラウドは1,235億リンギットで44.5%増。全体に占める比率は35.2%と、前年の29.4%から上がった（MIDA）。</li><li>不動産は479億リンギットで、EdgePropは前年同期の566億リンギットから約15.4%減ったと伝えた。MIDAは内訳や減少の理由を示していない（EdgePropの試算）。</li><li>投資元の首位は米国の600億リンギットで、前年同期の113億リンギットから5倍超になった。日本は244億リンギットで4位（MIDA）。</li></ul>",
-      "bodyHtml": "<h3>外資がけん引、国内投資は横ばい</h3><p>MIDA（Malaysian Investment Development Authority）が11月17日に公表した発表資料によると、2026年1〜9月の承認投資額は3,504億リンギットで、前年同期の2,903億リンギットを20.7%上回った。2025年通年の改定後の承認額（4,311億リンギット）の81.3%に当たる。内訳は外国投資が2,123億リンギット（約8.3兆円）で40.7%増、国内投資が1,381億リンギットで1.0%減である。成長を支えたのはほぼ外資で、国内勢の動きは鈍い。なおMIDAは、承認ベースの外国投資額は、国際収支統計に基づく中央統計局（DOSM）の直接投資額とは測り方が異なると断っている。</p><p>分野別では、サービス業が2,191億リンギットで14.2%増、製造業が1,063億リンギットで13.3%増だった。製造業は案件数が53.1%増え、電機・電子（E&amp;E）が408億リンギットと85.3%増えた。第1次産業は、石油・ガスなどの鉱業が中心で、前年の48億リンギットから250億リンギットへ大きく増えた。</p><h3>データセンターが全体の3分の1超、不動産は減少</h3><p>最大の押し上げ要因はデータセンターである。MIDAによれば、データセンター・クラウドの承認額は86件で1,235億リンギット（約4.8兆円）と44.5%増え、全体の35.2%を占めた。情報通信業は1,335億リンギットで、サービス業の中心になっている。州別ではジョホールが997億リンギットと首位で、サービス業のうち主に情報通信が683億リンギットを占める。2位のセランゴールは879億リンギットだった。</p><p>一方、サービス業で2番目に大きい不動産は479億リンギット（約1.9兆円）にとどまった。EdgePropはMIDAの丸めた数字から、前年同期の566億リンギットより約15.4%、87億リンギット少ないと試算した。MIDAは不動産の物件別・州別の内訳や、減少の理由を示していない。そのため、住宅や商業施設の需要が弱まったのかどうかは、この資料だけでは分からない。</p><h3>投資元は米国が首位、日本は4位</h3><p>最終的な投資元（ultimate investing source）の上位5か国・地域は、米国が600億リンギット、中国が386億リンギット、シンガポールが385億リンギット、日本が244億リンギット（約9,500億円）、オーストラリアが126億リンギットだった。米国は前年同期の113億リンギットから5倍超に増えた。上位5つで外国投資の82.0%を占める。日本からの投資が全体の中でどの分野に向かったかは、公表資料からは読み取れない。</p><h3>注目点：実行率と米国のAI半導体規制</h3><p>MIDAは承認額と実際の投資の差にも触れた。製造業の承認案件のうち、2021〜2024年承認分の実施率は90%超だが、2025年承認分は86.9%、2026年1〜9月承認分は70.4%である。製造業の案件は実施まで通常18〜24か月かかるため、新しい承認分ほど数字が低くなるのは自然とみられる。MIDAのCEOは、承認は節目にすぎず、工場や雇用を生むのは実施だと述べた。</p><p>見通しの面では、米商務省が11月に打ち出したAI半導体の輸出規制が注目される。The Starによると、マレーシアなど5か国への先端AI半導体の輸出に許可が必要となる内容で、米連邦官報に掲載されて初めて効力を持つ。同紙が引用したSPIアセットマネジメントのStephen Innes氏は、中国のテナントに大きく依存する案件に遅れが出る可能性はあるが、業界全体への影響とは限らないとみる。ケナンガ・リサーチは、電力供給を確保済みのデータセンター案件が12.3ギガワットあり、一定の緩衝材になるとした。ただ同紙は、規制が承認額や投資額に与える直接の影響は示していない。マレーシアで事業を持つ日系企業にとっては、電力、用地、人材の制約に加え、供給網や取引先のデータセンター向け需要が規制でどう変わるかを見ておく必要があるとみられる。</p><p>円換算は、日本銀行が公表した11月16日17時時点のドル円（約159.5円）と、MIDAが示した1ドル=4.08リンギットから算出した。</p>",
-      "dataFigure": "20.7%",
-      "dataLabel": "1〜9月の承認投資額の伸び率（前年同期比、3,504億リンギット）",
-      "dataSource": "マレーシア投資開発庁（MIDA）、2026年11月17日",
-      "chart": {
-        "bars": [
-          {
-            "label": "米国",
-            "value": 60.0,
-            "display": "RM60.0bn"
-          },
-          {
-            "label": "中国",
-            "value": 38.6,
-            "display": "RM38.6bn"
-          },
-          {
-            "label": "シンガポール",
-            "value": 38.5,
-            "display": "RM38.5bn"
-          },
-          {
-            "label": "日本",
-            "value": 24.4,
-            "display": "RM24.4bn"
-          },
-          {
-            "label": "豪州",
-            "value": 12.6,
-            "display": "RM12.6bn"
-          }
-        ]
-      },
-      "sources": [
-        {
-          "name": "MIDA",
-          "title": "Malaysia Records RM350.4 Billion in Approved Investments in the First Nine Months of 2026, Up 20.7%",
-          "url": "https://www.mida.gov.my/media-release/malaysia-records-rm350-4-billion-in-approved-investments-in-the-first-nine-months-of-2026-up-20-7/",
-          "date": "2026-11-17"
-        },
-        {
-          "name": "EdgeProp",
-          "title": "Real estate draws RM47.9b in investment approvals",
-          "url": "https://www.edgeprop.my/content/1918370/real-estate-draws-rm479b-investment-approvals",
-          "date": "2026-11-18"
-        },
-        {
-          "name": "The Star",
-          "title": "Potential US curb damper on DC boom",
-          "url": "https://www.thestar.com.my/business/business-news/2026/11/18/potential-us-curb-damper-on-dc-boom",
-          "date": "2026-11-18"
-        },
-        {
-          "name": "日本銀行",
-          "title": "外国為替市況（2026年11月16日）",
-          "url": "https://www.boj.or.jp/statistics/market/forex/fxdaily/fxlist/fx261116.pdf",
-          "date": "2026-11-16"
-        }
-      ],
-      "seoTitle": "マレーシア1〜9月承認投資、20.7%増の3,504億リンギット",
-      "seoDescription": "マレーシア投資開発庁は1〜9月の承認投資が3,504億リンギットで20.7%増と発表。データセンターが35.2%を占め、不動産は約15%減。米国が投資元首位、日本は4位。",
-      "tags": [
-        "マレーシア",
-        "MIDA",
-        "承認投資",
-        "データセンター",
-        "外国直接投資",
-        "ジョホール",
-        "不動産",
-        "AI半導体規制"
-      ],
-      "publishAt": "2026-11-18T15:00:00+09:00",
-      "language": "ja",
-      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/malaysia-mida-approved-investments-9m-2026-rm350-billion-up-20-7-percent.png"
-    },
-    {
-      "slug": "vietnam-phu-quoc-lrt-rail-welding-machine-apec-2027-schedule",
-      "title": "ベトナム・フーコック島のLRT、レール溶接を機械化 2027年6月に基盤完成、11月のAPECに照準",
-      "country": "ベトナム",
-      "category": "不動産・インフラ",
-      "articleType": "news",
-      "lead": "ベトナム南部フーコック島で建設中の軽量軌道交通（LRT）で、11月5日からレールの自動溶接機が稼働した。請負業者は作業効率が従来の3〜4倍になると見ている。路線は空港と2027年11月のAPEC会場を結び、総事業費は約9兆ドン（約560億円）に上る。",
-      "summaryHtml": "<ul><li>フーコックLRT（アンザン省）は全長17.59キロの複線で、空港とAPEC 2027会議・展示センター、島南部を結ぶ。駅は6つ、総投資額は9兆ドン弱である（Mekong ASEAN）。</li><li>重さ33トンの移動式自動溶接機が11月5日から現場で稼働し、数日で1キロ超のレールを溶接した。請負業者の推計では、効率は従来の3〜4倍になる（Mekong ASEAN）。</li><li>10月末時点で、約35キロの単線レールのうち11キロ超を敷設した。現場では約1,300人の技術者・作業員が7か所で働いている（Mekong ASEAN）。</li><li>インフラは2027年6月30日までの完成が目標で、商業運転は2027年11月のAPEC首脳週間に合わせる計画である（Mekong ASEAN）。</li><li>8月時点で、投資額のうち1.8兆ドン（約112億円）、28.7%が支出済みだった（Tuoi Tre News）。</li></ul>",
-      "bodyHtml": "<h3>溶接機の導入で作業を短縮</h3><p>Mekong ASEANが11月13日に伝えたところでは、フーコックLRTの現場に、重さ33トンの移動式自動溶接機が入った。レール端を加熱して押し付ける電気フラッシュバット溶接の機械で、11月5日に稼働を始め、最初の数日で1キロ超のレールを溶接したという。条件が良ければ、単線レールで1日250〜300メートル、20か所超の継ぎ目を処理できる。1か所の自動溶接に要する時間は3〜4分である。従来のテルミット溶接（アルミニウム熱溶接）は、作業員6〜8人の班で1日4〜6か所、多くても約8か所だった。溶接請負業者の代表Nguyễn Huy Thanh氏は、この種の機械を同LRTで使うのは初めてだと述べた。業者は効率が3〜4倍になると推計している。操作は最少3人で、準備やレール搬送の要員は含まない。</p><h3>工事の進み具合と工期</h3><p>同紙によると、フーコックLRTはアンザン省にあり、全長17.59キロの複線である。空港と、APEC 2027の会議・展示センター、島南部を結び、駅は6つ設ける。事業はPPP（官民連携）のBOT方式で、総投資額は9兆ドン弱とされる。Tuoi Tre Newsは8月10日、投資額を約9兆ドンと伝え、同月初めの時点で1.8兆ドン（約112億円）、28.7%が支出済みだと報じた。資金の構成について、Mekong ASEANは国の資金70%、Sun Group30%としているが、Tuoi Treはベトナム初の民間資金によるLRTと説明しており、報道で表現が異なる。</p><p>10月末時点で、約35キロの単線レールのうち11キロ超を敷設した。橋とトンネルの場所打ち杭は完了し、駅の工事が続く。ĐT.975号線から空港に向かうトンネルは鉄筋コンクリートの構造が完成し、軌道の敷設に入れる状態だという。11月初めには約1,300人の技術者・作業員が7か所で作業した。インフラは2027年6月30日までに完成させる目標で、商業運転は2027年11月のAPEC首脳週間に合わせる計画である。Tuoi Treは8月の時点で、2027年1〜2月に車両がフーコックに届き、同年6月に基本的な完成と試験を迎える日程を伝えていた。</p><h3>日本の関係者が見ておきたい点</h3><p>アンザン省人民委員会のHồ Văn Mừng委員長は、APEC関連事業は順調で、省が関係省庁、特別区、事業者と手続きや用地の課題を解いていると述べた。ただ、8月のTuoi Treは、豪雨や冠水、トンネル区間の硬い地盤、電線や水道管の移設、並行する道路ĐT.975の拡張工事との調整を課題に挙げている。今回の溶接の機械化は、工期の圧縮に向けた対策の一つとみられる。2027年11月のAPEC開催が近づくにつれ、島内の空港や道路の整備も進む見通しで、出張や視察で訪れる日本の企業関係者にとっては、移動手段の選択肢が増えるとみられる。一方、工事の遅れや運行開始時期の変更が生じれば、島内の交通や開催準備に影響しうる点には注意が要る。なお、円換算は2026年11月18日時点の参考レート（1ドン＝約0.0062円）で行った。</p>",
-      "dataFigure": "3〜4倍",
-      "dataLabel": "レール溶接の機械化による作業効率（請負業者の推計）",
-      "dataSource": "Mekong ASEAN、2026年11月13日",
-      "chart": {
-        "bars": [
-          {
-            "label": "敷設済み",
-            "value": 11,
-            "display": "11km超"
-          },
-          {
-            "label": "全体",
-            "value": 35,
-            "display": "約35km"
-          }
-        ]
-      },
-      "sources": [
-        {
-          "name": "Mekong ASEAN",
-          "title": "Tuyến tàu điện nhẹ LRT phục vụ APEC 2027 đưa ‘robot’ hàn ray vào thi công",
-          "url": "https://mekongasean.vn/tuyen-tau-dien-nhe-lrt-phuc-vu-apec-2027-dua-robot-han-ray-vao-thi-cong-61795.html",
-          "date": "2026-11-13"
-        },
-        {
-          "name": "Tuoi Tre News",
-          "title": "Vietnam’s first privately funded LRT targets June 2027 trial run on Phu Quoc",
-          "url": "https://news.tuoitre.vn/vietnams-first-privately-funded-lrt-targets-june-2027-trial-run-on-phu-quoc-103260810214045792.htm",
-          "date": "2026-08-10"
-        }
-      ],
-      "seoTitle": "フーコックLRT、レール溶接を自動化し効率3〜4倍",
-      "seoDescription": "ベトナム・フーコック島のLRTでレールの自動溶接機が稼働。効率は従来の3〜4倍とされる。総事業費は約9兆ドンで、2027年11月のAPEC首脳週間に合わせた運行を目指す。",
-      "tags": [
-        "ベトナム",
-        "フーコック",
-        "LRT",
-        "APEC 2027",
-        "Sun Group",
-        "アンザン省",
-        "鉄道",
-        "インフラ"
-      ],
-      "publishAt": "2026-11-18T12:20:00+09:00",
-      "language": "ja",
-      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/vietnam-phu-quoc-lrt-rail-welding-machine-apec-2027-schedule.png"
-    },
-    {
-      "slug": "indonesia-hippindo-nataru-2026-retail-transactions-10-15-percent-growth",
-      "title": "インドネシア小売団体、年末年始の取引は最大20%増と推計 百貨店部会の見込みは10〜15%",
-      "country": "インドネシア",
-      "category": "消費・小売",
-      "articleType": "news",
-      "lead": "インドネシアの小売・商業施設テナント団体Hippindoは11月17日、年末年始商戦の小売取引が前年同期比で最大20%伸びる可能性があるとの見方を示した。ただ同団体の百貨店部会は、実際の伸びは10〜15%を見込む。国産品の販促が支えになるとしている。",
-      "summaryHtml": "<ul><li>Hippindo（インドネシア小売・商業施設テナント協会）は11月17日、2026年末から2027年にかけてのクリスマス・年始（Nataru）商戦の小売取引が、前年同期比で最大20%増える可能性があると述べた（Kontan）。</li><li>百貨店部会のHedy Djaja Ria代行委員長は、工業省で、伸び率は10〜15%を見込むと説明した。20%は上限の期待値で、例年の傾向だとした（Kontan）。</li><li>国内の製品・ブランドの消費を促す「Belanja di Indonesia Aja（BINA）」で、中小零細工業の約4,100品目の販路づくりを後押ししたという（Kontan）。</li><li>BINAの一環の11月10〜15日の販促では、取引額10兆ルピア（約870億円）を目標に掲げていた。結果は今回の取材では確認できていない（InvestorTrust）。</li><li>Budihardjo Iduansjah会長は11月12日、ヘルス・ビューティー小売の伸びを約8%と見通した（Kontan）。</li></ul>",
-      "bodyHtml": "<h3>見通しの中身：上限20%、見込みは10〜15%</h3><p>Kontanによると、インドネシアの小売・商業施設テナント協会Hippindo（Himpunan Peritel dan Penyewa Pusat Perbelanjaan Indonesia）は11月17日、Nataru商戦の小売取引が前年同期比で最大20%伸びる可能性があると述べた。Nataruは、クリスマスと年始を合わせたインドネシアの商戦期の呼び方である。同日、工業省（Kemenperin）で発言した百貨店部会のHedy Djaja Ria代行委員長は、伸び率を10〜15%と見込み、20%は期待できる最大の水準で、この時期の例年の傾向だと話した。同紙の見出しと要約は20%、本文は10〜15%を中心に書いており、見通しには幅がある。</p><h3>国産品の販促と中小零細工業の取り込み</h3><p>Hedy氏は、国産品・国産ブランドの消費拡大が成長を支えるとの見方を示した。政府と業界が進めるBINA（「Belanja di Indonesia Aja」）を通じ、Hippindoは中小零細工業（IKM）の約4,100品目が販路を広げられるよう支援してきたという。Hippindo、小売チェーンのMR.DIY、工業省はIKM向けの商談会も開いた。参加企業の一部はHippindoの会員になったとし、同団体は中小零細企業の商品が近代小売に入る足がかりとして、最大1,000万個のバーコード番号を提供する用意があると述べた。IDX Channelによると、工業省とMR.DIYのインドネシア運営会社PT Daya Intiguna Yasa Tbkは、2026年5月に2年間の協力覚書を結んでいる。</p><p>InvestorTrustは11月10日、Hippindoが10〜15日のBINA Hari Pahlawan（英雄の日）で取引額10兆ルピア（約870億円）を目標にしていたと伝えた。Budihardjo Iduansjah会長は、ジャカルタ、ジョグジャカルタ、ソロ、バリでの寄与を見込み、新しい有料道路や国内外の旅行者の動きも追い風になると語った。同会長は、政府に輸入許可の迅速化も求めた。マレーシアなど海外のモールと競う中で、国内に取り扱いのないブランドは海外で買われてしまうという問題意識である。</p><h3>消費の弱さが背景にある</h3><p>この見通しは、購買力の弱さが指摘される中で出てきた。8月のKatadataによると、経済調整相府のIsmarini氏は、購買力が課題に直面していると認め、レバラン（断食明け大祭）後からNataruまでの閑散期が、今後3〜5年は長引くとの政府の見方を示した。2026年1〜3月期の小売は、特にレバラン期に伸び、政府の評価では約15%増だった。11月12日のKontanによると、小売業界は2026年の販売が比較的安定して伸びると見るが、分野によって差が出る見通しである。Budihardjo会長は、ガーディアンやワトソンズなどのヘルス・ビューティー小売が約8%伸びるとみている。</p><h3>日系企業への視点</h3><p>日系の消費財メーカーや小売は、年末商戦の需要を読む際、業界団体の最大値と見込み値に開きがある点に注意したい。国産品を前面に出す販促が売り場づくりや販促費の配分に影響する可能性もあり、取引先の小売の動きを確認する必要がある。BINA Hari Pahlawanの実績は今回確認できておらず、10〜15%という見込みが実現するかは、年末にかけての販売動向を見て判断することになる。なお、円換算は2026年11月18日時点の参考レート（1ルピア＝約0.00874円）で行った。</p>",
-      "dataFigure": "10〜15%",
-      "dataLabel": "年末年始商戦の小売取引の伸び見通し（百貨店部会、前年同期比）",
-      "dataSource": "Hippindo、Kontan、2026年11月17日",
-      "chart": {
-        "bars": [
-          {
-            "label": "見込み下限",
-            "value": 10,
-            "display": "10%"
-          },
-          {
-            "label": "見込み上限",
-            "value": 15,
-            "display": "15%"
-          },
-          {
-            "label": "期待上限",
-            "value": 20,
-            "display": "20%"
-          }
-        ]
-      },
-      "sources": [
-        {
-          "name": "Kontan",
-          "title": "Hippindo Proyeksikan Transaksi Ritel Tumbuh hingga 20% Saat Nataru 2026/2027",
-          "url": "https://industri.kontan.co.id/news/hippindo-proyeksikan-transaksi-ritel-tumbuh-hingga-20-saat-nataru-20262027",
-          "date": "2026-11-17"
-        },
-        {
-          "name": "InvestorTrust",
-          "title": "Hippindo Bidik Transaksi Rp 10 Triliun di BINA Pahlawan, Apa Strateginya?",
-          "url": "https://investortrust.id/business/122127/hippindo-bidik-transaksi-rp-10-triliun-di-bina-pahlawan-apa-strateginya",
-          "date": "2026-11-10"
-        },
-        {
-          "name": "Kontan",
-          "title": "Peritel Bidik Permintaan di Momen Akhir Tahun",
-          "url": "https://insight.kontan.co.id/news/peritel-bidik-permintaan-di-momen-akhir-tahun",
-          "date": "2026-11-12"
-        },
-        {
-          "name": "Katadata",
-          "title": "Kinerja Ritel Diproyeksi Tetap Tumbuh, Hippindo Bidik Belanja para Wisatawan",
-          "url": "https://katadata.co.id/berita/industri/6a74429dcc050/kinerja-ritel-diproyeksi-tetap-tumbuh-hippindo-bidik-belanja-para-wisatawan",
-          "date": "2026-08-06"
-        },
-        {
-          "name": "IDX Channel",
-          "title": "Kemenperin Dorong MR.DIY (MDIY) Perluas Akses Produk UMKM",
-          "url": "https://www.idxchannel.com/market-news/kemenperin-dorong-mrdiy-mdiy-perluas-akses-produk-umkm",
-          "date": "2026-05-22"
-        }
-      ],
-      "seoTitle": "インドネシア年末商戦、小売取引は最大20%増の見方",
-      "seoDescription": "インドネシアの小売団体Hippindoは年末年始商戦の取引が最大20%増える可能性を示した。百貨店部会の見込みは10〜15%。国産品の販促が支えになるが、購買力の弱さは課題だ。",
-      "tags": [
-        "インドネシア",
-        "Hippindo",
-        "年末商戦",
-        "Nataru",
-        "BINA",
-        "MR.DIY",
-        "工業省",
-        "小売"
-      ],
-      "publishAt": "2026-11-18T11:50:00+09:00",
-      "language": "ja",
-      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/indonesia-hippindo-nataru-2026-retail-transactions-10-15-percent-growth.png"
     }
   ]
 }

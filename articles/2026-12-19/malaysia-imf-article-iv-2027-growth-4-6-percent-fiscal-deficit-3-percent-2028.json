@@ -1,0 +1,70 @@
+{
+  "slug": "malaysia-imf-article-iv-2027-growth-4-6-percent-fiscal-deficit-3-percent-2028",
+  "title": "IMF、マレーシアの2027年成長率を4.6%と予測 輸出好調の翌年は減速",
+  "country": "マレーシア",
+  "category": "経済",
+  "articleType": "news",
+  "lead": "国際通貨基金（IMF）は、マレーシアの2027年の経済成長率を4.6%と予測した。輸出が非常に強かった2026年からは減速する。財政赤字は2028年から国内総生産（GDP）比3.0%に下がる見通しで、補助金の的を絞るなどの改革を求めた。",
+  "summaryHtml": "<ul><li>IMFは12月7〜18日の協議を終え、2027年の成長率を4.6%と予測した。</li><li>エネルギーの純輸出国として中東発のエネルギー高の恩恵を受け、世界的なテクノロジー需要も成長を支えた。</li><li>2027年のインフレ率は2%前後にとどまる見通しで、現在の金融政策の姿勢は適切とした。</li><li>財政赤字はGDP比で2025年の3.7%から2026年に3.6%前後へ縮み、2028年から3.0%になる見通し。</li></ul>",
+  "bodyHtml": "<h3>2026年の高成長から減速</h3><p>マレーシア国営ベルナマ通信（Bernama）によると、IMFアジア太平洋局で地域研究課長を務めるアラスデア・スコット（Alasdair Scott）氏は12月18日、2027年の4条協議（Article IV）の訪問を終えて声明を出し、マレーシアの2027年の成長率を4.6%前後と予測した。IMFの調査団は12月7日から18日まで、マレーシア当局などと協議した。</p><p>声明は、輸出が非常に強く伸びた1年のあとで成長が緩やかになるとみる。2026年の成長率について、ベルナマは5.4%、地元ニュースサイトのフリー・マレーシア・トゥデイ（FMT）は5.6%と伝えており、報道で数字が食い違う。いずれも、マレーシアが中東発のエネルギー危機と世界の不確実性に耐えたと評価した点は同じだ。エネルギーの純輸出国としてエネルギー価格の上昇の恩恵を受け、世界的なテクノロジー需要も幅広い分野の成長を支えた。生産性の向上、外需の拡大、投資案件の実施の加速があれば、成長率はさらに高まりうるとした。</p><h3>インフレは2%前後、財政再建は継続</h3><p>インフレ率は2025年から緩やかに上がったものの、2027年は2%前後にとどまる見通しだ。スコット氏は、現在の金融政策の姿勢は適切で、為替相場の柔軟性が外からのショックへの調整を助けると述べた。</p><p>財政では、赤字のGDP比が2021年の6.4%から2025年に3.7%へ下がった。2026年は燃料補助金の費用が増えたにもかかわらず、3.6%前後に縮む見込み。IMFの基本シナリオでは、赤字は2028年から3.0%に下がり、連邦政府の債務は2030年まで、財政責任法（Public Finance and Fiscal Responsibility Act）が目標とするGDP比60%をわずかに下回る水準で推移する。補助金と給付の的を絞ること、税の基盤を広げること、2026年政府調達法の完全な実施を求めた。</p><h3>賃金の高いサービス業の雇用が課題</h3><p>声明は、成長の果実を広く行き渡らせるため、賃金の高いサービス業の雇用を生むことを優先課題に挙げた。第13次マレーシア計画（2026〜2030年）のもとで、産業と結びついた教育・訓練、デジタルとAIの技能、労働市場のマッチングを改善する改革が助けになるとした。</p><p>マレーシアに製造拠点を置く日系企業にとって、2027年は外需の勢いが落ちる前提で計画を立てる必要がありそうだ。燃料補助金の見直しなど財政改革の進み方は、物価や事業コストにも影響するため注目される。</p>",
+  "dataFigure": "4.6%",
+  "dataLabel": "IMFが予測するマレーシアの2027年の経済成長率",
+  "dataSource": "IMF（ベルナマ通信経由）、2026年12月18日",
+  "chart": {
+    "bars": [
+      {
+        "label": "2021年",
+        "value": 6.4,
+        "display": "6.4%"
+      },
+      {
+        "label": "2025年",
+        "value": 3.7,
+        "display": "3.7%"
+      },
+      {
+        "label": "2026年",
+        "value": 3.6,
+        "display": "3.6%"
+      },
+      {
+        "label": "2028年",
+        "value": 3,
+        "display": "3.0%"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "name": "Bernama",
+      "title": "Malaysia's Economy Remains Resilient, Set To Grow 4.6 Pct In 2027 – IMF",
+      "url": "https://www.bernama.com/en/market/news.php?id=2649761",
+      "date": "2026-12-18"
+    },
+    {
+      "name": "The Star",
+      "title": "Malaysia's economy remains resilient, set to grow 4.6% in 2027 - IMF",
+      "url": "https://www.thestar.com.my/business/business-news/2026/12/18/malaysia039s-economy-remains-resilient-set-to-grow-46-in-2027---imf",
+      "date": "2026-12-18"
+    },
+    {
+      "name": "Free Malaysia Today",
+      "title": "IMF projects slower growth rate of 4.6% in 2027",
+      "url": "https://www.freemalaysiatoday.com/category/nation/2026/12/18/imf-projects-slower-growth-rate-of-4-6-in-2027",
+      "date": "2026-12-18"
+    }
+  ],
+  "seoTitle": "IMF、マレーシア27年成長率4.6%予測",
+  "seoDescription": "IMFはマレーシアの2027年の成長率を4.6%と予測。輸出が好調だった2026年から減速する。インフレは2%前後、財政赤字は2028年からGDP比3.0%の見通し。",
+  "tags": [
+    "マレーシア",
+    "IMF",
+    "国際通貨基金",
+    "経済成長率",
+    "財政赤字",
+    "4条協議"
+  ],
+  "publishAt": "2026-12-19T17:30:00+09:00",
+  "language": "ja",
+  "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/malaysia-imf-article-iv-2027-growth-4-6-percent-fiscal-deficit-3-percent-2028.png"
+}
