@@ -1,7 +1,170 @@
 {
-  "generatedAt": "2026-12-19T15:28:55+09:00",
+  "generatedAt": "2026-12-19T17:26:59+09:00",
   "site": "東南アジア経済新聞",
   "articles": [
+    {
+      "slug": "indonesia-esdm-regulation-13-2026-carbon-trading-cross-sector-2027",
+      "title": "インドネシア、炭素取引の新規則 エネルギー相令13号で産業・廃棄物との取引も",
+      "country": "インドネシア",
+      "category": "エネルギー・環境",
+      "articleType": "news",
+      "lead": "インドネシアのエネルギー鉱物資源省は、エネルギー分野の炭素取引の手続きを定めた新しい省令（2026年第13号）を出した。発電部門の排出量取引の規則を改め、産業や廃棄物の部門との取引も認める。2027年を遵守の年と位置づけ、事業者に準備を促している。",
+      "summaryHtml": "<ul><li>新省令は2022年第16号の規則を見直し、2025年の大統領令第110号に合わせた。</li><li>発電部門の排出上限は、発電設備の区分ごとの排出原単位や総発電量などをもとに決める方式に改める。</li><li>産業・廃棄物の部門との取引を認め、義務を果たさない参加者への制裁と、取引収入の使い道も定めた。</li><li>コンタンが伝えた省のデータでは、2023年の排出量取引は約710万トン（二酸化炭素換算）、取引額は約841.7億ルピアだった。</li><li>炭素取引所IDXCarbonの1〜11月の取引量は前年同期比76%減の約17.1万トンにとどまる。</li></ul>",
+      "bodyHtml": "<h3>2022年の規則を全面的に見直し</h3><p>インドネシアの経済紙コンタン（Kontan）によると、エネルギー鉱物資源省（ESDM）は、エネルギー相令2026年第13号「エネルギー分野の炭素取引の手続き」を出した。発電部門の排出量取引と、排出削減分を他者の排出と相殺する「オフセット」の扱いを定める。電力総局長のアルシャダニ・ガナ・アクマラプトリ（Arsyadany Ghana Akmalaputri）氏は12月17日、事業者の意見を踏まえて2022年第16号の規則を見直し、2025年の大統領令第110号（炭素の経済価値の制度）に合わせたと説明した。より使いやすく、制度間の整合性を高めた規則だとしている。</p><p>主な変更点は4つある。排出量取引の対象となる設備と適用の除外を明確にしたこと、排出の上限を発電設備の区分ごとの排出原単位、総発電量、国が決定する貢献（NDC）上の発電部門の排出水準をもとに決める方式に改めたこと、発電部門だけでなく産業や廃棄物の部門との取引を認めたこと、そして義務を果たさない参加者への制裁と、取引収入をエネルギー移行と脱炭素に使う規定を設けたことだ。同局長は、2027年の遵守の年に向けて、報告などの技術面の準備を進めるよう事業者に促した。</p><h3>取引は伸び悩み</h3><p>発電部門の排出量取引は2023年2月に始まった。コンタンが伝えた省のデータでは、参加する石炭火力の設備は2023年の99基から2024年は146基に増えた。2023年の取引は約710万トン（二酸化炭素換算）、取引額は約841.7億ルピア（約7.3億円）で、多くは参加者どうしの直接の取引だった。一方、再生可能エネルギーの業界団体METIの専門家会議のヘルマン・ダルネル・イブラヒム（Herman Darnel Ibrahim）議長がコンタンに示した数字では、炭素取引所IDXCarbonの2026年1〜11月の取引量は前年同期比76%減の約17.1万トンだった。再エネ由来のクレジットの取引量は約1.4万トンから約2.6万トンに増えたが、平均価格は1トン7万1,000ルピア（約620円）から6万3,000ルピア（約550円）に下がった。</p><h3>再エネ事業者の収入源になるか</h3><p>同議長は、2027年から化石燃料の発電所の参加が広がれば、クレジットの買い手が増える可能性があると見る。ただ効果は、排出上限をどこまで厳しくするかや、オフセットに使える割合次第だとした。インドネシアで発電や再エネの事業に関わる日系企業にとっては、排出上限の決め方や、クレジットの扱いが今後の事業採算に影響しうる。省令の細則や、2027年の排出上限の水準が注目される。</p>",
+      "dataFigure": "76%減",
+      "dataLabel": "IDXCarbonの炭素取引量（2026年1〜11月、前年同期比）",
+      "dataSource": "コンタン（METI専門家会議議長の提示）、2026年12月18日",
+      "sources": [
+        {
+          "name": "Kontan",
+          "title": "ESDM Rilis Aturan Baru untuk Perkuat Perdagangan Emisi Subsektor Pembangkit Listrik",
+          "url": "https://industri.kontan.co.id/news/esdm-rilis-aturan-baru-untuk-perkuat-perdagangan-emisi-subsektor-pembangkit-listrik",
+          "date": "2026-12-17"
+        },
+        {
+          "name": "Kontan",
+          "title": "Peraturan Menteri ESDM 13/2026 Jadi Angin Segar Bagi Perdagangan Kredit Karbon EBT",
+          "url": "https://industri.kontan.co.id/news/peraturan-menteri-esdm-132026-jadi-angin-segar-bagi-perdagangan-kredit-karbon-ebt",
+          "date": "2026-12-18"
+        }
+      ],
+      "seoTitle": "インドネシア、炭素取引の新省令13号",
+      "seoDescription": "インドネシアのエネルギー鉱物資源省が炭素取引の新省令（2026年第13号）を出した。発電部門の排出上限の決め方を改め、産業・廃棄物との取引も認める。2027年が遵守の年。",
+      "tags": [
+        "インドネシア",
+        "エネルギー鉱物資源省",
+        "ESDM",
+        "炭素取引",
+        "排出量取引",
+        "IDXCarbon",
+        "METI"
+      ],
+      "publishAt": "2026-12-19T19:30:00+09:00",
+      "language": "ja",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/indonesia-esdm-regulation-13-2026-carbon-trading-cross-sector-2027.png"
+    },
+    {
+      "slug": "indonesia-buma-australia-goonyella-riverside-contract-extension-aud-107-million",
+      "title": "インドネシアのブマ、豪州炭鉱で1.07億豪ドルの契約延長 BMAのゴニエラで2028年6月まで",
+      "country": "インドネシア",
+      "category": "企業・産業",
+      "articleType": "news",
+      "lead": "インドネシア取引所に上場する鉱山サービス大手ブマ・インターナショナル・グループの豪州子会社は、BHPミツビシ・アライアンス（BMA）が運営するゴニエラ・リバーサイド炭鉱の採掘サービス契約を延長した。金額は約1.07億豪ドル（約112億円）で、契約期間は2028年6月まで延びる。",
+      "summaryHtml": "<ul><li>子会社のブマ・オーストラリアが、クイーンズランド州のゴニエラ・リバーサイド炭鉱の採掘サービス契約の延長を得た。</li><li>延長分の金額は約1.07億豪ドル。2027年9月までだった契約を2028年6月まで延ばす。</li><li>延長は12月16日に得て、12月18日にインドネシア取引所で開示した。</li><li>同炭鉱では2015年から前身の事業体を通じて操業し、2022年に運営を引き継いだ。</li><li>2026年7〜9月期の表土の除去量は2022年以降の四半期で最高で、前年同期比25%増えた。</li></ul>",
+      "bodyHtml": "<h3>原料炭の大型露天掘り鉱山で延長</h3><p>ブマ・インターナショナル・グループ（PT BUMA Internasional Grup Tbk、銘柄コードDOID）の12月18日の発表によると、子会社のブマ・オーストラリア（BUMA Australia Pty Ltd）は、BHPミツビシ・アライアンス（BHP Mitsubishi Alliance、BMA）とのゴニエラ・リバーサイド炭鉱の採掘サービス契約の延長を得た。延長分の金額は約1.07億豪ドル（約112億円）で、2027年9月に終わる予定だった契約を2028年6月まで延ばす。</p><p>同炭鉱はクイーンズランド州のボーエン盆地にあり、豪州で最大級の原料炭（製鉄用の石炭）の露天掘り鉱山だ。ブマ・オーストラリアは、ブマ・インターナショナルの子会社ブキット・マクムール・マンディリ・ウタマ（PT Bukit Makmur Mandiri Utama）が全株を持つ。インドネシアの経済紙コンタン（Kontan）によると、ロナルド・スタルジャ（Ronald Sutardja）取締役は取引所への開示で、延長を12月16日に得たと説明し、グループの業績に良い効果をもたらすとの見方を示した。</p><h3>現場の実績が評価の土台に</h3><p>ブマ・オーストラリアは2015年から前身の事業体を通じて同炭鉱で操業し、2022年に運営を引き継いだ。以後、作業の範囲と保有する重機を広げ、人員や監督、技術、移動式の機械を提供してきた。2026年7〜9月期には、表土（石炭の上の土砂）の除去量が2022年以降の四半期で最高となり、前年同期比25%増えた。</p><p>ブマ・オーストラリアのバリー・マキューン（Barry McKeown）最高経営責任者は発表で、今回の延長はBMAとの協力関係の強さと現場の安定した実績を反映していると述べた。</p><h3>豪州事業の足場を固める</h3><p>同社は発表で、今回の延長が豪州の原料炭の採掘での存在感を保ち、インドネシアと豪州の両国で採掘サービスの中核事業を強める方針に沿うものだと位置づけた。契約の終わりを9か月先に延ばすことで、豪州事業の受注残を積み増す効果があるとみられる。発注元のBMAは名前に三菱を冠する事業体で、日本企業にとっても無縁ではない。インドネシアの鉱山サービス会社が海外の大手鉱山との取引を広げられるかは、国内の石炭採掘に頼らない収益の柱づくりとして注目される。</p>",
+      "dataFigure": "1.07億豪ドル",
+      "dataLabel": "ゴニエラ・リバーサイド炭鉱の採掘サービス契約の延長額",
+      "dataSource": "ブマ・インターナショナル・グループ、2026年12月18日",
+      "sources": [
+        {
+          "name": "BUMA International Group",
+          "title": "BUMA Australia Secures AUD 107 Million Contract Extension at Goonyella Riverside Mine",
+          "url": "https://bumainternational.com/post/1073/buma-australia-secures-aud-107-million-contract-extension--at-goonyella-riverside-mine",
+          "date": "2026-12-18"
+        },
+        {
+          "name": "Kontan",
+          "title": "Buma Internasional (DOID) Perpanjang Kontrak Tambang di Australia AUD 107 Juta",
+          "url": "https://industri.kontan.co.id/news/buma-internasional-doid-perpanjang-kontrak-tambang-di-australia-aud-107-juta",
+          "date": "2026-12-19"
+        }
+      ],
+      "seoTitle": "ブマ、豪炭鉱で1.07億豪ドルの契約延長",
+      "seoDescription": "インドネシア上場のブマ・インターナショナルの豪州子会社が、BMAのゴニエラ・リバーサイド炭鉱の採掘契約を約1.07億豪ドル（約112億円）で延長。期間は2028年6月まで。",
+      "tags": [
+        "インドネシア",
+        "ブマ・インターナショナル",
+        "BUMA",
+        "DOID",
+        "BMA",
+        "原料炭",
+        "オーストラリア"
+      ],
+      "publishAt": "2026-12-19T19:20:00+09:00",
+      "language": "ja",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/indonesia-buma-australia-goonyella-riverside-contract-extension-aud-107-million.png"
+    },
+    {
+      "slug": "philippines-bir-e-invoicing-deadline-extended-april-30-2027-rmc-123-2026",
+      "title": "フィリピンBIR、電子インボイス義務を2027年4月30日に延期 発行開始は5月1日",
+      "country": "フィリピン",
+      "category": "政治・政策",
+      "articleType": "news",
+      "lead": "フィリピン内国歳入庁（BIR）は12月18日、2026年12月31日としていた電子インボイスの義務化の期限を2027年4月30日に延ばすと発表した。対象の納税者は5月1日から電子インボイスを発行する。請求システムの改修や発行許可の取得に時間が要るとの声に応えた。",
+      "summaryHtml": "<ul><li>BIRは電子インボイスの義務化の期限を、2026年12月31日から2027年4月30日に4か月延ばした。</li><li>対象の納税者は2027年5月1日から電子インボイスを発行する。報道では通達は内国歳入覚書通達（RMC）123-2026。</li><li>納税者や業界団体から、システムの組み替えと発行許可（PTI）の取得に時間が要るとの要望があった。</li><li>電子インボイスの事業者（ESP）の認定の申請は12月1日に締め切られたが、発表時点で認定を受けた事業者は無い。</li><li>源泉税の請求書への表示の期限も2027年4月30日に動いた。</li></ul>",
+      "bodyHtml": "<h3>期限を4か月延長</h3><p>政府系のフィリピン通信（PNA）によると、BIRは12月18日夜の発表で、電子インボイスの義務化の期限を2026年末から2027年4月30日に延ばし、5月1日から実施すると明らかにした。公開の協議や納税者からの書面での要望を踏まえた判断だという。日刊紙デイリー・トリビューン（Daily Tribune）は、根拠となる通達をRMC 123-2026と伝えている。</p><p>BIRのジョン・リゴン（Jon Ligon）長官は発表で、企業には既存のシステムを改修したり組み替えたりする準備の時間が要ると述べた。そのうえで、税務の近代化を進めつつ、改革が実務に合ったものになるようにすると説明した。トリビューンによると、源泉税（CWT）を請求書に表示する義務の期限も2027年4月30日に動いた。</p><h3>認定事業者はまだゼロ</h3><p>延期の背景には、仕組みを支える側の準備の遅れもある。BIRによると、電子インボイスを扱うサービス事業者（ESP）の認定の申請は12月1日に締め切られ、審査が続いている。発表の時点で認定を受けた事業者は1社も無く、BIRは合格した事業者の一覧を2027年2月に公表することをめざす。トリビューンによれば、納税者は認定事業者を必ず使う必要はなく、BIRの要件を満たせば自社のシステムや市販の仕組みでもよい。</p><p>本紙は12月18日、期限を12月31日に控え、民間の調査で銀行・金融やエネルギー分野の準備の遅れが目立つと伝えた。今回の延期で、こうした企業は4か月の猶予を得たことになる。</p><h3>日系企業は延期分を準備に充てる</h3><p>本紙が前回報じたとおり、義務の対象には、大口納税者のほか、電子商取引の事業者や会計システムを使う納税者などが含まれる。フィリピンに拠点を置く日系企業の多くも、請求システムの改修や発行許可の取得を進めているとみられる。認定事業者の一覧が出る2月以降に事業者を選ぶ場合、4月末までの期間は長くない。自社のシステムで対応するか、外部の事業者に頼るかを早めに決めることが、円滑な移行の鍵になりそうだ。さらに延期があるかどうかや、BIRが出す細則も注目される。</p>",
+      "dataFigure": "4か月",
+      "dataLabel": "電子インボイス義務の期限の延長幅（2027年4月30日へ）",
+      "dataSource": "フィリピン内国歳入庁（PNA報道）、2026年12月18日",
+      "sources": [
+        {
+          "name": "Philippine News Agency",
+          "title": "BIR extends e-invoicing deadline to April 2027",
+          "url": "https://www.pna.gov.ph/article/bir-extends-e-invoicing-deadline-to-april-2027",
+          "date": "2026-12-18"
+        },
+        {
+          "name": "Daily Tribune",
+          "title": "BIR moves mandatory e-invoicing deadline to May 2027",
+          "url": "https://tribune.net.ph/2026/12/18/bir-moves-mandatory-e-invoicing-deadline-to-may-2027",
+          "date": "2026-12-18"
+        }
+      ],
+      "seoTitle": "フィリピンBIR、電子インボイス義務を27年4月末に延期",
+      "seoDescription": "フィリピン内国歳入庁（BIR）が電子インボイス義務の期限を2026年12月31日から2027年4月30日に延期。発行開始は5月1日。認定事業者はまだゼロで、一覧は2月に公表予定。",
+      "tags": [
+        "フィリピン",
+        "内国歳入庁",
+        "BIR",
+        "電子インボイス",
+        "ジョン・リゴン",
+        "税制"
+      ],
+      "publishAt": "2026-12-19T19:10:00+09:00",
+      "language": "ja",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/philippines-bir-e-invoicing-deadline-extended-april-30-2027-rmc-123-2026.png"
+    },
+    {
+      "slug": "malaysia-paynet-banks-rm10000-limit-duitnow-cyber-threat-level-caution",
+      "title": "マレーシアの銀行、即時送金を1回1万リンギに制限 サイバー脅威の警戒引き上げで",
+      "country": "マレーシア",
+      "category": "IT・スタートアップ",
+      "articleType": "news",
+      "lead": "マレーシアの決済網運営会社ペイネットと銀行業界の3団体は12月19日、即時送金DuitNowなどの1回あたりの上限を1万リンギ（約39万円）とする一時的な措置を即日始めた。国家安全保障会議がサイバー脅威の警戒レベルを引き上げたことを受けた予防策で、法人の支払いも対象になる。",
+      "summaryHtml": "<ul><li>対象はDuitNowの送金とQR決済、共有ATM網を通じた即時送金。全ての銀行・金融機関の個人と法人に適用する。</li><li>上限は1回1万リンギ。12月19日から即日、追って通知があるまで続ける。</li><li>国家安全保障会議が国のサイバー脅威レベルを中程度から警戒に上げたことを受けた。</li><li>1万リンギを超える支払いは、銀行間の振替（Interbank GIRO）や即時グロス決済（RENTAS）を使える。</li><li>定期的な自動送金で1万リンギを超えるものも影響を受けるおそれがある。</li></ul>",
+      "bodyHtml": "<h3>個人も法人も対象、即日実施</h3><p>マレーシア国営ベルナマ通信によると、決済網を運営するペイネット（Payments Network Malaysia、PayNet）と、マレーシア銀行協会（Association of Banks in Malaysia）、マレーシア・イスラム銀行金融機関協会（AIBIM）、マレーシア開発金融機関協会（ADFIM）は12月19日に共同声明を出し、一部のデジタル決済に1回1万リンギ（約39万円）の上限を設けた。措置は即日発効し、追って通知があるまで続く。</p><p>対象は、即時送金のDuitNow Transfer、QRコード決済のDuitNow QR、共有ATM網を通じた即時送金の3つ。全ての銀行・金融機関で、個人顧客にも法人顧客にも適用する。上限の範囲内であれば、顧客や銀行が決めている限度額の中で、日々の支払いは続けられるという。</p><h3>国のサイバー脅威レベル引き上げが背景</h3><p>ベルナマは、国家安全保障会議（National Security Council）が国のサイバーセキュリティの脅威レベルを中程度（moderate）から警戒（caution）に引き上げたことを受けた措置だと伝えた。業界側は、金融部門へのサイバー脅威が高まるなかで顧客を守るための予防的な措置だと説明している。英字ニュースサイトのフリー・マレーシア・トゥデイ（FMT）によると、ペイネットと3団体は中央銀行のバンク・ネガラ・マレーシア（BNM）と連携して状況を見守り、状況に応じて措置を見直す。銀行がパスワードや暗証番号、ワンタイムパスワードを尋ねることはないとも注意を促した。</p><p>攻撃の主体や実際の被害の有無について、声明と報道は触れていない。</p><h3>日系企業は大口の支払い経路の確認を</h3><p>今回の措置は法人顧客も対象のため、マレーシアで事業を営む日系企業にも影響が及ぶ。取引先への支払いや給与の振り込みなどでDuitNowを使っている場合、1件が1万リンギを超える送金はできなくなる。声明は、1万リンギを超える定期的な支払いや振替の指示を設定している顧客は影響を受けるおそれがあるとして、取引銀行への相談を勧めた。</p><p>大口の支払いには、銀行間の振替（Interbank GIRO）や、中央銀行の即時グロス決済システム（RENTAS）といった別の経路を使える。年末を控えて支払いが増える時期であり、経理部門は支払い経路の切り替えや、支払い日程の前倒しを検討する必要がありそうだ。措置がいつまで続くかは示されておらず、解除や見直しの時期が注目される。</p>",
+      "dataFigure": "1万リンギ",
+      "dataLabel": "DuitNowなどの即時送金の1回あたりの上限",
+      "dataSource": "ペイネットと銀行業界3団体の共同声明、2026年12月19日",
+      "sources": [
+        {
+          "name": "Bernama",
+          "title": "Banks Impose Temporary RM10,000 Per Transaction Limit Amid Rising Cyber Threats",
+          "url": "https://www.bernama.com/en/news.php?id=2649917",
+          "date": "2026-12-19"
+        },
+        {
+          "name": "Free Malaysia Today",
+          "title": "Banks cap selected digital payments at RM10,000 per transaction",
+          "url": "https://www.freemalaysiatoday.com/category/nation/2026/12/19/banks-impose-temporary-rm10-000-limit-on-digital-payments",
+          "date": "2026-12-19"
+        }
+      ],
+      "seoTitle": "マレーシア、即時送金を1回1万リンギに制限",
+      "seoDescription": "マレーシアのペイネットと銀行3団体が、DuitNowなどの即時送金を1回1万リンギ（約39万円）に一時制限。国のサイバー脅威レベル引き上げを受けた措置で、法人も対象。",
+      "tags": [
+        "マレーシア",
+        "ペイネット",
+        "PayNet",
+        "DuitNow",
+        "サイバーセキュリティ",
+        "マレーシア銀行協会",
+        "バンク・ネガラ・マレーシア"
+      ],
+      "publishAt": "2026-12-19T19:00:00+09:00",
+      "language": "ja",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/malaysia-paynet-banks-rm10000-limit-duitnow-cyber-threat-level-caution.png"
+    },
     {
       "slug": "malaysia-bursa-malaysia-consultation-malaysian-depository-receipts-feb-2027",
       "title": "ブルサ・マレーシア、預託証券MDRの導入へ意見公募 締め切りは2027年2月12日",
@@ -37583,160 +37746,6 @@
       "publishAt": "2026-11-19T19:00:00+09:00",
       "language": "ja",
       "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/indonesia-eu-cepa-signing-authorized-nov-2026-tariff-90-percent.png"
-    },
-    {
-      "slug": "thailand-japan-epa-review-ev-excise-tax-35-percent-jan-2027",
-      "title": "タイ首相、日タイEPAの見直しと高度化を提案 輸入完成EVの物品税35%は2027年1月から",
-      "country": "タイ",
-      "category": "政治・政策",
-      "articleType": "news",
-      "lead": "タイのアヌティン首相は11月17日、マニラで高市早苗首相と会談し、日タイ経済連携協定（JTEPA）の『見直しと高度化』を提案した。タイは輸入完成EVへの35%の物品税を2027年1月に導入する方針で、財務相が18日からの訪日で日系自動車6社に説明する。",
-      "summaryHtml": "<ul><li>タイのアヌティン・チャーンウィーラクン首相（Anutin Charnvirakul）は11月17日、マニラで高市早苗首相と会談し、日タイ経済連携協定（JTEPA）の『review and upgrade（見直しと高度化）』を提案した（The Nation）。</li><li>首相は、地域の脱炭素構想『アジア・ゼロエミッション共同体（AZEC）』と、エネルギー・資源の安定供給構想『POWERR Asia』を通じた協力も提案した。食料とエネルギーの安全保障で日本と協力する用意があるとも述べた（The Nation）。</li><li>首相はEVの物品税見直しについて、日系を含む自動車メーカーの国内生産を支える狙いだと説明した（The Nation）。</li><li>輸入完成EVへの35%の物品税は2027年1月1日に始まる。閣議は改定後の税体系を承認済みである（The Nation、11月4日）。</li><li>エクニティ副首相兼財務相（Ekniti Nitithanprapas）は11月18〜20日の訪日で、トヨタなど日系6社に税の内容を説明する予定である（The Nation）。</li></ul>",
-      "bodyHtml": "<h3>首脳会談で協定の『見直しと高度化』を提案</h3><p>The Nationによると、アヌティン首相は11月17日、マニラで高市早苗首相と会談した。首相は、日タイ経済連携協定（JTEPA）を見直して高度化し、両国に新たな事業機会を生むことを提案した。両首脳は、既存の投資と、両国をつなぐサプライチェーンを土台に協力を深めることを話し合った。首相はこのほか、タイの部品メーカーが衛星部品など宇宙関連の機器に広がれば付加価値と技能職の雇用が増えるとの見方を示し、日本との間の査証免除の継続への期待も語った。2027年は国交樹立140年にあたる。</p><h3>輸入完成EVへの物品税35%は2027年1月から</h3><p>焦点の一つが車両税制である。The Nationが11月4日に伝えたところでは、完成した状態で輸入する電気自動車（EV）に35%の物品税を課す措置が、2027年1月1日に始まる。目的は、タイに生産拠点を持ち、タイ人を雇用するメーカーとの公平な競争を確保することで、閣議は改定後の税体系を承認した。エクニティ財務相は、この措置は日本の投資家だけを対象にしたものではなく、公平性のためだと説明している。訪日団は11月18〜20日に日本を訪れ、トヨタ（Toyota）、ホンダ（Honda）、いすゞ（Isuzu）、三菱（Mitsubishi）、マツダ（Mazda）、日産（Nissan）の6社の幹部に、支援策や部品の調達力向上を含め説明する。</p><p>11月17日付のThe Nationによると、財務省のサンティタン次官補（Santitarn Sathirathai）は、国内で工場を建て、現地の部品や原材料を使う企業ほど税の優遇を大きくする方針を示した。既存の投資を拡大する企業には追加の優遇がある。低価格の輸入品に押される中小企業を支えるため、電子商取引の輸入品への課税も進める。</p><h3>日系企業への影響と注目点</h3><p>タイで現地生産する日系自動車メーカーと部品会社には、国内生産を後押しする税制は追い風になる可能性がある。一方、日本から完成EVを持ち込む販売戦略をとる企業は、2027年1月から価格設定の見直しを迫られるとみられる。JTEPAの見直しは提案の段階で、交渉の開始時期や対象分野は報道に出ていない。日本側が会談でどう応じたかも、今回の記事では確認できなかった。訪日団と日系企業の会談で、物品税の運用細則や現地調達の優遇条件がどこまで示されるかが注目される。</p>",
-      "dataFigure": "35%",
-      "dataLabel": "2027年1月から輸入完成EVに課す物品税率",
-      "dataSource": "The Nation、2026年11月4日",
-      "sources": [
-        {
-          "name": "The Nation",
-          "title": "Thailand proposes trade pact review and closer energy ties with Japan",
-          "url": "https://www.nationthailand.com/business/economy/40073623",
-          "date": "2026-11-18"
-        },
-        {
-          "name": "The Nation",
-          "title": "Thailand to clarify 35% excise tax on EV imports for Japanese carmakers",
-          "url": "https://www.nationthailand.com/business/automobile/40073095",
-          "date": "2026-11-04"
-        },
-        {
-          "name": "The Nation",
-          "title": "Thailand takes ‘Made with Thailand’ pitch to Japanese investors",
-          "url": "https://www.nationthailand.com/business/economy/40073589",
-          "date": "2026-11-17"
-        }
-      ],
-      "seoTitle": "タイ首相、日タイEPAの見直しを提案",
-      "seoDescription": "タイのアヌティン首相は11月17日、高市首相に日タイEPAの見直しと高度化を提案。輸入完成EVへの物品税35%は2027年1月1日に始まる。日系6社に説明へ。",
-      "tags": [
-        "タイ",
-        "アヌティン首相",
-        "高市早苗",
-        "JTEPA",
-        "EV",
-        "物品税",
-        "日系自動車"
-      ],
-      "publishAt": "2026-11-19T16:30:00+09:00",
-      "language": "ja",
-      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/thailand-japan-epa-review-ev-excise-tax-35-percent-jan-2027.png"
-    },
-    {
-      "slug": "malaysia-uem-sunrise-q3-2026-net-profit-rm48-75-million-special-dividend",
-      "title": "マレーシアのUEMサンライズ、7〜9月純利益2.6倍 特別配当1.53セン 販売目標は9月末に超過",
-      "country": "マレーシア",
-      "category": "不動産・インフラ",
-      "articleType": "news",
-      "lead": "マレーシアの不動産開発大手UEMサンライズ（UEM Sunrise Bhd）は11月18日、7〜9月期の純利益が4,875万リンギ（約19億円）と前年同期の約2.6倍になったと報告した。年間の販売目標と新規開発の総開発価値（GDV）の目標は9月末までに超え、1株1.53センの特別配当も決めた。",
-      "summaryHtml": "<ul><li>UEMサンライズの7〜9月期純利益は4,875万リンギ（約19億円）で、前年同期の1,849万リンギから増えた。売上高は4億7,488万リンギ（約185億円）で13.7%増だった（EdgeProp）。</li><li>1〜9月の純利益は1億1,180万リンギ（約43億円）で82.1%増、売上高は14億3,000万リンギ（約556億円）で11.8%増となった（EdgeProp）。</li><li>7〜9月期の営業利益は6,109万リンギで13.8%減った。増益は合弁会社の利益の取り込み増と金融費用の減少による（EdgeProp）。</li><li>9月末までに、年間の販売目標13億リンギ（約506億円）と新規開発のGDV目標22億リンギ（約856億円）を超えた。未計上の販売残高は30億リンギ（約1,170億円）である（EdgeProp）。</li><li>1株1.53セン、総額約7,800万リンギ（約30億円）の特別配当を実施する。権利落ちは12月3日、支払いは12月30日である（EdgeProp）。</li></ul>",
-      "bodyHtml": "<h3>増益を支えたのは合弁の利益と金利負担の減少</h3><p>EdgeProp.myによると、UEMサンライズは11月18日にマレーシア取引所へ四半期報告書を出した。9月30日に終わった7〜9月期の純利益は4,875万リンギで、前年同期の1,849万リンギから2倍超になった。売上高は4億7,488万リンギと、前年同期の4億1,776万リンギから13.7%増えた。主に不動産開発の売上が伸びた。合弁会社の利益の取り込み額は4,176万リンギで、前年同期の1,331万リンギから大きく増え、金融費用は4,038万リンギから3,078万リンギに減った。</p><p>ただし本業の営業利益は6,109万リンギで、13.8%減っている。同社は、営業費用の増加と、前年同期にあった豪メルボルンのコリングウッド（Collingwood）に関する一時的な補償益がなくなったことを理由に挙げた。純利益の伸びは、営業の改善というより、合弁事業の利益と財務面の改善に支えられた面が大きいとみられる。1〜9月の純利益は1億1,180万リンギで、前年同期の6,139万リンギから82.1%増えた。EdgeProp.myは、合弁会社による土地売却と金融費用の減少が寄与したと伝えている。</p><h3>販売目標を超過、特別配当を実施</h3><p>9月末までに、年間の販売目標13億リンギと、新規開発のGDV目標22億リンギをともに超えた。The Edge Malaysiaが8月19日に伝えたところでは、販売目標は6月末時点で13%超過していた。同社は6月16日、コリングウッドの賃貸住宅開発でキオ・インベストメント・マネジメント（Kio Investment Management）と資本提携を結んでおり、EdgeProp.myは、この提携が販売の押し上げに寄与したとしている。未計上の販売残高は、6月末の約29億リンギから9月末は30億リンギになった。8月の記事は、これが最長3年分の収益の見通しにつながると伝えた。</p><p>株主還元では、1株1.53センの特別配当を2026年度分として出す。総額は約7,800万リンギで、1株あたり単層・非課税である。権利落ち日は12月3日、権利確定日は12月4日、支払いは12月30日となる。</p><h3>日系企業への影響と今後の注目点</h3><p>今回の報道に、2027年に向けた業績見通しの記述はない。The Edge Malaysiaの8月の記事では、同社は建築資材価格の動きが開発コストと購入者の心理に与える影響を見ながら、国内の不動産の基礎的な需要は底堅いとみている。ジョホール・シンガポール経済特区とジョホールバル・シンガポール間の高速輸送システム（RTS Link）は、投資の追い風として紹介されていた。南部ジョホールに進出する日系の製造・物流企業にとって、住宅や産業用不動産の供給は従業員の住環境や拠点選びに関わるとみられる。ただ、今回の決算で南部の案件の具体的な数字は示されていない。営業利益の減少が一時的な要因にとどまるか、販売残高が来期以降の売上計上にどうつながるかが、注目点である。円換算は報道時点の参考レート（1リンギ＝約38.9円）による。</p>",
-      "dataFigure": "48.75百万RM",
-      "dataLabel": "UEMサンライズの7〜9月期純利益（前年同期は18.49百万リンギ）",
-      "dataSource": "EdgeProp.my、2026年11月19日",
-      "chart": {
-        "bars": [
-          {
-            "label": "25年3Q",
-            "value": 18.49,
-            "display": "18.5百万"
-          },
-          {
-            "label": "26年2Q",
-            "value": 46.85,
-            "display": "46.9百万"
-          },
-          {
-            "label": "26年3Q",
-            "value": 48.75,
-            "display": "48.8百万"
-          }
-        ]
-      },
-      "sources": [
-        {
-          "name": "EdgeProp.my",
-          "title": "UEM Sunrise’s 3Q net profit more than doubles, declares 1.53 sen special dividend",
-          "url": "https://www.edgeprop.my/content/1918388/uem-sunrise%E2%80%99s-3q-net-profit-more-doubles-declares-153-sen-special-dividend",
-          "date": "2026-11-19"
-        },
-        {
-          "name": "The Edge Malaysia",
-          "title": "UEM Sunrise doubles 2Q profit, beats full-year sales target by June",
-          "url": "https://theedgemalaysia.com/node/815124",
-          "date": "2026-08-19"
-        }
-      ],
-      "seoTitle": "UEMサンライズ、7〜9月純利益2.6倍に",
-      "seoDescription": "マレーシアの不動産大手UEMサンライズの7〜9月期純利益は4,875万リンギで前年同期の2.6倍。年間販売目標を9月末に超え、1.53センの特別配当も決めた。",
-      "tags": [
-        "マレーシア",
-        "UEM Sunrise",
-        "不動産",
-        "特別配当",
-        "ジョホール",
-        "コリングウッド",
-        "Kio Investment Management"
-      ],
-      "publishAt": "2026-11-19T16:00:00+09:00",
-      "language": "ja",
-      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/malaysia-uem-sunrise-q3-2026-net-profit-rm48-75-million-special-dividend.png"
-    },
-    {
-      "slug": "thailand-japan-semiconductor-roundtable-tokyo-rapidus-sony-nov-2026",
-      "title": "タイ財務相、東京で半導体円卓会議 ラピダスとソニーを連携候補に 日系申請は590億バーツ超",
-      "country": "タイ",
-      "category": "IT・スタートアップ",
-      "articleType": "news",
-      "lead": "タイのエクニティ副首相兼財務相は11月18日、東京で日タイ半導体戦略パートナーシップ円卓会議を主導した。ラピダスとソニーを連携候補に挙げ、工場誘致にとどまらない設計・開発の共同化を呼びかけた。2023年から2026年9月までの日系の関連申請は108件、590億バーツ超（約2,770億円）という。",
-      "summaryHtml": "<ul><li>タイのエクニティ・ニティタンプラパス副首相兼財務相（Ekniti Nitithanprapas）は11月18日、東京の『タイ・日本半導体戦略的パートナーシップ円卓会議』を主導した。国家半導体戦略を海外で初めて紹介する場だったという（The Nation）。</li><li>タイ側はラピダス（Rapidus）とソニーを連携先の候補に挙げた。日本の半導体関連11社の幹部が出席し、ジェトロ・バンコクの代表も加わった（The Nation）。</li><li>日本企業によるタイの関連投資申請は、2023年から2026年9月までで108件、590億バーツ超（約2,770億円）。このうち半導体素子・IC関連が11件で100億バーツ超、プリント基板・部品が11件で180億バーツ超である（The Nation）。</li><li>国家戦略は2030年までに5,000億バーツ以上（約2.35兆円）の投資と、半導体人材8万6,000人以上の育成を目標に掲げる（The Nation、Thailand Business News）。</li><li>BOI（タイ投資委員会）は個別の補助金や税の優遇、審査の迅速化、人材育成の枠組み、長期滞在ビザなどを示した（The Nation）。</li></ul>",
-      "bodyHtml": "<h3>国家半導体戦略を初めて海外で説明</h3><p>The Nationによると、11月18日に東京で開かれた『タイ・日本半導体戦略的パートナーシップ円卓会議』は、エクニティ副首相兼財務相が主導した。BOIのナリット事務局長（Narit Therdsteerasukdi）が内容を説明し、同紙は国家半導体戦略を海外で初めて紹介する場だったとしている。Thailand Business Newsも、タイが海外で初めて開いた半導体の会合だと伝えた。タイ側は、ラピダス（Rapidus）とソニーを連携先の候補として挙げた。ラピダスと先端半導体技術センター（LSTC）の会長を務める東哲郎氏（Tetsuro Higashi）が代表団と面会し、ソニーセミコンダクタソリューションズ（Sony Semiconductor Solutions）も出席した。このほかキヤノンマシナリー（Canon Machinery）、Nagaseなど日本の半導体関連11社の幹部が参加した。タイで事業を持つ企業として、Toshiba Electronic Devices &amp; Storage、Nisshinbo、Yamaha Robotics、ROHMの名も挙がった。</p><p>The Nationによれば、エクニティ氏は、日本の半導体企業に工場を建ててもらうだけでなく、設計や開発を共同で進める関係を目指すと述べた。ナリット氏も、タイが求めるのは資金だけでなく、設計や工学の能力を高める協力だという趣旨を語った。</p><h3>日系の申請実績と誘致策</h3><p>The Nationが示した数字では、2023年から2026年9月までに日本の投資家がBOIに出した半導体関連の申請は108件、590億バーツ超（約2,770億円）である。内訳として、半導体素子・ICは11件で100億バーツ超（約470億円）、プリント基板（PCB）と部品は11件で180億バーツ超（約850億円）が挙がった。国家戦略は2030年までに5,000億バーツ以上（約2.35兆円）、2050年までに2.5兆バーツ超（約11.8兆円）の投資を呼び込み、高度人材23万人超の雇用を生む目標を掲げる。Thailand Business Newsによると、2030年までに半導体人材8万6,000人以上の育成も目標である。これらは国全体の目標で、日本企業による投資の約束額ではない。</p><p>誘致策としてBOIは、案件ごとの補助金と税の優遇、審査を早める『Thailand FastPass』、企業の需要に合わせて講座を設計する『Skill Bridge』、外国人技術者向けの長期滞在ビザ（LTR）を示した。重点は、後工程の組み立て・検査から先端パッケージへの高度化、IC設計の強化、将来のウエハー製造の土台づくりである。最終的には『Made in Thailand Chips』と呼ぶ国内完結のサプライチェーンを描く。</p><h3>日系企業への影響と注目点</h3><p>The Nationは、日本が世界の半導体製造装置の約31%、重要な半導体材料の約48%を握ると紹介した。タイが後工程の高度化やIC設計に力を入れるなら、装置・材料・設計支援を手がける日系企業にとって、タイは供給先と共同開発の拠点の両面で意味を持つとみられる。一方、今回の報道では、ラピダスやソニーが具体的な投資や提携を決めたとの記述はない。11月4日にThe Nationが伝えた全分野の日系申請（2025年は302件、1,137億バーツ超、2026年1〜9月は192件、454億バーツ超）とも対象や期間が異なり、単純には比べられない。人材の確保や電力・水などの基盤整備を含め、優遇策が具体的な案件に結びつくかが注目される。円換算は2026年11月17日時点の参考レート（1バーツ＝約4.7円）による。</p>",
-      "dataFigure": "590億バーツ超",
-      "dataLabel": "日系企業の半導体関連BOI申請額（2023年〜2026年9月、108件）",
-      "dataSource": "The Nation、2026年11月18日",
-      "sources": [
-        {
-          "name": "The Nation",
-          "title": "Ekniti courts Japan’s chip firms for design and skilled jobs",
-          "url": "https://www.nationthailand.com/business/economy/40073638",
-          "date": "2026-11-18"
-        },
-        {
-          "name": "The Nation",
-          "title": "Thailand targets Japanese investment in semiconductors and automotive manufacturing",
-          "url": "https://www.nationthailand.com/business/investment/40073086",
-          "date": "2026-11-04"
-        },
-        {
-          "name": "Thailand Business News",
-          "title": "Thailand Business News Morning Briefing, 19 November 2026",
-          "url": "https://www.thailand-business-news.com/news/341068-thailand-business-news-morning-briefing-12",
-          "date": "2026-11-19"
-        }
-      ],
-      "seoTitle": "タイ財務相、東京で半導体円卓会議を主導",
-      "seoDescription": "タイのエクニティ財務相が11月18日、東京で半導体円卓会議を主導。ラピダスとソニーを連携候補に挙げ、日系の関連申請は2023年以降108件、590億バーツ超。",
-      "tags": [
-        "タイ",
-        "半導体",
-        "BOI",
-        "ラピダス",
-        "ソニー",
-        "エクニティ財務相",
-        "日タイ投資"
-      ],
-      "publishAt": "2026-11-19T15:30:00+09:00",
-      "language": "ja",
-      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/thailand-japan-semiconductor-roundtable-tokyo-rapidus-sony-nov-2026.png"
     }
   ]
 }

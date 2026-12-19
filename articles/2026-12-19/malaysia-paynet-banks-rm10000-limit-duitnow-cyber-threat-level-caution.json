@@ -1,0 +1,41 @@
+{
+  "slug": "malaysia-paynet-banks-rm10000-limit-duitnow-cyber-threat-level-caution",
+  "title": "マレーシアの銀行、即時送金を1回1万リンギに制限 サイバー脅威の警戒引き上げで",
+  "country": "マレーシア",
+  "category": "IT・スタートアップ",
+  "articleType": "news",
+  "lead": "マレーシアの決済網運営会社ペイネットと銀行業界の3団体は12月19日、即時送金DuitNowなどの1回あたりの上限を1万リンギ（約39万円）とする一時的な措置を即日始めた。国家安全保障会議がサイバー脅威の警戒レベルを引き上げたことを受けた予防策で、法人の支払いも対象になる。",
+  "summaryHtml": "<ul><li>対象はDuitNowの送金とQR決済、共有ATM網を通じた即時送金。全ての銀行・金融機関の個人と法人に適用する。</li><li>上限は1回1万リンギ。12月19日から即日、追って通知があるまで続ける。</li><li>国家安全保障会議が国のサイバー脅威レベルを中程度から警戒に上げたことを受けた。</li><li>1万リンギを超える支払いは、銀行間の振替（Interbank GIRO）や即時グロス決済（RENTAS）を使える。</li><li>定期的な自動送金で1万リンギを超えるものも影響を受けるおそれがある。</li></ul>",
+  "bodyHtml": "<h3>個人も法人も対象、即日実施</h3><p>マレーシア国営ベルナマ通信によると、決済網を運営するペイネット（Payments Network Malaysia、PayNet）と、マレーシア銀行協会（Association of Banks in Malaysia）、マレーシア・イスラム銀行金融機関協会（AIBIM）、マレーシア開発金融機関協会（ADFIM）は12月19日に共同声明を出し、一部のデジタル決済に1回1万リンギ（約39万円）の上限を設けた。措置は即日発効し、追って通知があるまで続く。</p><p>対象は、即時送金のDuitNow Transfer、QRコード決済のDuitNow QR、共有ATM網を通じた即時送金の3つ。全ての銀行・金融機関で、個人顧客にも法人顧客にも適用する。上限の範囲内であれば、顧客や銀行が決めている限度額の中で、日々の支払いは続けられるという。</p><h3>国のサイバー脅威レベル引き上げが背景</h3><p>ベルナマは、国家安全保障会議（National Security Council）が国のサイバーセキュリティの脅威レベルを中程度（moderate）から警戒（caution）に引き上げたことを受けた措置だと伝えた。業界側は、金融部門へのサイバー脅威が高まるなかで顧客を守るための予防的な措置だと説明している。英字ニュースサイトのフリー・マレーシア・トゥデイ（FMT）によると、ペイネットと3団体は中央銀行のバンク・ネガラ・マレーシア（BNM）と連携して状況を見守り、状況に応じて措置を見直す。銀行がパスワードや暗証番号、ワンタイムパスワードを尋ねることはないとも注意を促した。</p><p>攻撃の主体や実際の被害の有無について、声明と報道は触れていない。</p><h3>日系企業は大口の支払い経路の確認を</h3><p>今回の措置は法人顧客も対象のため、マレーシアで事業を営む日系企業にも影響が及ぶ。取引先への支払いや給与の振り込みなどでDuitNowを使っている場合、1件が1万リンギを超える送金はできなくなる。声明は、1万リンギを超える定期的な支払いや振替の指示を設定している顧客は影響を受けるおそれがあるとして、取引銀行への相談を勧めた。</p><p>大口の支払いには、銀行間の振替（Interbank GIRO）や、中央銀行の即時グロス決済システム（RENTAS）といった別の経路を使える。年末を控えて支払いが増える時期であり、経理部門は支払い経路の切り替えや、支払い日程の前倒しを検討する必要がありそうだ。措置がいつまで続くかは示されておらず、解除や見直しの時期が注目される。</p>",
+  "dataFigure": "1万リンギ",
+  "dataLabel": "DuitNowなどの即時送金の1回あたりの上限",
+  "dataSource": "ペイネットと銀行業界3団体の共同声明、2026年12月19日",
+  "sources": [
+    {
+      "name": "Bernama",
+      "title": "Banks Impose Temporary RM10,000 Per Transaction Limit Amid Rising Cyber Threats",
+      "url": "https://www.bernama.com/en/news.php?id=2649917",
+      "date": "2026-12-19"
+    },
+    {
+      "name": "Free Malaysia Today",
+      "title": "Banks cap selected digital payments at RM10,000 per transaction",
+      "url": "https://www.freemalaysiatoday.com/category/nation/2026/12/19/banks-impose-temporary-rm10-000-limit-on-digital-payments",
+      "date": "2026-12-19"
+    }
+  ],
+  "seoTitle": "マレーシア、即時送金を1回1万リンギに制限",
+  "seoDescription": "マレーシアのペイネットと銀行3団体が、DuitNowなどの即時送金を1回1万リンギ（約39万円）に一時制限。国のサイバー脅威レベル引き上げを受けた措置で、法人も対象。",
+  "tags": [
+    "マレーシア",
+    "ペイネット",
+    "PayNet",
+    "DuitNow",
+    "サイバーセキュリティ",
+    "マレーシア銀行協会",
+    "バンク・ネガラ・マレーシア"
+  ],
+  "publishAt": "2026-12-19T19:00:00+09:00",
+  "language": "ja",
+  "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/malaysia-paynet-banks-rm10000-limit-duitnow-cyber-threat-level-caution.png"
+}
