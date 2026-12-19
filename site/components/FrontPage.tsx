@@ -3,7 +3,6 @@ import { countries, publishedArticles, type Article } from "@/lib/content";
 import { articlePath, clip, formatMd } from "@/lib/site";
 import { ArticleList, EntryMeta, Thumb } from "./ArticleList";
 import { Sidebar } from "./Sidebar";
-import { NovelBanner } from "./novel/NovelBanner";
 
 // トップページ（総合の1ページ目）。旧サイトと同じ3つの区画：
 //   トップニュース … 最新1本を大きく、続く4本を小さく
@@ -49,8 +48,6 @@ export function FrontPage() {
             </div>
           </section>
         )}
-
-        <NovelBanner />
 
         <section className="fp-countries" aria-label="国別ニュース">
           <h2 className="fp-head"><span>国別ニュース</span></h2>

@@ -3,18 +3,18 @@
   "slots": {
     "top": [
       {
-        "id": "sumo-bangkok-top",
-        "url": "https://sumobangkok.com/?utm_source=aseankeizai&utm_medium=banner&utm_campaign=sumo_bangkok_2027&utm_content=top",
-        "alt": "大相撲バンコク公演 2027年6月11〜13日 One Bangkok Forum",
+        "id": "novel-kaikyo-top",
+        "url": "/novel/kaikyo-shonin/1-01/",
+        "alt": "ビジネス小説『海峡商人』全5巻・65話を無料で公開中",
         "image": {
-          "src": "/ads/sumo-bangkok_728x90.png",
-          "src2x": "/ads/sumo-bangkok_728x90_2x.png",
+          "src": "/ads/novel-kaikyo_728x90.png",
+          "src2x": "/ads/novel-kaikyo_728x90_2x.png",
           "width": 728,
           "height": 90
         },
         "mobile": {
-          "src": "/ads/sumo-bangkok_320x100.png",
-          "src2x": "/ads/sumo-bangkok_320x100_2x.png",
+          "src": "/ads/novel-kaikyo_320x100.png",
+          "src2x": "/ads/novel-kaikyo_320x100_2x.png",
           "width": 320,
           "height": 100
         }

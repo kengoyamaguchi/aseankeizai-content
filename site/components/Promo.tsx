@@ -34,7 +34,8 @@ export function Promo({ slot, className = "" }: { slot: PromoSlot; className?: s
   return (
     <div className={`${CLASS[slot]} ${className}`.trim()}>
       <span className={pr}>PR</span>
-      <a href={p.url} target="_blank" rel="noopener sponsored" data-promo-id={p.id}>
+      {/* サイトの中のページ（/ で始まる）は同じタブで開き、sponsored を付けない */}
+      <a href={p.url} {...(p.url.startsWith("/") ? {} : { target: "_blank", rel: "noopener sponsored" })} data-promo-id={p.id}>
         <picture>
           {p.mobile && (
             <source media="(max-width: 767px)" srcSet={srcSet(p.mobile) ?? p.mobile.src} width={p.mobile.width} height={p.mobile.height} />

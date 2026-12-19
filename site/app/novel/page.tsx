@@ -2,7 +2,6 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { ContinueLink } from "@/components/novel/ContinueLink";
 import { NovelStatus } from "@/components/novel/NovelStatus";
-import { Promo } from "@/components/Promo";
 import { SubscribeForm } from "@/components/SubscribeForm";
 import { episodeLabel, freeEpisodes, novelPath, pagePath, volumes, works } from "@/lib/novels";
 import { SITE_NAME } from "@/lib/site";
@@ -24,7 +23,6 @@ export default function NovelHub() {
         <p>東南アジアのビジネスの現場を描く小説を、無料で公開しています。ニュースでは書けない、商談と決断の裏側を物語でお届けします。</p>
       </header>
       <NovelStatus />
-      <Promo slot="top" />
 
       {works.map((w) => {
         const labels = Object.fromEntries(w.episodes.map((e) => [e.file, episodeLabel(e)]));
