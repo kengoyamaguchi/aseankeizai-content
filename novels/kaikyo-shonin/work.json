@@ -1,0 +1,904 @@
+{
+ "slug": "kaikyo-shonin",
+ "title": "海峡商人",
+ "titleKana": "かいきょうしょうにん",
+ "catch": "商社を出た2人が、東南アジアで事業を積み上げていく。",
+ "synopsis": [
+  "2013年、大学を休学してシンガポールに渡った桐生航は、チャイナタウンの宿で出会ったダニエル・タンと小さな会社を立ち上げる。",
+  "やがて東京商事に入社し、ジャカルタの合弁会社で事業を任される。2020年3月、コロナで帰国を命じられる前夜、相棒のケビン・ウィジャヤから起業に誘われる。"
+ ],
+ "characters": [
+  {
+   "name": "桐生 航",
+   "kana": "きりゅう わたる",
+   "note": "主人公。シンガポールで学生起業を経て東京商事へ。ジャカルタの合弁会社で企画部長を務める。"
+  },
+  {
+   "name": "ケビン・ウィジャヤ",
+   "note": "東京商事インドネシアから合弁会社に来た相棒。航の7歳上。"
+  },
+  {
+   "name": "ダニエル・タン",
+   "note": "シンガポール・チャイナタウンの宿で航と出会う。航の最初の会社の取締役。"
+  },
+  {
+   "name": "早瀬 美緒",
+   "note": "航の東京商事の同期。"
+  },
+  {
+   "name": "北村 俊夫",
+   "note": "合弁会社の社長。東京商事の産業機械・交通事業群の出身。"
+  },
+  {
+   "name": "榊原 彰",
+   "note": "東京商事デジタル事業本部の部長。"
+  }
+ ],
+ "cover": "cover.jpg",
+ "thumb": "thumb.jpg",
+ "banner": "banner.jpg",
+ "fiction": "この物語はフィクションです。実在の人物、団体、企業とは関係ありません。",
+ "gates": [
+  {
+   "step": 1,
+   "file": "1-10",
+   "page": 2,
+   "hook": "書留の差出人は、法律事務所だった。その中身は、この先に。",
+   "button": "続きを読む"
+  },
+  {
+   "step": 2,
+   "file": "2-13",
+   "page": 4,
+   "hook": "航はジャカルタで壁にぶつかります。あなたの壁は？",
+   "button": "ジャカルタ編へ進む"
+  }
+ ],
+ "episodes": [
+  {
+   "file": "1-01",
+   "volume": 1,
+   "volumeTitle": "シンガポール編",
+   "episode": 1,
+   "title": "船頭",
+   "pages": 5,
+   "chars": 5647,
+   "images": [
+    "1-01-1.jpg",
+    "1-01-2.jpg"
+   ]
+  },
+  {
+   "file": "1-02",
+   "volume": 1,
+   "volumeTitle": "シンガポール編",
+   "episode": 2,
+   "title": "片道切符",
+   "pages": 2,
+   "chars": 3517,
+   "images": [
+    "1-02-1.jpg",
+    "1-02-2.jpg"
+   ]
+  },
+  {
+   "file": "1-03",
+   "volume": 1,
+   "volumeTitle": "シンガポール編",
+   "episode": 3,
+   "title": "何の問題を解きたい",
+   "pages": 2,
+   "chars": 3416,
+   "images": [
+    "1-03-1.jpg",
+    "1-03-2.jpg"
+   ]
+  },
+  {
+   "file": "1-04",
+   "volume": 1,
+   "volumeTitle": "シンガポール編",
+   "episode": 4,
+   "title": "日曜日のオーチャード",
+   "pages": 2,
+   "chars": 3487,
+   "images": [
+    "1-04-1.jpg",
+    "1-04-2.jpg"
+   ]
+  },
+  {
+   "file": "1-05",
+   "volume": 1,
+   "volumeTitle": "シンガポール編",
+   "episode": 5,
+   "title": "スワイプ",
+   "pages": 2,
+   "chars": 2991,
+   "images": [
+    "1-05-1.jpg",
+    "1-05-2.jpg"
+   ]
+  },
+  {
+   "file": "1-06",
+   "volume": 1,
+   "volumeTitle": "シンガポール編",
+   "episode": 6,
+   "title": "1万5,000ドルの会社",
+   "pages": 2,
+   "chars": 2596,
+   "images": [
+    "1-06-1.jpg",
+    "1-06-2.jpg"
+   ]
+  },
+  {
+   "file": "1-07",
+   "volume": 1,
+   "volumeTitle": "シンガポール編",
+   "episode": 7,
+   "title": "市場の魚",
+   "pages": 2,
+   "chars": 2528,
+   "images": [
+    "1-07-1.jpg",
+    "1-07-2.jpg"
+   ]
+  },
+  {
+   "file": "1-08",
+   "volume": 1,
+   "volumeTitle": "シンガポール編",
+   "episode": 8,
+   "title": "バリュエーション",
+   "pages": 5,
+   "chars": 6032,
+   "images": [
+    "1-08-1.jpg",
+    "1-08-2.jpg"
+   ]
+  },
+  {
+   "file": "1-09",
+   "volume": 1,
+   "volumeTitle": "シンガポール編",
+   "episode": 9,
+   "title": "商品のない店",
+   "pages": 5,
+   "chars": 5779,
+   "images": [
+    "1-09-1.jpg",
+    "1-09-2.jpg"
+   ]
+  },
+  {
+   "file": "1-10",
+   "volume": 1,
+   "volumeTitle": "シンガポール編",
+   "episode": 10,
+   "title": "やめるのも経営だ",
+   "pages": 4,
+   "chars": 4192,
+   "images": [
+    "1-10-1.jpg",
+    "1-10-2.jpg"
+   ]
+  },
+  {
+   "file": "1-11",
+   "volume": 1,
+   "volumeTitle": "シンガポール編",
+   "episode": 11,
+   "title": "最後の家賃",
+   "pages": 3,
+   "chars": 3603,
+   "images": [
+    "1-11-1.jpg",
+    "1-11-2.jpg"
+   ]
+  },
+  {
+   "file": "1-12",
+   "volume": 1,
+   "volumeTitle": "シンガポール編",
+   "episode": 12,
+   "title": "帰国前夜",
+   "pages": 2,
+   "chars": 3088,
+   "images": [
+    "1-12-1.jpg",
+    "1-12-2.jpg"
+   ]
+  },
+  {
+   "file": "1-13",
+   "volume": 1,
+   "volumeTitle": "シンガポール編",
+   "episode": 13,
+   "title": "商社の門",
+   "pages": 3,
+   "chars": 3157,
+   "images": [
+    "1-13-1.jpg",
+    "1-13-2.jpg"
+   ]
+  },
+  {
+   "file": "2-01",
+   "volume": 2,
+   "volumeTitle": "本社編",
+   "episode": 1,
+   "title": "配属",
+   "pages": 2,
+   "chars": 3170,
+   "images": [
+    "2-01-1.jpg",
+    "2-01-2.jpg"
+   ]
+  },
+  {
+   "file": "2-02",
+   "volume": 2,
+   "volumeTitle": "本社編",
+   "episode": 2,
+   "title": "合コンと表計算",
+   "pages": 2,
+   "chars": 2386,
+   "images": [
+    "2-02-1.jpg",
+    "2-02-2.jpg"
+   ]
+  },
+  {
+   "file": "2-03",
+   "volume": 2,
+   "volumeTitle": "本社編",
+   "episode": 3,
+   "title": "赤ペン",
+   "pages": 2,
+   "chars": 2511,
+   "images": [
+    "2-03-1.jpg",
+    "2-03-2.jpg"
+   ]
+  },
+  {
+   "file": "2-04",
+   "volume": 2,
+   "volumeTitle": "本社編",
+   "episode": 4,
+   "title": "ベトナム案件",
+   "pages": 2,
+   "chars": 2173,
+   "images": [
+    "2-04-1.jpg",
+    "2-04-2.jpg"
+   ]
+  },
+  {
+   "file": "2-05",
+   "volume": 2,
+   "volumeTitle": "本社編",
+   "episode": 5,
+   "title": "ハイフォン",
+   "pages": 2,
+   "chars": 2368,
+   "images": [
+    "2-05-1.jpg",
+    "2-05-2.jpg"
+   ]
+  },
+  {
+   "file": "2-06",
+   "volume": 2,
+   "volumeTitle": "本社編",
+   "episode": 6,
+   "title": "51パーセント",
+   "pages": 2,
+   "chars": 2668,
+   "images": [
+    "2-06-1.jpg",
+    "2-06-2.jpg"
+   ]
+  },
+  {
+   "file": "2-07",
+   "volume": 2,
+   "volumeTitle": "本社編",
+   "episode": 7,
+   "title": "9社",
+   "pages": 2,
+   "chars": 2303,
+   "images": [
+    "2-07-1.jpg",
+    "2-07-2.jpg"
+   ]
+  },
+  {
+   "file": "2-08",
+   "volume": 2,
+   "volumeTitle": "本社編",
+   "episode": 8,
+   "title": "墓と紙",
+   "pages": 2,
+   "chars": 2702,
+   "images": [
+    "2-08-1.jpg",
+    "2-08-2.jpg"
+   ]
+  },
+  {
+   "file": "2-09",
+   "volume": 2,
+   "volumeTitle": "本社編",
+   "episode": 9,
+   "title": "投資委員会",
+   "pages": 2,
+   "chars": 2455,
+   "images": [
+    "2-09-1.jpg",
+    "2-09-2.jpg"
+   ]
+  },
+  {
+   "file": "2-10",
+   "volume": 2,
+   "volumeTitle": "本社編",
+   "episode": 10,
+   "title": "数え直し",
+   "pages": 2,
+   "chars": 2760,
+   "images": [
+    "2-10-1.jpg",
+    "2-10-2.jpg"
+   ]
+  },
+  {
+   "file": "2-11",
+   "volume": 2,
+   "volumeTitle": "本社編",
+   "episode": 11,
+   "title": "調印",
+   "pages": 2,
+   "chars": 2292,
+   "images": [
+    "2-11-1.jpg",
+    "2-11-2.jpg"
+   ]
+  },
+  {
+   "file": "2-12",
+   "volume": 2,
+   "volumeTitle": "本社編",
+   "episode": 12,
+   "title": "部長の隣",
+   "pages": 2,
+   "chars": 2608,
+   "images": [
+    "2-12-1.jpg",
+    "2-12-2.jpg"
+   ]
+  },
+  {
+   "file": "2-13",
+   "volume": 2,
+   "volumeTitle": "本社編",
+   "episode": 13,
+   "title": "辞令",
+   "pages": 4,
+   "chars": 4550,
+   "images": [
+    "2-13-1.jpg",
+    "2-13-2.jpg"
+   ]
+  },
+  {
+   "file": "3-01",
+   "volume": 3,
+   "volumeTitle": "ジャカルタ編",
+   "episode": 1,
+   "title": "着任",
+   "pages": 2,
+   "chars": 2521,
+   "images": [
+    "3-01-1.jpg",
+    "3-01-2.jpg"
+   ]
+  },
+  {
+   "file": "3-02",
+   "volume": 3,
+   "volumeTitle": "ジャカルタ編",
+   "episode": 2,
+   "title": "ソファの面接",
+   "pages": 2,
+   "chars": 2436,
+   "images": [
+    "3-02-1.jpg",
+    "3-02-2.jpg"
+   ]
+  },
+  {
+   "file": "3-03",
+   "volume": 3,
+   "volumeTitle": "ジャカルタ編",
+   "episode": 3,
+   "title": "12社",
+   "pages": 2,
+   "chars": 2480,
+   "images": [
+    "3-03-1.jpg",
+    "3-03-2.jpg"
+   ]
+  },
+  {
+   "file": "3-04",
+   "volume": 3,
+   "volumeTitle": "ジャカルタ編",
+   "episode": 4,
+   "title": "ブルーム",
+   "pages": 1,
+   "chars": 2643,
+   "images": [
+    "3-04-1.jpg",
+    "3-04-2.jpg"
+   ]
+  },
+  {
+   "file": "3-05",
+   "volume": 3,
+   "volumeTitle": "ジャカルタ編",
+   "episode": 5,
+   "title": "二正面",
+   "pages": 3,
+   "chars": 2767,
+   "images": [
+    "3-05-1.jpg",
+    "3-05-2.jpg"
+   ]
+  },
+  {
+   "file": "3-06",
+   "volume": 3,
+   "volumeTitle": "ジャカルタ編",
+   "episode": 6,
+   "title": "根っこ",
+   "pages": 2,
+   "chars": 2689,
+   "images": [
+    "3-06-1.jpg",
+    "3-06-2.jpg"
+   ]
+  },
+  {
+   "file": "3-07",
+   "volume": 3,
+   "volumeTitle": "ジャカルタ編",
+   "episode": 7,
+   "title": "受注",
+   "pages": 2,
+   "chars": 2765,
+   "images": [
+    "3-07-1.jpg",
+    "3-07-2.jpg"
+   ]
+  },
+  {
+   "file": "3-08",
+   "volume": 3,
+   "volumeTitle": "ジャカルタ編",
+   "episode": 8,
+   "title": "スラバヤへの車",
+   "pages": 2,
+   "chars": 2304,
+   "images": [
+    "3-08-1.jpg",
+    "3-08-2.jpg"
+   ]
+  },
+  {
+   "file": "3-09",
+   "volume": 3,
+   "volumeTitle": "ジャカルタ編",
+   "episode": 9,
+   "title": "早瀬",
+   "pages": 2,
+   "chars": 2779,
+   "images": [
+    "3-09-1.jpg",
+    "3-09-2.jpg"
+   ]
+  },
+  {
+   "file": "3-10",
+   "volume": 3,
+   "volumeTitle": "ジャカルタ編",
+   "episode": 10,
+   "title": "半額",
+   "pages": 3,
+   "chars": 2891,
+   "images": [
+    "3-10-1.jpg",
+    "3-10-2.jpg"
+   ]
+  },
+  {
+   "file": "3-11",
+   "volume": 3,
+   "volumeTitle": "ジャカルタ編",
+   "episode": 11,
+   "title": "頭越し",
+   "pages": 2,
+   "chars": 2822,
+   "images": [
+    "3-11-1.jpg",
+    "3-11-2.jpg"
+   ]
+  },
+  {
+   "file": "3-12",
+   "volume": 3,
+   "volumeTitle": "ジャカルタ編",
+   "episode": 12,
+   "title": "3月2日",
+   "pages": 2,
+   "chars": 2770,
+   "images": [
+    "3-12-1.jpg",
+    "3-12-2.jpg"
+   ]
+  },
+  {
+   "file": "3-13",
+   "volume": 3,
+   "volumeTitle": "ジャカルタ編",
+   "episode": 13,
+   "title": "帰国前夜",
+   "pages": 2,
+   "chars": 2968,
+   "images": [
+    "3-13-1.jpg",
+    "3-13-2.jpg"
+   ]
+  },
+  {
+   "file": "4-01",
+   "volume": 4,
+   "volumeTitle": "起業編",
+   "episode": 1,
+   "title": "辞表",
+   "pages": 6,
+   "chars": 6589,
+   "images": [
+    "4-01-1.jpg",
+    "4-01-2.jpg"
+   ]
+  },
+  {
+   "file": "4-02",
+   "volume": 4,
+   "volumeTitle": "起業編",
+   "episode": 2,
+   "title": "入れない国",
+   "pages": 4,
+   "chars": 4382,
+   "images": [
+    "4-02-1.jpg",
+    "4-02-2.jpg"
+   ]
+  },
+  {
+   "file": "4-03",
+   "volume": 4,
+   "volumeTitle": "起業編",
+   "episode": 3,
+   "title": "最初の商材",
+   "pages": 2,
+   "chars": 2624,
+   "images": [
+    "4-03-1.jpg",
+    "4-03-2.jpg"
+   ]
+  },
+  {
+   "file": "4-04",
+   "volume": 4,
+   "volumeTitle": "起業編",
+   "episode": 4,
+   "title": "人月",
+   "pages": 2,
+   "chars": 2827,
+   "images": [
+    "4-04-1.jpg",
+    "4-04-2.jpg"
+   ]
+  },
+  {
+   "file": "4-05",
+   "volume": 4,
+   "volumeTitle": "起業編",
+   "episode": 5,
+   "title": "3連敗",
+   "pages": 2,
+   "chars": 3419,
+   "images": [
+    "4-05-1.jpg",
+    "4-05-2.jpg"
+   ]
+  },
+  {
+   "file": "4-06",
+   "volume": 4,
+   "volumeTitle": "起業編",
+   "episode": 6,
+   "title": "1IDいくら",
+   "pages": 2,
+   "chars": 2951,
+   "images": [
+    "4-06-1.jpg",
+    "4-06-2.jpg"
+   ]
+  },
+  {
+   "file": "4-07",
+   "volume": 4,
+   "volumeTitle": "起業編",
+   "episode": 7,
+   "title": "卸す",
+   "pages": 2,
+   "chars": 2947,
+   "images": [
+    "4-07-1.jpg",
+    "4-07-2.jpg"
+   ]
+  },
+  {
+   "file": "4-08",
+   "volume": 4,
+   "volumeTitle": "起業編",
+   "episode": 8,
+   "title": "4つの条件",
+   "pages": 1,
+   "chars": 2175,
+   "images": [
+    "4-08-1.jpg",
+    "4-08-2.jpg"
+   ]
+  },
+  {
+   "file": "4-09",
+   "volume": 4,
+   "volumeTitle": "起業編",
+   "episode": 9,
+   "title": "直販の国",
+   "pages": 2,
+   "chars": 2610,
+   "images": [
+    "4-09-1.jpg",
+    "4-09-2.jpg"
+   ]
+  },
+  {
+   "file": "4-10",
+   "volume": 4,
+   "volumeTitle": "起業編",
+   "episode": 10,
+   "title": "毎月入る金",
+   "pages": 2,
+   "chars": 3279,
+   "images": [
+    "4-10-1.jpg",
+    "4-10-2.jpg"
+   ]
+  },
+  {
+   "file": "4-11",
+   "volume": 4,
+   "volumeTitle": "起業編",
+   "episode": 11,
+   "title": "戻る",
+   "pages": 3,
+   "chars": 2843,
+   "images": [
+    "4-11-1.jpg",
+    "4-11-2.jpg"
+   ]
+  },
+  {
+   "file": "4-12",
+   "volume": 4,
+   "volumeTitle": "起業編",
+   "episode": 12,
+   "title": "北村",
+   "pages": 2,
+   "chars": 3420,
+   "images": [
+    "4-12-1.jpg",
+    "4-12-2.jpg"
+   ]
+  },
+  {
+   "file": "4-13",
+   "volume": 4,
+   "volumeTitle": "起業編",
+   "episode": 13,
+   "title": "答え",
+   "pages": 2,
+   "chars": 3249,
+   "images": [
+    "4-13-1.jpg",
+    "4-13-2.jpg"
+   ]
+  },
+  {
+   "file": "5-01",
+   "volume": 5,
+   "volumeTitle": "銀行編",
+   "episode": 1,
+   "title": "卸だけで終わるつもりか",
+   "pages": 2,
+   "chars": 2561,
+   "images": [
+    "5-01-1.jpg",
+    "5-01-2.jpg"
+   ]
+  },
+  {
+   "file": "5-02",
+   "volume": 5,
+   "volumeTitle": "銀行編",
+   "episode": 2,
+   "title": "台帳",
+   "pages": 3,
+   "chars": 2721,
+   "images": [
+    "5-02-1.jpg",
+    "5-02-2.jpg"
+   ]
+  },
+  {
+   "file": "5-03",
+   "volume": 5,
+   "volumeTitle": "銀行編",
+   "episode": 3,
+   "title": "3人目の株主",
+   "pages": 2,
+   "chars": 2715,
+   "images": [
+    "5-03-1.jpg",
+    "5-03-2.jpg"
+   ]
+  },
+  {
+   "file": "5-04",
+   "volume": 5,
+   "volumeTitle": "銀行編",
+   "episode": 4,
+   "title": "結婚",
+   "pages": 2,
+   "chars": 2541,
+   "images": [
+    "5-04-1.jpg",
+    "5-04-2.jpg"
+   ]
+  },
+  {
+   "file": "5-05",
+   "volume": 5,
+   "volumeTitle": "銀行編",
+   "episode": 5,
+   "title": "貸す免許",
+   "pages": 2,
+   "chars": 2775,
+   "images": [
+    "5-05-1.jpg",
+    "5-05-2.jpg"
+   ]
+  },
+  {
+   "file": "5-06",
+   "volume": 5,
+   "volumeTitle": "銀行編",
+   "episode": 6,
+   "title": "町の銀行",
+   "pages": 2,
+   "chars": 2621,
+   "images": [
+    "5-06-1.jpg",
+    "5-06-2.jpg"
+   ]
+  },
+  {
+   "file": "5-07",
+   "volume": 5,
+   "volumeTitle": "銀行編",
+   "episode": 7,
+   "title": "名義",
+   "pages": 3,
+   "chars": 2889,
+   "images": [
+    "5-07-1.jpg",
+    "5-07-2.jpg"
+   ]
+  },
+  {
+   "file": "5-08",
+   "volume": 5,
+   "volumeTitle": "銀行編",
+   "episode": 8,
+   "title": "貸出台帳",
+   "pages": 2,
+   "chars": 2736,
+   "images": [
+    "5-08-1.jpg",
+    "5-08-2.jpg"
+   ]
+  },
+  {
+   "file": "5-09",
+   "volume": 5,
+   "volumeTitle": "銀行編",
+   "episode": 9,
+   "title": "ハルトノ",
+   "pages": 2,
+   "chars": 2881,
+   "images": [
+    "5-09-1.jpg",
+    "5-09-2.jpg"
+   ]
+  },
+  {
+   "file": "5-10",
+   "volume": 5,
+   "volumeTitle": "銀行編",
+   "episode": 10,
+   "title": "審査",
+   "pages": 2,
+   "chars": 2826,
+   "images": [
+    "5-10-1.jpg",
+    "5-10-2.jpg"
+   ]
+  },
+  {
+   "file": "5-11",
+   "volume": 5,
+   "volumeTitle": "銀行編",
+   "episode": 11,
+   "title": "最初の貸付",
+   "pages": 3,
+   "chars": 2980,
+   "images": [
+    "5-11-1.jpg",
+    "5-11-2.jpg"
+   ]
+  },
+  {
+   "file": "5-12",
+   "volume": 5,
+   "volumeTitle": "銀行編",
+   "episode": 12,
+   "title": "行列",
+   "pages": 3,
+   "chars": 3061,
+   "images": [
+    "5-12-1.jpg",
+    "5-12-2.jpg"
+   ]
+  },
+  {
+   "file": "5-13",
+   "volume": 5,
+   "volumeTitle": "銀行編",
+   "episode": 13,
+   "title": "船団",
+   "pages": 2,
+   "chars": 3161,
+   "images": [
+    "5-13-1.jpg",
+    "5-13-2.jpg"
+   ]
+  }
+ ]
+}

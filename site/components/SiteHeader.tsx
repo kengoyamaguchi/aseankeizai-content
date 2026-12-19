@@ -69,6 +69,7 @@ export function SiteHeader() {
           <NavLink href="/category/weekly/">ウィークリーまとめ</NavLink>
           <NavLink href="/trade-shows/">展示会</NavLink>
           <NavLink href="/tag/company-interview/" className="tab-partner">提携先を探す</NavLink>
+          <NavLink href="/novel/" className="tab-novel">小説</NavLink>
         </div>
       </nav>
       <nav className="tabs tabs-genre" aria-label="分野">

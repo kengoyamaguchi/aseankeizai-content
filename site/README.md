@@ -14,6 +14,16 @@
 - 購読：`/newsletter/` と各ページの購読欄 → 確認メール → リンクで Resend の Segment に登録（二重の確認）。
 - 配信：Vercel Schedules（`vercel.json`）が毎朝7時に `/api/digest/daily/`、月曜7時5分に `/api/digest/weekly/` を呼び、Resend の Broadcast で送る。同じ日に2回呼ばれても名前で二重送信を防ぐ。
 
+## 小説（/novel/）
+- 作品はリポジトリ直下の `novels/<作品>/`（`novels/README.md`）。ビルドの前に `prepare-content.mjs` が `generated/novels.json` と `public/novels/` を作る。
+- 1話を `<!--nextpage-->` でページに分け、1ページ1URL（`/novel/<作品>/<巻-話>/` と `/…/2/`）。全ページをビルドのときに作る。
+- 登録は2段階。`work.json` の `gates` の位置から先は、ページに本文を入れず `/api/novel/page/` から渡す（ログインの段階を Cookie で確かめる）。
+  - ステップ1：メールアドレス → ログイン用リンク（24時間有効）→ Resend の購読者の Segment に登録し、Topic「小説の新作のお知らせ」を受け取るにする。ニュースレターは任意で選べる。
+  - ステップ2：3つの質問（困りごと・業種・役職）→ Resend の連絡先のプロパティ（`novel_*`）に保存。
+  - 同意の記録（日時・画面・文言の版）も連絡先のプロパティに残る。文言を変えたら `lib/novel-profile.ts` の `CONSENT_VERSION` を替える。
+- しおり（読んだ位置）はブラウザに残す。GA4 に `novel_page_view`・`novel_page_complete`・`gate_view`・`sign_up`・`profile_complete` などを送る。
+- 登録が要るページは noindex。サイトマップには登録なしで読めるページだけを載せる。
+
 ## 問い合わせフォーム
 - `/contact/` と `/request/`（ご要望）。送信内容は保存せず、Resend で `CONTACT_TO` 宛てにメールで届く。返信すると送信者に届く（reply-to）。
 
@@ -31,6 +41,7 @@
 | `SENDER_ADDRESS` | メール末尾に出す送信者の住所（特定電子メール法） |
 | `CONTACT_TO` | 問い合わせの通知先（既定 `japandesk@vri-holdings.com`。複数はカンマ区切り） |
 | `NEXT_PUBLIC_GA_ID` | GA4 の測定 ID（今のものを続ける） |
+| `NOVEL_SECRET` | 小説のログインの署名用。32文字以上のランダムな文字列（無ければ `SUBSCRIBE_SECRET` を使う） |
 | `GOOGLE_SITE_VERIFICATION` | Search Console の認証（任意） |
 
 ## 手元で動かす
