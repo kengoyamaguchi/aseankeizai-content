@@ -1,7 +1,207 @@
 {
-  "generatedAt": "2026-12-19T17:26:59+09:00",
+  "generatedAt": "2026-12-19T19:27:49+09:00",
   "site": "東南アジア経済新聞",
   "articles": [
+    {
+      "slug": "philippines-sm-supermalls-2027-outlook-dwell-time-new-malls-election",
+      "language": "ja",
+      "title": "フィリピンのSMスーパーモール、2027年に強気 1〜9月のモール収入は10%増の637億ペソ",
+      "country": "フィリピン",
+      "category": "消費・小売",
+      "articleType": "news",
+      "lead": "フィリピンのモール運営大手SMスーパーモールのスティーブン・タン社長は、10〜12月期の客足が好調だとして、2027年の見通しに自信を示した。燃料高の中で来館者の滞在時間が延びているといい、2028年の選挙に向けた消費の押し上げにも期待をかける。",
+      "summaryHtml": "<ul><li>タン社長は記者団に、10〜12月期の客足は好調だと述べた。</li><li>2026年1〜9月のモール事業の収入は前年同期比10%増の637億ペソで、親会社SMプライムの収入の62%を占めた。</li><li>カビテ州ヘネラル・トリアスとダバオ地方タグムに新モールを開く。</li><li>同社長は、2028年の選挙に向けた動きが2027年後半から消費を支えるとみる。</li><li>日本の牛かつ店牛かつもと村がSMメガモールに出店し、行列ができた。</li></ul>",
+      "bodyHtml": "<h3>滞在時間が延びる</h3><p>フィリピン・デイリー・インクワイアラー（Inquirer）とフィリピン・スター（Philstar）によると、SMスーパーモール（SM Supermalls）のスティーブン・タン（Steven Tan）社長は記者団の取材に応じ、10〜12月期の客足は好調だと述べた。インクワイアラーによると、同社長は来館者数が前年より増えたとみるが数字は示さず、「What I can say is that dwell time is longer」と話した。ガソリン価格の上昇で、買い物や外食などを1回の来店でまとめる人が増えたことも一因とみている。</p><p>フィリピン・スターは、2026年9月末までの国内モールの来館者が前年同期比2%増の10.2億人、1日平均で2%増の380万人だったと伝えている。インクワイアラーによると、2026年1〜9月のモール事業の収入は10%増の637億ペソ（約1,590億円）で、親会社SMプライム・ホールディングス（SM Prime Holdings）の収入の62%を占めた。</p><h3>新モールと再開発</h3><p>新モールはカビテ州のヘネラル・トリアスとダバオ地方のタグムに開く。インクワイアラーは開業を2027年上期と伝え、フィリピン・スターは2027年の開業を目指すと伝えている。マニラで再開発中のSMハリソン・プラザは、2027年10〜12月期か2028年1〜3月期の開業を見込む。フィリピン・スターは現在の店舗数を計100（国内91、中国9）と伝える。一方、インクワイアラーは100店目の開業を2029年までの目標としており、両紙で数え方が異なる。工事の遅れは管理できる範囲だという。</p><h3>選挙と外国ブランド</h3><p>タン社長は、2028年の選挙に向けた動きが2027年後半から消費を支えるとの期待を示した。また、東京で開いた説明会で外国ブランドの出店意欲の強さを感じたと述べた。日本の牛かつ店牛かつもと村（Gyukatsu Motomura）は国内1号店をSMメガモールに開き、行列ができたという。燃料高や物価高で家計に負担がかかるなかでも、大型モールが外食や娯楽をまとめて提供する場として集客力を保っていることがうかがえる。日本の外食・小売の企業にとって、SMのモールはフィリピン進出の候補地の一つとなり、新モールの開業時期と出店の条件が注目される。</p>",
+      "dataFigure": "637億ペソ",
+      "dataLabel": "SMスーパーモールの2026年1〜9月のモール事業の収入",
+      "dataSource": "フィリピン・デイリー・インクワイアラー、2026年12月19日",
+      "sources": [
+        {
+          "name": "Philippine Daily Inquirer",
+          "title": "SM Supermalls upbeat on 2027 amid strong Q4 sales",
+          "url": "https://business.inquirer.net/627130/sm-supermalls-upbeat-on-2027-amid-strong-q4-sales",
+          "date": "2026-12-19"
+        },
+        {
+          "name": "The Philippine Star",
+          "title": "SM Supermalls upbeat on 2027 outlook, eyes election boost",
+          "url": "https://www.philstar.com/business/2026/12/19/2577717/sm-supermalls-upbeat-2027-outlook-eyes-election-boost",
+          "date": "2026-12-19"
+        }
+      ],
+      "seoTitle": "SMスーパーモール、2027年に強気",
+      "seoDescription": "フィリピンのSMスーパーモール社長が10〜12月期の好調を受け2027年に自信。1〜9月のモール収入は10%増の637億ペソ（約1,590億円）。新モールと選挙需要に期待。",
+      "tags": [
+        "フィリピン",
+        "SMスーパーモール",
+        "SM Supermalls",
+        "SMプライム",
+        "SM Prime",
+        "ショッピングモール",
+        "牛かつもと村"
+      ],
+      "publishAt": "2026-12-19T20:20:00+09:00",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/philippines-sm-supermalls-2027-outlook-dwell-time-new-malls-election.png"
+    },
+    {
+      "slug": "thailand-minor-international-sells-coperama-aramark-repay-12-billion-baht-debt",
+      "language": "ja",
+      "title": "タイのミノー、欧州の調達会社コペラマを米アラマークに売却 120億バーツの債務返済へ",
+      "country": "タイ",
+      "category": "企業・産業",
+      "articleType": "news",
+      "lead": "タイのホテル・外食大手ミノー・インターナショナル（MINT）は、スペインを拠点とするホテル向け共同購買会社コペラマを、米給食・施設サービス大手アラマークに売った。ミノーは売却の手取りと手元資金で計約120億バーツ（約564億円）の債務を返し、金融費用を減らす。",
+      "summaryHtml": "<ul><li>アラマークが12月17日、調達部門のアベンドラ・インターナショナルを通じてコペラマを取得したと発表した。タイの経済紙によると、売り手はミノー・インターナショナル。</li><li>コペラマの調達の取扱額は約5億ドルで、欧州、中南米、アジアのホテルを顧客に持つ。</li><li>売却額は公表されていない。</li><li>ミノーは手取りと余剰資金で計約120億バーツの債務を返し、金融費用を減らす。</li><li>ミノーのホテル事業は長期契約で引き続きコペラマの購買網を使う。</li></ul>",
+      "bodyHtml": "<h3>アラマークの調達網に組み込む</h3><p>米アラマーク（Aramark）の12月17日の発表によると、同社の調達部門アベンドラ・インターナショナル（Avendra International）は、スペインを拠点とするホテル向けの共同購買会社コペラマ（Coperama）を取得した。タイの経済紙タンセタキット（Thansettakij）によると、売り手はタイのミノー・インターナショナル（Minor International、MINT）だ。コペラマは2010年から大手ホテルを顧客とし、欧州、中南米、アジアで約5億ドル（約800億円）の調達を取り扱う。統合後のアラマークの購買力は約220億ドル（約3.5兆円）になるという。</p><p>コペラマのブランドと経営陣は残し、数週間のうちにアベンドラへの移行を進める。アラマークの幹部は発表で、コペラマはアベンドラと「natural fit」だと述べた。売却額と手続きの完了時期は、発表にも報道にも出ていない。</p><h3>手取りを債務返済に充てる</h3><p>タンセタキットによると、ミノーは今回の売却の手取りと余剰資金を合わせて、計約120億バーツ（約564億円）の債務を返す。金融費用を減らし、財務の基盤を強める狙いだ。ミノーのホテル事業は、アラマークとの長期契約により、今後もコペラマの購買網を使い続ける。</p><p>ミノーは欧州で大規模なホテル網を運営しており、コペラマはその調達を担ってきた。調達の機能は外部に移しつつ、購買の条件は契約で確保し、本業に直接関わらない事業を資金に換えた形とみられる。売却額が明らかでないため、売却による損益の規模は現時点では分からない。</p><h3>タイ企業の資産入れ替え</h3><p>ホテル業界では、運営の効率を高めるため調達を専門の会社に任せる動きがある。ミノーにとっては、欧州のホテル事業の拡大で膨らんだ負債を減らす取り組みの一つになる。タイでホテルや外食の事業を展開する日系企業にとっても、提携先となりうるタイの大手が資産の入れ替えで財務の改善を進めている点は注目される。今後、ミノーが債務の返済後にどの事業へ資金を振り向けるかが焦点になる。</p>",
+      "dataFigure": "120億バーツ",
+      "dataLabel": "ミノーが売却の手取りと余剰資金で返す債務の額",
+      "dataSource": "タンセタキット、2026年12月18日",
+      "sources": [
+        {
+          "name": "Business Wire（Finviz）",
+          "title": "Aramark's Avendra International Acquires Spanish-Based Coperama",
+          "url": "https://finviz.com/news/434861/aramarks-avendra-international-acquires-spanish-based-coperama",
+          "date": "2026-12-17"
+        },
+        {
+          "name": "Thansettakij",
+          "title": "MINT ขาย Coperama ให้ Aramark",
+          "url": "https://www.thansettakij.com/business/tourism/676101",
+          "date": "2026-12-18"
+        }
+      ],
+      "seoTitle": "ミノー、コペラマ売却で債務返済",
+      "seoDescription": "タイのミノー・インターナショナルが欧州のホテル向け調達会社コペラマを米アラマークに売却。手取りと余剰資金で約120億バーツ（約564億円）の債務を返す。",
+      "tags": [
+        "タイ",
+        "ミノー・インターナショナル",
+        "Minor International",
+        "MINT",
+        "アラマーク",
+        "Aramark",
+        "コペラマ",
+        "ホテル"
+      ],
+      "publishAt": "2026-12-19T20:10:00+09:00",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/thailand-minor-international-sells-coperama-aramark-repay-12-billion-baht-debt.png"
+    },
+    {
+      "slug": "thailand-ptt-five-year-capex-2027-2031-86-billion-baht-gas-lng",
+      "language": "ja",
+      "title": "タイPTT、2027〜31年の設備投資を863億バーツに ガス事業に57%",
+      "country": "タイ",
+      "category": "エネルギー・環境",
+      "articleType": "news",
+      "lead": "タイ石油公社（PTT）は、本体と全額出資の子会社による2027〜2031年の5年間の設備投資を約863億バーツ（約4,050億円）とする計画を固めた。6割近くをガス分離工場やパイプライン、LNG受け入れ基地などのガス事業に充て、国内のガス供給網の増強に軸足を置く。",
+      "summaryHtml": "<ul><li>PTTの取締役会が、本体と全額出資の子会社の2027〜2031年の設備投資、約863億バーツを承認した。</li><li>年ごとでは2028年の約304億バーツが最も多い。</li><li>ガス事業は約493億バーツで全体の57%。第7ガス分離工場、陸上の第5パイプライン、マプタプットのLNG受け入れ基地などを含む。</li><li>これとは別に、検討中の案件や新しい事業機会に備える約1,236億バーツの枠を置く。この枠は未承認。</li></ul>",
+      "bodyHtml": "<h3>5年で約863億バーツ、山は2028年</h3><p>タイの経済紙タンセタキット（Thansettakij）によると、タイ石油公社（PTT Public Company Limited、ปตท.）の取締役会は、PTT本体と全額出資の子会社による2027〜2031年の5年間の設備投資、8万6,251百万バーツ（約863億バーツ、約4,050億円）を承認した。同紙は、PTTの最高財務責任者（CFO）のチャノマート・サーサナナン（ชนมาศ ศาสนนันทน์）氏が承認を明らかにしたと伝えている。証券会社イノベストX（InnovestX）のリポートは、この計画を12月17日付で取り上げた。</p><p>年ごとの内訳は、2027年が約213億バーツ、2028年が約304億バーツ、2029年が約153億バーツ、2030年が約93億バーツ、2031年が約100億バーツ。2028年が山で、後半の3年は投資が小さくなる。前半に大型の設備工事が集中する計画とみられる。</p><h3>ガス分離工場とLNG基地に重点</h3><p>イノベストXのリポートによると、全体の57%に当たる約493億バーツをガス事業に充てる。うち天然ガスの約272億バーツは主に第7ガス分離工場、ガスパイプラインの約163億バーツは主に陸上の第5パイプライン、LNG受け入れ基地の約58億バーツはマプタプット・ターミナルの第3期などに向ける。川下の事業やトレーディングなどは約325億バーツ（38%）、電気自動車（EV）のバリューチェーンやバイオサイエンスといった炭化水素以外の事業は約25億バーツ（3%）、新事業・サステナビリティは約20億バーツ（2%）にとどまる。</p><p>タンセタキットは、投資の重点をエネルギー転換、上流の石油事業、国内外のLNGのバリューチェーンと整理している。これとは別に、PTTは検討中の案件や新しい事業機会に備える約1,236億バーツ（約5,810億円）の枠を置く。イノベストXは、この枠はまだ承認されていないと注記しており、確定した投資額は約863億バーツの部分になる。</p><h3>ガス供給網の増強と日系企業</h3><p>ガス分離工場、パイプライン、LNG受け入れ基地はいずれも、タイ東部の工業地帯に燃料と石油化学の原料を送る基盤設備だ。LNGの受け入れと国内への供給の力を高める投資になるとみられる。東部経済回廊（EEC）に工場を持つ日系の化学・素材メーカーにとっては、原料と燃料の安定調達に関わる計画になる。プラント設備やエンジニアリングを手がける日系企業にとっては、受注の機会として注目される。年ごとの発注の時期や、未承認の枠から実際にどの案件が動くかが今後の焦点になる。</p>",
+      "dataFigure": "863億バーツ",
+      "dataLabel": "PTTの2027〜2031年の設備投資（本体と全額出資の子会社）",
+      "dataSource": "タンセタキット、2026年12月19日",
+      "chart": {
+        "bars": [
+          {
+            "label": "27年",
+            "value": 213,
+            "display": "213億"
+          },
+          {
+            "label": "28年",
+            "value": 304,
+            "display": "304億"
+          },
+          {
+            "label": "29年",
+            "value": 153,
+            "display": "153億"
+          },
+          {
+            "label": "30年",
+            "value": 93,
+            "display": "93億"
+          },
+          {
+            "label": "31年",
+            "value": 100,
+            "display": "100億"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "name": "Thansettakij",
+          "title": "เปิดแผนลงทุน ปตท. 5 ปี เงินสะพัดกว่า 2 แสนล้าน มุ่งธุรกิจพลังงาน-ปิโตรเลียม",
+          "url": "https://www.thansettakij.com/economy/energy/676193",
+          "date": "2026-12-19"
+        },
+        {
+          "name": "InnovestX Café Invest",
+          "title": "PTT: ประกาศแผนลงทุน 5 ปี 8.63 หมื่น ลบ.",
+          "url": "https://www.innovestx.co.th/cafeinvest/th/articles/ptt-news-20261217",
+          "date": "2026-12-17"
+        }
+      ],
+      "seoTitle": "タイPTT、5年で863億バーツ投資",
+      "seoDescription": "タイ石油公社PTTが2027〜2031年の設備投資を約863億バーツ（約4,050億円）とする計画を承認。57%をガス分離工場やLNG基地などのガス事業に充てる。",
+      "tags": [
+        "タイ",
+        "PTT",
+        "タイ石油公社",
+        "設備投資",
+        "LNG",
+        "天然ガス",
+        "東部経済回廊"
+      ],
+      "publishAt": "2026-12-19T20:00:00+09:00",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/thailand-ptt-five-year-capex-2027-2031-86-billion-baht-gas-lng.png"
+    },
+    {
+      "slug": "vietnam-japan-innovation-hub-hoa-lac-nic-undp-ai-uav-labs",
+      "language": "ja",
+      "title": "ベトナム・日本イノベーションハブ、ハノイのホアラックで開所 AIとドローンの2ラボ",
+      "country": "ベトナム",
+      "category": "IT・スタートアップ",
+      "articleType": "news",
+      "lead": "日本政府の資金を受け、国連開発計画（UNDP）とベトナムの国家イノベーションセンター（NIC）が整えた「ベトナム・日本イノベーションハブ」が12月17日、ハノイ郊外のホアラック・ハイテクパークで開所した。AIとドローンの試作・試験の2つのラボを備え、日本企業と現地の研究機関や新興企業をつなぐ場になる。",
+      "summaryHtml": "<ul><li>12月17日、ホアラック・ハイテクパーク内のNICで、ベトナム・日本イノベーションハブが開所した。</li><li>AI・機械のラボと、無人航空機（UAV、ドローン）の試作・試験のラボの2つを備える。</li><li>資金は日本政府が出し、UNDPとNICがNICの支援能力を高める事業として実施した。</li><li>事業の約2年間の実績として、研究成果の事業化の合意27件、日本側との試行事業20件超などを挙げた。</li><li>NIC、ベトナム宇宙センター、ベトナム日本大学が協力の覚書に署名した。</li></ul>",
+      "bodyHtml": "<h3>AIとドローンの試作拠点</h3><p>ベトナム国営通信（VNA）系のベトナムプラス（VietnamPlus）や投資専門紙ベトナム・インベストメント・レビュー（VIR）によると、ハブは「ベトナム・日本イノベーション・コネクト2026」の行事の一環として、ハノイ市のホアラック・ハイテクパークにある国家イノベーションセンター（National Innovation Centre、NIC）で12月17日に開所した。AI・機械のラボ（AI and Mechanics Lab）と、無人航空機（UAV）の試作・試験のラボ（UAV Prototype Lab）を備え、企業や研究者が試作品を作り、試験する場として使う。</p><p>事業は日本政府が資金を出し、UNDPとNICが、NICの支援能力を高めるプロジェクトとして実施してきた。事業費やハブの規模は、報道では明らかにされていない。ベトナムネット（VietnamNet）によると、重点分野は医療、農業、スマート製造、環境保護、エネルギーだ。UNDPベトナムのフランチェスカ・ナルディーニ（Francesca Nardini）副常駐代表は、新興企業や研究者がここで試作品を作って試験し、問題点を事前に洗い出してリスクを減らせると述べた。</p><h3>約2年間の実績</h3><p>プロジェクトが示した約2年間の実績は、エコシステム内の連携180件超、研修を受けた企業40社（うち22社に個別の指導）、公務員の研修200人超、企業間の覚書20件超、研究成果の事業化の合意27件、日本側との試行事業20件超。VIRとベトナムネットが伝えた数字で、いずれもプロジェクト自身の集計だ。開所に合わせ、NIC、ベトナム宇宙センター（VNSC）、ベトナム日本大学（VJU）が協力の覚書に署名し、発明や技術の電子カタログも公開した。NICのホアン・チュン・ヒエウ（Hoang Trung Hieu）副所長は、両国のイノベーション協力が新しい段階に入ったとの趣旨を述べた。</p><h3>日系企業にとっての窓口</h3><p>ホアラックはハノイ西郊の国家的なハイテク拠点で、研究機関や大学の集積が進む。ドローンやAIの実証には試験の場と規制当局との調整が欠かせず、公的機関が運営するラボは、日本企業が現地の研究者や新興企業と組んで技術を試す窓口として注目される。報道では参加する日本企業の名前は挙がっておらず、今後どの企業がラボを使い、試行事業を実際の事業につなげるかが焦点になる。</p>",
+      "dataFigure": "27件",
+      "dataLabel": "約2年間の研究成果の事業化の合意件数",
+      "dataSource": "ベトナム・インベストメント・レビュー、2026年12月17日",
+      "sources": [
+        {
+          "name": "Vietnam Investment Review",
+          "title": "Vietnam-Japan Innovation Hub launches AI and UAV laboratories",
+          "url": "https://vir.com.vn/vietnam-japan-innovation-hub-launches-ai-and-uav-laboratories-167469.html",
+          "date": "2026-12-17"
+        },
+        {
+          "name": "VietnamNet",
+          "title": "Vietnam-Japan innovation hub opens AI and UAV testing labs in Hanoi",
+          "url": "https://vietnamnet.vn/en/vietnam-japan-innovation-hub-opens-ai-and-uav-testing-labs-in-hanoi-2586218.html",
+          "date": "2026-12-17"
+        },
+        {
+          "name": "VietnamPlus",
+          "title": "Vietnam–Japan innovation hub officially makes debut",
+          "url": "https://en.vietnamplus.vn/vietnamjapan-innovation-hub-officially-makes-debut-post357351.vnp",
+          "date": "2026-12-17"
+        }
+      ],
+      "seoTitle": "ベトナム・日本イノベーションハブ開所",
+      "seoDescription": "日本政府の資金でUNDPとベトナムの国家イノベーションセンターが整えたハブが、ハノイのホアラックで開所。AIとドローンの2つのラボを備え、日越の企業や研究機関をつなぐ。",
+      "tags": [
+        "ベトナム",
+        "国家イノベーションセンター",
+        "NIC",
+        "UNDP",
+        "ホアラック",
+        "ドローン",
+        "AI"
+      ],
+      "publishAt": "2026-12-19T19:50:00+09:00",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/vietnam-japan-innovation-hub-hoa-lac-nic-undp-ai-uav-labs.png"
+    },
     {
       "slug": "indonesia-esdm-regulation-13-2026-carbon-trading-cross-sector-2027",
       "title": "インドネシア、炭素取引の新規則 エネルギー相令13号で産業・廃棄物との取引も",
@@ -37686,66 +37886,6 @@
       "publishAt": "2026-11-19T19:30:00+09:00",
       "language": "ja",
       "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/vietnam-vnr500-2026-top-500-revenue-10400-trillion-dong-nine-fold.png"
-    },
-    {
-      "slug": "indonesia-eu-cepa-signing-authorized-nov-2026-tariff-90-percent",
-      "title": "EU、インドネシアとの経済連携協定の署名を承認 関税は9割超を撤廃、21日に署名の予定",
-      "country": "インドネシア",
-      "category": "貿易・物流",
-      "articleType": "news",
-      "lead": "EUの加盟国政府は11月18日、インドネシアとの経済連携協定の署名と暫定適用を承認した。双方が9割超の品目で関税を撤廃し、インドネシア政府は21日のブリュッセルでの署名と2027年1月の実施を目指す。",
-      "summaryHtml": "<ul><li>EUの加盟国政府は11月18日（水）、インドネシアとの貿易協定の署名と暫定適用を認めた。協定は2025年9月に実質合意していた（The Jakarta Post）。</li><li>双方が9割超の品目で輸入関税をなくし、大半は発効と同時に実施する。インドネシアがEU製乗用車にかける50%の関税は5年以内に撤廃される（同）。</li><li>アイルランドのヘレン・マケンティー外務貿易相（Helen McEntee）は、企業の関税負担が年6億ユーロ（約1,050億円）減る見込みだと述べた（同）。</li><li>インドネシアは2027年1月1日にEUの一般特恵関税制度（GSP）から外れる。両者は協定の発効を急ぐ考えである（同）。</li><li>インドネシア政府は11月21日にブリュッセルで署名する予定で、実施は2027年1月が目標である（Katadata）。</li></ul>",
-      "bodyHtml": "<h3>署名と暫定適用に道筋</h3><p>The Jakarta Postによると、EU加盟国の政府は18日、インドネシアとの貿易協定について、署名と暫定適用を承認した。両者が2025年9月に実質合意した協定である。欧州委員会は6月29日、経済連携協定（CEPA）と投資保護協定（IPA）の2本をEU理事会に提出していた。今後はEUとインドネシアが署名し、そのうえで欧州議会の承認を得る手順になる。EU理事会は、インドネシアが2027年1月1日にGSPから外れることを踏まえ、できるだけ早く発効させたい考えを示したという。GSPから外れると、インドネシアの輸出品はEUで特恵関税を受けられなくなる。新協定の発効時期は、輸出企業のコストに直結する。</p><h3>関税撤廃の中身と、数字の違い</h3><p>The Jakarta Postは、双方が9割超の品目で輸入関税をなくし、大半は発効と同時に実施すると報じた。欧州委員会は6月の提案時に、EUからインドネシアへの輸出について、関税品目の98.5%で関税をなくすと説明している。インドネシア側では、アイルランガ・ハルタルト経済担当調整相（Airlangga Hartarto）が、対EU輸出の関税品目の9割が発効後にゼロになり、削減は段階的に進むと述べた（Katadata）。CNBC Indonesiaは同調整相の以前の発言として、90.4%が即時ゼロ、8.37%が段階的に下がると伝えている。これらの数字は、品目数か関税品目数か、どちらの方向の貿易かによって定義が異なり、出典どうしを単純には比べられない。自動車では、インドネシアがEU製車にかける50%の関税を5年以内に撤廃する。マケンティー外務貿易相は、企業の関税負担が年6億ユーロ（約1,050億円）減ると見込む。ユーロの換算は日本銀行が公表した11月17日の相場（1ユーロ＝約175.2円）による。</p><h3>署名日程の揺れと日系企業への影響</h3><p>署名の日程は発言ごとに揺れてきた。CNBC Indonesiaによれば、11月9日にはディア・ロロ・エスティ貿易副大臣（Dyah Roro Esti）が11月28日になるとの見通しを示し、日程に確信はないとしていた。一方、アイルランガ調整相は21日の署名を見込んでいた。Katadataは16日、ブディ・サントソ貿易相（Budi Santoso）がCEPAに、ロサン・ロスラニ投資・下流化相（Rosan Roeslani）がIPAに、21日にブリュッセルで同時に署名する予定だと報じた。ANTARAによると、インドネシア政府は18日にドイツ外務省のベルンハルト・コッチュ国務長官（Bernhard Kotsch）と会談し、協定の早期実施への協力を求めた。同長官は批准と実施の加速を支持したという。</p><p>日系企業にとっては、インドネシアに工場を持ち、欧州へ輸出する企業で関税面の追い風になる可能性がある。家具・工芸品産業協会（HIMKI）は、発効後3年間で欧州向けの家具輸出が15〜25%増えると見込む（Katadata）。逆にEU製車の関税が下がれば、インドネシア市場で日本車と競合する欧州車の価格競争力が高まるとみられる。ただし、特恵関税を受けるための原産地規則などの詳細は、確認した出典には書かれていない。署名後に欧州議会の承認が残るため、2027年1月の実施が予定どおり進むかは注目される。</p>",
-      "dataFigure": "6億ユーロ",
-      "dataLabel": "EU・インドネシア協定で企業が年間に節約できる関税額の見込み（約1,050億円）",
-      "dataSource": "The Jakarta Post、2026年11月19日",
-      "sources": [
-        {
-          "name": "The Jakarta Post",
-          "title": "EU authorize signature of trade deal agreement with Indonesia",
-          "url": "https://www.thejakartapost.com/business/2026/11/19/eu-authorize-signature-of-trade-deal-agreement-with-indonesia",
-          "date": "2026-11-19"
-        },
-        {
-          "name": "Katadata",
-          "title": "Babak Baru Kerja Sama Dagang RI-Eropa, IEU-CEPA Bakal Diteken Pekan Ini",
-          "url": "https://katadata.co.id/berita/industri/6afabadb3eb56/babak-baru-kerja-sama-dagang-ri-eropa-ieu-cepa-bakal-diteken-pekan-ini",
-          "date": "2026-11-16"
-        },
-        {
-          "name": "CNBC Indonesia",
-          "title": "Wamendag: IEU-CEPA diteken 28 November 2026",
-          "url": "https://cnbcindonesia.com/news/20261109135227-4-783572/wamendag-ieu-cepa-diteken-28-november-2026",
-          "date": "2026-11-09"
-        },
-        {
-          "name": "ANTARA",
-          "title": "Indonesia seeks German capital for high-tech sectors, trade support",
-          "url": "https://en.antaranews.com/news/443783/indonesia-seeks-german-capital-for-high-tech-sectors-trade-support",
-          "date": "2026-11-19"
-        },
-        {
-          "name": "欧州委員会",
-          "title": "Commission presents to Council ambitious Indonesia agreements",
-          "url": "https://policy.trade.ec.europa.eu/news/commission-presents-council-ambitious-indonesia-agreements-2026-06-29_en",
-          "date": "2026-06-29"
-        }
-      ],
-      "seoTitle": "EU、インドネシアとの協定署名を承認",
-      "seoDescription": "EU加盟国政府は11月18日、インドネシアとの経済連携協定の署名を承認した。9割超の品目で関税を撤廃し、2027年1月の実施を目指す。日系企業への影響も整理。",
-      "tags": [
-        "インドネシア",
-        "EU",
-        "IEU-CEPA",
-        "経済連携協定",
-        "アイルランガ・ハルタルト",
-        "GSP",
-        "関税",
-        "自動車"
-      ],
-      "publishAt": "2026-11-19T19:00:00+09:00",
-      "language": "ja",
-      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/indonesia-eu-cepa-signing-authorized-nov-2026-tariff-90-percent.png"
     }
   ]
 }

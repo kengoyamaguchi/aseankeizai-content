@@ -1,0 +1,47 @@
+{
+  "slug": "vietnam-japan-innovation-hub-hoa-lac-nic-undp-ai-uav-labs",
+  "language": "ja",
+  "title": "ベトナム・日本イノベーションハブ、ハノイのホアラックで開所 AIとドローンの2ラボ",
+  "country": "ベトナム",
+  "category": "IT・スタートアップ",
+  "articleType": "news",
+  "lead": "日本政府の資金を受け、国連開発計画（UNDP）とベトナムの国家イノベーションセンター（NIC）が整えた「ベトナム・日本イノベーションハブ」が12月17日、ハノイ郊外のホアラック・ハイテクパークで開所した。AIとドローンの試作・試験の2つのラボを備え、日本企業と現地の研究機関や新興企業をつなぐ場になる。",
+  "summaryHtml": "<ul><li>12月17日、ホアラック・ハイテクパーク内のNICで、ベトナム・日本イノベーションハブが開所した。</li><li>AI・機械のラボと、無人航空機（UAV、ドローン）の試作・試験のラボの2つを備える。</li><li>資金は日本政府が出し、UNDPとNICがNICの支援能力を高める事業として実施した。</li><li>事業の約2年間の実績として、研究成果の事業化の合意27件、日本側との試行事業20件超などを挙げた。</li><li>NIC、ベトナム宇宙センター、ベトナム日本大学が協力の覚書に署名した。</li></ul>",
+  "bodyHtml": "<h3>AIとドローンの試作拠点</h3><p>ベトナム国営通信（VNA）系のベトナムプラス（VietnamPlus）や投資専門紙ベトナム・インベストメント・レビュー（VIR）によると、ハブは「ベトナム・日本イノベーション・コネクト2026」の行事の一環として、ハノイ市のホアラック・ハイテクパークにある国家イノベーションセンター（National Innovation Centre、NIC）で12月17日に開所した。AI・機械のラボ（AI and Mechanics Lab）と、無人航空機（UAV）の試作・試験のラボ（UAV Prototype Lab）を備え、企業や研究者が試作品を作り、試験する場として使う。</p><p>事業は日本政府が資金を出し、UNDPとNICが、NICの支援能力を高めるプロジェクトとして実施してきた。事業費やハブの規模は、報道では明らかにされていない。ベトナムネット（VietnamNet）によると、重点分野は医療、農業、スマート製造、環境保護、エネルギーだ。UNDPベトナムのフランチェスカ・ナルディーニ（Francesca Nardini）副常駐代表は、新興企業や研究者がここで試作品を作って試験し、問題点を事前に洗い出してリスクを減らせると述べた。</p><h3>約2年間の実績</h3><p>プロジェクトが示した約2年間の実績は、エコシステム内の連携180件超、研修を受けた企業40社（うち22社に個別の指導）、公務員の研修200人超、企業間の覚書20件超、研究成果の事業化の合意27件、日本側との試行事業20件超。VIRとベトナムネットが伝えた数字で、いずれもプロジェクト自身の集計だ。開所に合わせ、NIC、ベトナム宇宙センター（VNSC）、ベトナム日本大学（VJU）が協力の覚書に署名し、発明や技術の電子カタログも公開した。NICのホアン・チュン・ヒエウ（Hoang Trung Hieu）副所長は、両国のイノベーション協力が新しい段階に入ったとの趣旨を述べた。</p><h3>日系企業にとっての窓口</h3><p>ホアラックはハノイ西郊の国家的なハイテク拠点で、研究機関や大学の集積が進む。ドローンやAIの実証には試験の場と規制当局との調整が欠かせず、公的機関が運営するラボは、日本企業が現地の研究者や新興企業と組んで技術を試す窓口として注目される。報道では参加する日本企業の名前は挙がっておらず、今後どの企業がラボを使い、試行事業を実際の事業につなげるかが焦点になる。</p>",
+  "dataFigure": "27件",
+  "dataLabel": "約2年間の研究成果の事業化の合意件数",
+  "dataSource": "ベトナム・インベストメント・レビュー、2026年12月17日",
+  "sources": [
+    {
+      "name": "Vietnam Investment Review",
+      "title": "Vietnam-Japan Innovation Hub launches AI and UAV laboratories",
+      "url": "https://vir.com.vn/vietnam-japan-innovation-hub-launches-ai-and-uav-laboratories-167469.html",
+      "date": "2026-12-17"
+    },
+    {
+      "name": "VietnamNet",
+      "title": "Vietnam-Japan innovation hub opens AI and UAV testing labs in Hanoi",
+      "url": "https://vietnamnet.vn/en/vietnam-japan-innovation-hub-opens-ai-and-uav-testing-labs-in-hanoi-2586218.html",
+      "date": "2026-12-17"
+    },
+    {
+      "name": "VietnamPlus",
+      "title": "Vietnam–Japan innovation hub officially makes debut",
+      "url": "https://en.vietnamplus.vn/vietnamjapan-innovation-hub-officially-makes-debut-post357351.vnp",
+      "date": "2026-12-17"
+    }
+  ],
+  "seoTitle": "ベトナム・日本イノベーションハブ開所",
+  "seoDescription": "日本政府の資金でUNDPとベトナムの国家イノベーションセンターが整えたハブが、ハノイのホアラックで開所。AIとドローンの2つのラボを備え、日越の企業や研究機関をつなぐ。",
+  "tags": [
+    "ベトナム",
+    "国家イノベーションセンター",
+    "NIC",
+    "UNDP",
+    "ホアラック",
+    "ドローン",
+    "AI"
+  ],
+  "publishAt": "2026-12-19T19:50:00+09:00",
+  "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/vietnam-japan-innovation-hub-hoa-lac-nic-undp-ai-uav-labs.png"
+}
