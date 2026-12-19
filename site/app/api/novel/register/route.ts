@@ -19,12 +19,14 @@ export async function POST(request: Request) {
   const work = workBySlug(returnTo.split("/")[2] ?? "");
   const dev = !canRegister() && process.env.NODE_ENV !== "production";
   if (!canRegister() && !dev) return NextResponse.json({ error: "現在、登録を受け付けていません。" }, { status: 503 });
-  const link = `${SITE_URL}/api/novel/verify/?token=${loginToken({ email: body.email, newsletter, returnTo, page: returnTo })}`;
+  // プレビュー（*.vercel.app）で試すときは、リンクもプレビューに向ける（本番にはまだ無い URL のため）
+  const base = process.env.VERCEL_ENV === "preview" && process.env.VERCEL_URL ? `https://${process.env.VERCEL_URL}` : SITE_URL;
+  const link = `${base}/api/novel/verify/?token=${loginToken({ email: body.email, newsletter, returnTo, page: returnTo })}`;
 
   if (dev) {
     // 手元の試験用。Resend の設定が無く、本番でもないときだけ、メールを送らずにリンクを返す
     console.log("novel register (dev): login link", link);
-    return NextResponse.json({ ok: true, devLink: link.replace(SITE_URL, "") });
+    return NextResponse.json({ ok: true, devLink: link.replace(base, "") });
   }
 
   const title = work ? `『${work.title}』` : "小説";
