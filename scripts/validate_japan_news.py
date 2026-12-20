@@ -40,6 +40,10 @@ NEWS_DOMAINS = (
     "prachachat.net", "bworldonline.com", "inquirer.net", "philstar.com", "theedgemarkets.com",
     "thestar.com.my", "nst.com.my", "businesstimes.com.sg", "straitstimes.com", "channelnewsasia.com",
     "aseankeizai.jp",
+    # 報道・まとめサイト（手がかりにはしてよいが出典にはしない）
+    "logi-today.com", "lnews.jp", "data-max.co.jp", "viet-jo.com", "japanir.jp", "kabutan.jp",
+    "minkabu.jp", "nihon-ma.co.jp", "gamebusiness.jp", "monoist", "nikkan.co.jp", "dempa-digital.com",
+    "afpbb.com", "excite.co.jp", "newswitch.jp", "jetro.go.jp/biznews",
 )
 # 解説・評価・予測の言い回し（このコーナーでは書かない）
 OPINION = re.compile(r"とみられ|と見られ|注目され|注目を集め|期待され|見込まれ|狙いがある|狙いとみ|"
@@ -164,8 +168,9 @@ def check(path):
             errs.append("出典の url")
         if s.get("kind") and s["kind"] not in SOURCE_KINDS:
             errs.append(f"出典の kind {s['kind']!r}（{'・'.join(sorted(SOURCE_KINDS))}）")
-        host = re.sub(r"^https?://", "", url).split("/")[0].lower()
-        if any(d in host for d in NEWS_DOMAINS):
+        full = re.sub(r"^https?://", "", url).lower()
+        host = full.split("/")[0]
+        if any(d in (full if "/" in d else host) for d in NEWS_DOMAINS):
             errs.append(f"報道機関の URL は出典にできない（{host}）。一次情報を探す")
         try:
             dates.append(datetime.fromisoformat(str(s.get("date", ""))[:10]).date())
