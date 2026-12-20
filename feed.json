@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T17:26:03+09:00",
+  "generatedAt": "2026-12-20T19:24:59+09:00",
   "site": "東南アジア経済新聞",
   "articles": [
     {
@@ -38691,54 +38691,6 @@
       "publishAt": "2026-11-20T19:30:00+09:00",
       "language": "ja",
       "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/vietnam-scg-long-son-petrochemical-restart-q2-2027-ethane-upgrade.png"
-    },
-    {
-      "slug": "vietnam-hai-phong-lach-huyen-terminals-9-12-psa-945-million-land-lease-nov-2026",
-      "title": "ハイフォン市、ラックフエン港の新4バース用地を貸与 事業費9.45億ドル、PSAが参画",
-      "country": "ベトナム",
-      "category": "不動産・インフラ",
-      "articleType": "news",
-      "lead": "ベトナム北部ハイフォン市の人民委員会は、ラックフエン港の第9〜12ターミナル向けに、103.6ヘクタール超の土地と海域の貸与を承認した。事業費は9.45億ドル（約1,510億円）で、シンガポールのPSAインターナショナルが出資に加わる。北部の港湾能力を押し上げる計画として注目される。",
-      "summaryHtml": "<ul><li>ハイフォン市人民委員会が、ラックフエン港投資会社（Lach Huyen Port Investment JSC）に対し、第9〜12ターミナル用の土地103.6ヘクタール超と海域の貸与を承認した（The Investor）。</li><li>4バースの事業費は合計9.45億ドル（約1,510億円）。完成時の取扱能力は年約450万TEU（20フィートコンテナ換算）を見込む（The Investor）。</li><li>第1期の2バースは2026年末までに着工して2028年の完成を目指し、4バースすべての完成は2035年とされる（The Investor）。</li><li>土地と海域の使用期限は2095年7月8日で、賃料は年払い（The Investor）。</li><li>PSAは2026年6月30日、同港の開発会社との間で出資の合意に署名していた（VnEconomy）。</li></ul>",
-      "bodyHtml": "<h3>貸与が決まった内容</h3><p>ベトナムの経済紙The Investorは11月18日、ハイフォン市人民委員会がラックフエン港投資会社に、カットハイ特別区（Cat Hai Special Zone）にあるラックフエン港区の第9、10、11、12ターミナルを建てるための土地と海域を貸す決定をしたと報じた。貸与面積は103.6ヘクタール超で、決定は同紙が記事を出した日の「先週の金曜日」に出されたという。11月13日に当たるとみられるが、記事は日付を明記していない。土地は年払いの賃料方式で、土地と海域の使用期限は2095年7月8日である。</p><p>事業費は4バース合計で9.45億ドルで、2026年11月19日の東京の為替相場（日本銀行公表、1ドル＝約159.7円）で換算すると約1,510億円になる。完成後は深水コンテナバース4つで年約450万TEUを扱う計画である。</p><h3>PSAの関与と事業の枠組み</h3><p>パートナーに挙がるのはシンガポールの港湾運営大手PSAインターナショナル（PSA International）である。The Investorによると、PSAは2026年7月3日に、ラックフエン国際物流・工業団地深水港会社（LHF）とともにラックフエン港投資会社へ出資する合意を発表した。VnEconomy（英語版、機械翻訳）は、合意への署名を6月30日と伝え、対象を第9〜12バース、年450万TEUとしている。同紙は、岸壁の総延長が最長1,800メートル、受け入れ可能な船舶が最大20万載貨重量トン級だとも記している。</p><p>ラックフエン港投資会社は2023年5月9日の設立で、2026年8月時点の資本金は5,850億ドン（約36億円）である。シンガポールに拠点を置くNorth Vietnam Port Investment Pte. Ltd.が49%を保有する。同社とPSAの関係は、今回開いた記事には書かれていない。なお、VnEconomyは事業用地を146ヘクタール超とし、今回のリース対象103.6ヘクタールとは数字が異なる。事業全体の範囲と貸与面積の違いとみられるが、記事は理由を示していない。</p><h3>工程と今後の注目点</h3><p>工程は二段階である。第1期は2バースで、着工は2026年末までに予定され、完成は2028年を目指す。第2期で4バースがそろうのは2035年とされる。つまり、実際に貨物を扱えるのは早くても2028年以降で、能力が出そろうまでには約9年かかる計画である。</p><p>北部の工場から製品を輸出し、部品を輸入する日系を含む製造業にとっては、将来の港湾の選択肢が増える可能性がある。ただし、港湾の利用料金や航路の開設、背後地の道路・鉄道の整備については、今回の記事では触れられていない。着工が年内に間に合うか、第1期の運営体制がどう決まるかが、当面の注目点になる。</p>",
-      "dataFigure": "9.45億ドル",
-      "dataLabel": "ラックフエン港 新4バースの事業費",
-      "dataSource": "The Investor、2026年11月18日",
-      "sources": [
-        {
-          "name": "The Investor",
-          "title": "Northern Vietnam's Hai Phong leases 103.6 hectares for Singapore-backed $945 mln port project",
-          "url": "https://theinvestor.vn/northern-vietnams-hai-phong-leases-1036-hectares-for-singapore-backed-945-mln-port-project-d20475.html",
-          "date": "2026-11-18"
-        },
-        {
-          "name": "VnEconomy",
-          "title": "LHF, PSA partner to develop 4.5-million-TEU deepwater port in northern Vietnam",
-          "url": "https://en.vneconomy.vn/lhf-psa-partner-to-develop-45-million-teu-deepwater-port-in-northern-vietnam.htm",
-          "date": "2026-07-03"
-        },
-        {
-          "name": "日本銀行",
-          "title": "Foreign Exchange Rates (Nov 19, 2026)",
-          "url": "https://www.boj.or.jp/en/statistics/market/forex/fxdaily/fxlist/fx261119.pdf",
-          "date": "2026-11-19"
-        }
-      ],
-      "seoTitle": "ラックフエン港の新4バース用地を貸与",
-      "seoDescription": "ハイフォン市はラックフエン港の第9〜12ターミナル用に103.6ヘクタール超の貸与を承認。事業費は9.45億ドルで、PSAが参画する。",
-      "tags": [
-        "ベトナム",
-        "ハイフォン",
-        "ラックフエン港",
-        "PSAインターナショナル",
-        "コンテナターミナル",
-        "Lach Huyen Port Investment",
-        "LHF",
-        "カットハイ特別区"
-      ],
-      "publishAt": "2026-11-20T19:00:00+09:00",
-      "language": "ja",
-      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/vietnam-hai-phong-lach-huyen-terminals-9-12-psa-945-million-land-lease-nov-2026.png"
     }
   ]
 }
