@@ -411,7 +411,7 @@ img { max-width: 100%; height: auto; }
   .related-list { grid-template-columns: 1fr; gap: 0; }
 }
 
-/* ---- 右側：よく読まれている記事 ---- */
+/* ---- 右側：日本企業ニュースの新着 ---- */
 main.wrap.has-side {
   display: grid;
   grid-template-columns: minmax(0, 1fr) 320px;
@@ -419,72 +419,42 @@ main.wrap.has-side {
   align-items: start;
 }
 .sidebar { position: sticky; top: 14px; }
-.ranking { border-top: 3px solid var(--ink); padding-top: 12px; }
-.ranking-head { display: flex; align-items: baseline; justify-content: space-between; gap: 10px; }
-.ranking-head h2 {
-  font-family: var(--serif);
-  font-size: 17px;
-  font-weight: 700;
-  letter-spacing: 0.04em;
-  margin: 0;
-}
-.ranking-time { font-size: 10.5px; color: var(--ink-4); white-space: nowrap; }
-.ranking-tabs { display: grid; grid-template-columns: 1fr 1fr 1fr; margin: 11px 0 2px; }
-.ranking-tabs button {
-  font-family: var(--sans);
-  font-size: 12px;
-  font-weight: 700;
-  color: var(--ink-3);
-  background: var(--paper);
-  border: 1px solid var(--rule);
-  border-left-width: 0;
-  padding: 8px 0;
-  cursor: pointer;
-  transition: background .12s ease, color .12s ease;
-}
-.ranking-tabs button:first-child { border-left-width: 1px; }
-.ranking-tabs button:hover { background: var(--tint); }
-.ranking-tabs button.is-current {
-  background: var(--ink);
-  border-color: var(--ink);
-  color: var(--paper);
-}
-.ranking-list { list-style: none; margin: 0; padding: 0; }
-.ranking-list.is-hidden, .ranking-note.is-hidden { display: none; }
-.ranking-list li {
-  display: flex;
-  gap: 12px;
-  align-items: flex-start;
-  border-bottom: 1px solid var(--rule);
-  padding: 12px 2px;
-}
-.ranking-list .rank {
-  font-family: var(--sans);
-  font-size: 22px;
-  font-weight: 700;
-  line-height: 1.15;
-  color: var(--ink-2);
-  flex: 0 0 auto;
-  min-width: 30px;
-  font-variant-numeric: tabular-nums;
-}
-.ranking-list li:nth-child(-n+3) .rank { color: var(--red); }
-.ranking-list .rank-body { display: block; min-width: 0; }
-.ranking-list .rank-body a {
-  display: block;
-  font-size: 13.5px;
-  font-weight: 700;
-  line-height: 1.6;
-  color: var(--ink);
-}
-.ranking-list .rank-body a:hover { color: var(--navy); }
-.ranking-list .rank-meta {
-  display: block;
-  font-size: 10.5px;
-  color: var(--ink-4);
-  margin-top: 4px;
-}
-.ranking-note { font-size: 10.5px; color: var(--ink-4); margin: 8px 0 0; }
+.jnews { border-top: 3px solid var(--ink); padding-top: 12px; }
+.jnews-head { display: flex; align-items: baseline; justify-content: space-between; gap: 10px; }
+.jnews-head h2 { font-family: var(--serif); font-size: 17px; font-weight: 700; letter-spacing: 0.04em; margin: 0; }
+.jnews-head h2 a { color: var(--ink); }
+.jnews-head .jnews-note { font-size: 10.5px; color: var(--ink-4); white-space: nowrap; }
+.jnews-list { list-style: none; margin: 4px 0 0; padding: 0; }
+.jnews-list li { border-bottom: 1px solid var(--rule); padding: 11px 2px; }
+.jnews-list .jnews-meta { display: flex; align-items: center; gap: 7px; flex-wrap: wrap; font-size: 10.5px; color: var(--ink-4); margin-bottom: 4px; }
+.jnews-list .jnews-meta .country { font-weight: 700; color: #FFFFFF; background: var(--navy); padding: 1px 6px; }
+.jnews-list .jnews-meta .time { font-variant-numeric: tabular-nums; }
+.jnews-list a.jnews-title { display: block; font-size: 13.5px; font-weight: 700; line-height: 1.6; color: var(--ink); }
+.jnews-list a.jnews-title:hover { color: var(--navy); }
+.jnews-more { display: block; text-align: right; font-size: 12px; font-weight: 700; margin-top: 10px; }
+.jnews-empty { font-size: 12.5px; color: var(--ink-3); margin: 10px 0 0; }
+
+/* ---- 日本企業ニュース（/japan-companies/） ---- */
+.jn-intro { font-size: 13px; line-height: 1.85; color: var(--ink-3); margin: 10px 0 0; }
+.jn-filter { display: flex; flex-wrap: wrap; gap: 6px 8px; margin: 14px 0 0; font-size: 12.5px; align-items: center; }
+.jn-filter .label { color: var(--ink-4); font-size: 11.5px; min-width: 3.5em; }
+.jn-filter a { border: 1px solid var(--rule); padding: 3px 10px; color: var(--ink-2); }
+.jn-filter a:hover { background: var(--tint); color: var(--ink); }
+.jn-filter a.is-current { background: var(--ink); border-color: var(--ink); color: var(--paper); }
+.jn-list { list-style: none; margin: 0; padding: 0; }
+.jn-list > li { border-bottom: 1px solid var(--rule); padding: 16px 0; }
+.jn-meta { display: flex; align-items: center; gap: 9px; flex-wrap: wrap; font-size: 11px; margin-bottom: 5px; color: var(--ink-4); }
+.jn-meta .time { font-variant-numeric: tabular-nums; }
+.jn-meta .country { font-weight: 700; color: #FFFFFF; background: var(--navy); padding: 2px 7px; }
+.jn-meta .corner { color: var(--navy); font-weight: 700; }
+.jn-list h3 { margin: 0; font-family: var(--serif); font-size: 18px; font-weight: 600; line-height: 1.55; }
+.jn-list h3 a { color: var(--ink); }
+.jn-list p.jn-body { margin: 6px 0 0; font-size: 13.5px; line-height: 1.85; color: var(--ink-2); }
+.jn-list .jn-src { margin: 6px 0 0; font-size: 11.5px; color: var(--ink-4); }
+.jn-facts { width: 100%; border-collapse: collapse; font-size: 13.5px; margin: 18px 0 0; }
+.jn-facts th, .jn-facts td { border-bottom: 1px solid var(--rule); padding: 8px 10px 8px 0; text-align: left; vertical-align: top; }
+.jn-facts th { width: 7.5em; color: var(--ink-4); font-weight: 400; white-space: nowrap; }
+.jn-note { font-size: 11.5px; color: var(--ink-4); line-height: 1.8; margin: 18px 0 0; }
 
 @media (max-width: 980px) {
   main.wrap.has-side { display: block; }
@@ -618,9 +588,6 @@ html { -webkit-text-size-adjust: 100%; }
 .subscribe .sbd-nl-opt legend { font-size: 12px; color: var(--ink-3); float: left; margin-right: 6px; }
 .sbd-chip { font-size: 12.5px; display: inline-flex; gap: 4px; align-items: center; cursor: pointer; }
 .sidebar .subscribe { margin-top: 28px; }
-
-/* ランキングの注記 */
-.ranking-note { display: block; }
 
 /* スマホで一覧の途中に出す大相撲のバナー（旧サイトの .sumo-ad-li） */
 .stream li.sumo-ad-li .sumo-ad { margin: 4px auto; }

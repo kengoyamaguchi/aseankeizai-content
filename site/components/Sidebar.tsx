@@ -1,16 +1,17 @@
 import { Promo } from "./Promo";
-import { Ranking } from "./Ranking";
+import { JapanNewsBox } from "./JapanNewsBox";
 import { SubscribeForm } from "./SubscribeForm";
 
 /**
  * 右の列（旧サイトの .sidebar）。
- *  - 一覧のページ：よく読まれている記事、大相撲のバナー（追従）、メールの購読欄
- *  - 記事のページ：よく読まれている記事、VRITIMES のバナー（PC は縦長・追従、スマホは下に正方形）
+ *  - 一覧のページ：日本企業ニュースの新着、大相撲のバナー（追従）、メールの購読欄
+ *  - 記事のページ：日本企業ニュースの新着、VRITIMES のバナー（PC は縦長・追従、スマホは下に正方形）
+ *  - 日本企業ニュースのページでは、同じ一覧が並ぶので新着の枠を出さない（japanNews={false}）
  */
-export function Sidebar({ variant = "list" }: { variant?: "list" | "article" }) {
+export function Sidebar({ variant = "list", japanNews = true }: { variant?: "list" | "article"; japanNews?: boolean }) {
   return (
     <aside className="sidebar">
-      <Ranking />
+      {japanNews && <JapanNewsBox />}
       {variant === "list" ? (
         <>
           <Promo slot="side" />

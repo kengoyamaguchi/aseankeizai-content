@@ -10,6 +10,11 @@
 - 全記事を止めるときは Vercel の環境変数 `PUBLISH_PAUSE` に ISO 時刻を入れて再デプロイ（それより後の記事を出さない）。
 - 自社広告は `content/promos.json` を直して main に送る。
 
+## 日本企業ニュース（/japan-companies/）
+- リポジトリ直下の `japan-news/YYYY-MM-DD/<slug>.json`（形式は `schema/japan-news.schema.json`）を `prepare-content.mjs` が `generated/japan-news.json` にまとめる。`publishAt` を過ぎたものだけを出す。取り下げは `"withdrawn": true`。
+- 一覧 `/japan-companies/`（区分・国で絞り込み。絞り込みと2ページ目以降は noindex）、個別 `/japan-companies/<slug>/`。
+- ヘッダーのタブ（旧「ウィークリーまとめ」の位置）と、右の列の新着枠（旧「よく読まれている記事」の位置）から入る。週間まとめの旧記事は `/category/weekly/` に残る。
+
 ## 新着メール（Resend）
 - 購読：`/newsletter/` と各ページの購読欄 → 確認メール → リンクで Resend の Segment に登録（二重の確認）。
 - 配信：Vercel Schedules（`vercel.json`）が毎朝7時に `/api/digest/daily/`、月曜7時5分に `/api/digest/weekly/` を呼び、Resend の Broadcast で送る。同じ日に2回呼ばれても名前で二重送信を防ぐ。

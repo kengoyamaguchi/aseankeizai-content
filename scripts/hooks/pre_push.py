@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Claude Code の PreToolUse フック。`git push` の前に、push する記事を validate.py に通す。
+"""Claude Code の PreToolUse フック。`git push` の前に、push する記事を validate.py に、日本企業ニュースを validate_japan_news.py に通す。
 
 .claude/settings.json の hooks から呼ばれる。標準入力にツール呼び出しの JSON が来る。
 - Bash の命令に `git push` が無ければ何もしない（終了コード0）。
@@ -18,6 +18,7 @@ from pathlib import Path
 HOOK_ROOT = Path(__file__).resolve().parents[2]
 SECRET = re.compile(r"(^|/)(\.env(\..*)?|id_rsa.*|id_ed25519.*|.*\.pem|.*\.key|credentials\.json)$")
 ARTICLE = re.compile(r"articles/\d{4}-\d{2}-\d{2}/[^/]+\.json")
+JAPAN_NEWS = re.compile(r"japan-news/\d{4}-\d{2}-\d{2}/[^/]+\.json")
 
 
 def git(root, *args):
@@ -63,6 +64,16 @@ def main():
         return 2
 
     differs = set(git(root, "diff", "--name-only", "--diff-filter=AM", "origin/main", "HEAD").stdout.split())
+    jn = sorted(f for f in pushed & differs if JAPAN_NEWS.fullmatch(f) and (root / f).exists())
+    if jn:
+        v = root / "scripts" / "validate_japan_news.py"
+        if v.exists():
+            r = subprocess.run([sys.executable, str(v), *jn], capture_output=True, text=True, cwd=str(root))
+            if r.returncode != 0:
+                ng = [l for l in r.stdout.splitlines() if not l.endswith(": OK")]
+                print(f"push を止めた：validate_japan_news.py が NG の件がある（{root}）。直すか、直せない件を削除してから push する。\n"
+                      + "\n".join(ng[:30]), file=sys.stderr)
+                return 2
     arts = sorted(f for f in pushed & differs if ARTICLE.fullmatch(f) and (root / f).exists())
     if not arts:
         return 0

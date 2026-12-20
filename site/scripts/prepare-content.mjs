@@ -5,6 +5,7 @@
 //   generated/taxonomy.json  … 国と分野（URL の slug は WordPress と同じもの）
 //   generated/pages.json     … 固定ページ・企業図鑑・用語集（WordPress の HTML のまま）
 //   generated/events.json    … 展示会カレンダー
+//   generated/japan-news.json … 日本企業ニュース（../japan-news/）
 //   public/images/           … ../images をそのまま写す（記事の図版とイラスト）
 //   public/wp-content/uploads/ … ../legacy/uploads を写す（旧記事の画像。URL を旧サイトと同じにする）
 import { readFileSync, writeFileSync, mkdirSync, readdirSync, existsSync, cpSync, rmSync } from "node:fs";
@@ -94,11 +95,21 @@ writeFileSync(
   existsSync(join(LEGACY, "wp-ids.json")) ? readFileSync(join(LEGACY, "wp-ids.json")) : "{}",
 );
 
-// よく読まれている記事：旧サイトの最後の集計
-writeFileSync(
-  join(OUT, "ranking.json"),
-  existsSync(join(LEGACY, "ranking.json")) ? readFileSync(join(LEGACY, "ranking.json")) : '{"updated":"","lists":{}}',
-);
+// 日本企業ニュース（../japan-news/YYYY-MM-DD/<slug>.json）。公開時刻の判定は描画のときに行う
+const japanNews = [];
+const JN = join(ROOT, "japan-news");
+if (existsSync(JN)) {
+  for (const day of readdirSync(JN).sort()) {
+    if (!/^\d{4}-\d{2}-\d{2}$/.test(day)) continue;
+    for (const file of jsonFiles(join(JN, day))) japanNews.push(readJson(join(JN, day, file)));
+  }
+}
+for (const n of japanNews) {
+  if (seen.has(n.slug)) throw new Error(`日本企業ニュースの slug が記事か他の件と重複しています: ${n.slug}`);
+  seen.add(n.slug);
+}
+japanNews.sort((x, y) => (x.publishAt < y.publishAt ? 1 : -1));
+writeFileSync(join(OUT, "japan-news.json"), JSON.stringify({ items: japanNews }));
 
 const eventsPath = join(ROOT, "trade-shows", "events.json");
 writeFileSync(join(OUT, "events.json"), existsSync(eventsPath) ? readFileSync(eventsPath) : '{"events":[]}');
@@ -147,6 +158,6 @@ writeFileSync(join(OUT, "novels.json"), JSON.stringify({ works }));
 
 console.log(
   `prepare-content: 記事 ${articles.length} 本（うち旧サイトから ${legacyCount} 本）、` +
-    `固定ページ ${pages.pages.length}、企業 ${pages.companies.length}、用語 ${pages.glossary.length}、` +
+    `日本企業ニュース ${japanNews.length} 件、固定ページ ${pages.pages.length}、企業 ${pages.companies.length}、用語 ${pages.glossary.length}、` +
     `小説 ${works.length} 作品（${works.reduce((n, w) => n + w.episodes.length, 0)} 話）`,
 );

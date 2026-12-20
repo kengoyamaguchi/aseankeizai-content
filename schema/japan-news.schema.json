@@ -1,0 +1,76 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "東南アジア経済新聞 日本企業ニュース（1件）",
+  "description": "日本の企業・自治体の東南アジアに関わる動きを、プレスリリース・開示・公式発表だけから事実で伝える短信。japan-news/YYYY-MM-DD/<slug>.json に置く。論評・予測は書かない。",
+  "type": "object",
+  "required": [
+    "slug", "title", "body", "company", "corner", "kind", "countries",
+    "industry", "announcedAt", "sources", "publishAt", "language"
+  ],
+  "properties": {
+    "slug": {
+      "type": "string",
+      "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$",
+      "maxLength": 80,
+      "description": "URLのスラッグ。ファイル名と同じ。articles/ の記事とも重複不可。例: jp-toyota-tsusho-vietnam-subsidiary-2026-12"
+    },
+    "language": {"const": "ja"},
+    "title": {
+      "type": "string", "minLength": 15, "maxLength": 50,
+      "description": "「企業名、国名で〇〇」の形。インバウンドは都道府県名を入れる。例: 長野県の〇〇スキー場、ムスリム向けにハラル食の提供を開始"
+    },
+    "body": {
+      "type": "string", "minLength": 80, "maxLength": 300,
+      "description": "本文。発表内容の要約だけを3〜5文で。タグなしの素の文。解説・評価・予測は書かない"
+    },
+    "company": {"type": "string", "description": "企業・団体の正式名称（例: 株式会社〇〇、〇〇県〇〇町）"},
+    "ticker": {"type": "string", "pattern": "^[0-9A-Z]{4}$", "description": "上場企業の証券コード（任意）"},
+    "corner": {
+      "enum": ["現地展開", "インバウンド", "外国人材"],
+      "description": "現地展開 = 東南アジアでの事業の動き、インバウンド = 東南アジアからの訪日客向け、外国人材 = 東南アジア出身人材の受け入れ・育成"
+    },
+    "kind": {
+      "enum": ["進出", "現地法人設立", "出資", "M&A", "提携", "工場・拠点", "出店・開業", "販売・提供開始",
+               "撤退・縮小", "ハラル・ムスリム対応", "直行便・就航", "誘客・プロモーション",
+               "人材受け入れ", "人材育成・教育", "その他"],
+      "description": "動きの種類"
+    },
+    "countries": {
+      "type": "array", "minItems": 1, "maxItems": 4, "uniqueItems": true,
+      "items": {
+        "enum": ["インドネシア", "ベトナム", "タイ", "フィリピン", "マレーシア", "シンガポール",
+                 "カンボジア", "ミャンマー", "ラオス", "ブルネイ", "東南アジア"]
+      },
+      "description": "関わる国。国を特定しない話（ムスリム全般、東南アジアからの訪日客全般）は「東南アジア」"
+    },
+    "prefecture": {"type": "string", "pattern": "^.+[都道府県]$", "description": "インバウンド・外国人材で、日本国内の場所（任意）"},
+    "industry": {"type": "string", "maxLength": 12, "description": "業種（例: 自動車、小売、IT、観光、介護）"},
+    "amount": {"type": "string", "maxLength": 40, "description": "発表された金額（任意）。外貨は円換算を付ける。例: 5,000億ルピア（約44億円）"},
+    "announcedAt": {"type": "string", "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}$", "description": "発表日"},
+    "startAt": {"type": "string", "maxLength": 20, "description": "開始・完了の予定（任意）。例: 2027年4月"},
+    "sources": {
+      "type": "array", "minItems": 1, "maxItems": 3,
+      "description": "実際に開いた一次情報だけ。ほかのメディアの記事は使わない",
+      "items": {
+        "type": "object",
+        "required": ["name", "title", "url", "date", "kind"],
+        "properties": {
+          "name": {"type": "string", "description": "発表元・掲載先（例: 株式会社〇〇（PR TIMES））"},
+          "title": {"type": "string"},
+          "url": {"type": "string", "pattern": "^https?://"},
+          "date": {"type": "string", "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}$"},
+          "kind": {
+            "enum": ["press-release", "disclosure", "company-site", "official"],
+            "description": "press-release = PR TIMES・VRITIMES 等のリリース、disclosure = TDnet の適時開示、company-site = 企業・現地法人の自社サイトの発表、official = 政府・自治体の公式発表"
+          }
+        }
+      }
+    },
+    "publishAt": {
+      "type": "string",
+      "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}T[0-9]{2}:[0-9]{2}:[0-9]{2}\\+09:00$",
+      "description": "JST。同じ回の件は5分間隔でずらす"
+    },
+    "withdrawn": {"type": "boolean", "description": "取り下げ（ページは404、一覧から消える）"}
+  }
+}
