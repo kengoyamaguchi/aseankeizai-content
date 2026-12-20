@@ -1,7 +1,204 @@
 {
-  "generatedAt": "2026-12-20T23:22:33+09:00",
+  "generatedAt": "2026-12-21T07:28:27+09:00",
   "site": "東南アジア経済新聞",
   "articles": [
+    {
+      "slug": "vietnam-vietravel-airlines-renamed-viet-phoenix-air-30-aircraft-2027",
+      "title": "ベトナムのベトラベル航空が「ビエト・フェニックス航空」に改称 2027年に30機へ",
+      "country": "ベトナム",
+      "category": "観光・航空",
+      "articleType": "news",
+      "lead": "T＆Tグループ傘下のベトラベル航空が、社名をビエト・フェニックス航空（Viet Phoenix Air）に改めた。保有機を現在の7機から2027年に約30機へ増やし、国際定期線を17路線に広げる計画だ。バンブー航空が運航を止めるなか、国内の航空市場の勢力図が動いている。",
+      "summaryHtml": "<ul><li>ベトラベル航空は12月17日、社名をビエト・フェニックス航空に変更した。</li><li>現在はエアバスA321とA320の計7機を運航し、2027年1月に1機を加える。</li><li>2027年に保有機を約30機に増やし、年末までに国際定期線17路線、週約120往復の運航を目指す。</li><li>12月初めに資本金を2兆2,500億ドンから4兆2,500億ドンに増やした。</li><li>エアバスの次世代機50機（A220が20機、A321系が30機）の購入計画も進めており、引き渡しは2029年からの見込み。</li></ul>",
+      "bodyHtml": "<h3>T&T傘下で2年、社名を一新</h3><p>ベトナムの国家企業登録ポータルによると、ベトナム旅行航空（Vietravel Airlines）は12月17日、社名をビエト・フェニックス航空（Công ty cổ phần Hàng không Phượng hoàng Việt、英語名Viet Phoenix Air）に変更した。ベトナムの大手紙VnExpressが伝えた。改称は、実業家ドー・クアン・ヒエン（Đỗ Quang Hiển）氏が率いるT&Tグループ（T&T Group）の企業群が2024年末に戦略株主となってから約2年後の動きとなる。</p><p>会長はヒエン氏の息子のドー・ビン・クアン（Đỗ Vinh Quang）氏が務める。会社は法定代表者に、副社長だったグエン・トゥアン・アイン（Nguyễn Tuấn Anh）氏を加えた。12月初めには資本金を2兆2,500億ドン（約140億円）から4兆2,500億ドン（約260億円）に引き上げた。T&Tグループの傘下に入ってから2度目の増資だ。</p><h3>7機から30機へ、国際線は17路線</h3><p>VnExpressの英語版によると、同社は現在エアバスのA321とA320を計7機運航しており、2027年2月初めの旧正月（テト）の繁忙期に備えて1月に1機を加える。2027年には保有機を約30機に増やす計画だ。国内線を固めたうえで、中国、タイ、シンガポール、マレーシア、インドネシアなど北東・東南アジアの路線を広げ、2027年末までに国際定期線17路線で週約120往復を運航することを目指す。</p><p>機材では、エアバスの次世代機50機（A220が20機、A321系が30機）を購入する計画も進めており、引き渡しは2029年に始まる見込みという。ブランドの位置づけや事業モデル、運航、サービスの見直しは2027年に終える予定だ。</p><h3>国内市場の再編と日本路線への影響</h3><p>VnExpressによると、ベトナムの国内の商業航空会社は、ベトナム航空、ベトジェット、バンブー航空、ビエト・フェニックス航空、サン・フーコック航空の5社。このうちバンブー航空は保有機が無く、商業運航を止めている。新たにマステリセ航空（Masterise Air）も参入の動きを見せている。</p><p>T&Tグループは航空を交通インフラ、物流、商業、観光と結びつける戦略を描き、同グループが投資するクアンチ空港は10月に技術試験の初便を受け入れた。保有機が4倍強に増えれば、国内線の座席の供給が増え、運賃や便数に影響が出るとみられる。現時点で日本路線の計画は示されていないが、出張や観光でベトナム国内を移動する日本人にとって選択肢が広がる可能性がある。機材と乗員を短期間でそろえられるかが計画の実現を左右しそうだ。</p>",
+      "dataFigure": "30機",
+      "dataLabel": "ビエト・フェニックス航空が2027年に目指す保有機数",
+      "dataSource": "ビエト・フェニックス航空（VnExpress が報道）、2026年12月19日",
+      "chart": {
+        "bars": [
+          {
+            "label": "現在",
+            "value": 7,
+            "display": "7機"
+          },
+          {
+            "label": "2027年",
+            "value": 30,
+            "display": "約30機"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "name": "VnExpress International",
+          "title": "Viet Phoenix Air targets 30-aircraft fleet in 2027",
+          "url": "https://e.vnexpress.net/news/business/companies/viet-phoenix-air-targets-30-aircraft-fleet-in-2027-5157903.html",
+          "date": "2026-12-19"
+        },
+        {
+          "name": "VnExpress",
+          "title": "Vietravel Airlines đổi tên",
+          "url": "https://vnexpress.net/vietravel-airlines-doi-ten-5157503.html",
+          "date": "2026-12-18"
+        }
+      ],
+      "seoTitle": "ベトラベル航空が改称、2027年に30機体制へ",
+      "seoDescription": "ベトナムのベトラベル航空がビエト・フェニックス航空に改称した。保有機を7機から2027年に約30機へ増やし、国際定期線17路線を目指す。T&Tグループ傘下。",
+      "tags": [
+        "ベトナム",
+        "ビエト・フェニックス航空",
+        "ベトラベル航空",
+        "T&Tグループ",
+        "エアバス",
+        "航空"
+      ],
+      "publishAt": "2026-12-21T09:00:00+09:00",
+      "language": "ja",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/vietnam-vietravel-airlines-renamed-viet-phoenix-air-30-aircraft-2027.png"
+    },
+    {
+      "slug": "malaysia-ltat-boustead-plantations-75-percent-stake-sale-audit-department",
+      "title": "マレーシア会計検査院、国軍基金のBPlant株75%売却は「勧告でない」",
+      "country": "マレーシア",
+      "category": "企業・産業",
+      "articleType": "news",
+      "lead": "マレーシア会計検査院は12月20日、国軍基金（LTAT）がパーム油農園大手ボースステッド・プランテーションズ（BPlant）の持ち分の約75%を売る計画について、検査院の勧告に基づくものではないと声明を出した。前日に国防相が「検査院報告の勧告に沿う」と説明しており、両者の説明が食い違う形になった。",
+      "summaryHtml": "<ul><li>会計検査院は、検査院長報告にLTATへBPlant株の売却を求める特定の勧告は無いと説明した。</li><li>検査院は、売却の計画はLTAT自身の戦略の一部だとした。</li><li>検査院の勧告は、理事会と財務省が承認した資産配分（SAA）に沿って投資を管理することだった。</li><li>国防相のハリド・ノルディン氏は12月19日、売却は高リスク投資を減らすためで、2年前の検査院報告の勧告に沿うと述べていた。</li><li>国会の決算委員会（PAC）は調査の提案を検討しており、国防相は調査に異存は無いとしている。</li></ul>",
+      "bodyHtml": "<h3>検査院「売却はLTAT自身の戦略」</h3><p>マレーシアの会計検査院（National Audit Department）は12月20日の声明で、軍人の退職金などを運用する国軍基金（LTAT、Lembaga Tabung Angkatan Tentera）が保有するボースステッド・プランテーションズ（Boustead Plantations、BPlant）株の売却について、検査院長報告にはLTATに株の処分を求める特定の勧告は含まれていないと説明した。報じられている約75%の売却も同じだという。英字紙フリー・マレーシア・トゥデー（FMT）によると、検査院は売却の計画は「特定の監査の勧告に基づくものではない」と述べた。</p><p>検査院によると、LTATに対する勧告は、理事会と財務省が承認した戦略的資産配分（SAA）に沿って投資を管理し、リスクを抑えて収益を高めることだった。方針や戦略を決め、配分の目標に向けて投資を実行するのはLTATの経営陣と理事会の責任で、検査院の役割は、投資判断がSAAや規則に沿っているかを評価することだとした。</p><h3>国防相の説明と食い違い</h3><p>声明の前日の12月19日、国防相のハリド・ノルディン（Khaled Nordin）氏はジョホール州コタティンギで記者団に対し、LTATの持ち分の約75%を売るのは高リスクの投資を減らすためで、2年前の検査院長報告の勧告に沿うと説明していた。国営ベルナマ通信の記事をFMTが伝えた。</p><p>同氏は、買い手とされるアチ・ジャヤ（Achi Jaya）への売却について、取引は透明な手続きで行われたとし、国会の決算委員会（PAC）が調べることに問題はないと述べた。PACのマス・エルミエヤティ・サムスディン（Mas Ermieyati Samsudin）委員長は、調査の提案を検討するとしている。ハリド氏によると、売却の申し出はブミプトラ（マレー系など）の企業に限られた。別の企業がより高い価格を示したとの指摘については、コメントを控え、LTATの公式な説明を待つよう求めた。</p><h3>パーム農園の持ち主の交代と今後</h3><p>BPlantはパーム油の農園を持つ大手で、売却が実現すれば経営の主体が変わる。今回の声明で、売却の判断の責任がLTATの経営陣と理事会にあることがはっきりし、LTATが今後どのように選定の過程を説明するかが焦点になる。PACが調査に入るかどうかも注目される。</p><p>マレーシアのパーム油産業には、日系の商社や食品・化学メーカーが調達や加工で関わっている。農園の持ち主が替わった後の経営方針や取引の条件に変化があるかどうかが、取引先にとっての関心事になりそうだ。</p>",
+      "dataFigure": "約75%",
+      "dataLabel": "国軍基金（LTAT）が売却を計画するBPlantの持ち分",
+      "dataSource": "マレーシア会計検査院の声明（FMT・The Star が報道）、2026年12月20日",
+      "sources": [
+        {
+          "name": "Free Malaysia Today",
+          "title": "Audit dept denies recommending LTAT sale of BPlant stake",
+          "url": "https://www.freemalaysiatoday.com/category/nation/2026/12/20/audit-dept-denies-recommending-ltat-to-sell-bplant-stake",
+          "date": "2026-12-20"
+        },
+        {
+          "name": "The Star",
+          "title": "LTAT's disposal of Boustead Plantations shares its own decision, says Audit Dept",
+          "url": "https://www.thestar.com.my/news/nation/2026/12/20/ltat039s-disposal-of-boustead-plantations-shares-its-own-decision-says-audit-dept",
+          "date": "2026-12-20"
+        },
+        {
+          "name": "Free Malaysia Today（Bernama）",
+          "title": "PAC welcomed to probe LTAT's sale of stake in BPlant, says Khaled",
+          "url": "https://www.freemalaysiatoday.com/category/nation/2026/12/19/pac-welcomed-to-probe-ltat-s-sale-of-stake-in-bplant-says-mohamad",
+          "date": "2026-12-19"
+        }
+      ],
+      "seoTitle": "国軍基金のBPlant株売却、検査院「勧告でない」",
+      "seoDescription": "マレーシア会計検査院は、国軍基金（LTAT）によるボースステッド・プランテーションズ株約75%の売却は検査院の勧告ではないと声明。国防相の説明と食い違った。",
+      "tags": [
+        "マレーシア",
+        "国軍基金",
+        "LTAT",
+        "ボースステッド・プランテーションズ",
+        "会計検査院",
+        "パーム油",
+        "決算委員会"
+      ],
+      "publishAt": "2026-12-21T08:50:00+09:00",
+      "language": "ja",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/malaysia-ltat-boustead-plantations-75-percent-stake-sale-audit-department.png"
+    },
+    {
+      "slug": "thailand-srt-airport-rail-link-13-3-billion-baht-cp-consortium-court",
+      "title": "タイ国鉄、空港鉄道の対価133億バーツ巡りCP連合と行政裁判所で争う",
+      "country": "タイ",
+      "category": "不動産・インフラ",
+      "articleType": "news",
+      "lead": "タイ国鉄（SRT）は、空港連絡鉄道（ARL）の運営権の対価と遅延利息の約133億バーツ（約630億円）を求め、CPグループ主導の事業会社など8者を相手に中央行政裁判所に提訴している。株主側は契約は終了したとして支払いを拒んでおり、国鉄はこれにも異議を申し立てる。",
+      "summaryHtml": "<ul><li>国鉄はARLの共同投資権の対価と遅延利息として133億3,594万バーツの支払いを求めている。</li><li>相手は事業会社アジア・エラ・ワン、保証銀行2行、共同事業体の株主5社の計8者。</li><li>株主側は、事業会社が契約解除を通知したため契約は終了したとして責任を否定した。国鉄はすでに中央行政裁判所に提訴しており、責任の否定についても異議を申し立てる方針。</li><li>国鉄は12月4日に検事総長室へ見解を照会し、2027年1月に詳しく協議する。</li><li>事業会社側は投資の損害として300億バーツ超を求めているが、国鉄は反訴をまだ起こしていない。</li></ul>",
+      "bodyHtml": "<h3>8者を相手に133億バーツ</h3><p>タイ国鉄（SRT）のアナン・ポーニムデーン（Anan Phonimdaeng）総裁は、ドンムアン、スワンナプーム、ウタパオの3空港を結ぶ高速鉄道（事業費2,240億バーツ、約1兆640億円）の事業会社アジア・エラ・ワン（Asia Era One）などを相手取った中央行政裁判所での訴えについて、理事会に報告したと明らかにした。英字紙ネーション（The Nation）とタイの経済紙ターンセタキット（Thansettakij）が12月20日に伝えた。</p><p>国鉄が求めているのは、既存の空港連絡鉄道（ARL）の共同投資権の対価と遅延利息で、元本と利息の合計は133億3,594万バーツ（約630億円）。相手は8者で、事業会社のアジア・エラ・ワン、保証枠がそれぞれ10億バーツ（約48億円）のバンコク銀行とサイアム商業銀行、共同事業体の株主5社（チャロン・ポカパン・ホールディング70%、中国鉄建10%、バンコク・エクスプレスウェイ・アンド・メトロ（BEM）10%、CH・カンチャン5%、イタリアン・タイ・デベロップメント5%）である。</p><h3>株主側は「契約は終了」と主張</h3><p>アナン総裁によると、主に株主側の企業が、事業会社が契約解除を通知した以上、契約はすでに終了しているとして、支払いの責任を否定する書簡を国鉄に送った。保証銀行は内容を確認している段階という。国鉄は、責任の否定が適法かどうかを裁判所に判断してもらう必要があるとして、行政裁判所に正式に異議を申し立てる方針だ。</p><p>事業会社は、契約の前提条件が満たされていないとして、契約第6.2条に基づく解除を通知している。国鉄はこの主張を争っており、12月4日に検事総長室へ法的な見解を求めた。2027年1月に検事総長室と詳しく協議し、国鉄の債務不履行、民間の債務不履行、公益、不可抗力の4つのうち、どの根拠で契約を終わらせるかを決める。事業会社側は投資の損害として300億バーツ（約1,430億円）を求めているが、国鉄は検事総長室の助言を待つため、反訴をまだ起こしていない。</p><h3>ARLの運営と今後の焦点</h3><p>国鉄の理事会は、ARLの維持管理費として9億5,700万バーツ（約45億円）を承認した。この費用を民間側に請求できるかどうかは、裁判所が各当事者の責任をどう判断するかによるという。</p><p>東部経済回廊（EEC）の事業として計画された3空港高速鉄道は、着工の遅れが続いた末に、官民の双方が契約の終わらせ方を争う段階に入った。EECに進出する日系の製造業や物流企業にとって、空港と工業地帯を結ぶ交通網の整備がさらに遅れる可能性がある。裁判所の判断と、国鉄が検事総長室と詰める契約の終わらせ方が注目される。</p>",
+      "dataFigure": "133億バーツ",
+      "dataLabel": "タイ国鉄がARLの対価と遅延利息として求める額",
+      "dataSource": "タイ国鉄（The Nation・Thansettakij が報道）、2026年12月20日",
+      "sources": [
+        {
+          "name": "The Nation",
+          "title": "SRT Challenges CP Consortium's Refusal to Pay 13bn-Baht Airport Rail Link Debt",
+          "url": "https://www.nationthailand.com/business/corporate/40074838",
+          "date": "2026-12-20"
+        },
+        {
+          "name": "Thansettakij",
+          "title": "รฟท.ยื่นศาลปกครองคัดค้านกลุ่มซีพี ปฏิเสธจ่ายหนี้ ARL",
+          "url": "https://www.thansettakij.com/economy/megaproject/676229",
+          "date": "2026-12-20"
+        }
+      ],
+      "seoTitle": "タイ国鉄、ARL対価133億バーツでCP連合と争う",
+      "seoDescription": "タイ国鉄は空港連絡鉄道の対価と遅延利息約133億バーツを求め、CPグループ主導の事業会社など8者と行政裁判所で争う。株主側は契約終了を理由に支払いを拒んでいる。",
+      "tags": [
+        "タイ",
+        "タイ国鉄",
+        "空港連絡鉄道",
+        "3空港高速鉄道",
+        "アジア・エラ・ワン",
+        "CPグループ",
+        "東部経済回廊"
+      ],
+      "publishAt": "2026-12-21T08:40:00+09:00",
+      "language": "ja",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/thailand-srt-airport-rail-link-13-3-billion-baht-cp-consortium-court.png"
+    },
+    {
+      "slug": "indonesia-pln-solar-910mwp-bali-madura-bess-rp26-7-trillion-procurement",
+      "title": "インドネシアPLN、バリとマドゥラで太陽光910MWp 26.7兆ルピアの調達開始",
+      "country": "インドネシア",
+      "category": "エネルギー・環境",
+      "articleType": "news",
+      "lead": "インドネシア国営電力PLNは、バリ島とマドゥラ島で計910MWpの太陽光発電と約2.9GWhの蓄電池を組み合わせる事業の調達を始めた。投資額は26.7兆ルピア（約2,350億円）。島の発電を燃料油から切り替える狙いで、開発事業者の参加を募っている。",
+      "summaryHtml": "<ul><li>PLNはバリとマドゥラ（スムヌップ）の太陽光事業を調達の段階に進め、事業者の参加を呼びかけた。</li><li>バリは305MWpと蓄電池1,002MWh、マドゥラは605MWpと蓄電池1,934MWhで、合計の投資額は26.7兆ルピア。</li><li>燃料油の消費をバリで年15.1万キロリットル、マドゥラで年60.5万キロリットル減らせるとPLNは見込む。</li><li>商業運転の開始は2028年を目標とする。</li><li>2案件は、PLNが12月初めに投資家へ示した太陽光・蓄電池22案件（約52億ドル）にも含まれている。</li></ul>",
+      "bodyHtml": "<h3>2島で910MWp、蓄電池は約2.9GWh</h3><p>国営電力会社PLN（PT PLN (Persero)）のスロソ・イスナンダル（Suroso Isnandar）氏は12月19日のインドネシアニズム・フォーラム2026（Indonesianisme Forum 2026）で、バリ島とマドゥラ島の太陽光発電事業がすでに調達の段階に入ったと明らかにした。インドネシアの経済紙コンタン（Kontan）が伝えた。同氏は、関心のある事業者の参加を歓迎すると述べた。</p><p>コンタンによると、バリの事業は出力305MWpで、1,002MWhの蓄電池（BESS）を併設する。用地は320.6ヘクタール、投資額は9.25兆ルピア（約810億円）と見積もる。マドゥラ島東部のスムヌップ（Sumenep）の事業は605MWpと規模が大きく、蓄電池は1,934MWh、用地は632ヘクタール、投資額は約17.48兆ルピア（約1,540億円）。2案件の合計は910MWp、投資額は26.7兆ルピア（約2,350億円）になる。商業運転の開始（COD）は2028年を目標とする。</p><h3>燃料油の発電を減らす</h3><p>事業は、政府とPLNが進める太陽光100GWp計画の一部で、ディーゼルなど燃料油（BBM）を使う発電への依存を減らすことが目的だ。PLNは、燃料油の消費をバリで年15.1万キロリットル、マドゥラで年60.5万キロリットル減らせると見込む。</p><p>マドゥラ島は、スラマドゥ橋（Suramadu）に沿った海底ケーブルでジャワ島から電力を受けている。スロソ氏は、このケーブルの容量がすでに「100%に達している」と説明しており、島内に電源を持つことは供給の強化にもつながる。</p><p>2案件は、PLNが12月初めのニュー・アジア・フォーラム2026（New Asia Forum 2026）で投資家に示した太陽光・蓄電池の22案件（投資額約52億ドル）にも、バリ・ギリマヌク、マドゥラ・スムヌップの2クラスターとして含まれていた。業界メディアのリストリック・インドネシア（Listrik Indonesia）によると、PLNは独立系発電事業者（IPP）方式のほか、子会社のPLNインドネシア・パワー、PLNヌサンタラ・パワーとの提携や、グリーンファイナンスでの参加を想定している。</p><h3>日系企業への影響と今後</h3><p>蓄電池を大きく組み合わせた太陽光の案件は、発電事業者だけでなく、太陽光パネル、蓄電池、変電・送電設備、EPC（設計・調達・建設）を手がける日系企業にとっても参入の機会になるとみられる。商社や電力会社がインドネシアで独立系発電事業の実績を持っており、入札の条件や電力の買い取り価格の仕組みが注目される。</p><p>一方、2028年の運転開始まで約2年しかなく、用地の確保や資金調達を短期間で進められるかが課題になりそうだ。PLNは入札の詳しい日程や条件をまだ示しておらず、今後の公表が待たれる。</p>",
+      "dataFigure": "910MWp",
+      "dataLabel": "PLNがバリとマドゥラで調達を始めた太陽光発電の合計出力",
+      "dataSource": "PT PLN（Kontan が報道）、2026年12月19日",
+      "chart": {
+        "bars": [
+          {
+            "label": "バリ",
+            "value": 305,
+            "display": "305MWp"
+          },
+          {
+            "label": "マドゥラ",
+            "value": 605,
+            "display": "605MWp"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "name": "Kontan",
+          "title": "PLN Kembangkan PLTS 910 MWp di Bali-Madura, Investasi Capai Rp 26,7 Triliun",
+          "url": "https://industri.kontan.co.id/news/pln-kembangkan-plts-910-mwp-di-bali-madura-investasi-capai-rp-267-triliun",
+          "date": "2026-12-20"
+        },
+        {
+          "name": "Listrik Indonesia",
+          "title": "PLN Tawarkan 22 Proyek PLTS dan BESS, Incar Investasi USD5,2 Miliar",
+          "url": "https://listrikindonesia.com/detail/21978/pln-tawarkan-22-proyek-plts-dan-bess-incar-investasi-usd52-miliar",
+          "date": "2026-12-04"
+        }
+      ],
+      "seoTitle": "PLN、バリとマドゥラで太陽光910MWpを調達",
+      "seoDescription": "インドネシアのPLNは、バリとマドゥラで計910MWpの太陽光と約2.9GWhの蓄電池の事業を調達の段階に進めた。投資額は26.7兆ルピアで、2028年の運転開始を目指す。",
+      "tags": [
+        "インドネシア",
+        "PLN",
+        "太陽光発電",
+        "蓄電池",
+        "バリ",
+        "マドゥラ",
+        "100GWp計画"
+      ],
+      "publishAt": "2026-12-21T08:30:00+09:00",
+      "language": "ja",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/indonesia-pln-solar-910mwp-bali-madura-bess-rp26-7-trillion-procurement.png"
+    },
     {
       "slug": "malaysia-nsc-cyber-threat-level-caution-dec-24-nacsa-ncii-rm20-7-million",
       "language": "ja",

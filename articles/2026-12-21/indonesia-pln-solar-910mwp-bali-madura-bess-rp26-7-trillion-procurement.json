@@ -1,0 +1,55 @@
+{
+  "slug": "indonesia-pln-solar-910mwp-bali-madura-bess-rp26-7-trillion-procurement",
+  "title": "インドネシアPLN、バリとマドゥラで太陽光910MWp 26.7兆ルピアの調達開始",
+  "country": "インドネシア",
+  "category": "エネルギー・環境",
+  "articleType": "news",
+  "lead": "インドネシア国営電力PLNは、バリ島とマドゥラ島で計910MWpの太陽光発電と約2.9GWhの蓄電池を組み合わせる事業の調達を始めた。投資額は26.7兆ルピア（約2,350億円）。島の発電を燃料油から切り替える狙いで、開発事業者の参加を募っている。",
+  "summaryHtml": "<ul><li>PLNはバリとマドゥラ（スムヌップ）の太陽光事業を調達の段階に進め、事業者の参加を呼びかけた。</li><li>バリは305MWpと蓄電池1,002MWh、マドゥラは605MWpと蓄電池1,934MWhで、合計の投資額は26.7兆ルピア。</li><li>燃料油の消費をバリで年15.1万キロリットル、マドゥラで年60.5万キロリットル減らせるとPLNは見込む。</li><li>商業運転の開始は2028年を目標とする。</li><li>2案件は、PLNが12月初めに投資家へ示した太陽光・蓄電池22案件（約52億ドル）にも含まれている。</li></ul>",
+  "bodyHtml": "<h3>2島で910MWp、蓄電池は約2.9GWh</h3><p>国営電力会社PLN（PT PLN (Persero)）のスロソ・イスナンダル（Suroso Isnandar）氏は12月19日のインドネシアニズム・フォーラム2026（Indonesianisme Forum 2026）で、バリ島とマドゥラ島の太陽光発電事業がすでに調達の段階に入ったと明らかにした。インドネシアの経済紙コンタン（Kontan）が伝えた。同氏は、関心のある事業者の参加を歓迎すると述べた。</p><p>コンタンによると、バリの事業は出力305MWpで、1,002MWhの蓄電池（BESS）を併設する。用地は320.6ヘクタール、投資額は9.25兆ルピア（約810億円）と見積もる。マドゥラ島東部のスムヌップ（Sumenep）の事業は605MWpと規模が大きく、蓄電池は1,934MWh、用地は632ヘクタール、投資額は約17.48兆ルピア（約1,540億円）。2案件の合計は910MWp、投資額は26.7兆ルピア（約2,350億円）になる。商業運転の開始（COD）は2028年を目標とする。</p><h3>燃料油の発電を減らす</h3><p>事業は、政府とPLNが進める太陽光100GWp計画の一部で、ディーゼルなど燃料油（BBM）を使う発電への依存を減らすことが目的だ。PLNは、燃料油の消費をバリで年15.1万キロリットル、マドゥラで年60.5万キロリットル減らせると見込む。</p><p>マドゥラ島は、スラマドゥ橋（Suramadu）に沿った海底ケーブルでジャワ島から電力を受けている。スロソ氏は、このケーブルの容量がすでに「100%に達している」と説明しており、島内に電源を持つことは供給の強化にもつながる。</p><p>2案件は、PLNが12月初めのニュー・アジア・フォーラム2026（New Asia Forum 2026）で投資家に示した太陽光・蓄電池の22案件（投資額約52億ドル）にも、バリ・ギリマヌク、マドゥラ・スムヌップの2クラスターとして含まれていた。業界メディアのリストリック・インドネシア（Listrik Indonesia）によると、PLNは独立系発電事業者（IPP）方式のほか、子会社のPLNインドネシア・パワー、PLNヌサンタラ・パワーとの提携や、グリーンファイナンスでの参加を想定している。</p><h3>日系企業への影響と今後</h3><p>蓄電池を大きく組み合わせた太陽光の案件は、発電事業者だけでなく、太陽光パネル、蓄電池、変電・送電設備、EPC（設計・調達・建設）を手がける日系企業にとっても参入の機会になるとみられる。商社や電力会社がインドネシアで独立系発電事業の実績を持っており、入札の条件や電力の買い取り価格の仕組みが注目される。</p><p>一方、2028年の運転開始まで約2年しかなく、用地の確保や資金調達を短期間で進められるかが課題になりそうだ。PLNは入札の詳しい日程や条件をまだ示しておらず、今後の公表が待たれる。</p>",
+  "dataFigure": "910MWp",
+  "dataLabel": "PLNがバリとマドゥラで調達を始めた太陽光発電の合計出力",
+  "dataSource": "PT PLN（Kontan が報道）、2026年12月19日",
+  "chart": {
+    "bars": [
+      {
+        "label": "バリ",
+        "value": 305,
+        "display": "305MWp"
+      },
+      {
+        "label": "マドゥラ",
+        "value": 605,
+        "display": "605MWp"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "name": "Kontan",
+      "title": "PLN Kembangkan PLTS 910 MWp di Bali-Madura, Investasi Capai Rp 26,7 Triliun",
+      "url": "https://industri.kontan.co.id/news/pln-kembangkan-plts-910-mwp-di-bali-madura-investasi-capai-rp-267-triliun",
+      "date": "2026-12-20"
+    },
+    {
+      "name": "Listrik Indonesia",
+      "title": "PLN Tawarkan 22 Proyek PLTS dan BESS, Incar Investasi USD5,2 Miliar",
+      "url": "https://listrikindonesia.com/detail/21978/pln-tawarkan-22-proyek-plts-dan-bess-incar-investasi-usd52-miliar",
+      "date": "2026-12-04"
+    }
+  ],
+  "seoTitle": "PLN、バリとマドゥラで太陽光910MWpを調達",
+  "seoDescription": "インドネシアのPLNは、バリとマドゥラで計910MWpの太陽光と約2.9GWhの蓄電池の事業を調達の段階に進めた。投資額は26.7兆ルピアで、2028年の運転開始を目指す。",
+  "tags": [
+    "インドネシア",
+    "PLN",
+    "太陽光発電",
+    "蓄電池",
+    "バリ",
+    "マドゥラ",
+    "100GWp計画"
+  ],
+  "publishAt": "2026-12-21T08:30:00+09:00",
+  "language": "ja",
+  "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/indonesia-pln-solar-910mwp-bali-madura-bess-rp26-7-trillion-procurement.png"
+}
