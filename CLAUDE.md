@@ -38,6 +38,12 @@ Actions が毎時 `feed.json` を読み、WordPress に予約投稿します。�
 11. 公開：`python3 scripts/build_feed.py` — `feed.json` を作り直す。`git pull --rebase origin main` のあと、`images/`・`illust/scenes/`・`runs/` を含めて `main` に commit・push。メッセージは `Articles YYYY-MM-DD HH:MM (n)`。メッセージ、Slack、メールは送らない。
 12. 記録：`runs/YYYY-MM-DD.md` に追記する（下の「実行ログ」）。最後に `python3 scripts/run_lock.py release`。
 
+## 日本企業ニュース（別のコーナー）
+
+日本の企業・自治体の東南アジアに関わる動き（現地展開・インバウンド・外国人材）を、プレスリリース・自社サイト・公式発表だけから、事実だけの短信で載せるコーナー（サイトの `/japan-companies/`、ヘッダーのタブと右側の新着枠）。
+1日1回の別の実行（`/japan-news`、手順は `.claude/commands/japan-news.md`）が `japan-news/YYYY-MM-DD/<slug>.json` に書き、`scripts/validate_japan_news.py` で検査する。形式は `schema/japan-news.schema.json`。日次の記事の実行では書かない。
+通常の記事と違い、ほかのメディアの記事は出典にせず、解説・評価は書かない。
+
 ## 取得できないサイトの扱い
 
 | 状況 | 対応 |

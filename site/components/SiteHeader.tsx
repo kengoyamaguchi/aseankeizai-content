@@ -66,7 +66,7 @@ export function SiteHeader() {
           {countries.map((c) => (
             <NavLink key={c.slug} href={`/category/${c.slug}/`}>{c.name}</NavLink>
           ))}
-          <NavLink href="/category/weekly/">ウィークリーまとめ</NavLink>
+          <NavLink href="/japan-companies/">日本企業ニュース</NavLink>
           <NavLink href="/trade-shows/">展示会</NavLink>
           <NavLink href="/tag/company-interview/" className="tab-partner">提携先を探す</NavLink>
           <NavLink href="/novel/" className="tab-novel">小説</NavLink>
