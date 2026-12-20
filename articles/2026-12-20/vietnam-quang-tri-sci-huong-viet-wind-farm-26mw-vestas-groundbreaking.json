@@ -1,0 +1,46 @@
+{
+  "slug": "vietnam-quang-tri-sci-huong-viet-wind-farm-26mw-vestas-groundbreaking",
+  "title": "ベトナム・クアンチ省で26MWの風力発電所が着工 ベスタス製6基、2027年8月前の送電目指す",
+  "country": "ベトナム",
+  "category": "エネルギー・環境",
+  "articleType": "news",
+  "lead": "ベトナム中部クアンチ省で12月19日、出力26MWのSCIフオンヴィエト風力発電所が着工した。デンマークのベスタス製タービン6基を据え、2027年8月前の送電開始を目指す。省は2026年の発電量が前年比で約27%増える見通しで、風力の集積が進む。",
+  "summaryHtml": "<ul><li>SCIクアンチ社がクアンチ省フオンフン社で、出力26MWの風力発電所の着工式を12月19日に開いた。</li><li>タービンはベスタス製の6基（4.3MWが5基、4.5MWが1基）で、年間発電量は約8,242万kWhを見込む。</li><li>投資額はトゥオイチェーが約1兆3,890億ドン、ベトナムプラスが1兆3,000億ドン超と伝え、報道で差がある。</li><li>投資家は2027年8月より前の送電開始を約束し、工期は当初計画より4か月以上短いとされる。</li><li>クアンチ省の2026年の発電量は推計50億kWhで、前年から約27%増える。</li></ul>",
+  "bodyHtml": "<h3>ベスタス製6基、送電線7.4キロも新設</h3><p>ベトナム中部クアンチ省のフオンフン社（Hướng Phùng）で12月19日、SCIフオンヴィエト風力発電所（SCI Hướng Việt）の着工式が開かれた。主催はクアンチ省人民委員会と、事業主体のSCIクアンチ株式会社（SCI Quảng Trị JSC、SCIグループ傘下）。ベトナムの有力紙トゥオイチェー（Tuổi Trẻ）と国営通信系のベトナムプラス（VietnamPlus）が伝えた。</p><p>設計出力は26MWで、敷地は16.9ヘクタール。デンマークの風車大手ベスタス（Vestas）のタービン6基（4.3MW機5基、4.5MW機1基）を据え、年間約8,242万kWhの発電を見込む。発電所内に35/110kVの変電所（40MVA）を設け、約7.4キロの110kV送電線で近隣のフオンフン2風力発電所の設備につなぐ。</p><p>投資額は報道で差がある。トゥオイチェーは約1兆3,890億ドン（約85億円）、英語版は5,310万ドルと伝える一方、ベトナムプラスは1兆3,000億ドン超としている。ベトナムプラスによると、事業は2025年4月に投資方針の承認を、同年12月に投資家の承認を受けた。</p><h3>工期短縮と省の電源計画</h3><p>投資家は2027年8月より前の送電開始を約束した。トゥオイチェーによると、工期は用地の引き渡しから最長8か月で、当初計画より4か月以上短い。式典でクアンチ省人民委員会のレ・ヴァン・バオ副委員長（Lê Văn Bảo）は、省の2026年の発電量が推計50億kWhと前年から約27%増え、その大きな部分を風力が占めると述べた。トゥオイチェー英語版は、改定された第8次国家電力開発計画のもとで、省の総発電容量が2030年に1万3,000MWに達する見込みだとも伝えている。</p><p>着工地のフオンフン社には、接続先となるフオンフン2風力発電所がすでにあり、同じ地域に風力の設備が重なる形になる。出力26MWの中規模の案件でも変電所と送電線の新設を伴うため、系統への接続の速さが工期を左右するとみられる。</p><h3>日系企業への影響</h3><p>今回の案件に日系企業の関与は報じられていない。ただ、ベトナムでは製造業の顧客から再生可能エネルギーの調達を求める声が強く、北中部での電源の積み増しは、工場の電力の安定や再エネ電力の直接購入（DPPA）の選択肢の広がりにつながる可能性がある。送電設備や建設、保守の分野で日系企業の商機が広がるかも注目される。</p><p>一方、工期の短縮は用地の引き渡しが前提となる。約束どおり2027年8月前に送電できるかが、省の電源計画の実行力を測る一つの目安になりそうだ。</p>",
+  "dataFigure": "26MW",
+  "dataLabel": "SCIフオンヴィエト風力発電所の設計出力",
+  "dataSource": "トゥオイチェー、ベトナムプラス、2026年12月19日",
+  "sources": [
+    {
+      "name": "Tuổi Trẻ",
+      "title": "Khởi công nhà máy điện gió gần 1.400 tỉ đồng ở Quảng Trị, cam kết phát điện trước tháng 8-2027",
+      "url": "https://tuoitre.vn/khoi-cong-nha-may-dien-gio-gan-1400-ti-dong-o-quang-tri-cam-ket-phat-dien-truoc-thang-8-2027-100261219140327098.htm",
+      "date": "2026-12-19"
+    },
+    {
+      "name": "VietnamPlus",
+      "title": "Quảng Trị khởi công nhà máy điện gió vốn đầu tư hơn 1.300 tỷ đồng",
+      "url": "https://www.vietnamplus.vn/quang-tri-khoi-cong-nha-may-dien-gio-von-dau-tu-hon-1300-ty-dong-post1155592.vnp",
+      "date": "2026-12-19"
+    },
+    {
+      "name": "Tuoi Tre News",
+      "title": "Quang Tri breaks ground on $53mn Danish-turbine wind farm, targets power generation before August 2027",
+      "url": "https://news.tuoitre.vn/quang-tri-breaks-ground-on-53mn-danish-turbine-wind-farm-targets-power-generation-before-august-2027-103261219220759089.htm",
+      "date": "2026-12-19"
+    }
+  ],
+  "seoTitle": "クアンチ省で26MW風力発電所が着工",
+  "seoDescription": "ベトナム・クアンチ省で出力26MWのSCIフオンヴィエト風力発電所が12月19日に着工した。ベスタス製6基を据え、2027年8月前の送電開始を目指す。",
+  "tags": [
+    "ベトナム",
+    "クアンチ省",
+    "風力発電",
+    "SCIグループ",
+    "Vestas",
+    "第8次国家電力開発計画"
+  ],
+  "publishAt": "2026-12-20T12:50:00+09:00",
+  "language": "ja",
+  "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/vietnam-quang-tri-sci-huong-viet-wind-farm-26mw-vestas-groundbreaking.png"
+}

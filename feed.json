@@ -1,7 +1,198 @@
 {
-  "generatedAt": "2026-12-20T09:31:44+09:00",
+  "generatedAt": "2026-12-20T11:29:15+09:00",
   "site": "東南アジア経済新聞",
   "articles": [
+    {
+      "slug": "malaysia-graduates-statistics-2025-skill-related-underemployment-32-1-percent",
+      "title": "マレーシアの就業する大卒等の3人に1人が技能に見合わない職に 2025年は32.1%",
+      "country": "マレーシア",
+      "category": "経済",
+      "articleType": "news",
+      "lead": "マレーシア統計局は12月18日、2025年の卒業者統計を公表した。就業している大学やディプロマ課程の卒業者のうち、技能に見合わない職に就く人の割合は32.1%で、前年からほぼ横ばいだった。失業率は3.0%に下がり、月収の中央値は5.0%増えたが、高学歴人材の需給のずれは解消していない。",
+      "summaryHtml": "<ul><li>2025年の卒業者は624万人で、前年の597万人から4.5%増えた。</li><li>技能に見合わない職に就く人の割合は32.1%（前年32.2%）で、ディプロマ保持者は46.3%、学位保持者は21.4%だった。</li><li>卒業者の失業者は16万3,100人と1.6%減り、失業率は3.0%（前年3.2%）に下がった。</li><li>月収の中央値は4,781リンギと5.0%増え、学位保持者は5,609リンギ、ディプロマ保持者は3,543リンギだった。</li></ul>",
+      "bodyHtml": "<h3>就業は増えたが、ずれは続く</h3><p>マレーシア統計局（DOSM）が12月18日に公表した「卒業者統計2025（Graduates Statistics 2025）」によると、2025年の卒業者は624万人と前年から4.5%増えた。このうち労働力人口は538万人で、労働参加率は86.1%（男性89.2%、女性83.5%）。就業者は522万人と4.9%増えた。地元の経済紙エッジ（The Edge Malaysia）も同日に報じた。</p><p>一方、学歴に見合った技能を生かせない職に就く「技能関連の不完全就業」の割合は32.1%で、前年の32.2%からほとんど変わらなかった。就業している卒業者のおよそ3人に1人が、身につけた技能を十分に生かせていない計算になる。学歴別では、ディプロマ保持者が46.3%と高く、学位保持者は21.4%だった。</p><h3>失業率は3.0%に低下、賃金は5%増</h3><p>卒業者の失業者は16万3,100人と1.6%減り、失業率は3.0%と前年の3.2%から下がった。月収の中央値は4,781リンギ（約18.6万円）と5.0%増え、平均は5,641リンギ（約21.9万円）と5.3%増えた。学歴別の中央値は、学位保持者が5,609リンギ（約21.8万円）、ディプロマ保持者が3,543リンギ（約13.7万円）で、差は大きい。</p><p>失業の改善と賃金の伸びは、雇用の受け皿が広がっていることを示す。ただ、技能に見合わない職の割合がほぼ動かないことは、増えた雇用の多くが卒業者の専門性を十分に必要としない仕事である可能性を示している。特にディプロマ保持者の半数近くがこうした職にとどまる点は、職業教育と産業の求める技能のずれを映しているとみられる。</p><h3>日系企業への影響</h3><p>マレーシアに製造や開発の拠点を置く日系企業にとって、卒業者の数が増え、失業率が低い状態は、人材の確保で一定の追い風になる。半面、技能が職務に合っていない人材が多いことは、採用後の社内訓練の負担が残ることを意味する。ディプロマ保持者の技能をどう生かすかは、生産現場の技術者の育成とも重なる。</p><p>賃金の中央値が5%伸びたことは、人件費の上昇圧力として意識される。半導体やデータセンターなどの成長分野で、卒業者の技能と職務を結びつける取り組みが進むかが注目される。</p>",
+      "dataFigure": "32.1%",
+      "dataLabel": "2025年の卒業者の技能関連の不完全就業率",
+      "dataSource": "マレーシア統計局、2026年12月18日",
+      "chart": {
+        "bars": [
+          {
+            "label": "全体",
+            "value": 32.1,
+            "display": "32.1%"
+          },
+          {
+            "label": "ディプロマ",
+            "value": 46.3,
+            "display": "46.3%"
+          },
+          {
+            "label": "学位",
+            "value": 21.4,
+            "display": "21.4%"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "name": "Department of Statistics Malaysia",
+          "title": "Graduates Statistics 2025",
+          "url": "https://www.dosm.gov.my/portal-main/release-content/graduates-statistics-2025",
+          "date": "2026-12-18"
+        },
+        {
+          "name": "The Edge Malaysia",
+          "title": "A third of grads still underemployed in 2025 as rate barely budges at 32.1%",
+          "url": "https://theedgemalaysia.com/node/830365",
+          "date": "2026-12-18"
+        }
+      ],
+      "seoTitle": "マレーシア卒業者の不完全就業32.1%",
+      "seoDescription": "マレーシア統計局の2025年卒業者統計で、技能に見合わない職に就く人の割合は32.1%とほぼ横ばいだった。失業率は3.0%に下がり、月収の中央値は5.0%増えた。",
+      "tags": [
+        "マレーシア",
+        "マレーシア統計局",
+        "DOSM",
+        "卒業者統計",
+        "雇用",
+        "賃金"
+      ],
+      "publishAt": "2026-12-20T13:10:00+09:00",
+      "language": "ja",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/malaysia-graduates-statistics-2025-skill-related-underemployment-32-1-percent.png"
+    },
+    {
+      "slug": "indonesia-cng-3kg-cylinder-replace-lpg-subsidy-2027-esdm",
+      "title": "インドネシア、補助LPGに代わる3キロ入りCNGを2027年に開始へ 中国からボンベ10万本",
+      "country": "インドネシア",
+      "category": "エネルギー・環境",
+      "articleType": "news",
+      "lead": "インドネシアのエネルギー鉱物資源省は12月18日、補助付きの3キロ入りLPGを圧縮天然ガス（CNG）のボンベに置き換える事業を2027年に始められるとの見通しを示した。試験は終わり、経済性の計算の詰めが残る。強まるLPGの輸入依存と補助金の負担を抑える狙いがある。",
+      "summaryHtml": "<ul><li>エネルギー鉱物資源省のラオデ石油・ガス総局長が12月18日、3キロ入りCNGの事業は2027年に始められると述べた。</li><li>試験はすべて終わり、経済性の計算を最終化している段階で、結果は年明けに報告する。</li><li>開始時期と最初の都市は未定で、バフリル・エネルギー鉱物資源相が2027年の早い時期に発表するという。</li><li>政府はCNGボンベ10万本を中国から調達して配る計画だ。</li><li>国内のLPG生産は2012年から減り、輸入が増えている。</li></ul>",
+      "bodyHtml": "<h3>試験を終え、経済性の詰めへ</h3><p>インドネシアのエネルギー鉱物資源省（ESDM）のラオデ・スラエマン石油・ガス総局長（Laode Sulaeman）は12月18日、ジャカルタの石油・ガス下流規制庁（BPH Migas）で記者団に対し、3キロ入りLPGに代わるCNGボンベの事業を2027年に始められるとの見通しを示した。経済紙コンタン（Kontan）とニュースサイトのデティック（detikFinance）が伝えた。</p><p>デティックによると、ボンベの試験はすべて終わり、残るのは経済性の計算の最終化だという。ラオデ氏は「経済性の計算を最終化しているところだ」と述べ、結果は年明けに報告するとした。開始の時期や最初に導入する都市は決まっておらず、バフリル・ラハダリア・エネルギー鉱物資源相（Bahlil Lahadalia）が2027年の早い時期に発表する予定だ。</p><p>デティックによると、政府はCNGボンベ10万本を中国から調達して配る計画だ。</p><h3>LPG輸入と補助金の重荷</h3><p>コンタンによると、インドネシアのLPG生産は2012年から減り続け、輸入への依存が強まっている。補助金の負担の増加と、輸入LPGのための外貨の需要が政府の課題になっている。政府は、CNGに切り替えることで、LPGと比べてエネルギーの費用を最大30%減らせると見積もる。</p><p>今回の発言で、試験の完了と、中国からのボンベの調達という具体的な段取りが示された形だ。一方で、販売価格、配布の方法、最初の対象地域はまだ明らかになっていない。</p><h3>日系企業への影響と見通し</h3><p>CNGへの切り替えが進めば、ボンベの充塡や配送、ガスの圧縮設備、家庭用のこんろや調整器など、周辺の機器と物流に新しい需要が生まれるとみられる。ガス田の開発や輸送網に関わる日系企業にとっても、国内のガス需要の行き先として注目される。</p><p>ただ、当初のボンベは中国から調達するため、調達と配布が計画どおり進むか、LPGに慣れた利用者がどこまで受け入れるかが普及の鍵になりそうだ。経済性の計算の結果と、価格や配布の仕組みを含む正式な発表が次の焦点となる。</p>",
+      "dataFigure": "10万本",
+      "dataLabel": "政府が中国から調達する3キロ入りCNGボンベの数",
+      "dataSource": "エネルギー鉱物資源省（detikFinance が報道）、2026年12月18日",
+      "sources": [
+        {
+          "name": "Kontan",
+          "title": "Program Tabung CNG Pengganti LPG 3 Kg Mulai 2027, Ini Kata Kementerian ESDM",
+          "url": "https://industri.kontan.co.id/news/program-tabung-cng-pengganti-lpg-3-kg-mulai-2027-ini-kata-kementerian-esdm",
+          "date": "2026-12-19"
+        },
+        {
+          "name": "detikFinance",
+          "title": "CNG Pengganti LPG 3 Kg Meluncur Tahun Depan",
+          "url": "https://finance.detik.com/energi/d-8804268/cng-pengganti-lpg-3-kg-meluncur-tahun-depan",
+          "date": "2026-12-18"
+        }
+      ],
+      "seoTitle": "インドネシア、3キロCNGを2027年開始へ",
+      "seoDescription": "インドネシアのエネルギー鉱物資源省は、補助付き3キロ入りLPGに代わるCNGボンベの事業を2027年に始められるとの見通しを示した。中国からボンベ10万本を調達する。",
+      "tags": [
+        "インドネシア",
+        "エネルギー鉱物資源省",
+        "CNG",
+        "LPG",
+        "補助金",
+        "BPH Migas"
+      ],
+      "publishAt": "2026-12-20T13:00:00+09:00",
+      "language": "ja",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/indonesia-cng-3kg-cylinder-replace-lpg-subsidy-2027-esdm.png"
+    },
+    {
+      "slug": "vietnam-quang-tri-sci-huong-viet-wind-farm-26mw-vestas-groundbreaking",
+      "title": "ベトナム・クアンチ省で26MWの風力発電所が着工 ベスタス製6基、2027年8月前の送電目指す",
+      "country": "ベトナム",
+      "category": "エネルギー・環境",
+      "articleType": "news",
+      "lead": "ベトナム中部クアンチ省で12月19日、出力26MWのSCIフオンヴィエト風力発電所が着工した。デンマークのベスタス製タービン6基を据え、2027年8月前の送電開始を目指す。省は2026年の発電量が前年比で約27%増える見通しで、風力の集積が進む。",
+      "summaryHtml": "<ul><li>SCIクアンチ社がクアンチ省フオンフン社で、出力26MWの風力発電所の着工式を12月19日に開いた。</li><li>タービンはベスタス製の6基（4.3MWが5基、4.5MWが1基）で、年間発電量は約8,242万kWhを見込む。</li><li>投資額はトゥオイチェーが約1兆3,890億ドン、ベトナムプラスが1兆3,000億ドン超と伝え、報道で差がある。</li><li>投資家は2027年8月より前の送電開始を約束し、工期は当初計画より4か月以上短いとされる。</li><li>クアンチ省の2026年の発電量は推計50億kWhで、前年から約27%増える。</li></ul>",
+      "bodyHtml": "<h3>ベスタス製6基、送電線7.4キロも新設</h3><p>ベトナム中部クアンチ省のフオンフン社（Hướng Phùng）で12月19日、SCIフオンヴィエト風力発電所（SCI Hướng Việt）の着工式が開かれた。主催はクアンチ省人民委員会と、事業主体のSCIクアンチ株式会社（SCI Quảng Trị JSC、SCIグループ傘下）。ベトナムの有力紙トゥオイチェー（Tuổi Trẻ）と国営通信系のベトナムプラス（VietnamPlus）が伝えた。</p><p>設計出力は26MWで、敷地は16.9ヘクタール。デンマークの風車大手ベスタス（Vestas）のタービン6基（4.3MW機5基、4.5MW機1基）を据え、年間約8,242万kWhの発電を見込む。発電所内に35/110kVの変電所（40MVA）を設け、約7.4キロの110kV送電線で近隣のフオンフン2風力発電所の設備につなぐ。</p><p>投資額は報道で差がある。トゥオイチェーは約1兆3,890億ドン（約85億円）、英語版は5,310万ドルと伝える一方、ベトナムプラスは1兆3,000億ドン超としている。ベトナムプラスによると、事業は2025年4月に投資方針の承認を、同年12月に投資家の承認を受けた。</p><h3>工期短縮と省の電源計画</h3><p>投資家は2027年8月より前の送電開始を約束した。トゥオイチェーによると、工期は用地の引き渡しから最長8か月で、当初計画より4か月以上短い。式典でクアンチ省人民委員会のレ・ヴァン・バオ副委員長（Lê Văn Bảo）は、省の2026年の発電量が推計50億kWhと前年から約27%増え、その大きな部分を風力が占めると述べた。トゥオイチェー英語版は、改定された第8次国家電力開発計画のもとで、省の総発電容量が2030年に1万3,000MWに達する見込みだとも伝えている。</p><p>着工地のフオンフン社には、接続先となるフオンフン2風力発電所がすでにあり、同じ地域に風力の設備が重なる形になる。出力26MWの中規模の案件でも変電所と送電線の新設を伴うため、系統への接続の速さが工期を左右するとみられる。</p><h3>日系企業への影響</h3><p>今回の案件に日系企業の関与は報じられていない。ただ、ベトナムでは製造業の顧客から再生可能エネルギーの調達を求める声が強く、北中部での電源の積み増しは、工場の電力の安定や再エネ電力の直接購入（DPPA）の選択肢の広がりにつながる可能性がある。送電設備や建設、保守の分野で日系企業の商機が広がるかも注目される。</p><p>一方、工期の短縮は用地の引き渡しが前提となる。約束どおり2027年8月前に送電できるかが、省の電源計画の実行力を測る一つの目安になりそうだ。</p>",
+      "dataFigure": "26MW",
+      "dataLabel": "SCIフオンヴィエト風力発電所の設計出力",
+      "dataSource": "トゥオイチェー、ベトナムプラス、2026年12月19日",
+      "sources": [
+        {
+          "name": "Tuổi Trẻ",
+          "title": "Khởi công nhà máy điện gió gần 1.400 tỉ đồng ở Quảng Trị, cam kết phát điện trước tháng 8-2027",
+          "url": "https://tuoitre.vn/khoi-cong-nha-may-dien-gio-gan-1400-ti-dong-o-quang-tri-cam-ket-phat-dien-truoc-thang-8-2027-100261219140327098.htm",
+          "date": "2026-12-19"
+        },
+        {
+          "name": "VietnamPlus",
+          "title": "Quảng Trị khởi công nhà máy điện gió vốn đầu tư hơn 1.300 tỷ đồng",
+          "url": "https://www.vietnamplus.vn/quang-tri-khoi-cong-nha-may-dien-gio-von-dau-tu-hon-1300-ty-dong-post1155592.vnp",
+          "date": "2026-12-19"
+        },
+        {
+          "name": "Tuoi Tre News",
+          "title": "Quang Tri breaks ground on $53mn Danish-turbine wind farm, targets power generation before August 2027",
+          "url": "https://news.tuoitre.vn/quang-tri-breaks-ground-on-53mn-danish-turbine-wind-farm-targets-power-generation-before-august-2027-103261219220759089.htm",
+          "date": "2026-12-19"
+        }
+      ],
+      "seoTitle": "クアンチ省で26MW風力発電所が着工",
+      "seoDescription": "ベトナム・クアンチ省で出力26MWのSCIフオンヴィエト風力発電所が12月19日に着工した。ベスタス製6基を据え、2027年8月前の送電開始を目指す。",
+      "tags": [
+        "ベトナム",
+        "クアンチ省",
+        "風力発電",
+        "SCIグループ",
+        "Vestas",
+        "第8次国家電力開発計画"
+      ],
+      "publishAt": "2026-12-20T12:50:00+09:00",
+      "language": "ja",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/vietnam-quang-tri-sci-huong-viet-wind-farm-26mw-vestas-groundbreaking.png"
+    },
+    {
+      "slug": "indonesia-danantara-lrt-city-full-refund-no-deduction-adhi-commuter-properti",
+      "title": "インドネシアのダナンタラ、LRTシティ購入者に控除なしの全額返金を表明 来週開始へ",
+      "country": "インドネシア",
+      "category": "不動産・インフラ",
+      "articleType": "news",
+      "lead": "インドネシアの国家投資機関ダナンタラは12月18日、未完成の住宅「LRTシティ」の購入者への返金を、税や違約補償を差し引かずに全額で来週から始めると表明した。開発会社の債権者の同意を取り付けたという。国営系開発の住宅を買った消費者の保護の行方として注目されていた。",
+      "summaryHtml": "<ul><li>ダナンタラのドニー・オスカリア最高執行責任者が12月18日、LRTシティの返金を控除なしの全額で来週始めると述べた。</li><li>従来案では、所得税2.5%、付加価値税11%、契約不履行の補償20%を差し引く内容だった。</li><li>開発に関わるアディ・チプタ・プラタマに借入金と社債の義務があり、債権者と社債権者の同意が必要だったが、承認が済んだと説明した。</li><li>購入者は返金か購入の継続かを選べ、開発会社ADCPの社長も12月19日に控除なしの返金を確認した。</li></ul>",
+      "bodyHtml": "<h3>控除案を撤回、全額返金へ</h3><p>インドネシアの国家投資機関ダナンタラ（BPI Danantara）のドニー・オスカリア最高執行責任者（Dony Oskaria）は12月18日、住宅・居住区域相と購入者が出席した会合で、住宅「LRTシティ」の購入者への返金を全額で、来週から始めると述べた。インドネシアの経済紙コンタン（Kontan）が伝えた。同氏は控除について「差し引きは一切ない」との趣旨を語った。</p><p>コンタンによると、これまでの案では、返金額から所得税2.5%、付加価値税（PPN）11%、契約不履行の補償20%を差し引くことになっていた。全額返金は、この控除案の対象とされた購入者にも適用される。税金などの義務はダナンタラ側が処理するという。購入者は返金を受けるか、購入を続けるかを選べる。</p><p>翌19日には、開発会社アディ・コミューター・プロパティ（PT Adhi Commuter Properti Tbk、ADCP）のダニエル・オンコウィジャヤ社長（Daniel Ongkowidjaja）も、控除なしで来週から返金すると述べた。ニュースサイトのデティック（detikProperti）が伝えた。ドニー氏は、返金を選ばない購入者に向けては建設を続ける考えも示した。</p><h3>遅れの背景は資金の構造</h3><p>コンタンによると、返金が遅れたのは、所有と資金の構造に複数の事業体が関わっていたためだ。開発に関わるアディ・チプタ・プラタマ（Adhi Cipta Pratama）には借入金と社債の義務があり、返金には社債権者と債権者の免除（ウェイバー）が必要だった。ドニー氏は承認が済み、貸し手が購入者への支払いに資金を回すことにも同意したと説明した。</p><p>デティックの12月12日の報道では、購入者の団体は返金を求める購入者を444人としていた。団体は、所得税・付加価値税・違約補償の控除を拒否していた。</p><h3>今後の焦点と企業への示唆</h3><p>今回の表明は約束の段階で、返金が実際に始まり、全員に行き渡るかは今後の確認が要る。税の扱いや資金の手当ての詳細も公表されていない。</p><p>国営企業を束ねるダナンタラが前面に出て、消費者の負担を避ける形で決着すれば、国営系の住宅開発への信頼の回復につながるとみられる。一方、債権者の免除を要した経緯は、国営系の開発事業の資金構造の複雑さを示す。現地で住宅や商業施設の開発に組む日系企業にとっては、相手先の資金構造や債権者との取り決めを確かめる重要性を示す事例といえそうだ。</p>",
+      "dataFigure": "控除なし",
+      "dataLabel": "LRTシティ購入者への返金の条件",
+      "dataSource": "ダナンタラのドニー最高執行責任者（Kontan が報道）、2026年12月18日",
+      "sources": [
+        {
+          "name": "Kontan",
+          "title": "Danantara Pastikan Refund Konsumen LRT City 100% Tanpa Potongan Pekan Depan",
+          "url": "https://industri.kontan.co.id/news/danantara-pastikan-refund-konsumen-lrt-city-100-tanpa-potongan-pekan-depan",
+          "date": "2026-12-18"
+        },
+        {
+          "name": "detikProperti",
+          "title": "ADCP Jamin Refund Korban LRT City Tidak Ada Potongan!",
+          "url": "https://www.detik.com/properti/berita/d-8804894/adcp-jamin-refund-korban-lrt-city-tidak-ada-potongan",
+          "date": "2026-12-19"
+        },
+        {
+          "name": "detikProperti",
+          "title": "444 Korban LRT City Meradang, Kini Ingin Mengadu Langsung ke Bos Danantara",
+          "url": "https://www.detik.com/properti/berita/d-8795301/444-korban-lrt-city-meradang-kini-ingin-mengadu-langsung-ke-bos-danantara",
+          "date": "2026-12-12"
+        }
+      ],
+      "seoTitle": "ダナンタラ、LRTシティを全額返金へ",
+      "seoDescription": "インドネシアのダナンタラは、未完成の住宅LRTシティの購入者に、税や違約補償を差し引かない全額返金を来週から始めると表明した。",
+      "tags": [
+        "インドネシア",
+        "ダナンタラ",
+        "Danantara",
+        "LRTシティ",
+        "Adhi Commuter Properti",
+        "住宅"
+      ],
+      "publishAt": "2026-12-20T12:40:00+09:00",
+      "language": "ja",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/indonesia-danantara-lrt-city-full-refund-no-deduction-adhi-commuter-properti.png"
+    },
     {
       "slug": "vietnam-tasco-acquires-coc-coc-vtii-lotus-digital-platform",
       "language": "ja",
@@ -38426,74 +38617,6 @@
       "publishAt": "2026-11-20T15:00:00+09:00",
       "language": "ja",
       "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/indonesia-balance-of-payments-q3-2026-surplus-current-account-0-5-percent.png"
-    },
-    {
-      "slug": "malaysia-gdp-q3-2026-5-5-percent-bnm",
-      "title": "マレーシアの7〜9月期GDPは5.5%増 速報値5.3%を上回る 輸出と投資が寄与",
-      "country": "マレーシア",
-      "category": "経済",
-      "articleType": "news",
-      "lead": "マレーシア中央銀行（Bank Negara Malaysia、BNM）は11月18日、7〜9月期の実質GDP成長率が前年同期比5.5%だったと発表した。統計局の速報値5.3%を上回った。家計支出、投資、技術関連の輸出が成長を支えたという。",
-      "summaryHtml": "<ul><li>BNMは11月18日、2026年7〜9月期のGDPが前年同期比5.5%増になったと発表した（Bernama、Malay Mail）。</li><li>成長の要因として、家計支出の持続、投資の増加、輸出の伸びを挙げた。輸出は電気・電子（E&E）と非E&Eの技術関連が支えたという（Bernama）。</li><li>The Starによると、統計局の速報値は5.3%。民間アナリストの事前予想は、HLIB Researchが5.5%、TA Researchが5.4〜5.6%だった。</li><li>サービス業は前年同期比5.9%増、製造業生産は7.8%増、鉱業生産は6.7%減と、The Starは月次指標を伝えていた。</li><li>リンギは19日朝、対ドルで4.1120/4.1175リンギ。BNMのアブドゥル・ラシード・ガファー総裁は、短期的には安定を保つとの見方を示した（The Malaysia Press）。</li></ul>",
-      "bodyHtml": "<h3>速報値を0.2ポイント上回る</h3><p>Bernamaによると、マレーシア中央銀行（Bank Negara Malaysia、BNM）は11月18日、2026年7〜9月期の実質GDP成長率を前年同期比5.5%と発表した。BNMは、家計支出が堅調に続いたこと、投資活動が活発になったこと、輸出がさらに強まったことを成長の要因に挙げ、輸出は電気・電子（E&E）と非E&Eの双方で技術関連が支えたとしている。The Starが17日に伝えたところでは、統計局（DOSM）の速報値は5.3%で、今回の5.5%はこれを0.2ポイント上回る。HLIB Researchは5.5%、TA Researchは5.4〜5.6%と事前に予想しており、結果はおおむね民間予想の範囲に収まった。なお、BernamaはBNMの説明として前年同期も5.3%だったと書いているが、この数字は速報値と同じで、今回開いた出典では前年同期の確報値を照合できていない。BNMと統計局の公式資料も開けなかったため、部門別や需要項目別の確報値は確認できていない。</p><h3>月次指標が示していた強さ</h3><p>The Starは、確報の前日に月次指標を整理していた。サービス業の出来高指数は前年同期比5.9%増で、前期と同じ伸びだった。製造業生産は7.8%増と、4〜6月期の7.4%増から加速した。輸出志向の業種は9.4%増だったとHLIB Researchは指摘している。一方、原油・天然ガスの生産減を受け、鉱業生産は6.7%減だった。製造業とサービス業が成長を支え、資源部門が足を引っ張る構図であり、BNMが挙げた技術関連の輸出の伸びとも整合する。2026年通期の成長率は、TA Researchが5.1%、財務省が4.8〜5.3%と見ており、同社は確報を受けて見直す方針だと伝えられている。5.5%が出たことで、通期の見通しは上方に修正される可能性があるとみられる。</p><h3>リンギの動きと見方</h3><p>リンギは19日午前8時の時点で、対ドルが4.1120/4.1175リンギと、前日終値の4.1130/4.1180リンギからわずかに上昇した。Bernamaは、GDPの上振れが相場の支えになったと伝えた。一方で、外部要因による市場心理の弱さは続いているとも書いている。Bank Muamalat Malaysiaのチーフエコノミスト、モハド・アフザニザム・アブドゥル・ラシード氏は、12月の米連邦公開市場委員会（FOMC）まで、リンギは圧力を受けて下落基調が続く可能性があるとの見方を示した。</p><p>BNMのアブドゥル・ラシード・ガファー総裁は18日の記者会見で、リンギは短期的には安定を保つとの見方を示した。国内経済の基礎的条件、外国直接投資（FDI）の流入、政府の構造改革が支えるとした。The Malaysia Pressによると、リンギは11月16日までの年初来で対ドル0.8%安、名目実効為替レートは0.5%安だった。HSBCのデータでは、2026年は対内直接投資が対外直接投資を上回っているという。今後の為替は、主に外部の動きに左右されるとBNMはみている。</p><h3>日系企業への視点</h3><p>マレーシアでE&Eや半導体関連の生産・輸出を手がける日系企業にとって、技術関連の輸出が成長の中心にある点は、受注の追い風になるとみられる。一方で、鉱業の減産が続く中、成長は特定の分野に偏りつつある。米国の通商政策や半導体規制など外部環境の変化が輸出に響く可能性もあり、今後は12月のFOMCとあわせ、通期成長率の見直しと、BNMが示す為替の見方が注目される。</p>",
-      "dataFigure": "5.5%",
-      "dataLabel": "7〜9月期の実質GDP成長率（前年同期比）",
-      "dataSource": "マレーシア中央銀行、2026年11月18日",
-      "chart": {
-        "bars": [
-          {
-            "label": "速報値",
-            "value": 5.3,
-            "display": "5.3%"
-          },
-          {
-            "label": "18日発表",
-            "value": 5.5,
-            "display": "5.5%"
-          }
-        ]
-      },
-      "sources": [
-        {
-          "name": "Bernama",
-          "title": "Stronger GDP Growth Lifts Ringgit Against US Dollar, Major Currencies",
-          "url": "https://www.bernama.com/en/market/news.php?id=2636450",
-          "date": "2026-11-19"
-        },
-        {
-          "name": "Malay Mail",
-          "title": "Ringgit gains ground against US dollar, major currencies after Malaysia posts 5.5pc GDP growth",
-          "url": "https://www.malaymail.com/news/money/2026/11/19/ringgit-gains-ground-against-us-dollar-major-currencies-after-malaysia-posts-55pc-gdp-growth/243838",
-          "date": "2026-11-19"
-        },
-        {
-          "name": "The Malaysia Press",
-          "title": "Ekonomi kukuh, ringgit dijangka stabil dalam jangka pendek: BNM",
-          "url": "https://themalaysiapress.com/2026/11/19/ekonomi-kukuh-ringgit-dijangka-stabil-dalam-jangka-pendek-bnm/",
-          "date": "2026-11-19"
-        },
-        {
-          "name": "The Star",
-          "title": "Growth outlook brightens ahead of third-quarter GDP",
-          "url": "https://www.thestar.com.my/business/business-news/2026/11/17/growth-outlook-brightens-ahead-of-third-quarter-gdp",
-          "date": "2026-11-17"
-        }
-      ],
-      "seoTitle": "マレーシア7〜9月期GDP5.5%増",
-      "seoDescription": "マレーシア中銀は7〜9月期の実質GDPを前年同期比5.5%増と発表。速報値5.3%を上回った。技術関連の輸出と投資が寄与し、リンギは小幅に上昇した。",
-      "tags": [
-        "マレーシア",
-        "GDP成長率",
-        "BNM",
-        "リンギ",
-        "E&E",
-        "アブドゥル・ラシード・ガファー",
-        "HLIB Research",
-        "TA Research"
-      ],
-      "publishAt": "2026-11-20T11:00:00+09:00",
-      "language": "ja",
-      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/malaysia-gdp-q3-2026-5-5-percent-bnm.png"
     }
   ]
 }
