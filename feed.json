@@ -1,7 +1,109 @@
 {
-  "generatedAt": "2026-12-20T13:35:25+09:00",
+  "generatedAt": "2026-12-20T15:30:31+09:00",
   "site": "東南アジア経済新聞",
   "articles": [
+    {
+      "slug": "singapore-hdb-two-room-flexi-7400-flats-2027-singles-application-rate-8-8",
+      "language": "ja",
+      "title": "シンガポールHDB、2027年に2部屋住宅7,400戸 単身者の倍率8.8倍は高止まりの見方",
+      "country": "シンガポール",
+      "category": "不動産・インフラ",
+      "articleType": "analysis",
+      "lead": "シンガポール住宅開発庁（HDB）は2027年に新築の公共住宅（BTO）約2万戸を売り出し、うち単身者や高齢者向けの2部屋住宅は過去最多の約7,400戸になる。ただ単身者の申込倍率は11月に8.8倍まで上がっており、不動産会社は供給が増えても倍率はすぐには下がらないとみる。",
+      "summaryHtml": "<ul><li>HDB は2027年に3回の販売でBTO約2万戸を売り出す。うち2部屋の「フレキシ」住宅は約7,400戸で、2015年の導入以来、年間で最多となる。</li><li>単身者の申込倍率（中央値）は、所得上限が月7,000ドルから8,000ドルに上がったことで、6月の7.8倍から11月に8.8倍へ上昇した。</li><li>2026年に売り出した2部屋フレキシは6,432戸で、発売総数1万9,608戸の32.8％だった。</li><li>2027年2月の販売では、ビシャンなど4事業で2部屋フレキシ1,500戸が出る。</li><li>チー・ホンタット国家開発相は、単身者の申込年齢（35歳）の引き下げは供給が増えてから時期を見て決めるとした。</li></ul>",
+      "bodyHtml": "<h3>供給は過去最多に</h3><p>シンガポール住宅開発庁（Housing &amp; Development Board、HDB）は12月上旬、2027年に3回の販売で新築の分譲公共住宅（BTO）約2万戸を売り出すと発表した。うち約3,800戸は待ち時間が短い住戸で、2部屋の「フレキシ（two-room Flexi）」住宅は約7,400戸と、2015年の導入以来で年間最多になる。チー・ホンタット（Chee Hong Tat）国家開発相は、2部屋フレキシが2027年のBTOの4割近くを占めると説明した。2026年の2部屋フレキシは6,432戸で、発売総数1万9,608戸の32.8％だった。</p><p>2027年2月の最初の販売では、BTO約4,300戸と、未販売住戸の販売（SBF）約5,000戸の計約9,300戸が出る。地元紙ストレーツ・タイムズ（The Straits Times）によると、このうち2部屋フレキシは、ビシャン、タンピネス、テンガー、トアパヨの4事業で1,500戸。ビシャン（シンミン）の事業では1,070戸のうち520戸と、半数近くを占める。</p><h3>単身者の競争は激しいまま</h3><p>需要は強い。チー氏によると、初めて住宅を買う単身者の申込倍率（中央値）は、6月の7.8倍から11月に8.8倍へ上がった。単身者の所得上限を月7,000シンガポールドルから8,000ドルに引き上げ、申込者が増えたためだ。1戸を9人近くが争った計算になる。3部屋以上を初めて買う家族の倍率は11月が2.7倍（6月は1.4倍）、全体では4.7倍（同3.2倍）だった。</p><p>ストレーツ・タイムズが12月20日に伝えた不動産会社の見方は、供給増でも倍率はすぐには下がらないというものだ。フットンズ・アジア（Huttons Asia）のリー・スーテック（Lee Sze Teck）氏は、需要を満たすには高い供給を数年続ける必要があるかもしれないと述べた。中古の2部屋住宅の価格は2020年4〜6月期から約6割上がり、平均36万5,000ドル（約4,490万円）を超える。11月の販売では、標準区分（Standard）の2部屋フレキシが補助金前で13万1,000〜24万5,000ドル（約1,611万〜3,014万円）、立地のよいプラス・プライム区分で20万8,000〜40万ドルだった。新築のBTOが単身者にとって割安な選択肢になっている。ERAシンガポール（ERA Singapore）のユージーン・リム（Eugene Lim）氏は、倍率は立地と価格によって事業ごとに分かれるとみる。</p><h3>年齢の引き下げは慎重に</h3><p>単身者がBTOに申し込める年齢は現在35歳以上で、政府は引き下げを検討している。チー氏は、まず2部屋フレキシの供給を増やす必要があり、先に年齢を下げると単身者どうしの競争が激しくなるとして、時期を慎重に見極める考えを示した。</p><p>2025年の世帯調査では、35〜39歳の男性の未婚の割合が24.4％と、2020年の22.6％から上がった。単身世帯の住宅需要は構造的に増えているとみられる。公共住宅に住めない駐在員には直接の影響は小さいが、BTOの競争が続けば中古公共住宅や民間の小型住宅の需要を支え、賃貸市場にも波及する可能性がある。2027年2月の販売の倍率が、最初の試金石として注目される。</p>",
+      "dataFigure": "7,400戸",
+      "dataLabel": "2027年に売り出す2部屋フレキシ住宅（過去最多）",
+      "dataSource": "シンガポール住宅開発庁（Mothership 経由）、2026年12月10日",
+      "chart": {
+        "bars": [
+          {
+            "label": "2026年",
+            "value": 6432,
+            "display": "6,432戸"
+          },
+          {
+            "label": "2027年",
+            "value": 7400,
+            "display": "約7,400戸"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "name": "The Straits Times",
+          "title": "Application rates for two-room flexi flats may not ease in short run despite record supply: Analysts",
+          "url": "https://www.straitstimes.com/singapore/housing/application-rates-for-two-room-flexi-flats-may-not-ease-in-short-run-despite-record-supply-analysts",
+          "date": "2026-12-20"
+        },
+        {
+          "name": "Mothership",
+          "title": "HDB to launch 20,000 BTO flats in 2027, with highest annual supply of 2-room Flexi flats to date",
+          "url": "https://mothership.sg/2026/12/hdb-launch-20000-bto-flats-2027/",
+          "date": "2026-12-10"
+        }
+      ],
+      "seoTitle": "シンガポールHDB、2部屋住宅7,400戸",
+      "seoDescription": "シンガポールHDBは2027年にBTO約2万戸を発売し、2部屋フレキシは過去最多の約7,400戸。単身者の倍率は11月に8.8倍へ上がり、不動産会社は高止まりを予想する。",
+      "tags": [
+        "シンガポール",
+        "HDB",
+        "BTO",
+        "公共住宅",
+        "2部屋フレキシ",
+        "Chee Hong Tat",
+        "単身者"
+      ],
+      "publishAt": "2026-12-20T16:50:00+09:00",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/singapore-hdb-two-room-flexi-7400-flats-2027-singles-application-rate-8-8.png"
+    },
+    {
+      "slug": "philippines-da-pork-import-ban-30-day-extension-farmgate-p140",
+      "language": "ja",
+      "title": "フィリピン農業省、豚肉の輸入停止を30日延長する方針 ルソンの販売価格は1kg140ペソ",
+      "country": "フィリピン",
+      "category": "貿易・物流",
+      "articleType": "news",
+      "lead": "フィリピン農業省は、11月に始めた60日間の豚肉の輸入停止を、さらに30日延ばす方向で命令案を詰めている。農家の販売価格が採算を下回ったままだからだ。食肉加工業者には2か月で9,000トンの輸入を例外として認める案もあり、まだ署名前で確定していない。",
+      "summaryHtml": "<ul><li>農業省は、豚肉の輸入停止（省令33号、60日間）を30日延長する方向で、命令案を最終調整している。長官は署名までは確定ではないとしている。</li><li>農家の販売価格（1kgあたり）は、ルソンで約140ペソ（約350円）、ビサヤで130〜140ペソ、ミンダナオで120〜130ペソと、採算の175ペソを下回る。</li><li>食肉加工業者には、2か月で9,000トン（月4,500トン）の輸入を例外として認める案がある。例外が無ければ在庫は2月に尽きる見込みという。</li><li>延長で輸入は約5万7,000トン減るとの長官の試算がある。月平均の輸入量は6万6,000トン。</li><li>農業省は、豚肉の輸入関税を枠内30％・枠外40％に戻すことも求めている。</li></ul>",
+      "bodyHtml": "<h3>輸入停止でも販売価格は戻らず</h3><p>フィリピン農業省（Department of Agriculture、DA）のフランシスコ・ティウ・ラウレル（Francisco Tiu Laurel Jr.）長官は、豚肉の輸入停止を30日延長する方針を示した。政府系通信社のフィリピン通信社（PNA）によると、農業省は12月18日、延長と加工業者向けの例外を盛り込んだ命令案を最終調整していると説明した。英字紙デイリー・トリビューン（Daily Tribune）は、長官がクリスマス前の発出を望んでいると伝えた。長官は英字紙フィリピン・スター（The Philippine Star）に対し、署名されるまでは確定ではないと述べている。</p><p>現在の輸入停止は、長官が11月7日に出した省令33号（Department Order 33）による60日間の措置である。対象は、生鮮・冷蔵・冷凍の枝肉、骨付きのハムや肩肉、内臓などに及ぶ。農業省のセーフガード（緊急輸入制限）の調査は、輸入の継続が国内の養豚業に大きな損害を与えたと認定していた。</p><p>ところが、農家の販売価格（庭先価格）は輸入停止で一時1kgあたり5〜10ペソ戻ったあと、再び下がった。PNA によると、現在の平均はルソンで約140ペソ（約350円）、ビサヤで130〜140ペソ、ミンダナオで120〜130ペソである。採算ラインは1kg175ペソ（約438円）、生産コストは150〜175ペソとされる。フィリピン・スターはルソンを140〜150ペソと伝えており、数字には幅がある。業界は200〜210ペソへの回復を望んでいるが、長官は、まずは全員が赤字を脱することが目標だと説明する。長官は「養豚業が生き残るにはもっと時間が必要だ」と語った。</p><h3>加工業者には限定的な輸入枠</h3><p>延長と同時に、食肉加工業者には2か月で9,000トン、月4,500トンの輸入を例外として認める案がある。加工業者は乳化させた加工品の原料に輸入豚肉を使っており、例外が無ければ業界の在庫は2月に尽きると農業省はみる。長官は例外を管理された限定的なものにするとしている。</p><p>トリビューンによると、長官は延長で輸入が約5万7,000トン減ると試算した。月平均の輸入量は6万6,000トンである。業者が輸入停止に乗じて小売価格を上げれば、輸入豚肉の価格上限を再び設ける可能性もある。長官は、農家の販売価格と小売価格の差が大きく、途中で利益を得ている者がいると指摘し、小売価格を上げずに農家の価格を戻すべきだとの考えを示した。農業省はこのほか、豚肉の輸入関税を枠内30％・枠外40％に戻すことも求めている。</p><h3>調達への影響</h3><p>輸入停止の延長は、輸入豚肉を使う外食や小売、加工業者の調達計画に直接響く。加工業者の例外枠は月4,500トンと、月平均の輸入量の1割にも満たない。食肉を扱う日系の外食・食品企業にとっても、調達先や価格の見直しを迫られる可能性があるとみられる。命令が正式に署名されるか、例外枠の配分がどう決まるかが注目される。</p>",
+      "dataFigure": "30日",
+      "dataLabel": "農業省が検討する豚肉の輸入停止の延長期間",
+      "dataSource": "フィリピン通信社（PNA）、2026年12月18日",
+      "sources": [
+        {
+          "name": "Philippine News Agency",
+          "title": "30-day extension for pork import ban eyed to help hog raisers – DA",
+          "url": "https://www.pna.gov.ph/article/30-day-extension-for-pork-import-ban-eyed-to-help-hog-raisers-da",
+          "date": "2026-12-18"
+        },
+        {
+          "name": "The Philippine Star",
+          "title": "DA eyes extension of pork import ban",
+          "url": "https://www.philstar.com/business/2026/12/18/2577508/da-eyes-extension-pork-import-ban",
+          "date": "2026-12-18"
+        },
+        {
+          "name": "Daily Tribune",
+          "title": "Hog industry woes drive extended pork import curbs",
+          "url": "https://tribune.net.ph/2026/12/17/hog-industry-woes-drive-extended-pork-import-curbs",
+          "date": "2026-12-17"
+        }
+      ],
+      "seoTitle": "フィリピン、豚肉の輸入停止を30日延長方針",
+      "seoDescription": "フィリピン農業省は、60日間の豚肉の輸入停止を30日延ばす命令案を調整中。ルソンの農家の販売価格は1kg140ペソで採算の175ペソを下回る。加工業者には9,000トンの例外枠を検討。",
+      "tags": [
+        "フィリピン",
+        "農業省",
+        "豚肉",
+        "輸入停止",
+        "Tiu Laurel",
+        "セーフガード",
+        "食肉加工"
+      ],
+      "publishAt": "2026-12-20T16:40:00+09:00",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/philippines-da-pork-import-ban-30-day-extension-farmgate-p140.png"
+    },
     {
       "slug": "philippines-megawide-deped-psip-iii-2680-classrooms-p27-8-billion",
       "language": "ja",
@@ -38584,128 +38686,6 @@
       "publishAt": "2026-11-20T19:00:00+09:00",
       "language": "ja",
       "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/vietnam-hai-phong-lach-huyen-terminals-9-12-psa-945-million-land-lease-nov-2026.png"
-    },
-    {
-      "slug": "singapore-mas-tokenised-bills-wholesale-cbdc-nov-2026",
-      "title": "シンガポール金融管理局、トークン化MAS債を発行 卸売CBDCで決済 1億Sドル、ディーラー5行参加",
-      "country": "シンガポール",
-      "category": "金融・市場",
-      "articleType": "news",
-      "lead": "シンガポール金融管理局（Monetary Authority of Singapore、MAS）は11月19日、分散型台帳上でトークン化したMAS債を発行し、卸売の中央銀行デジタル通貨（CBDC）で決済する試験に成功したと発表した。発行額は1億シンガポール・ドルで、MAS債の新たな発行手法を確かめた。",
-      "summaryHtml": "<ul><li>MASは11月19日、トークン化MAS債（4週間物）を発行したと発表した。発行日は11月6日、満期は12月4日（MAS）。</li><li>発行額は1億シンガポール・ドル（Sドル、約124億円）。応募は発行額の2倍超だった（MAS）。</li><li>入札には、プライマリー・ディーラー5行（DBS、HSBCのシンガポール支店、OCBC、スタンダードチャータード、UOB）が参加した（MAS）。</li><li>MASはネイティブ発行と呼ぶ方式を採った。債券を最初から分散型台帳だけに記録し、照合作業や仲介を省けるとしている（MAS）。</li><li>MASは今後、発行の拡大、参加機関の追加、担保管理への活用を進め、2027年の次の実証に参加機関を募る（MAS）。</li></ul>",
-      "bodyHtml": "<h3>債券を最初から台帳に記録する方式</h3><p>MASの発表によると、今回発行したのは4週間物のトークン化MAS債で、額面は1億Sドルである。発行日は11月6日、満期は12月4日。ドル換算はMAS発表になく、The Blockとcrypto.newsは約7,750万米ドルと伝えている。円換算は、この米ドル額に日銀が公表した11月19日17時時点の1ドル＝約159.7円をかけて約124億円とした。</p><p>MASが強調するのは発行の方法である。通常は従来型の債券として発行したあとでトークン化するが、今回はネイティブ発行として、債券を最初から分散型台帳だけに記録した。MASは、これで照合作業と仲介の必要がなくなるとしている。使った基盤は、MASが運営するシンガポール・ドルの試験ネットワークで、MASは今後これを「SG Digital Ledger」と改称するとしている。</p><h3>卸売CBDCでの決済、参加は大手5行</h3><p>試験ネットワークは、金融機関がトークン化した金融資産の決済を卸売CBDCで試せる環境である。MAS発表は卸売CBDCを細かく定義していないが、crypto.newsは、参加者が中央銀行発行のデジタル・シンガポール・ドルで支払ったと伝えている。この点はMAS発表にはなく、今回は確認できていない。入札に参加したのはDBS、HSBCのシンガポール支店、OCBC、スタンダードチャータード（Standard Chartered）のシンガポール拠点、UOBの5行で、いずれもMASのプライマリー・ディーラーである。MASによると、応募は発行額の2倍を超えた。crypto.newsは応募額が2億Sドルを超えたと書いたが、MAS発表に出ているのは2倍超までで、2億Sドルという金額はMAS発表では確認できない。</p><p>今回の試験は、2025年に実施した、卸売CBDCで決済する銀行間の翌日物貸出の実証に続くものである。MASのチア・デル・ジュン（Chia Der Jiun）専務は、今回の発行で新しい発行手法を試し、自前の分散型台帳の基盤を磨けたと述べた。さらに、トークン化MAS債は従来のMAS債を「補完する役割を果たし得る」との見方も示した。</p><h3>日系金融機関にとっての論点</h3><p>MASは次の段階として、トークン化MAS債の発行を拡大し、参加する金融機関を増やし、担保管理への活用も広げる方針である。関心のある金融機関や金融市場インフラに、2027年の次の実証への参加を呼びかけている。crypto.newsによると、シンガポール取引所（SGX）はMASと担保管理での活用を探る意向を示した。ただし、今回の入札に参加した5行に日系銀行は含まれていない。シンガポールで資金運用や決済業務を担う日系の金融機関や商社の財務部門にとっては、2027年の実証に参加できる枠組みが示されるかどうかが、今後の注目点になるとみられる。なお、MAS発表で確認できるのは、2027年が次の実証の時期だという点までで、発行拡大の具体的な時期や規模は示されていない。</p>",
-      "dataFigure": "S$1億",
-      "dataLabel": "トークン化MAS債（4週間物）の発行額",
-      "dataSource": "シンガポール金融管理局、2026年11月19日",
-      "sources": [
-        {
-          "name": "シンガポール金融管理局（MAS）",
-          "title": "MAS Announces Successful Issuance of Tokenised MAS Bills on the Singapore Dollar Test Network Using Wholesale Central Bank Digital Currency",
-          "url": "https://www.mas.gov.sg/news/media-releases/2026/mas-announces-successful-issuance-of-tokenised-mas-bills-on-the-singapore-dollar-test-network",
-          "date": "2026-11-19"
-        },
-        {
-          "name": "The Block",
-          "title": "Singapore's MAS issues $77 million in tokenized bills settled via CBDC",
-          "url": "https://theblock.co/news/web3/2026-11-19-singapores-mas-tokenized-bills-443562",
-          "date": "2026-11-19"
-        },
-        {
-          "name": "crypto.news",
-          "title": "Singapore's MAS issues $77.5M in tokenized bills using wholesale CBDC as expansion plans advance",
-          "url": "https://crypto.news/singapore-mas-tokenized-bills-wholesale-cbdc/",
-          "date": "2026-11-19"
-        },
-        {
-          "name": "日本銀行",
-          "title": "Foreign Exchange Rates (Nov 19, 2026)",
-          "url": "https://www.boj.or.jp/en/statistics/market/forex/fxdaily/fxlist/fx261119.pdf",
-          "date": "2026-11-19"
-        }
-      ],
-      "seoTitle": "MAS、トークン化MAS債1億Sドルを発行",
-      "seoDescription": "シンガポール金融管理局は卸売CBDCで決済するトークン化MAS債を発行。1億Sドルで、DBSなど5行が参加した。2027年の次の実証に参加機関を募る。",
-      "tags": [
-        "シンガポール",
-        "MAS",
-        "トークン化",
-        "卸売CBDC",
-        "SG Digital Ledger",
-        "チア・デル・ジュン",
-        "DBS",
-        "UOB"
-      ],
-      "publishAt": "2026-11-20T15:30:00+09:00",
-      "language": "ja",
-      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/singapore-mas-tokenised-bills-wholesale-cbdc-nov-2026.png"
-    },
-    {
-      "slug": "indonesia-balance-of-payments-q3-2026-surplus-current-account-0-5-percent",
-      "title": "インドネシア7〜9月期の経常赤字は20億ドルに縮小 GDP比0.5%、国際収支は黒字に転換",
-      "country": "インドネシア",
-      "category": "経済",
-      "articleType": "news",
-      "lead": "インドネシア銀行（中央銀行、Bank Indonesia、BI）は11月20日、2026年7〜9月期の国際収支が1億ドル（約160億円）の黒字になったと明らかにした。経常赤字はGDP比0.5%まで縮み、前期の3.4%から大きく改善した。",
-      "summaryHtml": "<ul><li>BIは2026年7〜9月期の国際収支が1億ドル（約160億円）の黒字になったと発表した。4〜6月期は9億ドル（約140億円）の赤字だった（Kontan）。</li><li>経常赤字は20億ドル（約3,200億円）でGDP比0.5%。4〜6月期は126億ドル（約2.0兆円）、同3.4%だった（Kontan）。</li><li>金融収支は21億ドル（約3,350億円）の黒字だが、前期より縮小した。証券投資は、国債への外国資金の流入が減って赤字になった（Kontan）。</li><li>9月末の外貨準備は1,463億ドル（約23.4兆円）。輸入の5.4か月分に当たり、国際的な目安の約3か月を上回る（Kontan）。</li><li>BIのデスリー・ダマヤンティ（Destry Damayanti）総裁は19日、通貨ルピアの動きを「重い課題」と述べた（Viva）。</li></ul>",
-      "bodyHtml": "<h3>経常赤字が前期の6分の1に縮小</h3><p>Kontanによると、BIは11月20日、2026年7〜9月期の国際収支（NPI）が1億ドルの黒字になったと明らかにした。4〜6月期は9億ドルの赤字で、赤字から黒字へ転じた。BIは主因を経常赤字の縮小としている。経常赤字は7〜9月期に20億ドル、GDP比0.5%で、4〜6月期の126億ドル（GDP比3.4%）から大幅に縮まった。なお、円換算は日銀が公表した11月19日17時時点の1ドル＝約159.7円で計算した。</p><p>BIの説明では、縮小の要因は4つある。商品の輸出価格が上がって非石油ガス分野の貿易黒字が増えたこと、石油・ガスの輸入が減って同分野の赤字が縮んだこと、外国人旅行者が増えてサービス収支の赤字が縮んだこと、海外への投資収益の支払いが減って第1次所得収支の赤字が縮んだことである。第2次所得収支は大きく変わらなかった。BI本体の公表資料は今回開けておらず、数字は広報担当の発言を伝えたKontanの記事による。</p><h3>金融収支は黒字を保つが、証券投資は資金が細る</h3><p>金融収支は21億ドルの黒字だった。4〜6月期より黒字幅は小さい。直接投資は黒字を保った。その他投資は、居住者が海外に置いていた現金や預金を引き揚げた結果、前期の赤字から黒字に変わった。一方、証券投資は赤字だった。世界の金融市場の不透明感が強まるなか、国内の国債への外国資金の流入が前期より減ったためだとBIは説明している。経常赤字が縮んだ分、資金調達の外国頼みは和らいだが、国債市場に入る外国資金は細っており、この点は引き続き注目される。</p><p>9月末の外貨準備は1,463億ドルだった。輸入の5.4か月分、政府の対外債務の返済を加えても5.2か月分に当たり、BIは国際的な適正水準の約3か月を上回るとしている。</p><h3>ルピア安は続く中での改善</h3><p>通貨ルピアは弱含みが続いている。Vivaによると、デスリー総裁は19日、ジャカルタでのCNBCインドネシアの金融フォーラムで、ルピアの対ドル相場が年初来8.47%下落したと説明し、為替の動きを「重い課題」と述べた。要因の一つに米国とイランの対立など地政学リスクを挙げた。ただし同記事は、下落幅を上期約5.7%、下期約1.6%とも伝えており、合計は8.47%と合わない。算出の基準が違う可能性があるが、記事では理由が示されていない。BIは11月18日に政策金利を6.00%へ引き上げており、Vivaも同じ水準を伝えている。</p><p>BIは今後の見通しとして、国際収支は良好な状態が続き、経常赤字は低水準にとどまり、金融収支は黒字が続くとみている。その根拠として、輸出の見通し、商品価格、国内の金融商品の魅力的な利回りを挙げた。ルピア安のなかでも対外収支が改善したことは、インドネシアで原材料や部品を輸入して生産する日系企業にとって、外貨調達面の不安を和らげる材料になるとみられる。ただし、外国資金の流入に左右される国債市場の動きは、為替の先行きを占ううえで引き続き注目される。</p>",
-      "dataFigure": "0.5%",
-      "dataLabel": "7〜9月期の経常赤字（GDP比）",
-      "dataSource": "インドネシア銀行、2026年11月20日",
-      "chart": {
-        "bars": [
-          {
-            "label": "4-6月",
-            "value": 3.4,
-            "display": "3.4%"
-          },
-          {
-            "label": "7-9月",
-            "value": 0.5,
-            "display": "0.5%"
-          }
-        ]
-      },
-      "sources": [
-        {
-          "name": "Kontan",
-          "title": "BI Catat NPI Surplus US$ 100 Juta, Cadangan Devisa Tembus US$ 146,3 Miliar",
-          "url": "https://nasional.kontan.co.id/news/bi-catat-npi-surplus-us-100-juta-cadangan-devisa-tembus-us-1463-miliar",
-          "date": "2026-11-20"
-        },
-        {
-          "name": "Kontan",
-          "title": "Defisit Transaksi Berjalan Indonesia Menyusut Jadi US$ 2 Miliar di Kuartal III 2026",
-          "url": "https://nasional.kontan.co.id/news/defisit-transaksi-berjalan-indonesia-menyusut-jadi-us-2-miliar-di-kuartal-iii-2026",
-          "date": "2026-11-20"
-        },
-        {
-          "name": "Viva",
-          "title": "Rupiah Anjlok 8,47 Persen Sepanjang 2026, Destry Damayanti Ungkap Biang Keroknya",
-          "url": "https://www.viva.co.id/bisnis/1944980-rupiah-anjlok-847-persen-sepanjang-2026-destry-damayanti-ungkap-biang-keroknya",
-          "date": "2026-11-20"
-        },
-        {
-          "name": "日本銀行",
-          "title": "Foreign Exchange Rates (Nov 19, 2026)",
-          "url": "https://www.boj.or.jp/en/statistics/market/forex/fxdaily/fxlist/fx261119.pdf",
-          "date": "2026-11-19"
-        }
-      ],
-      "seoTitle": "インドネシア経常赤字20億ドルに縮小",
-      "seoDescription": "インドネシア銀行は7〜9月期の国際収支が1億ドルの黒字になったと発表。経常赤字はGDP比0.5%に縮小し、外貨準備は1,463億ドルだった。",
-      "tags": [
-        "インドネシア",
-        "国際収支",
-        "経常赤字",
-        "インドネシア銀行",
-        "外貨準備",
-        "ルピア",
-        "デスリー・ダマヤンティ",
-        "BI Rate"
-      ],
-      "publishAt": "2026-11-20T15:00:00+09:00",
-      "language": "ja",
-      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/indonesia-balance-of-payments-q3-2026-surplus-current-account-0-5-percent.png"
     }
   ]
 }
