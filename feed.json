@@ -1,7 +1,176 @@
 {
-  "generatedAt": "2026-12-20T07:35:12+09:00",
+  "generatedAt": "2026-12-20T09:31:44+09:00",
   "site": "東南アジア経済新聞",
   "articles": [
+    {
+      "slug": "vietnam-tasco-acquires-coc-coc-vtii-lotus-digital-platform",
+      "language": "ja",
+      "title": "ベトナムのTasco、国産ブラウザのCốc CốcとVTIIを100%取得 技術子会社に集約",
+      "country": "ベトナム",
+      "category": "IT・スタートアップ",
+      "articleType": "news",
+      "lead": "ボルボ車の独占販売や自動料金収受のVETCを手がけるベトナムのTascoは、新設の技術子会社を通じて、国産ブラウザのCốc Cốcと、デジタル地図や車載OSを開発するVTIIの全株式を取得した。自動車と交通のデータを軸に、IT事業を一つの会社にまとめる。",
+      "summaryHtml": "<ul><li>Tasco（証券コードHUT）の子会社ロータス・デジタル・プラットフォーム（LDP）が、Cốc CốcとVTIIの全株式を取得した。取得額は明らかにしていない。</li><li>LDPは12月1日に設立され、資本金は7,500億ドン。TascoはVETCの株式を現物出資し、98.92%を持つ。</li><li>Cốc Cốcは2008年設立で、パソコンでは月間約1,400万人、スマートフォンでは月間約500万人が使う。</li><li>VTIIはデジタル地図、EV充電の相互接続、車載OSなどを開発する。</li><li>両社は従来のブランドと体制のまま事業を続け、データは会社ごとに管理する。</li></ul>",
+      "bodyHtml": "<h3>VETCと並ぶ技術事業の受け皿</h3><p>ベトナムの経済メディアのVnExpressとVnEconomyによると、Tasco（Công ty Cổ phần Tasco、証券コードHUT）は、子会社のロータス・デジタル・プラットフォーム（Công ty Cổ phần Lotus Digital Platform、LDP）を通じて、Cốc Cốc（Công ty Cổ phần Cốc Cốc）とVTII（Công ty cổ phần đầu tư công nghệ và đổi mới Việt）の全株式を取得したと発表した。取得の資金はTascoがLDPのために手当てした。取得額は両紙とも伝えていない。</p><p>VnEconomyによると、LDPは12月1日に設立され、VETCを含むTascoの技術事業を集める役割を担う。資本金は7,500億ドン（約46億円）で、TascoはVETCの株式7,419万株（7,419億ドン相当）を現物で出資し、98.92%を持つ。出資はLDPの登記から90日以内に終える。VETCは、ベトナムで最大のノンストップ型の自動料金収受システムを運営している。</p><h3>ブラウザとデジタル地図</h3><p>Cốc Cốcは2008年に設立され、ベトナムの利用者向けにブラウザと検索エンジンを開発してきた。VnEconomyによると利用者は約3,000万人で、パソコンでは月間約1,400万人、スマートフォンでは月間約500万人が使い、スマートフォンの利用者は年22〜25%伸びている。VTIIは、デジタル地図「Goong」、EV充電設備の相互接続、駐車場や燃料代の支払いといった交通関連のサービス、顧客データの基盤などを手がけ、元の車載OSと並行して動く車載OSも開発している。</p><p>両社はこれまでのブランド、人員、製品のまま事業を続け、顧客や取引先との契約も変えない。データは法令に従い会社ごとに分けて管理するという。LDPのローラ・グエン社長（Laura Nguyễn）は、当面は両社の安定した運営を優先し、慎重に連携を進めると述べた。</p><h3>車とデータを組み合わせる戦略</h3><p>Tascoはボルボのほか、リンク・アンド・コー（Lynk&amp;Co）や吉利（Geely）の車も販売し、保険や不動産、水道事業にも広がる。1〜9月の売上高は前年同期比24%増の24.5兆ドン（約1,495億円）、税引き後利益は6,000億ドン（約37億円）を超え、前年同期の約5倍となった。</p><p>料金収受のVETCが持つ車両と支払いの接点に、地図、充電、ブラウザの利用者基盤を組み合わせることで、運転者向けのサービスを広げる狙いがあるとみられる。ベトナムで車載機器やモビリティのサービスを手がける日系企業にとっては、現地の連携先や競争相手の顔ぶれが変わる可能性がある。各社の事業をどこまで統合し、収益に結びつけるかが注目される。</p>",
+      "dataFigure": "100%",
+      "dataLabel": "TascoのグループがCốc CốcとVTIIで取得した持ち分",
+      "dataSource": "Tasco の発表（VnExpress・VnEconomy が報道）、2026年12月18日",
+      "sources": [
+        {
+          "name": "VnExpress",
+          "title": "Nhà phân phối độc quyền xe Volvo mua lại Cốc Cốc",
+          "url": "https://vnexpress.net/nha-phan-phoi-doc-quyen-xe-volvo-mua-lai-coc-coc-5157610.html",
+          "date": "2026-12-18"
+        },
+        {
+          "name": "VnEconomy",
+          "title": "Tasco hoàn tất đầu tư vào Cốc Cốc và VTII",
+          "url": "https://vneconomy.vn/tasco-hoan-tat-dau-tu-vao-coc-coc-va-vtii.htm",
+          "date": "2026-12-18"
+        }
+      ],
+      "seoTitle": "ベトナムTasco、Cốc CốcとVTIIを買収",
+      "seoDescription": "ベトナムのTascoは技術子会社LDPを通じ、国産ブラウザのCốc Cốcと、デジタル地図や車載OSを開発するVTIIの全株式を取得した。料金収受のVETCと合わせ、IT事業を集約する。",
+      "tags": [
+        "ベトナム",
+        "Tasco",
+        "Cốc Cốc",
+        "VTII",
+        "VETC",
+        "Lotus Digital Platform",
+        "M&A"
+      ],
+      "publishAt": "2026-12-20T10:40:00+09:00",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/vietnam-tasco-acquires-coc-coc-vtii-lotus-digital-platform.png"
+    },
+    {
+      "slug": "indonesia-ojk-troubled-bank-recovery-period-two-years-pojk-22-23-2026",
+      "language": "ja",
+      "title": "インドネシアOJK、問題銀行の再建期間を最長2年に延長 新規則2本を公布",
+      "country": "インドネシア",
+      "category": "金融・市場",
+      "articleType": "news",
+      "lead": "インドネシア金融庁（OJK）は12月18日、問題を抱えた銀行が経営を立て直すための再建期間を、最長1年から最長2年に延ばす規則2本を公布したと発表した。預金保険機構（LPS）による資金の預け入れの手続きも定め、銀行の破綻処理の枠組みを整える。",
+      "summaryHtml": "<ul><li>OJKは、商業銀行向けのPOJK 22/2026と、地方銀行（BPR・BPRS）向けのPOJK 23/2026を公布した。</li><li>再建中の銀行の再建期間を、最長1年から最長2年に延ばした。</li><li>LPSによる銀行への資金の預け入れについて、申請書類、OJKによる実行可能性の審査、資本市場の規定の一部適用除外を定めた。</li><li>破綻処理の対象とする基準の見直しや、受け皿となる仲介銀行の規定の整備も盛り込んだ。</li><li>いずれも2026年の金融セクター開発強化法（P2SK法）の改正と、LPSの権限に関する政令に合わせたもの。</li></ul>",
+      "bodyHtml": "<h3>再建期間を2倍に</h3><p>インドネシア金融庁（Otoritas Jasa Keuangan、OJK）の発表と、経済メディアのカタダタ（Katadata）、英字紙ジャカルタ・グローブ（Jakarta Globe）の報道によると、OJKは銀行の監督と問題の処理に関する規則2本を公布した。商業銀行向けのPOJK 22/2026はPOJK 5/2024を、地方銀行（BPR）とイスラム地方銀行（BPRS）向けのPOJK 23/2026はPOJK 28/2023を改正するものである。</p><p>最大の変更は、OJKが「再建中の銀行」と位置づけた銀行の再建期間を、最長1年から最長2年に延ばした点だ。OJKは、問題の重さや財務状況、立て直しの見通しを踏まえつつ、銀行が再建策を実行する余地を広げると説明している。背景には、2023年の金融セクター開発強化法（P2SK法）を改正した2026年法律第4号で、再建期間の上限が2年に延びたことがある。</p><h3>預金保険機構の資金投入を手続き化</h3><p>新規則は、2026年政令第11号に合わせ、LPSが銀行に資金を預け入れる際の手続きも定めた。銀行がOJKに出す申請書類、OJKによる実行可能性の審査の手順、LPSの資金を受け入れる上場銀行について資本市場の規定の一部を適用しないことなどである。破綻処理の対象とする基準も見直したが、発表では具体的な中身は示していない。</p><p>このほか、破綻した銀行の資産や負債を引き継ぐ仲介銀行（Bank Perantara）について、イスラム事業部門の保有、原則承認、資産・負債の移転の規定を整えた。銀行の監督上の扱いを決める際、個別の事情に応じて異なる方針をとれる規定も加えた。OJKで銀行監督を統括するディアン・エディアナ・ラエ長官（Dian Ediana Rae）は、監督の質と問題処理の実効性を高める取り組みの一環だと述べた。</p><h3>銀行経営への影響</h3><p>再建期間が延びれば、資本や流動性に問題を抱えた銀行が、増資や事業の売却、他行との統合といった手を時間をかけて検討しやすくなるとみられる。受け皿の仲介銀行やLPSの資金投入の手順を明確にすることで、問題銀行の処理を円滑にし、金融システムの安定を保つ狙いがあるとみられる。OJKも、新しい枠組みで銀行業界の耐性と金融システムの安定を守り、銀行への社会の信頼を高めるとしている。</p><p>インドネシアで銀行と取引する日系企業や、現地の銀行に出資する日本の金融機関にとっても、問題銀行の処理の進め方は与信や取引先の管理に関わる。発表では規則の施行日は示されておらず、新しい枠組みの下でOJKとLPSが実際にどのように問題銀行を処理していくかが注目される。</p>",
+      "dataFigure": "最長2年",
+      "dataLabel": "インドネシアの問題銀行の再建期間（従来は最長1年）",
+      "dataSource": "インドネシア金融庁（OJK）、2026年12月18日",
+      "sources": [
+        {
+          "name": "Otoritas Jasa Keuangan（OJK）",
+          "title": "Siaran Pers: OJK Terbitkan Dua POJK Perkuat Pengawasan dan Penanganan Permasalahan Bank",
+          "url": "https://www.ojk.go.id/id/berita-dan-kegiatan/siaran-pers/Pages/OJK-Terbitkan-Dua-POJK-Perkuat-Pengawasan-dan-Penanganan-Permasalahan-Bank.aspx",
+          "date": "2026-12-18"
+        },
+        {
+          "name": "Katadata",
+          "title": "OJK Terbitkan Dua POJK Terbaru, Masa Penyehatan Bank Diperpanjang Jadi Dua Tahun",
+          "url": "https://katadata.co.id/finansial/bursa/6b24eb4d6641c/ojk-terbitkan-dua-pojk-terbaru-masa-penyehatan-bank-diperpanjang-jadi-dua-tahun",
+          "date": "2026-12-18"
+        },
+        {
+          "name": "Jakarta Globe",
+          "title": "OJK Doubles Bank Recovery Period to Two Years",
+          "url": "https://jakartaglobe.id/business/ojk-doubles-bank-recovery-period-to-two-years",
+          "date": "2026-12-18"
+        }
+      ],
+      "seoTitle": "インドネシアOJK、銀行の再建期間を2年に",
+      "seoDescription": "インドネシア金融庁（OJK）は問題銀行の再建期間を最長1年から最長2年に延ばす規則2本を公布。預金保険機構による資金の預け入れの手続きや仲介銀行の規定も整えた。",
+      "tags": [
+        "インドネシア",
+        "インドネシア金融庁",
+        "OJK",
+        "預金保険機構",
+        "LPS",
+        "P2SK法",
+        "銀行監督"
+      ],
+      "publishAt": "2026-12-20T10:30:00+09:00",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/indonesia-ojk-troubled-bank-recovery-period-two-years-pojk-22-23-2026.png"
+    },
+    {
+      "slug": "philippines-del-monte-pacific-strategic-investor-pledged-dmpi-shares",
+      "language": "ja",
+      "title": "デルモンテ・パシフィック、戦略投資家からの増資目指す 比子会社株74.5%は銀行の担保",
+      "country": "フィリピン",
+      "category": "企業・産業",
+      "articleType": "news",
+      "lead": "シンガポールとフィリピンに上場する食品大手デルモンテ・パシフィックが、資本不足の解消に向け、戦略投資家からの増資や融資の組み替えを進めると開示した。比国子会社の株式の74.5%を銀行に担保として差し入れており、再建策がまとまらなければ担保が処分されうると説明している。",
+      "summaryHtml": "<ul><li>デルモンテ・パシフィック（DMPL）は株主の質問への回答で、増資、新たな長期融資、既存融資の延長を柱とする再建計画を示した。</li><li>増資はできれば戦略投資家から受け、比国子会社デルモンテ・フィリピン（DMPI）の過半の持ち分と支配権は保つとしている。</li><li>DMPI株20.3億株（発行済み株式の74.5%）をBDOとBPIに担保として差し入れており、再建策が銀行に受け入れられなければ処分されうる。</li><li>資本不足の額は、フィルスターが10月末で5億6,960万ドル、デイリー・トリビューンが6億4,740万ドルと報じている。</li><li>自己資本をプラスに戻すには数年かかるとしている。</li></ul>",
+      "bodyHtml": "<h3>増資と融資の組み替えが柱</h3><p>フィリピンの英字紙フィルスター（Philstar）とデイリー・トリビューン（Daily Tribune）によると、シンガポールとフィリピンの取引所に上場するデルモンテ・パシフィック（Del Monte Pacific Ltd.、DMPL）は12月17日の開示で、株主の質問に答える形で資本と財務の立て直し策を示した。柱は、株式による資金調達、新たな長期借り入れ、グループの既存融資の延長と返済の組み替えの3つである。増資はできれば戦略投資家から受けたいとしている。</p><p>DMPLは比国の主力子会社デルモンテ・フィリピン（Del Monte Philippines Inc.、DMPI）の89.27%を持ち、残る10.73%はシー・ダイナー（Sea Diner）が持つ。再建策はDMPIへの出資比率を薄める可能性があるが、DMPLは過半の持ち分と支配権は保つ方針だ。開示では、十分な資本の注入が欠かせず、それがなければ資本不足が長く続くと述べている。</p><h3>担保株の処分リスク</h3><p>DMPLは、DMPI株20.3億株を比国の大手銀行BDOユニバンク（BDO Unibank）とバンク・オブ・ザ・フィリピン・アイランズ（BPI）に担保として差し入れている。DMPIの発行済み株式の74.5%、DMPLが持つDMPI株の83.5%にあたる。DMPLは、銀行が受け入れる再建策をまとめられず、期限の近い親会社の借り入れを延長できなければ、担保の株式が処分されうると説明した。</p><p>資本不足の額は報道で異なる。フィルスターは10月末で5億6,960万ドル（約911億円）とし、4月末から2,030万ドル改善したと報じた。デイリー・トリビューンは6億4,740万ドル（約1,036億円）と書いており、基準日は示していない。流動負債は流動資産を6億1,220万ドル上回り、主に地元の取引銀行からの回転融資による。トリビューンによると、1億5,690万ドルの優先株について、2027年1月31日までに決済の計画に合意するか、資金調達のための投資銀行を指名する必要がある。</p><h3>米国事業の失敗が尾を引く</h3><p>トリビューンによると、DMPLが2014年に16.75億ドルで買収した米国事業は、のちに7億1,130万ドルの評価損につながり、今年に入って複数の買い手に売られた。米国の破産手続きからの回収は見込んでいない。2026年4月期の売上高は13.5%増の8億9,610万ドルで、パイナップルの輸出と国内販売が伸びた。配当より債務の返済を優先し、最後の配当は2023年7月だった。</p><p>支配株主のカンポス家は2025年度と2026年度に資金を前貸ししたが、追加の支援の確約はまだ得ていないという。DMPLは多国間の開発金融機関と長期融資を協議し、取引銀行とは回転融資を長期の借り入れに切り替える交渉を続けている。比国の食品業界では、パイナップル事業を持つDMPIの株主構成が変わるかどうかが注目される。戦略投資家の名前や増資の規模は明らかにしておらず、自己資本の回復には数年かかるとみている。</p>",
+      "dataFigure": "74.5%",
+      "dataLabel": "銀行に担保として差し入れたデルモンテ・フィリピン株の比率（発行済み株式に対し）",
+      "dataSource": "デルモンテ・パシフィックの開示（Philstar・Daily Tribune が報道）、2026年12月17日",
+      "sources": [
+        {
+          "name": "Philstar",
+          "title": "Del Monte seeks equity recovery via capital, debt restructuring",
+          "url": "https://www.philstar.com/business/2026/12/19/2577705/del-monte-seeks-equity-recovery-capital-debt-restructuring",
+          "date": "2026-12-19"
+        },
+        {
+          "name": "Daily Tribune",
+          "title": "Del Monte banks on new investor for recovery",
+          "url": "https://tribune.net.ph/2026/12/18/del-monte-banks-on-new-investor-for-recovery",
+          "date": "2026-12-18"
+        }
+      ],
+      "seoTitle": "デルモンテ・パシフィック、増資で再建へ",
+      "seoDescription": "デルモンテ・パシフィックは戦略投資家からの増資と融資の組み替えで資本不足を解消する計画を開示。比子会社株の74.5%を銀行に担保として差し入れ、再建策がまとまらなければ処分されうる。",
+      "tags": [
+        "フィリピン",
+        "デルモンテ・パシフィック",
+        "Del Monte Pacific",
+        "デルモンテ・フィリピン",
+        "BDO",
+        "BPI",
+        "パイナップル"
+      ],
+      "publishAt": "2026-12-20T10:20:00+09:00",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/philippines-del-monte-pacific-strategic-investor-pledged-dmpi-shares.png"
+    },
+    {
+      "slug": "thailand-cpi-basket-464-items-review-bot-commerce-new-base-year-2029",
+      "language": "ja",
+      "title": "タイ中銀と商務省、CPIの464品目を見直し 2029年2月に新基準年の指数",
+      "country": "タイ",
+      "category": "経済",
+      "articleType": "news",
+      "lead": "タイ中央銀行と商務省などが、消費者物価指数（CPI）の採用品目464の見直しを進めている。ネット通販の価格や電気自動車（EV）の性能向上、家賃の変化を指数に映すのが狙いで、結果は2027年から段階的に公表し、新しい基準年の指数は2029年2月に出す。物価の測り方は金融政策の判断に直結する。",
+      "summaryHtml": "<ul><li>タイ中央銀行と商務省、財務省、国家経済社会開発評議会（NESDC）が、CPIの採用品目464の見直しを進めている。</li><li>ネット通販の価格、EVなど品質の変化の調整、家電、家賃の把握が主な論点で、結果は2027年から段階的に公表する。</li><li>商務省の貿易政策戦略局（TPSO）は2027年に品質調整のモデルを11品目で試し、国家統計局と家計支出調査を行う。</li><li>新しい基準年のCPIは2029年2月に公表する予定。</li><li>中銀と商務省はいずれも、物価の数字を上げ下げする意図はないと説明している。</li></ul>",
+      "bodyHtml": "<h3>ネット価格と品質の変化を映す</h3><p>英字紙ザ・ネーション（The Nation）によると、タイ中央銀行（Bank of Thailand）と3つの政府機関が、CPIの算出に使う464品目の財・サービスの見直しを進めている。CPIを作る商務省に、財務省と国家経済社会開発評議会（NESDC）が加わる。中銀で金融政策を担当するドン・ナコーンタップ補佐総裁（Don Nakornthab）は、いまの指数はネット通販で消費者が実際に払う価格を十分に捉えていないと述べた。</p><p>論点は、ネット通販の価格、品質の変化の調整、家電、家賃の4つである。ドン氏は、前年に30万バーツ（約141万円）だったEVが、今年は同じ価格で機能が上がった場合を例に挙げた。品質の向上を差し引くと、店頭の価格が変わらなくても指数の上では値下がりとして扱われうる。家賃は借り手が替わるときに上がることが多く、同じ物件を追う調査では上昇を取りこぼしやすいという。</p><h3>2029年2月に新しい基準年</h3><p>タイの通信社インフォクエスト（InfoQuest）によると、商務省の貿易政策戦略局（TPSO）のナンタポン・チラルートポン局長（นันทพงษ์ จิระเลิศพงษ์）は、中銀と作業部会を設けて協力しており、2026年11月に両機関の幹部が今後の改善を話し合ったと明らかにした。TPSOは毎月15万件を超える価格を集め、2024年からは大手小売15社と価格データを連携している。料理の宅配や配車アプリ、ホテル、航空運賃のネット価格も集めている。</p><p>2026年には、自動車の価格調査を市場の販売の約8割を占める車種に広げ、家賃の調査は5地域の6,928件と前年より約8割増やした。2027年には、品質の変化を価格から切り分けるヘドニック・モデルを、家賃、スマートフォン、パソコン、家電、自動車など11品目で試す。同じ年に国家統計局と家計支出の調査を行い、品目と支出の比重を改める。新しい基準年のCPIは2029年2月に公表する予定である。</p><h3>金利判断への影響</h3><p>物価の測り方は、中銀の金融政策委員会が金利を決める材料になる。ドン氏は、指数が物価を低く見せていれば利下げの必要は小さくなり、高く見せていれば逆になると述べた。一方で、見直しで物価が必ず高く出るわけではなく、下がる項目も上がる項目もあるとしている。TPSOの局長も、数字を上げ下げしたり、特定の政策に合わせたりする意図はないと強調した。</p><p>タイに進出する日系企業にとって、CPIは賃金の改定や価格交渉の目安にもなる。EVや家電に品質調整が入れば、これらの品目の物価は低めに出るとみられる。2027年から出る見直しの結果と、それが中銀の金利判断にどう反映されるかが注目される。</p>",
+      "dataFigure": "464品目",
+      "dataLabel": "見直しの対象となるタイのCPIの採用品目",
+      "dataSource": "The Nation、2026年12月18日",
+      "sources": [
+        {
+          "name": "The Nation",
+          "title": "BOT reviews 464-item CPI basket, findings due in 2027",
+          "url": "https://www.nationthailand.com/business/economy/40074768",
+          "date": "2026-12-18"
+        },
+        {
+          "name": "InfoQuest",
+          "title": "สนค.ผนึกธปท. เดินหน้าพัฒนาดัชนีเงินเฟ้อ เตรียมปรับปีฐานใหม่ใน ก.พ.72 เพิ่มความแม่นยำสะท้อนภาวะเศรษฐกิจ",
+          "url": "https://www.infoquest.co.th/2026/695687",
+          "date": "2026-12-19"
+        }
+      ],
+      "seoTitle": "タイ、CPI464品目を見直し 29年に新基準",
+      "seoDescription": "タイ中銀と商務省などがCPIの採用品目464を見直す。ネット価格やEVの品質調整、家賃を反映し、2027年から結果を段階的に公表、新基準年の指数は2029年2月に出す。",
+      "tags": [
+        "タイ",
+        "タイ中央銀行",
+        "商務省",
+        "消費者物価指数",
+        "CPI",
+        "貿易政策戦略局"
+      ],
+      "publishAt": "2026-12-20T10:10:00+09:00",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/thailand-cpi-basket-464-items-review-bot-commerce-new-base-year-2029.png"
+    },
     {
       "slug": "vietnam-mb-bank-raises-1-875-billion-usd-international-loans-2025-2026",
       "title": "ベトナムの軍隊商業銀行MB、海外32機関から11.75億ドル調達 2年で18.75億ドルに",
@@ -38325,88 +38494,6 @@
       "publishAt": "2026-11-20T11:00:00+09:00",
       "language": "ja",
       "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/malaysia-gdp-q3-2026-5-5-percent-bnm.png"
-    },
-    {
-      "slug": "vietnam-fb-market-sial-vietnam-2026-value-chain-processing-brand",
-      "title": "ベトナムの食品・飲料市場、東南アジアで有力 SIAL初開催、流通・小売が付加価値の5〜7割",
-      "country": "ベトナム",
-      "category": "消費・小売",
-      "articleType": "analysis",
-      "lead": "ベトナムで初めて開かれた食品見本市SIAL Vietnam 2026の主催側幹部が、同国を東南アジアで最も活発な食品・飲料市場の一つと評した。食品の付加価値は流通・小売が5〜7割を占め、加工とブランド化が課題として挙がった。",
-      "summaryHtml": "<ul><li>SIAL Vietnam 2026は、11月11〜14日にホーチミン市でVietnam Foodexpo 2026と並行して開かれた初のベトナム開催である（VnExpress、VietnamPlus）。</li><li>SIAL Network（ASEAN・インド）のマネージングディレクター、ヘンリー・タン氏（Henri Tan）は、ベトナムを東南アジアで最も活発な食品・飲料市場の一つと評した（同）。</li><li>応用経済情報研究所のディン・テー・ヒエン所長（Dinh The Hien）によると、食品サプライチェーンの付加価値は、原材料が5〜10%、流通・小売が50〜70%である（同）。</li><li>タン氏は、加工食品、袋入りスナック、調理済み食品、特殊飲料に機会があるとみる一方、ブランド力と国際的な品質基準の確保が課題だと述べた（同）。</li></ul>",
-      "bodyHtml": "<h3>輸出だけでは付加価値を取りきれない</h3><p>VnExpressとVietnamPlusは、ベトナム通信社（VNA）の配信記事として、SIAL Vietnam 2026の期間中に行われた発言を伝えた。SIAL Vietnam 2026は、11月11日から14日まで、ホーチミン市でVietnam Foodexpo 2026と並行して開かれた。ベトナムでの開催は初めてである。SIAL Networkのタン氏は、ベトナムがコーヒー、水産物、コメ、カシューナッツ、熱帯果実、香辛料の主要な供給国で、国内消費も伸びていると評し、東南アジアで最も活発な食品・飲料市場の一つだと述べた。同氏は、輸出を増やすだけでなく、加工、ブランド、流通を押さえたほうが付加価値を取り込みやすいとの見方も示した。</p><p>その裏付けとして、ディン氏は食品サプライチェーンの価値配分を示した。原材料は全体の5〜10%にとどまり、流通・小売が50〜70%を占めるという。数字は同氏による説明で、記事には算出の根拠や対象の年は書かれていない。農産物の生産国であることと、利益を得る位置にいることが一致しない点を示す数字といえる。</p><h3>コーヒー、チョコレートに見る高付加価値化</h3><p>ベトナム・コーヒー・ココア協会（VICOFA）のグエン・ナム・ハイ会長（Nguyen Nam Hai）は、今後5年間の優先課題として、世界のコーヒーのバリューチェーンの上位へ移ることを挙げた。数値目標は記事に示されていない。ベトナム産チョコレートのLegendary Chocolatierは、日本、韓国、シンガポール、カナダ、香港などに輸出し、北米と欧州の開拓を目指す。輸出先は、VnExpressの記事には台湾がなく、VietnamPlusの記事には台湾が含まれている。</p><h3>日系企業への示唆</h3><p>タン氏は、加工食品、袋入りスナック、調理済み食品、特殊飲料に機会があるとみる。同時に、知名度のあるブランドを育てることと、国際的な品質要件を満たすことが大きな課題だと指摘した。中小企業は、技術、認証、海外での流通に苦戦する可能性があるという。加工、品質管理、流通網は、日本の食品メーカーや商社、小売企業が経験を持つ分野とみられ、ベトナム企業との提携や出資の余地が生まれる可能性がある。ただし、今回の記事には市場規模や成長率の数字がなく、投資判断には別の統計で裏付ける必要がある。</p>",
-      "dataFigure": "50〜70%",
-      "dataLabel": "食品サプライチェーンの付加価値のうち流通・小売が占める割合",
-      "dataSource": "VNA配信（VnExpress、VietnamPlus）、2026年11月19日。ディン・テー・ヒエン氏の説明",
-      "sources": [
-        {
-          "name": "VnExpress International",
-          "title": "Vietnam seen as one of Southeast Asia's most dynamic F&B markets",
-          "url": "https://e.vnexpress.net/news/business/economy/vietnam-seen-as-one-of-southeast-asia-s-most-dynamic-f-b-markets-5146541.html",
-          "date": "2026-11-19"
-        },
-        {
-          "name": "VietnamPlus",
-          "title": "Vietnam seen as one of Southeast Asia's most dynamic F&B markets",
-          "url": "https://en.vietnamplus.vn/vietnam-seen-as-one-of-southeast-asias-most-dynamic-fb-markets-post355729.vnp",
-          "date": "2026-11-19"
-        }
-      ],
-      "seoTitle": "ベトナムの食品・飲料市場、SIAL初開催",
-      "seoDescription": "SIAL Vietnam 2026が初開催。主催側幹部はベトナムを東南アジアで最も活発な食品・飲料市場の一つと評した。付加価値は流通・小売が50〜70%を占め、加工とブランド化が課題。",
-      "tags": [
-        "ベトナム",
-        "SIAL Vietnam 2026",
-        "Vietnam Foodexpo",
-        "食品・飲料",
-        "コーヒー",
-        "VICOFA",
-        "Legendary Chocolatier"
-      ],
-      "publishAt": "2026-11-20T08:30:00+09:00",
-      "language": "ja",
-      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/vietnam-fb-market-sial-vietnam-2026-value-chain-processing-brand.png"
-    },
-    {
-      "slug": "thailand-loi-krathong-2026-domestic-trips-1-83-million-forecast",
-      "title": "タイ、ロイクラトン期間の国内旅行183万人と予測 観光収入60億バーツ、チェンマイ9割超予約済み",
-      "country": "タイ",
-      "category": "観光・航空",
-      "articleType": "news",
-      "lead": "タイ政府は、11月24日が満月にあたるロイクラトンの期間に、国内旅行が183万人（前年比6%増）、観光収入が約60億バーツ（約280億円）になると予測した。イーペンが開かれるチェンマイでは、客室の9割超がすでに埋まっている。",
-      "summaryHtml": "<ul><li>観光スポーツ省がタイ国政府観光庁（TAT）を通じて公表した予測で、ロイクラトン期間のタイ人による国内旅行は183万人、前年比6%増である（The Nation）。</li><li>観光収入は約60億バーツ（約280億円）で、前年比8%増の見込みである（同）。</li><li>チェンマイのイーペンは11月23〜25日に開かれ、客室の9割超が予約済みだ。空港の利用者は1日平均3万〜3万5,000人を見込み、一部の宿は1泊2万バーツ近く（約9万4,000円）になっている（同）。</li><li>満月の日は11月24日で、TATは15〜29日を中心に全国21の催しを紹介している。バンコク、スコータイ、チェンマイなどで開かれる（TAT）。</li></ul>",
-      "bodyHtml": "<h3>予測の中身</h3><p>The Nationは19日、観光スポーツ省がTATを通じて出したロイクラトンの予測を報じた。それによると、期間中のタイ人による国内旅行は183万人で、前年より6%増える。観光収入は約60億バーツで、8%増の見込みである。政府とTATはフェスティバル・エコノミーと呼ぶ戦略を掲げ、文化遺産を使って通年で人を呼べる観光地にする考えだ。11月5日のTATの発表は、この戦略を2027年に向けた365日の祝祭という方向性と位置づけているが、その発表には旅行者数や収入の予測は載っていない。予測の数字はThe Nationの報道によるものである。</p><h3>チェンマイは満室に近い</h3><p>最も需要が集まるのは北部チェンマイとみられる。同紙によると、イーペンは11月23日から25日まで開かれ、市内の客室の9割超がすでに予約された。チェンマイ国際空港は1日平均3万〜3万5,000人の利用を見込む。市内中心部やピン川沿いでは宿泊料が上がり、一部の宿は1泊で2万バーツ近くに達している。期間中にチェンマイ県内で動く消費は30億〜40億バーツ（約140億〜190億円）との推計もある。地元の事業者や観光団体は、プログラムをより多くの日数に広げるよう提案している。欧州や南米からの旅行者の比率が目立って高いことも、同紙は伝えている。</p><p>各地の催しは広がっている。TATによると、満月は24日で、期間は15日から29日を中心にする。バンコクはラタナコーシン地区の水路沿いで17〜29日に催しを開き、スコータイは15〜24日、ターク県は21〜24日に1,000基の灯籠流しの催しを開く。The Nationによると、アユタヤの祭りは21〜24日で、政府とTATは、タイのロイクラトンをユネスコの無形文化遺産の代表一覧表に推す考えも持っている。</p><h3>出張・駐在員への影響</h3><p>出張や駐在員の家族旅行では、24日前後に北部や古都のホテルが取りにくくなるとみられる。バンコクでも、17〜29日に水路沿いなどで催しが開かれるため、周辺で交通が混み合う可能性がある。祝祭の期間は国内の旅行需要が高まるため、ホテル、飲食、交通に関わる日系企業は、繁忙に備えた人員の手当てや仕入れの確認が必要になる。なお、今回の数字は政府の予測であり、実績は期間後に発表される数字で確かめる必要がある。</p><p>円換算は、本紙の直近の記事と同じ1バーツ＝約4.7円で算出した。</p>",
-      "dataFigure": "183万人",
-      "dataLabel": "ロイクラトン期間の国内旅行者数の予測（前年比6%増）",
-      "dataSource": "The Nation、2026年11月19日（観光スポーツ省・TATの予測）",
-      "sources": [
-        {
-          "name": "The Nation",
-          "title": "Thailand forecasts 1.83 million domestic trips during Loi Krathong",
-          "url": "https://www.nationthailand.com/business/economy/40073675",
-          "date": "2026-11-19"
-        },
-        {
-          "name": "タイ国政府観光庁（TAT）",
-          "title": "Loi Krathong 2026 lights up Thailand's rivers and historic cities",
-          "url": "https://www.tatnews.org/2026/11/loi-krathong-2026-lights-up-thailands-rivers-and-historic-cities/",
-          "date": "2026-11-05"
-        }
-      ],
-      "seoTitle": "タイのロイクラトン、国内旅行183万人予測",
-      "seoDescription": "タイ政府はロイクラトン期間の国内旅行を183万人、観光収入を約60億バーツと予測。チェンマイは9割超が予約済みで、24日が満月。出張・駐在員への影響を整理する。",
-      "tags": [
-        "タイ",
-        "ロイクラトン",
-        "イーペン",
-        "チェンマイ",
-        "TAT",
-        "観光スポーツ省",
-        "国内旅行"
-      ],
-      "publishAt": "2026-11-20T08:00:00+09:00",
-      "language": "ja",
-      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/thailand-loi-krathong-2026-domestic-trips-1-83-million-forecast.png"
     }
   ]
 }

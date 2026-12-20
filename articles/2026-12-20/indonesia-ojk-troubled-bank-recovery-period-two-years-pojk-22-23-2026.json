@@ -1,0 +1,47 @@
+{
+  "slug": "indonesia-ojk-troubled-bank-recovery-period-two-years-pojk-22-23-2026",
+  "language": "ja",
+  "title": "インドネシアOJK、問題銀行の再建期間を最長2年に延長 新規則2本を公布",
+  "country": "インドネシア",
+  "category": "金融・市場",
+  "articleType": "news",
+  "lead": "インドネシア金融庁（OJK）は12月18日、問題を抱えた銀行が経営を立て直すための再建期間を、最長1年から最長2年に延ばす規則2本を公布したと発表した。預金保険機構（LPS）による資金の預け入れの手続きも定め、銀行の破綻処理の枠組みを整える。",
+  "summaryHtml": "<ul><li>OJKは、商業銀行向けのPOJK 22/2026と、地方銀行（BPR・BPRS）向けのPOJK 23/2026を公布した。</li><li>再建中の銀行の再建期間を、最長1年から最長2年に延ばした。</li><li>LPSによる銀行への資金の預け入れについて、申請書類、OJKによる実行可能性の審査、資本市場の規定の一部適用除外を定めた。</li><li>破綻処理の対象とする基準の見直しや、受け皿となる仲介銀行の規定の整備も盛り込んだ。</li><li>いずれも2026年の金融セクター開発強化法（P2SK法）の改正と、LPSの権限に関する政令に合わせたもの。</li></ul>",
+  "bodyHtml": "<h3>再建期間を2倍に</h3><p>インドネシア金融庁（Otoritas Jasa Keuangan、OJK）の発表と、経済メディアのカタダタ（Katadata）、英字紙ジャカルタ・グローブ（Jakarta Globe）の報道によると、OJKは銀行の監督と問題の処理に関する規則2本を公布した。商業銀行向けのPOJK 22/2026はPOJK 5/2024を、地方銀行（BPR）とイスラム地方銀行（BPRS）向けのPOJK 23/2026はPOJK 28/2023を改正するものである。</p><p>最大の変更は、OJKが「再建中の銀行」と位置づけた銀行の再建期間を、最長1年から最長2年に延ばした点だ。OJKは、問題の重さや財務状況、立て直しの見通しを踏まえつつ、銀行が再建策を実行する余地を広げると説明している。背景には、2023年の金融セクター開発強化法（P2SK法）を改正した2026年法律第4号で、再建期間の上限が2年に延びたことがある。</p><h3>預金保険機構の資金投入を手続き化</h3><p>新規則は、2026年政令第11号に合わせ、LPSが銀行に資金を預け入れる際の手続きも定めた。銀行がOJKに出す申請書類、OJKによる実行可能性の審査の手順、LPSの資金を受け入れる上場銀行について資本市場の規定の一部を適用しないことなどである。破綻処理の対象とする基準も見直したが、発表では具体的な中身は示していない。</p><p>このほか、破綻した銀行の資産や負債を引き継ぐ仲介銀行（Bank Perantara）について、イスラム事業部門の保有、原則承認、資産・負債の移転の規定を整えた。銀行の監督上の扱いを決める際、個別の事情に応じて異なる方針をとれる規定も加えた。OJKで銀行監督を統括するディアン・エディアナ・ラエ長官（Dian Ediana Rae）は、監督の質と問題処理の実効性を高める取り組みの一環だと述べた。</p><h3>銀行経営への影響</h3><p>再建期間が延びれば、資本や流動性に問題を抱えた銀行が、増資や事業の売却、他行との統合といった手を時間をかけて検討しやすくなるとみられる。受け皿の仲介銀行やLPSの資金投入の手順を明確にすることで、問題銀行の処理を円滑にし、金融システムの安定を保つ狙いがあるとみられる。OJKも、新しい枠組みで銀行業界の耐性と金融システムの安定を守り、銀行への社会の信頼を高めるとしている。</p><p>インドネシアで銀行と取引する日系企業や、現地の銀行に出資する日本の金融機関にとっても、問題銀行の処理の進め方は与信や取引先の管理に関わる。発表では規則の施行日は示されておらず、新しい枠組みの下でOJKとLPSが実際にどのように問題銀行を処理していくかが注目される。</p>",
+  "dataFigure": "最長2年",
+  "dataLabel": "インドネシアの問題銀行の再建期間（従来は最長1年）",
+  "dataSource": "インドネシア金融庁（OJK）、2026年12月18日",
+  "sources": [
+    {
+      "name": "Otoritas Jasa Keuangan（OJK）",
+      "title": "Siaran Pers: OJK Terbitkan Dua POJK Perkuat Pengawasan dan Penanganan Permasalahan Bank",
+      "url": "https://www.ojk.go.id/id/berita-dan-kegiatan/siaran-pers/Pages/OJK-Terbitkan-Dua-POJK-Perkuat-Pengawasan-dan-Penanganan-Permasalahan-Bank.aspx",
+      "date": "2026-12-18"
+    },
+    {
+      "name": "Katadata",
+      "title": "OJK Terbitkan Dua POJK Terbaru, Masa Penyehatan Bank Diperpanjang Jadi Dua Tahun",
+      "url": "https://katadata.co.id/finansial/bursa/6b24eb4d6641c/ojk-terbitkan-dua-pojk-terbaru-masa-penyehatan-bank-diperpanjang-jadi-dua-tahun",
+      "date": "2026-12-18"
+    },
+    {
+      "name": "Jakarta Globe",
+      "title": "OJK Doubles Bank Recovery Period to Two Years",
+      "url": "https://jakartaglobe.id/business/ojk-doubles-bank-recovery-period-to-two-years",
+      "date": "2026-12-18"
+    }
+  ],
+  "seoTitle": "インドネシアOJK、銀行の再建期間を2年に",
+  "seoDescription": "インドネシア金融庁（OJK）は問題銀行の再建期間を最長1年から最長2年に延ばす規則2本を公布。預金保険機構による資金の預け入れの手続きや仲介銀行の規定も整えた。",
+  "tags": [
+    "インドネシア",
+    "インドネシア金融庁",
+    "OJK",
+    "預金保険機構",
+    "LPS",
+    "P2SK法",
+    "銀行監督"
+  ],
+  "publishAt": "2026-12-20T10:30:00+09:00",
+  "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/indonesia-ojk-troubled-bank-recovery-period-two-years-pojk-22-23-2026.png"
+}
