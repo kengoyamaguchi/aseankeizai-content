@@ -5,6 +5,7 @@ import { EntryMeta } from "@/components/ArticleList";
 import { DataBox } from "@/components/DataChart";
 import { Promo } from "@/components/Promo";
 import { Sidebar } from "@/components/Sidebar";
+import { ShareButtons } from "@/components/novel/ShareButtons";
 import { SubscribeForm } from "@/components/SubscribeForm";
 import { ViewBeacon } from "@/components/ViewBeacon";
 import { articleBySlug, categorySlug, countrySlug, recentSlugs, relatedArticles } from "@/lib/content";
@@ -177,6 +178,8 @@ export default async function ArticlePage({ params }: Props) {
               </li>
             ))}
           </ul>
+
+          <ShareButtons url={absoluteUrl(articlePath(a.slug))} text={`${a.title}｜${SITE_NAME}`} label="この記事を共有する" />
         </article>
 
         {related.length > 0 && (

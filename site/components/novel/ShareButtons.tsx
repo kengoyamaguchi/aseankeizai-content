@@ -2,8 +2,8 @@
 
 import { useState } from "react";
 
-/** 共有ボタン（話の最後のページ）。共有される URL はその話の1ページ目 */
-export function ShareButtons({ url, text }: { url: string; text: string }) {
+/** 共有ボタン。小説の話の最後のページと、記事ページの本文の下で使う */
+export function ShareButtons({ url, text, label = "この話を共有する" }: { url: string; text: string; label?: string }) {
   const [copied, setCopied] = useState(false);
   const u = encodeURIComponent(url);
   const t = encodeURIComponent(text);
@@ -15,7 +15,7 @@ export function ShareButtons({ url, text }: { url: string; text: string }) {
   ];
   return (
     <div className="novel-share">
-      <span className="novel-share-label">この話を共有する</span>
+      <span className="novel-share-label">{label}</span>
       {links.map((l) => (
         <a key={l.id} href={l.href} target="_blank" rel="noopener" data-novel-share={l.id}>{l.label}</a>
       ))}

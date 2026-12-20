@@ -99,6 +99,7 @@ export function SiteFooter() {
           <Link href="/privacy/">プライバシーポリシー</Link>
           <Link href="/contact/">お問い合わせ</Link>
           <Link href="/feed/">RSS</Link>
+          <a href="https://x.com/aseankeizai" target="_blank" rel="noopener">X</a>
         </p>
         <p>&copy; 2026 東南アジア経済新聞 ／ 運営：株式会社VRICreatives</p>
       </div>
