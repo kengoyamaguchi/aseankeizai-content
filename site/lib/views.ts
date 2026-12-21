@@ -30,16 +30,39 @@ export async function pipeline(cmds: Cmd[], cache?: { revalidate: number }) {
   return (await res.json()) as { result?: unknown; error?: string }[];
 }
 
-/** 1回の閲覧を記録する */
-export async function recordView(slug: string) {
+/** 1回の閲覧を記録する。src に "x" を渡すと、X から来た分を別にも数える */
+export async function recordView(slug: string, src?: string) {
   if (!viewsEnabled) return;
   const { day, hour } = jst(new Date());
-  await pipeline([
+  const cmds: Cmd[] = [
     ["ZINCRBY", `pv:h:${hour}`, 1, slug],
     ["EXPIRE", `pv:h:${hour}`, 26 * 3600],
     ["ZINCRBY", `pv:d:${day}`, 1, slug],
     ["EXPIRE", `pv:d:${day}`, 32 * 86400],
+  ];
+  // X の投稿が効いているかを見る唯一の手がかり。X API の無料枠では投稿の表示回数を読めないため、
+  // 記事リンクに付けた utm_source=x の着地をこちらで数える（app/api/x-post/route.ts の ?dry=1 で見られる）
+  if (src === "x") {
+    cmds.push(["ZINCRBY", `x:click:${day}`, 1, slug], ["EXPIRE", `x:click:${day}`, 40 * 86400]);
+  }
+  await pipeline(cmds);
+}
+
+/** 直近 n 日に X から来た閲覧の合計（多い順）。投稿の効き目を見るのに使う */
+export async function xClicks(days = 7): Promise<{ slug: string; clicks: number }[]> {
+  if (!viewsEnabled) return [];
+  const now = Date.now();
+  const keys = Array.from({ length: days }, (_, i) => `x:click:${jst(new Date(now - i * 86400_000)).day}`);
+  const dest = `x:click:tmp:${Math.floor(now / 3600_000)}`;
+  const res = await pipeline([
+    ["ZUNIONSTORE", dest, keys.length, ...keys],
+    ["EXPIRE", dest, 3600],
+    ["ZRANGE", dest, 0, 19, "REV", "WITHSCORES"],
   ]);
+  const flat = (res[2]?.result as string[] | null) ?? [];
+  const out: { slug: string; clicks: number }[] = [];
+  for (let i = 0; i + 1 < flat.length; i += 2) out.push({ slug: flat[i], clicks: Number(flat[i + 1]) });
+  return out;
 }
 
 export type RankWindow = "day" | "week" | "month";

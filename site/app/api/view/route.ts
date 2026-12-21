@@ -11,12 +11,13 @@ export async function POST(req: Request) {
   if (BOT.test(req.headers.get("user-agent") ?? "")) return new NextResponse(null, { status: 204 });
   const site = req.headers.get("sec-fetch-site");
   if (site && site !== "same-origin") return new NextResponse(null, { status: 204 });
-  const body = (await req.json().catch(() => null)) as { slug?: unknown } | null;
+  const body = (await req.json().catch(() => null)) as { slug?: unknown; src?: unknown } | null;
   const slug = typeof body?.slug === "string" ? body.slug.slice(0, 200) : "";
+  const src = body?.src === "x" ? "x" : undefined; // X の投稿から来た着地だけを別に数える
   const { article, state } = articleBySlug(slug);
   if (!article || state !== "visible") return new NextResponse(null, { status: 204 });
   try {
-    await recordView(article.slug);
+    await recordView(article.slug, src);
   } catch (e) {
     console.error("view:", e instanceof Error ? e.message : e);
   }

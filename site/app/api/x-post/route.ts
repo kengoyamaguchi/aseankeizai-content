@@ -1,6 +1,6 @@
 import { NextResponse } from "next/server";
 import { articlesPublishedBetween, type Article } from "@/lib/content";
-import { pipeline, viewsEnabled } from "@/lib/views";
+import { pipeline, viewsEnabled, xClicks } from "@/lib/views";
 import { composeLinkReply, composePost, postToX, xEnabled } from "@/lib/x";
 
 // Vercel Schedules から1日3回呼ばれ（vercel.json の schedules）、そのとき一番強い記事を1本だけ X に投稿する。
@@ -85,7 +85,8 @@ export async function POST(request: Request) {
 
   const text = composePost(pick);
   const reply = composeLinkReply(pick);
-  if (dry) return NextResponse.json({ dry, slug: pick.slug, score: score(pick), text, reply });
+  // ?dry=1 は投稿の下見のほか、直近7日に X から記事に来た数を見るのにも使う（投稿の効き目の唯一の手がかり）
+  if (dry) return NextResponse.json({ dry, slug: pick.slug, score: score(pick), text, reply, clicks7d: await xClicks(7) });
 
   let id: string;
   try {

@@ -47,6 +47,19 @@ WordPress への取り込み（`wp-import`）は2026年12月に止めました�
 1日1回の別の実行（`/japan-news`、手順は `.claude/commands/japan-news.md`）が `japan-news/YYYY-MM-DD/<slug>.json` に書き、`scripts/validate_japan_news.py` で検査する。形式は `schema/japan-news.schema.json`。日次の記事の実行では書かない。
 通常の記事と違い、ほかのメディアの記事は出典にせず、解説・評価は書かない。
 
+## X への投稿（別の仕組み）
+
+記事の X への投稿は、サイト側（`site/app/api/x-post/route.ts`）が Vercel Schedules から1日3回（7:50・12:40・21:20 JST）
+動いて出す。小説の投稿は `x-novel`（火・金 20:40）。**記事の実行（`/daily-run`）からは X に投稿しない。**
+投稿の作り方と、前の作り（1日15本・見出し＋リンク）をやめた理由は `site/lib/x.ts` の冒頭に書いてある。
+
+効き目の見方：X API の無料枠では投稿の表示回数を読めないため、記事リンクに付けた `utm_source=x` の着地を
+サイト側で数えている。`POST /api/x-post/?dry=1`（`CRON_SECRET` が要る）が、投稿の下見といっしょに
+直近7日に X から記事へ来た数（`clicks7d`）を返す。
+
+**週に1回、これを見て直す。** クリックが付いた記事の国・分野・見出しの型を見て、`route.ts` の `score()` の
+配点を変える。数が少ないうちは動かさない（数本の差で配点を変えると、かえって悪くなる）。
+
 ## 取得できないサイトの扱い
 
 | 状況 | 対応 |

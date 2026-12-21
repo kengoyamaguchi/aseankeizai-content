@@ -5,6 +5,13 @@ import { useEffect } from "react";
 /** 記事の閲覧を1回数える。同じタブで読み直しても、30分は数え直さない */
 export function ViewBeacon({ slug }: { slug: string }) {
   useEffect(() => {
+    // X の投稿からの着地を数える（記事リンクに utm_source=x が付いている）
+    let src: string | null = null;
+    try {
+      src = new URLSearchParams(location.search).get("utm_source");
+    } catch {
+      // 読めなくても閲覧は数える
+    }
     const key = `pv:${slug}`;
     try {
       const last = Number(sessionStorage.getItem(key) ?? 0);
@@ -16,7 +23,7 @@ export function ViewBeacon({ slug }: { slug: string }) {
     fetch("/api/view/", {
       method: "POST",
       headers: { "content-type": "application/json" },
-      body: JSON.stringify({ slug }),
+      body: JSON.stringify({ slug, ...(src === "x" ? { src } : {}) }),
       keepalive: true,
     }).catch(() => {});
   }, [slug]);
