@@ -266,6 +266,471 @@
     {
       "name": "JETRO（日本貿易振興機構）",
       "url": "https://www.jetro.go.jp/news/releases/"
+    },
+    {
+      "name": "日本製鉄",
+      "url": "https://www.nipponsteel.com/newsroom/news/",
+      "search": "一覧の日付がHTMLに無い（JavaScript描画）"
+    },
+    {
+      "name": "JFEホールディングス",
+      "url": "https://www.jfe-holdings.co.jp/release/"
+    },
+    {
+      "name": "住友化学",
+      "url": "https://www.sumitomo-chem.co.jp/news/"
+    },
+    {
+      "name": "三菱ケミカルグループ",
+      "url": "https://www.mcgc.com/ir/topics/index.html"
+    },
+    {
+      "name": "三井化学",
+      "url": "https://jp.mitsuichemicals.com/jp/release/index.htm",
+      "search": "403で取得不可"
+    },
+    {
+      "name": "東レ",
+      "url": "https://www.toray.co.jp/news/release/index.html",
+      "search": "一覧の日付がHTMLに無い（JavaScript描画）"
+    },
+    {
+      "name": "旭化成",
+      "url": "https://www.asahi-kasei.com/jp/news/",
+      "search": "一覧の日付がHTMLに無い（JavaScript描画）"
+    },
+    {
+      "name": "帝人",
+      "url": "https://www.teijin.co.jp/news/"
+    },
+    {
+      "name": "ブリヂストン",
+      "url": "https://www.bridgestone.co.jp/corporate/news/"
+    },
+    {
+      "name": "横浜ゴム",
+      "url": "https://www.y-yokohama.com/release/"
+    },
+    {
+      "name": "住友ゴム工業",
+      "url": "https://www.srigroup.co.jp/newsrelease/"
+    },
+    {
+      "name": "クボタ",
+      "url": "https://www.kubota.co.jp/newsroom/index.html"
+    },
+    {
+      "name": "ヤンマーホールディングス",
+      "url": "https://www.yanmar.com/jp/news/",
+      "search": "403で取得不可"
+    },
+    {
+      "name": "コマツ",
+      "url": "https://www.komatsu.jp/ja/newsroom"
+    },
+    {
+      "name": "日立建機",
+      "url": "https://www.hitachicm.com/global/jp/news/"
+    },
+    {
+      "name": "三菱重工業",
+      "url": "https://www.mhi.com/jp/news"
+    },
+    {
+      "name": "IHI",
+      "url": "https://www.ihi.co.jp/ir/news/"
+    },
+    {
+      "name": "川崎重工業",
+      "url": "https://www.khi.co.jp/pressrelease/"
+    },
+    {
+      "name": "三菱電機",
+      "url": "https://www.mitsubishielectric.co.jp/ja/newsroom/"
+    },
+    {
+      "name": "富士通",
+      "url": "https://global.fujitsu/ja-jp/newsroom",
+      "search": "429/404で取得不可"
+    },
+    {
+      "name": "NEC",
+      "url": "https://jpn.nec.com/press/index.html",
+      "search": "一覧がJavaScriptで描画（日付がHTMLに無い）"
+    },
+    {
+      "name": "キヤノン",
+      "url": "https://global.canon/ja/news/"
+    },
+    {
+      "name": "リコー",
+      "url": "https://jp.ricoh.com/release"
+    },
+    {
+      "name": "セイコーエプソン",
+      "url": "https://corporate.epson/ja/news/",
+      "search": "403で取得不可"
+    },
+    {
+      "name": "ソニーグループ",
+      "url": "https://www.sony.com/ja/SonyInfo/News/Press/",
+      "search": "403で取得不可"
+    },
+    {
+      "name": "シャープ",
+      "url": "https://corporate.jp.sharp/news/"
+    },
+    {
+      "name": "村田製作所",
+      "url": "https://corporate.murata.com/ja-jp/newsroom/news"
+    },
+    {
+      "name": "TDK",
+      "url": "https://www.tdk.com/ja/news_center/press/",
+      "search": "403で取得不可"
+    },
+    {
+      "name": "ミネベアミツミ",
+      "url": "https://www.minebeamitsumi.com/news/"
+    },
+    {
+      "name": "ニデック",
+      "url": "https://www.nidec.com/jp/corporate/news/"
+    },
+    {
+      "name": "京セラ",
+      "url": "https://www.kyocera.co.jp/newsroom/news/"
+    },
+    {
+      "name": "ルネサスエレクトロニクス",
+      "url": "https://www.renesas.com/ja/about/press-room"
+    },
+    {
+      "name": "アイシン",
+      "url": "https://www.aisin.com/jp/news/"
+    },
+    {
+      "name": "トヨタ紡織",
+      "url": "https://www.toyota-boshoku.com/jp/news/"
+    },
+    {
+      "name": "住友電気工業",
+      "url": "https://sumitomoelectric.com/pr-news-articles",
+      "search": "一覧がJavaScriptで描画（日付がHTMLに無い）"
+    },
+    {
+      "name": "古河電気工業",
+      "url": "https://www.furukawa.co.jp/release/"
+    },
+    {
+      "name": "矢崎総業",
+      "url": "https://www.yazaki-group.com/news/",
+      "search": "一覧に日付がHTMLに無い"
+    },
+    {
+      "name": "花王",
+      "url": "https://www.kao.com/jp/newsroom/",
+      "search": "一覧がJavaScriptで描画（日付がHTMLに無い）"
+    },
+    {
+      "name": "ユニ・チャーム",
+      "url": "https://www.unicharm.co.jp/ja/company/news/{year}.html"
+    },
+    {
+      "name": "資生堂",
+      "url": "https://corp.shiseido.com/jp/news/",
+      "search": "403で取得不可"
+    },
+    {
+      "name": "ライオン",
+      "url": "https://www.lion.co.jp/ja/news/"
+    },
+    {
+      "name": "ヤクルト本社",
+      "url": "https://www.yakult.co.jp/news/",
+      "search": "一覧に日付がHTMLに無い"
+    },
+    {
+      "name": "明治ホールディングス",
+      "url": "https://www.meiji.com/news/",
+      "search": "403で取得不可"
+    },
+    {
+      "name": "森永製菓",
+      "url": "https://www.morinaga.co.jp/company/newsrelease/"
+    },
+    {
+      "name": "日清製粉グループ本社",
+      "url": "https://www.nisshin.com/release/"
+    },
+    {
+      "name": "不二製油グループ本社",
+      "url": "https://www.fujioilholdings.com/news/"
+    },
+    {
+      "name": "キッコーマン",
+      "url": "https://www.kikkoman.co.jp/news/",
+      "search": "一覧がJavaScriptで描画"
+    },
+    {
+      "name": "ハウス食品グループ本社",
+      "url": "https://housefoods-group.com/newsrelease/"
+    },
+    {
+      "name": "カゴメ",
+      "url": "https://www.kagome.co.jp/company/news/{year}/"
+    },
+    {
+      "name": "伊藤園",
+      "url": "https://www.itoen.co.jp/news/",
+      "search": "一覧に日付がHTMLに無い"
+    },
+    {
+      "name": "日本ハム",
+      "url": "https://www.nipponham.co.jp/news/"
+    },
+    {
+      "name": "吉野家ホールディングス",
+      "url": "https://www.yoshinoya-holdings.com/press/",
+      "search": "一覧に日付がHTMLに無い"
+    },
+    {
+      "name": "トリドールホールディングス",
+      "url": "https://www.toridoll.com/news/?type=pr",
+      "search": "一覧がJavaScriptで描画（日付がHTMLに無い）"
+    },
+    {
+      "name": "良品計画",
+      "url": "https://ryohin-keikaku.jp/news/",
+      "search": "429で取得不可"
+    },
+    {
+      "name": "ローソン",
+      "url": "https://www.lawson.co.jp/company/news/"
+    },
+    {
+      "name": "ファミリーマート",
+      "url": "https://www.family.co.jp/company/news_releases.html"
+    },
+    {
+      "name": "ABCマート",
+      "url": "https://www.abc-mart.co.jp/ir/",
+      "search": "一覧ページを特定できず（IRのPDF中心）"
+    },
+    {
+      "name": "東急不動産ホールディングス",
+      "url": "https://www.tokyu-fudosan-hd.co.jp/news/",
+      "search": "一覧がJavaScriptで描画（日付がHTMLに無い）"
+    },
+    {
+      "name": "野村不動産ホールディングス",
+      "url": "https://www.nomura-re-hd.co.jp/news/",
+      "search": "一覧に日付がHTMLに無い"
+    },
+    {
+      "name": "住友林業",
+      "url": "https://sfc.jp/information/ir/news/"
+    },
+    {
+      "name": "積水ハウス",
+      "url": "https://www.sekisuihouse.co.jp/company/newsroom/"
+    },
+    {
+      "name": "大和ハウス工業",
+      "url": "https://www.daiwahouse.co.jp/release/",
+      "search": "一覧がJavaScriptで描画"
+    },
+    {
+      "name": "竹中工務店",
+      "url": "https://www.takenaka.co.jp/news/",
+      "search": "一覧がJavaScriptで描画（日付がHTMLに無い）"
+    },
+    {
+      "name": "日揮ホールディングス",
+      "url": "https://www.jgc.com/jp/news/"
+    },
+    {
+      "name": "千代田化工建設",
+      "url": "https://www.chiyodacorp.com/jp/news/"
+    },
+    {
+      "name": "東洋エンジニアリング",
+      "url": "https://www.toyo-eng.com/jp/ja/company/news/",
+      "search": "一覧がJavaScriptで描画"
+    },
+    {
+      "name": "オリックス",
+      "url": "https://www.orix.co.jp/grp/company/newsroom/",
+      "search": "一覧がJavaScriptで描画（日付がHTMLに無い）"
+    },
+    {
+      "name": "SBIホールディングス",
+      "url": "https://www.sbigroup.co.jp/news/",
+      "search": "RSSが古く（2024年止まり）一覧は403"
+    },
+    {
+      "name": "野村ホールディングス",
+      "url": "https://www.nomuraholdings.com/jp/news/"
+    },
+    {
+      "name": "大和証券グループ本社",
+      "url": "https://www.daiwa-grp.jp/update/"
+    },
+    {
+      "name": "りそなホールディングス",
+      "url": "https://www.resona-gr.co.jp/holdings/news/",
+      "search": "403で取得不可"
+    },
+    {
+      "name": "SOMPOホールディングス",
+      "url": "https://www.sompo-hd.com/news/"
+    },
+    {
+      "name": "MS&ADインシュアランスグループHD",
+      "url": "https://www.ms-ad-hd.com/ja/news.html"
+    },
+    {
+      "name": "JR東日本",
+      "url": "https://www.jreast.co.jp/press/",
+      "search": "403で取得不可"
+    },
+    {
+      "name": "JR西日本",
+      "url": "https://www.westjr.co.jp/press/"
+    },
+    {
+      "name": "日本郵政",
+      "url": "https://www.japanpost.jp/news/pressrelease",
+      "search": "一覧に日付がHTMLに無い／URL不安定"
+    },
+    {
+      "name": "郵船ロジスティクス",
+      "url": "https://www.yusen-logistics.com/jp/news/",
+      "search": "一覧がJavaScriptで描画"
+    },
+    {
+      "name": "上組",
+      "url": "https://www.kamigumi.co.jp/news/"
+    },
+    {
+      "name": "セコム",
+      "url": "https://www.secom.co.jp/news/"
+    },
+    {
+      "name": "パソナグループ",
+      "url": "https://www.pasonagroup.co.jp/news/"
+    },
+    {
+      "name": "リクルートホールディングス",
+      "url": "https://recruit-holdings.com/ja/newsroom/"
+    },
+    {
+      "name": "パーソルホールディングス",
+      "url": "https://www.persol-group.co.jp/news/"
+    },
+    {
+      "name": "電通グループ",
+      "url": "https://www.group.dentsu.com/jp/news/release/"
+    },
+    {
+      "name": "博報堂DYホールディングス",
+      "url": "https://www.hakuhodody-holdings.co.jp/news/",
+      "search": "一覧に日付がHTMLに無い"
+    },
+    {
+      "name": "富士フイルムホールディングス",
+      "url": "https://holdings.fujifilm.com/ja/news"
+    },
+    {
+      "name": "オリンパス",
+      "url": "https://www.olympus.co.jp/news/"
+    },
+    {
+      "name": "テルモ",
+      "url": "https://www.terumo.co.jp/newsrelease/",
+      "search": "403で取得不可"
+    },
+    {
+      "name": "シスメックス",
+      "url": "https://www.sysmex.co.jp/news/",
+      "search": "一覧に日付がHTMLに無い"
+    },
+    {
+      "name": "武田薬品工業",
+      "url": "https://www.takeda.com/jp/newsroom/newsreleases/",
+      "search": "一覧がJavaScriptで描画／404"
+    },
+    {
+      "name": "大塚ホールディングス",
+      "url": "https://www.otsuka.com/jp/group_news/index.php"
+    },
+    {
+      "name": "エーザイ",
+      "url": "https://www.eisai.co.jp/news/"
+    },
+    {
+      "name": "中部電力",
+      "url": "https://www.chuden.co.jp/corporate/publicity/pub_release/"
+    },
+    {
+      "name": "東京電力ホールディングス",
+      "url": "https://www.tepco.co.jp/press/release/index-j.html"
+    },
+    {
+      "name": "東北電力",
+      "url": "https://www.tohoku-epco.co.jp/news/"
+    },
+    {
+      "name": "九州電力",
+      "url": "https://www.kyuden.co.jp/press/{year}.html",
+      "rss": "https://www.kyuden.co.jp/rss/news.xml"
+    },
+    {
+      "name": "住友不動産",
+      "url": "https://www.sumitomo-rd.co.jp/news/"
+    },
+    {
+      "name": "NTTデータグループ",
+      "url": "https://www.nttdata.com/jp/ja/news/"
+    },
+    {
+      "name": "伊藤忠テクノソリューションズ",
+      "url": "https://www.ctc-g.co.jp/news/release/"
+    },
+    {
+      "name": "日本取引所グループ",
+      "url": "https://www.jpx.co.jp/corporate/news/news-releases/index.html",
+      "search": "一覧に年付きの日付が無い"
+    },
+    {
+      "name": "国際協力銀行（JBIC）",
+      "url": "https://www.jbic.go.jp/ja/information/press/"
+    },
+    {
+      "name": "日本貿易保険（NEXI）",
+      "url": "https://www.nexi.go.jp/topics/index.html"
+    },
+    {
+      "name": "観光庁",
+      "url": "https://www.mlit.go.jp/kankocho/news.html",
+      "search": "一覧に年付きの日付が無い"
+    },
+    {
+      "name": "日本政府観光局（JNTO）",
+      "url": "https://www.jnto.go.jp/news/",
+      "rss": "https://www.jnto.go.jp/news/rss.xml"
+    },
+    {
+      "name": "出入国在留管理庁",
+      "url": "https://www.moj.go.jp/isa/index.html"
+    },
+    {
+      "name": "経済産業省",
+      "url": "https://www.meti.go.jp/press/index.html"
+    },
+    {
+      "name": "外務省",
+      "url": "https://www.mofa.go.jp/mofaj/press/release/index.html"
     }
   ]
 }

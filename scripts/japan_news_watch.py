@@ -84,6 +84,7 @@ def fetch(url: str) -> str:
 
 
 def find_date(text: str) -> dt.date | None:
+    text = re.sub(r"令和\s*(\d{1,2}|元)\s*年", lambda m: f"{2018 + (1 if m.group(1) == '元' else int(m.group(1)))}年", text)
     for pat in DATE_PATTERNS:
         for m in pat.finditer(text):
             y, mo, d = map(int, m.groups())
