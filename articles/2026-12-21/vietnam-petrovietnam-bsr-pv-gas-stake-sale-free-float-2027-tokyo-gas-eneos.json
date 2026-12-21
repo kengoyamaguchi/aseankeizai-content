@@ -1,0 +1,60 @@
+{
+  "slug": "vietnam-petrovietnam-bsr-pv-gas-stake-sale-free-float-2027-tokyo-gas-eneos",
+  "title": "ペトロベトナム、BSRとPVガスの株売却へ 流通株10%要件で2027年に入札",
+  "country": "ベトナム",
+  "category": "企業・産業",
+  "articleType": "news",
+  "lead": "ベトナム国営石油ガスグループ（ペトロベトナム）が、上場子会社の製油会社BSRとガス大手PVガスの株式を売る準備を進めている。公開会社に流通株10%以上を求める法律の要件を満たすためで、証券会社ビエットキャップはBSRの入札が早ければ2027年1〜3月にもあるとみる。PVガスの戦略投資家の候補には東京ガスとENEOS Xploraの名が挙がる。",
+  "summaryHtml": "<ul><li>2025年1月施行の法律56/2024/QH15は、議決権株の10%以上を大株主以外の投資家100人以上が持つよう求めている。</li><li>BSRの大株主以外の持ち分は7.87%、PVガスは4.24%で、いずれも要件に届かない。</li><li>ペトロベトナムはBSR株を少なくとも約2.13%、PVガス株を約5.76%売り、持ち分を約90%に下げる必要がある。</li><li>ビエットキャップは、BSRの入札が2027年1〜3月、PVガスが7〜9月になるとみている。</li><li>PVガスの戦略投資家の候補として、東京ガス、ENEOS Xplora、ペトロナスが挙がっている。</li></ul>",
+  "bodyHtml": "<h3>流通株の要件が売却を迫る</h3><p>ベトナムの英字経済紙ザ・インベスター（The Investor）は12月19日、国営のベトナム石油ガスグループ（Petrovietnam、PVN）が、傘下の上場2社の株式売却を進めるとの見通しを伝えた。対象は、中部ズンクアット製油所を運営するBSR（Petrovietnam Refining and Petrochemical Corporation）と、ガス事業のPVガス（PetroVietnam Gas、証券コードGAS）だ。</p><p>きっかけは2025年1月1日に施行された法律56/2024/QH15だ。公開会社は議決権株の10%以上を、大株主ではない100人以上の投資家が持たなければならない。違反を正すための猶予は1年とされる。同紙によると、BSRとPVガスはいずれも株主名簿の時点で要件に届いていない。</p><h3>BSRは来春、PVガスは来夏が期限</h3><p>同紙が引く証券会社ビエットキャップ（Vietcap）の分析によると、BSRで大株主以外が持つ株は2026年3月11日時点で7.87%にとどまる。PVNは少なくとも約2.13%を売り、持ち分を約90%に下げる必要があり、期限は2027年3月となる。PVガスは8月14日時点で4.24%しかなく、約5.76%の売却が必要で、期限は2027年8月だ。</p><p>ビエットキャップは、BSRの株式入札が早ければ2027年1〜3月にホーチミン証券取引所（HoSE）で行われ、PVガスは7〜9月になるとみる。同紙によると、評価機関AASCが12月31日までにBSR株の入札の開始価格を決める予定だ。ベトナムの証券会社DNSEも10月、PVNが選んだ助言会社がBSRの評価を12月31日までに終え、その後に公開入札で売る計画だと伝えていた。PVNは2026〜2030年に約292億ドル（約4.71兆円）の投資を必要としており、2021〜2025年の4.8倍にあたる。ビエットキャップは、PVNの持ち分が2035年までにBSRで約51%、PVガスで約65%まで下がる可能性があるとしている。</p><h3>日系エネルギー企業の名も</h3><p>同紙によると、BSRの戦略投資家の候補にはサウジアラムコ、シェブロン、ビトルが、PVガスには東京ガス、ENEOS Xplora、マレーシアのペトロナスが挙がっている。PVガスは国内の液化石油ガス（LPG）卸売市場の約7割を握る。ズンクアット製油所の拡張には約60億ドル（約9,680億円）が見込まれている。</p><p>今回の見通しは証券会社の分析にもとづくもので、PVNや両社が日程や売却の規模を正式に発表したわけではない。ただ、売却の期限は法律で決まっている。どの段階で戦略投資家が加わるのか、日系企業がどう関わるのかが注目される。国有企業の持ち分を減らす流れが進めば、ベトナムのエネルギー分野で外資が出資できる余地が広がるとみられる。</p>",
+  "dataFigure": "10%",
+  "dataLabel": "公開会社に求められる流通株（大株主以外の持ち分）の下限",
+  "dataSource": "The Investor、2026年12月19日",
+  "chart": {
+    "bars": [
+      {
+        "label": "BSR",
+        "value": 7.87,
+        "display": "7.87%"
+      },
+      {
+        "label": "PVガス",
+        "value": 4.24,
+        "display": "4.24%"
+      },
+      {
+        "label": "要件",
+        "value": 10,
+        "display": "10%"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "name": "The Investor",
+      "title": "Petrovietnam stake sales in BSR, PV Gas expected to advance",
+      "url": "https://theinvestor.vn/petrovietnam-stake-sales-in-bsr-pv-gas-expected-to-advance-d20729.html",
+      "date": "2026-12-19"
+    },
+    {
+      "name": "DNSE",
+      "title": "BSR dự kiến thoái vốn nhà nước đầu năm 2027",
+      "url": "https://www.dnse.com.vn/senses/tin-tuc/bsr-du-kien-thoai-von-nha-nuoc-dau-nam-2027-35288528?from=BSR",
+      "date": "2026-10-16"
+    }
+  ],
+  "seoTitle": "ペトロベトナム、BSRとPVガス株売却へ",
+  "seoDescription": "ペトロベトナムが製油会社BSRとPVガスの株を売る準備を進める。流通株10%の法的要件を満たすためで、BSRの入札は2027年1〜3月の見通し。PVガスの候補に東京ガスとENEOS。",
+  "tags": [
+    "ベトナム",
+    "ペトロベトナム",
+    "BSR",
+    "PVガス",
+    "東京ガス",
+    "ENEOS Xplora",
+    "ビエットキャップ"
+  ],
+  "publishAt": "2026-12-21T15:10:00+09:00",
+  "language": "ja",
+  "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/vietnam-petrovietnam-bsr-pv-gas-stake-sale-free-float-2027-tokyo-gas-eneos.png"
+}

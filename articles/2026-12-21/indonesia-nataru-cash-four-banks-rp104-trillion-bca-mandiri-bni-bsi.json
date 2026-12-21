@@ -1,0 +1,71 @@
+{
+  "slug": "indonesia-nataru-cash-four-banks-rp104-trillion-bca-mandiri-bni-bsi",
+  "title": "インドネシア大手4行、年末年始の現金104兆ルピアを準備 BCAは前年より減額",
+  "country": "インドネシア",
+  "category": "金融・市場",
+  "articleType": "news",
+  "lead": "インドネシアの大手銀行4行が、クリスマスと年末年始（ナタル）の現金需要に備えて合計104.37兆ルピア（約9,180億円）を用意した。マンディリ、BNI、BSIが前年より積み増す一方、最大手のBCAだけが前年を下回った。キャッシュレス決済の伸びとあわせ、年末の資金の動きを映す。",
+  "summaryHtml": "<ul><li>カタダタ（Katadata）によると、大手4行が年末年始に用意する現金は合計104.37兆ルピアに上る。</li><li>BCAは40.8兆ルピアで前年の42.1兆ルピアから3.09%減。期間は12月20日から2027年1月3日まで。</li><li>マンディリ銀行は26.8兆ルピア（前年比7.2%増）、BNIは19.88兆ルピア（同1.90%増）、BSIは16.89兆ルピア（同9.04%増）。</li><li>BNIはBI-FASTの取引が前年比34%、QRIS加盟店の売上が最大85%増えると見込む。</li><li>中央銀行は12月の現金供給を11.6%増やし、新札の交換拠点を340か所に広げた。</li></ul>",
+  "bodyHtml": "<h3>4行で104兆ルピア、ピークは年末</h3><p>インドネシアの経済メディア、カタダタ（Katadata）は12月21日、大手4行がクリスマスと年末年始（現地でナタルと呼ぶ）の現金需要に向けて合計104.37兆ルピア（約9,180億円）を準備したと報じた。現金の払い出しが増える時期に、ATMと支店の現金を切らさないための備えだ。</p><p>最も多いのは民間最大手のバンク・セントラル・アジア（PT Bank Central Asia Tbk、BCA）で40.8兆ルピア（約3,590億円）。期間は12月20日から2027年1月3日までの15日間で、需要のピークは12月31日とみる。国営のマンディリ銀行（Bank Mandiri）は12月21日から1月4日までに26.8兆ルピア（約2,360億円）を用意し、1日あたり約1.8兆ルピアの払い出しを見込む。国営のBNI（Bank Negara Indonesia）は12月22日から1月1日までに19.88兆ルピア（約1,750億円）で、うち10.22兆ルピアをATMなどの機械、9.66兆ルピアを支店に充てる。イスラム銀行最大手のバンク・シャリア・インドネシア（PT Bank Syariah Indonesia Tbk、BSI）は16.89兆ルピア（約1,490億円）で、年末の7日前ごろに取引が最も増えるとみている。</p><h3>BCAだけが前年を下回る</h3><p>コンタン（Kontan）が12月17日に伝えた前年の実績と比べると、各行の判断は分かれた。マンディリは前年の25兆ルピアから7.2%、BSIは15.49兆ルピアから9.04%、BNIは19.51兆ルピアから1.90%それぞれ増やした。これに対してBCAは前年の42.1兆ルピアから3.09%減らした。</p><p>BCAが減らした理由は出典に示されていない。ただ、BNIはオンライン送金網BI-FASTの取引が前年比34%、QR決済の共通規格QRISの加盟店売上が最大85%増えると予測しており、年末の支払いの一部が現金から電子決済へ移っていることがうかがえる。顧客層や地域の違いが、行ごとの現金の見込みの差に表れているとみられる。</p><h3>中銀も供給を拡大、企業の資金繰りにも目配り</h3><p>中央銀行のインドネシア銀行（BI）は、12月の現金供給を11.6%増やす。リッキー・P・ゴザリ副総裁が12月16日の会見で述べた。新札の交換期間は12月7日から23日までの17日間で、前年の14日から延ばし、交換拠点も284か所から340か所に増やした。</p><p>現地に進出する日系企業にとっては、年末の賞与や取引先への支払いが集中する時期と重なる。各行の数字はあくまで準備額と予測で、実際の引き出しがどこまで伸びるかは年明けの集計で分かる。現金と電子決済の使い分けがどう変わるかは、小売や物流の現場の支払い方法を考えるうえでも注目される。</p>",
+  "dataFigure": "104.37兆ルピア",
+  "dataLabel": "大手4行が年末年始に用意する現金の合計",
+  "dataSource": "Katadata、2026年12月21日",
+  "chart": {
+    "bars": [
+      {
+        "label": "BCA",
+        "value": 40.8,
+        "display": "40.8兆"
+      },
+      {
+        "label": "マンディリ",
+        "value": 26.8,
+        "display": "26.8兆"
+      },
+      {
+        "label": "BNI",
+        "value": 19.88,
+        "display": "19.88兆"
+      },
+      {
+        "label": "BSI",
+        "value": 16.89,
+        "display": "16.89兆"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "name": "Katadata",
+      "title": "4 Bank Siapkan Uang Tunai Rp 104,37 Triliun Menjelang Nataru",
+      "url": "https://katadata.co.id/finansial/keuangan/6b28ab211960f/4-bank-siapkan-uang-tunai-rp-104-37-triliun-menjelang-nataru",
+      "date": "2026-12-21"
+    },
+    {
+      "name": "Kontan",
+      "title": "Alokasi Uang Tunai Nataru Bank Besar Bervariasi, Simak Rinciannya",
+      "url": "https://keuangan.kontan.co.id/news/alokasi-uang-tunai-nataru-bank-besar-bervariasi-simak-rinciannya",
+      "date": "2026-12-17"
+    },
+    {
+      "name": "Pasardana",
+      "title": "BI Siapkan Ketersediaan Uang Tunai serta Buka Layanan Serunai saat Nataru",
+      "url": "https://pasardana.id/news/2026/12/17/bi-siapkan-ketersediaan-uang-tunai-serta-buka-layanan-serunai-saat-nataru",
+      "date": "2026-12-17"
+    }
+  ],
+  "seoTitle": "インドネシア大手4行、年末現金104兆ルピア",
+  "seoDescription": "インドネシアの大手4行が年末年始の現金需要に備え合計104.37兆ルピアを準備。マンディリ、BNI、BSIは前年より増やし、BCAだけが3.09%減らした。",
+  "tags": [
+    "インドネシア",
+    "BCA",
+    "マンディリ銀行",
+    "BNI",
+    "BSI",
+    "インドネシア銀行",
+    "QRIS"
+  ],
+  "publishAt": "2026-12-21T15:30:00+09:00",
+  "language": "ja",
+  "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/indonesia-nataru-cash-four-banks-rp104-trillion-bca-mandiri-bni-bsi.png"
+}

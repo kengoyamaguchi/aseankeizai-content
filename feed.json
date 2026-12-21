@@ -1,7 +1,308 @@
 {
-  "generatedAt": "2026-12-21T09:27:54+09:00",
+  "generatedAt": "2026-12-21T14:05:39+09:00",
   "site": "東南アジア経済新聞",
   "articles": [
+    {
+      "slug": "thailand-digital-tv-licences-expire-2029-channels-may-halve-nbtc",
+      "title": "タイの地デジ放送、2029年の免許満了で局数半減も 上場8社中5社が赤字",
+      "country": "タイ",
+      "category": "企業・産業",
+      "articleType": "news",
+      "lead": "タイの地上デジタルテレビの商業免許が2029年に満了する。自動では更新されず、放送通信委員会（NBTC）の割り当て方針はまだ決まっていない。英字紙ネーションは、現在20ある局が10〜15局に減る可能性があると伝えた。広告収入の減少で、上場するテレビ事業者8社のうち5社が7〜9月期に赤字だった。",
+      "summaryHtml": "<ul><li>タイの地上デジタル放送は20局（商業15、公共・国営5）。商業免許は2029年に満了し、自動更新はない。</li><li>ネーションは、局数が10〜15局に減る可能性があると報じた。いずれも公式の上限ではない。</li><li>上場8社のうち5社が7〜9月期に赤字。モノ・ネクストは売上が9.7%減の3.329億バーツだった。</li><li>NBTCは免許満了まで伝送費を全額負担しており、補助が終わればHD1局で年1億1,520万バーツの負担になる。</li><li>NBTCの12月18日の会議は定足数に届かず、次回は12月23日以降に開く。</li></ul>",
+      "bodyHtml": "<h3>2029年に免許が切れる</h3><p>タイの英字紙ネーション（The Nation）は12月20日、タイ語紙ポストトゥデイ（Post Today）の記事をもとに、地上デジタルテレビの局数が2029年に大きく減る可能性があると報じた。地上デジタル放送は現在20局で、商業局が15、公共・国営局が5つある。商業局の免許は2029年4月に満了し、そのまま更新されるわけではない。</p><p>ネーションによると、11月の予備調査では主要な約10局が残る見通しが示された。別の分析では商業8〜10局と公共5局の計13〜15局になるとされる。いずれも推計で、放送通信委員会（NBTC）が上限を決めたわけではない。</p><h3>広告減で赤字が広がる</h3><p>背景には事業者の収益悪化がある。上場するテレビ事業者8社のうち5社が7〜9月期に赤字だった。モノ・ネクスト（Mono Next）は売上高が前年同期比9.7%減の3.329億バーツ（約15.8億円）で、純損失は6,210万バーツ。ワークポイント（Workpoint Entertainment）は前年の黒字から5,426万バーツの赤字に転じ、RSグループは2.7589億バーツの赤字だった。黒字を保ったBECワールド（BEC World）も、広告収入は22.7%減った。</p><p>NBTCは2013年12月の入札で、24の商業免許に計508.62億バーツ（約2,416億円）の落札額を得た。その後、2019年に国家平和秩序評議会（NCPO）の命令で、5回目と6回目の分割払い計136.22億バーツを免除した。現在は、地上波の電波を送る費用（推定187.75億バーツ）を免許満了まで全額負担している。ネーションによると、この補助がなくなれば、HD1局あたりの伝送費は月約960万バーツ、年1億1,520万バーツ（約5.5億円）になる。</p><h3>割り当て方針は未定</h3><p>NBTCのピロンラット・ラマスート（Pirongrong Ramasoota）委員は、放送事業者と、電波の多重化設備（MUX）を運営する事業者のどちらが周波数の入札に参加するかを議論したと述べた。法務の作業部会が2026年末までに報告する。ただ、12月18日のNBTCの会議は出席が3人で定足数に届かず、次回は12月23日、24日、29日、30日に予定されている。</p><p>タイで広告を出す日系の消費財メーカーや広告会社にとって、テレビ局の数は出稿先の選び方に関わる。局が減れば、残る局に視聴者と広告が集まる一方、番組の選択肢は狭まる。免許の条件や費用負担の方式が決まるまで、各社の放送事業への投資判断は慎重になるとみられ、NBTCの方針づくりが注目される。</p>",
+      "dataFigure": "20局",
+      "dataLabel": "タイの地上デジタルテレビの局数（商業15、公共・国営5）",
+      "dataSource": "The Nation、2026年12月20日",
+      "sources": [
+        {
+          "name": "The Nation",
+          "title": "Thailand could lose half its digital TV channels in 2029",
+          "url": "https://www.nationthailand.com/business/corporate/40074848",
+          "date": "2026-12-20"
+        },
+        {
+          "name": "Post Today",
+          "title": "สแกนลมหายใจทีวีดิจิทัล ล่าสุด ขาดทุนยับ ปี 72 อาจเหลือแค่ 10 ช่อง",
+          "url": "https://www.posttoday.com/business/753558",
+          "date": "2026-12-20"
+        }
+      ],
+      "seoTitle": "タイ地デジ、2029年免許満了で局数半減も",
+      "seoDescription": "タイの地上デジタルテレビの商業免許が2029年に満了し、現在20局が10〜15局に減る可能性がある。上場8社中5社が7〜9月期に赤字で、NBTCの割り当て方針は未定。",
+      "tags": [
+        "タイ",
+        "地上デジタル放送",
+        "NBTC",
+        "モノ・ネクスト",
+        "ワークポイント",
+        "BECワールド",
+        "テレビ広告"
+      ],
+      "publishAt": "2026-12-21T15:40:00+09:00",
+      "language": "ja",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/thailand-digital-tv-licences-expire-2029-channels-may-halve-nbtc.png"
+    },
+    {
+      "slug": "indonesia-nataru-cash-four-banks-rp104-trillion-bca-mandiri-bni-bsi",
+      "title": "インドネシア大手4行、年末年始の現金104兆ルピアを準備 BCAは前年より減額",
+      "country": "インドネシア",
+      "category": "金融・市場",
+      "articleType": "news",
+      "lead": "インドネシアの大手銀行4行が、クリスマスと年末年始（ナタル）の現金需要に備えて合計104.37兆ルピア（約9,180億円）を用意した。マンディリ、BNI、BSIが前年より積み増す一方、最大手のBCAだけが前年を下回った。キャッシュレス決済の伸びとあわせ、年末の資金の動きを映す。",
+      "summaryHtml": "<ul><li>カタダタ（Katadata）によると、大手4行が年末年始に用意する現金は合計104.37兆ルピアに上る。</li><li>BCAは40.8兆ルピアで前年の42.1兆ルピアから3.09%減。期間は12月20日から2027年1月3日まで。</li><li>マンディリ銀行は26.8兆ルピア（前年比7.2%増）、BNIは19.88兆ルピア（同1.90%増）、BSIは16.89兆ルピア（同9.04%増）。</li><li>BNIはBI-FASTの取引が前年比34%、QRIS加盟店の売上が最大85%増えると見込む。</li><li>中央銀行は12月の現金供給を11.6%増やし、新札の交換拠点を340か所に広げた。</li></ul>",
+      "bodyHtml": "<h3>4行で104兆ルピア、ピークは年末</h3><p>インドネシアの経済メディア、カタダタ（Katadata）は12月21日、大手4行がクリスマスと年末年始（現地でナタルと呼ぶ）の現金需要に向けて合計104.37兆ルピア（約9,180億円）を準備したと報じた。現金の払い出しが増える時期に、ATMと支店の現金を切らさないための備えだ。</p><p>最も多いのは民間最大手のバンク・セントラル・アジア（PT Bank Central Asia Tbk、BCA）で40.8兆ルピア（約3,590億円）。期間は12月20日から2027年1月3日までの15日間で、需要のピークは12月31日とみる。国営のマンディリ銀行（Bank Mandiri）は12月21日から1月4日までに26.8兆ルピア（約2,360億円）を用意し、1日あたり約1.8兆ルピアの払い出しを見込む。国営のBNI（Bank Negara Indonesia）は12月22日から1月1日までに19.88兆ルピア（約1,750億円）で、うち10.22兆ルピアをATMなどの機械、9.66兆ルピアを支店に充てる。イスラム銀行最大手のバンク・シャリア・インドネシア（PT Bank Syariah Indonesia Tbk、BSI）は16.89兆ルピア（約1,490億円）で、年末の7日前ごろに取引が最も増えるとみている。</p><h3>BCAだけが前年を下回る</h3><p>コンタン（Kontan）が12月17日に伝えた前年の実績と比べると、各行の判断は分かれた。マンディリは前年の25兆ルピアから7.2%、BSIは15.49兆ルピアから9.04%、BNIは19.51兆ルピアから1.90%それぞれ増やした。これに対してBCAは前年の42.1兆ルピアから3.09%減らした。</p><p>BCAが減らした理由は出典に示されていない。ただ、BNIはオンライン送金網BI-FASTの取引が前年比34%、QR決済の共通規格QRISの加盟店売上が最大85%増えると予測しており、年末の支払いの一部が現金から電子決済へ移っていることがうかがえる。顧客層や地域の違いが、行ごとの現金の見込みの差に表れているとみられる。</p><h3>中銀も供給を拡大、企業の資金繰りにも目配り</h3><p>中央銀行のインドネシア銀行（BI）は、12月の現金供給を11.6%増やす。リッキー・P・ゴザリ副総裁が12月16日の会見で述べた。新札の交換期間は12月7日から23日までの17日間で、前年の14日から延ばし、交換拠点も284か所から340か所に増やした。</p><p>現地に進出する日系企業にとっては、年末の賞与や取引先への支払いが集中する時期と重なる。各行の数字はあくまで準備額と予測で、実際の引き出しがどこまで伸びるかは年明けの集計で分かる。現金と電子決済の使い分けがどう変わるかは、小売や物流の現場の支払い方法を考えるうえでも注目される。</p>",
+      "dataFigure": "104.37兆ルピア",
+      "dataLabel": "大手4行が年末年始に用意する現金の合計",
+      "dataSource": "Katadata、2026年12月21日",
+      "chart": {
+        "bars": [
+          {
+            "label": "BCA",
+            "value": 40.8,
+            "display": "40.8兆"
+          },
+          {
+            "label": "マンディリ",
+            "value": 26.8,
+            "display": "26.8兆"
+          },
+          {
+            "label": "BNI",
+            "value": 19.88,
+            "display": "19.88兆"
+          },
+          {
+            "label": "BSI",
+            "value": 16.89,
+            "display": "16.89兆"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "name": "Katadata",
+          "title": "4 Bank Siapkan Uang Tunai Rp 104,37 Triliun Menjelang Nataru",
+          "url": "https://katadata.co.id/finansial/keuangan/6b28ab211960f/4-bank-siapkan-uang-tunai-rp-104-37-triliun-menjelang-nataru",
+          "date": "2026-12-21"
+        },
+        {
+          "name": "Kontan",
+          "title": "Alokasi Uang Tunai Nataru Bank Besar Bervariasi, Simak Rinciannya",
+          "url": "https://keuangan.kontan.co.id/news/alokasi-uang-tunai-nataru-bank-besar-bervariasi-simak-rinciannya",
+          "date": "2026-12-17"
+        },
+        {
+          "name": "Pasardana",
+          "title": "BI Siapkan Ketersediaan Uang Tunai serta Buka Layanan Serunai saat Nataru",
+          "url": "https://pasardana.id/news/2026/12/17/bi-siapkan-ketersediaan-uang-tunai-serta-buka-layanan-serunai-saat-nataru",
+          "date": "2026-12-17"
+        }
+      ],
+      "seoTitle": "インドネシア大手4行、年末現金104兆ルピア",
+      "seoDescription": "インドネシアの大手4行が年末年始の現金需要に備え合計104.37兆ルピアを準備。マンディリ、BNI、BSIは前年より増やし、BCAだけが3.09%減らした。",
+      "tags": [
+        "インドネシア",
+        "BCA",
+        "マンディリ銀行",
+        "BNI",
+        "BSI",
+        "インドネシア銀行",
+        "QRIS"
+      ],
+      "publishAt": "2026-12-21T15:30:00+09:00",
+      "language": "ja",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/indonesia-nataru-cash-four-banks-rp104-trillion-bca-mandiri-bni-bsi.png"
+    },
+    {
+      "slug": "philippines-evis-ev-incentive-irr-year-end-dti-mitsubishi-motors",
+      "title": "フィリピン、EV優遇策EVISの施行規則を年内公表へ 三菱自など3社が関心",
+      "country": "フィリピン",
+      "category": "政治・政策",
+      "articleType": "news",
+      "lead": "フィリピン貿易産業省（DTI）は、電気自動車（EV）の生産に総額600億ペソ（約1,520億円）の優遇を出す制度「EVIS」の施行規則を年内に公表する方針を示した。当初は9月の予定だった。三菱自動車の現地法人などが参加に関心を示しており、日系の自動車生産にも関わる。",
+      "summaryHtml": "<ul><li>ロケ貿易産業相は、EVIS の施行規則を年末までに公表すると述べた。当初の目標は9月だった。</li><li>EVIS は7月29日付の大統領令121号で定めた制度で、優遇の総枠は600億ペソ。</li><li>参加枠は4社。Philstarは1社あたりの上限を150億ペソと報じたが、大統領令は1モデルあたりの上限150億ペソ（1社2モデルまで）と定める。最低投資額は50億ペソ。</li><li>関心を示す企業として、三菱自動車の現地法人、フランシスコ・モーターズ、ビンファストが挙がる。</li><li>投資委員会（BOI）が関係省庁の意見をまとめる作業に時間がかかった。</li></ul>",
+      "bodyHtml": "<h3>9月予定から年末へずれ込み</h3><p>フィリピンの英字紙フィリピン・スター（Philstar）は12月21日、貿易産業省（DTI）が EV 生産の優遇策「EVIS（Electric Vehicle Incentive Strategy）」の施行規則（IRR）を年内に出す方針だと報じた。クリスティナ・ロケ（Cristina Roque）貿易産業相が年末までの公表を見込むと述べ、時期を問われて「Anytime soon」と答えた。</p><p>施行規則は当初9月に出す目標だった。制度を運営する投資委員会（BOI）が、EV 産業の省庁間委員会（IAC-EV）の意見をまとめる必要があった。同委員会は BOI が議長を務め、財務省、エネルギー省、運輸省、予算管理省が加わる。大統領令は、BOI が発効から1か月以内に実施の指針を出すと定めていたが、施行規則の公表は当初予定の9月から遅れている。</p><h3>4社に最大150億ペソ</h3><p>EVIS は、マルコス大統領が7月29日に署名した大統領令121号で設けた。優遇の総枠は600億ペソで、固定資産への投資支援と、生産台数に応じた奨励金を組み合わせる。対象はハイブリッド車と電池式 EV の乗用車・商用車で、支援期間はそれぞれ最長10年。支給は、税の支払いに充てられる証書で行う。</p><p>Philstar によると、参加枠は4社。1社あたりの上限は150億ペソ（約380億円）、最低投資額は50億ペソ（約127億円）で、登録から3年以内に車を市場に出すことが条件となる。大統領令の条文では、上限は1モデルあたりで、1社は2モデルまで登録できる。大統領令は、生産量の奨励金を受けるには年1万台以上の生産計画が要ると定める。応募が枠を超えた場合は、省庁間委員会が上位4社を BOI に推薦する。</p><h3>日系メーカーの判断材料に</h3><p>参加に関心を示しているのは、三菱自動車の現地法人ミツビシ・モーターズ・フィリピン（Mitsubishi Motors Philippines Corp.）、地場のフランシスコ・モーターズ（Francisco Motors）、ベトナムのビンファスト（VinFast）の3社だ。日系、地場、海外の新興メーカーが同じ4つの枠を争う構図になる。</p><p>施行規則には、申請の手順や審査の基準、奨励金の算定の細目が盛り込まれるとみられる。枠が4社に限られるため、規則の公表後にどの企業が申請するかが焦点になる。現地で車を組み立てる日系メーカーにとっては、ハイブリッド車の生産計画を立てるうえでの判断材料となり、規則の中身が注目される。</p>",
+      "dataFigure": "600億ペソ",
+      "dataLabel": "EV優遇策EVISの優遇総枠",
+      "dataSource": "大統領令121号（2026年7月29日）",
+      "sources": [
+        {
+          "name": "The Philippine Star",
+          "title": "IRR on electric vehicle program perks out soon – DTI",
+          "url": "https://www.philstar.com/business/2026/12/21/2578093/irr-electric-vehicle-program-perks-out-soon-dti",
+          "date": "2026-12-21"
+        },
+        {
+          "name": "Official Gazette（lawphil 掲載）",
+          "title": "Executive Order No. 121, s. 2026",
+          "url": "https://www.lawphil.net/executive/execord/eo2026/eo_121_2026.html",
+          "date": "2026-07-29"
+        },
+        {
+          "name": "The Philippine Star",
+          "title": "EO provides incentives to e-vehicle production",
+          "url": "https://www.philstar.com/business/2026/07/31/2545928/eo-provides-incentives-e-vehicle-production",
+          "date": "2026-07-31"
+        }
+      ],
+      "seoTitle": "フィリピンのEV優遇策EVIS、施行規則を年内公表へ",
+      "seoDescription": "フィリピン貿易産業省が、総額600億ペソのEV優遇策EVISの施行規則を年内に出す方針を示した。参加枠は4社、1社最大150億ペソ。三菱自の現地法人などが関心。",
+      "tags": [
+        "フィリピン",
+        "EVIS",
+        "電気自動車",
+        "貿易産業省",
+        "投資委員会",
+        "三菱自動車",
+        "ビンファスト"
+      ],
+      "publishAt": "2026-12-21T15:20:00+09:00",
+      "language": "ja",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/philippines-evis-ev-incentive-irr-year-end-dti-mitsubishi-motors.png"
+    },
+    {
+      "slug": "vietnam-petrovietnam-bsr-pv-gas-stake-sale-free-float-2027-tokyo-gas-eneos",
+      "title": "ペトロベトナム、BSRとPVガスの株売却へ 流通株10%要件で2027年に入札",
+      "country": "ベトナム",
+      "category": "企業・産業",
+      "articleType": "news",
+      "lead": "ベトナム国営石油ガスグループ（ペトロベトナム）が、上場子会社の製油会社BSRとガス大手PVガスの株式を売る準備を進めている。公開会社に流通株10%以上を求める法律の要件を満たすためで、証券会社ビエットキャップはBSRの入札が早ければ2027年1〜3月にもあるとみる。PVガスの戦略投資家の候補には東京ガスとENEOS Xploraの名が挙がる。",
+      "summaryHtml": "<ul><li>2025年1月施行の法律56/2024/QH15は、議決権株の10%以上を大株主以外の投資家100人以上が持つよう求めている。</li><li>BSRの大株主以外の持ち分は7.87%、PVガスは4.24%で、いずれも要件に届かない。</li><li>ペトロベトナムはBSR株を少なくとも約2.13%、PVガス株を約5.76%売り、持ち分を約90%に下げる必要がある。</li><li>ビエットキャップは、BSRの入札が2027年1〜3月、PVガスが7〜9月になるとみている。</li><li>PVガスの戦略投資家の候補として、東京ガス、ENEOS Xplora、ペトロナスが挙がっている。</li></ul>",
+      "bodyHtml": "<h3>流通株の要件が売却を迫る</h3><p>ベトナムの英字経済紙ザ・インベスター（The Investor）は12月19日、国営のベトナム石油ガスグループ（Petrovietnam、PVN）が、傘下の上場2社の株式売却を進めるとの見通しを伝えた。対象は、中部ズンクアット製油所を運営するBSR（Petrovietnam Refining and Petrochemical Corporation）と、ガス事業のPVガス（PetroVietnam Gas、証券コードGAS）だ。</p><p>きっかけは2025年1月1日に施行された法律56/2024/QH15だ。公開会社は議決権株の10%以上を、大株主ではない100人以上の投資家が持たなければならない。違反を正すための猶予は1年とされる。同紙によると、BSRとPVガスはいずれも株主名簿の時点で要件に届いていない。</p><h3>BSRは来春、PVガスは来夏が期限</h3><p>同紙が引く証券会社ビエットキャップ（Vietcap）の分析によると、BSRで大株主以外が持つ株は2026年3月11日時点で7.87%にとどまる。PVNは少なくとも約2.13%を売り、持ち分を約90%に下げる必要があり、期限は2027年3月となる。PVガスは8月14日時点で4.24%しかなく、約5.76%の売却が必要で、期限は2027年8月だ。</p><p>ビエットキャップは、BSRの株式入札が早ければ2027年1〜3月にホーチミン証券取引所（HoSE）で行われ、PVガスは7〜9月になるとみる。同紙によると、評価機関AASCが12月31日までにBSR株の入札の開始価格を決める予定だ。ベトナムの証券会社DNSEも10月、PVNが選んだ助言会社がBSRの評価を12月31日までに終え、その後に公開入札で売る計画だと伝えていた。PVNは2026〜2030年に約292億ドル（約4.71兆円）の投資を必要としており、2021〜2025年の4.8倍にあたる。ビエットキャップは、PVNの持ち分が2035年までにBSRで約51%、PVガスで約65%まで下がる可能性があるとしている。</p><h3>日系エネルギー企業の名も</h3><p>同紙によると、BSRの戦略投資家の候補にはサウジアラムコ、シェブロン、ビトルが、PVガスには東京ガス、ENEOS Xplora、マレーシアのペトロナスが挙がっている。PVガスは国内の液化石油ガス（LPG）卸売市場の約7割を握る。ズンクアット製油所の拡張には約60億ドル（約9,680億円）が見込まれている。</p><p>今回の見通しは証券会社の分析にもとづくもので、PVNや両社が日程や売却の規模を正式に発表したわけではない。ただ、売却の期限は法律で決まっている。どの段階で戦略投資家が加わるのか、日系企業がどう関わるのかが注目される。国有企業の持ち分を減らす流れが進めば、ベトナムのエネルギー分野で外資が出資できる余地が広がるとみられる。</p>",
+      "dataFigure": "10%",
+      "dataLabel": "公開会社に求められる流通株（大株主以外の持ち分）の下限",
+      "dataSource": "The Investor、2026年12月19日",
+      "chart": {
+        "bars": [
+          {
+            "label": "BSR",
+            "value": 7.87,
+            "display": "7.87%"
+          },
+          {
+            "label": "PVガス",
+            "value": 4.24,
+            "display": "4.24%"
+          },
+          {
+            "label": "要件",
+            "value": 10,
+            "display": "10%"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "name": "The Investor",
+          "title": "Petrovietnam stake sales in BSR, PV Gas expected to advance",
+          "url": "https://theinvestor.vn/petrovietnam-stake-sales-in-bsr-pv-gas-expected-to-advance-d20729.html",
+          "date": "2026-12-19"
+        },
+        {
+          "name": "DNSE",
+          "title": "BSR dự kiến thoái vốn nhà nước đầu năm 2027",
+          "url": "https://www.dnse.com.vn/senses/tin-tuc/bsr-du-kien-thoai-von-nha-nuoc-dau-nam-2027-35288528?from=BSR",
+          "date": "2026-10-16"
+        }
+      ],
+      "seoTitle": "ペトロベトナム、BSRとPVガス株売却へ",
+      "seoDescription": "ペトロベトナムが製油会社BSRとPVガスの株を売る準備を進める。流通株10%の法的要件を満たすためで、BSRの入札は2027年1〜3月の見通し。PVガスの候補に東京ガスとENEOS。",
+      "tags": [
+        "ベトナム",
+        "ペトロベトナム",
+        "BSR",
+        "PVガス",
+        "東京ガス",
+        "ENEOS Xplora",
+        "ビエットキャップ"
+      ],
+      "publishAt": "2026-12-21T15:10:00+09:00",
+      "language": "ja",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/vietnam-petrovietnam-bsr-pv-gas-stake-sale-free-float-2027-tokyo-gas-eneos.png"
+    },
+    {
+      "slug": "singapore-josephine-teo-us-ai-chip-licensing-rules-data-centres-cna",
+      "title": "シンガポールのテオ・デジタル開発情報相、米国の半導体許可制に対応 AI投資は継続",
+      "country": "シンガポール",
+      "category": "政治・政策",
+      "articleType": "news",
+      "lead": "シンガポールのジョセフィン・テオ・デジタル開発情報相は、米国が先端半導体の輸出にシンガポールなど5か国向けの許可を求めた新しい規則について、仕組みを理解し利用を続けられる保証を得ることが優先だと述べた。米系以外の企業には手続きの情報がほとんどないと指摘しつつ、規則の公表後もデータセンターの大型案件が決まったとして、AIの基盤づくりを続ける考えを示した。",
+      "summaryHtml": "<ul><li>テオ氏はシンガポール公共放送CNAのインタビューで、米国の先端半導体の輸出規制への対応を語った。CNAは12月21日に放送・掲載した。</li><li>CNAによると、米国の規則で、シンガポールは追加の許可が必要な5か国・地域の一つになった。</li><li>米国企業は対象外で、米系以外の企業には申請手続きの情報がほとんどないという。</li><li>規則の公表後も、アマゾン・ウェブ・サービス（AWS）の100メガワット、シーの40メガワットのデータセンター案件が決まったと述べた。</li><li>雇用への影響は明確ではないとし、規制を変える場合も企業に過度の負担をかけない考えを示した。</li></ul>",
+      "bodyHtml": "<h3>許可の仕組みの理解が優先</h3><p>シンガポールのジョセフィン・テオ（Josephine Teo）デジタル開発情報相は、公共放送CNAのインタビューで、米国の先端半導体の輸出規制への政府の対応を説明した。収録は12月17日で、CNAが12月21日に放送し、記事を掲載した。</p><p>CNAによると、シンガポールは先月から、先端半導体の輸出、再輸出、国内での移転に追加の許可が求められる5か国・地域の一つになった。テオ氏によると、米国は、チップがどこに届き、最終的に誰が使うのかについて、より強い保証を求めている。チップを直接買わず、計算能力を借りる利用者も含まれる。テオ氏は、米国企業は適用を除外される一方、米系以外の企業には申請手続きについての情報がほとんどないと述べた。そのうえで、最先端のチップは複雑なAIの処理になお欠かせず、許可の仕組みを理解して利用を続けられる保証を得ることが優先だとした。</p><h3>規則の公表と政府の受け止め</h3><p>マレーシアの英字紙ザ・スター（The Star）は11月17日、米商務省が11月16日に新しい規則を公表し、シンガポール、マレーシア、タイ、インドネシア、ブラジルが対象になったと伝えた。同紙は、施行は連邦官報での公表の90日後で、コンサルタント会社DGAグループのポール・トリオロ氏の話として、意見募集の期間は60日になると報じた。シンガポールの関係省庁はこのとき、新しい措置の詳細を慎重に精査しているとの共同声明を出していた。出典によって施行の時期の書き方が異なり、運用がどこまで始まっているかは明確でない。</p><h3>データセンター投資は続く</h3><p>テオ氏は、規則の公表後も「非常に大きな」案件が2件決まったと述べた。国内の顧客向けのAWSの100メガワットのデータセンターと、地場のシー（Sea）の40メガワットのデータセンターだ。雇用への影響は明確で直接的なものではないとし、法令や規制を改める場合も、企業に過度な負担をかけない考えを示した。シンガポールが他国の法律に違反するための経由地に使われてはならないとも述べ、特定の国を対象にした対応ではないとした。</p><p>シンガポールのデータセンターやクラウドを使ってAIの開発や運用を進める日系企業にとって、許可の手続きや利用者の確認がどう運用されるかは、計算資源の調達計画に関わる。米系以外のクラウド事業者や利用企業にどのような書類や保証が求められるのか、政府と米国当局の調整の行方が注目される。</p>",
+      "dataFigure": "5か国",
+      "dataLabel": "米国の先端半導体の輸出で追加の許可が必要になった国・地域の数",
+      "dataSource": "CNA、2026年12月21日",
+      "sources": [
+        {
+          "name": "CNA",
+          "title": "Singapore to keep building AI capabilities beyond chips amid new US rules: Josephine Teo",
+          "url": "https://www.channelnewsasia.com/singapore/ai-chips-us-rules-josephine-teo-6725176",
+          "date": "2026-12-21"
+        },
+        {
+          "name": "The Star",
+          "title": "Singapore studying new US rules on AI chip exports that may hit data centres",
+          "url": "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/11/17/singapore-studying-new-us-rules-on-ai-chip-exports-that-may-hit-data-centres",
+          "date": "2026-11-17"
+        }
+      ],
+      "seoTitle": "シンガポール、米国の先端半導体許可制に対応",
+      "seoDescription": "シンガポールのテオ・デジタル開発情報相は、米国が先端半導体の輸出に5か国向けの許可を求めた規則について、仕組みの理解と利用継続の保証を優先すると述べた。AWSやシーのデータセンター案件は続く。",
+      "tags": [
+        "シンガポール",
+        "ジョセフィン・テオ",
+        "半導体",
+        "輸出規制",
+        "データセンター",
+        "AWS",
+        "シー"
+      ],
+      "publishAt": "2026-12-21T15:00:00+09:00",
+      "language": "ja",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/singapore-josephine-teo-us-ai-chip-licensing-rules-data-centres-cna.png"
+    },
+    {
+      "slug": "malaysia-barisan-nasional-withdraws-support-unity-government-ministers-resign",
+      "title": "マレーシアの国民戦線、統一政府への支持を撤回 BNの閣僚・副大臣は辞任へ",
+      "country": "マレーシア",
+      "category": "政治・政策",
+      "articleType": "news",
+      "lead": "マレーシアの与党連合の一角、国民戦線（BN）は12月21日、アンワル首相率いる統一政府への支持を撤回すると発表した。BNから入閣している閣僚と副大臣は全員が辞任に同意した。2022年11月から続く連立の枠組みが変わり、政策の継続性に関わる動きとなる。",
+      "summaryHtml": "<ul><li>BN のアフマド・ザヒド・ハミディ会長が12月21日に声明を出し、統一政府への支持撤回を表明した。</li><li>BN の閣僚と副大臣は全員、内閣の職を辞すことに同意した。</li><li>ザヒド氏は、首相が同氏に代えて別の統一マレー国民組織（UMNO）幹部を副首相に就けようとしたと主張している。</li><li>同氏はこれが2022年11月21日の BN と希望連盟（PH）の合意に反するとし、議会の解散と総選挙を求めた。</li><li>首相側の見解は、開いた出典には示されていない。</li></ul>",
+      "bodyHtml": "<h3>BNが連立を離脱</h3><p>マレーシアの英字紙ザ・スター（The Star）と中国の新華社（Xinhua）によると、国民戦線（Barisan Nasional、BN）のアフマド・ザヒド・ハミディ（Ahmad Zahid Hamidi）会長は12月21日、BN が統一政府（unity government）を支持しないと表明した。アンワル・イブラヒム（Anwar Ibrahim）首相への信頼を失ったとし、BN から入閣している閣僚と副大臣は全員が辞任に同意したという。ザヒド氏は BN の中核政党、統一マレー国民組織（UMNO）の総裁で、副首相を務めている。</p><h3>ザヒド氏が挙げた理由</h3><p>ザ・スターによると、ザヒド氏は、UMNO の幹部の一人が首相から電話を受け、首相が国王に進言してこの幹部をザヒド氏に代わる副首相に任命するつもりだと伝えられたと述べた。宣誓は12月22日に予定されていたという。ザヒド氏は、内閣の人事には各党の最高指導部の合意が要るとした2022年11月21日の BN と希望連盟（Pakatan Harapan、PH）の合意の第5条と第9条に反すると主張している。</p><p>ザヒド氏はまた、首相が示したとされる「裏口からの政権奪取の試み」の可能性について、悪意ある言説だとして退けた。そのうえで、議会を解散し、総選挙で国民の信任を問うよう求めた。根拠として、ジョホール、ヌグリ・スンビラン、マラッカの各州で最近あった州議会選挙を挙げている。これらはいずれもザヒド氏の主張で、首相側の反論や説明は、本稿が確認した出典には含まれていない。</p><h3>政策の継続性に注目</h3><p>BN の離脱で、アンワル政権が下院の過半数を保てるかどうかは、開いた出典では明らかになっていない。他の政党がどう動くかによって、政権の枠組みが大きく変わる可能性がある。閣僚が替われば、各省庁が進める政策の方針や手続きが見直される可能性もある。</p><p>マレーシアに拠点を置く日系企業にとっては、投資の優遇措置や許認可の窓口となる省庁の人事が当面の関心事になるとみられる。後任の閣僚の任命や、議会の解散があるかどうかなど、今後数日の政権の対応が注目される。</p>",
+      "dataFigure": "12月21日",
+      "dataLabel": "国民戦線（BN）が統一政府への支持撤回を表明した日",
+      "dataSource": "The Star、2026年12月21日",
+      "sources": [
+        {
+          "name": "The Star",
+          "title": "Barisan withdraws support for unity govt, Cabinet reps quit",
+          "url": "https://www.thestar.com.my/news/nation/2026/12/21/barisan-withdraws-support-for-unity-govt-cabinet-reps-quit",
+          "date": "2026-12-21"
+        },
+        {
+          "name": "Xinhua",
+          "title": "Barisan Nasional coalition announces withdrawal of support for PM Anwar's unity government",
+          "url": "https://english.news.cn/20261221/c292cf28e79e49dd93d757776c5ad496/c.html",
+          "date": "2026-12-21"
+        }
+      ],
+      "seoTitle": "マレーシアBN、統一政府への支持を撤回",
+      "seoDescription": "マレーシアの国民戦線（BN）が12月21日、アンワル首相の統一政府への支持撤回を表明し、BNの閣僚・副大臣は全員辞任に同意した。ザヒド会長は総選挙を求めている。",
+      "tags": [
+        "マレーシア",
+        "国民戦線",
+        "UMNO",
+        "アフマド・ザヒド・ハミディ",
+        "アンワル・イブラヒム",
+        "統一政府",
+        "希望連盟"
+      ],
+      "publishAt": "2026-12-21T14:50:00+09:00",
+      "language": "ja",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/malaysia-barisan-nasional-withdraws-support-unity-government-ministers-resign.png"
+    },
     {
       "slug": "philippines-ayala-malls-gatewalk-cebu-mandaue-ikea-35th-mall",
       "title": "アヤラ・モールズ、セブにゲートウォーク開業 35施設目、IKEAがビサヤ初出店",
@@ -38667,101 +38968,6 @@
       "publishAt": "2026-11-21T15:00:00+09:00",
       "language": "ja",
       "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/thailand-three-airport-rail-asia-era-one-nov-28-negotiation-deadline-2026.png"
-    },
-    {
-      "slug": "indonesia-prabowo-mining-permits-70-percent-state-nov-2026",
-      "title": "インドネシア大統領、全鉱業許可で7割以上を国が享受と発言 必要なら株式の掌握も",
-      "country": "インドネシア",
-      "category": "エネルギー・環境",
-      "articleType": "news",
-      "lead": "インドネシアのプラボウォ大統領は11月14日、すべての鉱業許可（IUP）について少なくとも7割を国が享受すべきだと述べ、必要なら株式も国が握る考えを示した。対象を利益と伝える報道が多いが、算定基準や実施時期は示されていない。",
-      "summaryHtml": "<ul><li>プラボウォ・スビアント大統領（Prabowo Subianto）は11月14日（土）、中部スラウェシ州パルで開かれたイスラム団体ムハンマディヤの会合（Tanwir、創立114周年）の開会で、すべての鉱業許可（IUP）について少なくとも7割は国が享受すべきだと述べた（IDX Channel、Katadata）。</li><li>必要なら鉱山会社の株式も国が握る、とも述べた。資本の投入は認めるが、投資額が戻った後の利益は多くがインドネシア国民に帰属すべきだという趣旨である（IDX Channel）。</li><li>IDX ChannelとKatadataは対象を利益と伝えるが、Bloomberg Technozは「IUPの7割を国が支配」という見方で報じている。収益か利益か、株式の比率かは、報道によって表現が分かれる。</li><li>エネルギー・鉱物資源省（ESDM）の資料（2026年2月）では、鉱業関連の許可は計4,052件で、うちIUPは3,818件ある（Bloomberg Technoz）。</li><li>開いた報道には、閣僚や業界団体の反応、法的な根拠、実施時期は書かれていない。</li></ul>",
-      "bodyHtml": "<h3>発言の内容と場面</h3><p>IDX Channelによると、プラボウォ大統領は11月14日、パルで開かれたムハンマディヤのTanwirと創立114周年の式典で、開会のあいさつの中でこの方針を述べた。最低7割は国が享受すべきで、必要なら株式を国が握る、というのが発言の骨子である。同紙は、資本が必要なため投資家が資金を入れること自体は認めるとし、投資額が戻った後の利益は、多くがインドネシア国民のものであるべきだという趣旨の発言も伝えている。Katadataも同じ発言を11月16日付で報じた。Bloomberg Technozによれば、この指示は閣僚、とりわけエネルギー・鉱物資源相のバフリル・ラハダリア（Bahlil Lahadalia）氏に向けられたものである。</p><p>同じ式典で大統領は、輸出をすべて政府が指定する機関の窓口に一本化する方針にも触れた。輸出量を国が正確に把握するためだという。Katadataは同じ記事で、輸出データを扱うポータルDSI NADIが2027年1月1日に稼働し、登録は2026年12月15日から始まると伝えている。</p><h3>対象と基準はまだ定まっていない</h3><p>報道を並べると、発言の対象にはばらつきがある。IDX Channelは冒頭で、IUPを持つ全事業者について利益の最低7割を国のものにする指示だと書く。Katadataは、発言そのものは「すべての鉱業許可、すべてのIUP」の7割だとしつつ、見出しで株式にも言及している。Bloomberg Technozは、IUPの7割を国が支配するという構図で、違法採掘がそれだけでなくなるわけではないと論じている。収益ベースか利益ベースか、国が取るのは配当や税収などの分配なのか株式の保有なのかは、開いた報道からは確定できない。</p><p>許可の規模は大きい。Bloomberg Technozが引くESDM鉱物・石炭総局の資料（2026年2月時点）では、許可の総数は4,052件で、内訳は契約（KK）26件、石炭の契約（PKP2B）74件、IUP 3,818件、特別鉱業許可（IUPK）27件などである。IUPのうち、金属鉱物は841件、石炭は826件である。どの許可にどう適用するのか、既存の契約や許可にさかのぼるのかは、示されていない。</p><h3>日系企業が見ておく点</h3><p>インドネシアでニッケルや石炭などの権益を持つ日系企業、あるいは資源の引き取りや製錬事業に関わる企業にとっては、今後の細則の有無と内容が焦点になる。現時点では大統領の発言にとどまり、実施の手順や時期、既存の事業者との調整の方法は明らかになっていない。このため、事業の採算や出資比率に直ちにどう影響するかは判断できない。</p><p>今後は、ESDMや関係省庁が発言を受けてどのような規則案や通達を出すかが注目される。許可の更新や新規取得、増資、配当の方針を検討している企業は、発言の対象が利益か収益か、株式にどこまで及ぶのかについて、政府の正式な説明を確認する必要がある。なお、報道には、閣僚や業界団体が発言を受けて出したコメントは含まれていなかった。</p>",
-      "dataFigure": "70%",
-      "dataLabel": "鉱業許可（IUP）で国が享受すべき割合の下限（算定基準は未明示）",
-      "dataSource": "IDX Channel、2026年11月14日（プラボウォ大統領の発言）",
-      "sources": [
-        {
-          "name": "IDX Channel",
-          "title": "Prabowo Instruksikan Minimal 70 Persen Hasil Tambang Dinikmati Negara",
-          "url": "https://www.idxchannel.com/news/prabowo-instruksikan-minimal-70-persen-hasil-tambang-dinikmati-negara/all",
-          "date": "2026-11-14"
-        },
-        {
-          "name": "Katadata",
-          "title": "Prabowo Ingin Negara Kuasai 70% Tambang, Termasuk Sahamnya",
-          "url": "https://katadata.co.id/berita/industri/6afa79318a487/prabowo-ingin-negara-kuasai-70-tambang-termasuk-sahamnya",
-          "date": "2026-11-16"
-        },
-        {
-          "name": "Bloomberg Technoz",
-          "title": "Wacana 70% IUP Dikuasai Negara Tak Otomatis Basmi Tambang Ilegal",
-          "url": "https://www.bloombergtechnoz.com/detail-news/127951/wacana-70-iup-dikuasai-negara-tak-otomatis-basmi-tambang-ilegal/2",
-          "date": "2026-11"
-        }
-      ],
-      "seoTitle": "インドネシア大統領、鉱業許可の7割を国へ",
-      "seoDescription": "インドネシアのプラボウォ大統領は、すべての鉱業許可（IUP）で少なくとも7割を国が享受すべきだと発言。必要なら株式も掌握。算定基準は不明で、実施時期も示されていない。",
-      "tags": [
-        "インドネシア",
-        "プラボウォ大統領",
-        "IUP",
-        "鉱業許可",
-        "ムハンマディヤ",
-        "バフリル・ラハダリア",
-        "エネルギー・鉱物資源省"
-      ],
-      "publishAt": "2026-11-21T11:30:00+09:00",
-      "language": "ja",
-      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/indonesia-prabowo-mining-permits-70-percent-state-nov-2026.png"
-    },
-    {
-      "slug": "philippines-aboitizpower-pagbilao-unit3-tpec-holdings-6-12-billion-pesos",
-      "title": "アボイティス・パワー、比パグビラオ石炭火力3号機の全持ち分を61億ペソで取得へ",
-      "country": "フィリピン",
-      "category": "エネルギー・環境",
-      "articleType": "news",
-      "lead": "アボイティス・パワー（AboitizPower）傘下のサーマ・パワーは、パグビラオ石炭火力3号機（420MW）の運営会社の持ち分50%を握る会社を、61億2,210万ペソ（約152億円）で買収する。完了すれば同機は全額出資になる。",
-      "summaryHtml": "<ul><li>アボイティス・パワーの完全子会社サーマ・パワー（Therma Power Inc.、TPI）は11月13日、TPEC Holdings Corporationの全株式を買う株式売買契約を結んだ。売り手はTeaM (Philippines) Energy Corporationである（フィリピン証券取引所への開示）。</li><li>対象は普通株90万株と優先株4億4,692万6,104株の計4億4,782万6,104株。対価は現金で61億2,210万3,225ペソ（約152億円）。支払いは前提条件の完了後で、フィリピン競争委員会（PCC）の承認などが条件である（同）。</li><li>TPEC Holdingsは、パグビラオ・エナジー（Pagbilao Energy Corp.）の発行済み株式の50%を持つ。同社はケソン州パグビラオで420MWの石炭火力3号機を所有・運営している。残る50%はTPIが持つ（同）。</li><li>完了後はTPEC Holdingsとパグビラオ・エナジーの両社がTPIの完全子会社となり、アボイティス・パワーの連結決算に入る（同）。</li><li>The Philippine Starは、同機がTeaM Energyに残る最後の石炭資産で、同社は東京電力と丸紅の合弁だと伝えている。</li></ul>",
-      "bodyHtml": "<h3>株式売買契約の中身</h3><p>アボイティス・パワーがフィリピン証券取引所に出した開示（様式17-C）によると、サーマ・パワー（TPI）の取締役会は11月13日に株式売買契約の締結を承認し、同日に契約を結んだ。買うのは、パグビラオ・エナジー（PEC）の株式の50%を持つ持ち株会社TPEC Holdingsの全株式である。1株当たりの価格は普通株が1,836.491317ペソ、優先株が10ペソで、合計は61億2,210万3,225ペソとなる。開示は価格の根拠を「額面と合意した上乗せ分」とし、支払いは前提条件の完了後と記している。条件にはPCCの承認が含まれる。Context.phも、買収にはPCCの審査が必要だと伝えている。</p><p>今回の取引で、TPIはすでに持つPECの50%と合わせて、PECを実質的に100%保有する。PECが運営するのは、ケソン州パグビラオにある出力420MWの石炭火力3号機である。開示は、買収後にTPEC HoldingsとPECがTPIの完全子会社になり、アボイティス・パワーの連結決算に入るとしている。完了の時期、買収資金の調達方法、電力の販売契約や石炭の調達条件は、開いた開示と報道には書かれていない。</p><h3>石炭資産を手放してきたTeaM Energy</h3><p>The Philippine Starは、パグビラオ3号機がTeaM Energyに残る最後の石炭資産だと伝えている。同紙によると、TeaM Energyは東京電力と丸紅の合弁である。同社は2025年に、出力735MWのパグビラオ発電所（ケソン州）を政府に返還し、その運営はアボイティス・パワー傘下のサーマ・ルソン（Therma Luzon Inc.）が引き継いだ。2024年には出力1,200MWのスアル石炭火力（パンガシナン州）も政府に返還し、現在はサンミゲル・グローバル・パワー傘下のスアル・パワー（Sual Power Inc.）が運営している。売却後もTeaM Energyは、電力小売り事業でフィリピンでの事業を続けるという。</p><p>売り手が今回の売却を決めた理由は、開示にも報道にも書かれていない。政府への返還が続いてきた流れの中で、残る最後の石炭資産が国内の発電会社に移る形になる。</p><h3>日系企業にとっての意味と今後の焦点</h3><p>東京電力と丸紅が出資するとされるTeaM Energyにとって、今回の売却は同国での発電資産の整理が進むことを意味するとみられる。ただし、両社が売却にどう関わったかは、開いた出典からは分からない。フィリピンで電力小売りや発電に関わる日系企業にとっては、返還された石炭火力の運営をアボイティス・パワーやサンミゲル・グローバル・パワーが引き継いでいることが、取引先や競争環境を見る材料になる。</p><p>今後の焦点は、PCCの審査の結果と完了の時期である。アボイティス・パワーは、買収後に同機を完全子会社として連結する。当面の収益への寄与は、完了後の決算で明らかになる。なお、Philippine Starの見出しは「61億ペソ」だが、本文と開示は61億2,210万ペソである。</p><p>円換算は、本紙の直近の記事と同じ1ペソ＝約2.49円で算出した。</p>",
-      "dataFigure": "61.2億ペソ",
-      "dataLabel": "TPEC Holdingsの全株式の取得額（約152億円）",
-      "dataSource": "アボイティス・パワーのPSE開示（様式17-C）、2026年11月13日",
-      "sources": [
-        {
-          "name": "フィリピン証券取引所（PSE Edge）",
-          "title": "Aboitiz Power Corporation 17-C（Therma Power Inc.によるTPEC Holdings Corporationの取得）",
-          "url": "https://edge.pse.com.ph/downloadHtml.do?file_id=1992396",
-          "date": "2026-11-13"
-        },
-        {
-          "name": "The Philippine Star",
-          "title": "Aboitiz takes control of Pagbilao coal plant for P6.1 billion",
-          "url": "https://www.philstar.com/business/2026/11/17/2570531/aboitiz-takes-control-pagbilao-coal-plant-p61-billion",
-          "date": "2026-11-17"
-        },
-        {
-          "name": "Context.ph",
-          "title": "Aboitiz Power unit buys full stake in Pagbilao Unit 3 for ₱6.12B",
-          "url": "https://context.ph/2026/11/16/aboitiz-power-unit-buys-full-stake-in-pagbilao-unit-3-for-%e2%82%b16-12b/",
-          "date": "2026-11-16"
-        }
-      ],
-      "seoTitle": "アボイティス、パグビラオ石炭火力を全額取得へ",
-      "seoDescription": "アボイティス・パワー傘下のサーマ・パワーは、パグビラオ石炭火力3号機（420MW）の運営会社の持ち分50%を握る会社を61億ペソで買収する。TeaM Energyは東電・丸紅の合弁。",
-      "tags": [
-        "フィリピン",
-        "アボイティス・パワー",
-        "AboitizPower",
-        "サーマ・パワー",
-        "TeaM Energy",
-        "パグビラオ石炭火力",
-        "東京電力",
-        "丸紅"
-      ],
-      "publishAt": "2026-11-21T11:00:00+09:00",
-      "language": "ja",
-      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/philippines-aboitizpower-pagbilao-unit3-tpec-holdings-6-12-billion-pesos.png"
     }
   ]
 }

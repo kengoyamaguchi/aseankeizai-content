@@ -1,0 +1,41 @@
+{
+  "slug": "malaysia-barisan-nasional-withdraws-support-unity-government-ministers-resign",
+  "title": "マレーシアの国民戦線、統一政府への支持を撤回 BNの閣僚・副大臣は辞任へ",
+  "country": "マレーシア",
+  "category": "政治・政策",
+  "articleType": "news",
+  "lead": "マレーシアの与党連合の一角、国民戦線（BN）は12月21日、アンワル首相率いる統一政府への支持を撤回すると発表した。BNから入閣している閣僚と副大臣は全員が辞任に同意した。2022年11月から続く連立の枠組みが変わり、政策の継続性に関わる動きとなる。",
+  "summaryHtml": "<ul><li>BN のアフマド・ザヒド・ハミディ会長が12月21日に声明を出し、統一政府への支持撤回を表明した。</li><li>BN の閣僚と副大臣は全員、内閣の職を辞すことに同意した。</li><li>ザヒド氏は、首相が同氏に代えて別の統一マレー国民組織（UMNO）幹部を副首相に就けようとしたと主張している。</li><li>同氏はこれが2022年11月21日の BN と希望連盟（PH）の合意に反するとし、議会の解散と総選挙を求めた。</li><li>首相側の見解は、開いた出典には示されていない。</li></ul>",
+  "bodyHtml": "<h3>BNが連立を離脱</h3><p>マレーシアの英字紙ザ・スター（The Star）と中国の新華社（Xinhua）によると、国民戦線（Barisan Nasional、BN）のアフマド・ザヒド・ハミディ（Ahmad Zahid Hamidi）会長は12月21日、BN が統一政府（unity government）を支持しないと表明した。アンワル・イブラヒム（Anwar Ibrahim）首相への信頼を失ったとし、BN から入閣している閣僚と副大臣は全員が辞任に同意したという。ザヒド氏は BN の中核政党、統一マレー国民組織（UMNO）の総裁で、副首相を務めている。</p><h3>ザヒド氏が挙げた理由</h3><p>ザ・スターによると、ザヒド氏は、UMNO の幹部の一人が首相から電話を受け、首相が国王に進言してこの幹部をザヒド氏に代わる副首相に任命するつもりだと伝えられたと述べた。宣誓は12月22日に予定されていたという。ザヒド氏は、内閣の人事には各党の最高指導部の合意が要るとした2022年11月21日の BN と希望連盟（Pakatan Harapan、PH）の合意の第5条と第9条に反すると主張している。</p><p>ザヒド氏はまた、首相が示したとされる「裏口からの政権奪取の試み」の可能性について、悪意ある言説だとして退けた。そのうえで、議会を解散し、総選挙で国民の信任を問うよう求めた。根拠として、ジョホール、ヌグリ・スンビラン、マラッカの各州で最近あった州議会選挙を挙げている。これらはいずれもザヒド氏の主張で、首相側の反論や説明は、本稿が確認した出典には含まれていない。</p><h3>政策の継続性に注目</h3><p>BN の離脱で、アンワル政権が下院の過半数を保てるかどうかは、開いた出典では明らかになっていない。他の政党がどう動くかによって、政権の枠組みが大きく変わる可能性がある。閣僚が替われば、各省庁が進める政策の方針や手続きが見直される可能性もある。</p><p>マレーシアに拠点を置く日系企業にとっては、投資の優遇措置や許認可の窓口となる省庁の人事が当面の関心事になるとみられる。後任の閣僚の任命や、議会の解散があるかどうかなど、今後数日の政権の対応が注目される。</p>",
+  "dataFigure": "12月21日",
+  "dataLabel": "国民戦線（BN）が統一政府への支持撤回を表明した日",
+  "dataSource": "The Star、2026年12月21日",
+  "sources": [
+    {
+      "name": "The Star",
+      "title": "Barisan withdraws support for unity govt, Cabinet reps quit",
+      "url": "https://www.thestar.com.my/news/nation/2026/12/21/barisan-withdraws-support-for-unity-govt-cabinet-reps-quit",
+      "date": "2026-12-21"
+    },
+    {
+      "name": "Xinhua",
+      "title": "Barisan Nasional coalition announces withdrawal of support for PM Anwar's unity government",
+      "url": "https://english.news.cn/20261221/c292cf28e79e49dd93d757776c5ad496/c.html",
+      "date": "2026-12-21"
+    }
+  ],
+  "seoTitle": "マレーシアBN、統一政府への支持を撤回",
+  "seoDescription": "マレーシアの国民戦線（BN）が12月21日、アンワル首相の統一政府への支持撤回を表明し、BNの閣僚・副大臣は全員辞任に同意した。ザヒド会長は総選挙を求めている。",
+  "tags": [
+    "マレーシア",
+    "国民戦線",
+    "UMNO",
+    "アフマド・ザヒド・ハミディ",
+    "アンワル・イブラヒム",
+    "統一政府",
+    "希望連盟"
+  ],
+  "publishAt": "2026-12-21T14:50:00+09:00",
+  "language": "ja",
+  "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/malaysia-barisan-nasional-withdraws-support-unity-government-ministers-resign.png"
+}
