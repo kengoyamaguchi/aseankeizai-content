@@ -1,12 +1,20 @@
 import { createHmac, randomBytes } from "node:crypto";
 import type { Article } from "./content";
+import { type Episode, excerpt, pagePath, type Work } from "./novels";
 import { absoluteUrl, articlePath } from "./site";
 
 // X（旧 Twitter）への投稿。X の開発者サイトで作ったアプリの鍵を、Vercel の環境変数に置く（リポジトリには置かない）
 //   X_API_KEY / X_API_SECRET             アプリの Consumer Key と Secret
 //   X_ACCESS_TOKEN / X_ACCESS_SECRET     投稿するアカウントの Access Token と Secret（読み書きの権限で発行する）
-//   投稿の本数の上限（無料枠に収める）は app/api/x-post/route.ts を参照
-// 写真は投稿に貼らず、記事の URL を付けて X に OGP（og:image）を読ませ、大きな画像付きのカードで出す
+//
+// 投稿の作り方（2026年12月に全面的に見直した）。前の作りは1日15本、見出し＋リード＋ハッシュタグ＋URL を
+// 10分おきに流していたが、583本でいいね・返信・リポストがいずれもゼロだった。理由は次の3つと考えて直した。
+//   1. 本数が多すぎる。反応の無い投稿を大量に出すと、アカウントごと表示されにくくなる
+//   2. 本文に URL があると、X は表示を絞る（読者を X の外に出す投稿のため）
+//   3. 見出しの転記だけでは、読んだ人に反応する理由が無い
+// そこで、本数を1日3本に減らし、本文は「見出し＋リード（何が起き、なぜ重要か）」で完結させ、
+// 記事の URL は本文ではなく自分への返信に置く。ハッシュタグは日本のビジネス層には効かず、
+// 広告のように見えるのでやめた。
 
 const env = () => ({
   key: process.env.X_API_KEY,
@@ -43,12 +51,13 @@ function oauthHeader(method: string, url: string) {
   );
 }
 
-export async function postToX(text: string): Promise<string> {
+/** 1件投稿して、その投稿の id を返す。replyTo を渡すと、その投稿への返信になる */
+export async function postToX(text: string, replyTo?: string): Promise<string> {
   const url = `${process.env.X_API_BASE ?? "https://api.x.com"}/2/tweets`; // X_API_BASE は手元の試験用
   const res = await fetch(url, {
     method: "POST",
     headers: { authorization: oauthHeader("POST", url), "content-type": "application/json" },
-    body: JSON.stringify({ text }),
+    body: JSON.stringify(replyTo ? { text, reply: { in_reply_to_tweet_id: replyTo } } : { text }),
     cache: "no-store",
   });
   const json = (await res.json().catch(() => ({}))) as { data?: { id: string }; title?: string; detail?: string };
@@ -70,58 +79,41 @@ function weight(s: string) {
   return n;
 }
 const LIMIT = 280;
-const URL_WEIGHT = 23;
 
-/** ハッシュタグにできる形へ：記号・空白を除く。数字だけ・短すぎ・長すぎるものは使わない */
-function toTag(s: string): string | null {
-  const t = s.replace(/[\s・･·\-‐－–—/／&＆.,、。()（）「」『』【】:：'’"”!！?？%％+＋]/g, "");
-  if (t.length < 2 || t.length > 15) return null;
-  if (/^\d+$/.test(t)) return null;
-  if (!/^[\p{L}\p{N}_]+$/u.test(t)) return null;
-  return `#${t}`;
+/** 「。」で区切った文を、入るところまで足す。文の途中では切らない */
+function fitSentences(text: string, room: number): string {
+  let out = "";
+  for (const s of text.split(/(?<=。)/)) {
+    if (!s.trim()) continue;
+    if (weight(out + s) > room) break;
+    out += s;
+  }
+  return out;
 }
 
-/**
- * 記事に合うハッシュタグ（最大4つ）：国、分野（「エネルギー・環境」なら「エネルギー」）、記事のタグから2つ。
- * タグは企業名・制度名などを優先し、人名（「・」を含むカタカナ名）や長い語句は使わない
- */
-export function hashtags(a: Article): string[] {
-  const out: string[] = [];
-  const add = (s: string | null | undefined) => {
-    const t = s ? toTag(s) : null;
-    if (t && !out.some((x) => x.toLowerCase() === t.toLowerCase())) out.push(t);
-  };
-  add(a.country);
-  add(a.category?.split("・")[0]);
-  const picked = a.tags
-    .filter((t) => t !== a.country && !t.includes("・") && !/\s/.test(t))
-    .filter((t) => toTag(t))
-    .slice(0, 2);
-  picked.forEach(add);
-  return out.slice(0, 4);
-}
+const utm = (path: string, campaign: string) => `${absoluteUrl(path)}?utm_source=x&utm_medium=social&utm_campaign=${campaign}`;
 
-/** 投稿文：【国】見出し、入る分だけリード、ハッシュタグ、記事の URL（UTM 付き） */
+/** 記事の投稿文：【国】見出し＋リード。URL もハッシュタグも入れない */
 export function composePost(a: Article): string {
-  const url = `${absoluteUrl(articlePath(a.slug))}?utm_source=x&utm_medium=social&utm_campaign=auto_post`;
-  const tags = hashtags(a).join(" ");
-  // 見出しに国名が無いときだけ【国】を頭に付ける
   const head = `${a.country && !a.title.includes(a.country) ? `【${a.country}】` : ""}${a.title}`;
-  const fixed = weight(head) + 2 + weight(tags) + 1 + URL_WEIGHT; // 改行の分を足す
-  let lead = "";
-  const room = LIMIT - fixed - 2 - 4; // リードの前の空行と余裕
-  if (room > 40) {
-    let s = "";
-    for (const ch of a.lead) {
-      if (weight(s + ch) + 2 > room) break; // 「…」の分を残す
-      s += ch;
-    }
-    lead = s.length < a.lead.length ? `${s}…` : s;
-  }
-  let text = [head, lead, tags].filter(Boolean).join("\n\n") + `\n${url}`;
-  // 見出しが極端に長いときの保険：見出しを詰める
-  while (weight(text.replace(url, "")) + URL_WEIGHT > LIMIT && text.length > 0) {
-    text = text.replace(head, head.slice(0, -1));
-  }
-  return text;
+  const room = LIMIT - weight(head) - 2; // 見出しとリードのあいだの空行
+  const lead = room > 40 ? fitSentences(a.lead, room) : "";
+  return [head, lead].filter(Boolean).join("\n\n");
+}
+
+/** 記事の投稿にぶら下げる返信。ここに URL を置く */
+export function composeLinkReply(a: Article): string {
+  return `記事はこちら。\n${utm(articlePath(a.slug), "auto_post")}`;
+}
+
+/** 小説の投稿文：作品名と話、冒頭の抜粋 */
+export function composeNovelPost(w: Work, e: Episode): string {
+  const head = `『${w.title}』第${e.volume}巻 第${e.episode}話「${e.title}」`;
+  const room = LIMIT - weight(head) - 2;
+  const body = excerpt(e.pages[0] ?? "", Math.max(0, Math.floor((room - 6) / 2))); // 全角2・「…」の分の余裕
+  return [head, body].filter(Boolean).join("\n\n");
+}
+
+export function composeNovelReply(w: Work, e: Episode): string {
+  return `続きはこちら。全${w.episodes.length}話、無料で読めます。\n${utm(pagePath(w, e), "auto_novel")}`;
 }

@@ -1,23 +1,37 @@
 import { NextResponse } from "next/server";
 import { articlesPublishedBetween, type Article } from "@/lib/content";
 import { pipeline, viewsEnabled } from "@/lib/views";
-import { composePost, postToX, xEnabled } from "@/lib/x";
+import { composeLinkReply, composePost, postToX, xEnabled } from "@/lib/x";
 
-// Vercel Schedules から10分ごとに呼ばれ、公開時刻を過ぎたばかりの記事を X に投稿する（vercel.json の schedules）。
-// 記事の URL を付けて投稿し、X には記事ページの og:image / twitter:image（記事のイラスト）を読ませて、
-// 大きなサムネイル付きのカードで表示させる。画像のアップロードは使わない（API の回数を使わないため）。
+// Vercel Schedules から1日3回呼ばれ（vercel.json の schedules）、そのとき一番強い記事を1本だけ X に投稿する。
+// 本文は「見出し＋リード」で完結させ、記事の URL は本文ではなく自分への返信に置く（理由は lib/x.ts の冒頭）。
 //
-// X API の無料枠（月500件が目安）に収めるための上限。環境変数で変えられる
-//   X_MONTHLY_LIMIT      1か月（JST）の上限。既定 450（無料枠に余裕を残す）
-//   X_DAILY_LIMIT        1日（JST）の上限。既定 15（15本×31日＝465本）
-//   X_PER_COUNTRY_DAILY  1日に1つの国から投稿する上限。既定 3（6か国に散らす）
-// 二重投稿を防ぐため、投稿した記事を Redis（x:posted）に覚えておく。1回の呼び出しで最大2本。
+// 上限（X API の無料枠は投稿・返信あわせて月500件が目安）。環境変数で変えられる
+//   X_MONTHLY_LIMIT      1か月（JST）の投稿数の上限。既定 200（返信を含めても無料枠に収まる）
+//   X_DAILY_LIMIT        1日（JST）の上限。既定 3
+//   X_PER_COUNTRY_DAILY  1日に同じ国から投稿する上限。既定 1（6か国に散らす）
+//   X_LOOKBACK_HOURS     さかのぼって候補にする時間。既定 10（1日3回なので取りこぼさない幅）
+// 二重投稿を防ぐため、投稿した記事を Redis（x:posted）に覚えておく。
 // ?dry=1 を付けると、投稿も記録もせず、投稿する予定の文面だけを返す（確認用）。
 // 公開 URL なので CRON_SECRET を必ず確かめる。本番以外では投稿しない
 export const maxDuration = 60;
 
 const num = (v: string | undefined, d: number) => (v && Number.isFinite(Number(v)) ? Number(v) : d);
 const jst = () => new Date(Date.now() + 9 * 3600_000).toISOString();
+
+/**
+ * どの記事を出すか。読者は東南アジアで働く日本のビジネスパーソンなので、
+ * 具体的な数字がある記事と、日本・日系企業に関わる記事を上に置く。同点なら新しい記事。
+ */
+function score(a: Article): number {
+  let n = 0;
+  if (a.dataFigure) n += 2;
+  if (a.chart) n += 1;
+  if (a.articleType === "analysis") n += 1;
+  const jp = /日本|日系/;
+  if (jp.test(a.title) || a.tags.some((t) => jp.test(t))) n += 2;
+  return n;
+}
 
 export async function POST(request: Request) {
   const secret = process.env.CRON_SECRET;
@@ -32,84 +46,69 @@ export async function POST(request: Request) {
   if (!dry && !xEnabled()) return NextResponse.json({ skipped: "X keys are not set" });
 
   const limits = {
-    month: num(process.env.X_MONTHLY_LIMIT, 450),
-    day: num(process.env.X_DAILY_LIMIT, 15),
-    country: num(process.env.X_PER_COUNTRY_DAILY, 3),
+    month: num(process.env.X_MONTHLY_LIMIT, 200),
+    day: num(process.env.X_DAILY_LIMIT, 3),
+    country: num(process.env.X_PER_COUNTRY_DAILY, 1),
   };
   const day = jst().slice(0, 10).replace(/-/g, "");
   const keys = { month: `x:month:${day.slice(0, 6)}`, day: `x:count:${day}`, country: `x:country:${day}`, posted: "x:posted" };
 
   const now = new Date();
-  const candidates: Article[] = articlesPublishedBetween(new Date(now.getTime() - num(process.env.X_LOOKBACK_HOURS, 3) * 3600_000), now)
-    .filter((a) => a.country) // まとめ記事（国なし）は投稿しない
-    .reverse(); // 古い順
-  if (candidates.length === 0) return NextResponse.json({ dry, posted: [], skipped: ["no new articles"] });
+  const candidates: Article[] = articlesPublishedBetween(
+    new Date(now.getTime() - num(process.env.X_LOOKBACK_HOURS, 10) * 3600_000),
+    now,
+  ).filter((a) => a.country); // まとめ記事（国なし）は投稿しない
+  if (candidates.length === 0) return NextResponse.json({ dry, posted: null, skipped: "no new articles" });
 
-  // Redis への問い合わせは1回の呼び出しで4命令だけ（Upstash の無料枠を使い過ぎない）
+  // Redis への問い合わせは4命令だけ（Upstash の無料枠を使い過ぎない）
   const [m, d, c, done] = await pipeline([
     ["GET", keys.month],
     ["GET", keys.day],
     ["HGETALL", keys.country],
     ["SMISMEMBER", keys.posted, ...candidates.map((a) => a.slug)],
   ]);
-  let monthCount = Number(m?.result ?? 0);
-  let dayCount = Number(d?.result ?? 0);
+  const monthCount = Number(m?.result ?? 0);
+  const dayCount = Number(d?.result ?? 0);
   const perCountry = new Map<string, number>();
   const flat = (c?.result as string[] | null) ?? [];
   for (let k = 0; k + 1 < flat.length; k += 2) perCountry.set(flat[k], Number(flat[k + 1]));
   const already = ((done?.result as number[] | null) ?? []).map(Number);
 
-  const posted: { slug: string; id?: string; text: string }[] = [];
-  const skipped: string[] = [];
-  const errors: string[] = [];
+  if (monthCount >= limits.month) return NextResponse.json({ dry, posted: null, skipped: "monthly limit" });
+  if (dayCount >= limits.day) return NextResponse.json({ dry, posted: null, skipped: "daily limit" });
 
-  for (const [idx, a] of candidates.entries()) {
-    if (posted.length >= 2) break;
-    if (already[idx] === 1) continue;
-    if (monthCount >= limits.month) {
-      skipped.push("monthly limit");
-      break;
-    }
-    if (dayCount >= limits.day) {
-      skipped.push("daily limit");
-      break;
-    }
-    const country = a.country!;
-    if ((perCountry.get(country) ?? 0) >= limits.country) {
-      skipped.push(`${a.slug}: country limit (${country})`);
-      continue;
-    }
-    const text = composePost(a);
-    if (dry) {
-      posted.push({ slug: a.slug, text });
-      continue;
-    }
-    // 先に「投稿中」の印を付ける（同時に2回呼ばれても1回しか投稿しない）
-    const [lock] = await pipeline([["SET", `x:lock:${a.slug}`, "1", "NX", "EX", 600]]);
-    if (lock?.result !== "OK") continue;
-    try {
-      const id = await postToX(text);
-      await pipeline([
-        ["SADD", keys.posted, a.slug],
-        ["INCR", keys.month],
-        ["EXPIRE", keys.month, 40 * 86400],
-        ["INCR", keys.day],
-        ["EXPIRE", keys.day, 2 * 86400],
-        ["HINCRBY", keys.country, country, 1],
-        ["EXPIRE", keys.country, 2 * 86400],
-      ]);
-      monthCount++;
-      dayCount++;
-      perCountry.set(country, (perCountry.get(country) ?? 0) + 1);
-      posted.push({ slug: a.slug, id, text });
-    } catch (e) {
-      const msg = e instanceof Error ? e.message : String(e);
-      console.error("x-post:", a.slug, msg);
-      errors.push(`${a.slug}: ${msg}`);
-      // 失敗した記事は印を消し、次の回にもう一度試す。上限・権限の失敗も考え、今回はここでやめる
-      await pipeline([["DEL", `x:lock:${a.slug}`]]);
-      break;
-    }
+  // 出せる候補のうち、点数が高いものを1本。同点なら新しい記事
+  const pick = candidates
+    .filter((a, i) => already[i] !== 1 && (perCountry.get(a.country!) ?? 0) < limits.country)
+    .sort((x, y) => score(y) - score(x) || Date.parse(y.publishAt) - Date.parse(x.publishAt))[0];
+  if (!pick) return NextResponse.json({ dry, posted: null, skipped: "nothing left to post" });
+
+  const text = composePost(pick);
+  const reply = composeLinkReply(pick);
+  if (dry) return NextResponse.json({ dry, slug: pick.slug, score: score(pick), text, reply });
+
+  let id: string;
+  try {
+    id = await postToX(text);
+  } catch (e) {
+    return NextResponse.json({ posted: null, error: String(e) }, { status: 500 });
   }
-  return NextResponse.json({ dry, limits, posted, skipped, errors }, { status: errors.length ? 502 : 200 });
+  // 本文の投稿が通ったら、記録を先にして二重投稿を止める。返信は失敗しても投稿自体は残す
+  await pipeline([
+    ["SADD", keys.posted, pick.slug],
+    ["INCR", keys.day],
+    ["EXPIRE", keys.day, 3 * 86400],
+    ["INCR", keys.month],
+    ["EXPIRE", keys.month, 40 * 86400],
+    ["HINCRBY", keys.country, pick.country!, 1],
+    ["EXPIRE", keys.country, 3 * 86400],
+  ]);
+  let replyId: string | null = null;
+  let replyError: string | null = null;
+  try {
+    replyId = await postToX(reply, id);
+  } catch (e) {
+    replyError = String(e);
+  }
+  return NextResponse.json({ posted: { slug: pick.slug, id, replyId, text }, ...(replyError ? { replyError } : {}) });
 }

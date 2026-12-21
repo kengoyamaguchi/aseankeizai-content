@@ -15,7 +15,7 @@
       "requestMethod": "POST"
     },
     "x-post": {
-      "schedule": "*/10 * * * *",
+      "schedule": "50 7 * * *",
       "timezone": "Asia/Tokyo",
       "path": "/api/x-post/",
       "requestMethod": "POST"
@@ -24,6 +24,24 @@
       "schedule": "15 */2 * * *",
       "timezone": "Asia/Tokyo",
       "path": "/api/sitemap-submit/",
+      "requestMethod": "POST"
+    },
+    "x-post-noon": {
+      "schedule": "40 12 * * *",
+      "timezone": "Asia/Tokyo",
+      "path": "/api/x-post/",
+      "requestMethod": "POST"
+    },
+    "x-post-night": {
+      "schedule": "20 21 * * *",
+      "timezone": "Asia/Tokyo",
+      "path": "/api/x-post/",
+      "requestMethod": "POST"
+    },
+    "x-novel": {
+      "schedule": "40 20 * * 2,5",
+      "timezone": "Asia/Tokyo",
+      "path": "/api/x-novel/",
       "requestMethod": "POST"
     }
   }
