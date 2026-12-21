@@ -1,8 +1,9 @@
 # 東南アジア経済新聞 — 記事作成の手順書
 
-このリポジトリは東南アジア経済新聞（https://aseankeizai.jp ）の記事フィードです。GitHub
-Actions が毎時 `feed.json` を読み、WordPress に予約投稿します。各記事は `publishAt` の時
-刻に公開されます。
+このリポジトリは東南アジア経済新聞（https://aseankeizai.jp ）の記事と、サイトの実装（`site/`、Next.js）です。
+`main` に push すると Vercel がサイトを作り直し、各記事は `publishAt` の時刻に公開されます。
+WordPress への取り込み（`wp-import`）は2026年12月に止めました（`.github/workflows/` の2つは無効）。
+`feed.json` は作り続けます（ほかの取り込み先が使うため）。
 
 読者は東南アジアで仕事をする日本人ビジネスパーソン（駐在員、経営者、投資・進出の担当者）。文
 体は日本の経済紙のように、である調で簡潔に。煽らない。
@@ -14,7 +15,7 @@ Actions が毎時 `feed.json` を読み、WordPress に予約投稿します。�
 
 **Claude Code では `/daily-run`（`.claude/commands/daily-run.md`）が1回の実行の手順の正。** 調査は `researcher`、
 保存前の照合は `fact-checker`（`.claude/agents/`）が受け持つ。クラウドの定期タスク（Chrome が無い）も同じ手順で動き、
-取得できないサイトは飛ばして実行ログに残す。始める前に `docs/lessons.md`（日次点検からの注意）を読む。
+取得できないサイトは飛ばして実行ログに残す。始める前に `docs/lessons.md`（日次点検からの注意）と `docs/sources.md`（読める出典の入口）を読む。
 
 展示会カレンダー（国別・月別の展示会一覧、slug が `-trade-shows-` を含む記事）は、月1回の別の実行（`/monthly-exhibitions`、手順は `EXHIBITIONS.md`）が書く。日次の実行では書かない。1つの展示会で発表されたニュース（政府の発表、大型契約など）は通常の記事として書いてよい。
 
@@ -27,6 +28,8 @@ Actions が毎時 `feed.json` を読み、WordPress に予約投稿します。�
 ルールを満たすニュースが足りなければ、書ける本数だけでよい（枠を埋めるためにニュースを作らない）。1回の実行の本数に下限・上限は置かない。
 4. 重複の確認：サイトの新着（https://aseankeizai.jp/feed/）の直近3日と、`articles/` の直近30日。
 5. 調査：直近48時間のニュースを国ごとに並行して調べる（Claude Code では `researcher` を国ごとに並行）。
+    **まず `docs/sources.md` を見て、「読める」の入口から当たる。「読めない」の入口は試さない**（403や有料転送で毎日時間を落としていたため）。
+    下の「主な報道機関」には今は読めないものも混じっている。試した結果は、その回のうちに `docs/sources.md` に書き戻す。
     WebSearch（現地語・英語・日本語）と WebFetch で元の記事を必ず開いて読む。一次情報（政府、中央銀行、統計局、証券取引所、企業の発表）を優先し、信頼できる報道機関を少なくとも1つ併用する。日系企業に関わる話題は優先度を上げる。
     主な報道機関：インドネシア（Kontan、Bisnis.com、Katadata、CNBC Indonesia、The Jakarta Post）、ベトナム（VnExpress、Tuoi Tre、VietnamPlus）、タイ（Bangkok Post、The Nation、Prachachat）、フィリピン（BusinessWorld、Philippine Daily Inquirer、PhilStar）、マレーシア（The Edge、The Star、New Straits Times）、シンガポール（The Business Times、The Straits Times、CNA）、地域全体（Reuters、Nikkei Asia、DealStreetAsia）。
 6. 取得できないサイトは下の「取得できないサイトの扱い」のとおり。**出典ページの日付が48時間より古いものは新着として使わない。**
@@ -48,7 +51,7 @@ Actions が毎時 `feed.json` を読み、WordPress に予約投稿します。�
 
 | 状況 | 対応 |
 |---|---|
-| WebFetch が拒否（Business Times、Straits Times、CNA、The Edge Singapore など） | Chrome 拡張で新しいタブを開いて読む。それでも読めなければ別の出典を探す。Chrome が無い環境（クラウド）では別の出典を探す |
+| WebFetch が拒否（Business Times、Straits Times、CNA、The Edge Singapore など） | Chrome 拡張で新しいタブを開いて読む。それでも読めなければ別の出典を探す。**定期実行はクラウドで動き Chrome が無い**ので、別の出典を探し、結果を `docs/sources.md` に書き戻す |
 | robots で禁止（Nikkei Asia、Bloomberg など） | 利用規約の確認が済むまで Chrome でも読まない。一次情報と別の報道を使う |
 | 一覧が JavaScript で描かれる（MAS、EDB、The Edge Malaysia の一覧） | Chrome で一覧を開いて見出しと URL を拾う |
 | 取得層が古いコピーを返す（NST は2015年、Bangkok Post は2025年の一覧） | ページ内の日付を確認し、48時間以内でなければ捨てる |

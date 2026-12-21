@@ -1,0 +1,70 @@
+# 出典の入口（sources）
+
+`/daily-run` の調査は、**このファイルで「読める」になっている入口から先に当たる**。「読めない」の入口は試さない。
+毎日ここで時間を落としているため（下の経緯を参照）、試した結果はその場でこのファイルに書き戻す。
+
+書き方：`- [状態] URL — 何が返るか（確認日 YYYY-MM-DD）`
+状態は3つだけ。
+- `読める` … 一覧から見出しが取れた。日付も取れるものは「日付あり」と書く
+- `日付なし` … 見出しは取れるが一覧に日付が無い。本文ページで日付を確かめてから使う
+- `読めない` … 403・有料転送・JavaScript・ボット検証など。**クラウドの実行では代わりの手が無いので試さない**
+
+確認日が2週間より古い行は、その回の実行で1つか2つだけ当たり直して、結果を書き換える（全部まとめて試さない）。
+状態が変わったら `docs/lessons.md` ではなくこのファイルを直す。
+
+## 大事な注意
+
+**WebFetch は古い保存コピーを返すことがある。** 2026-12-21 の確認では、マニラ・タイムズの一覧が11月25日、
+ベルナマの一覧が4月23日の内容だった。一覧ページに出た日付を鮮度の根拠にしない。
+48時間以内かどうかは、必ず**本文ページを開いて本文中の日付**で判断する（`docs/lessons.md` の2026-12-13 の件と同じ）。
+
+## タイ
+
+- [読める・日付あり] https://www.nationthailand.com/business — 見出しと日付が取れる。タイはここを主にする（2026-12-21）
+- [読めない] https://www.bangkokpost.com/business — tollbit へ転送され402。RSS（/rss/data/business.xml）も同じ（2026-12-21）
+- [読めない] https://www.prachachat.net/economy — 403（2026-12-20）
+- [読めない] https://www.bangkokbiznews.com — 403（2026-12-18）
+- [読めない] https://www.thaigov.go.th/news/contents/details、https://www.dailynews.co.th/ — 403（2026-12-20）
+- [読めない] https://www.set.or.th/en/about/mediacenter/news-release — JavaScript で本文が空（2026-12-18）
+- [読めない] https://www.boi.go.th のプレスリリース一覧 — JavaScript で本文が空（2026-12-18）
+
+## インドネシア
+
+- [日付なし] https://en.antaranews.com/business — 見出しは取れるが一覧に日付が無い（2026-12-21）
+- [読めない] https://ekonomi.bisnis.com/ と /rss — 403（2026-12-21）
+- [読めない] https://en.antaranews.com/economy — 404（2026-12-19）
+
+## ベトナム
+
+- [日付なし] https://vietnamnews.vn/economy — 見出しは取れるが日付が無く、古い記事が混じる（2026-12-21）
+- [読めない] https://en.vietnamplus.vn/economy.vnp — 404（2026-12-19）
+
+## フィリピン
+
+- [日付なし] https://www.manilatimes.net/business — 読めるが、保存コピーが1か月古いことがあった（2026-12-21）
+- [読めない] https://www.pna.gov.ph/categories/business — 403（2026-12-21）
+- [読めない] https://www.bworldonline.com/latest-news/ と /feed/ — 403（2026-12-21）
+- [読めない] https://business.inquirer.net/、https://mb.com.ph/category/business — 403（2026-12-19）
+- [読めない] https://www.philstar.com/business — 応答なし（2026-12-19）
+- [読めない] https://pco.gov.ph — 403（2026-12-19）
+
+## マレーシア
+
+- [日付なし] https://www.bernama.com/en/business/ — 一覧は古いコピーが返った。個別記事は /en/news.php?id=… の形なら読めた（2026-12-21）
+- [読めない] https://www.thestar.com.my/business/business-news — ページは返るが記事一覧が出ない（JavaScript）（2026-12-21）
+- [読めない] https://www.businesstoday.com.my — 403・ボット検証（2026-12-19）
+- [読めない] https://www.nst.com.my — 見出しのみで本文が取れない（2026-12-19）
+
+## シンガポール
+
+- [読めない] https://www.businesstimes.com.sg/singapore — サイト側で遮断（2026-12-21）
+- [読めない] https://www.straitstimes.com、https://www.channelnewsasia.com — 403（`CLAUDE.md` の表に既出）
+
+**シンガポールとフィリピンは読める入口がまだ無い。** 次の実行で、官庁・中央銀行・取引所の発表ページ
+（MAS、EDB、SingStat、BSP、PSA、SEC Philippines など）を1回に1つずつ試して、結果をここに足す。
+
+## 経緯
+
+- 2026-12-21 記事の本数が 12/16 の59本から 12/19 の20本まで落ちた。実行ログを見ると、タイ・フィリピン・
+  シンガポールの主な入口が軒並み403や有料転送で、`CLAUDE.md` の逃げ道だった「Chrome で開く」はクラウドの
+  実行には無い。読める入口を先に当てるため、このファイルを作った。
