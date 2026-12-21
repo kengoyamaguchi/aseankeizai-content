@@ -1,4 +1,5 @@
 ---
+model: sonnet
 description: 東南アジア経済新聞の展示会カレンダー（月1回、毎月10日ごろ）。EXHIBITIONS.md の手順を実行する
 argument-hint: "[対象月 YYYY-MM（省略時は翌々月）]"
 ---
