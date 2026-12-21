@@ -1,0 +1,38 @@
+name: japan-news-collect
+# 日本企業ニュースの候補を毎時集め、candidates ブランチの japan-news-candidates/ に追記する。
+# 候補を載せるかどうかは /japan-news（Claude Code）が一次情報を開いて決める。main とサイトには触らない。
+on:
+  schedule:
+    - cron: '23 * * * *'
+  workflow_dispatch:
+concurrency: japan-news-collect
+permissions:
+  contents: write
+jobs:
+  collect:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: '3.12'}
+      - name: candidates ブランチを用意
+        run: |
+          git config user.name "japan-news-collect"
+          git config user.email "actions@users.noreply.github.com"
+          if git ls-remote --exit-code --heads origin candidates >/dev/null; then
+            git fetch --depth=1 origin candidates
+            git worktree add cand origin/candidates
+            (cd cand && git switch -c candidates)
+          else
+            git worktree add --detach cand
+            (cd cand && git switch --orphan candidates && git rm -rfq . 2>/dev/null || true)
+          fi
+      - name: 収集
+        run: python3 scripts/japan_news_collect.py --out cand/japan-news-candidates --deep 60
+      - name: commit と push
+        run: |
+          cd cand
+          git add japan-news-candidates
+          git diff --cached --quiet || git commit -qm "candidates $(TZ=Asia/Tokyo date '+%F %H:%M')"
+          git push -q origin candidates

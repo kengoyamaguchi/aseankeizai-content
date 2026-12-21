@@ -44,5 +44,10 @@
       "path": "/api/x-novel/",
       "requestMethod": "POST"
     }
+  },
+  "git": {
+    "deploymentEnabled": {
+      "candidates": false
+    }
   }
 }
