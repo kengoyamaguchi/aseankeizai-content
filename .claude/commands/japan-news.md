@@ -32,7 +32,10 @@ argument-hint: "[対象日 YYYY-MM-DD（省略時は前日 JST）]"
    - **PR TIMES**：`https://prtimes.jp/main/action.php?run=html&page=searchkey&search_word=<語>`（新しい順に40件。`prtimes.com` に転送されたらそのURLで開く）。
      語は下の「検索語」の国名・地域名と、国名を含まない語。対象日より古い件が出てきたらその語は終える。
    - **VRITIMES**：`https://vritimes.com/id`・`/vn`・`/th`・`/ph`・`/my`・`/sg` の新着から、日本企業・日系現地法人の発表を拾う。
-   - **企業・自治体の自社サイト（毎回必ず行う。PR TIMES だけで終えない）**：上場企業や大企業の多くは PR TIMES を使わず、自社のニュースリリース・IR ページだけで発表する。
+   - **大企業の自社サイト（毎回必ず行う）**：大企業の多くは PR TIMES を使わない。`python3 scripts/japan_news_watch.py --days 3` を実行し、`config/japan-watchlist.json` の各社のニュースリリース一覧から、見出しに東南アジアの国名・都市名・ハラル・特定技能などを含む発表を候補として出す。出た候補はすべて発表ページを開いて手順4で判定する（見出しに国名が無い発表は拾えないので、下の WebSearch で補う）。
+     最後に出る「一覧を自動で取れない社」は、WebSearch で「<社名> <国名> 発表 <対象日>」を調べ、自社サイトの発表を開いて確かめる。
+     よく東南アジアの発表を出すのに一覧に無い大企業を見つけたら、`config/japan-watchlist.json` に足し、`--check` で取れることを確かめて同じ commit に入れる。
+   - **企業・自治体の自社サイト（上の一覧以外。毎回必ず行う。PR TIMES だけで終えない）**：上場企業や大企業の多くは PR TIMES を使わず、自社のニュースリリース・IR ページだけで発表する。
      WebSearch で「国名 子会社設立 お知らせ」「国名 現地法人 設立 ニュースリリース」「特定子会社の異動 国名」「国名 合弁会社 設立 発表」「国名 工場 稼働 発表」「ハラル 認証 取得 お知らせ」「特定技能 受け入れ 国名 開始」などを、対象日の日付（例「2026年12月18日」）を付けて日本語と英語（Japanese company + 国名 + subsidiary / MoU / plant）で検索する。
      報道・まとめサイト（日経、NNA、LOGISTICS TODAY、Data Max、VIETJO、japanir.jp、株探 など）の記事は**手がかりにだけ使い**、必ず発表元（企業の「ニュースリリース」「IRニュース」「お知らせ」、自治体の報道発表）のページを開いて確かめる。
      自社サイトの一覧が JavaScript で出ないときは、検索で個別のリリースの URL や PDF を探す。上場企業の開示 PDF は企業の IR ページ、または日本取引所グループ（`www2.jpx.co.jp/disc/`）に置かれたものなら一次情報として使ってよい（開けた場合だけ。TDnet は読まない）。
@@ -66,7 +69,7 @@ argument-hint: "[対象日 YYYY-MM-DD（省略時は前日 JST）]"
 ### 読めなかったサイト
 - <URL>：<拒否 / robots / JavaScript>
 ### 探した範囲
-- PR TIMES：<検索語>、VRITIMES：<見た国>、WebSearch：<検索語>
+- 大企業の自社サイト：japan_news_watch.py の候補 n件（取れない社 m社は検索で確認）、PR TIMES：<検索語>、VRITIMES：<見た国>、WebSearch：<検索語>
 ### 結果
 載せた件数 n、push あり/なし、validate_japan_news OK（この回の n 件）
 ```

@@ -1,0 +1,271 @@
+{
+  "note": "日本企業ニュース用。PR TIMES を使わない大企業のニュースリリース一覧。scripts/japan_news_watch.py が毎回巡回する。url はニュース一覧のページ、rss があればそちらを優先。取れない社は --check で分かる。 url・rss の {year} は実行時の年（JST）に置き換わる。",
+  "companies": [
+    {
+      "name": "三菱商事",
+      "url": "https://www.mitsubishicorp.com/jp/ja/news/"
+    },
+    {
+      "name": "三井物産",
+      "url": "https://www.mitsui.com/jp/ja/release/index.html"
+    },
+    {
+      "name": "伊藤忠商事",
+      "url": "https://www.itochu.co.jp/ja/news/press/",
+      "rss": "https://www.itochu.co.jp/ja/news/press/index.xml"
+    },
+    {
+      "name": "住友商事",
+      "url": "https://www.sumitomocorp.com/ja/jp/news/release"
+    },
+    {
+      "name": "丸紅",
+      "url": "https://www.marubeni.com/jp/news/"
+    },
+    {
+      "name": "豊田通商",
+      "url": "https://www.toyota-tsusho.com/press/"
+    },
+    {
+      "name": "双日",
+      "url": "https://www.sojitz.com/jp/news/"
+    },
+    {
+      "name": "トヨタ自動車",
+      "url": "https://global.toyota/jp/newsroom/"
+    },
+    {
+      "name": "本田技研工業",
+      "url": "https://global.honda/jp/news/"
+    },
+    {
+      "name": "日産自動車",
+      "url": "https://global.nissannews.com/ja-JP/releases",
+      "rss": "https://global.nissannews.com/ja-JP/rss"
+    },
+    {
+      "name": "スズキ",
+      "url": "https://www.suzuki.co.jp/release/",
+      "search": "一覧がJavaScriptで描画（release.xmlは見出しなし）"
+    },
+    {
+      "name": "いすゞ自動車",
+      "url": "https://www.isuzu-global.com/ja/newsroom.html"
+    },
+    {
+      "name": "三菱自動車",
+      "url": "https://www.mitsubishi-motors.com/jp/newsroom/"
+    },
+    {
+      "name": "ヤマハ発動機",
+      "url": "https://global.yamaha-motor.com/jp/news/"
+    },
+    {
+      "name": "デンソー",
+      "url": "https://www.denso.com/jp/ja/news/newsroom/",
+      "search": "403で取得不可"
+    },
+    {
+      "name": "三菱UFJフィナンシャル・グループ",
+      "url": "https://www.mufg.jp/pressrelease/index.html"
+    },
+    {
+      "name": "三井住友フィナンシャルグループ",
+      "url": "https://www.smfg.co.jp/news/"
+    },
+    {
+      "name": "みずほフィナンシャルグループ",
+      "url": "https://www.mizuho-fg.co.jp/release/index.html",
+      "rss": "https://rss2.www.mizuho-fg.co.jp/rss?site=AQ83RXG5&item=1"
+    },
+    {
+      "name": "東京海上ホールディングス",
+      "url": "https://www.tokiomarinehd.com/release_topics/release/",
+      "rss": "https://www.tokiomarinehd.com/feed/release.xml"
+    },
+    {
+      "name": "第一生命ホールディングス",
+      "url": "https://www.daiichilife-group.com/news/",
+      "search": "JavaScriptで一覧を出す"
+    },
+    {
+      "name": "日本生命保険",
+      "url": "https://www.nissay.co.jp/kaisha/news/",
+      "search": "JavaScriptで一覧を出す"
+    },
+    {
+      "name": "JERA",
+      "url": "https://www.jera.co.jp/news/"
+    },
+    {
+      "name": "東京ガス",
+      "url": "https://www.tokyo-gas.co.jp/news/"
+    },
+    {
+      "name": "大阪ガス",
+      "url": "https://www.osakagas.co.jp/company/press/",
+      "search": "403で取得不可"
+    },
+    {
+      "name": "関西電力",
+      "url": "https://www.kepco.co.jp/corporate/pr/",
+      "search": "403で取得不可"
+    },
+    {
+      "name": "INPEX",
+      "url": "https://www.inpex.com/news/"
+    },
+    {
+      "name": "ENEOSホールディングス",
+      "url": "https://www.hd.eneos.co.jp/"
+    },
+    {
+      "name": "出光興産",
+      "url": "https://www.idemitsu.com/jp/news/",
+      "search": "JavaScriptで一覧を出す（JSON API）"
+    },
+    {
+      "name": "イオン",
+      "url": "https://www.aeon.info/news/"
+    },
+    {
+      "name": "セブン&アイ・ホールディングス",
+      "url": "https://www.7andi.com/company/news/{year}.html"
+    },
+    {
+      "name": "ファーストリテイリング",
+      "url": "https://www.fastretailing.com/jp/about/news/"
+    },
+    {
+      "name": "ニトリホールディングス",
+      "url": "https://www.nitorihd.co.jp/news/"
+    },
+    {
+      "name": "パン・パシフィック・インターナショナルHD",
+      "url": "https://ppih.co.jp/news/"
+    },
+    {
+      "name": "三井不動産",
+      "url": "https://www.mitsuifudosan.co.jp/corporate/news/{year}/"
+    },
+    {
+      "name": "三菱地所",
+      "url": "https://www.mec.co.jp/ir/news/"
+    },
+    {
+      "name": "東急",
+      "url": "https://www.tokyu.co.jp/ir/news/"
+    },
+    {
+      "name": "大林組",
+      "url": "https://www.obayashi.co.jp/news/"
+    },
+    {
+      "name": "鹿島建設",
+      "url": "https://www.kajima.co.jp/news/press/"
+    },
+    {
+      "name": "清水建設",
+      "url": "https://www.shimz.co.jp/company/ir/news/"
+    },
+    {
+      "name": "大成建設",
+      "url": "https://www.taisei.co.jp/about_us/wn/{year}/"
+    },
+    {
+      "name": "パナソニック ホールディングス",
+      "url": "https://news.panasonic.com/jp/press",
+      "rss": "https://news.panasonic.com/jp/rss/press/index.xml"
+    },
+    {
+      "name": "日立製作所",
+      "url": "https://www.hitachi.co.jp/New/cnews/"
+    },
+    {
+      "name": "東芝",
+      "url": "https://www.global.toshiba/jp/news/corporate.html"
+    },
+    {
+      "name": "ダイキン工業",
+      "url": "https://www.daikin.co.jp/press"
+    },
+    {
+      "name": "味の素",
+      "url": "https://www.ajinomoto.co.jp/company/jp/ir/"
+    },
+    {
+      "name": "キリンホールディングス",
+      "url": "https://www.kirinholdings.com/jp/newsroom/",
+      "rss": "https://www.kirinholdings.com/jp/newsroom/rss.php"
+    },
+    {
+      "name": "アサヒグループホールディングス",
+      "url": "https://www.asahigroup-holdings.com/newsroom/"
+    },
+    {
+      "name": "サントリーホールディングス",
+      "url": "https://www.suntory.co.jp/news/",
+      "search": "403で取得不可"
+    },
+    {
+      "name": "日清食品ホールディングス",
+      "url": "https://www.nissin.com/jp/news/"
+    },
+    {
+      "name": "NTT",
+      "url": "https://group.ntt/jp/newsrelease/"
+    },
+    {
+      "name": "KDDI",
+      "url": "https://newsroom.kddi.com/news/",
+      "rss": "https://newsroom.kddi.com/news/newsrelease.xml"
+    },
+    {
+      "name": "ソフトバンク",
+      "url": "https://www.softbank.jp/corp/news/press/sbkk/",
+      "search": "JavaScriptで一覧を出す"
+    },
+    {
+      "name": "楽天グループ",
+      "url": "https://corp.rakuten.co.jp/news/press/"
+    },
+    {
+      "name": "日本航空",
+      "url": "https://press.jal.co.jp/ja/",
+      "search": "403で取得不可"
+    },
+    {
+      "name": "ANAホールディングス",
+      "url": "https://www.anahd.co.jp/group/pr/",
+      "search": "JavaScriptで一覧を出す"
+    },
+    {
+      "name": "日本郵船",
+      "url": "https://www.nyk.com/news/"
+    },
+    {
+      "name": "商船三井",
+      "url": "https://www.mol.co.jp/pr/{year}.html"
+    },
+    {
+      "name": "川崎汽船",
+      "url": "https://www.kline.co.jp/ja/news.html"
+    },
+    {
+      "name": "NIPPON EXPRESSホールディングス",
+      "url": "https://www.nipponexpress-holdings.com/ja/press/"
+    },
+    {
+      "name": "ヤマトホールディングス",
+      "url": "https://www.yamato-hd.co.jp/"
+    },
+    {
+      "name": "JICA（国際協力機構）",
+      "url": "https://www.jica.go.jp/information/press/index.html"
+    },
+    {
+      "name": "JETRO（日本貿易振興機構）",
+      "url": "https://www.jetro.go.jp/news/releases/"
+    }
+  ]
+}
