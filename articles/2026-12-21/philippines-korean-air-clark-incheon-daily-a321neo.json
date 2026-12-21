@@ -1,0 +1,40 @@
+{
+  "slug": "philippines-korean-air-clark-incheon-daily-a321neo",
+  "title": "大韓航空、比クラーク〜ソウル仁川線を毎日運航 アシアナの路線を引き継ぐ",
+  "country": "フィリピン",
+  "category": "観光・航空",
+  "articleType": "news",
+  "lead": "大韓航空がフィリピン・ルソン島中部のクラーク国際空港とソウル（仁川）を結ぶ直行便の毎日運航を始めた。統合したアシアナ航空が飛ばしていた路線を自社便として引き継いだ。大韓航空はマニラ、セブと合わせ、フィリピンの3空港から仁川への毎日便を持つことになった。",
+  "summaryHtml": "<ul><li>大韓航空はクラーク〜仁川の直行便を毎日1往復運航する。フィリピン通信社（PNA）が12月18日に報じた。</li><li>機材はエアバスA321neoで、2クラス最大188席。</li><li>同社はマニラとセブからも仁川へ毎日運航しており、フィリピンの3空港を結ぶ形になる。</li><li>Philstarによると、仁川での乗り継ぎで北米13都市と日本19都市に接続できる。</li><li>韓国はフィリピンを訪れる旅行者の出身国で2番目に多い。</li></ul>",
+  "bodyHtml": "<h3>アシアナ統合後の路線整理</h3><p>大韓航空（Korean Air）は、クラーク国際空港（Clark International Airport）と仁川国際空港を結ぶ直行便の毎日運航を始めた。フィリピン通信社（PNA）が12月18日に、フィリピンの英字紙フィリピン・スター（Philstar）が12月21日に伝えた。クラーク線は、大韓航空が統合したアシアナ航空（Asiana Airlines）が運航していた路線で、大韓航空が自社便として引き継いだ。</p><p>便名はKE605とKE606。仁川を夜10時5分に出てクラークに翌午前1時に着き、折り返しはクラークを午前2時5分に出て仁川に午前7時5分に着く。機材はエアバスA321neoで、プレステージクラスとエコノミークラスの2クラス、最大188席だ。</p><h3>3空港体制とクラークの位置づけ</h3><p>大韓航空はマニラとセブからも仁川へ毎日運航している。クラーク線が加わり、フィリピンの主要3空港から韓国の拠点空港へ毎日便が飛ぶ形になった。Philstarによると、仁川での乗り継ぎで北米13都市、日本19都市に接続できる。クラーク空港からは、ボラカイ、エルニド、コロン、シアルガオなどの国内線にも乗り継げる。</p><p>クラークにはこのほか、エアロK（Aero K）、チェジュ航空（Jeju Air）、ジンエアー（Jin Air）といった韓国の格安航空会社が、ソウル、釜山、清州への便を週単位で飛ばしている。Philstarによると、韓国はフィリピンを訪れる旅行者の出身国で2番目に多く、9月時点で80万6,148人に上った。韓国の大手航空会社が毎日便を設けたことは、クラークが韓国市場の受け皿として定着しつつあることを示すとみられる。</p><h3>日本からの利用と今後</h3><p>日本人にとっては、ルソン島中部の経済特区や工業団地への出張で、マニラを経由しない移動手段の一つになる。日本の各地から仁川で乗り継いでクラークに入る経路も選べる。もっとも、深夜発着のため、到着後の移動手段や宿泊の手配が課題になりそうだ。マニラ以外の玄関口としてクラーク空港の国際線がどこまで増えるかが注目される。</p>",
+  "dataFigure": "188席",
+  "dataLabel": "大韓航空のクラーク〜仁川線（A321neo）の最大座席数",
+  "dataSource": "フィリピン通信社（PNA）、2026年12月18日",
+  "sources": [
+    {
+      "name": "Philippine News Agency",
+      "title": "Korean Air launches daily Clark-Incheon services",
+      "url": "https://www.pna.gov.ph/article/korean-air-launches-daily-clark-incheon-services",
+      "date": "2026-12-18"
+    },
+    {
+      "name": "Philstar",
+      "title": "Korean Air mounts Clark-Seoul flights",
+      "url": "https://www.philstar.com/business/2026/12/21/2578085/korean-air-mounts-clark-seoul-flights",
+      "date": "2026-12-21"
+    }
+  ],
+  "seoTitle": "大韓航空、比クラーク〜仁川を毎日運航",
+  "seoDescription": "大韓航空がフィリピンのクラーク国際空港と仁川を結ぶ直行便を毎日運航で始めた。A321neoで最大188席。統合したアシアナの路線を引き継いだ。",
+  "tags": [
+    "フィリピン",
+    "大韓航空",
+    "クラーク国際空港",
+    "アシアナ航空",
+    "仁川",
+    "航空"
+  ],
+  "publishAt": "2026-12-21T10:00:00+09:00",
+  "language": "ja",
+  "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/philippines-korean-air-clark-incheon-daily-a321neo.png"
+}
