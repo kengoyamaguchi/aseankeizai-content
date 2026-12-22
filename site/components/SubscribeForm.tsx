@@ -1,16 +1,18 @@
 "use client";
 
 import { useState } from "react";
+import { NewsletterOptions, subscribeBody } from "./NewsletterOptions";
 
 /**
  * 新着メールの購読欄（旧サイトの .subscribe）。送ると確認メールが届き、リンクを押して登録が終わる（二重の確認）。
- * 配信は毎朝か週1回（月曜の朝）を選べる
+ * 配信は毎朝か週1回（月曜の朝）を選べる。国・カテゴリーは「国・カテゴリーを選ぶ」を開くと選べる（選ばなければすべて）
  */
 export function SubscribeForm({
   title = "メールで受け取る",
   lead = "東南アジア6カ国のビジネスニュースを、毎朝または週1回、日本語でお届けします。",
   cta = false,
-}: { title?: string; lead?: string; cta?: boolean }) {
+  defaultCountry,
+}: { title?: string; lead?: string; cta?: boolean; defaultCountry?: string }) {
   const [state, setState] = useState<"idle" | "sending" | "sent" | "error">("idle");
   const [message, setMessage] = useState("");
 
@@ -21,7 +23,7 @@ export function SubscribeForm({
     const res = await fetch("/api/subscribe/", {
       method: "POST",
       headers: { "content-type": "application/json" },
-      body: JSON.stringify({ email: form.get("email"), plan: form.get("plan"), website: form.get("website") }),
+      body: JSON.stringify(subscribeBody(form)),
     }).catch(() => null);
     if (res?.ok) {
       setState("sent");
@@ -52,17 +54,10 @@ export function SubscribeForm({
           <button type="submit" disabled={state === "sending"}>
             {state === "sending" ? "送信中…" : "無料で購読する"}
           </button>
-          <fieldset className="sbd-nl-opt">
-            <legend>配信頻度</legend>
-            <label className="sbd-chip">
-              <input type="radio" name="plan" value="daily" defaultChecked />
-              <span>毎朝</span>
-            </label>
-            <label className="sbd-chip">
-              <input type="radio" name="plan" value="weekly" />
-              <span>週1回（月曜の朝）</span>
-            </label>
-          </fieldset>
+          <details className="sbd-nl-more" open={Boolean(defaultCountry)}>
+            <summary>配信頻度・国・カテゴリーを選ぶ</summary>
+            <NewsletterOptions idPrefix={cta ? "nl-cta" : "nl"} defaultCountry={defaultCountry} />
+          </details>
         </form>
       )}
       {state === "error" && <p className="ng" role="alert">{message}</p>}

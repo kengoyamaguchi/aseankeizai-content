@@ -1,5 +1,6 @@
 import { createHmac, timingSafeEqual } from "node:crypto";
 import { Resend } from "resend";
+import { normalizePrefs, type Prefs } from "@/lib/newsletter";
 
 // 環境変数（Vercel に置く。リポジトリには置かない）
 //   RESEND_API_KEY          Resend の API キー
@@ -89,20 +90,41 @@ function sign(payload: string) {
   return createHmac("sha256", secret).update(payload).digest("base64url");
 }
 
-export function makeToken(email: string, plan: Plan, ttlHours = 48) {
-  const payload = Buffer.from(JSON.stringify({ e: email.toLowerCase(), p: plan, x: Date.now() + ttlHours * 3600_000 })).toString("base64url");
+export function makeToken(email: string, prefs: Prefs, ttlHours = 48) {
+  const payload = Buffer.from(
+    JSON.stringify({ e: email.toLowerCase(), p: prefs.plan, c: prefs.countries, g: prefs.categories, x: Date.now() + ttlHours * 3600_000 }),
+  ).toString("base64url");
   return `${payload}.${sign(payload)}`;
 }
 
-export function readToken(token: string): { email: string; plan: Plan } | null {
+function readSigned(token: string): Record<string, unknown> | null {
   const [payload, sig] = token.split(".");
   if (!payload || !sig) return null;
   const expected = Buffer.from(sign(payload));
   const given = Buffer.from(sig);
   if (expected.length !== given.length || !timingSafeEqual(expected, given)) return null;
-  const { e, p, x } = JSON.parse(Buffer.from(payload, "base64url").toString());
-  if (typeof x !== "number" || x < Date.now() || !isEmail(e) || (p !== "daily" && p !== "weekly")) return null;
-  return { email: e, plan: p };
+  try {
+    return JSON.parse(Buffer.from(payload, "base64url").toString());
+  } catch {
+    return null;
+  }
+}
+
+export function readToken(token: string): { email: string; prefs: Prefs } | null {
+  const o = readSigned(token);
+  if (!o || typeof o.x !== "number" || o.x < Date.now() || !isEmail(o.e) || o.u) return null;
+  return { email: o.e, prefs: normalizePrefs({ plan: o.p, countries: o.c, categories: o.g }) };
+}
+
+/** 配信停止のリンク用。期限は付けない（古いメールからでも止められるように） */
+export function makeUnsubscribeToken(email: string) {
+  const payload = Buffer.from(JSON.stringify({ e: email.toLowerCase(), u: 1 })).toString("base64url");
+  return `${payload}.${sign(payload)}`;
+}
+
+export function readUnsubscribeToken(token: string): string | null {
+  const o = readSigned(token);
+  return o && o.u === 1 && isEmail(o.e) ? o.e : null;
 }
 
 export const escapeHtml = (s: string) =>

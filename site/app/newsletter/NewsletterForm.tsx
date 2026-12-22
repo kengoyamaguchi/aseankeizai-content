@@ -1,6 +1,7 @@
 "use client";
 
 import { useState } from "react";
+import { NewsletterOptions, subscribeBody } from "@/components/NewsletterOptions";
 
 export function NewsletterForm() {
   const [message, setMessage] = useState("");
@@ -12,7 +13,7 @@ export function NewsletterForm() {
     const res = await fetch("/api/subscribe/", {
       method: "POST",
       headers: { "content-type": "application/json" },
-      body: JSON.stringify({ email: f.get("email"), plan: f.get("plan"), website: f.get("website") }),
+      body: JSON.stringify(subscribeBody(f)),
     }).catch(() => null);
     setBusy(false);
     setMessage(
@@ -22,13 +23,10 @@ export function NewsletterForm() {
     );
   }
   return (
-    <form onSubmit={onSubmit} style={{ display: "grid", gap: 12, maxWidth: 480, margin: "20px 0" }}>
-      <label>
-        <input type="radio" name="plan" value="daily" defaultChecked /> 毎朝のまとめ
-      </label>
-      <label>
-        <input type="radio" name="plan" value="weekly" /> 週間まとめ（月曜）
-      </label>
+    <form onSubmit={onSubmit} style={{ display: "grid", gap: 12, maxWidth: 640, margin: "20px 0" }}>
+      <div className="subscribe subscribe--page">
+        <NewsletterOptions idPrefix="nl-page" />
+      </div>
       <input type="email" name="email" required placeholder="メールアドレス" style={{ padding: 10, fontSize: 16 }} />
       <input type="text" name="website" tabIndex={-1} autoComplete="off" style={{ position: "absolute", left: -9999 }} aria-hidden />
       <button type="submit" disabled={busy} style={{ padding: 10, background: "var(--red)", color: "#fff", border: 0, fontWeight: 700 }}>

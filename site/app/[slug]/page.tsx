@@ -136,8 +136,9 @@ export default async function ArticlePage({ params }: Props) {
           {/* 旧サイトと同じく、本文のあとに購読の呼びかけと VRITIMES のバナー */}
           <SubscribeForm
             cta
+            defaultCountry={cSlug}
             title={a.country ? `${a.country}のニュースを、毎朝メールで` : "東南アジアのニュースを、毎朝メールで"}
-            lead={`この記事のような${a.country ?? "東南アジア"}のビジネスニュースを、日本語で無料でお届けします。毎朝か週1回かを選べます。`}
+            lead={`この記事のような${a.country ?? "東南アジア"}のビジネスニュースを、日本語で無料でお届けします。毎朝か週1回か、国やカテゴリーも選べます。`}
           />
           <Promo slot="article-inline" />
 

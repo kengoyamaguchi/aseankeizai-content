@@ -588,6 +588,18 @@ html { -webkit-text-size-adjust: 100%; }
 .subscribe .sbd-nl-opt legend { font-size: 12px; color: var(--ink-3); float: left; margin-right: 6px; }
 .sbd-chip { font-size: 12.5px; display: inline-flex; gap: 4px; align-items: center; cursor: pointer; }
 .sidebar .subscribe { margin-top: 28px; }
+/* 配信頻度・国・カテゴリーの選択（2026-12-22） */
+.subscribe .sbd-nl-more { flex-basis: 100%; margin: 6px 0 0; font-size: 12.5px; }
+.subscribe .sbd-nl-more summary { cursor: pointer; color: var(--ink-3); list-style: revert; }
+.subscribe .sbd-nl-more[open] summary { margin-bottom: 4px; }
+.subscribe .sbd-nl-opt small { font-size: 11px; color: var(--ink-4); margin-left: 2px; }
+.subscribe .sbd-nl-opt + .sbd-nl-opt { margin-top: 8px; }
+.subscribe .sbd-chip input { margin: 0; }
+.subscribe--page { background: transparent; padding: 0; border: 0; }
+.subscribe--page .sbd-nl-opt { margin: 0 0 6px; }
+.subscribe--page .sbd-chip { font-size: 14px; padding: 4px 8px; border: 1px solid var(--rule); }
+.newsletter-unsub { border: 1px solid var(--rule); padding: 16px; margin: 16px 0; }
+.newsletter-unsub button { padding: 8px 16px; background: var(--ink); color: #fff; border: 0; font-weight: 700; cursor: pointer; }
 
 /* スマホで一覧の途中に出す大相撲のバナー（旧サイトの .sumo-ad-li） */
 .stream li.sumo-ad-li .sumo-ad { margin: 4px auto; }

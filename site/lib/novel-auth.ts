@@ -1,5 +1,6 @@
 import { createHmac, timingSafeEqual } from "node:crypto";
 import { isEmail, resend, segmentId, topicId } from "@/lib/mail";
+import { loadPrefs, normalizePrefs, prefsStoreReady, savePrefs } from "@/lib/newsletter";
 import { CONSENT_VERSION, type Newsletter } from "@/lib/novel-profile";
 
 // 小説の読者の登録。データベースは持たない。
@@ -163,6 +164,15 @@ export async function registerReader(l: LoginLink): Promise<{ ok: boolean; step:
   if (l.newsletter !== "none") {
     const nl = await topicId(l.newsletter);
     if (nl) topics.push({ id: nl, subscription: "opt_in" });
+    // 配信の設定（国・カテゴリーは「すべて」）。既に購読している人の国・カテゴリーの選択は残す
+    if (prefsStoreReady()) {
+      try {
+        const had = (await loadPrefs([l.email])).get(l.email.toLowerCase());
+        await savePrefs(l.email, normalizePrefs({ plan: l.newsletter, countries: had?.countries, categories: had?.categories }));
+      } catch (e) {
+        console.error("novel: save newsletter prefs failed", (e as Error).message);
+      }
+    }
   }
   const consent = {
     novel_consent_at: new Date().toISOString(),
