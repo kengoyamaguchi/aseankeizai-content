@@ -30,7 +30,9 @@
 
 ## インドネシア
 
-- [日付なし] https://en.antaranews.com/business — 見出しは取れるが一覧に日付が無い（2026-12-21）
+- [読めない] https://en.antaranews.com/business — 301 でポート8080付きの別URLへ転送される（2026-12-22）
+- [日付なし] https://en.antaranews.com/business-investment と https://en.antaranews.com/ — 読める。一覧は相対時刻のみ、本文に日付あり（2026-12-22）
+- [読める・日付あり] https://www.cnbcindonesia.com/news/… の個別記事 — 読める（2026-12-22）
 - [読めない] https://ekonomi.bisnis.com/ と /rss — 403（2026-12-21）
 - [読めない] https://en.antaranews.com/economy — 404（2026-12-19）
 
@@ -41,7 +43,10 @@
 
 ## フィリピン
 
-- [日付なし] https://www.manilatimes.net/business — 読めるが、保存コピーが1か月古いことがあった（2026-12-21）
+- [読める・日付あり] https://www.manilatimes.net/business — 2026-12-22 は当日の一覧が返り、個別記事の本文に日付あり。ただし保存コピーが1か月古いことがあった（2026-12-21）ので本文の日付で確かめる（2026-12-22）
+- [読める] https://edge.pse.com.ph/downloadHtml.do?file_id=… — PSE Edge の開示本文（2026-12-22）
+- [読めない] https://www.bsp.gov.ph/SitePages/MediaAndResearch/MediaList.aspx — 目次のみ（JavaScript）（2026-12-22）
+- [読めない] https://www.sec.gov.ph/ — 403（2026-12-22）
 - [読めない] https://www.pna.gov.ph/categories/business — 403（2026-12-21）
 - [読めない] https://www.bworldonline.com/latest-news/ と /feed/ — 403（2026-12-21）
 - [読めない] https://business.inquirer.net/、https://mb.com.ph/category/business — 403（2026-12-19）
@@ -58,7 +63,10 @@
 ## シンガポール
 
 - [読めない] https://www.businesstimes.com.sg/singapore — サイト側で遮断（2026-12-21）
-- [読めない] https://www.straitstimes.com、https://www.channelnewsasia.com — 403（`CLAUDE.md` の表に既出）
+- [読めない] https://www.straitstimes.com、https://www.channelnewsasia.com — WebFetch は403（`CLAUDE.md` の表に既出）。CNA は Chrome なら一覧・本文とも読めた（2026-12-22）
+- [読める・日付あり] https://www.mom.gov.sg/newsroom/press-releases/2026/… — MOM の発表本文が WebFetch で読める（2026-12-22）
+- [読めない] https://www.mas.gov.sg/news、https://www.edb.gov.sg のメディアリリース — JavaScript で一覧が空（2026-12-22）
+- [読めない] https://www.gov.sg/news、https://www.mof.gov.sg/news-publications/press-releases — 404（2026-12-22）
 
 **シンガポールとフィリピンは読める入口がまだ無い。** 次の実行で、官庁・中央銀行・取引所の発表ページ
 （MAS、EDB、SingStat、BSP、PSA、SEC Philippines など）を1回に1つずつ試して、結果をここに足す。

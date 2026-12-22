@@ -1,0 +1,59 @@
+{
+ "slug": "philippines-bsp-remolona-2027-recovery-rate-hike-pause-inflation-condition",
+ "language": "ja",
+ "title": "フィリピン中銀のレモロナ総裁、景気は「底打ち」 2027年上期の利上げ停止はインフレ次第",
+ "country": "フィリピン",
+ "category": "経済",
+ "articleType": "news",
+ "lead": "フィリピン中央銀行（BSP）のレモロナ総裁は、7〜9月期に2.1%まで落ちた成長率が底を打った可能性が高いとの見方を示した。2027年上期に公共事業の執行が戻り、景気が持ち直すとみる。5会合連続の利上げを止める時期については、インフレ率が下がることが条件だとした。",
+ "summaryHtml": "<ul><li>BSPは12月17日に政策金利を0.25%上げて5.75%とした。5会合連続で、4月からの上げ幅は累計1.5%になる。</li><li>7〜9月期の成長率は2.1%で、5四半期続けて減速した。</li><li>レモロナ総裁は、成長は底を打った可能性が高く、2027年上期に公共事業の反動増があるとみる。</li><li>利上げの停止は2027年上期にあり得るが、インフレの低下が条件だとした。11月のインフレ率は7.4%だった。</li><li>予算管理相は、2026年の成長目標を年末に改める見込みは薄いと述べた。</li></ul>",
+ "bodyHtml": "<h3>減速の背景</h3><p>ロイター通信の配信をフィリピン紙マニラ・タイムズ（The Manila Times）が12月22日に伝えた。BSP（Bangko Sentral ng Pilipinas）のエリ・レモロナ（Eli Remolona）総裁は、景気はすでに底を打った可能性が高く、経済見通しの前提は上方に改められるとの見方を示した。</p><p>フィリピンの7〜9月期の国内総生産（GDP）は前年同期比2.1%増にとどまり、5四半期続けて伸びが鈍った。レモロナ氏は、今回の減速は利上げによるものではないと述べた。ロイターは、家計と政府の支出の弱さや農業の縮小が背景にあり、洪水対策事業をめぐる汚職問題が企業の心理を傷つけたと伝えている。レモロナ氏は、公共事業の調達をめぐる問題は解消し、2027年上期には支出の反動増が見込めるとした。ロイターによると、政府の2027年の成長目標は5〜6%だ。</p><h3>利上げ停止の条件</h3><p>BSPは12月17日の会合で政策金利を0.25%上げ、5.75%とした。5会合連続の引き上げで、4月からの上げ幅は累計1.5%になる。11月のインフレ率は7.4%で、3年超ぶりの高さだった10月の7.8%から下がった。BSPは2027年の平均を5.2%と見込む。</p><p>レモロナ氏は、2027年上期に利上げを止めることはあり得るとしながら、インフレが下がることが条件だと述べた。同氏は「We're not out of the woods（まだ危機を脱していない）」とも語っている。ペソは年初から8%超下がったが、同氏は直近の下落の9割はドル高によるものだと推定した。特定の為替水準は守らず、値動きが過度な場合にだけ介入する方針で、外貨準備は十分だとしている。</p><h3>成長目標は据え置きの公算</h3><p>同紙によると、キム・デレオン（Kim de Leon）予算管理相は、2026年の成長目標を年末に改める見込みは薄いと述べた。政府の開発予算調整委員会（DBCC）が掲げる目標は3.5〜4.5%で、年初からの成長率は2.8%にとどまる。</p><p>日系企業にとっては、高い金利と物価が現地の消費や設備投資を抑える状況が続く。公共事業の執行が実際に戻るか、インフレがどの程度のペースで下がるかが、2027年の事業計画を立てるうえでの焦点になりそうだ。</p>",
+ "dataFigure": "5.75%",
+ "dataLabel": "フィリピン中銀の政策金利（12月17日の利上げ後）",
+ "dataSource": "The Manila Times（Reuters配信）、2026年12月22日",
+ "chart": {
+  "bars": [
+   {
+    "label": "10月",
+    "value": 7.8,
+    "display": "7.8%"
+   },
+   {
+    "label": "11月",
+    "value": 7.4,
+    "display": "7.4%"
+   },
+   {
+    "label": "27年予想",
+    "value": 5.2,
+    "display": "5.2%"
+   }
+  ]
+ },
+ "sources": [
+  {
+   "name": "The Manila Times（Reuters）",
+   "title": "BSP's Remolona sees 2027 recovery; says rate pause hinged on inflation",
+   "url": "https://www.manilatimes.net/2026/12/22/business/top-business/bsps-remolona-sees-2027-recovery-says-rate-pause-hinged-on-inflation/2495371",
+   "date": "2026-12-22"
+  },
+  {
+   "name": "The Manila Times",
+   "title": "Growth target unlikely to be revised – de Leon",
+   "url": "https://www.manilatimes.net/2026/12/22/business/top-business/growth-target-unlikely-to-be-revised-de-leon/2495377",
+   "date": "2026-12-22"
+  }
+ ],
+ "seoTitle": "比中銀総裁、景気は底打ちとの見方",
+ "seoDescription": "フィリピン中銀のレモロナ総裁は、7〜9月期に2.1%まで落ちた成長が底を打ったとの見方を示した。2027年上期の利上げ停止はインフレの低下が条件だとした。",
+ "tags": [
+  "フィリピン",
+  "フィリピン中央銀行",
+  "BSP",
+  "エリ・レモロナ",
+  "政策金利",
+  "インフレ"
+ ],
+ "publishAt": "2026-12-22T19:30:00+09:00",
+ "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/philippines-bsp-remolona-2027-recovery-rate-hike-pause-inflation-condition.png"
+}
