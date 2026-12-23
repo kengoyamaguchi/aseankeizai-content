@@ -1,0 +1,53 @@
+{
+ "slug": "vietnam-sbi-holdings-fpt-crypto-exchange-semiconductor-proposal-finance-ministry",
+ "language": "ja",
+ "title": "SBIとFPT、ベトナム財務相に暗号資産取引所と半導体後工程の協力を提案",
+ "country": "ベトナム",
+ "category": "金融・市場",
+ "articleType": "news",
+ "lead": "ベトナムのゴー・ヴァン・トゥアン財務相は12月22日、SBIホールディングスの北尾吉孝会長兼最高経営責任者（CEO）とFPTのチュオン・ザー・ビン会長と会談した。SBIはFPTなどと組んだ暗号資産取引所の構築、半導体のパッケージング・検査、データセンター運営での協力を提案し、財務相は詳細な計画の提出を求めた。",
+ "summaryHtml": "<ul><li>12月22日、ハノイの財務省でゴー・ヴァン・トゥアン財務相がSBIホールディングスとFPTの首脳と会談した。</li><li>SBIはFPTや国内の企業と組んで暗号資産取引所の構築に参加したい意向を示した。ステーブルコインの研究にも触れた。</li><li>半導体のパッケージング・検査、FPTのデータセンター運営力の強化でも協力を提案した。</li><li>財務相は関心を歓迎し、財務省が規則に沿って審査できるよう詳細な計画を出すよう求めた。契約や出資の決定は発表されていない。</li></ul>",
+ "bodyHtml": "<h3>暗号資産・半導体・データセンターの3分野</h3><p>ベトナム財務省系の経済紙ティンバオ・タイチン（Thời báo Tài chính Việt Nam）によると、ゴー・ヴァン・トゥアン（Ngô Văn Tuấn）財務相は12月22日、ハノイの財務省で、SBIホールディングス（SBI Holdings）の北尾吉孝（Yoshitaka Kitao）会長兼CEOと、IT大手FPTのチュオン・ザー・ビン（Trương Gia Bình）会長を迎えた。</p><p>SBI側が示した協力分野は3つある。1つ目は暗号資産で、FPTや国内の企業と組んで暗号資産取引所の構築に参加したい意向を伝えた。ステーブルコインを国際基準に沿って研究し、アジア太平洋の取引の枠組みとの接続を強めたいとも述べた。2つ目は半導体で、日本の企業やFPTと組み、パッケージングと検査の工程で協力する案を示した。3つ目はデジタル基盤で、FPTがベトナムでデータセンターを運営する力を高めるのを支援するという。</p><h3>財務相は歓迎、次は詳細な計画の審査</h3><p>財務相は暗号資産取引所への関心を歓迎し、FPTが商業銀行TPBankとJEXを結ぶ役割を果たしていることを評価した。そのうえで、関係者が協力の方法を詰め、財務省が規則に沿って審査できるよう詳細な計画を提出するよう求めた。今回は会談での提案の段階で、投資額や時期、出資の比率は示されていない。</p><p>国営のベトナムの声（VOV）によると、財務相は会談で、2030年までに上位中所得国、2045年までに高所得国になる国の目標を説明した。総投資を国内総生産（GDP）の約40%とし、その約8割を国内の資金で賄う一方、外国直接投資の実行額は年平均300億〜400億ドル（約4.8兆〜6.5兆円）を目指すという。北尾氏は、FPTやベトナム市場との長年の関係と、ベトナムの若い人口と成長を挙げた。</p><h3>日系企業への影響と今後の見通し</h3><p>技術系メディアのTNGlobalによると、ベトナムでは現在5社が暗号資産取引所への参入を目指している。日系の金融グループが現地のIT大手と組んで名乗りを上げたことで、制度の運用が日本の金融機関にどこまで開かれるかが注目される。半導体の後工程やデータセンターでも、日系企業の関与が広がるかが注目される。財務省が詳細な計画をどう審査し、取引所の認可にどうつなげるかが今後の焦点となる。</p>",
+ "dataFigure": "3分野",
+ "dataLabel": "SBIが提案した協力分野（暗号資産取引所・半導体後工程・データセンター）",
+ "dataSource": "Thời báo Tài chính Việt Nam、2026年12月22日",
+ "sources": [
+  {
+   "name": "Thời báo Tài chính Việt Nam",
+   "title": "Bộ trưởng Bộ Tài chính Ngô Văn Tuấn tiếp lãnh đạo SBI Holdings và FPT",
+   "url": "https://thoibaotaichinhvietnam.vn/bo-truong-bo-tai-chinh-ngo-van-tuan-tiep-lanh-dao-sbi-holdings-va-fpt-208856.html",
+   "date": "2026-12-22"
+  },
+  {
+   "name": "Người Quan Sát",
+   "title": "Làm việc với Bộ trưởng Ngô Văn Tuấn, tập đoàn Nhật muốn cùng FPT đầu tư bán dẫn, xây sàn tài sản mã hóa",
+   "url": "https://nguoiquansat.vn/lam-viec-voi-bo-truong-ngo-van-tuan-tap-doan-nhat-muon-cung-fpt-dau-tu-ban-dan-xay-san-tai-san-ma-hoa-334660.html",
+   "date": "2026-12-22"
+  },
+  {
+   "name": "TNGlobal",
+   "title": "Japan's SBI, Vietnam's FPT seek to build crypto exchange in Vietnam",
+   "url": "https://technode.global/2026/12/23/japans-sbi-vietnams-fpt-seek-to-build-crypto-exchange-in-vietnam/",
+   "date": "2026-12-23"
+  },
+  {
+   "name": "VOV",
+   "title": "Finance ministry pledges support for SBI Holdings, foreign investors in Vietnam",
+   "url": "https://english.vov.vn/en/economy/finance-ministry-pledges-support-for-sbi-holdings-foreign-investors-in-vietnam-post1800277.vov",
+   "date": "2026-12-22"
+  }
+ ],
+ "seoTitle": "SBIとFPT、越で暗号資産取引所を提案",
+ "seoDescription": "ベトナム財務相は12月22日、SBIホールディングスの北尾会長とFPTのビン会長と会談。SBIは暗号資産取引所の構築、半導体の後工程、データセンターでの協力を提案し、財務相は詳細計画の提出を求めた。",
+ "tags": [
+  "ベトナム",
+  "SBIホールディングス",
+  "FPT",
+  "北尾吉孝",
+  "ゴー・ヴァン・トゥアン",
+  "暗号資産",
+  "半導体"
+ ],
+ "publishAt": "2026-12-23T18:20:00+09:00",
+ "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/vietnam-sbi-holdings-fpt-crypto-exchange-semiconductor-proposal-finance-ministry.png"
+}

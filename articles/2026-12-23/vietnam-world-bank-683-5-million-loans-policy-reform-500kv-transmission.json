@@ -1,0 +1,60 @@
+{
+ "slug": "vietnam-world-bank-683-5-million-loans-policy-reform-500kv-transmission",
+ "language": "ja",
+ "title": "世界銀行、ベトナムに6.835億ドルの融資2件を承認 改革支援と500kV送電線",
+ "country": "ベトナム",
+ "category": "経済",
+ "articleType": "news",
+ "lead": "世界銀行の理事会は、ベトナム向けに計6.835億ドル（約1,103億円）の融資2件を承認した。5億ドルは税制や証券市場の開放などの改革を後押しする政策融資で、1.835億ドルは南部の再生可能エネルギーを系統につなぐ500kV送電線に充てる。外資の投資環境と電力供給の両面に関わる。",
+ "summaryHtml": "<ul><li>世界銀行はベトナム向けに計6.835億ドルの融資2件を承認した。国営メディアが12月21日に伝えた。</li><li>5億ドルは開発政策融資で、税制、公共投資、外国人投資家の証券市場参加、破産手続きなどの改革を支える。2回シリーズの第1弾。</li><li>1.835億ドルはダクラク省とタイニン省を結ぶ約330kmの500kV送電線に充て、南部の送電容量を2,500MW増やす。</li><li>送電線の総事業費は4.414億ドルで、カナダ政府と国営送電会社EVNNPTも資金を出す。</li></ul>",
+ "bodyHtml": "<h3>改革を条件にした5億ドルの政策融資</h3><p>国営通信社ベトナム・プラス（VietnamPlus）と国営放送ベトナムの声（VOV）が12月21日に伝えたところによると、世界銀行（World Bank）の理事会はベトナム向けの融資2件、計6.835億ドル（約1,103億円）を承認した。承認の日付や金利・期間などの条件は報じられていない。</p><p>1件目は5億ドル（約807億円）の開発政策融資で、「持続可能な成長のための経済・制度の基盤強化」を掲げる2回シリーズの第1弾となる。証券紙ティンニャイン・チュンコアン（Tin nhanh chứng khoán）によると、支える改革は税制、公共投資、外国人投資家の証券市場への参加、破産手続き、失業保険、水道事業の財務、工業排水の環境保護料、洋上風力と蓄電池への投資と幅広い。世界銀行は、これらの改革で2030年までに国内総生産（GDP）を約1%押し上げ、民間資金を約110億ドル（約1.8兆円）呼び込み、68万人の良質な雇用を生むと見込む。</p><h3>南部の再エネを系統につなぐ送電線</h3><p>2件目の1.835億ドル（約296億円）は、中部高原のダクラク省クロンブック（Krông Buk）と南部のタイニン（Tây Ninh）を結ぶ500kV送電線の事業に充てる。二回線で長さは約330km。南部の送電容量を2,500MW増やし、民間の風力・太陽光発電の約2,000MWを系統に接続できるようにする。約17.7億ドル（約2,856億円）の民間投資を引き出す効果を見込む。</p><p>事業費は総額4.414億ドル（約712億円）で、カナダ政府が世界銀行の管理する基金を通じて4,870万ドル（約79億円）を出し、国営送電会社EVNNPTが商業借り入れで2.092億ドル（約338億円）を調達する。報道によると、ベトナムの電力需要は今後10年で倍増する見通しで、再生可能エネルギーの伸びに送電網の整備が追いついていない。世界銀行のマリアム・シャーマン（Mariam J. Sherman）ベトナム・カンボジア・ラオス担当局長は、投資を生産性と雇用につなげる助けになると述べた。</p><h3>日系企業への影響と今後の見通し</h3><p>政策融資の条件に、外国人投資家の証券市場参加や破産手続きの改革が並んだことは、ベトナムに投資する日系の金融機関や事業会社にとって制度面の改善につながる可能性がある。送電線は、南部で発電事業を手がける日系の商社や電力会社にとって、出力抑制の緩和に関わる。ただし政策融資は2回シリーズで、改革の実施状況が2回目の承認を左右するとみられる。送電線の着工時期や、改革の具体的な法令の公布が今後の焦点となる。</p>",
+ "dataFigure": "6.835億ドル",
+ "dataLabel": "世界銀行がベトナムに承認した融資2件の合計",
+ "dataSource": "VietnamPlus、2026年12月21日",
+ "chart": {
+  "bars": [
+   {
+    "label": "政策融資",
+    "value": 500,
+    "display": "5億ドル"
+   },
+   {
+    "label": "送電線",
+    "value": 183.5,
+    "display": "1.835億"
+   }
+  ]
+ },
+ "sources": [
+  {
+   "name": "VietnamPlus",
+   "title": "WB phê duyệt khoản vay 683,5 triệu USD hỗ trợ Việt Nam tăng trưởng bền vững",
+   "url": "https://www.vietnamplus.vn/wb-phe-duyet-khoan-vay-6835-trieu-usd-ho-tro-viet-nam-tang-truong-ben-vung-post1155897.vnp",
+   "date": "2026-12-21"
+  },
+  {
+   "name": "Tin nhanh chứng khoán",
+   "title": "WB phê duyệt hai khoản vay trị giá 683,5 triệu USD cho Việt Nam",
+   "url": "https://www.tinnhanhchungkhoan.vn/wb-phe-duyet-hai-khoan-vay-tri-gia-6835-trieu-usd-cho-viet-nam-post403557.html",
+   "date": "2026-12-21"
+  },
+  {
+   "name": "VOV",
+   "title": "World Bank approves two new loans to support Vietnam's sustainable growth",
+   "url": "https://english.vov.vn/en/economy/world-bank-approves-two-new-loans-to-support-vietnams-sustainable-growth-post1360363.vov",
+   "date": "2026-12-21"
+  }
+ ],
+ "seoTitle": "世銀、越に6.835億ドル融資 改革と送電線",
+ "seoDescription": "世界銀行はベトナム向けに計6.835億ドルの融資2件を承認。5億ドルは税制や証券市場開放などの改革を支える政策融資、1.835億ドルは南部の再エネを系統につなぐ500kV送電線に充てる。",
+ "tags": [
+  "ベトナム",
+  "世界銀行",
+  "開発政策融資",
+  "送電線",
+  "EVNNPT",
+  "再生可能エネルギー"
+ ],
+ "publishAt": "2026-12-23T18:10:00+09:00",
+ "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/vietnam-world-bank-683-5-million-loans-policy-reform-500kv-transmission.png"
+}

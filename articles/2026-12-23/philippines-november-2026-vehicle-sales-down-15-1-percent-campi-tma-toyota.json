@@ -1,0 +1,60 @@
+{
+ "slug": "philippines-november-2026-vehicle-sales-down-15-1-percent-campi-tma-toyota",
+ "language": "ja",
+ "title": "フィリピンの11月新車販売、15.1%減の3万1,828台 休業日と景気減速が響く",
+ "country": "フィリピン",
+ "category": "企業・産業",
+ "articleType": "news",
+ "lead": "フィリピン自動車工業会（CAMPI）とトラック製造業者協会（TMA）によると、11月の会員の新車販売は前年同月比15.1%減の3万1,828台だった。ASEAN首脳会議に伴う特別休業日や祝日に景気の減速が重なった。1〜11月は10.6%減で、トヨタなど日系メーカーの販売も落ち込んだ。",
+ "summaryHtml": "<ul><li>11月の新車販売は3万1,828台で、前年同月比15.1%減、前月比13.8%減だった。</li><li>1〜11月の累計は37万6,791台で、前年同期比10.6%減。</li><li>商用車が前年同月比18.5%減と落ち込みが大きく、乗用車は1.1%減にとどまった。</li><li>トヨタ・モーター・フィリピンは14.0%減の1万7,509台、三菱自動車フィリピンは49.4%減の3,301台だった。</li><li>電動車（EV）は8,550台と前年同月の2倍強に増えた。</li></ul>",
+ "bodyHtml": "<h3>商用車の落ち込みが大きい</h3><p>マニラ・タイムズ（The Manila Times）とデイリー・トリビューン（Daily Tribune）が伝えたCAMPI（Chamber of Automotive Manufacturers of the Philippines）とTMA（Truck Manufacturers Association）の集計によると、11月の会員企業の新車販売は3万1,828台だった。前年同月の3万7,474台から15.1%減り、10月の3万6,938台からも13.8%減った。1〜11月の累計は37万6,791台で、前年同期の42万1,326台を10.6%下回った。</p><p>車種別では、商用車が2万4,453台で前年同月比18.5%減、前月比14.5%減と大きく落ち込んだ。乗用車は7,375台で前年同月比1.1%減、前月比11.7%減だった。マニラ・タイムズによると、11月16〜18日がASEAN首脳会議に伴う特別休業日となったほか、11月1日、2日、30日も祝日で営業日が少なかった。両紙とも、景気の軟化も販売を押し下げたと伝えている。会員以外のブランドを含む業界全体の推計は、マニラ・タイムズが3万4,790台、トリビューンが3万4,970台と伝えており、両紙で数字が異なる。</p><h3>日系大手も軒並み減少</h3><p>首位のトヨタ・モーター・フィリピン（Toyota Motor Philippines）は1万7,509台で前年同月比14.0%減だった。1〜11月は18万9,198台で、シェアは50.21%と半分を占める。2位の三菱自動車フィリピン（Mitsubishi Motors Philippines）は3,301台で49.4%減と半減し、1〜11月も5万7,564台で27.4%減った。スズキ・フィリピンは1,134台で32.8%減。トリビューンによると、フォードは1,101台、ホンダ・カーズ・フィリピンは1,068台だった。</p><p>一方、電動車は伸びた。マニラ・タイムズによると、11月の電動車の販売は8,550台で前年同月比113.9%増え、うち電気自動車（BEV）が2,089台、ハイブリッド車が4,333台だった。1〜11月の電動車は7万4,369台で158.9%増えた。CAMPIのホセ・マリア・アティエンサ（Jose Maria Atienza）会長は、市場の長期の成長を支える基礎的な条件は「依然として保たれている」との見方を示した。</p><h3>日系企業への影響と今後の見通し</h3><p>フィリピンの新車市場は日系メーカーが上位を占めており、販売の減少は現地の組立・部品・販売網に直接響く。商用車の落ち込みが乗用車より大きいことは、企業の設備投資や物流の需要が弱まっていることを映しているとみられる。12月は祝日が多い一方で年末の需要期でもあり、通年で前年をどこまで下回るかが注目される。電動車の比率が高まるなか、各社がハイブリッド車などの投入をどう進めるかも焦点となる。</p>",
+ "dataFigure": "15.1%減",
+ "dataLabel": "11月の新車販売（CAMPI・TMA会員、前年同月比）",
+ "dataSource": "CAMPI・TMA（The Manila Times、2026年12月23日）",
+ "chart": {
+  "bars": [
+   {
+    "label": "前年11月",
+    "value": 37474,
+    "display": "3.7万台"
+   },
+   {
+    "label": "10月",
+    "value": 36938,
+    "display": "3.7万台"
+   },
+   {
+    "label": "11月",
+    "value": 31828,
+    "display": "3.2万台"
+   }
+  ]
+ },
+ "sources": [
+  {
+   "name": "The Manila Times",
+   "title": "Weak economy, holidays blamed as car sales slump",
+   "url": "https://www.manilatimes.net/2026/12/23/business/top-business/weak-economy-holidays-blamed-as-car-sales-slump/2496447",
+   "date": "2026-12-23"
+  },
+  {
+   "name": "Daily Tribune",
+   "title": "Economic slowdown weighs on auto sales",
+   "url": "https://tribune.net.ph/2026/12/22/economic-slowdown-weighs-on-auto-sales",
+   "date": "2026-12-23"
+  }
+ ],
+ "seoTitle": "比11月新車販売15.1%減、3万1,828台",
+ "seoDescription": "フィリピンのCAMPI・TMAによると11月の新車販売は前年同月比15.1%減の3万1,828台。ASEAN首脳会議の休業日や祝日、景気減速が響いた。トヨタは14.0%減、三菱自は49.4%減。",
+ "tags": [
+  "フィリピン",
+  "CAMPI",
+  "TMA",
+  "新車販売",
+  "トヨタ・モーター・フィリピン",
+  "三菱自動車",
+  "電動車"
+ ],
+ "publishAt": "2026-12-23T18:30:00+09:00",
+ "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/philippines-november-2026-vehicle-sales-down-15-1-percent-campi-tma-toyota.png"
+}

@@ -1,7 +1,314 @@
 {
-  "generatedAt": "2026-12-23T16:45:25+09:00",
+  "generatedAt": "2026-12-23T17:32:57+09:00",
   "site": "東南アジア経済新聞",
   "articles": [
+    {
+      "slug": "indonesia-bi-exporters-buy-fx-without-underlying-feb-2027",
+      "language": "ja",
+      "title": "インドネシア中銀、選んだ輸出業者に裏付け書類なしの外貨購入を容認へ 2027年2月目標",
+      "country": "インドネシア",
+      "category": "金融・市場",
+      "articleType": "news",
+      "lead": "インドネシア中央銀行（BI）は、選んだ輸出業者が取引の裏付け書類なしで外貨を買い戻せる仕組みを2027年2月にも始める。地元紙コンタンによると、輸出業者に外貨を売りやすくさせ、市場への外貨供給を増やす狙いがある。12月の利上げと並ぶルピア安への対策の一つとなる。",
+      "summaryHtml": "<ul><li>BIは、外貨の売却実績などをもとに選んだ輸出業者に、裏付け書類なしで外貨を買える制度を設ける。実施の目標は2027年2月。</li><li>書類なしで買える額は、その業者が以前に売った外貨の額までで、売買は同じ銀行で行う。</li><li>一般の企業や輸入業者は対象にならない。天然資源の輸出代金に関する規定は引き続き適用される。</li><li>BIは12月の会合で政策金利を6.25%に引き上げ、為替介入の強化などと合わせた対策を打ち出していた。</li></ul>",
+      "bodyHtml": "<h3>売った外貨の範囲で買い戻しを容易に</h3><p>地元紙コンタン（Kontan）が12月23日に伝えたところによると、インドネシア中央銀行（Bank Indonesia、BI）は、選んだ輸出業者が取引の裏付け書類（アンダーライイング）なしで外貨を買える制度を設ける。実施の目標は2027年2月とされる。BIのデスティ・ダマヤンティ（Destry Damayanti）総裁は12月22日の同紙の取材に対し、対象は外貨の純売却の実績などをもとにBIが選ぶ輸出業者で、一般の企業や輸入業者には適用しないと説明した。</p><p>同紙によると、書類なしで買える額の上限は、その輸出業者が以前に売った外貨の額までとなる。売りと買いは同じ銀行で行う必要がある。外貨の売却は当日、翌日、2営業日後の受け渡しのいずれでもでき、購入はこれらの取引か、デリバティブ取引で行える。天然資源の輸出代金（DHE SDA）の国内保持に関する規定は引き続き適用される。</p><h3>利上げ・介入と並ぶルピア対策</h3><p>BIは12月16日の会合で政策金利を0.25ポイント引き上げて6.25%とした。CNBCインドネシアによると、同じ対策として、国内の直物取引と国内ノンデリバラブル先物（DNDF）での介入、海外のノンデリバラブル先物（NDF）市場での介入、スワップやDNDFを使ったヘッジへの優遇、現地通貨建て決済の拡充も打ち出した。地元メディアによると、12月23日のルピアの終値は1ドル（約161円）＝1万8,436ルピアだった。</p><p>国営イスラム銀行BSI（Bank Syariah Indonesia）のバンジャラン・スルヤ・インドラストモ（Banjaran Surya Indrastomo）チーフエコノミストは同紙に対し、輸出業者の外貨供給が増えてルピアの変動を抑える効果が見込めるとした。ただし、効果は参加する業者の数と、ルピアに替えた資金がどれだけ国内にとどまるかで決まると指摘した。</p><h3>日系企業への影響と今後の見通し</h3><p>インドネシアで資源や製造品を輸出する日系企業にとっては、外貨をルピアに替えた後の買い戻しが容易になれば、資金繰りや為替の管理の自由度が増す。ただし対象はBIが選ぶ輸出業者に限られ、選ぶ基準の詳細はまだ示されていない。BIが制度の規則を正式に定め、どの程度の業者が対象になるかが今後の焦点となる。</p>",
+      "dataFigure": "2027年2月",
+      "dataLabel": "輸出業者向け外貨購入の新制度の実施目標",
+      "dataSource": "Kontan、2026年12月23日",
+      "sources": [
+        {
+          "name": "Kontan",
+          "title": "BI Beri Kemudahan Beli Valas bagi Eksportir, Rupiah Berpeluang Lebih Stabil",
+          "url": "https://nasional.kontan.co.id/news/bi-beri-kemudahan-beli-valas-bagi-eksportir-rupiah-berpeluang-lebih-stabil",
+          "date": "2026-12-23"
+        },
+        {
+          "name": "CNBC Indonesia",
+          "title": "BI Gencar Tarik Dana Asing, Selamatkan Rupiah dari Amukan Dolar AS",
+          "url": "https://www.cnbcindonesia.com/market/20261216144033-17-794793/bi-gencar-tarik-dana-asing-selamatkan-rupiah-dari-amukan-dolar-as",
+          "date": "2026-12-16"
+        }
+      ],
+      "seoTitle": "インドネシア中銀、輸出業者の外貨購入を緩和",
+      "seoDescription": "インドネシア中銀は、選んだ輸出業者が裏付け書類なしで外貨を買える制度を2027年2月にも始める。上限は以前に売った外貨の額まで。利上げや介入と並ぶルピア安対策の一つ。",
+      "tags": [
+        "インドネシア",
+        "インドネシア中央銀行",
+        "BI",
+        "デスティ・ダマヤンティ",
+        "外貨",
+        "輸出業者",
+        "ルピア"
+      ],
+      "publishAt": "2026-12-23T19:30:00+09:00",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/indonesia-bi-exporters-buy-fx-without-underlying-feb-2027.png"
+    },
+    {
+      "slug": "philippines-jg-summit-49-percent-stake-dhl-supply-chain-philippines",
+      "language": "ja",
+      "title": "フィリピンのJGサミット、DHLサプライチェーンの現地法人に49%出資 契約物流に参入",
+      "country": "フィリピン",
+      "category": "貿易・物流",
+      "articleType": "news",
+      "lead": "フィリピンの財閥JGサミット・ホールディングスは、独DHLの契約物流事業を担うDHLサプライチェーン・フィリピンの共同保有に向けた契約を結んだ。DHLが51%、JGサミットが49%を持つ枠組みで、DHLが運営権を保つ。2019年に始めた輸送の合弁から倉庫などの契約物流へ提携を広げ、ルソン島以外への展開を狙う。",
+      "summaryHtml": "<ul><li>JGサミットとDHLサプライチェーン・インターナショナル・ホールディングスが、DHLサプライチェーン・フィリピンを共同で持つ契約を結んだ。</li><li>持ち分はDHLが51%、JGサミットが49%となる枠組みで、DHLが運営権を保つ。取得額は公表されていない。</li><li>DHLサプライチェーン・フィリピンは従業員は4,000人近く、拠点は20か所超、自社と顧客の拠点で管理する面積は40万平方メートル超。</li><li>両社は2019年に輸送・配送の合弁DHLサミット・ソリューションズを設立している。</li></ul>",
+      "bodyHtml": "<h3>契約物流の現地法人を共同保有へ</h3><p>地元紙デイリー・トリビューン（Daily Tribune）とフィリピン・スター（The Philippine Star）によると、JGサミット・ホールディングス（JG Summit Holdings）とDHLサプライチェーン・インターナショナル・ホールディングス（DHL Supply Chain International Holdings B.V.）は、DHLサプライチェーン・フィリピン（DHL Supply Chain Philippines）を共同で持つ契約を結んだ。持ち分はDHLが51%、JGサミットが49%となる枠組みで、DHLが契約物流事業の運営権を保つ。両紙とも取得額は伝えておらず、持ち分の構成は提案段階の枠組みとして報じた。</p><p>DHLサプライチェーン・フィリピンは、荷主から倉庫の運営や在庫管理、配送までを請け負う契約物流の会社だ。フィリピン・スターによると、従業員は4,000人近くで、拠点は20か所を超え、自社が運営する拠点と顧客の拠点を合わせて40万平方メートル超を管理する。</p><h3>2019年の輸送合弁から提携を拡大</h3><p>両社は2019年に、輸送と配送を担う合弁会社DHLサミット・ソリューションズ（DHL Summit Solutions）を設立している。今回の出資で、提携は輸送から倉庫などの契約物流へ広がる。報道によると、物流の拠点がルソン島に偏るなか、ビサヤ地方やミンダナオ島への展開を進める狙いがある。JGサミットのランス・ゴコンウェイ（Lance Gokongwei）社長兼最高経営責任者（CEO）は、DHLサプライチェーンは「長年にわたり信頼できるパートナー」だと述べた。</p><h3>日系企業への影響と今後の見通し</h3><p>フィリピンでは製造業や小売業の日系企業が倉庫や配送を外部に委ねる例も少なくなく、大手の契約物流会社に地場財閥の資本が入ることで、地方での拠点網の拡充が進むとみられる。ビサヤやミンダナオで販売を広げたい日系の消費財メーカーにとっては、委託先の選択肢が増える可能性がある。取得の価格や条件、当局の承認の時期は明らかになっておらず、取引の完了と、地方での新たな拠点の計画が今後の焦点となる。</p>",
+      "dataFigure": "49%",
+      "dataLabel": "JGサミットが持つDHLサプライチェーン・フィリピンの株式",
+      "dataSource": "Daily Tribune・The Philippine Star、2026年12月22〜23日",
+      "sources": [
+        {
+          "name": "Daily Tribune",
+          "title": "JG Summit takes 49% stake in DHL Philippines logistics",
+          "url": "https://tribune.net.ph/2026/12/22/jg-summit-takes-49-stake-in-dhl-philippines-logistics-2",
+          "date": "2026-12-22"
+        },
+        {
+          "name": "The Philippine Star",
+          "title": "JG Summit expands DHL partnership",
+          "url": "https://www.philstar.com/business/2026/12/23/2578524/jg-summit-expands-dhl-partnership",
+          "date": "2026-12-23"
+        }
+      ],
+      "seoTitle": "JGサミット、DHL比法人に49%出資",
+      "seoDescription": "フィリピンのJGサミットは、DHLサプライチェーン・フィリピンの株式49%を持つ契約を結んだ。DHLが51%と運営権を保つ。2019年の輸送合弁から契約物流へ提携を広げ、地方展開を狙う。",
+      "tags": [
+        "フィリピン",
+        "JGサミット",
+        "DHLサプライチェーン",
+        "ランス・ゴコンウェイ",
+        "契約物流",
+        "倉庫"
+      ],
+      "publishAt": "2026-12-23T19:20:00+09:00",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/philippines-jg-summit-49-percent-stake-dhl-supply-chain-philippines.png"
+    },
+    {
+      "slug": "thailand-cabinet-approves-bts-green-gold-line-transfer-bma-to-mrta",
+      "language": "ja",
+      "title": "タイ閣議、バンコクのBTSグリーン線・ゴールド線をMRTAへ移す方針を承認",
+      "country": "タイ",
+      "category": "不動産・インフラ",
+      "articleType": "news",
+      "lead": "タイの閣議は12月22日、バンコク都が持つ高架鉄道BTSグリーン線とゴールド線を、国の機関であるタイ大量輸送公社（MRTA）が運営することを承認した。資産や債務を都から移す覚書の草案の基本原則も承認した。2027年1月1日に始まる共通運賃制度とは別に進む、都市鉄道の再編の一歩となる。",
+      "summaryHtml": "<ul><li>閣議は12月22日、運輸省の提案に基づき、グリーン線（本線・延伸区間）とゴールド線をMRTAが運営することを承認した。</li><li>資産・権利・義務・債務・財政負担・運営権をバンコク都からMRTAへ移す覚書の草案の基本原則も承認した。署名の前に検事総長事務局の指摘に沿って手続きを進める。</li><li>運輸省の初期見積もりでは、運行にかかる費用は月6億〜6.5億バーツ。</li><li>運営会社BTSCとの既存の契約はすぐには変えない。</li></ul>",
+      "bodyHtml": "<h3>都から国へ、資産と債務を移す</h3><p>タイの経済ニュースサイト、タイパブリカ（Thaipublica）がまとめた閣議の決定によると、閣議は12月22日、運輸省の提案を受けて、バンコク都（BMA）が保有するグリーン線（本線と延伸区間）とゴールド線を、タイ大量輸送公社（Mass Rapid Transit Authority of Thailand、MRTA）が運営することを承認した。2000年のMRTA法は、MRTAが特定の路線を運営するには閣議の承認が要ると定めている。</p><p>閣議はあわせて、資産、権利、義務、債務、財政負担、運営権を都からMRTAへ移す覚書（MOU）の草案の基本原則を承認した。覚書に署名する前に、検事総長事務局の指摘に沿って手続きを進めることを条件とした。移管の方向は9月17日に運賃引き下げを進める委員会が承認し、10月21日に法務の小委員会を経た草案が検事総長事務局に送られていた。</p><h3>運行費は月6億〜6.5億バーツ</h3><p>英字紙ネーション（The Nation）は閣議前の12月21日、運輸省が閣議の承認を前提に12月23〜24日にも覚書の署名を見込んでいると伝えた。同紙によると、MRTAが費用を直接負担できるようになるまでの最初の4か月は、都が後で返してもらう前提で運行費を立て替える案がある。運行契約に基づく運行費の初期見積もりは月6億〜6.5億バーツ（約29億〜31億円）という。移管を進める委員会の議長は、副首相を兼ねるピパット・ラチャキットプラカーン（Phiphat Ratchakitprakarn）運輸相が務める。都が抱える債務の額や支払いの方法は、今後の交渉で決める。</p><p>対象はグリーン線のモーチット〜オンヌット、ナショナルスタジアム〜サパーンタクシンの本線と、ベーリング、バンワー、サムットプラカーン、クーコットへの延伸区間、ゴールド線のクルントンブリー〜クロンサンだ。ネーションによると、運営会社のバンコク・マス・トランジット・システム（BTSC）が持つグリーン線のコンセッションは2029年まで、運行契約は2042年まで、ゴールド線は2050年までで、草案は運営会社をすぐに替えることを求めていない。</p><h3>日系企業への影響と今後の見通し</h3><p>グリーン線はスクムビット通りやシーロム地区など、日系企業の事務所や駐在員の住まいが集まる地域を通る。ネーションによると、17〜45バーツの共通運賃制度は今回の移管とは別に2027年1月1日に始まる予定だ。国の機関が路線をまとめて持てば、路線をまたぐ運賃や乗り継ぎの調整も進めやすくなるとみられる。一方で、都の債務をどう引き継ぐか、BTSCとの契約をどう扱うかは決まっていない。覚書の署名の時期と、債務の金額をめぐる交渉の行方が今後の焦点となる。</p>",
+      "dataFigure": "月6億バーツ超",
+      "dataLabel": "運輸省の初期見積もりによるグリーン線などの運行費（月6億〜6.5億バーツ）",
+      "dataSource": "The Nation、2026年12月21日",
+      "sources": [
+        {
+          "name": "Thaipublica",
+          "title": "閣議決定の要約（2026年12月22日）",
+          "url": "https://thaipublica.org/2026/12/anutin-cabinet-22-12-2569/",
+          "date": "2026-12-22"
+        },
+        {
+          "name": "The Nation",
+          "title": "Bangkok's Green and Gold line transfer awaits Cabinet review",
+          "url": "https://www.nationthailand.com/news/policy/40074890",
+          "date": "2026-12-21"
+        }
+      ],
+      "seoTitle": "タイ閣議、BTSグリーン線のMRTA移管承認",
+      "seoDescription": "タイの閣議は12月22日、バンコク都のBTSグリーン線とゴールド線をタイ大量輸送公社（MRTA）が運営することを承認し、資産・債務を移す覚書草案の基本原則も承認した。運行費は月6億〜6.5億バーツ。",
+      "tags": [
+        "タイ",
+        "BTS",
+        "グリーン線",
+        "MRTA",
+        "バンコク都",
+        "ピパット・ラチャキットプラカーン",
+        "BTSC"
+      ],
+      "publishAt": "2026-12-23T19:10:00+09:00",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/thailand-cabinet-approves-bts-green-gold-line-transfer-bma-to-mrta.png"
+    },
+    {
+      "slug": "malaysia-genting-rights-issue-priced-rm1-01-raise-rm1-3-billion-debt",
+      "language": "ja",
+      "title": "マレーシアのゲンティン、株主割当増資を1株1.01リンギに決定 約12.96億リンギ調達へ",
+      "country": "マレーシア",
+      "category": "金融・市場",
+      "articleType": "news",
+      "lead": "マレーシアの複合企業ゲンティン（Genting）は12月22日、株主割当増資の発行価格を1株1.01リンギ（約39円）に決めた。3株につき1株を割り当て、約12.96億リンギ（約503億円）を調達する見込みで、8億リンギを借入金の返済に充てる。発表を受けて株価は13%下げた。",
+      "summaryHtml": "<ul><li>発行価格は1株1.01リンギで、理論上の権利落ち価格1.3521リンギに対し約25.3%の割引となる。</li><li>既存3株につき新株1株を割り当て、新株は約12.8億株。調達額は約12.96億リンギで、当初目標の12.5億リンギをやや上回る。</li><li>資金は借入金の返済に8億リンギ、運転資金に4.295億リンギを充てる。</li><li>9月末の総借入は463.8億リンギ。株価は12月22日に13%下げ1.34リンギとなった。</li></ul>",
+      "bodyHtml": "<h3>割引率は約25%、権利確定は1月7日</h3><p>地元紙ザ・スター（The Star）とニュー・ストレーツ・タイムズ（NST）によると、ゲンティンは12月22日、株主割当増資の発行価格を1株1.01リンギに決めた。12月21日までの5日間の出来高加重平均株価1.4661リンギをもとに計算した理論上の権利落ち価格1.3521リンギに対し、約25.3%の割引となる。既存の3株につき新株1株を割り当て、新株は約12.8億株になる。</p><p>ザ・スターによると、調達額は約12.96億リンギ（約503億円）の見込みで、当初目標の12.5億リンギをやや上回る。NSTは約13億リンギと伝えている。株主総会は12月15日に増資を承認しており、新株を受け取る権利の確定日は2027年1月7日とされる。アムインベストメント銀行（AmInvestment Bank）が主幹事と共同引受を務め、アフィン・ホワン投資銀行（Affin Hwang Investment Bank）とケナンガ投資銀行（Kenanga Investment Bank）も共同で、引き受けの確約が無い部分を引き受ける。</p><h3>8億リンギを借入金の返済に</h3><p>当初の計画では、調達した資金のうち8億リンギ（約310億円）を借入金の返済に、4.295億リンギ（約167億円）を運転資金に、2,050万リンギ（約8億円）を増資の費用に充てる。目標を上回った分は運転資金に回す。NSTによると、ゲンティンの9月30日時点の総借入は463.8億リンギ（約1.8兆円）で、短期が86.4億リンギ、長期が377.4億リンギだった。</p><p>ザ・スターによると、株価は12月22日に13%下落し1.34リンギとなった。12月15日の1.29リンギから12月18日には1.56リンギまで戻していたが、再び下げた。2026年1月2日の終値は2.98リンギで、年初から半分以下の水準にある。</p><h3>日系企業への影響と今後の見通し</h3><p>ゲンティンはマレーシア有数の企業グループで、借入の規模が大きい。増資で借入金の一部を返すが、返済に充てる8億リンギは総借入の約1.7%にとどまる。マレーシアの大型企業による資金調達は、取引のある日系の金融機関や事業の取引先にとっても財務の動向を見る材料となる。割当の権利確定後、既存株主がどこまで新株を引き受けるかと、残りの借入の返済計画が今後の焦点となる。</p>",
+      "dataFigure": "1.01リンギ",
+      "dataLabel": "ゲンティンの株主割当増資の発行価格（1株）",
+      "dataSource": "The Star・NST、2026年12月22〜23日",
+      "sources": [
+        {
+          "name": "The Star",
+          "title": "Genting shares drop 13% as rights issue priced",
+          "url": "https://www.thestar.com.my/business/business-news/2026/12/23/genting-shares-drop-13-as-rights-issue-priced",
+          "date": "2026-12-23"
+        },
+        {
+          "name": "New Straits Times",
+          "title": "Genting sets RM1.01 rights issue price to raise RM1.3bil",
+          "url": "https://www.nst.com.my/business/corporate/2026/12/1604196/genting-sets-rm101-rights-issue-price-raise-rm13bil",
+          "date": "2026-12-22"
+        }
+      ],
+      "seoTitle": "ゲンティン、増資価格1.01リンギに決定",
+      "seoDescription": "マレーシアのゲンティンは株主割当増資の価格を1株1.01リンギに決定。3株に1株を割り当て約12.96億リンギを調達し、8億リンギを借入金返済に充てる。株価は13%下落した。",
+      "tags": [
+        "マレーシア",
+        "ゲンティン",
+        "株主割当増資",
+        "ブルサ・マレーシア",
+        "アムインベストメント銀行"
+      ],
+      "publishAt": "2026-12-23T19:00:00+09:00",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/malaysia-genting-rights-issue-priced-rm1-01-raise-rm1-3-billion-debt.png"
+    },
+    {
+      "slug": "indonesia-prabowo-housing-target-4-million-71000-subsidized-malang",
+      "language": "ja",
+      "title": "プラボウォ大統領、住宅建設目標を400万戸に引き上げ指示 補助住宅7万1,000戸を一括契約",
+      "country": "インドネシア",
+      "category": "不動産・インフラ",
+      "articleType": "news",
+      "lead": "インドネシアのプラボウォ大統領は12月23日、東ジャワ州マランで開かれた補助付き住宅ローン7万1,000戸の一括契約式で、住宅建設の目標を従来の300万戸から400万戸に引き上げるよう閣僚に求めた。2027年は補助付き集合住宅の建設も加速する方針で、建設・住宅金融の需要が膨らむかが焦点となる。",
+      "summaryHtml": "<ul><li>12月23日、マランで補助付き住宅ローン7万1,000戸と零細・中小企業向け住宅融資の一括契約式が開かれた。</li><li>大統領は住宅建設の目標を300万戸から400万戸に引き上げるよう求めた一方、350万戸でもよいとも述べた。</li><li>大統領はインド・中国・ベトナムに調査団を送るよう関係閣僚に指示した。</li><li>CNBCインドネシアによると、12月21日時点の2026年の補助住宅の実績は24万1,000戸、2025年は27万8,000戸だった。</li></ul>",
+      "bodyHtml": "<h3>目標は「400万戸」、ただし幅を持たせる</h3><p>プラボウォ・スビアント（Prabowo Subianto）大統領は12月23日、東ジャワ州マランで開かれた補助付き住宅ローン（KPR）7万1,000戸の一括契約式（akad massal）に出席した。地元紙コンタン（Kontan）によると、大統領は住宅建設の目標を従来の300万戸から400万戸に引き上げるよう求めた。インドが12年で4,000万戸を建てたと聞いたことを引き合いに出したという。一方で、無理はしなくてよいとし、350万戸でも構わないとも述べた。目標は数字に幅を持たせた指示で、正式な計画の改定として示されたものではない。</p><p>CNBCインドネシアによると、大統領はインフラ・地域開発担当のアグス・ハリムルティ・ユドヨノ（Agus Harimurti Yudhoyono）調整相と、人間開発・文化担当のスギオノ（Sugiono）調整相、マルアラル・シライト（Maruarar Sirait）住宅・居住地域相ら関係閣僚に、インド・中国・ベトナムへ調査団を送るよう指示した。同じ式典では、零細・中小企業向けの住宅融資（KUR）として1兆ルピア（約88億円）分の契約も結ばれた。</p><h3>実績の数字は出どころで食い違う</h3><p>実績については数字が一致しない。コンタンによると、大統領は政府の住宅供給を2025年に4万5,000戸、2026年に40万戸とし、これを大きく増やすとの趣旨を述べた。これに対しCNBCインドネシアは、マルアラル住宅相の報告として、12月21日時点の2026年の補助住宅の実績を24万1,000戸、2025年を27万8,000戸と伝えた。数え方の範囲が違う可能性があるが、出典からは確認できない。</p><p>同紙によると、融資を扱う銀行では国営の貯蓄銀行BTN（Bank Tabungan Negara）が10万2,000戸と最も多かった。地域別では西ジャワ州の5万3,000戸が最多で、開発業者の団体ではインドネシア不動産協会（REI）の会員が11万1,000戸を占めた。住宅相は、2027年は補助付きの集合住宅（rusun）を大規模に進めると表明した。</p><h3>日系企業への影響と今後の見通し</h3><p>補助住宅の拡大は、セメント・鋼材・建材、住宅設備、住宅ローンを扱う金融機関の需要に直結する。インドネシアには建材や住宅設備、不動産開発で現地企業と組む日系企業が多く、集合住宅の比重が高まれば、高層建築の工法や設備の需要も広がるとみられる。ただし、目標が400万戸に上がっても、財源や用地、開発業者の採算をどう確保するかは示されていない。2027年予算の執行と、集合住宅の具体的な計画が出るかが注目される。</p>",
+      "dataFigure": "400万戸",
+      "dataLabel": "大統領が求めた住宅建設の目標（従来は300万戸）",
+      "dataSource": "Kontan、2026年12月23日",
+      "sources": [
+        {
+          "name": "Kontan",
+          "title": "Prabowo Mau Pembangunan Rumah Ditingkatkan Jadi 4 Juta Unit",
+          "url": "https://nasional.kontan.co.id/news/prabowo-mau-pembangunan-rumah-ditingkatkan-jadi-4-juta-unit",
+          "date": "2026-12-23"
+        },
+        {
+          "name": "CNBC Indonesia",
+          "title": "Dengar India Bangun 40 Juta Rumah, Prabowo Minta Ini ke AHY-Sugiono",
+          "url": "https://www.cnbcindonesia.com/news/20261223131456-4-796751/dengar-india-bangun-40-juta-rumah-prabowo-minta-ini-ke-ahy-sugiono",
+          "date": "2026-12-23"
+        }
+      ],
+      "seoTitle": "インドネシア大統領、住宅目標400万戸を指示",
+      "seoDescription": "プラボウォ大統領はマランでの補助住宅ローン7万1,000戸の一括契約式で、住宅建設目標を300万戸から400万戸に引き上げるよう指示。2027年は補助付き集合住宅も加速する。",
+      "tags": [
+        "インドネシア",
+        "プラボウォ・スビアント",
+        "補助住宅",
+        "住宅ローン",
+        "マルアラル・シライト",
+        "BTN"
+      ],
+      "publishAt": "2026-12-23T18:50:00+09:00",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/indonesia-prabowo-housing-target-4-million-71000-subsidized-malang.png"
+    },
+    {
+      "slug": "singapore-csa-raises-national-cyber-threat-alert-heightened-open-letter",
+      "language": "ja",
+      "title": "シンガポール、サイバー脅威の警戒レベルを「厳重警戒」に引き上げ CSAが企業トップに書簡",
+      "country": "シンガポール",
+      "category": "IT・スタートアップ",
+      "articleType": "news",
+      "lead": "シンガポールのサイバーセキュリティ庁（CSA）は12月23日、国家サイバー脅威警戒レベルを「厳重警戒」に引き上げた。CSA長官は国内の組織の経営者に公開書簡を出し、直ちに防御を強めるよう求めた。報告された事案の月平均は9月から11月中旬まで1〜8月平均の3倍に増えており、日系を含む現地企業も対応を迫られる。",
+      "summaryHtml": "<ul><li>CSAは12月23日、国家サイバー脅威警戒レベル（NCTAL）を「厳重警戒」に引き上げた。</li><li>ゴウェンダ・フォンCSA長官は公開書簡で、すべての組織に直ちに防御を強めるよう求め、4つの対策を示した。</li><li>報告されたサイバー事案の月平均は、9月〜11月中旬に1〜8月の平均の3倍になった。</li><li>個人情報保護委員会（PDPC）も同日、データ保護の義務を怠る組織への執行を強めると表明した。</li></ul>",
+      "bodyHtml": "<h3>経営者に「直ちに防御を」</h3><p>シンガポールのサイバーセキュリティ庁（Cyber Security Agency of Singapore、CSA）は12月23日、国家サイバー脅威警戒レベル（National Cyber Threat Alert Level）を「厳重警戒（heightened state of alert）」に引き上げた。CSA長官でサイバーセキュリティ・コミッショナーのゴウェンダ・フォン（Gwenda Fong）氏は、国内の組織の取締役会や経営者に宛てた公開書簡を出し、すべての組織が直ちに防御を強めるよう求めた。</p><p>書簡は対策を4つにまとめた。インターネットに公開している部分を減らして締めること、攻撃者より先に弱点を見つけること、悪用されている脆弱性を優先して素早く直すこと、そして事故に備えることだ。具体的には、多要素認証の導入、ネットワークの分離、取引先など第三者のリスク管理、定期的な脆弱性の評価、重要な業務を持つ組織によるAIを使った検査ツールの活用、バックアップと対応訓練、当局や関係者への速やかな通知を挙げた。</p><h3>事案は1〜8月平均の3倍に</h3><p>シンガポールの放送局CNAによると、報告されたサイバー事案の月平均は、9月から11月中旬までに1〜8月の平均の3倍に増えた。CSAは11月13日の声明で同じ傾向を示し、協調した攻撃ではなく、世界的な日和見型の攻撃の流れとの見方を示していた。CSAは運用上の安全を理由に、警戒レベルの区分の詳細は明らかにしていない。CNAによると、ジョセフィン・テオ（Josephine Teo）デジタル開発・情報相は、今回の引き上げは重要なサービスの停止が迫っていることを意味しないと説明した。</p><p>同じ日、個人情報保護委員会（PDPC）も、個人データの保護義務を怠る組織への執行を強めると表明した。CNAによると、PDPCのデニス・ウォン（Denise Wong）委員長は、ネットワークと端末の安全、システムの保守、多要素認証などのアクセス管理、データの最小化、侵害の検知と対応の5分野を見直すよう促した。中小企業向けには、CSAが追加の支援を後日示すとしている。11月の声明では、外部の専門家が情報セキュリティ責任者の役割を担うサービスに対象となる中小企業向けに最大70%を共同で負担する制度を紹介していた。</p><h3>日系企業への影響と今後の見通し</h3><p>シンガポールでは12月初めに証券会社の顧客情報の流出が明らかになり、金融管理局（MAS）が金融業界に警戒を促していた。国全体の警戒レベルが上がったことで、地域統括拠点を置く日系企業も、現地のシステムや取引先を含めた点検を求められる。PDPCの執行が強まれば、事故の際の制裁金や報告の負担も重くなるとみられる。CSAが示す中小企業向けの支援策の中身と、警戒レベルをいつまで維持するかが今後の焦点となる。</p>",
+      "dataFigure": "3倍",
+      "dataLabel": "9月〜11月中旬のサイバー事案の月平均（1〜8月平均との比較）",
+      "dataSource": "CNA、2026年12月23日",
+      "sources": [
+        {
+          "name": "Cyber Security Agency of Singapore",
+          "title": "Open letter from the Commissioner of Cybersecurity to leaders of organisations in Singapore on the cyber threat",
+          "url": "https://www.csa.gov.sg/news-events/press-releases/open-letter-from-the-commissioner-of-cybersecurity-to-leaders-of-organisations-in-singapore-on-the-cyber-threat/",
+          "date": "2026-12-23"
+        },
+        {
+          "name": "CNA",
+          "title": "Singapore raises cyber threat alert level to 'heightened state', urges companies to take immediate action",
+          "url": "https://www.channelnewsasia.com/singapore/singapore-raises-cyber-threat-level-heightened-alert-6733416",
+          "date": "2026-12-23"
+        },
+        {
+          "name": "Cyber Security Agency of Singapore",
+          "title": "Media Statement On Recent Reported Cyber Incidents",
+          "url": "https://www.csa.gov.sg/news-events/press-releases/media-statement-on-recent-reported-cyber-incidents/",
+          "date": "2026-11-13"
+        }
+      ],
+      "seoTitle": "星、サイバー警戒を「厳重警戒」に引き上げ",
+      "seoDescription": "シンガポールのCSAは12月23日、国家サイバー脅威警戒レベルを「厳重警戒」に引き上げ、長官が企業トップに即時の防御強化を求める書簡を出した。事案は9月以降1〜8月平均の3倍に増えた。",
+      "tags": [
+        "シンガポール",
+        "サイバーセキュリティ庁",
+        "CSA",
+        "ゴウェンダ・フォン",
+        "PDPC",
+        "サイバー攻撃"
+      ],
+      "publishAt": "2026-12-23T18:40:00+09:00",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/singapore-csa-raises-national-cyber-threat-alert-heightened-open-letter.png"
+    },
+    {
+      "slug": "philippines-november-2026-vehicle-sales-down-15-1-percent-campi-tma-toyota",
+      "language": "ja",
+      "title": "フィリピンの11月新車販売、15.1%減の3万1,828台 休業日と景気減速が響く",
+      "country": "フィリピン",
+      "category": "企業・産業",
+      "articleType": "news",
+      "lead": "フィリピン自動車工業会（CAMPI）とトラック製造業者協会（TMA）によると、11月の会員の新車販売は前年同月比15.1%減の3万1,828台だった。ASEAN首脳会議に伴う特別休業日や祝日に景気の減速が重なった。1〜11月は10.6%減で、トヨタなど日系メーカーの販売も落ち込んだ。",
+      "summaryHtml": "<ul><li>11月の新車販売は3万1,828台で、前年同月比15.1%減、前月比13.8%減だった。</li><li>1〜11月の累計は37万6,791台で、前年同期比10.6%減。</li><li>商用車が前年同月比18.5%減と落ち込みが大きく、乗用車は1.1%減にとどまった。</li><li>トヨタ・モーター・フィリピンは14.0%減の1万7,509台、三菱自動車フィリピンは49.4%減の3,301台だった。</li><li>電動車（EV）は8,550台と前年同月の2倍強に増えた。</li></ul>",
+      "bodyHtml": "<h3>商用車の落ち込みが大きい</h3><p>マニラ・タイムズ（The Manila Times）とデイリー・トリビューン（Daily Tribune）が伝えたCAMPI（Chamber of Automotive Manufacturers of the Philippines）とTMA（Truck Manufacturers Association）の集計によると、11月の会員企業の新車販売は3万1,828台だった。前年同月の3万7,474台から15.1%減り、10月の3万6,938台からも13.8%減った。1〜11月の累計は37万6,791台で、前年同期の42万1,326台を10.6%下回った。</p><p>車種別では、商用車が2万4,453台で前年同月比18.5%減、前月比14.5%減と大きく落ち込んだ。乗用車は7,375台で前年同月比1.1%減、前月比11.7%減だった。マニラ・タイムズによると、11月16〜18日がASEAN首脳会議に伴う特別休業日となったほか、11月1日、2日、30日も祝日で営業日が少なかった。両紙とも、景気の軟化も販売を押し下げたと伝えている。会員以外のブランドを含む業界全体の推計は、マニラ・タイムズが3万4,790台、トリビューンが3万4,970台と伝えており、両紙で数字が異なる。</p><h3>日系大手も軒並み減少</h3><p>首位のトヨタ・モーター・フィリピン（Toyota Motor Philippines）は1万7,509台で前年同月比14.0%減だった。1〜11月は18万9,198台で、シェアは50.21%と半分を占める。2位の三菱自動車フィリピン（Mitsubishi Motors Philippines）は3,301台で49.4%減と半減し、1〜11月も5万7,564台で27.4%減った。スズキ・フィリピンは1,134台で32.8%減。トリビューンによると、フォードは1,101台、ホンダ・カーズ・フィリピンは1,068台だった。</p><p>一方、電動車は伸びた。マニラ・タイムズによると、11月の電動車の販売は8,550台で前年同月比113.9%増え、うち電気自動車（BEV）が2,089台、ハイブリッド車が4,333台だった。1〜11月の電動車は7万4,369台で158.9%増えた。CAMPIのホセ・マリア・アティエンサ（Jose Maria Atienza）会長は、市場の長期の成長を支える基礎的な条件は「依然として保たれている」との見方を示した。</p><h3>日系企業への影響と今後の見通し</h3><p>フィリピンの新車市場は日系メーカーが上位を占めており、販売の減少は現地の組立・部品・販売網に直接響く。商用車の落ち込みが乗用車より大きいことは、企業の設備投資や物流の需要が弱まっていることを映しているとみられる。12月は祝日が多い一方で年末の需要期でもあり、通年で前年をどこまで下回るかが注目される。電動車の比率が高まるなか、各社がハイブリッド車などの投入をどう進めるかも焦点となる。</p>",
+      "dataFigure": "15.1%減",
+      "dataLabel": "11月の新車販売（CAMPI・TMA会員、前年同月比）",
+      "dataSource": "CAMPI・TMA（The Manila Times、2026年12月23日）",
+      "chart": {
+        "bars": [
+          {
+            "label": "前年11月",
+            "value": 37474,
+            "display": "3.7万台"
+          },
+          {
+            "label": "10月",
+            "value": 36938,
+            "display": "3.7万台"
+          },
+          {
+            "label": "11月",
+            "value": 31828,
+            "display": "3.2万台"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "name": "The Manila Times",
+          "title": "Weak economy, holidays blamed as car sales slump",
+          "url": "https://www.manilatimes.net/2026/12/23/business/top-business/weak-economy-holidays-blamed-as-car-sales-slump/2496447",
+          "date": "2026-12-23"
+        },
+        {
+          "name": "Daily Tribune",
+          "title": "Economic slowdown weighs on auto sales",
+          "url": "https://tribune.net.ph/2026/12/22/economic-slowdown-weighs-on-auto-sales",
+          "date": "2026-12-23"
+        }
+      ],
+      "seoTitle": "比11月新車販売15.1%減、3万1,828台",
+      "seoDescription": "フィリピンのCAMPI・TMAによると11月の新車販売は前年同月比15.1%減の3万1,828台。ASEAN首脳会議の休業日や祝日、景気減速が響いた。トヨタは14.0%減、三菱自は49.4%減。",
+      "tags": [
+        "フィリピン",
+        "CAMPI",
+        "TMA",
+        "新車販売",
+        "トヨタ・モーター・フィリピン",
+        "三菱自動車",
+        "電動車"
+      ],
+      "publishAt": "2026-12-23T18:30:00+09:00",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/philippines-november-2026-vehicle-sales-down-15-1-percent-campi-tma-toyota.png"
+    },
     {
       "slug": "vietnam-hcmc-north-south-axis-bot-component-2-approved-6927-billion-dong",
       "language": "ja",
@@ -43,6 +350,59 @@
       "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/vietnam-hcmc-north-south-axis-bot-component-2-approved-6927-billion-dong.png"
     },
     {
+      "slug": "vietnam-sbi-holdings-fpt-crypto-exchange-semiconductor-proposal-finance-ministry",
+      "language": "ja",
+      "title": "SBIとFPT、ベトナム財務相に暗号資産取引所と半導体後工程の協力を提案",
+      "country": "ベトナム",
+      "category": "金融・市場",
+      "articleType": "news",
+      "lead": "ベトナムのゴー・ヴァン・トゥアン財務相は12月22日、SBIホールディングスの北尾吉孝会長兼最高経営責任者（CEO）とFPTのチュオン・ザー・ビン会長と会談した。SBIはFPTなどと組んだ暗号資産取引所の構築、半導体のパッケージング・検査、データセンター運営での協力を提案し、財務相は詳細な計画の提出を求めた。",
+      "summaryHtml": "<ul><li>12月22日、ハノイの財務省でゴー・ヴァン・トゥアン財務相がSBIホールディングスとFPTの首脳と会談した。</li><li>SBIはFPTや国内の企業と組んで暗号資産取引所の構築に参加したい意向を示した。ステーブルコインの研究にも触れた。</li><li>半導体のパッケージング・検査、FPTのデータセンター運営力の強化でも協力を提案した。</li><li>財務相は関心を歓迎し、財務省が規則に沿って審査できるよう詳細な計画を出すよう求めた。契約や出資の決定は発表されていない。</li></ul>",
+      "bodyHtml": "<h3>暗号資産・半導体・データセンターの3分野</h3><p>ベトナム財務省系の経済紙ティンバオ・タイチン（Thời báo Tài chính Việt Nam）によると、ゴー・ヴァン・トゥアン（Ngô Văn Tuấn）財務相は12月22日、ハノイの財務省で、SBIホールディングス（SBI Holdings）の北尾吉孝（Yoshitaka Kitao）会長兼CEOと、IT大手FPTのチュオン・ザー・ビン（Trương Gia Bình）会長を迎えた。</p><p>SBI側が示した協力分野は3つある。1つ目は暗号資産で、FPTや国内の企業と組んで暗号資産取引所の構築に参加したい意向を伝えた。ステーブルコインを国際基準に沿って研究し、アジア太平洋の取引の枠組みとの接続を強めたいとも述べた。2つ目は半導体で、日本の企業やFPTと組み、パッケージングと検査の工程で協力する案を示した。3つ目はデジタル基盤で、FPTがベトナムでデータセンターを運営する力を高めるのを支援するという。</p><h3>財務相は歓迎、次は詳細な計画の審査</h3><p>財務相は暗号資産取引所への関心を歓迎し、FPTが商業銀行TPBankとJEXを結ぶ役割を果たしていることを評価した。そのうえで、関係者が協力の方法を詰め、財務省が規則に沿って審査できるよう詳細な計画を提出するよう求めた。今回は会談での提案の段階で、投資額や時期、出資の比率は示されていない。</p><p>国営のベトナムの声（VOV）によると、財務相は会談で、2030年までに上位中所得国、2045年までに高所得国になる国の目標を説明した。総投資を国内総生産（GDP）の約40%とし、その約8割を国内の資金で賄う一方、外国直接投資の実行額は年平均300億〜400億ドル（約4.8兆〜6.5兆円）を目指すという。北尾氏は、FPTやベトナム市場との長年の関係と、ベトナムの若い人口と成長を挙げた。</p><h3>日系企業への影響と今後の見通し</h3><p>技術系メディアのTNGlobalによると、ベトナムでは現在5社が暗号資産取引所への参入を目指している。日系の金融グループが現地のIT大手と組んで名乗りを上げたことで、制度の運用が日本の金融機関にどこまで開かれるかが注目される。半導体の後工程やデータセンターでも、日系企業の関与が広がるかが注目される。財務省が詳細な計画をどう審査し、取引所の認可にどうつなげるかが今後の焦点となる。</p>",
+      "dataFigure": "3分野",
+      "dataLabel": "SBIが提案した協力分野（暗号資産取引所・半導体後工程・データセンター）",
+      "dataSource": "Thời báo Tài chính Việt Nam、2026年12月22日",
+      "sources": [
+        {
+          "name": "Thời báo Tài chính Việt Nam",
+          "title": "Bộ trưởng Bộ Tài chính Ngô Văn Tuấn tiếp lãnh đạo SBI Holdings và FPT",
+          "url": "https://thoibaotaichinhvietnam.vn/bo-truong-bo-tai-chinh-ngo-van-tuan-tiep-lanh-dao-sbi-holdings-va-fpt-208856.html",
+          "date": "2026-12-22"
+        },
+        {
+          "name": "Người Quan Sát",
+          "title": "Làm việc với Bộ trưởng Ngô Văn Tuấn, tập đoàn Nhật muốn cùng FPT đầu tư bán dẫn, xây sàn tài sản mã hóa",
+          "url": "https://nguoiquansat.vn/lam-viec-voi-bo-truong-ngo-van-tuan-tap-doan-nhat-muon-cung-fpt-dau-tu-ban-dan-xay-san-tai-san-ma-hoa-334660.html",
+          "date": "2026-12-22"
+        },
+        {
+          "name": "TNGlobal",
+          "title": "Japan's SBI, Vietnam's FPT seek to build crypto exchange in Vietnam",
+          "url": "https://technode.global/2026/12/23/japans-sbi-vietnams-fpt-seek-to-build-crypto-exchange-in-vietnam/",
+          "date": "2026-12-23"
+        },
+        {
+          "name": "VOV",
+          "title": "Finance ministry pledges support for SBI Holdings, foreign investors in Vietnam",
+          "url": "https://english.vov.vn/en/economy/finance-ministry-pledges-support-for-sbi-holdings-foreign-investors-in-vietnam-post1800277.vov",
+          "date": "2026-12-22"
+        }
+      ],
+      "seoTitle": "SBIとFPT、越で暗号資産取引所を提案",
+      "seoDescription": "ベトナム財務相は12月22日、SBIホールディングスの北尾会長とFPTのビン会長と会談。SBIは暗号資産取引所の構築、半導体の後工程、データセンターでの協力を提案し、財務相は詳細計画の提出を求めた。",
+      "tags": [
+        "ベトナム",
+        "SBIホールディングス",
+        "FPT",
+        "北尾吉孝",
+        "ゴー・ヴァン・トゥアン",
+        "暗号資産",
+        "半導体"
+      ],
+      "publishAt": "2026-12-23T18:20:00+09:00",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/vietnam-sbi-holdings-fpt-crypto-exchange-semiconductor-proposal-finance-ministry.png"
+    },
+    {
       "slug": "thailand-finance-ministry-bnpl-licence-e-commerce-platforms-2027",
       "language": "ja",
       "title": "タイ財務省、EC上の後払い（BNPL）事業者に免許を義務付け 2027年1月から60日間申請",
@@ -81,6 +441,66 @@
       ],
       "publishAt": "2026-12-23T18:10:00+09:00",
       "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/thailand-finance-ministry-bnpl-licence-e-commerce-platforms-2027.png"
+    },
+    {
+      "slug": "vietnam-world-bank-683-5-million-loans-policy-reform-500kv-transmission",
+      "language": "ja",
+      "title": "世界銀行、ベトナムに6.835億ドルの融資2件を承認 改革支援と500kV送電線",
+      "country": "ベトナム",
+      "category": "経済",
+      "articleType": "news",
+      "lead": "世界銀行の理事会は、ベトナム向けに計6.835億ドル（約1,103億円）の融資2件を承認した。5億ドルは税制や証券市場の開放などの改革を後押しする政策融資で、1.835億ドルは南部の再生可能エネルギーを系統につなぐ500kV送電線に充てる。外資の投資環境と電力供給の両面に関わる。",
+      "summaryHtml": "<ul><li>世界銀行はベトナム向けに計6.835億ドルの融資2件を承認した。国営メディアが12月21日に伝えた。</li><li>5億ドルは開発政策融資で、税制、公共投資、外国人投資家の証券市場参加、破産手続きなどの改革を支える。2回シリーズの第1弾。</li><li>1.835億ドルはダクラク省とタイニン省を結ぶ約330kmの500kV送電線に充て、南部の送電容量を2,500MW増やす。</li><li>送電線の総事業費は4.414億ドルで、カナダ政府と国営送電会社EVNNPTも資金を出す。</li></ul>",
+      "bodyHtml": "<h3>改革を条件にした5億ドルの政策融資</h3><p>国営通信社ベトナム・プラス（VietnamPlus）と国営放送ベトナムの声（VOV）が12月21日に伝えたところによると、世界銀行（World Bank）の理事会はベトナム向けの融資2件、計6.835億ドル（約1,103億円）を承認した。承認の日付や金利・期間などの条件は報じられていない。</p><p>1件目は5億ドル（約807億円）の開発政策融資で、「持続可能な成長のための経済・制度の基盤強化」を掲げる2回シリーズの第1弾となる。証券紙ティンニャイン・チュンコアン（Tin nhanh chứng khoán）によると、支える改革は税制、公共投資、外国人投資家の証券市場への参加、破産手続き、失業保険、水道事業の財務、工業排水の環境保護料、洋上風力と蓄電池への投資と幅広い。世界銀行は、これらの改革で2030年までに国内総生産（GDP）を約1%押し上げ、民間資金を約110億ドル（約1.8兆円）呼び込み、68万人の良質な雇用を生むと見込む。</p><h3>南部の再エネを系統につなぐ送電線</h3><p>2件目の1.835億ドル（約296億円）は、中部高原のダクラク省クロンブック（Krông Buk）と南部のタイニン（Tây Ninh）を結ぶ500kV送電線の事業に充てる。二回線で長さは約330km。南部の送電容量を2,500MW増やし、民間の風力・太陽光発電の約2,000MWを系統に接続できるようにする。約17.7億ドル（約2,856億円）の民間投資を引き出す効果を見込む。</p><p>事業費は総額4.414億ドル（約712億円）で、カナダ政府が世界銀行の管理する基金を通じて4,870万ドル（約79億円）を出し、国営送電会社EVNNPTが商業借り入れで2.092億ドル（約338億円）を調達する。報道によると、ベトナムの電力需要は今後10年で倍増する見通しで、再生可能エネルギーの伸びに送電網の整備が追いついていない。世界銀行のマリアム・シャーマン（Mariam J. Sherman）ベトナム・カンボジア・ラオス担当局長は、投資を生産性と雇用につなげる助けになると述べた。</p><h3>日系企業への影響と今後の見通し</h3><p>政策融資の条件に、外国人投資家の証券市場参加や破産手続きの改革が並んだことは、ベトナムに投資する日系の金融機関や事業会社にとって制度面の改善につながる可能性がある。送電線は、南部で発電事業を手がける日系の商社や電力会社にとって、出力抑制の緩和に関わる。ただし政策融資は2回シリーズで、改革の実施状況が2回目の承認を左右するとみられる。送電線の着工時期や、改革の具体的な法令の公布が今後の焦点となる。</p>",
+      "dataFigure": "6.835億ドル",
+      "dataLabel": "世界銀行がベトナムに承認した融資2件の合計",
+      "dataSource": "VietnamPlus、2026年12月21日",
+      "chart": {
+        "bars": [
+          {
+            "label": "政策融資",
+            "value": 500,
+            "display": "5億ドル"
+          },
+          {
+            "label": "送電線",
+            "value": 183.5,
+            "display": "1.835億"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "name": "VietnamPlus",
+          "title": "WB phê duyệt khoản vay 683,5 triệu USD hỗ trợ Việt Nam tăng trưởng bền vững",
+          "url": "https://www.vietnamplus.vn/wb-phe-duyet-khoan-vay-6835-trieu-usd-ho-tro-viet-nam-tang-truong-ben-vung-post1155897.vnp",
+          "date": "2026-12-21"
+        },
+        {
+          "name": "Tin nhanh chứng khoán",
+          "title": "WB phê duyệt hai khoản vay trị giá 683,5 triệu USD cho Việt Nam",
+          "url": "https://www.tinnhanhchungkhoan.vn/wb-phe-duyet-hai-khoan-vay-tri-gia-6835-trieu-usd-cho-viet-nam-post403557.html",
+          "date": "2026-12-21"
+        },
+        {
+          "name": "VOV",
+          "title": "World Bank approves two new loans to support Vietnam's sustainable growth",
+          "url": "https://english.vov.vn/en/economy/world-bank-approves-two-new-loans-to-support-vietnams-sustainable-growth-post1360363.vov",
+          "date": "2026-12-21"
+        }
+      ],
+      "seoTitle": "世銀、越に6.835億ドル融資 改革と送電線",
+      "seoDescription": "世界銀行はベトナム向けに計6.835億ドルの融資2件を承認。5億ドルは税制や証券市場開放などの改革を支える政策融資、1.835億ドルは南部の再エネを系統につなぐ500kV送電線に充てる。",
+      "tags": [
+        "ベトナム",
+        "世界銀行",
+        "開発政策融資",
+        "送電線",
+        "EVNNPT",
+        "再生可能エネルギー"
+      ],
+      "publishAt": "2026-12-23T18:10:00+09:00",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/vietnam-world-bank-683-5-million-loans-policy-reform-500kv-transmission.png"
     },
     {
       "slug": "thailand-cabinet-2027-wto-maize-quota-1-million-tonnes-zero-tariff",
