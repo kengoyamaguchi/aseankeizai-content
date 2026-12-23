@@ -1,7 +1,237 @@
 {
-  "generatedAt": "2026-12-22T17:43:52+09:00",
+  "generatedAt": "2026-12-23T16:45:25+09:00",
   "site": "東南アジア経済新聞",
   "articles": [
+    {
+      "slug": "vietnam-hcmc-north-south-axis-bot-component-2-approved-6927-billion-dong",
+      "language": "ja",
+      "title": "ホーチミン市、南北幹線道路の第2構成事業を承認 総額6兆9,270億ドン、8割超を民間が負担",
+      "country": "ベトナム",
+      "category": "不動産・インフラ",
+      "articleType": "news",
+      "lead": "ベトナムのホーチミン市人民委員会は、市南部を南北に貫く幹線道路の第2構成事業を承認した。総投資額は6兆9,270億ドン（約423億円）で、うち84.35%を民間の投資家が負担する官民連携（PPP）のBOT方式で整備する。高架と側道を備えた約7.8kmの道路で、2028年末の完成を目指す。",
+      "summaryHtml": "<ul><li>ホーチミン市人民委員会が、グエンバンリン通りとベンルック〜ロンタイン高速道路を結ぶ区間の第2構成事業を承認した。</li><li>総投資額は6兆9,270億ドン。民間・PPPの投資家が約5兆8,430億ドン（84.35%）、国費が1兆840億ドン（15.65%）を出す。</li><li>延長は約7.82km。高架部は4車線・時速80km、側道は6車線・時速60km。</li><li>事業期間は2024〜2028年で、料金の徴収期間は約22年10か月とされる。</li></ul>",
+      "bodyHtml": "<h3>南部の渋滞対策、民間資金で高架化</h3><p>ベトナム国営通信社系のバオ・ティンツック（Báo Tin tức）と入札専門紙のバオ・ダウタウ（Báo Đấu thầu）によると、ホーチミン市人民委員会（UBND TP.HCM）は、南北幹線道路の第2構成事業を承認した。両紙が12月22〜23日に報じた。対象はグエンバンリン（Nguyễn Văn Linh）通りから、ベンルック〜ロンタイン（Bến Lức–Long Thành）高速道路までの約7.82kmの区間だ。高架部は4車線で設計速度は時速80km、地上の側道は6車線で時速60kmとする。</p><p>総投資額は金利を含めて6兆9,270億ドン（約423億円）。民間・PPPの投資家が約5兆8,430億ドン（約356億円、84.35%）を、国費が1兆840億ドン（約66億円、15.65%）を出す。事業期間は2024年から2028年までで、2028年末の完成を予定する。投資の回収は道路の料金で行い、徴収期間は約22年10か月とされる。</p><h3>4件のBOT事業の一つ</h3><p>両紙によると、この事業は市が進める4件のBOT事業の一つだ。国道1号と13号の拡幅は2026年8月下旬に着工しており、国道22号と今回の第2構成事業は12月の着工が見込まれている。市の出入り口となる幹線道路の整備を、民間資金も使って進める形だ。</p><h3>南部の工業団地・物流への影響</h3><p>南北幹線道路は、市の南部と高速道路網を結ぶ動脈になるとみられる。ベンルック〜ロンタイン高速道路とつながることで、南部の工業団地や港湾への物流も改善することが期待される。南部に工場や物流拠点を持つ日系企業にとっては、輸送時間の短縮が期待できる一方、料金の水準がコストに影響する。年内とされる着工が予定どおり進むかが注目される。</p>",
+      "dataFigure": "6兆9,270億ドン",
+      "dataLabel": "南北幹線道路・第2構成事業の総投資額",
+      "dataSource": "Báo Tin tức／Báo Đấu thầu、2026年12月22〜23日",
+      "sources": [
+        {
+          "name": "Báo Tin tức",
+          "title": "Điểm tin kinh tế Việt Nam nổi bật ngày 22/12/2026",
+          "url": "https://baotintuc.vn/diem-tin-kinh-te-viet-nam-noi-bat-ngay-22122026-post1413210.html",
+          "date": "2026-12-22"
+        },
+        {
+          "name": "Báo Đấu thầu",
+          "title": "Bản tin thời sự sáng 23/12",
+          "url": "https://baodauthau.vn/ban-tin-thoi-su-sang-2312-post216315.html",
+          "date": "2026-12-23"
+        }
+      ],
+      "seoTitle": "ホーチミン市、南北幹線道路の事業承認",
+      "seoDescription": "ホーチミン市人民委員会が南北幹線道路の第2構成事業を承認。総額6兆9,270億ドン（約423億円）の84.35%を民間が負担するBOT方式で、約7.8kmの高架道路を2028年末に完成させる。",
+      "tags": [
+        "ベトナム",
+        "ホーチミン市",
+        "BOT",
+        "PPP",
+        "南北幹線道路",
+        "ベンルック〜ロンタイン高速道路"
+      ],
+      "publishAt": "2026-12-23T18:20:00+09:00",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/vietnam-hcmc-north-south-axis-bot-component-2-approved-6927-billion-dong.png"
+    },
+    {
+      "slug": "thailand-finance-ministry-bnpl-licence-e-commerce-platforms-2027",
+      "language": "ja",
+      "title": "タイ財務省、EC上の後払い（BNPL）事業者に免許を義務付け 2027年1月から60日間申請",
+      "country": "タイ",
+      "category": "金融・市場",
+      "articleType": "news",
+      "lead": "タイ財務省は、オンラインの通販サイトで商品の代金を後払いにする「BNPL」の事業者に、財務大臣の免許を義務付けると発表した。申請はタイ銀行（中央銀行）を通じて2027年1月1日から60日間受け付ける。中銀が1月に始める金利や与信上限の規制と合わせ、急成長した後払いを監督の下に置く。",
+      "summaryHtml": "<ul><li>財務省は12月21日付の告示で、BNPLを監督対象の個人向け信用に分類した。</li><li>通販サイトで商品の信用を提供するBNPL事業者は、財務大臣の免許が必要になる。</li><li>申請はタイ銀行を通じ、2027年1月1日から60日間。審査中も営業を続けられる。</li><li>免許を得た事業者は、金利、与信上限、利用者の年齢などに関するタイ銀行の規則に従う。</li></ul>",
+      "bodyHtml": "<h3>告示でBNPLを監督対象に</h3><p>英字紙ネーション（Nation Thailand）によると、財務省財政政策局のウィニット・ウィセートスワンナプーム（Vinit Visessuvanapoom）局長が12月22日、財務省の告示の内容を説明した。告示は12月21日付で、BNPLを「監督対象の個人向け信用」に位置づけた。通販サイト（オンラインマーケットプレイス）で商品の購入に信用を提供する事業者は、財務大臣の免許を取る必要がある。ネーションは、利息や違約金、手数料の合計が民商法の上限である年15%以内に収まる場合でも、免許の対象になると伝えている。</p><p>申請はタイ銀行（BOT）を通じて、2027年1月1日から60日間受け付ける。審査の間も事業を続けられる。財務省は、申し込みの手軽さや審査の速さ、決済画面との一体化を背景にBNPLが急速に広がり、監督の外で営業する事業者もいることを理由に挙げた。</p><h3>中銀の規制と一体で運用</h3><p>免許を得た事業者は、金利、与信の上限、利用者の年齢、利用条件に関するタイ銀行の規則に従う。タイの経済紙タンセタキット（Thansettakij）が11月29日に伝えたところでは、タイ銀行は2027年1月1日から規制を始め、借り手は20歳以上、与信は1人2万バーツ（約9.5万円）まで、実質金利の上限は年20%とする方針を示していた。今回の財務省の告示は、この規制を適用する事業者の範囲を免許で確定させる役割を持つ。</p><p>利用者の保護も盛り込んだ。事業者には十分な情報の提供、アプリなどの画面での未払い残高の明示、不要な借り入れを勧めないことを求める。BNPLの返済のために別のクレジットを使わせることを禁じ、取り立ても公正に行うよう定めた。</p><h3>EC事業者や決済企業への影響</h3><p>タイでは大手の通販サイトが後払いを決済手段の一つとして広げてきた。免許の取得や中銀の規則への対応で、事業者のコストや審査の手間は増えるとみられる。与信の上限や年齢の条件が加わることで、若年層を中心に利用が鈍る可能性もある。タイで消費者金融や決済、EC関連の事業を手がける日系企業にとっては、提携先の事業者が期限内に免許を取れるかどうかが当面の確認点になる。</p>",
+      "dataFigure": "60日間",
+      "dataLabel": "BNPL事業者の免許の申請期間（2027年1月1日から）",
+      "dataSource": "Nation Thailand、2026年12月22日",
+      "sources": [
+        {
+          "name": "Nation Thailand",
+          "title": "Finance Ministry requires licences for BNPL on e-commerce platforms",
+          "url": "https://www.nationthailand.com/business/banking-finance/40074930",
+          "date": "2026-12-22"
+        },
+        {
+          "name": "Thansettakij",
+          "title": "BNPL 規制（タイ銀行総裁の説明）",
+          "url": "https://www.thansettakij.com/economy/674896",
+          "date": "2026-11-29"
+        }
+      ],
+      "seoTitle": "タイ、EC後払い事業者に免許を義務化",
+      "seoDescription": "タイ財務省は通販サイト上の後払い（BNPL）事業者に財務大臣の免許を義務付け。申請は2027年1月1日から60日間、タイ銀行経由。中銀の金利・与信上限の規制と一体で運用する。",
+      "tags": [
+        "タイ",
+        "財務省",
+        "タイ銀行",
+        "BNPL",
+        "後払い",
+        "電子商取引"
+      ],
+      "publishAt": "2026-12-23T18:10:00+09:00",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/thailand-finance-ministry-bnpl-licence-e-commerce-platforms-2027.png"
+    },
+    {
+      "slug": "thailand-cabinet-2027-wto-maize-quota-1-million-tonnes-zero-tariff",
+      "language": "ja",
+      "title": "タイ閣議、2027年も飼料用トウモロコシのWTO枠100万トンを無税で維持 国産購入の条件も継続",
+      "country": "タイ",
+      "category": "貿易・物流",
+      "articleType": "news",
+      "lead": "タイ政府は12月22日の閣議で、2027年の飼料用トウモロコシの世界貿易機関（WTO）低関税枠を100万トン、枠内関税0%のまま据え置くことを決めた。国産を3トン買うごとに1トンの輸入を認める条件も続ける。飼料や畜産、食品を手がける日系企業の原料調達に関わる。",
+      "summaryHtml": "<ul><li>12月22日の閣議で、2027年1月1日〜12月31日のWTO枠を100万トン、枠内関税0%と決めた。条件は2026年と同じ。</li><li>枠外の輸入は数量制限がなく、関税73%に1トンあたり180バーツの特別課徴金がかかる。</li><li>枠内のトウモロコシや飼料用小麦の輸入1トンごとに、国産トウモロコシ3トンの購入が必要。飼料用小麦の関税は0%のまま。</li><li>2026年の枠は57万2,405トンを割り当てたが、10〜11月の輸入は約14.6万トンにとどまった。</li></ul>",
+      "bodyHtml": "<h3>枠と関税は2026年の条件を継続</h3><p>英字紙ネーション（Nation Thailand）によると、ララダー・ポンウィワッタナー（Lalida Persvivatana）副政府報道官が12月22日、閣議の決定を発表した。2027年の飼料用トウモロコシのWTO低関税枠は100万トンで、枠内の関税は0%とする。輸入期間は2027年1月1日から12月31日までで、輸入できるのは公営倉庫機構（PWO）と一般の輸入者だ。タイの経済ニュースサイト、タイパブリカ（Thaipublica）の閣議のまとめも同じ数字を伝えている。</p><p>枠を超える輸入は数量の制限がない代わりに、関税73%と1トンあたり180バーツ（約855円）の特別課徴金がかかる。飼料用小麦の関税は0%のまま据え置く。ASEAN自由貿易地域（AFTA）の枠は無税で数量制限もないが、一般の輸入者は2月1日から8月31日までに限られ、PWOは通年で輸入できる。</p><h3>国産3トンで1トン輸入</h3><p>輸入者は、枠内のトウモロコシや飼料用小麦を1トン輸入するごとに、国産のトウモロコシを3トン買う必要がある。いわゆる「3対1」の規則で、国内の農家の販売先を確保しつつ、飼料メーカーの原料不足を輸入で補う仕組みだ。農業経済局（OAE）は2026/27年度の国内生産を491.3万トン（3%減）と予測する。一方、タイ飼料工業会は2026年の需要を926.2万トン（3%増）と見積もっており、単純に比べると、国内の生産だけでは需要の半分強しか賄えない計算になる。</p><p>ただし、2026年は枠が十分に使われなかった。57万2,405トンを割り当てたが、10〜11月の輸入は14万5,601トンと、約25%にとどまった。ネーションは、国際価格の高さと準備期間の短さを理由に挙げている。</p><h3>日系の飼料・食品企業への影響</h3><p>タイには、鶏肉の加工や飼料の生産を手がける日系企業が多い。枠と無税の条件が1年続くことで、2027年の調達計画は立てやすくなるとみられる。一方で、輸入には国産の購入が前提となるため、国産の価格や収穫の動きがコストを左右する構図は変わらない。2026年に使われなかった枠が2027年にどこまで使われるかは、国際価格の動きと、輸入者が早めに準備できるかにかかっているとみられる。</p>",
+      "dataFigure": "100万トン",
+      "dataLabel": "2027年の飼料用トウモロコシのWTO低関税枠（枠内関税0%）",
+      "dataSource": "Nation Thailand、2026年12月22日",
+      "sources": [
+        {
+          "name": "Nation Thailand",
+          "title": "Thailand retains duty-free WTO maize quota of 1 million tonnes for 2027",
+          "url": "https://www.nationthailand.com/business/economy/40074937",
+          "date": "2026-12-22"
+        },
+        {
+          "name": "Thaipublica",
+          "title": "มติ ครม. 22 ธ.ค. 2569",
+          "url": "https://thaipublica.org/2026/12/anutin-cabinet-22-12-2569/",
+          "date": "2026-12-22"
+        }
+      ],
+      "seoTitle": "タイ、トウモロコシ輸入枠100万トン維持",
+      "seoDescription": "タイ閣議は2027年の飼料用トウモロコシのWTO低関税枠を100万トン・関税0%で据え置き。国産3トン購入で1トン輸入の規則も継続。2026年の枠の消化は約25%にとどまった。",
+      "tags": [
+        "タイ",
+        "トウモロコシ",
+        "WTO",
+        "関税割当",
+        "飼料",
+        "公営倉庫機構"
+      ],
+      "publishAt": "2026-12-23T18:00:00+09:00",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/thailand-cabinet-2027-wto-maize-quota-1-million-tonnes-zero-tariff.png"
+    },
+    {
+      "slug": "malaysia-ihh-drops-asia-onehealthcare-bid-tpg-7-billion-valuation-ipo",
+      "language": "ja",
+      "title": "マレーシアのIHH、病院大手A1Healthの買収を断念と報道 評価額70億ドルで折り合わず",
+      "country": "マレーシア",
+      "category": "企業・産業",
+      "articleType": "news",
+      "lead": "マレーシアの病院大手IHHヘルスケアが、米投資会社TPG傘下の病院運営会社Asia OneHealthcareの買収交渉から手を引いたと、米紙ウォール・ストリート・ジャーナル（WSJ）が報じた。TPGが望む約70億ドル（約1.13兆円）の評価額を高すぎると判断したという。TPGは新規株式公開（IPO）に軸足を移すとみられる。",
+      "summaryHtml": "<ul><li>WSJの報道として、IHHがAsia OneHealthcare（A1Health）の取得を見送ったと業界メディアなどが伝えた。理由は評価額の見解の違い。</li><li>TPGの希望する評価額は約70億ドル。IHHは対価の約6割を現金、残りを自社株とする案を検討していたとされる。</li><li>TPGは売却と上場の両にらみを続け、WSJによるとIPOは2027年1〜3月期もあり得る。</li><li>A1Healthは2019年にTPGとホンリョン・グループが12億ドルで買収したコロンビア・アジアが前身。</li></ul>",
+      "bodyHtml": "<h3>評価額の差で交渉から撤退</h3><p>プライベート・エクイティ業界の専門メディア、プライベート・エクイティ・ワイヤー（Private Equity Wire）とマレーシアの経済ニュースサイト、ダガンニュース（DagangNews）は、WSJの報道を引いて、IHHヘルスケア（IHH Healthcare Bhd）がTPG傘下のAsia OneHealthcare（A1Health）の買収をやめたと伝えた。TPGが求める評価額は約70億ドルで、IHHは高すぎると判断したという。IHHは対価の約60%を現金、残りを自社株で払う案を検討していたとされる。報道は関係者の話に基づくもので、IHHやTPGによる公式の発表は確認できていない。</p><p>A1Healthの前身は、TPGとマレーシアの複合企業ホンリョン・グループ（Hong Leong Group）が2019年に12億ドル（約1,936億円）で買収したコロンビア・アジア・ヘルスケア（Columbia Asia Healthcare）で、2024年に現在の名前に改めた。ダガンニュースによると、マレーシアに22、ベトナムに1の計23病院を運営する。</p><h3>TPGはIPOに軸足</h3><p>TPGは売却と上場の二本立てを続けており、WSJによればIPOは2027年1〜3月期に実施される可能性がある。プライベート・エクイティ・ワイヤーは、IPOで最大25億ドル（約4,034億円）を調達し得るとし、実現すればマレーシアで史上3番目の規模になると伝えた。</p><p>英字紙ザ・スター（The Star）は12月11日、ブルームバーグの配信として、TPGが売却よりIPOに傾いていると報じていた。その時点で残っていた買い手候補はIHH、スウェーデンのEQT、米KKRで、ブラックストーンとワーバーグ・ピンカスは脱落していた。IPOの規模は最大100億リンギ（約3,880億円）で、早ければ3月末とされた。同紙は、A1Healthが非公開で上場を申請したと9月に報じられていたとも伝えている。今回の報道は、有力な買い手候補だったIHHが離れたことで、IPOに向かう流れが一段と強まったことを示す。</p><h3>マレーシアの医療市場への影響</h3><p>IHHはマレーシアを拠点にアジアなどで病院を展開する最大手だ。A1Healthを取得すれば国内の病床が大きく増えるはずだったが、今回は価格の規律を優先した形になる。A1HealthのIPOが実現すれば、ブルサ・マレーシア（マレーシア証券取引所）で大型の医療株が新たに加わる。マレーシアは医療ツーリズムの受け入れにも力を入れており、病院の運営会社の資金調達の行方は、医療機器や医薬品を供給する日系企業にとっても注目点となる。IPOの時期と価格がいつ示されるかが当面の焦点になる。</p>",
+      "dataFigure": "約70億ドル",
+      "dataLabel": "TPGが望むAsia OneHealthcareの評価額（WSJ報道）",
+      "dataSource": "Private Equity Wire、2026年12月22日",
+      "sources": [
+        {
+          "name": "Private Equity Wire",
+          "title": "IHH abandons pursuit of TPG's $7bn Malaysian hospital business",
+          "url": "https://privateequitywire.com/news/ihh-abandons-pursuit-of-tpgs-7bn-malaysian-hospital-business",
+          "date": "2026-12-22"
+        },
+        {
+          "name": "DagangNews",
+          "title": "Harga RM29 bilion terlalu mahal, IHH Healthcare dikatakan batal hasrat ambil alih Asia OneHealthcare",
+          "url": "https://www.dagangnews.com/article/terkini/harga-rm29-bilion-terlalu-mahal-ihh-healthcare-dikatakan-batal-hasrat-ambil-alih-asia-onehealthcare-79818",
+          "date": "2026-12-23"
+        },
+        {
+          "name": "The Star",
+          "title": "TPG leans towards Asia OneHealthcare Malaysia IPO as bidder interest cools",
+          "url": "https://www.thestar.com.my/business/business-news/2026/12/11/tpg-leans-towards-asia-onehealthcare-malaysia-ipo-as-bidder-interest-cools",
+          "date": "2026-12-11"
+        }
+      ],
+      "seoTitle": "IHH、病院大手A1Healthの買収断念か",
+      "seoDescription": "マレーシアのIHHヘルスケアがTPG傘下のAsia OneHealthcareの買収を断念したとWSJが報道。約70億ドルの評価額で折り合わず、TPGは2027年1〜3月期にもIPOを検討。",
+      "tags": [
+        "マレーシア",
+        "IHHヘルスケア",
+        "Asia OneHealthcare",
+        "TPG",
+        "IPO",
+        "病院"
+      ],
+      "publishAt": "2026-12-23T17:50:00+09:00",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/malaysia-ihh-drops-asia-onehealthcare-bid-tpg-7-billion-valuation-ipo.png"
+    },
+    {
+      "slug": "singapore-cpi-november-2026-core-inflation-1-9-percent-mas-meti",
+      "language": "ja",
+      "title": "シンガポールの11月コア物価、1.9%上昇に加速 車両価格と航空運賃が押し上げ",
+      "country": "シンガポール",
+      "category": "経済",
+      "articleType": "news",
+      "lead": "シンガポール金融管理局（MAS）とエネルギー・貿易産業省（METI）は12月23日、11月のMASコア物価が前年同月比1.9%上昇したと発表した。10月の1.5%から伸びが拡大し、総合も2.3%に高まった。当局は2027年1〜3月期にかけて物価の伸びが一段と強まるとみている。",
+      "summaryHtml": "<ul><li>11月のMASコア物価は前年同月比1.9%上昇し、10月の1.5%から伸びが拡大した。前月比は0.3%上昇。</li><li>総合の消費者物価指数（CPI）は前年同月比2.3%上昇で、10月の1.9%を上回った。</li><li>METIはコアの加速を主にサービスと食品の値上がりによると説明した。総合は民間輸送の伸びの拡大も効いた。</li><li>当局はコア物価が2027年1〜3月期に強まり、2027年半ばから和らぐとの見方を示した。2027年のコアと総合の予測はともに1.5〜2.5%。</li></ul>",
+      "bodyHtml": "<h3>コア・総合とも伸びが拡大</h3><p>MAS（Monetary Authority of Singapore）とMETI（Ministry of Energy, Trade and Industry）が12月23日に公表した2026年11月の消費者物価動向によると、住居費と民間輸送を除くMASコア物価は前年同月比1.9%上昇した。10月の1.5%から0.4ポイント伸びが高まり、前月比では0.3%上がった。総合のCPIは前年同月比2.3%上昇で、10月の1.9%から拡大した。前月比は0.6%上昇だった。</p><p>METIは、コアの伸びが高まった理由を「主にサービスと食品のインフレが高まったため」と説明した。総合については、コアの上昇に加え、民間輸送の伸びが高まったことを挙げた。地元メディアのアジアワン（AsiaOne）によると、民間輸送は車両価格の上昇が加速し、10月の6.7%から8.9%に伸びが拡大した。サービスでは航空運賃、医療サービス、休暇関連の値上がりが目立ったという。</p><h3>当局は2027年1〜3月期の一段の加速を予想</h3><p>11月のコア1.9%は、10月の減速から一転して加速に転じた形だ。当局は今回、コアは2027年1〜3月期に強まり、2027年半ばから和らぐとの見方を示した。アジアワンによると、今回も当局は、エネルギー価格は最近和らいだものの変動が大きく前年の水準より高いと指摘した。一方で、一時的な供給の混乱が収まるにつれ、来年は輸入インフレが弱まるとみている。国内では、サービスの単位労働コストの伸びが生産性の向上で抑えられ、医療や教育への政府の補助も物価を抑える方向に働くという。2027年の予測は、コア、総合ともに1.5〜2.5%とした。</p><p>リスクとして当局は、上振れ要因に世界のエネルギー・食料価格の急騰、AI（人工知能）ブームの波及、単位労働コストの上昇を、下振れ要因に世界の金利上昇やAI関連投資の巻き戻しを挙げた。</p><h3>日系企業への影響</h3><p>シンガポールに拠点を置く日系企業にとっては、車両価格の上昇が社用車や駐在員の車の費用に、航空運賃の上昇が出張費に直接響く。サービス価格の伸びが続けば、オフィス関連の委託費や人件費の見直しにも波及する可能性がある。MASは為替レートを政策手段とする金融政策を採っており、物価の伸びが2027年初めにかけて強まれば、次回の政策判断で引き締め方向の議論が出るかどうかが注目される。</p>",
+      "dataFigure": "1.9%",
+      "dataLabel": "2026年11月のMASコア物価（前年同月比）",
+      "dataSource": "MAS・METI、2026年12月23日",
+      "chart": {
+        "bars": [
+          {
+            "label": "総合10月",
+            "value": 1.9,
+            "display": "1.9%"
+          },
+          {
+            "label": "総合11月",
+            "value": 2.3,
+            "display": "2.3%"
+          },
+          {
+            "label": "コア10月",
+            "value": 1.5,
+            "display": "1.5%"
+          },
+          {
+            "label": "コア11月",
+            "value": 1.9,
+            "display": "1.9%"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "name": "Ministry of Energy, Trade and Industry",
+          "title": "Consumer Price Developments in November 2026",
+          "url": "https://www.meti.gov.sg/newsroom/consumer-price-developments-in-november-2026/",
+          "date": "2026-12-23"
+        },
+        {
+          "name": "AsiaOne",
+          "title": "Singapore's core inflation rose to 1.9% in November, expected to go up in Q1 2027",
+          "url": "https://www.asiaone.com/singapore/singapores-core-inflation-rises-2026-november",
+          "date": "2026-12-23"
+        }
+      ],
+      "seoTitle": "シンガポール11月コア物価1.9%に加速",
+      "seoDescription": "シンガポールの11月のMASコア物価は前年同月比1.9%上昇と10月の1.5%から加速。総合は2.3%。車両価格や航空運賃が押し上げ、当局は2027年1〜3月期の一段の加速を予想。",
+      "tags": [
+        "シンガポール",
+        "MAS",
+        "METI",
+        "消費者物価",
+        "インフレ",
+        "MASコア"
+      ],
+      "publishAt": "2026-12-23T17:40:00+09:00",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/singapore-cpi-november-2026-core-inflation-1-9-percent-mas-meti.png"
+    },
     {
       "slug": "singapore-mom-labour-market-3q-2026-employment-25100-ai-firms-job-cuts",
       "language": "ja",
@@ -38000,446 +38230,6 @@
       "publishAt": "2026-11-24T07:00:00+09:00",
       "language": "ja",
       "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/singapore-china-jcbc-22nd-csfta-upgrade-talks-29-agreements.png"
-    },
-    {
-      "slug": "philippines-bsp-draft-payment-initiation-services-p5-million-capital",
-      "title": "フィリピン中銀、決済開始サービスの規制案 最低資本500万ペソ、意見募集は12月11日まで",
-      "country": "フィリピン",
-      "category": "IT・スタートアップ",
-      "articleType": "news",
-      "lead": "フィリピン中央銀行（BSP）は、フィンテック企業などが顧客の銀行口座や電子マネー口座から直接支払いを始められるようにする「決済開始サービス」の規制案をまとめた。最低資本は500万ペソ（約1,245万円）で、意見募集は12月11日まで。競争を促しつつ、利用者の資金の安全を保つ狙いがある。",
-      "summaryHtml": "<ul><li>BSPは、認可を受けた第三者事業者が顧客の口座から支払いを始められる枠組みを、通達案として公表した。オープン・ファイナンス（Open Finance）の枠組みに沿った規制である。</li><li>決済開始サービスの事業者は、顧客の資金を受け取ったり保有したりできない。顧客の明示的な同意を得ることや、手数料などの開示が求められる。</li><li>事業者の最低資本は500万ペソ（約1,245万円）で、リスクに応じて引き上げられる場合がある。非銀行の事業者は、営業開始の少なくとも30営業日前に事前の認可と報告が必要となる。</li><li>フィリピン・スターによると、申請の届出料は1万ペソ（約2.5万円）、承認料は2万ペソ（約5万円）。意見は12月11日まで受け付け、確定すれば公表から15暦日後に発効する。</li><li>カジノやオンライン賭博などとの取引には、このサービスを使えない案になっている。</li></ul>",
-      "bodyHtml": "<h3>何が提案されたのか</h3><p>フィリピン・スター（The Philippine Star）とマニラ・タイムズ（The Manila Times）は11月23日付で、BSPが通達案をまとめたと伝えた。決済開始サービス（PIS）とは、認可を受けた第三者の事業者（PISP）が、顧客の同意のもとで銀行などにある口座から支払いの指示を出す仕組みである。事業者はAPI（外部のシステムを安全につなぐ接続口）などを通じて口座にアクセスするが、決済に絡む資金を自ら受け取ったり保有したりしてはならない。資金は口座を持つ銀行や電子マネー発行者のもとにとどまり、そこが承認して引き落とす。円換算は、本紙の直近の記事と同じ1ペソ＝約2.49円で算出した。</p><p>BSPは、国家決済システム法（National Payment Systems Act）やオープン・ファイナンスの枠組みなどに沿った、活動とリスクに応じた規制の枠組みと位置づけた。狙いは、デジタル決済の競争を広げつつ、取引の安全と利用者による口座の管理を保つことだという。フィリピン・スターは、これを承認された事業者が顧客に代わって支払いを開始する制度と説明している。</p><h3>資本、手続き、禁止される取引</h3><p>PISPの最低資本は500万ペソ（約1,245万円）である。マニラ・タイムズによれば、BSPはリスクの内容や取引の量・額に応じて、より高い資本などを求める場合がある。銀行と電子マネー発行者がサービスを提供するには、所定の報告書と添付資料を出して認可証を得る。それ以外の非銀行の事業者は、事前の認可を受け、営業を始める少なくとも30営業日前に報告を出す必要がある。手数料は、フィリピン・スターによると、申請の届出料が1万ペソ（約2.5万円）、承認料が2万ペソ（約5万円）である。</p><p>案には禁止事項もある。フィリピン・スターは、カジノ、オンライン賭博、規制対象の暗号資産サービス事業者、両替商、送金業者との取引にPISを使えないとしており、他の電子決済手段まで一律に禁じるものではないと説明する。マニラ・タイムズは、賭博事業者や賭け金を受け付けるゲーム事業者、成人向けの加盟店、暗号資産サービス事業者、資金移動業者などを挙げており、両紙で列挙する業種は完全には一致しない。マニラ・タイムズによると、PISPと口座を持つ金融機関の間の排他的な契約も禁じられる。</p><h3>清算の仕組みも見直し、今後の手続き</h3><p>マニラ・タイムズによると、通達案は同時に、国家小口決済システム（NRPS）の下での清算の後ろ盾（クリアリング・スポンサーシップ）も定める。清算に直接参加できない小規模な金融機関が、直接参加する大手銀行などを通じて自動決済機関（ACH）で取引を処理できる仕組みで、書面の契約が必要となる。後ろ盾となる側には、相手の審査や流動性リスクの管理、取引を相手ごとに識別できる状態での管理が課される。</p><p>通達案は意見募集の段階にある。フィリピン・スターによると、関係者は12月11日まで意見を出せ、確定すれば公表から15暦日後に発効する。なお同紙は別の記事で、デジタル詐欺対策を手がけるTrustDecisionのサイモン・リュー（Simon Liu）最高データ・AI責任者の話として、詐欺に使われる口座が個人口座から加盟店・法人口座へ移っていると報じた。同氏は、2025年の詐欺の疑いのある取引の割合が4.1%で、世界平均の3.8%を6年連続で上回るとのトランスユニオン（TransUnion）のデータにも触れている。決済の入り口が広がれば、本人確認や不正検知の水準も問われるとみられる。フィリピンで決済やフィンテックを手がける日系企業にとっては、参入の条件や禁止業種の範囲が確定するかどうかが注目される。</p>",
-      "dataFigure": "500万ペソ",
-      "dataLabel": "決済開始サービス事業者の最低資本案（約1,245万円）",
-      "dataSource": "フィリピン・スター、2026年11月23日",
-      "sources": [
-        {
-          "name": "The Philippine Star",
-          "title": "BSP seeks wider access to digital payment systems",
-          "url": "https://www.philstar.com/business/2026/11/23/2571909/bsp-seeks-wider-access-digital-payment-systems",
-          "date": "2026-11-23"
-        },
-        {
-          "name": "The Manila Times",
-          "title": "BSP seeks to expand retail payment systems",
-          "url": "https://www.manilatimes.net/2026/11/23/business/top-business/bsp-seeks-to-expand-retail-payment-systems/2475763",
-          "date": "2026-11-23"
-        },
-        {
-          "name": "The Philippine Star",
-          "title": "Digital fraud activity shifting to businesses",
-          "url": "https://www.philstar.com/business/2026/11/23/2571920/digital-fraud-activity-shifting-businesses",
-          "date": "2026-11-23"
-        }
-      ],
-      "seoTitle": "フィリピン中銀、決済開始サービスの規制案を公表",
-      "seoDescription": "BSPがフィンテックによる決済開始サービスの規制案を公表。最低資本は500万ペソ、意見募集は12月11日まで。賭博や暗号資産事業者との取引は対象外。",
-      "tags": [
-        "フィリピン",
-        "BSP",
-        "決済開始サービス",
-        "オープン・ファイナンス",
-        "フィンテック",
-        "NRPS",
-        "TrustDecision"
-      ],
-      "publishAt": "2026-11-23T16:00:00+09:00",
-      "language": "ja",
-      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/philippines-bsp-draft-payment-initiation-services-p5-million-capital.png"
-    },
-    {
-      "slug": "singapore-sti-nov-20-2026-4975-five-month-low-ai-selloff",
-      "title": "シンガポールSTI、20日は2.1%安で約5か月ぶり安値 AI株売りが波及、23日も下落",
-      "country": "シンガポール",
-      "category": "金融・市場",
-      "articleType": "news",
-      "lead": "シンガポールのストレーツ・タイムズ指数（STI）は11月20日、前日比2.1%安の4,975.17で取引を終え、終値として約5か月ぶりの安値となった。米国発のAI関連株の売りがアジアに波及した。23日も取引中に1.4%下げたと伝えられ、信用取引の追加証拠金（マージンコール）に絡む売りも指摘されている。",
-      "summaryHtml": "<ul><li>STIは20日、前日比2.1%安の4,975.17で終え、終値として約5か月ぶりの安値となった。9営業日のうち8営業日で下げ、この2週間で約4%、今週は約5%下落した。</li><li>20日の主要指数は台湾の加権指数が6.2%安、韓国KOSPIが5.2%安、日経平均が5.1%安、香港ハンセン指数が3.7%安、マレーシアのFBM KLCIが0.6%安だった。</li><li>ビジネス・タイムズ（The Business Times）によると、私募銀行や証券会社で強制的な売りや追加証拠金の請求が出ており、ネット証券のmoomooの広報担当者も追加の請求を認めた。</li><li>インベスティング・ドットコムによると、23日はSTIが1.4%下落し、KOSPIは5%安で10か月ぶりの安値となった。米株先物は上昇している。</li></ul>",
-      "bodyHtml": "<h3>STIは約5か月ぶりの安値</h3><p>シンガポールの英字経済紙ビジネス・タイムズ（The Business Times）の20日付の記事によると、STIは同日、2.1%安の4,975.17で引け、終値として約5か月ぶりの安値をつけた。ネット証券moomoo（シンガポール）のデータでは、1日の下げ幅は約2%で、足元では最大だった。9営業日のうち8営業日で下げ、この2週間で約4%、週間では約5%の下落となった。記事は、10月初めに最高値圏にあった地場銀行3行も売られ、10月初め以降の下げが10%を超えたと伝えている。</p><p>下げはシンガポール固有の材料ではない。UOBカイヒアン（UOB Kay Hian）のケネス・ゴー（Kenneth Goh）氏は、売りはこの国で始まったわけではないため、STIの底は見極めにくいと述べた。記事は、米国で始まったAI関連株の巻き戻しが原因とみており、同日の米市場ではS&P500種が2%、ナスダック総合が2.3%それぞれ下げたという（記事は米国の木曜日の動きと表現）。米AI企業のアンソロピック（Anthropic）がナスダックに上場し、初日は17.1%高で終えたものの、サクソ（Saxo）の戦略責任者は、資金調達としては成功だったが、より大きな懸念の解消にはほとんどつながらなかったとの見方を示した。</p><h3>アジア全体に広がる売り</h3><p>同記事によると、20日はアジアの主要指数が軒並み下げ、台湾の加権指数が6.2%、KOSPIが5.2%、日経平均が5.1%、ハンセン指数が3.7%、マレーシアのFBM KLCIが0.6%下落した。インベスティング・ドットコム（Investing.com）は、台湾株が先週は17%下げ、1990年以来で最大の週間下落率になったと伝える。半導体や関連インフラのサプライチェーンに強く依存するアジア市場は、AI関連株の売りの影響を受けやすいとされる。</p><p>ビジネス・タイムズは、私募銀行や証券会社で強制的な売りや追加証拠金の請求が出ていると、関係者の話として伝えた。moomooの広報担当者も追加の請求を認めている。信用取引を通じた売りが下げを増幅している可能性があるとみられる。</p><h3>23日も下落、各国は市場安定策</h3><p>インベスティング・ドットコムの23日付の記事によると、同日のSTIは取引中に1.4%下げた。KOSPIは5%下落して4,632.34と10か月ぶりの安値をつけ、ハンセン指数は1.5%、MSCIアジア太平洋（日本を除く）は0.7%それぞれ下落した。同指数は6月の高値から約18%下げ、弱気相場入りが近づいているという。台湾加権指数は0.5%上昇した。日本は祝日で市場が休みだった。一方、米株先物はナスダック100が2.5%高、S&P500が2%高と反発している。</p><p>各国当局は対応に動いている。同記事によると、台湾は空売り規制を強化し株式を買い入れており、韓国は2008年以来となる市場安定化基金の発動を準備している。中国は11月30日から、借り入れによる株式購入の最低証拠金率を100%から80%へ引き下げる。</p><p>地場の見方は割れている。フィリップキャピタル（PhillipCapital）の担当者は、STIの5,000の水準を重要とみて調整と位置づける一方、底打ちとは言い切れないと述べた。シフィ（Syfe）の担当者は、足元の動きを後退ではなく仕切り直しと表現した。シンガポールに拠点を置く日系の金融機関や、同国で資産運用の商品を扱う企業にとって、世界の株式市場の変動が当面の運用環境に影響する点で、注目される。米株先物の反発が持続するかどうかが、短期の焦点である。</p>",
-      "dataFigure": "4,975.17",
-      "dataLabel": "STIの20日終値（前日比2.1%安、終値として約5か月ぶり安値）",
-      "dataSource": "ビジネス・タイムズ、2026年11月20日",
-      "chart": {
-        "bars": [
-          {
-            "label": "台湾加権",
-            "value": 6.2,
-            "display": "-6.2%"
-          },
-          {
-            "label": "KOSPI",
-            "value": 5.2,
-            "display": "-5.2%"
-          },
-          {
-            "label": "日経平均",
-            "value": 5.1,
-            "display": "-5.1%"
-          },
-          {
-            "label": "ハンセン",
-            "value": 3.7,
-            "display": "-3.7%"
-          },
-          {
-            "label": "STI",
-            "value": 2.1,
-            "display": "-2.1%"
-          },
-          {
-            "label": "KLCI",
-            "value": 0.6,
-            "display": "-0.6%"
-          }
-        ]
-      },
-      "sources": [
-        {
-          "name": "The Business Times（Longbridge転載）",
-          "title": "'We'll wait and see': Investors wary after STI sinks below 5,000 amid global AI selldown",
-          "url": "https://longbridge.com/en/news/306276564",
-          "date": "2026-11-20"
-        },
-        {
-          "name": "Investing.com",
-          "title": "Asia stocks slide as AI rout deepens despite rebound in U.S. futures",
-          "url": "https://ph.investing.com/news/stock-market-news/asia-stocks-slide-as-ai-rout-deepens-despite-rebound-in-us-futures-2715550",
-          "date": "2026-11-23"
-        }
-      ],
-      "seoTitle": "シンガポールSTI、20日2.1%安で約5か月ぶり安値",
-      "seoDescription": "STIは11月20日、2.1%安の4,975.17で終え約5か月ぶりの安値。AI株売りがアジアに波及し、23日も1.4%下落。追加証拠金に絡む売りも指摘される。",
-      "tags": [
-        "シンガポール",
-        "STI",
-        "AI関連株",
-        "ビジネス・タイムズ",
-        "moomoo",
-        "KOSPI",
-        "マージンコール"
-      ],
-      "publishAt": "2026-11-23T15:30:00+09:00",
-      "language": "ja",
-      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/singapore-sti-nov-20-2026-4975-five-month-low-ai-selloff.png"
-    },
-    {
-      "slug": "indonesia-ihsg-rebounds-nov-23-2026-msci-prabowo-downgrade-talks-report",
-      "title": "インドネシア株、23日午前は反発 MSCI格下げ回避へ大統領が協議と報道",
-      "country": "インドネシア",
-      "category": "金融・市場",
-      "articleType": "news",
-      "lead": "インドネシアのジャカルタ総合指数（IHSG）は11月23日午前、朝方の下げから切り返し、11時5分（現地時間）時点で5,221.37と前週末比1.46%高となった。プラボウォ大統領がMSCIの最高経営責任者（CEO）と協議したとの報道が材料視された。ただしロイターは内容を確認できておらず、市場の格下げ懸念は残る。",
-      "summaryHtml": "<ul><li>IHSGは23日の取引で、前週末終値5,146.33を下回る5,067.65（9時13分時点で1.53%安）まで売られたあと上昇に転じ、11時5分時点で5,221.37（1.46%高）となった。先週は週間で3.71%下落していた。</li><li>CNBCインドネシアは、ロイターがブルームバーグの報道を引用して伝えた内容として、プラボウォ（Prabowo Subianto）大統領がMSCIのヘンリー・フェルナンデス（Henry Fernandez）CEOと協議し、同国市場の2段階の格下げ以外の選択肢を検討する意向を示したと報じた。</li><li>情報筋の話では、協議は11月10日に1時間超の電話会議で行われ、著名投資家のレイ・ダリオ（Ray Dalio）氏が仲介した。ロイターは直接確認できておらず、MSCIなどはコメントの求めに応じていない。</li><li>MSCIは、インドネシア株が2027年に指数から外れる可能性があると警告している。新興国から、フロンティア市場を飛ばして「スタンドアローン市場」へ2段階引き下げられる可能性がある。</li></ul>",
-      "bodyHtml": "<h3>朝方の下げから切り返す</h3><p>CNBCインドネシアによると、23日のIHSGは5,134.06で寄り付いたあと、序盤に5,062.09まで下げた。その後は買いが入り、10時45分には上げ幅が1.83%に達し、午前の高値は5,244.35をつけた。11時5分時点は5,221.37で、前週末比75.04ポイント（1.46%）高である。Warta Ekonomiは、9時13分時点で5,067.65と78.67ポイント（1.53%）安で、値下がり銘柄が293、値上がりが73だったと伝えており、同じ日の午前のなかで流れが大きく変わったことになる。</p><p>IHSGは先週、週間で3.71%下落した。Warta Ekonomiは前週が5営業日連続の下げで、23日朝方の下げで6日続落になっていたと書き、CNBCインドネシアは6日続落のあとの反転と表現している。数え方に違いがあるが、いずれも直近の下げが続いていたことは一致している。なお、ここでの数字は取引中のもので、終値ではない。</p><h3>報じられた協議の中身と確度</h3><p>反発の材料として挙がったのが、プラボウォ大統領とMSCIのフェルナンデスCEOの協議である。CNBCインドネシアによると、ロイターは23日、ブルームバーグ・ニュースの報道を引用して、大統領がインドネシア市場の2段階の格下げ以外の選択肢を検討する意向を示したと伝えた。情報筋の話として、協議は11月10日に1時間超の電話会議で行われ、ブリッジウォーター・アソシエーツ（Bridgewater Associates）創業者のダリオ氏が仲介し、国営投資運用機関ダナンタラ（Danantara）のロサン・ルスラニ（Rosan Roeslani）CEOらも同席したという。</p><p>確度には注意が要る。ロイターは報道を独自には確認できておらず、MSCI、ダリオ氏、大統領報道官は取材要請に回答していないとされる。Warta Ekonomiは協議を「直接の会合」と表現し、日付や場所を示していないため、電話会議とするCNBCインドネシアの記述とは食い違う。またブルームバーグによれば、フェルナンデスCEOは、MSCIがインドネシアを直ちに格下げする意図はなく、基準を満たすために必要な手順について当局に助言を続けると述べたという。</p><h3>MSCIの警告と市場の見方</h3><p>MSCIは以前から、インドネシア株が2027年に指数から外れる可能性があると警告してきた。CNBCインドネシアは、市場区分が新興国からスタンドアローン市場へ、フロンティア市場を飛ばして2段階引き下げられる可能性があるとしている。Warta Ekonomiは、株式の保有状況や取引慣行の透明性への対応が不十分な場合に格下げの恐れがあると説明する。決定の時期や期限は、いずれの記事にも示されていない。</p><p>Warta Ekonomiは、ミラエ・アセット・セクリタス（Mirae Asset Sekuritas）のアナリスト、ナファン・アジ・グスタ（Nafan Aji Gusta）氏の見方を紹介した。同氏は、MSCIが最悪の格下げ以外の選択肢にも前向きだとすれば、投資家が求めるリスクの上乗せ分は小さくなるとみている。同氏が挙げた、金融庁（OJK）の政治的独立の保証、保有集中度の高い銘柄への取り締まり強化、ダナンタラの関与といった対応は、同氏の見立てであり、政府が決めた措置として示されたものではない。</p><p>本紙は既報のとおり、FTSE Russellが12月の指数見直しでインドネシア株14銘柄を除外すると伝わり、インドネシア銀行（中央銀行）は11月18日に政策金利を6.00%へ引き上げた。同国に投資する日系の運用会社や、現地の上場企業と取引する日系企業にとっては、指数の分類変更に伴う資金の出入りが株価や為替に影響しうる点で、注目される。MSCIの公式な発表が出るかどうかが、当面の焦点である。</p>",
-      "dataFigure": "5,221.37",
-      "dataLabel": "IHSGの23日午前の水準（11時5分時点、前週末比1.46%高）",
-      "dataSource": "CNBCインドネシア、2026年11月23日",
-      "sources": [
-        {
-          "name": "CNBC Indonesia",
-          "title": "IHSG Balik Melesat, Kabar Pertemuan Prabowo dan CEO MSCI Jadi Sorotan",
-          "url": "https://www.cnbcindonesia.com/market/20261123111147-17-787517/ihsg-balik-melesat-kabar-pertemuan-prabowo-dan-ceo-msci-jadi-sorotan",
-          "date": "2026-11-23"
-        },
-        {
-          "name": "Warta Ekonomi",
-          "title": "IHSG Anjlok Enam Hari Beruntun: Pertemuan Prabowo-MSCI Jadi Penyeimbang",
-          "url": "https://wartaekonomi.co.id/read649679/ihsg-anjlok-enam-hari-beruntun-pertemuan-prabowo-msci-jadi-penyeimbang",
-          "date": "2026-11-23"
-        }
-      ],
-      "seoTitle": "インドネシア株、MSCI格下げ回避協議の報道で反発",
-      "seoDescription": "IHSGは23日午前、朝方の下げから切り返し5,221.37（1.46%高）。プラボウォ大統領とMSCI CEOの協議が報じられたが、ロイターは確認できていない。",
-      "tags": [
-        "インドネシア",
-        "IHSG",
-        "MSCI",
-        "プラボウォ大統領",
-        "ダナンタラ",
-        "スタンドアローン市場",
-        "ヘンリー・フェルナンデス",
-        "OJK"
-      ],
-      "publishAt": "2026-11-23T15:00:00+09:00",
-      "language": "ja",
-      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/indonesia-ihsg-rebounds-nov-23-2026-msci-prabowo-downgrade-talks-report.png"
-    },
-    {
-      "slug": "philippines-marcos-shenzhen-apec-41-billion-peso-investment-pledges",
-      "title": "フィリピン大統領、深圳で411億ペソの投資誓約 中国のベアリング大手は工場に8,700万ドル",
-      "country": "フィリピン",
-      "category": "企業・産業",
-      "articleType": "news",
-      "lead": "フィリピンのマルコス大統領は中国・深圳でのAPEC首脳会議の期間中に企業と会談し、計411億ペソ（約1,023億円）の投資誓約を得たと明らかにした。7,000人超の雇用につながる可能性があるという。会社ごとの内訳は示されておらず、実行に移るかが焦点となる。",
-      "summaryHtml": "<ul><li>マルコス（Marcos）大統領は深圳でのAPEC首脳会議の期間中に企業と会談し、411億ペソ（約1,023億円）の投資誓約を得た。7,000人超の雇用創出の可能性があるという。</li><li>円卓会議の相手はTCL Group、Huaxin Building Materials Group、Shenzhen Grandsun Electronic、PCON Internationalの4社。誓約額の会社別・分野別の内訳は示されていない。</li><li>中国のベアリング製造業C&U Groupは、バタンガス州アリタグタグに20ヘクタールの工場を建てる初期投資として8,700万ドル（約139億円）を約束したとされる。</li><li>大統領はBYDの王伝福（Wang Chuanfu）会長や、アヤラ・コーポレーション（Ayala Corporation）、ACモビリティ（ACMobility）の代表とも会い、EV産業の育成を探った。</li><li>洋上風力では明陽智能（Ming Yang Smart Energy Group）と投資計画を協議した。金額は示されていない。</li></ul>",
-      "bodyHtml": "<h3>411億ペソの誓約、内訳は不明</h3><p>フィリピンの英字紙フィリピン・スター（The Philippine Star）が21日付で伝えたところでは、マルコス大統領は第33回アジア太平洋経済協力（APEC）首脳会議が開かれた深圳で複数の企業と会い、411億ペソ（約1,023億円）の投資誓約を確保した。同紙によると、大統領は誓約が「さまざまな分野」にまたがり、7,000人超の新規雇用を生みうると説明した。円換算は、本紙の直近の記事と同じ1ペソ＝約2.49円で算出した。</p><p>同紙は、大統領が経営幹部との円卓会議を開いた相手として、TCL Group、Huaxin Building Materials Group、Shenzhen Grandsun Electronic、PCON Internationalの4社を挙げた。いずれも事業拡大計画を進めるための会合だという。ただし、記事は誓約額を会社別や分野別に分けておらず、後述するC&U GroupやBYD、明陽智能の案件が411億ペソに含まれるのかも書いていない。誓約は拘束力のある契約とは限らないため、実行までの道のりには幅があるとみられる。</p><h3>ベアリング工場とEV、洋上風力</h3><p>金額が具体的に示された案件は、中国のベアリング製造業C&U Groupである。フィリピン・スターによると、大統領は同社がバタンガス州アリタグタグ（Alitagtag）に、ベアリングと関連部品を一貫生産する20ヘクタールの工場を建てるため、初期投資として8,700万ドル（約139億円）を約束したと述べた。大統領府の放送部門（Radio Television Malacañang）は、この額を事業の第1期分と説明した。稼働すれば、同社にとって中国以外で最大の生産拠点、東南アジアで唯一の製造拠点になる構想だという。為替は1ドル＝約159.7円で換算した。</p><p>この案件には、出典のあいだで呼び方に違いがある。現地メディアのContext.phは5月、アリタグタグ工業団地（Alitagtag Industrial Park）に8,700万ドルを投じるのはエヴァーグリーン・ライト・シンガポール（Evergreen Light Singapore Inc.）で、第1期は3〜5年で完成し、20ヘクタールに2工場を置くと報じていた。同じ記事は、C&U Groupが別にバタンガス州サント・トマスの工業団地で、第2期完了時点の総投資額を1億3,200万ドル（約211億円）としているとも伝えた。両者の関係は今回の出典からは確認できない。</p><p>このほか大統領は、BYDの王伝福創業者・会長と、アヤラ・コーポレーションの会長、ACモビリティの社長兼最高経営責任者（CEO）らと会い、フィリピンでのEV産業の発展を話し合った。明陽智能とは、洋上風力の設備への投資計画を協議した。いずれも金額は示されていない。</p><h3>日系企業への視点と今後</h3><p>出典は日系企業への影響に触れていない。ただ、フィリピンのEV市場で中国のBYDがアヤラ系と組んで拡大を探る動きは、現地で事業を営む日系の自動車メーカーや部品会社にとって競合環境の変化となりうる点で、注目される。ベアリングや電子部品の製造拠点が増えれば、現地調達を進める日系製造業にとって取引先の選択肢が広がる可能性もある。</p><p>大統領は記者会見で、世界経済の逆風のなかでも外国の投資家の信認は保たれていると述べた。スペースX（SpaceX）創業者のイーロン・マスク（Elon Musk）氏の最近の来訪に関する質問には、ロケット発射場の開発でスペースXと提携する可能性に言及しつつ、詳細はなく、協議は始まったばかりだと答えた。今後は、411億ペソの誓約が個別の契約や用地取得、着工へと進むかどうかが焦点になる。</p>",
-      "dataFigure": "411億ペソ",
-      "dataLabel": "深圳で得た投資誓約額（約1,023億円）",
-      "dataSource": "フィリピン・スター、2026年11月21日",
-      "sources": [
-        {
-          "name": "The Philippine Star",
-          "title": "Philippines secures P41.1 billion in investment pledges in China",
-          "url": "https://www.philstar.com/headlines/2026/11/21/2571544/philippines-secures-p411-billion-investment-pledges-china",
-          "date": "2026-11-21"
-        },
-        {
-          "name": "Context.ph",
-          "title": "C&U Group steps up Philippine manufacturing investment plan",
-          "url": "https://context.ph/2026/05/29/cu-group-steps-up-philippine-manufacturing-investment-plan/",
-          "date": "2026-05-29"
-        },
-        {
-          "name": "GMA News Online",
-          "title": "LIVE UPDATES: Marcos in China for 33rd APEC Economic Leaders' Meeting",
-          "url": "https://www.gmanetwork.com/news/topstories/nation/1010014/live-updates-marcos-in-china-for-33rd-apec-economic-leaders-meeting/story/",
-          "date": "2026-11-19"
-        }
-      ],
-      "seoTitle": "フィリピン大統領、深圳で411億ペソの投資誓約を確保",
-      "seoDescription": "マルコス大統領が深圳でのAPEC期間中に中国企業と会談し、411億ペソの投資誓約を確保。C&U Groupはバタンガスに8,700万ドルの工場を計画。内訳は未公表。",
-      "tags": [
-        "フィリピン",
-        "マルコス大統領",
-        "APEC",
-        "深圳",
-        "C&U Group",
-        "BYD",
-        "アヤラ",
-        "明陽智能"
-      ],
-      "publishAt": "2026-11-23T11:00:00+09:00",
-      "language": "ja",
-      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/philippines-marcos-shenzhen-apec-41-billion-peso-investment-pledges.png"
-    },
-    {
-      "slug": "thailand-malls-year-end-campaign-mall-group-20-percent-visitors-uob-survey",
-      "title": "タイの商業施設、年末商戦が本格化 ザ・モールは来場20%増を狙い6億バーツを投じる",
-      "country": "タイ",
-      "category": "消費・小売",
-      "articleType": "news",
-      "lead": "タイの大手商業施設が、クリスマスと年越しの催事を本格化させている。ザ・モール・グループは通常日より約20%多い来場を目標に、6億バーツ（約28億円）の予算を組んだ。一方、同社幹部は消費者が支出に慎重で、年末の小売は前年並みになりそうだと述べた。",
-      "summaryHtml": "<ul><li>ザ・モール・グループ（The Mall Group）は年末キャンペーンに6億バーツを投じ、来場者を通常日より約20%増やすことを目標とする。</li><li>同社バンカピ店の1日の来場は、通常の7万〜8万人から10万人近くに増える見通し。</li><li>ICONSIAMは12月27〜31日に5日間のカウントダウンを開催し、タイ国政府観光庁（TAT）などと組む。</li><li>セントラル・パタナは、くまのプーさんの生誕100年にあわせた催事を38のモールで展開する。</li><li>UOBタイの調査では、過去1年に海外で購入した人が63%で、前年の53%から増えた。</li></ul>",
-      "bodyHtml": "<h3>ザ・モールは来場20%増を目標に、ただし支出は慎重</h3><p>ネーション（The Nation）は21日、タンセタキット紙の20日付の報道を引いて、タイの商業施設の年末商戦を伝えた。ザ・モール・グループは、クリスマスと年越しのキャンペーンに6億バーツ（約28億円）の予算を組み、英国発のキャラクター、ミスター・メンとリトル・ミスを使う。目標は、通常日より約20%多い来場である。バンカピ店では、1日の来場が通常の7万〜8万人から10万人近くに増えると見込む。「グレート・ハッピー・ニューイヤー2027」では、イベントと販促、顧客向けの特典を合わせて2億バーツ（約9.4億円）超の規模を用意した。</p><p>ただし、同社のボララック・トゥラポーン（Voralak Tulaphorn）最高マーケティング責任者は、年末の小売は前年とほぼ同じになりそうだと述べた。消費者はなお支出に慎重で、課題は来場を、贈答や飲食、交際の実際の支出に結びつけることだという。来場者を増やす催事と、財布のひもの固さとのずれが、今年の商戦の焦点とみられる。</p><h3>各社の催事：カウントダウンとキャラクター</h3><p>他の事業者も催事で来場を競う。サイアム・ピワット（Siam Piwat）は、サイアム・パラゴン、サイアム・センター、サイアム・ディスカバリー、ICONSIAMの4施設で、70日超の催しを行う。ICONSIAMはTATなどと、12月27〜31日にカウントダウン「アメージング・タイランド・カウントダウン2027」を開く。5日間5夜で、200人超の内外の出演者が参加し、大みそかの花火は川沿いの1,400メートルに及ぶ。EMディストリクト（EM District）は、エンポリアムなど3施設の冬の催しに約2億バーツ（約9.4億円）を使うと伝えられた。セントラル・パタナ（Central Pattana）は、くまのプーさんの生誕100年にあわせた催事を38のモールで開き、centralwOrldはピクサー40周年の展示に4,000平方メートル超を充てる。</p><h3>調査が示す消費者像：貯蓄と海外購入</h3><p>同じ21日、ネーションはUOBタイが公表したASEAN消費者意識調査（ACSS）2026の結果も伝えた。それによると、過去1年に海外で購入した人は63%で、2025年の53%から増えた。海外の販売業者からのオンライン購入は15%から29%へほぼ倍になった。一方で、92%が緊急用の貯蓄を持ち、65%は通常の支出の3〜6か月分を備えている。76%は月収の1割超を貯蓄に回す。豊かさの定義では、借金のない財務的な自由が41%、健康と体力が38%、旅行や外食などの有意義な体験が37%だった。UOBタイの顧客データでは、18〜43歳の運動・フィットネス支出が2026年6月時点で前年比21.5%増えた。</p><p>調査の対象や方法の詳細は、記事から確認できない。それでも、貯蓄を厚くしつつ、体験や海外のオンライン購入には支出する傾向がうかがえる。タイで商品やサービスを売る日系企業にとって、来場者数の増加がそのまま売り上げの伸びにつながるとは限らない。年末の実際の販売動向を確認することが注目される。</p>",
-      "dataFigure": "来場20%増",
-      "dataLabel": "ザ・モール・グループが年末に目指す来場者数の増加率（通常日比）",
-      "dataSource": "ネーション紙（タンセタキット紙の報道を引用）、2026年11月21日",
-      "chart": {
-        "bars": [
-          {
-            "label": "2025年",
-            "value": 53,
-            "display": "53%"
-          },
-          {
-            "label": "2026年",
-            "value": 63,
-            "display": "63%"
-          }
-        ]
-      },
-      "sources": [
-        {
-          "name": "The Nation",
-          "title": "Thai malls woo year-end shoppers with countdowns and deals",
-          "url": "https://www.nationthailand.com/business/trade/40073749",
-          "date": "2026-11-21"
-        },
-        {
-          "name": "The Nation",
-          "title": "Thai Consumers Pair Wealth With Health and Cross-Border Spending",
-          "url": "https://www.nationthailand.com/business/economy/40073769",
-          "date": "2026-11-21"
-        }
-      ],
-      "seoTitle": "タイの商業施設、年末商戦 モールは来場20%増狙う",
-      "seoDescription": "ザ・モール・グループは6億バーツを投じ来場20%増を狙う。幹部は年末の小売は前年並みと見る。UOB調査では海外購入が63%に増えた。",
-      "tags": [
-        "タイ",
-        "ザ・モール・グループ",
-        "ICONSIAM",
-        "セントラル・パタナ",
-        "UOBタイ",
-        "年末商戦",
-        "カウントダウン"
-      ],
-      "publishAt": "2026-11-22T20:30:00+09:00",
-      "language": "ja",
-      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/thailand-malls-year-end-campaign-mall-group-20-percent-visitors-uob-survey.png"
-    },
-    {
-      "slug": "thailand-cabinet-egat-direct-power-sales-data-centres-200mw",
-      "title": "タイ内閣、200MW以上のデータセンターへEGATが直接売電する勅令案を了承と報道",
-      "country": "タイ",
-      "category": "エネルギー・環境",
-      "articleType": "news",
-      "lead": "タイの英字紙ネーションは22日、内閣が、1案件で200MW（メガワット）以上の電力を必要とするデータセンターに、国営のタイ発電公社（EGAT）が直接売電できるようにする勅令案を了承したと伝えた。政府関係者の話で、内閣の日付や料金は明らかにされていない。",
-      "summaryHtml": "<ul><li>ネーションは22日、内閣が電気の利用者に関する勅令の改正案を了承したと伝えた。政府庁舎筋の話に基づく。</li><li>対象は1案件で200MW以上の電力が必要なデータセンターで、EGATの高圧送電網に接続し、EGATから直接購入できる。</li><li>エネルギー省は、送電網の安定、外国投資の呼び込み、既存の電力購入契約（PPA）の効率的な活用を利点に挙げたという。</li><li>記事に料金、金額、施行日は出ていない。勅令の施行にはなお手続きが要る。</li><li>11月10日に内閣は、データセンターを需要規模で7段階に分ける枠組みを了承していた。</li></ul>",
-      "bodyHtml": "<h3>何が了承されたのか</h3><p>ネーション（The Nation）によると、タイ内閣は、1989年の電気の利用者に関する勅令（Royal Decree on Electricity Users）の第3条を改める勅令案を了承した。1案件で200MW以上の電力を必要とするデータセンターを新しい需要家の区分として設け、国営のタイ発電公社（EGAT）の高圧送電網に接続して、EGATから直接電力を買えるようにする内容である。情報源は政府庁舎筋で、記事の冒頭は内閣が「了承した」と書く一方、本文は「このほど支持した」とし、内閣の開催日は示していない。</p><p>エネルギー省の狙いとして、AI（人工知能）サービスの拡大で大規模なデータセンターが連続的な電力を必要とし、200MW級の案件が送電網の安定や需給のバランスに影響しかねない点が挙げられた。高圧で直接つなぐことで、小口の需要家への影響や配電設備の重複を避けられるという。EGATは、既存と将来のPPAに基づく発電を効率よく運用でき、運営会社には変動の大きい負荷への対応や、冗長な非常用電源の削減につながる可能性があるとされた。記事に料金水準や金額、施行の時期は出ていない。</p><h3>背景：データセンター規制の積み上げ</h3><p>今回の案は、データセンターの受け入れ規則を整える流れの一つである。ネーションによると、内閣は11月10日、データセンターを電力需要で7段階に分ける枠組みを了承した。最上位は200MW超で、20MW以上の案件は工業団地内に立地する必要がある。国家経済社会開発評議会（NESDC）のダヌチャ・ピチャヤナン（Danucha Pichayanan）事務局長は、110社超の申請者の電力需要が合計3万MWを超える一方、本物の投資家は4分の1ほどとみていると説明した。投資委員会（BOI）によると、4月時点で57件のデータセンターが投資奨励を受け、17件が稼働、40件が開発中である。</p><h3>米国の規制と今後の注目点</h3><p>外部環境も動いている。ネーションによると、米商務省は11月16日、先端AI半導体の輸出に許可を求める新規則を発表した。対象はタイ、マレーシア、インドネシア、シンガポール、ブラジルの5か国で、19日に連邦官報への掲載で効力が生じる予定だった。スパチー・スートゥム（Suphajee Suthumpun）副首相兼商務相は、米国から輸入する半導体はタイの半導体輸入全体の0.7%だと述べ、関係機関に影響の精査を指示した。匿名の業界関係者は、調達コストと時間の増加や案件の遅れを見込むが、この見方は確認された事実ではない。</p><p>今回の勅令案は、電力の調達方法を整える措置であり、データセンターへの投資を後押しする狙いがあるとみられる。ただし、料金や契約条件が示されていないため、事業者の採算にどう響くかは現時点では分からない。日系企業を含む事業者が電力調達の選択肢の広がりを生かせるかは、勅令の施行と細則の公表が注目される。</p>",
-      "dataFigure": "200MW",
-      "dataLabel": "EGATから直接購入できるデータセンターの1案件あたりの最低電力需要",
-      "dataSource": "ネーション紙、2026年11月22日",
-      "sources": [
-        {
-          "name": "The Nation",
-          "title": "Thai Cabinet backs direct EGAT power sales to 200 MW-plus data centres",
-          "url": "https://www.nationthailand.com/business/economy/40073777",
-          "date": "2026-11-22"
-        },
-        {
-          "name": "The Nation",
-          "title": "Thailand backs seven-tier framework for data centre projects",
-          "url": "https://www.nationthailand.com/news/40073331",
-          "date": "2026-11-10"
-        },
-        {
-          "name": "The Nation",
-          "title": "US AI chip rules for 5 countries due Nov 19 could raise Thai data centre costs",
-          "url": "https://www.nationthailand.com/business/40073669",
-          "date": "2026-11-19"
-        }
-      ],
-      "seoTitle": "タイ内閣、200MW超データセンターへの直接売電を了承",
-      "seoDescription": "ネーションは22日、タイ内閣が200MW以上のデータセンターにEGATが直接売電する勅令案を了承したと報道。料金や施行日は未公表。",
-      "tags": [
-        "タイ",
-        "EGAT",
-        "データセンター",
-        "電気の利用者に関する勅令",
-        "PPA",
-        "BOI",
-        "AI半導体"
-      ],
-      "publishAt": "2026-11-22T20:00:00+09:00",
-      "language": "ja",
-      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/thailand-cabinet-egat-direct-power-sales-data-centres-200mw.png"
-    },
-    {
-      "slug": "indonesia-ump-2027-central-java-14-1-percent-jakarta-bali-banten",
-      "title": "中部ジャワ州の2027年最低賃金は14.1%増 ジャカルタ7.1%、バリ42%増も決定",
-      "country": "インドネシア",
-      "category": "経済",
-      "articleType": "news",
-      "lead": "インドネシアの中部ジャワ州は21日、2027年の州最低賃金（UMP）を2,655,454ルピア（約2.3万円）にすると発表した。上げ幅は14.10%で、同州の過去10年で最大とCNBCインドネシアは伝えている。ジャカルタ、バリ、バンテンの各州も決めた。",
-      "summaryHtml": "<ul><li>中部ジャワ州の2027年UMPは2,655,454ルピアで、2026年の2,327,386ルピアから14.10%の引き上げとなる。</li><li>発表は21日、アフマド・ルトフィ知事が行った。労使、政府、専門家の4者による賃金評議会の議論を踏まえたという。</li><li>CNBCインドネシアによると、ジャカルタは6,136,941ルピアで7.1%増、バンテンは3,372,828.70ルピアで8.77%増だった。</li><li>バリは4,559,287ルピアで42.15%増。2027年1月1日に適用される。</li><li>同紙は2027年のUMPを決めたのは4州としており、全国の平均や他州の水準は出典にない。</li></ul>",
-      "bodyHtml": "<h3>中部ジャワ州は14.1%増、2026年の約2倍の上げ幅</h3><p>CNBCインドネシアによると、中部ジャワ州のアフマド・ルトフィ（Ahmad Luthfi）知事は21日、ジュパラ県で2027年のUMPを決定したと発表した。額は2,655,454ルピア（約2.3万円）で、2026年の2,327,386ルピア（約2.0万円）から328,068ルピア（約2,900円）の増加、率にして14.10%となる。円換算は1ルピア＝約0.0087円で計算した。同紙はこれを過去10年で最大の上げ幅と伝えている。2026年は7.28%、2025年は6.50%、2024年は4.02%だったため、2027年の引き上げは2026年のほぼ2倍にあたる。</p><p>知事によると、引き上げ率は、使用者側（インドネシア経営者協会Apindoと商工会議所Kadin）、労働組合、政府、専門家の4者からなる賃金評議会の議論を踏まえて決めた。ただし、出典は算定式や物価・成長率の前提、根拠となる法令、適用日を示していない。</p><h3>ジャカルタ、バンテン、バリの水準と上げ幅</h3><p>同紙は22日付の記事で、2027年のUMPを決めた4州を比べている。ジャカルタ特別州は6,136,941ルピア（約5.3万円）で、2026年の5,729,876ルピアから7.1%増、増加額は407,065ルピアである。プラモノ・アヌン（Pramono Anung）知事が賃金評議会と3日間協議して決めた。バンテン州は3,372,828.70ルピア（約2.9万円）で8.77%増。アンドラ・ソニ（Andra Soni）知事は経済成長、物価、人間らしい生活の必要を判断の材料に挙げた。</p><p>最も上げ幅が大きかったのはバリ州で、4,559,287ルピア（約4.0万円）と、2026年の3,207,459ルピアから1,351,828ルピア（約1.2万円）、42.15%増える。ワヤン・コスター（Wayan Koster）知事の決定（第995/03-M/HK/2026号）に基づき、2027年1月1日に適用される。星付きホテル向けの部門別の州最低賃金（UMSP）は4,644,907ルピア（約4.0万円）とされた。出典はバリの大幅な上げ幅の理由を説明していない。金額の水準では、中部ジャワは4州のなかで最も低い。</p><h3>企業にとっての意味</h3><p>最低賃金は、製造業や小売、サービス業の人件費に直結する。中部ジャワ州に工場や店舗を構える企業にとっては、2027年の人件費の見積もりを2026年の前提から見直す必要が出るとみられる。ジャカルタとバンテンの上げ幅は一桁にとどまり、州ごとの差が大きい点も注目される。</p><p>今回の出典は、県・市別の最低賃金の水準や、他の州の決定、全国の平均を伝えていない。西ジャワ州など、決定が続く州もあるとみられ、拠点のある州の最終的な水準は各州の発表で確認する必要がある。</p>",
-      "dataFigure": "14.1%増",
-      "dataLabel": "中部ジャワ州の2027年最低賃金の引き上げ率（過去10年で最大）",
-      "dataSource": "CNBCインドネシア、2026年11月21日",
-      "chart": {
-        "bars": [
-          {
-            "label": "ジャカルタ",
-            "value": 7.1,
-            "display": "7.1%"
-          },
-          {
-            "label": "バンテン",
-            "value": 8.77,
-            "display": "8.77%"
-          },
-          {
-            "label": "中部ジャワ",
-            "value": 14.1,
-            "display": "14.1%"
-          },
-          {
-            "label": "バリ",
-            "value": 42.15,
-            "display": "42.15%"
-          }
-        ]
-      },
-      "sources": [
-        {
-          "name": "CNBCインドネシア",
-          "title": "Resmi! UMP Jawa Tengah 2027 Naik 14,1% Jadi Rp2,65 Juta",
-          "url": "https://www.cnbcindonesia.com/news/20261121115125-4-787167/resmi-ump-jawa-tengah-2027-naik-141-jadi-rp265-juta",
-          "date": "2026-11-21"
-        },
-        {
-          "name": "CNBCインドネシア",
-          "title": "UMP 2027 Diketok, Jakarta Tembus Rp6 Juta, Bali Naik Tinggi",
-          "url": "https://www.cnbcindonesia.com/news/20261122070026-4-787257/ump-2027-diketok-jakarta-tembus-rp6-juta-bali-naik-tinggi",
-          "date": "2026-11-22"
-        }
-      ],
-      "seoTitle": "中部ジャワ州の2027年最低賃金、14.1%増",
-      "seoDescription": "中部ジャワ州の2027年最低賃金は2,655,454ルピアで14.10%増。ジャカルタは7.1%増、バンテンは8.77%増、バリは42.15%増と決まった。",
-      "tags": [
-        "インドネシア",
-        "最低賃金",
-        "UMP",
-        "中部ジャワ州",
-        "ジャカルタ",
-        "バリ",
-        "バンテン州"
-      ],
-      "publishAt": "2026-11-22T19:30:00+09:00",
-      "language": "ja",
-      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/indonesia-ump-2027-central-java-14-1-percent-jakarta-bali-banten.png"
-    },
-    {
-      "slug": "indonesia-eu-cepa-signed-nov-2026-90-percent-tariff-lines-zero",
-      "title": "インドネシアとEU、CEPAに署名 関税線の90.4%が初日に無税 2027年1月の適用めざす",
-      "country": "インドネシア",
-      "category": "貿易・物流",
-      "articleType": "news",
-      "lead": "インドネシアとEU（欧州連合）は21日、ブリュッセルの欧州委員会本部で包括的経済連携協定（IEU-CEPA）と投資保護協定に署名した。インドネシア側の説明では関税線の90.4%が発効初日にゼロ関税となる。2027年1月の暫定適用が目標だが、批准手続きが残る。",
-      "summaryHtml": "<ul><li>インドネシアとEUは21日、ブリュッセルでIEU-CEPAと投資保護協定（IPA）に署名した。交渉開始は2016年7月で、実質合意は2025年9月だった。</li><li>インドネシア側の関税線の90.4%が発効初日にゼロ関税となり、8.37%は3〜15年での撤廃か関税割当（TRQ）で扱う。</li><li>初日に無税となる品目には、パーム油とその派生品、衣類、生地、履物などが挙がった。</li><li>目標は2027年1月1日の暫定適用。インドネシア国会（DPR）での批准など手続きが残る。</li><li>EUの輸出企業の関税負担は年に約6.5億ユーロ（約1,140億円）減る見通しとEU側は説明した。</li></ul>",
-      "bodyHtml": "<h3>署名された内容と、これまでの経緯</h3><p>CNBCインドネシアによると、アイルランガ・ハルタルト（Airlangga Hartarto）経済担当調整相とブディ・サントソ（Budi Santoso）商業相は21日、ブリュッセルの欧州委員会本部で、インドネシア・EU包括的経済連携協定（IEU-CEPA）と投資保護協定（IPA）に署名した。ウルズラ・フォン・デア・ライエン（Ursula von der Leyen）欧州委員会委員長が同席したと伝えられている。交渉は2016年7月に始まり、約10年を要した。実質合意は2025年9月で、複数の記事はバリ島での合意と伝えている。別の記事は日付を9月23日としたが、場所には触れていない。</p><p>貿易と投資の規模について、同紙はEU側の説明として、2025年の物品貿易が約290億ユーロ（約5.1兆円）、2024年のサービス貿易が90億ユーロ超（約1.6兆円）、EUの対インドネシア投資が約250億ユーロ（約4.4兆円）としている。別の記事はドル建てで伝えており、通貨が異なるため、本稿はユーロ建ての数字を採った。円換算は1ユーロ＝約175円で計算した。</p><h3>関税の中身：パーム油、衣類、履物が初日から無税</h3><p>アイルランガ調整相の説明では、インドネシア側の関税線（品目区分）の90.4%が発効初日にゼロ関税となる。残る8.37%は、3〜15年をかけて段階的に撤廃するか、関税割当（TRQ）で扱う。欧州側のマロシュ・シェフチョビッチ（Maroš Šefčovič）通商担当委員は、15年以内に98%超の関税線が撤廃され、貿易額ではほぼ全体が対象になると述べた。記事はこの数字がどちらの側の関税線を指すかを明示していない。EUの輸出企業は年に約6.5億ユーロ（約1,140億円）の関税を節約できる見通しで、機械や自動車を中心にEUの対インドネシア輸出が長期的に60億ユーロ超（約1.05兆円）増えうるとも説明された。</p><p>初日から無税となる品目として、パーム油とその派生品、衣類、生地、アクセサリー、革靴やスニーカーなどの履物が挙がった。一つの記事によると、パーム油には無税の枠があり、粗パーム油（CPO）が190万トン、パーム油が14万トンで、枠は9年目まで段階的に広がる。EU域内で72のインドネシアの地理的表示を保護し、うちコーヒーが32品目、香辛料が12品目という。中小企業は原産地を自己申告できるとも伝えられた。</p><h3>発効までの手続きと、企業への示唆</h3><p>発効の時期には注意が必要である。CNBCインドネシアの一つの記事は見出しで協定が発効したかのように伝えたが、本文と他の記事は署名であり、暫定適用の目標が2027年1月1日だと説明している。インドネシア政府は国会（DPR）と批准の準備を進め、EUは欧州議会に23日に送付する予定だという。同紙は、インドネシアが受けている一般特恵関税制度（GSP）が2026年末に終わるため、1月1日の適用をめざしていると伝えた。本稿は署名の段階として扱う。</p><p>EUはインドネシアへの投資分野として、電気自動車、重要鉱物、再生可能エネルギー、電子機器などに関心を示したという。インドネシアで繊維、履物、パーム油関連を手がける日系企業や、欧州向けに輸出する製造拠点にとっては、関税面の条件が変わる可能性がある。一方、批准の行方や原産地規則などの実務の詳細は今回の出典からは確認できず、発効までに条件が動く余地もある。今後は欧州議会とDPRの審議の進み方が注目される。</p>",
-      "dataFigure": "90.4%",
-      "dataLabel": "発効初日にゼロ関税となるインドネシア側の関税線の割合",
-      "dataSource": "CNBCインドネシア、2026年11月21日",
-      "chart": {
-        "bars": [
-          {
-            "label": "初日無税",
-            "value": 90.4,
-            "display": "90.4%"
-          },
-          {
-            "label": "段階撤廃",
-            "value": 8.37,
-            "display": "8.37%"
-          }
-        ]
-      },
-      "sources": [
-        {
-          "name": "CNBCインドネシア",
-          "title": "Menunggu 10 Tahun, RI dan Uni Eropa Akhirnya Tandatangani IEU-CEPA",
-          "url": "https://www.cnbcindonesia.com/news/20261121190323-4-787224/menunggu-10-tahun-ri-dan-uni-eropa-akhirnya-tandatangani-ieu-cepa",
-          "date": "2026-11-21"
-        },
-        {
-          "name": "CNBCインドネシア",
-          "title": "IEU-CEPA Resmi Berlaku, Ini Komoditas yang Dapat Bebas Tarif ke Eropa",
-          "url": "https://www.cnbcindonesia.com/news/20261121220834-4-787236/ieu-cepa-resmi-berlaku-ini-komoditas-yang-dapat-bebas-tarif-ke-eropa",
-          "date": "2026-11-21"
-        },
-        {
-          "name": "CNBCインドネシア",
-          "title": "Momen Bersejarah, 90% Produk Indonesia Bebas Tarif ke Eropa",
-          "url": "https://www.cnbcindonesia.com/news/20261121201407-7-787228/momen-bersejarah-90-produk-indonesia-bebas-tarif-ke-eropa",
-          "date": "2026-11-21"
-        }
-      ],
-      "seoTitle": "インドネシアとEU、CEPAに署名 関税線の90.4%が無税",
-      "seoDescription": "インドネシアとEUが21日にIEU-CEPAに署名。関税線の90.4%が発効初日に無税となる。2027年1月の暫定適用が目標で、批准手続きが残る。",
-      "tags": [
-        "インドネシア",
-        "EU",
-        "IEU-CEPA",
-        "アイルランガ・ハルタルト",
-        "パーム油",
-        "自由貿易協定",
-        "関税"
-      ],
-      "publishAt": "2026-11-22T19:00:00+09:00",
-      "language": "ja",
-      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/indonesia-eu-cepa-signed-nov-2026-90-percent-tariff-lines-zero.png"
     }
   ]
 }
