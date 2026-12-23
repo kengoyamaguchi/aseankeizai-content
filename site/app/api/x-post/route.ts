@@ -51,7 +51,10 @@ export async function POST(request: Request) {
     country: num(process.env.X_PER_COUNTRY_DAILY, 1),
   };
   const day = jst().slice(0, 10).replace(/-/g, "");
-  const keys = { month: `x:month:${day.slice(0, 6)}`, day: `x:count:${day}`, country: `x:country:${day}`, posted: "x:posted" };
+  // 数える鍵は x2: から始める。前の作り（1日15本・月450本）が同じ x:month を使っていたため、
+  // 作り直した直後は12月分が既に上限を超えていて、12/21以降1本も出せていなかった。
+  // x:posted だけは前の作りと共用する（前に出した記事をもう一度出さないため）
+  const keys = { month: `x2:month:${day.slice(0, 6)}`, day: `x2:count:${day}`, country: `x2:country:${day}`, posted: "x:posted" };
 
   const now = new Date();
   const candidates: Article[] = articlesPublishedBetween(
