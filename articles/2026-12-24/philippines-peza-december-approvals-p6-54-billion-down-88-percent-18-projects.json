@@ -1,0 +1,60 @@
+{
+  "slug": "philippines-peza-december-approvals-p6-54-billion-down-88-percent-18-projects",
+  "language": "ja",
+  "title": "フィリピン経済区庁、12月の投資認可は65.4億ペソ 前年同月比88%減の18件",
+  "country": "フィリピン",
+  "category": "企業・産業",
+  "articleType": "news",
+  "lead": "フィリピン経済区庁（PEZA）は年内最後の理事会で、18件、65.4億ペソ（約165億円）の投資を認可した。前年同月より88%少ない。前年12月は理事会が2回だったが、今回は1回だった。2026年の累計は10月末に年間目標の3,000億ペソを超えている。",
+  "summaryHtml": "<ul><li>12月の認可は18件で、経済区の開発事業者が1件、入居企業が17件。</li><li>前年12月は理事会を2回開き、認可額は533.1億ペソだった。</li><li>見込まれる輸出額は2億4,066万ドル、直接雇用は1,797人。</li><li>大きな案件は、タルラック州の食品・飲料メーカー、ダリ・フーズの事業と、ダバオ・デル・ノルテ州の製造業向け経済区の開発で、2件で60億ペソを超える。</li><li>2026年の認可額は10月末で3,096.3億ペソと、年間目標の3,000億ペソを超えた。</li></ul>",
+  "bodyHtml": "<h3>年内最後の理事会で18件</h3><p>GMAニュースと英字紙フィリピン・スター（The Philippine Star）によると、フィリピン経済区庁（Philippine Economic Zone Authority、PEZA）は12月の理事会で、65.4億ペソの投資案件18件を認可した。貿易産業省（DTI）によると、前年同月比で88%少ない。前年12月は理事会を2回開き、533.1億ペソを認可していた。</p><p>18件の内訳は、輸出向けの製造業が6件、IT・BPO（業務の受託）が4件、施設が4件、物流が2件、国内市場向けの輸出企業が1件、経済区の開発が1件。地域別ではルソン島が16件、ビサヤ地方とミンダナオ島が1件ずつだった。認可した事業が動けば、2億4,066万ドル（約388億円）の輸出と、1,797人の直接雇用が生まれると見込む。</p><h3>食品工場と経済区の開発が大半</h3><p>金額の大半は2件が占める。タルラック州タルラック市で食品・飲料・食品添加物をつくるダリ・フーズ・フィリピン（DALI Foods (Philippines) Corp.）の事業と、ダバオ・デル・ノルテ州の製造業向け経済区の開発で、合わせて60億ペソを超える。経済区は2030年1〜3月の営業開始を予定する。このほか、半導体レーザーの部品、紫芋（ウベ）のリキュールの輸出、ソフトウェアやAIのサービスなどの案件が認可された。</p><p>PEZAの理事会議長を務めるクリスティーナ・ロケ（Cristina Roque）貿易産業相は、投資先としての底堅さを示すと述べ、今後は事業の実行を急ぐ方針も示した。フィリピン・スターによると、2026年の認可額は10月末で3,096.3億ペソとなり、年間目標の3,000億ペソを上回った。</p><h3>日系企業への影響と今後の見通し</h3><p>12月の減少には理事会の回数の違いも影響したとみられ、年間では目標を超えている。ただし、認可額は計画の段階の数字で、実際の投資額とは異なる。ミンダナオ島で製造業向けの経済区が新たに整えば、ルソン島に集まる日系の電子部品や機械の工場にとって、立地の選択肢が広がるとみられる。</p><p>2027年に認可が実際の工場の建設や雇用にどこまで結びつくかが注目される。</p>",
+  "dataFigure": "65.4億ペソ",
+  "dataLabel": "PEZAが12月に認可した投資額",
+  "dataSource": "GMA News・The Philippine Star、2026年12月23〜24日",
+  "chart": {
+    "bars": [
+      {
+        "label": "25年12月",
+        "value": 533.1,
+        "display": "533.1億"
+      },
+      {
+        "label": "26年12月",
+        "value": 65.4,
+        "display": "65.4億"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "name": "GMA News Online",
+      "title": "PEZA okays P6.54B investments, sees 1,797 new jobs",
+      "url": "https://www.gmanetwork.com/news/money/economy/1013491/peza-okays-p6-54b-investments-sees-1-797-new-jobs/story/",
+      "date": "2026-12-23"
+    },
+    {
+      "name": "The Philippine Star",
+      "title": "PEZA-approved investments hit P6.54 billion",
+      "url": "https://www.philstar.com/business/2026/12/24/2578732/peza-approved-investments-hit-p654-billion",
+      "date": "2026-12-24"
+    },
+    {
+      "name": "Daily Tribune",
+      "title": "Factories drive PEZA's P6.54B investment haul",
+      "url": "https://tribune.net.ph/2026/12/23/factories-drive-pezas-p654b-investment-haul",
+      "date": "2026-12-23"
+    }
+  ],
+  "seoTitle": "比PEZA、12月の投資認可65.4億ペソ",
+  "seoDescription": "フィリピン経済区庁は12月の理事会で18件、65.4億ペソの投資を認可した。前年同月比88%減。食品工場とミンダナオの経済区開発が大半を占める。2026年の累計は年間目標の3,000億ペソを超えた。",
+  "tags": [
+    "フィリピン",
+    "PEZA",
+    "経済区",
+    "クリスティーナ・ロケ",
+    "ダリ・フーズ",
+    "投資認可"
+  ],
+  "publishAt": "2026-12-24T12:20:00+09:00",
+  "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/philippines-peza-december-approvals-p6-54-billion-down-88-percent-18-projects.png"
+}

@@ -1,7 +1,508 @@
 {
-  "generatedAt": "2026-12-23T17:32:57+09:00",
+  "generatedAt": "2026-12-24T09:45:52+09:00",
   "site": "東南アジア経済新聞",
   "articles": [
+    {
+      "slug": "malaysia-gadang-plus-juru-sungai-dua-package-5-rm280-million-contract",
+      "language": "ja",
+      "title": "ガダン、ペナンの南北高速道路の拡幅工事を2.8億リンギで受注 2027年1月着工",
+      "country": "マレーシア",
+      "category": "不動産・インフラ",
+      "articleType": "news",
+      "lead": "マレーシアの建設会社ガダン・ホールディングスは12月23日、高速道路運営会社PLUSから、ペナン州の南北高速道路ジュル〜スンガイ・ドゥア区間の拡幅工事を約2億8,015万リンギ（約109億円）で受注したと開示した。国とPLUSが共同で資金を出す交通分散事業の第5工区で、2027年1月に着工し、2030年10月の完工を予定する。",
+      "summaryHtml": "<ul><li>子会社ガダン・エンジニアリングが、ジュル〜スンガイ・ドゥア交通分散事業の第5工区の主契約者となる。契約額は2億8,015万3,611リンギ。</li><li>工事は本線の急行車線と集散車線、付帯工事。工期は45か月で、2027年1月8日に着工し、2030年10月7日に完工する予定。</li><li>用地取得が絡む区域は、最初の着工日から6か月以内に工事を始める。</li><li>事業全体は約17.3kmで、2025年11月にアンワル首相が起工式を行った。</li></ul>",
+      "bodyHtml": "<h3>第5工区を45か月で施工</h3><p>マレーシアの地元紙ザ・スター（The Star）によると、ガダン・ホールディングス（Gadang Holdings Bhd）は12月23日、ブルサ・マレーシア（マレーシア証券取引所）への開示で、子会社のガダン・エンジニアリング（Gadang Engineering (M) Sdn Bhd）が高速道路運営会社PLUS（Projek Lebuhraya Usahasama Bhd）の工事を受注したと明らかにした。契約額は2億8,015万3,611リンギ。PLUSは12月18日付で受注通知書を出し、ガダン側が23日に受け入れた。</p><p>工事の対象は、南北高速道路（NSE）のペナン区間にあたるジュル（Juru）〜スンガイ・ドゥア（Sungai Dua）で進む交通分散事業の第5工区。本線の急行車線と、出入りする車を分ける集散車線を整え、付帯工事も行う。第5工区はスンガイ・ドゥアの料金所近くの約5.1kmにあたる。工期は45か月で、第1区域は2027年1月8日に着工し、用地取得の影響を受ける第2区域は最初の着工日から6か月以内に始める。完工は2030年10月7日の予定で、完工後12か月の瑕疵担保期間がある。</p><h3>国とPLUSが資金を分担する大型事業</h3><p>ザ・スターによると、交通分散事業は全長約17.3kmで、政府とPLUSが共同で資金を出す。2025年11月8日にアンワル・イブラヒム（Anwar Ibrahim）首相が起工式を行った。区間の利用者は1日20万人にのぼる。契約の条件として、契約額の60%以上をブミプトラ（マレー系などの先住民族）の下請けに発注する必要がある。</p><p>ガダンは、資本金や株主構成への影響はないとしている。</p><h3>日系企業への影響と見通し</h3><p>ペナン州の本土側には電機・半導体の工場が集まる工業団地があり、日系企業も多く進出している。工事中は車線規制などで一時的に通行が滞る可能性があるが、完成すれば工業団地と港・空港を結ぶ輸送の時間短縮につながるとみられる。</p><p>ほかの工区の発注先や、事業全体の費用は今回の開示では示されていない。資材価格や人手、用地の引き渡しが工期に影響する可能性もあり、2027年1月の着工後の進み具合が注目される。</p>",
+      "dataFigure": "2.8億リンギ",
+      "dataLabel": "ガダンが受注した第5工区の契約額",
+      "dataSource": "The Star、2026年12月23日",
+      "sources": [
+        {
+          "name": "The Star",
+          "title": "Gadang bags RM280mil PLUS highway contract",
+          "url": "https://www.thestar.com.my/business/business-news/2026/12/23/gadang-bags-rm280mil-plus-highway-contract",
+          "date": "2026-12-23"
+        },
+        {
+          "name": "The Star",
+          "title": "Gadang to be main contractor for Package 5 of Juru–Sungai Dua Traffic Dispersal Project",
+          "url": "https://www.thestar.com.my/news/nation/2026/12/23/gadang-to-be-main-contractor-for-package-5-of-juru-sungai-dua-traffic-dispersal-project",
+          "date": "2026-12-23"
+        },
+        {
+          "name": "TipRanks",
+          "title": "Gadang Unit Accepts RM280,153,611.99 PLUS Highway Contract for 45 Months",
+          "url": "https://www.tipranks.com/news/company-announcements/gadang-unit-accepts-rm280153611-99-plus-highway-contract-for-45-months",
+          "date": "2026-12-23"
+        }
+      ],
+      "seoTitle": "ガダン、ペナン高速道路拡幅を受注",
+      "seoDescription": "マレーシアのガダンは、PLUSからペナン州の南北高速道路ジュル〜スンガイ・ドゥア区間の拡幅工事を約2億8,015万リンギで受注した。2027年1月に着工し2030年10月に完工予定。",
+      "tags": [
+        "マレーシア",
+        "ガダン・ホールディングス",
+        "PLUS",
+        "南北高速道路",
+        "ペナン",
+        "ブミプトラ"
+      ],
+      "publishAt": "2026-12-24T12:30:00+09:00",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/malaysia-gadang-plus-juru-sungai-dua-package-5-rm280-million-contract.png"
+    },
+    {
+      "slug": "philippines-peza-december-approvals-p6-54-billion-down-88-percent-18-projects",
+      "language": "ja",
+      "title": "フィリピン経済区庁、12月の投資認可は65.4億ペソ 前年同月比88%減の18件",
+      "country": "フィリピン",
+      "category": "企業・産業",
+      "articleType": "news",
+      "lead": "フィリピン経済区庁（PEZA）は年内最後の理事会で、18件、65.4億ペソ（約165億円）の投資を認可した。前年同月より88%少ない。前年12月は理事会が2回だったが、今回は1回だった。2026年の累計は10月末に年間目標の3,000億ペソを超えている。",
+      "summaryHtml": "<ul><li>12月の認可は18件で、経済区の開発事業者が1件、入居企業が17件。</li><li>前年12月は理事会を2回開き、認可額は533.1億ペソだった。</li><li>見込まれる輸出額は2億4,066万ドル、直接雇用は1,797人。</li><li>大きな案件は、タルラック州の食品・飲料メーカー、ダリ・フーズの事業と、ダバオ・デル・ノルテ州の製造業向け経済区の開発で、2件で60億ペソを超える。</li><li>2026年の認可額は10月末で3,096.3億ペソと、年間目標の3,000億ペソを超えた。</li></ul>",
+      "bodyHtml": "<h3>年内最後の理事会で18件</h3><p>GMAニュースと英字紙フィリピン・スター（The Philippine Star）によると、フィリピン経済区庁（Philippine Economic Zone Authority、PEZA）は12月の理事会で、65.4億ペソの投資案件18件を認可した。貿易産業省（DTI）によると、前年同月比で88%少ない。前年12月は理事会を2回開き、533.1億ペソを認可していた。</p><p>18件の内訳は、輸出向けの製造業が6件、IT・BPO（業務の受託）が4件、施設が4件、物流が2件、国内市場向けの輸出企業が1件、経済区の開発が1件。地域別ではルソン島が16件、ビサヤ地方とミンダナオ島が1件ずつだった。認可した事業が動けば、2億4,066万ドル（約388億円）の輸出と、1,797人の直接雇用が生まれると見込む。</p><h3>食品工場と経済区の開発が大半</h3><p>金額の大半は2件が占める。タルラック州タルラック市で食品・飲料・食品添加物をつくるダリ・フーズ・フィリピン（DALI Foods (Philippines) Corp.）の事業と、ダバオ・デル・ノルテ州の製造業向け経済区の開発で、合わせて60億ペソを超える。経済区は2030年1〜3月の営業開始を予定する。このほか、半導体レーザーの部品、紫芋（ウベ）のリキュールの輸出、ソフトウェアやAIのサービスなどの案件が認可された。</p><p>PEZAの理事会議長を務めるクリスティーナ・ロケ（Cristina Roque）貿易産業相は、投資先としての底堅さを示すと述べ、今後は事業の実行を急ぐ方針も示した。フィリピン・スターによると、2026年の認可額は10月末で3,096.3億ペソとなり、年間目標の3,000億ペソを上回った。</p><h3>日系企業への影響と今後の見通し</h3><p>12月の減少には理事会の回数の違いも影響したとみられ、年間では目標を超えている。ただし、認可額は計画の段階の数字で、実際の投資額とは異なる。ミンダナオ島で製造業向けの経済区が新たに整えば、ルソン島に集まる日系の電子部品や機械の工場にとって、立地の選択肢が広がるとみられる。</p><p>2027年に認可が実際の工場の建設や雇用にどこまで結びつくかが注目される。</p>",
+      "dataFigure": "65.4億ペソ",
+      "dataLabel": "PEZAが12月に認可した投資額",
+      "dataSource": "GMA News・The Philippine Star、2026年12月23〜24日",
+      "chart": {
+        "bars": [
+          {
+            "label": "25年12月",
+            "value": 533.1,
+            "display": "533.1億"
+          },
+          {
+            "label": "26年12月",
+            "value": 65.4,
+            "display": "65.4億"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "name": "GMA News Online",
+          "title": "PEZA okays P6.54B investments, sees 1,797 new jobs",
+          "url": "https://www.gmanetwork.com/news/money/economy/1013491/peza-okays-p6-54b-investments-sees-1-797-new-jobs/story/",
+          "date": "2026-12-23"
+        },
+        {
+          "name": "The Philippine Star",
+          "title": "PEZA-approved investments hit P6.54 billion",
+          "url": "https://www.philstar.com/business/2026/12/24/2578732/peza-approved-investments-hit-p654-billion",
+          "date": "2026-12-24"
+        },
+        {
+          "name": "Daily Tribune",
+          "title": "Factories drive PEZA's P6.54B investment haul",
+          "url": "https://tribune.net.ph/2026/12/23/factories-drive-pezas-p654b-investment-haul",
+          "date": "2026-12-23"
+        }
+      ],
+      "seoTitle": "比PEZA、12月の投資認可65.4億ペソ",
+      "seoDescription": "フィリピン経済区庁は12月の理事会で18件、65.4億ペソの投資を認可した。前年同月比88%減。食品工場とミンダナオの経済区開発が大半を占める。2026年の累計は年間目標の3,000億ペソを超えた。",
+      "tags": [
+        "フィリピン",
+        "PEZA",
+        "経済区",
+        "クリスティーナ・ロケ",
+        "ダリ・フーズ",
+        "投資認可"
+      ],
+      "publishAt": "2026-12-24T12:20:00+09:00",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/philippines-peza-december-approvals-p6-54-billion-down-88-percent-18-projects.png"
+    },
+    {
+      "slug": "thailand-bot-holds-policy-rate-1-percent-gdp-2027-2-4-percent-forecast",
+      "language": "ja",
+      "title": "タイ中銀、政策金利を1.00%で据え置き 2027年の成長率見通しは2.4%",
+      "country": "タイ",
+      "category": "金融・市場",
+      "articleType": "news",
+      "lead": "タイ中央銀行の金融政策委員会（MPC）は12月23日、政策金利を年1.00%で据え置くことを全員一致で決めた。2027年の経済成長率は2.4%、総合インフレ率は1.3%と見込む。輸出と投資の勢いが弱まる一方、消費と観光の回復を見込み、追加の利下げは見送った。",
+      "summaryHtml": "<ul><li>MPCは政策金利を1.00%で据え置いた。2026年最後の会合で、決定は全員一致。</li><li>成長率の見通しは2026年2.5%、2027年2.4%、2028年2.6%。</li><li>総合インフレ率は2026年2.0%、2027年1.3%、2028年0.9%と見込む。エネルギー価格とエルニーニョ現象で2027年初めにかけて一時的に上がるとみる。</li><li>大企業向けの融資が伸びる一方、中小企業向けは減少が続く。MPCは金融政策以外の対応が要るとした。</li></ul>",
+      "bodyHtml": "<h3>全員一致で1.00%を維持</h3><p>タイ中央銀行（Bank of Thailand、BOT）の発表によると、金融政策委員会は12月23日の会合で、政策金利を1.00%に据え置くことを全員一致で決めた。英字紙ネーション（The Nation）によると、結果はMPC書記のドン・ナコンタブ（Don Nakornthab）氏が説明した。中銀は、いまの金利水準は景気の下支えに見合っているとし、必要なら政策を調整する構えも示した。</p><h3>成長率は2%台半ばにとどまる</h3><p>中銀は国内総生産（GDP）の成長率を2026年2.5%、2027年2.4%、2028年2.6%と見込む。技術やAI関連の需要に支えられてきた輸出と投資は勢いが弱まる一方、民間消費は徐々に広がり、観光も回復が続くとみている。</p><p>物価は、総合インフレ率を2026年2.0%、2027年1.3%、2028年0.9%と見込む。エネルギー価格とエルニーニョ現象の影響で2027年初めにかけて一時的に上がるが、その後は落ち着く想定だ。生鮮食品とエネルギーを除くコアインフレ率は2026年1.2%、2027年1.3%、2028年1.2%とした。</p><p>金融面では、大企業向けの融資が伸びる一方、中小企業向けの融資は減少が続いている。中銀は、中小企業と低所得世帯が抱える問題は金融政策だけでは解決できず、ほかの施策が必要だとした。為替は、米国の金融引き締めの観測でドルが強まり、バーツが対ドルで下げていると指摘した。リスクとしては、エネルギー価格、エルニーニョ、中東情勢に加え、低金利を長く続けることの副作用も挙げた。</p><h3>日系企業への影響と今後の見通し</h3><p>金利の据え置きで、タイで事業を営む日系企業の借り入れ費用は当面大きく変わらない。一方、バーツ安が続けば、日本などから部品を輸入する製造業には調達費の上昇となり、輸出型の企業には追い風となる。取引先の中小企業で資金繰りが厳しくなっている点も、サプライチェーンの面で注意が要るとみられる。</p><p>中銀は物価が目標の下限近くにとどまるとみており、景気が想定より弱まれば利下げの議論が出る可能性もある。次回の会合での判断と、エネルギー価格の動きが注目される。</p>",
+      "dataFigure": "1.00%",
+      "dataLabel": "据え置かれたタイの政策金利",
+      "dataSource": "タイ中央銀行、2026年12月23日",
+      "chart": {
+        "bars": [
+          {
+            "label": "2026年",
+            "value": 2.5,
+            "display": "2.5%"
+          },
+          {
+            "label": "2027年",
+            "value": 2.4,
+            "display": "2.4%"
+          },
+          {
+            "label": "2028年",
+            "value": 2.6,
+            "display": "2.6%"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "name": "Bank of Thailand",
+          "title": "Monetary Policy Committee's Decision 6/2026",
+          "url": "https://www.bot.or.th/en/news-and-media/news/mpc/news-20261223-cFdhSu6i.html",
+          "date": "2026-12-23"
+        },
+        {
+          "name": "The Nation",
+          "title": "Thailand holds rate at 1.00% in unanimous vote to aid economic recovery",
+          "url": "https://www.nationthailand.com/business/economy/40074979",
+          "date": "2026-12-23"
+        }
+      ],
+      "seoTitle": "タイ中銀、政策金利1.00%で据え置き",
+      "seoDescription": "タイ中銀は12月23日、政策金利を1.00%で全員一致で据え置いた。成長率は2026年2.5%、2027年2.4%、総合インフレ率は2027年1.3%と見込む。中小企業向け融資の減少も指摘した。",
+      "tags": [
+        "タイ",
+        "タイ中央銀行",
+        "金融政策委員会",
+        "政策金利",
+        "ドン・ナコンタブ",
+        "バーツ"
+      ],
+      "publishAt": "2026-12-24T12:10:00+09:00",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/thailand-bot-holds-policy-rate-1-percent-gdp-2027-2-4-percent-forecast.png"
+    },
+    {
+      "slug": "indonesia-eu-cepa-jan-1-2027-eudr-ready-export-target-30-billion-dollars",
+      "language": "ja",
+      "title": "インドネシア商業相、EUとのCEPAは1月1日に発効と表明 対EU輸出300億ドル超を目指す",
+      "country": "インドネシア",
+      "category": "貿易・物流",
+      "articleType": "news",
+      "lead": "インドネシアのブディ・サントソ商業相は12月23日、欧州連合（EU）との包括的経済連携協定（IEU-CEPA）が2027年1月1日に発効する準備が整ったと述べた。約190億ドル（約3.07兆円）の対EU輸出を、発効後5年で300億ドル超に増やす目標を掲げる。EUの森林破壊防止規則（EUDR）にも原則として対応する準備ができているとした。",
+      "summaryHtml": "<ul><li>商業相は経済担当調整相府での調整会議の後、IEU-CEPAは1月1日に発効し、準備はすべて整っていると語った。</li><li>いまの対EU輸出は約190億ドル。発効後の5年で約5割増やし、300億ドル超を目指すとした。</li><li>EUDRについては、EUの要件をおおむね満たしており、大企業の多くはすでに登録を済ませたと述べた。小規模の企業には約6か月の猶予がある。</li><li>商業相は、協定の運用に必要な大統領令や商業相令、財務相令の整備は済んだとした。</li></ul>",
+      "bodyHtml": "<h3>1月1日の発効に向け準備は最終段階</h3><p>国営アンタラ通信（ANTARA）によると、ブディ・サントソ（Budi Santoso）商業相は12月23日、経済担当調整相府での調整会議の後に記者団の取材に応じ、インドネシア・EU包括的経済連携協定（IEU-CEPA）が2027年1月1日に発効すると述べた。準備はすべて整っているとした。</p><p>ニュースサイトのスアラ（Suara.com）によると、商業相は、協定の運用に必要な大統領令、商業相令、財務相令などの整備はすでに済んだと述べた。</p><h3>輸出300億ドル超が目標</h3><p>商業相によると、いまの対EU輸出は約190億ドル。協定の発効後の最初の5年間で約5割増やし、300億ドル超にすることを目指す。なお、190億ドルの5割増を計算すると約285億ドルとなり、300億ドルとはやや開きがある。</p><p>EUが森林を伐採した土地でつくった産品の輸入を制限するEUDRについて、商業相は、原則として対応する準備ができており、要件はおおむね満たしていると述べた。アンタラによると、大企業の多くはすでに登録を済ませており問題はないとし、小規模の企業には約6か月の猶予があるとした。</p><h3>日系企業への影響と今後の見通し</h3><p>インドネシアに生産拠点を置き、欧州へも製品を送る日系の製造業にとっては、関税がなくなれば欧州向けの輸出の採算が改善する。とくに繊維や履物、電機部品など、東南アジアのほかの国と競う品目で利点が出るとみられる。一方、EUDRへの対応では、パーム油やゴムなどの原料について産地を追跡できる体制が求められ、原料を調達する企業には書類の管理の負担がかかる。</p><p>今後は、1月1日の発効に向けた国内の規則の公布と、小規模の農家や企業がEUDRの要件をどこまで満たせるかが焦点となる。</p>",
+      "dataFigure": "300億ドル",
+      "dataLabel": "IEU-CEPA発効後5年の対EU輸出の目標",
+      "dataSource": "ANTARA・Suara.com、2026年12月23日",
+      "sources": [
+        {
+          "name": "ANTARA",
+          "title": "Mendag nilai RI siap penuhi ketentuan EUDR buat ekspor ke Eropa",
+          "url": "https://www.antaranews.com/berita/5934698/mendag-nilai-ri-siap-penuhi-ketentuan-eudr-buat-ekspor-ke-eropa",
+          "date": "2026-12-23"
+        },
+        {
+          "name": "ANTARA News",
+          "title": "Indonesia says it is ready to meet EU deforestation rules for exports",
+          "url": "https://en.antaranews.com/news/451268/indonesia-says-it-is-ready-to-meet-eu-deforestation-rules-for-exports",
+          "date": "2026-12-23"
+        },
+        {
+          "name": "Suara.com",
+          "title": "Ekspor ke Eropa Ditargetkan Tembus US$30 Miliar, Pemerintah Kejar Lonjakan 50%",
+          "url": "https://www.suara.com/bisnis/2026/12/23/190658/ekspor-ke-eropa-ditargetkan-tembus-us30-miliar-pemerintah-kejar-lonjakan-50",
+          "date": "2026-12-23"
+        }
+      ],
+      "seoTitle": "インドネシア・EU協定、1月1日発効へ",
+      "seoDescription": "インドネシアの商業相は、EUとのCEPAが2027年1月1日に発効すると述べた。約190億ドルの対EU輸出を5年で300億ドル超に増やす目標。EUの森林破壊防止規則にも原則として対応できるとした。",
+      "tags": [
+        "インドネシア",
+        "IEU-CEPA",
+        "EU",
+        "ブディ・サントソ",
+        "EUDR",
+        "パーム油"
+      ],
+      "publishAt": "2026-12-24T12:00:00+09:00",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/indonesia-eu-cepa-jan-1-2027-eudr-ready-export-target-30-billion-dollars.png"
+    },
+    {
+      "slug": "singapore-grab-platform-fee-rides-s1-40-deliveries-70-cents-jan-2027",
+      "language": "ja",
+      "title": "グラブ、シンガポールの配車手数料を1.40Sドルに引き上げ 2027年1月から3年連続",
+      "country": "シンガポール",
+      "category": "消費・小売",
+      "articleType": "news",
+      "lead": "配車・宅配大手のグラブは2027年1月1日から、シンガポールで利用者が払う手数料を引き上げる。配車は1回1.40シンガポールドル（約174円）、料理などの配達は0.70シンガポールドル（約87円）となる。ギグワーカー保護の法律で、運転手らの年金積立への拠出が段階的に増えるためで、配車の値上げは3年連続となる。",
+      "summaryHtml": "<ul><li>配車の固定手数料は20セント上がって1.40シンガポールドル、GrabFood・GrabMart・GrabExpressの配達は10セント上がって0.70シンガポールドルになる。</li><li>VnExpressによると、相乗りのGrabHitchは対象外。</li><li>グラブは、中央積立基金（CPF）への拠出の増加、労災補償保険、健康面の給付などに充てると説明した。</li><li>配車の手数料は2025年1月に0.9シンガポールドル、2026年1月に1.2シンガポールドルへ上がっていた。</li><li>4月に上げた90セントの燃料サーチャージは2027年2月28日まで続ける。</li></ul>",
+      "bodyHtml": "<h3>配車は20セント、配達は10セント上がる</h3><p>シンガポールのニュース局CNAによると、グラブ（Grab）は利用者へのメールで、2027年1月1日から「プラットフォーム・パートナー手数料」を引き上げると知らせた。配車は1回あたり20セント上がって1.40シンガポールドル、料理の宅配GrabFood、買い物代行GrabMart、荷物配送GrabExpressは10セント上がって0.70シンガポールドルになる。</p><p>ベトナムの英字ニュースVnExpressインターナショナルによると、配車の手数料は2025年1月に0.7シンガポールドルから0.9シンガポールドルに、2026年1月に1.2シンガポールドルに上がっており、今回で3年続けての引き上げとなる。相乗りサービスのGrabHitchは対象外。4月に一時的に上げた90セントの燃料サーチャージも2027年2月28日まで続く。</p><h3>ギグワーカー保護の費用を転嫁</h3><p>グラブは手数料の使い道として、中央積立基金（Central Provident Fund、CPF）への拠出の増加、労災補償保険、運転手や配達員の健康面の給付、プラットフォームの保守を挙げた。シンガポールではプラットフォーム労働者法（Platform Workers Act）で、配車や配達で働く人の年金に当たるCPFへの拠出が事業者に義務付けられ、拠出率が2029年まで段階的に上がる。グラブはパートナー向けの給付制度GrabBenefitsに年400万シンガポールドル（約5億円）を投じているとしている。</p><p>CNAによると、グラブは料金の見直しを毎年決まった時期に行うわけではなく、必要に応じて判断していると説明した。VnExpressによると、負担を抑える選択肢として、GrabHitchやGroup Ride、割安な配達のSaver Delivery、まとめて注文するGroup Order、ロイヤルティ特典を広げる。</p><h3>駐在員や企業の移動費にも影響</h3><p>シンガポールで暮らす日本人駐在員や出張者にとって、グラブの配車は日常の移動手段となっている。1回の上げ幅は小さいものの、通勤や営業で頻繁に使う企業では移動費の積み上がりにつながる。拠出率は2029年まで上がる予定で、同業の配車・宅配各社も同じ費用を抱えることから、業界全体で利用者の負担が増える流れが続くとみられる。</p>",
+      "dataFigure": "1.40Sドル",
+      "dataLabel": "2027年1月からの配車1回あたりの手数料",
+      "dataSource": "CNA、2026年12月22日",
+      "chart": {
+        "bars": [
+          {
+            "label": "25年1月",
+            "value": 0.9,
+            "display": "0.9Sドル"
+          },
+          {
+            "label": "26年1月",
+            "value": 1.2,
+            "display": "1.2Sドル"
+          },
+          {
+            "label": "27年1月",
+            "value": 1.4,
+            "display": "1.4Sドル"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "name": "CNA",
+          "title": "Grab users to pay higher platform fees for rides and deliveries from Jan 1, 2027",
+          "url": "https://www.channelnewsasia.com/singapore/grab-increase-platform-partner-fees-transport-deliveries-6731741",
+          "date": "2026-12-22"
+        },
+        {
+          "name": "VnExpress International",
+          "title": "Grab to raise ride-hailing platform fee in Singapore for third straight year",
+          "url": "https://e.vnexpress.net/news/tech/tech-news/grab-to-raise-ride-hailing-platform-fee-in-singapore-for-third-straight-year-5159345.html",
+          "date": "2026-12-23"
+        }
+      ],
+      "seoTitle": "グラブ、配車手数料を1.40Sドルに",
+      "seoDescription": "グラブは2027年1月1日から、シンガポールの配車の手数料を1.40シンガポールドル、配達を0.70シンガポールドルに上げる。ギグワーカーの年金積立の拠出増に対応し、配車は3年連続の値上げ。",
+      "tags": [
+        "シンガポール",
+        "グラブ",
+        "Grab",
+        "プラットフォーム労働者法",
+        "CPF",
+        "配車"
+      ],
+      "publishAt": "2026-12-24T11:50:00+09:00",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/singapore-grab-platform-fee-rides-s1-40-deliveries-70-cents-jan-2027.png"
+    },
+    {
+      "slug": "indonesia-ojk-four-rules-bmks-mineral-commodity-exchange-jan-4-2027",
+      "language": "ja",
+      "title": "インドネシア金融庁、鉱物・戦略商品取引所の施行規則4本を公表 2027年1月4日に取引開始",
+      "country": "インドネシア",
+      "category": "金融・市場",
+      "articleType": "news",
+      "lead": "インドネシア金融庁（OJK）は12月22日、新設する鉱物・戦略商品取引所（BMKS）の運営に必要な施行規則4本を公表した。規則は2027年1月1日に施行し、取引所は1月4日に取引を始める。鉱物や商品の価格を国内の取引所で決める仕組みづくりが仕上げの段階に入った。",
+      "summaryHtml": "<ul><li>4本の規則は12月17日に定め、2027年1月1日に施行する。BMKSは2027年1月4日に動き出す。</li><li>取引所・清算機関・電子カストディアンの免許、主要な株主や役員の適格性審査、取引する鉱物・商品の承認と契約の仕様、仲介業者の免許と担当者の登録を定めた。</li><li>すでに商品先物の仲介免許を持つ業者がBMKSで活動するには、2027年3月31日までにOJKの承認を申請する必要がある。</li><li>先物取引の監督は、商品先物取引監督庁（Bappebti）からOJKへ移る。</li></ul>",
+      "bodyHtml": "<h3>免許から取引の仕様まで4本の規則</h3><p>インドネシア金融庁（Otoritas Jasa Keuangan、OJK）の12月22日の発表によると、OJKは鉱物・戦略商品取引所（Bursa Mineral dan Komoditas Strategis、BMKS）に関する理事会規則（PADK）4本を12月17日に定めた。いずれも金融庁規則（POJK）2026年第16号を実際に運用するための細則で、2027年1月1日に施行する。BMKSは2027年1月4日に取引を始める。</p><p>第24号は、取引所、清算機関、電子カストディアン（保管機関）の営業免許について、資本の要件、支配株主、経営陣、社内規則、申請の手続きを定めた。第25号は、支配株主や取締役、監査役の候補の適格性審査を扱う。第26号は、取引の対象とする戦略的な鉱物・商品の承認の手続きと、取引契約の仕様の最低限の基準を定めた。第27号は、取引仲介業者の営業免許と、その担当者の登録を定める。</p><h3>先物の監督はOJKへ移る</h3><p>OJKによると、2027年1月1日より前に商品先物の仲介免許を受けた業者と担当者がBMKSで活動する場合、2027年3月31日までにOJKへ承認を申請しなければならない。2026年12月31日までに出たBMKS関連の仲介業者の免許は、OJKが承認か却下を決めるまで有効とする。</p><p>経済紙CNBCインドネシアなどによると、改正された金融セクター強化法（2026年法律第4号）に基づき、先物取引の監督は商務省傘下の商品先物取引監督庁（Bappebti）からOJKへ移る。今回の規則はその移管と合わせて取引所を立ち上げる準備にあたる。</p><h3>日系企業への影響と今後の見通し</h3><p>インドネシアは石炭やニッケル、パーム油などで世界有数の供給国で、政府は輸出品の価格を自国で決める力を高めたい考えとみられる。取引所の価格が輸出の取引の基準として使われるようになれば、インドネシアから資源や農産物を買う日本の商社や製造業は、調達の価格の決め方や契約の見直しを迫られる可能性がある。</p><p>どの鉱物・商品を、いつから取引の対象にするかは、第26号に基づく承認の手続きを経て決まる。1月4日の取引開始時点で何が上場され、どれだけの取引が集まるかが最初の焦点となる。</p>",
+      "dataFigure": "1月4日",
+      "dataLabel": "鉱物・戦略商品取引所（BMKS）の取引開始日（2027年）",
+      "dataSource": "インドネシア金融庁、2026年12月22日",
+      "sources": [
+        {
+          "name": "Otoritas Jasa Keuangan",
+          "title": "OJK Terbitkan Empat Aturan Pelaksanaan, Perkuat Kesiapan Bursa Mineral dan Komoditas Strategis",
+          "url": "https://ojk.go.id/id/berita-dan-kegiatan/siaran-pers/Pages/OJK-Terbitkan-Empat-Aturan-Pelaksanaan,-Perkuat-Kesiapan-Bursa-Mineral-dan-Komoditas-Strategis.aspx",
+          "date": "2026-12-22"
+        },
+        {
+          "name": "CNBC Indonesia",
+          "title": "OJK Rilis 4 Aturan Jelang Bursa Mineral Beroperasi pada 4 Januari 2027",
+          "url": "https://www.cnbcindonesia.com/market/20261222091555-17-796218/ojk-rilis-4-aturan-jelang-bursa-mineral-beroperasi-pada-4-januari-2027",
+          "date": "2026-12-22"
+        },
+        {
+          "name": "detikFinance",
+          "title": "OJK Terbitkan Aturan Baru Jelang Operasi Bursa Mineral 4 Januari",
+          "url": "https://finance.detik.com/bursa-dan-valas/d-8808565/ojk-terbitkan-aturan-baru-jelang-operasi-bursa-mineral-4-januari",
+          "date": "2026-12-22"
+        }
+      ],
+      "seoTitle": "インドネシア、鉱物取引所の規則4本公表",
+      "seoDescription": "インドネシア金融庁は、新設する鉱物・戦略商品取引所（BMKS）の施行規則4本を公表した。2027年1月1日に施行し、1月4日に取引を始める。先物の監督はBappebtiからOJKに移る。",
+      "tags": [
+        "インドネシア",
+        "インドネシア金融庁",
+        "OJK",
+        "BMKS",
+        "Bappebti",
+        "商品取引所"
+      ],
+      "publishAt": "2026-12-24T11:40:00+09:00",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/indonesia-ojk-four-rules-bmks-mineral-commodity-exchange-jan-4-2027.png"
+    },
+    {
+      "slug": "philippines-bsp-business-expectations-nov-2026-minus-15-7-percent",
+      "language": "ja",
+      "title": "フィリピン中銀の11月企業景況感、足元はマイナス15.7%に改善 1年先は3か月連続で低下",
+      "country": "フィリピン",
+      "category": "経済",
+      "articleType": "news",
+      "lead": "フィリピン中央銀行（BSP）が発表した11月の企業景況感調査で、足元の景況感指数はマイナス15.7%と、10月のマイナス22.6%から改善した。3か月先はプラスに転じた一方、12か月先の見通しは17.8%と3か月連続で下がった。企業が見込む1年先の物価上昇率は6.8%に高まり、物価とペソ安への警戒が強い。",
+      "summaryHtml": "<ul><li>調査は11月5〜30日に行い、501社のうち220社が答えた（回答率43.9%）。</li><li>足元の景況感指数はマイナス15.7%で、悲観が楽観を上回る状態が続く。3か月先は0.3%と、10月のマイナス3.3%からプラスに転じた。</li><li>12か月先の経済の見通しは17.8%で、10月の20.1%から下がり、3月以来の低さとなった。</li><li>企業が予想する1年先の物価上昇率は6.8%で、BSPの目標の2〜4%を上回る。</li><li>拡張計画の指数は13.7%で、10月の18.4%から下がった。</li></ul>",
+      "bodyHtml": "<h3>足元の悲観は和らぐ</h3><p>フィリピン中央銀行（Bangko Sentral ng Pilipinas、BSP）の企業景況感調査（Business Expectations Survey）によると、11月の足元の景況感指数はマイナス15.7%だった。10月のマイナス22.6%から改善したが、景気を悪いとみる企業が良いとみる企業をなお上回る。地元紙マニラ・タイムズ（The Manila Times）などによると、3か月先の指数は0.3%と、10月のマイナス3.3%からプラスに転じた。年明けの需要の回復を見込む企業が多い。</p><p>英字紙フィリピン・スター（The Philippine Star）によると、調査は11月5〜30日に501社を対象に行い、220社が答えた。回答率は43.9%、誤差はプラスマイナス6.5ポイント。</p><h3>1年先の見通しは弱含み、物価予想は上振れ</h3><p>一方、12か月先の経済の見通しは17.8%で、10月の20.1%から下がった。低下は3か月連続で、3月の11.7%以来の低さとなった。自社の事業の見通しは、1年先で30.7%と10月の21.2%から上向いたが、拡張計画の指数は13.7%と、10月の18.4%から下がった。雇用の見通しは19.8%だった。</p><p>企業が予想する1年先の物価上昇率は6.8%で、10月の6.4%から上がり、今年の最高となった。BSPの目標の2〜4%を大きく上回る。物価が上がるとみる理由には、原油高、ペソ安、商品価格の上昇が挙がった。企業は懸念材料としてインフレ、燃料・エネルギー高、ペソ安、統治（ガバナンス）の問題、成長の鈍さを挙げ、借入金利の上昇とペソ安が続くと予想している。</p><h3>日系企業への影響と今後の見通し</h3><p>フィリピンでは景気の減速と物価の高止まりが続いている。企業の物価予想が目標を大きく超えたままでは、BSPが金融を緩めにくく、借入金利の高止まりが続くとみられる。現地で販売する日系の消費財や自動車の企業には需要の弱さが、部品を輸入する製造業にはペソ安による調達費の上昇が重荷となる。</p><p>足元の景況感が底を打ったかどうかは、年明けの需要の戻り方と、物価が落ち着くかどうかにかかる。次回の調査で12か月先の見通しの低下が止まるかが注目される。</p>",
+      "dataFigure": "-15.7%",
+      "dataLabel": "11月の足元の企業景況感指数",
+      "dataSource": "フィリピン中央銀行（The Manila Times・The Philippine Star）、2026年12月24日",
+      "chart": {
+        "bars": [
+          {
+            "label": "足元",
+            "value": -15.7,
+            "display": "-15.7%"
+          },
+          {
+            "label": "3か月先",
+            "value": 0.3,
+            "display": "0.3%"
+          },
+          {
+            "label": "12か月先",
+            "value": 17.8,
+            "display": "17.8%"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "name": "The Manila Times",
+          "title": "More firms upbeat about economy and own operations – Bangko Sentral survey",
+          "url": "https://www.manilatimes.net/2026/12/24/business/top-business/more-firms-upbeat-about-economy-and-own-operations-bangko-sentral-survey/2496751",
+          "date": "2026-12-24"
+        },
+        {
+          "name": "The Philippine Star",
+          "title": "Business optimism for 2027 weakens",
+          "url": "https://www.philstar.com/business/2026/12/24/2578738/business-optimism-2027-weakens",
+          "date": "2026-12-24"
+        },
+        {
+          "name": "Daily Tribune",
+          "title": "BSP: Filipino firms stay pessimistic in November despite improved outlook",
+          "url": "https://tribune.net.ph/2026/12/23/bsp-filipino-firms-stay-pessimistic-in-november-despite-improved-outlook",
+          "date": "2026-12-23"
+        }
+      ],
+      "seoTitle": "比中銀の11月景況感、1年先は3か月連続低下",
+      "seoDescription": "フィリピン中銀の11月の企業景況感調査で、足元の指数はマイナス15.7%に改善した。12か月先の見通しは17.8%と3か月連続で低下し、企業の1年先の物価予想は6.8%に上がった。",
+      "tags": [
+        "フィリピン",
+        "フィリピン中央銀行",
+        "BSP",
+        "企業景況感調査",
+        "インフレ",
+        "ペソ"
+      ],
+      "publishAt": "2026-12-24T11:30:00+09:00",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/philippines-bsp-business-expectations-nov-2026-minus-15-7-percent.png"
+    },
+    {
+      "slug": "vietnam-credit-growth-15-5-percent-dec-21-2026-sbv-exceeds-target",
+      "language": "ja",
+      "title": "ベトナムの与信、12月21日時点で前年末比15.5%増 国家銀行の目標15%を上回る",
+      "country": "ベトナム",
+      "category": "金融・市場",
+      "articleType": "news",
+      "lead": "ベトナム国家銀行（中央銀行）は12月23日、銀行の与信残高が12月21日時点で2025年末比15.5%増えたと発表した。年間の目標とした約15%を上回った。預金も同じ程度に伸びたが、与信の対GDP比の高さには国際機関から警告が出ている。",
+      "summaryHtml": "<ul><li>与信残高は約2京1,490兆ドンで、2025年末比15.5%増。国家銀行の2026年の目標は約15%だった。</li><li>預金は年末比15.62%増えた。</li><li>国家銀行は10月、6か月以上の預金金利を0.5ポイント下げるよう銀行に指導し、生産・事業向けの貸出金利は1.5〜2ポイント下がった。</li><li>社会住宅や工業団地などを不動産向け与信の管理対象から外し、短期資金を中長期の貸出に回せる上限を30%から40%に引き上げた。</li></ul>",
+      "bodyHtml": "<h3>年間目標を超えた与信の伸び</h3><p>ベトナムプラス（VietnamPlus）とVnエクスプレス（VnExpress）によると、国家銀行（State Bank of Vietnam、SBV）のファム・タイン・ハー（Phạm Thanh Hà）副総裁は12月23日の記者会見で、与信残高が12月21日時点で約2京1,490兆ドンに達し、2025年末から15.5%増えたと明らかにした。ベトナムプラスはドル換算で約8,250億ドル（約133兆円）としている。国家銀行は2026年の与信の伸びを約15%と見込んでいた。Vnエクスプレスによると、預金も年末比15.62%増えた。</p><p>国家銀行は2026年を通じて政策金利を据え置いた。そのうえで10月には、期間6か月以上の預金金利を年0.5ポイント下げるよう銀行に指導した。生産・事業や優先分野向けの貸出金利は年1.5〜2ポイント下がったという。銀行には貸出金利を自社のサイトで公表することを義務付けた。</p><h3>与信枠の運用を緩める</h3><p>国家銀行は与信の配分も緩めた。ベトナムプラスによると、社会住宅、工業団地・輸出加工区、飲食店やホテル、観光地の事業を、不動産向け与信の管理の対象から外した。大型の基幹事業は銀行ごとの伸び率の上限を調整し、短期の資金を中長期の貸出に使える比率の上限を30%から40%に上げた。</p><p>Vnエクスプレスによると、ビングループ（Vingroup）、マステライズ・グループ（Masterise Group）、サングループ（Sun Group）が手がける18の大型事業への貸出残高は約176兆ドン（約1.1兆円）で、この分は各行の与信枠の計算から外す。国家銀行は再融資の枠で100兆ドン（約6,100億円）超を供給した。</p><h3>日系企業への影響と今後の見通し</h3><p>貸出金利の低下と与信枠の緩和は、工業団地に入る製造業や、現地で借り入れる日系企業の資金調達にとって追い風となる。一方、Vnエクスプレスは、与信の対GDP比が135〜146%に達する見通しで、世界銀行が金融の安定へのリスクを警告していると伝えた。大型事業への貸出の集中も、銀行の健全性の面で懸念材料とみられる。</p><p>国家銀行が来年の与信の伸びの目標をどの水準に置くか、不良債権の管理をどう強めるかが注目される。</p>",
+      "dataFigure": "15.5%",
+      "dataLabel": "12月21日時点の与信残高の前年末比の伸び",
+      "dataSource": "ベトナム国家銀行（VietnamPlus・VnExpress）、2026年12月23日",
+      "sources": [
+        {
+          "name": "VietnamPlus",
+          "title": "Banking credit growth exceeds 15% target in 2026",
+          "url": "https://en.vietnamplus.vn/banking-credit-growth-exceeds-15-target-in-2026-post357733.vnp",
+          "date": "2026-12-23"
+        },
+        {
+          "name": "VnExpress",
+          "title": "176.000 tỷ đồng đã giải ngân cho 18 dự án lớn",
+          "url": "https://vnexpress.net/176-000-ty-dong-da-giai-ngan-cho-18-du-an-lon-5159316.html",
+          "date": "2026-12-23"
+        }
+      ],
+      "seoTitle": "ベトナムの与信15.5%増、目標上回る",
+      "seoDescription": "ベトナム国家銀行は、与信残高が12月21日時点で2025年末比15.5%増えたと発表した。目標の約15%を上回った。貸出金利の低下や与信枠の緩和が進む一方、与信の対GDP比の高さに警告も出ている。",
+      "tags": [
+        "ベトナム",
+        "ベトナム国家銀行",
+        "SBV",
+        "ファム・タイン・ハー",
+        "与信",
+        "ビングループ"
+      ],
+      "publishAt": "2026-12-24T11:20:00+09:00",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/vietnam-credit-growth-15-5-percent-dec-21-2026-sbv-exceeds-target.png"
+    },
+    {
+      "slug": "vietnam-national-energy-reserve-strategy-2030-oil-90-days-lng-coal",
+      "language": "ja",
+      "title": "ベトナム、国家エネルギー備蓄戦略を承認 2030年までに石油の備蓄を純輸入90日分へ",
+      "country": "ベトナム",
+      "category": "エネルギー・環境",
+      "articleType": "news",
+      "lead": "ベトナム政府は、2030年までを対象とし2045年を見据えた国家エネルギー備蓄戦略を承認した。原油と石油製品の備蓄を純輸入の約90日分まで段階的に増やし、LNGや発電用の石炭にも備蓄の下限を設ける。輸入燃料への依存が強まるなか、供給の途絶に備える仕組みを一つの戦略にまとめた。",
+      "summaryHtml": "<ul><li>首相決定2489/QĐ-TTgで、12月18日にファム・ザー・トゥック常任副首相が署名した。</li><li>原油と石油製品の備蓄は、2030年までに合計で純輸入の約90日分に段階的に引き上げる。</li><li>LNGは平均消費の5日分（約15万トン）以上、石炭火力向けの石炭は平均消費の20日分以上を備蓄する。</li><li>蓄電池と揚水発電の戦略的な容量を管理する仕組みは、2027年に整えて提出する。</li><li>備蓄の中身は化石燃料から、水素やアンモニアなど低炭素の燃料へ徐々に移す方針。</li></ul>",
+      "bodyHtml": "<h3>石油・LNG・石炭に備蓄の下限</h3><p>経済紙ドアインギエップ・ホイニャップ（doanhnghiephoinhap.vn）によると、ファム・ザー・トゥック（Phạm Gia Túc）常任副首相は12月18日、首相決定2489/QĐ-TTgに署名し、国家エネルギー備蓄戦略を承認した。対象期間は2030年までで、2045年を見据える。原油と石油製品の備蓄は、2030年までに合計で純輸入の約90日分まで段階的に増やす。LNGは平均消費の少なくとも5日分にあたる約15万トン、石炭火力発電所向けの石炭は平均消費の少なくとも20日分を備蓄する。蓄電池（BESS）と揚水発電の戦略的な容量を管理する仕組みは、2027年に整えて提出するとした。</p><h3>あらゆる状況での安定供給を掲げる</h3><p>政府の公式ニュースサイト、バオ・チン・フー（Báo Chính phủ）によると、戦略は、どのような状況でもエネルギーの安全保障を確保することを基本方針に据える。備蓄する品目を、一次エネルギー・燃料、二次エネルギー・蓄えた電力、核燃料、電力系統の復旧に必要な技術資源の4つに分けた。備蓄の中身は化石燃料から、クリーンエネルギーや低炭素の燃料、新しいエネルギーへ徐々に移す。研究開発ではLNG、水素、アンモニア、バイオマスのペレット、蓄電システム、核燃料を優先する。</p><p>ベトナムは経済の拡大とともに電力と燃料の需要が伸び、原油や石炭、LNGの輸入が増えている。国内の製油所や発電所の停止、海外の供給の乱れが起きれば影響が大きく、備蓄の仕組みを一本化する狙いがあるとみられる。ドアインギエップ・ホイニャップによると、備蓄には多額の資金が要り、エネルギー企業が実施の中心となる。税や融資、投資の優遇策は今後検討するとしており、費用の負担の細部は明らかでない。</p><h3>日系企業への影響と今後の見通し</h3><p>石油やLNGの備蓄を増やすには、貯蔵タンクや受け入れ基地の整備が要る。ベトナムでLNG火力や燃料の輸入・販売に関わる日本の商社や電力会社にとっては、設備の建設や運営に加わる機会となる可能性がある。一方、民間の事業者に備蓄の義務が課されれば、燃料を扱う企業の在庫の負担が増えることも考えられる。</p><p>工場を構える製造業にとっては、燃料の供給が途絶えにくくなれば操業の安定につながるとみられる。今後、備蓄の義務を誰が負うか、費用をどう賄うかを定める細則が焦点となる。</p>",
+      "dataFigure": "90日分",
+      "dataLabel": "2030年までの原油・石油製品の備蓄目標（純輸入比）",
+      "dataSource": "doanhnghiephoinhap.vn、2026年12月21日",
+      "sources": [
+        {
+          "name": "Báo Chính phủ",
+          "title": "Viet Nam targets national energy security under any circumstances",
+          "url": "https://en.baochinhphu.vn/viet-nam-targets-national-energy-security-under-any-circumstances-111261222100224973.htm",
+          "date": "2026-12-22"
+        },
+        {
+          "name": "Doanh nghiệp & Hội nhập",
+          "title": "Việt Nam hướng tới dự trữ dầu thô và xăng dầu tương đương 90 ngày nhập khẩu ròng",
+          "url": "https://doanhnghiephoinhap.vn/viet-nam-huong-toi-du-tru-dau-tho-va-xang-dau-tuong-duong-90-ngay-nhap-khau-rong-157265.html",
+          "date": "2026-12-21"
+        }
+      ],
+      "seoTitle": "ベトナム、石油備蓄を90日分に引き上げへ",
+      "seoDescription": "ベトナム政府は国家エネルギー備蓄戦略を承認した。2030年までに原油・石油製品の備蓄を純輸入の約90日分へ増やし、LNGは5日分、石炭は20日分以上を備蓄する。低炭素燃料への移行も掲げる。",
+      "tags": [
+        "ベトナム",
+        "エネルギー備蓄",
+        "ファム・ザー・トゥック",
+        "LNG",
+        "石炭",
+        "石油"
+      ],
+      "publishAt": "2026-12-24T11:10:00+09:00",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/vietnam-national-energy-reserve-strategy-2030-oil-90-days-lng-coal.png"
+    },
+    {
+      "slug": "malaysia-carlsberg-sapporo-jv-completed-643-million-dollars-25-percent",
+      "language": "ja",
+      "title": "カールスバーグとサッポロ、東南アジア・香港の合弁を完了 サッポロが6.43億ドルで25%取得",
+      "country": "マレーシア",
+      "category": "企業・産業",
+      "articleType": "news",
+      "lead": "デンマークのカールスバーグとサッポロビールは12月23日、マレーシアやシンガポールなど5市場のビール事業を担う合弁会社の設立を完了した。サッポロが6.43億ドル（約1,037億円）を払って25%を持つ。合弁は対象市場で「サッポロ プレミアム ビール」を製造・販売する独占権を持ち、日本のビール大手が東南アジアで足場を広げる。",
+      "summaryHtml": "<ul><li>合弁会社カールスバーグ・サッポロ・アライアンス（Carlsberg Sapporo Alliance Pte Ltd）の出資比率はカールスバーグ75%、サッポロ25%。運営はカールスバーグが担う。</li><li>サッポロは現金6.43億ドルを支払う。対象市場はマレーシア、香港、シンガポール、ラオス、ベトナム。</li><li>合弁は対象市場で「サッポロ プレミアム ビール」を製造・販売する期限のない独占権を持つ。サッポロは英国、ミャンマー、カンボジアでの長期ライセンスをカールスバーグに与える。</li><li>マレーシアの上場子会社カールスバーグ・ブルワリー・マレーシアは、日々の事業運営に変更はないと開示した。</li></ul>",
+      "bodyHtml": "<h3>7月発表の提携が完了</h3><p>地元紙ザ・スター（The Star）とジ・エッジ・マレーシア（The Edge Malaysia）によると、カールスバーグ・グループ（Carlsberg Group）とサッポロビール（Sapporo Breweries）は12月23日、2026年7月に発表していた合弁の手続きを終えた。カールスバーグのマレーシアの上場子会社、カールスバーグ・ブルワリー・マレーシア（Carlsberg Brewery Malaysia Bhd）がブルサ・マレーシア（マレーシア証券取引所）に開示した。</p><p>合弁会社はシンガポール法人のカールスバーグ・サッポロ・アライアンスで、カールスバーグが75%、サッポロが25%を持ち、カールスバーグが運営する。サッポロはカールスバーグに現金6.43億ドルを支払う。ジ・エッジはこれを約26億リンギと伝えた。ザ・スターによると、対価は合弁事業の2025年のEBIT（利払い・税引き前利益）の21.3倍に当たる。カールスバーグは受け取った資金を債務の返済などに充てる。</p><h3>サッポロ ブランドの独占権と相互ライセンス</h3><p>合弁は、マレーシア、香港、シンガポール、ラオス、ベトナムの5市場で「サッポロ プレミアム ビール」を製造・販売する期限のない独占権を持つ。サッポロは別に、英国、ミャンマー、カンボジアでの長期ライセンスをカールスバーグに与える。両社は欧州やアジアのほかの市場への展開も検討するとしている。</p><p>カールスバーグ・ブルワリー・マレーシアは、今回の取引による日々の事業運営の変更はないと説明した。ジ・エッジによると、同社株は23日、前日比18セン（1.35%）安の13.14リンギで取引を終えた。</p><h3>日系企業への意味と今後</h3><p>サッポロにとっては、自社で工場や販売網を一から築かずに、カールスバーグの生産・流通の基盤を使って東南アジアで自社ブランドを広げる形となる。一方、運営の主導権はカールスバーグにあり、サッポロの取り分は出資比率に応じた利益となる。</p><p>今後は、対象市場でサッポロ ブランドの製造をどの工場で、いつから始めるかや、両社が挙げたほかの市場への展開が具体化するかが注目される。</p>",
+      "dataFigure": "6.43億ドル",
+      "dataLabel": "サッポロが合弁の25%取得に払う額",
+      "dataSource": "The Star・The Edge Malaysia、2026年12月23日",
+      "sources": [
+        {
+          "name": "The Edge Malaysia",
+          "title": "Carlsberg seals JV with Sapporo to expand beer distribution in Asia",
+          "url": "https://theedgemalaysia.com/node/830856",
+          "date": "2026-12-23"
+        },
+        {
+          "name": "The Star",
+          "title": "Carlsberg, Sapporo complete strategic JV across five Asian markets",
+          "url": "https://www.thestar.com.my/business/business-news/2026/12/23/carlsberg-sapporo-complete-strategic-jv-across-five-asian-markets",
+          "date": "2026-12-23"
+        }
+      ],
+      "seoTitle": "カールスバーグとサッポロ、アジア合弁を完了",
+      "seoDescription": "カールスバーグとサッポロビールは12月23日、マレーシアなど5市場の合弁を完了した。サッポロが6.43億ドルで25%を持ち、合弁はサッポロ プレミアム ビールの独占製造・販売権を得る。",
+      "tags": [
+        "マレーシア",
+        "カールスバーグ",
+        "サッポロビール",
+        "Carlsberg Sapporo Alliance",
+        "ビール",
+        "合弁"
+      ],
+      "publishAt": "2026-12-24T11:00:00+09:00",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/malaysia-carlsberg-sapporo-jv-completed-643-million-dollars-25-percent.png"
+    },
     {
       "slug": "indonesia-bi-exporters-buy-fx-without-underlying-feb-2027",
       "language": "ja",
@@ -38480,176 +38981,6 @@
       "publishAt": "2026-11-24T11:00:00+09:00",
       "language": "ja",
       "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/singapore-cpi-october-2026-core-inflation-1-5-percent-mas-outlook.png"
-    },
-    {
-      "slug": "malaysia-aerospace-mro-rm13-billion-2025-anwar-investment-council",
-      "title": "マレーシアの航空機整備、2025年の売上は130億リンギ 首相が域内拠点化を後押し",
-      "country": "マレーシア",
-      "category": "企業・産業",
-      "articleType": "news",
-      "lead": "マレーシアのアンワル首相は11月23日の国家投資評議会で、航空機の整備・修理・オーバーホール（MRO）部門の2025年の売上高が130億リンギ（約5,000億円）だったと明らかにした。航空宇宙産業全体の4割にあたり、域内の整備拠点をめざして誘因策を見直す。",
-      "summaryHtml": "<ul><li>アンワル（Anwar Ibrahim）首相は11月23日の国家投資評議会で、MRO部門の2025年の売上高が130億リンギ（約5,000億円）で、航空宇宙産業全体の売上高の40%を占めたと述べた。</li><li>同部門が抱える熟練人材は1万2,000人である。</li><li>政府は、MRO事業者向けの優遇策を見直し、手続きを簡素化する方針を示した。首相は、政府機関が投資家の支援に迅速に動く必要があると述べた。</li><li>評議会は、クリアン統合グリーン工業団地（KIGIP）の進み具合も点検し、実行を早める方法を協議した。</li></ul>",
-      "bodyHtml": "<h3>MRO部門の規模と首相の発言</h3><p>国営ベルナマ通信によると、アンワル首相は11月23日にクアラルンプールで開かれた国家投資評議会の会合で、航空機のMRO部門が2025年に130億リンギの売上高を生んだと述べた。航空宇宙産業全体の売上高の40%にあたり、雇用する熟練人材は1万2,000人という。会合は、マレーシアが域内のMRO拠点になる潜在力と戦略の方向を検討する場だった。</p><p>首相は自身のソーシャルメディアで、政府機関は投資家の支援に迅速に動く必要があると述べた。政府は優遇策の改善と手続きの簡素化を進める考えである。ただし、見直しの具体的な中身や時期は、現時点で伝えられていない。換算は、1ドル＝4.12リンギ（ベルナマ）と、日本銀行が公表した2026年11月19日の1ドル＝159.7円から算出した1リンギ＝約38.8円による。</p><h3>過去の数字との比較</h3><p>過去の数字と並べると、部門の位置づけが見えてくる。NAICOマレーシアの10周年行事を伝えたThe Vibesによると、2024年の航空宇宙産業全体の売上高は251億リンギ（約9,700億円）で、10年ぶりの高水準だった。熟練人材は3万人である。今回の発言（130億リンギが全体の40%）から単純に逆算すると、2025年の産業全体は約325億リンギ（約1.26兆円）になる。ただし、両者の統計の範囲や集計方法が同じかは出典から確認できず、成長率を断定することはできない。人材面では、MRO部門の1万2,000人は、2024年に示された産業全体3万人の4割にあたる。</p><p>MROの拠点づくりは、すでに企業の投資として進んでいる。The Vibesは、クアラルンプール国際空港（KLIA）航空都市区域でのアジア・デジタル・エンジニアリングの14ベイの格納庫、シンガポール航空エンジニアリングの格納庫、ロールス・ロイスのタービンブレード修理拠点（Airfoil Services）、スバンでのGEエアロスペースの拡張を挙げた。2025年7月には、アンワル首相がブラジルのエンブラエル（Embraer）の経営陣と会い、整備センターやサプライチェーンへの参加を歓迎すると述べている。</p><h3>日系企業への影響と注目点</h3><p>日系の整備・部品メーカーや航空会社にとっては、域内の整備需要を取り込む拠点としてマレーシアの存在感が増す可能性がある。誘因策の見直しが外国企業にどの程度開かれるかが、今後の焦点である。クリアン統合グリーン工業団地は、同じ会合で点検された案件であり、進み具合の詳細は公表されていない。優遇策の中身が示された段階で、既存の整備事業者の拡張計画や新規進出の動きがどう変わるかが注目される。</p>",
-      "dataFigure": "RM130億",
-      "dataLabel": "2025年の航空機整備（MRO）部門の売上高",
-      "dataSource": "アンワル首相の発言、ベルナマ通信、2026年11月23日",
-      "sources": [
-        {
-          "name": "Media Selangor（ベルナマ通信）",
-          "title": "RM13b generated by aerospace MRO sector last year, says Anwar",
-          "url": "https://mediaselangor.com/en/2026/11/408761",
-          "date": "2026-11-23"
-        },
-        {
-          "name": "The Vibes",
-          "title": "Aerospace industry celebrates a decade of growth and looks to the future",
-          "url": "https://www.thevibes.com/articles/news/112641/aerospace-industry-celebrates-a-decade-of-growth-and-looks-to-the-future",
-          "date": "2025-09-11"
-        },
-        {
-          "name": "The Star（ベルナマ通信）",
-          "title": "Govt committed to strengthening aerospace ecosystem, says PM Anwar",
-          "url": "https://www.thestar.com.my/news/nation/2025/07/07/govt-committed-to-strengthening-aerospace-ecosystem-says-pm-anwar",
-          "date": "2025-07-07"
-        }
-      ],
-      "seoTitle": "マレーシア航空機整備、2025年は130億リンギ",
-      "seoDescription": "マレーシアの航空機整備（MRO）部門の2025年売上高は130億リンギで、航空宇宙産業の4割。アンワル首相が国家投資評議会で域内拠点化へ優遇策見直しを表明。",
-      "tags": [
-        "マレーシア",
-        "アンワル首相",
-        "航空機整備",
-        "MRO",
-        "国家投資評議会",
-        "航空宇宙",
-        "KIGIP"
-      ],
-      "publishAt": "2026-11-24T08:00:00+09:00",
-      "language": "ja",
-      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/malaysia-aerospace-mro-rm13-billion-2025-anwar-investment-council.png"
-    },
-    {
-      "slug": "thailand-oecd-accession-2028-anutin-cormann-first-assessment",
-      "title": "タイ首相、OECD加盟を2028年に実現と表明 初回審査を通過、事務総長と会談",
-      "country": "タイ",
-      "category": "政治・政策",
-      "articleType": "news",
-      "lead": "タイのアヌティン首相は11月23日、バンコクでOECDのコーマン事務総長と会談し、2028年のOECD加盟をめざす方針を改めて示した。OECD規制政策委員会の最初の審査は、追加条件なしで通過したという。",
-      "summaryHtml": "<ul><li>アヌティン（Anutin Charnvirakul）首相は23日、政府庁舎でOECDのマティアス・コーマン（Mathias Cormann）事務総長と共同会見し、加盟目標を当初の2030年から2028年に前倒しする考えを示した。</li><li>タイはOECDの規制政策委員会（RPC）の初回の審査を、追加の条件や質問なしで通過した。正式な書面での確認は2026年12月末までの見通しである。</li><li>タイは2025年12月に初期メモランダムを提出し、25の委員会による技術審査が進む。2026年末までに約14件の技術協議があり、2027年に審査が本格化する。</li><li>加盟には全加盟国の一致した承認が必要で、個別の審査を通過しても加盟は保証されない。</li><li>コーマン氏は、タイの労働生産性の伸びが2010〜15年の年4.8%から2015〜23年は2.1%に下がり、生産年齢人口が2060年までに29%減る見通しだと指摘した。</li></ul>",
-      "bodyHtml": "<h3>目標は2028年、初回審査を通過</h3><p>The Nationによると、アヌティン首相は23日、政府庁舎でコーマン事務総長と共同会見に臨んだ。首相はOECD加盟を国の優先課題と位置づけ、改革を加速し競争力を高める手段とすると述べた。目標年は2028年で、当初の2030年より2年早い。タイ政府は2026年5月19日の閣議で、首相を委員長とするOECD加盟のための国家運営委員会の設置を決めており、2028年はその際にも掲げられた目標である。</p><p>審査では、OECD規制政策委員会（RPC）の最初の評価を、追加の条件や質問を付けられずに通過した。正式な書面での確認は、2026年12月末までに届く見通しという。タイは2025年12月8日に、OECDのフランチシェク・ルジチカ（František Ružička）事務次長へ初期メモランダムを提出した。OECDの発表では、これは自国の法令や政策、運用がOECDの基準にどこまで合っているかを示す自己評価で、技術審査の入り口にあたる。</p><h3>これから本格化する審査と、残る関門</h3><p>OECDの説明では、タイの加盟交渉は2024年6月17日にOECD理事会が開始を決め、同年7月に加盟ロードマップが採択された。タイ政府の資料は、ロードマップの受領を2024年10月としており、出典によって時期の記載が異なる。今後は25の専門委員会が、投資環境や金融市場、地域開発などの分野で政策を審査する。The Nationは、2026年末までに約14件の技術協議が行われ、審査は2027年に強まると伝えている。タイはあわせて、OECDの外国公務員贈賄防止条約への加盟も正式に申請している。</p><p>ただし、個別の審査を通っても加盟が決まるわけではない。最終的には全加盟国の一致した承認が必要である。2028年という日程がどこまで現実的かは、審査の進み具合と加盟国の判断次第であり、今回の発表だけでは判断できない。</p><h3>改革の背景と日系企業への影響</h3><p>コーマン氏は、タイの経済が2000年以降に2倍超になり、東南アジアの製造・貿易・投資の拠点になったと評価した。一方で、労働生産性の伸びは2010〜15年の年4.8%から、2015〜23年は2.1%に鈍った。生産年齢人口は2060年までに29%減る見通しである。OECDは、2037年までの高所得国入りという政府目標と、加盟を結びつけている。</p><p>日系企業にとっては、規制づくりの手続きや透明性、贈賄防止の運用が、国際的な基準に近づく可能性がある。タイに拠点を置く企業では、許認可や規制変更の際の意見聴取、競争政策、投資ルールの運用が変わるかどうかが注目される。ただし、具体的な制度改正の内容や時期は、今回の会見では示されていない。日本はOECD加盟国であり、タイの加盟には日本の承認も必要になる。タイは2027年に、司法への平等なアクセスに関するOECDの国際円卓会議も主催する予定である。</p>",
-      "dataFigure": "2028年",
-      "dataLabel": "政府が掲げるOECD加盟の目標年",
-      "dataSource": "タイ首相・OECD事務総長の共同会見、The Nation、2026年11月23日",
-      "chart": {
-        "bars": [
-          {
-            "label": "10〜15年",
-            "value": 4.8,
-            "display": "4.8%"
-          },
-          {
-            "label": "15〜23年",
-            "value": 2.1,
-            "display": "2.1%"
-          }
-        ]
-      },
-      "sources": [
-        {
-          "name": "The Nation",
-          "title": "Anutin targets OECD membership by 2028 as Thailand clears first assessment",
-          "url": "https://www.nationthailand.com/business/economy/40073823",
-          "date": "2026-11-23"
-        },
-        {
-          "name": "OECD",
-          "title": "Thailand reaches key milestones in OECD accession process",
-          "url": "https://www.oecd.org/en/about/news/press-releases/2025/12/thailand-reaches-key-milestones-in-oecd-accession-process.html",
-          "date": "2025-12-08"
-        },
-        {
-          "name": "タイ政府広報局（PRD）",
-          "title": "Government Forms National Steering Committee to Achieve OECD Membership by 2028",
-          "url": "https://thailand.prd.go.th/en/content/category/detail/id/48/iid/505030",
-          "date": "2026-05-20"
-        }
-      ],
-      "seoTitle": "タイ、OECD加盟を2028年に 初回審査を通過",
-      "seoDescription": "タイのアヌティン首相がOECD事務総長と会談し、2028年の加盟目標を再表明。規制政策委員会の初回審査は追加条件なしで通過した。加盟には全会一致が必要。",
-      "tags": [
-        "タイ",
-        "OECD",
-        "アヌティン首相",
-        "マティアス・コーマン",
-        "OECD加盟",
-        "規制政策委員会",
-        "高所得国"
-      ],
-      "publishAt": "2026-11-24T07:30:00+09:00",
-      "language": "ja",
-      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/thailand-oecd-accession-2028-anutin-cormann-first-assessment.png"
-    },
-    {
-      "slug": "singapore-china-jcbc-22nd-csfta-upgrade-talks-29-agreements",
-      "title": "シンガポールと中国、FTA改定交渉を開始 第22回合同協議会で29件の合意",
-      "country": "シンガポール",
-      "category": "貿易・物流",
-      "articleType": "news",
-      "lead": "シンガポールと中国は11月23日、第22回合同協議会（JCBC）をシンガポールで開き、自由貿易協定（CSFTA）の改定交渉の開始と29件の合意・成果を発表した。人民元の資金供給や決済の接続、海南省産の鶏肉・豚肉・卵の輸入認定も含まれる。",
-      "summaryHtml": "<ul><li>ガン・キムヨン（Gan Kim Yong）副首相と中国の丁薛祥（Ding Xuexiang）副首相が、23日に第22回JCBCなど4つの会議を共同議長として開いた。発表された覚書・合意は29件である。</li><li>中国・シンガポール自由貿易協定（CSFTA）の改定交渉が始まった。ガン氏は交渉に1〜2年かかる見通しを示し、越境データ流通やAI、デジタル貿易を含むと述べた。</li><li>シンガポール通貨庁（MAS）は、長期の貿易金融や運転資金、設備投資向けの人民元企業向け枠を新設する。中国人民銀行（PBOC）と、中国国債を担保に認める案も協議している。</li><li>海南省が、冷凍・冷蔵の鶏肉と豚肉、殻付き卵の輸出元として認定された。中国の省として鶏肉と卵の認定は初めてである。</li><li>シンガポールの対中食料貿易は2025年に23億シンガポール・ドル（約2,830億円）を超え、2020年の約10億シンガポール・ドル（約1,230億円）から倍以上に増えた。</li></ul>",
-      "bodyHtml": "<h3>FTA改定は「4回目」、デジタル分野を加える</h3><p>シンガポール首相府の発表によると、23日にガン副首相（エネルギー・貿易産業相、貿易担当）と丁副首相が、第22回JCBC、第27回蘇州工業園区（SIP）合同運営評議会、第18回天津エコシティ（TEC）合同運営評議会、第10回中新（重慶）戦略的相互接続モデルプロジェクト（CCI）合同運営評議会の4会議を共同議長として開いた。JCBCは両国が戦略の方向を定める最上位の協議の場とされる。ガン氏は記者団に対し、2026年のJCBCで29件の成果がまとまったと語った。</p><p>目玉はCSFTAの改定交渉の開始である。ガン氏は今回を協定発効後4回目の改定と位置づけ、FTA 4.0と呼んだ。ガン氏の説明では、改定にはデジタル経済の項目が加わり、越境データ流通、AIの統治、デジタル貿易を扱う。交渉には1〜2年を見込むという。ロー・イェンリン上級国務相は、交渉開始はウォン首相と習近平国家主席が先週金曜日に発表したと説明した。なお、ウォン首相の訪中の時期について、首相府の発表文は先週、ガン氏の発言は2日前と述べており、表現に差がある。</p><h3>人民元の資金調達と決済を広げる</h3><p>金融面では、MASの人民元ファシリティを中国人民銀行（PBOC）が支える内容が盛り込まれた。チー・ホンタット国家開発相は、MASが長期の貿易金融、運転資金、設備投資に使える人民元の企業向け枠を新たに設けると述べた。PBOCとは、中国国債を担保として認める案を協議している。MASは、外国の中央銀行や国際機関、ソブリン・ウェルス・ファンド向けのPBOCの人民元レポ枠にも参加する。少額送金を対象に、即時決済システムを結ぶ検討も進む。DBS銀行（DBS Bank）はシンガポールで人民元の決済・清算サービスを始めたという。</p><p>資本市場では、シンガポール取引所（SGX）と上海・深圳の取引所のETF協力が順調とされた。SGXと中国外貨取引センター（CFETS）は、パンダ債のシンガポール上場でも協力する。企業が互いの市場で上場や資金調達をしやすくする方向で、MASと中国証券監督管理委員会（CSRC）も支援するとしている。</p><h3>食料と物流、産業団地</h3><p>食料面では、海南省が冷凍・冷蔵の鶏肉と豚肉、殻付き卵の輸出元として認められた。ジャニル・プトゥチェリー上級国務相によると、対中食料貿易は2025年に23億シンガポール・ドルを超え、2020年の約10億シンガポール・ドルから倍以上になった。物流では、中国西部と東南アジアを結ぶ陸海新ルート（ILSTC）の国際貨物量が、2026年1〜10月に25%増えたとジョセフィン・テオ（Josephine Teo）デジタル開発・情報相が述べた。2026年9月に開通した平陸運河は、珠江デルタ経由に比べて500キロ超の短縮になるという。PSAインターナショナルは、合弁で欽州港のコンテナバース6つを運営している。</p><p>産業団地では、テマセク系のバイオスパーク（Biosparc）が、蘇州工業園区との共同開発で先週正式に開業した。シンガポールのJTCと園区管理委員会は、デジタル・知能産業の覚書を結んでいる。</p><h3>日系企業への影響と今後</h3><p>日系企業にとっては、シンガポールの拠点から中国向けの人民元建て取引や越境決済を使いやすくなる可能性がある。ただ、MASの新しい枠の開始時期や規模、中国国債の担保受け入れの可否は、いずれも発表資料に示されていない。FTA改定も交渉が始まった段階で、関税や原産地規則の中身はこれからである。2027年はシンガポールがASEAN議長国を務め、ASEANと中国の「AI協力年」でもあり、地域全体の枠組みへの波及が注目される。</p>",
-      "dataFigure": "29件",
-      "dataLabel": "第22回JCBCで発表された合意・成果の数",
-      "dataSource": "シンガポール首相府、2026年11月23日",
-      "chart": {
-        "bars": [
-          {
-            "label": "2020年",
-            "value": 1.0,
-            "display": "S$10億"
-          },
-          {
-            "label": "2025年",
-            "value": 2.3,
-            "display": "S$23億超"
-          }
-        ]
-      },
-      "sources": [
-        {
-          "name": "シンガポール外務省（首相府発表）",
-          "title": "22nd Joint Council for Bilateral Cooperation and Related Joint Steering Council Meetings in Singapore",
-          "url": "https://www.mfa.gov.sg/newsroom/press-statements-transcripts-and-photos/22nd-joint-council-for-bilateral-cooperation-and-related-joint-steering-council-meetings-in-singapore/",
-          "date": "2026-11-23"
-        },
-        {
-          "name": "シンガポール首相府",
-          "title": "DPM Gan Kim Yong at the Media Wrap-up Interview of the 22nd Joint Council for Bilateral Cooperation",
-          "url": "https://www.pmo.gov.sg/newsroom/dpm-gan-kim-yong-at-the-media-wrap-up-interview-of-the-22nd-jcbc/",
-          "date": "2026-11-23"
-        },
-        {
-          "name": "AsiaOne",
-          "title": "Singapore and China kick off FTA 4.0 upgrade talks, roll out new RMB initiatives",
-          "url": "https://www.asiaone.com/singapore/singapore-china-fta-upgrade-rmb-initiatives-jcbc",
-          "date": "2026-11-23"
-        }
-      ],
-      "seoTitle": "シンガポールと中国、FTA改定交渉を開始",
-      "seoDescription": "シンガポールと中国が第22回合同協議会を開き、FTA改定交渉の開始と29件の合意を発表。人民元の資金供給枠や海南省産食肉の輸入認定も盛り込んだ。",
-      "tags": [
-        "シンガポール",
-        "中国",
-        "JCBC",
-        "CSFTA",
-        "ガン・キムヨン",
-        "丁薛祥",
-        "MAS",
-        "人民元"
-      ],
-      "publishAt": "2026-11-24T07:00:00+09:00",
-      "language": "ja",
-      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/singapore-china-jcbc-22nd-csfta-upgrade-talks-29-agreements.png"
     }
   ]
 }

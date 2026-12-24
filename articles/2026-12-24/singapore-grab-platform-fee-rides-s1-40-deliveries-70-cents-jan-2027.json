@@ -1,0 +1,59 @@
+{
+  "slug": "singapore-grab-platform-fee-rides-s1-40-deliveries-70-cents-jan-2027",
+  "language": "ja",
+  "title": "グラブ、シンガポールの配車手数料を1.40Sドルに引き上げ 2027年1月から3年連続",
+  "country": "シンガポール",
+  "category": "消費・小売",
+  "articleType": "news",
+  "lead": "配車・宅配大手のグラブは2027年1月1日から、シンガポールで利用者が払う手数料を引き上げる。配車は1回1.40シンガポールドル（約174円）、料理などの配達は0.70シンガポールドル（約87円）となる。ギグワーカー保護の法律で、運転手らの年金積立への拠出が段階的に増えるためで、配車の値上げは3年連続となる。",
+  "summaryHtml": "<ul><li>配車の固定手数料は20セント上がって1.40シンガポールドル、GrabFood・GrabMart・GrabExpressの配達は10セント上がって0.70シンガポールドルになる。</li><li>VnExpressによると、相乗りのGrabHitchは対象外。</li><li>グラブは、中央積立基金（CPF）への拠出の増加、労災補償保険、健康面の給付などに充てると説明した。</li><li>配車の手数料は2025年1月に0.9シンガポールドル、2026年1月に1.2シンガポールドルへ上がっていた。</li><li>4月に上げた90セントの燃料サーチャージは2027年2月28日まで続ける。</li></ul>",
+  "bodyHtml": "<h3>配車は20セント、配達は10セント上がる</h3><p>シンガポールのニュース局CNAによると、グラブ（Grab）は利用者へのメールで、2027年1月1日から「プラットフォーム・パートナー手数料」を引き上げると知らせた。配車は1回あたり20セント上がって1.40シンガポールドル、料理の宅配GrabFood、買い物代行GrabMart、荷物配送GrabExpressは10セント上がって0.70シンガポールドルになる。</p><p>ベトナムの英字ニュースVnExpressインターナショナルによると、配車の手数料は2025年1月に0.7シンガポールドルから0.9シンガポールドルに、2026年1月に1.2シンガポールドルに上がっており、今回で3年続けての引き上げとなる。相乗りサービスのGrabHitchは対象外。4月に一時的に上げた90セントの燃料サーチャージも2027年2月28日まで続く。</p><h3>ギグワーカー保護の費用を転嫁</h3><p>グラブは手数料の使い道として、中央積立基金（Central Provident Fund、CPF）への拠出の増加、労災補償保険、運転手や配達員の健康面の給付、プラットフォームの保守を挙げた。シンガポールではプラットフォーム労働者法（Platform Workers Act）で、配車や配達で働く人の年金に当たるCPFへの拠出が事業者に義務付けられ、拠出率が2029年まで段階的に上がる。グラブはパートナー向けの給付制度GrabBenefitsに年400万シンガポールドル（約5億円）を投じているとしている。</p><p>CNAによると、グラブは料金の見直しを毎年決まった時期に行うわけではなく、必要に応じて判断していると説明した。VnExpressによると、負担を抑える選択肢として、GrabHitchやGroup Ride、割安な配達のSaver Delivery、まとめて注文するGroup Order、ロイヤルティ特典を広げる。</p><h3>駐在員や企業の移動費にも影響</h3><p>シンガポールで暮らす日本人駐在員や出張者にとって、グラブの配車は日常の移動手段となっている。1回の上げ幅は小さいものの、通勤や営業で頻繁に使う企業では移動費の積み上がりにつながる。拠出率は2029年まで上がる予定で、同業の配車・宅配各社も同じ費用を抱えることから、業界全体で利用者の負担が増える流れが続くとみられる。</p>",
+  "dataFigure": "1.40Sドル",
+  "dataLabel": "2027年1月からの配車1回あたりの手数料",
+  "dataSource": "CNA、2026年12月22日",
+  "chart": {
+    "bars": [
+      {
+        "label": "25年1月",
+        "value": 0.9,
+        "display": "0.9Sドル"
+      },
+      {
+        "label": "26年1月",
+        "value": 1.2,
+        "display": "1.2Sドル"
+      },
+      {
+        "label": "27年1月",
+        "value": 1.4,
+        "display": "1.4Sドル"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "name": "CNA",
+      "title": "Grab users to pay higher platform fees for rides and deliveries from Jan 1, 2027",
+      "url": "https://www.channelnewsasia.com/singapore/grab-increase-platform-partner-fees-transport-deliveries-6731741",
+      "date": "2026-12-22"
+    },
+    {
+      "name": "VnExpress International",
+      "title": "Grab to raise ride-hailing platform fee in Singapore for third straight year",
+      "url": "https://e.vnexpress.net/news/tech/tech-news/grab-to-raise-ride-hailing-platform-fee-in-singapore-for-third-straight-year-5159345.html",
+      "date": "2026-12-23"
+    }
+  ],
+  "seoTitle": "グラブ、配車手数料を1.40Sドルに",
+  "seoDescription": "グラブは2027年1月1日から、シンガポールの配車の手数料を1.40シンガポールドル、配達を0.70シンガポールドルに上げる。ギグワーカーの年金積立の拠出増に対応し、配車は3年連続の値上げ。",
+  "tags": [
+    "シンガポール",
+    "グラブ",
+    "Grab",
+    "プラットフォーム労働者法",
+    "CPF",
+    "配車"
+  ],
+  "publishAt": "2026-12-24T11:50:00+09:00",
+  "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/singapore-grab-platform-fee-rides-s1-40-deliveries-70-cents-jan-2027.png"
+}

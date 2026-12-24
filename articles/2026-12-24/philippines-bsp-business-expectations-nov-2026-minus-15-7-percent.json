@@ -1,0 +1,65 @@
+{
+  "slug": "philippines-bsp-business-expectations-nov-2026-minus-15-7-percent",
+  "language": "ja",
+  "title": "フィリピン中銀の11月企業景況感、足元はマイナス15.7%に改善 1年先は3か月連続で低下",
+  "country": "フィリピン",
+  "category": "経済",
+  "articleType": "news",
+  "lead": "フィリピン中央銀行（BSP）が発表した11月の企業景況感調査で、足元の景況感指数はマイナス15.7%と、10月のマイナス22.6%から改善した。3か月先はプラスに転じた一方、12か月先の見通しは17.8%と3か月連続で下がった。企業が見込む1年先の物価上昇率は6.8%に高まり、物価とペソ安への警戒が強い。",
+  "summaryHtml": "<ul><li>調査は11月5〜30日に行い、501社のうち220社が答えた（回答率43.9%）。</li><li>足元の景況感指数はマイナス15.7%で、悲観が楽観を上回る状態が続く。3か月先は0.3%と、10月のマイナス3.3%からプラスに転じた。</li><li>12か月先の経済の見通しは17.8%で、10月の20.1%から下がり、3月以来の低さとなった。</li><li>企業が予想する1年先の物価上昇率は6.8%で、BSPの目標の2〜4%を上回る。</li><li>拡張計画の指数は13.7%で、10月の18.4%から下がった。</li></ul>",
+  "bodyHtml": "<h3>足元の悲観は和らぐ</h3><p>フィリピン中央銀行（Bangko Sentral ng Pilipinas、BSP）の企業景況感調査（Business Expectations Survey）によると、11月の足元の景況感指数はマイナス15.7%だった。10月のマイナス22.6%から改善したが、景気を悪いとみる企業が良いとみる企業をなお上回る。地元紙マニラ・タイムズ（The Manila Times）などによると、3か月先の指数は0.3%と、10月のマイナス3.3%からプラスに転じた。年明けの需要の回復を見込む企業が多い。</p><p>英字紙フィリピン・スター（The Philippine Star）によると、調査は11月5〜30日に501社を対象に行い、220社が答えた。回答率は43.9%、誤差はプラスマイナス6.5ポイント。</p><h3>1年先の見通しは弱含み、物価予想は上振れ</h3><p>一方、12か月先の経済の見通しは17.8%で、10月の20.1%から下がった。低下は3か月連続で、3月の11.7%以来の低さとなった。自社の事業の見通しは、1年先で30.7%と10月の21.2%から上向いたが、拡張計画の指数は13.7%と、10月の18.4%から下がった。雇用の見通しは19.8%だった。</p><p>企業が予想する1年先の物価上昇率は6.8%で、10月の6.4%から上がり、今年の最高となった。BSPの目標の2〜4%を大きく上回る。物価が上がるとみる理由には、原油高、ペソ安、商品価格の上昇が挙がった。企業は懸念材料としてインフレ、燃料・エネルギー高、ペソ安、統治（ガバナンス）の問題、成長の鈍さを挙げ、借入金利の上昇とペソ安が続くと予想している。</p><h3>日系企業への影響と今後の見通し</h3><p>フィリピンでは景気の減速と物価の高止まりが続いている。企業の物価予想が目標を大きく超えたままでは、BSPが金融を緩めにくく、借入金利の高止まりが続くとみられる。現地で販売する日系の消費財や自動車の企業には需要の弱さが、部品を輸入する製造業にはペソ安による調達費の上昇が重荷となる。</p><p>足元の景況感が底を打ったかどうかは、年明けの需要の戻り方と、物価が落ち着くかどうかにかかる。次回の調査で12か月先の見通しの低下が止まるかが注目される。</p>",
+  "dataFigure": "-15.7%",
+  "dataLabel": "11月の足元の企業景況感指数",
+  "dataSource": "フィリピン中央銀行（The Manila Times・The Philippine Star）、2026年12月24日",
+  "chart": {
+    "bars": [
+      {
+        "label": "足元",
+        "value": -15.7,
+        "display": "-15.7%"
+      },
+      {
+        "label": "3か月先",
+        "value": 0.3,
+        "display": "0.3%"
+      },
+      {
+        "label": "12か月先",
+        "value": 17.8,
+        "display": "17.8%"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "name": "The Manila Times",
+      "title": "More firms upbeat about economy and own operations – Bangko Sentral survey",
+      "url": "https://www.manilatimes.net/2026/12/24/business/top-business/more-firms-upbeat-about-economy-and-own-operations-bangko-sentral-survey/2496751",
+      "date": "2026-12-24"
+    },
+    {
+      "name": "The Philippine Star",
+      "title": "Business optimism for 2027 weakens",
+      "url": "https://www.philstar.com/business/2026/12/24/2578738/business-optimism-2027-weakens",
+      "date": "2026-12-24"
+    },
+    {
+      "name": "Daily Tribune",
+      "title": "BSP: Filipino firms stay pessimistic in November despite improved outlook",
+      "url": "https://tribune.net.ph/2026/12/23/bsp-filipino-firms-stay-pessimistic-in-november-despite-improved-outlook",
+      "date": "2026-12-23"
+    }
+  ],
+  "seoTitle": "比中銀の11月景況感、1年先は3か月連続低下",
+  "seoDescription": "フィリピン中銀の11月の企業景況感調査で、足元の指数はマイナス15.7%に改善した。12か月先の見通しは17.8%と3か月連続で低下し、企業の1年先の物価予想は6.8%に上がった。",
+  "tags": [
+    "フィリピン",
+    "フィリピン中央銀行",
+    "BSP",
+    "企業景況感調査",
+    "インフレ",
+    "ペソ"
+  ],
+  "publishAt": "2026-12-24T11:30:00+09:00",
+  "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/philippines-bsp-business-expectations-nov-2026-minus-15-7-percent.png"
+}
