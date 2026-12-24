@@ -1,0 +1,46 @@
+{
+  "slug": "singapore-nhg-health-synapxe-crm-unauthorised-access-1-1-million-people",
+  "language": "ja",
+  "title": "シンガポール公的医療のNHGヘルス、顧客管理システムに不正アクセス 約110万人の情報",
+  "country": "シンガポール",
+  "category": "IT・スタートアップ",
+  "articleType": "news",
+  "lead": "シンガポールの公的医療グループ、NHGヘルスは12月24日、顧客管理システムに不正アクセスがあり、約110万人の個人情報に触れられたと発表した。氏名やNRIC番号などが含まれる。診療記録は別のシステムにあり、アクセスされていないとしている。外部のサービスとの接続が弱点になりうることを示す事案である。",
+  "summaryHtml": "<ul><li>NHGヘルス（NHG Health）と、医療分野のITを担うシナプス（Synapxe）が共同声明で明らかにした。</li><li>対象は氏名、連絡先、NRIC番号、年齢、慢性疾患の管理用コードである。</li><li>診療記録、クレジットカード情報、銀行情報にはアクセスされていないとしている。</li><li>12月22日の点検で異常を検知した。過去の記録を調べた初期の分析では、不正アクセスは8月と9月に計3回あった。</li></ul>",
+  "bodyHtml": "<h3>顧客満足度調査の仕組みが入り口に</h3><p>両者の声明によると、初期の分析では、不正アクセスは8月と9月に計3回あった。顧客満足度の調査に使う外部事業者のサービスに関連する弱点が関わっていたとみられる。一時的な認証に使う鍵が悪用され、正規の利用と見分けにくかった。詳しい原因と手口は調査中である。オン・イエクン（Ong Ye Kung）保健相は、侵入はインターネットに面した意見収集アプリを経由したと説明した。</p><p>約110万人分の情報があった問題のシステムは、住民や患者との事務的なやりとりに使うもので、外部のクラウド上にある。NHGヘルスとシナプスは該当するアカウントを無効にし、顧客向けのアンケートの受け付けを止めた。サイバーセキュリティ庁と個人情報保護委員会（PDPC）に報告し、警察にも届け出ている。</p><h3>持ち出しの証拠は見つかっていない</h3><p>オン保健相はフェイスブックへの投稿で謝罪したうえで、データの改ざんやダウンロード、持ち出しの証拠は今のところなく、身代金の要求もないと説明した。シングヘルス（SingHealth）など、ほかの2つの公的医療グループの同種のシステムでは、初期の調査で同様の侵害は見つかっていない。</p><p>サイバーセキュリティ庁は前日の23日に、国のサイバー脅威の警戒水準を引き上げたばかりである。PDPCも同じ日に、個人データの保護を怠る組織への取り締まりを強めると表明した。データを預かる組織への視線は厳しくなっている。</p><h3>日系企業への影響と見通し</h3><p>今回の事案で注目されるのは、本体のシステムではなく、周辺の調査アプリとの接続が弱点になったとみられる点である。日系企業でも、顧客アンケートや予約、メール配信の外部サービスを顧客データベースにつないでいる場合がある。使っていない接続を止め、認証用の鍵の有効期限と利用の記録を確かめることが、すぐにできる対策となる。</p><p>現地の従業員や家族がNHGヘルスの医療機関を利用していれば、なりすましの電話やメールにも注意がいる。心当たりのない連絡は、公式サイトに載っている連絡先で確かめたい。保健相は、当初は来月の国会で方針を説明する予定だったが、事案が先に起きたとし、今後も質問に答えて計画を示すとしている。外部サービスの管理についてどこまで踏み込んだ対策を示すかが焦点となる。</p>",
+  "dataFigure": "約110万人",
+  "dataLabel": "不正アクセスの対象となった人数",
+  "dataSource": "NHGヘルスとシナプスの共同声明（CNA、2026年12月24日）",
+  "sources": [
+    {
+      "name": "CNA",
+      "title": "Personal data of about 1.1 million people accessed in NHG Health cyber breach",
+      "url": "https://www.channelnewsasia.com/singapore/nhg-cybersecurity-incident-personal-data-synpaxe-6735791",
+      "date": "2026-12-24"
+    },
+    {
+      "name": "AsiaOne",
+      "title": "About 1.1m people affected in NHG Health customer system cyber breach",
+      "url": "https://www.asiaone.com/singapore/nhg-data-breach",
+      "date": "2026-12-24"
+    },
+    {
+      "name": "Yahoo News Singapore（The Straits Times 配信）",
+      "title": "Personal info of 1.1m people accessed in cyberbreach of NHG Health's customer management system",
+      "url": "https://sg.news.yahoo.com/personal-1-1m-people-accessed-074145140.html",
+      "date": "2026-12-24"
+    }
+  ],
+  "seoTitle": "NHGヘルスに不正アクセス、約110万人",
+  "seoDescription": "シンガポールの公的医療グループNHGヘルスの顧客管理システムに不正アクセスがあり、約110万人の個人情報が対象となった。経緯と政府の説明、企業が確認すべき点を解説。",
+  "tags": [
+    "シンガポール",
+    "NHGヘルス",
+    "シナプス",
+    "サイバーセキュリティ",
+    "個人情報",
+    "PDPC"
+  ],
+  "publishAt": "2026-12-24T20:50:00+09:00",
+  "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/singapore-nhg-health-synapxe-crm-unauthorised-access-1-1-million-people.png"
+}

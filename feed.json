@@ -1,7 +1,706 @@
 {
-  "generatedAt": "2026-12-24T11:32:19+09:00",
+  "generatedAt": "2026-12-24T20:02:17+09:00",
   "site": "東南アジア経済新聞",
   "articles": [
+    {
+      "slug": "thailand-new-year-2027-transport-free-motorways-domestic-airfare-20-percent",
+      "language": "ja",
+      "title": "タイ、年末年始の高速道路を最長6日間無料に 国内線は上限運賃の20%引きを航空会社に要請",
+      "country": "タイ",
+      "category": "観光・航空",
+      "articleType": "news",
+      "lead": "タイのピパット副首相兼運輸相は12月22日、年末年始の交通対策を発表した。高速道路3路線を12月30日から1月4日まで無料とし、国内線では民間航空局が航空会社に上限運賃からの20%引きを働きかける。空港公社は10日間で約445万人の利用を見込み、出張や一時帰国の日程には余裕が要る。",
+      "summaryHtml": "<ul><li>高速道路のM7、M9、M81の3路線は、12月30日から1月4日まで6日間無料となる。</li><li>タイ高速道路公社が運営する有料道路5路線も無料にする。期間は路線によって6日間と2日間に分かれる。</li><li>国内線の運賃引き下げは12月25日から1月3日までが対象で、航空会社への要請である。</li><li>タイ空港公社（AOT）は12月26日から1月4日までの旅客を約445万人と予測する。</li></ul>",
+      "bodyHtml": "<h3>無料になる道路と期間</h3><p>経済紙ターンセタキットによると、M7、M9、M81は12月30日午前0時1分から1月4日の終わりまで料金を取らない。有料道路は、ブーラパー・ウィティとカンチャナピセーク（バーンプリー〜スクサワット）が同じ6日間、市内のチャルーム・マハナコン、シーラット、ウドンラッタヤーの3路線は12月31日と1月1日の2日間である。</p><p>東北部へ向かうM6のバンパイン〜ナコンラチャシマー間196kmも、12月25日から試験的に通れるようにする。無料化は車の利用を促す面もあり、出発が集中する30日前後は混雑が避けられないとみられる。</p><h3>空港は2〜3時間前の到着を</h3><p>AOTが運営する6空港の12月26日から1月4日の予測では、旅客の内訳は国際線が約274万人、国内線が約171万人である。空港別ではスワンナプームが約228万人、ドンムアンが約101万人で、この2空港に全体の7割超が集まる。AOTは2〜3時間前に空港へ着くよう勧めている。</p><p>国内線の運賃は、民間航空局（CAAT）が国内の航空会社に、12月25日から1月3日まで上限運賃から20%引き下げるよう働きかける。対象の便や座席の条件は、予約の際に各社で確かめたい。長距離バスを運行する国営会社も、条件付きで乗車券を20%引きにする。</p><h3>日系企業への影響と見通し</h3><p>駐在員や家族の移動では、費用が下がる一方で時間が読みにくくなる。工場や倉庫の年末の出荷を無料期間に重ねると、配送が遅れるおそれがある。年明けの稼働に必要な部材は、29日までに動かしておくのが無難だろう。</p><p>バンコクの都市鉄道の一部は、大みそかの夜に限り翌午前2時まで運行を延ばす。連休の人出が予測どおりなら、年明けの観光や小売の業績を占う材料にもなる。</p>",
+      "dataFigure": "445万人",
+      "dataLabel": "年末年始10日間のAOT6空港の旅客予測",
+      "dataSource": "タイ空港公社（AOT）の予測、ターンセタキット",
+      "sources": [
+        {
+          "name": "ฐานเศรษฐกิจ（ターンセタキット）",
+          "title": "ของขวัญปีใหม่ 2570 กระทรวงคมนาคม เปิดทางด่วนฟรี ลดตั๋วเครื่องบิน 20%",
+          "url": "https://www.thansettakij.com/general-news/676433",
+          "date": "2026-12-23"
+        },
+        {
+          "name": "MGR Online",
+          "title": "เปิดของขวัญปีใหม่ 2570 “คมนาคม” ฟรี\"มอเตอร์เวย์–ทางด่วน\"ลดค่าตั๋วบขส.-เครื่องบิน รถไฟฟ้าวิ่งถึงตี 2",
+          "url": "https://mgronline.com/business/detail/9690000120221",
+          "date": "2026-12-22"
+        },
+        {
+          "name": "Thai PBS",
+          "title": "เปิด 6 มาตรการปีใหม่ 2570 ฟรีทางด่วน , ลดค่าโดยสาร บขส.-เครื่องบิน",
+          "url": "https://www.thaipbs.or.th/news/content/574631",
+          "date": "2026-12-22"
+        },
+        {
+          "name": "ฐานเศรษฐกิจ（ターンセタキット）",
+          "title": "ปีใหม่ 2570 ทอท.คาดผู้โดยสารใช้บริการกว่า 4.45 ล้านคน มอบของขวัญปีใหม่จอดรถฟรี 5 สนามบิน",
+          "url": "https://www.thansettakij.com/business/tourism/676162",
+          "date": "2026-12-18"
+        }
+      ],
+      "seoTitle": "タイ、年末年始に高速道路を無料化",
+      "seoDescription": "タイ運輸省は年末年始に高速道路3路線を6日間無料とし、国内線の上限運賃の20%引き下げを航空会社に要請した。空港公社は約445万人の利用を予測。移動や物流への影響を解説。",
+      "tags": [
+        "タイ",
+        "運輸省",
+        "AOT",
+        "高速道路",
+        "国内線",
+        "年末年始"
+      ],
+      "publishAt": "2026-12-24T22:30:00+09:00",
+      "chart": {
+        "bars": [
+          {
+            "label": "国際線",
+            "value": 274,
+            "display": "274万人"
+          },
+          {
+            "label": "国内線",
+            "value": 171,
+            "display": "171万人"
+          }
+        ]
+      },
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/thailand-new-year-2027-transport-free-motorways-domestic-airfare-20-percent.png"
+    },
+    {
+      "slug": "vietnam-hanoi-low-emission-zone-2027-gasoline-ride-hailing-motorbike-ban",
+      "language": "ja",
+      "title": "ハノイ、低排出区域を2027年1月に拡大 配車アプリのガソリンバイクは走行禁止に",
+      "country": "ベトナム",
+      "category": "不動産・インフラ",
+      "articleType": "news",
+      "lead": "ハノイ市は2027年1月1日から、中心部の低排出区域をホアンキエム坊とクアナム坊にまたがる3区域に広げる。区域内では配車・配達アプリに使うガソリンバイクの走行を禁じ、排ガス基準を満たさない車も締め出す。2028年には環状1号線の内側全域に広がる計画で、通勤や配送の手段の見直しを迫られる。",
+      "summaryHtml": "<ul><li>第2段階は2027年1月1日から12月31日まで。対象はホアンキエム（Hoan Kiem）坊とクアナム（Cua Nam）坊にまたがる3区域。</li><li>配車・配達アプリで営業するガソリンバイクは区域内を走れなくなる。アプリ以外の個人のバイクは、排ガス基準を理由とする禁止の対象にはまだならない。</li><li>ガソリンとディーゼルの自動車は、排ガス基準「レベル4」（ユーロ4相当）を満たさなければ進入できない。</li><li>2028年1月からは9坊にまたがる環状1号線の内側全域に広げ、アプリ以外のガソリンバイクも排ガス基準「レベル3」に満たなければ禁じる。</li></ul>",
+      "bodyHtml": "<h3>トラックは時間帯と重さで制限</h3><p>VnExpress（英語版）によると、貨物車の扱いは総重量で分かれる。2トン未満はレベル4の基準を満たしたうえで、ピーク時（6〜9時と16時〜19時半）を避けて走る。2〜3.5トンは原則として21時から翌朝6時までで、それ以外は市公安の書面による承認が要る。3.5トンを超える車は入れない。16席を超える旅客車（路線バスとスクールバスを除く）も、第1・第2区域ではピーク時の走行が原則できない。中核の区域では、金曜から日曜の19時から24時まで、優先車両や許可車両を除くすべての車両が通行できない。</p><p>区域は旧市街を含む市の中心部である。昼間に2トン以上のトラックで納品している店は、小型車への切り替えや夜間の配送を迫られるとみられる。</p><h3>試行ではピーク時の大型旅客車が減った</h3><p>市は2026年7月から、一部の区域で試行を続けてきた。12月22日の市の会議で示された調査結果をベトナムプラスが伝えたところでは、区域内の調査地点で16席超の旅客車が平日ピーク時に1時間80台から21台へと約74%減った。一方で、周辺のチャン・ニャット・ズアット（Tran Nhat Duat）通りでは19台から50台に増えた。</p><p>区域内でもピーク時以外の台数は48%増えた。調査地点の平均交通量は、試行前に比べ平日で8.6%、週末で16.6%増えた。調査は期間が短く、大気への効果を総合的に評価するには足りないと結論づけている。ピーク時の台数は減ったものの、一部は周辺の道路や規制外の時間帯に移った形である。</p><h3>公共交通と買い替え支援で補う</h3><p>トゥオイチェー紙によると、市は220カ所の駐車場を確保し、環状1号線の内側で完結するバス移動の運賃無料を2027年6月末まで続ける。貧困世帯の人がガソリンなど化石燃料のバイクをクリーンエネルギー車に買い替える場合は、1人1台に限り、購入額の全額を最大2,000万ドン（約12万円）まで補助する。ただし、アプリの運転手に向けた個別の支援は、根拠となる市の決議に盛り込まれていない。</p><h3>日系企業への影響と見通し</h3><p>影響が早く出るのは、アプリの配達に頼る飲食・小売と、中心部に納品する物流とみられる。電動バイクの運転手が足りなければ、配達の待ち時間や料金に響く可能性がある。社用車や送迎車も、排ガス基準のどのレベルに当たるかを年内に確かめておきたい。</p><p>2027年7月にはバイクの排ガス検査も始まる予定だが、検査料金の仕組みやデータの管理など、準備の課題が残る。2028年の全域への拡大が計画どおり進むかは、電動車への切り替えと検査体制の整備にかかっている。</p>",
+      "dataFigure": "3区域",
+      "dataLabel": "2027年1月からの低排出区域の対象",
+      "dataSource": "VnExpress、2026年12月22日",
+      "sources": [
+        {
+          "name": "Tuổi Trẻ",
+          "title": "Hà Nội mở rộng vùng phát thải thấp, người dân đi lại ra sao, đổi sang xe máy điện được hỗ trợ gì?",
+          "url": "https://tuoitre.vn/ha-noi-mo-rong-vung-phat-thai-thap-nguoi-dan-di-lai-ra-sao-doi-sang-xe-may-dien-duoc-ho-tro-gi-100261223111440411.htm",
+          "date": "2026-12-23"
+        },
+        {
+          "name": "VnExpress International",
+          "title": "Gasoline ride-hailing motorbikes banned in Hanoi's Old Quarter from 2027",
+          "url": "https://e.vnexpress.net/news/news/traffic/gasoline-ride-hailing-motorbikes-banned-in-hanoi-s-old-quarter-from-2027-5159060.html",
+          "date": "2026-12-22"
+        },
+        {
+          "name": "VietnamPlus",
+          "title": "Hà Nội sẽ hạn chế xe ôm công nghệ chạy xăng trong vùng phát thải thấp",
+          "url": "https://www.vietnamplus.vn/ha-noi-se-han-che-xe-om-cong-nghe-chay-xang-trong-vung-phat-thai-thap-post1156160.vnp",
+          "date": "2026-12-22"
+        }
+      ],
+      "seoTitle": "ハノイの低排出区域、27年1月に拡大",
+      "seoDescription": "ハノイ市は2027年1月から低排出区域を中心部の3区域に広げ、配車・配達アプリのガソリンバイクの走行を禁じる。トラックの時間制限や2028年の拡大計画、日系企業への影響を解説。",
+      "tags": [
+        "ベトナム",
+        "ハノイ",
+        "低排出区域",
+        "電動バイク",
+        "配車アプリ",
+        "排ガス規制"
+      ],
+      "publishAt": "2026-12-24T22:20:00+09:00",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/vietnam-hanoi-low-emission-zone-2027-gasoline-ride-hailing-motorbike-ban.png"
+    },
+    {
+      "slug": "malaysia-yinson-petrobras-albacora-fpso-contract-usd-3-6-billion",
+      "language": "ja",
+      "title": "マレーシアのインソン、ペトロブラスから浮体式石油設備を受注 建造と運転で約36億ドル",
+      "country": "マレーシア",
+      "category": "エネルギー・環境",
+      "articleType": "news",
+      "lead": "マレーシアのインソン・ホールディングス（Yinson Holdings）の子会社は12月23日、ブラジル国営石油ペトロブラス（Petrobras）と浮体式の石油生産・貯蔵・積出設備（FPSO）の契約を結んだ。総額は約36億ドル（約5,810億円）で、建造から運転までを担う。ブラジル沖でのインソンの大型案件は4件目となる。",
+      "summaryHtml": "<ul><li>子会社のインソン・プロダクション（Yinson Production）が、FPSOの売買と運転・保守の2つの契約を結んだ。</li><li>設備はリオデジャネイロ沖約110km、水深約670mのアルバコラ（Albacora）油田に置く。</li><li>原油は日量最大12万バレル、天然ガスは日量最大600万立方メートルを処理できる。</li><li>運転の確定期間は6年と、その後の支援約6カ月の計約6年半で、最長6年の延長もできる。</li></ul>",
+      "bodyHtml": "<h3>設備はペトロブラスが所有する</h3><p>マレーシア紙ザ・スターによると、設備の売買と運転・保守の2契約の総額は約36億ドルである。受注した側が設備を建造して当初の期間を運転し、その後は発注者が運転を引き継ぐ方式をとる。インソンが設備を持ち続けて貸し出す形とは異なり、所有者はペトロブラスになる。設備の売買と運転・保守を別の契約に分けているのはこのためとみられる。</p><p>同紙によると、引き渡しの保証期限は契約の発効から約42.4カ月で、その60日後に生産開始の準備が整う見込みである。一方、ペトロブラスは生産開始を2031年と予定している。現地調達の比率は最低20%とされ、設備の一部はブラジルで造る。運転期間の起点は、届け出では生産開始の準備が整った時、子会社の発表では最終受け入れの日としている。</p><h3>古い油田の若返りに使う</h3><p>ペトロブラスの開示によると、新しい設備は現在の2基に置き換わり、油田の生産量を石油換算で約4億バレル積み増す。入札には5件の応札があり、要件を満たすなかで最も安かったのがインソンだった。海底の井戸は22本をつなぐ。</p><p>インソンにとって、ブラジルでの大型FPSOは4件目となる。子会社の発表では、船隊は11隻、2050年までの受注残は約225億ドル（約3兆6,300億円）である。受注残に今回の契約が含まれるかは明記していない。</p><h3>リスクと日系企業への影響</h3><p>インソンは、1株当たりの利益と純資産にプラスに働くとの見通しを示した。同時に、工期の遅れ、費用の超過、為替、現地調達の要件、規制や税務をリスクに挙げている。大型の設備は建造が長期にわたるため、資材や人件費の動きも採算に影響するとみられる。</p><p>応札が5件あったことは、この案件を複数の事業者が競ったことを示す。機器や素材を扱う日系企業にとっては、設備の建造がどの造船所で進むか、現地調達分以外の調達先がどう決まるかが注目点となる。</p>",
+      "dataFigure": "約36億ドル",
+      "dataLabel": "インソンが受注したFPSO契約の総額",
+      "dataSource": "ザ・スター、2026年12月24日",
+      "sources": [
+        {
+          "name": "Yinson Production",
+          "title": "Yinson Production expands Brazil presence with FPSO contract award from Petrobras for the Albacora field",
+          "url": "https://www.yinson-production.com/wp-content/uploads/20261224-Yinson-Production-expands-Brazil-presence-with-FPSO-contract-award-from-Petrobras-for-the-Albacora-field.pdf",
+          "date": "2026-12-24"
+        },
+        {
+          "name": "The Star",
+          "title": "Yinson inks RM15.1bil FPSO contracts with Petrobras",
+          "url": "https://www.thestar.com.my/business/business-news/2026/12/24/yinson-inks-rm151bil-fpso-contracts-with-petrobras",
+          "date": "2026-12-24"
+        },
+        {
+          "name": "Petrobras（米SEC提出書類）",
+          "title": "Petrobras signs contract for construction of an FPSO for the revitalization of the Albacora field",
+          "url": "https://www.sec.gov/Archives/edgar/data/1119639/000129281426005610/pbr20261223_6k1.htm",
+          "date": "2026-12-23"
+        }
+      ],
+      "seoTitle": "インソン、ブラジルで36億ドルのFPSO受注",
+      "seoDescription": "マレーシアのインソンがペトロブラスからアルバコラ油田向けFPSOを約36億ドルで受注した。設備の能力、運転期間、引き渡しの時期、リスクと日系企業への影響を解説。",
+      "tags": [
+        "マレーシア",
+        "インソン",
+        "ペトロブラス",
+        "FPSO",
+        "アルバコラ油田",
+        "ブラジル"
+      ],
+      "publishAt": "2026-12-24T22:10:00+09:00",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/malaysia-yinson-petrobras-albacora-fpso-contract-usd-3-6-billion.png"
+    },
+    {
+      "slug": "philippines-dti-signs-evis-guidelines-p60-billion-ev-production-incentive",
+      "language": "ja",
+      "title": "フィリピン、EV生産優遇策の指針に署名 上限600億ペソ、1台最大20万ペソを支援",
+      "country": "フィリピン",
+      "category": "政治・政策",
+      "articleType": "news",
+      "lead": "フィリピン貿易産業省は、電動車の国内生産を支援する優遇策「EVIS」の実施指針にロケ長官が署名したと明らかにした。財政支援の上限は600億ペソ（約1,520億円）で、現地紙によると申請の受け付けは2027年1月に始まる見通しである。三菱自動車の現地法人も関心を示しており、投資の判断材料がそろい始めた。",
+      "summaryHtml": "<ul><li>ロケ（Ma. Cristina Roque）貿易産業相が実施指針に署名した。当初の目標だった9月からは遅れた。</li><li>電池式EVの製造と関連部品は対象となる設備投資の40%、ハイブリッド車などは30%を支援する。</li><li>国内で生産した車には工場出荷価格の最大12%、1台当たり最大20万ペソ（約51万円）の奨励金を出す。</li><li>支援の上限は1モデル当たり150億ペソ（約380億円）である。</li></ul>",
+      "bodyHtml": "<h3>参加には50億ペソの投資と年1万台の能力</h3><p>根拠となるのは、7月に出た大統領令121号である。各紙の報道によると、参加する企業は50億ペソ（約127億円）以上の投資を約束し、登録する1モデル当たり年1万台以上の生産能力を備える必要がある。現地調達の比率は、制度の開始時の15%以上から終了時には35%へ引き上げる。</p><p>現地調達の対象は電池だけでなく、車載の電子部品や金属・プラスチックの部品にも及ぶ。完成車の組み立てだけでは条件を満たし続けられず、部品の供給網を国内に育てることを狙った設計といえる。</p><h3>販売は11カ月で前年通年の2倍超</h3><p>業界団体の集計では、2026年1〜11月の電動車の販売は7万4,341台で、2025年通年の3万2,466台の2倍を超えた。内訳はハイブリッド車が3万7,978台、電池式EVが2万1,658台、プラグインハイブリッド車が1万4,690台、電池式の商用車が15台である。</p><p>ハイブリッド車が半分を占める点は、この分野を得意とする日系メーカーに追い風となる。設備投資の支援率は電池式EVより10ポイント低いものの、ハイブリッド車も対象に含まれる。</p><h3>日系企業への影響と見通し</h3><p>ビジネスミラー紙によると、三菱自動車の現地法人のほか、フランシスコ・モーターズ（Francisco Motors）とビンファスト（VinFast）が関心を示している。年1万台の能力に見合う需要を国内販売だけで見込めるか、輸出と組み合わせるかが判断の分かれ目になる。</p><p>指針は公布を経て発効し、その後に投資委員会（BOI）が通達を出して6カ月の申請期間を開く。支援の支払いは予算の手続きが前提となるため、600億ペソの枠が毎年の予算でどう確保されるかも確かめておきたい。部品メーカーにとっては、どの完成車メーカーが名乗りを上げるかが進出や増産を考える起点となる。</p>",
+      "dataFigure": "600億ペソ",
+      "dataLabel": "EV生産優遇策「EVIS」の財政支援の枠",
+      "dataSource": "ニュースバイツ、2026年12月21日",
+      "sources": [
+        {
+          "name": "The Philippine Star",
+          "title": "DTI inks EVIS guidelines",
+          "url": "https://www.philstar.com/business/2026/12/23/2578515/dti-inks-evis-guidelines",
+          "date": "2026-12-23"
+        },
+        {
+          "name": "BusinessMirror",
+          "title": "DTI wraps up EV incentive rules mos. behind Sept goal",
+          "url": "https://businessmirror.com.ph/2026/12/22/dti-wraps-up-ev-incentive-rules-mos-behind-sept-goal/",
+          "date": "2026-12-22"
+        },
+        {
+          "name": "Newsbytes.PH",
+          "title": "Gov't rolls out P60-B incentive program to spur local EV production",
+          "url": "https://newsbytes.ph/2026/12/21/govt-rolls-out-p60-b-incentive-program-to-spur-local-ev-production/",
+          "date": "2026-12-21"
+        }
+      ],
+      "seoTitle": "フィリピン、EV優遇策の指針に署名",
+      "seoDescription": "フィリピンの貿易産業相がEV生産優遇策EVISの指針に署名した。枠は600億ペソ、1台最大20万ペソの奨励金。参加の条件、申請の時期、三菱自など日系企業への影響を解説。",
+      "tags": [
+        "フィリピン",
+        "EVIS",
+        "電動車",
+        "貿易産業省",
+        "投資委員会",
+        "三菱自動車"
+      ],
+      "publishAt": "2026-12-24T22:00:00+09:00",
+      "chart": {
+        "bars": [
+          {
+            "label": "HV",
+            "value": 37978,
+            "display": "3.8万台"
+          },
+          {
+            "label": "BEV",
+            "value": 21658,
+            "display": "2.2万台"
+          },
+          {
+            "label": "PHV",
+            "value": 14690,
+            "display": "1.5万台"
+          }
+        ]
+      },
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/philippines-dti-signs-evis-guidelines-p60-billion-ev-production-incentive.png"
+    },
+    {
+      "slug": "indonesia-industry-minister-daihatsu-australia-export-hub-530000-capacity",
+      "language": "ja",
+      "title": "インドネシア産業相、ダイハツに豪州向け輸出を要請 2026年の生産は約41万台の見通し",
+      "country": "インドネシア",
+      "category": "企業・産業",
+      "articleType": "news",
+      "lead": "インドネシアの産業相は12月21日、ダイハツの現地法人アストラ・ダイハツ・モーターの経営陣と面会し、豪州や東南アジア向けの輸出拠点とするよう求めた。同社は豪州などへの輸出の可能性を調べるとしている。すでに生産の約3割を60カ国超に輸出しており、輸出先を広げられるかが問われる。",
+      "summaryHtml": "<ul><li>ムハンマド・サルムジ（Muhammad Sarmuji）産業相は、国内の生産能力の増強と、豪州や東南アジア向けの輸出を求めた。</li><li>アストラ・ダイハツ・モーター（PT Astra Daihatsu Motor、ADM）の年産能力は53万台である。</li><li>2026年の生産は40.7万〜40.8万台を見込み、前年より約7%増える。</li><li>生産の約3割を輸出し、最大の輸出先はフィリピン、次いで日本、ペルーである。</li></ul>",
+      "bodyHtml": "<h3>輸出の実績と増産の余地</h3><p>ADMの2026年の生産見通しを年産能力53万台と比べると、稼働率は8割弱の計算になる。産業相が能力の増強まで求めたのに対し、会社側にはまず、いまある設備を輸出で埋める余地が残っている。</p><p>地元紙コンパスが伝えたインドネシア自動車製造業者協会（Gaikindo）のデータでは、1〜11月の完成車輸出は業界全体で47万2,883台と、前年同期を0.2%下回った。ダイハツは11万7,160台で、トヨタの16万203台、三菱自動車の12万956台に次ぐ。業界全体の仕向け地は、フィリピンとベトナムの2カ国で約半分を占める。メーカー別の内訳は示されていない。</p><h3>燃料への対応も要請、電動車への参入は歓迎</h3><p>面会では、ガソリンに混ぜるエタノールの比率を5%の「E5」から10%の「E10」に高める政策も話題になった。産業相は技術面の対応を求め、ダイハツの電動車分野への参入も歓迎すると述べた。ADMはエンジンがE10に適合するかを検討している。</p><p>同社は2025年、西ジャワ州カラワンで2.9兆ルピア（約255億円）を投資した。東カラワンの研究開発拠点には約445人の技術者がいる。ADMは、この拠点でインドネシアの需要に合わせた製品の開発を続けるとしている。</p><h3>日系企業への影響と見通し</h3><p>豪州向けの輸出が実現して生産が増えれば、カラワン周辺の日系部品メーカーにも受注を増やす機会となる可能性がある。ただ、会社側が示したのは可能性を調べるという段階で、車種や時期、台数は明らかにしていない。</p><p>豪州では安全や排ガスの規制への適合が前提となり、近隣の新興国向けの車をそのまま持ち込めるとは限らない。国内販売だけに頼らない生産体制を築けるか、ADMの検討の結果と、政府が輸出を後押しする具体策を示すかが注目される。</p>",
+      "dataFigure": "11.7万台",
+      "dataLabel": "ダイハツの完成車輸出台数（2026年1〜11月）。グラフは上位3社の比較",
+      "dataSource": "Gaikindoのデータ（コンパス、2026年12月10日）",
+      "sources": [
+        {
+          "name": "CNN Indonesia",
+          "title": "30 Persen Produksi Mobil Daihatsu di RI Dikirim ke Luar Negeri",
+          "url": "https://www.cnnindonesia.com/otomotif/20261223110407-579-1442170/menperin-dorong-mobil-daihatsu-buatan-indonesia-diekspor-ke-australia",
+          "date": "2026-12-23"
+        },
+        {
+          "name": "CNBC Indonesia",
+          "title": "Jawaban Daihatsu Usai Menperin Minta Jadikan RI Pusat Ekspor Mobil",
+          "url": "https://www.cnbcindonesia.com/news/20261222102524-4-796253/jawaban-daihatsu-usai-menperin-minta-jadikan-ri-pusat-ekspor-mobil",
+          "date": "2026-12-22"
+        },
+        {
+          "name": "Kontan",
+          "title": "Kapasitas produksi 530.000 unit, Daihatsu buka peluang ekspor ke Australia",
+          "url": "https://industri.kontan.co.id/news/kapasitas-produksi-530000-unit-daihatsu-buka-peluang-ekspor-ke-australia",
+          "date": "2026-12-22"
+        },
+        {
+          "name": "Warta Ekonomi",
+          "title": "Produksi Daihatsu di Indonesia Tembus 408.000 Unit, Menperin Bidik Australia Jadi Pasar Ekspor Baru",
+          "url": "https://wartaekonomi.co.id/read656397/produksi-daihatsu-di-indonesia-tembus-408000-unit-menperin-bidik-australia-jadi-pasar-ekspor-baru",
+          "date": "2026-12-22"
+        },
+        {
+          "name": "Kompas",
+          "title": "Ekspor CBU Indonesia Stagnan, Filipina dan Vietnam Tujuan Terbesar",
+          "url": "https://otomotif.kompas.com/read/2026/12/10/110200615/ekspor-cbu-indonesia-stagnan-filipina-dan-vietnam-tujuan-terbesar",
+          "date": "2026-12-10"
+        }
+      ],
+      "seoTitle": "インドネシア、ダイハツに豪州輸出を要請",
+      "seoDescription": "インドネシア産業相がダイハツの現地法人に豪州や東南アジア向けの輸出拠点となるよう求めた。年産能力は53万台、生産の約3割を輸出。会社側は可能性を調べる段階。",
+      "tags": [
+        "インドネシア",
+        "ダイハツ",
+        "アストラ・ダイハツ・モーター",
+        "自動車輸出",
+        "産業省",
+        "豪州"
+      ],
+      "publishAt": "2026-12-24T21:50:00+09:00",
+      "chart": {
+        "bars": [
+          {
+            "label": "トヨタ",
+            "value": 160203,
+            "display": "16.0万台"
+          },
+          {
+            "label": "三菱自",
+            "value": 120956,
+            "display": "12.1万台"
+          },
+          {
+            "label": "ダイハツ",
+            "value": 117160,
+            "display": "11.7万台"
+          }
+        ]
+      },
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/indonesia-industry-minister-daihatsu-australia-export-hub-530000-capacity.png"
+    },
+    {
+      "slug": "singapore-megaspeed-to-be-charged-dec-28-alleged-criminal-proceeds",
+      "language": "ja",
+      "title": "シンガポール、クラウド企業メガスピードを12月28日に訴追へ 犯罪収益の移転の疑い",
+      "country": "シンガポール",
+      "category": "貿易・物流",
+      "articleType": "news",
+      "lead": "シンガポールの裁判所の記録で、クラウド事業者メガスピード・インターナショナルが12月28日に訴追される予定であることが分かった。犯罪収益の移転などに関わる2件の疑いである。同社はサーバー購入をめぐる虚偽申告の疑いで当局の調査を受けてきた。同国を経由する取引の管理が一段と問われる。",
+      "summaryHtml": "<ul><li>訴追の予定は、メガスピード・インターナショナル（Megaspeed International）に対する2件である。</li><li>適用されるのは、犯罪で得た利益の没収などを定めた法律の第54条である。</li><li>法人が有罪となった場合の罰金は、1件につき最高100万Sドル（約1億2,400万円）か、犯罪収益の2倍のいずれか高い方である。</li><li>警察と税関は2025年2月、サーバー購入をめぐる虚偽申告などの疑いで、同社を含む複数の会社の調査を始めていた。</li></ul>",
+      "bodyHtml": "<h3>2件は犯罪収益をめぐる疑い</h3><p>チャンネル・ニュース・アジア（CNA）によると、2件は、犯罪による利益を別の形に換えたり、移転したり、国外に持ち出したりした疑いと、他人の犯罪収益だと知りながら、またはそう信じる合理的な理由がありながら、その財産を移転するなどした疑いに関するものである。今回判明した2件に、半導体の輸出規制違反は含まれていない。どの取引が対象なのかも、まだ明らかになっていない。</p><p>ロイター通信は、同社と検察庁が取材に回答していないと伝えた。ロイターによると、米検察は今月、半導体を使ったサーバーの密輸に関わった疑いで中国人の実業家を起訴したが、同社はこの事件で起訴されていない。同社は、この人物に自社を代理する権限を与えていないとし、米国の輸出規制への違反も否定してきた。裁判で有罪と決まるまでは、いずれも疑いの段階である。</p><h3>会社法に基づく調査も進む</h3><p>財務省は会社法に基づき、公認会計士を検査官に任命した。メガスピードとほかの3社を調べ、結果はインドラニー・ラジャ（Indranee Rajah）第2財務相に報告される。刑事手続きと会社の実態の調査が並んで進むことになる。</p><p>米政府は11月、同社を取引制限の対象に加えた。サーバー購入の虚偽申告の疑いをめぐる調査について、内務省は11月、シンガポールがほかの国に情報の提供を求めたものの、得られた情報や協力は限られていたと説明していた。今回の2件との関係は示されていない。国境をまたぐ取引の事実を固める難しさがうかがえる。</p><h3>日系企業への影響と見通し</h3><p>シンガポールは、サーバーや電子部品を周辺国に送り出す拠点となっている。同国の販売会社や物流会社を通じて先端半導体を含む機器を扱う日系企業は、最終的な使用者と用途、転売の有無を書面で確かめ、記録を残す必要性が高まる。</p><p>取引の相手が調査や制裁の対象になると、代金の回収や在庫の引き取りにも影響が及びかねない。28日の法廷でどの取引が問題とされるか、検査官の調査で何が明らかになるかが、次の注目点となる。</p>",
+      "dataFigure": "12月28日",
+      "dataLabel": "メガスピードが訴追される予定の日",
+      "dataSource": "シンガポールの裁判所の記録（CNA、2026年12月24日）",
+      "sources": [
+        {
+          "name": "CNA",
+          "title": "Megaspeed International to be charged with offences linked to alleged criminal proceeds",
+          "url": "https://www.channelnewsasia.com/singapore/megaspeed-be-charged-criminal-proceeds-6735476",
+          "date": "2026-12-24"
+        },
+        {
+          "name": "AsiaOne",
+          "title": "Megaspeed International to be charged on Dec 28 over alleged handling of criminal proceeds",
+          "url": "https://www.asiaone.com/singapore/megaspeed-charged-criminal-proceeds",
+          "date": "2026-12-24"
+        },
+        {
+          "name": "Reuters（Investing.com 掲載）",
+          "title": "Singapore to charge Megaspeed, cloud firm at centre of Nvidia chip-smuggling scandal",
+          "url": "https://www.investing.com/news/stock-market-news/megaspeed-international-to-be-charged-in-singapore-court-on-monday-5103662",
+          "date": "2026-12-24"
+        }
+      ],
+      "seoTitle": "シンガポール、メガスピードを訴追へ",
+      "seoDescription": "シンガポールのクラウド事業者メガスピードが12月28日に訴追される予定となった。犯罪収益の移転に関わる2件の疑い。手続きの現状と、半導体を扱う日系企業への影響を解説。",
+      "tags": [
+        "シンガポール",
+        "メガスピード",
+        "半導体",
+        "輸出管理",
+        "犯罪収益",
+        "サーバー"
+      ],
+      "publishAt": "2026-12-24T21:40:00+09:00",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/singapore-megaspeed-to-be-charged-dec-28-alleged-criminal-proceeds.png"
+    },
+    {
+      "slug": "vietnam-decision-2562-food-safety-management-unified-health-ministry",
+      "language": "ja",
+      "title": "ベトナム、食品安全の管理を保健省に一本化へ 首相決定で3省分担を見直し",
+      "country": "ベトナム",
+      "category": "政治・政策",
+      "articleType": "news",
+      "lead": "ベトナム政府は12月22日付の首相決定で、食品安全の行政組織を中央から地方まで一本化する実施計画を定めた。保健省が供給の全段階を管理し、農業環境省と商工省から業務や人員を引き継ぐ。両省などは分野ごとの専門的な管理を続ける。食品の製造、輸入、外食を手がける日系企業にとっては、窓口と手続きが変わる可能性がある。",
+      "summaryHtml": "<ul><li>首相決定は12月22日付で、ファム・ティ・タイン・チャー（Pham Thi Thanh Tra）副首相が署名した。</li><li>保健省は食品安全局を再編し、農業環境省と商工省から機能、人員、データ、設備などを引き継ぐ。</li><li>移管の間も業務を途切れさせず、食品の生産や販売を妨げないことを求めている。</li><li>改正食品安全法案は、2027年5月の国会で採決される予定である。</li></ul>",
+      "bodyHtml": "<h3>3省分担からの転換</h3><p>ベトナムの食品安全は、品目や流通の段階に応じて保健省、農業環境省、商工省が分担してきた。ベトナムネットは10月、この体制が「3省が1つの食事を管理する」と言われてきたと伝えている。複数の品目を扱う企業は、製品ごとに相手の役所が変わる。</p><p>今回の計画は、共産党政治局が11月3日付で出した結論を実行に移すものである。政府電子新聞によると、保健省が全体の管理を担い、ほかの省は各分野の専門的な管理を続ける。法の空白や重複を生じさせないことも条件とした。地方でも、省級と社級の担当機関の間で権限と責任の分担を明確にする。</p><h3>法改正が並行して進む</h3><p>組織の再編と並んで、保健省は改正食品安全法と施行政令の起草を主導する。商工省系のコントゥオン紙によると、法案は2027年5月の第16期国会第3回会期で採決される予定である。</p><p>11月時点の法案には、電子商取引やSNSのプラットフォーム（料理の宅配を含む）の責任の強化が含まれる。重大なリスクのある商品は、当局の要請を待たずに表示や受注を一時止め、該当する注文をした消費者に直ちに警告する義務を課す内容である。給食事業者の責任も明確にする。いずれも審議中の案で、確定したものではない。</p><h3>日系企業への影響と見通し</h3><p>食品安全の管理が保健省に集約されれば、加工食品と農水産物の両方を扱う企業には手続きが分かりやすくなる可能性がある。ただし各省の分野ごとの管理は残るため、どの手続きが移るかは今後の法令で確かめる必要がある。一方、引き継ぎの時期には、担当者の交代や書類の移送で審査が滞るおそれも否定できない。製品の届け出や輸入検査の予定がある企業は、余裕を持った日程を組むのが無難である。</p><p>政府電子新聞など、確認できた報道には、移管を終える期限が書かれていない。保健省の新しい組織の形と、施行政令の案がいつ示されるかが次の焦点となる。食品の宅配や通販を手がける企業は、法案の審議の行方も追う必要がある。</p>",
+      "dataFigure": "12月22日",
+      "dataLabel": "食品安全の一本化を定めた首相決定の日付",
+      "dataSource": "ベトナム政府電子新聞、2026年12月23日",
+      "sources": [
+        {
+          "name": "Báo Chính phủ",
+          "title": "Quản lý an toàn thực phẩm theo hướng thống nhất một đầu mối từ trung ương đến địa phương",
+          "url": "https://baochinhphu.vn/quan-ly-an-toan-thuc-pham-theo-huong-thong-nhat-mot-dau-moi-tu-trung-uong-den-dia-phuong-102261223104106463.htm",
+          "date": "2026-12-23"
+        },
+        {
+          "name": "Sức khỏe & Đời sống",
+          "title": "Bộ Y tế thống nhất đầu mối quản lý an toàn thực phẩm từ Trung ương đến địa phương",
+          "url": "https://suckhoedoisong.vn/bo-y-te-thong-nhat-dau-moi-quan-ly-an-toan-thuc-pham-tu-trung-uong-den-dia-phuong-169261223135427859.htm",
+          "date": "2026-12-23"
+        },
+        {
+          "name": "VTV",
+          "title": "Sắp xếp lại bộ máy quản lý an toàn thực phẩm theo hướng thống nhất một đầu mối",
+          "url": "https://vtv.vn/sap-xep-lai-bo-may-quan-ly-an-toan-thuc-pham-theo-huong-thong-nhat-mot-dau-moi-100261224051907006.htm",
+          "date": "2026-12-24"
+        },
+        {
+          "name": "Báo Công Thương",
+          "title": "Luật An toàn thực phẩm (sửa đổi) sẽ trình thông qua tại Kỳ họp thứ 3",
+          "url": "https://congthuong.vn/luat-an-toan-thuc-pham-sua-doi-se-trinh-thong-qua-tai-ky-hop-thu-3-481631.html",
+          "date": "2026-11-17"
+        },
+        {
+          "name": "VietNamNet",
+          "title": "Vietnam proposes ending three-ministry oversight of food safety",
+          "url": "https://vietnamnet.vn/en/vietnam-proposes-ending-three-ministry-oversight-of-food-safety-2568057.html",
+          "date": "2026-10-24"
+        }
+      ],
+      "seoTitle": "ベトナム、食品安全を保健省に一本化",
+      "seoDescription": "ベトナム政府は12月22日付の首相決定で、食品安全の管理を保健省に一本化する実施計画を定めた。農業環境省と商工省の業務を引き継ぐ。改正法案の行方と日系企業への影響を解説。",
+      "tags": [
+        "ベトナム",
+        "食品安全",
+        "保健省",
+        "ファム・ティ・タイン・チャー",
+        "食品安全法",
+        "外食"
+      ],
+      "publishAt": "2026-12-24T21:30:00+09:00",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/vietnam-decision-2562-food-safety-management-unified-health-ministry.png"
+    },
+    {
+      "slug": "philippines-japan-jpepa-review-misses-2026-deadline-banana-car-tariffs",
+      "language": "ja",
+      "title": "日比経済連携協定の見直し、年内妥結を見送り 2027年に協議継続、バナナ関税が焦点",
+      "country": "フィリピン",
+      "category": "貿易・物流",
+      "articleType": "news",
+      "lead": "フィリピンのロケ貿易産業相は、日本との経済連携協定（JPEPA）の見直しについて、目標としていた年内の妥結に至らず、2027年に協議を続ける考えを示した。比側はバナナの関税撤廃を、日本側は自動車などの関税の引き下げを求めている。2008年の発効以来、一度も改定されていない協定の見直しは、年を越す。",
+      "summaryHtml": "<ul><li>ロケ（Maria Cristina Roque）貿易産業相は、双方がより有利な条件を求めて交渉を続けていると説明した。</li><li>日本がフィリピン産バナナにかける関税は、10〜3月が8%、4〜9月が18%である。</li><li>比側は、バナナの関税引き下げと引き換えに、日本車の輸入関税を下げる余地があるとしてきた。</li><li>2025年の日比の貿易額は222億ドル（約3兆5,800億円）で、日本は2番目の貿易相手である。</li></ul>",
+      "bodyHtml": "<h3>目標は11月から年内、そして2027年へ</h3><p>JPEPAは2006年に署名され、2008年に発効した。ビジネスワールド紙によると、発効後に改定されたことは一度もない。フィリピンは当初11月までの妥結を目指し、11月16日のマルコス大統領と高市早苗首相の会談でも協定の改定が話し合われた。11月下旬の時点で、ロケ氏はなお年内の妥結に期待を示していた。</p><p>今回の発言はフィリピン側の説明であり、日本政府の発表は確認できていない。何が最後まで残った論点かも明らかになっていない。</p><h3>日本市場のバナナは比産が主力</h3><p>ビジネスミラー紙によると、日本のバナナ輸入の75〜80%はフィリピン産である。フィリピンの2025年のバナナ輸出量は、全ての輸出先の合計で約300万トンと、前年の233万トンから増えた。マニラ・タイムズによると、比の輸出業者は、関税がゼロの競合国に比べて不利だとして、撤廃を求めてきた。</p><p>2025年の貿易では、フィリピンから日本への輸出が115.7億ドル（約1兆8,700億円）、日本からの輸入が106.3億ドル（約1兆7,200億円）だった。輸出入がほぼ釣り合うなかで、農産物と工業品の関税を交換する構図になっている。</p><h3>日系企業への影響と見通し</h3><p>妥結が延びたことで、日本からの完成車や部品にかかる関税は、当面いまのまま続く。関税の引き下げを前提に価格や調達の計画を立てていた企業は、時期の見直しを迫られる可能性がある。日本でバナナを扱う商社や小売にとっても、仕入れの費用が下がる時期は見通せない。</p><p>フィリピンは欧州連合（EU）との自由貿易協定の最終回の交渉を12月初めに終え、2027年1〜3月の署名を期待している。批准などを経て発効すれば、品目によっては日本製品の優位が薄れる可能性がある。年明けの協議で、自動車の扱いがどこまで具体的になるかが焦点となる。</p>",
+      "dataFigure": "222億ドル",
+      "dataLabel": "2025年の日本とフィリピンの貿易額",
+      "dataSource": "ビジネスワールド、2026年12月23日",
+      "sources": [
+        {
+          "name": "BusinessWorld",
+          "title": "JPEPA review to resume next year after missing year-end deadline",
+          "url": "https://bworldonline.com/economy/2026/12/23/803218/jpepa-review-to-resume-next-year-after-missing-year-end-deadline/",
+          "date": "2026-12-23"
+        },
+        {
+          "name": "BusinessWorld",
+          "title": "PHL hoping to finish JPEPA review this year",
+          "url": "https://bworldonline.com/economy/2026/11/29/797363/phl-hoping-to-finish-jpepa-review-this-year/",
+          "date": "2026-11-29"
+        },
+        {
+          "name": "BusinessMirror",
+          "title": "PHL reclaims tag of world’s second top banana exporter",
+          "url": "https://businessmirror.com.ph/2026/09/26/phl-reclaims-tag-of-worlds-second-top-banana-exporter/",
+          "date": "2026-09-26"
+        },
+        {
+          "name": "The Manila Times",
+          "title": "PH wants zero tariffs on banana exports to Japan",
+          "url": "https://www.manilatimes.net/2026/09/08/business/top-business/ph-wants-zero-tariffs-on-banana-exports-to-japan/2419900",
+          "date": "2026-09-08"
+        }
+      ],
+      "seoTitle": "日比EPAの見直し、2027年へ持ち越し",
+      "seoDescription": "フィリピンの貿易産業相は日比経済連携協定の見直しが年内にまとまらず、2027年に協議を続けると示した。バナナと日本車の関税が焦点。経緯と日系企業への影響を解説。",
+      "tags": [
+        "フィリピン",
+        "日比経済連携協定",
+        "JPEPA",
+        "バナナ",
+        "自動車関税",
+        "貿易産業省"
+      ],
+      "publishAt": "2026-12-24T21:20:00+09:00",
+      "chart": {
+        "bars": [
+          {
+            "label": "対日輸出",
+            "value": 115.7,
+            "display": "115.7億ドル"
+          },
+          {
+            "label": "対日輸入",
+            "value": 106.3,
+            "display": "106.3億ドル"
+          }
+        ]
+      },
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/philippines-japan-jpepa-review-misses-2026-deadline-banana-car-tariffs.png"
+    },
+    {
+      "slug": "thailand-cross-border-e-commerce-import-duty-up-to-30-percent-january-2027",
+      "language": "ja",
+      "title": "タイ、越境ECの小口輸入品に最大30%の関税 2027年1月1日から品目別の税率に",
+      "country": "タイ",
+      "category": "消費・小売",
+      "articleType": "news",
+      "lead": "タイで2027年1月1日から、越境ECなどの小口輸入品にかかる関税が品目ごとの税率に切り替わり、上限は30%となる。地元の経済紙によると、財務省が12月17日に官報で新しい基準を公示した。中国などから部品や商品を小口で取り寄せる企業では、仕入れの費用が増える可能性がある。",
+      "summaryHtml": "<ul><li>対象は国際急送便、EC用の免税区域から国内に出す商品、国際郵便の3つである。</li><li>これまでの減免をやめ、関税率表に沿って課税する。上限は30%である。</li><li>11月の報道では、かばんは20%から30%に、通信機器・部品は0%から30%に上がる。</li><li>税関局は、小口荷物の関税収入が付加価値税を除き年48億バーツ（約228億円）から約111億バーツ（約527億円）に増えると見込む。</li></ul>",
+      "bodyHtml": "<h3>税率はどう変わるか</h3><p>タイは2026年1月から、少額の輸入品にも関税と付加価値税を課してきた。今回はさらに、小口の荷物に認めてきた関税の減免をやめる。11月の閣議承認の際にターンセタキット紙が伝えた例では、プラスチック製品が10%から30%（タイPBSワールドは現行を19%と報道）、模造の宝飾品が0%から30%、眼鏡・サングラスが5%から30%になる。衣類は30%のまま変わらない。</p><p>コンテナ船などを使う通常の通関は、新しい基準の対象外である。自由貿易協定（FTA）の優遇税率の条件も変わらない。ターンセタキットによると、この見直しは通常の輸入の仕組みとの整合性を高めるものである。</p><h3>狙いは過少申告の防止と中小企業の保護</h3><p>タイPBSワールドによると、小口の輸入は年約2億4,000万個に上る。数が多く検査が追いつかないうえ、価格を低く申告する例もあることが見直しの背景にある。安い輸入品との競争にさらされる国内の中小企業を守る狙いもある。</p><p>物価への影響は限られるとみられている。商務省の通商政策戦略事務所は、対象となる品目が消費者物価指数の構成に占める割合は0.70%にとどまると説明する。</p><h3>日系企業への影響と見通し</h3><p>影響が出やすいのは、補修用の部品や販促品、試作の材料を急送便で取り寄せている企業である。1月以降に届く荷物について、関税分類番号ごとの税率を確かめ、まとめて通常の貨物で輸入し、FTAの優遇税率を使う方が安いかを比べておきたい。</p><p>タイ国内に在庫を持つ日系の小売やメーカーには、海外から直接届く安い商品との価格差が縮まる利点もある。導入の直後は通関の現場が混み合い、荷物の到着が遅れることも考えられる。税率の適用が品目ごとに円滑に進むかが、最初の焦点となる。</p>",
+      "dataFigure": "30%",
+      "dataLabel": "小口輸入品にかかる関税の上限",
+      "dataSource": "ターンセタキット、2026年12月24日",
+      "sources": [
+        {
+          "name": "ฐานเศรษฐกิจ（ターンセタキット）",
+          "title": "ภาษีนำเข้าสินค้าออนไลน์ใหม่เริ่ม 1 ม.ค. 2570 เช็ก 3 เรื่องก่อนสั่งอะไหล่จีน",
+          "url": "https://www.thansettakij.com/social-biz/676540",
+          "date": "2026-12-24"
+        },
+        {
+          "name": "Thai PBS World",
+          "title": "Online shoppers face import duties up to 30% from January",
+          "url": "https://www.thaipbsworld.com/economy/572594",
+          "date": "2026-11-12"
+        },
+        {
+          "name": "ฐานเศรษฐกิจ（ターンセタキット）",
+          "title": "คลังลุยเก็บอากรสินค้าออนไลน์ สูงสุด 30% เริ่มปี 70 เปิดลิสต์ของโดนขึ้นภาษี",
+          "url": "https://www.thansettakij.com/economy/673419",
+          "date": "2026-11-10"
+        }
+      ],
+      "seoTitle": "タイ、越境ECの小口輸入に最大30%関税",
+      "seoDescription": "タイは2027年1月1日から越境ECなどの小口輸入品に品目別の関税を課す。上限は30%。対象、税率の例、通常の貨物との違いと、部品や商品を取り寄せる日系企業への影響を解説。",
+      "tags": [
+        "タイ",
+        "越境EC",
+        "関税",
+        "税関",
+        "付加価値税",
+        "小口輸入"
+      ],
+      "publishAt": "2026-12-24T21:10:00+09:00",
+      "chart": {
+        "bars": [
+          {
+            "label": "現行",
+            "value": 48,
+            "display": "48億バーツ"
+          },
+          {
+            "label": "新基準",
+            "value": 111,
+            "display": "111億バーツ"
+          }
+        ]
+      },
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/thailand-cross-border-e-commerce-import-duty-up-to-30-percent-january-2027.png"
+    },
+    {
+      "slug": "malaysia-electricity-afa-fuel-adjustment-four-segments-january-2027",
+      "language": "ja",
+      "title": "マレーシア半島部の電気料金、燃料費調整を4区分に 2027年1月から家庭に安い電源を優先",
+      "country": "マレーシア",
+      "category": "経済",
+      "articleType": "news",
+      "lead": "マレーシア政府は12月24日、半島部の電気料金に反映する燃料費調整を、2027年1月1日から需要家の区分ごとに変えると発表した。家庭には費用の低い電源を優先して割り当て、家庭以外は区分ごとの発電費用を反映する。半島部に工場を持つ日系企業の電力費にも影響しうる。",
+      "summaryHtml": "<ul><li>見直すのは、毎月の燃料費の変動を料金に映す自動燃料費調整（AFA）である。</li><li>需要家は、家庭、低圧の非家庭、中圧・高圧の非家庭、超高圧の非家庭の4つに分ける。</li><li>家庭には低コストの電源を優先して割り当てる。家庭向けの保護の基準と追加策は決定済みで、詳細は近く公表する。</li><li>企業向けの調整額が上がるか下がるかは、発表では示されていない。</li></ul>",
+      "bodyHtml": "<h3>一律の調整から区分ごとへ</h3><p>エネルギー移行・水変革省（PETRA）の声明をザ・スターなどが伝えた。燃料費は発電にかかった費用に基づき、毎月4つの区分に配分する。家庭以外の3区分の調整額には、それぞれに割り当てた発電費用が反映される。</p><p>同省は、産業の競争力や投資環境、供給の安定、費用の決め方の透明性も考慮したと説明する。もっとも、安い電源を家庭に優先して回せば、残る区分には相対的に費用の高い電源が割り当てられる可能性があるとみられる。発表は企業向けの調整額が上がるか下がるかを示していないが、負担増の可能性は意識しておきたい。</p><h3>足元の調整額は高い水準</h3><p>自動車情報サイトのポールタンによると、12月の調整額は1キロワット時当たり3.79セン（約1.5円）の上乗せで、2025年7月の制度開始以来2番目に高い。最高は2026年8月の3.80センだった。11月は3.60センである。</p><p>12月は本来、7.45センの上乗せが必要だった。基金などから補い、需要家の負担を4億100万リンギ（約156億円）に抑えた結果が3.79センである。基金による穴埋めがいつまで続くかも、企業の負担を左右する。</p><h3>日系企業への影響と見通し</h3><p>影響の大きさは、受電する電圧の区分で変わる。電機や半導体、化学など電力を多く使う工場は、自社が中圧・高圧と超高圧のどちらに当たるかを確かめ、毎月の調整額の変動を見込んで予算を組むのが無難である。商業施設や小規模な事業所も、低圧で受電していれば低圧の区分、中圧以上ならその上の区分となる。</p><p>政府は、規制機関のエネルギー委員会や電力会社テナガ・ナショナル（TNB）とともに段階的に説明を進める。まず注目されるのは、1月分の調整額が区分ごとにどれだけ開くかである。差が大きければ、自家用の太陽光発電や省エネ設備への投資を急ぐ動きにつながるとみられる。</p>",
+      "dataFigure": "4区分",
+      "dataLabel": "2027年1月からの燃料費調整の需要家区分",
+      "dataSource": "PETRAの声明（ザ・スター、2026年12月24日）",
+      "sources": [
+        {
+          "name": "The Star",
+          "title": "New AFA mechanism on Jan 1 to lower power cost for domestic users, says ministry",
+          "url": "https://www.thestar.com.my/news/nation/2026/12/24/new-afa-mechanism-on-jan-1-to-lower-power-cost-for-domestic-users-says-ministry",
+          "date": "2026-12-24"
+        },
+        {
+          "name": "DagangNews",
+          "title": "Kerajaan tambah baik mekanisme AFA, perkukuh perlindungan rakyat dan industri - PETRA",
+          "url": "https://www.dagangnews.com/article/terkini/kerajaan-tambah-baik-mekanisme-afa-perkukuh-perlindungan-rakyat-dan-industri-petra-79891",
+          "date": "2026-12-24"
+        },
+        {
+          "name": "paultan.org",
+          "title": "TNB bill AFA rate December 2026 set at +3.79 sen/kWh",
+          "url": "https://paultan.org/2026/12/02/tnb-bill-afa-rate-december-2026-set-at-3-79-sen-kwh/",
+          "date": "2026-12-02"
+        }
+      ],
+      "seoTitle": "マレーシア電気料金、燃料費調整を4区分に",
+      "seoDescription": "マレーシア政府は2027年1月から半島部の電気料金の燃料費調整を4区分に分け、家庭に安い電源を優先する。足元の調整額の水準と、日系工場の電力費への影響を解説。",
+      "tags": [
+        "マレーシア",
+        "電気料金",
+        "AFA",
+        "PETRA",
+        "テナガ・ナショナル",
+        "製造業"
+      ],
+      "publishAt": "2026-12-24T21:00:00+09:00",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/malaysia-electricity-afa-fuel-adjustment-four-segments-january-2027.png"
+    },
+    {
+      "slug": "singapore-nhg-health-synapxe-crm-unauthorised-access-1-1-million-people",
+      "language": "ja",
+      "title": "シンガポール公的医療のNHGヘルス、顧客管理システムに不正アクセス 約110万人の情報",
+      "country": "シンガポール",
+      "category": "IT・スタートアップ",
+      "articleType": "news",
+      "lead": "シンガポールの公的医療グループ、NHGヘルスは12月24日、顧客管理システムに不正アクセスがあり、約110万人の個人情報に触れられたと発表した。氏名やNRIC番号などが含まれる。診療記録は別のシステムにあり、アクセスされていないとしている。外部のサービスとの接続が弱点になりうることを示す事案である。",
+      "summaryHtml": "<ul><li>NHGヘルス（NHG Health）と、医療分野のITを担うシナプス（Synapxe）が共同声明で明らかにした。</li><li>対象は氏名、連絡先、NRIC番号、年齢、慢性疾患の管理用コードである。</li><li>診療記録、クレジットカード情報、銀行情報にはアクセスされていないとしている。</li><li>12月22日の点検で異常を検知した。過去の記録を調べた初期の分析では、不正アクセスは8月と9月に計3回あった。</li></ul>",
+      "bodyHtml": "<h3>顧客満足度調査の仕組みが入り口に</h3><p>両者の声明によると、初期の分析では、不正アクセスは8月と9月に計3回あった。顧客満足度の調査に使う外部事業者のサービスに関連する弱点が関わっていたとみられる。一時的な認証に使う鍵が悪用され、正規の利用と見分けにくかった。詳しい原因と手口は調査中である。オン・イエクン（Ong Ye Kung）保健相は、侵入はインターネットに面した意見収集アプリを経由したと説明した。</p><p>約110万人分の情報があった問題のシステムは、住民や患者との事務的なやりとりに使うもので、外部のクラウド上にある。NHGヘルスとシナプスは該当するアカウントを無効にし、顧客向けのアンケートの受け付けを止めた。サイバーセキュリティ庁と個人情報保護委員会（PDPC）に報告し、警察にも届け出ている。</p><h3>持ち出しの証拠は見つかっていない</h3><p>オン保健相はフェイスブックへの投稿で謝罪したうえで、データの改ざんやダウンロード、持ち出しの証拠は今のところなく、身代金の要求もないと説明した。シングヘルス（SingHealth）など、ほかの2つの公的医療グループの同種のシステムでは、初期の調査で同様の侵害は見つかっていない。</p><p>サイバーセキュリティ庁は前日の23日に、国のサイバー脅威の警戒水準を引き上げたばかりである。PDPCも同じ日に、個人データの保護を怠る組織への取り締まりを強めると表明した。データを預かる組織への視線は厳しくなっている。</p><h3>日系企業への影響と見通し</h3><p>今回の事案で注目されるのは、本体のシステムではなく、周辺の調査アプリとの接続が弱点になったとみられる点である。日系企業でも、顧客アンケートや予約、メール配信の外部サービスを顧客データベースにつないでいる場合がある。使っていない接続を止め、認証用の鍵の有効期限と利用の記録を確かめることが、すぐにできる対策となる。</p><p>現地の従業員や家族がNHGヘルスの医療機関を利用していれば、なりすましの電話やメールにも注意がいる。心当たりのない連絡は、公式サイトに載っている連絡先で確かめたい。保健相は、当初は来月の国会で方針を説明する予定だったが、事案が先に起きたとし、今後も質問に答えて計画を示すとしている。外部サービスの管理についてどこまで踏み込んだ対策を示すかが焦点となる。</p>",
+      "dataFigure": "約110万人",
+      "dataLabel": "不正アクセスの対象となった人数",
+      "dataSource": "NHGヘルスとシナプスの共同声明（CNA、2026年12月24日）",
+      "sources": [
+        {
+          "name": "CNA",
+          "title": "Personal data of about 1.1 million people accessed in NHG Health cyber breach",
+          "url": "https://www.channelnewsasia.com/singapore/nhg-cybersecurity-incident-personal-data-synpaxe-6735791",
+          "date": "2026-12-24"
+        },
+        {
+          "name": "AsiaOne",
+          "title": "About 1.1m people affected in NHG Health customer system cyber breach",
+          "url": "https://www.asiaone.com/singapore/nhg-data-breach",
+          "date": "2026-12-24"
+        },
+        {
+          "name": "Yahoo News Singapore（The Straits Times 配信）",
+          "title": "Personal info of 1.1m people accessed in cyberbreach of NHG Health's customer management system",
+          "url": "https://sg.news.yahoo.com/personal-1-1m-people-accessed-074145140.html",
+          "date": "2026-12-24"
+        }
+      ],
+      "seoTitle": "NHGヘルスに不正アクセス、約110万人",
+      "seoDescription": "シンガポールの公的医療グループNHGヘルスの顧客管理システムに不正アクセスがあり、約110万人の個人情報が対象となった。経緯と政府の説明、企業が確認すべき点を解説。",
+      "tags": [
+        "シンガポール",
+        "NHGヘルス",
+        "シナプス",
+        "サイバーセキュリティ",
+        "個人情報",
+        "PDPC"
+      ],
+      "publishAt": "2026-12-24T20:50:00+09:00",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/singapore-nhg-health-synapxe-crm-unauthorised-access-1-1-million-people.png"
+    },
+    {
+      "slug": "indonesia-komdigi-mobile-data-rollover-optional-no-extra-fee",
+      "language": "ja",
+      "title": "インドネシア、携帯データ残量保護の追加料金は不可と再表明 繰り越しは義務とせず",
+      "country": "インドネシア",
+      "category": "IT・スタートアップ",
+      "articleType": "news",
+      "lead": "インドネシアの通信デジタル省は12月22日、使い切れなかった携帯データ量の保護を理由に、通信会社が追加料金を取ることはできないと改めて説明した。翌月などへの繰り越しは選択肢の一つとし、全プランには義務付けない。通信各社の料金設計と、現地で回線を契約する企業の費用に関わる。",
+      "summaryHtml": "<ul><li>通信デジタル省のデニ・セティアワン（Denny Setiawan）局長が、残ったデータ量の扱いに関する方針を説明した。</li><li>残量を保護するための追加料金は認めない。隠れた値上げがないかも確かめる。</li><li>全プランを繰り越し型にすると料金が上がるおそれがあるとして、一律の義務にはしない。</li><li>9月の報告では、繰り越し型はXLスマートが92プラン、インドサットが23プラン、テルコムセルが19プランだった。</li></ul>",
+      "bodyHtml": "<h3>発端は憲法裁判所の判決</h3><p>インドネシアの携帯電話は、決まったデータ量を期限付きで買う形が広く使われている。期限までに使い切れなかった分が消えることが問題となり、憲法裁判所が残量の保護を求める判断を示した。通信デジタル省はこれを受けて8月末に各社へ通達を出し、守っている状況を報告するよう求めた。</p><p>同省は10月、各社の報告を踏まえ、期限が近いと知らせるだけでは判決が求める保護には足りないと指摘していた。同じ月には、繰り越し以外の方法も認めるが追加料金は取れないとの考えも示しており、今回はこの線引きを改めて確認した形だ。</p><h3>3社の対応には差</h3><p>CNBCインドネシアが10月に伝えた同省の集計では、報告のあったプランに占める繰り越し型は、XLスマート（XLSMART）が101のうち92だった。インドサット（Indosat）は94のうち23、テルコムセル（Telkomsel）は95のうち19にとどまる。これは9月の報告に基づく数字で、同省は12月、その後に繰り越し型の種類が増えたと説明した。</p><p>同省は12月の説明で、XLスマートには、繰り越し型でない一部のプランに付く追加の利用期間がいつ始まり、いつ終わるかを明確にするよう求めた。インドサットには購入前の情報をより詳しく分かりやすくすること、テルコムセルには一部のプランで起きている技術的な不具合への対応を求めた。スアラ・ドットコムによると、同省は毎月評価し、監視を年末まで続ける。</p><h3>日系企業への影響と見通し</h3><p>現地法人が営業担当者や配送の運転手に携帯回線を持たせている場合、余ったデータを翌月に回せるプランに替えれば、追加購入を減らせる可能性がある。繰り越しには期限前の更新などの条件が付く場合があるため、契約の際は繰り越しの有無、条件、利用期限を確かめておきたい。</p><p>一方、繰り越しが広がれば通信会社の追加販売は減りうる。追加料金が禁じられるなか、各社が基本料金やデータ量の見直しで補おうとする動きも考えられる。監視を続けるとした年末を過ぎた後、同省が基準をさらに細かく定めるかが注目される。</p>",
+      "dataFigure": "92プラン",
+      "dataLabel": "繰り越し型プランの数（9月の報告、XLスマート。IOHはインドサット）",
+      "dataSource": "CNBCインドネシア、2026年10月5日・12月22日",
+      "sources": [
+        {
+          "name": "Suara.com",
+          "title": "Sisa Kuota Internet Hangus? Komdigi Evaluasi Operator Seluler dan Larang Pungutan Tambahan",
+          "url": "https://www.suara.com/tekno/2026/12/22/190022/sisa-kuota-internet-hangus-komdigi-evaluasi-operator-seluler-dan-larang-pungutan-tambahan",
+          "date": "2026-12-22"
+        },
+        {
+          "name": "CNBC Indonesia",
+          "title": "Aturan Kuota Internet Tak Boleh Hangus, Komdigi: Tidak Harus Rollover",
+          "url": "https://www.cnbcindonesia.com/tech/20261222163636-37-796425/aturan-kuota-internet-tak-boleh-hangus-komdigi-tidak-harus-rollover",
+          "date": "2026-12-22"
+        },
+        {
+          "name": "CNBC Indonesia",
+          "title": "Kuota Internet Dilarang Hangus, Begini Paket Rollover Terbaru Opsel",
+          "url": "https://www.cnbcindonesia.com/tech/20261222155153-37-796406/kuota-internet-dilarang-hangus-begini-paket-rollover-terbaru-opsel",
+          "date": "2026-12-22"
+        },
+        {
+          "name": "CNBC Indonesia",
+          "title": "Kuota Internet Dilarang Hangus, Komdigi Sebut Operator Masih Langgar",
+          "url": "https://www.cnbcindonesia.com/tech/20261005121857-37-773342/kuota-internet-dilarang-hangus-komdigi-sebut-operator-masih-langgar",
+          "date": "2026-10-05"
+        },
+        {
+          "name": "Harian Jogja",
+          "title": "Komdigi Tegaskan Tak Semua Paket Internet Wajib Rollover",
+          "url": "https://news.harianjogja.com/r-1273627/komdigi-tegaskan-tak-semua-paket-internet-wajib-rollover",
+          "date": "2026-10-03"
+        }
+      ],
+      "seoTitle": "携帯データ残量の保護、追加料金は不可",
+      "seoDescription": "インドネシアの通信デジタル省は、携帯データの残量保護に追加料金を課すことを認めないと改めて説明した。繰り越しは全プランの義務とはしない。通信3社の対応状況と企業への影響を解説。",
+      "tags": [
+        "インドネシア",
+        "通信デジタル省",
+        "テルコムセル",
+        "インドサット",
+        "XLスマート",
+        "携帯料金"
+      ],
+      "publishAt": "2026-12-24T20:40:00+09:00",
+      "chart": {
+        "bars": [
+          {
+            "label": "XL",
+            "value": 92,
+            "display": "92プラン"
+          },
+          {
+            "label": "IOH",
+            "value": 23,
+            "display": "23プラン"
+          },
+          {
+            "label": "テルコム",
+            "value": 19,
+            "display": "19プラン"
+          }
+        ]
+      },
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/indonesia-komdigi-mobile-data-rollover-optional-no-extra-fee.png"
+    },
     {
       "slug": "indonesia-den-member-gradual-subsidized-fuel-increase-2027-pertalite-1000-2000",
       "language": "ja",
@@ -39127,523 +39826,6 @@
       "publishAt": "2026-11-25T07:30:00+09:00",
       "language": "ja",
       "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/philippines-maharlika-investment-corp-new-ceo-ignacio-succeeds-consing.png"
-    },
-    {
-      "slug": "vietnam-hanoi-cptpp-commission-11th-nov-27-eu-asean-dialogue",
-      "title": "ハノイでCPTPP会合、27日に第11回委員会 EU・ASEANとの対話も開催",
-      "country": "ベトナム",
-      "category": "貿易・物流",
-      "articleType": "news",
-      "lead": "ベトナムは11月23〜27日、議長国としてハノイでCPTPPの高級実務者会合と閣僚級の会合を続けて開く。26日にEUおよびASEANとの対話とビジネス・フォーラムがあり、27日に第11回委員会が開かれる。日本を含む加盟国の通商政策の動きとして注目される。",
-      "summaryHtml": "<ul><li>ベトナム商工省によると、CPTPPの会合群は11月23〜27日にハノイで開かれる。23〜25日は第5回高級実務者会合（SOM5）である。</li><li>26日にCPTPP・EU閣僚対話（現地時間8時30分〜）、CPTPP・ASEAN対話（11時〜）、CPTPP・ASEAN・EUビジネス・フォーラム（15時30分〜）が予定されている。</li><li>27日の第11回CPTPP委員会は9時から12時まで。15時から閣僚の記者会見がある。</li><li>ベトナムは2026年の議長国で、テーマは『共通のビジョン、共通の行動』である。</li></ul>",
-      "bodyHtml": "<h3>5日間の日程</h3><p>ベトナム通信社系のVietnamPlus（11月23日付）は、商工省の外国市場開発・多国間通商局の情報として、ハノイでの会合の日程を伝えた。23〜25日は第5回高級実務者会合（SOM5）である。26日は、CPTPP・EU貿易投資閣僚対話が現地時間8時30分から10時、CPTPP・ASEAN対話が11時から13時、CPTPP・ASEAN・EUビジネス・フォーラムが15時30分から17時30分に開かれる。27日は第11回CPTPP委員会が9時から12時まで、閣僚の記者会見が15時から15時45分まで行われる。報道は、出席する閣僚や議長の名前、個別の議題を挙げていない。</p><p>CPTPPは加盟12か国の協定で、2018年3月8日に署名され、ベトナムでは2019年1月14日に発効した。ベトナムは2026年の議長国で、会合のテーマを『共通のビジョン、共通の行動』としている。報道によれば、2025年に始めたEUやASEANとの連携の枠組みを土台に、政策対話から企業に成果が届く具体的な行動への移行を目指す。6月26日の第10回委員会では、コスタリカの加入交渉の実質的な妥結が宣言され、拡大・実施・協力に関する声明と、エネルギー安全保障に関する声明の2本が採択された。</p><h3>ビジネス・フォーラムの暫定日程</h3><p>26日のフォーラムは、ハノイ市内のフェアモント・ホテルで開かれ、商工省が主催する。暫定日程（PDF）によると、参加は約250人を見込む。商工相の基調講演のあと、企業経営者の提言、閣僚と経営者の対話、『ハノイ・ビジネス提言2026』の発表と続く。旗艦となる官民連携の事例を3〜5件紹介し、閉会で『ハノイ・ビジネス行動パッケージ2026』を発表する予定である。同資料は、これらの提言が政府間で交渉した成果ではなく、CPTPPに義務を生じさせないと明記している。日程は暫定で、講演者の名前は示されていない。</p><h3>背景と注目点</h3><p>商工省の2025年12月15日付の記事によれば、CPTPPとASEANの初の貿易投資対話は2025年11月20日にメルボルンで開かれた。ASEAN加盟国のうちCPTPP加盟はブルネイ、マレーシア、シンガポール、ベトナムの4か国で、加入を希望する4か国にはフィリピンとインドネシアが含まれ、2026年に必要に応じて加入手続きを始めるとされていた。2025年の第9回委員会の出席国には日本も含まれていた。</p><p>今回の会合で、加入手続きの具体的な進展が示されるかは、現時点の報道からは分からない。ASEANに進出する日系企業にとっては、EUやASEANとのサプライチェーン連携が話題になるため、27日の委員会後に出る閣僚声明や記者会見の内容が注目される。</p>",
-      "dataFigure": "12か国",
-      "dataLabel": "CPTPPの加盟国数（2026年はベトナムが議長国）",
-      "dataSource": "VietnamPlus（ベトナム通信社）、2026年11月23日",
-      "sources": [
-        {
-          "name": "VietnamPlus",
-          "title": "Vietnam stages November 23-27 run of CPTPP gatherings",
-          "url": "https://en.vietnamplus.vn/vietnam-stages-november-23-27-run-of-cptpp-gatherings-post355975.vnp",
-          "date": "2026-11-23"
-        },
-        {
-          "name": "trungtamwto.vn（暫定日程PDF）",
-          "title": "CPTPP-ASEAN-EU Business Forum 2026 tentative agenda",
-          "url": "https://trungtamwto.vn/download/24542/for-business-2026.10.30-tentative-agenda-cptpp-asean-eu-business-forum-final.pdf",
-          "date": "2026-10-30"
-        },
-        {
-          "name": "ベトナム商工省（VNTR）",
-          "title": "CPTPP – ASEAN: Building Bridges for Economic and Trade Cooperation",
-          "url": "https://vntr.moit.gov.vn/news/cptpp-asean-building-bridges-for-economic-and-trade-cooperation-strengthening-confidence-amid-global-uncertainty",
-          "date": "2025-12-15"
-        }
-      ],
-      "seoTitle": "ハノイでCPTPP会合 27日に第11回委員会",
-      "seoDescription": "ベトナムが議長国としてハノイで11月23〜27日にCPTPP会合を開催。26日にEU・ASEANとの対話とビジネス・フォーラム、27日に第11回委員会を開く。",
-      "tags": [
-        "CPTPP",
-        "ベトナム商工省",
-        "ハノイ",
-        "EU",
-        "ASEAN",
-        "コスタリカ",
-        "ビジネス・フォーラム"
-      ],
-      "publishAt": "2026-11-24T20:00:00+09:00",
-      "language": "ja",
-      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/vietnam-hanoi-cptpp-commission-11th-nov-27-eu-asean-dialogue.png"
-    },
-    {
-      "slug": "singapore-china-mas-rmb-facility-corporate-liquidity-collateral-jcbc-22",
-      "title": "シンガポールと中国、人民元融資枠を二分し担保を拡大 MASが新施策を発表",
-      "country": "シンガポール",
-      "category": "金融・市場",
-      "articleType": "news",
-      "lead": "シンガポール通貨庁（MAS）は11月23日、中国との金融協力の新施策を発表した。中国人民銀行との通貨スワップを裏づけとする人民元ファシリティを法人向けと流動性向けに分け、担保も広げる。第22回合同協議会（JCBC）の成果の一つで、人民元取引の拠点としての機能強化とみられる。",
-      "summaryHtml": "<ul><li>MASは中国人民銀行（PBC）との通貨スワップを裏づけとする『MAS人民元ファシリティ』を、法人向けと流動性向けの二つに分けると発表した。</li><li>法人向けは第三国との貿易金融、運転資金、設備投資に使え、期間は1・3・6か月。流動性向けは人民元の補完的な調達手段を従来どおり提供する。</li><li>担保はシンガポール・ドルの現金に加え、シンガポール国債とMAS債を受け入れる。中国国債の受け入れも検討する。</li><li>決済網の連携、証券・ETF、銀行・保険の規制協力でも新たな取り組みを示した。金額は示されていない。</li></ul>",
-      "bodyHtml": "<h3>人民元ファシリティを二分、担保も拡大</h3><p>MASの発表（11月23日付）によると、MASとPBC（中国人民銀行）は、両者の通貨スワップを裏づけとする『MAS人民元ファシリティ』を強化し、二つに分ける。一つは法人向けの『人民元コーポレート・ファシリティ』で、人民元建ての貿易と資金調達を支える。対象の金融機関は、第三国との貿易金融、運転資金、設備投資など、より広い用途で利用でき、グループ内の資金融通にも使える。期間は1か月、3か月、6か月から選べる。もう一つの『人民元流動性ファシリティ』は、対象の金融機関にシンガポール市場での人民元の補完的な調達手段を提供し、オフショア人民元市場の安定を支える。</p><p>担保について、MASは両ファシリティで、シンガポール・ドルの現金に加え、シンガポール国債（SGS）とMAS債を受け入れる。MASとPBCは、中国国債（CGB）を担保に認めることも検討している。発表には融資枠の総額や適用開始日が書かれていない。</p><h3>従来制度との比較</h3><p>MASの同ファシリティのページ（2019年3月更新）は、貿易目的の期間を3か月（更改可）、市場安定目的を1週間または1か月と記している。新しい法人向けの期間に6か月が加わる点と、用途に運転資金や設備投資が明記された点が違いとして読み取れる。ただしこのページは2019年の更新で、その後の運用変更を反映していない可能性があり、新旧の差の全体像は、MASの運用細則の公表を待つ必要がある。2025年12月の第21回JCBC（重慶）に合わせたMASの発表は、DBS銀行を第2の人民元決済銀行に指定するなどの施策を示したが、このファシリティには触れていなかった。</p><h3>決済・市場・規制でも連携</h3><p>発表は、このほかの取り組みも並べた。MASとPBCは、少額送金向けの即時決済システム（ファスト・ペイメント）の連携を検討する。MASと中国証券監督管理委員会（CSRC）は、双方の市場での上場と資金調達を支え、シンガポール取引所（SGX）と上海・深圳の両取引所による新たな指数とETFも後押しする。MASと国家金融監督管理総局は、銀行・保険の監督で定期的な意見交換と研修を進める。</p><p>民間の動きとして、DBS銀行は人民元決済銀行としての決済サービスを始めた。中国銀行（BOC）シンガポール支店はMASのプライマリー・ディーラーに加わった。BOCとDBSは、中国本土の人民元建て債券の取引・保管で顧客の受け入れを始めた。SGXと中国外貨取引センター（CFETS）はパンダ債の上場で協力する。中国工商銀行（ICBC）シンガポール支店とCGSインターナショナル証券は、『一帯一路』債券指数連動のETFをSGXに上場した。MASのチー・ホンタット副会長（国家開発相）は、市場の接続で目に見える進展があったとの認識を示した。</p><h3>日系企業への含み</h3><p>シンガポールで中国向けの貿易や投資を手がける日系企業や日系銀行にとって、人民元の調達先と担保の選択肢が増える可能性がある。ただし利用できるのは対象の金融機関に限られ、具体的な条件はまだ示されていない。中国国債の担保受け入れが実現するかも含め、運用細則と開始時期が注目される。</p>",
-      "dataFigure": "6か月",
-      "dataLabel": "新設の法人向け人民元ファシリティの最長期間（1・3・6か月）",
-      "dataSource": "シンガポール通貨庁（MAS）、2026年11月23日",
-      "sources": [
-        {
-          "name": "シンガポール通貨庁（MAS）",
-          "title": "Singapore and China Strengthen Financial Cooperation with New RMB Initiatives",
-          "url": "https://www.mas.gov.sg/news/media-releases/2026/singapore-and-china-strengthen-financial-cooperation-with-new-rmb-initiatives",
-          "date": "2026-11-23"
-        },
-        {
-          "name": "シンガポール通貨庁（MAS）",
-          "title": "Singapore and China Deepen Financial Cooperation through New RMB and Capital Market Initiatives",
-          "url": "https://www.mas.gov.sg/news/media-releases/2025/singapore-and-china-deepen-financial-cooperation-through-new-rmb-and-capital-market-initiatives",
-          "date": "2025-12-15"
-        },
-        {
-          "name": "シンガポール通貨庁（MAS）",
-          "title": "MAS RMB Facility",
-          "url": "https://www.mas.gov.sg/monetary-policy/liquidity-facilities/mas-rmb-facility",
-          "date": "2019-03-15"
-        }
-      ],
-      "seoTitle": "MAS、中国との人民元ファシリティを二分し担保拡大",
-      "seoDescription": "シンガポール通貨庁が11月23日、中国人民銀行との人民元ファシリティを法人向けと流動性向けに分け、国債やMAS債も担保に加えると発表。決済網の連携も検討する。",
-      "tags": [
-        "シンガポール通貨庁",
-        "MAS",
-        "中国人民銀行",
-        "人民元",
-        "JCBC",
-        "SGX",
-        "DBS",
-        "パンダ債"
-      ],
-      "publishAt": "2026-11-24T19:30:00+09:00",
-      "language": "ja",
-      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/singapore-china-mas-rmb-facility-corporate-liquidity-collateral-jcbc-22.png"
-    },
-    {
-      "slug": "indonesia-smbc-indonesia-btpn-go-private-delisting-trading-halt",
-      "title": "インドネシアのSMBC、上場廃止と非公開化を計画 株式売買は23日から停止",
-      "country": "インドネシア",
-      "category": "企業・産業",
-      "articleType": "news",
-      "lead": "インドネシアの上場銀行、バンクSMBCインドネシア（旧BTPN）が、非公開化と全株式の上場廃止を計画していると当局と取引所に届け出た。取引所は23日から同社株の売買を全市場で停止した。詳細は30日に開示される予定で、少数株主の扱いが焦点となる。",
-      "summaryHtml": "<ul><li>PT Bank SMBC Indonesia Tbk（旧BTPN）は、非公開化と全株式の上場廃止を臨時株主総会（RUPSLB）に諮る計画を、金融サービス庁（OJK）とインドネシア証券取引所（IDX）に届け出た。</li><li>IDXは11月23日の取引前から、同社株の売買を全市場で一時停止した。再開時期は取引所の追加発表待ちである。</li><li>会社は、手順や事業・財務への影響を、30日に予定するRUPSLBの公告と併せて開示するとしている。買い取り価格などは現時点で示されていない。</li><li>Infobankは、KSEIデータとして三井住友銀行の持ち株比率が91.05%と伝えた。高株式集中（HSC）委員会の調査では集中度は99.779%である。</li></ul>",
-      "bodyHtml": "<h3>届け出の内容と売買停止</h3><p>CNBCインドネシア（11月22日付）によると、PT Bank SMBC Indonesia Tbk（バンクSMBCインドネシア、旧PT Bank BTPN Tbk。以下SMBCインドネシア）は、上場会社から非公開会社へ地位を変える『ゴー・プライベート』と、全株式のIDX上場廃止について、臨時株主総会（RUPSLB）を開く計画をOJKとIDXに届け出た。Kontan（11月23日付）は、IDXの決定が、同社の11月20日付の書簡（番号S.102/CCS/XI/2026）による企業行動の開示を理由に挙げていると報じた。これを受け、IDXは23日の取引前から、同社株（BTPN）の売買を全市場で一時停止した。再開は取引所の追加発表による。</p><p>会社は、手順や、事業、法務、財務、事業継続への影響を、30日に予定するRUPSLBの公告と併せて開示すると説明している（CNBCインドネシア）。当面の報道には、少数株主から株式を買い取る場合の価格や方法、総会の開催日は含まれていない。CNBCインドネシアの見出しは総会が月末に開かれると読めるが、本文が示す30日は総会そのものではなく公告の予定日であり、開催日は確認できていない。会社は、手続きの間は関連規則を遵守するとしている。</p><h3>株主構成と少数株主の扱い</h3><p>金融専門誌Infobank（11月24日付）は、インドネシア中央証券保管機関（KSEI）のデータとして、持ち株比率を次のように伝えた。三井住友銀行（Sumitomo Mitsui Banking Corporation）が91.05%、UBS AG Londonが3.76%、Barclays Capital SecuritiesとCitigroup Global Marketsがそれぞれ1.88%、BCAが1.03%である。同誌は、IDXがすでに同社を高株式集中（HSC）区分に置いており、HSC委員会の調査による集中度は99.779%で、浮動株と流動性が極めて限られていると述べている。区分に置かれた時期は記事に示されていない。</p><p>少数株主への影響について、同誌は銀行ウォッチャーのパウル・スタリヨノ（Paul Sutaryono）氏の見方を紹介した。同氏は、発行体は要件を満たせば非公開化を選べるが、少数株主が資本市場で売却できなくなる点が主なリスクだと指摘した。OJKは要件が満たされなければ却下できる一方、恣意的には動けないとも述べた。同誌の見出しは『OJKは拒否すべきだ』だが、この主張は同誌の内部討論に参加した匿名の人物のもので、銀行の透明性や公衆による監督の観点から前例になると懸念する内容である。SMBCインドネシア、OJK、IDXのコメントは、今回確認した3本の報道には含まれていない。なお、非公開化の可否はOJKなどの審査や総会の議決を経て決まるもので、現時点で決まった事項はない。</p><h3>日系企業・投資家への含み</h3><p>日系の金融機関が約9割を持つ上場銀行が、実現すれば市場から退く。SMBCインドネシアの取引先である日系企業にとっては、直ちに業務が変わるとの発表はなく、影響は今後の開示を待つ必要がある。情報開示の頻度や形式が変わる可能性はあるが、現時点では推測の域を出ない。今後は、30日の開示で示される条件、OJKの審査、少数株主への対応が焦点になるとみられる。</p>",
-      "dataFigure": "91.05%",
-      "dataLabel": "三井住友銀行のSMBCインドネシア持ち株比率（KSEIデータ）",
-      "dataSource": "KSEIデータ（Infobank報道）、2026年11月24日",
-      "chart": {
-        "bars": [
-          {
-            "label": "三井住友",
-            "value": 91.05,
-            "display": "91.05%"
-          },
-          {
-            "label": "UBS",
-            "value": 3.76,
-            "display": "3.76%"
-          },
-          {
-            "label": "バークレイズ",
-            "value": 1.88,
-            "display": "1.88%"
-          },
-          {
-            "label": "シティ",
-            "value": 1.88,
-            "display": "1.88%"
-          },
-          {
-            "label": "BCA",
-            "value": 1.03,
-            "display": "1.03%"
-          }
-        ]
-      },
-      "sources": [
-        {
-          "name": "CNBCインドネシア",
-          "title": "SMBC Mau Go Private & Delisting, Gelar RUPSLB Akhir November",
-          "url": "https://www.cnbcindonesia.com/market/20261122101307-17-787268/smbc-mau-go-private-delisting-gelar-rupslb-akhir-november",
-          "date": "2026-11-22"
-        },
-        {
-          "name": "Kontan",
-          "title": "BEI Suspensi Saham BTPN, SMBC Indonesia Berencana Go Private",
-          "url": "https://investasi.kontan.co.id/news/bei-suspensi-saham-btpn-smbc-indonesia-berencana-go-private",
-          "date": "2026-11-23"
-        },
-        {
-          "name": "Infobank",
-          "title": "OJK Harus Menolak Rencana Go Private SMBC Indonesia",
-          "url": "https://infobanknews.com/ojk-harus-menolak-rencana-go-private-smbc-indonesia",
-          "date": "2026-11-24"
-        }
-      ],
-      "seoTitle": "SMBCインドネシア、非公開化と上場廃止を計画",
-      "seoDescription": "バンクSMBCインドネシア（旧BTPN）が非公開化と全株式の上場廃止を計画し、IDXは23日から売買を停止。三井住友銀行の持ち株比率は91.05%、詳細は30日に開示予定。",
-      "tags": [
-        "SMBCインドネシア",
-        "BTPN",
-        "三井住友銀行",
-        "ゴー・プライベート",
-        "上場廃止",
-        "インドネシア証券取引所",
-        "OJK"
-      ],
-      "publishAt": "2026-11-24T19:00:00+09:00",
-      "language": "ja",
-      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/indonesia-smbc-indonesia-btpn-go-private-delisting-trading-halt.png"
-    },
-    {
-      "slug": "malaysia-klci-nov-23-2026-close-1549-05-down-0-47-percent-utilities-tech-rebound",
-      "title": "マレーシアKLCI、23日は0.47%安の1,549.05 ハイテク株は反発も公益株が重し",
-      "country": "マレーシア",
-      "category": "金融・市場",
-      "articleType": "news",
-      "lead": "マレーシア株式市場の主要指数FBM KLCIは11月23日、前週末比7.46ポイント（0.47%）安の1,549.05で取引を終えた。朝方は世界的なハイテク・AI関連株の売りが地域に波及して下げたが、ハイテク株は戻した。一方、電力のテナガ・ナショナルなど公益株が指数を押し下げた。",
-      "summaryHtml": "<ul><li>FBM KLCIの終値は1,549.05で、前週末（1,556.51）から7.46ポイント（0.47%）下げた。寄り付きは1,547.44、日中の安値は1,544.96、高値は1,555.25だった。</li><li>値下がりは849銘柄、値上がりは293銘柄。売買代金は28.1億リンギット（約1,090億円）で、前週末の29.9億リンギットより減った。</li><li>公益株が重しで、テナガ・ナショナルは22セン安の12.46リンギット、YTLパワー・インターナショナルは4セン安の3.91リンギットだった。</li><li>ハイテクのマレーシアン・パシフィック・インダストリーズは1.44リンギット高の35.20リンギットと上昇した。</li><li>ラクテン・トレードのアナリストは、この日の戻りは「地合いの改善というより主に技術的な動き」との見方を示した。</li></ul>",
-      "bodyHtml": "<h3>朝方に下落、ハイテク株は戻す</h3><p>マレーシア通信（ベルナマ）が配信し、マレーメール紙が伝えたところによると、11月23日のFBM KLCIは前週末の1,556.51から9.07ポイント安の1,547.44で寄り付いた。午前9時10分時点では9.60ポイント安の1,546.91で、世界的なハイテク・AI関連株の売りが地域の市場に波及していた。日中の安値は1,544.96、高値は1,555.25で、終値は1,549.05と、朝方の水準からはやや戻した。</p><p>引けでは、値下がり849銘柄に対し値上がりは293銘柄、変わらずは457銘柄だった。売買高は31.1億株、売買代金は28.1億リンギット（約1,090億円、1リンギット＝約38.8円）で、前週末の36.4億株、29.9億リンギットを下回った。ほかの指数では、FBM ACEが121.99ポイント安の4,696.82、FBMエマスが75.41ポイント安の11,416.45だった。業種別では、プランテーション指数が120.72ポイント下げた。金融サービス指数は7.49ポイントの小幅安だった。</p><h3>銘柄の動き：公益株が下げ、ハイテク株は買い戻し</h3><p>指数への影響が大きかったのは公益株である。テナガ・ナショナルは22セン安の12.46リンギット、YTLパワー・インターナショナルは4セン安の3.91リンギット、YTLコーポレーションは9セン安の1.61リンギットだった。一方、メイバンクは2セン高の9.89リンギット、CIMBは1セン高の7.05リンギット、プレス・メタル・アルミニウムは3セン高の6.30リンギットだった。値上がり率の大きい銘柄では、半導体関連のマレーシアン・パシフィック・インダストリーズが1.44リンギット高の35.20リンギットとなった。同社は朝方の取引では28セン安の33.48リンギットまで下げており、午後に切り返した形である。主板のハイテク株の売買高は2.74億株だった。</p><h3>市場の見方と日系投資家への含み</h3><p>ラクテン・トレードの株式調査担当副社長トン・パック・レン氏は、この日のハイテク株の反発について、地合いの改善というより主に技術的な動きだったとみている。朝方の時点では、押し目買いは地域全体の売りのなかで進んでいないと述べ、世界の市場が落ち着くまで指数はもみ合いが続くとの見方を示していた。引け後の評価では、米連邦準備制度理事会（FRB）の金融政策の見通しや世界のハイテク企業の先行きを背景に、値動きの大きい展開は続くと予想している。持続的な回復には、より強い買いの参加が必要だという。</p><p>KLCIは11月21日に1,556.51で週を終え、11月6日比で3.7%安となっていた。この日の動きはその延長線上にある。ハイテク・AI関連株の動きが地域全体の相場を左右する局面では、現地の日系企業にとっても株価動向が取引先の資金調達環境を見る参考になるとみられる。ただし、1日の動きから今後の方向を判断するのは難しく、世界のAI関連株の動向と米金融政策が引き続き焦点となる。</p>",
-      "dataFigure": "1,549.05",
-      "dataLabel": "11月23日のFBM KLCI終値（前週末比0.47%安）",
-      "dataSource": "ブルサ・マレーシアの取引、ベルナマ通信（マレーメール配信）、2026年11月23日",
-      "sources": [
-        {
-          "name": "マレーメール（ベルナマ通信配信）",
-          "title": "Tech stocks rebound, but utilities drag Bursa Malaysia into negative territory",
-          "url": "https://www.malaymail.com/news/money/2026/11/23/tech-stocks-rebound-but-utilities-drag-bursa-malaysia-into-negative-territory/244460",
-          "date": "2026-11-23"
-        },
-        {
-          "name": "マレーメール（ベルナマ通信配信）",
-          "title": "Bursa Malaysia opens lower as global tech and AI sell-off hits regional markets",
-          "url": "https://www.malaymail.com/news/money/2026/11/23/bursa-malaysia-opens-lower-as-global-tech-and-ai-sell-off-hits-regional-markets/244376",
-          "date": "2026-11-23"
-        }
-      ],
-      "seoTitle": "マレーシアKLCI、23日は0.47%安の1,549.05で終了",
-      "seoDescription": "マレーシアのFBM KLCIは11月23日、前週末比0.47%安の1,549.05で終了。ハイテク株は反発したがテナガなど公益株が重しとなった。売買代金は28.1億リンギット。",
-      "tags": [
-        "マレーシア",
-        "FBM KLCI",
-        "ブルサ・マレーシア",
-        "テナガ・ナショナル",
-        "YTLパワー",
-        "ラクテン・トレード",
-        "ハイテク株"
-      ],
-      "publishAt": "2026-11-24T16:30:00+09:00",
-      "language": "ja",
-      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/malaysia-klci-nov-23-2026-close-1549-05-down-0-47-percent-utilities-tech-rebound.png"
-    },
-    {
-      "slug": "indonesia-3-million-homes-2-013-434-units-tapera-restructuring",
-      "title": "インドネシアの300万戸住宅計画、累計201万戸に 住宅貯蓄機関は再編へ",
-      "country": "インドネシア",
-      "category": "不動産・インフラ",
-      "articleType": "news",
-      "lead": "インドネシアのマルアラル・シライト住宅・居住区相は11月23日、国会の立法審議会で、300万戸住宅計画の実績が2025年から11月15日までに201万3,434戸に達したと報告した。同日、住宅貯蓄公社（BPタペラ）を住宅法案のなかで再編する政府案も示された。",
-      "summaryHtml": "<ul><li>住宅・居住区省によると、300万戸住宅計画の累計実績は2025年から2026年11月15日までで201万3,434戸。新築が118万8,871戸、居住に適さない住宅の改修が82万4,563戸である。</li><li>内訳は2025年が85万2,410戸、2026年（11月15日まで）が116万1,024戸。</li><li>大臣は、2026年末までに約130万戸になるとの見通しを示した。これは大臣の推計で、確定値ではない。</li><li>政府は、強制貯蓄の枠組みを担ってきたBPタペラを、住宅・居住区法案の中で全国的な住宅基金の運用機関へ再編する案を示した。</li><li>タペラ法の強制貯蓄は10年間実施されておらず、憲法裁判所の判断を受けて任意貯蓄への変更も検討される。</li></ul>",
-      "bodyHtml": "<h3>実績は201万戸、2026年は116万戸</h3><p>CNBCインドネシア（11月23日付）によると、マルアラル・シライト（Maruarar Sirait、通称アラ）住宅・居住区相は同日、国会立法審議会（Baleg）との会議で、300万戸住宅計画の進捗を報告した。2025年から2026年11月15日までの累計は201万3,434戸である。内訳は、新築が118万8,871戸、居住に適さない住宅（RTLH）の改修が82万4,563戸である。</p><p>年別では、2025年が85万2,410戸（新築63万6,967戸、改修21万5,443戸）、2026年の11月15日までが116万1,024戸（新築55万1,904戸、改修60万9,120戸）である。2026年は、改修の件数が新築を上回る。大臣は、年末までに約130万戸が完成するとの見方を示したが、これは強く推測するという趣旨の推計で、確定値ではない。計画名にある300万戸に対しては、改修を含む数字である点に注意が要る。</p><h3>タペラ再編案：強制貯蓄から基金運用機関へ</h3><p>同じ会議で、BPタペラ（住宅貯蓄管理公社）のヘル・プディオ・ヌグロホ委員は、住宅・居住区法案のなかで同公社を再編する政府案を説明した。BPタペラは、全国的な住宅基金の運用機関になり、資金源を多様にするという。2016年の法律4号（タペラ法）が定める強制貯蓄は、最低賃金を上回る労働者の加入を義務づけるが、同委員は、この枠組みが10年間実施されていないと述べた。給付の対象は低所得層に限られるとの課題も挙げた。</p><p>省の担当局長は、憲法裁判所の判断（96号と198号）を受け、法案では貯蓄を契約に基づく性格のものとして設計し、貯蓄の位置づけを見直すと説明した。ヘル委員は、国家予算は所得が低い下位4割の層に集中し、それ以外は任意の貯蓄や預託金、提携資金、企業の社会貢献資金などで賄う考えを示した。また省側は、計画、用地の確保、資金調達を一体で扱うことを期待している。立法審議会のボブ・ハサン委員長は、法案をオムニバス法の手法で作るべきだと述べた。法案の成立時期は、元記事では示されていない。</p><h3>日系企業への含み</h3><p>住宅の建設と改修は、建材、設備、住宅ローンなどの需要を左右する。2026年は改修が新築を上回る点は、日系の建材・住設メーカーが商機を見る際の目安になるとみられる。一方、タペラの枠組みが強制から任意に変わると、住宅金融に流れる資金の量や性格が変わる可能性がある。ただし、法案の中身と成立時期は未定で、今後の国会審議の行方が注目される。</p>",
-      "dataFigure": "201万戸",
-      "dataLabel": "300万戸住宅計画の累計実績（2025年〜2026年11月15日、改修含む）",
-      "dataSource": "住宅・居住区省の国会立法審議会への報告、CNBCインドネシア、2026年11月23日",
-      "chart": {
-        "bars": [
-          {
-            "label": "2025年",
-            "value": 85.2,
-            "display": "85.2万戸"
-          },
-          {
-            "label": "2026年",
-            "value": 116.1,
-            "display": "116.1万戸"
-          },
-          {
-            "label": "累計",
-            "value": 201.3,
-            "display": "201.3万戸"
-          }
-        ]
-      },
-      "sources": [
-        {
-          "name": "CNBCインドネシア",
-          "title": "Menteri Ara Pede Program 3 Juta Rumah Tembus 1,3 Juta Unit di 2026",
-          "url": "https://www.cnbcindonesia.com/news/20261123205731-4-787786/menteri-ara-pede-program-3-juta-rumah-tembus-13-juta-unit-di-2026",
-          "date": "2026-11-23"
-        },
-        {
-          "name": "CNBCインドネシア",
-          "title": "BP Tapera Bakal Dirombak, Gabung di RUU Perumahan-Kawasan Permukiman",
-          "url": "https://www.cnbcindonesia.com/news/20261123205200-4-787785/bp-tapera-bakal-dirombak-gabung-di-ruu-perumahan-kawasan-permukiman",
-          "date": "2026-11-23"
-        }
-      ],
-      "seoTitle": "インドネシア300万戸住宅計画、累計201万戸に",
-      "seoDescription": "インドネシア住宅・居住区相は国会で300万戸住宅計画の累計実績が201万3,434戸と報告。住宅貯蓄公社BPタペラを住宅法案の中で再編する政府案も示された。",
-      "tags": [
-        "インドネシア",
-        "300万戸住宅",
-        "マルアラル・シライト",
-        "BPタペラ",
-        "住宅・居住区省",
-        "住宅法案",
-        "国会立法審議会"
-      ],
-      "publishAt": "2026-11-24T16:00:00+09:00",
-      "language": "ja",
-      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/indonesia-3-million-homes-2-013-434-units-tapera-restructuring.png"
-    },
-    {
-      "slug": "thailand-anutin-eight-carmakers-toyota-isuzu-mitsubishi-byd-ev-excise-35-percent",
-      "title": "タイ首相、日中の自動車8社と会談 輸入EVの物品税は2027年1月から35%",
-      "country": "タイ",
-      "category": "企業・産業",
-      "articleType": "news",
-      "lead": "タイのアヌティン首相は11月23日、トヨタ、いすゞ、三菱自動車、BYDなど日中の自動車8社・グループの幹部と首相府で会談した。エクニティ副首相兼財務相は、各社がタイを生産・輸出拠点として使い続ける意向を示したと述べた。輸入EVの物品税35%は2027年1月1日に始まる。",
-      "summaryHtml": "<ul><li>アヌティン首相は11月23日、首相府で8社・グループの幹部約20人と会談した。トヨタ、いすゞ、三菱自動車、BYD、グレートウォール・モーターなどが出席した。</li><li>エクニティ副首相兼財務相は、日中の自動車メーカーがタイを生産・輸出拠点として使うと確認したと述べた。</li><li>輸入の電気自動車（BEV）とレンジエクステンダーEV（REEV）への物品税は、2027年1月1日から35%になる。閣議了承済みの措置で、国内生産を促す狙いである。</li><li>首相は内燃機関、ハイブリッド、EVなど複数の技術を支える方針を示し、現地調達の引き上げと技術移転を求めた。</li><li>メーカー側は投資促進、公平な扱い、充電設備の拡充を要望した。財務相は運輸相とエネルギー相と協議するとした。</li></ul>",
-      "bodyHtml": "<h3>首相は複数の技術を支える方針</h3><p>ネーション紙（11月23日付）によると、アヌティン・チャーンウィーラクン首相（内相兼務）は同日、首相府のパクディ・ボディン棟で自動車業界の幹部と会談した。出席したのは8社・グループの約20人で、トヨタ・モーター・アジア（タイランド）、トヨタ・モーター・タイランド、いすゞ・モーターズ（タイランド）、トライペット・いすゞ・セールス、三菱自動車（タイランド）、BYDオート（タイランド）、リーバー・グループ（Rever Group）、グレートウォール・モーター（タイランド、GWMタイランド）である。</p><p>首相は、同国が世界で11番目、アジアで5番目、ASEANで最大の自動車生産拠点であり、業界は約75万人の熟練労働者を雇っていると述べた。政府は、内燃機関車、ハイブリッド車（HEV）、プラグインハイブリッド車（PHEV）、REEV、BEVのすべてを視野に入れる複数経路の戦略をとるという。単一の技術がすべての市場や消費者の需要を満たすことはないとの認識である。そのうえで首相は、現地調達の拡大、技術移転、人材育成への投資を各社に求めた。輸入車の物品税の見直し、投資審査の迅速化策タイランド・ファストパス、許認可の簡素化も挙げた。E20ガソホールやB20バイオディーゼルの利用拡大も呼びかけた。原油輸入の削減と、サトウキビ、キャッサバ、アブラヤシの農家の利益につながるとの説明である。</p><h3>財務相：各社は拠点としての利用を確認</h3><p>同じ日、エクニティ・ニティタンプラパート副首相兼財務相は、自動車各社の幹部との協議後に記者団へ説明した。ネーション紙が伝えた内容では、トヨタ、いすゞ、三菱自動車、BYD、MG、グレートウォール・モーターが、タイを生産拠点として投資を続けると確認した。なお、同紙の2本の記事で企業名は食い違う。財務相の記事にはMGが挙がるが、首相会談の出席者一覧にはMGの名がない。</p><p>焦点の物品税は、閣議で承認済みの措置で、輸入のBEVとREEVにかかる税率を2027年1月1日から35%に引き上げる。物品税は関税とは別の税で、国内生産を促すのが目的とされる。中国メーカーのうち、タイに工場を持つ各社は同国を輸出拠点として使う計画で、タイ企業を供給網に取り込んでいるという。一方で、メーカー側は、投資優遇の維持、公平な扱い、EV充電設備の拡充を求めた。財務相は、充電設備の増設を運輸相とエネルギー相と協議する意向である。具体的な設置数や予算は示されていない。</p><h3>日系企業にとっての意味</h3><p>首相が現地調達と技術移転を明確に求めたことで、タイの部品メーカーを含む日系サプライヤーには、調達構造の見直しや新たな取引機会が生じる可能性がある。日系3社（トヨタ、いすゞ、三菱自）は、ハイブリッド車や内燃機関車を含む複数技術を支える方針に沿うとみられる。他方、BEVとREEVの輸入に対する35%の物品税は、完成車を輸入して販売する戦略に影響する。2027年1月の実施までに各社がタイ国内の生産計画をどう示すかが注目される。充電設備の拡充策は具体策が示されておらず、今後の協議の内容を見極める必要がある。</p>",
-      "dataFigure": "35%",
-      "dataLabel": "2027年1月から輸入BEV・REEVにかかる物品税率",
-      "dataSource": "エクニティ副首相兼財務相の発言、ネーション紙、2026年11月23日",
-      "sources": [
-        {
-          "name": "ネーション（The Nation）",
-          "title": "Japanese and Chinese carmakers reaffirm investment in Thailand",
-          "url": "https://www.nationthailand.com/business/automobile/40073821",
-          "date": "2026-11-23"
-        },
-        {
-          "name": "ネーション（The Nation）",
-          "title": "Anutin backs all car technologies in talks with eight firms",
-          "url": "https://www.nationthailand.com/business/automobile/40073816",
-          "date": "2026-11-23"
-        }
-      ],
-      "seoTitle": "タイ首相が日中自動車8社と会談、輸入EV物品税は35%",
-      "seoDescription": "タイのアヌティン首相は11月23日、トヨタやBYDなど日中の自動車8社・グループと会談。財務相は各社が拠点として投資を続けると説明。輸入EVの物品税35%は2027年1月から。",
-      "tags": [
-        "タイ",
-        "アヌティン首相",
-        "エクニティ財務相",
-        "トヨタ",
-        "いすゞ",
-        "三菱自動車",
-        "BYD",
-        "物品税",
-        "EV"
-      ],
-      "publishAt": "2026-11-24T15:30:00+09:00",
-      "language": "ja",
-      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/thailand-anutin-eight-carmakers-toyota-isuzu-mitsubishi-byd-ev-excise-35-percent.png"
-    },
-    {
-      "slug": "vietnam-north-south-high-speed-rail-tv02-systra-consortium-vnd10-trillion",
-      "title": "ベトナム南北高速鉄道、調査・基本設計に仏韓越8社連合 落札額は約630億円",
-      "country": "ベトナム",
-      "category": "不動産・インフラ",
-      "articleType": "news",
-      "lead": "ベトナム南北高速鉄道の事業化調査と基本設計を担う「TV-02」パッケージの選定結果が11月22日に公表された。フランスのシストラ（SYSTRA）が率いる仏韓越8社の連合が、10兆2,430億ドン超（約630億円）で落札した。応札はこの連合だけだった。",
-      "summaryHtml": "<ul><li>TV-02は測量、事業化調査報告書、全体技術設計、入札書類の作成を対象とする。国際入札で、応札した連合は1つだけだった。</li><li>落札額は10兆2,430億ドン超（約630億円）で、予定価格の10兆7,820億ドン超（約660億円）を下回る。履行期間は30か月である。</li><li>連合はシストラ（仏）が主導し、韓国の3社とベトナムの4社が加わる計8社。日本企業は含まれない。</li><li>路線は全長約1,541km、ハノイのゴックホイ駅からホーチミン市のトゥーティエム駅まで。概算の総投資額は約673.4億ドル（約10.8兆円）である。</li><li>投資主体のタンロン・プロジェクト管理委員会が契約交渉に入る。選定結果の承認だけでは契約は発効しない。</li></ul>",
-      "bodyHtml": "<h3>落札の中身：応札は1連合、8社の顔ぶれ</h3><p>VnEconomy（11月23日付）によると、建設省傘下のタンロン・プロジェクト管理委員会（Thang Long Project Management Board）が、南北高速鉄道の事業化調査と基本設計を担うコンサルティング・パッケージ「TV-02」の選定結果を11月22日に公表した。対象は、測量、事業化調査報告書、全体技術設計（FEED）、そして次の段階の入札書類の作成である。入札は国際競争の方式だったが、応札したのは単一の連合だった。ベトナム投資レビュー（VIR）は11月10日付で、応札が1連合にとどまったと伝えていた。</p><p>連合を率いるのはフランスのシストラ（SYSTRA）である。韓国からはサンボ・エンジニアリング（Sambo Engineering）、ユーシン・エンジニアリング（Yooshin Engineering Corporation）、韓国鉄道公社（Korea National Railway、KNR）が、ベトナムからは交通設計コンサルタント（TEDI）、同南部会社（TEDI SOUTH）、交通投資建設コンサルタント（TRICC）、ホアンロン建設コンサルタント（HOANG LONG）が参加する。落札額は10兆2,430億ドン超で、予定価格の10兆7,820億ドン超を下回った。1ドン＝約0.0062円で換算すると、落札額は約630億円、予定価格は約660億円にあたる。なお、VnEconomyが米ドルで併記する額（約3.75億ドル）とVIRが示す予定価格（4.312億ドル）は、換算レートが異なるとみられ、円換算は同一のレートで行った。</p><h3>工程と今後の節目</h3><p>履行期間は30か月である。VnEconomyによれば、契約発効から12か月以内に中間の事業化調査報告書を出す必要があり、その時点で路線を確定し、駅や橋、トンネルの位置を明確にする。契約発効の約15〜18か月後には、先行して実施できる構成事業を研究し、提案する。用地取得のための境界杭は、中間報告書の承認から3か月以内に地方に引き渡す計画で、承認の時期は2027年10〜12月期と見込まれている。ゴックホイとトゥーティエムの優先2駅については、2027年末か2028年初めという時期が示されたが、元記事の記述は簡潔で、何を指す期限かは確認できなかった。</p><p>契約はこれから交渉を経て結ばれる。VIRは、建設省が2026年末の契約署名を見込み、事業全体は2026年末に着工して2035年のおおむね完成をめざすと伝えている。ただし、選定結果の承認は契約の発効を意味しない。TEDIのファム・フー・ソン会長は、国内の設計会社が同パッケージで相当量の業務を担うと説明した。ハノイ〜クアンニン高速鉄道やベンタイン〜カンゾー線の経験を挙げたという。VnEconomyは、効果は実際の業務範囲しだいだとの見方を添えている。</p><h3>日系企業にとっての意味</h3><p>VIRによると、2026年5月の説明会には日本、中国、ドイツ、台湾、フランス、スペインなどの80社超が参加した。それでも応札は仏韓越の1連合にとどまり、落札連合に日本企業は入っていない。路線の確定後は、駅・土木・軌道・信号・車両などの本体工事の発注が続く。総投資額は約673.4億ドル（約10.8兆円）に上るため、日系の商社や建設会社、鉄道関連メーカーがどの段階で参画できるかが注目される。ただし、本体工事の発注方式や時期は、現時点の出典からは分からない。中間報告で路線と駅の位置がどこまで固まるかが、次の判断材料になるとみられる。</p>",
-      "dataFigure": "10.24兆ドン",
-      "dataLabel": "南北高速鉄道TV-02の落札額（約630億円）",
-      "dataSource": "タンロン・プロジェクト管理委員会の選定結果、VnEconomy、2026年11月23日",
-      "chart": {
-        "bars": [
-          {
-            "label": "予定価格",
-            "value": 10.782,
-            "display": "10.78兆ドン"
-          },
-          {
-            "label": "落札額",
-            "value": 10.243,
-            "display": "10.24兆ドン"
-          }
-        ]
-      },
-      "sources": [
-        {
-          "name": "VnEconomy",
-          "title": "Vietnam-South Korea-France consortium wins North-South high-speed railway feasibility study and basic design contract",
-          "url": "https://en.vneconomy.vn/vietnam-south-korea-france-consortium-wins-north-south-high-speed-railway-feasibility-study-and-basic-design-contract.htm",
-          "date": "2026-11-23"
-        },
-        {
-          "name": "ベトナム投資レビュー（VIR）",
-          "title": "Single consortium bids for North-South high-speed railway feasibility study",
-          "url": "https://vir.com.vn/single-consortium-bids-for-north-south-high-speed-railway-feasibility-study-164828.html",
-          "date": "2026-11-10"
-        }
-      ],
-      "seoTitle": "ベトナム南北高速鉄道、調査・設計は仏韓越連合が落札",
-      "seoDescription": "ベトナム南北高速鉄道の事業化調査・基本設計パッケージTV-02は、シストラ率いる仏韓越8社連合が10兆2,430億ドン超（約630億円）で落札。応札は1連合のみ。",
-      "tags": [
-        "ベトナム",
-        "南北高速鉄道",
-        "シストラ",
-        "SYSTRA",
-        "タンロン・プロジェクト管理委員会",
-        "TEDI",
-        "事業化調査",
-        "建設省"
-      ],
-      "publishAt": "2026-11-24T15:00:00+09:00",
-      "language": "ja",
-      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/vietnam-north-south-high-speed-rail-tv02-systra-consortium-vnd10-trillion.png"
-    },
-    {
-      "slug": "indonesia-nataru-2026-air-passengers-5-19-million-fare-stimulus-vat",
-      "title": "インドネシア、年末年始の航空旅客は519万人の見通し 国内線は11〜12%値下がりへ",
-      "country": "インドネシア",
-      "category": "観光・航空",
-      "articleType": "news",
-      "lead": "インドネシア運輸省の調査機関は、2026年末から2027年始にかけての航空旅客を519万人と推計した。政府は12月22日〜1月10日の搭乗分で、国内線エコノミーの付加価値税（11%）を肩代わりするなどして、運賃を11〜12%下げる方針である。",
-      "summaryHtml": "<ul><li>運輸省の運輸政策庁（BKT）の調査では、年末年始（Nataru）の航空旅客は519万人で、遠出が見込まれる1億2,778万人の4.06%にあたる。</li><li>スカルノ・ハッタ空港の出発は82万4,760人で航空旅客の15.9%、到着は約108万人で20.81%を占める見通しである。</li><li>財務大臣令2026年77号に基づき、12月22日〜1月10日搭乗の国内線エコノミーは、付加価値税11%を政府が負担し、空港旅客サービス料も50%割り引く。運賃は11〜12%下がる見込みである。</li><li>定期旅客機は549機で、稼働可能は352機。国内線の運航には最低259機が要る。</li></ul>",
-      "bodyHtml": "<h3>航空旅客は519万人、ジャカルタに集中</h3><p>CNBCインドネシア（11月18日付）によると、運輸省の運輸政策庁（Badan Kebijakan Transportasi、BKT）が行った調査で、2026/2027年の年末年始（インドネシア語でNataru、クリスマスと新年の休暇）の航空旅客は519万人と推計された。同調査が見込む、遠出をする国民1億2,778万人の4.06%にあたる。調査の実施時期や手法は記事に書かれていない。</p><p>空港別では、スカルノ・ハッタ（ジャカルタ）の出発が82万4,760人で、航空旅客全体の15.9%を占める。次いでマカッサルのスルタン・ハサヌディン空港が28万8,440人、メダンのクアラナム空港が27万1,740人、バリクパパンのスピンガン空港が26万5,170人、パレンバンのスルタン・マフムッド・バダルディン2世空港が23万2,500人である。到着では、スカルノ・ハッタが約108万人（20.81%）で最多となり、スラバヤのジュアンダ空港が47万5,760人で続く。陸海空の全手段では、ピークの12月24日に2,095万人が出発すると見込まれている。</p><h3>機材の制約と運賃対策</h3><p>運輸省は12月18日から1月5日までの19日間、航空輸送の統合対策本部を置く。定期・国際線を合わせた提供座席は781万席である。ただし機材には制約がある。11月2日時点で、定期旅客機は549機あるが、稼働できるのは352機にとどまる。国内線の運航には最低259機（ジェット237機、プロペラ22機）が必要とされる。航空総局長のルクマン・F・ライサ（Lukman F. Laisa）氏は、航空会社にピークと帰省ラッシュの路線で増便するよう促し、早めの予約を呼びかけた。</p><p>運賃対策は、財務大臣令2026年77号に基づく。国内線の定期エコノミーでは付加価値税（PPN）の11%を政府が負担する。加えて、民間や地方政府が運営する空港では空港旅客サービス料（PJP2U、PJP4U）を50%割り引き、運輸省傘下の空港ではPNBP（非課税国家収入）を50%減らす。同記事は、これらで運賃が11〜12%下がる見込みと伝えている。ただし路線ごとに下げ幅は一様でない。対象は12月22日〜1月10日の搭乗で、航空券の販売は10月20日に始まっている。10月5日の報道では、この措置は国内線エコノミーの旅客370万人を対象とする政府計画だった。</p><h3>日系企業への含み</h3><p>年末年始にインドネシア国内で出張や帰省、旅行の移動が集中するため、ジャカルタ発着の便を使う日系企業の駐在員や出張者にとっては、早めの座席確保が実務上の課題になるとみられる。運賃が下がる分、需要がさらに押し上げられる可能性もあり、稼働機材の状況が遅延や欠航につながらないかが注目される。割引の下げ幅が路線ごとにどう表れるかは、販売が進む12月以降の運賃で確かめる必要がある。</p>",
-      "dataFigure": "519万人",
-      "dataLabel": "年末年始（2026/2027年）の航空旅客の推計",
-      "dataSource": "運輸省運輸政策庁（BKT）の調査、CNBCインドネシア、2026年11月18日",
-      "chart": {
-        "bars": [
-          {
-            "label": "ジャカルタ",
-            "value": 82.5,
-            "display": "82.5万"
-          },
-          {
-            "label": "マカッサル",
-            "value": 28.8,
-            "display": "28.8万"
-          },
-          {
-            "label": "メダン",
-            "value": 27.2,
-            "display": "27.2万"
-          },
-          {
-            "label": "バリクパパン",
-            "value": 26.5,
-            "display": "26.5万"
-          },
-          {
-            "label": "パレンバン",
-            "value": 23.3,
-            "display": "23.3万"
-          }
-        ]
-      },
-      "sources": [
-        {
-          "name": "CNBCインドネシア",
-          "title": "5,19 Juta Orang Naik Pesawat Saat Nataru: 1,08 Juta Serbu Jabodetabek",
-          "url": "https://www.cnbcindonesia.com/news/20261118111449-4-786211/519-juta-orang-naik-pesawat-saat-nataru-108-juta-serbu-jabodetabek",
-          "date": "2026-11-18"
-        },
-        {
-          "name": "CNBCインドネシア",
-          "title": "Pemerintah Siapkan Stimulus Tiket Pesawat di Nataru 2026/2027",
-          "url": "https://www.cnbcindonesia.com/news/20261005053940-4-773199/pemerintah-siapkan-stimulus-tiket-pesawat-di-nataru-2026-2027",
-          "date": "2026-10-05"
-        }
-      ],
-      "seoTitle": "インドネシア年末年始の航空旅客519万人、運賃11〜12%減",
-      "seoDescription": "インドネシア運輸省の調査で年末年始の航空旅客は519万人。12月22日〜1月10日搭乗の国内線エコノミーは付加価値税の政府負担などで運賃が11〜12%下がる見込み。",
-      "tags": [
-        "インドネシア",
-        "年末年始",
-        "Nataru",
-        "運輸省",
-        "付加価値税",
-        "スカルノ・ハッタ空港",
-        "国内線"
-      ],
-      "publishAt": "2026-11-24T12:30:00+09:00",
-      "language": "ja",
-      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/indonesia-nataru-2026-air-passengers-5-19-million-fare-stimulus-vat.png"
-    },
-    {
-      "slug": "thailand-foreign-arrivals-27-44-million-nov-21-2026-down-4-62-percent",
-      "title": "タイの外国人客、21日までに2,744万人で4.62%減 年間目標まで残り約406万人",
-      "country": "タイ",
-      "category": "観光・航空",
-      "articleType": "news",
-      "lead": "ネーション紙によると、2026年1月1日から11月21日までの外国人旅行者は2,744万3,320人で、前年同期比4.62%減だった。政府は年間目標を3,150万人に引き上げており、達成には残り約40日で約406万人が必要になる。",
-      "summaryHtml": "<ul><li>1月1日〜11月21日の外国人旅行者は2,744万3,320人で、前年同期より4.62%少ない。11月14日までの累計は2,676万人で、減少率は4.66%だった。</li><li>11月15〜21日の1週間の旅行者は67万9,062人で、前週比2.34%増だった。欧米など長距離市場が4.85%増、近隣の短距離市場が0.35%増である。</li><li>国別では、マレーシアが前週比14.43%減、中国が5.97%減、インドが3.40%増、米国が9.51%増だった。</li><li>2026年の外国人客の目標は3,150万人で、従来の3,120万人から30万人引き上げられた。2025年の実績は3,297万人である。</li><li>政府系のタイ国政府観光庁（TAT）は、11〜12月で約600万人を見込んでいる。</li></ul>",
-      "bodyHtml": "<h3>累計は前年比4.62%減、前週は長距離客がけん引</h3><p>ネーション紙（11月23日付）によると、1月1日から11月21日までの外国人旅行者は2,744万3,320人で、前年同期比4.62%減だった（11月22日集計）。ザ・タイガー紙が報じた11月14日までの累計（2,676万人、4.66%減）と比べると、減少率はわずかに縮んだ。11月15〜21日の1週間は67万9,062人（1日平均9万7,009人）で、前週比2.34%増だった。長距離市場は30万8,287人（4.85%増）、短距離市場は37万775人（0.35%増）である。</p><p>国別の累計では、中国が444万6,252人、マレーシアが345万2,195人、インドが206万7,866人、ロシアが156万8,077人、韓国が100万1,297人だった。週間の動きは国によって分かれた。マレーシアは6万7,331人で前週比14.43%減となり、スラサック観光スポーツ相（Surasak Phancharoenworakul）は南部の洪水への懸念を理由に挙げた。中国は6万1,190人で5.97%減で、11〜12月の航空座席の減少が背景とされる。インドは5万4,208人で3.40%増、米国は3万2,592人で9.51%増だった。</p><h3>年間目標3,150万人までの距離</h3><p>政府は11月18日付の報道で、2026年の外国人客の目標を3,150万人とした。従来の3,120万人から30万人の引き上げである。2025年の実績は3,297万人で、目標どおりでも約4.5%の減少になる。また、TAT長官のタパニー・キアットパイブーン（Thapanee Kiatphaibool）氏は、11月15日の時点で2026年の見込みを3,124万人としており、目標にはやや届かない水準だった。</p><p>筆者の計算では、累計2,744万人から目標の3,150万人までは約406万人が必要で、11月22日から12月31日の40日間で割ると1日あたり約10.1万人となる。直近の週の1日平均9万7,009人より約4%高い水準である。TATは11〜12月で約600万人（月平均約300万人）を目標にしており、達成には直近の週より高いペースが要る。政府は冬の誘客策「ウィンター・ブラスト（Thailand Winter Blast）」を2027年3月31日まで続け、チャーター便200便以上を投入する計画と報じられている。欧州の冬休みを控え、スラサック氏は翌週の増加を見込む一方、景気、消費者心理、航空運賃が引き続きリスクになると述べた。</p><h3>日系企業への含み</h3><p>日系の旅行会社、ホテル、小売、航空関連の企業にとっては、中国とマレーシアという上位市場の弱さが需要の読みを難しくする。他方、欧米や米国の長距離客は伸びており、客層の構成が変わりつつあるとみられる。年末年始の予約状況と、12月に入ってからの週間統計で、目標に近づくかが注目される。</p>",
-      "dataFigure": "2,744万人",
-      "dataLabel": "1月1日〜11月21日の外国人旅行者数（前年同期比4.62%減）",
-      "dataSource": "ネーション紙の集計報道、2026年11月23日",
-      "chart": {
-        "bars": [
-          {
-            "label": "中国",
-            "value": 444.6,
-            "display": "445万人"
-          },
-          {
-            "label": "マレーシア",
-            "value": 345.2,
-            "display": "345万人"
-          },
-          {
-            "label": "インド",
-            "value": 206.8,
-            "display": "207万人"
-          },
-          {
-            "label": "ロシア",
-            "value": 156.8,
-            "display": "157万人"
-          },
-          {
-            "label": "韓国",
-            "value": 100.1,
-            "display": "100万人"
-          }
-        ]
-      },
-      "sources": [
-        {
-          "name": "ネーション（Nation Thailand）",
-          "title": "Long-haul visitors drive Thailand's weekly tourism growth",
-          "url": "https://www.nationthailand.com/news/tourism/40073837",
-          "date": "2026-11-23"
-        },
-        {
-          "name": "ネーション（Nation Thailand）",
-          "title": "Thailand targets 31.5m foreign arrivals to support 3% GDP growth in 2026",
-          "url": "https://www.nationthailand.com/news/tourism/40073622",
-          "date": "2026-11-18"
-        },
-        {
-          "name": "ターイガー（The Thaiger）",
-          "title": "Thailand foreign tourist arrivals reach 26.76 million, down 4.66%",
-          "url": "https://thethaiger.com/hot-news/tourism/thailand-foreign-tourist-arrivals-reach-26-76-million-down-4-66",
-          "date": "2026-11-21"
-        }
-      ],
-      "seoTitle": "タイ外国人客2,744万人、4.62%減 目標まで406万人",
-      "seoDescription": "タイの1〜11月21日の外国人旅行者は2,744万人で前年同期比4.62%減。年間目標3,150万人には残り40日で約406万人が必要。長距離客は前週比4.85%増。",
-      "tags": [
-        "タイ",
-        "外国人旅行者",
-        "TAT",
-        "観光スポーツ省",
-        "中国人観光客",
-        "マレーシア",
-        "ウィンター・ブラスト"
-      ],
-      "publishAt": "2026-11-24T12:00:00+09:00",
-      "language": "ja",
-      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/thailand-foreign-arrivals-27-44-million-nov-21-2026-down-4-62-percent.png"
     }
   ]
 }

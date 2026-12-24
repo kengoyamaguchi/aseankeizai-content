@@ -1,0 +1,77 @@
+{
+  "slug": "indonesia-komdigi-mobile-data-rollover-optional-no-extra-fee",
+  "language": "ja",
+  "title": "インドネシア、携帯データ残量保護の追加料金は不可と再表明 繰り越しは義務とせず",
+  "country": "インドネシア",
+  "category": "IT・スタートアップ",
+  "articleType": "news",
+  "lead": "インドネシアの通信デジタル省は12月22日、使い切れなかった携帯データ量の保護を理由に、通信会社が追加料金を取ることはできないと改めて説明した。翌月などへの繰り越しは選択肢の一つとし、全プランには義務付けない。通信各社の料金設計と、現地で回線を契約する企業の費用に関わる。",
+  "summaryHtml": "<ul><li>通信デジタル省のデニ・セティアワン（Denny Setiawan）局長が、残ったデータ量の扱いに関する方針を説明した。</li><li>残量を保護するための追加料金は認めない。隠れた値上げがないかも確かめる。</li><li>全プランを繰り越し型にすると料金が上がるおそれがあるとして、一律の義務にはしない。</li><li>9月の報告では、繰り越し型はXLスマートが92プラン、インドサットが23プラン、テルコムセルが19プランだった。</li></ul>",
+  "bodyHtml": "<h3>発端は憲法裁判所の判決</h3><p>インドネシアの携帯電話は、決まったデータ量を期限付きで買う形が広く使われている。期限までに使い切れなかった分が消えることが問題となり、憲法裁判所が残量の保護を求める判断を示した。通信デジタル省はこれを受けて8月末に各社へ通達を出し、守っている状況を報告するよう求めた。</p><p>同省は10月、各社の報告を踏まえ、期限が近いと知らせるだけでは判決が求める保護には足りないと指摘していた。同じ月には、繰り越し以外の方法も認めるが追加料金は取れないとの考えも示しており、今回はこの線引きを改めて確認した形だ。</p><h3>3社の対応には差</h3><p>CNBCインドネシアが10月に伝えた同省の集計では、報告のあったプランに占める繰り越し型は、XLスマート（XLSMART）が101のうち92だった。インドサット（Indosat）は94のうち23、テルコムセル（Telkomsel）は95のうち19にとどまる。これは9月の報告に基づく数字で、同省は12月、その後に繰り越し型の種類が増えたと説明した。</p><p>同省は12月の説明で、XLスマートには、繰り越し型でない一部のプランに付く追加の利用期間がいつ始まり、いつ終わるかを明確にするよう求めた。インドサットには購入前の情報をより詳しく分かりやすくすること、テルコムセルには一部のプランで起きている技術的な不具合への対応を求めた。スアラ・ドットコムによると、同省は毎月評価し、監視を年末まで続ける。</p><h3>日系企業への影響と見通し</h3><p>現地法人が営業担当者や配送の運転手に携帯回線を持たせている場合、余ったデータを翌月に回せるプランに替えれば、追加購入を減らせる可能性がある。繰り越しには期限前の更新などの条件が付く場合があるため、契約の際は繰り越しの有無、条件、利用期限を確かめておきたい。</p><p>一方、繰り越しが広がれば通信会社の追加販売は減りうる。追加料金が禁じられるなか、各社が基本料金やデータ量の見直しで補おうとする動きも考えられる。監視を続けるとした年末を過ぎた後、同省が基準をさらに細かく定めるかが注目される。</p>",
+  "dataFigure": "92プラン",
+  "dataLabel": "繰り越し型プランの数（9月の報告、XLスマート。IOHはインドサット）",
+  "dataSource": "CNBCインドネシア、2026年10月5日・12月22日",
+  "sources": [
+    {
+      "name": "Suara.com",
+      "title": "Sisa Kuota Internet Hangus? Komdigi Evaluasi Operator Seluler dan Larang Pungutan Tambahan",
+      "url": "https://www.suara.com/tekno/2026/12/22/190022/sisa-kuota-internet-hangus-komdigi-evaluasi-operator-seluler-dan-larang-pungutan-tambahan",
+      "date": "2026-12-22"
+    },
+    {
+      "name": "CNBC Indonesia",
+      "title": "Aturan Kuota Internet Tak Boleh Hangus, Komdigi: Tidak Harus Rollover",
+      "url": "https://www.cnbcindonesia.com/tech/20261222163636-37-796425/aturan-kuota-internet-tak-boleh-hangus-komdigi-tidak-harus-rollover",
+      "date": "2026-12-22"
+    },
+    {
+      "name": "CNBC Indonesia",
+      "title": "Kuota Internet Dilarang Hangus, Begini Paket Rollover Terbaru Opsel",
+      "url": "https://www.cnbcindonesia.com/tech/20261222155153-37-796406/kuota-internet-dilarang-hangus-begini-paket-rollover-terbaru-opsel",
+      "date": "2026-12-22"
+    },
+    {
+      "name": "CNBC Indonesia",
+      "title": "Kuota Internet Dilarang Hangus, Komdigi Sebut Operator Masih Langgar",
+      "url": "https://www.cnbcindonesia.com/tech/20261005121857-37-773342/kuota-internet-dilarang-hangus-komdigi-sebut-operator-masih-langgar",
+      "date": "2026-10-05"
+    },
+    {
+      "name": "Harian Jogja",
+      "title": "Komdigi Tegaskan Tak Semua Paket Internet Wajib Rollover",
+      "url": "https://news.harianjogja.com/r-1273627/komdigi-tegaskan-tak-semua-paket-internet-wajib-rollover",
+      "date": "2026-10-03"
+    }
+  ],
+  "seoTitle": "携帯データ残量の保護、追加料金は不可",
+  "seoDescription": "インドネシアの通信デジタル省は、携帯データの残量保護に追加料金を課すことを認めないと改めて説明した。繰り越しは全プランの義務とはしない。通信3社の対応状況と企業への影響を解説。",
+  "tags": [
+    "インドネシア",
+    "通信デジタル省",
+    "テルコムセル",
+    "インドサット",
+    "XLスマート",
+    "携帯料金"
+  ],
+  "publishAt": "2026-12-24T20:40:00+09:00",
+  "chart": {
+    "bars": [
+      {
+        "label": "XL",
+        "value": 92,
+        "display": "92プラン"
+      },
+      {
+        "label": "IOH",
+        "value": 23,
+        "display": "23プラン"
+      },
+      {
+        "label": "テルコム",
+        "value": 19,
+        "display": "19プラン"
+      }
+    ]
+  },
+  "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/indonesia-komdigi-mobile-data-rollover-optional-no-extra-fee.png"
+}

@@ -1,0 +1,46 @@
+{
+  "slug": "malaysia-yinson-petrobras-albacora-fpso-contract-usd-3-6-billion",
+  "language": "ja",
+  "title": "マレーシアのインソン、ペトロブラスから浮体式石油設備を受注 建造と運転で約36億ドル",
+  "country": "マレーシア",
+  "category": "エネルギー・環境",
+  "articleType": "news",
+  "lead": "マレーシアのインソン・ホールディングス（Yinson Holdings）の子会社は12月23日、ブラジル国営石油ペトロブラス（Petrobras）と浮体式の石油生産・貯蔵・積出設備（FPSO）の契約を結んだ。総額は約36億ドル（約5,810億円）で、建造から運転までを担う。ブラジル沖でのインソンの大型案件は4件目となる。",
+  "summaryHtml": "<ul><li>子会社のインソン・プロダクション（Yinson Production）が、FPSOの売買と運転・保守の2つの契約を結んだ。</li><li>設備はリオデジャネイロ沖約110km、水深約670mのアルバコラ（Albacora）油田に置く。</li><li>原油は日量最大12万バレル、天然ガスは日量最大600万立方メートルを処理できる。</li><li>運転の確定期間は6年と、その後の支援約6カ月の計約6年半で、最長6年の延長もできる。</li></ul>",
+  "bodyHtml": "<h3>設備はペトロブラスが所有する</h3><p>マレーシア紙ザ・スターによると、設備の売買と運転・保守の2契約の総額は約36億ドルである。受注した側が設備を建造して当初の期間を運転し、その後は発注者が運転を引き継ぐ方式をとる。インソンが設備を持ち続けて貸し出す形とは異なり、所有者はペトロブラスになる。設備の売買と運転・保守を別の契約に分けているのはこのためとみられる。</p><p>同紙によると、引き渡しの保証期限は契約の発効から約42.4カ月で、その60日後に生産開始の準備が整う見込みである。一方、ペトロブラスは生産開始を2031年と予定している。現地調達の比率は最低20%とされ、設備の一部はブラジルで造る。運転期間の起点は、届け出では生産開始の準備が整った時、子会社の発表では最終受け入れの日としている。</p><h3>古い油田の若返りに使う</h3><p>ペトロブラスの開示によると、新しい設備は現在の2基に置き換わり、油田の生産量を石油換算で約4億バレル積み増す。入札には5件の応札があり、要件を満たすなかで最も安かったのがインソンだった。海底の井戸は22本をつなぐ。</p><p>インソンにとって、ブラジルでの大型FPSOは4件目となる。子会社の発表では、船隊は11隻、2050年までの受注残は約225億ドル（約3兆6,300億円）である。受注残に今回の契約が含まれるかは明記していない。</p><h3>リスクと日系企業への影響</h3><p>インソンは、1株当たりの利益と純資産にプラスに働くとの見通しを示した。同時に、工期の遅れ、費用の超過、為替、現地調達の要件、規制や税務をリスクに挙げている。大型の設備は建造が長期にわたるため、資材や人件費の動きも採算に影響するとみられる。</p><p>応札が5件あったことは、この案件を複数の事業者が競ったことを示す。機器や素材を扱う日系企業にとっては、設備の建造がどの造船所で進むか、現地調達分以外の調達先がどう決まるかが注目点となる。</p>",
+  "dataFigure": "約36億ドル",
+  "dataLabel": "インソンが受注したFPSO契約の総額",
+  "dataSource": "ザ・スター、2026年12月24日",
+  "sources": [
+    {
+      "name": "Yinson Production",
+      "title": "Yinson Production expands Brazil presence with FPSO contract award from Petrobras for the Albacora field",
+      "url": "https://www.yinson-production.com/wp-content/uploads/20261224-Yinson-Production-expands-Brazil-presence-with-FPSO-contract-award-from-Petrobras-for-the-Albacora-field.pdf",
+      "date": "2026-12-24"
+    },
+    {
+      "name": "The Star",
+      "title": "Yinson inks RM15.1bil FPSO contracts with Petrobras",
+      "url": "https://www.thestar.com.my/business/business-news/2026/12/24/yinson-inks-rm151bil-fpso-contracts-with-petrobras",
+      "date": "2026-12-24"
+    },
+    {
+      "name": "Petrobras（米SEC提出書類）",
+      "title": "Petrobras signs contract for construction of an FPSO for the revitalization of the Albacora field",
+      "url": "https://www.sec.gov/Archives/edgar/data/1119639/000129281426005610/pbr20261223_6k1.htm",
+      "date": "2026-12-23"
+    }
+  ],
+  "seoTitle": "インソン、ブラジルで36億ドルのFPSO受注",
+  "seoDescription": "マレーシアのインソンがペトロブラスからアルバコラ油田向けFPSOを約36億ドルで受注した。設備の能力、運転期間、引き渡しの時期、リスクと日系企業への影響を解説。",
+  "tags": [
+    "マレーシア",
+    "インソン",
+    "ペトロブラス",
+    "FPSO",
+    "アルバコラ油田",
+    "ブラジル"
+  ],
+  "publishAt": "2026-12-24T22:10:00+09:00",
+  "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/malaysia-yinson-petrobras-albacora-fpso-contract-usd-3-6-billion.png"
+}

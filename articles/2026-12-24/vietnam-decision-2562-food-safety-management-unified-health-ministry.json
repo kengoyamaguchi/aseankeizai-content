@@ -1,0 +1,58 @@
+{
+  "slug": "vietnam-decision-2562-food-safety-management-unified-health-ministry",
+  "language": "ja",
+  "title": "ベトナム、食品安全の管理を保健省に一本化へ 首相決定で3省分担を見直し",
+  "country": "ベトナム",
+  "category": "政治・政策",
+  "articleType": "news",
+  "lead": "ベトナム政府は12月22日付の首相決定で、食品安全の行政組織を中央から地方まで一本化する実施計画を定めた。保健省が供給の全段階を管理し、農業環境省と商工省から業務や人員を引き継ぐ。両省などは分野ごとの専門的な管理を続ける。食品の製造、輸入、外食を手がける日系企業にとっては、窓口と手続きが変わる可能性がある。",
+  "summaryHtml": "<ul><li>首相決定は12月22日付で、ファム・ティ・タイン・チャー（Pham Thi Thanh Tra）副首相が署名した。</li><li>保健省は食品安全局を再編し、農業環境省と商工省から機能、人員、データ、設備などを引き継ぐ。</li><li>移管の間も業務を途切れさせず、食品の生産や販売を妨げないことを求めている。</li><li>改正食品安全法案は、2027年5月の国会で採決される予定である。</li></ul>",
+  "bodyHtml": "<h3>3省分担からの転換</h3><p>ベトナムの食品安全は、品目や流通の段階に応じて保健省、農業環境省、商工省が分担してきた。ベトナムネットは10月、この体制が「3省が1つの食事を管理する」と言われてきたと伝えている。複数の品目を扱う企業は、製品ごとに相手の役所が変わる。</p><p>今回の計画は、共産党政治局が11月3日付で出した結論を実行に移すものである。政府電子新聞によると、保健省が全体の管理を担い、ほかの省は各分野の専門的な管理を続ける。法の空白や重複を生じさせないことも条件とした。地方でも、省級と社級の担当機関の間で権限と責任の分担を明確にする。</p><h3>法改正が並行して進む</h3><p>組織の再編と並んで、保健省は改正食品安全法と施行政令の起草を主導する。商工省系のコントゥオン紙によると、法案は2027年5月の第16期国会第3回会期で採決される予定である。</p><p>11月時点の法案には、電子商取引やSNSのプラットフォーム（料理の宅配を含む）の責任の強化が含まれる。重大なリスクのある商品は、当局の要請を待たずに表示や受注を一時止め、該当する注文をした消費者に直ちに警告する義務を課す内容である。給食事業者の責任も明確にする。いずれも審議中の案で、確定したものではない。</p><h3>日系企業への影響と見通し</h3><p>食品安全の管理が保健省に集約されれば、加工食品と農水産物の両方を扱う企業には手続きが分かりやすくなる可能性がある。ただし各省の分野ごとの管理は残るため、どの手続きが移るかは今後の法令で確かめる必要がある。一方、引き継ぎの時期には、担当者の交代や書類の移送で審査が滞るおそれも否定できない。製品の届け出や輸入検査の予定がある企業は、余裕を持った日程を組むのが無難である。</p><p>政府電子新聞など、確認できた報道には、移管を終える期限が書かれていない。保健省の新しい組織の形と、施行政令の案がいつ示されるかが次の焦点となる。食品の宅配や通販を手がける企業は、法案の審議の行方も追う必要がある。</p>",
+  "dataFigure": "12月22日",
+  "dataLabel": "食品安全の一本化を定めた首相決定の日付",
+  "dataSource": "ベトナム政府電子新聞、2026年12月23日",
+  "sources": [
+    {
+      "name": "Báo Chính phủ",
+      "title": "Quản lý an toàn thực phẩm theo hướng thống nhất một đầu mối từ trung ương đến địa phương",
+      "url": "https://baochinhphu.vn/quan-ly-an-toan-thuc-pham-theo-huong-thong-nhat-mot-dau-moi-tu-trung-uong-den-dia-phuong-102261223104106463.htm",
+      "date": "2026-12-23"
+    },
+    {
+      "name": "Sức khỏe & Đời sống",
+      "title": "Bộ Y tế thống nhất đầu mối quản lý an toàn thực phẩm từ Trung ương đến địa phương",
+      "url": "https://suckhoedoisong.vn/bo-y-te-thong-nhat-dau-moi-quan-ly-an-toan-thuc-pham-tu-trung-uong-den-dia-phuong-169261223135427859.htm",
+      "date": "2026-12-23"
+    },
+    {
+      "name": "VTV",
+      "title": "Sắp xếp lại bộ máy quản lý an toàn thực phẩm theo hướng thống nhất một đầu mối",
+      "url": "https://vtv.vn/sap-xep-lai-bo-may-quan-ly-an-toan-thuc-pham-theo-huong-thong-nhat-mot-dau-moi-100261224051907006.htm",
+      "date": "2026-12-24"
+    },
+    {
+      "name": "Báo Công Thương",
+      "title": "Luật An toàn thực phẩm (sửa đổi) sẽ trình thông qua tại Kỳ họp thứ 3",
+      "url": "https://congthuong.vn/luat-an-toan-thuc-pham-sua-doi-se-trinh-thong-qua-tai-ky-hop-thu-3-481631.html",
+      "date": "2026-11-17"
+    },
+    {
+      "name": "VietNamNet",
+      "title": "Vietnam proposes ending three-ministry oversight of food safety",
+      "url": "https://vietnamnet.vn/en/vietnam-proposes-ending-three-ministry-oversight-of-food-safety-2568057.html",
+      "date": "2026-10-24"
+    }
+  ],
+  "seoTitle": "ベトナム、食品安全を保健省に一本化",
+  "seoDescription": "ベトナム政府は12月22日付の首相決定で、食品安全の管理を保健省に一本化する実施計画を定めた。農業環境省と商工省の業務を引き継ぐ。改正法案の行方と日系企業への影響を解説。",
+  "tags": [
+    "ベトナム",
+    "食品安全",
+    "保健省",
+    "ファム・ティ・タイン・チャー",
+    "食品安全法",
+    "外食"
+  ],
+  "publishAt": "2026-12-24T21:30:00+09:00",
+  "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/vietnam-decision-2562-food-safety-management-unified-health-ministry.png"
+}

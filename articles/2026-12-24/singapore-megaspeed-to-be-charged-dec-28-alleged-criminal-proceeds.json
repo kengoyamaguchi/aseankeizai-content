@@ -1,0 +1,46 @@
+{
+  "slug": "singapore-megaspeed-to-be-charged-dec-28-alleged-criminal-proceeds",
+  "language": "ja",
+  "title": "シンガポール、クラウド企業メガスピードを12月28日に訴追へ 犯罪収益の移転の疑い",
+  "country": "シンガポール",
+  "category": "貿易・物流",
+  "articleType": "news",
+  "lead": "シンガポールの裁判所の記録で、クラウド事業者メガスピード・インターナショナルが12月28日に訴追される予定であることが分かった。犯罪収益の移転などに関わる2件の疑いである。同社はサーバー購入をめぐる虚偽申告の疑いで当局の調査を受けてきた。同国を経由する取引の管理が一段と問われる。",
+  "summaryHtml": "<ul><li>訴追の予定は、メガスピード・インターナショナル（Megaspeed International）に対する2件である。</li><li>適用されるのは、犯罪で得た利益の没収などを定めた法律の第54条である。</li><li>法人が有罪となった場合の罰金は、1件につき最高100万Sドル（約1億2,400万円）か、犯罪収益の2倍のいずれか高い方である。</li><li>警察と税関は2025年2月、サーバー購入をめぐる虚偽申告などの疑いで、同社を含む複数の会社の調査を始めていた。</li></ul>",
+  "bodyHtml": "<h3>2件は犯罪収益をめぐる疑い</h3><p>チャンネル・ニュース・アジア（CNA）によると、2件は、犯罪による利益を別の形に換えたり、移転したり、国外に持ち出したりした疑いと、他人の犯罪収益だと知りながら、またはそう信じる合理的な理由がありながら、その財産を移転するなどした疑いに関するものである。今回判明した2件に、半導体の輸出規制違反は含まれていない。どの取引が対象なのかも、まだ明らかになっていない。</p><p>ロイター通信は、同社と検察庁が取材に回答していないと伝えた。ロイターによると、米検察は今月、半導体を使ったサーバーの密輸に関わった疑いで中国人の実業家を起訴したが、同社はこの事件で起訴されていない。同社は、この人物に自社を代理する権限を与えていないとし、米国の輸出規制への違反も否定してきた。裁判で有罪と決まるまでは、いずれも疑いの段階である。</p><h3>会社法に基づく調査も進む</h3><p>財務省は会社法に基づき、公認会計士を検査官に任命した。メガスピードとほかの3社を調べ、結果はインドラニー・ラジャ（Indranee Rajah）第2財務相に報告される。刑事手続きと会社の実態の調査が並んで進むことになる。</p><p>米政府は11月、同社を取引制限の対象に加えた。サーバー購入の虚偽申告の疑いをめぐる調査について、内務省は11月、シンガポールがほかの国に情報の提供を求めたものの、得られた情報や協力は限られていたと説明していた。今回の2件との関係は示されていない。国境をまたぐ取引の事実を固める難しさがうかがえる。</p><h3>日系企業への影響と見通し</h3><p>シンガポールは、サーバーや電子部品を周辺国に送り出す拠点となっている。同国の販売会社や物流会社を通じて先端半導体を含む機器を扱う日系企業は、最終的な使用者と用途、転売の有無を書面で確かめ、記録を残す必要性が高まる。</p><p>取引の相手が調査や制裁の対象になると、代金の回収や在庫の引き取りにも影響が及びかねない。28日の法廷でどの取引が問題とされるか、検査官の調査で何が明らかになるかが、次の注目点となる。</p>",
+  "dataFigure": "12月28日",
+  "dataLabel": "メガスピードが訴追される予定の日",
+  "dataSource": "シンガポールの裁判所の記録（CNA、2026年12月24日）",
+  "sources": [
+    {
+      "name": "CNA",
+      "title": "Megaspeed International to be charged with offences linked to alleged criminal proceeds",
+      "url": "https://www.channelnewsasia.com/singapore/megaspeed-be-charged-criminal-proceeds-6735476",
+      "date": "2026-12-24"
+    },
+    {
+      "name": "AsiaOne",
+      "title": "Megaspeed International to be charged on Dec 28 over alleged handling of criminal proceeds",
+      "url": "https://www.asiaone.com/singapore/megaspeed-charged-criminal-proceeds",
+      "date": "2026-12-24"
+    },
+    {
+      "name": "Reuters（Investing.com 掲載）",
+      "title": "Singapore to charge Megaspeed, cloud firm at centre of Nvidia chip-smuggling scandal",
+      "url": "https://www.investing.com/news/stock-market-news/megaspeed-international-to-be-charged-in-singapore-court-on-monday-5103662",
+      "date": "2026-12-24"
+    }
+  ],
+  "seoTitle": "シンガポール、メガスピードを訴追へ",
+  "seoDescription": "シンガポールのクラウド事業者メガスピードが12月28日に訴追される予定となった。犯罪収益の移転に関わる2件の疑い。手続きの現状と、半導体を扱う日系企業への影響を解説。",
+  "tags": [
+    "シンガポール",
+    "メガスピード",
+    "半導体",
+    "輸出管理",
+    "犯罪収益",
+    "サーバー"
+  ],
+  "publishAt": "2026-12-24T21:40:00+09:00",
+  "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/singapore-megaspeed-to-be-charged-dec-28-alleged-criminal-proceeds.png"
+}

@@ -1,0 +1,65 @@
+{
+  "slug": "philippines-dti-signs-evis-guidelines-p60-billion-ev-production-incentive",
+  "language": "ja",
+  "title": "フィリピン、EV生産優遇策の指針に署名 上限600億ペソ、1台最大20万ペソを支援",
+  "country": "フィリピン",
+  "category": "政治・政策",
+  "articleType": "news",
+  "lead": "フィリピン貿易産業省は、電動車の国内生産を支援する優遇策「EVIS」の実施指針にロケ長官が署名したと明らかにした。財政支援の上限は600億ペソ（約1,520億円）で、現地紙によると申請の受け付けは2027年1月に始まる見通しである。三菱自動車の現地法人も関心を示しており、投資の判断材料がそろい始めた。",
+  "summaryHtml": "<ul><li>ロケ（Ma. Cristina Roque）貿易産業相が実施指針に署名した。当初の目標だった9月からは遅れた。</li><li>電池式EVの製造と関連部品は対象となる設備投資の40%、ハイブリッド車などは30%を支援する。</li><li>国内で生産した車には工場出荷価格の最大12%、1台当たり最大20万ペソ（約51万円）の奨励金を出す。</li><li>支援の上限は1モデル当たり150億ペソ（約380億円）である。</li></ul>",
+  "bodyHtml": "<h3>参加には50億ペソの投資と年1万台の能力</h3><p>根拠となるのは、7月に出た大統領令121号である。各紙の報道によると、参加する企業は50億ペソ（約127億円）以上の投資を約束し、登録する1モデル当たり年1万台以上の生産能力を備える必要がある。現地調達の比率は、制度の開始時の15%以上から終了時には35%へ引き上げる。</p><p>現地調達の対象は電池だけでなく、車載の電子部品や金属・プラスチックの部品にも及ぶ。完成車の組み立てだけでは条件を満たし続けられず、部品の供給網を国内に育てることを狙った設計といえる。</p><h3>販売は11カ月で前年通年の2倍超</h3><p>業界団体の集計では、2026年1〜11月の電動車の販売は7万4,341台で、2025年通年の3万2,466台の2倍を超えた。内訳はハイブリッド車が3万7,978台、電池式EVが2万1,658台、プラグインハイブリッド車が1万4,690台、電池式の商用車が15台である。</p><p>ハイブリッド車が半分を占める点は、この分野を得意とする日系メーカーに追い風となる。設備投資の支援率は電池式EVより10ポイント低いものの、ハイブリッド車も対象に含まれる。</p><h3>日系企業への影響と見通し</h3><p>ビジネスミラー紙によると、三菱自動車の現地法人のほか、フランシスコ・モーターズ（Francisco Motors）とビンファスト（VinFast）が関心を示している。年1万台の能力に見合う需要を国内販売だけで見込めるか、輸出と組み合わせるかが判断の分かれ目になる。</p><p>指針は公布を経て発効し、その後に投資委員会（BOI）が通達を出して6カ月の申請期間を開く。支援の支払いは予算の手続きが前提となるため、600億ペソの枠が毎年の予算でどう確保されるかも確かめておきたい。部品メーカーにとっては、どの完成車メーカーが名乗りを上げるかが進出や増産を考える起点となる。</p>",
+  "dataFigure": "600億ペソ",
+  "dataLabel": "EV生産優遇策「EVIS」の財政支援の枠",
+  "dataSource": "ニュースバイツ、2026年12月21日",
+  "sources": [
+    {
+      "name": "The Philippine Star",
+      "title": "DTI inks EVIS guidelines",
+      "url": "https://www.philstar.com/business/2026/12/23/2578515/dti-inks-evis-guidelines",
+      "date": "2026-12-23"
+    },
+    {
+      "name": "BusinessMirror",
+      "title": "DTI wraps up EV incentive rules mos. behind Sept goal",
+      "url": "https://businessmirror.com.ph/2026/12/22/dti-wraps-up-ev-incentive-rules-mos-behind-sept-goal/",
+      "date": "2026-12-22"
+    },
+    {
+      "name": "Newsbytes.PH",
+      "title": "Gov't rolls out P60-B incentive program to spur local EV production",
+      "url": "https://newsbytes.ph/2026/12/21/govt-rolls-out-p60-b-incentive-program-to-spur-local-ev-production/",
+      "date": "2026-12-21"
+    }
+  ],
+  "seoTitle": "フィリピン、EV優遇策の指針に署名",
+  "seoDescription": "フィリピンの貿易産業相がEV生産優遇策EVISの指針に署名した。枠は600億ペソ、1台最大20万ペソの奨励金。参加の条件、申請の時期、三菱自など日系企業への影響を解説。",
+  "tags": [
+    "フィリピン",
+    "EVIS",
+    "電動車",
+    "貿易産業省",
+    "投資委員会",
+    "三菱自動車"
+  ],
+  "publishAt": "2026-12-24T22:00:00+09:00",
+  "chart": {
+    "bars": [
+      {
+        "label": "HV",
+        "value": 37978,
+        "display": "3.8万台"
+      },
+      {
+        "label": "BEV",
+        "value": 21658,
+        "display": "2.2万台"
+      },
+      {
+        "label": "PHV",
+        "value": 14690,
+        "display": "1.5万台"
+      }
+    ]
+  },
+  "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/philippines-dti-signs-evis-guidelines-p60-billion-ev-production-incentive.png"
+}

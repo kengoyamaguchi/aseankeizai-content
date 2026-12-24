@@ -1,0 +1,46 @@
+{
+  "slug": "malaysia-electricity-afa-fuel-adjustment-four-segments-january-2027",
+  "language": "ja",
+  "title": "マレーシア半島部の電気料金、燃料費調整を4区分に 2027年1月から家庭に安い電源を優先",
+  "country": "マレーシア",
+  "category": "経済",
+  "articleType": "news",
+  "lead": "マレーシア政府は12月24日、半島部の電気料金に反映する燃料費調整を、2027年1月1日から需要家の区分ごとに変えると発表した。家庭には費用の低い電源を優先して割り当て、家庭以外は区分ごとの発電費用を反映する。半島部に工場を持つ日系企業の電力費にも影響しうる。",
+  "summaryHtml": "<ul><li>見直すのは、毎月の燃料費の変動を料金に映す自動燃料費調整（AFA）である。</li><li>需要家は、家庭、低圧の非家庭、中圧・高圧の非家庭、超高圧の非家庭の4つに分ける。</li><li>家庭には低コストの電源を優先して割り当てる。家庭向けの保護の基準と追加策は決定済みで、詳細は近く公表する。</li><li>企業向けの調整額が上がるか下がるかは、発表では示されていない。</li></ul>",
+  "bodyHtml": "<h3>一律の調整から区分ごとへ</h3><p>エネルギー移行・水変革省（PETRA）の声明をザ・スターなどが伝えた。燃料費は発電にかかった費用に基づき、毎月4つの区分に配分する。家庭以外の3区分の調整額には、それぞれに割り当てた発電費用が反映される。</p><p>同省は、産業の競争力や投資環境、供給の安定、費用の決め方の透明性も考慮したと説明する。もっとも、安い電源を家庭に優先して回せば、残る区分には相対的に費用の高い電源が割り当てられる可能性があるとみられる。発表は企業向けの調整額が上がるか下がるかを示していないが、負担増の可能性は意識しておきたい。</p><h3>足元の調整額は高い水準</h3><p>自動車情報サイトのポールタンによると、12月の調整額は1キロワット時当たり3.79セン（約1.5円）の上乗せで、2025年7月の制度開始以来2番目に高い。最高は2026年8月の3.80センだった。11月は3.60センである。</p><p>12月は本来、7.45センの上乗せが必要だった。基金などから補い、需要家の負担を4億100万リンギ（約156億円）に抑えた結果が3.79センである。基金による穴埋めがいつまで続くかも、企業の負担を左右する。</p><h3>日系企業への影響と見通し</h3><p>影響の大きさは、受電する電圧の区分で変わる。電機や半導体、化学など電力を多く使う工場は、自社が中圧・高圧と超高圧のどちらに当たるかを確かめ、毎月の調整額の変動を見込んで予算を組むのが無難である。商業施設や小規模な事業所も、低圧で受電していれば低圧の区分、中圧以上ならその上の区分となる。</p><p>政府は、規制機関のエネルギー委員会や電力会社テナガ・ナショナル（TNB）とともに段階的に説明を進める。まず注目されるのは、1月分の調整額が区分ごとにどれだけ開くかである。差が大きければ、自家用の太陽光発電や省エネ設備への投資を急ぐ動きにつながるとみられる。</p>",
+  "dataFigure": "4区分",
+  "dataLabel": "2027年1月からの燃料費調整の需要家区分",
+  "dataSource": "PETRAの声明（ザ・スター、2026年12月24日）",
+  "sources": [
+    {
+      "name": "The Star",
+      "title": "New AFA mechanism on Jan 1 to lower power cost for domestic users, says ministry",
+      "url": "https://www.thestar.com.my/news/nation/2026/12/24/new-afa-mechanism-on-jan-1-to-lower-power-cost-for-domestic-users-says-ministry",
+      "date": "2026-12-24"
+    },
+    {
+      "name": "DagangNews",
+      "title": "Kerajaan tambah baik mekanisme AFA, perkukuh perlindungan rakyat dan industri - PETRA",
+      "url": "https://www.dagangnews.com/article/terkini/kerajaan-tambah-baik-mekanisme-afa-perkukuh-perlindungan-rakyat-dan-industri-petra-79891",
+      "date": "2026-12-24"
+    },
+    {
+      "name": "paultan.org",
+      "title": "TNB bill AFA rate December 2026 set at +3.79 sen/kWh",
+      "url": "https://paultan.org/2026/12/02/tnb-bill-afa-rate-december-2026-set-at-3-79-sen-kwh/",
+      "date": "2026-12-02"
+    }
+  ],
+  "seoTitle": "マレーシア電気料金、燃料費調整を4区分に",
+  "seoDescription": "マレーシア政府は2027年1月から半島部の電気料金の燃料費調整を4区分に分け、家庭に安い電源を優先する。足元の調整額の水準と、日系工場の電力費への影響を解説。",
+  "tags": [
+    "マレーシア",
+    "電気料金",
+    "AFA",
+    "PETRA",
+    "テナガ・ナショナル",
+    "製造業"
+  ],
+  "publishAt": "2026-12-24T21:00:00+09:00",
+  "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/malaysia-electricity-afa-fuel-adjustment-four-segments-january-2027.png"
+}
