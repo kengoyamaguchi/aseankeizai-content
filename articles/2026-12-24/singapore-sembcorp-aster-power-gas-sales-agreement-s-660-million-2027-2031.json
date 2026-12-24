@@ -1,0 +1,46 @@
+{
+  "slug": "singapore-sembcorp-aster-power-gas-sales-agreement-s-660-million-2027-2031",
+  "language": "ja",
+  "title": "セムコープ、アスター・パワーに天然ガス供給 2027年から5年で約6.6億Sドル",
+  "country": "シンガポール",
+  "category": "エネルギー・環境",
+  "articleType": "news",
+  "lead": "シンガポールの電力・都市開発大手セムコープは12月23日、アスター・パワーに天然ガスを供給する契約を結んだと発表した。期間は2027年から2031年までの5年間、総額は約6億6,000万Sドル（約818億円）である。セムコープが20%を出資する相手への供給で、アスター側は燃料を長期で確保する。",
+  "summaryHtml": "<ul><li>契約したのは、セムコープの完全子会社セムコープ・フュエルズ（Sembcorp Fuels (Singapore)）である。</li><li>セムコープはアスター・パワーに20%を出資しており、同社の唯一のガス供給者である。</li><li>契約期間を通じて利益に貢献する見込みだが、2026年12月期の1株利益には大きく影響しない。</li><li>供給量や価格、ガスの調達元は発表されていない。</li></ul>",
+  "bodyHtml": "<h3>出資先への長期供給</h3><p>アスター・パワー（Aster Power）は、アスター・ケミカルズ・アンド・エナジー（Aster Chemicals and Energy）の傘下にある。ロイターによると、アスターはインドネシアの化学大手チャンドラ・アスリ（Chandra Asri）と資源大手グレンコア（Glencore）の合弁である。</p><p>アスターはシンガポールのブコム島とジュロン島で、石油精製と化学の設備を運営する。2025年5月の発表では、製油能力は日量23万7,000バレルだった。大量の電気と蒸気を使う事業だけに、燃料となるガスを長く確保する意味は大きいとみられる。</p><h3>年間では1.3億Sドル規模</h3><p>総額の約6.6億Sドル（6億6,000万Sドル）を5年で単純に割ると、年1億3,200万Sドル（約164億円）ほどになる。ただし、年ごとの配分は示されていない。セムコープにとっては、出資先を安定した販売先として確保し、配当などの出資の収益とガス販売の両方を見込める形である。</p><p>セムコープとアスター・ケミカルズ・アンド・エナジーは2025年5月にも、ガスや電力、用役の供給で総額6億5,000万Sドル（約806億円）を超える契約などを発表している。今回の契約との関係は、発表では説明されていない。</p><h3>日系企業への影響と見通し</h3><p>今回の発表に日系企業の関与は示されていない。ただ、大口需要家が燃料を5年単位で固める動きは、自社の電力や蒸気の契約期間を考える際の参考になる。</p><p>今後は、アスターの設備の稼働がどこまで安定するかと、契約に価格の変動がどう織り込まれるかが焦点となる。燃料費は化学品の採算に響くため、供給条件の開示が進むかも注目される。</p>",
+  "dataFigure": "6.6億Sドル",
+  "dataLabel": "2027〜2031年のガス供給契約の総額",
+  "dataSource": "セムコープの発表、2026年12月23日",
+  "sources": [
+    {
+      "name": "Sembcorp Industries",
+      "title": "Sembcorp Signs Gas Sales Agreement with Aster Power",
+      "url": "https://ea-cdn.eurolandir.com/press-releases-attachments/4222271/SEMBCORP%20SIGNS%20GAS%20SALES%20AGREEMENT%20WITH%20ASTER%20POWER.pdf",
+      "date": "2026-12-23"
+    },
+    {
+      "name": "Kitco News（Reuters配信）",
+      "title": "Sembcorp unit signs $507 million gas supply deal with Aster Power",
+      "url": "https://www.kitco.com/news/off-the-wire/2026-12-23/sembcorp-unit-signs-507-million-gas-supply-deal-aster-power",
+      "date": "2026-12-23"
+    },
+    {
+      "name": "Sembcorp／Aster",
+      "title": "Sembcorp and Aster Sign Over S$650 Million in Deals to Advance Energy and Utilities Projects in Southeast Asia",
+      "url": "https://staticpacific.blob.core.windows.net/press-releases-attachments/3562326/SEMBCORP%20AND%20ASTER%20SIGN%20OVER%20S$650%20MILLION%20IN%20DEALS%20TO%20ADVANCE%20ENERGY%20AND%20UTILITIES%20PROJECTS%20IN%20SOUTHEAST%20ASIA%20%20.pdf",
+      "date": "2025-05-09"
+    }
+  ],
+  "seoTitle": "セムコープ、アスターにガス供給 6.6億Sドル",
+  "seoDescription": "セムコープがアスター・パワーに2027年から5年間、天然ガスを供給する。総額約6.6億Sドルの契約の中身と、電力や蒸気を多く使う企業への意味を解説。",
+  "tags": [
+    "シンガポール",
+    "セムコープ",
+    "アスター",
+    "天然ガス",
+    "ジュロン島",
+    "チャンドラ・アスリ"
+  ],
+  "publishAt": "2026-12-24T22:45:00+09:00",
+  "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/singapore-sembcorp-aster-power-gas-sales-agreement-s-660-million-2027-2031.png"
+}

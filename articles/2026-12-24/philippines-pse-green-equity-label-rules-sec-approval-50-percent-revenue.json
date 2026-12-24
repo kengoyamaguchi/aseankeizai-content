@@ -1,0 +1,47 @@
+{
+  "slug": "philippines-pse-green-equity-label-rules-sec-approval-50-percent-revenue",
+  "language": "ja",
+  "title": "フィリピン証取、「グリーン株」認定を担当へ 環境事業の売上高50%超などが条件",
+  "country": "フィリピン",
+  "category": "金融・市場",
+  "articleType": "news",
+  "lead": "フィリピン証券取引所（PSE）は12月23日、環境に配慮した事業を営む企業の株式を認定する規則について、証券取引委員会（SEC）の承認を得たと発表した。認定の審査から取り消しまでを取引所が担う。環境事業の売上高が50%を超えることなどが条件となる。",
+  "summaryHtml": "<ul><li>制度の名称は「グリーン・エクイティ・ラベル」で、PSEが同じ日に規則を公開した。</li><li>環境事業の売上高が50%超、設備投資と営業費を合わせた支出も50%超が条件である。</li><li>化石燃料による売上高は5%未満でなければならない。</li><li>これまでに認定を受けたのは、水道のマイニラッドと再生可能エネルギーのオルターナジーの2社である。</li></ul>",
+  "bodyHtml": "<h3>認定の担い手が取引所に</h3><p>新しい規則は、SECの2025年の通達13号と2026年の通達30号に代わるものである。PSEが申請を審査し、ラベルを与え、維持の可否を判断し、必要なら取り消す。内容は、国際取引所連合（WFE）が示すグリーン株の原則に沿う。</p><p>PSEのラモン・モンソン（Ramon S. Monzon）社長兼最高経営責任者は、規則の公表を持続可能な金融の発展における重要な節目と位置づけた。</p><h3>外部の評価と公開が必要</h3><p>申請する企業は、PSEが認めた外部の評価機関から報告書を得る必要がある。報告書は企業のサイトとPSEの専用ページで公開する。環境事業に当たるかは、フィリピンの持続可能な金融の分類指針か、東南アジア諸国連合（ASEAN）の分類に照らして判断する。</p><p>売上高だけでなく支出の割合も問うため、過去の実績と今後の投資の両方が環境分野に向いている企業に絞られる。化石燃料の上限も厳しく、石炭火力などを併せ持つ電力大手が会社全体で認定を得るのは難しいとみられる。</p><h3>日系企業への影響と見通し</h3><p>ラベルは株式に関する認定で、非上場の日系現地法人が直接使う場面は限られるとみられる。影響があるとすれば、認定をめざす現地企業と組む再生可能エネルギーや水処理の事業である。提携先が認定をめざす場合、環境に関するデータの提出を求められることも考えられる。</p><p>認定は環境事業の割合を示すもので、株価や業績を保証するものではない。認定企業はまだ2社にとどまり、制度が広がるかは、評価にかかる費用に見合う利点を企業が感じられるかに左右される。次に認定を受ける企業の業種と、海外の投資家の反応が注目点となる。</p>",
+  "dataFigure": "50%超",
+  "dataLabel": "認定に必要な環境事業の売上高の割合",
+  "dataSource": "フィリピン証券取引所の発表、2026年12月23日",
+  "sources": [
+    {
+      "name": "Philippine Stock Exchange",
+      "title": "PSE secures SEC approval for Green Equity Label Rules",
+      "url": "https://www.pse.com.ph/pse-secures-sec-approval-for-green-equity-label-rules/",
+      "date": "2026-12-23"
+    },
+    {
+      "name": "BusinessMirror",
+      "title": "PSE secures nod of SEC for green equity label rules",
+      "url": "https://businessmirror.com.ph/2026/12/24/pse-secures-nod-of-sec-for-green-equity-label-rules/",
+      "date": "2026-12-24"
+    },
+    {
+      "name": "Context.ph",
+      "title": "PSE secures SEC approval for green equity label rules",
+      "url": "https://context.ph/2026/12/23/pse-secures-sec-approval-for-green-equity-label-rules/",
+      "date": "2026-12-23"
+    }
+  ],
+  "seoTitle": "フィリピン証取、グリーン株の認定を担当へ",
+  "seoDescription": "フィリピン証券取引所が環境配慮企業の株式を認定する規則にSECの承認を得た。環境事業の売上高50%超などの条件、外部評価の仕組み、日系企業への影響を解説。",
+  "tags": [
+    "フィリピン",
+    "フィリピン証券取引所",
+    "PSE",
+    "SEC",
+    "グリーン株",
+    "マイニラッド",
+    "ESG"
+  ],
+  "publishAt": "2026-12-24T23:45:00+09:00",
+  "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/philippines-pse-green-equity-label-rules-sec-approval-50-percent-revenue.png"
+}

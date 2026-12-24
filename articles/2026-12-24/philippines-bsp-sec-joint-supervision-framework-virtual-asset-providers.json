@@ -1,0 +1,47 @@
+{
+  "slug": "philippines-bsp-sec-joint-supervision-framework-virtual-asset-providers",
+  "language": "ja",
+  "title": "フィリピン中銀とSEC、暗号資産業者の監督で連携 免許や情報共有で協力",
+  "country": "フィリピン",
+  "category": "IT・スタートアップ",
+  "articleType": "news",
+  "lead": "フィリピン中央銀行（BSP）と証券取引委員会（SEC）は12月22日、暗号資産を扱う業者を連携して監督する枠組みを設けたと発表した。決済と売買を兼ねる業者が両当局の所管にまたがる例が増え、監督の隙間を防ぐ。新たな免許や規制権限は設けない。",
+  "summaryHtml": "<ul><li>枠組みは、免許・登録、リスクに応じた監督、情報共有、法執行の協力、規制の実験場（サンドボックス）を対象とする。</li><li>国境をまたぐ活動や、無認可の業者、新たなリスクへの対応も含む。</li><li>両当局の権限と現行の規則はそのまま維持する。</li><li>資金洗浄とテロ資金への対策を強める狙いもある。</li></ul>",
+  "bodyHtml": "<h3>二つの当局にまたがる業者</h3><p>フィリピンでは、BSPが暗号資産の交換や移転などを扱う業者（VASP）を、SECが暗号資産サービス業者（CASP）を所管する。一つの会社が交換、保管、売買をまとめて手がけると、両方の規則がかかることがある。今回の枠組みは、BSPの通達1108号とSECの暗号資産規則を土台に、両当局の連携の枠組みを定めた。</p><p>BSPのリン・ハビエル（Lyn I. Javier）副総裁は、技術革新は歓迎するが、規制の差を利用して逃れる行為は認めないという考えを示した。</p><h3>資金洗浄対策が背景に</h3><p>フィリピンは2025年2月、国際組織の金融活動作業部会（FATF）が監視を強める国の一覧から外れた。再び指定されれば海外送金などの費用に響くため、当局は対策の維持を重くみているとみられる。</p><p>ビジネスワールドによると、資金洗浄対策評議会（AMLC）は、VASPがもともと抱えるリスクを「高い」、対策を踏まえたリスクを「中程度から高い」と評価している。現行法では、VASPのうち資金洗浄防止法の対象となるのはBSPの監督下の業者だけで、AMLCは法改正で範囲を広げるよう求めている。</p><h3>日系企業への影響と見通し</h3><p>暗号資産や送金でフィリピンへの参入を考える日系企業にとって、相談や申請の窓口がどう整理されるかは重要である。枠組みで新たな免許が加わるわけではなく、現行の免許や登録は引き続き必要である。両当局が情報を共有するため、片方に出した説明と食い違えば問題になりやすい。事業の範囲がどちらの所管に当たるかを、早い段階で両方に確かめるのが無難である。</p><p>現地の業者と提携する場合も、相手の免許と登録の範囲を調べておきたい。今後は、共同検査や申請の具体的な手続きがいつ示されるかが焦点となる。</p>",
+  "dataFigure": "2当局",
+  "dataLabel": "暗号資産業者を連携して監督する当局の数",
+  "dataSource": "BSPとSECの発表、2026年12月22日",
+  "sources": [
+    {
+      "name": "Newsbytes.PH",
+      "title": "BSP, SEC establish joint framework for crypto regulation",
+      "url": "https://newsbytes.ph/2026/12/23/bsp-sec-establish-joint-framework-for-crypto-regulation/",
+      "date": "2026-12-23"
+    },
+    {
+      "name": "Daily Tribune",
+      "title": "BSP, SEC tighten oversight of crypto-asset activities",
+      "url": "https://tribune.net.ph/2026/12/24/bsp-sec-tighten-oversight-of-crypto-asset-activities",
+      "date": "2026-12-24"
+    },
+    {
+      "name": "BusinessWorld",
+      "title": "BSP, SEC tighten oversight of crypto, virtual asset activities",
+      "url": "https://bworldonline.com/banking-finance/2026/12/22/802983/bsp-sec-tighten-oversight-of-crypto-virtual-asset-activities/",
+      "date": "2026-12-22"
+    }
+  ],
+  "seoTitle": "フィリピン中銀とSEC、暗号資産監督で連携",
+  "seoDescription": "フィリピン中銀とSECが暗号資産業者を連携して監督する枠組みを設けた。新たな免許は設けない。対象の範囲、資金洗浄対策の背景、参入する日系企業への影響を解説。",
+  "tags": [
+    "フィリピン",
+    "暗号資産",
+    "BSP",
+    "SEC",
+    "VASP",
+    "資金洗浄対策",
+    "FATF"
+  ],
+  "publishAt": "2026-12-24T23:15:00+09:00",
+  "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/philippines-bsp-sec-joint-supervision-framework-virtual-asset-providers.png"
+}

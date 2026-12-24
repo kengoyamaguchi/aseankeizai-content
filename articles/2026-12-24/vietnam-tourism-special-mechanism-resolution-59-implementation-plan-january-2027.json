@@ -1,0 +1,52 @@
+{
+  "slug": "vietnam-tourism-special-mechanism-resolution-59-implementation-plan-january-2027",
+  "language": "ja",
+  "title": "ベトナム、観光の特別制度を2027年1月に開始 首相決定で実施計画を定める",
+  "country": "ベトナム",
+  "category": "観光・航空",
+  "articleType": "news",
+  "lead": "ベトナム政府は12月22日付の首相決定で、観光産業を伸ばす特別制度の実施計画を定めた。制度の適用は2027年1月1日から2036年末までで、大型の観光開発向けの税と土地の優遇は、多くが当初5年間の試行となる。ホテルや娯楽施設への投資を考える日系企業は、使える優遇の条件を確かめておきたい。",
+  "summaryHtml": "<ul><li>制度の根拠は、国会が11月21日に可決した決議59号である。</li><li>文化スポーツ観光省が2027年1〜3月期に全国の会議を開き、各省・市は同年前半に実施会議を開く。</li><li>総投資30兆ドン（約1,830億円）以上などを満たす戦略的な案件は、法人税を最長4年免除し、その後最長9年は半減する。</li><li>税と土地の優遇の多くは、施行から5年間の試行である。</li><li>大型の娯楽施設などでは、24時間営業を最長3年試す。</li></ul>",
+  "bodyHtml": "<h3>今回決まったのは進め方</h3><p>政府電子新聞によると、決定にはファム・ティ・タイン・チャー（Phạm Thị Thanh Trà）副首相が署名した。制度の中身は11月の決議で決まっており、今回は各省庁と地方の分担と期限を定めたものである。国民や企業、投資家向けの広報計画も2027年1〜3月期にまとめる。海外向けの宣伝にも決議の内容を盛り込む。</p><h3>優遇は大型案件が中心</h3><p>決議の適用は10年間だが、税と土地の優遇の多くは施行から5年間の試行である。対象となる案件は規模で分けている。重点案件は総投資10兆ドン（約610億円）以上、うち観光部分が5兆ドン（約305億円）以上で、常用の雇用が1,500人以上などが主な条件となる。観光部分の所得にかかる法人税を5年間10%とする。</p><p>戦略的な案件は総投資30兆ドン以上、うち観光部分が15兆ドン（約915億円）以上、雇用が2,000人以上などを条件とし、観光部分の事業期間は最長70年となる。経済・社会の条件が厳しい地域では基準が緩むものの、大きな投資が前提で、単独のホテルや小規模な施設は税の優遇を受けにくいとみられる。</p><h3>夜の消費を伸ばす狙い</h3><p>24時間営業の試行は、舞台芸術の複合施設やコンサートホール、祭りの通り、大型の総合娯楽施設が対象である。観光客の滞在時間と支出を増やす狙いがあるとみられる。飲食や小売、警備、清掃などの周辺の需要も見込める。</p><h3>日系企業への影響と見通し</h3><p>日系の不動産会社やホテル運営会社が恩恵を受けるには、現地の大手が進める大型開発に出資や運営で加わる形が現実的である。設備や音響、決済などを納める企業にも商機がありうる。</p><p>ただし、申請の手続きや審査の基準は、今後の政府の規定などで確かめる必要がある。土地や環境の手続きも、連携して進められるとはいえ残るため、税の優遇だけで投資を判断するのは早い。2027年前半の会議で、どの地域がどの案件を優先するかを見極めたい。</p>",
+  "dataFigure": "10年間",
+  "dataLabel": "観光の特別制度を定めた決議の適用期間（2027〜2036年）",
+  "dataSource": "ベトナム政府電子新聞、2026年12月23日",
+  "sources": [
+    {
+      "name": "Báo Chính phủ（政府電子新聞）",
+      "title": "Đưa các cơ chế, chính sách đặc thù về phát triển du lịch sớm đi vào cuộc sống",
+      "url": "https://baochinhphu.vn/dua-cac-co-che-chinh-sach-dac-thu-ve-phat-trien-du-lich-som-di-vao-cuoc-song-102261223113620019.htm",
+      "date": "2026-12-23"
+    },
+    {
+      "name": "VietnamPlus",
+      "title": "Triển khai Nghị quyết về cơ chế đặc thù phát triển du lịch ngay từ quý I/2027",
+      "url": "https://www.vietnamplus.vn/trien-khai-nghi-quyet-ve-co-che-dac-thu-phat-trien-du-lich-ngay-tu-quy-i2027-post1156575.vnp",
+      "date": "2026-12-24"
+    },
+    {
+      "name": "Tiền Phong",
+      "title": "Chính thức có cơ chế ưu đãi, hỗ trợ đầu tư phát triển du lịch",
+      "url": "https://tienphong.vn/chinh-thuc-co-co-che-uu-dai-ho-tro-dau-tu-phat-trien-du-lich-post1896415.tpo",
+      "date": "2026-11-21"
+    },
+    {
+      "name": "Đại biểu Nhân dân",
+      "title": "Du lịch Việt Nam được tiếp sức bằng loạt chính sách ưu đãi từ năm 2027",
+      "url": "https://daibieunhandan.vn/du-lich-viet-nam-duoc-tiep-suc-bang-loat-chinh-sach-uu-dai-tu-nam-2027-10444471.html",
+      "date": "2026-11-21"
+    }
+  ],
+  "seoTitle": "ベトナム、観光の特別制度を27年1月開始",
+  "seoDescription": "ベトナムが観光の特別制度の実施計画を決定。適用は2027年から10年間で、税と土地の優遇の多くは5年間の試行。条件と24時間営業、日系企業への影響を解説。",
+  "tags": [
+    "ベトナム",
+    "観光",
+    "決議59号",
+    "法人税優遇",
+    "文化スポーツ観光省",
+    "不動産開発"
+  ],
+  "publishAt": "2026-12-24T23:35:00+09:00",
+  "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/vietnam-tourism-special-mechanism-resolution-59-implementation-plan-january-2027.png"
+}

@@ -1,0 +1,71 @@
+{
+  "slug": "indonesia-bank-lending-13-3-percent-november-2026-auto-loans-down-9-percent",
+  "language": "ja",
+  "title": "インドネシアの11月銀行融資、13.3%増に加速 企業向けが20.8%増、自動車ローンは9%減",
+  "country": "インドネシア",
+  "category": "経済",
+  "articleType": "news",
+  "lead": "インドネシア中央銀行は12月23日、11月の通貨統計を公表した。銀行融資は前年同月比13.3%増と、10月の12.7%増から伸びが高まった。けん引役は企業向けで、個人向けは3.8%増にとどまる。自動車ローンは9.0%減と前年割れが続き、消費の弱さがうかがえる。",
+  "summaryHtml": "<ul><li>市中に出回る通貨の総量（M2）は10,731兆4,000億ルピア（約94兆円）で、前年同月比8.5%増だった。10月の9.3%増から鈍った。</li><li>融資残高は9,287兆3,000億ルピア（約82兆円）となった。</li><li>用途別では運転資金が16.6%増、投資が17.4%増、消費が4.3%増だった。</li><li>預金は9.4%増で、企業の13.4%増に対し個人は3.6%増だった。</li></ul>",
+  "bodyHtml": "<h3>企業向けが伸びを支える</h3><p>中銀（Bank Indonesia）は、M2の動きは主に銀行融資の影響を受けたと説明する。IDNタイムズが伝えた内訳によると、融資全体の伸びは10月の12.7%から13.3%に高まった。なかでも企業向けの融資は20.8%増と、10月の20.1%増から一段と伸びた。運転資金向けも16.6%増と、10月の13.7%増から加速した。一方、設備投資などに充てる投資向けは、10月の19.3%増から17.4%増に鈍った。</p><p>企業の手元資金の需要は強いが、投資の勢いはやや和らいだ形である。</p><h3>個人の借り入れは弱い</h3><p>個人向けの融資は3.8%増だった。住宅ローンは4.2%増、使い道を限らないローンは5.6%増である。自動車ローンは9.0%減ったが、減少の幅は前の月より縮んだ。</p><p>預金でも、個人の伸びは企業を大きく下回る。家計は借り入れにも預金にも余力が乏しい可能性があるとみられる。</p><h3>数字を読むときの注意</h3><p>中銀は12月16日の理事会後にも、11月の融資の伸びを13.79%と公表している。今回の通貨統計の融資は貸付金だけが対象で、債務証券などや中央政府向け、非居住者向けを含まないと中銀は注記している。二つの数字は集計の範囲が異なる可能性がある。月ごとの変化を見るときは、同じ統計どうしで比べる必要がある。</p><h3>日系企業への影響と見通し</h3><p>インドネシアでは、四輪車や二輪車の販売で日系メーカーの存在感が大きく、購入にはローンが広く使われる。自動車ローンの減少が続く間は、販売の本格的な回復は見込みにくい。販売金融を手がける企業には、審査と回収の両面で慎重さが求められる。</p><p>企業向けに設備や資材を売る会社には、融資の伸びは追い風となる。今後は、投資向けの鈍化が一時的なものか、また個人向けが上向くかが焦点となる。</p>",
+  "dataFigure": "13.3%",
+  "dataLabel": "11月の銀行融資の前年同月比の伸び（棒は内訳）",
+  "dataSource": "インドネシア中央銀行、2026年12月23日",
+  "sources": [
+    {
+      "name": "Bank Indonesia",
+      "title": "Uang Beredar Tumbuh Positif pada November 2026",
+      "url": "https://www.bi.go.id/id/publikasi/ruang-media/news-release/Pages/sp_2827726.aspx",
+      "date": "2026-12-23"
+    },
+    {
+      "name": "IDN Times",
+      "title": "Likuiditas ekonomi melambat, uang beredar M2 capai Rp10.731 triliun",
+      "url": "https://www.idntimes.com/business/economy/likuiditas-ekonomi-melambat-uang-beredar-m2-capai-rp10-731-triliun-00-gshdq-yk8lvr",
+      "date": "2026-12-23"
+    },
+    {
+      "name": "Kontan",
+      "title": "DPK Perbankan Tumbuh 9,4% pada November 2026, Tembus Rp 10.082 Triliun",
+      "url": "https://keuangan.kontan.co.id/news/dpk-perbankan-tumbuh-94-pada-november-2026-tembus-rp-10082-triliun",
+      "date": "2026-12-23"
+    },
+    {
+      "name": "Kontan",
+      "title": "Kredit Perbankan Tumbuh 13,79% pada November 2026, Kredit Investasi Paling Kencang",
+      "url": "https://keuangan.kontan.co.id/news/kredit-perbankan-tumbuh-1379-pada-november-2026-kredit-investasi-paling-kencang",
+      "date": "2026-12-16"
+    }
+  ],
+  "seoTitle": "インドネシア11月融資13.3%増、車ローン9%減",
+  "seoDescription": "インドネシア中銀の11月の通貨統計で、銀行融資は13.3%増に加速した。企業向けが20.8%増の一方、自動車ローンは9%減。日系の自動車や販売金融への影響を解説。",
+  "tags": [
+    "インドネシア",
+    "インドネシア中央銀行",
+    "銀行融資",
+    "自動車ローン",
+    "マネーサプライ",
+    "個人消費"
+  ],
+  "publishAt": "2026-12-24T22:55:00+09:00",
+  "chart": {
+    "bars": [
+      {
+        "label": "企業向け",
+        "value": 20.8,
+        "display": "20.8%"
+      },
+      {
+        "label": "個人向け",
+        "value": 3.8,
+        "display": "3.8%"
+      },
+      {
+        "label": "住宅",
+        "value": 4.2,
+        "display": "4.2%"
+      }
+    ]
+  },
+  "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/indonesia-bank-lending-13-3-percent-november-2026-auto-loans-down-9-percent.png"
+}

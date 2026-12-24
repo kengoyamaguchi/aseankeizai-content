@@ -1,7 +1,457 @@
 {
-  "generatedAt": "2026-12-24T20:02:17+09:00",
+  "generatedAt": "2026-12-24T21:35:00+09:00",
   "site": "東南アジア経済新聞",
   "articles": [
+    {
+      "slug": "malaysia-airlines-firefly-192-extra-flights-cny-hari-raya-2027-rm499-cap",
+      "language": "ja",
+      "title": "マレーシア航空とファイアフライ、旧正月とハリラヤに192便増便 3万席超を追加",
+      "country": "マレーシア",
+      "category": "観光・航空",
+      "articleType": "news",
+      "lead": "マレーシア航空の親会社マレーシア・アビエーション・グループ（MAG）は、2027年の旧正月とハリラヤ（断食明け大祭）に合わせ、傘下2社で計192便を増やす。追加する座席は3万席を超える。帰省と休暇が重なる2〜3月の移動の混雑を和らげる。",
+      "summaryHtml": "<ul><li>マレーシア航空は旧正月に70便、ハリラヤに98便の計168便を増やす。</li><li>ファイアフライ（Firefly）は両方の時期に12便ずつ、計24便を増やす。</li><li>増便の期間は、旧正月が2月2〜14日、ハリラヤが3月4日からで、マレーシア航空は14日まで、ファイアフライは15日までである。</li><li>半島部からサバ、サラワク、ラブアンへ向かう対象便は、国民向けに片道の基本運賃を499リンギ（約1万9,000円）までに抑える。</li></ul>",
+      "bodyHtml": "<h3>両社で計4,215便に</h3><p>増やすのは192便、3万席超で、これを含めると、両方の時期に飛ぶ国内線は計4,215便になる。内訳はマレーシア航空が2,599便、ファイアフライが1,616便である。マレーシア航空の増便先は、コタキナバル、クチン、ミリ、ペナン、ランカウイ、ジョホールバルなどに及ぶ。ファイアフライの増便先には、ペナンやコタバルのほか、国際線となるシンガポールも挙がっている（報道は192便を国内線としている）。</p><h3>上限運賃は国民だけが対象</h3><p>499リンギの上限は、2月2〜5日と3月6〜9日に、半島部から東マレーシアへ向かうエコノミークラスの対象便に適用する。税金と手数料は別にかかる。利用できるのはマレーシア国民だけで、購入後に名前や搭乗日は変えられない。政府が祝祭期の運賃を補助する制度に基づく。</p><p>半島部と東マレーシアの間は陸路で行き来できず、帰省の足は航空便に頼る。祝祭期は運賃が上がりやすいため、供給の追加と運賃の上限を組み合わせて負担を抑える形である。</p><h3>日系企業への影響と見通し</h3><p>駐在員など外国籍の人は上限運賃を使えないが、座席が増えれば予約は取りやすくなる。2月上旬と3月上旬に国内出張や休暇を考える企業は、早めに便を確保しておきたい。</p><p>工場や店舗では、従業員の帰省で休暇の希望が集中する。特に東マレーシア出身の従業員が多い職場では、上限運賃の対象日に合わせて休みを取る動きが出るとみられ、生産やシフトの計画に織り込む必要がある。</p><p>今後は、ほかの航空会社が同じように増便するかが焦点となる。供給が増えれば運賃の上昇は抑えられるが、出発の直前は値上がりしやすい点に変わりはないとみられる。</p>",
+      "dataFigure": "192便",
+      "dataLabel": "旧正月とハリラヤの増便数",
+      "dataSource": "MAGの発表（DagangNews、2026年12月23日）",
+      "sources": [
+        {
+          "name": "DagangNews",
+          "title": "MAS, Firefly tambah 192 penerbangan domestik dengan lebih 30,000 tempat duduk sempena musim perayaan 2027 - MAG",
+          "url": "https://www.dagangnews.com/article/terkini/mas-firefly-tambah-192-penerbangan-domestik-dengan-lebih-30000-tempat-duduk-sempena-musim-perayaan-2027-mag-79831",
+          "date": "2026-12-23"
+        },
+        {
+          "name": "The Rakyat Post",
+          "title": "Malaysia Airlines, Firefly Add 192 CNY, Raya Flights With RM499 Cap",
+          "url": "https://www.therakyatpost.com/news/2026/12/24/malaysia-airlines-firefly-add-192-cny-raya-flights-with-rm499-cap/",
+          "date": "2026-12-24"
+        }
+      ],
+      "seoTitle": "マレーシア航空など、祝祭期に192便増便",
+      "seoDescription": "マレーシア航空とファイアフライが2027年の旧正月とハリラヤに計192便を増やす。増便先、国民向けの499リンギの上限運賃、駐在員や職場への影響を解説。",
+      "tags": [
+        "マレーシア",
+        "マレーシア航空",
+        "ファイアフライ",
+        "MAG",
+        "旧正月",
+        "ハリラヤ"
+      ],
+      "publishAt": "2026-12-24T23:55:00+09:00",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/malaysia-airlines-firefly-192-extra-flights-cny-hari-raya-2027-rm499-cap.png"
+    },
+    {
+      "slug": "philippines-pse-green-equity-label-rules-sec-approval-50-percent-revenue",
+      "language": "ja",
+      "title": "フィリピン証取、「グリーン株」認定を担当へ 環境事業の売上高50%超などが条件",
+      "country": "フィリピン",
+      "category": "金融・市場",
+      "articleType": "news",
+      "lead": "フィリピン証券取引所（PSE）は12月23日、環境に配慮した事業を営む企業の株式を認定する規則について、証券取引委員会（SEC）の承認を得たと発表した。認定の審査から取り消しまでを取引所が担う。環境事業の売上高が50%を超えることなどが条件となる。",
+      "summaryHtml": "<ul><li>制度の名称は「グリーン・エクイティ・ラベル」で、PSEが同じ日に規則を公開した。</li><li>環境事業の売上高が50%超、設備投資と営業費を合わせた支出も50%超が条件である。</li><li>化石燃料による売上高は5%未満でなければならない。</li><li>これまでに認定を受けたのは、水道のマイニラッドと再生可能エネルギーのオルターナジーの2社である。</li></ul>",
+      "bodyHtml": "<h3>認定の担い手が取引所に</h3><p>新しい規則は、SECの2025年の通達13号と2026年の通達30号に代わるものである。PSEが申請を審査し、ラベルを与え、維持の可否を判断し、必要なら取り消す。内容は、国際取引所連合（WFE）が示すグリーン株の原則に沿う。</p><p>PSEのラモン・モンソン（Ramon S. Monzon）社長兼最高経営責任者は、規則の公表を持続可能な金融の発展における重要な節目と位置づけた。</p><h3>外部の評価と公開が必要</h3><p>申請する企業は、PSEが認めた外部の評価機関から報告書を得る必要がある。報告書は企業のサイトとPSEの専用ページで公開する。環境事業に当たるかは、フィリピンの持続可能な金融の分類指針か、東南アジア諸国連合（ASEAN）の分類に照らして判断する。</p><p>売上高だけでなく支出の割合も問うため、過去の実績と今後の投資の両方が環境分野に向いている企業に絞られる。化石燃料の上限も厳しく、石炭火力などを併せ持つ電力大手が会社全体で認定を得るのは難しいとみられる。</p><h3>日系企業への影響と見通し</h3><p>ラベルは株式に関する認定で、非上場の日系現地法人が直接使う場面は限られるとみられる。影響があるとすれば、認定をめざす現地企業と組む再生可能エネルギーや水処理の事業である。提携先が認定をめざす場合、環境に関するデータの提出を求められることも考えられる。</p><p>認定は環境事業の割合を示すもので、株価や業績を保証するものではない。認定企業はまだ2社にとどまり、制度が広がるかは、評価にかかる費用に見合う利点を企業が感じられるかに左右される。次に認定を受ける企業の業種と、海外の投資家の反応が注目点となる。</p>",
+      "dataFigure": "50%超",
+      "dataLabel": "認定に必要な環境事業の売上高の割合",
+      "dataSource": "フィリピン証券取引所の発表、2026年12月23日",
+      "sources": [
+        {
+          "name": "Philippine Stock Exchange",
+          "title": "PSE secures SEC approval for Green Equity Label Rules",
+          "url": "https://www.pse.com.ph/pse-secures-sec-approval-for-green-equity-label-rules/",
+          "date": "2026-12-23"
+        },
+        {
+          "name": "BusinessMirror",
+          "title": "PSE secures nod of SEC for green equity label rules",
+          "url": "https://businessmirror.com.ph/2026/12/24/pse-secures-nod-of-sec-for-green-equity-label-rules/",
+          "date": "2026-12-24"
+        },
+        {
+          "name": "Context.ph",
+          "title": "PSE secures SEC approval for green equity label rules",
+          "url": "https://context.ph/2026/12/23/pse-secures-sec-approval-for-green-equity-label-rules/",
+          "date": "2026-12-23"
+        }
+      ],
+      "seoTitle": "フィリピン証取、グリーン株の認定を担当へ",
+      "seoDescription": "フィリピン証券取引所が環境配慮企業の株式を認定する規則にSECの承認を得た。環境事業の売上高50%超などの条件、外部評価の仕組み、日系企業への影響を解説。",
+      "tags": [
+        "フィリピン",
+        "フィリピン証券取引所",
+        "PSE",
+        "SEC",
+        "グリーン株",
+        "マイニラッド",
+        "ESG"
+      ],
+      "publishAt": "2026-12-24T23:45:00+09:00",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/philippines-pse-green-equity-label-rules-sec-approval-50-percent-revenue.png"
+    },
+    {
+      "slug": "vietnam-tourism-special-mechanism-resolution-59-implementation-plan-january-2027",
+      "language": "ja",
+      "title": "ベトナム、観光の特別制度を2027年1月に開始 首相決定で実施計画を定める",
+      "country": "ベトナム",
+      "category": "観光・航空",
+      "articleType": "news",
+      "lead": "ベトナム政府は12月22日付の首相決定で、観光産業を伸ばす特別制度の実施計画を定めた。制度の適用は2027年1月1日から2036年末までで、大型の観光開発向けの税と土地の優遇は、多くが当初5年間の試行となる。ホテルや娯楽施設への投資を考える日系企業は、使える優遇の条件を確かめておきたい。",
+      "summaryHtml": "<ul><li>制度の根拠は、国会が11月21日に可決した決議59号である。</li><li>文化スポーツ観光省が2027年1〜3月期に全国の会議を開き、各省・市は同年前半に実施会議を開く。</li><li>総投資30兆ドン（約1,830億円）以上などを満たす戦略的な案件は、法人税を最長4年免除し、その後最長9年は半減する。</li><li>税と土地の優遇の多くは、施行から5年間の試行である。</li><li>大型の娯楽施設などでは、24時間営業を最長3年試す。</li></ul>",
+      "bodyHtml": "<h3>今回決まったのは進め方</h3><p>政府電子新聞によると、決定にはファム・ティ・タイン・チャー（Phạm Thị Thanh Trà）副首相が署名した。制度の中身は11月の決議で決まっており、今回は各省庁と地方の分担と期限を定めたものである。国民や企業、投資家向けの広報計画も2027年1〜3月期にまとめる。海外向けの宣伝にも決議の内容を盛り込む。</p><h3>優遇は大型案件が中心</h3><p>決議の適用は10年間だが、税と土地の優遇の多くは施行から5年間の試行である。対象となる案件は規模で分けている。重点案件は総投資10兆ドン（約610億円）以上、うち観光部分が5兆ドン（約305億円）以上で、常用の雇用が1,500人以上などが主な条件となる。観光部分の所得にかかる法人税を5年間10%とする。</p><p>戦略的な案件は総投資30兆ドン以上、うち観光部分が15兆ドン（約915億円）以上、雇用が2,000人以上などを条件とし、観光部分の事業期間は最長70年となる。経済・社会の条件が厳しい地域では基準が緩むものの、大きな投資が前提で、単独のホテルや小規模な施設は税の優遇を受けにくいとみられる。</p><h3>夜の消費を伸ばす狙い</h3><p>24時間営業の試行は、舞台芸術の複合施設やコンサートホール、祭りの通り、大型の総合娯楽施設が対象である。観光客の滞在時間と支出を増やす狙いがあるとみられる。飲食や小売、警備、清掃などの周辺の需要も見込める。</p><h3>日系企業への影響と見通し</h3><p>日系の不動産会社やホテル運営会社が恩恵を受けるには、現地の大手が進める大型開発に出資や運営で加わる形が現実的である。設備や音響、決済などを納める企業にも商機がありうる。</p><p>ただし、申請の手続きや審査の基準は、今後の政府の規定などで確かめる必要がある。土地や環境の手続きも、連携して進められるとはいえ残るため、税の優遇だけで投資を判断するのは早い。2027年前半の会議で、どの地域がどの案件を優先するかを見極めたい。</p>",
+      "dataFigure": "10年間",
+      "dataLabel": "観光の特別制度を定めた決議の適用期間（2027〜2036年）",
+      "dataSource": "ベトナム政府電子新聞、2026年12月23日",
+      "sources": [
+        {
+          "name": "Báo Chính phủ（政府電子新聞）",
+          "title": "Đưa các cơ chế, chính sách đặc thù về phát triển du lịch sớm đi vào cuộc sống",
+          "url": "https://baochinhphu.vn/dua-cac-co-che-chinh-sach-dac-thu-ve-phat-trien-du-lich-som-di-vao-cuoc-song-102261223113620019.htm",
+          "date": "2026-12-23"
+        },
+        {
+          "name": "VietnamPlus",
+          "title": "Triển khai Nghị quyết về cơ chế đặc thù phát triển du lịch ngay từ quý I/2027",
+          "url": "https://www.vietnamplus.vn/trien-khai-nghi-quyet-ve-co-che-dac-thu-phat-trien-du-lich-ngay-tu-quy-i2027-post1156575.vnp",
+          "date": "2026-12-24"
+        },
+        {
+          "name": "Tiền Phong",
+          "title": "Chính thức có cơ chế ưu đãi, hỗ trợ đầu tư phát triển du lịch",
+          "url": "https://tienphong.vn/chinh-thuc-co-co-che-uu-dai-ho-tro-dau-tu-phat-trien-du-lich-post1896415.tpo",
+          "date": "2026-11-21"
+        },
+        {
+          "name": "Đại biểu Nhân dân",
+          "title": "Du lịch Việt Nam được tiếp sức bằng loạt chính sách ưu đãi từ năm 2027",
+          "url": "https://daibieunhandan.vn/du-lich-viet-nam-duoc-tiep-suc-bang-loat-chinh-sach-uu-dai-tu-nam-2027-10444471.html",
+          "date": "2026-11-21"
+        }
+      ],
+      "seoTitle": "ベトナム、観光の特別制度を27年1月開始",
+      "seoDescription": "ベトナムが観光の特別制度の実施計画を決定。適用は2027年から10年間で、税と土地の優遇の多くは5年間の試行。条件と24時間営業、日系企業への影響を解説。",
+      "tags": [
+        "ベトナム",
+        "観光",
+        "決議59号",
+        "法人税優遇",
+        "文化スポーツ観光省",
+        "不動産開発"
+      ],
+      "publishAt": "2026-12-24T23:35:00+09:00",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/vietnam-tourism-special-mechanism-resolution-59-implementation-plan-january-2027.png"
+    },
+    {
+      "slug": "vietnam-overseas-workers-143036-in-2026-remittances-usd-7-billion-japan-wage",
+      "language": "ja",
+      "title": "ベトナムの海外派遣、11月までに14.3万人 平均月収は日本1,300ドル、韓国1,600ドル",
+      "country": "ベトナム",
+      "category": "経済",
+      "articleType": "news",
+      "lead": "ベトナムが2026年1〜11月に海外へ送り出した労働者は14万3,036人となり、すでに年間計画を約28%上回った。海外で働くベトナム人は約90万人、送金は年70億ドル（約1.1兆円）を超える。日本は台湾と並ぶ主な派遣先だが、平均月収では韓国に差をつけられている。",
+      "summaryHtml": "<ul><li>海外で働くベトナム人労働者は、57の国・地域に約90万人いる。</li><li>平均月収は日本が約1,300ドル（約21万円）、韓国が約1,600ドル（約26万円）、台湾が約1,200ドル（約19万円）である。</li><li>派遣先は台湾と日本で全体の84.3%を占める。</li><li>日本へ行く人の約60%は、訓練を受けたか技能を持つ労働者である。</li></ul>",
+      "bodyHtml": "<h3>11月までで年間計画を超過</h3><p>地元経済紙のVnEconomyは12月23日、当局の集計として、11月末までの派遣が14万3,036人（約14.3万人）となり、年間計画を約28%上回ったと伝えた。送金は年70億ドルを超える。年間の派遣は2023年の15万9,986人から、2024年は15万8,588人、2025年は14万4,345人と減ってきた。2026年は12月分が加われば前年を上回る可能性があるものの、2023年の水準に届くかは微妙である。</p><h3>日本と韓国の賃金差</h3><p>日本の平均月収は、ドル換算で韓国より約300ドル低い。円安が続けば、同じ円の賃金でもドルやドンでの手取りは目減りする。日本の受け入れ企業にとって、賃金だけで人を引きつけるのは難しくなりつつあるとみられる。</p><p>一方、日本へ行く人は技能を持つ割合が約60%と、台湾の3.7%や韓国の約15%を大きく上回る。日本は、訓練を受けた人材の行き先として選ばれている面がある。</p><h3>質の向上が課題</h3><p>全体でみると、2022〜2025年に派遣された人のうち、訓練を修了した人は26.5%、高い技能の仕事に就いた人は8.4%にとどまる。契約の期間を過ぎて残る問題もあり、韓国の雇用許可制で働くベトナム人の不法残留の割合が2026年6月末で18.57%だった。</p><h3>日系企業への影響と見通し</h3><p>日本でベトナム人材を受け入れる企業は、賃金に加え、日本語や技能の研修、来日前の費用負担の軽さ、昇格の道筋を示すことが採用力につながる。ベトナムに工場を持つ企業には、技能を身につけて帰国した人を採用する余地もある。</p><p>今後は、ベトナム政府が人数よりも技能を重んじる送り出しへどこまで移れるか、また日本の受け入れ制度の見直しが派遣先の選び方にどう響くかが注目される。</p>",
+      "dataFigure": "1,300ドル",
+      "dataLabel": "日本で働くベトナム人労働者の平均月収（棒は国別）",
+      "dataSource": "VnEconomy、2026年12月23日",
+      "sources": [
+        {
+          "name": "VnEconomy",
+          "title": "Kiều hối hơn 7 tỷ USD và bài toán nâng \"chất\" lao động đi làm việc ở nước ngoài",
+          "url": "https://vneconomy.vn/kieu-hoi-hon-7-ty-usd-va-bai-toan-nang-chat-lao-dong-di-lam-viec-o-nuoc-ngoai.htm",
+          "date": "2026-12-23"
+        },
+        {
+          "name": "An ninh Thủ đô",
+          "title": "Thu nhập của lao động Việt Nam tại các thị trường nước ngoài thế nào?",
+          "url": "https://anninhthudo.vn/thu-nhap-cua-lao-dong-viet-nam-tai-cac-thi-truong-nuoc-ngoai-the-nao-post681310.antd",
+          "date": "2026-12-23"
+        }
+      ],
+      "seoTitle": "ベトナム海外派遣、11月までに14.3万人",
+      "seoDescription": "ベトナムの2026年1〜11月の海外派遣は14.3万人、送金は年70億ドル超。日本の平均月収は約1,300ドルで韓国に及ばない。技能人材の動向と日系企業の採用への影響を解説。",
+      "tags": [
+        "ベトナム",
+        "海外派遣労働者",
+        "送金",
+        "日本",
+        "韓国",
+        "台湾",
+        "人材"
+      ],
+      "publishAt": "2026-12-24T23:25:00+09:00",
+      "chart": {
+        "bars": [
+          {
+            "label": "日本",
+            "value": 1300,
+            "display": "1,300ドル"
+          },
+          {
+            "label": "韓国",
+            "value": 1600,
+            "display": "1,600ドル"
+          },
+          {
+            "label": "台湾",
+            "value": 1200,
+            "display": "1,200ドル"
+          }
+        ]
+      },
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/vietnam-overseas-workers-143036-in-2026-remittances-usd-7-billion-japan-wage.png"
+    },
+    {
+      "slug": "philippines-bsp-sec-joint-supervision-framework-virtual-asset-providers",
+      "language": "ja",
+      "title": "フィリピン中銀とSEC、暗号資産業者の監督で連携 免許や情報共有で協力",
+      "country": "フィリピン",
+      "category": "IT・スタートアップ",
+      "articleType": "news",
+      "lead": "フィリピン中央銀行（BSP）と証券取引委員会（SEC）は12月22日、暗号資産を扱う業者を連携して監督する枠組みを設けたと発表した。決済と売買を兼ねる業者が両当局の所管にまたがる例が増え、監督の隙間を防ぐ。新たな免許や規制権限は設けない。",
+      "summaryHtml": "<ul><li>枠組みは、免許・登録、リスクに応じた監督、情報共有、法執行の協力、規制の実験場（サンドボックス）を対象とする。</li><li>国境をまたぐ活動や、無認可の業者、新たなリスクへの対応も含む。</li><li>両当局の権限と現行の規則はそのまま維持する。</li><li>資金洗浄とテロ資金への対策を強める狙いもある。</li></ul>",
+      "bodyHtml": "<h3>二つの当局にまたがる業者</h3><p>フィリピンでは、BSPが暗号資産の交換や移転などを扱う業者（VASP）を、SECが暗号資産サービス業者（CASP）を所管する。一つの会社が交換、保管、売買をまとめて手がけると、両方の規則がかかることがある。今回の枠組みは、BSPの通達1108号とSECの暗号資産規則を土台に、両当局の連携の枠組みを定めた。</p><p>BSPのリン・ハビエル（Lyn I. Javier）副総裁は、技術革新は歓迎するが、規制の差を利用して逃れる行為は認めないという考えを示した。</p><h3>資金洗浄対策が背景に</h3><p>フィリピンは2025年2月、国際組織の金融活動作業部会（FATF）が監視を強める国の一覧から外れた。再び指定されれば海外送金などの費用に響くため、当局は対策の維持を重くみているとみられる。</p><p>ビジネスワールドによると、資金洗浄対策評議会（AMLC）は、VASPがもともと抱えるリスクを「高い」、対策を踏まえたリスクを「中程度から高い」と評価している。現行法では、VASPのうち資金洗浄防止法の対象となるのはBSPの監督下の業者だけで、AMLCは法改正で範囲を広げるよう求めている。</p><h3>日系企業への影響と見通し</h3><p>暗号資産や送金でフィリピンへの参入を考える日系企業にとって、相談や申請の窓口がどう整理されるかは重要である。枠組みで新たな免許が加わるわけではなく、現行の免許や登録は引き続き必要である。両当局が情報を共有するため、片方に出した説明と食い違えば問題になりやすい。事業の範囲がどちらの所管に当たるかを、早い段階で両方に確かめるのが無難である。</p><p>現地の業者と提携する場合も、相手の免許と登録の範囲を調べておきたい。今後は、共同検査や申請の具体的な手続きがいつ示されるかが焦点となる。</p>",
+      "dataFigure": "2当局",
+      "dataLabel": "暗号資産業者を連携して監督する当局の数",
+      "dataSource": "BSPとSECの発表、2026年12月22日",
+      "sources": [
+        {
+          "name": "Newsbytes.PH",
+          "title": "BSP, SEC establish joint framework for crypto regulation",
+          "url": "https://newsbytes.ph/2026/12/23/bsp-sec-establish-joint-framework-for-crypto-regulation/",
+          "date": "2026-12-23"
+        },
+        {
+          "name": "Daily Tribune",
+          "title": "BSP, SEC tighten oversight of crypto-asset activities",
+          "url": "https://tribune.net.ph/2026/12/24/bsp-sec-tighten-oversight-of-crypto-asset-activities",
+          "date": "2026-12-24"
+        },
+        {
+          "name": "BusinessWorld",
+          "title": "BSP, SEC tighten oversight of crypto, virtual asset activities",
+          "url": "https://bworldonline.com/banking-finance/2026/12/22/802983/bsp-sec-tighten-oversight-of-crypto-virtual-asset-activities/",
+          "date": "2026-12-22"
+        }
+      ],
+      "seoTitle": "フィリピン中銀とSEC、暗号資産監督で連携",
+      "seoDescription": "フィリピン中銀とSECが暗号資産業者を連携して監督する枠組みを設けた。新たな免許は設けない。対象の範囲、資金洗浄対策の背景、参入する日系企業への影響を解説。",
+      "tags": [
+        "フィリピン",
+        "暗号資産",
+        "BSP",
+        "SEC",
+        "VASP",
+        "資金洗浄対策",
+        "FATF"
+      ],
+      "publishAt": "2026-12-24T23:15:00+09:00",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/philippines-bsp-sec-joint-supervision-framework-virtual-asset-providers.png"
+    },
+    {
+      "slug": "thailand-bangkok-housing-presales-15-year-low-q3-2026-unsold-stock-1-32-trillion",
+      "language": "ja",
+      "title": "バンコク圏の住宅販売、7〜9月は15年ぶり低水準 売れ残りは22万戸・1.32兆バーツ",
+      "country": "タイ",
+      "category": "不動産・インフラ",
+      "articleType": "news",
+      "lead": "タイのバンコク首都圏で、7〜9月期の住宅の予約販売が15年ぶりの低水準に落ち込んだ。英字紙ネーションが12月23日に業界団体幹部の話として伝えた。売れ残りは22万戸を超え、2027年には不動産会社の社債の大量償還も控える。建材や住宅設備の需要にも響きうる。",
+      "summaryHtml": "<ul><li>7〜9月期の予約販売は9,368戸、521億2,800万バーツ（約2,476億円）で、金額は前年同期より22%減った。</li><li>同じ期の新規発売は7,541戸、481億1,900万バーツ（約2,286億円）で、金額は前年同期より43%減った。</li><li>9月末の売れ残りは22万2,830戸、1兆3,242億6,300万バーツ（約6.3兆円）に上る。</li><li>2027年に満期を迎える不動産会社の社債は1,826億4,300万バーツ（約8,676億円）である。</li></ul>",
+      "bodyHtml": "<h3>売り手も発売を絞る</h3><p>数字を示したのは、タイ・コンドミニアム協会の名誉会長で、不動産大手アナンダ・デベロップメント（Ananda Development）の幹部でもあるプラサート・テードゥラヤサティット（Prasert Taedullayasatit）氏である。同氏は、市場が「新たな均衡」に入ったとみる。</p><p>データはアナンダの調査部門が9月末時点でまとめたものである。</p><p>7〜9月期の新規発売は、金額で前の期からも41%減った。1〜9月では金額で予約販売が1%増、新規発売が4%減で、年前半の動きに比べて夏以降の失速が目立つ。大型の高級住宅を除くと、1〜9月の新規発売は24%減だった。</p><h3>在庫は5年分を超す</h3><p>売れ残りは戸数で4%、金額で1%減ったとされるものの、今の売れ行きなら売り切るのに5年余りかかる計算である。発売を絞っても、在庫の圧縮は緩やかにとどまる。</p><p>買い手の動きは時期によってもぶれた。政府系の不動産情報センター（REIC）によると、全国の住宅の所有権移転は1〜9月に24万3,525戸と7.3%増えたが、7〜9月期だけでは前年同期より10.1%減った。REICは、政府の支援策の期限を前に、手続きが4〜6月期に前倒しされたことが主因だと説明する。</p><h3>社債の償還が重荷に</h3><p>12月13日時点で、不動産会社の社債の残高は5,273億2,700万バーツ（約2.5兆円）である。このうち294億7,500万バーツ（約1,400億円）は、債務不履行か支払いの繰り延べになっている。2027年の償還に向けた借り換えが、資金繰りの焦点となる。</p><p>プラサート氏は、初めて家を買う人への住宅ローン保証や、外国人にも認める最長60年の住宅の賃借権など9項目の政策を提案している。</p><h3>日系企業への影響と見通し</h3><p>タイの住宅開発では、現地企業と組む日系の不動産会社も多い。新規発売の減少は、建材や住宅設備、内装の受注に時間差で表れるとみられる。取引先の開発会社については、社債の満期と在庫の状況を確かめておきたい。</p><p>販売が底を打つかどうかは、景気に加え、住宅ローンの審査や政府の支援策に左右される。10〜12月期に発売と販売の減少が止まるかが、次の確認点となる。</p>",
+      "dataFigure": "22万戸",
+      "dataLabel": "バンコク首都圏の住宅の売れ残り（9月末）",
+      "dataSource": "ネーション、2026年12月23日",
+      "sources": [
+        {
+          "name": "The Nation",
+          "title": "Thailand's Property Sector Enters 'New Equilibrium' Amid Bt1.32tn Unsold Stock",
+          "url": "https://www.nationthailand.com/business/property/40074974",
+          "date": "2026-12-23"
+        },
+        {
+          "name": "ฐานเศรษฐกิจ（ターンセタキット）",
+          "title": "อสังหาฯ ไทยปี 70 สู่ยุคปรับสมดุลใหม่ สู้สต๊อกสูง หุ้นกู้จ่อครบกำหนด",
+          "url": "https://www.thansettakij.com/real-estate/676393",
+          "date": "2026-12-22"
+        },
+        {
+          "name": "REIC（タイ不動産情報センター）",
+          "title": "REIC ชี้มาตรการรัฐหนุนตลาดที่อยู่อาศัย 9 เดือนแรก ปี 69 ยอดโอนฯ โต 7.3% มูลค่าทะลุ 6.34 แสนล้านบาท",
+          "url": "https://www.reic.or.th/Activities/PressRelease/303",
+          "date": "2026-11-16"
+        }
+      ],
+      "seoTitle": "バンコク圏の住宅販売、15年ぶり低水準",
+      "seoDescription": "バンコク首都圏の7〜9月期の住宅の予約販売が15年ぶりの低水準となった。売れ残り22万戸、2027年の社債償還と、建材や不動産の日系企業への影響を解説。",
+      "tags": [
+        "タイ",
+        "バンコク",
+        "住宅市場",
+        "コンドミニアム",
+        "不動産社債",
+        "REIC",
+        "アナンダ"
+      ],
+      "publishAt": "2026-12-24T23:05:00+09:00",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/thailand-bangkok-housing-presales-15-year-low-q3-2026-unsold-stock-1-32-trillion.png"
+    },
+    {
+      "slug": "indonesia-bank-lending-13-3-percent-november-2026-auto-loans-down-9-percent",
+      "language": "ja",
+      "title": "インドネシアの11月銀行融資、13.3%増に加速 企業向けが20.8%増、自動車ローンは9%減",
+      "country": "インドネシア",
+      "category": "経済",
+      "articleType": "news",
+      "lead": "インドネシア中央銀行は12月23日、11月の通貨統計を公表した。銀行融資は前年同月比13.3%増と、10月の12.7%増から伸びが高まった。けん引役は企業向けで、個人向けは3.8%増にとどまる。自動車ローンは9.0%減と前年割れが続き、消費の弱さがうかがえる。",
+      "summaryHtml": "<ul><li>市中に出回る通貨の総量（M2）は10,731兆4,000億ルピア（約94兆円）で、前年同月比8.5%増だった。10月の9.3%増から鈍った。</li><li>融資残高は9,287兆3,000億ルピア（約82兆円）となった。</li><li>用途別では運転資金が16.6%増、投資が17.4%増、消費が4.3%増だった。</li><li>預金は9.4%増で、企業の13.4%増に対し個人は3.6%増だった。</li></ul>",
+      "bodyHtml": "<h3>企業向けが伸びを支える</h3><p>中銀（Bank Indonesia）は、M2の動きは主に銀行融資の影響を受けたと説明する。IDNタイムズが伝えた内訳によると、融資全体の伸びは10月の12.7%から13.3%に高まった。なかでも企業向けの融資は20.8%増と、10月の20.1%増から一段と伸びた。運転資金向けも16.6%増と、10月の13.7%増から加速した。一方、設備投資などに充てる投資向けは、10月の19.3%増から17.4%増に鈍った。</p><p>企業の手元資金の需要は強いが、投資の勢いはやや和らいだ形である。</p><h3>個人の借り入れは弱い</h3><p>個人向けの融資は3.8%増だった。住宅ローンは4.2%増、使い道を限らないローンは5.6%増である。自動車ローンは9.0%減ったが、減少の幅は前の月より縮んだ。</p><p>預金でも、個人の伸びは企業を大きく下回る。家計は借り入れにも預金にも余力が乏しい可能性があるとみられる。</p><h3>数字を読むときの注意</h3><p>中銀は12月16日の理事会後にも、11月の融資の伸びを13.79%と公表している。今回の通貨統計の融資は貸付金だけが対象で、債務証券などや中央政府向け、非居住者向けを含まないと中銀は注記している。二つの数字は集計の範囲が異なる可能性がある。月ごとの変化を見るときは、同じ統計どうしで比べる必要がある。</p><h3>日系企業への影響と見通し</h3><p>インドネシアでは、四輪車や二輪車の販売で日系メーカーの存在感が大きく、購入にはローンが広く使われる。自動車ローンの減少が続く間は、販売の本格的な回復は見込みにくい。販売金融を手がける企業には、審査と回収の両面で慎重さが求められる。</p><p>企業向けに設備や資材を売る会社には、融資の伸びは追い風となる。今後は、投資向けの鈍化が一時的なものか、また個人向けが上向くかが焦点となる。</p>",
+      "dataFigure": "13.3%",
+      "dataLabel": "11月の銀行融資の前年同月比の伸び（棒は内訳）",
+      "dataSource": "インドネシア中央銀行、2026年12月23日",
+      "sources": [
+        {
+          "name": "Bank Indonesia",
+          "title": "Uang Beredar Tumbuh Positif pada November 2026",
+          "url": "https://www.bi.go.id/id/publikasi/ruang-media/news-release/Pages/sp_2827726.aspx",
+          "date": "2026-12-23"
+        },
+        {
+          "name": "IDN Times",
+          "title": "Likuiditas ekonomi melambat, uang beredar M2 capai Rp10.731 triliun",
+          "url": "https://www.idntimes.com/business/economy/likuiditas-ekonomi-melambat-uang-beredar-m2-capai-rp10-731-triliun-00-gshdq-yk8lvr",
+          "date": "2026-12-23"
+        },
+        {
+          "name": "Kontan",
+          "title": "DPK Perbankan Tumbuh 9,4% pada November 2026, Tembus Rp 10.082 Triliun",
+          "url": "https://keuangan.kontan.co.id/news/dpk-perbankan-tumbuh-94-pada-november-2026-tembus-rp-10082-triliun",
+          "date": "2026-12-23"
+        },
+        {
+          "name": "Kontan",
+          "title": "Kredit Perbankan Tumbuh 13,79% pada November 2026, Kredit Investasi Paling Kencang",
+          "url": "https://keuangan.kontan.co.id/news/kredit-perbankan-tumbuh-1379-pada-november-2026-kredit-investasi-paling-kencang",
+          "date": "2026-12-16"
+        }
+      ],
+      "seoTitle": "インドネシア11月融資13.3%増、車ローン9%減",
+      "seoDescription": "インドネシア中銀の11月の通貨統計で、銀行融資は13.3%増に加速した。企業向けが20.8%増の一方、自動車ローンは9%減。日系の自動車や販売金融への影響を解説。",
+      "tags": [
+        "インドネシア",
+        "インドネシア中央銀行",
+        "銀行融資",
+        "自動車ローン",
+        "マネーサプライ",
+        "個人消費"
+      ],
+      "publishAt": "2026-12-24T22:55:00+09:00",
+      "chart": {
+        "bars": [
+          {
+            "label": "企業向け",
+            "value": 20.8,
+            "display": "20.8%"
+          },
+          {
+            "label": "個人向け",
+            "value": 3.8,
+            "display": "3.8%"
+          },
+          {
+            "label": "住宅",
+            "value": 4.2,
+            "display": "4.2%"
+          }
+        ]
+      },
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/indonesia-bank-lending-13-3-percent-november-2026-auto-loans-down-9-percent.png"
+    },
+    {
+      "slug": "singapore-sembcorp-aster-power-gas-sales-agreement-s-660-million-2027-2031",
+      "language": "ja",
+      "title": "セムコープ、アスター・パワーに天然ガス供給 2027年から5年で約6.6億Sドル",
+      "country": "シンガポール",
+      "category": "エネルギー・環境",
+      "articleType": "news",
+      "lead": "シンガポールの電力・都市開発大手セムコープは12月23日、アスター・パワーに天然ガスを供給する契約を結んだと発表した。期間は2027年から2031年までの5年間、総額は約6億6,000万Sドル（約818億円）である。セムコープが20%を出資する相手への供給で、アスター側は燃料を長期で確保する。",
+      "summaryHtml": "<ul><li>契約したのは、セムコープの完全子会社セムコープ・フュエルズ（Sembcorp Fuels (Singapore)）である。</li><li>セムコープはアスター・パワーに20%を出資しており、同社の唯一のガス供給者である。</li><li>契約期間を通じて利益に貢献する見込みだが、2026年12月期の1株利益には大きく影響しない。</li><li>供給量や価格、ガスの調達元は発表されていない。</li></ul>",
+      "bodyHtml": "<h3>出資先への長期供給</h3><p>アスター・パワー（Aster Power）は、アスター・ケミカルズ・アンド・エナジー（Aster Chemicals and Energy）の傘下にある。ロイターによると、アスターはインドネシアの化学大手チャンドラ・アスリ（Chandra Asri）と資源大手グレンコア（Glencore）の合弁である。</p><p>アスターはシンガポールのブコム島とジュロン島で、石油精製と化学の設備を運営する。2025年5月の発表では、製油能力は日量23万7,000バレルだった。大量の電気と蒸気を使う事業だけに、燃料となるガスを長く確保する意味は大きいとみられる。</p><h3>年間では1.3億Sドル規模</h3><p>総額の約6.6億Sドル（6億6,000万Sドル）を5年で単純に割ると、年1億3,200万Sドル（約164億円）ほどになる。ただし、年ごとの配分は示されていない。セムコープにとっては、出資先を安定した販売先として確保し、配当などの出資の収益とガス販売の両方を見込める形である。</p><p>セムコープとアスター・ケミカルズ・アンド・エナジーは2025年5月にも、ガスや電力、用役の供給で総額6億5,000万Sドル（約806億円）を超える契約などを発表している。今回の契約との関係は、発表では説明されていない。</p><h3>日系企業への影響と見通し</h3><p>今回の発表に日系企業の関与は示されていない。ただ、大口需要家が燃料を5年単位で固める動きは、自社の電力や蒸気の契約期間を考える際の参考になる。</p><p>今後は、アスターの設備の稼働がどこまで安定するかと、契約に価格の変動がどう織り込まれるかが焦点となる。燃料費は化学品の採算に響くため、供給条件の開示が進むかも注目される。</p>",
+      "dataFigure": "6.6億Sドル",
+      "dataLabel": "2027〜2031年のガス供給契約の総額",
+      "dataSource": "セムコープの発表、2026年12月23日",
+      "sources": [
+        {
+          "name": "Sembcorp Industries",
+          "title": "Sembcorp Signs Gas Sales Agreement with Aster Power",
+          "url": "https://ea-cdn.eurolandir.com/press-releases-attachments/4222271/SEMBCORP%20SIGNS%20GAS%20SALES%20AGREEMENT%20WITH%20ASTER%20POWER.pdf",
+          "date": "2026-12-23"
+        },
+        {
+          "name": "Kitco News（Reuters配信）",
+          "title": "Sembcorp unit signs $507 million gas supply deal with Aster Power",
+          "url": "https://www.kitco.com/news/off-the-wire/2026-12-23/sembcorp-unit-signs-507-million-gas-supply-deal-aster-power",
+          "date": "2026-12-23"
+        },
+        {
+          "name": "Sembcorp／Aster",
+          "title": "Sembcorp and Aster Sign Over S$650 Million in Deals to Advance Energy and Utilities Projects in Southeast Asia",
+          "url": "https://staticpacific.blob.core.windows.net/press-releases-attachments/3562326/SEMBCORP%20AND%20ASTER%20SIGN%20OVER%20S$650%20MILLION%20IN%20DEALS%20TO%20ADVANCE%20ENERGY%20AND%20UTILITIES%20PROJECTS%20IN%20SOUTHEAST%20ASIA%20%20.pdf",
+          "date": "2025-05-09"
+        }
+      ],
+      "seoTitle": "セムコープ、アスターにガス供給 6.6億Sドル",
+      "seoDescription": "セムコープがアスター・パワーに2027年から5年間、天然ガスを供給する。総額約6.6億Sドルの契約の中身と、電力や蒸気を多く使う企業への意味を解説。",
+      "tags": [
+        "シンガポール",
+        "セムコープ",
+        "アスター",
+        "天然ガス",
+        "ジュロン島",
+        "チャンドラ・アスリ"
+      ],
+      "publishAt": "2026-12-24T22:45:00+09:00",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/singapore-sembcorp-aster-power-gas-sales-agreement-s-660-million-2027-2031.png"
+    },
+    {
+      "slug": "malaysia-wacoal-buys-out-warisan-tc-50-percent-joint-venture-rm20-million",
+      "language": "ja",
+      "title": "ワコール、マレーシア合弁を完全子会社化へ 残る50%を約2,000万リンギで取得",
+      "country": "マレーシア",
+      "category": "消費・小売",
+      "articleType": "news",
+      "lead": "ワコールホールディングスは12月24日、マレーシアの合弁販売会社を完全子会社にすると発表した。現地企業のワリサンTCが持つ50%の株式を約2,000万リンギ（約8億円）で買い取る。設立から24年の合弁を単独運営に切り替え、マレーシア事業の意思決定を速める。",
+      "summaryHtml": "<ul><li>対象はワコール・マレーシア（Wacoal Malaysia Sdn. Bhd.）で、女性用下着や部屋着を販売する。</li><li>事業会社のワコールが800万株を追加取得し、持分法適用関連会社から連結子会社に変わる。</li><li>契約の締結と株式の取得は、いずれも2027年1月5日を予定する。</li><li>ワコールホールディングスは、2027年3月期の連結業績への影響は軽微とみている。</li></ul>",
+      "bodyHtml": "<h3>折半出資の合弁を解消</h3><p>ワコール・マレーシアは2002年12月の設立で、資本金は1,600万リンギである。ワコールと、ワリサンTCホールディングス（Warisan TC Holdings Berhad）が50%ずつ出資してきた。ワコールホールディングスは12月24日の取締役会で、子会社のワコールを通じて残る半分を取得することを決めた。</p><p>ワコールホールディングスは中期経営計画の下で、グローバル事業の本部を欧米とアジアの二つに分けた。同社はマレーシアをアジアの重要市場の一つと位置づけ、完全子会社にすることで経営判断を速めるとしている。</p><h3>黒字だが、売上高は減少</h3><p>開示によると、2025年12月期の売上高は4,221万リンギ（約16億円）で、前の期の4,589万リンギから約8%減った。営業利益は385万リンギ（約1.5億円）と約28%減ったが、黒字は保っている。2023年12月期の売上高は4,436万リンギだった。取得後は、減った売上高をどう立て直すかが課題になるとみられる。</p><h3>売り手は赤字が続く</h3><p>ジ・エッジによると、ワリサンTCは2003年に800万リンギ（約3.1億円）でこの持ち分を得た。今回は約1,000万リンギ（約3.9億円）の売却益を見込み、代金を銀行借入の返済と運転資金に充てる。同社は2019年12月期から赤字が続いており、2026年1〜9月期も2,742万リンギ（約11億円）の純損失だった。</p><h3>日系企業への示唆</h3><p>今回の例は、現地の提携先との合弁を解消し、日本側が持ち分を買い取って単独運営へ移る形である。東南アジアで古くからの合弁を抱える企業は、株式の譲渡条件や価格の決め方を契約で確かめておくと動きやすい。</p><p>今後は、予定どおり1月5日に取得が終わるかに加え、店舗網や商品構成、周辺国の拠点との連携がどう変わるかが注目される。</p>",
+      "dataFigure": "50%",
+      "dataLabel": "ワコールが追加取得する株式の割合",
+      "dataSource": "ワコールホールディングスの開示、2026年12月24日",
+      "sources": [
+        {
+          "name": "ワコールホールディングス",
+          "title": "マレーシアにおける持分法適用関連会社の異動（連結子会社化）に関するお知らせ",
+          "url": "https://www.wacoalholdings.jp/news/pdf.html?dn=20261218599644",
+          "date": "2026-12-24"
+        },
+        {
+          "name": "The Edge Malaysia",
+          "title": "Warisan TC to exit Wacoal JV for RM20 mil",
+          "url": "https://theedgemalaysia.com/node/830997",
+          "date": "2026-12-24"
+        }
+      ],
+      "seoTitle": "ワコール、マレーシア合弁を完全子会社化へ",
+      "seoDescription": "ワコールホールディングスがマレーシアの合弁販売会社の残る50%を約2,000万リンギで取得する。合弁解消の背景、現地法人の業績、日系企業への示唆を解説。",
+      "tags": [
+        "マレーシア",
+        "ワコール",
+        "ワリサンTC",
+        "合弁",
+        "完全子会社化",
+        "M&A"
+      ],
+      "publishAt": "2026-12-24T22:35:00+09:00",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/malaysia-wacoal-buys-out-warisan-tc-50-percent-joint-venture-rm20-million.png"
+    },
     {
       "slug": "thailand-new-year-2027-transport-free-motorways-domestic-airfare-20-percent",
       "language": "ja",
