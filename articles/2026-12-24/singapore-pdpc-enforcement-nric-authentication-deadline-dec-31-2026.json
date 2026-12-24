@@ -1,0 +1,52 @@
+{
+  "slug": "singapore-pdpc-enforcement-nric-authentication-deadline-dec-31-2026",
+  "language": "ja",
+  "title": "シンガポール、NRIC番号の本人認証利用は12月31日が期限 PDPCは取り締まりを強化",
+  "country": "シンガポール",
+  "category": "政治・政策",
+  "articleType": "news",
+  "lead": "シンガポールの個人情報保護委員会（PDPC）は12月23日、個人データの保護義務を守らない組織への取り締まりを強めると表明した。民間企業が国民登録番号（NRIC）を本人認証に使うのをやめる期限も12月31日に迫る。2027年1月からは制裁金の対象になりうるため、顧客情報を扱う日系企業も点検を急ぐ必要がある。",
+  "summaryHtml": "<ul><li>PDPCは、サイバー事案の急増で個人データの漏えいが相次いでいることを理由に、取り締まりの強化を打ち出した。</li><li>適切に守れない組織には、個人データを含むデータベースをネットワークから切り離すか、持つデータを限るよう求めた。</li><li>民間組織は2026年12月31日までに、NRIC番号を認証に使うのをやめなければならない。</li><li>医療機関も2027年1月1日から、NRIC番号だけでの本人確認をやめる。</li></ul>",
+  "bodyHtml": "<h3>「守れないなら切り離す」</h3><p>チャンネル・ニュース・アジア（CNA）によると、PDPCは企業に、修正プログラムの適用や多要素認証などの対策を求めた。不要になったデータを持ち続けないこと、重大な害につながりうる漏えいは本人に知らせることも、個人情報保護法（PDPA）の義務だと改めて示した。</p><p>PDPCのデニス・ウォン（Denise Wong）コミッショナーは、業務を外部に委託しても責任は免れないと指摘した。PDPCは、委託先がさらに別の事業者を使っているかも確認するよう求めている。取り締まりをどのように強めるか、具体的な内容は示されていない。</p><h3>NRIC番号は「名前」であって「鍵」ではない</h3><p>NRIC番号は、行政や民間の手続きで広く使われてきた。2月の政府発表を伝えたマレー・メールによると、問題となるのは番号を認証の手段に使うことで、例えば全部や一部をパスワードにしたり、氏名や生年月日と組み合わせて初期パスワードにしたりする場合である。</p><p>番号を知っていることは、本人であることの証明にはならない。漏えいが続けば、番号を知る第三者は増える。1月からは、こうした使い方を続ける組織が、PDPAに基づく制裁金を科される可能性がある。記録を探すための番号としての利用は、医療機関でも引き続き認められる。</p><h3>日系企業への影響と見通し</h3><p>点検の対象は顧客向けのサービスだけではない。会員サイトの初期パスワード、給与明細のファイルを開くためのパスワード、電話での本人確認などに、番号の下4桁を使っていないかを洗い出したい。日本の本社や外部の会社が作った仕組みでは、現地の担当者が気づいていない場合もありうる。</p><p>期限まで残り1週間で、仕組みの改修が間に合わなければ、NRIC番号を使う認証手段を止め、別の本人確認の方法に切り替える対応も選択肢になる。PDPCが1月以降、どのような事例から取り締まりに動くかが、企業が求められる水準を知る手がかりになるとみられる。</p>",
+  "dataFigure": "12月31日",
+  "dataLabel": "NRIC番号の認証利用をやめる期限",
+  "dataSource": "PDPC、2026年2月2日",
+  "sources": [
+    {
+      "name": "CNA",
+      "title": "Singapore to strengthen enforcement against data protection lapses amid surge in cyber incidents",
+      "url": "https://www.channelnewsasia.com/singapore/pdpc-step-up-enforcement-protect-personal-data-6733296",
+      "date": "2026-12-23"
+    },
+    {
+      "name": "AsiaOne",
+      "title": "PDPC to step up enforcement, take action against data protection breaches",
+      "url": "https://www.asiaone.com/singapore/personal-data-protection-enforcement-pdpc",
+      "date": "2026-12-23"
+    },
+    {
+      "name": "The Straits Times",
+      "title": "Healthcare providers to stop using NRIC numbers as proof of identity from Jan 1",
+      "url": "https://www.straitstimes.com/singapore/healthcare-providers-to-stop-using-nric-numbers-as-proof-of-identity-from-jan-1",
+      "date": "2026-12-22"
+    },
+    {
+      "name": "Malay Mail",
+      "title": "Singapore sets end-2026 deadline for private sector to stop using NRIC numbers for authentication",
+      "url": "https://www.malaymail.com/news/singapore/2026/02/02/singapore-sets-end-2026-deadline-for-private-sector-to-stop-using-nric-numbers-for-authentication/207755",
+      "date": "2026-02-02"
+    }
+  ],
+  "seoTitle": "NRIC番号の認証利用、12月末が期限",
+  "seoDescription": "シンガポールのPDPCは個人データ保護の取り締まり強化を表明。民間企業がNRIC番号を本人認証に使うのをやめる期限は12月31日で、2027年1月から制裁金の対象になりうる。",
+  "tags": [
+    "シンガポール",
+    "PDPC",
+    "NRIC",
+    "個人情報保護法",
+    "PDPA",
+    "サイバーセキュリティ"
+  ],
+  "publishAt": "2026-12-24T13:50:00+09:00",
+  "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/singapore-pdpc-enforcement-nric-authentication-deadline-dec-31-2026.png"
+}

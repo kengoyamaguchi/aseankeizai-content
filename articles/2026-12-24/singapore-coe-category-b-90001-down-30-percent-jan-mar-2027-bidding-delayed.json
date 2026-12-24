@@ -1,0 +1,76 @@
+{
+  "slug": "singapore-coe-category-b-90001-down-30-percent-jan-mar-2027-bidding-delayed",
+  "language": "ja",
+  "title": "シンガポールの車両購入権、大型車が30%安の9万1Sドル 1〜3月の入札は1週間延期",
+  "country": "シンガポール",
+  "category": "企業・産業",
+  "articleType": "news",
+  "lead": "シンガポールで車の購入に必要な車両購入権（COE）の入札が12月23日に締め切られ、大型車の区分Bは前回より30.2%安い9万1Sドル（約1,116万円）となった。陸上交通庁（LTA）は制度の変更に向け、2027年1〜3月の入札を1週間ずつ遅らせる。社用車の調達時期と費用に関わる。",
+  "summaryHtml": "<ul><li>区分Bは前回の12万8,989Sドルから3万8,988Sドル下がった。10万Sドルを下回るのは2024年3月以来。</li><li>小型車の区分Aは10.7%安の11万5,001Sドルで、大型車を約2万5,000Sドル上回った。差は過去最大。</li><li>商用車の区分Cは1.52%安の9万1,589Sドル。二輪の区分Dは2.86%高の1万801Sドルだった。</li><li>2027年最初の入札は1月4〜6日から1月11〜13日に変わる。</li></ul>",
+  "bodyHtml": "<h3>休暇の時期に需要が細る</h3><p>チャンネル・ニュース・アジア（CNA）によると、今年最後の入札には3,327件の枠に4,121件の応札があった。大型車の区分Bは前回より30.2%安い9万1Sドル（90,001Sドル）で決まった。LTAは下落について、年末の休暇で需要が減ったためとみている。</p><p>通常は大型車の購入権のほうが高いが、今回は小型車が大きく上回った。区分Aは11月4日に13万9,001Sドルの過去最高をつけたばかりで、そこからは2割弱下がったものの、なお高い水準にある。ストレーツ・タイムズによると、ホンダの販売代理店カー・モーター（Kah Motor）のニコラス・ウォン（Nicholas Wong）最高経営責任者は、次回は反発する可能性が高いとみている。</p><h3>入札の延期は制度変更の準備</h3><p>ストレーツ・タイムズは12月24日、LTAが1〜3月のすべての入札を1週間後ろにずらすと報じた。2027年上半期に予定する制度の変更に向け、システムを改修するためという。変更の中身は後日示される。</p><p>LTAは10月に、区分Aと区分Bを統合し、車の価格に応じて手数料を取ったり還付したりする案を示し、意見を募っていた。結果と提言は2027年上半期に公表する予定だ。統合されれば、排気量や出力で分けてきた今の価格差は意味を失うとみられる。</p><h3>日系企業への影響と見通し</h3><p>区分Bの下落は、大型の乗用車を社用車に使う企業には負担の軽減になる。一方、営業や配送に使う商用車はほぼ横ばいで、費用はあまり変わらない。区分Aは日本車も多い小型車の市場に関わり、販売価格の高止まりが続くとみられる。</p><p>電気自動車（EV）への優遇も縮む。早期導入の奨励策は2026年末で終わり、ほかの制度と合わせた最大の優遇額は、2026年の3万Sドル（約372万円）から2027年は2万Sドル（約248万円）に減る。年明けに車を入れ替える企業は、入札日の変更と優遇の縮小、制度の見直しの3つを合わせて時期を決める必要がある。1月の入札で大型車の価格が戻るかどうかが最初の焦点となる。</p>",
+  "dataFigure": "9万1Sドル",
+  "dataLabel": "大型車（区分B）の車両購入権の落札額",
+  "dataSource": "CNA、2026年12月23日",
+  "chart": {
+    "bars": [
+      {
+        "label": "A小型車",
+        "value": 115001,
+        "display": "115,001"
+      },
+      {
+        "label": "B大型車",
+        "value": 90001,
+        "display": "90,001"
+      },
+      {
+        "label": "C商用車",
+        "value": 91589,
+        "display": "91,589"
+      },
+      {
+        "label": "D二輪",
+        "value": 10801,
+        "display": "10,801"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "name": "CNA",
+      "title": "Category B COE premiums plunge 30% in last bidding exercise of 2026; prices fall across most categories",
+      "url": "https://www.channelnewsasia.com/singapore/coe-premiums-bidding-dec-23-6733026",
+      "date": "2026-12-23"
+    },
+    {
+      "name": "The Straits Times",
+      "title": "Most COE premiums fall, Cat B prices down 30% to $90,001",
+      "url": "https://www.straitstimes.com/singapore/transport/most-coe-premiums-fall-cat-b-prices-down-30-to-90001",
+      "date": "2026-12-23"
+    },
+    {
+      "name": "The Straits Times",
+      "title": "COE bidding exercises from January to March postponed by a week",
+      "url": "https://www.straitstimes.com/singapore/coe-bidding-exercises-from-january-to-march-postponed-by-a-week",
+      "date": "2026-12-24"
+    },
+    {
+      "name": "LTA",
+      "title": "Launch of Public Consultation on COE Categorisation for Cars",
+      "url": "https://www.lta.gov.sg/content/ltagov/en/newsroom/2026/10/news-releases/launch-of-public-consultation-on-coe-categorisation-for-cars.html",
+      "date": "2026-10-08"
+    }
+  ],
+  "seoTitle": "シンガポール車両購入権、大型車30%安",
+  "seoDescription": "シンガポールの車両購入権（COE）は12月23日の入札で大型車が30.2%安の9万1Sドル。LTAは制度変更の準備で2027年1〜3月の入札を1週間延期する。",
+  "tags": [
+    "シンガポール",
+    "COE",
+    "車両購入権",
+    "LTA",
+    "自動車",
+    "EV"
+  ],
+  "publishAt": "2026-12-24T13:20:00+09:00",
+  "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/singapore-coe-category-b-90001-down-30-percent-jan-mar-2027-bidding-delayed.png"
+}

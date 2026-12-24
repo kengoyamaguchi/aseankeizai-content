@@ -1,0 +1,72 @@
+{
+  "slug": "philippines-doe-awards-2598-mw-gas-2170-mw-waste-to-energy-428-mw",
+  "language": "ja",
+  "title": "フィリピン、ガス火力2,170MWと廃棄物発電428MWを落札認定 プライムが1,900MW",
+  "country": "フィリピン",
+  "category": "エネルギー・環境",
+  "articleType": "news",
+  "lead": "フィリピンのエネルギー省は、ルソン系統向けのガス火力2,170MWと、全国の廃棄物発電428MWの落札者を認定した。合計は2,598MWになる。ガスは既存の発電所を対象にした初の入札で、プライム・インフラの子会社が1,900MWを得た。電力の安定とごみ処理の両方に関わる動きとなる。",
+  "summaryHtml": "<ul><li>ガス火力は2,170MWで、1,500MWは2026年から、670MWは2027年から供給する。</li><li>プライム・コアジェンがサンタリタなど3か所で1,900MW、パンアジア・エナジーがバターンの発電所で270MWを落札した。</li><li>廃棄物発電は9事業者の12件、428MW。このうちルソンが10件で405MWを占める。</li><li>廃棄物発電の供給開始は2029年12月の予定。</li></ul>",
+  "bodyHtml": "<h3>ガスは既存の発電所が対象</h3><p>認定した合計2,598MWのうち、8割強をガス火力が占める。ガスの入札は、需要の変動に合わせて出力を調整する「中間負荷」の電源を確保するもので、既存の設備を対象とした。地元紙ビジネスミラーなどによると、プライム・コアジェン（Prime CoreGen）の内訳は、サンタリタ（Santa Rita）が1,000MW、サンロレンソ（San Lorenzo）が500MW、サンガブリエル（San Gabriel）が400MWである。同社はプライム・インフラ（Prime Infrastructure Capital）の子会社にあたる。</p><p>プライム・コアジェンは落札量の9割近くを占めた。新しい発電所が増えるわけではないが、すでに動く設備の供給力を契約で押さえることになる。エネルギー省は12月17日に落札を通知し、必要書類の提出を経て認定した。落札価格は各紙の記事に書かれていない。</p><h3>廃棄物発電は2029年末から</h3><p>廃棄物発電は、ルソンのほか、ビサヤのバコロド（Bacolod）で12MW、ミンダナオのダバオ（Davao）で11MWが認定された。大きいものでは、パン・パシフィック・リニューアブル・パワー（Pan Pacific Renewable Power）がナボタス（Navotas）で80MW、カビテ（Cavite）で34MWを計画する。</p><p>現地メディアのコンテクストによると、系統につながる廃棄物発電は10月末時点で7MWしかない。首都圏のごみは1日約9,000トンにのぼる。428MWが計画どおり動けば規模は大きく変わるが、ごみを集めて安定して運び込む体制、地方政府との調整、排ガスや焼却灰の管理が条件となる。</p><h3>日系企業への影響と見通し</h3><p>ルソンに工場を置く企業にとって、需給が厳しい時間帯の供給力が契約で確保されることは安心材料になるとみられる。ただし、価格が分からないため、電気料金への影響はまだ見通せない。</p><p>廃棄物発電では、焼却炉や排ガス処理、灰の処分に関わる設備の需要が生まれるとみられる。供給開始までは3年ある。資金の調達とごみの受け入れ契約がまとまるかどうかが、実際に建設へ進む案件を分けることになりそうだ。</p>",
+  "dataFigure": "2,598MW",
+  "dataLabel": "ガス火力と廃棄物発電の認定量の合計",
+  "dataSource": "Daily Tribune、2026年12月23日",
+  "chart": {
+    "bars": [
+      {
+        "label": "ガス火力",
+        "value": 2170,
+        "display": "2,170MW"
+      },
+      {
+        "label": "廃棄物",
+        "value": 428,
+        "display": "428MW"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "name": "BusinessMirror",
+      "title": "428MW waste-to-energy contracts awarded by DOE",
+      "url": "https://businessmirror.com.ph/2026/12/23/428mw-waste-to-energy-contracts-awarded-by-doe/",
+      "date": "2026-12-23"
+    },
+    {
+      "name": "Daily Tribune",
+      "title": "DOE awards 2,598-MW waste-to-energy, gas capacity",
+      "url": "https://tribune.net.ph/2026/12/22/doe-awards-2598-mw-waste-to-energy-gas-capacity",
+      "date": "2026-12-23"
+    },
+    {
+      "name": "Power Philippines",
+      "title": "PH awards 428 MW in waste-to-energy projects, 2,170 MW in gas capacity",
+      "url": "https://powerphilippines.com/ph-awards-428-mw-in-waste-to-energy-projects-2170-mw-in-gas-capacity/",
+      "date": "2026-12-22"
+    },
+    {
+      "name": "BusinessMirror",
+      "title": "Prime CoreGen secures govt deals",
+      "url": "https://businessmirror.com.ph/2026/12/22/prime-coregen-secures-govt-deals/",
+      "date": "2026-12-22"
+    },
+    {
+      "name": "Context.ph",
+      "title": "DOE bares list of WTE proponents under special GEA",
+      "url": "https://context.ph/2026/12/23/doe-bares-list-of-wte-proponents-under-special-gea/",
+      "date": "2026-12-23"
+    }
+  ],
+  "seoTitle": "比エネ省、ガスと廃棄物発電を認定",
+  "seoDescription": "フィリピンのエネルギー省は、ガス火力2,170MWと廃棄物発電428MWの落札者を認定した。ガスはプライム・コアジェンが1,900MWを占め、廃棄物発電は2029年12月から供給する。",
+  "tags": [
+    "フィリピン",
+    "エネルギー省",
+    "ガス火力",
+    "廃棄物発電",
+    "プライム・インフラ",
+    "ルソン"
+  ],
+  "publishAt": "2026-12-24T14:20:00+09:00",
+  "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/philippines-doe-awards-2598-mw-gas-2170-mw-waste-to-energy-428-mw.png"
+}

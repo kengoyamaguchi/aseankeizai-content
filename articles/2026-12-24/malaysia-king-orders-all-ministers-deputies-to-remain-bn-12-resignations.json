@@ -1,0 +1,72 @@
+{
+  "slug": "malaysia-king-orders-all-ministers-deputies-to-remain-bn-12-resignations",
+  "language": "ja",
+  "title": "マレーシア国王、全閣僚・副大臣に留任を指示 UMNOの12人が辞表を提出",
+  "country": "マレーシア",
+  "category": "政治・政策",
+  "articleType": "news",
+  "lead": "マレーシア王宮は12月24日、イブラヒム国王がすべての閣僚と副大臣に対し、連邦政府の現職にとどまるよう命じたと発表した。国民戦線（BN）の政権離脱を受け、同党連合に属するUMNOの閣僚と副大臣12人が辞表を出していた。日系企業の窓口となる投資貿易産業省の体制にも関わる動きである。",
+  "summaryHtml": "<ul><li>国王は、アンワル首相が提出した辞任希望者の名簿を受け取った上で、留任を指示した。</li><li>目的として、政府の安定と継続、国の円滑な運営を挙げた。</li><li>UMNOの幹事長は12月23日、同党の閣僚7人と副大臣5人の全員が辞表を出したと公表していた。</li><li>BNの下院議員30人が抜けても、政権側は126人で過半数を保つと報じられている。</li></ul>",
+  "bodyHtml": "<h3>王宮の声明で一斉辞任に待った</h3><p>地元メディアのフリー・マレーシア・トゥデイ（FMT）やサラワク・トリビューンによると、王宮の声明は12月24日に出された。イブラヒム国王（Sultan Ibrahim）は、政府の安定と継続、政府が任期を全うすることを目的に挙げ、閣僚らに責任を持って職務にあたるよう求めた。</p><p>BNが政府への支持の撤回を表明したのは12月21日である。その後、UMNO（統一マレー国民組織）のアシュラフ・ワジディ・ドゥスキ（Asyraf Wajdi Dusuki）幹事長が、12人全員の辞表の提出を明らかにした。経済紙ジ・エッジによると、投資貿易産業相のジョハリ・アブドゥル・ガニ（Johari Abdul Ghani）氏や外相のモハマド・ハサン（Mohamad Hasan）氏の辞表は21日付だった。</p><h3>12の省に及ぶ空席の懸念</h3><p>ジ・エッジは、BNの閣僚と副大臣が全員抜けると12の省と首相府に影響が出ると伝えていた。閣僚は31人から23人に減る計算だった。国王の指示により、省庁の責任者が一度にいなくなる事態は、ひとまず避けられるとみられる。</p><p>ただし、辞表を出した各氏が指示にどう応じるかは、確認できた報道の範囲では分かっていない。BNが支持撤回の方針を変えたとの発表も見当たらない。閣内に残ることと、BNが議会で政権を支えることは別の問題である。</p><h3>議会の過半数は維持</h3><p>ジ・エッジによると、下院の現在の議員218人のうち政権側は126人で、過半数を16人上回る。BNが抜けても法案や予算の採決で直ちに行き詰まる状況ではない。首相は、2022年11月の連立合意が、任期を全うし早期に解散しないことを定めていると指摘している。</p><h3>日系企業への影響と見通し</h3><p>投資貿易産業省は、製造業の投資の許認可や優遇措置、通商交渉を受け持つ。大臣が職にとどまれば、手続きや協議の遅れは小さくなるとみられる。一方、プランテーション・商品省や天然資源・環境持続可能性省など、BNの閣僚が率いてきた省では、方針の決定が慎重になる可能性がある。</p><p>当面は、各閣僚の対応と、正式な内閣の顔ぶれが焦点となる。申請や面談を控える企業は、担当する省の責任者と日程に変更がないかを確かめておくのがよさそうだ。</p>",
+  "dataFigure": "12人",
+  "dataLabel": "辞表を出したUMNOの閣僚・副大臣",
+  "dataSource": "The Edge Malaysia、2026年12月23日",
+  "chart": {
+    "bars": [
+      {
+        "label": "閣僚",
+        "value": 7,
+        "display": "7人"
+      },
+      {
+        "label": "副大臣",
+        "value": 5,
+        "display": "5人"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "name": "Free Malaysia Today",
+      "title": "King orders all ministers, deputies to remain in govt",
+      "url": "https://www.freemalaysiatoday.com/category/nation/2026/12/24/king-orders-all-ministers-deputies-to-remain-in-govt",
+      "date": "2026-12-24"
+    },
+    {
+      "name": "Sarawak Tribune",
+      "title": "King Decrees All Ministers, Deputy Ministers To Remain In Government",
+      "url": "https://www.sarawaktribune.com/king-decrees-all-ministers-deputy-ministers-to-remain-in-government/",
+      "date": "2026-12-24"
+    },
+    {
+      "name": "The Edge Malaysia",
+      "title": "All Umno ministers, deputy ministers have tendered resignations — Asyraf Wajdi",
+      "url": "https://theedgemalaysia.com/node/830891",
+      "date": "2026-12-23"
+    },
+    {
+      "name": "The Edge Malaysia",
+      "title": "Decision on Cabinet line-up deferred as King says some BN ministers willing to stay — PM",
+      "url": "https://theedgemalaysia.com/node/830685",
+      "date": "2026-12-22"
+    },
+    {
+      "name": "The Edge Malaysia",
+      "title": "Barisan Nasional's exit will leave vacancies at 12 ministries, PM's Department",
+      "url": "https://theedgemalaysia.com/node/830513",
+      "date": "2026-12-21"
+    }
+  ],
+  "seoTitle": "マレーシア国王、全閣僚に留任を指示",
+  "seoDescription": "マレーシア国王は12月24日、全閣僚と副大臣に連邦政府の現職にとどまるよう命じた。国民戦線の政権離脱を受け、UMNOの12人が辞表を出していた。",
+  "tags": [
+    "マレーシア",
+    "イブラヒム国王",
+    "アンワル首相",
+    "国民戦線",
+    "UMNO",
+    "投資貿易産業省"
+  ],
+  "publishAt": "2026-12-24T12:40:00+09:00",
+  "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/malaysia-king-orders-all-ministers-deputies-to-remain-bn-12-resignations.png"
+}

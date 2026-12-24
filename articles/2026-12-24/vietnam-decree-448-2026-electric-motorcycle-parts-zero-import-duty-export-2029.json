@@ -1,0 +1,66 @@
+{
+  "slug": "vietnam-decree-448-2026-electric-motorcycle-parts-zero-import-duty-export-2029",
+  "language": "ja",
+  "title": "ベトナム、輸出用電動バイクの輸入部品38品目群を関税0%に 2027年2月から29年末まで",
+  "country": "ベトナム",
+  "category": "企業・産業",
+  "articleType": "news",
+  "lead": "ベトナム政府は、輸出する電動バイクの組み立てに使う輸入部品38品目群の関税を0%とする政令448号を出した。2027年2月1日から2029年末まで適用する。これまでの税率は0〜35%だった。国内の需要を大きく上回る二輪の生産能力を、輸出に振り向ける狙いがあるとみられる。",
+  "summaryHtml": "<ul><li>対象は、輸出用の電動バイクとスクーターの組み立てに使う輸入部品38品目群。</li><li>通関時にいったん通常の税率などで納め、輸出した後に申請して差額の還付を受ける。</li><li>部品の輸入申告から1年以内に完成させて輸出すること、車台番号とモーター番号で追跡できることなどが条件。</li><li>2025年の電動二輪の輸出額は約360万ドルで、前年より188%増えた。</li></ul>",
+  "bodyHtml": "<h3>後から還付を受ける仕組み</h3><p>政令448号（448/2026/NĐ-CP）はグエン・ヴァン・タン（Nguyễn Văn Thắng）副首相が署名し、輸入税率を定めた2023年の政令26号に条文を加えた。地元紙VnExpressによると、座席やリム、ブレーキ、ハンドルの税率は32%、電池やモーター、制御装置は0〜25%、タイヤやミラーは3〜35%だった。</p><p>0%といっても、輸入の時点で税がなくなるわけではない。企業はまず税を納め、輸出の後に申請する。必要な書類がそろえば、納めすぎた分は40日以内に還付される。部品を仕入れてから還付までの資金は、企業が負担することになる。</p><p>企業の側にも条件がある。組み立てる企業は、国内に生産施設や組み立てラインを持つか、正当に使えることが必要だ。商標の所有権か使用権も要るが、組み立て会社が商標を持つ企業に車を売り、その企業が輸出する形も認められる。車種ごとに安全と環境の認証も必要だ。</p><h3>生産能力は国内需要の2倍超</h3><p>財務省によると、国内の二輪工場は10ブランドの16か所で、設計上の能力は合わせて年約770万台になる。これに対し、国内の需要は年約300万台にとどまる。</p><p>一方、2025年の電動二輪の輸出額は約360万ドル（約5.8億円）と小さい。伸び率は高いが、輸出産業としてはまだ始まったばかりの段階といえそうだ。VnExpressによると、電気自動車大手のビンファスト（VinFast）が2026年の半ばに輸入部品の関税を0%にするよう提案し、財務省が関係省庁と検討していた。</p><h3>日系企業への影響と見通し</h3><p>今回の優遇は輸出用に限られ、国内で売る車には使えない。日系の二輪メーカーや部品会社にとっては、ベトナムを電動車の輸出拠点に加えるかを考える材料になる。一方で、完成車メーカーが海外の部品を使いやすくなるため、国内で部品を作る会社には競争が強まる面もあるとみられる。</p><p>期限は2029年末までの約3年である。新しい車種の開発や認証にかかる時間を考えると、使える期間は長くない。還付の手続きが40日の期限どおりに進むか、期限の後に延長されるかが、投資を判断するうえでの焦点となる。</p>",
+  "dataFigure": "0%",
+  "dataLabel": "輸出用電動バイクの輸入部品にかかる関税",
+  "dataSource": "VnExpress、2026年12月24日",
+  "chart": {
+    "bars": [
+      {
+        "label": "生産能力",
+        "value": 770,
+        "display": "770万台"
+      },
+      {
+        "label": "国内需要",
+        "value": 300,
+        "display": "300万台"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "name": "VnExpress",
+      "title": "Thuế nhập khẩu nhiều linh kiện xe máy điện về 0% đến hết 2029",
+      "url": "https://vnexpress.net/thue-nhap-khau-nhieu-linh-kien-xe-may-dien-ve-0-den-het-2029-5159495.html",
+      "date": "2026-12-24"
+    },
+    {
+      "name": "Dân trí",
+      "title": "Ưu đãi thuế nhập khẩu linh kiện về 0% để sản xuất xe máy điện xuất khẩu",
+      "url": "https://dantri.com.vn/kinh-doanh/uu-dai-thue-nhap-khau-linh-kien-ve-0-de-san-xuat-xe-may-dien-xuat-khau-20261224084943482.htm",
+      "date": "2026-12-24"
+    },
+    {
+      "name": "VietnamPlus",
+      "title": "Ưu đãi thuế nhập khẩu linh kiện để sản xuất xe máy điện chạy pin xuất khẩu",
+      "url": "https://www.vietnamplus.vn/uu-dai-thue-nhap-khau-linh-kien-de-san-xuat-xe-may-dien-chay-pin-xuat-khau-post1156441.vnp",
+      "date": "2026-12-23"
+    },
+    {
+      "name": "Báo Xây dựng",
+      "title": "Ưu đãi thuế nhập khẩu linh kiện để sản xuất xe máy điện chạy pin xuất khẩu",
+      "url": "https://baoxaydung.vn/uu-dai-thue-nhap-khau-linh-kien-de-san-xuat-xe-may-dien-chay-pin-xuat-khau-192261223193147304.htm",
+      "date": "2026-12-23"
+    }
+  ],
+  "seoTitle": "ベトナム、輸出用電動バイク部品を無税に",
+  "seoDescription": "ベトナム政府は輸出用の電動バイクに使う輸入部品38品目群の関税を0%とする政令448号を出した。適用は2027年2月1日から2029年末まで。輸出後に還付を受ける。",
+  "tags": [
+    "ベトナム",
+    "電動バイク",
+    "政令448号",
+    "輸入関税",
+    "ビンファスト",
+    "財務省"
+  ],
+  "publishAt": "2026-12-24T14:10:00+09:00",
+  "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/vietnam-decree-448-2026-electric-motorcycle-parts-zero-import-duty-export-2029.png"
+}

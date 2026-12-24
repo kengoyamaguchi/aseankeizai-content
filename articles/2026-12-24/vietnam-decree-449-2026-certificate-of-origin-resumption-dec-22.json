@@ -1,0 +1,58 @@
+{
+  "slug": "vietnam-decree-449-2026-certificate-of-origin-resumption-dec-22",
+  "language": "ja",
+  "title": "ベトナム、原産地証明の新政令449号を公布 止まっていた3類型は12月22日から発給可能に",
+  "country": "ベトナム",
+  "category": "貿易・物流",
+  "articleType": "news",
+  "lead": "ベトナム政府は12月22日、貨物の原産地に関する政令449号を公布した。全体の施行は2027年7月1日だが、11月から地方で受け付けが止まっていた原産地証明書（C/O）の3類型は、署名日の12月22日から発給を続けられる。関税の優遇を使って輸出入する日系メーカーの通関に関わる。",
+  "summaryHtml": "<ul><li>政令449号（449/2026/NĐ-CP）は、ファム・ザー・トゥック副首相が12月22日に署名した。2018年の政令31号に代わる。</li><li>すぐに発給を続けられるのは、事後発給、保税倉庫を経て協定の相手国へ出す貨物、輸出加工企業などと国内市場の間の取引の3類型。</li><li>ベトナムが反ダンピングなどの貿易救済措置や関税割当、数量制限を適用した対象で、C/Oが未発給の貨物は、12月22日から最長30日以内にC/Oを税関へ提出できる。</li><li>輸出者の自己証明や、集中型の電子発給の仕組みも定めた。</li></ul>",
+  "bodyHtml": "<h3>11月から7つの省・市で受け付けが止まる</h3><p>混乱のきっかけは、行政手続きの削減と分権を定めた2026年4月の政府決議19号である。ベトナム商工会議所（VCCI）が伝えた在ベトナム米国商工会議所（AmCham）の書簡によると、11月3日から、ホーチミン市、ハノイ、ハイフォン、ドンナイなど7つの省・市の当局が一部のC/Oの申請を受け付けなくなった。</p><p>AmChamは、滞った貨物を月約1,440万ドル（約23億円）と見積もる。コンテナや保管料などの直接の費用は月194万〜266万ドル（約3.1億〜4.3億円）に上るとした。トゥック副首相（Phạm Gia Túc）は12月8日、商工省に対し、司法省や財務省と解決するよう指示していた。</p><h3>急ぐ部分だけ先に施行</h3><p>新政令は貿易管理法のうち原産地の規定を細かく定めたもので、本来の施行は2027年7月1日である。地元紙ザンチーや商工省系の商工雑誌によると、26条の3項と4項だけを署名日から有効にし、止まっていた手続きを動かす形をとった。</p><p>C/Oは、自由貿易協定（FTA）の低い関税を使うための書類で、間に合わなければ輸入側は通常の税率を払うことになる。事後発給が認められないと、出荷を急いだ貨物は後から優遇を受ける道が狭まる。今回の措置は、この穴をふさぐ意味が大きいとみられる。</p><h3>日系企業への影響と見通し</h3><p>3類型には、輸出加工企業と国内市場の間の取引が含まれる。輸出加工区に工場を置き、国内の取引先と部品をやり取りする日系メーカーにも当てはまる可能性がある。11月以降に申請を断られた貨物がある企業は、対象になるかを早めに確かめたい。貿易救済措置などにかかわる貨物は、30日という期限にも注意が要る。</p><p>2027年7月に全面施行される新政令は、適格と認められた輸出者が自ら原産地を証明する仕組みや、産地の偽装と不正な積み替えへの対策も定めている。書類の保管や社内の確認体制を見直す準備期間は約半年となる。地方の窓口で運用がそろうかどうかが、当面の注目点である。</p>",
+  "dataFigure": "3類型",
+  "dataLabel": "12月22日から発給を続けられる原産地証明",
+  "dataSource": "ベトナム政府 政令449号、2026年12月22日",
+  "sources": [
+    {
+      "name": "Dân trí",
+      "title": "Nghị định mới về xuất xứ hàng hóa: Doanh nghiệp được tiếp tục xin cấp C/O",
+      "url": "https://dantri.com.vn/kinh-doanh/nghi-dinh-moi-ve-xuat-xu-hang-hoa-doanh-nghiep-duoc-tiep-tuc-xin-cap-co-20261223135720008.htm",
+      "date": "2026-12-23"
+    },
+    {
+      "name": "Báo Chính phủ",
+      "title": "Chỉ đạo, điều hành của Chính phủ, Thủ tướng Chính phủ ngày 23/12/2026 (1)",
+      "url": "https://baochinhphu.vn/chi-dao-dieu-hanh-cua-chinh-phu-thu-tuong-chinh-phu-ngay-23-12-2026-1-102261223103743534.htm",
+      "date": "2026-12-23"
+    },
+    {
+      "name": "Tạp chí Công Thương",
+      "title": "Chính phủ ban hành Nghị định mới về xuất xứ hàng hóa, kịp thời tháo gỡ khó khăn cho doanh nghiệp",
+      "url": "https://tapchicongthuong.vn/chinh-phu-ban-hanh-nghi-dinh-moi-ve-xuat-xu-hang-hoa--kip-thoi-thao-go-kho-khan-cho-doanh-nghiep-576398.htm",
+      "date": "2026-12-23"
+    },
+    {
+      "name": "VCCI",
+      "title": "Doanh nghiệp Mỹ kiến nghị gỡ vướng về cấp C/O",
+      "url": "https://vcci.com.vn/news/doanh-nghiep-my-kien-nghi-go-vuong-ve-cap-c-o",
+      "date": "2026-12-11"
+    },
+    {
+      "name": "Thuế - Hải quan",
+      "title": "Phó Thủ tướng chỉ đạo xử lý vướng mắc cấp C/O cho doanh nghiệp",
+      "url": "https://thuehaiquan.tapchikinhtetaichinh.vn/pho-thu-tuong-chi-dao-xu-ly-vuong-mac-cap-c-o-cho-doanh-nghiep-174922.html",
+      "date": "2026-12-08"
+    }
+  ],
+  "seoTitle": "ベトナム、原産地証明の発給を再開へ",
+  "seoDescription": "ベトナム政府は原産地の新政令449号を公布。11月から地方で止まっていた原産地証明書の3類型は12月22日から発給を続けられる。全体の施行は2027年7月1日。",
+  "tags": [
+    "ベトナム",
+    "原産地証明",
+    "政令449号",
+    "AmCham",
+    "商工省",
+    "FTA"
+  ],
+  "publishAt": "2026-12-24T13:10:00+09:00",
+  "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/vietnam-decree-449-2026-certificate-of-origin-resumption-dec-22.png"
+}

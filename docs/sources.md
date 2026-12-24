@@ -31,6 +31,8 @@
 
 ## タイ
 
+- [読める・日付あり] thansettakij.com、mgronline.com、naewna.com、thebangkokinsight.com の個別記事 — WebFetch で本文と日付が取れる（2026-12-24）
+- [読めない] https://www.matichon.co.th、https://www.kaohoon.com — WebFetch は403。matichon は Chrome なら読めた（2026-12-24）
 - [読める・日付あり] https://www.nationthailand.com/business — 見出しと日付が取れる。タイはここを主にする（2026-12-21）
 - [読めない] https://www.bangkokpost.com/business — tollbit へ転送され402。RSS（/rss/data/business.xml）も同じ（2026-12-21）
 - [読めない] https://www.prachachat.net/economy — 403（2026-12-20）
@@ -41,6 +43,7 @@
 
 ## インドネシア
 
+- [読める・日付あり] wartaekonomi.co.id、nasional.kontan.co.id、finance.detik.com、bali.antaranews.com の個別記事（2026-12-24）
 - [読めない] https://en.antaranews.com/business — 301 でポート8080付きの別URLへ転送される（2026-12-22）
 - [日付なし] https://en.antaranews.com/business-investment と https://en.antaranews.com/ — 読める。一覧は相対時刻のみ、本文に日付あり（2026-12-22）
 - [読める・日付あり] https://www.cnbcindonesia.com/news/… の個別記事 — 読める（2026-12-22）
@@ -49,11 +52,13 @@
 
 ## ベトナム
 
+- [読める・日付あり] vnexpress.net、dantri.com.vn、tuoitre.vn、www.vietnamplus.vn（ベトナム語版）、baochinhphu.vn、baoxaydung.vn、tapchicongthuong.vn、vcci.com.vn の個別記事（2026-12-24）
 - [日付なし] https://vietnamnews.vn/economy — 見出しは取れるが日付が無く、古い記事が混じる（2026-12-21）
 - [読めない] https://en.vietnamplus.vn/economy.vnp — 404（2026-12-19）
 
 ## フィリピン
 
+- [読める・日付あり] tribune.net.ph、businessmirror.com.ph、context.ph、powerphilippines.com、gmanetwork.com、newsinfo.inquirer.net、philstar.com、pna.gov.ph/article/… 、jica.go.jp の個別記事（一覧は未確認）（2026-12-24）
 - [読める・日付あり] https://www.manilatimes.net/business — 2026-12-22 は当日の一覧が返り、個別記事の本文に日付あり。ただし保存コピーが1か月古いことがあった（2026-12-21）ので本文の日付で確かめる（2026-12-22）
 - [読める] https://edge.pse.com.ph/downloadHtml.do?file_id=… — PSE Edge の開示本文（2026-12-22）
 - [読めない] https://www.bsp.gov.ph/SitePages/MediaAndResearch/MediaList.aspx — 目次のみ（JavaScript）（2026-12-22）
@@ -66,6 +71,7 @@
 
 ## マレーシア
 
+- [読める・日付あり] theedgemalaysia.com/node/…、malaymail.com、freemalaysiatoday.com、thevibes.com、sarawaktribune.com の個別記事。The Edge の一覧（/categories/malaysia、/categories/corporate）は Chrome で読めた（2026-12-24）
 - [日付なし] https://www.bernama.com/en/business/ — 一覧は古いコピーが返った。個別記事は /en/news.php?id=… の形なら読めた（2026-12-21）
 - [読めない] https://www.thestar.com.my/business/business-news — ページは返るが記事一覧が出ない（JavaScript）（2026-12-21）
 - [読めない] https://www.businesstoday.com.my — 403・ボット検証（2026-12-19）
@@ -73,6 +79,8 @@
 
 ## シンガポール
 
+- [読める・日付あり] asiaone.com の個別記事、https://onemotoring.lta.gov.sg/content/onemotoring/home/buying/coe-open-bidding.html（COE の結果）、lta.gov.sg の個別の発表（2026-12-24）
+- [読める・日付あり] https://www.straitstimes.com は Chrome なら一覧・本文とも読めた。WebFetch は403（2026-12-24）
 - [読めない] https://www.businesstimes.com.sg/singapore — サイト側で遮断（2026-12-21）
 - [読めない] https://www.straitstimes.com、https://www.channelnewsasia.com — WebFetch は403（`CLAUDE.md` の表に既出）。CNA は Chrome なら一覧・本文とも読めた（2026-12-22）
 - [読める・日付あり] https://www.mom.gov.sg/newsroom/press-releases/2026/… — MOM の発表本文が WebFetch で読める（2026-12-22）

@@ -1,0 +1,52 @@
+{
+  "slug": "malaysia-maybank2u-overnight-shutdown-bank-rakyat-overseas-access-cyber-alert",
+  "language": "ja",
+  "title": "マレーシアのメイバンク、ウェブ版ネット銀行を毎晩10時間停止 2027年1月4日まで",
+  "country": "マレーシア",
+  "category": "IT・スタートアップ",
+  "articleType": "news",
+  "lead": "マレーシアの銀行大手メイバンクは、ウェブ版のネットバンキング「Maybank2u」を毎日午後10時から翌朝8時まで止める。期間は2027年1月4日まで。国のサイバー脅威レベルが12月24日に引き上げられた時期に、ほかの銀行も利用を制限しており、年末年始の支払いに注意が要る。",
+  "summaryHtml": "<ul><li>メイバンクのウェブ版は夜間の10時間停止する。スマートフォンのアプリ「MAE」は対応する取引で使える。</li><li>ウェブ版では12月20日以降、他人の口座や他行への送金ができない。MAEでは限度額の範囲で送金できる。</li><li>バンク・ラクヤットは、5つのサービスで海外のネット回線からの接続を制限した。</li><li>DuitNowなどの即時送金は、12月19日から1回1万リンギが当面の上限となっている。</li></ul>",
+  "bodyHtml": "<h3>ウェブは止め、アプリに誘導</h3><p>地元メディアのザ・バイブズによると、メイバンク（Maybank）の夜間停止は予防のための措置である。送金を使う顧客には、スマートフォンのアプリMAEを案内している。</p><p>バンク・ラクヤット（Bank Rakyat）は、個人向けのiRakyatや法人向けのi-bizRAKYATなどで、海外の回線からの接続を絞った。国外にいる利用者には、マレーシアの通信会社のローミングを使うよう勧めている。解除の時期は示していない。</p><p>アライアンス銀行（Alliance Bank）は国内でウェブ取引を再開したが、一部の機能は止めたままだ。26の支店で平日の営業を午後5時まで延ばし、窓口で補っている。</p><h3>脅威レベルは12月24日に1段上へ</h3><p>マレー・メールによると、国家安全保障会議は12月18日の会合で、国のサイバー脅威レベルを中程度から「注意（Waspada）」に上げると決めた。北米や欧州の政府・企業への攻撃、シンガポールのチャンギ空港グループでの情報漏えい、人工知能を使った侵入の手口の高度化を理由に挙げている。</p><p>中央銀行のバンク・ネガラ・マレーシア（BNM）は、一部のサービスが一時的に乱れる可能性があるとしつつ、預金の安全や金融機関の健全性への懸念を示すものではないと説明した。12月24日に口座が凍結されるという情報も出回ったが、当局は否定している。</p><h3>日系企業への影響と見通し</h3><p>影響が出やすいのは、日本など国外から現地の口座を操作する企業である。出張や一時帰国の間に承認の担当者が接続できなければ、給与や仕入れ先への支払いが滞るおそれがある。1回1万リンギ（約39万円）を超える送金は、銀行間送金のIBGやRENTASを使うことになる。メイバンクではウェブ版のIBGも止まっている。同行の法人向けサービスが停止の対象に入るかは、確認できた報道では分からない。</p><p>銀行ごとに止まる機能と時間帯が異なるため、取引銀行の告知を確かめ、支払いを日中に前倒しするのが現実的な対応とみられる。警戒に乗じて「再認証」を求める偽のリンクも出ており、社内への注意喚起も必要になる。メイバンクの停止は1月4日までの予定だが、ほかの制限がいつ解けるかは示されていないものが多い。</p>",
+  "dataFigure": "10時間",
+  "dataLabel": "Maybank2uのウェブ版が毎晩止まる時間",
+  "dataSource": "The Vibes、2026年12月24日",
+  "sources": [
+    {
+      "name": "The Vibes",
+      "title": "Banks tighten digital access as Maybank2u introduces overnight shutdown",
+      "url": "https://www.thevibes.com/articles/business/131128/banks-tighten-digital-access-as-maybank2u-introduces-overnight-shutdown",
+      "date": "2026-12-24"
+    },
+    {
+      "name": "The Edge Malaysia",
+      "title": "Alliance Bank restores web banking access in Malaysia, extends hours at 26 branches",
+      "url": "https://theedgemalaysia.com/node/830900",
+      "date": "2026-12-23"
+    },
+    {
+      "name": "Malay Mail",
+      "title": "Malaysia's cyber threat alert: What 'Waspada' means for online banking, ATM services, and your money",
+      "url": "https://www.malaymail.com/news/malaysia/2026/12/23/malaysias-cyber-threat-alert-what-waspada-means-for-online-banking-atm-services-and-your-money/248153",
+      "date": "2026-12-23"
+    },
+    {
+      "name": "Malay Mail",
+      "title": "Bursa, BNM websites restrict access as cyber threat level set to rise",
+      "url": "https://www.malaymail.com/news/malaysia/2026/12/22/bursa-bnm-websites-restrict-access-as-cyber-threat-level-set-to-rise/248127",
+      "date": "2026-12-22"
+    }
+  ],
+  "seoTitle": "メイバンク、ウェブ版ネット銀行を夜間停止",
+  "seoDescription": "マレーシアのメイバンクは2027年1月4日まで、ウェブ版ネットバンキングを毎晩10時間停止する。バンク・ラクヤットは海外からの接続を制限。年末年始の支払いに注意が要る。",
+  "tags": [
+    "マレーシア",
+    "メイバンク",
+    "バンク・ラクヤット",
+    "ネットバンキング",
+    "サイバーセキュリティ",
+    "DuitNow"
+  ],
+  "publishAt": "2026-12-24T13:40:00+09:00",
+  "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/malaysia-maybank2u-overnight-shutdown-bank-rakyat-overseas-access-cyber-alert.png"
+}

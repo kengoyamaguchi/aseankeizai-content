@@ -1,0 +1,66 @@
+{
+  "slug": "indonesia-bali-battery-tram-13-1-km-construction-july-2027-operation-2030",
+  "language": "ja",
+  "title": "バリ島に蓄電池式トラム13.1km 2027年7月に着工、2030年1〜3月の運行開始を目標",
+  "country": "インドネシア",
+  "category": "不動産・インフラ",
+  "articleType": "news",
+  "lead": "インドネシア政府は、バリ島の空港と南部の観光地を結ぶ全長13.1kmのトラムを2027年7月に着工し、2030年1〜3月期に運行を始める目標を示した。架線の要らない蓄電池式で、道路の渋滞が続く南部の移動手段を増やす。観光や不動産の事業者に影響する計画だが、事業費と資金源は今回示されていない。",
+  "summaryHtml": "<ul><li>路線は全長13.1km。第1A期は空港〜レギャンの6.6km、第1B期はレギャン〜スミニャック・チャングーの6.5km。</li><li>着工は2027年7月、運行開始は2030年1〜3月期を目標とする。</li><li>車両は長さ約50m、定員は最大225人の蓄電池式で、架線を必要としない。平均時速は約40km。</li><li>空港からチャングーまでの所要時間は40〜43分を見込む。</li></ul>",
+  "bodyHtml": "<h3>大統領の指示で着手を急ぐ</h3><p>計画は12月21日、国営企業を監督するBP BUMNの長官で、政府系投資会社ダナンタラの最高執行責任者（COO）を兼ねるドニー・オスカリア（Dony Oskaria）氏と、国鉄KAIのボビー・ラシディン（Bobby Rasyidin）社長が明らかにした。国営通信アンタラと地元メディアのデティックによると、プラボウォ（Prabowo Subianto）大統領が早期の着手を指示したという。</p><p>起点はングラ・ライ国際空港（I Gusti Ngurah Rai）で、まず海沿いの観光地レギャン（Legian）まで通し、続いてスミニャック（Seminyak）、チャングー（Canggu）へ延ばす。軌道の幅は3.5mで、既存の道路の歩道側を走る。駅舎を建てる方式ではなく、停留所を置く。</p><h3>8月の案は全長20kmだった</h3><p>英字紙ジャカルタ・ポストが8月に伝えた案は、全長20km、総額2.2兆ルピア（約194億円）だった。今回の計画は13.1kmで、当時より短い。距離が異なる理由や、今回の計画の事業費は示されていない。8月の金額を今回の計画にそのまま当てはめることはできない。</p><p>8月の報道では、空港からチャングーまでは車で1〜2時間かかるとされていた。40分台で結べれば、所要時間が読みやすくなる利点は大きい。一方、道路の上に軌道を敷くため、工事中と開業後に車線がどう変わるかは確認が必要になる。</p><h3>日系企業への影響と見通し</h3><p>沿線にはホテルや飲食店、商業施設が集まる。停留所の位置が決まれば、店舗の立地や不動産の価値に影響するとみられる。車両や蓄電池、信号の調達先はまだ示されておらず、鉄道関連の企業には入札の条件が焦点となる。</p><p>着工まで約7か月しかない。資金の枠組み、道路の使い方、地元との調整がこの間に固まるかどうかが、2030年の開業目標を左右するとみられる。</p>",
+  "dataFigure": "13.1km",
+  "dataLabel": "バリ島のトラム計画の全長",
+  "dataSource": "アンタラ通信、2026年12月22日",
+  "chart": {
+    "bars": [
+      {
+        "label": "第1A期",
+        "value": 6.6,
+        "display": "6.6km"
+      },
+      {
+        "label": "第1B期",
+        "value": 6.5,
+        "display": "6.5km"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "name": "ANTARA News",
+      "title": "Bali to launch battery-powered tram service by 2030: officials",
+      "url": "https://en.antaranews.com/news/451052/bali-to-launch-battery-powered-tram-service-by-2030-officials",
+      "date": "2026-12-22"
+    },
+    {
+      "name": "ANTARA News Bali",
+      "title": "BP BUMN bidik tram Bali beroperasi awal 2030",
+      "url": "https://bali.antaranews.com/berita/422225/bp-bumn-bidik-tram-bali-beroperasi-awal-2030",
+      "date": "2026-12-22"
+    },
+    {
+      "name": "detikFinance",
+      "title": "Trem Bali Mulai Dibangun Juli 2027, Ditargetkan Operasi 2030",
+      "url": "https://finance.detik.com/infrastruktur/d-8807922/trem-bali-mulai-dibangun-juli-2027-ditargetkan-operasi-2030",
+      "date": "2026-12-21"
+    },
+    {
+      "name": "The Star",
+      "title": "Bali plans Rp2.2 trillion tram system to ease congestion",
+      "url": "https://thestar.com.my/aseanplus/aseanplus-news/2026/08/11/bali-plans-rp22-trillion-tram-system-to-ease-congestion",
+      "date": "2026-08-11"
+    }
+  ],
+  "seoTitle": "バリ島に蓄電池式トラム、27年7月着工",
+  "seoDescription": "インドネシア政府はバリ島の空港と南部の観光地を結ぶ13.1kmの蓄電池式トラムを2027年7月に着工し、2030年1〜3月期の運行開始を目指す。事業費は示されていない。",
+  "tags": [
+    "インドネシア",
+    "バリ",
+    "トラム",
+    "KAI",
+    "ダナンタラ",
+    "ドニー・オスカリア"
+  ],
+  "publishAt": "2026-12-24T12:50:00+09:00",
+  "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/indonesia-bali-battery-tram-13-1-km-construction-july-2027-operation-2030.png"
+}

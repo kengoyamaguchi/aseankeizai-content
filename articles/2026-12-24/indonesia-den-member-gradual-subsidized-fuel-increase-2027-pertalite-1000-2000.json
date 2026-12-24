@@ -1,0 +1,66 @@
+{
+  "slug": "indonesia-den-member-gradual-subsidized-fuel-increase-2027-pertalite-1000-2000",
+  "language": "ja",
+  "title": "インドネシアの補助燃料、評議会委員が段階値上げを提案 ガソリンは最大2,000ルピア",
+  "country": "インドネシア",
+  "category": "エネルギー・環境",
+  "articleType": "news",
+  "lead": "インドネシア国家エネルギー評議会（DEN）の委員が12月23日、補助金付きガソリンを2027年に1リットル当たり1,000〜2,000ルピア（約9〜18円）、段階的に値上げする案を個人の見解として示した。補助金と補償の支出は11月末で目標を超えており、2027年の価格の扱いが企業の物流費を左右する。",
+  "summaryHtml": "<ul><li>ムハンマド・ホリド・シェイラジ委員の案は、ガソリンのペルタライトを1,000〜2,000ルピア、軽油のビオソーラーを500〜1,000ルピア引き上げる内容。</li><li>値上げには、低所得層を守る緩衝策を組み合わせることを条件とした。</li><li>1リットル1万4,620ルピアへの値上げを提案したとの見方は否定した。家計の支払い能力を試算した値だと説明した。</li><li>11月30日までの補助金と補償の実績は475.3兆ルピアで、目標の106.3%に達した。</li></ul>",
+  "bodyHtml": "<h3>「個人の見解」として幅を示す</h3><p>CNBCインドネシアと経済誌ワルタ・エコノミによると、ムハンマド・ホリド・シェイラジ（Muhammad Kholid Syeirazi）委員は、値上げを一度に行わず段階的に進めるべきだとした。需要が増える時期や、食料価格の高騰、ほかの料金の引き上げと重なる時期は避けるよう求めている。</p><p>CNBCは見出しで評議会の提案と伝えたが、ワルタ・エコノミは組織を代表しない個人の見解だと明記した。政府の決定ではない点に注意が要る。委員は、本来は品目でなく人を対象に補助するのが望ましく、それが難しければ数量の制限や利用者の区分を設けるべきだとも述べた。</p><h3>試算の根拠は家計の負担の上限</h3><p>議論を呼んだ1万4,620ルピア（約129円）は、4人世帯がエネルギーに使える額を支出の10%とみて計算した値である。上限は月約66万3,000ルピア（約5,800円）、いまの平均は約53万1,000ルピア（約4,700円）で、差は約13万2,000ルピアになる。委員は、これは負担できる限度を測ったもので、勧める価格ではないと説明した。</p><p>ペルタライトの現在の価格は1リットル1万ルピア（約88円）。1,000〜2,000ルピア（約9〜18円）の引き上げは、率にすると10〜20%にあたる。</p><h3>膨らむ補助金が背景に</h3><p>11月30日までの475.3兆ルピア（約4.2兆円）は前年より37.7%多い。内訳は補助金が295.9兆ルピア、事業者への補償が179.4兆ルピアである。この額は燃料のほか、電力や肥料などの分も含む。スアハシル（Suahasil Nazara）財務相は、膨らんだ理由にルピア安を挙げた。原油高も重く、インドネシア産原油の平均価格は1バレル約95ドルと、2026年度予算の前提の70ドルを大きく上回っている。</p><p>12月16日に本紙が伝えた最大30%の値上げ案は、関係者の話に基づく報道だった。今回は委員が名前を出して幅を示した点が新しい。ただし、バリル（Bahlil Lahadalia）エネルギー鉱物資源相は、年内は値上げせず、2027年分は検討中との立場である。</p><h3>日系企業への影響と見通し</h3><p>軽油の値上げはトラック輸送の費用に、ガソリンの値上げは従業員の通勤費や消費に響くとみられる。2027年の予算を組む企業は、価格の据え置きと段階的な値上げの両方を想定しておく必要がありそうだ。政府が値上げ幅だけでなく、対象者の絞り込みをどう決めるかが注目される。</p>",
+  "dataFigure": "475.3兆ルピア",
+  "dataLabel": "11月末までの補助金と補償の支出",
+  "dataSource": "CNBC Indonesia、2026年12月23日",
+  "chart": {
+    "bars": [
+      {
+        "label": "補助金",
+        "value": 295.9,
+        "display": "295.9兆"
+      },
+      {
+        "label": "補償",
+        "value": 179.4,
+        "display": "179.4兆"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "name": "CNBC Indonesia",
+      "title": "Subsidi Bengkak, DEN Usul Harga BBM Subsidi Naik Sekitar Rp1.000/Liter",
+      "url": "https://www.cnbcindonesia.com/news/20261223172750-4-796895/subsidi-bengkak-den-usul-harga-bbm-subsidi-naik-sekitar-rp1000-liter",
+      "date": "2026-12-23"
+    },
+    {
+      "name": "Warta Ekonomi",
+      "title": "DEN Tegaskan Tak Pernah Usulkan Pertalite Naik ke Rp14.620/Liter",
+      "url": "https://wartaekonomi.co.id/read656935/den-tegaskan-tak-pernah-usulkan-pertalite-naik-ke-rp14620liter",
+      "date": "2026-12-24"
+    },
+    {
+      "name": "CNBC Indonesia",
+      "title": "Harga BBM Pertalite Bakal Naik di 2027? Ini Kata Bahlil & Pertamina",
+      "url": "https://www.cnbcindonesia.com/news/20261221080140-4-795838/harga-bbm-pertalite-bakal-naik-di-2027-ini-kata-bahlil-pertamina",
+      "date": "2026-12-21"
+    },
+    {
+      "name": "Kontan",
+      "title": "Pemerintah Belum Berencana Mengerek Harga BBM Subsidi pada Tahun 2027",
+      "url": "https://nasional.kontan.co.id/news/pemerintah-belum-berencana-mengerek-harga-bbm-subsidi-pada-tahun-2027",
+      "date": "2026-12-11"
+    }
+  ],
+  "seoTitle": "インドネシア補助燃料、段階値上げ案",
+  "seoDescription": "インドネシア国家エネルギー評議会の委員が、補助金付きガソリンを2027年に1リットル1,000〜2,000ルピア段階的に値上げする案を個人の見解として示した。",
+  "tags": [
+    "インドネシア",
+    "国家エネルギー評議会",
+    "DEN",
+    "ペルタライト",
+    "補助金",
+    "ビオソーラー"
+  ],
+  "publishAt": "2026-12-24T14:30:00+09:00",
+  "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/indonesia-den-member-gradual-subsidized-fuel-increase-2027-pertalite-1000-2000.png"
+}

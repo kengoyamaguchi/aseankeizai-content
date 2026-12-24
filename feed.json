@@ -1,7 +1,795 @@
 {
-  "generatedAt": "2026-12-24T09:45:52+09:00",
+  "generatedAt": "2026-12-24T11:32:19+09:00",
   "site": "東南アジア経済新聞",
   "articles": [
+    {
+      "slug": "indonesia-den-member-gradual-subsidized-fuel-increase-2027-pertalite-1000-2000",
+      "language": "ja",
+      "title": "インドネシアの補助燃料、評議会委員が段階値上げを提案 ガソリンは最大2,000ルピア",
+      "country": "インドネシア",
+      "category": "エネルギー・環境",
+      "articleType": "news",
+      "lead": "インドネシア国家エネルギー評議会（DEN）の委員が12月23日、補助金付きガソリンを2027年に1リットル当たり1,000〜2,000ルピア（約9〜18円）、段階的に値上げする案を個人の見解として示した。補助金と補償の支出は11月末で目標を超えており、2027年の価格の扱いが企業の物流費を左右する。",
+      "summaryHtml": "<ul><li>ムハンマド・ホリド・シェイラジ委員の案は、ガソリンのペルタライトを1,000〜2,000ルピア、軽油のビオソーラーを500〜1,000ルピア引き上げる内容。</li><li>値上げには、低所得層を守る緩衝策を組み合わせることを条件とした。</li><li>1リットル1万4,620ルピアへの値上げを提案したとの見方は否定した。家計の支払い能力を試算した値だと説明した。</li><li>11月30日までの補助金と補償の実績は475.3兆ルピアで、目標の106.3%に達した。</li></ul>",
+      "bodyHtml": "<h3>「個人の見解」として幅を示す</h3><p>CNBCインドネシアと経済誌ワルタ・エコノミによると、ムハンマド・ホリド・シェイラジ（Muhammad Kholid Syeirazi）委員は、値上げを一度に行わず段階的に進めるべきだとした。需要が増える時期や、食料価格の高騰、ほかの料金の引き上げと重なる時期は避けるよう求めている。</p><p>CNBCは見出しで評議会の提案と伝えたが、ワルタ・エコノミは組織を代表しない個人の見解だと明記した。政府の決定ではない点に注意が要る。委員は、本来は品目でなく人を対象に補助するのが望ましく、それが難しければ数量の制限や利用者の区分を設けるべきだとも述べた。</p><h3>試算の根拠は家計の負担の上限</h3><p>議論を呼んだ1万4,620ルピア（約129円）は、4人世帯がエネルギーに使える額を支出の10%とみて計算した値である。上限は月約66万3,000ルピア（約5,800円）、いまの平均は約53万1,000ルピア（約4,700円）で、差は約13万2,000ルピアになる。委員は、これは負担できる限度を測ったもので、勧める価格ではないと説明した。</p><p>ペルタライトの現在の価格は1リットル1万ルピア（約88円）。1,000〜2,000ルピア（約9〜18円）の引き上げは、率にすると10〜20%にあたる。</p><h3>膨らむ補助金が背景に</h3><p>11月30日までの475.3兆ルピア（約4.2兆円）は前年より37.7%多い。内訳は補助金が295.9兆ルピア、事業者への補償が179.4兆ルピアである。この額は燃料のほか、電力や肥料などの分も含む。スアハシル（Suahasil Nazara）財務相は、膨らんだ理由にルピア安を挙げた。原油高も重く、インドネシア産原油の平均価格は1バレル約95ドルと、2026年度予算の前提の70ドルを大きく上回っている。</p><p>12月16日に本紙が伝えた最大30%の値上げ案は、関係者の話に基づく報道だった。今回は委員が名前を出して幅を示した点が新しい。ただし、バリル（Bahlil Lahadalia）エネルギー鉱物資源相は、年内は値上げせず、2027年分は検討中との立場である。</p><h3>日系企業への影響と見通し</h3><p>軽油の値上げはトラック輸送の費用に、ガソリンの値上げは従業員の通勤費や消費に響くとみられる。2027年の予算を組む企業は、価格の据え置きと段階的な値上げの両方を想定しておく必要がありそうだ。政府が値上げ幅だけでなく、対象者の絞り込みをどう決めるかが注目される。</p>",
+      "dataFigure": "475.3兆ルピア",
+      "dataLabel": "11月末までの補助金と補償の支出",
+      "dataSource": "CNBC Indonesia、2026年12月23日",
+      "chart": {
+        "bars": [
+          {
+            "label": "補助金",
+            "value": 295.9,
+            "display": "295.9兆"
+          },
+          {
+            "label": "補償",
+            "value": 179.4,
+            "display": "179.4兆"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "name": "CNBC Indonesia",
+          "title": "Subsidi Bengkak, DEN Usul Harga BBM Subsidi Naik Sekitar Rp1.000/Liter",
+          "url": "https://www.cnbcindonesia.com/news/20261223172750-4-796895/subsidi-bengkak-den-usul-harga-bbm-subsidi-naik-sekitar-rp1000-liter",
+          "date": "2026-12-23"
+        },
+        {
+          "name": "Warta Ekonomi",
+          "title": "DEN Tegaskan Tak Pernah Usulkan Pertalite Naik ke Rp14.620/Liter",
+          "url": "https://wartaekonomi.co.id/read656935/den-tegaskan-tak-pernah-usulkan-pertalite-naik-ke-rp14620liter",
+          "date": "2026-12-24"
+        },
+        {
+          "name": "CNBC Indonesia",
+          "title": "Harga BBM Pertalite Bakal Naik di 2027? Ini Kata Bahlil & Pertamina",
+          "url": "https://www.cnbcindonesia.com/news/20261221080140-4-795838/harga-bbm-pertalite-bakal-naik-di-2027-ini-kata-bahlil-pertamina",
+          "date": "2026-12-21"
+        },
+        {
+          "name": "Kontan",
+          "title": "Pemerintah Belum Berencana Mengerek Harga BBM Subsidi pada Tahun 2027",
+          "url": "https://nasional.kontan.co.id/news/pemerintah-belum-berencana-mengerek-harga-bbm-subsidi-pada-tahun-2027",
+          "date": "2026-12-11"
+        }
+      ],
+      "seoTitle": "インドネシア補助燃料、段階値上げ案",
+      "seoDescription": "インドネシア国家エネルギー評議会の委員が、補助金付きガソリンを2027年に1リットル1,000〜2,000ルピア段階的に値上げする案を個人の見解として示した。",
+      "tags": [
+        "インドネシア",
+        "国家エネルギー評議会",
+        "DEN",
+        "ペルタライト",
+        "補助金",
+        "ビオソーラー"
+      ],
+      "publishAt": "2026-12-24T14:30:00+09:00",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/indonesia-den-member-gradual-subsidized-fuel-increase-2027-pertalite-1000-2000.png"
+    },
+    {
+      "slug": "philippines-doe-awards-2598-mw-gas-2170-mw-waste-to-energy-428-mw",
+      "language": "ja",
+      "title": "フィリピン、ガス火力2,170MWと廃棄物発電428MWを落札認定 プライムが1,900MW",
+      "country": "フィリピン",
+      "category": "エネルギー・環境",
+      "articleType": "news",
+      "lead": "フィリピンのエネルギー省は、ルソン系統向けのガス火力2,170MWと、全国の廃棄物発電428MWの落札者を認定した。合計は2,598MWになる。ガスは既存の発電所を対象にした初の入札で、プライム・インフラの子会社が1,900MWを得た。電力の安定とごみ処理の両方に関わる動きとなる。",
+      "summaryHtml": "<ul><li>ガス火力は2,170MWで、1,500MWは2026年から、670MWは2027年から供給する。</li><li>プライム・コアジェンがサンタリタなど3か所で1,900MW、パンアジア・エナジーがバターンの発電所で270MWを落札した。</li><li>廃棄物発電は9事業者の12件、428MW。このうちルソンが10件で405MWを占める。</li><li>廃棄物発電の供給開始は2029年12月の予定。</li></ul>",
+      "bodyHtml": "<h3>ガスは既存の発電所が対象</h3><p>認定した合計2,598MWのうち、8割強をガス火力が占める。ガスの入札は、需要の変動に合わせて出力を調整する「中間負荷」の電源を確保するもので、既存の設備を対象とした。地元紙ビジネスミラーなどによると、プライム・コアジェン（Prime CoreGen）の内訳は、サンタリタ（Santa Rita）が1,000MW、サンロレンソ（San Lorenzo）が500MW、サンガブリエル（San Gabriel）が400MWである。同社はプライム・インフラ（Prime Infrastructure Capital）の子会社にあたる。</p><p>プライム・コアジェンは落札量の9割近くを占めた。新しい発電所が増えるわけではないが、すでに動く設備の供給力を契約で押さえることになる。エネルギー省は12月17日に落札を通知し、必要書類の提出を経て認定した。落札価格は各紙の記事に書かれていない。</p><h3>廃棄物発電は2029年末から</h3><p>廃棄物発電は、ルソンのほか、ビサヤのバコロド（Bacolod）で12MW、ミンダナオのダバオ（Davao）で11MWが認定された。大きいものでは、パン・パシフィック・リニューアブル・パワー（Pan Pacific Renewable Power）がナボタス（Navotas）で80MW、カビテ（Cavite）で34MWを計画する。</p><p>現地メディアのコンテクストによると、系統につながる廃棄物発電は10月末時点で7MWしかない。首都圏のごみは1日約9,000トンにのぼる。428MWが計画どおり動けば規模は大きく変わるが、ごみを集めて安定して運び込む体制、地方政府との調整、排ガスや焼却灰の管理が条件となる。</p><h3>日系企業への影響と見通し</h3><p>ルソンに工場を置く企業にとって、需給が厳しい時間帯の供給力が契約で確保されることは安心材料になるとみられる。ただし、価格が分からないため、電気料金への影響はまだ見通せない。</p><p>廃棄物発電では、焼却炉や排ガス処理、灰の処分に関わる設備の需要が生まれるとみられる。供給開始までは3年ある。資金の調達とごみの受け入れ契約がまとまるかどうかが、実際に建設へ進む案件を分けることになりそうだ。</p>",
+      "dataFigure": "2,598MW",
+      "dataLabel": "ガス火力と廃棄物発電の認定量の合計",
+      "dataSource": "Daily Tribune、2026年12月23日",
+      "chart": {
+        "bars": [
+          {
+            "label": "ガス火力",
+            "value": 2170,
+            "display": "2,170MW"
+          },
+          {
+            "label": "廃棄物",
+            "value": 428,
+            "display": "428MW"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "name": "BusinessMirror",
+          "title": "428MW waste-to-energy contracts awarded by DOE",
+          "url": "https://businessmirror.com.ph/2026/12/23/428mw-waste-to-energy-contracts-awarded-by-doe/",
+          "date": "2026-12-23"
+        },
+        {
+          "name": "Daily Tribune",
+          "title": "DOE awards 2,598-MW waste-to-energy, gas capacity",
+          "url": "https://tribune.net.ph/2026/12/22/doe-awards-2598-mw-waste-to-energy-gas-capacity",
+          "date": "2026-12-23"
+        },
+        {
+          "name": "Power Philippines",
+          "title": "PH awards 428 MW in waste-to-energy projects, 2,170 MW in gas capacity",
+          "url": "https://powerphilippines.com/ph-awards-428-mw-in-waste-to-energy-projects-2170-mw-in-gas-capacity/",
+          "date": "2026-12-22"
+        },
+        {
+          "name": "BusinessMirror",
+          "title": "Prime CoreGen secures govt deals",
+          "url": "https://businessmirror.com.ph/2026/12/22/prime-coregen-secures-govt-deals/",
+          "date": "2026-12-22"
+        },
+        {
+          "name": "Context.ph",
+          "title": "DOE bares list of WTE proponents under special GEA",
+          "url": "https://context.ph/2026/12/23/doe-bares-list-of-wte-proponents-under-special-gea/",
+          "date": "2026-12-23"
+        }
+      ],
+      "seoTitle": "比エネ省、ガスと廃棄物発電を認定",
+      "seoDescription": "フィリピンのエネルギー省は、ガス火力2,170MWと廃棄物発電428MWの落札者を認定した。ガスはプライム・コアジェンが1,900MWを占め、廃棄物発電は2029年12月から供給する。",
+      "tags": [
+        "フィリピン",
+        "エネルギー省",
+        "ガス火力",
+        "廃棄物発電",
+        "プライム・インフラ",
+        "ルソン"
+      ],
+      "publishAt": "2026-12-24T14:20:00+09:00",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/philippines-doe-awards-2598-mw-gas-2170-mw-waste-to-energy-428-mw.png"
+    },
+    {
+      "slug": "vietnam-decree-448-2026-electric-motorcycle-parts-zero-import-duty-export-2029",
+      "language": "ja",
+      "title": "ベトナム、輸出用電動バイクの輸入部品38品目群を関税0%に 2027年2月から29年末まで",
+      "country": "ベトナム",
+      "category": "企業・産業",
+      "articleType": "news",
+      "lead": "ベトナム政府は、輸出する電動バイクの組み立てに使う輸入部品38品目群の関税を0%とする政令448号を出した。2027年2月1日から2029年末まで適用する。これまでの税率は0〜35%だった。国内の需要を大きく上回る二輪の生産能力を、輸出に振り向ける狙いがあるとみられる。",
+      "summaryHtml": "<ul><li>対象は、輸出用の電動バイクとスクーターの組み立てに使う輸入部品38品目群。</li><li>通関時にいったん通常の税率などで納め、輸出した後に申請して差額の還付を受ける。</li><li>部品の輸入申告から1年以内に完成させて輸出すること、車台番号とモーター番号で追跡できることなどが条件。</li><li>2025年の電動二輪の輸出額は約360万ドルで、前年より188%増えた。</li></ul>",
+      "bodyHtml": "<h3>後から還付を受ける仕組み</h3><p>政令448号（448/2026/NĐ-CP）はグエン・ヴァン・タン（Nguyễn Văn Thắng）副首相が署名し、輸入税率を定めた2023年の政令26号に条文を加えた。地元紙VnExpressによると、座席やリム、ブレーキ、ハンドルの税率は32%、電池やモーター、制御装置は0〜25%、タイヤやミラーは3〜35%だった。</p><p>0%といっても、輸入の時点で税がなくなるわけではない。企業はまず税を納め、輸出の後に申請する。必要な書類がそろえば、納めすぎた分は40日以内に還付される。部品を仕入れてから還付までの資金は、企業が負担することになる。</p><p>企業の側にも条件がある。組み立てる企業は、国内に生産施設や組み立てラインを持つか、正当に使えることが必要だ。商標の所有権か使用権も要るが、組み立て会社が商標を持つ企業に車を売り、その企業が輸出する形も認められる。車種ごとに安全と環境の認証も必要だ。</p><h3>生産能力は国内需要の2倍超</h3><p>財務省によると、国内の二輪工場は10ブランドの16か所で、設計上の能力は合わせて年約770万台になる。これに対し、国内の需要は年約300万台にとどまる。</p><p>一方、2025年の電動二輪の輸出額は約360万ドル（約5.8億円）と小さい。伸び率は高いが、輸出産業としてはまだ始まったばかりの段階といえそうだ。VnExpressによると、電気自動車大手のビンファスト（VinFast）が2026年の半ばに輸入部品の関税を0%にするよう提案し、財務省が関係省庁と検討していた。</p><h3>日系企業への影響と見通し</h3><p>今回の優遇は輸出用に限られ、国内で売る車には使えない。日系の二輪メーカーや部品会社にとっては、ベトナムを電動車の輸出拠点に加えるかを考える材料になる。一方で、完成車メーカーが海外の部品を使いやすくなるため、国内で部品を作る会社には競争が強まる面もあるとみられる。</p><p>期限は2029年末までの約3年である。新しい車種の開発や認証にかかる時間を考えると、使える期間は長くない。還付の手続きが40日の期限どおりに進むか、期限の後に延長されるかが、投資を判断するうえでの焦点となる。</p>",
+      "dataFigure": "0%",
+      "dataLabel": "輸出用電動バイクの輸入部品にかかる関税",
+      "dataSource": "VnExpress、2026年12月24日",
+      "chart": {
+        "bars": [
+          {
+            "label": "生産能力",
+            "value": 770,
+            "display": "770万台"
+          },
+          {
+            "label": "国内需要",
+            "value": 300,
+            "display": "300万台"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "name": "VnExpress",
+          "title": "Thuế nhập khẩu nhiều linh kiện xe máy điện về 0% đến hết 2029",
+          "url": "https://vnexpress.net/thue-nhap-khau-nhieu-linh-kien-xe-may-dien-ve-0-den-het-2029-5159495.html",
+          "date": "2026-12-24"
+        },
+        {
+          "name": "Dân trí",
+          "title": "Ưu đãi thuế nhập khẩu linh kiện về 0% để sản xuất xe máy điện xuất khẩu",
+          "url": "https://dantri.com.vn/kinh-doanh/uu-dai-thue-nhap-khau-linh-kien-ve-0-de-san-xuat-xe-may-dien-xuat-khau-20261224084943482.htm",
+          "date": "2026-12-24"
+        },
+        {
+          "name": "VietnamPlus",
+          "title": "Ưu đãi thuế nhập khẩu linh kiện để sản xuất xe máy điện chạy pin xuất khẩu",
+          "url": "https://www.vietnamplus.vn/uu-dai-thue-nhap-khau-linh-kien-de-san-xuat-xe-may-dien-chay-pin-xuat-khau-post1156441.vnp",
+          "date": "2026-12-23"
+        },
+        {
+          "name": "Báo Xây dựng",
+          "title": "Ưu đãi thuế nhập khẩu linh kiện để sản xuất xe máy điện chạy pin xuất khẩu",
+          "url": "https://baoxaydung.vn/uu-dai-thue-nhap-khau-linh-kien-de-san-xuat-xe-may-dien-chay-pin-xuat-khau-192261223193147304.htm",
+          "date": "2026-12-23"
+        }
+      ],
+      "seoTitle": "ベトナム、輸出用電動バイク部品を無税に",
+      "seoDescription": "ベトナム政府は輸出用の電動バイクに使う輸入部品38品目群の関税を0%とする政令448号を出した。適用は2027年2月1日から2029年末まで。輸出後に還付を受ける。",
+      "tags": [
+        "ベトナム",
+        "電動バイク",
+        "政令448号",
+        "輸入関税",
+        "ビンファスト",
+        "財務省"
+      ],
+      "publishAt": "2026-12-24T14:10:00+09:00",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/vietnam-decree-448-2026-electric-motorcycle-parts-zero-import-duty-export-2029.png"
+    },
+    {
+      "slug": "thailand-ptt-4-billion-baht-industrial-electricity-support-jan-apr-2027",
+      "language": "ja",
+      "title": "タイPTT、2027年1〜4月の電気料金対策に40億バーツを拠出 値上げの産業向けを支援",
+      "country": "タイ",
+      "category": "エネルギー・環境",
+      "articleType": "news",
+      "lead": "タイの国営石油・ガス大手PTTは、2027年1〜4月の電気料金の負担を抑えるため、40億バーツ（約190億円）を拠出する。国家エネルギー政策評議会が12月23日に決めた。同じ期間に商業・産業向けの料金は1ユニット4.73バーツへ上がる予定で、日系工場の電力コストに関わる措置となる。",
+      "summaryHtml": "<ul><li>PTTは40億バーツを、タイ発電公社（EGAT）を通じて拠出する。原資は2026年の営業利益。</li><li>対象は2027年1〜4月の電気料金で、国家エネルギー政策評議会が12月23日に決定した。</li><li>同期間の料金は、家庭と小規模事業者が1ユニット3.86バーツで据え置き、商業・産業が4.73バーツとなる。いずれも付加価値税を含まない。</li><li>支援をどのような形で料金に反映するかは、まだ決まっていない。</li></ul>",
+      "bodyHtml": "<h3>営業利益から40億バーツ</h3><p>ザ・ネーションとターンセータキットによると、PTT（ปตท.）はタイ発電公社（EGAT）を経由して、産業部門の電気料金の負担軽減に40億バーツを充てる。コンクラパン・インタラジャン（Kongkrapan Intarajang）最高経営責任者（CEO）は、世界のエネルギー価格が上がり続けるなかで、エネルギー省と協力すると説明した。</p><p>MGRオンラインによると、PTTの取締役会は12月17日の会合でこの拠出を承認していた。PTTとEGATはいずれも財務省が大株主のため、関連当事者間の取引にあたる。金額は9月30日時点の連結純資産の0.33%に相当する。</p><h3>企業向けだけが値上げに</h3><p>背景には、中東情勢による天然ガス価格の変動がある。エネルギー規制委員会（ERC）は2027年1〜4月の料金を2段階に分け、家庭と小規模事業者は1ユニット3.86バーツ（約18円）に据え置く一方、商業・産業向けは4.73バーツ（約22円）に引き上げることにした。両者の差は0.87バーツで、企業側の単価は家庭より2割強高い計算になる。</p><p>今回の拠出は、この値上げに対する産業界の負担を和らげる措置となる。ネーションなどは産業向けの支援と伝える一方、PTTの発表は国民のエネルギー負担の軽減を目的に掲げている。</p><h3>日系企業への影響と見通し</h3><p>現時点で、4.73バーツの単価がいくら下がるかは示されていない。支援の対象となる業種や契約区分、請求書での値引きになるのかどうかも公表されていない。タイに工場を持つ企業は、当面は4.73バーツを前提に1〜4月の電力費を見積もり、ERCやEGATの発表を待つのが現実的とみられる。</p><p>拠出の対象は4か月分に限られる。5月以降の料金は天然ガスの価格に左右されるとみられ、電力を多く使う業種では、負担の先行きが引き続き注目される。</p>",
+      "dataFigure": "40億バーツ",
+      "dataLabel": "PTTが電気料金対策に拠出する額",
+      "dataSource": "The Nation、2026年12月23日",
+      "chart": {
+        "bars": [
+          {
+            "label": "家庭など",
+            "value": 3.86,
+            "display": "3.86バーツ"
+          },
+          {
+            "label": "産業など",
+            "value": 4.73,
+            "display": "4.73バーツ"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "name": "The Nation",
+          "title": "PTT to provide THB4 billion to offset industrial electricity costs",
+          "url": "https://www.nationthailand.com/business/economy/40074994",
+          "date": "2026-12-23"
+        },
+        {
+          "name": "MGR Online",
+          "title": "ปตท.ควัก 4 พันล.ช่วยลดค่าไฟงวดม.ค.-เม.ย.70",
+          "url": "https://mgronline.com/business/detail/9690000120515",
+          "date": "2026-12-23"
+        },
+        {
+          "name": "Thansettakij",
+          "title": "‘ปตท.’ ควัก 4,000 ล้านช่วยค่าไฟภาคอุตสาหกรรม งวด ม.ค.-เม.ย.70 ผ่าน กฟผ.",
+          "url": "https://www.thansettakij.com/economy/energy/676489",
+          "date": "2026-12-23"
+        }
+      ],
+      "seoTitle": "タイPTT、電気料金対策に40億バーツ",
+      "seoDescription": "タイのPTTは2027年1〜4月の電気料金の負担軽減に40億バーツ（約190億円）を拠出する。産業向けの単価は4.73バーツに上がる予定で、支援の具体的な形は未定。",
+      "tags": [
+        "タイ",
+        "PTT",
+        "EGAT",
+        "電気料金",
+        "国家エネルギー政策評議会",
+        "ERC"
+      ],
+      "publishAt": "2026-12-24T14:00:00+09:00",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/thailand-ptt-4-billion-baht-industrial-electricity-support-jan-apr-2027.png"
+    },
+    {
+      "slug": "singapore-pdpc-enforcement-nric-authentication-deadline-dec-31-2026",
+      "language": "ja",
+      "title": "シンガポール、NRIC番号の本人認証利用は12月31日が期限 PDPCは取り締まりを強化",
+      "country": "シンガポール",
+      "category": "政治・政策",
+      "articleType": "news",
+      "lead": "シンガポールの個人情報保護委員会（PDPC）は12月23日、個人データの保護義務を守らない組織への取り締まりを強めると表明した。民間企業が国民登録番号（NRIC）を本人認証に使うのをやめる期限も12月31日に迫る。2027年1月からは制裁金の対象になりうるため、顧客情報を扱う日系企業も点検を急ぐ必要がある。",
+      "summaryHtml": "<ul><li>PDPCは、サイバー事案の急増で個人データの漏えいが相次いでいることを理由に、取り締まりの強化を打ち出した。</li><li>適切に守れない組織には、個人データを含むデータベースをネットワークから切り離すか、持つデータを限るよう求めた。</li><li>民間組織は2026年12月31日までに、NRIC番号を認証に使うのをやめなければならない。</li><li>医療機関も2027年1月1日から、NRIC番号だけでの本人確認をやめる。</li></ul>",
+      "bodyHtml": "<h3>「守れないなら切り離す」</h3><p>チャンネル・ニュース・アジア（CNA）によると、PDPCは企業に、修正プログラムの適用や多要素認証などの対策を求めた。不要になったデータを持ち続けないこと、重大な害につながりうる漏えいは本人に知らせることも、個人情報保護法（PDPA）の義務だと改めて示した。</p><p>PDPCのデニス・ウォン（Denise Wong）コミッショナーは、業務を外部に委託しても責任は免れないと指摘した。PDPCは、委託先がさらに別の事業者を使っているかも確認するよう求めている。取り締まりをどのように強めるか、具体的な内容は示されていない。</p><h3>NRIC番号は「名前」であって「鍵」ではない</h3><p>NRIC番号は、行政や民間の手続きで広く使われてきた。2月の政府発表を伝えたマレー・メールによると、問題となるのは番号を認証の手段に使うことで、例えば全部や一部をパスワードにしたり、氏名や生年月日と組み合わせて初期パスワードにしたりする場合である。</p><p>番号を知っていることは、本人であることの証明にはならない。漏えいが続けば、番号を知る第三者は増える。1月からは、こうした使い方を続ける組織が、PDPAに基づく制裁金を科される可能性がある。記録を探すための番号としての利用は、医療機関でも引き続き認められる。</p><h3>日系企業への影響と見通し</h3><p>点検の対象は顧客向けのサービスだけではない。会員サイトの初期パスワード、給与明細のファイルを開くためのパスワード、電話での本人確認などに、番号の下4桁を使っていないかを洗い出したい。日本の本社や外部の会社が作った仕組みでは、現地の担当者が気づいていない場合もありうる。</p><p>期限まで残り1週間で、仕組みの改修が間に合わなければ、NRIC番号を使う認証手段を止め、別の本人確認の方法に切り替える対応も選択肢になる。PDPCが1月以降、どのような事例から取り締まりに動くかが、企業が求められる水準を知る手がかりになるとみられる。</p>",
+      "dataFigure": "12月31日",
+      "dataLabel": "NRIC番号の認証利用をやめる期限",
+      "dataSource": "PDPC、2026年2月2日",
+      "sources": [
+        {
+          "name": "CNA",
+          "title": "Singapore to strengthen enforcement against data protection lapses amid surge in cyber incidents",
+          "url": "https://www.channelnewsasia.com/singapore/pdpc-step-up-enforcement-protect-personal-data-6733296",
+          "date": "2026-12-23"
+        },
+        {
+          "name": "AsiaOne",
+          "title": "PDPC to step up enforcement, take action against data protection breaches",
+          "url": "https://www.asiaone.com/singapore/personal-data-protection-enforcement-pdpc",
+          "date": "2026-12-23"
+        },
+        {
+          "name": "The Straits Times",
+          "title": "Healthcare providers to stop using NRIC numbers as proof of identity from Jan 1",
+          "url": "https://www.straitstimes.com/singapore/healthcare-providers-to-stop-using-nric-numbers-as-proof-of-identity-from-jan-1",
+          "date": "2026-12-22"
+        },
+        {
+          "name": "Malay Mail",
+          "title": "Singapore sets end-2026 deadline for private sector to stop using NRIC numbers for authentication",
+          "url": "https://www.malaymail.com/news/singapore/2026/02/02/singapore-sets-end-2026-deadline-for-private-sector-to-stop-using-nric-numbers-for-authentication/207755",
+          "date": "2026-02-02"
+        }
+      ],
+      "seoTitle": "NRIC番号の認証利用、12月末が期限",
+      "seoDescription": "シンガポールのPDPCは個人データ保護の取り締まり強化を表明。民間企業がNRIC番号を本人認証に使うのをやめる期限は12月31日で、2027年1月から制裁金の対象になりうる。",
+      "tags": [
+        "シンガポール",
+        "PDPC",
+        "NRIC",
+        "個人情報保護法",
+        "PDPA",
+        "サイバーセキュリティ"
+      ],
+      "publishAt": "2026-12-24T13:50:00+09:00",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/singapore-pdpc-enforcement-nric-authentication-deadline-dec-31-2026.png"
+    },
+    {
+      "slug": "malaysia-maybank2u-overnight-shutdown-bank-rakyat-overseas-access-cyber-alert",
+      "language": "ja",
+      "title": "マレーシアのメイバンク、ウェブ版ネット銀行を毎晩10時間停止 2027年1月4日まで",
+      "country": "マレーシア",
+      "category": "IT・スタートアップ",
+      "articleType": "news",
+      "lead": "マレーシアの銀行大手メイバンクは、ウェブ版のネットバンキング「Maybank2u」を毎日午後10時から翌朝8時まで止める。期間は2027年1月4日まで。国のサイバー脅威レベルが12月24日に引き上げられた時期に、ほかの銀行も利用を制限しており、年末年始の支払いに注意が要る。",
+      "summaryHtml": "<ul><li>メイバンクのウェブ版は夜間の10時間停止する。スマートフォンのアプリ「MAE」は対応する取引で使える。</li><li>ウェブ版では12月20日以降、他人の口座や他行への送金ができない。MAEでは限度額の範囲で送金できる。</li><li>バンク・ラクヤットは、5つのサービスで海外のネット回線からの接続を制限した。</li><li>DuitNowなどの即時送金は、12月19日から1回1万リンギが当面の上限となっている。</li></ul>",
+      "bodyHtml": "<h3>ウェブは止め、アプリに誘導</h3><p>地元メディアのザ・バイブズによると、メイバンク（Maybank）の夜間停止は予防のための措置である。送金を使う顧客には、スマートフォンのアプリMAEを案内している。</p><p>バンク・ラクヤット（Bank Rakyat）は、個人向けのiRakyatや法人向けのi-bizRAKYATなどで、海外の回線からの接続を絞った。国外にいる利用者には、マレーシアの通信会社のローミングを使うよう勧めている。解除の時期は示していない。</p><p>アライアンス銀行（Alliance Bank）は国内でウェブ取引を再開したが、一部の機能は止めたままだ。26の支店で平日の営業を午後5時まで延ばし、窓口で補っている。</p><h3>脅威レベルは12月24日に1段上へ</h3><p>マレー・メールによると、国家安全保障会議は12月18日の会合で、国のサイバー脅威レベルを中程度から「注意（Waspada）」に上げると決めた。北米や欧州の政府・企業への攻撃、シンガポールのチャンギ空港グループでの情報漏えい、人工知能を使った侵入の手口の高度化を理由に挙げている。</p><p>中央銀行のバンク・ネガラ・マレーシア（BNM）は、一部のサービスが一時的に乱れる可能性があるとしつつ、預金の安全や金融機関の健全性への懸念を示すものではないと説明した。12月24日に口座が凍結されるという情報も出回ったが、当局は否定している。</p><h3>日系企業への影響と見通し</h3><p>影響が出やすいのは、日本など国外から現地の口座を操作する企業である。出張や一時帰国の間に承認の担当者が接続できなければ、給与や仕入れ先への支払いが滞るおそれがある。1回1万リンギ（約39万円）を超える送金は、銀行間送金のIBGやRENTASを使うことになる。メイバンクではウェブ版のIBGも止まっている。同行の法人向けサービスが停止の対象に入るかは、確認できた報道では分からない。</p><p>銀行ごとに止まる機能と時間帯が異なるため、取引銀行の告知を確かめ、支払いを日中に前倒しするのが現実的な対応とみられる。警戒に乗じて「再認証」を求める偽のリンクも出ており、社内への注意喚起も必要になる。メイバンクの停止は1月4日までの予定だが、ほかの制限がいつ解けるかは示されていないものが多い。</p>",
+      "dataFigure": "10時間",
+      "dataLabel": "Maybank2uのウェブ版が毎晩止まる時間",
+      "dataSource": "The Vibes、2026年12月24日",
+      "sources": [
+        {
+          "name": "The Vibes",
+          "title": "Banks tighten digital access as Maybank2u introduces overnight shutdown",
+          "url": "https://www.thevibes.com/articles/business/131128/banks-tighten-digital-access-as-maybank2u-introduces-overnight-shutdown",
+          "date": "2026-12-24"
+        },
+        {
+          "name": "The Edge Malaysia",
+          "title": "Alliance Bank restores web banking access in Malaysia, extends hours at 26 branches",
+          "url": "https://theedgemalaysia.com/node/830900",
+          "date": "2026-12-23"
+        },
+        {
+          "name": "Malay Mail",
+          "title": "Malaysia's cyber threat alert: What 'Waspada' means for online banking, ATM services, and your money",
+          "url": "https://www.malaymail.com/news/malaysia/2026/12/23/malaysias-cyber-threat-alert-what-waspada-means-for-online-banking-atm-services-and-your-money/248153",
+          "date": "2026-12-23"
+        },
+        {
+          "name": "Malay Mail",
+          "title": "Bursa, BNM websites restrict access as cyber threat level set to rise",
+          "url": "https://www.malaymail.com/news/malaysia/2026/12/22/bursa-bnm-websites-restrict-access-as-cyber-threat-level-set-to-rise/248127",
+          "date": "2026-12-22"
+        }
+      ],
+      "seoTitle": "メイバンク、ウェブ版ネット銀行を夜間停止",
+      "seoDescription": "マレーシアのメイバンクは2027年1月4日まで、ウェブ版ネットバンキングを毎晩10時間停止する。バンク・ラクヤットは海外からの接続を制限。年末年始の支払いに注意が要る。",
+      "tags": [
+        "マレーシア",
+        "メイバンク",
+        "バンク・ラクヤット",
+        "ネットバンキング",
+        "サイバーセキュリティ",
+        "DuitNow"
+      ],
+      "publishAt": "2026-12-24T13:40:00+09:00",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/malaysia-maybank2u-overnight-shutdown-bank-rakyat-overseas-access-cyber-alert.png"
+    },
+    {
+      "slug": "philippines-2027-budget-nscr-metro-manila-subway-record-p191-3-billion",
+      "language": "ja",
+      "title": "フィリピン、通勤鉄道と地下鉄に1,913億ペソ 2027年度予算案を批准、過去最高額",
+      "country": "フィリピン",
+      "category": "不動産・インフラ",
+      "articleType": "news",
+      "lead": "フィリピンの上下両院は12月23日、7.2兆ペソ（約18.2兆円）の2027年度予算案を批准した。南北通勤鉄道と首都圏地下鉄の2事業には合わせて1,913億ペソ（約4,840億円）を配分し、過去最高となる。通勤鉄道の車両は日本企業の共同企業体が供給する。ただし、予算の約3割は支出に条件が付く枠に入っている。",
+      "summaryHtml": "<ul><li>配分は南北通勤鉄道（NSCR）が1,238.4億ペソ、首都圏地下鉄の第1期が674.4億ペソ。</li><li>2事業の合計は2026年の1,273億ペソから約1.5倍になる。2024年の配分はゼロだった。</li><li>通常の歳出は1,393.9億ペソで、残る518.9億ペソは借款の実行や工事の進み具合が条件となる「非計画歳出」に入る。</li><li>運輸省は、2028年の大統領任期満了までにマロロス〜バレンズエラ区間の開業を目指す。</li></ul>",
+      "bodyHtml": "<h3>3年でゼロから過去最高へ</h3><p>総額7.2兆ペソの予算案のうち、2事業への配分は1,913億ペソとなった。フィリピン政府通信社（PNA）によると、2事業の予算は2024年に0ペソまで落ち込んだ後、2025年に670億ペソ、2026年に1,273億ペソと増えてきた。ビンス・ディソン（Vince Dizon）運輸相は、この規模の予算が承認されたのは初めてだとしている。</p><p>運輸省の目標は、大統領の任期が終わる2028年までに、NSCRのマロロス（Malolos）〜バレンズエラ（Valenzuela）区間を開き、地下鉄ではバレンズエラ駅とキリノ（Quirino）駅を完成させることである。</p><h3>条件付きの枠に518.9億ペソ</h3><p>金額は全額が確実に使えるわけではない。デイリー・トリビューンによると、通常の歳出に入ったのは1,393.9億ペソ（約3,530億円）で、上院財政委員長のエヘルシト（JV Ejercito）議員によると、フィリピン側が負担する分はここで全額を手当てした。残りの518.9億ペソ（約1,310億円）は非計画歳出である。借款でまかなう分の一部をここに回したもので、外国の貸し手から資金が実際に出ることと、工事の進み具合が支出の条件になる。</p><p>全体に占める割合は27%になる。2027年に全額が使われるかどうかは、貸し手の融資の実行と工事の進み方に左右されるとみられる。</p><p>予算案は大統領の署名を待つ段階にあり、成立はしていない。</p><h3>日系企業への影響と見通し</h3><p>国際協力機構（JICA）の9月の発表によると、NSCRの車両は総合車両製作所（J-TREC）と住友（Sumitomo）の共同企業体が供給し、13編成のうち7編成が2027年9月までに到着する予定だ。部分開業は2027年12月を目標としている。</p><p>工事を請け負う企業にとって、予算の増額は支払いの遅れを防ぐ材料になるとみられる。もっとも、条件付きの枠が実際に支出されるかは年度に入ってからでないと分からない。署名の時期と、2027年前半の支出の進み方が当面の焦点となる。</p>",
+      "dataFigure": "1,913億ペソ",
+      "dataLabel": "2027年度予算案の2鉄道事業への配分",
+      "dataSource": "フィリピン政府通信社、2026年12月23日",
+      "chart": {
+        "bars": [
+          {
+            "label": "2024年",
+            "value": 0,
+            "display": "0"
+          },
+          {
+            "label": "2025年",
+            "value": 670,
+            "display": "670億"
+          },
+          {
+            "label": "2026年",
+            "value": 1273,
+            "display": "1,273億"
+          },
+          {
+            "label": "2027年",
+            "value": 1913,
+            "display": "1,913億"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "name": "Philippine News Agency",
+          "title": "Record-high P191-B budget to fast-track NSCR, subway construction",
+          "url": "https://www.pna.gov.ph/article/record-high-p191-b-budget-to-fast-track-nscr-subway-construction",
+          "date": "2026-12-23"
+        },
+        {
+          "name": "Daily Tribune",
+          "title": "DoTr secures record P191.3-B rail funding",
+          "url": "https://tribune.net.ph/2026/12/24/dotr-secures-record-p1913-b-rail-funding",
+          "date": "2026-12-24"
+        },
+        {
+          "name": "Inquirer",
+          "title": "House, Senate ratify P7.2-trillion 2027 national budget",
+          "url": "https://newsinfo.inquirer.net/2362386/house-senate-ratify-p7-2-trillion-2027-national-budget",
+          "date": "2026-12-23"
+        },
+        {
+          "name": "Daily Tribune",
+          "title": "P34.7B restored for rail projects",
+          "url": "https://tribune.net.ph/2026/12/16/p347b-restored-for-rail-projects",
+          "date": "2026-12-17"
+        },
+        {
+          "name": "JICA",
+          "title": "More Trainsets for the NSCR, Marking Progress Toward Partial Operations in 2027",
+          "url": "https://www.jica.go.jp/english/overseas/philippine/information/press/2026/JICA_NSCR_ThirdTrainsetTurnover.html",
+          "date": "2026-09-25"
+        }
+      ],
+      "seoTitle": "比の通勤鉄道と地下鉄に1,913億ペソ",
+      "seoDescription": "フィリピン議会が批准した2027年度予算案で、南北通勤鉄道と首都圏地下鉄に過去最高の1,913億ペソを配分。うち518.9億ペソは支出に条件が付く。",
+      "tags": [
+        "フィリピン",
+        "南北通勤鉄道",
+        "首都圏地下鉄",
+        "JICA",
+        "運輸省",
+        "2027年度予算"
+      ],
+      "publishAt": "2026-12-24T13:30:00+09:00",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/philippines-2027-budget-nscr-metro-manila-subway-record-p191-3-billion.png"
+    },
+    {
+      "slug": "singapore-coe-category-b-90001-down-30-percent-jan-mar-2027-bidding-delayed",
+      "language": "ja",
+      "title": "シンガポールの車両購入権、大型車が30%安の9万1Sドル 1〜3月の入札は1週間延期",
+      "country": "シンガポール",
+      "category": "企業・産業",
+      "articleType": "news",
+      "lead": "シンガポールで車の購入に必要な車両購入権（COE）の入札が12月23日に締め切られ、大型車の区分Bは前回より30.2%安い9万1Sドル（約1,116万円）となった。陸上交通庁（LTA）は制度の変更に向け、2027年1〜3月の入札を1週間ずつ遅らせる。社用車の調達時期と費用に関わる。",
+      "summaryHtml": "<ul><li>区分Bは前回の12万8,989Sドルから3万8,988Sドル下がった。10万Sドルを下回るのは2024年3月以来。</li><li>小型車の区分Aは10.7%安の11万5,001Sドルで、大型車を約2万5,000Sドル上回った。差は過去最大。</li><li>商用車の区分Cは1.52%安の9万1,589Sドル。二輪の区分Dは2.86%高の1万801Sドルだった。</li><li>2027年最初の入札は1月4〜6日から1月11〜13日に変わる。</li></ul>",
+      "bodyHtml": "<h3>休暇の時期に需要が細る</h3><p>チャンネル・ニュース・アジア（CNA）によると、今年最後の入札には3,327件の枠に4,121件の応札があった。大型車の区分Bは前回より30.2%安い9万1Sドル（90,001Sドル）で決まった。LTAは下落について、年末の休暇で需要が減ったためとみている。</p><p>通常は大型車の購入権のほうが高いが、今回は小型車が大きく上回った。区分Aは11月4日に13万9,001Sドルの過去最高をつけたばかりで、そこからは2割弱下がったものの、なお高い水準にある。ストレーツ・タイムズによると、ホンダの販売代理店カー・モーター（Kah Motor）のニコラス・ウォン（Nicholas Wong）最高経営責任者は、次回は反発する可能性が高いとみている。</p><h3>入札の延期は制度変更の準備</h3><p>ストレーツ・タイムズは12月24日、LTAが1〜3月のすべての入札を1週間後ろにずらすと報じた。2027年上半期に予定する制度の変更に向け、システムを改修するためという。変更の中身は後日示される。</p><p>LTAは10月に、区分Aと区分Bを統合し、車の価格に応じて手数料を取ったり還付したりする案を示し、意見を募っていた。結果と提言は2027年上半期に公表する予定だ。統合されれば、排気量や出力で分けてきた今の価格差は意味を失うとみられる。</p><h3>日系企業への影響と見通し</h3><p>区分Bの下落は、大型の乗用車を社用車に使う企業には負担の軽減になる。一方、営業や配送に使う商用車はほぼ横ばいで、費用はあまり変わらない。区分Aは日本車も多い小型車の市場に関わり、販売価格の高止まりが続くとみられる。</p><p>電気自動車（EV）への優遇も縮む。早期導入の奨励策は2026年末で終わり、ほかの制度と合わせた最大の優遇額は、2026年の3万Sドル（約372万円）から2027年は2万Sドル（約248万円）に減る。年明けに車を入れ替える企業は、入札日の変更と優遇の縮小、制度の見直しの3つを合わせて時期を決める必要がある。1月の入札で大型車の価格が戻るかどうかが最初の焦点となる。</p>",
+      "dataFigure": "9万1Sドル",
+      "dataLabel": "大型車（区分B）の車両購入権の落札額",
+      "dataSource": "CNA、2026年12月23日",
+      "chart": {
+        "bars": [
+          {
+            "label": "A小型車",
+            "value": 115001,
+            "display": "115,001"
+          },
+          {
+            "label": "B大型車",
+            "value": 90001,
+            "display": "90,001"
+          },
+          {
+            "label": "C商用車",
+            "value": 91589,
+            "display": "91,589"
+          },
+          {
+            "label": "D二輪",
+            "value": 10801,
+            "display": "10,801"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "name": "CNA",
+          "title": "Category B COE premiums plunge 30% in last bidding exercise of 2026; prices fall across most categories",
+          "url": "https://www.channelnewsasia.com/singapore/coe-premiums-bidding-dec-23-6733026",
+          "date": "2026-12-23"
+        },
+        {
+          "name": "The Straits Times",
+          "title": "Most COE premiums fall, Cat B prices down 30% to $90,001",
+          "url": "https://www.straitstimes.com/singapore/transport/most-coe-premiums-fall-cat-b-prices-down-30-to-90001",
+          "date": "2026-12-23"
+        },
+        {
+          "name": "The Straits Times",
+          "title": "COE bidding exercises from January to March postponed by a week",
+          "url": "https://www.straitstimes.com/singapore/coe-bidding-exercises-from-january-to-march-postponed-by-a-week",
+          "date": "2026-12-24"
+        },
+        {
+          "name": "LTA",
+          "title": "Launch of Public Consultation on COE Categorisation for Cars",
+          "url": "https://www.lta.gov.sg/content/ltagov/en/newsroom/2026/10/news-releases/launch-of-public-consultation-on-coe-categorisation-for-cars.html",
+          "date": "2026-10-08"
+        }
+      ],
+      "seoTitle": "シンガポール車両購入権、大型車30%安",
+      "seoDescription": "シンガポールの車両購入権（COE）は12月23日の入札で大型車が30.2%安の9万1Sドル。LTAは制度変更の準備で2027年1〜3月の入札を1週間延期する。",
+      "tags": [
+        "シンガポール",
+        "COE",
+        "車両購入権",
+        "LTA",
+        "自動車",
+        "EV"
+      ],
+      "publishAt": "2026-12-24T13:20:00+09:00",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/singapore-coe-category-b-90001-down-30-percent-jan-mar-2027-bidding-delayed.png"
+    },
+    {
+      "slug": "vietnam-decree-449-2026-certificate-of-origin-resumption-dec-22",
+      "language": "ja",
+      "title": "ベトナム、原産地証明の新政令449号を公布 止まっていた3類型は12月22日から発給可能に",
+      "country": "ベトナム",
+      "category": "貿易・物流",
+      "articleType": "news",
+      "lead": "ベトナム政府は12月22日、貨物の原産地に関する政令449号を公布した。全体の施行は2027年7月1日だが、11月から地方で受け付けが止まっていた原産地証明書（C/O）の3類型は、署名日の12月22日から発給を続けられる。関税の優遇を使って輸出入する日系メーカーの通関に関わる。",
+      "summaryHtml": "<ul><li>政令449号（449/2026/NĐ-CP）は、ファム・ザー・トゥック副首相が12月22日に署名した。2018年の政令31号に代わる。</li><li>すぐに発給を続けられるのは、事後発給、保税倉庫を経て協定の相手国へ出す貨物、輸出加工企業などと国内市場の間の取引の3類型。</li><li>ベトナムが反ダンピングなどの貿易救済措置や関税割当、数量制限を適用した対象で、C/Oが未発給の貨物は、12月22日から最長30日以内にC/Oを税関へ提出できる。</li><li>輸出者の自己証明や、集中型の電子発給の仕組みも定めた。</li></ul>",
+      "bodyHtml": "<h3>11月から7つの省・市で受け付けが止まる</h3><p>混乱のきっかけは、行政手続きの削減と分権を定めた2026年4月の政府決議19号である。ベトナム商工会議所（VCCI）が伝えた在ベトナム米国商工会議所（AmCham）の書簡によると、11月3日から、ホーチミン市、ハノイ、ハイフォン、ドンナイなど7つの省・市の当局が一部のC/Oの申請を受け付けなくなった。</p><p>AmChamは、滞った貨物を月約1,440万ドル（約23億円）と見積もる。コンテナや保管料などの直接の費用は月194万〜266万ドル（約3.1億〜4.3億円）に上るとした。トゥック副首相（Phạm Gia Túc）は12月8日、商工省に対し、司法省や財務省と解決するよう指示していた。</p><h3>急ぐ部分だけ先に施行</h3><p>新政令は貿易管理法のうち原産地の規定を細かく定めたもので、本来の施行は2027年7月1日である。地元紙ザンチーや商工省系の商工雑誌によると、26条の3項と4項だけを署名日から有効にし、止まっていた手続きを動かす形をとった。</p><p>C/Oは、自由貿易協定（FTA）の低い関税を使うための書類で、間に合わなければ輸入側は通常の税率を払うことになる。事後発給が認められないと、出荷を急いだ貨物は後から優遇を受ける道が狭まる。今回の措置は、この穴をふさぐ意味が大きいとみられる。</p><h3>日系企業への影響と見通し</h3><p>3類型には、輸出加工企業と国内市場の間の取引が含まれる。輸出加工区に工場を置き、国内の取引先と部品をやり取りする日系メーカーにも当てはまる可能性がある。11月以降に申請を断られた貨物がある企業は、対象になるかを早めに確かめたい。貿易救済措置などにかかわる貨物は、30日という期限にも注意が要る。</p><p>2027年7月に全面施行される新政令は、適格と認められた輸出者が自ら原産地を証明する仕組みや、産地の偽装と不正な積み替えへの対策も定めている。書類の保管や社内の確認体制を見直す準備期間は約半年となる。地方の窓口で運用がそろうかどうかが、当面の注目点である。</p>",
+      "dataFigure": "3類型",
+      "dataLabel": "12月22日から発給を続けられる原産地証明",
+      "dataSource": "ベトナム政府 政令449号、2026年12月22日",
+      "sources": [
+        {
+          "name": "Dân trí",
+          "title": "Nghị định mới về xuất xứ hàng hóa: Doanh nghiệp được tiếp tục xin cấp C/O",
+          "url": "https://dantri.com.vn/kinh-doanh/nghi-dinh-moi-ve-xuat-xu-hang-hoa-doanh-nghiep-duoc-tiep-tuc-xin-cap-co-20261223135720008.htm",
+          "date": "2026-12-23"
+        },
+        {
+          "name": "Báo Chính phủ",
+          "title": "Chỉ đạo, điều hành của Chính phủ, Thủ tướng Chính phủ ngày 23/12/2026 (1)",
+          "url": "https://baochinhphu.vn/chi-dao-dieu-hanh-cua-chinh-phu-thu-tuong-chinh-phu-ngay-23-12-2026-1-102261223103743534.htm",
+          "date": "2026-12-23"
+        },
+        {
+          "name": "Tạp chí Công Thương",
+          "title": "Chính phủ ban hành Nghị định mới về xuất xứ hàng hóa, kịp thời tháo gỡ khó khăn cho doanh nghiệp",
+          "url": "https://tapchicongthuong.vn/chinh-phu-ban-hanh-nghi-dinh-moi-ve-xuat-xu-hang-hoa--kip-thoi-thao-go-kho-khan-cho-doanh-nghiep-576398.htm",
+          "date": "2026-12-23"
+        },
+        {
+          "name": "VCCI",
+          "title": "Doanh nghiệp Mỹ kiến nghị gỡ vướng về cấp C/O",
+          "url": "https://vcci.com.vn/news/doanh-nghiep-my-kien-nghi-go-vuong-ve-cap-c-o",
+          "date": "2026-12-11"
+        },
+        {
+          "name": "Thuế - Hải quan",
+          "title": "Phó Thủ tướng chỉ đạo xử lý vướng mắc cấp C/O cho doanh nghiệp",
+          "url": "https://thuehaiquan.tapchikinhtetaichinh.vn/pho-thu-tuong-chi-dao-xu-ly-vuong-mac-cap-c-o-cho-doanh-nghiep-174922.html",
+          "date": "2026-12-08"
+        }
+      ],
+      "seoTitle": "ベトナム、原産地証明の発給を再開へ",
+      "seoDescription": "ベトナム政府は原産地の新政令449号を公布。11月から地方で止まっていた原産地証明書の3類型は12月22日から発給を続けられる。全体の施行は2027年7月1日。",
+      "tags": [
+        "ベトナム",
+        "原産地証明",
+        "政令449号",
+        "AmCham",
+        "商工省",
+        "FTA"
+      ],
+      "publishAt": "2026-12-24T13:10:00+09:00",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/vietnam-decree-449-2026-certificate-of-origin-resumption-dec-22.png"
+    },
+    {
+      "slug": "thailand-fti-2027-car-production-target-1-55-million-november-output",
+      "language": "ja",
+      "title": "タイ工業連盟、2027年の自動車生産目標を155万台に 11月は9.42%増の14万2,486台",
+      "country": "タイ",
+      "category": "企業・産業",
+      "articleType": "news",
+      "lead": "タイ工業連盟（FTI）は、2027年の自動車生産目標を155万台とする方針を示した。2026年の目標より10万台多い。11月の生産は前年同月比9.42%増の14万2,486台だったが、国内向けピックアップの生産は融資の厳格化で低い水準が続く。日系メーカーと部品会社の生産計画に関わる数字である。",
+      "summaryHtml": "<ul><li>2027年の生産目標は155万台で、2026年目標の145万台を10万台上回る。正式な数字は2027年1月に改めて発表する。</li><li>11月の生産は14万2,486台で前年同月比9.42%増。輸出向けは22.46%増の9万833台、国内向けは7.84%減の5万1,653台だった。</li><li>1〜11月の累計生産は131万454台で、前年同期より2.33%少ない。</li><li>11月の国内販売は17.08%増の5万9,763台。このうち電気自動車（EV）は1万7,794台で、約3割を占めた。</li></ul>",
+      "bodyHtml": "<h3>輸出は横ばい、国内の回復に期待</h3><p>タイ工業連盟（สภาอุตสาหกรรมแห่งประเทศไทย、FTI）の自動車部会が12月23日までに示した見通しによると、2027年の生産目標は155万台となる。バンコク・インサイトは、輸出が2026年を超えて伸びるとは見込んでおらず、増加分は国内向けの回復によるものだと伝えた。確定した目標は2027年1月に発表する予定である。</p><p>ザ・ネーションは、輸出のリスクとしてオーストラリアの新車燃費基準（NVES）を挙げる。部会は政府に、電気料金を受け入れられる水準に保つことも求めた。</p><h3>11月は部品供給の回復で増産</h3><p>地元紙ネーウナーによると、11月の増産は、洪水で滞っていた部品の供給が戻ったことと、展示販売会「モーターエキスポ」で予約された車の納車が理由である。生産の63.75%は輸出向けで、国内向けは36.25%にとどまった。</p><p>一方で、1〜11月の累計では輸出向けが4.14%減の83万3,994台、国内向けが1.01%増の47万6,460台となり、合計は前年同期を下回っている。</p><h3>ピックアップの国内向けは2022年同期の3分の1以下</h3><p>回復の鍵を握るのは、日系メーカーの主力であるピックアップだ。1〜11月の国内向け生産は15万4,174台で、2022年同期の49万3,014台から68.73%減った。ネーウナーは、2023年以降の融資の厳格化、所得の伸び悩み、経済活動の低調を理由に挙げる。</p><p>政府は旧車の買い替え補助を2027年1月4日に始める。予算は60億バーツ（約285億円）、対象は15万台で、2012年以前に登録した車を廃車にして国産のピックアップなどを買う場合、政府と自動車会社が半分ずつ出し合い、計8万バーツ（約38万円）以上を値引く。</p><h3>日系企業への影響と見通し</h3><p>11月の国内販売ではEVが68.38%増えた一方、ガソリン乗用車は29.73%減の7,378台だった。ハイブリッド乗用車は25.65%増の1万4,545台で、日系各社が力を入れる分野は伸びている。目標の10万台の上積みは、買い替え補助がピックアップの需要をどこまで戻すかに左右されるとみられる。部品会社にとっては、1月に出る正式な目標と、補助の申し込み状況が2027年の受注を読む手がかりになる。</p>",
+      "dataFigure": "155万台",
+      "dataLabel": "FTIが示した2027年の自動車生産目標",
+      "dataSource": "タイ工業連盟、2026年12月23日",
+      "chart": {
+        "bars": [
+          {
+            "label": "26年目標",
+            "value": 145,
+            "display": "145万台"
+          },
+          {
+            "label": "27年目標",
+            "value": 155,
+            "display": "155万台"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "name": "The Nation",
+          "title": "FTI Sets 1.55m-Unit Auto Target for 2027 Amid Tight Credit and Export Risks",
+          "url": "https://www.nationthailand.com/business/automobile/40074981",
+          "date": "2026-12-23"
+        },
+        {
+          "name": "The Bangkok Insight",
+          "title": "ส.อ.ท. ตั้งเป้ายอดผลิตรถยนต์ปี 2570 ที่ 1.55 ล้านคัน จาก 1.45 ล้านคันในปี 69",
+          "url": "https://www.thebangkokinsight.com/news/business/economics/1734550/",
+          "date": "2026-12-23"
+        },
+        {
+          "name": "Naewna",
+          "title": "ยอดผลิตรถ พ.ย. พุ่ง 9.42%",
+          "url": "https://www.naewna.com/n/top-stories/292259/",
+          "date": "2026-12-24"
+        },
+        {
+          "name": "Naewna",
+          "title": "ยอดผลิตรถยนต์ พ.ย. 69 พุ่ง 9.42% เร่งชดเชยช่วงน้ำท่วม-ส่งมอบยอดจองมหกรรมยานยนต์",
+          "url": "https://www.naewna.com/n/business-world/291654/",
+          "date": "2026-12-23"
+        }
+      ],
+      "seoTitle": "タイの自動車生産、2027年は155万台目標",
+      "seoDescription": "タイ工業連盟は2027年の自動車生産目標を155万台とする方針。11月の生産は9.42%増の14万2,486台だったが、国内向けピックアップは2022年同期より68.73%少ない。",
+      "tags": [
+        "タイ",
+        "タイ工業連盟",
+        "FTI",
+        "自動車生産",
+        "ピックアップ",
+        "EV"
+      ],
+      "publishAt": "2026-12-24T13:00:00+09:00",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/thailand-fti-2027-car-production-target-1-55-million-november-output.png"
+    },
+    {
+      "slug": "indonesia-bali-battery-tram-13-1-km-construction-july-2027-operation-2030",
+      "language": "ja",
+      "title": "バリ島に蓄電池式トラム13.1km 2027年7月に着工、2030年1〜3月の運行開始を目標",
+      "country": "インドネシア",
+      "category": "不動産・インフラ",
+      "articleType": "news",
+      "lead": "インドネシア政府は、バリ島の空港と南部の観光地を結ぶ全長13.1kmのトラムを2027年7月に着工し、2030年1〜3月期に運行を始める目標を示した。架線の要らない蓄電池式で、道路の渋滞が続く南部の移動手段を増やす。観光や不動産の事業者に影響する計画だが、事業費と資金源は今回示されていない。",
+      "summaryHtml": "<ul><li>路線は全長13.1km。第1A期は空港〜レギャンの6.6km、第1B期はレギャン〜スミニャック・チャングーの6.5km。</li><li>着工は2027年7月、運行開始は2030年1〜3月期を目標とする。</li><li>車両は長さ約50m、定員は最大225人の蓄電池式で、架線を必要としない。平均時速は約40km。</li><li>空港からチャングーまでの所要時間は40〜43分を見込む。</li></ul>",
+      "bodyHtml": "<h3>大統領の指示で着手を急ぐ</h3><p>計画は12月21日、国営企業を監督するBP BUMNの長官で、政府系投資会社ダナンタラの最高執行責任者（COO）を兼ねるドニー・オスカリア（Dony Oskaria）氏と、国鉄KAIのボビー・ラシディン（Bobby Rasyidin）社長が明らかにした。国営通信アンタラと地元メディアのデティックによると、プラボウォ（Prabowo Subianto）大統領が早期の着手を指示したという。</p><p>起点はングラ・ライ国際空港（I Gusti Ngurah Rai）で、まず海沿いの観光地レギャン（Legian）まで通し、続いてスミニャック（Seminyak）、チャングー（Canggu）へ延ばす。軌道の幅は3.5mで、既存の道路の歩道側を走る。駅舎を建てる方式ではなく、停留所を置く。</p><h3>8月の案は全長20kmだった</h3><p>英字紙ジャカルタ・ポストが8月に伝えた案は、全長20km、総額2.2兆ルピア（約194億円）だった。今回の計画は13.1kmで、当時より短い。距離が異なる理由や、今回の計画の事業費は示されていない。8月の金額を今回の計画にそのまま当てはめることはできない。</p><p>8月の報道では、空港からチャングーまでは車で1〜2時間かかるとされていた。40分台で結べれば、所要時間が読みやすくなる利点は大きい。一方、道路の上に軌道を敷くため、工事中と開業後に車線がどう変わるかは確認が必要になる。</p><h3>日系企業への影響と見通し</h3><p>沿線にはホテルや飲食店、商業施設が集まる。停留所の位置が決まれば、店舗の立地や不動産の価値に影響するとみられる。車両や蓄電池、信号の調達先はまだ示されておらず、鉄道関連の企業には入札の条件が焦点となる。</p><p>着工まで約7か月しかない。資金の枠組み、道路の使い方、地元との調整がこの間に固まるかどうかが、2030年の開業目標を左右するとみられる。</p>",
+      "dataFigure": "13.1km",
+      "dataLabel": "バリ島のトラム計画の全長",
+      "dataSource": "アンタラ通信、2026年12月22日",
+      "chart": {
+        "bars": [
+          {
+            "label": "第1A期",
+            "value": 6.6,
+            "display": "6.6km"
+          },
+          {
+            "label": "第1B期",
+            "value": 6.5,
+            "display": "6.5km"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "name": "ANTARA News",
+          "title": "Bali to launch battery-powered tram service by 2030: officials",
+          "url": "https://en.antaranews.com/news/451052/bali-to-launch-battery-powered-tram-service-by-2030-officials",
+          "date": "2026-12-22"
+        },
+        {
+          "name": "ANTARA News Bali",
+          "title": "BP BUMN bidik tram Bali beroperasi awal 2030",
+          "url": "https://bali.antaranews.com/berita/422225/bp-bumn-bidik-tram-bali-beroperasi-awal-2030",
+          "date": "2026-12-22"
+        },
+        {
+          "name": "detikFinance",
+          "title": "Trem Bali Mulai Dibangun Juli 2027, Ditargetkan Operasi 2030",
+          "url": "https://finance.detik.com/infrastruktur/d-8807922/trem-bali-mulai-dibangun-juli-2027-ditargetkan-operasi-2030",
+          "date": "2026-12-21"
+        },
+        {
+          "name": "The Star",
+          "title": "Bali plans Rp2.2 trillion tram system to ease congestion",
+          "url": "https://thestar.com.my/aseanplus/aseanplus-news/2026/08/11/bali-plans-rp22-trillion-tram-system-to-ease-congestion",
+          "date": "2026-08-11"
+        }
+      ],
+      "seoTitle": "バリ島に蓄電池式トラム、27年7月着工",
+      "seoDescription": "インドネシア政府はバリ島の空港と南部の観光地を結ぶ13.1kmの蓄電池式トラムを2027年7月に着工し、2030年1〜3月期の運行開始を目指す。事業費は示されていない。",
+      "tags": [
+        "インドネシア",
+        "バリ",
+        "トラム",
+        "KAI",
+        "ダナンタラ",
+        "ドニー・オスカリア"
+      ],
+      "publishAt": "2026-12-24T12:50:00+09:00",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/indonesia-bali-battery-tram-13-1-km-construction-july-2027-operation-2030.png"
+    },
+    {
+      "slug": "malaysia-king-orders-all-ministers-deputies-to-remain-bn-12-resignations",
+      "language": "ja",
+      "title": "マレーシア国王、全閣僚・副大臣に留任を指示 UMNOの12人が辞表を提出",
+      "country": "マレーシア",
+      "category": "政治・政策",
+      "articleType": "news",
+      "lead": "マレーシア王宮は12月24日、イブラヒム国王がすべての閣僚と副大臣に対し、連邦政府の現職にとどまるよう命じたと発表した。国民戦線（BN）の政権離脱を受け、同党連合に属するUMNOの閣僚と副大臣12人が辞表を出していた。日系企業の窓口となる投資貿易産業省の体制にも関わる動きである。",
+      "summaryHtml": "<ul><li>国王は、アンワル首相が提出した辞任希望者の名簿を受け取った上で、留任を指示した。</li><li>目的として、政府の安定と継続、国の円滑な運営を挙げた。</li><li>UMNOの幹事長は12月23日、同党の閣僚7人と副大臣5人の全員が辞表を出したと公表していた。</li><li>BNの下院議員30人が抜けても、政権側は126人で過半数を保つと報じられている。</li></ul>",
+      "bodyHtml": "<h3>王宮の声明で一斉辞任に待った</h3><p>地元メディアのフリー・マレーシア・トゥデイ（FMT）やサラワク・トリビューンによると、王宮の声明は12月24日に出された。イブラヒム国王（Sultan Ibrahim）は、政府の安定と継続、政府が任期を全うすることを目的に挙げ、閣僚らに責任を持って職務にあたるよう求めた。</p><p>BNが政府への支持の撤回を表明したのは12月21日である。その後、UMNO（統一マレー国民組織）のアシュラフ・ワジディ・ドゥスキ（Asyraf Wajdi Dusuki）幹事長が、12人全員の辞表の提出を明らかにした。経済紙ジ・エッジによると、投資貿易産業相のジョハリ・アブドゥル・ガニ（Johari Abdul Ghani）氏や外相のモハマド・ハサン（Mohamad Hasan）氏の辞表は21日付だった。</p><h3>12の省に及ぶ空席の懸念</h3><p>ジ・エッジは、BNの閣僚と副大臣が全員抜けると12の省と首相府に影響が出ると伝えていた。閣僚は31人から23人に減る計算だった。国王の指示により、省庁の責任者が一度にいなくなる事態は、ひとまず避けられるとみられる。</p><p>ただし、辞表を出した各氏が指示にどう応じるかは、確認できた報道の範囲では分かっていない。BNが支持撤回の方針を変えたとの発表も見当たらない。閣内に残ることと、BNが議会で政権を支えることは別の問題である。</p><h3>議会の過半数は維持</h3><p>ジ・エッジによると、下院の現在の議員218人のうち政権側は126人で、過半数を16人上回る。BNが抜けても法案や予算の採決で直ちに行き詰まる状況ではない。首相は、2022年11月の連立合意が、任期を全うし早期に解散しないことを定めていると指摘している。</p><h3>日系企業への影響と見通し</h3><p>投資貿易産業省は、製造業の投資の許認可や優遇措置、通商交渉を受け持つ。大臣が職にとどまれば、手続きや協議の遅れは小さくなるとみられる。一方、プランテーション・商品省や天然資源・環境持続可能性省など、BNの閣僚が率いてきた省では、方針の決定が慎重になる可能性がある。</p><p>当面は、各閣僚の対応と、正式な内閣の顔ぶれが焦点となる。申請や面談を控える企業は、担当する省の責任者と日程に変更がないかを確かめておくのがよさそうだ。</p>",
+      "dataFigure": "12人",
+      "dataLabel": "辞表を出したUMNOの閣僚・副大臣",
+      "dataSource": "The Edge Malaysia、2026年12月23日",
+      "chart": {
+        "bars": [
+          {
+            "label": "閣僚",
+            "value": 7,
+            "display": "7人"
+          },
+          {
+            "label": "副大臣",
+            "value": 5,
+            "display": "5人"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "name": "Free Malaysia Today",
+          "title": "King orders all ministers, deputies to remain in govt",
+          "url": "https://www.freemalaysiatoday.com/category/nation/2026/12/24/king-orders-all-ministers-deputies-to-remain-in-govt",
+          "date": "2026-12-24"
+        },
+        {
+          "name": "Sarawak Tribune",
+          "title": "King Decrees All Ministers, Deputy Ministers To Remain In Government",
+          "url": "https://www.sarawaktribune.com/king-decrees-all-ministers-deputy-ministers-to-remain-in-government/",
+          "date": "2026-12-24"
+        },
+        {
+          "name": "The Edge Malaysia",
+          "title": "All Umno ministers, deputy ministers have tendered resignations — Asyraf Wajdi",
+          "url": "https://theedgemalaysia.com/node/830891",
+          "date": "2026-12-23"
+        },
+        {
+          "name": "The Edge Malaysia",
+          "title": "Decision on Cabinet line-up deferred as King says some BN ministers willing to stay — PM",
+          "url": "https://theedgemalaysia.com/node/830685",
+          "date": "2026-12-22"
+        },
+        {
+          "name": "The Edge Malaysia",
+          "title": "Barisan Nasional's exit will leave vacancies at 12 ministries, PM's Department",
+          "url": "https://theedgemalaysia.com/node/830513",
+          "date": "2026-12-21"
+        }
+      ],
+      "seoTitle": "マレーシア国王、全閣僚に留任を指示",
+      "seoDescription": "マレーシア国王は12月24日、全閣僚と副大臣に連邦政府の現職にとどまるよう命じた。国民戦線の政権離脱を受け、UMNOの12人が辞表を出していた。",
+      "tags": [
+        "マレーシア",
+        "イブラヒム国王",
+        "アンワル首相",
+        "国民戦線",
+        "UMNO",
+        "投資貿易産業省"
+      ],
+      "publishAt": "2026-12-24T12:40:00+09:00",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/malaysia-king-orders-all-ministers-deputies-to-remain-bn-12-resignations.png"
+    },
     {
       "slug": "malaysia-gadang-plus-juru-sungai-dua-package-5-rm280-million-contract",
       "language": "ja",
@@ -38856,131 +39644,6 @@
       "publishAt": "2026-11-24T12:00:00+09:00",
       "language": "ja",
       "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/thailand-foreign-arrivals-27-44-million-nov-21-2026-down-4-62-percent.png"
-    },
-    {
-      "slug": "philippines-gdp-2026-forecast-cut-sp-2-4-percent-deutsche-bank-2-5-percent",
-      "title": "S&Pとドイツ銀行、フィリピンの2026年成長率を下方修正 S&Pは2.4%に",
-      "country": "フィリピン",
-      "category": "経済",
-      "articleType": "news",
-      "lead": "S＆Pグローバル・レーティングとドイツ銀行が、フィリピンの2026年の実質GDP成長率予測を下方修正した。S＆Pは2.9%から2.4%、ドイツ銀行は2.9%から2.5%へ引き下げ、いずれも政府目標の3.5〜4.5%を下回る。政府支出の弱さと物価高が背景にある。",
-      "summaryHtml": "<ul><li>S&amp;Pは2026年の成長率予測を2.9%から2.4%に下げた。2027年は5.4%から5.0%、2028年は6.0%から5.8%に引き下げた。</li><li>ドイツ銀行は2026年を2.5%（従来2.9%）、2027年を4.8%（従来5.0%）とした。</li><li>政府の2026年の目標は3.5〜4.5%である。7〜9月期の成長率は2.1%、1〜9月の平均は2.5%だった。</li><li>10月の物価上昇率は7.8%（9月7.2%）、コア物価は5.4%（9月4.8%）だった。</li><li>政策金利は10月に0.5ポイント上げて5.50%になった。S&amp;Pは12月に追加で0.5ポイントの利上げを見込み、ドイツ銀行は12月の据え置きを見込む。</li></ul>",
-      "bodyHtml": "<h3>2社の予測：今年は2%台前半にとどまる</h3><p>フィリピン・スター紙（11月24日付）によると、S&amp;Pは「アジア太平洋経済見通し」で、2026年の成長率を2.4%に引き下げた。従来は2.9%である。2027年は5.4%から5.0%、2028年は6.0%から5.8%に下げた。2027年と2028年の予測は、政府が掲げる2027〜2030年の5〜6%の成長目標の範囲内に収まる。S&amp;Pは、公共支出の弱さの影響が内需全体に表れていると指摘し、同国を今年の東南アジアで最も成長の遅い経済と位置づけた。</p><p>ドイツ銀行（Deutsche Bank）も、2026年を2.9%から2.5%に、2027年を5.0%から4.8%に下げた。同行のエコノミスト、ジュンジエ・ホワン（Junjie Huang）氏は、経済は来年回復するが潜在成長率は下回るとみる。インフラ予算の執行とガバナンス改革が重要になると述べた。実績では、7〜9月期の成長率は2.1%で、1〜9月の平均は2.5%である。</p><h3>物価と金利：2社の見方は分かれる</h3><p>10月のインフレ率は7.8%で、9月の7.2%から加速した。コア物価も4.8%から5.4%に上がった。フィリピン中央銀行（BSP）は、ロイター通信によると10月22日の会合で政策金利を0.5ポイント上げて5.50%とし、4会合連続の引き上げとなった。ロイターの調査では、エコノミスト27人全員が0.25ポイントの引き上げを予想しており、市場予想を上回る幅だった。次回の会合は12月17日である。</p><p>S&amp;Pは12月にもう0.5ポイント上げて年内に6.00%になるとみている。その後は2027年に4.75%、2028年と2029年に4.00%まで下がる想定である。これに対しドイツ銀行は、12月は据え置き、2027年2月に0.25ポイントの追加利上げを見込む。同行は、2027年の平均インフレ率を、今年の5.9%から4.2%に下がるとみている。BSPが示す2027年の見通し（6%）は悲観的すぎると評価した。ただし、ホワン氏は、高い比較基準で物価上昇は和らぐが、家計は失われた購買力を感じ続けるとも述べた。BSPの引き締めは2027年も続くとの見方である。</p><h3>日系企業への影響と注目点</h3><p>フィリピンで内需向けに販売する日系の製造・小売・サービス企業にとっては、物価高と高金利が消費の重しになる状況が来年前半まで続く可能性がある。ドイツ銀行は上振れ要因として、エルニーニョ現象、エネルギーコスト、食品輸入の制限を挙げた。12月17日のBSP会合で、S&amp;Pの見立てどおり利上げが続くのか、ドイツ銀行の見立てどおり据え置かれるのかが、当面の焦点となる。2社の予測はいずれも政府の2026年目標を1ポイント以上下回っており、政府が目標や見通しをどう扱うかも注目される。</p>",
-      "dataFigure": "2.4%",
-      "dataLabel": "S&Pによる2026年のフィリピン実質GDP成長率予測（従来2.9%）",
-      "dataSource": "S&Pグローバル・レーティング、フィリピン・スター紙、2026年11月24日",
-      "chart": {
-        "bars": [
-          {
-            "label": "2026年",
-            "value": 2.4,
-            "display": "2.4%"
-          },
-          {
-            "label": "2027年",
-            "value": 5.0,
-            "display": "5.0%"
-          },
-          {
-            "label": "2028年",
-            "value": 5.8,
-            "display": "5.8%"
-          }
-        ]
-      },
-      "sources": [
-        {
-          "name": "フィリピン・スター（Philstar.com）",
-          "title": "S&P, Deutsche Bank cut growth outlook for Philippines",
-          "url": "https://www.philstar.com/business/2026/11/24/2572121/sp-deutsche-bank-cut-growth-outlook-philippines",
-          "date": "2026-11-24"
-        },
-        {
-          "name": "Interaksyon（ロイター）",
-          "title": "BSP raises key interest rate by 50 basis points",
-          "url": "https://interaksyon.philstar.com/business/2026/10/22/320888/bsp-raises-key-interest-rate-by-50-basis-points/",
-          "date": "2026-10-22"
-        }
-      ],
-      "seoTitle": "フィリピン成長率、S&Pは2026年2.4%に下方修正",
-      "seoDescription": "S&Pとドイツ銀行がフィリピンの2026年成長率を2.4%と2.5%に下方修正。政府目標3.5〜4.5%を下回る。12月17日の中銀会合では利上げか据え置きかで見方が分かれる。",
-      "tags": [
-        "フィリピン",
-        "S&P",
-        "ドイツ銀行",
-        "GDP成長率",
-        "BSP",
-        "政策金利",
-        "インフレ"
-      ],
-      "publishAt": "2026-11-24T11:30:00+09:00",
-      "language": "ja",
-      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/philippines-gdp-2026-forecast-cut-sp-2-4-percent-deutsche-bank-2-5-percent.png"
-    },
-    {
-      "slug": "singapore-cpi-october-2026-core-inflation-1-5-percent-mas-outlook",
-      "title": "シンガポールの10月コア物価は1.5%上昇に減速 MAS、2027年1〜3月期は再加速と予測",
-      "country": "シンガポール",
-      "category": "経済",
-      "articleType": "news",
-      "lead": "シンガポール金融管理局（MAS）と所管省庁は11月23日、10月の消費者物価を公表した。住居費と民間輸送費を除くコア物価は前年同月比1.5%上昇で、9月の2.0%から鈍った。MASは2027年1〜3月期にコア物価が再び加速するとみている。",
-      "summaryHtml": "<ul><li>10月の消費者物価（総合）は前年同月比1.9%上昇で、9月の2.2%から縮小した。前月比は0.3%下落である。</li><li>MASコア（住居費と民間輸送費を除く）は前年同月比1.5%上昇で、9月の2.0%から鈍化した。前月比は横ばいだった。</li><li>電気・ガスは前年同月比1.0%上昇で、9月の8.7%から大きく縮んだ。民間輸送は6.7%（9月7.1%）、サービスは2.3%（9月2.4%）だった。</li><li>MASの予測は、コア物価が2026年平均1.5〜2.0%、2027年1.5〜2.5%。総合は2026年が約2.0%、2027年が1.5〜2.5%である。</li><li>MASは「インフレ・リスクは上振れ方向に傾いている」としている。</li></ul>",
-      "bodyHtml": "<h3>10月の物価：電気・ガスが全体を押し下げ</h3><p>MASと所管省庁が11月23日に公表した2026年10月の消費者物価動向（Consumer Price Developments in October 2026）によると、総合の消費者物価指数（CPI）は前年同月比1.9%上昇だった。9月の2.2%から伸びが縮み、前月比では0.3%下がった。MASコアは前年同月比1.5%で、9月の2.0%から0.5ポイント低い。前月比は0.0%である。住居費を除くCPIは2.2%だった。</p><p>項目別（前年同月比）では、電気・ガスの鈍化が目立つ。9月の8.7%から10月は1.0%へ縮んだ。マレー・メールがアジアワンの記事を引いて伝えたところでは、MASと所管省庁は主因を、7月から9月中旬の国際エネルギー価格の下落を映した規制電力料金の引き下げと説明した。民間輸送は6.7%上昇（9月7.1%）、サービスは2.3%上昇（9月2.4%）、住居費は0.9%上昇だった。なお、マレー・メールの記事はサービスの伸びを1.1%と伝えているが、MAS公表の表では2.3%であり、本稿はMASの数字を採った。</p><h3>MASの見通し：来年1〜3月期に再加速</h3><p>MASは通年の予測を示した。コア物価は2026年が平均1.5〜2.0%、2027年が1.5〜2.5%。総合は2026年が約2.0%、2027年が1.5〜2.5%である。10月単月のコア1.5%は、2026年の予測レンジの下限と同じ水準にあたる。</p><p>MASによると、輸入コストの圧力は当面強く、エネルギー価格は最近和らいだものの変動が大きく、前年より高い。食品価格も上がる見込みという。一方で、一時的な供給の混乱が薄れるにつれ、2027年には輸入インフレが和らぐとみている。国内の物価圧力は引き続き抑えられ、医療と教育への政府補助がサービス価格の上昇を抑える。そのうえでMASは、コア物価が来年1〜3月期に高まったあと、2027年半ばからよりはっきりと鈍るとの見方を示した。</p><h3>リスクと日系企業への含み</h3><p>MASはリスクが上振れに傾くとする。国際的なエネルギーや食品の価格が急騰し長引けば、輸入コストが想定を超える。AI関連の好況の波及が広がり、単位労働コストの上昇が速まれば、国内の物価も高止まりしうる。下振れ要因としては、世界の金利が想定より高くなること、AI関連投資が後退すること、中東の生産と出荷が想定より早く回復してエネルギー価格がさらに下がることを挙げた。</p><p>シンガポールで事業を営む日系企業にとっては、足元の物価の落ち着きは、仕入れや賃金の見通しを立てやすくする材料とみられる。ただし、MAS自身が来年1〜3月期の再加速を見込んでおり、価格改定や人件費の予算には余地を残す必要がある。次回以降の物価統計で、コア物価が1.5%前後にとどまるか、MASの描く再加速の兆しが出るかが注目される。</p>",
-      "dataFigure": "1.5%",
-      "dataLabel": "10月のMASコア物価の前年同月比（9月は2.0%）",
-      "dataSource": "MAS・所管省庁、2026年11月23日",
-      "chart": {
-        "bars": [
-          {
-            "label": "総合9月",
-            "value": 2.2,
-            "display": "2.2%"
-          },
-          {
-            "label": "総合10月",
-            "value": 1.9,
-            "display": "1.9%"
-          },
-          {
-            "label": "コア9月",
-            "value": 2.0,
-            "display": "2.0%"
-          },
-          {
-            "label": "コア10月",
-            "value": 1.5,
-            "display": "1.5%"
-          }
-        ]
-      },
-      "sources": [
-        {
-          "name": "シンガポール金融管理局（MAS）",
-          "title": "Consumer Price Developments in October 2026",
-          "url": "https://www.mas.gov.sg/news/consumer-price-developments/2026/consumer-price-developments-in-october-2026",
-          "date": "2026-11-23"
-        },
-        {
-          "name": "Malay Mail（AsiaOne記事の転載）",
-          "title": "Singapore's core inflation drops to 1.5pc in October, but is expected to rise in Q1 2027",
-          "url": "https://www.malaymail.com/news/singapore/2026/11/23/singapores-core-inflation-drops-to-15pc-in-october-but-is-expected-to-rise-in-q1-2027/244445",
-          "date": "2026-11-23"
-        }
-      ],
-      "seoTitle": "シンガポール10月コア物価1.5%、MASは来年再加速",
-      "seoDescription": "シンガポールの10月のMASコア物価は前年同月比1.5%と9月の2.0%から減速。MASは2026年の総合を約2.0%、2027年1〜3月期にコアが再加速と予測した。",
-      "tags": [
-        "シンガポール",
-        "MAS",
-        "消費者物価",
-        "コア物価",
-        "電気・ガス",
-        "インフレ見通し",
-        "AI投資"
-      ],
-      "publishAt": "2026-11-24T11:00:00+09:00",
-      "language": "ja",
-      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/singapore-cpi-october-2026-core-inflation-1-5-percent-mas-outlook.png"
     }
   ]
 }

@@ -1,0 +1,82 @@
+{
+  "slug": "philippines-2027-budget-nscr-metro-manila-subway-record-p191-3-billion",
+  "language": "ja",
+  "title": "フィリピン、通勤鉄道と地下鉄に1,913億ペソ 2027年度予算案を批准、過去最高額",
+  "country": "フィリピン",
+  "category": "不動産・インフラ",
+  "articleType": "news",
+  "lead": "フィリピンの上下両院は12月23日、7.2兆ペソ（約18.2兆円）の2027年度予算案を批准した。南北通勤鉄道と首都圏地下鉄の2事業には合わせて1,913億ペソ（約4,840億円）を配分し、過去最高となる。通勤鉄道の車両は日本企業の共同企業体が供給する。ただし、予算の約3割は支出に条件が付く枠に入っている。",
+  "summaryHtml": "<ul><li>配分は南北通勤鉄道（NSCR）が1,238.4億ペソ、首都圏地下鉄の第1期が674.4億ペソ。</li><li>2事業の合計は2026年の1,273億ペソから約1.5倍になる。2024年の配分はゼロだった。</li><li>通常の歳出は1,393.9億ペソで、残る518.9億ペソは借款の実行や工事の進み具合が条件となる「非計画歳出」に入る。</li><li>運輸省は、2028年の大統領任期満了までにマロロス〜バレンズエラ区間の開業を目指す。</li></ul>",
+  "bodyHtml": "<h3>3年でゼロから過去最高へ</h3><p>総額7.2兆ペソの予算案のうち、2事業への配分は1,913億ペソとなった。フィリピン政府通信社（PNA）によると、2事業の予算は2024年に0ペソまで落ち込んだ後、2025年に670億ペソ、2026年に1,273億ペソと増えてきた。ビンス・ディソン（Vince Dizon）運輸相は、この規模の予算が承認されたのは初めてだとしている。</p><p>運輸省の目標は、大統領の任期が終わる2028年までに、NSCRのマロロス（Malolos）〜バレンズエラ（Valenzuela）区間を開き、地下鉄ではバレンズエラ駅とキリノ（Quirino）駅を完成させることである。</p><h3>条件付きの枠に518.9億ペソ</h3><p>金額は全額が確実に使えるわけではない。デイリー・トリビューンによると、通常の歳出に入ったのは1,393.9億ペソ（約3,530億円）で、上院財政委員長のエヘルシト（JV Ejercito）議員によると、フィリピン側が負担する分はここで全額を手当てした。残りの518.9億ペソ（約1,310億円）は非計画歳出である。借款でまかなう分の一部をここに回したもので、外国の貸し手から資金が実際に出ることと、工事の進み具合が支出の条件になる。</p><p>全体に占める割合は27%になる。2027年に全額が使われるかどうかは、貸し手の融資の実行と工事の進み方に左右されるとみられる。</p><p>予算案は大統領の署名を待つ段階にあり、成立はしていない。</p><h3>日系企業への影響と見通し</h3><p>国際協力機構（JICA）の9月の発表によると、NSCRの車両は総合車両製作所（J-TREC）と住友（Sumitomo）の共同企業体が供給し、13編成のうち7編成が2027年9月までに到着する予定だ。部分開業は2027年12月を目標としている。</p><p>工事を請け負う企業にとって、予算の増額は支払いの遅れを防ぐ材料になるとみられる。もっとも、条件付きの枠が実際に支出されるかは年度に入ってからでないと分からない。署名の時期と、2027年前半の支出の進み方が当面の焦点となる。</p>",
+  "dataFigure": "1,913億ペソ",
+  "dataLabel": "2027年度予算案の2鉄道事業への配分",
+  "dataSource": "フィリピン政府通信社、2026年12月23日",
+  "chart": {
+    "bars": [
+      {
+        "label": "2024年",
+        "value": 0,
+        "display": "0"
+      },
+      {
+        "label": "2025年",
+        "value": 670,
+        "display": "670億"
+      },
+      {
+        "label": "2026年",
+        "value": 1273,
+        "display": "1,273億"
+      },
+      {
+        "label": "2027年",
+        "value": 1913,
+        "display": "1,913億"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "name": "Philippine News Agency",
+      "title": "Record-high P191-B budget to fast-track NSCR, subway construction",
+      "url": "https://www.pna.gov.ph/article/record-high-p191-b-budget-to-fast-track-nscr-subway-construction",
+      "date": "2026-12-23"
+    },
+    {
+      "name": "Daily Tribune",
+      "title": "DoTr secures record P191.3-B rail funding",
+      "url": "https://tribune.net.ph/2026/12/24/dotr-secures-record-p1913-b-rail-funding",
+      "date": "2026-12-24"
+    },
+    {
+      "name": "Inquirer",
+      "title": "House, Senate ratify P7.2-trillion 2027 national budget",
+      "url": "https://newsinfo.inquirer.net/2362386/house-senate-ratify-p7-2-trillion-2027-national-budget",
+      "date": "2026-12-23"
+    },
+    {
+      "name": "Daily Tribune",
+      "title": "P34.7B restored for rail projects",
+      "url": "https://tribune.net.ph/2026/12/16/p347b-restored-for-rail-projects",
+      "date": "2026-12-17"
+    },
+    {
+      "name": "JICA",
+      "title": "More Trainsets for the NSCR, Marking Progress Toward Partial Operations in 2027",
+      "url": "https://www.jica.go.jp/english/overseas/philippine/information/press/2026/JICA_NSCR_ThirdTrainsetTurnover.html",
+      "date": "2026-09-25"
+    }
+  ],
+  "seoTitle": "比の通勤鉄道と地下鉄に1,913億ペソ",
+  "seoDescription": "フィリピン議会が批准した2027年度予算案で、南北通勤鉄道と首都圏地下鉄に過去最高の1,913億ペソを配分。うち518.9億ペソは支出に条件が付く。",
+  "tags": [
+    "フィリピン",
+    "南北通勤鉄道",
+    "首都圏地下鉄",
+    "JICA",
+    "運輸省",
+    "2027年度予算"
+  ],
+  "publishAt": "2026-12-24T13:30:00+09:00",
+  "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/philippines-2027-budget-nscr-metro-manila-subway-record-p191-3-billion.png"
+}
