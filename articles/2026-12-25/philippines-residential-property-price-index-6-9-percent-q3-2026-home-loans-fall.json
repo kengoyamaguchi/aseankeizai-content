@@ -1,0 +1,65 @@
+{
+  "slug": "philippines-residential-property-price-index-6-9-percent-q3-2026-home-loans-fall",
+  "title": "フィリピンの住宅価格、7〜9月は6.9%上昇 住宅ローンの件数は22.8%減で明暗",
+  "country": "フィリピン",
+  "category": "不動産・インフラ",
+  "lead": "フィリピン中央銀行の統計で、7〜9月の住宅価格指数は前年同期比6.9%上昇した。4〜6月の0.4%から大きく持ち直し、2025年4〜6月以来の高い伸びである。一方、住宅ローンの件数は22.8%減った。価格の回復と買い手の慎重さが同時に表れており、需要の強さは見極めが要る。",
+  "summaryHtml": "<ul><li>マニラ首都圏の価格は7.1%、首都圏以外は6.9%上昇した。</li><li>種類別では、コンドミニアムが8%、戸建てなどの住宅が5.9%の上昇だった。</li><li>ローンの件数は首都圏で18.2%、首都圏以外で24.4%減った。</li><li>7〜9月を家と土地の買い時とみる世帯は20.3%で、前年の26.7%から下がった。</li></ul>",
+  "bodyHtml": "<h3>過去最低の伸びからの反発</h3><p>7〜9月の伸びは6.9%で、前年の同じ期の1.9%を大きく上回った。中央銀行（BSP）の住宅不動産価格指数は、前の期に0.4%と、2019年の統計開始以来で最も低い伸びに落ち込んでいた。前の期との比較でも2.4%上がり、0.1%だった4〜6月から勢いが戻った。</p><p>地域別では、メトロセブが8.3%と最も高い。首都圏に接するカビテやラグナなどの近郊は7.3%、メトロミンダナオは5.7%だった。首都圏以外は、4〜6月に2.7%の下落を記録したばかりである。</p><h3>ローンは2割超の減少</h3><p>対照的に、ローンの件数は4〜6月の3.1%増から22.8%減へと大きく転じた。コンドミニアム向けは26.1%減、住宅向けは20%減だった。中央銀行は、消費者の購入意欲の低下と重なったと説明している。</p><p>この指数は、銀行が実際に貸し出した住宅ローンの情報から作られる。このため、借り入れに頼らない現金の購入などは反映されにくい。ローンが減った期に価格が上がったことには、買える層が絞られ、取引の中身が変わった影響も含まれる可能性がある。</p><h3>日系企業への影響と見通し</h3><p>価格の中央値は全体で394万ペソ（約997万円）、首都圏で544万4,000ペソ（約1,377万円）だった。首都圏とそれ以外の差は大きく、開発や販売の戦略は地域ごとに分けて考える必要がある。</p><p>住宅開発に関わる企業や、建材、家電、家具を扱う企業にとっては、価格の上昇だけで需要の回復と判断するのは早い。先行きを占うのは、ローンの件数が10〜12月に下げ止まるかどうかである。駐在員の住宅費を見積もる際も、売買価格の動きがそのまま賃料に表れるとは限らない点に気をつけたい。</p>",
+  "dataFigure": "6.9%",
+  "dataLabel": "7〜9月期の住宅価格指数の前年同期比",
+  "dataSource": "フィリピン中央銀行の統計、ビジネスワールド2026年12月23日",
+  "chart": {
+    "bars": [
+      {
+        "label": "25年7-9",
+        "value": 1.9,
+        "display": "1.9%"
+      },
+      {
+        "label": "26年4-6",
+        "value": 0.4,
+        "display": "0.4%"
+      },
+      {
+        "label": "26年7-9",
+        "value": 6.9,
+        "display": "6.9%"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "name": "BusinessWorld",
+      "title": "Residential property prices rise at fastest pace since mid-2025",
+      "url": "https://www.bworldonline.com/top-stories/2026/12/23/803177/residential-property-prices-rise-at-fastest-pace-since-mid-2025/",
+      "date": "2026-12-23"
+    },
+    {
+      "name": "Philstar",
+      "title": "Home price growth accelerates in Q3",
+      "url": "https://www.philstar.com/business/2026/12/24/2578737/home-price-growth-accelerates-q3",
+      "date": "2026-12-24"
+    },
+    {
+      "name": "BusinessMirror",
+      "title": "BSP: Real estate loans fall in Q3, but residential prices rebound",
+      "url": "https://businessmirror.com.ph/2026/12/24/bsp-real-estate-loans-fall-in-q3-but-residential-prices-rebound/",
+      "date": "2026-12-24"
+    }
+  ],
+  "seoTitle": "フィリピン住宅価格6.9%上昇、ローンは減少",
+  "seoDescription": "フィリピンの7〜9月の住宅価格指数は6.9%上昇した一方、住宅ローンの件数は22.8%減った。地域別の動きと企業への影響を解説。",
+  "tags": [
+    "フィリピン",
+    "住宅価格",
+    "住宅ローン",
+    "フィリピン中央銀行",
+    "コンドミニアム",
+    "不動産"
+  ],
+  "publishAt": "2026-12-25T01:30:00+09:00",
+  "language": "ja",
+  "articleType": "news",
+  "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/philippines-residential-property-price-index-6-9-percent-q3-2026-home-loans-fall.png"
+}

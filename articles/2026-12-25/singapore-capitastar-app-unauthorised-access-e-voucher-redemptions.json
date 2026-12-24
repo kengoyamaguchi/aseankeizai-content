@@ -1,0 +1,46 @@
+{
+  "slug": "singapore-capitastar-app-unauthorised-access-e-voucher-redemptions",
+  "title": "シンガポールのCapitaStarに不正アクセス 会員情報と電子商品券に被害",
+  "country": "シンガポール",
+  "category": "IT・スタートアップ",
+  "lead": "シンガポールの不動産大手キャピタランドの会員向けアプリ「CapitaStar」が、不正アクセスを受けた。運営側が12月23日に認めた。一部利用者の氏名や連絡先に加え、電子商品券が不正に引き換えられた例もある。商業施設の特典サービスを巡り、個人情報だけでなく金銭面の被害も出た。",
+  "summaryHtml": "<ul><li>不正アクセスがあったのは、一部利用者の氏名、メールアドレス、携帯電話番号である。</li><li>初期の調査では、支払いカードやログインの情報が漏れた兆候は無い。</li><li>運営側は12月20日に把握し、21日にアプリを止めた。現在は再開している。</li><li>22日に個人情報保護委員会（PDPC）へ通知し、警察にも届け出た。</li></ul>",
+  "bodyHtml": "<h3>商品券の残高を戻す作業</h3><p>CapitaStarは、キャピタランド（CapitaLand）の商業施設などで使う買い物の特典プログラムである。一部の口座では、電子商品券「eCapitaVoucher」が本人以外に引き換えられていた。運営側は該当する会員に直接連絡し、残高を戻す作業を進めている。</p><p>影響を受けた人数や被害額は公表されていない。侵入の手口や原因も示されておらず、現時点で分かっているのは会社の初期調査の範囲にとどまる。調査と復旧は、専門会社のエンサイン・インフォセキュリティ（Ensign InfoSecurity）が支援している。</p><h3>発覚から3日で公表</h3><p>把握から停止、当局への通知、公表までは3日ほどだった。サイバーセキュリティー庁（CSA）は運営側に対応を助言し、PDPCは追加の情報を求めている。警察も捜査を始めた。</p><p>会員向けの特典サービスは、連絡先と、お金と同じように使える残高の両方を抱える。カードの情報が守られていても、ポイントや商品券が狙われれば損害は生じる。決済サービスに比べて見落とされやすい弱点が表れた形である。</p><h3>日系企業への影響と見通し</h3><p>シンガポールで会員アプリやポイント制度を運営する小売りや飲食の企業には、残高の引き換えに追加の本人確認を設けることや、不自然な利用を早く見つける仕組みが課題になる。運営を外部に任せている場合は、異常時の連絡の手順も確かめておきたい。</p><p>利用者は、口座と商品券の履歴を確認する必要がある。流出した連絡先を使う偽のメッセージにも警戒が要る。商業施設の法人向け商品券や福利厚生でこのサービスを使う企業は、従業員への注意喚起も検討したい。原因と影響の人数がいつ示されるかが焦点となる。</p>",
+  "dataFigure": "3日",
+  "dataLabel": "把握から公表までのおおよその期間",
+  "dataSource": "CapitaStarの説明、2026年12月23日",
+  "sources": [
+    {
+      "name": "CNA",
+      "title": "CapitaStar rewards app hit by cyber breach; unauthorised e-voucher redemptions detected",
+      "url": "https://www.channelnewsasia.com/singapore/capitaland-capitastar-app-cybersecurity-incident-6733361",
+      "date": "2026-12-23"
+    },
+    {
+      "name": "AsiaOne",
+      "title": "CapitaStar app users' data compromised, some affected by unauthorised e-voucher redemptions",
+      "url": "https://www.asiaone.com/singapore/capitastar-app-data-breach-cybersecurity-incident",
+      "date": "2026-12-23"
+    },
+    {
+      "name": "Yahoo News Singapore（The Straits Times配信）",
+      "title": "CapitaStar rewards app back up after data breach; some unauthorised voucher redemptions made",
+      "url": "https://sg.news.yahoo.com/capitastar-rewards-app-back-data-045200910.html",
+      "date": "2026-12-23"
+    }
+  ],
+  "seoTitle": "CapitaStarに不正アクセス、商品券も被害",
+  "seoDescription": "シンガポールの会員アプリCapitaStarに不正アクセス。氏名や連絡先と電子商品券の被害、会員サービスを運営する企業への教訓を解説。",
+  "tags": [
+    "シンガポール",
+    "CapitaStar",
+    "キャピタランド",
+    "不正アクセス",
+    "PDPC",
+    "電子商品券"
+  ],
+  "publishAt": "2026-12-25T02:10:00+09:00",
+  "language": "ja",
+  "articleType": "news",
+  "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/singapore-capitastar-app-unauthorised-access-e-voucher-redemptions.png"
+}

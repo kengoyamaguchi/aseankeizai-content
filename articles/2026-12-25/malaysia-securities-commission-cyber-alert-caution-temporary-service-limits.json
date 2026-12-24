@@ -1,0 +1,58 @@
+{
+  "slug": "malaysia-securities-commission-cyber-alert-caution-temporary-service-limits",
+  "title": "マレーシア証券委員会、サイバー警戒で一部サービスの一時制限も 脅威レベル引き上げ",
+  "country": "マレーシア",
+  "category": "金融・市場",
+  "lead": "マレーシア証券委員会（SC）は12月24日、サイバー攻撃への予防措置として、資本市場の一部サービスが一時的に制限される可能性があると注意を促した。国の脅威レベルは同日、「中程度」から「警戒」に上がった。22日には一部の証券会社で取引サービスに支障が出ており、年末年始の売買に影響しうる。",
+  "summaryHtml": "<ul><li>SCは、国家サイバーセキュリティ庁（NACSA）の評価として、状況は管理下にあると説明した。資本市場は通常どおり動いている。</li><li>事業者には、脅威の監視、弱点の速やかな修正、事業継続の計画などを求めた。</li><li>投資家には、ログイン情報の保護と、不正が疑われる操作の速やかな報告を呼びかけた。</li><li>脅威レベルを上げた理由には、AIを使った攻撃の高度化が挙げられている。</li></ul>",
+  "bodyHtml": "<h3>22日に複数の証券会社で支障</h3><p>注意喚起に先立つ22日、複数の証券会社で取引サービスが止まったり制限されたりした。TAセキュリティーズ（TA Securities）は、一部のITシステムで安全上の問題を検知し、予防のため取引システムを一時停止したと説明した。情報の流出や持ち出しを示す確かな証拠はない、としている。</p><p>CGSインターナショナル証券（CGS International Securities Malaysia）の「iTrade」でも支障が出て、同社は注文などを担当者や顧客窓口に問い合わせるよう案内した。アムインベストメント銀行（AmInvestment Bank）は先物取引のアプリを予防のため一時制限し、システムは侵害されていないと述べた。</p><h3>取引所は証券会社に点検を要請</h3><p>ブルサ・マレーシア（Bursa Malaysia）は証券会社に追加の安全点検を求め、必要ならサービスを止めるよう促した。取引、清算、決済には影響が無いという。つまり、支障が出たのは取引所の中核ではなく、投資家との窓口にあたる部分である。</p><p>SCが取締役会と経営陣に対し、必要な資源の確保と責任の明確化を求めた点も目を引く。対策を情報システム部門だけに任せず、経営の課題として扱うよう促す内容といえる。</p><h3>日系企業への影響と見通し</h3><p>現地の株式や先物を扱う企業や駐在員は、オンラインの注文が急に使えなくなる場合に備え、担当者の連絡先など別の注文方法を確かめておきたい。当局をかたる不審な連絡にも注意が要る。</p><p>22日に支障が出た各社の復旧の状況は、24日時点で確認できていない。脅威レベルがいつ下がるかも示されていない。休暇で人手が薄くなる年末年始を、サービスを大きく止めずに越えられるかが焦点となる。</p>",
+  "dataFigure": "警戒",
+  "dataLabel": "12月24日からの国のサイバー脅威レベル",
+  "dataSource": "マレーシア証券委員会の注意喚起、2026年12月24日",
+  "sources": [
+    {
+      "name": "The Star",
+      "title": "SC urges market participants, investors to step up cybersecurity vigilance",
+      "url": "https://www.thestar.com.my/business/business-news/2026/12/24/sc-urges-market-participants-investors-to-step-up-cybersecurity-vigilance",
+      "date": "2026-12-24"
+    },
+    {
+      "name": "The Edge Malaysia",
+      "title": "SC warns of temporary limitations to capital market services, urges heightened cyber vigilance",
+      "url": "https://theedgemalaysia.com/node/830988",
+      "date": "2026-12-24"
+    },
+    {
+      "name": "The Edge Malaysia",
+      "title": "Trading disruptions hit local brokerages amid cyber threats",
+      "url": "https://theedgemalaysia.com/node/830667",
+      "date": "2026-12-22"
+    },
+    {
+      "name": "Free Malaysia Today",
+      "title": "Stockbroking firms hit by trading disruptions",
+      "url": "https://www.freemalaysiatoday.com/category/highlight/2026/12/22/stockbroking-firms-hit-by-trading-disruptions",
+      "date": "2026-12-22"
+    },
+    {
+      "name": "DagangNews",
+      "title": "Bursa Malaysia gesa firma broker saham perkukuh keselamatan siber susulan gangguan platform dagangan",
+      "url": "https://www.dagangnews.com/article/terkini/bursa-malaysia-gesa-firma-broker-saham-perkukuh-keselamatan-siber-susulan-gangguan-platform-dagangan-79791",
+      "date": "2026-12-22"
+    }
+  ],
+  "seoTitle": "マレーシア証券委、サービス一時制限の可能性",
+  "seoDescription": "マレーシア証券委員会がサイバー警戒で資本市場サービスの一時制限がありうると注意喚起。証券各社の状況と投資家の備えを解説。",
+  "tags": [
+    "マレーシア",
+    "証券委員会",
+    "ブルサ・マレーシア",
+    "サイバーセキュリティ",
+    "NACSA",
+    "証券会社"
+  ],
+  "publishAt": "2026-12-25T01:00:00+09:00",
+  "language": "ja",
+  "articleType": "news",
+  "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/malaysia-securities-commission-cyber-alert-caution-temporary-service-limits.png"
+}

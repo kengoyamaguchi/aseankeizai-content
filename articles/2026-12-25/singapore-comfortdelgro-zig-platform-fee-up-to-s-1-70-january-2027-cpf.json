@@ -1,0 +1,76 @@
+{
+  "slug": "singapore-comfortdelgro-zig-platform-fee-up-to-s-1-70-january-2027-cpf",
+  "title": "シンガポールの配車Zig、手数料を最大1.70Sドルに 2027年1月、労働者保護の費用増で",
+  "country": "シンガポール",
+  "category": "消費・小売",
+  "lead": "シンガポールの交通大手コンフォートデルグロは、配車アプリ「Zig」で乗客が払う手数料を2027年1月1日から引き上げる。予約1回につき1.30〜1.70Sドル（約161〜211円）となる。運転手の年金積立や労災保険の費用に充てるためで、大手グラブに続く値上げである。",
+  "summaryHtml": "<ul><li>現在の手数料は1.00〜1.30Sドル（約124〜161円）で、負担は1回当たり30〜40セント増える。</li><li>対象は、Zigで予約するタクシーと配車である。</li><li>流しのタクシーや、電話とSMSでの予約には手数料がかからない。</li><li>越境タクシーの予約手数料は3Sドル（約372円）のまま変わらない。</li></ul>",
+  "bodyHtml": "<h3>積立金の負担増を料金に反映</h3><p>背景には、2025年1月に施行されたプラットフォーム労働者法（Platform Workers Act）がある。配車や配達で働く人に、中央積立基金（CPF）への積み立てと労災の補償を広げる法律で、拠出の割合は5年かけて段階的に上がる。</p><p>2027年1月からは、35歳以下の場合、事業者の拠出率が3.5ポイント上がって最大10.5%になる。働く側も2.5ポイント上がって最大15.5%となる。全面的な対象は1995年以降に生まれた人と、高い拠出率を自ら選んだ人である。事業者にとっては、毎年の費用増が続く仕組みといえる。</p><h3>各社で分かれる対応</h3><p>グラブ（Grab）は同じ日から、乗車の手数料を20セント上げて1.40Sドル（約174円）にする。Zigの手数料は1.30〜1.70Sドル（約161〜211円）で、上限はグラブを上回る。</p><p>一方、ライド（Ryde）は現時点で料金の変更を発表していない。タダ（TADA）は変更の有無を明らかにしなかった。配車運転手らの団体である全国民間配車車両協会（NPHVA）は、保護のための費用を運転手に負わせるべきではないと主張し、運賃の透明性を求めている。</p><h3>日系企業への影響と見通し</h3><p>1回の増加額は小さいが、営業や通勤で配車を日常的に使う企業では積み重なる。仮に1人が月に20回使えば、増加は6〜8Sドル（約744〜992円）となる計算だ。手数料は運賃とは別に加わるため、出張や交通費の規定では総額で見ておきたい。</p><p>拠出率の引き上げは2027年で終わらない。来年以降も同じ理由で手数料が見直される可能性がある。値上げを見送る会社に利用者が移るかどうかが、次の料金を決める材料になるとみられる。</p>",
+  "dataFigure": "1.70Sドル",
+  "dataLabel": "2027年1月からのZigの手数料の上限",
+  "dataSource": "コンフォートデルグロの発表、2026年12月24日報道",
+  "chart": {
+    "bars": [
+      {
+        "label": "現行下限",
+        "value": 1,
+        "display": "1.00Sドル"
+      },
+      {
+        "label": "改定下限",
+        "value": 1.3,
+        "display": "1.30Sドル"
+      },
+      {
+        "label": "現行上限",
+        "value": 1.3,
+        "display": "1.30Sドル"
+      },
+      {
+        "label": "改定上限",
+        "value": 1.7,
+        "display": "1.70Sドル"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "name": "CNA",
+      "title": "ComfortDelGro's Zig to increase platform fee from Jan 1",
+      "url": "https://www.channelnewsasia.com/singapore/comfortdelgros-zig-increase-platform-fee-jan-1-6736096",
+      "date": "2026-12-24"
+    },
+    {
+      "name": "Yahoo News Singapore（The Straits Times配信）",
+      "title": "Rides booked on CDG's Zig app to cost up to 40 cents more from January 2027",
+      "url": "https://sg.news.yahoo.com/rides-booked-cdg-zig-app-114200882.html",
+      "date": "2026-12-24"
+    },
+    {
+      "name": "CPF Board",
+      "title": "What is the change in CPF contribution rates for platform workers from January 2027?",
+      "url": "https://www.cpf.gov.sg/service/article/what-is-the-change-in-cpf-contribution-rates-for-platform-workers-from-january-2027",
+      "date": "2026-12-24閲覧"
+    },
+    {
+      "name": "CPF Board",
+      "title": "Platform Workers Bill Highlights",
+      "url": "https://www.cpf.gov.sg/member/infohub/news/cpf-related-announcements/platform-workers-bill-highlights",
+      "date": "2024-09-09"
+    }
+  ],
+  "seoTitle": "配車Zig、手数料を最大1.70Sドルに",
+  "seoDescription": "シンガポールの配車アプリZigが2027年1月に手数料を引き上げる。労働者保護の費用増という背景と、企業の交通費への影響を解説。",
+  "tags": [
+    "シンガポール",
+    "コンフォートデルグロ",
+    "Zig",
+    "配車アプリ",
+    "CPF",
+    "プラットフォーム労働者法"
+  ],
+  "publishAt": "2026-12-25T02:20:00+09:00",
+  "language": "ja",
+  "articleType": "news",
+  "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/singapore-comfortdelgro-zig-platform-fee-up-to-s-1-70-january-2027-cpf.png"
+}

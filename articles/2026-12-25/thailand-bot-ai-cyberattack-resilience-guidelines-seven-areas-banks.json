@@ -1,0 +1,52 @@
+{
+  "slug": "thailand-bot-ai-cyberattack-resilience-guidelines-seven-areas-banks",
+  "title": "タイ中銀、AI悪用のサイバー攻撃への備えを全金融機関に要請 7分野の指針を示す",
+  "country": "タイ",
+  "category": "IT・スタートアップ",
+  "lead": "タイ中央銀行は12月24日、AIを使ったサイバー攻撃への備えを強めるよう、すべての金融機関に改めて求めた。12月11日付の通達で7分野の指針を示している。重要なIT委託の契約に、委託先が異常を速やかに知らせる条項を入れるべきだとしており、金融機関と取引するIT企業にも関わる内容である。",
+  "summaryHtml": "<ul><li>通達の宛先は、すべての金融機関と政府系の金融機関である。</li><li>7分野は、統治、IT資産の把握、弱点への対策、検知と対応、復旧、外部委託先、脅威情報の共有からなる。</li><li>中銀は24日、24時間の監視、弱点の修正、重要システムへのアクセス権限の管理を重点に挙げた。</li><li>利用者にも、スマートフォンのOSを最新にし、信頼できる提供元からアプリを入れるよう呼びかけた。</li></ul>",
+  "bodyHtml": "<h3>攻撃までの時間が縮まる</h3><p>中銀（Bank of Thailand）が通達で問題にしたのは速さである。AIがシステムの弱点探しや攻撃の計画、実行に使われ、弱点が見つかってから攻撃されるまでの時間が大きく縮んだという。海外では複数の金融機関が近い時期に攻撃を受け、顧客情報の流出や金銭の損害が出たと説明している。</p><p>中銀は11月9日にも、海外の事案を受けて全金融機関のIT責任者らと会合を開いた。この時点で、国内の金融サービスへの影響は確認されていないとしていた。</p><h3>自動化と、消せないバックアップを求める</h3><p>指針は、修正プログラムの適用を速め、自動化することを促す。検知の面では、端末の切り離しやアカウントの停止を即時に行えるようにし、封じ込めまでの目標時間を定めるよう求めた。</p><p>復旧では、本番と予備のシステムがともに使えなくなる事態を想定する。改変や削除ができないバックアップを分けて持ち、復旧の試験も行う。取締役会には、リスクを理解して予算と人員を割り当てる役割がある。</p><h3>日系企業への影響と見通し</h3><p>タイで金融機関にシステムや保守を提供する企業は、契約の見直しを求められる可能性がある。指針は、重要なIT委託の契約に、異常や重大な弱点を速やかに知らせる条項を入れるべきだとしている。ソフトウエアを構成する部品の一覧を作ることも盛り込まれ、納入側に情報の提出を求める場面が増えるとみられる。</p><p>通達に実施の期限や罰則の記載は無い。ただ、監督当局が文書で示した以上、今後の検査で確認の目安になることも考えられる。一般の事業会社にとっても、取引銀行のサービス停止に備えて支払い手段を複数持つきっかけになる。</p>",
+  "dataFigure": "7分野",
+  "dataLabel": "中銀の指針が対策を求めた分野の数",
+  "dataSource": "タイ中央銀行の通達、2026年12月11日付",
+  "sources": [
+    {
+      "name": "Bank of Thailand",
+      "title": "Cyber Resilience against AI-enabled Cyberattacks（通達）",
+      "url": "https://www.bot.or.th/content/dam/bot/fipcs/documents/FOG/2569/ThaiPDF/25690258.pdf",
+      "date": "2026-12-11"
+    },
+    {
+      "name": "THE STANDARD",
+      "title": "ธปท. กำชับสถาบันการเงินทุกแห่งเพิ่มความเข้มงวดรับมือการใช้ AI โจมตีทางไซเบอร์",
+      "url": "https://thestandard.co/bot-banks-ai-cyber-threats/",
+      "date": "2026-12-24"
+    },
+    {
+      "name": "The Nation",
+      "title": "BOT directs financial institutions to step up action on AI cyber risks",
+      "url": "https://www.nationthailand.com/business/banking-finance/40075026",
+      "date": "2026-12-24"
+    },
+    {
+      "name": "Bank of Thailand",
+      "title": "全金融機関のIT責任者らとの会合に関する発表",
+      "url": "https://www.bot.or.th/th/news-and-media/news/news-20261109-2.html",
+      "date": "2026-11-09"
+    }
+  ],
+  "seoTitle": "タイ中銀、AI悪用の攻撃対策で7分野の指針",
+  "seoDescription": "タイ中銀がAIを使うサイバー攻撃への備えを全金融機関に要請した。7分野の指針の中身と、委託先のIT企業への影響を解説。",
+  "tags": [
+    "タイ",
+    "タイ中央銀行",
+    "サイバーセキュリティ",
+    "AI",
+    "金融機関",
+    "TB-CERT"
+  ],
+  "publishAt": "2026-12-25T00:50:00+09:00",
+  "language": "ja",
+  "articleType": "news",
+  "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/thailand-bot-ai-cyberattack-resilience-guidelines-seven-areas-banks.png"
+}

@@ -1,7 +1,789 @@
 {
-  "generatedAt": "2026-12-24T21:35:00+09:00",
+  "generatedAt": "2026-12-24T23:34:33+09:00",
   "site": "東南アジア経済新聞",
   "articles": [
+    {
+      "slug": "singapore-comfortdelgro-zig-platform-fee-up-to-s-1-70-january-2027-cpf",
+      "title": "シンガポールの配車Zig、手数料を最大1.70Sドルに 2027年1月、労働者保護の費用増で",
+      "country": "シンガポール",
+      "category": "消費・小売",
+      "lead": "シンガポールの交通大手コンフォートデルグロは、配車アプリ「Zig」で乗客が払う手数料を2027年1月1日から引き上げる。予約1回につき1.30〜1.70Sドル（約161〜211円）となる。運転手の年金積立や労災保険の費用に充てるためで、大手グラブに続く値上げである。",
+      "summaryHtml": "<ul><li>現在の手数料は1.00〜1.30Sドル（約124〜161円）で、負担は1回当たり30〜40セント増える。</li><li>対象は、Zigで予約するタクシーと配車である。</li><li>流しのタクシーや、電話とSMSでの予約には手数料がかからない。</li><li>越境タクシーの予約手数料は3Sドル（約372円）のまま変わらない。</li></ul>",
+      "bodyHtml": "<h3>積立金の負担増を料金に反映</h3><p>背景には、2025年1月に施行されたプラットフォーム労働者法（Platform Workers Act）がある。配車や配達で働く人に、中央積立基金（CPF）への積み立てと労災の補償を広げる法律で、拠出の割合は5年かけて段階的に上がる。</p><p>2027年1月からは、35歳以下の場合、事業者の拠出率が3.5ポイント上がって最大10.5%になる。働く側も2.5ポイント上がって最大15.5%となる。全面的な対象は1995年以降に生まれた人と、高い拠出率を自ら選んだ人である。事業者にとっては、毎年の費用増が続く仕組みといえる。</p><h3>各社で分かれる対応</h3><p>グラブ（Grab）は同じ日から、乗車の手数料を20セント上げて1.40Sドル（約174円）にする。Zigの手数料は1.30〜1.70Sドル（約161〜211円）で、上限はグラブを上回る。</p><p>一方、ライド（Ryde）は現時点で料金の変更を発表していない。タダ（TADA）は変更の有無を明らかにしなかった。配車運転手らの団体である全国民間配車車両協会（NPHVA）は、保護のための費用を運転手に負わせるべきではないと主張し、運賃の透明性を求めている。</p><h3>日系企業への影響と見通し</h3><p>1回の増加額は小さいが、営業や通勤で配車を日常的に使う企業では積み重なる。仮に1人が月に20回使えば、増加は6〜8Sドル（約744〜992円）となる計算だ。手数料は運賃とは別に加わるため、出張や交通費の規定では総額で見ておきたい。</p><p>拠出率の引き上げは2027年で終わらない。来年以降も同じ理由で手数料が見直される可能性がある。値上げを見送る会社に利用者が移るかどうかが、次の料金を決める材料になるとみられる。</p>",
+      "dataFigure": "1.70Sドル",
+      "dataLabel": "2027年1月からのZigの手数料の上限",
+      "dataSource": "コンフォートデルグロの発表、2026年12月24日報道",
+      "chart": {
+        "bars": [
+          {
+            "label": "現行下限",
+            "value": 1,
+            "display": "1.00Sドル"
+          },
+          {
+            "label": "改定下限",
+            "value": 1.3,
+            "display": "1.30Sドル"
+          },
+          {
+            "label": "現行上限",
+            "value": 1.3,
+            "display": "1.30Sドル"
+          },
+          {
+            "label": "改定上限",
+            "value": 1.7,
+            "display": "1.70Sドル"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "name": "CNA",
+          "title": "ComfortDelGro's Zig to increase platform fee from Jan 1",
+          "url": "https://www.channelnewsasia.com/singapore/comfortdelgros-zig-increase-platform-fee-jan-1-6736096",
+          "date": "2026-12-24"
+        },
+        {
+          "name": "Yahoo News Singapore（The Straits Times配信）",
+          "title": "Rides booked on CDG's Zig app to cost up to 40 cents more from January 2027",
+          "url": "https://sg.news.yahoo.com/rides-booked-cdg-zig-app-114200882.html",
+          "date": "2026-12-24"
+        },
+        {
+          "name": "CPF Board",
+          "title": "What is the change in CPF contribution rates for platform workers from January 2027?",
+          "url": "https://www.cpf.gov.sg/service/article/what-is-the-change-in-cpf-contribution-rates-for-platform-workers-from-january-2027",
+          "date": "2026-12-24閲覧"
+        },
+        {
+          "name": "CPF Board",
+          "title": "Platform Workers Bill Highlights",
+          "url": "https://www.cpf.gov.sg/member/infohub/news/cpf-related-announcements/platform-workers-bill-highlights",
+          "date": "2024-09-09"
+        }
+      ],
+      "seoTitle": "配車Zig、手数料を最大1.70Sドルに",
+      "seoDescription": "シンガポールの配車アプリZigが2027年1月に手数料を引き上げる。労働者保護の費用増という背景と、企業の交通費への影響を解説。",
+      "tags": [
+        "シンガポール",
+        "コンフォートデルグロ",
+        "Zig",
+        "配車アプリ",
+        "CPF",
+        "プラットフォーム労働者法"
+      ],
+      "publishAt": "2026-12-25T02:20:00+09:00",
+      "language": "ja",
+      "articleType": "news",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/singapore-comfortdelgro-zig-platform-fee-up-to-s-1-70-january-2027-cpf.png"
+    },
+    {
+      "slug": "singapore-capitastar-app-unauthorised-access-e-voucher-redemptions",
+      "title": "シンガポールのCapitaStarに不正アクセス 会員情報と電子商品券に被害",
+      "country": "シンガポール",
+      "category": "IT・スタートアップ",
+      "lead": "シンガポールの不動産大手キャピタランドの会員向けアプリ「CapitaStar」が、不正アクセスを受けた。運営側が12月23日に認めた。一部利用者の氏名や連絡先に加え、電子商品券が不正に引き換えられた例もある。商業施設の特典サービスを巡り、個人情報だけでなく金銭面の被害も出た。",
+      "summaryHtml": "<ul><li>不正アクセスがあったのは、一部利用者の氏名、メールアドレス、携帯電話番号である。</li><li>初期の調査では、支払いカードやログインの情報が漏れた兆候は無い。</li><li>運営側は12月20日に把握し、21日にアプリを止めた。現在は再開している。</li><li>22日に個人情報保護委員会（PDPC）へ通知し、警察にも届け出た。</li></ul>",
+      "bodyHtml": "<h3>商品券の残高を戻す作業</h3><p>CapitaStarは、キャピタランド（CapitaLand）の商業施設などで使う買い物の特典プログラムである。一部の口座では、電子商品券「eCapitaVoucher」が本人以外に引き換えられていた。運営側は該当する会員に直接連絡し、残高を戻す作業を進めている。</p><p>影響を受けた人数や被害額は公表されていない。侵入の手口や原因も示されておらず、現時点で分かっているのは会社の初期調査の範囲にとどまる。調査と復旧は、専門会社のエンサイン・インフォセキュリティ（Ensign InfoSecurity）が支援している。</p><h3>発覚から3日で公表</h3><p>把握から停止、当局への通知、公表までは3日ほどだった。サイバーセキュリティー庁（CSA）は運営側に対応を助言し、PDPCは追加の情報を求めている。警察も捜査を始めた。</p><p>会員向けの特典サービスは、連絡先と、お金と同じように使える残高の両方を抱える。カードの情報が守られていても、ポイントや商品券が狙われれば損害は生じる。決済サービスに比べて見落とされやすい弱点が表れた形である。</p><h3>日系企業への影響と見通し</h3><p>シンガポールで会員アプリやポイント制度を運営する小売りや飲食の企業には、残高の引き換えに追加の本人確認を設けることや、不自然な利用を早く見つける仕組みが課題になる。運営を外部に任せている場合は、異常時の連絡の手順も確かめておきたい。</p><p>利用者は、口座と商品券の履歴を確認する必要がある。流出した連絡先を使う偽のメッセージにも警戒が要る。商業施設の法人向け商品券や福利厚生でこのサービスを使う企業は、従業員への注意喚起も検討したい。原因と影響の人数がいつ示されるかが焦点となる。</p>",
+      "dataFigure": "3日",
+      "dataLabel": "把握から公表までのおおよその期間",
+      "dataSource": "CapitaStarの説明、2026年12月23日",
+      "sources": [
+        {
+          "name": "CNA",
+          "title": "CapitaStar rewards app hit by cyber breach; unauthorised e-voucher redemptions detected",
+          "url": "https://www.channelnewsasia.com/singapore/capitaland-capitastar-app-cybersecurity-incident-6733361",
+          "date": "2026-12-23"
+        },
+        {
+          "name": "AsiaOne",
+          "title": "CapitaStar app users' data compromised, some affected by unauthorised e-voucher redemptions",
+          "url": "https://www.asiaone.com/singapore/capitastar-app-data-breach-cybersecurity-incident",
+          "date": "2026-12-23"
+        },
+        {
+          "name": "Yahoo News Singapore（The Straits Times配信）",
+          "title": "CapitaStar rewards app back up after data breach; some unauthorised voucher redemptions made",
+          "url": "https://sg.news.yahoo.com/capitastar-rewards-app-back-data-045200910.html",
+          "date": "2026-12-23"
+        }
+      ],
+      "seoTitle": "CapitaStarに不正アクセス、商品券も被害",
+      "seoDescription": "シンガポールの会員アプリCapitaStarに不正アクセス。氏名や連絡先と電子商品券の被害、会員サービスを運営する企業への教訓を解説。",
+      "tags": [
+        "シンガポール",
+        "CapitaStar",
+        "キャピタランド",
+        "不正アクセス",
+        "PDPC",
+        "電子商品券"
+      ],
+      "publishAt": "2026-12-25T02:10:00+09:00",
+      "language": "ja",
+      "articleType": "news",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/singapore-capitastar-app-unauthorised-access-e-voucher-redemptions.png"
+    },
+    {
+      "slug": "indonesia-christmas-new-year-travel-7-6-million-passengers-jakarta-cars",
+      "title": "インドネシア年末の移動、公共交通は6日間で761万人 首都を出た車は103万台",
+      "country": "インドネシア",
+      "category": "観光・航空",
+      "lead": "インドネシアの年末年始の移動が本格化した。運輸省の集計では、12月18〜23日の公共交通の利用者は761万7,068人で、前年の同じ時期より2.8%増えた。高速道路でジャカルタを出た車も103万台を超えた。帰りのピークは1月3日と見込まれ、出張や配送の計画にも影響する。",
+      "summaryHtml": "<ul><li>利用者は鉄道が252万人台で最も多く、航空が157万人台で続いた。</li><li>23日の1日だけでは133万7,764人が利用し、前年より2.65%増えた。</li><li>同じ日の航空の利用者は28万7,990人で、前年を0.34%下回った。</li><li>ジャカルタを出た車は、通常の時期より16.3%多かった。</li></ul>",
+      "bodyHtml": "<h3>23日は航空だけが前年割れ</h3><p>18〜23日の利用者は761万7,068人で、2.8%増だった。内訳は鉄道が252万人台、航空が157万人台、道路が148万人台、フェリーが122万人台、海運が80万人台である。</p><p>23日の利用者を手段別に見ると、鉄道は3.87%増、フェリーは4.07%増、海運は4.49%増だった。伸びを支えたのは陸と海の移動である。航空だけが前年をわずかに下回った。1日だけの数字ではあるが、休暇の人出が増えても、空の便の利用が同じように伸びるとは限らないことを示している。</p><p>ドゥディ・プルワガンディ（Dudy Purwagandhi）運輸相は、期間中に移動する人が1億2,778万人に達すると見込む。運輸省は、帰りのピークを2027年1月3日と予測している。</p><h3>高速道路は東方面に集中</h3><p>高速道路を運営するジャサ・マルガ（PT Jasa Marga）によると、18〜23日に首都を出た車は103万2,607台だった。このうち46.5%にあたる47万9,698台が、ジャワ島横断道路やバンドンのある東へ向かった。東方面は通常より29.3%多く、西の7.4%増を大きく上回る。</p><p>なお、公共交通は前年の同じ時期、高速道路は通常の時期と比べた増減であり、2つの伸び率をそのまま比べることはできない。</p><h3>日系企業への影響と見通し</h3><p>ジャカルタの東には、ブカシやカラワンなど日系の工場が多い工業地帯が広がる。同じ方面に車が集中するため、部品の納入や従業員の通勤で時間が読みにくくなるとみられる。年明けの操業再開に合わせた配送は、1月3日前後を避けて組むのが安全である。</p><p>観光や小売りの企業には、鉄道の駅や港、サービスエリアの人出が商機となる。年明けにまとまる期間全体の実績で、航空の利用が前年を上回るかどうかが次の見どころである。</p>",
+      "dataFigure": "761万人",
+      "dataLabel": "12月18〜23日の公共交通の利用者",
+      "dataSource": "インドネシア運輸省の集計、2026年12月24日報道",
+      "chart": {
+        "bars": [
+          {
+            "label": "鉄道",
+            "value": 252.2872,
+            "display": "252万人台"
+          },
+          {
+            "label": "航空",
+            "value": 157.6388,
+            "display": "157万人台"
+          },
+          {
+            "label": "道路",
+            "value": 148.1529,
+            "display": "148万人台"
+          },
+          {
+            "label": "フェリー",
+            "value": 122.7019,
+            "display": "122万人台"
+          },
+          {
+            "label": "海運",
+            "value": 80.926,
+            "display": "80万人台"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "name": "Beritanasional",
+          "title": "Posko Nataru Catat 2,65 Persen Peningkatan Penumpang Angkutan Umum di H-2 Natal 2026",
+          "url": "https://beritanasional.com/detail/162755/posko-nataru-catat-265-persen-peningkatan-penumpang-angkutan-umum-di-h-2-natal-2026",
+          "date": "2026-12-24"
+        },
+        {
+          "name": "BantenTV",
+          "title": "Penumpang Angkutan Umum Naik Jelang Natal, Penyeberangan Tumbuh 4,07 Persen",
+          "url": "https://bantentv.com/berita/nasional/penumpang-angkutan-umum-naik-jelang-natal-penyeberangan-tumbuh-407-persen/",
+          "date": "2026-12-24"
+        },
+        {
+          "name": "Antara",
+          "title": "1,03 juta kendaraan tinggalkan Jakarta pada H-7 hingga H-2 Natal",
+          "url": "https://www.antaranews.com/berita/5936324/103-juta-kendaraan-tinggalkan-jakarta-pada-h-7-hingga-h-2-natal",
+          "date": "2026-12-24"
+        },
+        {
+          "name": "IDXChannel",
+          "title": "1,03 Juta Kendaraan Tinggalkan Jakarta Jelang Natal, Naik 16,3 Persen Dibanding Normal",
+          "url": "https://www.idxchannel.com/news/103-juta-kendaraan-tinggalkan-jakarta-jelang-natal-naik-163-persen-dibanding-normal",
+          "date": "2026-12-24"
+        },
+        {
+          "name": "Antara",
+          "title": "Potential holiday travel reaches 127.78 million people: Minister",
+          "url": "https://en.antaranews.com/news/450602/potential-holiday-travel-reaches-12778-million-people-minister",
+          "date": "2026-12-18"
+        }
+      ],
+      "seoTitle": "インドネシア年末の移動、761万人が利用",
+      "seoDescription": "インドネシアの年末の公共交通の利用者は6日間で761万人、2.8%増。23日は航空だけが前年割れ。高速道路の混み方と、配送や出張への影響を解説。",
+      "tags": [
+        "インドネシア",
+        "年末年始",
+        "運輸省",
+        "ジャサ・マルガ",
+        "高速道路",
+        "鉄道"
+      ],
+      "publishAt": "2026-12-25T02:00:00+09:00",
+      "language": "ja",
+      "articleType": "news",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/indonesia-christmas-new-year-travel-7-6-million-passengers-jakarta-cars.png"
+    },
+    {
+      "slug": "malaysia-leading-index-october-2026-up-1-1-percent-semiconductor-imports",
+      "title": "マレーシアの10月景気先行指数、前年比1.1%上昇 半導体の実質輸入は16.6%増",
+      "country": "マレーシア",
+      "category": "経済",
+      "lead": "マレーシア統計局（DOSM）は12月24日、10月の景気先行指数が116.6となり、前年同月より1.1%上がったと発表した。上昇は続いたが、伸びは9月分の発表時の2.2%を下回った。半導体の輸入が全体を支えており、景気の拡大が特定の産業に頼る姿も見える。",
+      "summaryHtml": "<ul><li>先行指数は前月比では0.2%上昇した。</li><li>半導体の実質輸入は前年同月より16.6%増え、最も大きな押し上げ要因となった。</li><li>貴金属などの非鉄の輸入は振るわず、伸びの一部を打ち消した。</li><li>足元の景気を示す一致指数は132.9で、前年同月比2.4%上がった。</li></ul>",
+      "bodyHtml": "<h3>拡大は続くが、勢いは弱まる</h3><p>10月の先行指数は116.6で、前年同月比1.1%の上昇だった。9月分の発表時は2.2%の上昇だった。ただし9月の指数はその後改定されたとみられ、単純には比べられない。先行指数は、数カ月先の景気の方向をつかむための指標である。統計局は、今後数カ月も経済の拡大が続くとみている。理由には、技術や半導体製品への世界的な需要、国内需要の伸び、戦略分野への投資を挙げた。</p><p>もっとも、前年比の伸びは9月より小さくなった。9月は貴金属などの非鉄の実質輸入が44.1%増え、指数を大きく押し上げていた。10月はこの項目が重荷に回った。振れの大きい品目の反動が、鈍化の一因とみられる。</p><h3>足元の生産は底堅い</h3><p>一致指数は前年比2.4%の上昇で、9月の2.5%とほぼ同じ勢いを保った。鉱工業生産指数は6.2%上がり、最も大きく貢献した。前月比では、小売数量指数の0.2%上昇が支えとなった。</p><p>つまり、現在の生産は堅調だが、先行きを示す数字は慎重になっている。前月比で先行指数を支えたのは、住宅の建築許可の戸数の0.8%増だった。建設の需要が下支えに加わるかも見どころとなる。</p><h3>日系企業への影響と見通し</h3><p>半導体の実質輸入が増えていることは、国内の組み立てや検査の工程に部材が入り続けていることを示すとみられる。電子部品や製造装置、工場向けの物流を手がける企業には前向きな材料である。</p><p>一方で、非鉄や内需向けの事業では、同じ強さを前提にしにくい。先行指数は1カ月の動きで判断せず、数カ月の方向を見るのが基本である。次の11月分で前年比の伸びがさらに縮むかどうかが、2027年前半の受注や在庫の計画を考える手がかりになる。</p>",
+      "dataFigure": "1.1%",
+      "dataLabel": "10月の景気先行指数の前年同月比",
+      "dataSource": "マレーシア統計局、2026年12月24日",
+      "sources": [
+        {
+          "name": "DOSM",
+          "title": "Malaysian Economic Indicators: Leading, Coincident & Lagging Indexes（October 2026）",
+          "url": "https://www.dosm.gov.my/portal-main/release-content/malaysian-economic-indicators-leading-coincident--lagging-indexes-oct2026",
+          "date": "2026-12-24"
+        },
+        {
+          "name": "The Star（Bernama配信）",
+          "title": "Malaysia's leading index rises 1.1% in October",
+          "url": "https://www.thestar.com.my/business/business-news/2026/12/24/malaysias-leading-index-rises-11-in-october",
+          "date": "2026-12-24"
+        },
+        {
+          "name": "DagangNews",
+          "title": "Indeks Pelopor Malaysia meningkat 1.1% pada Oktober 2026, isyarat ekonomi terus berkembang - DOSM",
+          "url": "https://www.dagangnews.com/article/terkini/indeks-pelopor-malaysia-meningkat-11-pada-oktober-2026-isyarat-ekonomi-terus-berkembang-dosm-79886",
+          "date": "2026-12-24"
+        },
+        {
+          "name": "Utusan Malaysia",
+          "title": "Indeks Pelopor meningkat 1.1 peratus pada Oktober",
+          "url": "https://www.utusan.com.my/ekonomi/2026/12/indeks-pelopor-meningkat-1-1-peratus-pada-oktober/",
+          "date": "2026-12-24"
+        },
+        {
+          "name": "DOSM",
+          "title": "Malaysian Economic Indicators: Leading, Coincident & Lagging Indexes（September 2026）",
+          "url": "https://www.dosm.gov.my/portal-main/release-content/malaysian-economic-indicators-leading-coincident--lagging-indexes-sep2026",
+          "date": "2026-11-25"
+        }
+      ],
+      "seoTitle": "マレーシア10月の景気先行指数、1.1%上昇",
+      "seoDescription": "マレーシアの10月の景気先行指数は前年比1.1%上昇。9月から伸びが鈍った理由と、半導体輸入が支える景気の見方を解説。",
+      "tags": [
+        "マレーシア",
+        "景気先行指数",
+        "マレーシア統計局",
+        "半導体",
+        "鉱工業生産"
+      ],
+      "publishAt": "2026-12-25T01:50:00+09:00",
+      "language": "ja",
+      "articleType": "news",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/malaysia-leading-index-october-2026-up-1-1-percent-semiconductor-imports.png"
+    },
+    {
+      "slug": "thailand-new-year-2027-spending-117-7-billion-baht-utcc-survey",
+      "title": "タイの年末年始消費、5.4%増の1,177億バーツ予測 7年ぶり高水準",
+      "country": "タイ",
+      "category": "消費・小売",
+      "lead": "タイ商工会議所大学（UTCC）は12月24日、2027年の年末年始の消費額が前年より5.4%多い1,177億バーツ（約5,590億円）になるとの予測を示した。過去7年で最も高い。ただ、翌年の不安として約7割が生活費を挙げており、消費の回復が年明けも続くかは見通しにくい。",
+      "summaryHtml": "<ul><li>調査は12月14〜19日に行い、1,206人が答えた。</li><li>休みの間に地元を離れて出かける予定の人は25.8%で、前年の20.7%から増えた。</li><li>支払い方法は、QRコードとモバイルバンキングが47.9%で、現金の42.6%を上回った。</li><li>酒類の購入は約10%減る見通しだ。</li></ul>",
+      "bodyHtml": "<h3>国内旅行に支出が向かう</h3><p>今回の1,177億バーツは、前年の予測より5.4%多い。過去の予測は、2024年が1,059億バーツ、2025年が1,093億バーツ、2026年が1,116億バーツだった。伸び率は、前回の2.1%を大きく上回る。</p><p>中身を見ると、国内旅行を予定する人の割合が17.3%から32.4%に増えた一方、海外旅行は10.9%から3.4%に減った。移動手段では自家用車が58.8%と首位を保ったが、前年の71.6%からは下がった。長距離バスは8.5%から20.1%に増えており、移動の費用を抑えようとする動きもうかがえる。</p><h3>給与が原資、生活費への不安は根強い</h3><p>使うお金の出どころは給与が7割を超える。貯蓄を取り崩す人は28.7%で、前年の36.8%から減った。無理をした消費は和らいだとみることもできるが、クレジットカードや後払いを使う人も10.9%いる。</p><p>2027年の不安では、生活費が69.3%、燃料やエネルギーの価格が48.7%、失業や収入の減少が46.0%だった。大学は経済成長率を2026年に2.4〜2.5%、2027年に2.5〜2.6%と見込む。改善の幅は小さい。</p><h3>日系企業への影響と見通し</h3><p>小売りや飲食の企業には、店舗とネットの両方で買う人が53.3%を占める点が参考になる。QRコード決済への対応や、地方の観光地での品ぞろえが売り上げを左右しそうだ。酒類を扱う企業には慎重な数字である。</p><p>注意したいのは、これが調査に基づく民間の予測で、実績ではないことだ。1〜2月に買い物の税還付を行う案も試算されているが、決まってはいない。年明けの販売計画は、刺激策を前提にせずに組むのが無難である。</p>",
+      "dataFigure": "1,177億バーツ",
+      "dataLabel": "2027年の年末年始の消費額（予測）",
+      "dataSource": "タイ商工会議所大学、2026年12月24日",
+      "chart": {
+        "bars": [
+          {
+            "label": "2024年",
+            "value": 1059.24,
+            "display": "1,059億"
+          },
+          {
+            "label": "2025年",
+            "value": 1093.13,
+            "display": "1,093億"
+          },
+          {
+            "label": "2026年",
+            "value": 1116.09,
+            "display": "1,116億"
+          },
+          {
+            "label": "2027年",
+            "value": 1177,
+            "display": "1,177億"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "name": "The Nation",
+          "title": "New Year spending in Thailand forecast to top THB117.7 billion",
+          "url": "https://www.nationthailand.com/business/economy/40075022",
+          "date": "2026-12-24"
+        },
+        {
+          "name": "Thansettakij",
+          "title": "เทศกาลปีใหม่ 2027 ม.หอการค้าฯ คาดเงินสะพัด 1.17 แสนล้าน ทุบสถิติสูงสุดรอบ 7 ปี",
+          "url": "https://www.thansettakij.com/economy/trade-agriculture/676531",
+          "date": "2026-12-24"
+        },
+        {
+          "name": "PostToday",
+          "title": "กำลังซื้อท้ายปีฟื้น คาดเงินสะพัดสูงสุดรอบ 7 ปี",
+          "url": "https://www.posttoday.com/smart-sme/753800",
+          "date": "2026-12-24"
+        },
+        {
+          "name": "Thai PBS",
+          "title": "前年の年末年始の消費予測",
+          "url": "https://www.thaipbs.or.th/news/content/500441",
+          "date": "2025-12-24"
+        },
+        {
+          "name": "Thairath",
+          "title": "2025年の年末年始の消費予測",
+          "url": "https://www.thairath.co.th/money/economics/thai_economics/2832831",
+          "date": "2024-12-25"
+        }
+      ],
+      "seoTitle": "タイの年末年始消費、1,177億バーツ予測",
+      "seoDescription": "タイ商工会議所大学は2027年の年末年始の消費を1,177億バーツ、5.4%増と予測。支出先や決済手段の変化と小売りへの示唆を解説。",
+      "tags": [
+        "タイ",
+        "年末年始",
+        "個人消費",
+        "タイ商工会議所大学",
+        "QRコード決済",
+        "国内旅行"
+      ],
+      "publishAt": "2026-12-25T01:40:00+09:00",
+      "language": "ja",
+      "articleType": "news",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/thailand-new-year-2027-spending-117-7-billion-baht-utcc-survey.png"
+    },
+    {
+      "slug": "philippines-residential-property-price-index-6-9-percent-q3-2026-home-loans-fall",
+      "title": "フィリピンの住宅価格、7〜9月は6.9%上昇 住宅ローンの件数は22.8%減で明暗",
+      "country": "フィリピン",
+      "category": "不動産・インフラ",
+      "lead": "フィリピン中央銀行の統計で、7〜9月の住宅価格指数は前年同期比6.9%上昇した。4〜6月の0.4%から大きく持ち直し、2025年4〜6月以来の高い伸びである。一方、住宅ローンの件数は22.8%減った。価格の回復と買い手の慎重さが同時に表れており、需要の強さは見極めが要る。",
+      "summaryHtml": "<ul><li>マニラ首都圏の価格は7.1%、首都圏以外は6.9%上昇した。</li><li>種類別では、コンドミニアムが8%、戸建てなどの住宅が5.9%の上昇だった。</li><li>ローンの件数は首都圏で18.2%、首都圏以外で24.4%減った。</li><li>7〜9月を家と土地の買い時とみる世帯は20.3%で、前年の26.7%から下がった。</li></ul>",
+      "bodyHtml": "<h3>過去最低の伸びからの反発</h3><p>7〜9月の伸びは6.9%で、前年の同じ期の1.9%を大きく上回った。中央銀行（BSP）の住宅不動産価格指数は、前の期に0.4%と、2019年の統計開始以来で最も低い伸びに落ち込んでいた。前の期との比較でも2.4%上がり、0.1%だった4〜6月から勢いが戻った。</p><p>地域別では、メトロセブが8.3%と最も高い。首都圏に接するカビテやラグナなどの近郊は7.3%、メトロミンダナオは5.7%だった。首都圏以外は、4〜6月に2.7%の下落を記録したばかりである。</p><h3>ローンは2割超の減少</h3><p>対照的に、ローンの件数は4〜6月の3.1%増から22.8%減へと大きく転じた。コンドミニアム向けは26.1%減、住宅向けは20%減だった。中央銀行は、消費者の購入意欲の低下と重なったと説明している。</p><p>この指数は、銀行が実際に貸し出した住宅ローンの情報から作られる。このため、借り入れに頼らない現金の購入などは反映されにくい。ローンが減った期に価格が上がったことには、買える層が絞られ、取引の中身が変わった影響も含まれる可能性がある。</p><h3>日系企業への影響と見通し</h3><p>価格の中央値は全体で394万ペソ（約997万円）、首都圏で544万4,000ペソ（約1,377万円）だった。首都圏とそれ以外の差は大きく、開発や販売の戦略は地域ごとに分けて考える必要がある。</p><p>住宅開発に関わる企業や、建材、家電、家具を扱う企業にとっては、価格の上昇だけで需要の回復と判断するのは早い。先行きを占うのは、ローンの件数が10〜12月に下げ止まるかどうかである。駐在員の住宅費を見積もる際も、売買価格の動きがそのまま賃料に表れるとは限らない点に気をつけたい。</p>",
+      "dataFigure": "6.9%",
+      "dataLabel": "7〜9月期の住宅価格指数の前年同期比",
+      "dataSource": "フィリピン中央銀行の統計、ビジネスワールド2026年12月23日",
+      "chart": {
+        "bars": [
+          {
+            "label": "25年7-9",
+            "value": 1.9,
+            "display": "1.9%"
+          },
+          {
+            "label": "26年4-6",
+            "value": 0.4,
+            "display": "0.4%"
+          },
+          {
+            "label": "26年7-9",
+            "value": 6.9,
+            "display": "6.9%"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "name": "BusinessWorld",
+          "title": "Residential property prices rise at fastest pace since mid-2025",
+          "url": "https://www.bworldonline.com/top-stories/2026/12/23/803177/residential-property-prices-rise-at-fastest-pace-since-mid-2025/",
+          "date": "2026-12-23"
+        },
+        {
+          "name": "Philstar",
+          "title": "Home price growth accelerates in Q3",
+          "url": "https://www.philstar.com/business/2026/12/24/2578737/home-price-growth-accelerates-q3",
+          "date": "2026-12-24"
+        },
+        {
+          "name": "BusinessMirror",
+          "title": "BSP: Real estate loans fall in Q3, but residential prices rebound",
+          "url": "https://businessmirror.com.ph/2026/12/24/bsp-real-estate-loans-fall-in-q3-but-residential-prices-rebound/",
+          "date": "2026-12-24"
+        }
+      ],
+      "seoTitle": "フィリピン住宅価格6.9%上昇、ローンは減少",
+      "seoDescription": "フィリピンの7〜9月の住宅価格指数は6.9%上昇した一方、住宅ローンの件数は22.8%減った。地域別の動きと企業への影響を解説。",
+      "tags": [
+        "フィリピン",
+        "住宅価格",
+        "住宅ローン",
+        "フィリピン中央銀行",
+        "コンドミニアム",
+        "不動産"
+      ],
+      "publishAt": "2026-12-25T01:30:00+09:00",
+      "language": "ja",
+      "articleType": "news",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/philippines-residential-property-price-index-6-9-percent-q3-2026-home-loans-fall.png"
+    },
+    {
+      "slug": "indonesia-ojk-fines-three-securities-firms-rp10-billion-dssa-trading-controls",
+      "title": "インドネシアOJK、DSSA株取引を巡り証券3社と8人を処分 罰金計100億7,500万ルピア",
+      "country": "インドネシア",
+      "category": "金融・市場",
+      "lead": "インドネシア金融サービス庁（OJK）は12月23日、DSSA株の取引に関連し、証券会社3社と個人8人に行政処分を科したと発表した。罰金は合計100億7,500万ルピア（約8,900万円）である。理由は内部統制と資金洗浄対策の不備で、証券会社の管理体制への監督が厳しくなっている。",
+      "summaryHtml": "<ul><li>対象の3社は、アルディラチタ、アマンタラ、ウオーターフロントの各証券会社である。</li><li>違反の件数は3社で合計26件にのぼる。</li><li>個人の処分は経営陣と営業担当者で、罰金のほか、資格の停止や業界の役職に就くことの禁止がある。</li><li>OJKは、ほかの関係者の特定に向けて調べを続ける。</li></ul>",
+      "bodyHtml": "<h3>問われたのは管理体制の不備</h3><p>罰金の100億7,500万ルピアのうち、会社分が90億7,500万ルピア（約8,000万円）を占める。残る10億ルピア（約880万円）は個人の分である。会社ごとの罰金は、アマンタラ（PT Amantara Sekuritas Indonesia）が40億2,500万ルピア（約3,500万円）で最も重い。アルディラチタ（PT Aldiracita Sekuritas Indonesia）は28億5,000万ルピア（約2,500万円）、ウオーターフロント（PT Waterfront Sekuritas Indonesia）は22億ルピア（約1,900万円）である。</p><p>OJKは事前に各社へ改善を求めたが、その後も違反が見つかったという。違反の数は順に12件、8件、6件だった。発表が挙げた違反は、内部統制と、資金洗浄やテロ資金供与などを防ぐ仕組みに関するものである。3社が株価を操作したと認定したものではない点には注意が要る。</p><h3>経営陣の責任も問う</h3><p>今回の処分は、会社だけでなく個人にも及んだ。経営陣の一部は、資格を1年止められ、業界で役職に就くことも1年禁じられた。営業担当者3人は、資格を6カ月停止された。</p><p>OJKは12月18日にも、DSSA株の取引に絡んでスプラ証券（Supra Sekuritas）の仲介業務を2年間凍結している。DSSAは上場企業のディアン・スワスタティカ・セントサ（PT Dian Swastatika Sentosa Tbk）である。地元の投資情報サイトのバレクサは、今回の処分に同社自体への制裁は含まれないと伝えた。</p><h3>日系企業への影響と見通し</h3><p>現地の証券会社と取引する企業や、証券会社に出資する日系の金融機関にとっては、本人確認や注文の監視の体制を点検するきっかけになる。違反を一度指摘された後の対応が、処分の重さを左右しうることも読み取れる。</p><p>バレクサによると、顧客の証券は保管機関（KSEI）に名義ごとに記録されており、所有権に影響はない。今回の3社への処分に、会社の業務停止は含まれていない。調べがどこまで広がるかが注目される。</p>",
+      "dataFigure": "26件",
+      "dataLabel": "処分された証券会社3社の違反件数の合計",
+      "dataSource": "OJKの発表とコンタン紙、2026年12月23日",
+      "chart": {
+        "bars": [
+          {
+            "label": "アマンタラ",
+            "value": 12,
+            "display": "12件"
+          },
+          {
+            "label": "アルディラ",
+            "value": 8,
+            "display": "8件"
+          },
+          {
+            "label": "ウオーター",
+            "value": 6,
+            "display": "6件"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "name": "OJK",
+          "title": "OJK Sanksi Tiga Perusahaan Efek dan Delapan Pihak Terkait Transaksi Saham DSSA",
+          "url": "https://www.ojk.go.id/id/berita-dan-kegiatan/siaran-pers/Pages/OJK-Sanksi-Tiga-Perusahaan-Efek-Dan-Delapan-Pihak-Terkait-Transaksi-Saham-DSSA.aspx",
+          "date": "2026-12-23"
+        },
+        {
+          "name": "Antara",
+          "title": "OJK denda Rp10,1 miliar ke 3 perusahaan efek dan 8 pihak terkait DSSA",
+          "url": "https://www.antaranews.com/berita/5934875/ojk-denda-rp101-miliar-ke-3-perusahaan-efek-dan-8-pihak-terkait-dssa",
+          "date": "2026-12-23"
+        },
+        {
+          "name": "Kontan",
+          "title": "OJK Jatuhkan Sanksi Kepada 3 Perusahaan Efek dan 8 Pihak Lain di Kasus Transaksi DSSA",
+          "url": "https://investasi.kontan.co.id/news/ojk-jatuhkan-sanksi-kepada-3-perusahaan-efek-dan-8-pihak-lain-di-kasus-transaksi-dssa",
+          "date": "2026-12-23"
+        },
+        {
+          "name": "Bareksa",
+          "title": "OJK Denda 3 Sekuritas Rp10,07 Miliar Terkait Saham DSSA",
+          "url": "https://www.bareksa.com/berita/saham/2026-12-23/ojk-denda-3-sekuritas-rp1007-miliar-terkait-saham-dssa",
+          "date": "2026-12-23"
+        },
+        {
+          "name": "OJK",
+          "title": "OJK Sanksi PT Supra Sekuritas Indonesia dan Pihak Terkait",
+          "url": "https://ojk.go.id/id/berita-dan-kegiatan/siaran-pers/Pages/OJK-Sanksi-PT-Supra-Sekuritas-Indonesia-dan-Pihak-Terkait.aspx",
+          "date": "2026-12-18"
+        }
+      ],
+      "seoTitle": "インドネシアOJK、証券3社と8人を処分",
+      "seoDescription": "インドネシアOJKがDSSA株取引を巡り証券3社と個人8人を処分。理由となった内部統制と資金洗浄対策の不備、企業への影響を解説。",
+      "tags": [
+        "インドネシア",
+        "OJK",
+        "DSSA",
+        "証券会社",
+        "内部統制",
+        "資金洗浄対策"
+      ],
+      "publishAt": "2026-12-25T01:20:00+09:00",
+      "language": "ja",
+      "articleType": "news",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/indonesia-ojk-fines-three-securities-firms-rp10-billion-dssa-trading-controls.png"
+    },
+    {
+      "slug": "vietnam-sumitomo-thang-long-industrial-park-iii-phase-3-230-hectares-phu-tho",
+      "title": "住友商事、ベトナム北部の第3タンロン工業団地を230ヘクタール拡張 総面積443haに",
+      "country": "ベトナム",
+      "category": "不動産・インフラ",
+      "lead": "住友商事は、ベトナム北部フート省で運営する第3タンロン工業団地（TLIP3）の第3期拡張について、同省から開発許可を得た。12月22日に発表した。新たに230ヘクタールを開発し、総面積は443ヘクタールとなる。既存区画は埋まっており、北部で用地を探す製造業の受け皿が広がる。",
+      "summaryHtml": "<ul><li>第1期は104ヘクタール、第2期は109ヘクタールで、第3期だけで両期の合計を上回る。</li><li>TLIP3は2015年に稼働し、現在61社が入居している。</li><li>住友商事がハノイ近郊で運営する3つの工業団地には、合わせて260社超が入る。</li><li>投資額や着工、分譲開始の時期は発表に示されていない。</li></ul>",
+      "bodyHtml": "<h3>面積は2倍強に</h3><p>第1期と第2期を合わせた213ヘクタールに230ヘクタールが加わり、総面積は443ヘクタールと2倍強になる。既存の区画はすべて埋まり、進出や増設を望む製造業に応じる余地が乏しくなっていた。</p><p>TLIP3はハノイ中心部から約1時間、ノイバイ国際空港から約30分の場所にある。フート省（Phu Tho）は二輪車、自動車、電子部品の供給網が集まる北部有数の製造拠点である。部品の調達先や納入先が近いことが、立地の強みとなる。</p><h3>30年の運営実績と脱炭素の支援</h3><p>住友商事は1997年の第1タンロン工業団地の開業以来、約30年にわたりベトナムで工業団地を運営してきた。2025年には北中部のタインホア省でも、4カ所目となる団地の開発を始めている。</p><p>第3期でも、洪水対策や質の高いインフラの整備、操業後の支援を既存区画と同じように提供する。2021年からは入居企業向けの太陽光発電も手がけ、約65社に計約100メガワットピークの設備を入れた。取引先から排出削減を求められる工場にとって、団地の側で再生可能エネルギーを用意できる意味は大きい。</p><h3>日系企業への影響と見通し</h3><p>ベトナム北部への進出や増設を考える中堅の製造業には、許認可の手続きから支援を受けられる選択肢が増える。約30年の運営実績がある日系企業が手がける点も、初めて進出する企業には安心材料になるとみられる。</p><p>一方、実際に区画を使える時期は分かっていない。検討する企業は、分譲の開始時期や賃料に加え、北部で課題となっている電力の供給体制も確かめておきたい。用地の供給が増えても、人材の確保を巡る競争は続くと考えられる。</p>",
+      "dataFigure": "230ha",
+      "dataLabel": "第3タンロン工業団地の第3期の開発面積",
+      "dataSource": "住友商事の発表、2026年12月22日",
+      "chart": {
+        "bars": [
+          {
+            "label": "第1期",
+            "value": 104,
+            "display": "104ha"
+          },
+          {
+            "label": "第2期",
+            "value": 109,
+            "display": "109ha"
+          },
+          {
+            "label": "第3期",
+            "value": 230,
+            "display": "230ha"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "name": "VIETJO",
+          "title": "住友商事、フート省の第3タンロン工業団地で第3期区画を拡張へ",
+          "url": "https://www.viet-jo.com/news/nikkei/261223151438.html",
+          "date": "2026-12-23"
+        },
+        {
+          "name": "Sumitomo Corporation",
+          "title": "Phase 3 Expansion of Thang Long Industrial Park III in Vietnam",
+          "url": "https://www.sumitomocorp.com/en/asia-oceania/news/topics/2026/group/20261222",
+          "date": "2026-12-22"
+        }
+      ],
+      "seoTitle": "住友商事、第3タンロン工業団地を230ha拡張",
+      "seoDescription": "住友商事がベトナム・フート省の第3タンロン工業団地で第3期230haの開発許可を取得。既存区画の状況と、進出を考える製造業への意味を解説。",
+      "tags": [
+        "ベトナム",
+        "住友商事",
+        "タンロン工業団地",
+        "フート省",
+        "工業団地",
+        "日系企業"
+      ],
+      "publishAt": "2026-12-25T01:10:00+09:00",
+      "language": "ja",
+      "articleType": "news",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/vietnam-sumitomo-thang-long-industrial-park-iii-phase-3-230-hectares-phu-tho.png"
+    },
+    {
+      "slug": "malaysia-securities-commission-cyber-alert-caution-temporary-service-limits",
+      "title": "マレーシア証券委員会、サイバー警戒で一部サービスの一時制限も 脅威レベル引き上げ",
+      "country": "マレーシア",
+      "category": "金融・市場",
+      "lead": "マレーシア証券委員会（SC）は12月24日、サイバー攻撃への予防措置として、資本市場の一部サービスが一時的に制限される可能性があると注意を促した。国の脅威レベルは同日、「中程度」から「警戒」に上がった。22日には一部の証券会社で取引サービスに支障が出ており、年末年始の売買に影響しうる。",
+      "summaryHtml": "<ul><li>SCは、国家サイバーセキュリティ庁（NACSA）の評価として、状況は管理下にあると説明した。資本市場は通常どおり動いている。</li><li>事業者には、脅威の監視、弱点の速やかな修正、事業継続の計画などを求めた。</li><li>投資家には、ログイン情報の保護と、不正が疑われる操作の速やかな報告を呼びかけた。</li><li>脅威レベルを上げた理由には、AIを使った攻撃の高度化が挙げられている。</li></ul>",
+      "bodyHtml": "<h3>22日に複数の証券会社で支障</h3><p>注意喚起に先立つ22日、複数の証券会社で取引サービスが止まったり制限されたりした。TAセキュリティーズ（TA Securities）は、一部のITシステムで安全上の問題を検知し、予防のため取引システムを一時停止したと説明した。情報の流出や持ち出しを示す確かな証拠はない、としている。</p><p>CGSインターナショナル証券（CGS International Securities Malaysia）の「iTrade」でも支障が出て、同社は注文などを担当者や顧客窓口に問い合わせるよう案内した。アムインベストメント銀行（AmInvestment Bank）は先物取引のアプリを予防のため一時制限し、システムは侵害されていないと述べた。</p><h3>取引所は証券会社に点検を要請</h3><p>ブルサ・マレーシア（Bursa Malaysia）は証券会社に追加の安全点検を求め、必要ならサービスを止めるよう促した。取引、清算、決済には影響が無いという。つまり、支障が出たのは取引所の中核ではなく、投資家との窓口にあたる部分である。</p><p>SCが取締役会と経営陣に対し、必要な資源の確保と責任の明確化を求めた点も目を引く。対策を情報システム部門だけに任せず、経営の課題として扱うよう促す内容といえる。</p><h3>日系企業への影響と見通し</h3><p>現地の株式や先物を扱う企業や駐在員は、オンラインの注文が急に使えなくなる場合に備え、担当者の連絡先など別の注文方法を確かめておきたい。当局をかたる不審な連絡にも注意が要る。</p><p>22日に支障が出た各社の復旧の状況は、24日時点で確認できていない。脅威レベルがいつ下がるかも示されていない。休暇で人手が薄くなる年末年始を、サービスを大きく止めずに越えられるかが焦点となる。</p>",
+      "dataFigure": "警戒",
+      "dataLabel": "12月24日からの国のサイバー脅威レベル",
+      "dataSource": "マレーシア証券委員会の注意喚起、2026年12月24日",
+      "sources": [
+        {
+          "name": "The Star",
+          "title": "SC urges market participants, investors to step up cybersecurity vigilance",
+          "url": "https://www.thestar.com.my/business/business-news/2026/12/24/sc-urges-market-participants-investors-to-step-up-cybersecurity-vigilance",
+          "date": "2026-12-24"
+        },
+        {
+          "name": "The Edge Malaysia",
+          "title": "SC warns of temporary limitations to capital market services, urges heightened cyber vigilance",
+          "url": "https://theedgemalaysia.com/node/830988",
+          "date": "2026-12-24"
+        },
+        {
+          "name": "The Edge Malaysia",
+          "title": "Trading disruptions hit local brokerages amid cyber threats",
+          "url": "https://theedgemalaysia.com/node/830667",
+          "date": "2026-12-22"
+        },
+        {
+          "name": "Free Malaysia Today",
+          "title": "Stockbroking firms hit by trading disruptions",
+          "url": "https://www.freemalaysiatoday.com/category/highlight/2026/12/22/stockbroking-firms-hit-by-trading-disruptions",
+          "date": "2026-12-22"
+        },
+        {
+          "name": "DagangNews",
+          "title": "Bursa Malaysia gesa firma broker saham perkukuh keselamatan siber susulan gangguan platform dagangan",
+          "url": "https://www.dagangnews.com/article/terkini/bursa-malaysia-gesa-firma-broker-saham-perkukuh-keselamatan-siber-susulan-gangguan-platform-dagangan-79791",
+          "date": "2026-12-22"
+        }
+      ],
+      "seoTitle": "マレーシア証券委、サービス一時制限の可能性",
+      "seoDescription": "マレーシア証券委員会がサイバー警戒で資本市場サービスの一時制限がありうると注意喚起。証券各社の状況と投資家の備えを解説。",
+      "tags": [
+        "マレーシア",
+        "証券委員会",
+        "ブルサ・マレーシア",
+        "サイバーセキュリティ",
+        "NACSA",
+        "証券会社"
+      ],
+      "publishAt": "2026-12-25T01:00:00+09:00",
+      "language": "ja",
+      "articleType": "news",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/malaysia-securities-commission-cyber-alert-caution-temporary-service-limits.png"
+    },
+    {
+      "slug": "thailand-bot-ai-cyberattack-resilience-guidelines-seven-areas-banks",
+      "title": "タイ中銀、AI悪用のサイバー攻撃への備えを全金融機関に要請 7分野の指針を示す",
+      "country": "タイ",
+      "category": "IT・スタートアップ",
+      "lead": "タイ中央銀行は12月24日、AIを使ったサイバー攻撃への備えを強めるよう、すべての金融機関に改めて求めた。12月11日付の通達で7分野の指針を示している。重要なIT委託の契約に、委託先が異常を速やかに知らせる条項を入れるべきだとしており、金融機関と取引するIT企業にも関わる内容である。",
+      "summaryHtml": "<ul><li>通達の宛先は、すべての金融機関と政府系の金融機関である。</li><li>7分野は、統治、IT資産の把握、弱点への対策、検知と対応、復旧、外部委託先、脅威情報の共有からなる。</li><li>中銀は24日、24時間の監視、弱点の修正、重要システムへのアクセス権限の管理を重点に挙げた。</li><li>利用者にも、スマートフォンのOSを最新にし、信頼できる提供元からアプリを入れるよう呼びかけた。</li></ul>",
+      "bodyHtml": "<h3>攻撃までの時間が縮まる</h3><p>中銀（Bank of Thailand）が通達で問題にしたのは速さである。AIがシステムの弱点探しや攻撃の計画、実行に使われ、弱点が見つかってから攻撃されるまでの時間が大きく縮んだという。海外では複数の金融機関が近い時期に攻撃を受け、顧客情報の流出や金銭の損害が出たと説明している。</p><p>中銀は11月9日にも、海外の事案を受けて全金融機関のIT責任者らと会合を開いた。この時点で、国内の金融サービスへの影響は確認されていないとしていた。</p><h3>自動化と、消せないバックアップを求める</h3><p>指針は、修正プログラムの適用を速め、自動化することを促す。検知の面では、端末の切り離しやアカウントの停止を即時に行えるようにし、封じ込めまでの目標時間を定めるよう求めた。</p><p>復旧では、本番と予備のシステムがともに使えなくなる事態を想定する。改変や削除ができないバックアップを分けて持ち、復旧の試験も行う。取締役会には、リスクを理解して予算と人員を割り当てる役割がある。</p><h3>日系企業への影響と見通し</h3><p>タイで金融機関にシステムや保守を提供する企業は、契約の見直しを求められる可能性がある。指針は、重要なIT委託の契約に、異常や重大な弱点を速やかに知らせる条項を入れるべきだとしている。ソフトウエアを構成する部品の一覧を作ることも盛り込まれ、納入側に情報の提出を求める場面が増えるとみられる。</p><p>通達に実施の期限や罰則の記載は無い。ただ、監督当局が文書で示した以上、今後の検査で確認の目安になることも考えられる。一般の事業会社にとっても、取引銀行のサービス停止に備えて支払い手段を複数持つきっかけになる。</p>",
+      "dataFigure": "7分野",
+      "dataLabel": "中銀の指針が対策を求めた分野の数",
+      "dataSource": "タイ中央銀行の通達、2026年12月11日付",
+      "sources": [
+        {
+          "name": "Bank of Thailand",
+          "title": "Cyber Resilience against AI-enabled Cyberattacks（通達）",
+          "url": "https://www.bot.or.th/content/dam/bot/fipcs/documents/FOG/2569/ThaiPDF/25690258.pdf",
+          "date": "2026-12-11"
+        },
+        {
+          "name": "THE STANDARD",
+          "title": "ธปท. กำชับสถาบันการเงินทุกแห่งเพิ่มความเข้มงวดรับมือการใช้ AI โจมตีทางไซเบอร์",
+          "url": "https://thestandard.co/bot-banks-ai-cyber-threats/",
+          "date": "2026-12-24"
+        },
+        {
+          "name": "The Nation",
+          "title": "BOT directs financial institutions to step up action on AI cyber risks",
+          "url": "https://www.nationthailand.com/business/banking-finance/40075026",
+          "date": "2026-12-24"
+        },
+        {
+          "name": "Bank of Thailand",
+          "title": "全金融機関のIT責任者らとの会合に関する発表",
+          "url": "https://www.bot.or.th/th/news-and-media/news/news-20261109-2.html",
+          "date": "2026-11-09"
+        }
+      ],
+      "seoTitle": "タイ中銀、AI悪用の攻撃対策で7分野の指針",
+      "seoDescription": "タイ中銀がAIを使うサイバー攻撃への備えを全金融機関に要請した。7分野の指針の中身と、委託先のIT企業への影響を解説。",
+      "tags": [
+        "タイ",
+        "タイ中央銀行",
+        "サイバーセキュリティ",
+        "AI",
+        "金融機関",
+        "TB-CERT"
+      ],
+      "publishAt": "2026-12-25T00:50:00+09:00",
+      "language": "ja",
+      "articleType": "news",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/thailand-bot-ai-cyberattack-resilience-guidelines-seven-areas-banks.png"
+    },
+    {
+      "slug": "philippines-eo-132-suspends-lpg-kerosene-excise-tax-third-time-2026",
+      "title": "フィリピン、LPGと灯油の物品税を今年3度目の停止 大統領令132号、最長3カ月",
+      "country": "フィリピン",
+      "category": "エネルギー・環境",
+      "lead": "フィリピンのマルコス大統領は、LPG（液化石油ガス）と灯油にかかる物品税を全面的に停止する大統領令132号を出した。12月23日付で、停止は今年3度目となる。期間は最長3カ月である。家庭や飲食店の燃料費を抑える措置だが、原油価格が下がれば課税は自動的に戻る。",
+      "summaryHtml": "<ul><li>LPGは1キロ当たり3.3ペソ（約8円）、灯油は1リットル当たり5.60ペソ（約14円）の値下げが見込まれる。</li><li>ガソリンと軽油は対象外で、課税が続く。</li><li>石油化学の原料や動力用のLPG、航空燃料用の灯油も対象に含まれない。</li><li>根拠は、ドバイ原油の1カ月平均が1バレル80ドル（約1万2,900円）以上のときに停止や減税を認める共和国法12316号である。</li></ul>",
+      "bodyHtml": "<h3>原油高が続き、期限切れの直前に再停止</h3><p>今回の大統領令132号で、停止は今年3度目となる。フェルディナンド・マルコス（Ferdinand R. Marcos Jr.）政権は、4月に初めて両製品の課税を止めた。中東の紛争で原油が上がったためである。7月8日に課税を戻したが、9月に大統領令125号で再び停止した。今回は、その期限が切れる直前の命令となる。</p><p>エネルギー省が12月9日に認定したドバイ原油の30日平均は、1バレル87.44ドル（約1万4,100円）だった。9月の停止の判断に使われた平均は99ドル台で、当時よりは下がっている。それでも法律が定める80ドルの基準を上回った。</p><h3>課税が戻る条件</h3><p>課税が復活するのは、次のうち早い方である。エネルギー省が1カ月平均の80ドル割れを認定してから1週間後か、発効から3カ月後である。最長で2027年3月まで続く可能性がある。</p><p>税の停止が店頭価格に確実に届くよう、石油会社には費用の内訳を毎月出すことが求められる。政府の開発予算調整委員会（DBCC）もエネルギー省と実施状況を点検し、議会の両院に報告する。</p><h3>日系企業への影響と見通し</h3><p>恩恵が及びやすいのは、調理にLPGを使う飲食店や食品の小売り、従業員の家計とみられる。対象から外れる用途もあるため、工場などで使う場合は仕入れ先に扱いを確かめたい。</p><p>物流費に響く軽油は対象外で、配送コストを直接下げる効果は期待しにくい。予算を組む際は、1〜3月の途中で課税が戻る場合も織り込んでおくのが現実的である。原油の平均が80ドルに近づくかどうかが、当面の目安になる。</p>",
+      "dataFigure": "3度目",
+      "dataLabel": "2026年のLPG・灯油の物品税停止",
+      "dataSource": "大統領令132号、2026年12月23日付",
+      "sources": [
+        {
+          "name": "Philstar.com",
+          "title": "Marcos suspends LPG, kerosene excise taxes for 3rd time in 2026",
+          "url": "https://www.philstar.com/business/2026/12/24/2578916/marcos-suspends-lpg-kerosene-excise-taxes-3rd-time-2026",
+          "date": "2026-12-24"
+        },
+        {
+          "name": "Inquirer.net",
+          "title": "Marcos suspends LPG, kerosene excise taxes for 3rd time",
+          "url": "https://newsinfo.inquirer.net/2362796/marcos-suspends-lpg-kerosene-excise-taxes-for-3rd-time",
+          "date": "2026-12-24"
+        },
+        {
+          "name": "GMA News",
+          "title": "Marcos temporarily halts excise taxes on LPG, kerosene",
+          "url": "https://www.gmanetwork.com/news/money/economy/1013584/marcos-temporarily-halts-excise-taxes-on-lpg-kerosene/story/",
+          "date": "2026-12-24"
+        }
+      ],
+      "seoTitle": "フィリピン、LPGと灯油の物品税を停止",
+      "seoDescription": "フィリピンが大統領令132号でLPGと灯油の物品税を今年3度目の停止。期間は最長3カ月。課税が戻る条件と、飲食業や物流への影響を解説。",
+      "tags": [
+        "フィリピン",
+        "LPG",
+        "灯油",
+        "物品税",
+        "大統領令132号",
+        "マルコス大統領"
+      ],
+      "publishAt": "2026-12-25T00:40:00+09:00",
+      "language": "ja",
+      "articleType": "news",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/philippines-eo-132-suspends-lpg-kerosene-excise-tax-third-time-2026.png"
+    },
+    {
+      "slug": "vietnam-approves-36-urgent-power-grid-projects-2026-2030-north-24-projects",
+      "title": "ベトナム、緊急の送電網36事業を承認 総額約142兆8,400億ドン、24事業が北部",
+      "country": "ベトナム",
+      "category": "エネルギー・環境",
+      "lead": "ベトナム政府は12月24日、2026〜2030年に緊急で整備する送電網36事業のリストを承認した。概算の総額は約142兆8,400億ドン（約8,700億円）で、24事業が北部に集まる。2027年は乾季を中心に電力不足が警告されており、北部に工場を置く日系企業にも関わる決定である。",
+      "summaryHtml": "<ul><li>ファム・ザー・トゥック（Phạm Gia Túc）常務副首相が、首相決定として署名した。</li><li>16事業は国家送電公社（EVNNPT）が投資主体となる。北部の14事業も、電力グループ（EVN）とEVNNPTが建設を管理する。</li><li>残る6事業は中部と南部にあり、民間資金の活用も検討する。</li><li>商工省電力局のグエン・ドゥック・クオン（Nguyễn Đức Cường）局長は、2027年5〜8月の夕方のピークに不足の危険が集中すると説明した。</li></ul>",
+      "bodyHtml": "<h3>3つの区分で進め方を分ける</h3><p>総額約142兆8,400億ドンの36事業は、担い手によって3つに分かれる。EVNNPTが自ら投資する16事業は約50兆4,140億ドン（約3,080億円）で、内訳は北部10、中部2、南部4である。</p><p>北部の14事業は約66兆6,812億ドン（約4,070億円）と最も大きい。民間活用もありうる6事業は約25兆7,453億ドン（約1,570億円）で、中部1、南部5となっている。地域別の数は北部24事業、中部3事業、南部9事業で、重心が北部にあることが分かる。</p><p>資金面では、財務省が一部事業への国家予算の投入と、EVNとEVNNPTの資本の増額を検討する。中央銀行は、両社への融資が与信の上限を超える場合の扱いを関係機関と詰める。</p><h3>2027年の需給は綱渡り</h3><p>系統を運用するNSMOは、2027年の電力需要を3,839億〜4,077億kWhと5通りで見込む。2026年の約3,551億kWhに比べ8.1〜14.8%多い。</p><p>商工省電力局のグエン・ドゥック・クオン（Nguyễn Đức Cường）局長は、2027年8月に約1,000〜4,700メガワットが不足しうるとの見方を示した。EVNと北部電力総公社の幹部は、極端な天候では北部で2,200〜3,400メガワット足りなくなる恐れがあるとみる。ただし、これらは前提の異なる試算であり、不足が決まったわけではない。</p><h3>日系企業への影響と見通し</h3><p>北部には日系の製造業が多く、夕方のピーク時の節電要請や操業時間の調整に備える意味は大きいとみられる。自家発電や蓄電池、屋根置き太陽光の導入を検討する材料にもなる。</p><p>一方、今回の承認で2027年の乾季にすぐ間に合うとは限らない。同じ日の会合では、別の一覧にある重点送電43事業のうち完成は4、建設中は10で、29は未着工と報告された。副首相は、計画にある事業が着手されないか、予定通り運転を始められない場合は、省や市の人民委員長が責任を負うとした。用地の確保がどこまで早まるかが注目される。</p>",
+      "dataFigure": "36事業",
+      "dataLabel": "承認された緊急の送電網事業の数",
+      "dataSource": "ベトナム政府の決定、2026年12月24日",
+      "chart": {
+        "bars": [
+          {
+            "label": "北部",
+            "value": 24,
+            "display": "24事業"
+          },
+          {
+            "label": "中部",
+            "value": 3,
+            "display": "3事業"
+          },
+          {
+            "label": "南部",
+            "value": 9,
+            "display": "9事業"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "name": "Báo Chính phủ",
+          "title": "Phê duyệt Danh mục 36 công trình lưới điện cấp bách giai đoạn 2026-2030",
+          "url": "https://baochinhphu.vn/phe-duyet-danh-muc-36-cong-trinh-luoi-dien-cap-bach-giai-doan-2026-2030-102261224160015119.htm",
+          "date": "2026-12-24"
+        },
+        {
+          "name": "Tiền Phong",
+          "title": "Chính phủ phê duyệt 36 công trình lưới điện cấp bách, tổng vốn gần 143.000 tỷ đồng",
+          "url": "https://tienphong.vn/chinh-phu-phe-duyet-36-cong-trinh-luoi-dien-cap-bach-tong-von-gan-143000-ty-dong-post1906044.tpo",
+          "date": "2026-12-24"
+        },
+        {
+          "name": "VietnamPlus",
+          "title": "Phó Thủ tướng Phạm Gia Túc: Tháo gỡ khó khăn, đẩy nhanh tiến độ các dự án năng lượng trọng điểm",
+          "url": "https://www.vietnamplus.vn/pho-thu-tuong-pham-gia-tuc-thao-go-kho-khan-day-nhanh-tien-do-cac-du-an-nang-luong-trong-diem-post1156617.vnp",
+          "date": "2026-12-24"
+        },
+        {
+          "name": "Tiền Phong",
+          "title": "Cảnh báo thiếu điện năm 2027, Bộ trưởng Công Thương giao nhiệm vụ cấp bách",
+          "url": "https://tienphong.vn/canh-bao-thieu-dien-nam-2027-bo-truong-cong-thuong-giao-nhiem-vu-cap-bach-post1906023.tpo",
+          "date": "2026-12-24"
+        },
+        {
+          "name": "Nhân Dân",
+          "title": "5 kịch bản về nhu cầu điện năm 2027",
+          "url": "https://nhandan.vn/5-kich-ban-ve-nhu-cau-dien-nam-2027-post1013047.html",
+          "date": "2026-12-24"
+        }
+      ],
+      "seoTitle": "ベトナム、緊急の送電網36事業を承認",
+      "seoDescription": "ベトナム政府が2026〜2030年の緊急送電網36事業を承認した。24事業が北部に集まる。2027年の電力需給の見通しと、北部の日系製造業への影響を解説。",
+      "tags": [
+        "ベトナム",
+        "EVN",
+        "EVNNPT",
+        "送電網",
+        "電力不足",
+        "ファム・ザー・トゥック"
+      ],
+      "publishAt": "2026-12-25T00:30:00+09:00",
+      "language": "ja",
+      "articleType": "news",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/vietnam-approves-36-urgent-power-grid-projects-2026-2030-north-24-projects.png"
+    },
     {
       "slug": "malaysia-airlines-firefly-192-extra-flights-cny-hari-raya-2027-rm499-cap",
       "language": "ja",

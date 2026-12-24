@@ -1,0 +1,87 @@
+{
+  "slug": "indonesia-christmas-new-year-travel-7-6-million-passengers-jakarta-cars",
+  "title": "インドネシア年末の移動、公共交通は6日間で761万人 首都を出た車は103万台",
+  "country": "インドネシア",
+  "category": "観光・航空",
+  "lead": "インドネシアの年末年始の移動が本格化した。運輸省の集計では、12月18〜23日の公共交通の利用者は761万7,068人で、前年の同じ時期より2.8%増えた。高速道路でジャカルタを出た車も103万台を超えた。帰りのピークは1月3日と見込まれ、出張や配送の計画にも影響する。",
+  "summaryHtml": "<ul><li>利用者は鉄道が252万人台で最も多く、航空が157万人台で続いた。</li><li>23日の1日だけでは133万7,764人が利用し、前年より2.65%増えた。</li><li>同じ日の航空の利用者は28万7,990人で、前年を0.34%下回った。</li><li>ジャカルタを出た車は、通常の時期より16.3%多かった。</li></ul>",
+  "bodyHtml": "<h3>23日は航空だけが前年割れ</h3><p>18〜23日の利用者は761万7,068人で、2.8%増だった。内訳は鉄道が252万人台、航空が157万人台、道路が148万人台、フェリーが122万人台、海運が80万人台である。</p><p>23日の利用者を手段別に見ると、鉄道は3.87%増、フェリーは4.07%増、海運は4.49%増だった。伸びを支えたのは陸と海の移動である。航空だけが前年をわずかに下回った。1日だけの数字ではあるが、休暇の人出が増えても、空の便の利用が同じように伸びるとは限らないことを示している。</p><p>ドゥディ・プルワガンディ（Dudy Purwagandhi）運輸相は、期間中に移動する人が1億2,778万人に達すると見込む。運輸省は、帰りのピークを2027年1月3日と予測している。</p><h3>高速道路は東方面に集中</h3><p>高速道路を運営するジャサ・マルガ（PT Jasa Marga）によると、18〜23日に首都を出た車は103万2,607台だった。このうち46.5%にあたる47万9,698台が、ジャワ島横断道路やバンドンのある東へ向かった。東方面は通常より29.3%多く、西の7.4%増を大きく上回る。</p><p>なお、公共交通は前年の同じ時期、高速道路は通常の時期と比べた増減であり、2つの伸び率をそのまま比べることはできない。</p><h3>日系企業への影響と見通し</h3><p>ジャカルタの東には、ブカシやカラワンなど日系の工場が多い工業地帯が広がる。同じ方面に車が集中するため、部品の納入や従業員の通勤で時間が読みにくくなるとみられる。年明けの操業再開に合わせた配送は、1月3日前後を避けて組むのが安全である。</p><p>観光や小売りの企業には、鉄道の駅や港、サービスエリアの人出が商機となる。年明けにまとまる期間全体の実績で、航空の利用が前年を上回るかどうかが次の見どころである。</p>",
+  "dataFigure": "761万人",
+  "dataLabel": "12月18〜23日の公共交通の利用者",
+  "dataSource": "インドネシア運輸省の集計、2026年12月24日報道",
+  "chart": {
+    "bars": [
+      {
+        "label": "鉄道",
+        "value": 252.2872,
+        "display": "252万人台"
+      },
+      {
+        "label": "航空",
+        "value": 157.6388,
+        "display": "157万人台"
+      },
+      {
+        "label": "道路",
+        "value": 148.1529,
+        "display": "148万人台"
+      },
+      {
+        "label": "フェリー",
+        "value": 122.7019,
+        "display": "122万人台"
+      },
+      {
+        "label": "海運",
+        "value": 80.926,
+        "display": "80万人台"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "name": "Beritanasional",
+      "title": "Posko Nataru Catat 2,65 Persen Peningkatan Penumpang Angkutan Umum di H-2 Natal 2026",
+      "url": "https://beritanasional.com/detail/162755/posko-nataru-catat-265-persen-peningkatan-penumpang-angkutan-umum-di-h-2-natal-2026",
+      "date": "2026-12-24"
+    },
+    {
+      "name": "BantenTV",
+      "title": "Penumpang Angkutan Umum Naik Jelang Natal, Penyeberangan Tumbuh 4,07 Persen",
+      "url": "https://bantentv.com/berita/nasional/penumpang-angkutan-umum-naik-jelang-natal-penyeberangan-tumbuh-407-persen/",
+      "date": "2026-12-24"
+    },
+    {
+      "name": "Antara",
+      "title": "1,03 juta kendaraan tinggalkan Jakarta pada H-7 hingga H-2 Natal",
+      "url": "https://www.antaranews.com/berita/5936324/103-juta-kendaraan-tinggalkan-jakarta-pada-h-7-hingga-h-2-natal",
+      "date": "2026-12-24"
+    },
+    {
+      "name": "IDXChannel",
+      "title": "1,03 Juta Kendaraan Tinggalkan Jakarta Jelang Natal, Naik 16,3 Persen Dibanding Normal",
+      "url": "https://www.idxchannel.com/news/103-juta-kendaraan-tinggalkan-jakarta-jelang-natal-naik-163-persen-dibanding-normal",
+      "date": "2026-12-24"
+    },
+    {
+      "name": "Antara",
+      "title": "Potential holiday travel reaches 127.78 million people: Minister",
+      "url": "https://en.antaranews.com/news/450602/potential-holiday-travel-reaches-12778-million-people-minister",
+      "date": "2026-12-18"
+    }
+  ],
+  "seoTitle": "インドネシア年末の移動、761万人が利用",
+  "seoDescription": "インドネシアの年末の公共交通の利用者は6日間で761万人、2.8%増。23日は航空だけが前年割れ。高速道路の混み方と、配送や出張への影響を解説。",
+  "tags": [
+    "インドネシア",
+    "年末年始",
+    "運輸省",
+    "ジャサ・マルガ",
+    "高速道路",
+    "鉄道"
+  ],
+  "publishAt": "2026-12-25T02:00:00+09:00",
+  "language": "ja",
+  "articleType": "news",
+  "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/indonesia-christmas-new-year-travel-7-6-million-passengers-jakarta-cars.png"
+}

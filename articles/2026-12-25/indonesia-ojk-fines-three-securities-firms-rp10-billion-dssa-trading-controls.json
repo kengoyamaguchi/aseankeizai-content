@@ -1,0 +1,77 @@
+{
+  "slug": "indonesia-ojk-fines-three-securities-firms-rp10-billion-dssa-trading-controls",
+  "title": "インドネシアOJK、DSSA株取引を巡り証券3社と8人を処分 罰金計100億7,500万ルピア",
+  "country": "インドネシア",
+  "category": "金融・市場",
+  "lead": "インドネシア金融サービス庁（OJK）は12月23日、DSSA株の取引に関連し、証券会社3社と個人8人に行政処分を科したと発表した。罰金は合計100億7,500万ルピア（約8,900万円）である。理由は内部統制と資金洗浄対策の不備で、証券会社の管理体制への監督が厳しくなっている。",
+  "summaryHtml": "<ul><li>対象の3社は、アルディラチタ、アマンタラ、ウオーターフロントの各証券会社である。</li><li>違反の件数は3社で合計26件にのぼる。</li><li>個人の処分は経営陣と営業担当者で、罰金のほか、資格の停止や業界の役職に就くことの禁止がある。</li><li>OJKは、ほかの関係者の特定に向けて調べを続ける。</li></ul>",
+  "bodyHtml": "<h3>問われたのは管理体制の不備</h3><p>罰金の100億7,500万ルピアのうち、会社分が90億7,500万ルピア（約8,000万円）を占める。残る10億ルピア（約880万円）は個人の分である。会社ごとの罰金は、アマンタラ（PT Amantara Sekuritas Indonesia）が40億2,500万ルピア（約3,500万円）で最も重い。アルディラチタ（PT Aldiracita Sekuritas Indonesia）は28億5,000万ルピア（約2,500万円）、ウオーターフロント（PT Waterfront Sekuritas Indonesia）は22億ルピア（約1,900万円）である。</p><p>OJKは事前に各社へ改善を求めたが、その後も違反が見つかったという。違反の数は順に12件、8件、6件だった。発表が挙げた違反は、内部統制と、資金洗浄やテロ資金供与などを防ぐ仕組みに関するものである。3社が株価を操作したと認定したものではない点には注意が要る。</p><h3>経営陣の責任も問う</h3><p>今回の処分は、会社だけでなく個人にも及んだ。経営陣の一部は、資格を1年止められ、業界で役職に就くことも1年禁じられた。営業担当者3人は、資格を6カ月停止された。</p><p>OJKは12月18日にも、DSSA株の取引に絡んでスプラ証券（Supra Sekuritas）の仲介業務を2年間凍結している。DSSAは上場企業のディアン・スワスタティカ・セントサ（PT Dian Swastatika Sentosa Tbk）である。地元の投資情報サイトのバレクサは、今回の処分に同社自体への制裁は含まれないと伝えた。</p><h3>日系企業への影響と見通し</h3><p>現地の証券会社と取引する企業や、証券会社に出資する日系の金融機関にとっては、本人確認や注文の監視の体制を点検するきっかけになる。違反を一度指摘された後の対応が、処分の重さを左右しうることも読み取れる。</p><p>バレクサによると、顧客の証券は保管機関（KSEI）に名義ごとに記録されており、所有権に影響はない。今回の3社への処分に、会社の業務停止は含まれていない。調べがどこまで広がるかが注目される。</p>",
+  "dataFigure": "26件",
+  "dataLabel": "処分された証券会社3社の違反件数の合計",
+  "dataSource": "OJKの発表とコンタン紙、2026年12月23日",
+  "chart": {
+    "bars": [
+      {
+        "label": "アマンタラ",
+        "value": 12,
+        "display": "12件"
+      },
+      {
+        "label": "アルディラ",
+        "value": 8,
+        "display": "8件"
+      },
+      {
+        "label": "ウオーター",
+        "value": 6,
+        "display": "6件"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "name": "OJK",
+      "title": "OJK Sanksi Tiga Perusahaan Efek dan Delapan Pihak Terkait Transaksi Saham DSSA",
+      "url": "https://www.ojk.go.id/id/berita-dan-kegiatan/siaran-pers/Pages/OJK-Sanksi-Tiga-Perusahaan-Efek-Dan-Delapan-Pihak-Terkait-Transaksi-Saham-DSSA.aspx",
+      "date": "2026-12-23"
+    },
+    {
+      "name": "Antara",
+      "title": "OJK denda Rp10,1 miliar ke 3 perusahaan efek dan 8 pihak terkait DSSA",
+      "url": "https://www.antaranews.com/berita/5934875/ojk-denda-rp101-miliar-ke-3-perusahaan-efek-dan-8-pihak-terkait-dssa",
+      "date": "2026-12-23"
+    },
+    {
+      "name": "Kontan",
+      "title": "OJK Jatuhkan Sanksi Kepada 3 Perusahaan Efek dan 8 Pihak Lain di Kasus Transaksi DSSA",
+      "url": "https://investasi.kontan.co.id/news/ojk-jatuhkan-sanksi-kepada-3-perusahaan-efek-dan-8-pihak-lain-di-kasus-transaksi-dssa",
+      "date": "2026-12-23"
+    },
+    {
+      "name": "Bareksa",
+      "title": "OJK Denda 3 Sekuritas Rp10,07 Miliar Terkait Saham DSSA",
+      "url": "https://www.bareksa.com/berita/saham/2026-12-23/ojk-denda-3-sekuritas-rp1007-miliar-terkait-saham-dssa",
+      "date": "2026-12-23"
+    },
+    {
+      "name": "OJK",
+      "title": "OJK Sanksi PT Supra Sekuritas Indonesia dan Pihak Terkait",
+      "url": "https://ojk.go.id/id/berita-dan-kegiatan/siaran-pers/Pages/OJK-Sanksi-PT-Supra-Sekuritas-Indonesia-dan-Pihak-Terkait.aspx",
+      "date": "2026-12-18"
+    }
+  ],
+  "seoTitle": "インドネシアOJK、証券3社と8人を処分",
+  "seoDescription": "インドネシアOJKがDSSA株取引を巡り証券3社と個人8人を処分。理由となった内部統制と資金洗浄対策の不備、企業への影響を解説。",
+  "tags": [
+    "インドネシア",
+    "OJK",
+    "DSSA",
+    "証券会社",
+    "内部統制",
+    "資金洗浄対策"
+  ],
+  "publishAt": "2026-12-25T01:20:00+09:00",
+  "language": "ja",
+  "articleType": "news",
+  "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/indonesia-ojk-fines-three-securities-firms-rp10-billion-dssa-trading-controls.png"
+}

@@ -1,0 +1,77 @@
+{
+  "slug": "vietnam-approves-36-urgent-power-grid-projects-2026-2030-north-24-projects",
+  "title": "ベトナム、緊急の送電網36事業を承認 総額約142兆8,400億ドン、24事業が北部",
+  "country": "ベトナム",
+  "category": "エネルギー・環境",
+  "lead": "ベトナム政府は12月24日、2026〜2030年に緊急で整備する送電網36事業のリストを承認した。概算の総額は約142兆8,400億ドン（約8,700億円）で、24事業が北部に集まる。2027年は乾季を中心に電力不足が警告されており、北部に工場を置く日系企業にも関わる決定である。",
+  "summaryHtml": "<ul><li>ファム・ザー・トゥック（Phạm Gia Túc）常務副首相が、首相決定として署名した。</li><li>16事業は国家送電公社（EVNNPT）が投資主体となる。北部の14事業も、電力グループ（EVN）とEVNNPTが建設を管理する。</li><li>残る6事業は中部と南部にあり、民間資金の活用も検討する。</li><li>商工省電力局のグエン・ドゥック・クオン（Nguyễn Đức Cường）局長は、2027年5〜8月の夕方のピークに不足の危険が集中すると説明した。</li></ul>",
+  "bodyHtml": "<h3>3つの区分で進め方を分ける</h3><p>総額約142兆8,400億ドンの36事業は、担い手によって3つに分かれる。EVNNPTが自ら投資する16事業は約50兆4,140億ドン（約3,080億円）で、内訳は北部10、中部2、南部4である。</p><p>北部の14事業は約66兆6,812億ドン（約4,070億円）と最も大きい。民間活用もありうる6事業は約25兆7,453億ドン（約1,570億円）で、中部1、南部5となっている。地域別の数は北部24事業、中部3事業、南部9事業で、重心が北部にあることが分かる。</p><p>資金面では、財務省が一部事業への国家予算の投入と、EVNとEVNNPTの資本の増額を検討する。中央銀行は、両社への融資が与信の上限を超える場合の扱いを関係機関と詰める。</p><h3>2027年の需給は綱渡り</h3><p>系統を運用するNSMOは、2027年の電力需要を3,839億〜4,077億kWhと5通りで見込む。2026年の約3,551億kWhに比べ8.1〜14.8%多い。</p><p>商工省電力局のグエン・ドゥック・クオン（Nguyễn Đức Cường）局長は、2027年8月に約1,000〜4,700メガワットが不足しうるとの見方を示した。EVNと北部電力総公社の幹部は、極端な天候では北部で2,200〜3,400メガワット足りなくなる恐れがあるとみる。ただし、これらは前提の異なる試算であり、不足が決まったわけではない。</p><h3>日系企業への影響と見通し</h3><p>北部には日系の製造業が多く、夕方のピーク時の節電要請や操業時間の調整に備える意味は大きいとみられる。自家発電や蓄電池、屋根置き太陽光の導入を検討する材料にもなる。</p><p>一方、今回の承認で2027年の乾季にすぐ間に合うとは限らない。同じ日の会合では、別の一覧にある重点送電43事業のうち完成は4、建設中は10で、29は未着工と報告された。副首相は、計画にある事業が着手されないか、予定通り運転を始められない場合は、省や市の人民委員長が責任を負うとした。用地の確保がどこまで早まるかが注目される。</p>",
+  "dataFigure": "36事業",
+  "dataLabel": "承認された緊急の送電網事業の数",
+  "dataSource": "ベトナム政府の決定、2026年12月24日",
+  "chart": {
+    "bars": [
+      {
+        "label": "北部",
+        "value": 24,
+        "display": "24事業"
+      },
+      {
+        "label": "中部",
+        "value": 3,
+        "display": "3事業"
+      },
+      {
+        "label": "南部",
+        "value": 9,
+        "display": "9事業"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "name": "Báo Chính phủ",
+      "title": "Phê duyệt Danh mục 36 công trình lưới điện cấp bách giai đoạn 2026-2030",
+      "url": "https://baochinhphu.vn/phe-duyet-danh-muc-36-cong-trinh-luoi-dien-cap-bach-giai-doan-2026-2030-102261224160015119.htm",
+      "date": "2026-12-24"
+    },
+    {
+      "name": "Tiền Phong",
+      "title": "Chính phủ phê duyệt 36 công trình lưới điện cấp bách, tổng vốn gần 143.000 tỷ đồng",
+      "url": "https://tienphong.vn/chinh-phu-phe-duyet-36-cong-trinh-luoi-dien-cap-bach-tong-von-gan-143000-ty-dong-post1906044.tpo",
+      "date": "2026-12-24"
+    },
+    {
+      "name": "VietnamPlus",
+      "title": "Phó Thủ tướng Phạm Gia Túc: Tháo gỡ khó khăn, đẩy nhanh tiến độ các dự án năng lượng trọng điểm",
+      "url": "https://www.vietnamplus.vn/pho-thu-tuong-pham-gia-tuc-thao-go-kho-khan-day-nhanh-tien-do-cac-du-an-nang-luong-trong-diem-post1156617.vnp",
+      "date": "2026-12-24"
+    },
+    {
+      "name": "Tiền Phong",
+      "title": "Cảnh báo thiếu điện năm 2027, Bộ trưởng Công Thương giao nhiệm vụ cấp bách",
+      "url": "https://tienphong.vn/canh-bao-thieu-dien-nam-2027-bo-truong-cong-thuong-giao-nhiem-vu-cap-bach-post1906023.tpo",
+      "date": "2026-12-24"
+    },
+    {
+      "name": "Nhân Dân",
+      "title": "5 kịch bản về nhu cầu điện năm 2027",
+      "url": "https://nhandan.vn/5-kich-ban-ve-nhu-cau-dien-nam-2027-post1013047.html",
+      "date": "2026-12-24"
+    }
+  ],
+  "seoTitle": "ベトナム、緊急の送電網36事業を承認",
+  "seoDescription": "ベトナム政府が2026〜2030年の緊急送電網36事業を承認した。24事業が北部に集まる。2027年の電力需給の見通しと、北部の日系製造業への影響を解説。",
+  "tags": [
+    "ベトナム",
+    "EVN",
+    "EVNNPT",
+    "送電網",
+    "電力不足",
+    "ファム・ザー・トゥック"
+  ],
+  "publishAt": "2026-12-25T00:30:00+09:00",
+  "language": "ja",
+  "articleType": "news",
+  "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/vietnam-approves-36-urgent-power-grid-projects-2026-2030-north-24-projects.png"
+}

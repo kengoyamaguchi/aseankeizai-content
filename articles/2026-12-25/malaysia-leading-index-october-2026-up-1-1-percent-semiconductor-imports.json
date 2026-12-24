@@ -1,0 +1,57 @@
+{
+  "slug": "malaysia-leading-index-october-2026-up-1-1-percent-semiconductor-imports",
+  "title": "マレーシアの10月景気先行指数、前年比1.1%上昇 半導体の実質輸入は16.6%増",
+  "country": "マレーシア",
+  "category": "経済",
+  "lead": "マレーシア統計局（DOSM）は12月24日、10月の景気先行指数が116.6となり、前年同月より1.1%上がったと発表した。上昇は続いたが、伸びは9月分の発表時の2.2%を下回った。半導体の輸入が全体を支えており、景気の拡大が特定の産業に頼る姿も見える。",
+  "summaryHtml": "<ul><li>先行指数は前月比では0.2%上昇した。</li><li>半導体の実質輸入は前年同月より16.6%増え、最も大きな押し上げ要因となった。</li><li>貴金属などの非鉄の輸入は振るわず、伸びの一部を打ち消した。</li><li>足元の景気を示す一致指数は132.9で、前年同月比2.4%上がった。</li></ul>",
+  "bodyHtml": "<h3>拡大は続くが、勢いは弱まる</h3><p>10月の先行指数は116.6で、前年同月比1.1%の上昇だった。9月分の発表時は2.2%の上昇だった。ただし9月の指数はその後改定されたとみられ、単純には比べられない。先行指数は、数カ月先の景気の方向をつかむための指標である。統計局は、今後数カ月も経済の拡大が続くとみている。理由には、技術や半導体製品への世界的な需要、国内需要の伸び、戦略分野への投資を挙げた。</p><p>もっとも、前年比の伸びは9月より小さくなった。9月は貴金属などの非鉄の実質輸入が44.1%増え、指数を大きく押し上げていた。10月はこの項目が重荷に回った。振れの大きい品目の反動が、鈍化の一因とみられる。</p><h3>足元の生産は底堅い</h3><p>一致指数は前年比2.4%の上昇で、9月の2.5%とほぼ同じ勢いを保った。鉱工業生産指数は6.2%上がり、最も大きく貢献した。前月比では、小売数量指数の0.2%上昇が支えとなった。</p><p>つまり、現在の生産は堅調だが、先行きを示す数字は慎重になっている。前月比で先行指数を支えたのは、住宅の建築許可の戸数の0.8%増だった。建設の需要が下支えに加わるかも見どころとなる。</p><h3>日系企業への影響と見通し</h3><p>半導体の実質輸入が増えていることは、国内の組み立てや検査の工程に部材が入り続けていることを示すとみられる。電子部品や製造装置、工場向けの物流を手がける企業には前向きな材料である。</p><p>一方で、非鉄や内需向けの事業では、同じ強さを前提にしにくい。先行指数は1カ月の動きで判断せず、数カ月の方向を見るのが基本である。次の11月分で前年比の伸びがさらに縮むかどうかが、2027年前半の受注や在庫の計画を考える手がかりになる。</p>",
+  "dataFigure": "1.1%",
+  "dataLabel": "10月の景気先行指数の前年同月比",
+  "dataSource": "マレーシア統計局、2026年12月24日",
+  "sources": [
+    {
+      "name": "DOSM",
+      "title": "Malaysian Economic Indicators: Leading, Coincident & Lagging Indexes（October 2026）",
+      "url": "https://www.dosm.gov.my/portal-main/release-content/malaysian-economic-indicators-leading-coincident--lagging-indexes-oct2026",
+      "date": "2026-12-24"
+    },
+    {
+      "name": "The Star（Bernama配信）",
+      "title": "Malaysia's leading index rises 1.1% in October",
+      "url": "https://www.thestar.com.my/business/business-news/2026/12/24/malaysias-leading-index-rises-11-in-october",
+      "date": "2026-12-24"
+    },
+    {
+      "name": "DagangNews",
+      "title": "Indeks Pelopor Malaysia meningkat 1.1% pada Oktober 2026, isyarat ekonomi terus berkembang - DOSM",
+      "url": "https://www.dagangnews.com/article/terkini/indeks-pelopor-malaysia-meningkat-11-pada-oktober-2026-isyarat-ekonomi-terus-berkembang-dosm-79886",
+      "date": "2026-12-24"
+    },
+    {
+      "name": "Utusan Malaysia",
+      "title": "Indeks Pelopor meningkat 1.1 peratus pada Oktober",
+      "url": "https://www.utusan.com.my/ekonomi/2026/12/indeks-pelopor-meningkat-1-1-peratus-pada-oktober/",
+      "date": "2026-12-24"
+    },
+    {
+      "name": "DOSM",
+      "title": "Malaysian Economic Indicators: Leading, Coincident & Lagging Indexes（September 2026）",
+      "url": "https://www.dosm.gov.my/portal-main/release-content/malaysian-economic-indicators-leading-coincident--lagging-indexes-sep2026",
+      "date": "2026-11-25"
+    }
+  ],
+  "seoTitle": "マレーシア10月の景気先行指数、1.1%上昇",
+  "seoDescription": "マレーシアの10月の景気先行指数は前年比1.1%上昇。9月から伸びが鈍った理由と、半導体輸入が支える景気の見方を解説。",
+  "tags": [
+    "マレーシア",
+    "景気先行指数",
+    "マレーシア統計局",
+    "半導体",
+    "鉱工業生産"
+  ],
+  "publishAt": "2026-12-25T01:50:00+09:00",
+  "language": "ja",
+  "articleType": "news",
+  "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/malaysia-leading-index-october-2026-up-1-1-percent-semiconductor-imports.png"
+}

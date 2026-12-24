@@ -1,0 +1,1 @@
+module.exports = (L, a) => { const { C } = L; return { body: L.floor(530) + L.bank(250, 530, 1.15) + L.rack(520, 530, 1) + L.rack(630, 530, 1) + L.brain(850, 230, 1.0) + L.magnifier(850, 430, 0.9) + L.flag('th', 1060, 290, 1, 240) }; };

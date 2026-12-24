@@ -1,0 +1,46 @@
+{
+  "slug": "philippines-eo-132-suspends-lpg-kerosene-excise-tax-third-time-2026",
+  "title": "フィリピン、LPGと灯油の物品税を今年3度目の停止 大統領令132号、最長3カ月",
+  "country": "フィリピン",
+  "category": "エネルギー・環境",
+  "lead": "フィリピンのマルコス大統領は、LPG（液化石油ガス）と灯油にかかる物品税を全面的に停止する大統領令132号を出した。12月23日付で、停止は今年3度目となる。期間は最長3カ月である。家庭や飲食店の燃料費を抑える措置だが、原油価格が下がれば課税は自動的に戻る。",
+  "summaryHtml": "<ul><li>LPGは1キロ当たり3.3ペソ（約8円）、灯油は1リットル当たり5.60ペソ（約14円）の値下げが見込まれる。</li><li>ガソリンと軽油は対象外で、課税が続く。</li><li>石油化学の原料や動力用のLPG、航空燃料用の灯油も対象に含まれない。</li><li>根拠は、ドバイ原油の1カ月平均が1バレル80ドル（約1万2,900円）以上のときに停止や減税を認める共和国法12316号である。</li></ul>",
+  "bodyHtml": "<h3>原油高が続き、期限切れの直前に再停止</h3><p>今回の大統領令132号で、停止は今年3度目となる。フェルディナンド・マルコス（Ferdinand R. Marcos Jr.）政権は、4月に初めて両製品の課税を止めた。中東の紛争で原油が上がったためである。7月8日に課税を戻したが、9月に大統領令125号で再び停止した。今回は、その期限が切れる直前の命令となる。</p><p>エネルギー省が12月9日に認定したドバイ原油の30日平均は、1バレル87.44ドル（約1万4,100円）だった。9月の停止の判断に使われた平均は99ドル台で、当時よりは下がっている。それでも法律が定める80ドルの基準を上回った。</p><h3>課税が戻る条件</h3><p>課税が復活するのは、次のうち早い方である。エネルギー省が1カ月平均の80ドル割れを認定してから1週間後か、発効から3カ月後である。最長で2027年3月まで続く可能性がある。</p><p>税の停止が店頭価格に確実に届くよう、石油会社には費用の内訳を毎月出すことが求められる。政府の開発予算調整委員会（DBCC）もエネルギー省と実施状況を点検し、議会の両院に報告する。</p><h3>日系企業への影響と見通し</h3><p>恩恵が及びやすいのは、調理にLPGを使う飲食店や食品の小売り、従業員の家計とみられる。対象から外れる用途もあるため、工場などで使う場合は仕入れ先に扱いを確かめたい。</p><p>物流費に響く軽油は対象外で、配送コストを直接下げる効果は期待しにくい。予算を組む際は、1〜3月の途中で課税が戻る場合も織り込んでおくのが現実的である。原油の平均が80ドルに近づくかどうかが、当面の目安になる。</p>",
+  "dataFigure": "3度目",
+  "dataLabel": "2026年のLPG・灯油の物品税停止",
+  "dataSource": "大統領令132号、2026年12月23日付",
+  "sources": [
+    {
+      "name": "Philstar.com",
+      "title": "Marcos suspends LPG, kerosene excise taxes for 3rd time in 2026",
+      "url": "https://www.philstar.com/business/2026/12/24/2578916/marcos-suspends-lpg-kerosene-excise-taxes-3rd-time-2026",
+      "date": "2026-12-24"
+    },
+    {
+      "name": "Inquirer.net",
+      "title": "Marcos suspends LPG, kerosene excise taxes for 3rd time",
+      "url": "https://newsinfo.inquirer.net/2362796/marcos-suspends-lpg-kerosene-excise-taxes-for-3rd-time",
+      "date": "2026-12-24"
+    },
+    {
+      "name": "GMA News",
+      "title": "Marcos temporarily halts excise taxes on LPG, kerosene",
+      "url": "https://www.gmanetwork.com/news/money/economy/1013584/marcos-temporarily-halts-excise-taxes-on-lpg-kerosene/story/",
+      "date": "2026-12-24"
+    }
+  ],
+  "seoTitle": "フィリピン、LPGと灯油の物品税を停止",
+  "seoDescription": "フィリピンが大統領令132号でLPGと灯油の物品税を今年3度目の停止。期間は最長3カ月。課税が戻る条件と、飲食業や物流への影響を解説。",
+  "tags": [
+    "フィリピン",
+    "LPG",
+    "灯油",
+    "物品税",
+    "大統領令132号",
+    "マルコス大統領"
+  ],
+  "publishAt": "2026-12-25T00:40:00+09:00",
+  "language": "ja",
+  "articleType": "news",
+  "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/philippines-eo-132-suspends-lpg-kerosene-excise-tax-third-time-2026.png"
+}
