@@ -1,0 +1,66 @@
+{
+  "slug": "philippines-budget-deficit-november-2026-p198-billion-up-25-68-percent",
+  "title": "フィリピンの11月財政赤字、25.68%増の1,980億ペソ 1〜11月で通年計画の約9割に",
+  "country": "フィリピン",
+  "category": "経済",
+  "lead": "フィリピン財務局が12月23日に公表した11月の財政収支は、1,980億ペソ（約5,010億円）の赤字だった。赤字は前年同月より25.68%増えた。歳出の伸びが歳入を上回ったためで、1〜11月の累計は通年計画の89.67%に達した。年末の支出しだいで、計画の範囲に収まるかが焦点になる。",
+  "summaryHtml": "<ul><li>11月の歳出は14.84%増の5,722億ペソ（約1兆4,500億円）だった。</li><li>歳入は9.82%増の3,742億ペソ（約9,470億円）にとどまった。</li><li>1〜11月の赤字は17.71%増の1兆4,875億ペソ（約3兆7,600億円）である。</li><li>10月は137億4,000万ペソ（約350億円）の黒字で、1カ月で赤字に戻った。</li></ul>",
+  "bodyHtml": "<h3>地方への移転と公共事業が歳出を押し上げ</h3><p>11月の赤字は1,980億ペソで、前年同月の1,576億ペソ（約3,990億円）から25.68%増えた。財務局は歳出が増えた理由として、地方政府への税の分配金や支援基金の支払いを挙げた。公共事業道路省の設備への支出と、国家かんがい庁への補助金も加わった。</p><p>利払いは745億ペソ（約1,880億円）で、前年同月より3.59%減った。利払いを除いた歳出は18.22%増えており、11月の赤字の拡大は借金の費用よりも政策への支出が主因といえる。ただし1〜11月の累計では、利払いは14.56%増えて9,170億ペソ（約2兆3,200億円）になった。</p><h3>税収も伸びたが追いつかず</h3><p>歳入の側も弱かったわけではない。内国歳入庁の徴収は7.38%増の2,730億ペソ（約6,910億円）、関税局は13.15%増の847億ペソ（約2,140億円）だった。関税局の増収について財務局は、輸入の量はわずかな伸びだったが、輸入品の評価額が上がったためと説明した。</p><p>通年の赤字の計画は1兆6,600億ペソ（約4兆2,000億円）である。11月までの累計は計画の89.67%にあたり、残りは約1,725億ペソ（約4,360億円）である。12月の赤字が11月と同じ規模になれば、計画を超える計算になる。</p><h3>日系企業が見ておきたい点</h3><p>リサール商業銀行（RCBC）のチーフエコノミスト、マイケル・リカフォート（Michael Ricafort）氏は、債務の返済などで赤字は年末にかけて広がりやすいと指摘した。物価と金利の上昇が歳出を増やす要因になるともみている。</p><p>11月は公共事業道路省の設備への支出が歳出を押し上げた。こうした支出が続けば、公共事業に関わる日系の建設会社や資材メーカーには、受注の面で追い風になりうる。半面、赤字が計画を超えれば、2027年の予算の執行が慎重になったり、徴税が強まったりする可能性もある。輸入品の評価額が関税の増収につながっている点は、通関の実務でも注意が要る。12月分の統計で通年の着地が確かめられる。</p>",
+  "dataFigure": "1,980億ペソ",
+  "dataLabel": "2026年11月の財政赤字",
+  "dataSource": "フィリピン財務局、2026年12月23日",
+  "chart": {
+    "bars": [
+      {
+        "label": "25年11月",
+        "value": 1576,
+        "display": "1,576億"
+      },
+      {
+        "label": "26年11月",
+        "value": 1980,
+        "display": "1,980億"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "name": "Daily Tribune",
+      "title": "Budget deficit widens 25.7% to P198B in November",
+      "url": "https://tribune.net.ph/2026/12/23/budget-deficit-widens-reaches-p198b-in-november",
+      "date": "2026-12-23"
+    },
+    {
+      "name": "Philippine Star",
+      "title": "Budget deficit widens to P198 billion",
+      "url": "https://www.philstar.com/business/2026/12/24/2578733/budget-deficit-widens-p198-billion",
+      "date": "2026-12-24"
+    },
+    {
+      "name": "BusinessMirror",
+      "title": "November budget gap grows 25.68%; ₱1.49T for 11 mos",
+      "url": "https://businessmirror.com.ph/2026/12/24/november-budget-gap-grows-25-68-%E2%82%B11-49t-for-11-mos/",
+      "date": "2026-12-24"
+    },
+    {
+      "name": "GMA News",
+      "title": "PH gov’t budget deficit widens 25.68% to P198B in November 2026",
+      "url": "https://www.gmanetwork.com/news/money/economy/1013602/ph-gov-t-budget-deficit-widens-25-68-to-p198b-in-november-2026/story/",
+      "date": "2026-12-24"
+    }
+  ],
+  "seoTitle": "フィリピン11月財政赤字、25.68%増",
+  "seoDescription": "フィリピンの2026年11月の財政赤字は1,980億ペソ。歳出と歳入の内訳、通年計画との差、日系企業が見ておきたい点を解説。",
+  "tags": [
+    "フィリピン",
+    "財政赤字",
+    "フィリピン財務局",
+    "歳出",
+    "税収",
+    "RCBC"
+  ],
+  "publishAt": "2026-12-25T09:10:00+09:00",
+  "language": "ja",
+  "articleType": "news",
+  "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/philippines-budget-deficit-november-2026-p198-billion-up-25-68-percent.png"
+}

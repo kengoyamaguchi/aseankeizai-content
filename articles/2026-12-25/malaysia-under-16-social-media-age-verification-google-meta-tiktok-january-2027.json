@@ -1,0 +1,47 @@
+{
+  "slug": "malaysia-under-16-social-media-age-verification-google-meta-tiktok-january-2027",
+  "title": "マレーシア、SNSの年齢確認を2027年1月に開始 グーグルなど3社が16歳未満を制限",
+  "country": "マレーシア",
+  "category": "IT・スタートアップ",
+  "lead": "マレーシア通信省と通信・マルチメディア委員会（MCMC）、グーグル、メタ、TikTokは12月24日、16歳未満の口座保有を制限する年齢確認を2027年1月1日から始めると共同で発表した。3月31日までに段階的に終える。既存の口座も調べるため、SNSを販売促進に使う企業にも影響が及びうる。",
+  "summaryHtml": "<ul><li>対象はYouTube、Facebook、Instagram、TikTokの4サービスである。</li><li>16歳未満か16歳に近いとみられる利用者に、年齢の確認を求める。</li><li>確認の結果、16歳未満と分かった口座は停止や無効化の対象になる。</li><li>口座が要らない公開の動画や投稿は、サービス側が認める範囲で見ることができる。</li></ul>",
+  "bodyHtml": "<h3>6月に始まった規則を実行に移す</h3><p>根拠は、2025年オンライン安全法（Online Safety Act 2025）に基づく児童保護規範である。口座を持てる年齢を16歳以上とする規則は、2026年6月1日に発効した。MCMCは当時、事業者が仕組みを整えるための猶予期間を設けると説明していた。今回の発表は、大手3社について実施の日程を示したものになる。</p><p>6月時点の報道によると、規則は国内の利用者が800万人以上の免許事業者に適用される。守らない事業者には最大1,000万リンギ（約3億9,000万円）の罰金がありうる。</p><h3>一律の禁止ではない</h3><p>制限されるのは個人の口座を開くことと持ち続けることであり、子どもの閲覧をすべて禁じるものではない。ただし、口座が必要な機能は使えなくなる場合がある。</p><p>個人情報の扱いも論点になる。共同声明は、確認には必要な情報だけを使い、個人データを守る措置をとるとした。具体的な手順は各社が公式ページで案内し、MCMCは各社との定期的な協議を通じて実施の状況を監視する。</p><h3>企業の販売促進への影響</h3><p>現地でSNSを使う日系企業は、若い利用者の数や広告の届き方が1〜3月に変わる可能性を見込んでおきたい。口座の整理が進めば、フォロワーの数が減ることも考えられる。10代向けの商品やサービスでは、保護者に向けた発信や店頭での告知を組み合わせる必要が高まるとみられる。</p><p>駐在員の家庭では、子どもの口座が確認の対象になりうる。誤って16歳未満と判定された場合の対応は、今回開いた報道では確かめられなかった。各社の案内と、3月末までの運用の実態が注目される。</p>",
+  "dataFigure": "16歳",
+  "dataLabel": "SNSの口座を持てる最低年齢",
+  "dataSource": "マレーシア通信省など5者の共同声明、2026年12月24日",
+  "sources": [
+    {
+      "name": "Malay Mail",
+      "title": "Malaysia to roll out multi-layered age verification for under-16s on Meta, Google, TikTok platforms from Jan 1, 2027",
+      "url": "https://www.malaymail.com/news/malaysia/2026/12/24/malaysia-to-roll-out-multi-layered-age-verification-for-under-16s-on-meta-google-tiktok-platforms-from-jan-1-2027/248302",
+      "date": "2026-12-24"
+    },
+    {
+      "name": "Free Malaysia Today",
+      "title": "Google, Meta, TikTok laksana pengesahan umur berbilang lapisan mulai 1 Jan",
+      "url": "https://www.freemalaysiatoday.com/category/bahasa/tempatan/2026/12/24/google-meta-tiktok-laksana-pengesahan-umur-berbilang-lapisan-mulai-1-jan",
+      "date": "2026-12-24"
+    },
+    {
+      "name": "Malay Mail",
+      "title": "Malaysia’s under-16 social media rule starts today: What parents need to know",
+      "url": "https://www.malaymail.com/news/malaysia/2026/06/01/malaysias-under-16-social-media-rule-starts-today-what-parents-need-to-know/221674",
+      "date": "2026-06-01"
+    }
+  ],
+  "seoTitle": "マレーシア、SNS年齢確認を27年1月開始",
+  "seoDescription": "マレーシアでグーグル、メタ、TikTokが2027年1月から年齢確認を導入。16歳未満の口座制限の中身と、企業の販売促進への影響を解説。",
+  "tags": [
+    "マレーシア",
+    "MCMC",
+    "グーグル",
+    "メタ",
+    "TikTok",
+    "オンライン安全法",
+    "SNS規制"
+  ],
+  "publishAt": "2026-12-25T08:50:00+09:00",
+  "language": "ja",
+  "articleType": "news",
+  "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/malaysia-under-16-social-media-age-verification-google-meta-tiktok-january-2027.png"
+}

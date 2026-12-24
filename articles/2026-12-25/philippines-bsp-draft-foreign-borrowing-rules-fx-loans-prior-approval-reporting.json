@@ -1,0 +1,60 @@
+{
+  "slug": "philippines-bsp-draft-foreign-borrowing-rules-fx-loans-prior-approval-reporting",
+  "title": "フィリピン中銀、外貨借り入れの事前承認を一部不要に 規則の改正案で報告義務は強化",
+  "country": "フィリピン",
+  "category": "金融・市場",
+  "lead": "フィリピン中央銀行（BSP）は、対外借り入れと外国為替の規則を見直す通達の草案を示した。一部の借り入れで事前の承認をなくす一方、借り手と銀行には報告や記録の保存を求める。現地の銀行や親会社から外貨を借りる企業にとって、手続きの期限と書類が変わる可能性がある。",
+  "summaryHtml": "<ul><li>草案は外国為替取引規則（FXマニュアル）を改める内容である。</li><li>公的部門が国内で営業する銀行から外貨を借りる場合、事前承認に代えて金融委員会の意見を得る形にする。</li><li>政府保証が付く民間の借り入れは事前承認が残り、登録の期限は融資の実行日から6カ月以内が1カ月以内に縮まる。</li><li>施行の時期は、今回開いた報道では示されていない。</li></ul>",
+  "bodyHtml": "<h3>承認を減らし、情報を早く集める</h3><p>マニラ・タイムズによると、草案は当局の承認に頼る取引を減らし、同時に中銀が対外借り入れの情報をより早くつかめるようにするものである。公的部門の対外借り入れは、金融委員会の事前承認が原則として残る。国内で営業する銀行からの外貨の融資が例外となり、貸した銀行が中銀に報告する。</p><p>銀行や準銀行業務を営む金融機関などは、政府保証の付かない一定の対外借り入れで、事前承認と登録の両方を免除される。こちらも報告の義務は続く。</p><h3>民間企業は1カ月の期限に注意</h3><p>インクワイラー紙によると、政府保証の付かない民間の新しい借り入れは、契約書の署名から1カ月以内に中銀へ通知する。既存の借り入れの条件を変えたときも、同じ期限で報告する。中長期の借り入れを予定より1カ月を超えて早く返す場合は、返済用の外貨を買う予定日の1カ月以上前に知らせる必要がある。</p><p>マニラ・タイムズは、銀行などから決済用の外貨を買う際、規則に別の定めがない限り、金額にかかわらず申請書が要るとも伝えた。中長期の対外借り入れを計画する居住者は、中銀のオンラインの仕組みで借入計画を出すことになる。</p><h3>日系の現地法人への影響</h3><p>日系の現地法人には、日本の親会社やグループの金融会社から外貨を借りる例がある。草案のまま決まれば、借り入れの契約、条件の変更、早期の返済のそれぞれで、日付の管理がこれまで以上に大切になるとみられる。返済用の外貨をフィリピンの銀行から買う企業は、書類の準備も早めたい。</p><p>対外債務は増えており、9月末の残高は1,578.1億ドル（約25兆5,000億円）で過去最高だった。今回の草案との関係は、開いた報道では示されていない。草案は業界の意見を聞く段階で、内容が変わる可能性がある。施行の日と、すでにある借り入れの扱いが次の焦点になる。</p>",
+  "dataFigure": "1カ月",
+  "dataLabel": "政府保証付き民間借り入れの登録期限の案（現行は6カ月）",
+  "dataSource": "マニラ・タイムズ、2026年12月25日",
+  "chart": {
+    "bars": [
+      {
+        "label": "現行",
+        "value": 6,
+        "display": "6カ月"
+      },
+      {
+        "label": "草案",
+        "value": 1,
+        "display": "1カ月"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "name": "The Manila Times",
+      "title": "BSP looking to relax foreign borrowing rules",
+      "url": "https://www.manilatimes.net/2026/12/25/business/top-business/bsp-looking-to-relax-foreign-borrowing-rules/2497254",
+      "date": "2026-12-25"
+    },
+    {
+      "name": "Philippine Daily Inquirer",
+      "title": "BSP to simplify foreign exchange, borrowing rules",
+      "url": "https://business.inquirer.net/627869/bsp-to-simplify-foreign-exchange-borrowing-rules",
+      "date": "2026-12-25"
+    },
+    {
+      "name": "BusinessMirror",
+      "title": "External borrowings hit new record of $157.81B in September",
+      "url": "https://businessmirror.com.ph/2026/12/14/external-borrowings-hit-new-record-of-157-81b-in-september/",
+      "date": "2026-12-14"
+    }
+  ],
+  "seoTitle": "フィリピン中銀、外貨借り入れ規則を見直しへ",
+  "seoDescription": "フィリピン中銀が対外借り入れ規則の改正案を公表。事前承認が不要になる範囲と、通知・登録の期限、日系現地法人への影響を解説。",
+  "tags": [
+    "フィリピン",
+    "フィリピン中央銀行",
+    "BSP",
+    "外貨借り入れ",
+    "外国為替規則",
+    "対外債務"
+  ],
+  "publishAt": "2026-12-25T09:50:00+09:00",
+  "language": "ja",
+  "articleType": "news",
+  "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/philippines-bsp-draft-foreign-borrowing-rules-fx-loans-prior-approval-reporting.png"
+}

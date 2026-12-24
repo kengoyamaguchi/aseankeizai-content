@@ -1,0 +1,60 @@
+{
+  "slug": "indonesia-pln-95mw-renewable-ppa-eight-grid-contracts-ulubelu-lahendong-wado",
+  "title": "インドネシアPLN、地熱と水力95MWの買電契約に署名 地熱はほぼ10年ぶり、送電網も8契約",
+  "country": "インドネシア",
+  "category": "エネルギー・環境",
+  "lead": "インドネシア国有電力PLNは12月24日、再生可能エネルギーの買電契約3件と、送電線・変電所の建設契約8件を結んだと発表した。電源は地熱と水力の計95MWである。独立発電事業者との地熱の買電契約はほぼ10年ぶりとなる。送電網の整備には、工業団地や製錬所への電力の供給を支える狙いもある。",
+  "summaryHtml": "<ul><li>地熱はランプン州ウルブルの30MWと、北スラウェシ州ラヘンドンの15MWである。</li><li>水力は西ジャワ州スメダン県のワドで、出力は50MWになる。</li><li>送電線を約120.8回線キロメートル、変電所の容量を1,060MVA増やす。</li><li>地熱の2件は2028年12月の商業運転を目指す。</li></ul>",
+  "bodyHtml": "<h3>使い残しの熱で発電を上積み</h3><p>地熱の2件は、国営石油プルタミナの子会社プルタミナ・ジオサーマル・エナジー（PGE）と、PLNの子会社PLNインドネシア・パワーが組んで進める。すでに動いている地熱発電所から出る熱水の余熱を使う「バイナリー方式」を採る。新しい鉱区を一から探すのではなく、生産中の地域で出力を増やす手法である。</p><p>完成すると、地熱の発電容量はウルブルで220MWから250MWに、ラヘンドンで120MWから135MWに増える。コンタン紙によると、ウルブルの新設分は年間約236.52GWhを発電する見込みである。水力の50MWを合わせ、買電契約の3件は計95MWになる。</p><p>PLNの担当幹部ニコ・サムエル・サロインソン（Nico Samuel Saroinsong）氏は、独立発電事業者との地熱の契約はほぼ10年ぶりだと説明した。ワドも、ジャワ島の独立発電事業者による水力の買電契約として、2014年のジャティグデ（110MW）以来となる。</p><h3>送電網は工業団地と製錬所を意識</h3><p>8件の建設契約は、スマトラ、ジャワ、スラウェシの3島にまたがる。工期は5件が540日、3件が720日である。PLNは、東ジャワ州グレシックの工業団地JIIPEで見込まれる170MVAの需要への接続や、スラウェシの製錬所の候補への供給の強化につながるとしている。</p><p>PLNは12月11日にも、送電線2,068回線キロメートルなどの7契約を結んだ。10年間で発電69.5GW、送電線4万8,000回線キロメートルの追加が必要だとしており、契約を続けて積み上げている。</p><h3>日系企業への影響と見通し</h3><p>日系の製造業にとっては、工業団地の電力の安定と、再生可能エネルギーの比率が関心事になる。PLNは、ウルブルの増設でスマトラの系統の再エネ比率が36.11%に、ラヘンドンの増設でスラウェシが36.27%になると見込む。ジャワ・マドゥラ・バリの系統は、ワドの水力により、設備容量に占める再エネの比率が2032年に19.43%に高まるとしている。</p><p>地熱の協力はさらに広がる余地がある。PLNとプルタミナの協力は最大1,130MWの開発につながる可能性があり、投資額は54億ドル（約8,700億円）と見積もられている。今回の45MWはその一部にすぎない。地熱の設備や技術を持つ日本企業にとっても、今後の案件の進み方が注目される。</p>",
+  "dataFigure": "95MW",
+  "dataLabel": "買電契約を結んだ再エネ3件の合計出力",
+  "dataSource": "PLNの発表（リプタン6）、2026年12月24日",
+  "chart": {
+    "bars": [
+      {
+        "label": "ワド",
+        "value": 50,
+        "display": "50MW"
+      },
+      {
+        "label": "ウルブル",
+        "value": 30,
+        "display": "30MW"
+      },
+      {
+        "label": "ラヘンドン",
+        "value": 15,
+        "display": "15MW"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "name": "Liputan6",
+      "title": "Teken 11 Kontrak, PLN Bangun Pembangkit Energi Terbarukan hingga Jaringan Kelistrikan",
+      "url": "https://www.liputan6.com/bisnis/read/8359714/teken-11-kontrak-pln-bangun-pembangkit-energi-terbarukan-hingga-jaringan-kelistrikan",
+      "date": "2026-12-24"
+    },
+    {
+      "name": "Kontan",
+      "title": "PLN dan Pertamina Garap Pembangkit Panas Bumi 45 MW, Target Operasi Desember 2028",
+      "url": "https://industri.kontan.co.id/news/pln-dan-pertamina-garap-pembangkit-panas-bumi-45-mw-target-operasi-desember-2028",
+      "date": "2026-12-24"
+    }
+  ],
+  "seoTitle": "PLN、地熱・水力95MWの買電契約に署名",
+  "seoDescription": "インドネシアPLNが地熱と水力計95MWの買電契約と送電網8契約に署名。地熱はほぼ10年ぶり。工業団地の電力供給や日系企業への影響を解説。",
+  "tags": [
+    "インドネシア",
+    "PLN",
+    "地熱発電",
+    "プルタミナ・ジオサーマル・エナジー",
+    "水力発電",
+    "送電網",
+    "JIIPE"
+  ],
+  "publishAt": "2026-12-25T09:20:00+09:00",
+  "language": "ja",
+  "articleType": "news",
+  "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/indonesia-pln-95mw-renewable-ppa-eight-grid-contracts-ulubelu-lahendong-wado.png"
+}

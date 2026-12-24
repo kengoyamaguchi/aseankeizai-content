@@ -1,0 +1,67 @@
+{
+  "slug": "vietnam-fuel-vat-10-percent-return-january-2027-finance-ministry-draft",
+  "title": "ベトナム財務省、石油製品のVAT10%を2027年初めに復活させる案 ガソリンは1,900ドン上昇か",
+  "country": "ベトナム",
+  "category": "政治・政策",
+  "lead": "ベトナム財務省は、石油製品と航空燃料への付加価値税（VAT）10%を2027年初めから再び課す政府決議の草案をまとめ、意見を集めている。免除の措置は12月31日に切れる。財務省の試算ではガソリンが1リットル約1,900ドン（約12円）上がり、物流費や移動の費用に響く可能性がある。",
+  "summaryHtml": "<ul><li>財務省が推す案では、輸入関税0%と環境保護税0ドンを2027年3月31日まで延ばす。</li><li>VATの復活で、軽油は1リットル約2,400ドン（約15円）上がると試算する。</li><li>物価への影響は、消費者物価指数（CPI）を約0.25%押し上げる程度とみている。</li><li>ガソリンの環境保護税も戻す第2案では、ガソリンの上昇は約3,000ドン（約18円）になる。</li></ul>",
+  "bodyHtml": "<h3>9カ月続いた免除の終わり</h3><p>石油製品と航空燃料は、2026年3月27日から12月31日までVATの対象から外れている。中東の紛争で上がった国内価格を抑えるための措置である。現地紙トゥオイチェーによると、延長の手続きが間に合わなければ、輸入関税と環境保護税も2027年1月1日から通常の税率に戻り、小売価格が急に上がるおそれがある。</p><p>財務省は2つの案を示した。第1案はVATだけを戻し、輸入関税と環境保護税の優遇を3月末まで続ける。ガソリンの上昇は1リットル約1,900ドンと見込む。第2案はこれに加え、ガソリンの環境保護税を1リットル1,000ドン（約6円）に戻す。財務省はテト（旧正月）前の値上がりを抑えるため、第1案を選ぶよう政府に求めている。</p><h3>精製会社の資金繰りも理由に</h3><p>VATを戻す理由は税収だけではない。販売時のVATが無いと、国内の精製会社は仕入れで払ったVATを差し引けず、資金が滞る。財務省は、ベトナム石油精製化学総公社（BSR）などがこの負担を解消できると説明する。</p><p>財政への影響は、支援策を始める前の税率を当てはめた場合との比較で示された。第1案の減収は2027年1〜3月期で約12兆ドン（約730億円）とされる。第2案は約9兆9,000億ドン（約600億円）である。いずれも優遇を続ける分を含む案全体の数字で、VATの復活による減収ではない。</p><h3>日系企業は仕入れVATの扱いを確認</h3><p>VnExpressによると、事業用に燃料を買う企業は、規定に沿って仕入れVATを控除できる。控除の対象となる企業では実質の負担増は小さくなりうる。ただし、支払いから控除までの資金の負担や、運送会社からの値上げの要請は別に見込んでおく必要があるとみられる。</p><p>足元では燃料価格そのものも動いている。12月24日の改定で、ガソリン（E10 RON95-III）は590ドン高い1リットル1万8,630ドン（約114円）、軽油は170ドン高い2万2,350ドン（約136円）になった。</p><p>草案はまだ決定ではない。ガソリンの特別消費税は3月末まで0%が続き、4月1日からは法律の税率に戻る予定である。年末の政府の決定に加え、4月に税の負担がもう一段変わる可能性にも注意が要る。</p>",
+  "dataFigure": "10%",
+  "dataLabel": "2027年初めから復活する案が出た石油製品のVAT税率",
+  "dataSource": "VnExpress、2026年12月23日",
+  "chart": {
+    "bars": [
+      {
+        "label": "第1案",
+        "value": 1900,
+        "display": "1,900ドン"
+      },
+      {
+        "label": "第2案",
+        "value": 3000,
+        "display": "3,000ドン"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "name": "VnExpress",
+      "title": "Đề xuất thu lại thuế VAT 10% với xăng dầu từ đầu 2027",
+      "url": "https://vnexpress.net/de-xuat-thu-lai-thue-vat-10-voi-xang-dau-tu-dau-2027-5159291.html",
+      "date": "2026-12-23"
+    },
+    {
+      "name": "Dân trí",
+      "title": "Bộ Tài chính đề xuất thu lại thuế VAT 10%, giá xăng, dầu sẽ tăng bao nhiêu?",
+      "url": "https://dantri.com.vn/kinh-doanh/bo-tai-chinh-de-xuat-thu-lai-thue-vat-10-gia-xang-dau-se-tang-bao-nhieu-20261223150926262.htm",
+      "date": "2026-12-23"
+    },
+    {
+      "name": "Tuổi Trẻ",
+      "title": "Đề xuất thu trở lại thuế VAT 10% với xăng dầu từ 2027, giá xăng có thể tăng 1.900 đồng/lít",
+      "url": "https://tuoitre.vn/de-xuat-thu-tro-lai-thue-vat-10-voi-xang-dau-tu-2027-gia-xang-co-the-tang-1900-dong-lit-100261224144513034.htm",
+      "date": "2026-12-24"
+    },
+    {
+      "name": "VnExpress",
+      "title": "Giá xăng dầu hôm nay 24/12",
+      "url": "https://vnexpress.net/gia-xang-dau-moi-nhat-hom-nay-24-12-5159735.html",
+      "date": "2026-12-24"
+    }
+  ],
+  "seoTitle": "ベトナム、石油のVAT10%を27年に復活へ",
+  "seoDescription": "ベトナム財務省が石油製品のVAT10%を2027年初めに戻す案を提示。ガソリンと軽油の値上がり試算、2つの案の違い、日系企業への影響を解説。",
+  "tags": [
+    "ベトナム",
+    "VAT",
+    "石油製品",
+    "ガソリン",
+    "ベトナム財務省",
+    "環境保護税",
+    "BSR"
+  ],
+  "publishAt": "2026-12-25T08:30:00+09:00",
+  "language": "ja",
+  "articleType": "news",
+  "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/vietnam-fuel-vat-10-percent-return-january-2027-finance-ministry-draft.png"
+}

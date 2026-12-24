@@ -1,7 +1,622 @@
 {
-  "generatedAt": "2026-12-24T23:34:33+09:00",
+  "generatedAt": "2026-12-25T07:32:38+09:00",
   "site": "東南アジア経済新聞",
   "articles": [
+    {
+      "slug": "malaysia-ekve-expressway-section-2-opens-ampang-ukay-perdana-39km-complete",
+      "title": "マレーシアの東クランバレー高速道路、全長39kmが開通 第2区間は1月23日まで無料",
+      "country": "マレーシア",
+      "category": "不動産・インフラ",
+      "lead": "マレーシアの首都圏東部を通る東クランバレー高速道路（EKVE）の第2区間が12月24日に開通し、全長39kmがつながった。アンパンとウカイ・ペルダナを結ぶ8.13kmで、2027年1月23日まで通行料を免除する。当初は2019年の完成を目指しており、混雑する環状道路の迂回路として期待される。",
+      "summaryHtml": "<ul><li>第2区間は本線6.6kmと、出入りの道路1.53kmからなる。</li><li>無料は第2区間だけで、第1区間は通常の料金がかかる。</li><li>アンパンとウカイ・ペルダナの間だけを走っても、普通車は接続部分の1.16リンギ（約45円）が必要になる。</li><li>支払いはTouch ’n Go、SmartTAG、RFIDで、銀行カードは使えない。</li></ul>",
+      "bodyHtml": "<h3>着工から11年、資金繰りで遅れ</h3><p>工事は2015年に始まり、2019年に終わる計画だった。コロナ禍で日程を見直し、スンガイロンとアンパンを結ぶ第1区間は2025年8月に開いた。第2区間の完成の目標も、2026年3月から12月に延びた。スター紙は5月、資金繰りが大きな問題の一つだと伝えていた。4月25日時点の第2区間の進み具合は72.78%だった。</p><p>事業を担うのは、建設会社アフマド・ザキ・リソーシズ（Ahmad Zaki Resources、AZRB）の子会社である。残りの工事を約8カ月で終え、延期後の目標には間に合わせた形になる。</p><h3>環状道路MRR2の代わりに</h3><p>8.13kmの第2区間が開通して全長39kmがつながり、スンガイロンやフルランガットなど南東の郊外から、首都の中心部を通らずに北東側へ抜けられるようになった。AZRBは、ウカイ・ペルダナからスンガイロンを経てカジャンまで約30分で走れるとしている。混雑しやすい中環状道路2号線（MRR2）に代わる経路になる。</p><p>EKVEは、首都の外側を回るクアラルンプール外環状道路（KLORR）の一部でもある。都心を通り抜ける車を外へ逃がす役割を担う。</p><h3>日系企業への影響と見通し</h3><p>首都圏の東部や南東部に倉庫、店舗、社宅を持つ企業にとっては、配送や通勤の経路を見直す機会になる。無料の1カ月は、時間帯ごとの所要時間を実際に測るのに向いている。中心部を避けられれば、到着時刻の読みやすさも増すとみられる。</p><p>ただし、1月23日の午前6時を過ぎると第2区間も有料になる。有料になった後もどれだけの車がこの道を選ぶかで、MRR2の混雑を減らす効果が決まる。沿線では住宅や商業施設の開発が進む可能性もあり、交通量の推移が注目される。</p>",
+      "dataFigure": "39km",
+      "dataLabel": "全線がつながったEKVEの長さ",
+      "dataSource": "ザ・ラクヤット・ポスト、2026年12月24日",
+      "sources": [
+        {
+          "name": "paultan.org",
+          "title": "EKVE Section 2 opens today with 1-month free toll – here’s why you still have to pay at least RM1.16 toll",
+          "url": "https://paultan.org/2026/12/24/ekve-section-2-opens-today-with-1-month-free-toll-heres-why-you-still-have-to-pay-at-least-rm1-16-toll/",
+          "date": "2026-12-24"
+        },
+        {
+          "name": "The Rakyat Post",
+          "title": "Final EKVE Stretch Opens With Free Tolls, Minus A RM1.16 Ampang Link Charge",
+          "url": "https://www.therakyatpost.com/news/2026/12/24/final-ekve-stretch-opens-with-free-tolls-minus-a-rm1-16-ampang-link-charge/",
+          "date": "2026-12-24"
+        },
+        {
+          "name": "Malay Mail",
+          "title": "EKVE’s Ampang-Ukay Perdana stretch opens tomorrow with one month of toll-free travel",
+          "url": "https://www.malaymail.com/news/malaysia/2026/12/23/ekves-ampang-ukay-perdana-stretch-opens-tomorrow-with-one-month-of-toll-free-travel/248263",
+          "date": "2026-12-23"
+        },
+        {
+          "name": "The Star",
+          "title": "EKVE Section 2 completion date delayed to December 2026",
+          "url": "https://www.thestar.com.my/metro/metro-news/2026/05/11/ekve-section-2-completion-date-delayed-to-december-2026",
+          "date": "2026-05-11"
+        }
+      ],
+      "seoTitle": "マレーシアEKVEが全線開通 39km",
+      "seoDescription": "マレーシア首都圏東部の高速道路EKVEが全長39kmで開通。第2区間の無料期間と残る料金、工事の遅れの経緯、企業の物流への影響を解説。",
+      "tags": [
+        "マレーシア",
+        "EKVE",
+        "高速道路",
+        "クアラルンプール",
+        "AZRB",
+        "MRR2"
+      ],
+      "publishAt": "2026-12-25T10:00:00+09:00",
+      "language": "ja",
+      "articleType": "news",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/malaysia-ekve-expressway-section-2-opens-ampang-ukay-perdana-39km-complete.png"
+    },
+    {
+      "slug": "philippines-bsp-draft-foreign-borrowing-rules-fx-loans-prior-approval-reporting",
+      "title": "フィリピン中銀、外貨借り入れの事前承認を一部不要に 規則の改正案で報告義務は強化",
+      "country": "フィリピン",
+      "category": "金融・市場",
+      "lead": "フィリピン中央銀行（BSP）は、対外借り入れと外国為替の規則を見直す通達の草案を示した。一部の借り入れで事前の承認をなくす一方、借り手と銀行には報告や記録の保存を求める。現地の銀行や親会社から外貨を借りる企業にとって、手続きの期限と書類が変わる可能性がある。",
+      "summaryHtml": "<ul><li>草案は外国為替取引規則（FXマニュアル）を改める内容である。</li><li>公的部門が国内で営業する銀行から外貨を借りる場合、事前承認に代えて金融委員会の意見を得る形にする。</li><li>政府保証が付く民間の借り入れは事前承認が残り、登録の期限は融資の実行日から6カ月以内が1カ月以内に縮まる。</li><li>施行の時期は、今回開いた報道では示されていない。</li></ul>",
+      "bodyHtml": "<h3>承認を減らし、情報を早く集める</h3><p>マニラ・タイムズによると、草案は当局の承認に頼る取引を減らし、同時に中銀が対外借り入れの情報をより早くつかめるようにするものである。公的部門の対外借り入れは、金融委員会の事前承認が原則として残る。国内で営業する銀行からの外貨の融資が例外となり、貸した銀行が中銀に報告する。</p><p>銀行や準銀行業務を営む金融機関などは、政府保証の付かない一定の対外借り入れで、事前承認と登録の両方を免除される。こちらも報告の義務は続く。</p><h3>民間企業は1カ月の期限に注意</h3><p>インクワイラー紙によると、政府保証の付かない民間の新しい借り入れは、契約書の署名から1カ月以内に中銀へ通知する。既存の借り入れの条件を変えたときも、同じ期限で報告する。中長期の借り入れを予定より1カ月を超えて早く返す場合は、返済用の外貨を買う予定日の1カ月以上前に知らせる必要がある。</p><p>マニラ・タイムズは、銀行などから決済用の外貨を買う際、規則に別の定めがない限り、金額にかかわらず申請書が要るとも伝えた。中長期の対外借り入れを計画する居住者は、中銀のオンラインの仕組みで借入計画を出すことになる。</p><h3>日系の現地法人への影響</h3><p>日系の現地法人には、日本の親会社やグループの金融会社から外貨を借りる例がある。草案のまま決まれば、借り入れの契約、条件の変更、早期の返済のそれぞれで、日付の管理がこれまで以上に大切になるとみられる。返済用の外貨をフィリピンの銀行から買う企業は、書類の準備も早めたい。</p><p>対外債務は増えており、9月末の残高は1,578.1億ドル（約25兆5,000億円）で過去最高だった。今回の草案との関係は、開いた報道では示されていない。草案は業界の意見を聞く段階で、内容が変わる可能性がある。施行の日と、すでにある借り入れの扱いが次の焦点になる。</p>",
+      "dataFigure": "1カ月",
+      "dataLabel": "政府保証付き民間借り入れの登録期限の案（現行は6カ月）",
+      "dataSource": "マニラ・タイムズ、2026年12月25日",
+      "chart": {
+        "bars": [
+          {
+            "label": "現行",
+            "value": 6,
+            "display": "6カ月"
+          },
+          {
+            "label": "草案",
+            "value": 1,
+            "display": "1カ月"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "name": "The Manila Times",
+          "title": "BSP looking to relax foreign borrowing rules",
+          "url": "https://www.manilatimes.net/2026/12/25/business/top-business/bsp-looking-to-relax-foreign-borrowing-rules/2497254",
+          "date": "2026-12-25"
+        },
+        {
+          "name": "Philippine Daily Inquirer",
+          "title": "BSP to simplify foreign exchange, borrowing rules",
+          "url": "https://business.inquirer.net/627869/bsp-to-simplify-foreign-exchange-borrowing-rules",
+          "date": "2026-12-25"
+        },
+        {
+          "name": "BusinessMirror",
+          "title": "External borrowings hit new record of $157.81B in September",
+          "url": "https://businessmirror.com.ph/2026/12/14/external-borrowings-hit-new-record-of-157-81b-in-september/",
+          "date": "2026-12-14"
+        }
+      ],
+      "seoTitle": "フィリピン中銀、外貨借り入れ規則を見直しへ",
+      "seoDescription": "フィリピン中銀が対外借り入れ規則の改正案を公表。事前承認が不要になる範囲と、通知・登録の期限、日系現地法人への影響を解説。",
+      "tags": [
+        "フィリピン",
+        "フィリピン中央銀行",
+        "BSP",
+        "外貨借り入れ",
+        "外国為替規則",
+        "対外債務"
+      ],
+      "publishAt": "2026-12-25T09:50:00+09:00",
+      "language": "ja",
+      "articleType": "news",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/philippines-bsp-draft-foreign-borrowing-rules-fx-loans-prior-approval-reporting.png"
+    },
+    {
+      "slug": "thailand-seven-agencies-mou-industrial-electronic-waste-enforcement-dec-2026",
+      "title": "タイ、産業廃棄物の違法処理を7機関で取り締まり 輸入から最終処分まで監視、法改正案も",
+      "country": "タイ",
+      "category": "エネルギー・環境",
+      "lead": "タイの工業省や国家警察など7機関が、産業廃棄物と電子廃棄物の違法な処理を防ぐ覚書を結んだ。12月22日の署名式にはアヌティン首相が立ち会った。輸入や税関の検査から最終処分までを一体で監視する。処理を外部に任せる製造業にとって、委託先を確かめる重みが増す。",
+      "summaryHtml": "<ul><li>参加するのは工業、内務、財務、天然資源・環境、商務の5省と、国家警察、特別捜査局（DSI）である。</li><li>柱は、データの共有、合同の検査、違反者の背後にいる関係者への追及の3つになる。</li><li>工業省は産業廃棄物の管理法案と工場法の改正案を、2027年初めに閣議へ出す予定である。</li><li>首相は県知事らに、法律上の権限を十分に使って汚染に対処するよう指示した。</li></ul>",
+      "bodyHtml": "<h3>工場の摘発だけでは再発する</h3><p>スパジー（Suphajee Suthumpun）副首相兼商務相は、違法な処理は輸入や税関での虚偽の申告から、保管、処分、利益を得る人物までつながっていると指摘した。摘発が工場だけで止まれば、同じ問題がまた起きうるという見方である。機関ごとに分かれていた権限とデータをつなぎ、すき間をなくすことが覚書の狙いになる。</p><p>工業省は12月11日にも、資金洗浄防止局（AMLO）と覚書を結んだ。資産の差し押さえや口座の凍結を使えるようにする。ただし、工場法の違反すべてに自動で適用するわけではなく、事案ごとに判断するとしている。</p><h3>罰金の軽さが法改正の背景に</h3><p>ワラウット（Varawut Silpa-archa）工業相は、行政による操業停止の命令だけでは違反を止めきれないと説明した。裁判には時間がかかる。環境の回復に多くの費用がかかる一方、生じる被害に比べて罰金が少なすぎるという。</p><p>このため、同省は産業廃棄物の管理法案と工場法の見直しを急いでいる。2027年3月に始まる次の国会の会期に間に合わせる考えである。</p><h3>日系製造業は委託先の確認を</h3><p>今回の覚書は、廃棄物を出す側の企業に新しい義務を直接課すものではない。それでも、監視が流れの全体に広がれば、排出した企業が処理の経路を説明するよう求められる場面は増えるとみられる。</p><p>日系の製造業は、委託先の許可の種類と期限、運搬の記録、最終処分の場所を確かめておきたい。電子部品や金属のくずを国境を越えて動かす企業では、税関への申告の内容も点検の対象になる。今回の発表では法改正案の具体的な内容は示されておらず、排出者の責任がどう扱われるかが次の焦点となる。</p>",
+      "dataFigure": "7機関",
+      "dataLabel": "産業廃棄物の取り締まりで覚書を結んだ機関の数",
+      "dataSource": "タイ政府の発表（パタヤ・メール）、2026年12月24日",
+      "sources": [
+        {
+          "name": "Pattaya Mail",
+          "title": "Thai PM leads seven-agency push against illegal industrial waste",
+          "url": "https://www.pattayamail.com/thailandnews/thai-pm-leads-seven-agency-push-against-illegal-industrial-waste-575801",
+          "date": "2026-12-24"
+        },
+        {
+          "name": "MGR Online",
+          "title": "เอาจริง! 7 หน่วยงานรัฐร่วมมือสางปัญหากากอุคฯทุกมิติ",
+          "url": "https://mgronline.com/business/detail/9690000120168",
+          "date": "2026-12-22"
+        },
+        {
+          "name": "THE STANDARD",
+          "title": "วราวุธ ผนึก 7 หน่วยงาน สางปัญหากากอุตสาหกรรม",
+          "url": "https://thestandard.co/varawut-industrial-waste-prachinburi-factory/",
+          "date": "2026-12-22"
+        }
+      ],
+      "seoTitle": "タイ、産業廃棄物の違法処理を7機関で監視",
+      "seoDescription": "タイの7機関が産業廃棄物と電子廃棄物の取り締まりで覚書。輸入から最終処分までの監視と法改正の予定、日系製造業の注意点を解説。",
+      "tags": [
+        "タイ",
+        "産業廃棄物",
+        "電子廃棄物",
+        "工業省",
+        "DSI",
+        "工場法"
+      ],
+      "publishAt": "2026-12-25T09:40:00+09:00",
+      "language": "ja",
+      "articleType": "news",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/thailand-seven-agencies-mou-industrial-electronic-waste-enforcement-dec-2026.png"
+    },
+    {
+      "slug": "vietnam-standard-chartered-libeara-danang-financial-centre-mou-tokenisation",
+      "title": "スタンダードチャータード、ダナンの国際金融センターと覚書 資産のトークン化や環境金融で協力",
+      "country": "ベトナム",
+      "category": "金融・市場",
+      "lead": "英系銀行スタンダードチャータードのベトナム法人などは、ダナンの国際金融センター（VIFC-DN）の運営機関と協力の覚書を結んだ。12月24日に現地メディアが伝えた。環境分野の資金の調達や、資産をデジタル化する「トークン化」の活用を探る。始まって間もない拠点が、外資の大手銀行を呼び込む動きである。",
+      "summaryHtml": "<ul><li>参加するのは銀行のほか、SCベンチャーズ（SC Ventures）とシンガポールのリベアラ（Libeara）である。</li><li>インフラ、炭素市場、エネルギー転換などの事業に、国内外の資金を呼び込む方法を検討する。</li><li>資金調達の仕組みや格付け、投資家との橋渡し、リスク管理も研究の対象になる。</li><li>金額や期限は、報道では示されていない。</li></ul>",
+      "bodyHtml": "<h3>4者で役割を分担</h3><p>スタンダードチャータードは銀行の機能と国際的なネットワークを受け持つ。SCベンチャーズは新しい事業づくりの経験を、リベアラは資産のトークン化の技術を持ち寄る。運営機関は金融センターの参加者を集め、事業の環境を整える。</p><p>トークン化とは、債券やファンドなどの権利をデジタルの証票にして、発行や売買をしやすくする技術である。今回の覚書は研究と検討の枠組みであり、融資や商品の発行が決まったわけではない。</p><h3>会員は23社、実績づくりはこれから</h3><p>ダナンは2026年9月、国際金融センター指数（GFCI）の順位表に初めて載り、117拠点のうち71位だった。11月28日には11社が新たに加わり、正式な会員は23社になった。</p><p>運営機関は、新会員のうち6社が関わる契約と資金の約束が合計100億ドル（約1.6兆円）を超えると説明した。ただし、近く見込む最初の送金は約1,000万ドル（約16億円）にとどまる。約束の額と実際に動く資金の間には、まだ大きな開きがある。</p><p>ダナン市のグエン・マイン・フン（Nguyen Manh Hung）主席も、会員を増やすだけでなく、運営の質と効率を伴わせるべきだと述べている。</p><h3>日系金融機関にとっての意味</h3><p>日本勢との接点もある。ダナン市は1月、参加の意向に関する書簡をSBIホールディングスなどに渡した。ベトナムの財務相は12月、みずほ銀行にもホーチミンとダナンの金融センターへの協力を求めている。</p><p>外資の大手が先に入れば、環境分野の融資やデジタル資産の商品づくりで、実務のひな型が先に決まる可能性がある。日系の金融機関や、ベトナムで資金を調達する企業は、どの商品がいつ動き出すかを見ておきたい。覚書が具体的な案件に進むかどうかが、拠点の力を測る目安になりそうだ。</p>",
+      "dataFigure": "71位",
+      "dataLabel": "国際金融センター指数でのダナンの順位（117拠点中）",
+      "dataSource": "ベトナムプラス、2026年12月24日",
+      "sources": [
+        {
+          "name": "Tuoi Tre News",
+          "title": "Standard Chartered steps up cooperation to develop financial ecosystem at VIFC-DN",
+          "url": "https://news.tuoitre.vn/standard-chartered-steps-up-cooperation-to-develop-financial-ecosystem-at-vifc-dn-103261224174223841.htm",
+          "date": "2026-12-24"
+        },
+        {
+          "name": "VietnamPlus",
+          "title": "Standard Chartered hợp tác phát triển Trung tâm Tài chính quốc tế Đà Nẵng",
+          "url": "https://www.vietnamplus.vn/standard-chartered-hop-tac-phat-trien-trung-tam-tai-chinh-quoc-te-da-nang-post1156546.vnp",
+          "date": "2026-12-24"
+        },
+        {
+          "name": "Tuoi Tre News",
+          "title": "Da Nang international financial center welcomes 11 new members, unveils $10bn in project financing",
+          "url": "https://news.tuoitre.vn/da-nang-international-financial-center-welcomes-11-new-members-unveils-10bn-in-project-financing-103261128195919195.htm",
+          "date": "2026-11-28"
+        },
+        {
+          "name": "The Investor",
+          "title": "Twelve firms join International Financial Center in Vietnam’s central hub Danang",
+          "url": "https://theinvestor.vn/twelve-firms-join-international-financial-center-in-vietnams-central-hub-danang-d18078.html",
+          "date": "2026-01-14"
+        }
+      ],
+      "seoTitle": "英スタンチャート、ダナン金融拠点と覚書",
+      "seoDescription": "スタンダードチャータードがダナンの国際金融センターと覚書。資産のトークン化や環境金融の協力内容、拠点の現状、日系金融機関への意味を解説。",
+      "tags": [
+        "ベトナム",
+        "ダナン",
+        "国際金融センター",
+        "スタンダードチャータード",
+        "リベアラ",
+        "トークン化",
+        "環境金融"
+      ],
+      "publishAt": "2026-12-25T09:30:00+09:00",
+      "language": "ja",
+      "articleType": "news",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/vietnam-standard-chartered-libeara-danang-financial-centre-mou-tokenisation.png"
+    },
+    {
+      "slug": "indonesia-pln-95mw-renewable-ppa-eight-grid-contracts-ulubelu-lahendong-wado",
+      "title": "インドネシアPLN、地熱と水力95MWの買電契約に署名 地熱はほぼ10年ぶり、送電網も8契約",
+      "country": "インドネシア",
+      "category": "エネルギー・環境",
+      "lead": "インドネシア国有電力PLNは12月24日、再生可能エネルギーの買電契約3件と、送電線・変電所の建設契約8件を結んだと発表した。電源は地熱と水力の計95MWである。独立発電事業者との地熱の買電契約はほぼ10年ぶりとなる。送電網の整備には、工業団地や製錬所への電力の供給を支える狙いもある。",
+      "summaryHtml": "<ul><li>地熱はランプン州ウルブルの30MWと、北スラウェシ州ラヘンドンの15MWである。</li><li>水力は西ジャワ州スメダン県のワドで、出力は50MWになる。</li><li>送電線を約120.8回線キロメートル、変電所の容量を1,060MVA増やす。</li><li>地熱の2件は2028年12月の商業運転を目指す。</li></ul>",
+      "bodyHtml": "<h3>使い残しの熱で発電を上積み</h3><p>地熱の2件は、国営石油プルタミナの子会社プルタミナ・ジオサーマル・エナジー（PGE）と、PLNの子会社PLNインドネシア・パワーが組んで進める。すでに動いている地熱発電所から出る熱水の余熱を使う「バイナリー方式」を採る。新しい鉱区を一から探すのではなく、生産中の地域で出力を増やす手法である。</p><p>完成すると、地熱の発電容量はウルブルで220MWから250MWに、ラヘンドンで120MWから135MWに増える。コンタン紙によると、ウルブルの新設分は年間約236.52GWhを発電する見込みである。水力の50MWを合わせ、買電契約の3件は計95MWになる。</p><p>PLNの担当幹部ニコ・サムエル・サロインソン（Nico Samuel Saroinsong）氏は、独立発電事業者との地熱の契約はほぼ10年ぶりだと説明した。ワドも、ジャワ島の独立発電事業者による水力の買電契約として、2014年のジャティグデ（110MW）以来となる。</p><h3>送電網は工業団地と製錬所を意識</h3><p>8件の建設契約は、スマトラ、ジャワ、スラウェシの3島にまたがる。工期は5件が540日、3件が720日である。PLNは、東ジャワ州グレシックの工業団地JIIPEで見込まれる170MVAの需要への接続や、スラウェシの製錬所の候補への供給の強化につながるとしている。</p><p>PLNは12月11日にも、送電線2,068回線キロメートルなどの7契約を結んだ。10年間で発電69.5GW、送電線4万8,000回線キロメートルの追加が必要だとしており、契約を続けて積み上げている。</p><h3>日系企業への影響と見通し</h3><p>日系の製造業にとっては、工業団地の電力の安定と、再生可能エネルギーの比率が関心事になる。PLNは、ウルブルの増設でスマトラの系統の再エネ比率が36.11%に、ラヘンドンの増設でスラウェシが36.27%になると見込む。ジャワ・マドゥラ・バリの系統は、ワドの水力により、設備容量に占める再エネの比率が2032年に19.43%に高まるとしている。</p><p>地熱の協力はさらに広がる余地がある。PLNとプルタミナの協力は最大1,130MWの開発につながる可能性があり、投資額は54億ドル（約8,700億円）と見積もられている。今回の45MWはその一部にすぎない。地熱の設備や技術を持つ日本企業にとっても、今後の案件の進み方が注目される。</p>",
+      "dataFigure": "95MW",
+      "dataLabel": "買電契約を結んだ再エネ3件の合計出力",
+      "dataSource": "PLNの発表（リプタン6）、2026年12月24日",
+      "chart": {
+        "bars": [
+          {
+            "label": "ワド",
+            "value": 50,
+            "display": "50MW"
+          },
+          {
+            "label": "ウルブル",
+            "value": 30,
+            "display": "30MW"
+          },
+          {
+            "label": "ラヘンドン",
+            "value": 15,
+            "display": "15MW"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "name": "Liputan6",
+          "title": "Teken 11 Kontrak, PLN Bangun Pembangkit Energi Terbarukan hingga Jaringan Kelistrikan",
+          "url": "https://www.liputan6.com/bisnis/read/8359714/teken-11-kontrak-pln-bangun-pembangkit-energi-terbarukan-hingga-jaringan-kelistrikan",
+          "date": "2026-12-24"
+        },
+        {
+          "name": "Kontan",
+          "title": "PLN dan Pertamina Garap Pembangkit Panas Bumi 45 MW, Target Operasi Desember 2028",
+          "url": "https://industri.kontan.co.id/news/pln-dan-pertamina-garap-pembangkit-panas-bumi-45-mw-target-operasi-desember-2028",
+          "date": "2026-12-24"
+        }
+      ],
+      "seoTitle": "PLN、地熱・水力95MWの買電契約に署名",
+      "seoDescription": "インドネシアPLNが地熱と水力計95MWの買電契約と送電網8契約に署名。地熱はほぼ10年ぶり。工業団地の電力供給や日系企業への影響を解説。",
+      "tags": [
+        "インドネシア",
+        "PLN",
+        "地熱発電",
+        "プルタミナ・ジオサーマル・エナジー",
+        "水力発電",
+        "送電網",
+        "JIIPE"
+      ],
+      "publishAt": "2026-12-25T09:20:00+09:00",
+      "language": "ja",
+      "articleType": "news",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/indonesia-pln-95mw-renewable-ppa-eight-grid-contracts-ulubelu-lahendong-wado.png"
+    },
+    {
+      "slug": "philippines-budget-deficit-november-2026-p198-billion-up-25-68-percent",
+      "title": "フィリピンの11月財政赤字、25.68%増の1,980億ペソ 1〜11月で通年計画の約9割に",
+      "country": "フィリピン",
+      "category": "経済",
+      "lead": "フィリピン財務局が12月23日に公表した11月の財政収支は、1,980億ペソ（約5,010億円）の赤字だった。赤字は前年同月より25.68%増えた。歳出の伸びが歳入を上回ったためで、1〜11月の累計は通年計画の89.67%に達した。年末の支出しだいで、計画の範囲に収まるかが焦点になる。",
+      "summaryHtml": "<ul><li>11月の歳出は14.84%増の5,722億ペソ（約1兆4,500億円）だった。</li><li>歳入は9.82%増の3,742億ペソ（約9,470億円）にとどまった。</li><li>1〜11月の赤字は17.71%増の1兆4,875億ペソ（約3兆7,600億円）である。</li><li>10月は137億4,000万ペソ（約350億円）の黒字で、1カ月で赤字に戻った。</li></ul>",
+      "bodyHtml": "<h3>地方への移転と公共事業が歳出を押し上げ</h3><p>11月の赤字は1,980億ペソで、前年同月の1,576億ペソ（約3,990億円）から25.68%増えた。財務局は歳出が増えた理由として、地方政府への税の分配金や支援基金の支払いを挙げた。公共事業道路省の設備への支出と、国家かんがい庁への補助金も加わった。</p><p>利払いは745億ペソ（約1,880億円）で、前年同月より3.59%減った。利払いを除いた歳出は18.22%増えており、11月の赤字の拡大は借金の費用よりも政策への支出が主因といえる。ただし1〜11月の累計では、利払いは14.56%増えて9,170億ペソ（約2兆3,200億円）になった。</p><h3>税収も伸びたが追いつかず</h3><p>歳入の側も弱かったわけではない。内国歳入庁の徴収は7.38%増の2,730億ペソ（約6,910億円）、関税局は13.15%増の847億ペソ（約2,140億円）だった。関税局の増収について財務局は、輸入の量はわずかな伸びだったが、輸入品の評価額が上がったためと説明した。</p><p>通年の赤字の計画は1兆6,600億ペソ（約4兆2,000億円）である。11月までの累計は計画の89.67%にあたり、残りは約1,725億ペソ（約4,360億円）である。12月の赤字が11月と同じ規模になれば、計画を超える計算になる。</p><h3>日系企業が見ておきたい点</h3><p>リサール商業銀行（RCBC）のチーフエコノミスト、マイケル・リカフォート（Michael Ricafort）氏は、債務の返済などで赤字は年末にかけて広がりやすいと指摘した。物価と金利の上昇が歳出を増やす要因になるともみている。</p><p>11月は公共事業道路省の設備への支出が歳出を押し上げた。こうした支出が続けば、公共事業に関わる日系の建設会社や資材メーカーには、受注の面で追い風になりうる。半面、赤字が計画を超えれば、2027年の予算の執行が慎重になったり、徴税が強まったりする可能性もある。輸入品の評価額が関税の増収につながっている点は、通関の実務でも注意が要る。12月分の統計で通年の着地が確かめられる。</p>",
+      "dataFigure": "1,980億ペソ",
+      "dataLabel": "2026年11月の財政赤字",
+      "dataSource": "フィリピン財務局、2026年12月23日",
+      "chart": {
+        "bars": [
+          {
+            "label": "25年11月",
+            "value": 1576,
+            "display": "1,576億"
+          },
+          {
+            "label": "26年11月",
+            "value": 1980,
+            "display": "1,980億"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "name": "Daily Tribune",
+          "title": "Budget deficit widens 25.7% to P198B in November",
+          "url": "https://tribune.net.ph/2026/12/23/budget-deficit-widens-reaches-p198b-in-november",
+          "date": "2026-12-23"
+        },
+        {
+          "name": "Philippine Star",
+          "title": "Budget deficit widens to P198 billion",
+          "url": "https://www.philstar.com/business/2026/12/24/2578733/budget-deficit-widens-p198-billion",
+          "date": "2026-12-24"
+        },
+        {
+          "name": "BusinessMirror",
+          "title": "November budget gap grows 25.68%; ₱1.49T for 11 mos",
+          "url": "https://businessmirror.com.ph/2026/12/24/november-budget-gap-grows-25-68-%E2%82%B11-49t-for-11-mos/",
+          "date": "2026-12-24"
+        },
+        {
+          "name": "GMA News",
+          "title": "PH gov’t budget deficit widens 25.68% to P198B in November 2026",
+          "url": "https://www.gmanetwork.com/news/money/economy/1013602/ph-gov-t-budget-deficit-widens-25-68-to-p198b-in-november-2026/story/",
+          "date": "2026-12-24"
+        }
+      ],
+      "seoTitle": "フィリピン11月財政赤字、25.68%増",
+      "seoDescription": "フィリピンの2026年11月の財政赤字は1,980億ペソ。歳出と歳入の内訳、通年計画との差、日系企業が見ておきたい点を解説。",
+      "tags": [
+        "フィリピン",
+        "財政赤字",
+        "フィリピン財務局",
+        "歳出",
+        "税収",
+        "RCBC"
+      ],
+      "publishAt": "2026-12-25T09:10:00+09:00",
+      "language": "ja",
+      "articleType": "news",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/philippines-budget-deficit-november-2026-p198-billion-up-25-68-percent.png"
+    },
+    {
+      "slug": "singapore-lta-deregistered-vehicles-975-undisposed-authorised-exporter-2027",
+      "title": "シンガポール、抹消登録車の未処分975台 2027年末までに輸出を認定業者に限定",
+      "country": "シンガポール",
+      "category": "政治・政策",
+      "lead": "シンガポール陸上交通庁（LTA）と警察は12月23日、登録を抹消した車の違法な保管と使用への取り締まりを強めたと発表した。11月末の時点で、975台が期限の1カ月以内に処分されていなかった。2027年末までに、抹消登録車の輸出を認定業者だけに認める制度を始める。中古車の輸出に関わる企業は対応を迫られる。",
+      "summaryHtml": "<ul><li>11月11日〜12月11日の合同の取り締まりで174台を押収した。</li><li>今年1月から12月11日までの押収は639台で、違法使用の疑いによる調査は223件あった。</li><li>未処分の割合は1.2%で、2025年の0.7%、2024年の0.9%より高い。</li><li>有罪の判決後も処分しない人には、1日最大500Sドル（約6万2,000円）の罰金を科す。</li></ul>",
+      "bodyHtml": "<h3>抹消の増加と船の遅れが重なる</h3><p>2026年は11月末までに約78,224台が登録を抹消され、このうち975台が期限内に処分されていない。シンガポールでは車を持つのに期限付きの車両購入権（COE）が要り、その周期によって抹消の台数が増減する。LTAは未処分が増えた理由として、抹消の増加に加え、輸出の準備期間が延びたことと、海運の混乱による遅れを挙げた。</p><p>このためLTAは、輸出加工区の制度の要件を緩め、輸出を待つ車の保管場所を増やしやすくした。未処分の車がすべて違法に使われているわけではないとも説明している。問題視するのは、保険が無く、整備の状態も分からない車が公道を走ることである。</p><h3>罰則を先に、規制を後から強化</h3><p>罰則はすでに重くなった。2月に、未登録の車を保管・使用した場合の上限が、初犯で2万Sドル（約248万円）の罰金か2年の禁錮、またはその両方に上がった。再犯は2倍になる。12月1日からは、違法に使われると知りながら、またはその危険を顧みずに抹消登録車を売ったり渡したりした人も、同じ水準の罰則の対象になった。</p><p>2027年は規制の側が変わる。CNAによると、車を処分するまでの猶予期間は1カ月から14日に縮まる。LTAは、未成年者や、未処分の車を抱えた前歴のある人への登録や名義の変更を制限する。年末までに始める認定輸出業者制度では、保管の場所や手順を審査し、守らない業者の認定を停止または取り消す。</p><h3>日系企業への影響と見通し</h3><p>社用車を持つ企業は、買い替えの際に抹消から処分までの日程を詰めておく必要がある。輸出業者に渡して終わりにせず、輸出や解体の証明を受け取るところまで管理したい。猶予期間が短くなれば、船便の遅れがそのまま違反の危険につながりかねない。</p><p>シンガポールで抹消登録車（中古車）の輸出を手がける企業には、認定を得られるかが事業の前提になる。保管場所を持たない小さな業者は、認定業者への委託や集約に動く可能性がある。審査の基準と申請の時期が、2027年の注目点になる。</p>",
+      "dataFigure": "975台",
+      "dataLabel": "期限内に処分されていない抹消登録車（11月30日時点）",
+      "dataSource": "シンガポール陸上交通庁・警察、2026年12月23日",
+      "chart": {
+        "bars": [
+          {
+            "label": "2024年",
+            "value": 0.9,
+            "display": "0.9%"
+          },
+          {
+            "label": "2025年",
+            "value": 0.7,
+            "display": "0.7%"
+          },
+          {
+            "label": "2026年",
+            "value": 1.2,
+            "display": "1.2%"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "name": "Singapore Police Force",
+          "title": "LTA and SPF Step up Enforcement Against the Illegal Keeping and Use of Deregistered Vehicles",
+          "url": "https://www.police.gov.sg/media-hub/news/2026/12/20261223_lta_and_spf_step_up_enforcement_against_the_illegal_keeping_and_use_of_deregistered_vehicles",
+          "date": "2026-12-23"
+        },
+        {
+          "name": "AsiaOne",
+          "title": "639 undisposed deregistered vehicles impounded by LTA in 2026 crackdown",
+          "url": "https://www.asiaone.com/singapore/deregistered-vehicles-impounded-land-transport-authority",
+          "date": "2026-12-23"
+        },
+        {
+          "name": "CNA",
+          "title": "Number of undisposed deregistered vehicles nearly doubles amid high COEs, storage constraints",
+          "url": "https://www.channelnewsasia.com/singapore/deregistered-vehicles-cars-coe-dispose-illegal-6733916",
+          "date": "2026-12-23"
+        }
+      ],
+      "seoTitle": "シンガポール、抹消登録車の未処分975台",
+      "seoDescription": "シンガポールで抹消登録車の未処分が975台に増加。罰則の強化と、2027年に始まる認定輸出業者制度、社用車を持つ企業の注意点を解説。",
+      "tags": [
+        "シンガポール",
+        "LTA",
+        "抹消登録車",
+        "中古車輸出",
+        "COE",
+        "認定輸出業者制度"
+      ],
+      "publishAt": "2026-12-25T09:00:00+09:00",
+      "language": "ja",
+      "articleType": "news",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/singapore-lta-deregistered-vehicles-975-undisposed-authorised-exporter-2027.png"
+    },
+    {
+      "slug": "malaysia-under-16-social-media-age-verification-google-meta-tiktok-january-2027",
+      "title": "マレーシア、SNSの年齢確認を2027年1月に開始 グーグルなど3社が16歳未満を制限",
+      "country": "マレーシア",
+      "category": "IT・スタートアップ",
+      "lead": "マレーシア通信省と通信・マルチメディア委員会（MCMC）、グーグル、メタ、TikTokは12月24日、16歳未満の口座保有を制限する年齢確認を2027年1月1日から始めると共同で発表した。3月31日までに段階的に終える。既存の口座も調べるため、SNSを販売促進に使う企業にも影響が及びうる。",
+      "summaryHtml": "<ul><li>対象はYouTube、Facebook、Instagram、TikTokの4サービスである。</li><li>16歳未満か16歳に近いとみられる利用者に、年齢の確認を求める。</li><li>確認の結果、16歳未満と分かった口座は停止や無効化の対象になる。</li><li>口座が要らない公開の動画や投稿は、サービス側が認める範囲で見ることができる。</li></ul>",
+      "bodyHtml": "<h3>6月に始まった規則を実行に移す</h3><p>根拠は、2025年オンライン安全法（Online Safety Act 2025）に基づく児童保護規範である。口座を持てる年齢を16歳以上とする規則は、2026年6月1日に発効した。MCMCは当時、事業者が仕組みを整えるための猶予期間を設けると説明していた。今回の発表は、大手3社について実施の日程を示したものになる。</p><p>6月時点の報道によると、規則は国内の利用者が800万人以上の免許事業者に適用される。守らない事業者には最大1,000万リンギ（約3億9,000万円）の罰金がありうる。</p><h3>一律の禁止ではない</h3><p>制限されるのは個人の口座を開くことと持ち続けることであり、子どもの閲覧をすべて禁じるものではない。ただし、口座が必要な機能は使えなくなる場合がある。</p><p>個人情報の扱いも論点になる。共同声明は、確認には必要な情報だけを使い、個人データを守る措置をとるとした。具体的な手順は各社が公式ページで案内し、MCMCは各社との定期的な協議を通じて実施の状況を監視する。</p><h3>企業の販売促進への影響</h3><p>現地でSNSを使う日系企業は、若い利用者の数や広告の届き方が1〜3月に変わる可能性を見込んでおきたい。口座の整理が進めば、フォロワーの数が減ることも考えられる。10代向けの商品やサービスでは、保護者に向けた発信や店頭での告知を組み合わせる必要が高まるとみられる。</p><p>駐在員の家庭では、子どもの口座が確認の対象になりうる。誤って16歳未満と判定された場合の対応は、今回開いた報道では確かめられなかった。各社の案内と、3月末までの運用の実態が注目される。</p>",
+      "dataFigure": "16歳",
+      "dataLabel": "SNSの口座を持てる最低年齢",
+      "dataSource": "マレーシア通信省など5者の共同声明、2026年12月24日",
+      "sources": [
+        {
+          "name": "Malay Mail",
+          "title": "Malaysia to roll out multi-layered age verification for under-16s on Meta, Google, TikTok platforms from Jan 1, 2027",
+          "url": "https://www.malaymail.com/news/malaysia/2026/12/24/malaysia-to-roll-out-multi-layered-age-verification-for-under-16s-on-meta-google-tiktok-platforms-from-jan-1-2027/248302",
+          "date": "2026-12-24"
+        },
+        {
+          "name": "Free Malaysia Today",
+          "title": "Google, Meta, TikTok laksana pengesahan umur berbilang lapisan mulai 1 Jan",
+          "url": "https://www.freemalaysiatoday.com/category/bahasa/tempatan/2026/12/24/google-meta-tiktok-laksana-pengesahan-umur-berbilang-lapisan-mulai-1-jan",
+          "date": "2026-12-24"
+        },
+        {
+          "name": "Malay Mail",
+          "title": "Malaysia’s under-16 social media rule starts today: What parents need to know",
+          "url": "https://www.malaymail.com/news/malaysia/2026/06/01/malaysias-under-16-social-media-rule-starts-today-what-parents-need-to-know/221674",
+          "date": "2026-06-01"
+        }
+      ],
+      "seoTitle": "マレーシア、SNS年齢確認を27年1月開始",
+      "seoDescription": "マレーシアでグーグル、メタ、TikTokが2027年1月から年齢確認を導入。16歳未満の口座制限の中身と、企業の販売促進への影響を解説。",
+      "tags": [
+        "マレーシア",
+        "MCMC",
+        "グーグル",
+        "メタ",
+        "TikTok",
+        "オンライン安全法",
+        "SNS規制"
+      ],
+      "publishAt": "2026-12-25T08:50:00+09:00",
+      "language": "ja",
+      "articleType": "news",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/malaysia-under-16-social-media-age-verification-google-meta-tiktok-january-2027.png"
+    },
+    {
+      "slug": "thailand-licensing-facilitation-act-january-4-2027-deemed-approval-royal-decree",
+      "title": "タイ、許認可を迅速にする新法を1月4日に全面施行 自動承認は勅令で指定した許可に限定",
+      "country": "タイ",
+      "category": "政治・政策",
+      "lead": "タイで許認可の手続きを速める新法が2027年1月4日に全面施行される。アヌティン首相は12月22日の閣議で、各機関に準備を急ぐよう指示した。書類の削減や審査期間の明示が進む一方、期限を過ぎた申請を承認したとみなす仕組みは、勅令で指定された許可だけに適用される。",
+      "summaryHtml": "<ul><li>対象は公的機関に申請する許可、登録、届け出などで、2015年の旧法に置き換わる。</li><li>書類がそろったと認められた後は、職員は追加の書類を求められない。</li><li>審査が期限を過ぎた場合、機関は15日ごとに遅れの理由を示す。</li><li>有効期限のある継続事業の許可は、手数料の支払いで更新の申請に代えられる。危険の大きい事業などは省令で除外できる。</li></ul>",
+      "bodyHtml": "<h3>「自動承認」には条件がある</h3><p>政府は、書類がそろった申請を機関が期限までに処理しなければ、自動的に承認されると説明している。しかし、法律事務所ルイス＆パートナーズ（Louis & Partners）の解説によると、この「みなし承認」は勅令で名前を挙げた事業と許可にだけ適用される。危険の大きい事業は対象にならない。</p><p>同事務所は11月16日の時点で、対象を定める勅令が出たことを確認できないとしていた。勅令が出るまでは、みなし承認を頼りに営業を始めないよう勧めている。別の法律事務所PIMリーガル（PIM Legal）も、行政の遅れを営業開始の許可と受け取るべきではないと注意を促した。</p><h3>1月4日から変わる点、待つ点</h3><p>新法は2026年7月8日に官報に載り、180日後の施行と定められた。首相は、機関どうしのデータの連携、手続きの簡素化、窓口の一本化、国民向けの手引きの改訂を求めた。新しいアプリを増やすより、いまの仕組みを改良する方針である。</p><p>すぐに効くとみられるのは、審査期間の明示、書類の確認、遅れの説明といった手続きの規律である。一方、一つの主な許可で関連する許可も得たとみなす制度や、有効期間を5年以上に延ばす制度も、勅令を待つ必要がある。追加の料金を払う特急の手続きは省令で定める。更新の手数料の支払い方法も省令で決まり、それまでは旧法に基づく勅令の定めが引き続き使われる。</p><h3>日系企業が準備しておきたいこと</h3><p>工場や支店を持つ日系企業は、多くの許認可を抱えている。まず、保有する許可の一覧をつくり、根拠となる法律、期限、更新の方法を整理しておくと、変更に対応しやすい。申請の際には、書類がそろったことを示す記録の写しを受け取っておくことも役に立つ。</p><p>ルイス＆パートナーズは、2027年に工場や支店を開く企業も、いまの手引きにある審査期間を見込んでおくべきだとしている。新法の効果は、勅令がどの許可を対象にするかで大きく変わる。工場の操業や外国企業の事業に関わる許可が含まれるかが注目される。</p>",
+      "dataFigure": "1月4日",
+      "dataLabel": "許認可を迅速にする新法の全面施行日（2027年）",
+      "dataSource": "タイ政府の発表（パタヤ・メール）、2026年12月24日",
+      "sources": [
+        {
+          "name": "Pattaya Mail",
+          "title": "Thai PM prepares agencies for new public service law taking effect January 4",
+          "url": "https://www.pattayamail.com/thailandnews/thai-pm-prepares-agencies-for-new-public-service-law-taking-effect-january-4-575804",
+          "date": "2026-12-24"
+        },
+        {
+          "name": "InfoQuest",
+          "title": "ยกเครื่องบริการภาครัฐ! ดีเดย์กม.ใหม่ 4 ม.ค. 70 ลดเอกสาร-ลดขั้นตอน",
+          "url": "https://www.infoquest.co.th/2026/697049",
+          "date": "2026-12-22"
+        },
+        {
+          "name": "Louis & Partners",
+          "title": "Thailand’s Licensing Facilitation and Public Services Act B.E. 2569",
+          "url": "https://www.louisconsultants.com/en/insights/licensing-facilitation-public-services-act-2569/",
+          "date": "2026-11-16"
+        },
+        {
+          "name": "PIM Legal",
+          "title": "Thailand’s New Licensing Facilitation Act 2026: What Businesses Need to Know Before January 2027",
+          "url": "https://www.pimlegal.com/2026/11/24/thailands-new-licensing-facilitation-act-2026-what-businesses-need-to-know-before-january-2027/",
+          "date": "2026-11-24"
+        },
+        {
+          "name": "タイ官報",
+          "title": "พระราชบัญญัติการอำนวยความสะดวกในการพิจารณาอนุญาตและการให้บริการแก่ประชาชน พ.ศ. 2569",
+          "url": "https://ratchakitcha.soc.go.th/documents/117433.pdf",
+          "date": "2026-07-08"
+        }
+      ],
+      "seoTitle": "タイ、許認可の新法を1月4日に全面施行",
+      "seoDescription": "タイで許認可を速める新法が2027年1月4日に全面施行。自動承認の対象は勅令で指定した許可に限られる。変わる点と日系企業の準備を解説。",
+      "tags": [
+        "タイ",
+        "許認可",
+        "みなし承認",
+        "アヌティン首相",
+        "規制緩和",
+        "勅令"
+      ],
+      "publishAt": "2026-12-25T08:40:00+09:00",
+      "language": "ja",
+      "articleType": "news",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/thailand-licensing-facilitation-act-january-4-2027-deemed-approval-royal-decree.png"
+    },
+    {
+      "slug": "vietnam-fuel-vat-10-percent-return-january-2027-finance-ministry-draft",
+      "title": "ベトナム財務省、石油製品のVAT10%を2027年初めに復活させる案 ガソリンは1,900ドン上昇か",
+      "country": "ベトナム",
+      "category": "政治・政策",
+      "lead": "ベトナム財務省は、石油製品と航空燃料への付加価値税（VAT）10%を2027年初めから再び課す政府決議の草案をまとめ、意見を集めている。免除の措置は12月31日に切れる。財務省の試算ではガソリンが1リットル約1,900ドン（約12円）上がり、物流費や移動の費用に響く可能性がある。",
+      "summaryHtml": "<ul><li>財務省が推す案では、輸入関税0%と環境保護税0ドンを2027年3月31日まで延ばす。</li><li>VATの復活で、軽油は1リットル約2,400ドン（約15円）上がると試算する。</li><li>物価への影響は、消費者物価指数（CPI）を約0.25%押し上げる程度とみている。</li><li>ガソリンの環境保護税も戻す第2案では、ガソリンの上昇は約3,000ドン（約18円）になる。</li></ul>",
+      "bodyHtml": "<h3>9カ月続いた免除の終わり</h3><p>石油製品と航空燃料は、2026年3月27日から12月31日までVATの対象から外れている。中東の紛争で上がった国内価格を抑えるための措置である。現地紙トゥオイチェーによると、延長の手続きが間に合わなければ、輸入関税と環境保護税も2027年1月1日から通常の税率に戻り、小売価格が急に上がるおそれがある。</p><p>財務省は2つの案を示した。第1案はVATだけを戻し、輸入関税と環境保護税の優遇を3月末まで続ける。ガソリンの上昇は1リットル約1,900ドンと見込む。第2案はこれに加え、ガソリンの環境保護税を1リットル1,000ドン（約6円）に戻す。財務省はテト（旧正月）前の値上がりを抑えるため、第1案を選ぶよう政府に求めている。</p><h3>精製会社の資金繰りも理由に</h3><p>VATを戻す理由は税収だけではない。販売時のVATが無いと、国内の精製会社は仕入れで払ったVATを差し引けず、資金が滞る。財務省は、ベトナム石油精製化学総公社（BSR）などがこの負担を解消できると説明する。</p><p>財政への影響は、支援策を始める前の税率を当てはめた場合との比較で示された。第1案の減収は2027年1〜3月期で約12兆ドン（約730億円）とされる。第2案は約9兆9,000億ドン（約600億円）である。いずれも優遇を続ける分を含む案全体の数字で、VATの復活による減収ではない。</p><h3>日系企業は仕入れVATの扱いを確認</h3><p>VnExpressによると、事業用に燃料を買う企業は、規定に沿って仕入れVATを控除できる。控除の対象となる企業では実質の負担増は小さくなりうる。ただし、支払いから控除までの資金の負担や、運送会社からの値上げの要請は別に見込んでおく必要があるとみられる。</p><p>足元では燃料価格そのものも動いている。12月24日の改定で、ガソリン（E10 RON95-III）は590ドン高い1リットル1万8,630ドン（約114円）、軽油は170ドン高い2万2,350ドン（約136円）になった。</p><p>草案はまだ決定ではない。ガソリンの特別消費税は3月末まで0%が続き、4月1日からは法律の税率に戻る予定である。年末の政府の決定に加え、4月に税の負担がもう一段変わる可能性にも注意が要る。</p>",
+      "dataFigure": "10%",
+      "dataLabel": "2027年初めから復活する案が出た石油製品のVAT税率",
+      "dataSource": "VnExpress、2026年12月23日",
+      "chart": {
+        "bars": [
+          {
+            "label": "第1案",
+            "value": 1900,
+            "display": "1,900ドン"
+          },
+          {
+            "label": "第2案",
+            "value": 3000,
+            "display": "3,000ドン"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "name": "VnExpress",
+          "title": "Đề xuất thu lại thuế VAT 10% với xăng dầu từ đầu 2027",
+          "url": "https://vnexpress.net/de-xuat-thu-lai-thue-vat-10-voi-xang-dau-tu-dau-2027-5159291.html",
+          "date": "2026-12-23"
+        },
+        {
+          "name": "Dân trí",
+          "title": "Bộ Tài chính đề xuất thu lại thuế VAT 10%, giá xăng, dầu sẽ tăng bao nhiêu?",
+          "url": "https://dantri.com.vn/kinh-doanh/bo-tai-chinh-de-xuat-thu-lai-thue-vat-10-gia-xang-dau-se-tang-bao-nhieu-20261223150926262.htm",
+          "date": "2026-12-23"
+        },
+        {
+          "name": "Tuổi Trẻ",
+          "title": "Đề xuất thu trở lại thuế VAT 10% với xăng dầu từ 2027, giá xăng có thể tăng 1.900 đồng/lít",
+          "url": "https://tuoitre.vn/de-xuat-thu-tro-lai-thue-vat-10-voi-xang-dau-tu-2027-gia-xang-co-the-tang-1900-dong-lit-100261224144513034.htm",
+          "date": "2026-12-24"
+        },
+        {
+          "name": "VnExpress",
+          "title": "Giá xăng dầu hôm nay 24/12",
+          "url": "https://vnexpress.net/gia-xang-dau-moi-nhat-hom-nay-24-12-5159735.html",
+          "date": "2026-12-24"
+        }
+      ],
+      "seoTitle": "ベトナム、石油のVAT10%を27年に復活へ",
+      "seoDescription": "ベトナム財務省が石油製品のVAT10%を2027年初めに戻す案を提示。ガソリンと軽油の値上がり試算、2つの案の違い、日系企業への影響を解説。",
+      "tags": [
+        "ベトナム",
+        "VAT",
+        "石油製品",
+        "ガソリン",
+        "ベトナム財務省",
+        "環境保護税",
+        "BSR"
+      ],
+      "publishAt": "2026-12-25T08:30:00+09:00",
+      "language": "ja",
+      "articleType": "news",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/vietnam-fuel-vat-10-percent-return-january-2027-finance-ministry-draft.png"
+    },
+    {
+      "slug": "indonesia-morinaga-kalbe-second-plant-sentul-dairy-drinks-2027-december",
+      "title": "森永乳業、インドネシア合弁が第2工場 2027年12月に乳飲料を製造、投資は約34.5億円",
+      "country": "インドネシア",
+      "category": "企業・産業",
+      "lead": "森永乳業は12月22日、インドネシアの合弁会社が西ジャワ州ボゴール県スントゥールに第2工場を設け、2027年12月に乳飲料の製造を始める予定だと発表した。投資額は合弁相手との合算で約34.5億円である。育児用ミルクに続く柱として、常温で保存できる乳飲料を現地でつくる体制を整える。",
+      "summaryHtml": "<ul><li>第2工場を設けるのは、カルベ・モリナガ・インドネシア（PT. Kalbe Morinaga Indonesia、KMI）である。</li><li>製造能力は年間約5万キロリットルを見込む。</li><li>森永乳業はKMIへの増資と株式の追加取得を行う。</li><li>2027年3月期の連結業績への影響はないとしている。</li></ul>",
+      "bodyHtml": "<h3>育児用ミルクから乳飲料へ</h3><p>KMIは、現地の製薬大手カルベ・ファルマ（Kalbe Farma Tbk）のグループ会社カルベ・ニュートリショナルズ（Kalbe Nutritionals）と森永乳業の合弁会社である。2005年に設立され、育児用ミルクを現地で製造してきた。今回の第2工場は乳飲料の製造拠点となり、事業の幅を広げる投資にあたる。</p><p>投資額の約34.5億円は2社の合算であり、森永乳業だけの負担額は示されていない。増資の額や、株式を追加取得した後の出資比率も、発表資料には書かれていない。</p><h3>約50年の販売実績とブランドの認知</h3><p>森永乳業グループとインドネシアの関わりは長い。1979年に育児用ミルクの輸出を始め、1986年にはカルベ・ファルマのグループに製造技術とブランドのライセンスを与えた。発表によると、「Morinaga」ブランドの認知度は67%である。ユーロモニターインターナショナルが2026年10月に行った調査の結果だという。</p><p>同社は市場の背景として、約2.8億人の人口と、栄養を補う飲み物の習慣を挙げた。インドネシアでは子どもの栄養を補うため、ビタミンやミネラルを加えた乳飲料を日常的に飲む家庭が多い。乳飲料の市場は近年広がっており、今後も需要が伸びると同社はみている。</p><h3>日系食品メーカーにとっての意味</h3><p>輸出から技術の供与、合弁での現地製造、そして品目の拡大へと段階を踏んできた点は、現地展開を考える食品メーカーの参考になる。常温で保存できる商品は、冷蔵の物流網が十分でない地域にも届けやすい。販売地域を広げるうえで有利に働くとみられる。</p><p>一方、製造開始の予定は約1年先である。原料の調達先や販売の計画、既存の商品との役割分担は明らかになっていない。今後の開示では、出資比率の変化と、製造開始後の業績への寄与が注目される。</p>",
+      "dataFigure": "約34.5億円",
+      "dataLabel": "KMI第2工場の投資額（合弁相手との合算）",
+      "dataSource": "森永乳業の発表、2026年12月22日",
+      "sources": [
+        {
+          "name": "森永乳業（PR TIMES）",
+          "title": "インドネシアでの事業拡大に向けてPT. Kalbe Morinaga Indonesia社、第二工場の設立と乳飲料製造の開始に関するお知らせ",
+          "url": "https://prtimes.com/main/html/rd/p/000001556.000021580.html",
+          "date": "2026-12-22"
+        },
+        {
+          "name": "財経新聞",
+          "title": "森永乳業、インドネシアの乳飲料工場に約34.5億円を共同投資―常温保存品を現地製造",
+          "url": "https://www.zaikei.co.jp/article/20261223/883997.html",
+          "date": "2026-12-23"
+        }
+      ],
+      "seoTitle": "森永乳業、インドネシアで第2工場 乳飲料を製造",
+      "seoDescription": "森永乳業のインドネシア合弁KMIが西ジャワ州に第2工場を設立。2027年12月に常温保存の乳飲料を製造へ。投資額や背景、日系食品企業への意味を解説。",
+      "tags": [
+        "インドネシア",
+        "森永乳業",
+        "カルベ・ファルマ",
+        "KMI",
+        "乳飲料",
+        "食品",
+        "西ジャワ州"
+      ],
+      "publishAt": "2026-12-25T08:20:00+09:00",
+      "language": "ja",
+      "articleType": "news",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/indonesia-morinaga-kalbe-second-plant-sentul-dairy-drinks-2027-december.png"
+    },
     {
       "slug": "singapore-comfortdelgro-zig-platform-fee-up-to-s-1-70-january-2027-cpf",
       "title": "シンガポールの配車Zig、手数料を最大1.70Sドルに 2027年1月、労働者保護の費用増で",
@@ -41017,47 +41632,6 @@
       "publishAt": "2026-11-25T11:30:00+09:00",
       "language": "ja",
       "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/singapore-starhub-m1-all-share-merger-651-million-new-shares-keppel-2027.png"
-    },
-    {
-      "slug": "philippines-maharlika-investment-corp-new-ceo-ignacio-succeeds-consing",
-      "title": "フィリピンのマハルリカ投資公社、新社長にイグナシオ氏 前任コンシング氏の任期満了で交代",
-      "country": "フィリピン",
-      "category": "政治・政策",
-      "articleType": "news",
-      "lead": "フィリピンの国家ファンド、マハルリカ投資公社（Maharlika Investment Corp.、MIC）の新しい社長兼最高経営責任者に、元財務次官のマ・アンヘラ・イグナシオ（Ma. Angela Ignacio）氏が就いた。マルコス大統領が11月24日に宣誓させた。前任の任期満了に伴う交代で、同公社の投資の進め方が注目される。",
-      "summaryHtml": "<ul><li>マルコス（Ferdinand Marcos Jr.）大統領は11月24日、マラカニアン宮殿でイグナシオ氏をMICの社長兼CEOに宣誓就任させた。</li><li>前任のラファエル・コンシング・ジュニア（Rafael Consing Jr.）氏は3年の任期を終えた。デイリー・トリビューン（Daily Tribune）によると、任期満了は11月23日である。</li><li>イグナシオ氏は財務省（DOF）の次官のほか、投資委員会（BOI）の長官や、政府所有・管理企業の統治委員会の委員を務めた。</li><li>PNAによると、同氏は投資を責任をもって運用し、国の発展を支える長期的な価値を生む役割を期待されている。</li><li>同日、会計検査院（COA）の新委員長にダグラス・マイケル・マリリン（Douglas Michael Mallillin）氏も宣誓就任した。</li></ul>",
-      "bodyHtml": "<h3>何が起きたのか</h3><p>フィリピン通信社（PNA）とデイリー・トリビューンは、マルコス大統領が11月24日にMICの新トップを宣誓就任させたと伝えた。MICは国が出資するソブリン・ウェルス・ファンド（政府系の投資ファンド）で、新社長兼CEOはイグナシオ氏である。PNAによると、同氏は財務省の次官や、大統領特別補佐官室（投資・経済担当）の次官、投資委員会の長官、政府所有・管理企業の統治委員会の委員を歴任した。財務省では、政府系企業や投資、戦略的なインフラに関わる案件を担当したという。</p><p>前任のコンシング氏は、3年の任期を終えての退任である。デイリー・トリビューンは、任期が11月23日に満了したと報じた。イグナシオ氏自身の任期については、どちらの記事も触れていない。PNAによれば、同日には会計検査院の新委員長としてマリリン氏も宣誓した。同氏は最高裁判所の陪席判事に任命されたガマリエル・コルドバ（Gamaliel Cordoba）氏の後任で、任命委員会が11月23日に承認していた。</p><h3>新社長の方針と、MICのこれまで</h3><p>デイリー・トリビューンによると、イグナシオ氏はMICを「優先分野の触媒となる投資家」と位置づけた。個々の投資は、期待される財務上のリターンに加え、雇用の創出、インフラ整備、民間投資の呼び込みといったフィリピンの経済発展への貢献を物差しに判断するという。専門性、透明性、説明責任を重んじる姿勢も示した。PNAは、大統領府（PCO）の発表として、公的資金を一ペソずつ守り、政府の資源を慎重に管理することが同氏に求められていると伝えている。</p><p>同紙によると、MICは2023年に設立され、送電、鉱業、港湾、石油、水道のインフラなどに投資してきた。主な取引として、アジアン・ターミナルズ（Asian Terminals Inc.、ATI）の株式取得、ペトロン（Petron）への融資枠の設定、トゥビグ・ピリピナス（Tubig Pilipinas）への投資を挙げている。ACWAパワー（ACWA Power）、チャロン・ポカパン・グループ（Charoen Pokphand Group）、基地転換開発公社（BCDA）などとの提携もあるが、いくつかはまだ検討段階だという。なお、基金の規模や資産額は、本紙が確認した2本の記事には記載がない。</p><h3>これまでの指摘と今後の注目点</h3><p>デイリー・トリビューンは、MICをめぐって寄せられてきた批判も整理している。同紙が挙げたのは、法案が急いで成立したこと、憲法との整合性への疑問、透明性や統治への懸念、政治的な介入の可能性、政府系銀行から資金を調達するリスク、投資の実行の遅れ、カリンガ州での鉱業への融資、ATIの少数株主としての出資などである。これらは同紙の整理であり、個別の評価は分かれるとみられる。</p><p>新体制の下で、ATIやペトロンなどの既存案件の扱いや、検討段階にある提携の具体化が注目される。フィリピンでインフラや港湾、エネルギー分野の事業を手がける日系企業にとっては、MICが今後どの分野にどの程度の資金を振り向けるかが、協業や共同投資の機会を左右する可能性がある。ただし、現時点で示された方針は一般的な原則にとどまり、投資の優先順位や金額は公表されていない。</p>",
-      "dataFigure": "3年",
-      "dataLabel": "前任コンシング氏のMIC社長としての任期",
-      "dataSource": "フィリピン通信社（PNA）、2026年11月24日",
-      "sources": [
-        {
-          "name": "Philippine News Agency",
-          "title": "PBBM swears in new Maharlika Investment Corp., COA heads",
-          "url": "https://www.pna.gov.ph/article/pbbm-swears-in-new-maharlika-investment-corp-coa-heads",
-          "date": "2026-11-24"
-        },
-        {
-          "name": "Daily Tribune",
-          "title": "Ignacio takes helm of Maharlika sovereign fund",
-          "url": "https://tribune.net.ph/2026/11/24/ignacio-takes-helm-of-maharlika-sovereign-fund",
-          "date": "2026-11-24"
-        }
-      ],
-      "seoTitle": "マハルリカ投資公社、新社長にイグナシオ氏",
-      "seoDescription": "フィリピンの国家ファンド、マハルリカ投資公社の新社長兼CEOに元財務次官のイグナシオ氏が就任。前任コンシング氏の任期満了に伴う交代で、投資方針が注目される。",
-      "tags": [
-        "フィリピン",
-        "マハルリカ投資公社",
-        "MIC",
-        "アンヘラ・イグナシオ",
-        "ラファエル・コンシング",
-        "マルコス大統領",
-        "ソブリン・ウェルス・ファンド"
-      ],
-      "publishAt": "2026-11-25T07:30:00+09:00",
-      "language": "ja",
-      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/philippines-maharlika-investment-corp-new-ceo-ignacio-succeeds-consing.png"
     }
   ]
 }

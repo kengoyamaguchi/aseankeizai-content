@@ -1,0 +1,65 @@
+{
+  "slug": "singapore-lta-deregistered-vehicles-975-undisposed-authorised-exporter-2027",
+  "title": "シンガポール、抹消登録車の未処分975台 2027年末までに輸出を認定業者に限定",
+  "country": "シンガポール",
+  "category": "政治・政策",
+  "lead": "シンガポール陸上交通庁（LTA）と警察は12月23日、登録を抹消した車の違法な保管と使用への取り締まりを強めたと発表した。11月末の時点で、975台が期限の1カ月以内に処分されていなかった。2027年末までに、抹消登録車の輸出を認定業者だけに認める制度を始める。中古車の輸出に関わる企業は対応を迫られる。",
+  "summaryHtml": "<ul><li>11月11日〜12月11日の合同の取り締まりで174台を押収した。</li><li>今年1月から12月11日までの押収は639台で、違法使用の疑いによる調査は223件あった。</li><li>未処分の割合は1.2%で、2025年の0.7%、2024年の0.9%より高い。</li><li>有罪の判決後も処分しない人には、1日最大500Sドル（約6万2,000円）の罰金を科す。</li></ul>",
+  "bodyHtml": "<h3>抹消の増加と船の遅れが重なる</h3><p>2026年は11月末までに約78,224台が登録を抹消され、このうち975台が期限内に処分されていない。シンガポールでは車を持つのに期限付きの車両購入権（COE）が要り、その周期によって抹消の台数が増減する。LTAは未処分が増えた理由として、抹消の増加に加え、輸出の準備期間が延びたことと、海運の混乱による遅れを挙げた。</p><p>このためLTAは、輸出加工区の制度の要件を緩め、輸出を待つ車の保管場所を増やしやすくした。未処分の車がすべて違法に使われているわけではないとも説明している。問題視するのは、保険が無く、整備の状態も分からない車が公道を走ることである。</p><h3>罰則を先に、規制を後から強化</h3><p>罰則はすでに重くなった。2月に、未登録の車を保管・使用した場合の上限が、初犯で2万Sドル（約248万円）の罰金か2年の禁錮、またはその両方に上がった。再犯は2倍になる。12月1日からは、違法に使われると知りながら、またはその危険を顧みずに抹消登録車を売ったり渡したりした人も、同じ水準の罰則の対象になった。</p><p>2027年は規制の側が変わる。CNAによると、車を処分するまでの猶予期間は1カ月から14日に縮まる。LTAは、未成年者や、未処分の車を抱えた前歴のある人への登録や名義の変更を制限する。年末までに始める認定輸出業者制度では、保管の場所や手順を審査し、守らない業者の認定を停止または取り消す。</p><h3>日系企業への影響と見通し</h3><p>社用車を持つ企業は、買い替えの際に抹消から処分までの日程を詰めておく必要がある。輸出業者に渡して終わりにせず、輸出や解体の証明を受け取るところまで管理したい。猶予期間が短くなれば、船便の遅れがそのまま違反の危険につながりかねない。</p><p>シンガポールで抹消登録車（中古車）の輸出を手がける企業には、認定を得られるかが事業の前提になる。保管場所を持たない小さな業者は、認定業者への委託や集約に動く可能性がある。審査の基準と申請の時期が、2027年の注目点になる。</p>",
+  "dataFigure": "975台",
+  "dataLabel": "期限内に処分されていない抹消登録車（11月30日時点）",
+  "dataSource": "シンガポール陸上交通庁・警察、2026年12月23日",
+  "chart": {
+    "bars": [
+      {
+        "label": "2024年",
+        "value": 0.9,
+        "display": "0.9%"
+      },
+      {
+        "label": "2025年",
+        "value": 0.7,
+        "display": "0.7%"
+      },
+      {
+        "label": "2026年",
+        "value": 1.2,
+        "display": "1.2%"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "name": "Singapore Police Force",
+      "title": "LTA and SPF Step up Enforcement Against the Illegal Keeping and Use of Deregistered Vehicles",
+      "url": "https://www.police.gov.sg/media-hub/news/2026/12/20261223_lta_and_spf_step_up_enforcement_against_the_illegal_keeping_and_use_of_deregistered_vehicles",
+      "date": "2026-12-23"
+    },
+    {
+      "name": "AsiaOne",
+      "title": "639 undisposed deregistered vehicles impounded by LTA in 2026 crackdown",
+      "url": "https://www.asiaone.com/singapore/deregistered-vehicles-impounded-land-transport-authority",
+      "date": "2026-12-23"
+    },
+    {
+      "name": "CNA",
+      "title": "Number of undisposed deregistered vehicles nearly doubles amid high COEs, storage constraints",
+      "url": "https://www.channelnewsasia.com/singapore/deregistered-vehicles-cars-coe-dispose-illegal-6733916",
+      "date": "2026-12-23"
+    }
+  ],
+  "seoTitle": "シンガポール、抹消登録車の未処分975台",
+  "seoDescription": "シンガポールで抹消登録車の未処分が975台に増加。罰則の強化と、2027年に始まる認定輸出業者制度、社用車を持つ企業の注意点を解説。",
+  "tags": [
+    "シンガポール",
+    "LTA",
+    "抹消登録車",
+    "中古車輸出",
+    "COE",
+    "認定輸出業者制度"
+  ],
+  "publishAt": "2026-12-25T09:00:00+09:00",
+  "language": "ja",
+  "articleType": "news",
+  "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/singapore-lta-deregistered-vehicles-975-undisposed-authorised-exporter-2027.png"
+}

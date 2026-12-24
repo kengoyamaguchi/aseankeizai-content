@@ -31,6 +31,8 @@
 
 ## タイ
 
+- [読める・日付あり] 法律事務所の解説 louisconsultants.com、pimlegal.com。官報 ratchakitcha.soc.go.th の PDF は開けるが文字が化けるので画像から読み取る（2026-12-25）
+- [読めない] https://www.thaipost.net の個別記事 — 403（2026-12-25）
 - [読める・日付あり] posttoday.com、pptvhd36.com の個別記事、bot.or.th の発表ページと通達PDF（2026-12-24）
 - [読める・日付あり] thairath.co.th、infoquest.co.th、reic.or.th/Activities/PressRelease/… の個別ページ（2026-12-24）
 - [読める・日付あり] thaipbs.or.th、thaipbsworld.com、thestandard.co、pattayamail.com の個別記事（2026-12-24）
@@ -46,6 +48,8 @@
 
 ## インドネシア
 
+- [読める・日付あり] prtimes.com（日系企業の発表）、zaikei.co.jp の個別記事（2026-12-25）
+- 注意：antaranews.com は記事の末尾で、許可の無い AI 向けの自動収集を禁じている。使い続けてよいか人の確認が済むまで、ほかの出典を優先する（2026-12-25）
 - [読める・日付あり] ojk.go.id の発表ページ、antaranews.com、investasi.kontan.co.id、idxchannel.com、bareksa.com、beritanasional.com、bantentv.com の個別記事（2026-12-24）
 - [読めない] https://jakarta.suaramerdeka.com、https://daerah.sindonews.com — 403（2026-12-24）
 - [読める・日付あり] bi.go.id のニュースリリース、idntimes.com、periskop.id、rri.co.id、keuangan.kontan.co.id、liputan6.com の個別記事（2026-12-24）
@@ -61,6 +65,7 @@
 
 ## ベトナム
 
+- [読める・日付あり] news.tuoitre.vn、theinvestor.vn の個別記事（2026-12-25）
 - [読める・日付あり] baotintuc.vn、nhandan.vn、sggp.org.vn、thoibaotaichinhvietnam.vn、viet-jo.com、sumitomocorp.com の個別ページ（2026-12-24）
 - [読める・日付あり] vneconomy.vn、anninhthudo.vn、genk.vn、tienphong.vn、congluan.vn の個別記事。daibieunhandan.vn も本文は読める（2026-12-24）
 - [読める・日付あり] suckhoedoisong.vn、vtv.vn、congthuong.vn、e.vnexpress.net、vietnamnet.vn の個別記事（2026-12-24）
@@ -71,6 +76,7 @@
 
 ## フィリピン
 
+- [読める・日付あり] https://business.inquirer.net の個別記事は Chrome なら読めた。WebFetch は403（2026-12-25）
 - [読めない] https://pia.gov.ph、https://mb.com.ph の個別記事 — 403（2026-12-24）
 - [読める・日付あり] pse.com.ph の個別の発表ページ、finance.yahoo.com の配信記事（2026-12-24）
 - [読める・日付あり] newsbytes.ph の個別記事。bworldonline.com の個別記事は WebFetch だと403だが、Chrome なら読めた（2026-12-24）
@@ -87,6 +93,7 @@
 
 ## マレーシア
 
+- [読める・日付あり] mediaselangor.com/en の個別記事（2026-12-25）
 - [読める・日付あり] utusan.com.my、dosm.gov.my の発表ページ、thestar.com.my の個別記事（WebFetch）（2026-12-24）
 - [読める・日付あり] therakyatpost.com の個別記事、wacoalholdings.jp の適時開示 PDF（2026-12-24）
 - [読めない] https://malaysiaaviationgroup.com.my のニュース一覧 — 403（2026-12-24）
@@ -100,6 +107,7 @@
 
 ## シンガポール
 
+- [読める・日付あり] police.gov.sg の media-hub の個別ページ、etfexpress.com、mondovisione.com の個別記事。LTA の発表一覧は Chrome で読めた（2026-12-25）
 - [読める・日付あり] cpf.gov.sg の制度の説明ページ（日付は無いものがある）（2026-12-24）
 - [読める・日付あり] ea-cdn.eurolandir.com のセムコープ発表 PDF、kitco.com のロイター配信（2026-12-24）
 - [読めない] https://www.sgx.com/research-education/market-updates — Chrome でも時間切れ（2026-12-24）
