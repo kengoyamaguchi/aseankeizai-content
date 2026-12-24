@@ -26,14 +26,14 @@ argument-hint: "[対象日 YYYY-MM-DD（省略時は前日 JST）]"
 
 ## 手順
 
-1. **準備**：`git pull --rebase origin main`、`python3 scripts/run_lock.py acquire A`（ほかの実行中なら30分待ってもう一度。取れなければ終了）。以後、途中で終わるときも最後に `python3 scripts/run_lock.py release`。
+1. **準備**：`git pull --rebase origin main`、`python3 scripts/run_lock.py acquire A`（ほかの実行中なら30分待ってもう一度。取れなければ終了）。続けて `python3 scripts/check_japan_news_run.py --targets` を実行し、出た日をすべて今回の対象日にする（手順が抜けた日も出る。引数で対象日を指定されたときも、出た日は含める）。`--days` も出た日数に合わせる。以後、途中で終わるときも最後に `python3 scripts/run_lock.py release`。
 2. **既に載せた件の確認**：`japan-news/` の直近30日の見出しと出典URLを一覧にする（同じ発表は二度載せない。検査も同じ出典URLを止める）。
 3. **候補を集める**（対象日を含む直近2日。既に載せた出典は自動で除かれる）。網は3層で、**(a) を全件見てから (b)(c) で穴を埋める**。
    - **(a) 毎時の自動収集の候補を全件見る（必須）**：`python3 scripts/japan_news_collect.py --show --days 2`。
      GitHub Actions（`japan-news-collect`、毎時23分）が、PR TIMES の全新着・@Press・Dream News・`config/japan-watchlist.json` の大企業と公的機関の自社サイトを見て、
      見出し・要約、または本文に東南アジアの語がある発表を `candidates` ブランチに貯めている。出た行は**1件も飛ばさず**手順4で判定する（誤ヒットも混じるので、判定で落とす）。
      先頭に出る「最後の収集」が3時間以上前、または「失敗」があれば、記録に書いて (b) を厚めにやる。
-   - **(b) 自動では見えない大企業を検索で補う（必須）**：`python3 scripts/japan_news_watch.py --days 2` の最後に出る「一覧を自動で取れない社」を、WebSearch で「<社名> <国名> 発表 <対象日>」と調べる。
+   - **(b) 自動では見えない大企業を検索で補う（必須）**：`python3 scripts/japan_news_watch.py --days 2` を実行する。**出力は tail や head で切らずに全部読む**（先頭に候補、後ろに検索で確かめる社が出る）。候補は1件ずつ手順4で判定する。「もともと検索で確かめる社」と「今回だけ取れなかった社」は、WebSearch で「<社名> 東南アジア <国名> 発表 <対象日>」と**全社**調べる（出力の1行＝3社を1回の検索にまとめてよい）。
      加えて、見出しに国名が無い上場企業の発表（「海外子会社設立のお知らせ」「特定子会社の異動」など）を拾うため、WebSearch で「子会社設立 お知らせ」「現地法人 設立」「特定子会社の異動」「合弁会社 設立 発表」「工場 稼働 発表」「ハラル 認証 取得」「特定技能 受け入れ 開始」に、国名と対象日の日付（例「2026年12月18日」）を付けて日本語と英語（Japanese company + 国名 + subsidiary / MoU / plant）で検索する。
      報道・まとめサイト（日経、NNA、LOGISTICS TODAY、Data Max、VIETJO、japanir.jp、株探 など）は**手がかりにだけ使い**、必ず発表元（企業の「ニュースリリース」「IRニュース」「お知らせ」、自治体の報道発表）のページを開いて確かめる。
      上場企業の開示 PDF は企業の IR ページ、または日本取引所グループ（`www2.jpx.co.jp/disc/`）に置かれたものなら一次情報として使ってよい（開けた場合だけ。TDnet は読まない）。
@@ -57,11 +57,12 @@ argument-hint: "[対象日 YYYY-MM-DD（省略時は前日 JST）]"
    - `publishAt`：実行時刻の30分後から、5分間隔。現地展開を先に
 6. **照合**：書いた件を `fact-checker` エージェントに渡す（依頼に「日本企業ニュース。schema/japan-news.schema.json の形式。本文の事実がすべて出典ページにあるか、社名・日付・金額・国が合うか、論評が無いかを見る」と明記する）。「要修正」は直し、「削除」は消す。
 7. **検査**：`python3 scripts/validate_japan_news.py japan-news/YYYY-MM-DD` が、この回の件についてすべて OK になるまで直す。直せない件は削除する。
-8. **公開**：`git pull --rebase origin main` → `git add japan-news runs` → `git commit -m "Japan news YYYY-MM-DD (n)"` → `git push origin main`。サイトは push から数分で反映される（`feed.json` と WordPress には入らない）。
+8. **公開**：先に手順9の記録を書き、`python3 scripts/check_japan_news_run.py` が OK になることを確かめる（NG なら、その手順を実際に実行してから記録を直す。実行せずに記録だけ直さない）。そのあと `git add japan-news runs` → `git commit -m "Japan news YYYY-MM-DD (n)"` → `git pull --rebase origin main` → `git push origin main`。サイトは push から数分で反映される（`feed.json` と WordPress には入らない）。
 9. **記録**：`runs/YYYY-MM-DD.md` に次の形で追記し、同じ commit に入れる。最後に `python3 scripts/run_lock.py release`。
 
 ```
 ## 実行 HH:MM（日本企業ニュース）
+対象日：YYYY-MM-DD、YYYY-MM-DD（今回扱った日をすべて、この形で書く）
 ### 載せた件
 - <slug> | <区分> | <国> | 出典を開いた日時 <JST>
 ### 見送った候補
@@ -69,7 +70,7 @@ argument-hint: "[対象日 YYYY-MM-DD（省略時は前日 JST）]"
 ### 読めなかったサイト
 - <URL>：<拒否 / robots / JavaScript>
 ### 探した範囲
-- 自動収集の候補：n件（最後の収集 HH:MM）、取れない社の検索：m社、WebSearch：<検索語>、PR TIMES 本文検索：<語>、VRITIMES：<見た国>
+- 自動収集の候補：n件（最後の収集 HH:MM）、大企業の巡回：n社の一覧を取れた・候補 n件、取れない社の検索：m/m社、WebSearch：<検索語>、PR TIMES 本文検索：<語>、VRITIMES：<見た国。Chrome が使えなければ「Chrome 使えず」>
 ### 結果
 載せた件数 n、push あり/なし、validate_japan_news OK（この回の n 件）
 ```

@@ -247,15 +247,24 @@ def main() -> None:
     if args.json:
         print(json.dumps({"since": since.isoformat(), "candidates": cands, "failed": failed}, ensure_ascii=False, indent=1))
         return
-    print(f"== 大企業の自社発表（{since} 以降、{len(companies)}社を巡回）==")
+    manual = {c["name"] for c in companies if c.get("search")}
+    broken = [f for f in failed if f["name"] not in manual]
+    summary = (f"巡回の結果：{len(companies)}社のうち {len(companies) - len(failed)}社の一覧を取れた、"
+               f"候補 {len(cands)}件、今回だけ取れなかった社 {len(broken)}社、もともと検索で確かめる社 {len(manual)}社")
+    print(f"== 大企業の自社発表（{since} 以降）== {summary}")
     for c in cands:
         print(f"{c['date']} | {c['company']} | {c['title']} | {c['url']}")
     if not cands:
         print("候補なし")
-    if failed:
-        print("\n一覧を自動で取れない社（WebSearch で「<社名> <国名> 発表」を対象日付きで検索し、自社サイトの発表を確かめる）:")
-        for f in failed:
+    if broken:
+        print("\n今回だけ取れなかった社（これも WebSearch で確かめる）:")
+        for f in broken:
             print(f"- {f['name']}: {f['error']}  {f['url']}")
+    names = sorted(manual)
+    print("\nもともと検索で確かめる社（巡回の失敗ではない。1行を1回の WebSearch にまとめてよい）:")
+    for i in range(0, len(names), 3):
+        print("- " + "、".join(names[i:i + 3]))
+    print(f"\n{summary}")
 
 
 if __name__ == "__main__":
