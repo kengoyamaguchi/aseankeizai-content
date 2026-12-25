@@ -1,0 +1,54 @@
+{
+  "slug": "singapore-true-fitness-true-yoga-closures-1595-complaints-prepayment-losses-case",
+  "title": "シンガポールのジム閉鎖、苦情1,595件 前払い損失は397万Sドル超の申告",
+  "country": "シンガポール",
+  "category": "企業・産業",
+  "articleType": "news",
+  "lead": "シンガポールで9月に営業を停止したジム「トゥルー・フィットネス（True Fitness）」などを巡り、消費者協会（CASE）への苦情が12月21日までに1,595件に達した。前払いした会費などの損失の申告は397万Sドル（約4.9億円）を超える。協会は契約の解約期間の義務化などを求めている。",
+  "summaryHtml": "<ul><li>苦情の内訳はトゥルー・フィットネスが1,338件、トゥルー・ヨガが215件で、残りはTFXとヨガ・エディションである。</li><li>集計は閉鎖のあった9月10日から12月21日までで、ザ・ストレーツ・タイムズが協会の回答として伝えた。</li><li>運営グループの負債は、資産を差し引いて8月末時点で約4億2,930万香港ドル（約88億円）だった。未監査の数字である。</li><li>協会は、解約できる期間の義務化、前払い金の保護、必要な場合の調査と執行を求めた。</li></ul>",
+  "bodyHtml": "<h3>損失の申告は3カ月余りで6倍強</h3><p>閉鎖の翌日、9月11日の夕方の時点では、苦情は241件、損失の申告は60万9,000Sドル（約7,550万円）だった。12月21日までに1,595件、397万Sドル超へ増え、金額は6倍強になった。もっとも増加の大半は閉鎖直後で、協会の10月5日の発表では、9月末の時点でトゥルー・フィットネスとトゥルー・ヨガへの苦情は1,518件、約378万Sドル（約4.7億円）に達していた。</p><p>香港に上場する親会社のコンタファーマ・チャイナ・ホールディングス（Kontafarma China Holdings）は、業績不振の背景として、競争の激化と顧客を集める費用の上昇を挙げた。トゥルー・フィットネスとトゥルー・ヨガの2社には、9月10日に暫定清算人が任命された。</p><h3>前払いに頼る商売への規制論</h3><p>ジムや美容の業種では、長期の契約をまとめて売り、先に現金を受け取る方式が広く使われる。事業者には資金繰りの助けになるが、行き詰まれば、利用者は受けていないサービスの代金を失いかねない。</p><p>協会だけでなく、消費者保護の見直しを担う審査パネル（Consumer Protection Review Panel）も、フィットネスなど危険の大きい分野の特定の取引に、解約できる期間（クーリングオフ）を義務付けるよう政府に勧告した。協会は、一連の提案が特定の事業者や個人の不正を主張するものではないと断っている。制度になれば、契約の直後に入る現金を、すぐには使えない資金として扱う必要が出てくる。</p><h3>日系のサービス業にも関わる論点</h3><p>シンガポールで美容や学習、健康関連の店を営む日系企業にとっても、他人事ではない。回数券や年間契約を売る場合、解約の条件と返金の手順を契約書に明記し、受け取った代金を運転資金と分けて管理することが、信用を保つ備えになる。</p><p>福利厚生でジムの法人契約を結ぶ企業は、支払いを年払いから月払いに替えることで損失を抑えられる。政府が勧告をどこまで法律に取り入れるか、対象の業種と金額の線引きがどうなるかが、今後の焦点とみられる。</p>",
+  "dataFigure": "1,595件",
+  "dataLabel": "9月10日〜12月21日の苦情件数",
+  "dataSource": "シンガポール消費者協会（ザ・ストレーツ・タイムズ）、2026年12月24日",
+  "chart": {
+    "bars": [
+      {
+        "label": "9月11日",
+        "value": 241,
+        "display": "241件"
+      },
+      {
+        "label": "12/21",
+        "value": 1595,
+        "display": "1,595件"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "name": "The Straits Times",
+      "title": "True Fitness, True Yoga closures: Nearly 1,600 complaints, close to $4m in prepayment losses",
+      "url": "https://www.straitstimes.com/business/true-fitness-true-yoga-closures-nearly-1600-complaints-close-to-4m-in-prepayment-losses",
+      "date": "2026-12-24"
+    },
+    {
+      "name": "Mothership",
+      "title": "S'pore consumers lose S$3.82 million from fitness closures, CASE calls for mandatory safeguards on prepaid packages",
+      "url": "https://mothership.sg/2026/10/consumers-association-singapore-fitness-closure-yoga-million-losses/",
+      "date": "2026-10-05"
+    }
+  ],
+  "seoTitle": "シンガポールのジム閉鎖、苦情1,595件",
+  "seoDescription": "シンガポールのトゥルー・フィットネスなどの閉鎖で苦情が1,595件、前払い損失は397万Sドル超。規制論と日系サービス業への示唆を解説。",
+  "tags": [
+    "シンガポール",
+    "トゥルー・フィットネス",
+    "CASE",
+    "消費者保護",
+    "前払い",
+    "清算"
+  ],
+  "publishAt": "2026-12-25T12:20:00+09:00",
+  "language": "ja",
+  "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/singapore-true-fitness-true-yoga-closures-1595-complaints-prepayment-losses-case.png"
+}

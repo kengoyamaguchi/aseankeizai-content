@@ -1,0 +1,70 @@
+{
+  "slug": "malaysia-mef-salary-survey-2027-increment-below-5-percent-bonus-2-2-months",
+  "title": "マレーシアの2027年昇給率、5%を割る見込み 経営者連盟の調査で賞与も縮小",
+  "country": "マレーシア",
+  "category": "企業・産業",
+  "articleType": "news",
+  "lead": "マレーシア経営者連盟（MEF）は2026年12月23日、284社の給与調査を公表した。2027年の平均昇給率の見込みは管理・専門職層が4.99%、一般職が4.85%で、いずれも2026年の実績を下回る。賞与も前年より少なくなる見通しだ。",
+  "summaryHtml": "<ul><li>2026年の昇給率は、管理・専門職層が5.07%、一般職が5.06%だった。</li><li>2027年の賞与の見込みは管理・専門職層が2.20カ月、一般職が2.15カ月で、2026年の2.36カ月、2.28カ月から縮む。</li><li>昇給を決める要素は個人の成果が最も多く、会社の支払い能力が続く。</li><li>調査は32回目で、製造業と非製造業の計約4万1,000人分の給与を集めた。</li></ul>",
+  "bodyHtml": "<h3>昇給は小幅、賞与で調整する姿</h3><p>下げ幅を比べると、企業の姿勢がみえる。昇給率の見込みは、2026年の5.07%から管理・専門職層で4.99%へと0.08ポイント、一般職では5.06%から4.85%へと0.21ポイント下がる。賞与は2.36カ月から2.20カ月、2.28カ月から2.15カ月へと、管理・専門職層で約7%、一般職で約6%減る計算だ。</p><p>基本給は一度上げると下げにくい。先行きに慎重な企業が、毎月の給与の伸びは保ちつつ、業績に応じて変えられる賞与で人件費を抑えようとしているとみられる。</p><h3>見込みと実績はずれる</h3><p>数字は調査の時点での企業の予定であり、決定ではない。前回の調査では、2026年の管理・専門職層の昇給率を5.33%と見込んでいたが、実績は5.07%にとどまった。賞与は反対に、2.16カ月の見込みに対して実績が2.36カ月と上回った。</p><p>2027年も、業績しだいで賞与が見込みより増える余地はある。見込みの数字だけで予算を固めると、年度の途中で見直しを迫られることになりかねない。</p><h3>日系企業は職層ごとに予算の点検を</h3><p>現地に拠点を置く日系企業にとって、この調査は2027年の昇給と賞与を決める際の目安の一つになる。一般職の昇給率の下げが管理・専門職層より大きい点は、工場など一般職の多い職場で、処遇の説明の仕方に影響する可能性がある。</p><p>昇給の決め手として個人の成果を挙げた企業は、管理・専門職層で91.2%、一般職で86.9%にのぼる。一律の昇給より、評価に応じて差を付ける運用が主流とみられる。平均に合わせるだけでなく、評価の基準を社員に示せているかどうかが、人材の引き留めでは問われるとみられる。</p>",
+  "dataFigure": "4.99%",
+  "dataLabel": "2027年の管理・専門職層の平均昇給率見込み",
+  "dataSource": "マレーシア経営者連盟（MEF）、2026年12月23日",
+  "chart": {
+    "bars": [
+      {
+        "label": "管理26年",
+        "value": 5.07,
+        "display": "5.07%"
+      },
+      {
+        "label": "管理27年",
+        "value": 4.99,
+        "display": "4.99%"
+      },
+      {
+        "label": "一般26年",
+        "value": 5.06,
+        "display": "5.06%"
+      },
+      {
+        "label": "一般27年",
+        "value": 4.85,
+        "display": "4.85%"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "name": "New Straits Times",
+      "title": "Salary hikes, bonuses set to cool in 2027",
+      "url": "https://www.nst.com.my/business/corporate/2026/12/1604818/salary-hikes-bonuses-set-cool-2027-watch",
+      "date": "2026-12-23"
+    },
+    {
+      "name": "Malaysiakini",
+      "title": "MEF survey forecasts salary increases to ease in 2027",
+      "url": "https://www.malaysiakini.com/news/917087-mef-survey-forecasts-salary-increases-to-ease-in-2027",
+      "date": "2026-12-23"
+    },
+    {
+      "name": "RinggitPlus（Newswav）",
+      "title": "Pay Raises Stay Near 5% But Bonuses May Shrink",
+      "url": "https://newswav.com/article/pay-raises-stay-near-5-but-bonuses-may-shrink-A2612_qQzAuO",
+      "date": "2026-12-24"
+    }
+  ],
+  "seoTitle": "マレーシア、27年昇給率は5%割れ見込み",
+  "seoDescription": "マレーシア経営者連盟の調査で2027年の昇給率は4.99%と4.85%の見込み。賞与も縮小。前回見込みとのずれと日系企業の点検点を解説。",
+  "tags": [
+    "マレーシア",
+    "マレーシア経営者連盟",
+    "MEF",
+    "昇給率",
+    "賞与",
+    "人件費"
+  ],
+  "publishAt": "2026-12-25T12:40:00+09:00",
+  "language": "ja",
+  "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/malaysia-mef-salary-survey-2027-increment-below-5-percent-bonus-2-2-months.png"
+}

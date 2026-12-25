@@ -1,0 +1,3 @@
+module.exports = (L, a) => { const { C } = L;
+const box = (x, y, c) => `<rect x="${x}" y="${y}" width="70" height="32" fill="${c}"/><path d="M${x + 14} ${y + 4} v24 M${x + 28} ${y + 4} v24 M${x + 42} ${y + 4} v24 M${x + 56} ${y + 4} v24" stroke="#FFFFFF" stroke-opacity="0.35" stroke-width="3"/>`;
+return { sun: [900, 120, 48], body: L.hills(400, '#A9BCCB') + L.ground(400, '#D9CDB4', 500) + L.sea(500, [[120, 600, 90], [980, 590, 100]]) + L.crane(140, 495, 2.1, C.red) + L.crane(400, 495, 2.1, C.red) + box(560, 463, C.blue) + box(634, 463, C.gold) + box(708, 463, C.teal) + box(597, 431, C.red) + box(671, 431, C.navy) + L.cship(620, 560, 1.0, 1) + L.person(850, 495, 0.9, C.blue, C.gold) + L.person(920, 495, 0.9, C.teal, C.gold) + L.flag('vn', 1060, 290, 1, 205) }; };

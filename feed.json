@@ -1,7 +1,645 @@
 {
-  "generatedAt": "2026-12-25T09:34:23+09:00",
+  "generatedAt": "2026-12-25T11:39:43+09:00",
   "site": "東南アジア経済新聞",
   "articles": [
+    {
+      "slug": "singapore-cda-mers-precautionary-measures-xinjiang-travellers-health-declaration",
+      "title": "シンガポール、新疆からの渡航者に健康申告を拡大 現地のMERS受け全入国地点で注意喚起",
+      "country": "シンガポール",
+      "category": "観光・航空",
+      "articleType": "news",
+      "lead": "シンガポールの感染症庁（CDA）は2026年12月23日、中東呼吸器症候群（MERS）への予防策を公表した。中国・新疆ウイグル自治区での感染例を受け、同地域からの渡航者に健康申告を広げ、空・陸・海の入国地点に注意の掲示を出す。国内での感染例は確認されていない。",
+      "summaryHtml": "<ul><li>新疆からの渡航者は、電子健康申告カードや海事健康申告の対象になる。</li><li>流行地域から着いた人が該当する症状を申し出た場合は、入国地点で医師の診察に回す。</li><li>医師と検査機関には、確定例と疑い例を直ちに同庁へ届け出るよう求める。</li><li>アジアワンによると、新疆のウルムチで3例が報告され、うち1人が死亡した。</li></ul>",
+      "bodyHtml": "<h3>流入の危険は低いとの評価</h3><p>アジアワンによると、当局は国内に感染が持ち込まれる危険は低いとみている。新疆との往来が少なく、直行便が無いためだ。発表された措置に入国の制限は含まれず、申告と掲示、医療機関への通知を組み合わせた予防の措置である。</p><p>世界保健機関（WHO）は12月20日、ウルムチの3例の接触者367人から二次感染は確認されていないとした。調査は続いている。MERSは2012年に初めて確認された感染症で、これまでの報告は世界で約2,600例とされる。</p><h3>対象は新疆からの渡航者</h3><p>申告の拡大は新疆からの渡航者が対象で、中国全土からの渡航者に広げるものではない。中国のほかの都市と行き来する出張では、入国の手続きは基本的に変わらないとみられる。ただし、新疆に立ち寄った後にほかの都市を経由する場合の扱いは、出発前に確かめておきたい。</p><p>海事健康申告も新疆からの渡航者を対象に含めるため、海運や船舶管理の会社にも関わる。</p><h3>企業は渡航歴の把握と受診の案内を</h3><p>感染症庁は、新疆や中東の危険のある地域などへの渡航者に、ラクダなどの動物との接触や、加熱が不十分な動物性の食品を避けるよう呼びかけた。渡航中や渡航後に発熱やせき、息切れがあればマスクを着けて早めに受診し、渡航歴を伝えるよう求めている。</p><p>日系企業が取れる備えは大がかりなものではない。新疆を含む地域への出張の記録を残し、帰国後に体調を崩した場合の連絡先を決めておけば足りる場面が多いとみられる。今後、感染の状況が変われば、対象の地域や申告の方法が見直される可能性があり、感染症庁の発表を確認しておくのがよい。</p>",
+      "dataFigure": "国内0例",
+      "dataLabel": "シンガポールでのMERS感染の確認",
+      "dataSource": "シンガポール感染症庁、2026年12月23日",
+      "sources": [
+        {
+          "name": "Communicable Diseases Agency",
+          "title": "Precautionary public health measures for Middle East respiratory syndrome (MERS)",
+          "url": "https://www.cda.gov.sg/resources/precautionary-public-health-measures-for-middle-east-respiratory-syndrome--mers-/",
+          "date": "2026-12-23"
+        },
+        {
+          "name": "AsiaOne",
+          "title": "No MERS cases reported in Singapore: CDA",
+          "url": "https://www.asiaone.com/singapore/mers-cases-singapore-stepped-up-vigilance-cda",
+          "date": "2026-12-23"
+        }
+      ],
+      "seoTitle": "シンガポール、MERSで健康申告を拡大",
+      "seoDescription": "シンガポール感染症庁が新疆でのMERS感染を受け、渡航者の健康申告を拡大。対象の範囲、流入リスクの評価、企業の備えを解説。",
+      "tags": [
+        "シンガポール",
+        "感染症庁",
+        "CDA",
+        "MERS",
+        "出入国",
+        "出張"
+      ],
+      "publishAt": "2026-12-25T14:00:00+09:00",
+      "language": "ja",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/singapore-cda-mers-precautionary-measures-xinjiang-travellers-health-declaration.png"
+    },
+    {
+      "slug": "philippines-cebu-airport-transfer-passengers-815000-jan-nov-2026-ceb-connects",
+      "title": "フィリピンのセブ空港、乗り継ぎ客が1〜11月で81.5万人超 2025年通年を上回る",
+      "country": "フィリピン",
+      "category": "観光・航空",
+      "articleType": "news",
+      "lead": "フィリピン中部のマクタン・セブ国際空港で、乗り継ぎサービスを使った旅客が2026年1〜11月に81万5,000人を超えた。2025年通年の66万人超をすでに上回る。混雑するマニラを通らずに地方へ向かう経路として、利用が広がっている。",
+      "summaryHtml": "<ul><li>サービスの名は「CEBコネクツ（CEB Connects）」で、2025年4月に始まった。</li><li>手荷物の受け取りと預け直し、一般区域での保安検査の受け直しが要らない。</li><li>同空港の就航先は国際線17、国内線28である。</li><li>運営会社のアボイティス・インフラキャピタル・セブ空港は11月、タイ空港公社と乗り継ぎの運営について知見を交換した。</li></ul>",
+      "bodyHtml": "<h3>2カ月で約13.7万人を上積み</h3><p>2026年1〜11月の81万5,000人超（81.5万人超）に対し、1〜9月の利用は67万8,000人超（67.8万人超）だった。10〜11月の2カ月で約13.7万人が加わった計算で、月平均は約6.9万人になる。1〜9月の月平均は約7.5万人だったため、直近はやや鈍った。人数はいずれも「超」とされる概数であり、差は目安としてみる必要がある。</p><p>2025年の実績は66万人超だが、サービスが4月に始まったため9カ月分とみられる。通年どうしの比較ではないが、月平均でみても2025年の約7.3万人から大きくは変わっていない。人数の更新は、期間が長くなった効果が大きいと読める。</p><h3>マニラに代わる玄関口になれるか</h3><p>フィリピンは島が多く、国際線で着いた後に国内線へ乗り継ぐ需要が大きい。セブは国の中ほどにあり、ビサヤやミンダナオの各地へ短い時間で飛べる。空港での手間を減らすことは、集客の手段になりうる。</p><p>逆風もある。同空港の公社のジャレッド・グラス（Jarred Gullas）総支配人兼最高経営責任者は、燃料危機を理由に、年末年始の旅客が国内線で前年より5〜10%、国際線で6%減るとの見方を示している。乗り継ぎの実績が伸びても、全体の旅客が細れば航空会社は便を減らしかねない。</p><h3>日本からの直行便と組み合わせ</h3><p>セブ・パシフィック航空はこのほど、名古屋との直行便を週4便で始めた。日本からセブに入り、そのまま地方の都市へ乗り継ぐ経路が選びやすくなっている。セブやミンダナオに拠点を置く日系企業は、出張の経路を見直す余地がある。</p><p>乗り継ぎの利便は、航空会社の組み合わせや予約の方法によって変わる可能性がある。利用の前に、手荷物が最終の目的地まで運ばれるかどうかを確かめておきたい。就航先がさらに増えるかどうかが、次の伸びを左右するとみられる。</p>",
+      "dataFigure": "81.5万人",
+      "dataLabel": "2026年1〜11月の乗り継ぎ旅客",
+      "dataSource": "アボイティス・インフラキャピタル（デイリー・トリビューン）、2026年12月24日",
+      "chart": {
+        "bars": [
+          {
+            "label": "25年通年",
+            "value": 66,
+            "display": "66万超"
+          },
+          {
+            "label": "1-9月",
+            "value": 67.8,
+            "display": "67.8万超"
+          },
+          {
+            "label": "1-11月",
+            "value": 81.5,
+            "display": "81.5万超"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "name": "Daily Tribune",
+          "title": "Thai deal, transfer service give Aboitiz banner year",
+          "url": "https://tribune.net.ph/2026/12/24/thai-deal-transfer-service-give-aboitiz-banner-year",
+          "date": "2026-12-24"
+        },
+        {
+          "name": "SunStar",
+          "title": "MCIA named PH's leading international gateway airport",
+          "url": "https://www.sunstar.com.ph/cebu/mcia-named-phs-leading-international-gateway-airport",
+          "date": "2026-12-23"
+        },
+        {
+          "name": "InsiderPH",
+          "title": "WINNING: Cebu airport transfers surge as AIC expands reach",
+          "url": "https://insiderph.com/winning-cebu-airport-transfers-surge-as-aic-expands-reach",
+          "date": "2026-11-12"
+        },
+        {
+          "name": "SunStar",
+          "title": "MCIA sees dip in holiday travel",
+          "url": "https://www.sunstar.com.ph/cebu/mcia-sees-dip-in-holiday-travel",
+          "date": "2026-12-22"
+        },
+        {
+          "name": "The Philippine Star",
+          "title": "Cebu airport widens reach in East Asia",
+          "url": "https://www.philstar.com/business/2026/12/07/2575004/cebu-airport-widens-reach-east-asia",
+          "date": "2026-12-07"
+        }
+      ],
+      "seoTitle": "セブ空港の乗り継ぎ客、81.5万人超",
+      "seoDescription": "セブ空港の乗り継ぎ客が2026年1〜11月に81.5万人を超え、2025年通年を上回った。伸びの中身、年末の逆風、日本からの経路を解説。",
+      "tags": [
+        "フィリピン",
+        "セブ",
+        "マクタン・セブ国際空港",
+        "アボイティス",
+        "乗り継ぎ",
+        "航空"
+      ],
+      "publishAt": "2026-12-25T13:50:00+09:00",
+      "language": "ja",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/philippines-cebu-airport-transfer-passengers-815000-jan-nov-2026-ceb-connects.png"
+    },
+    {
+      "slug": "vietnam-vietjet-australia-brand-first-boeing-737-8-brisbane-2027",
+      "title": "ベトジェットの名で豪州国内線に参入へ、初号機が到着 2027年就航目指す",
+      "country": "ベトナム",
+      "category": "観光・航空",
+      "articleType": "news",
+      "lead": "ベトナムの格安航空会社ベトジェット（Vietjet Air）のブランドを使う豪州の新しい航空会社「ベトジェット・オーストラリア」の初号機が2026年12月24日、ブリスベンに着いた。2027年の就航を目指すが、運航に必要な証明はまだ取得していない。",
+      "summaryHtml": "<ul><li>運航するのはメルボルンのチェリー・アビエーション（Cherrie Aviation）で、ベトジェットのブランドを使う権利を持つ。</li><li>初号機はボーイング737-8で、米シアトルからハワイを経由して到着した。</li><li>豪民間航空安全局（CASA）に運航の証明を申請中で、取得するまで有償の客は運べない。</li><li>2027年末までに12機をそろえ、2028年末までに1,000人を雇う計画と報じられている。</li></ul>",
+      "bodyHtml": "<h3>出資は無いとの説明、報道は分かれる</h3><p>注意したいのは資本の関係である。航空専門誌のエアウェイズは、ベトジェットは豪州の会社に出資していないとする広報担当者の説明を伝えた。一方、豪公共放送ABCは「現地の子会社」と表現し、ベトナム側の支援を受けるとも伝えている。</p><p>出資を伴わない形なら、ベトジェットは資金を大きく投じずに名前を海外に広げられる。その代わり、運航の品質や定時性は現地の会社に左右され、評判への影響は自社に返ってくる。</p><h3>2社が98.5%を握る市場</h3><p>豪州の国内線は、カンタス航空のグループとヴァージン・オーストラリアの2陣営が98.5%を占める。豪競争・消費者委員会（ACCC）の12月の報告書による、2026年10月の国内線旅客数の割合である。新しい会社にとっては値下げの余地がある市場だが、発着枠や整備の体制で先行する2陣営に対抗するのは簡単ではない。</p><p>立ち上げに必要な資金は、最初の2年で約1.5億豪ドル（約156億円）と、デービッド・メイ（David May）最高経営責任者は見積もる。証明の取得が遅れれば、機材と人員の費用だけが先に出ていく。</p><h3>ベトナム発の路線とのつながりが焦点</h3><p>ベトジェット本体は、ホーチミン市とウェスタン・シドニー空港を結ぶ路線を週2往復で予定し、初便は2027年1月9日に出る。豪州の国内線がつながれば、同じ名前の便で地方の都市まで送客できる可能性がある。両社の便を1枚の航空券で売るかどうかは、確認できなかった。</p><p>日系企業の出張や旅行の手配では、就航の日程が固まるまで予定に組み込まないのが無難である。ベトナムの企業が、設備ではなくブランドを海外に出す例として、収益がどう積み上がるかも注目される。</p>",
+      "dataFigure": "98.5%",
+      "dataLabel": "豪州国内線での2陣営の占有率",
+      "dataSource": "豪競争・消費者委員会、2026年10月の国内線旅客",
+      "chart": {
+        "bars": [
+          {
+            "label": "2陣営",
+            "value": 98.5,
+            "display": "98.5%"
+          },
+          {
+            "label": "その他",
+            "value": 1.5,
+            "display": "1.5%"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "name": "ABC News",
+          "title": "VietJet to launch Australian domestic airline in 2027",
+          "url": "https://www.abc.net.au/news/2026-12-24/vietjet-plans-to-launch-australian-airline/107532178",
+          "date": "2026-12-24"
+        },
+        {
+          "name": "Airways",
+          "title": "Vietjet Australia Welcomes Its First Boeing 737-8",
+          "url": "https://www.airwaysmag.com/new-post/vietjet-australia-first-boeing-737-8",
+          "date": "2026-12-24"
+        },
+        {
+          "name": "FlightHacks",
+          "title": "Vietjet Australia's First Aircraft Lands In Brisbane",
+          "url": "https://flighthacks.com.au/vietjet-australia-first-aircraft-arrives/",
+          "date": "2026-12-24"
+        }
+      ],
+      "seoTitle": "ベトジェットの名で豪州国内線に参入へ",
+      "seoDescription": "ベトジェットのブランドを使う豪州の新航空会社が初号機を受領。2027年就航を目指す。資本関係、2社寡占の市場、今後の焦点を解説。",
+      "tags": [
+        "ベトナム",
+        "ベトジェット",
+        "豪州",
+        "航空",
+        "ボーイング737",
+        "格安航空会社"
+      ],
+      "publishAt": "2026-12-25T13:40:00+09:00",
+      "language": "ja",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/vietnam-vietjet-australia-brand-first-boeing-737-8-brisbane-2027.png"
+    },
+    {
+      "slug": "indonesia-perpres-117-2026-bpjs-health-premium-unchanged-kris-classes",
+      "title": "インドネシアの国民健康保険、自営業者らの保険料を据え置き 病室の3等級は新区分に",
+      "country": "インドネシア",
+      "category": "政治・政策",
+      "articleType": "news",
+      "lead": "インドネシアの国民健康保険を定める新しい大統領令2026年第117号が12月1日に施行された。運営機関のBPJSヘルスは、保険料を引き上げないと説明した。自営業者らの保険料は月4万2,000〜15万ルピア（約370〜1,320円）のままで、入院の等級は新しい区分に改める。",
+      "summaryHtml": "<ul><li>1・2・3級の病室は、標準病室（KRIS）のA・B・Cに置き換わる。</li><li>自営業者らの月額は、Aが15万ルピア（約1,320円）、Bが10万ルピア（約880円）、Cが4万2,000ルピア（約370円）。</li><li>Cは有効な加入者に政府が7,000ルピア（約62円）を補助し、本人の負担は3万5,000ルピア（約308円）になる。</li><li>新しい病室の基準や診療報酬の仕組みの実施は、2027年12月を予定する。</li></ul>",
+      "bodyHtml": "<h3>名称は変わるが、実施は1年後</h3><p>大統領令117号は、国民健康保険（JKN）の基本となる規則である。等級の呼び名は改まるが、病室の標準化がすぐに始まるわけではない。KRISのほか、診断の分類に応じて病院に支払う方式と、病院の能力に応じて患者を紹介する制度も、2027年12月の実施を見込む。</p><p>保険料を先に動かさず、給付の仕組みから手を付ける順番である。病院側には、病室の改修や請求の事務の準備にあてる期間が1年ほど残る。</p><h3>滞納と非活動の加入者が課題</h3><p>加入者は約2億8,500万人にのぼるが、約5,400万人、およそ19%が、保険が有効でない「非活動」の状態にあると報じられている。ただし理由は滞納だけではない。2025年末の時点では、非活動の4,922万人のうち滞納は1,392万人だった。</p><p>加入の区分を変えても、過去の滞納は消えない。12カ月以内に一括で払うか、最長36カ月の分割払いに加わるよう求め、応じない場合は給付を初期の診療と外来に限る。</p><p>保険料の据え置きは家計には助けになる。制度を支えるには、保険料を払う加入者をどう増やすかが課題になるとみられる。</p><h3>日系企業は従業員分の規定を別に確認</h3><p>BPJSヘルスは、国民健康保険の保険料を引き上げないとしている。ただし、区分ごとの金額が報じられたのは自営業者や働いていない人である。日系企業は、会社員の保険料率や会社の負担の扱いを、大統領令の条文やBPJSヘルスの案内で確かめておきたい。</p><p>実務では、転職や退職で加入の区分が変わる従業員の滞納の扱いにも注意が要る。入社の手続きの際に、加入の状態を確かめておくことが有効とみられる。会社が民間の医療保険を上乗せしている場合は、病室の新しい区分が契約の条件にどう影響するかも、2027年に向けた確認点になる。</p>",
+      "dataFigure": "15万ルピア",
+      "dataLabel": "最上位の区分（KRIS A）の月額保険料",
+      "dataSource": "BPJSヘルス（コンパスなど）、2026年12月24日",
+      "chart": {
+        "bars": [
+          {
+            "label": "A",
+            "value": 150000,
+            "display": "15万Rp"
+          },
+          {
+            "label": "B",
+            "value": 100000,
+            "display": "10万Rp"
+          },
+          {
+            "label": "C",
+            "value": 42000,
+            "display": "4.2万Rp"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "name": "Kontan",
+          "title": "Perpres Jaminan Kesehatan Berlaku, Iuran BPJS Kesehatan Dipastikan Tak Naik",
+          "url": "https://keuangan.kontan.co.id/news/perpres-jaminan-kesehatan-berlaku-iuran-bpjs-kesehatan-dipastikan-tak-naik",
+          "date": "2026-12-24"
+        },
+        {
+          "name": "Kompas.com",
+          "title": "Perpres 117/2026 Pastikan Iuran BPJS Kesehatan Tak Naik, Ini Rincian Iuran per Kelasnya",
+          "url": "https://nasional.kompas.com/read/2026/12/24/12040691/perpres-117-2026-pastikan-iuran-bpjs-kesehatan-tak-naik-ini-rincian-iuran",
+          "date": "2026-12-24"
+        },
+        {
+          "name": "Periskop",
+          "title": "Perpres Baru Berlaku, Iuran BPJS Kesehatan Dipastikan Tak Naik",
+          "url": "https://periskop.id/nasional/20261223/iuran-bpjs-kesehatan-tetap-54-juta-peserta-jkn-nonaktif",
+          "date": "2026-12-23"
+        }
+      ],
+      "seoTitle": "インドネシア健康保険、保険料据え置き",
+      "seoDescription": "インドネシアの健康保険の新大統領令が施行。自営業者らの保険料は据え置き、病室は新区分へ。実施時期と日系企業の確認点を解説。",
+      "tags": [
+        "インドネシア",
+        "BPJSヘルス",
+        "国民健康保険",
+        "KRIS",
+        "大統領令",
+        "社会保障"
+      ],
+      "publishAt": "2026-12-25T13:30:00+09:00",
+      "language": "ja",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/indonesia-perpres-117-2026-bpjs-health-premium-unchanged-kris-classes.png"
+    },
+    {
+      "slug": "malaysia-johari-stays-miti-minister-umno-extraordinary-assembly-january-9-2027",
+      "title": "マレーシア投資貿易産業相ジョハリ氏が続投表明 UMNOは1月9日に臨時党大会",
+      "country": "マレーシア",
+      "category": "政治・政策",
+      "articleType": "news",
+      "lead": "マレーシアのジョハリ・アブドゥル・ガニ（Johari Abdul Ghani）投資貿易産業相は2026年12月24日、国王の指示に従って職にとどまると表明した。所属する統一マレー国民組織（UMNO）は閣僚らの辞表を撤回しない方針で、2027年1月9日に臨時党大会を開く。",
+      "summaryHtml": "<ul><li>UMNOの閣僚7人と副大臣5人が辞表を出し、国王が全閣僚・副大臣に留任を指示していた。</li><li>ジョハリ氏は、指示は閣僚と副大臣に向けたもので、党に向けたものではないとの考えを示した。</li><li>ジョハリ氏は同党に3人いる副総裁補の1人で、ほかの党には移らないとしている。</li><li>モハメド・カレド・ノルディン（Mohamed Khaled Nordin）国防相は辞任し、副首相への就任も辞退した。</li></ul>",
+      "bodyHtml": "<h3>留任指示への対応が分かれる</h3><p>UMNOが中核の国民戦線（BN）は12月21日、政権への支持を撤回し、UMNOの閣僚らが辞表を出していた。国王の留任指示を受け、ジョハリ氏は、現政権の任期が終わるまで続ける意向を示した。UMNOの幹事長は、連邦憲法の条文を根拠に、辞表は撤回しないと説明している。同じ党の中で、閣僚個人の判断と党の方針が食い違う形になった。</p><p>党は12月24日の時点では方針を変えておらず、1月9日の臨時党大会で国王の指示を踏まえた対応を決める。報道で確認できた範囲では、辞任した国防相を除くUMNOの閣僚らがどう対応するかは分かっていない。</p><h3>通商と投資の窓口は当面続く</h3><p>投資貿易産業省は、外国企業の投資の誘致や製造業の許認可、通商交渉を受け持つ。担当の大臣が替わらないことで、進行中の案件の引き継ぎに伴う遅れは、当面は避けられるとみられる。</p><p>一方で、アンワル・イブラヒム首相は、国王の指示が出る前の時点で、正式な辞表を受け取るまで追加の内閣人事を見送ると述べていた。首相は12月22日、下院の現職議員218人のうち126人の支持があると説明しており、過半数は上回る。ただ、閣僚の顔ぶれが固まらない状態が長引けば、新しい政策の決定が後ろにずれる可能性はある。</p><h3>日系企業は1月9日と各省の人事に注目</h3><p>日系企業がみるべき日程は、まず1月9日の臨時党大会である。党の決定しだいで、ジョハリ氏の党での立場や、ほかの省の大臣の人事が動く可能性がある。工場の新設や拡張で優遇措置を申請中の企業は、担当者との連絡を続け、書類の期限を前倒しで確かめておくのが無難だ。</p><p>省の日々の手続きは職員が担うため、直ちに止まるとは考えにくい。注意が要るのは、大臣の判断を必要とする案件や、2027年に始まる予定の新しい制度の細則である。発表の時期が変わらないかどうかを確かめたい。</p>",
+      "dataFigure": "1月9日",
+      "dataLabel": "UMNOの臨時党大会の開催日（2027年）",
+      "dataSource": "マレーシアキニ、アルジャジーラ、2026年12月24日",
+      "sources": [
+        {
+          "name": "The Star",
+          "title": "Johari stays on in Cabinet to comply with King's decree",
+          "url": "https://www.thestar.com.my/news/nation/2026/12/24/johari-stays-on-in-cabinet-to-comply-with-kings-decree",
+          "date": "2026-12-24"
+        },
+        {
+          "name": "Malaysiakini",
+          "title": "'I know what I'm doing': Johari says after deciding to stay on as minister",
+          "url": "https://www.malaysiakini.com/news/917170-i-know-what-im-doing-johari-says-after-deciding-to-stay-on-as-minister",
+          "date": "2026-12-24"
+        },
+        {
+          "name": "Al Jazeera",
+          "title": "Malaysia's UMNO defies king's order to keep ministers in office",
+          "url": "https://www.aljazeera.com/news/2026/12/24/malaysia-king-orders-ministers-who-resigned-to-stay-on-amid-political-row",
+          "date": "2026-12-24"
+        }
+      ],
+      "seoTitle": "マレーシア投資貿易産業相が続投表明",
+      "seoDescription": "マレーシアのジョハリ投資貿易産業相が国王の指示に従い続投を表明。UMNOは1月9日に臨時党大会。通商・投資行政への影響を解説。",
+      "tags": [
+        "マレーシア",
+        "ジョハリ・アブドゥル・ガニ",
+        "投資貿易産業省",
+        "MITI",
+        "UMNO",
+        "内閣"
+      ],
+      "publishAt": "2026-12-25T13:20:00+09:00",
+      "language": "ja",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/malaysia-johari-stays-miti-minister-umno-extraordinary-assembly-january-9-2027.png"
+    },
+    {
+      "slug": "philippines-supreme-court-converge-bgc-fiber-access-globe-fbdc",
+      "title": "フィリピン最高裁、コンバージのBGC参入を認める グローブと開発会社の訴え退ける",
+      "country": "フィリピン",
+      "category": "IT・スタートアップ",
+      "articleType": "news",
+      "lead": "フィリピン最高裁は、通信会社コンバージICTソリューションズ（Converge ICT Solutions）がマニラ首都圏の業務地区BGCで光回線を敷くことを妨げられないと判断した。グローブ・テレコム（Globe Telecom）と地区の開発会社の申し立てを退けた。発端は2012年の設置の求めである。",
+      "summaryHtml": "<ul><li>BGC（ボニファシオ・グローバル・シティ）は、多国籍企業も拠点を置くマニラ首都圏の業務地区である。</li><li>最高裁は、書面の独占契約が無くても、各社の行為が事実上コンバージを排除したと認めた。</li><li>国家通信委員会（NTC）は2013年にコンバージの主張を認め、控訴裁も2018年に支持していた。</li><li>開発会社フォート・ボニファシオ・デベロップメント（Fort Bonifacio Development Corp.、FBDC）の、私有財産の収用に当たるとの主張は退けられた。</li></ul>",
+      "bodyHtml": "<h3>地下設備に入れず、争いは14年に</h3><p>コンバージは2012年3月、BGCで地下の通信設備を使えるよう求めた。FBDCは、グローブなど既存の通信会社の連合に話を回したが、コンバージは加われなかった。地下に通信設備を敷けなければ、回線は引けない。土地の管理者と先に入った事業者の判断が、そのまま参入の可否を左右していた。</p><p>NTCは2002年の通達で、BGCを、事業権を持つすべての通信会社が高速の接続サービスを提供できる区域と位置づけていた。最高裁の判断は、この考え方に沿うものである。</p><h3>契約が無くても排除とみなす</h3><p>判決で目を引くのは、独占の契約書があるかどうかではなく、行為の結果をみた点である。最高裁は、独占を禁じる憲法の規定や競争法にも触れた。不動産開発会社のような通信業以外の企業が、認可を受けた事業者を妨げる場合にも、NTCは介入できるとした。土地の管理者にも当局の関与が及ぶと示された点は、ほかの開発地区の運用に影響する可能性がある。</p><p>FBDCはアヤラ・ランドなどが出資する会社である。グローブとFBDCの判決への見解や、再審理を求めるかどうかは、報道では明らかになっていない。</p><h3>入居企業は回線の選択肢に</h3><p>BGCに事務所を置く日系企業にとっては、通信会社の選択肢が増えれば、料金の交渉や予備の回線の確保がしやすくなる。とくにコールセンターや業務受託の拠点では、別の会社の回線を持つことが障害への備えになる。</p><p>もっとも、すでに利用できるかどうかは入居するビルごとに確かめる必要がある。地下設備の利用の条件や工事の日程、各ビルの受け入れの手続きが次の課題になるとみられる。契約の更新が近い企業は、早めに管理会社へ問い合わせておくとよい。</p>",
+      "dataFigure": "14年",
+      "dataLabel": "設置の求めから最高裁の判断まで",
+      "dataSource": "インサイダーPH、2026年12月23日",
+      "sources": [
+        {
+          "name": "The Philippine Star",
+          "title": "SC denies Globe plea to block Converge in BGC",
+          "url": "https://www.philstar.com/business/2026/12/25/2578944/sc-denies-globe-plea-block-converge-bgc",
+          "date": "2026-12-25"
+        },
+        {
+          "name": "InsiderPH",
+          "title": "Converge wins 14-year Supreme Court battle over BGC access",
+          "url": "https://insiderph.com/converge-wins-14-year-supreme-court-battle-over-bgc-access",
+          "date": "2026-12-23"
+        }
+      ],
+      "seoTitle": "比最高裁、コンバージのBGC参入認める",
+      "seoDescription": "フィリピン最高裁がコンバージのBGCでの光回線敷設を認め、グローブと開発会社の訴えを退けた。争点と入居企業への影響を解説。",
+      "tags": [
+        "フィリピン",
+        "コンバージ",
+        "グローブ・テレコム",
+        "BGC",
+        "最高裁",
+        "通信"
+      ],
+      "publishAt": "2026-12-25T13:10:00+09:00",
+      "language": "ja",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/philippines-supreme-court-converge-bgc-fiber-access-globe-fbdc.png"
+    },
+    {
+      "slug": "indonesia-anti-dumping-wuhan-iron-steel-hot-rolled-coil-4-87-percent-pmk-90",
+      "title": "インドネシア、武漢鋼鉄の熱延コイルに反ダンピング税4.87% 12月22日から3年間",
+      "country": "インドネシア",
+      "category": "貿易・物流",
+      "articleType": "news",
+      "lead": "インドネシア財務省は、中国の武漢鋼鉄（Wuhan Iron and Steel）が生産する熱延コイルに4.87%の反ダンピング税を課す規則を2026年12月22日に公布し、同日施行した。期間は3年。通常の関税や協定の優遇税率に上乗せする。",
+      "summaryHtml": "<ul><li>根拠は財務相規則2026年第90号で、対象の企業は武漢鋼鉄1社である。</li><li>対象は、幅600ミリ以上で、めっきや被覆をしていない熱延の鉄・非合金鋼のコイル。</li><li>インドネシア反ダンピング委員会（KADI）が、不当廉売と国内産業の損害、両者の因果関係を認めた。</li><li>同社には5月の規則で、6カ月間の暫定税率17.50%が定められていた。</li></ul>",
+      "bodyHtml": "<h3>暫定の17.50%から大きく下がる</h3><p>同社の扱いは、この2年で大きく動いた。2024年の財務相規則103号では、同社の税率は0%だった。2026年5月の規則32号で17.50%の暫定税率が定められ、今回の規則で4.87%に決まった。暫定の税は5月下旬から6カ月間の措置だった。</p><p>暫定の税率と比べれば負担は3分の1以下になる。一方で、0%だった時期からみれば新たな上乗せが3年続く。採算をみる際は、どの時点と比べるかで評価が変わる。</p><h3>協定の優遇税率を使っても上乗せ</h3><p>今回の税は、一般の関税率にも、貿易協定に基づく優遇税率にも加算される。協定で関税が下がる輸入でも、反ダンピング税は残る。</p><p>注意したいのは対象の範囲である。中国製の熱延コイル全般を対象にした規則ではなく、生産者が武漢鋼鉄である製品に限られる。ほかの生産者には別の規則の枠組みがあり、税率も異なる。5月の時点では、中国のほかの生産者の税率は20%と報じられていた。</p><h3>日系の加工業者は生産者名の確認を</h3><p>熱延コイルは、鋼管や建材、機械部品などの材料になる。インドネシアで鋼板を仕入れて加工する日系企業は、商社や問屋から買う場合も、製造元と関税分類番号を確かめておく必要がある。原価に見込んでいた暫定の税率が残っていれば、見積もりの見直しも要る。</p><p>課税で国内の鋼材メーカーの受注が増えるか、輸入元がほかの生産者に移るだけに終わるかは、今後の輸入の動きをみなければ分からない。鋼材の輸入をめぐる調査や税率の変更が続くかどうかが注目される。</p>",
+      "dataFigure": "4.87%",
+      "dataLabel": "武漢鋼鉄の熱延コイルへの反ダンピング税率",
+      "dataSource": "インドネシア財務省、2026年12月22日",
+      "chart": {
+        "bars": [
+          {
+            "label": "暫定税率",
+            "value": 17.5,
+            "display": "17.50%"
+          },
+          {
+            "label": "今回",
+            "value": 4.87,
+            "display": "4.87%"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "name": "インドネシア財務省（JDIH）",
+          "title": "PMK 90 Tahun 2026",
+          "url": "https://jdih.kemenkeu.go.id/dok/pmk-90-tahun-2026",
+          "date": "2026-12-22"
+        },
+        {
+          "name": "DDTCNews",
+          "title": "Terbukti Dumping, Produk Baja Perusahaan Ini Kena Bea Masuk Tambahan",
+          "url": "https://news.ddtc.co.id/berita/nasional/1825168/terbukti-dumping-produk-baja-perusahaan-ini-kena-bea-masuk-tambahan",
+          "date": "2026-12-25"
+        },
+        {
+          "name": "CNBC Indonesia",
+          "title": "Impor Baja Gulung dari Wuhan Kini Kena Bea Antidumping, Tarif 17,5%!",
+          "url": "https://www.cnbcindonesia.com/news/20260526051953-4-737956/impor-baja-gulung-dari-wuhan-kini-kena-bea-antidumping-tarif-175",
+          "date": "2026-05-26"
+        }
+      ],
+      "seoTitle": "武漢鋼鉄の熱延コイルに反ダンピング税",
+      "seoDescription": "インドネシアが武漢鋼鉄の熱延コイルに4.87%の反ダンピング税を3年間課す。対象の範囲、暫定税率との違い、日系企業の確認点を解説。",
+      "tags": [
+        "インドネシア",
+        "反ダンピング税",
+        "武漢鋼鉄",
+        "熱延コイル",
+        "鉄鋼",
+        "KADI"
+      ],
+      "publishAt": "2026-12-25T13:00:00+09:00",
+      "language": "ja",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/indonesia-anti-dumping-wuhan-iron-steel-hot-rolled-coil-4-87-percent-pmk-90.png"
+    },
+    {
+      "slug": "thailand-scrap-dealers-petition-delay-50-percent-export-duty-copper-price-fall",
+      "title": "タイの金属くず業者、50%輸出税の延期を要求 銅くずは半値に下落と訴え",
+      "country": "タイ",
+      "category": "貿易・物流",
+      "articleType": "news",
+      "lead": "タイの古物回収・買い取り業者約200人が2026年12月23日、鉄・銅・アルミのくずに課す50%の輸出税の公布を延ばすよう財務省に求めた。業界は、課税が始まる前から国内の買い取り価格が急落したと訴えている。",
+      "summaryHtml": "<ul><li>業者側によると、銅くずは1キロ約400バーツ（約1,900円）から約200バーツ（約950円）に下がった。</li><li>アルミ缶も65〜70バーツ（約310〜330円）から30〜35バーツ（約140〜170円）になったという。</li><li>求めているのは公布の延期と、製錬所を交えた三者協議、買い取り価格の保証などである。</li><li>工業相は、関係機関との協議が必要だとし、価格は市場で決まるもので同省に権限は無いと説明した。</li></ul>",
+      "bodyHtml": "<h3>公布前に国内価格が動いた</h3><p>輸出税は、閣議が12月15日に原則承認した。鉄・銅・アルミのくずを対象に1年間、50%を課す。国内の産業に再生原料を回す狙いだが、効力は官報に載ってから生じる。業界は、12月17日以降に価格が大きく下がったと説明している。ただし下げ幅は業者側の主張であり、公的な統計で確かめられたものではない。</p><p>輸出の道が細ると見込まれれば、国内の買い手は値を下げやすくなる。税の負担が、輸出業者だけでなく、街で空き缶や電線を集める回収業者にまで及ぶ構図である。</p><h3>見直しと時間、価格の保証を求める</h3><p>業界団体のチャイユット・ポンセーン（ชัยยุทธิ์ พลเสน）会長らは、政府の政策を妨げる意図はないとしつつ、今回の措置には反対し、見直しを求めた。問題にしているのは、事前の意見聴取が無かったことと、すでに結んだ船積みの契約が残っていることだ。延期の期間について、タイラット紙は90〜120日を求めたと報じた。一方、インフォクエスト通信によると、会長は日数の期限は設けないと述べた。</p><p>買い取り価格については、海外との差を5%以内に抑えるよう要望した。国内の製錬所が、輸出できなくなる分を受け入れられる能力を持つことの保証も求めている。</p><h3>日系の工場も売却条件の確認を</h3><p>加工の過程で金属くずが出る工場にとって、くずの売却収入は小さくない。輸出税が予定どおり始まれば、回収業者との売却価格の見直しや、引き取りの条件の変更を求められる可能性がある。反対に、再生原料を使う側には調達費が下がる要因になりうる。</p><p>焦点は、政府が延期や協議に応じるかどうかと、官報に載る時期である。ワラウット・シラパアーチャー（Varawut Silpa-archa）工業相は、税の目的は重要な金属原料を国内に確保することだと説明しており、政策の方向が変わったわけではない。</p>",
+      "dataFigure": "約200バーツ",
+      "dataLabel": "銅くず1キロの国内価格（業者側の説明）",
+      "dataSource": "タイの古物回収業者の団体（ポストトゥデイなど）、2026年12月23日",
+      "chart": {
+        "bars": [
+          {
+            "label": "下落前",
+            "value": 400,
+            "display": "約400B"
+          },
+          {
+            "label": "下落後",
+            "value": 200,
+            "display": "約200B"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "name": "InfoQuest",
+          "title": "กลุ่มซาเล้ง-รับซื้อของเก่า ร้องคลังชะลอขึ้นภาษีส่งออกเศษโลหะ",
+          "url": "https://www.infoquest.co.th/2026/697700",
+          "date": "2026-12-23"
+        },
+        {
+          "name": "Post Today",
+          "title": "ส.ซาเล้งบุกคลัง ค้านภาษีส่งออกเศษโลหะ 50%",
+          "url": "https://www.posttoday.com/business/753721",
+          "date": "2026-12-23"
+        },
+        {
+          "name": "Thairath",
+          "title": "ซาเล้ง-ร้านรับซื้อของเก่า บุก ก.คลัง",
+          "url": "https://www.thairath.co.th/news/politic/2979910",
+          "date": "2026-12-23"
+        }
+      ],
+      "seoTitle": "タイの金属くず業者、輸出税の延期を要求",
+      "seoDescription": "タイの古物回収業者が鉄・銅・アルミくずへの50%輸出税の公布延期を財務省に要望。価格急落の訴え、工業相の説明、日系工場への影響を解説。",
+      "tags": [
+        "タイ",
+        "金属くず",
+        "輸出税",
+        "タイ財務省",
+        "タイ工業省",
+        "リサイクル"
+      ],
+      "publishAt": "2026-12-25T12:50:00+09:00",
+      "language": "ja",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/thailand-scrap-dealers-petition-delay-50-percent-export-duty-copper-price-fall.png"
+    },
+    {
+      "slug": "malaysia-mef-salary-survey-2027-increment-below-5-percent-bonus-2-2-months",
+      "title": "マレーシアの2027年昇給率、5%を割る見込み 経営者連盟の調査で賞与も縮小",
+      "country": "マレーシア",
+      "category": "企業・産業",
+      "articleType": "news",
+      "lead": "マレーシア経営者連盟（MEF）は2026年12月23日、284社の給与調査を公表した。2027年の平均昇給率の見込みは管理・専門職層が4.99%、一般職が4.85%で、いずれも2026年の実績を下回る。賞与も前年より少なくなる見通しだ。",
+      "summaryHtml": "<ul><li>2026年の昇給率は、管理・専門職層が5.07%、一般職が5.06%だった。</li><li>2027年の賞与の見込みは管理・専門職層が2.20カ月、一般職が2.15カ月で、2026年の2.36カ月、2.28カ月から縮む。</li><li>昇給を決める要素は個人の成果が最も多く、会社の支払い能力が続く。</li><li>調査は32回目で、製造業と非製造業の計約4万1,000人分の給与を集めた。</li></ul>",
+      "bodyHtml": "<h3>昇給は小幅、賞与で調整する姿</h3><p>下げ幅を比べると、企業の姿勢がみえる。昇給率の見込みは、2026年の5.07%から管理・専門職層で4.99%へと0.08ポイント、一般職では5.06%から4.85%へと0.21ポイント下がる。賞与は2.36カ月から2.20カ月、2.28カ月から2.15カ月へと、管理・専門職層で約7%、一般職で約6%減る計算だ。</p><p>基本給は一度上げると下げにくい。先行きに慎重な企業が、毎月の給与の伸びは保ちつつ、業績に応じて変えられる賞与で人件費を抑えようとしているとみられる。</p><h3>見込みと実績はずれる</h3><p>数字は調査の時点での企業の予定であり、決定ではない。前回の調査では、2026年の管理・専門職層の昇給率を5.33%と見込んでいたが、実績は5.07%にとどまった。賞与は反対に、2.16カ月の見込みに対して実績が2.36カ月と上回った。</p><p>2027年も、業績しだいで賞与が見込みより増える余地はある。見込みの数字だけで予算を固めると、年度の途中で見直しを迫られることになりかねない。</p><h3>日系企業は職層ごとに予算の点検を</h3><p>現地に拠点を置く日系企業にとって、この調査は2027年の昇給と賞与を決める際の目安の一つになる。一般職の昇給率の下げが管理・専門職層より大きい点は、工場など一般職の多い職場で、処遇の説明の仕方に影響する可能性がある。</p><p>昇給の決め手として個人の成果を挙げた企業は、管理・専門職層で91.2%、一般職で86.9%にのぼる。一律の昇給より、評価に応じて差を付ける運用が主流とみられる。平均に合わせるだけでなく、評価の基準を社員に示せているかどうかが、人材の引き留めでは問われるとみられる。</p>",
+      "dataFigure": "4.99%",
+      "dataLabel": "2027年の管理・専門職層の平均昇給率見込み",
+      "dataSource": "マレーシア経営者連盟（MEF）、2026年12月23日",
+      "chart": {
+        "bars": [
+          {
+            "label": "管理26年",
+            "value": 5.07,
+            "display": "5.07%"
+          },
+          {
+            "label": "管理27年",
+            "value": 4.99,
+            "display": "4.99%"
+          },
+          {
+            "label": "一般26年",
+            "value": 5.06,
+            "display": "5.06%"
+          },
+          {
+            "label": "一般27年",
+            "value": 4.85,
+            "display": "4.85%"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "name": "New Straits Times",
+          "title": "Salary hikes, bonuses set to cool in 2027",
+          "url": "https://www.nst.com.my/business/corporate/2026/12/1604818/salary-hikes-bonuses-set-cool-2027-watch",
+          "date": "2026-12-23"
+        },
+        {
+          "name": "Malaysiakini",
+          "title": "MEF survey forecasts salary increases to ease in 2027",
+          "url": "https://www.malaysiakini.com/news/917087-mef-survey-forecasts-salary-increases-to-ease-in-2027",
+          "date": "2026-12-23"
+        },
+        {
+          "name": "RinggitPlus（Newswav）",
+          "title": "Pay Raises Stay Near 5% But Bonuses May Shrink",
+          "url": "https://newswav.com/article/pay-raises-stay-near-5-but-bonuses-may-shrink-A2612_qQzAuO",
+          "date": "2026-12-24"
+        }
+      ],
+      "seoTitle": "マレーシア、27年昇給率は5%割れ見込み",
+      "seoDescription": "マレーシア経営者連盟の調査で2027年の昇給率は4.99%と4.85%の見込み。賞与も縮小。前回見込みとのずれと日系企業の点検点を解説。",
+      "tags": [
+        "マレーシア",
+        "マレーシア経営者連盟",
+        "MEF",
+        "昇給率",
+        "賞与",
+        "人件費"
+      ],
+      "publishAt": "2026-12-25T12:40:00+09:00",
+      "language": "ja",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/malaysia-mef-salary-survey-2027-increment-below-5-percent-bonus-2-2-months.png"
+    },
+    {
+      "slug": "vietnam-saigon-newport-lach-huyen-berths-7-8-groundbreaking-cma-cgm-1-9m-teu",
+      "title": "ベトナムのラックフエン港、第7・8バースを着工 14.77兆ドンで年190万TEUを増強",
+      "country": "ベトナム",
+      "category": "貿易・物流",
+      "articleType": "news",
+      "lead": "ベトナム軍系の港湾大手サイゴン新港総公社（Saigon Newport Corporation）は2026年12月24日、北部ハイフォンのラックフエン港で第7・8バースの建設を始めた。総投資額は約14.77兆ドン（約900億円）で、年190万TEUの処理能力が加わる。",
+      "summaryHtml": "<ul><li>新設するのは延長900メートルのコンテナバース2つで、最大20万DWT（約1万8,000TEU）の船が接岸できる。</li><li>はしけ用の200メートルの岸壁と、曳船などが使う75メートルの岸壁も併設する。</li><li>稼働は2028年末から2029年初めを予定する。</li><li>仏海運大手CMA CGMが、2バースの開発と運営に共同で参画する。</li></ul>",
+      "bodyHtml": "<h3>大型船とはしけを同じ港で扱う</h3><p>ラックフエン（Lạch Huyện）港は、ハイフォン市カットハイ特区にある北部の深水港である。主バースには岸壁クレーン8基を置き、はしけ用に2基、ヤードには自動化したクレーン12基と電動のタイヤ式クレーン20基を備える計画だ。設備の電化と、トラックに代わるはしけ輸送の拡大で、排出を減らす狙いがある。</p><p>大型船が直接入れる岸壁が増えれば、ほかの港での積み替えに頼らずに欧米などへ運べる貨物が増える可能性がある。はしけの岸壁を組み込んだ設計は、港の周辺道路の負担を抑える意味も持つとみられる。</p><h3>増設が続き、供給は一気に厚く</h3><p>同じ港では、2026年11月に第9〜12バースも着工している。ベトナムのスアンカウ（Xuân Cầu）とシンガポールの港湾大手PSAインターナショナルの合弁によるもので、投資額は24.845兆ドン（約1,520億円）、能力は年450万TEUである。第7・8バースの年190万TEUと合わせると、年640万TEU分の建設が並行して進む計算になる。</p><p>今回の投資額は約14.77兆ドンである。2025年5月の報道によると、2023年5月に投資登録証を受けた時点では約12.8兆ドン（約780億円）だった。約2兆ドン（約120億円）多くなったが、起工の報道は増額の理由に触れていない。</p><h3>日系の荷主には選択肢、運営側には競争</h3><p>第1・2バースは、サイゴン新港総公社と商船三井、伊藤忠商事、台湾の万海航運（Wan Hai Lines）の合弁で、2018年5月に稼働した。北部に工場を持つ日系企業にとって、使えるターミナルと船会社の選択肢が広がることは、輸送の日程や費用を見直す材料になる。</p><p>一方、2028年以降は複数のターミナルが貨物を取り合う構図になりうる。需要の伸びが能力の増加に追いつくかどうか、また港につながる道路や内陸水運の整備が間に合うかどうかが、今後の焦点とみられる。</p>",
+      "dataFigure": "190万TEU",
+      "dataLabel": "第7・8バースの年間処理能力",
+      "dataSource": "ベトナム通信社、2026年12月24日",
+      "chart": {
+        "bars": [
+          {
+            "label": "7・8番",
+            "value": 190,
+            "display": "190万TEU"
+          },
+          {
+            "label": "9〜12番",
+            "value": 450,
+            "display": "450万TEU"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "name": "ハイフォン市",
+          "title": "Khởi công Bến số 7, số 8 cảng Lạch Huyện: Vốn đầu tư gần 14.766 tỷ đồng",
+          "url": "https://haiphong.gov.vn/tin-lanh-dao-thanh-pho/khoi-cong-ben-so-7-so-8-cang-lach-huyen-von-dau-tu-gan-14-766-ty-dong-mo-rong-he-sinh-thai-cang--1040735",
+          "date": "2026-12-24"
+        },
+        {
+          "name": "VietnamPlus",
+          "title": "Hải Phòng khởi công hai bến container tại cảng Lạch Huyện",
+          "url": "https://www.vietnamplus.vn/hai-phong-khoi-cong-hai-ben-container-tai-cang-lach-huyen-post1156566.vnp",
+          "date": "2026-12-24"
+        },
+        {
+          "name": "CafeF",
+          "title": "Thượng tướng Nguyễn Quang Ngọc dự lễ khởi công siêu cảng container gần 14.800 tỷ đồng, đón tàu trọng tải 200.000 tấn tại Hải Phòng",
+          "url": "https://cafef.vn/thuong-tuong-nguyen-quang-ngoc-du-le-khoi-cong-sieu-cang-container-gan-14800-ty-dong-don-tau-trong-tai-200000-tan-tai-hai-phong-188261224153744413.chn",
+          "date": "2026-12-24"
+        },
+        {
+          "name": "VnEconomy",
+          "title": "France's CMA CGM invests in deep-water terminals in Hai Phong",
+          "url": "https://en.vneconomy.vn/frances-cma-cgm-invests-in-deep-water-terminals-in-hai-phong.htm",
+          "date": "2025-05-29"
+        }
+      ],
+      "seoTitle": "ラックフエン港、第7・8バース着工",
+      "seoDescription": "サイゴン新港総公社がハイフォンのラックフエン港で第7・8バースを着工。年190万TEU、CMA CGMが参画。日系荷主への影響を解説。",
+      "tags": [
+        "ベトナム",
+        "ハイフォン",
+        "ラックフエン港",
+        "サイゴン新港総公社",
+        "CMA CGM",
+        "コンテナ港"
+      ],
+      "publishAt": "2026-12-25T12:30:00+09:00",
+      "language": "ja",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/vietnam-saigon-newport-lach-huyen-berths-7-8-groundbreaking-cma-cgm-1-9m-teu.png"
+    },
+    {
+      "slug": "singapore-true-fitness-true-yoga-closures-1595-complaints-prepayment-losses-case",
+      "title": "シンガポールのジム閉鎖、苦情1,595件 前払い損失は397万Sドル超の申告",
+      "country": "シンガポール",
+      "category": "企業・産業",
+      "articleType": "news",
+      "lead": "シンガポールで9月に営業を停止したジム「トゥルー・フィットネス（True Fitness）」などを巡り、消費者協会（CASE）への苦情が12月21日までに1,595件に達した。前払いした会費などの損失の申告は397万Sドル（約4.9億円）を超える。協会は契約の解約期間の義務化などを求めている。",
+      "summaryHtml": "<ul><li>苦情の内訳はトゥルー・フィットネスが1,338件、トゥルー・ヨガが215件で、残りはTFXとヨガ・エディションである。</li><li>集計は閉鎖のあった9月10日から12月21日までで、ザ・ストレーツ・タイムズが協会の回答として伝えた。</li><li>運営グループの負債は、資産を差し引いて8月末時点で約4億2,930万香港ドル（約88億円）だった。未監査の数字である。</li><li>協会は、解約できる期間の義務化、前払い金の保護、必要な場合の調査と執行を求めた。</li></ul>",
+      "bodyHtml": "<h3>損失の申告は3カ月余りで6倍強</h3><p>閉鎖の翌日、9月11日の夕方の時点では、苦情は241件、損失の申告は60万9,000Sドル（約7,550万円）だった。12月21日までに1,595件、397万Sドル超へ増え、金額は6倍強になった。もっとも増加の大半は閉鎖直後で、協会の10月5日の発表では、9月末の時点でトゥルー・フィットネスとトゥルー・ヨガへの苦情は1,518件、約378万Sドル（約4.7億円）に達していた。</p><p>香港に上場する親会社のコンタファーマ・チャイナ・ホールディングス（Kontafarma China Holdings）は、業績不振の背景として、競争の激化と顧客を集める費用の上昇を挙げた。トゥルー・フィットネスとトゥルー・ヨガの2社には、9月10日に暫定清算人が任命された。</p><h3>前払いに頼る商売への規制論</h3><p>ジムや美容の業種では、長期の契約をまとめて売り、先に現金を受け取る方式が広く使われる。事業者には資金繰りの助けになるが、行き詰まれば、利用者は受けていないサービスの代金を失いかねない。</p><p>協会だけでなく、消費者保護の見直しを担う審査パネル（Consumer Protection Review Panel）も、フィットネスなど危険の大きい分野の特定の取引に、解約できる期間（クーリングオフ）を義務付けるよう政府に勧告した。協会は、一連の提案が特定の事業者や個人の不正を主張するものではないと断っている。制度になれば、契約の直後に入る現金を、すぐには使えない資金として扱う必要が出てくる。</p><h3>日系のサービス業にも関わる論点</h3><p>シンガポールで美容や学習、健康関連の店を営む日系企業にとっても、他人事ではない。回数券や年間契約を売る場合、解約の条件と返金の手順を契約書に明記し、受け取った代金を運転資金と分けて管理することが、信用を保つ備えになる。</p><p>福利厚生でジムの法人契約を結ぶ企業は、支払いを年払いから月払いに替えることで損失を抑えられる。政府が勧告をどこまで法律に取り入れるか、対象の業種と金額の線引きがどうなるかが、今後の焦点とみられる。</p>",
+      "dataFigure": "1,595件",
+      "dataLabel": "9月10日〜12月21日の苦情件数",
+      "dataSource": "シンガポール消費者協会（ザ・ストレーツ・タイムズ）、2026年12月24日",
+      "chart": {
+        "bars": [
+          {
+            "label": "9月11日",
+            "value": 241,
+            "display": "241件"
+          },
+          {
+            "label": "12/21",
+            "value": 1595,
+            "display": "1,595件"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "name": "The Straits Times",
+          "title": "True Fitness, True Yoga closures: Nearly 1,600 complaints, close to $4m in prepayment losses",
+          "url": "https://www.straitstimes.com/business/true-fitness-true-yoga-closures-nearly-1600-complaints-close-to-4m-in-prepayment-losses",
+          "date": "2026-12-24"
+        },
+        {
+          "name": "Mothership",
+          "title": "S'pore consumers lose S$3.82 million from fitness closures, CASE calls for mandatory safeguards on prepaid packages",
+          "url": "https://mothership.sg/2026/10/consumers-association-singapore-fitness-closure-yoga-million-losses/",
+          "date": "2026-10-05"
+        }
+      ],
+      "seoTitle": "シンガポールのジム閉鎖、苦情1,595件",
+      "seoDescription": "シンガポールのトゥルー・フィットネスなどの閉鎖で苦情が1,595件、前払い損失は397万Sドル超。規制論と日系サービス業への示唆を解説。",
+      "tags": [
+        "シンガポール",
+        "トゥルー・フィットネス",
+        "CASE",
+        "消費者保護",
+        "前払い",
+        "清算"
+      ],
+      "publishAt": "2026-12-25T12:20:00+09:00",
+      "language": "ja",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/singapore-true-fitness-true-yoga-closures-1595-complaints-prepayment-losses-case.png"
+    },
     {
       "slug": "singapore-public-sector-emissions-3-6-million-tonnes-2025-peak-target-greengov",
       "title": "シンガポール公共部門の排出量は360万トン 2025年ごろの頭打ち目標は達成困難に",
@@ -42079,54 +42717,6 @@
       "publishAt": "2026-11-25T12:00:00+09:00",
       "language": "ja",
       "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/malaysia-miti-advises-data-centres-against-hosting-seven-us-entity-list-firms.png"
-    },
-    {
-      "slug": "singapore-starhub-m1-all-share-merger-651-million-new-shares-keppel-2027",
-      "title": "スターハブとM1が全株式交換で合併へ シンガポール通信、2027年上期の完了めざす",
-      "country": "シンガポール",
-      "category": "企業・産業",
-      "articleType": "news",
-      "lead": "シンガポールの通信会社スターハブ（StarHub）とM1は11月24日、全株式交換方式で合併する最終契約を結んだと発表した。スターハブがM1の株主に新株を発行し、拡大後の株式の約27.4%を渡す。IMDAなど当局の承認を経て、2027年上期の完了をめざす。",
-      "summaryHtml": "<ul><li>スターハブはM1の株主に約6億5,170万株の新株を発行する。拡大後の発行済み株式の約27.4%にあたる。全株式交換方式で進める。</li><li>M1は約3億8,000万Sドル（約470億円）の純債務を抱えたまま統合される。M1の企業価値は、スターハブの説明で約13億6,000万Sドル（約1,670億円）、ジ・エッジの報道では約10億6,000万Sドルと食い違う。</li><li>統合後の直近12か月（2026年6月まで）の売上高は約26億Sドル（約3,200億円）、顧客は約410万。2030年までに年1億1,000万Sドル（約135億円）のコスト削減を見込む。</li><li>承認は情報通信メディア開発庁（IMDA）、デジタル開発情報省（MDDI）と両社の臨時株主総会が必要。完了は2027年上期の見通しで、それまで両社は別々に事業を続ける。</li></ul>",
-      "bodyHtml": "<h3>合併の枠組みと株主構成</h3><p>スターハブの発表によると、合併は全株式交換方式で、最終契約はすでに結ばれた。スターハブは約6億5,170万株の新株をM1の株主に発行する。M1は純債務約3億8,000万Sドルを引き継ぐ。スターハブは、既存の合弁会社アンティナ（Antina）の持ち分も一本化し、周波数やネットワーク資産の統合につなげるとしている。</p><p>株主構成について、スターハブは『ケッペル（Keppel）がM1の株主を通じて実質23.0%、M1のほかの株主が4.4%を持つ』と説明した。この二つを足すと27.4%になり、ジ・エッジとテックノード（TechNode）は拡大後の持ち分と読んでいる。ケッペルは少なくとも12か月は株を持ち続け、その後の売却は『計画的かつ秩序立てて』進める方針だ。ケッペルの支配株主であるテマセクと、スターハブの大株主アジア・モバイル・ホールディングスは、それぞれの臨時株主総会で議決を棄権する。</p><h3>M1の評価額をめぐる報道の違い</h3><p>M1の企業価値は、出典によって数字が異なる。スターハブの発表では、1株1.50Sドル（運営費の削減効果の現在価値11億Sドルを含む想定）で計算すると、M1に渡す新株は企業価値13億6,000万Sドルに相当する。一方、ジ・エッジは、1株1.04Sドルの発行価格と約3億8,000万Sドルの純債務をもとに、M1単体の企業価値を約10億6,000万Sドル（約1,300億円）と伝えた。差は1株の評価の基準が違うためとみられるが、各社の記事に説明はない。ジ・エッジはこれを『買収』、スターハブは『統合』と表現している点にも差がある。</p><p>ジ・エッジによると、ケッペルはM1の実質約83.9%を持つ。同社のロー・チンファ（Loh Chin Hua）CEOは、M1の債務が連結から外れる分を2027年の特別配当の算定に反映すると述べた。M1の通信事業をめぐっては、豪州上場のチュアス（Tuas）傘下のシンバ・テレコム（Simba Telecom）がケッペルのM1持ち分を14億3,000万Sドル（約1,760億円）で買う計画があったが、規制当局が審査を止め、頓挫したとジ・エッジは書いている。</p><h3>統合の効果と今後の手続き</h3><p>スターハブによると、統合後の直近12か月（2026年6月まで）の売上高は約26億Sドル、利払い・税・償却前利益（EBITDA）は約5億Sドル（約620億円）。純債務のEBITDA比は2.9倍で、顧客は約410万に上る。ネットワーク、インフラ、営業、ITの重複を減らし、2030年までに年1億1,000万Sドルの費用削減を見込む。現在価値では11億Sドル（約1,350億円）という。スターハブのニキル・イーペン（Nikhil Eapen）CEOは「consolidation is the answer」と述べた。『プレミアム、デジタル、バリュー』の各ブランドを組み合わせ、5G、光ファイバー、クラウド、サイバーセキュリティーに投資するとしている。</p><p>完了にはIMDAとMDDIの承認が要る。完了時期は2027年上期とされ、それまでは既存のプランやサービス、窓口は変わらない。</p><h3>日系企業への含み</h3><p>シンガポールで通信サービスを使う日系企業にとって、料金やサービスの設計が変わる可能性がある。ただし、当局の審査はこれからで、統合後の料金や法人向けサービスの具体策は示されていない。日系を含む外資の通信・データセンター事業者との競争環境への影響も、審査の結果を待つ必要がある。換算は1Sドル＝約123円の概算による。</p>",
-      "dataFigure": "27.4%",
-      "dataLabel": "M1の株主に発行する新株が、拡大後のスターハブ株式に占める割合",
-      "dataSource": "スターハブ、2026年11月24日",
-      "sources": [
-        {
-          "name": "スターハブ（StarHub）",
-          "title": "StarHub and M1 to Combine, Creating a Stronger Connectivity and Digital Services Group in Singapore",
-          "url": "https://www.starhub.com/about-us/newsroom/2026/November/starhub-and-m1-to-combine-creating-a-stronger-connectivity-and-digital-services-group-in-singapore.html",
-          "date": "2026-11-24"
-        },
-        {
-          "name": "ジ・エッジ・マレーシア",
-          "title": "StarHub-M1 deal to create Singapore telecoms group with US$3.9 bil enterprise value",
-          "url": "https://theedgemalaysia.com/node/826980",
-          "date": "2026-11-24"
-        },
-        {
-          "name": "テックノード（TNGlobal）",
-          "title": "Singapore's StarHub, M1 to merge in $850M cost-synergy deal",
-          "url": "https://technode.global/2026/11/24/singapores-starhub-m1-to-merge-in-850m-cost-synergy-deal/",
-          "date": "2026-11-24"
-        }
-      ],
-      "seoTitle": "スターハブとM1が全株式交換で合併へ",
-      "seoDescription": "シンガポールのスターハブとM1が11月24日、全株式交換での合併を発表。新株は拡大後の約27.4%で、2027年上期の完了をめざす。M1の評価額は報道で食い違う。",
-      "tags": [
-        "スターハブ",
-        "StarHub",
-        "M1",
-        "ケッペル",
-        "IMDA",
-        "テマセク",
-        "通信再編",
-        "シンガポール"
-      ],
-      "publishAt": "2026-11-25T11:30:00+09:00",
-      "language": "ja",
-      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/singapore-starhub-m1-all-share-merger-651-million-new-shares-keppel-2027.png"
     }
   ]
 }

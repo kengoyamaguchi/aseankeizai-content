@@ -1,0 +1,77 @@
+{
+  "slug": "philippines-cebu-airport-transfer-passengers-815000-jan-nov-2026-ceb-connects",
+  "title": "フィリピンのセブ空港、乗り継ぎ客が1〜11月で81.5万人超 2025年通年を上回る",
+  "country": "フィリピン",
+  "category": "観光・航空",
+  "articleType": "news",
+  "lead": "フィリピン中部のマクタン・セブ国際空港で、乗り継ぎサービスを使った旅客が2026年1〜11月に81万5,000人を超えた。2025年通年の66万人超をすでに上回る。混雑するマニラを通らずに地方へ向かう経路として、利用が広がっている。",
+  "summaryHtml": "<ul><li>サービスの名は「CEBコネクツ（CEB Connects）」で、2025年4月に始まった。</li><li>手荷物の受け取りと預け直し、一般区域での保安検査の受け直しが要らない。</li><li>同空港の就航先は国際線17、国内線28である。</li><li>運営会社のアボイティス・インフラキャピタル・セブ空港は11月、タイ空港公社と乗り継ぎの運営について知見を交換した。</li></ul>",
+  "bodyHtml": "<h3>2カ月で約13.7万人を上積み</h3><p>2026年1〜11月の81万5,000人超（81.5万人超）に対し、1〜9月の利用は67万8,000人超（67.8万人超）だった。10〜11月の2カ月で約13.7万人が加わった計算で、月平均は約6.9万人になる。1〜9月の月平均は約7.5万人だったため、直近はやや鈍った。人数はいずれも「超」とされる概数であり、差は目安としてみる必要がある。</p><p>2025年の実績は66万人超だが、サービスが4月に始まったため9カ月分とみられる。通年どうしの比較ではないが、月平均でみても2025年の約7.3万人から大きくは変わっていない。人数の更新は、期間が長くなった効果が大きいと読める。</p><h3>マニラに代わる玄関口になれるか</h3><p>フィリピンは島が多く、国際線で着いた後に国内線へ乗り継ぐ需要が大きい。セブは国の中ほどにあり、ビサヤやミンダナオの各地へ短い時間で飛べる。空港での手間を減らすことは、集客の手段になりうる。</p><p>逆風もある。同空港の公社のジャレッド・グラス（Jarred Gullas）総支配人兼最高経営責任者は、燃料危機を理由に、年末年始の旅客が国内線で前年より5〜10%、国際線で6%減るとの見方を示している。乗り継ぎの実績が伸びても、全体の旅客が細れば航空会社は便を減らしかねない。</p><h3>日本からの直行便と組み合わせ</h3><p>セブ・パシフィック航空はこのほど、名古屋との直行便を週4便で始めた。日本からセブに入り、そのまま地方の都市へ乗り継ぐ経路が選びやすくなっている。セブやミンダナオに拠点を置く日系企業は、出張の経路を見直す余地がある。</p><p>乗り継ぎの利便は、航空会社の組み合わせや予約の方法によって変わる可能性がある。利用の前に、手荷物が最終の目的地まで運ばれるかどうかを確かめておきたい。就航先がさらに増えるかどうかが、次の伸びを左右するとみられる。</p>",
+  "dataFigure": "81.5万人",
+  "dataLabel": "2026年1〜11月の乗り継ぎ旅客",
+  "dataSource": "アボイティス・インフラキャピタル（デイリー・トリビューン）、2026年12月24日",
+  "chart": {
+    "bars": [
+      {
+        "label": "25年通年",
+        "value": 66,
+        "display": "66万超"
+      },
+      {
+        "label": "1-9月",
+        "value": 67.8,
+        "display": "67.8万超"
+      },
+      {
+        "label": "1-11月",
+        "value": 81.5,
+        "display": "81.5万超"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "name": "Daily Tribune",
+      "title": "Thai deal, transfer service give Aboitiz banner year",
+      "url": "https://tribune.net.ph/2026/12/24/thai-deal-transfer-service-give-aboitiz-banner-year",
+      "date": "2026-12-24"
+    },
+    {
+      "name": "SunStar",
+      "title": "MCIA named PH's leading international gateway airport",
+      "url": "https://www.sunstar.com.ph/cebu/mcia-named-phs-leading-international-gateway-airport",
+      "date": "2026-12-23"
+    },
+    {
+      "name": "InsiderPH",
+      "title": "WINNING: Cebu airport transfers surge as AIC expands reach",
+      "url": "https://insiderph.com/winning-cebu-airport-transfers-surge-as-aic-expands-reach",
+      "date": "2026-11-12"
+    },
+    {
+      "name": "SunStar",
+      "title": "MCIA sees dip in holiday travel",
+      "url": "https://www.sunstar.com.ph/cebu/mcia-sees-dip-in-holiday-travel",
+      "date": "2026-12-22"
+    },
+    {
+      "name": "The Philippine Star",
+      "title": "Cebu airport widens reach in East Asia",
+      "url": "https://www.philstar.com/business/2026/12/07/2575004/cebu-airport-widens-reach-east-asia",
+      "date": "2026-12-07"
+    }
+  ],
+  "seoTitle": "セブ空港の乗り継ぎ客、81.5万人超",
+  "seoDescription": "セブ空港の乗り継ぎ客が2026年1〜11月に81.5万人を超え、2025年通年を上回った。伸びの中身、年末の逆風、日本からの経路を解説。",
+  "tags": [
+    "フィリピン",
+    "セブ",
+    "マクタン・セブ国際空港",
+    "アボイティス",
+    "乗り継ぎ",
+    "航空"
+  ],
+  "publishAt": "2026-12-25T13:50:00+09:00",
+  "language": "ja",
+  "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/philippines-cebu-airport-transfer-passengers-815000-jan-nov-2026-ceb-connects.png"
+}

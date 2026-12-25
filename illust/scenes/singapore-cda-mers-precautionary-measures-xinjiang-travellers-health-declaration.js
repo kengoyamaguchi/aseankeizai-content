@@ -1,0 +1,5 @@
+module.exports = (L, a) => { const { C } = L;
+const desk = `<rect x="600" y="470" width="190" height="85" fill="${C.navy}"/><rect x="588" y="458" width="214" height="16" rx="4" fill="#94A3B8"/><rect x="690" y="410" width="60" height="42" rx="4" fill="#334155"/><rect x="696" y="416" width="48" height="30" fill="#BFE3F2"/><rect x="716" y="452" width="8" height="8" fill="#334155"/>`;
+const mask = (x, y) => `<rect x="${x - 13}" y="${y}" width="26" height="15" rx="5" fill="#FFFFFF" stroke="#94A3B8" stroke-width="2"/>`;
+const bag = (x, y, c) => `<rect x="${x}" y="${y - 56}" width="42" height="50" rx="6" fill="${c}"/><path d="M${x + 11} ${y - 56} v-20 h20 v20" fill="none" stroke="#475569" stroke-width="5"/>`;
+return { sun: [960, 120, 46], body: L.hills(430, '#AFC6C4') + L.skyline('sg', 860, 480, 0.75, '#CBD5E1') + L.ground(480, '#D3CFC4') + L.plane(230, 250, 1.3) + L.person(180, 555, 1.2, C.blue) + mask(180, 452) + bag(215, 561, C.red) + L.person(340, 555, 1.2, C.gold) + mask(340, 452) + bag(375, 561, C.teal) + L.doc(500, 400, 0.9, -5, 4, [1, 3]) + desk + L.person(850, 555, 1.2, C.teal) + L.flag('sg', 1085, 330, 0.95, 232) }; };

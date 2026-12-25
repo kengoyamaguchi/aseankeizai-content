@@ -1,0 +1,60 @@
+{
+  "slug": "indonesia-anti-dumping-wuhan-iron-steel-hot-rolled-coil-4-87-percent-pmk-90",
+  "title": "インドネシア、武漢鋼鉄の熱延コイルに反ダンピング税4.87% 12月22日から3年間",
+  "country": "インドネシア",
+  "category": "貿易・物流",
+  "articleType": "news",
+  "lead": "インドネシア財務省は、中国の武漢鋼鉄（Wuhan Iron and Steel）が生産する熱延コイルに4.87%の反ダンピング税を課す規則を2026年12月22日に公布し、同日施行した。期間は3年。通常の関税や協定の優遇税率に上乗せする。",
+  "summaryHtml": "<ul><li>根拠は財務相規則2026年第90号で、対象の企業は武漢鋼鉄1社である。</li><li>対象は、幅600ミリ以上で、めっきや被覆をしていない熱延の鉄・非合金鋼のコイル。</li><li>インドネシア反ダンピング委員会（KADI）が、不当廉売と国内産業の損害、両者の因果関係を認めた。</li><li>同社には5月の規則で、6カ月間の暫定税率17.50%が定められていた。</li></ul>",
+  "bodyHtml": "<h3>暫定の17.50%から大きく下がる</h3><p>同社の扱いは、この2年で大きく動いた。2024年の財務相規則103号では、同社の税率は0%だった。2026年5月の規則32号で17.50%の暫定税率が定められ、今回の規則で4.87%に決まった。暫定の税は5月下旬から6カ月間の措置だった。</p><p>暫定の税率と比べれば負担は3分の1以下になる。一方で、0%だった時期からみれば新たな上乗せが3年続く。採算をみる際は、どの時点と比べるかで評価が変わる。</p><h3>協定の優遇税率を使っても上乗せ</h3><p>今回の税は、一般の関税率にも、貿易協定に基づく優遇税率にも加算される。協定で関税が下がる輸入でも、反ダンピング税は残る。</p><p>注意したいのは対象の範囲である。中国製の熱延コイル全般を対象にした規則ではなく、生産者が武漢鋼鉄である製品に限られる。ほかの生産者には別の規則の枠組みがあり、税率も異なる。5月の時点では、中国のほかの生産者の税率は20%と報じられていた。</p><h3>日系の加工業者は生産者名の確認を</h3><p>熱延コイルは、鋼管や建材、機械部品などの材料になる。インドネシアで鋼板を仕入れて加工する日系企業は、商社や問屋から買う場合も、製造元と関税分類番号を確かめておく必要がある。原価に見込んでいた暫定の税率が残っていれば、見積もりの見直しも要る。</p><p>課税で国内の鋼材メーカーの受注が増えるか、輸入元がほかの生産者に移るだけに終わるかは、今後の輸入の動きをみなければ分からない。鋼材の輸入をめぐる調査や税率の変更が続くかどうかが注目される。</p>",
+  "dataFigure": "4.87%",
+  "dataLabel": "武漢鋼鉄の熱延コイルへの反ダンピング税率",
+  "dataSource": "インドネシア財務省、2026年12月22日",
+  "chart": {
+    "bars": [
+      {
+        "label": "暫定税率",
+        "value": 17.5,
+        "display": "17.50%"
+      },
+      {
+        "label": "今回",
+        "value": 4.87,
+        "display": "4.87%"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "name": "インドネシア財務省（JDIH）",
+      "title": "PMK 90 Tahun 2026",
+      "url": "https://jdih.kemenkeu.go.id/dok/pmk-90-tahun-2026",
+      "date": "2026-12-22"
+    },
+    {
+      "name": "DDTCNews",
+      "title": "Terbukti Dumping, Produk Baja Perusahaan Ini Kena Bea Masuk Tambahan",
+      "url": "https://news.ddtc.co.id/berita/nasional/1825168/terbukti-dumping-produk-baja-perusahaan-ini-kena-bea-masuk-tambahan",
+      "date": "2026-12-25"
+    },
+    {
+      "name": "CNBC Indonesia",
+      "title": "Impor Baja Gulung dari Wuhan Kini Kena Bea Antidumping, Tarif 17,5%!",
+      "url": "https://www.cnbcindonesia.com/news/20260526051953-4-737956/impor-baja-gulung-dari-wuhan-kini-kena-bea-antidumping-tarif-175",
+      "date": "2026-05-26"
+    }
+  ],
+  "seoTitle": "武漢鋼鉄の熱延コイルに反ダンピング税",
+  "seoDescription": "インドネシアが武漢鋼鉄の熱延コイルに4.87%の反ダンピング税を3年間課す。対象の範囲、暫定税率との違い、日系企業の確認点を解説。",
+  "tags": [
+    "インドネシア",
+    "反ダンピング税",
+    "武漢鋼鉄",
+    "熱延コイル",
+    "鉄鋼",
+    "KADI"
+  ],
+  "publishAt": "2026-12-25T13:00:00+09:00",
+  "language": "ja",
+  "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/indonesia-anti-dumping-wuhan-iron-steel-hot-rolled-coil-4-87-percent-pmk-90.png"
+}

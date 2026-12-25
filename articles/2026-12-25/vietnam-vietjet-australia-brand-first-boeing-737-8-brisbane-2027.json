@@ -1,0 +1,60 @@
+{
+  "slug": "vietnam-vietjet-australia-brand-first-boeing-737-8-brisbane-2027",
+  "title": "ベトジェットの名で豪州国内線に参入へ、初号機が到着 2027年就航目指す",
+  "country": "ベトナム",
+  "category": "観光・航空",
+  "articleType": "news",
+  "lead": "ベトナムの格安航空会社ベトジェット（Vietjet Air）のブランドを使う豪州の新しい航空会社「ベトジェット・オーストラリア」の初号機が2026年12月24日、ブリスベンに着いた。2027年の就航を目指すが、運航に必要な証明はまだ取得していない。",
+  "summaryHtml": "<ul><li>運航するのはメルボルンのチェリー・アビエーション（Cherrie Aviation）で、ベトジェットのブランドを使う権利を持つ。</li><li>初号機はボーイング737-8で、米シアトルからハワイを経由して到着した。</li><li>豪民間航空安全局（CASA）に運航の証明を申請中で、取得するまで有償の客は運べない。</li><li>2027年末までに12機をそろえ、2028年末までに1,000人を雇う計画と報じられている。</li></ul>",
+  "bodyHtml": "<h3>出資は無いとの説明、報道は分かれる</h3><p>注意したいのは資本の関係である。航空専門誌のエアウェイズは、ベトジェットは豪州の会社に出資していないとする広報担当者の説明を伝えた。一方、豪公共放送ABCは「現地の子会社」と表現し、ベトナム側の支援を受けるとも伝えている。</p><p>出資を伴わない形なら、ベトジェットは資金を大きく投じずに名前を海外に広げられる。その代わり、運航の品質や定時性は現地の会社に左右され、評判への影響は自社に返ってくる。</p><h3>2社が98.5%を握る市場</h3><p>豪州の国内線は、カンタス航空のグループとヴァージン・オーストラリアの2陣営が98.5%を占める。豪競争・消費者委員会（ACCC）の12月の報告書による、2026年10月の国内線旅客数の割合である。新しい会社にとっては値下げの余地がある市場だが、発着枠や整備の体制で先行する2陣営に対抗するのは簡単ではない。</p><p>立ち上げに必要な資金は、最初の2年で約1.5億豪ドル（約156億円）と、デービッド・メイ（David May）最高経営責任者は見積もる。証明の取得が遅れれば、機材と人員の費用だけが先に出ていく。</p><h3>ベトナム発の路線とのつながりが焦点</h3><p>ベトジェット本体は、ホーチミン市とウェスタン・シドニー空港を結ぶ路線を週2往復で予定し、初便は2027年1月9日に出る。豪州の国内線がつながれば、同じ名前の便で地方の都市まで送客できる可能性がある。両社の便を1枚の航空券で売るかどうかは、確認できなかった。</p><p>日系企業の出張や旅行の手配では、就航の日程が固まるまで予定に組み込まないのが無難である。ベトナムの企業が、設備ではなくブランドを海外に出す例として、収益がどう積み上がるかも注目される。</p>",
+  "dataFigure": "98.5%",
+  "dataLabel": "豪州国内線での2陣営の占有率",
+  "dataSource": "豪競争・消費者委員会、2026年10月の国内線旅客",
+  "chart": {
+    "bars": [
+      {
+        "label": "2陣営",
+        "value": 98.5,
+        "display": "98.5%"
+      },
+      {
+        "label": "その他",
+        "value": 1.5,
+        "display": "1.5%"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "name": "ABC News",
+      "title": "VietJet to launch Australian domestic airline in 2027",
+      "url": "https://www.abc.net.au/news/2026-12-24/vietjet-plans-to-launch-australian-airline/107532178",
+      "date": "2026-12-24"
+    },
+    {
+      "name": "Airways",
+      "title": "Vietjet Australia Welcomes Its First Boeing 737-8",
+      "url": "https://www.airwaysmag.com/new-post/vietjet-australia-first-boeing-737-8",
+      "date": "2026-12-24"
+    },
+    {
+      "name": "FlightHacks",
+      "title": "Vietjet Australia's First Aircraft Lands In Brisbane",
+      "url": "https://flighthacks.com.au/vietjet-australia-first-aircraft-arrives/",
+      "date": "2026-12-24"
+    }
+  ],
+  "seoTitle": "ベトジェットの名で豪州国内線に参入へ",
+  "seoDescription": "ベトジェットのブランドを使う豪州の新航空会社が初号機を受領。2027年就航を目指す。資本関係、2社寡占の市場、今後の焦点を解説。",
+  "tags": [
+    "ベトナム",
+    "ベトジェット",
+    "豪州",
+    "航空",
+    "ボーイング737",
+    "格安航空会社"
+  ],
+  "publishAt": "2026-12-25T13:40:00+09:00",
+  "language": "ja",
+  "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/vietnam-vietjet-australia-brand-first-boeing-737-8-brisbane-2027.png"
+}

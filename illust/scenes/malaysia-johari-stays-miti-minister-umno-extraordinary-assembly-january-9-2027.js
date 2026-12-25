@@ -1,0 +1,3 @@
+module.exports = (L, a) => { const { C } = L;
+const chair = (x, c) => `<rect x="${x}" y="440" width="56" height="70" rx="10" fill="${c}"/><rect x="${x - 6}" y="500" width="68" height="16" rx="5" fill="${c}"/><rect x="${x}" y="516" width="7" height="34" fill="#475569"/><rect x="${x + 49}" y="516" width="7" height="34" fill="#475569"/>`;
+return { sun: [640, 120, 46], body: L.hills(430, '#B9C7C0') + L.skyline('my', 900, 470, 0.8, '#D2DAD6') + L.ground(470, '#D9CDB4') + L.bank(210, 500, 1) + L.person(445, 550, 1.35, C.navy) + chair(520, C.red) + chair(630, '#A9B4C2') + chair(740, '#A9B4C2') + L.env(690, 320, 0.7) + L.flag('my', 1085, 320, 0.95, 226) }; };

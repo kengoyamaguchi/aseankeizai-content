@@ -1,0 +1,40 @@
+{
+  "slug": "singapore-cda-mers-precautionary-measures-xinjiang-travellers-health-declaration",
+  "title": "シンガポール、新疆からの渡航者に健康申告を拡大 現地のMERS受け全入国地点で注意喚起",
+  "country": "シンガポール",
+  "category": "観光・航空",
+  "articleType": "news",
+  "lead": "シンガポールの感染症庁（CDA）は2026年12月23日、中東呼吸器症候群（MERS）への予防策を公表した。中国・新疆ウイグル自治区での感染例を受け、同地域からの渡航者に健康申告を広げ、空・陸・海の入国地点に注意の掲示を出す。国内での感染例は確認されていない。",
+  "summaryHtml": "<ul><li>新疆からの渡航者は、電子健康申告カードや海事健康申告の対象になる。</li><li>流行地域から着いた人が該当する症状を申し出た場合は、入国地点で医師の診察に回す。</li><li>医師と検査機関には、確定例と疑い例を直ちに同庁へ届け出るよう求める。</li><li>アジアワンによると、新疆のウルムチで3例が報告され、うち1人が死亡した。</li></ul>",
+  "bodyHtml": "<h3>流入の危険は低いとの評価</h3><p>アジアワンによると、当局は国内に感染が持ち込まれる危険は低いとみている。新疆との往来が少なく、直行便が無いためだ。発表された措置に入国の制限は含まれず、申告と掲示、医療機関への通知を組み合わせた予防の措置である。</p><p>世界保健機関（WHO）は12月20日、ウルムチの3例の接触者367人から二次感染は確認されていないとした。調査は続いている。MERSは2012年に初めて確認された感染症で、これまでの報告は世界で約2,600例とされる。</p><h3>対象は新疆からの渡航者</h3><p>申告の拡大は新疆からの渡航者が対象で、中国全土からの渡航者に広げるものではない。中国のほかの都市と行き来する出張では、入国の手続きは基本的に変わらないとみられる。ただし、新疆に立ち寄った後にほかの都市を経由する場合の扱いは、出発前に確かめておきたい。</p><p>海事健康申告も新疆からの渡航者を対象に含めるため、海運や船舶管理の会社にも関わる。</p><h3>企業は渡航歴の把握と受診の案内を</h3><p>感染症庁は、新疆や中東の危険のある地域などへの渡航者に、ラクダなどの動物との接触や、加熱が不十分な動物性の食品を避けるよう呼びかけた。渡航中や渡航後に発熱やせき、息切れがあればマスクを着けて早めに受診し、渡航歴を伝えるよう求めている。</p><p>日系企業が取れる備えは大がかりなものではない。新疆を含む地域への出張の記録を残し、帰国後に体調を崩した場合の連絡先を決めておけば足りる場面が多いとみられる。今後、感染の状況が変われば、対象の地域や申告の方法が見直される可能性があり、感染症庁の発表を確認しておくのがよい。</p>",
+  "dataFigure": "国内0例",
+  "dataLabel": "シンガポールでのMERS感染の確認",
+  "dataSource": "シンガポール感染症庁、2026年12月23日",
+  "sources": [
+    {
+      "name": "Communicable Diseases Agency",
+      "title": "Precautionary public health measures for Middle East respiratory syndrome (MERS)",
+      "url": "https://www.cda.gov.sg/resources/precautionary-public-health-measures-for-middle-east-respiratory-syndrome--mers-/",
+      "date": "2026-12-23"
+    },
+    {
+      "name": "AsiaOne",
+      "title": "No MERS cases reported in Singapore: CDA",
+      "url": "https://www.asiaone.com/singapore/mers-cases-singapore-stepped-up-vigilance-cda",
+      "date": "2026-12-23"
+    }
+  ],
+  "seoTitle": "シンガポール、MERSで健康申告を拡大",
+  "seoDescription": "シンガポール感染症庁が新疆でのMERS感染を受け、渡航者の健康申告を拡大。対象の範囲、流入リスクの評価、企業の備えを解説。",
+  "tags": [
+    "シンガポール",
+    "感染症庁",
+    "CDA",
+    "MERS",
+    "出入国",
+    "出張"
+  ],
+  "publishAt": "2026-12-25T14:00:00+09:00",
+  "language": "ja",
+  "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/singapore-cda-mers-precautionary-measures-xinjiang-travellers-health-declaration.png"
+}

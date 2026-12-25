@@ -1,0 +1,66 @@
+{
+  "slug": "vietnam-saigon-newport-lach-huyen-berths-7-8-groundbreaking-cma-cgm-1-9m-teu",
+  "title": "ベトナムのラックフエン港、第7・8バースを着工 14.77兆ドンで年190万TEUを増強",
+  "country": "ベトナム",
+  "category": "貿易・物流",
+  "articleType": "news",
+  "lead": "ベトナム軍系の港湾大手サイゴン新港総公社（Saigon Newport Corporation）は2026年12月24日、北部ハイフォンのラックフエン港で第7・8バースの建設を始めた。総投資額は約14.77兆ドン（約900億円）で、年190万TEUの処理能力が加わる。",
+  "summaryHtml": "<ul><li>新設するのは延長900メートルのコンテナバース2つで、最大20万DWT（約1万8,000TEU）の船が接岸できる。</li><li>はしけ用の200メートルの岸壁と、曳船などが使う75メートルの岸壁も併設する。</li><li>稼働は2028年末から2029年初めを予定する。</li><li>仏海運大手CMA CGMが、2バースの開発と運営に共同で参画する。</li></ul>",
+  "bodyHtml": "<h3>大型船とはしけを同じ港で扱う</h3><p>ラックフエン（Lạch Huyện）港は、ハイフォン市カットハイ特区にある北部の深水港である。主バースには岸壁クレーン8基を置き、はしけ用に2基、ヤードには自動化したクレーン12基と電動のタイヤ式クレーン20基を備える計画だ。設備の電化と、トラックに代わるはしけ輸送の拡大で、排出を減らす狙いがある。</p><p>大型船が直接入れる岸壁が増えれば、ほかの港での積み替えに頼らずに欧米などへ運べる貨物が増える可能性がある。はしけの岸壁を組み込んだ設計は、港の周辺道路の負担を抑える意味も持つとみられる。</p><h3>増設が続き、供給は一気に厚く</h3><p>同じ港では、2026年11月に第9〜12バースも着工している。ベトナムのスアンカウ（Xuân Cầu）とシンガポールの港湾大手PSAインターナショナルの合弁によるもので、投資額は24.845兆ドン（約1,520億円）、能力は年450万TEUである。第7・8バースの年190万TEUと合わせると、年640万TEU分の建設が並行して進む計算になる。</p><p>今回の投資額は約14.77兆ドンである。2025年5月の報道によると、2023年5月に投資登録証を受けた時点では約12.8兆ドン（約780億円）だった。約2兆ドン（約120億円）多くなったが、起工の報道は増額の理由に触れていない。</p><h3>日系の荷主には選択肢、運営側には競争</h3><p>第1・2バースは、サイゴン新港総公社と商船三井、伊藤忠商事、台湾の万海航運（Wan Hai Lines）の合弁で、2018年5月に稼働した。北部に工場を持つ日系企業にとって、使えるターミナルと船会社の選択肢が広がることは、輸送の日程や費用を見直す材料になる。</p><p>一方、2028年以降は複数のターミナルが貨物を取り合う構図になりうる。需要の伸びが能力の増加に追いつくかどうか、また港につながる道路や内陸水運の整備が間に合うかどうかが、今後の焦点とみられる。</p>",
+  "dataFigure": "190万TEU",
+  "dataLabel": "第7・8バースの年間処理能力",
+  "dataSource": "ベトナム通信社、2026年12月24日",
+  "chart": {
+    "bars": [
+      {
+        "label": "7・8番",
+        "value": 190,
+        "display": "190万TEU"
+      },
+      {
+        "label": "9〜12番",
+        "value": 450,
+        "display": "450万TEU"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "name": "ハイフォン市",
+      "title": "Khởi công Bến số 7, số 8 cảng Lạch Huyện: Vốn đầu tư gần 14.766 tỷ đồng",
+      "url": "https://haiphong.gov.vn/tin-lanh-dao-thanh-pho/khoi-cong-ben-so-7-so-8-cang-lach-huyen-von-dau-tu-gan-14-766-ty-dong-mo-rong-he-sinh-thai-cang--1040735",
+      "date": "2026-12-24"
+    },
+    {
+      "name": "VietnamPlus",
+      "title": "Hải Phòng khởi công hai bến container tại cảng Lạch Huyện",
+      "url": "https://www.vietnamplus.vn/hai-phong-khoi-cong-hai-ben-container-tai-cang-lach-huyen-post1156566.vnp",
+      "date": "2026-12-24"
+    },
+    {
+      "name": "CafeF",
+      "title": "Thượng tướng Nguyễn Quang Ngọc dự lễ khởi công siêu cảng container gần 14.800 tỷ đồng, đón tàu trọng tải 200.000 tấn tại Hải Phòng",
+      "url": "https://cafef.vn/thuong-tuong-nguyen-quang-ngoc-du-le-khoi-cong-sieu-cang-container-gan-14800-ty-dong-don-tau-trong-tai-200000-tan-tai-hai-phong-188261224153744413.chn",
+      "date": "2026-12-24"
+    },
+    {
+      "name": "VnEconomy",
+      "title": "France's CMA CGM invests in deep-water terminals in Hai Phong",
+      "url": "https://en.vneconomy.vn/frances-cma-cgm-invests-in-deep-water-terminals-in-hai-phong.htm",
+      "date": "2025-05-29"
+    }
+  ],
+  "seoTitle": "ラックフエン港、第7・8バース着工",
+  "seoDescription": "サイゴン新港総公社がハイフォンのラックフエン港で第7・8バースを着工。年190万TEU、CMA CGMが参画。日系荷主への影響を解説。",
+  "tags": [
+    "ベトナム",
+    "ハイフォン",
+    "ラックフエン港",
+    "サイゴン新港総公社",
+    "CMA CGM",
+    "コンテナ港"
+  ],
+  "publishAt": "2026-12-25T12:30:00+09:00",
+  "language": "ja",
+  "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/vietnam-saigon-newport-lach-huyen-berths-7-8-groundbreaking-cma-cgm-1-9m-teu.png"
+}

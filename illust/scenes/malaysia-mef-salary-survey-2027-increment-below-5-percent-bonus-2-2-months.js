@@ -1,0 +1,2 @@
+module.exports = (L, a) => { const { C } = L;
+return { sun: [600, 120, 46], body: L.hills(450, '#B4C4CF') + L.skyline('my', 900, 490, 0.75, '#CBD5E1') + L.ground(490, '#D8CDB6') + L.person(130, 555, 1.15, C.navy) + L.person(205, 555, 1.15, C.navy) + L.coins(300, 548, 9, 1.2) + L.coins(395, 548, 7, 1.2) + L.person(520, 555, 1.15, C.teal, C.gold) + L.person(595, 555, 1.15, C.teal, C.gold) + L.coins(690, 548, 8, 1.2) + L.coins(785, 548, 5, 1.2) + L.doc(400, 320, 1, -5, 4, [2]) + L.flag('my', 1085, 330, 0.95, 232) }; };

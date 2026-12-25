@@ -1,0 +1,65 @@
+{
+  "slug": "indonesia-perpres-117-2026-bpjs-health-premium-unchanged-kris-classes",
+  "title": "インドネシアの国民健康保険、自営業者らの保険料を据え置き 病室の3等級は新区分に",
+  "country": "インドネシア",
+  "category": "政治・政策",
+  "articleType": "news",
+  "lead": "インドネシアの国民健康保険を定める新しい大統領令2026年第117号が12月1日に施行された。運営機関のBPJSヘルスは、保険料を引き上げないと説明した。自営業者らの保険料は月4万2,000〜15万ルピア（約370〜1,320円）のままで、入院の等級は新しい区分に改める。",
+  "summaryHtml": "<ul><li>1・2・3級の病室は、標準病室（KRIS）のA・B・Cに置き換わる。</li><li>自営業者らの月額は、Aが15万ルピア（約1,320円）、Bが10万ルピア（約880円）、Cが4万2,000ルピア（約370円）。</li><li>Cは有効な加入者に政府が7,000ルピア（約62円）を補助し、本人の負担は3万5,000ルピア（約308円）になる。</li><li>新しい病室の基準や診療報酬の仕組みの実施は、2027年12月を予定する。</li></ul>",
+  "bodyHtml": "<h3>名称は変わるが、実施は1年後</h3><p>大統領令117号は、国民健康保険（JKN）の基本となる規則である。等級の呼び名は改まるが、病室の標準化がすぐに始まるわけではない。KRISのほか、診断の分類に応じて病院に支払う方式と、病院の能力に応じて患者を紹介する制度も、2027年12月の実施を見込む。</p><p>保険料を先に動かさず、給付の仕組みから手を付ける順番である。病院側には、病室の改修や請求の事務の準備にあてる期間が1年ほど残る。</p><h3>滞納と非活動の加入者が課題</h3><p>加入者は約2億8,500万人にのぼるが、約5,400万人、およそ19%が、保険が有効でない「非活動」の状態にあると報じられている。ただし理由は滞納だけではない。2025年末の時点では、非活動の4,922万人のうち滞納は1,392万人だった。</p><p>加入の区分を変えても、過去の滞納は消えない。12カ月以内に一括で払うか、最長36カ月の分割払いに加わるよう求め、応じない場合は給付を初期の診療と外来に限る。</p><p>保険料の据え置きは家計には助けになる。制度を支えるには、保険料を払う加入者をどう増やすかが課題になるとみられる。</p><h3>日系企業は従業員分の規定を別に確認</h3><p>BPJSヘルスは、国民健康保険の保険料を引き上げないとしている。ただし、区分ごとの金額が報じられたのは自営業者や働いていない人である。日系企業は、会社員の保険料率や会社の負担の扱いを、大統領令の条文やBPJSヘルスの案内で確かめておきたい。</p><p>実務では、転職や退職で加入の区分が変わる従業員の滞納の扱いにも注意が要る。入社の手続きの際に、加入の状態を確かめておくことが有効とみられる。会社が民間の医療保険を上乗せしている場合は、病室の新しい区分が契約の条件にどう影響するかも、2027年に向けた確認点になる。</p>",
+  "dataFigure": "15万ルピア",
+  "dataLabel": "最上位の区分（KRIS A）の月額保険料",
+  "dataSource": "BPJSヘルス（コンパスなど）、2026年12月24日",
+  "chart": {
+    "bars": [
+      {
+        "label": "A",
+        "value": 150000,
+        "display": "15万Rp"
+      },
+      {
+        "label": "B",
+        "value": 100000,
+        "display": "10万Rp"
+      },
+      {
+        "label": "C",
+        "value": 42000,
+        "display": "4.2万Rp"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "name": "Kontan",
+      "title": "Perpres Jaminan Kesehatan Berlaku, Iuran BPJS Kesehatan Dipastikan Tak Naik",
+      "url": "https://keuangan.kontan.co.id/news/perpres-jaminan-kesehatan-berlaku-iuran-bpjs-kesehatan-dipastikan-tak-naik",
+      "date": "2026-12-24"
+    },
+    {
+      "name": "Kompas.com",
+      "title": "Perpres 117/2026 Pastikan Iuran BPJS Kesehatan Tak Naik, Ini Rincian Iuran per Kelasnya",
+      "url": "https://nasional.kompas.com/read/2026/12/24/12040691/perpres-117-2026-pastikan-iuran-bpjs-kesehatan-tak-naik-ini-rincian-iuran",
+      "date": "2026-12-24"
+    },
+    {
+      "name": "Periskop",
+      "title": "Perpres Baru Berlaku, Iuran BPJS Kesehatan Dipastikan Tak Naik",
+      "url": "https://periskop.id/nasional/20261223/iuran-bpjs-kesehatan-tetap-54-juta-peserta-jkn-nonaktif",
+      "date": "2026-12-23"
+    }
+  ],
+  "seoTitle": "インドネシア健康保険、保険料据え置き",
+  "seoDescription": "インドネシアの健康保険の新大統領令が施行。自営業者らの保険料は据え置き、病室は新区分へ。実施時期と日系企業の確認点を解説。",
+  "tags": [
+    "インドネシア",
+    "BPJSヘルス",
+    "国民健康保険",
+    "KRIS",
+    "大統領令",
+    "社会保障"
+  ],
+  "publishAt": "2026-12-25T13:30:00+09:00",
+  "language": "ja",
+  "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/indonesia-perpres-117-2026-bpjs-health-premium-unchanged-kris-classes.png"
+}

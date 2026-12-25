@@ -1,0 +1,40 @@
+{
+  "slug": "philippines-supreme-court-converge-bgc-fiber-access-globe-fbdc",
+  "title": "フィリピン最高裁、コンバージのBGC参入を認める グローブと開発会社の訴え退ける",
+  "country": "フィリピン",
+  "category": "IT・スタートアップ",
+  "articleType": "news",
+  "lead": "フィリピン最高裁は、通信会社コンバージICTソリューションズ（Converge ICT Solutions）がマニラ首都圏の業務地区BGCで光回線を敷くことを妨げられないと判断した。グローブ・テレコム（Globe Telecom）と地区の開発会社の申し立てを退けた。発端は2012年の設置の求めである。",
+  "summaryHtml": "<ul><li>BGC（ボニファシオ・グローバル・シティ）は、多国籍企業も拠点を置くマニラ首都圏の業務地区である。</li><li>最高裁は、書面の独占契約が無くても、各社の行為が事実上コンバージを排除したと認めた。</li><li>国家通信委員会（NTC）は2013年にコンバージの主張を認め、控訴裁も2018年に支持していた。</li><li>開発会社フォート・ボニファシオ・デベロップメント（Fort Bonifacio Development Corp.、FBDC）の、私有財産の収用に当たるとの主張は退けられた。</li></ul>",
+  "bodyHtml": "<h3>地下設備に入れず、争いは14年に</h3><p>コンバージは2012年3月、BGCで地下の通信設備を使えるよう求めた。FBDCは、グローブなど既存の通信会社の連合に話を回したが、コンバージは加われなかった。地下に通信設備を敷けなければ、回線は引けない。土地の管理者と先に入った事業者の判断が、そのまま参入の可否を左右していた。</p><p>NTCは2002年の通達で、BGCを、事業権を持つすべての通信会社が高速の接続サービスを提供できる区域と位置づけていた。最高裁の判断は、この考え方に沿うものである。</p><h3>契約が無くても排除とみなす</h3><p>判決で目を引くのは、独占の契約書があるかどうかではなく、行為の結果をみた点である。最高裁は、独占を禁じる憲法の規定や競争法にも触れた。不動産開発会社のような通信業以外の企業が、認可を受けた事業者を妨げる場合にも、NTCは介入できるとした。土地の管理者にも当局の関与が及ぶと示された点は、ほかの開発地区の運用に影響する可能性がある。</p><p>FBDCはアヤラ・ランドなどが出資する会社である。グローブとFBDCの判決への見解や、再審理を求めるかどうかは、報道では明らかになっていない。</p><h3>入居企業は回線の選択肢に</h3><p>BGCに事務所を置く日系企業にとっては、通信会社の選択肢が増えれば、料金の交渉や予備の回線の確保がしやすくなる。とくにコールセンターや業務受託の拠点では、別の会社の回線を持つことが障害への備えになる。</p><p>もっとも、すでに利用できるかどうかは入居するビルごとに確かめる必要がある。地下設備の利用の条件や工事の日程、各ビルの受け入れの手続きが次の課題になるとみられる。契約の更新が近い企業は、早めに管理会社へ問い合わせておくとよい。</p>",
+  "dataFigure": "14年",
+  "dataLabel": "設置の求めから最高裁の判断まで",
+  "dataSource": "インサイダーPH、2026年12月23日",
+  "sources": [
+    {
+      "name": "The Philippine Star",
+      "title": "SC denies Globe plea to block Converge in BGC",
+      "url": "https://www.philstar.com/business/2026/12/25/2578944/sc-denies-globe-plea-block-converge-bgc",
+      "date": "2026-12-25"
+    },
+    {
+      "name": "InsiderPH",
+      "title": "Converge wins 14-year Supreme Court battle over BGC access",
+      "url": "https://insiderph.com/converge-wins-14-year-supreme-court-battle-over-bgc-access",
+      "date": "2026-12-23"
+    }
+  ],
+  "seoTitle": "比最高裁、コンバージのBGC参入認める",
+  "seoDescription": "フィリピン最高裁がコンバージのBGCでの光回線敷設を認め、グローブと開発会社の訴えを退けた。争点と入居企業への影響を解説。",
+  "tags": [
+    "フィリピン",
+    "コンバージ",
+    "グローブ・テレコム",
+    "BGC",
+    "最高裁",
+    "通信"
+  ],
+  "publishAt": "2026-12-25T13:10:00+09:00",
+  "language": "ja",
+  "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/philippines-supreme-court-converge-bgc-fiber-access-globe-fbdc.png"
+}
