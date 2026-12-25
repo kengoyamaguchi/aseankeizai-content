@@ -1,0 +1,4 @@
+module.exports = (L, a) => { const { C } = L;
+const clock = `<circle cx="600" cy="230" r="92" fill="#FFFFFF" stroke="${C.navy}" stroke-width="12"/><path d="M600 230 V166 M600 230 L646 256" stroke="${C.red}" stroke-width="10" stroke-linecap="round"/><g fill="${C.navy}"><circle cx="600" cy="156" r="5"/><circle cx="674" cy="230" r="5"/><circle cx="600" cy="304" r="5"/><circle cx="526" cy="230" r="5"/></g>`;
+const table = `<rect x="420" y="492" width="360" height="20" rx="5" fill="#8A6B4A"/><rect x="450" y="512" width="16" height="58" fill="#74583B"/><rect x="734" y="512" width="16" height="58" fill="#74583B"/>`;
+return { body: L.hills(440, '#B7C6D1') + L.ground(470, '#D8CDB6') + L.factory(90, 480, 1.25) + clock + L.person(330, 570, 1.25, C.navy) + L.person(395, 570, 1.25, C.navy) + table + L.person(815, 570, 1.25, C.teal, C.gold) + L.person(880, 570, 1.25, C.teal, C.gold) + L.flag('vn', 1060, 290, 1, 180) }; };

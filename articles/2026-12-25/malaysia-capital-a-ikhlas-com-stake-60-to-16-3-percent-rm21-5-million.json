@@ -1,0 +1,59 @@
+{
+  "slug": "malaysia-capital-a-ikhlas-com-stake-60-to-16-3-percent-rm21-5-million",
+  "title": "エアアジア親会社キャピタルA、ムスリム旅行サイトの持ち分を60%から16.3%に縮小へ",
+  "country": "マレーシア",
+  "category": "観光・航空",
+  "articleType": "news",
+  "lead": "エアアジアの親会社キャピタルA（Capital A）は、ムスリム向け旅行サイト「イクラス・ドットコム（Ikhlas.com）」の運営会社の持ち分を60%から16.3%に下げる計画を明らかにした。創業者と新しい投資家が2,150万リンギ（約8.3億円）を出し、運営会社はキャピタルAの子会社から外れる。",
+  "summaryHtml": "<ul><li>創業者のイクラス・カマルディン（Ikhlas Kamarudin）氏は40%から49.8%に増え、筆頭株主になる。</li><li>新しい投資家アルチェジェイド・ホールディングス（Alchejade Holdings）は33.8%を持つ。</li><li>キャピタルAは完了から1年以内に、700万リンギ（約2.7億円）を追加で出資できる。</li><li>完了には承認と正式な契約が必要で、株式引き受けの書面の日付から2カ月以内を見込む。</li></ul>",
+  "bodyHtml": "<h3>売却ではなく、増資で比率が下がる</h3><p>キャピタルAの持ち分は、傘下のエアアジア・ムーブ（AirAsia Move）を通じた間接保有である。今回、同社が株を売るのではない。運営会社が新しい株を発行し、ほかの2者が引き受けるため、同社の比率が60%から16.3%に薄まる。アルチェジェイドが現金1,000万リンギ（約3.9億円）を払い込む。イクラス氏は貸付金650万リンギ（約2.5億円）を株に換え、現金500万リンギ（約1.9億円）も加える。</p><p>したがって、2,150万リンギのうち新たに入る現金は1,500万リンギ（約5.8億円）である。キャピタルAに売却代金が入るわけではない。同社は、グループの業績に重要な影響はないとしている。</p><h3>関連当事者の取引</h3><p>イクラス氏は、キャピタルAの執行会長カマルディン・ムラヌン（Kamarudin Meranun）氏の息子に当たる。カマルディン氏は利害関係があるため、この案件に関する取締役会などの審議をすべて棄権した。関連当事者の取引では、株の値段の決め方と承認の手順が、少数株主にとっての確認点になる。1株の価格は70.92センとされた。</p><p>追加の出資枠を使えば、キャピタルAの持ち分は約32.4%に戻る。支配権は手放しつつ、事業が伸びたときに関わる余地を残した形である。</p><h3>ムスリム旅行の市場</h3><p>運営会社は調達した資金を、販路の拡大、小巡礼（ウムラ）や旅行の実店舗、犠牲祭に使う家畜の調達に充てる。巡礼の旅行は金額が大きく、対面で相談したい客も多いとみられ、店舗の強化は理にかなう。</p><p>訪日客の誘致では、礼拝場所や食事に配慮した旅程を扱う会社が、送客の窓口になりうる。日系の旅行会社や宿泊施設は、出資の構成が変わったあと、同社の販路や提携先がどう広がるかを見ておきたい。</p>",
+  "dataFigure": "16.3%",
+  "dataLabel": "増資後のキャピタルAの持ち分（現在は60%）",
+  "dataSource": "キャピタルAの発表、The Edge Malaysia 2026年12月24日",
+  "chart": {
+    "bars": [
+      {
+        "label": "創業者",
+        "value": 49.8,
+        "display": "49.8%"
+      },
+      {
+        "label": "新投資家",
+        "value": 33.8,
+        "display": "33.8%"
+      },
+      {
+        "label": "キャピタルA",
+        "value": 16.3,
+        "display": "16.3%"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "name": "The Edge Malaysia",
+      "title": "Capital A gives up majority control of chairman's son-founded Ikhlas.com as new investor comes in",
+      "url": "https://theedgemalaysia.com/node/831008",
+      "date": "2026-12-24"
+    },
+    {
+      "name": "The Star（Bernama 配信）",
+      "title": "Capital A's ikhlas.com to undertake RM21.5mil capitalisation, investment exercise",
+      "url": "https://www.thestar.com.my/business/business-news/2026/12/24/capital-as-ikhlascom-to-undertake-rm215mil-capitalisation-investment-exercise",
+      "date": "2026-12-24"
+    }
+  ],
+  "seoTitle": "キャピタルA、旅行サイトの持ち分を縮小へ",
+  "seoDescription": "エアアジア親会社のキャピタルAが、ムスリム向け旅行サイトの持ち分を60%から16.3%に縮小へ。増資の仕組みと今後の見どころを解説。",
+  "tags": [
+    "マレーシア",
+    "キャピタルA",
+    "エアアジア",
+    "Ikhlas.com",
+    "ムスリム旅行",
+    "ウムラ"
+  ],
+  "publishAt": "2026-12-25T16:00:00+09:00",
+  "language": "ja",
+  "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/malaysia-capital-a-ikhlas-com-stake-60-to-16-3-percent-rm21-5-million.png"
+}

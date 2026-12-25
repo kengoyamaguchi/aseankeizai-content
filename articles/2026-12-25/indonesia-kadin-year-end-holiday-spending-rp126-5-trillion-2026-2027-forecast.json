@@ -1,0 +1,66 @@
+{
+  "slug": "indonesia-kadin-year-end-holiday-spending-rp126-5-trillion-2026-2027-forecast",
+  "title": "インドネシアの年末年始消費、商工会議所は126.5兆ルピアと予測 購買力の回復には慎重論も",
+  "country": "インドネシア",
+  "category": "消費・小売",
+  "articleType": "news",
+  "lead": "インドネシア商工会議所（Kadin）は、年末年始の消費額を126.5兆ルピア（約1.1兆円）と予測した。前の年に示した予測の107.56兆ルピアを約18%上回る。ただ、民間の調査機関はより低い数字を示しており、休暇の消費が家計の回復を意味するかには慎重な見方がある。",
+  "summaryHtml": "<ul><li>商工会議所は、1億2,778万人、約3,195万世帯の移動を前提に計算した。</li><li>1世帯の支出は396万ルピア（約3万5,000円）で、前の年の想定より10%多い。</li><li>調査機関Indefの予測は118兆〜121兆ルピアで、商工会議所より低い。</li><li>政府は8,834億ルピア（約79億円）を投じ、鉄道や船、航空券の運賃を割り引く。</li></ul>",
+  "bodyHtml": "<h3>伸びの過半は1世帯当たりの想定</h3><p>商工会議所の予測は、前の年の107.56兆ルピアから今回の126.5兆ルピアに増えた。移動する世帯の数と、1世帯の支出の両方を多く見積もった結果である。前の年の前提は1億1,950万人、約2,988万世帯、1世帯360万ルピア（約3万2,000円）だった。世帯数で約7%、支出で10%の上積みになる。</p><p>これは実績ではなく、移動の見通しに平均支出を掛けた試算である。前の年の数字も予測であり、「18%増」を売り上げの伸びと受け取ると見誤る。</p><h3>三つの試算、118兆〜127兆ルピア</h3><p>政府側では、ドラジャド・ハリ・ウィボウォ（Dradjad Hari Wibowo）経済担当調整副大臣が、1人100万ルピア（約8,900円）以上の支出を前提に127兆ルピアという数字を示した。Indefを含めた三つの試算の開きは最大9兆ルピアになる。</p><p>取引が増えても、購買力の回復を意味するとは限らないと、現地経済紙のKontanは指摘する。Indefは、高い金利と中間層への圧力のなかで、家計が支出先をより慎重に選ぶ傾向があるとみる。使い道を選んでいるなら、旅行や外食にお金が回る分、耐久財などの支出が削られることもありうる。</p><h3>1月の反動まで見て判断を</h3><p>2026年1〜9月の成長率は5.45%だった。約5.6%とされる通年の目標に届くには、10〜12月期に5%以上の成長が要る。政府の運賃割引は鉄道と国営ペルニの船で30%、フェリーで21%に上る。移動の費用を下げ、旅先での支出を促す効果が期待される。</p><p>日系の小売りや外食、消費財の企業は、予測の総額より、帰省先の地方都市や観光地にどれだけ需要が移るかをみたい。都市部の店では客足が落ちる可能性もある。在庫や人員は、年明けの反動減まで含めて組む必要がある。購買力の実態は、1月以降の売れ行きでより確かに分かるとみられる。</p>",
+  "dataFigure": "126.5兆ルピア",
+  "dataLabel": "年末年始の消費額の予測",
+  "dataSource": "インドネシア商工会議所、Jakarta Globe 2026年12月24日",
+  "chart": {
+    "bars": [
+      {
+        "label": "前年予測",
+        "value": 107.56,
+        "display": "107.56兆"
+      },
+      {
+        "label": "今回予測",
+        "value": 126.5,
+        "display": "126.5兆"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "name": "Jakarta Globe",
+      "title": "Christmas, New Year Holidays Expected to Generate $6.86 B in Spending",
+      "url": "https://jakartaglobe.id/business/christmas-new-year-holidays-expected-to-generate-686-b-in-spending",
+      "date": "2026-12-24"
+    },
+    {
+      "name": "Kontan",
+      "title": "Belanja Nataru Berpotensi Tembus Rp 127 Triliun, Daya Beli Masih Tertekan",
+      "url": "https://nasional.kontan.co.id/news/belanja-nataru-berpotensi-tembus-rp-127-triliun-daya-beli-masih-tertekan",
+      "date": "2026-12-23"
+    },
+    {
+      "name": "IDN Times",
+      "title": "Kadin Proyeksi Uang Beredar Rp126,5 Triliun saat Nataru 2026/2027",
+      "url": "https://www.idntimes.com/business/economy/kadin-proyeksi-uang-beredar-rp126-5-triliun-saat-nataru-2026-2027-00-9rgjk-b50c8d",
+      "date": "2026-12-21"
+    },
+    {
+      "name": "CNBC Indonesia",
+      "title": "Pengusaha Proyeksi Perputaran Uang pada Libur Nataru Capai Rp107,56 T",
+      "url": "https://www.cnbcindonesia.com/market/20251218075118-17-695251/pengusaha-proyeksi-perputaran-uang-pada-libur-nataru-capai-rp10756-t",
+      "date": "2025-12-18"
+    }
+  ],
+  "seoTitle": "インドネシア年末年始消費、126.5兆ルピア予測",
+  "seoDescription": "インドネシア商工会議所は年末年始の消費を126.5兆ルピアと予測。調査機関の試算との差、購買力への見方、日系小売りの注意点を解説。",
+  "tags": [
+    "インドネシア",
+    "年末年始",
+    "個人消費",
+    "Kadin",
+    "Indef",
+    "小売り"
+  ],
+  "publishAt": "2026-12-25T15:50:00+09:00",
+  "language": "ja",
+  "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/indonesia-kadin-year-end-holiday-spending-rp126-5-trillion-2026-2027-forecast.png"
+}

@@ -1,0 +1,52 @@
+{
+  "slug": "indonesia-perlinsos-digital-social-aid-34-million-households-face-recognition",
+  "title": "インドネシア、社会扶助の登録に顔認証 3,400万世帯超が登録、2027年に配分の基準へ",
+  "country": "インドネシア",
+  "category": "IT・スタートアップ",
+  "articleType": "news",
+  "lead": "インドネシア政府が進める社会扶助の新しい登録制度「プルリンソス・デジタル（Perlinsos Digital）」に、3,400万世帯超が登録した。顔認証で本人を確かめ、省庁のデータを突き合わせて受給の可否を判定する。早ければ2027年4〜6月期から配分の基準に使う計画である。",
+  "summaryHtml": "<ul><li>8つの省庁・機関のデータを統合し、受給者は担当者の判断ではなくシステムが決める。</li><li>土地証明、車両登録、国営電力PLNの契約、労働者社会保障の加入などの情報と照らし合わせる。</li><li>登録の約9割は支援員を通じたもので、自分で登録した世帯は約1割だった。</li><li>登録は12月31日まで。すでに受給している世帯も全員が登録し直す。</li></ul>",
+  "bodyHtml": "<h3>狙いは配り間違いを減らすこと</h3><p>現在の主な受給者は、条件付き現金給付（PKH）が1,000万世帯、食料支援が1,800万世帯である。一方、所得が低い側の4割に当たる層への支援に必要な数は約3,600万世帯とされる。本来の対象に届かない世帯があり、逆に対象でない世帯が受け取る例もあることが、制度を作り直す理由になっている。</p><p>サイフラ・ユスフ（Saifullah Yusuf）社会相によると、受給者のデータは中央統計局（BPS）が管理し、3カ月ごとに確定する。登録した世帯がすべて受給者になるわけではない。3,400万という数は、審査の入り口に立った世帯の数とみるのが正しい。</p><h3>試験導入から全国へ</h3><p>社会相は22日、登録が3,400万世帯を超え、3,500万に近づいたと説明した。制度は試験導入を経て12月10日に正式に発足した。発足の時点で、登録はすでに3,200万世帯を超えていた。</p><p>それを支えたのは人の手である。約250万人の支援員が登録を助けた。スマートフォンを持たない人や操作に慣れない人が多い層を対象にする以上、電子化しても対面の窓口は欠かせない。行政の電子化を手がける企業にとって、示唆の多い例といえる。</p><h3>企業には二つの関わり</h3><p>一つは購買力への影響である。日用品や食品を売る企業にとって、給付の対象が入れ替われば、地域や所得層ごとの需要も変わりうる。配分が切り替われば、その前後は低価格品の売れ行きを注意してみたい。</p><p>もう一つは、本人確認とデータ連携の広がりである。省庁をまたぐ照合が定着すれば、ほかの行政手続きにも応用される可能性がある。その半面、顔の情報を含む大量の個人データを扱うため、誤判定への異議申し立てや情報の保護をどう設計するかが、制度の信頼を左右するとみられる。</p>",
+  "dataFigure": "3,400万世帯",
+  "dataLabel": "新制度への登録世帯数（12月22日時点、超）",
+  "dataSource": "インドネシア社会相の説明、BeritaSatu 2026年12月23日",
+  "sources": [
+    {
+      "name": "CNBC Indonesia",
+      "title": "Gus Ipul Ungkap 34 Juta KPM Masuk Sistem, Penerima Bansos Bisa Berubah",
+      "url": "https://www.cnbcindonesia.com/news/20261223172617-4-796896/gus-ipul-ungkap-34-juta-kpm-masuk-sistem-penerima-bansos-bisa-berubah",
+      "date": "2026-12-23"
+    },
+    {
+      "name": "BeritaSatu",
+      "title": "Bansos Berbasis AI Berlaku mulai 2027, 35 Juta KK Terdata",
+      "url": "https://www.beritasatu.com/nasional/3050636/bansos-berbasis-ai-berlaku-mulai-2027-35-juta-kk-terdata",
+      "date": "2026-12-23"
+    },
+    {
+      "name": "Kompas Tekno",
+      "title": "Cara Daftar Perlinsos Digital via HP biar Dapat Bansos",
+      "url": "https://tekno.kompas.com/read/2026/12/23/12350087/cara-daftar-perlinsos-digital-via-hp-biar-dapat-bansos",
+      "date": "2026-12-23"
+    },
+    {
+      "name": "国家経済評議会（DEN）",
+      "title": "Peluncuran Perlinsos Digital Tandai Transformasi Tata Kelola Pemerintahan dan Potensi Efisiensi Rp1.200 Triliun",
+      "url": "https://dewanekonomi.go.id/informasi/peluncuran-perlinsos-digital-tandai-transformasi-tata-kelola-pemerintahan-dan-potensi-efisiensi-rp1200-triliun",
+      "date": "2026-12-10"
+    }
+  ],
+  "seoTitle": "インドネシア、社会扶助の登録に顔認証",
+  "seoDescription": "インドネシアの社会扶助の新登録制度に3,400万世帯超が登録。顔認証と省庁データの照合で受給者を決める仕組みと、企業への影響を解説。",
+  "tags": [
+    "インドネシア",
+    "社会扶助",
+    "顔認証",
+    "電子行政",
+    "BPS",
+    "サイフラ・ユスフ"
+  ],
+  "publishAt": "2026-12-25T15:00:00+09:00",
+  "language": "ja",
+  "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/indonesia-perlinsos-digital-social-aid-34-million-households-face-recognition.png"
+}

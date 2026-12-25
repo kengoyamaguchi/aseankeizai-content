@@ -1,0 +1,82 @@
+{
+  "slug": "philippines-food-service-market-2027-p921-billion-usda-forecast",
+  "title": "フィリピンの外食市場、2027年は5%増の9,210億ペソ予測 米農務省、店舗は10.4万店に",
+  "country": "フィリピン",
+  "category": "消費・小売",
+  "articleType": "news",
+  "lead": "米農務省（USDA）は、フィリピンの外食市場が2027年に約9,210億ペソ（約2.3兆円）となり、2026年より5%増えるとの予測をまとめた。増加の多くは物価の上昇による。ファストフードなどの業態が売り上げの6割超を占め、コスト高のなかでも出店は続くとみる。",
+  "summaryHtml": "<ul><li>ドル換算の市場規模は約140億ドルである。</li><li>店舗の数は2.2%増の10万4,431店になる見通し。</li><li>注文カウンター型の「限定サービス」が売り上げの62%を占め、店舗は5.2%増の2万5,092店。</li><li>光熱費やガスの値上がりを受け、人員や仕入れを減らした店もある。</li></ul>",
+  "bodyHtml": "<h3>伸びの中身は値上げが中心</h3><p>市場規模が9,210億ペソに達し、伸び率は5%。数字だけをみれば堅調だが、来店客が同じ割合で増えるわけではない。増加の多くは価格の上昇による。店舗の数の伸びが2.2%にとどまることも、成長の一部が単価の上昇であることをうかがわせる。</p><p>家計は節約を強めており、値上げを続けられる店と、続けられない店の差が開く可能性がある。</p><h3>大手チェーンに集まる売り上げ</h3><p>業態別の構成は、限定サービスが62%、着席型のフルサービスが15%、屋台・売店が12%、カフェ・バーが11%である。2025年の限定サービスの売り上げのうち、ジョリビー（Jollibee）が35%、マクドナルド（McDonald’s）が19%を占めた。</p><p>大手はフランチャイズで店を増やし、宅配アプリも需要を支える。後から入る企業が価格と店舗の数で正面から競うのは難しい。</p><h3>日系の外食・食品企業には</h3><p>日系の外食企業には、フルサービスの15%という枠だけで市場を測らず、空港やバスターミナル、商業施設で短時間に食べられる形を組み合わせる余地がある。交通拠点の外食は6%増の約760億ペソ（約1,930億円）と見込まれる。</p><p>食材を売る企業にとっては、出店が続くことは追い風になる。ただ、店側は原価に敏感になっている。人手や光熱費を減らせる加工済みの食材や、省エネの厨房機器のほうが、提案は通りやすいとみられる。</p><p>なお、本紙が確認したのは報告書の要約と各紙の報道である。報告書は米国産の食品の輸出を後押しする目的で作られている。市場の見方には、その立場が反映されうる点も考えに入れて読みたい。</p>",
+  "dataFigure": "9,210億ペソ",
+  "dataLabel": "2027年のフィリピン外食市場の予測",
+  "dataSource": "米農務省の予測、GMA News 2026年12月24日",
+  "chart": {
+    "bars": [
+      {
+        "label": "限定型",
+        "value": 62,
+        "display": "62%"
+      },
+      {
+        "label": "着席型",
+        "value": 15,
+        "display": "15%"
+      },
+      {
+        "label": "屋台・売店",
+        "value": 12,
+        "display": "12%"
+      },
+      {
+        "label": "カフェ等",
+        "value": 11,
+        "display": "11%"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "name": "米農務省 海外農業局",
+      "title": "Philippines: Food Service - Hotel Restaurant Institutional Annual",
+      "url": "https://www.fas.usda.gov/data/gain/2026/12/philippines-food-service-hotel-restaurant-institutional-annual",
+      "date": "2026-12-18"
+    },
+    {
+      "name": "GMA News",
+      "title": "Michelin raised PH food service standards; sales seen to reach $14B in 2027 -USDA",
+      "url": "https://www.gmanetwork.com/news/money/economy/1013613/michelin-raised-ph-food-service-standards-sales-seen-to-reach-14b-in-2027-usda/story/",
+      "date": "2026-12-24"
+    },
+    {
+      "name": "BusinessWorld",
+      "title": "PHL retail food industry seen growing 5% in 2027",
+      "url": "https://bworldonline.com/economy/2026/12/23/803221/phl-retail-food-industry-seen-growing-5-in-2027/",
+      "date": "2026-12-23"
+    },
+    {
+      "name": "Daily Tribune",
+      "title": "Fast-food giants to drive P921-B dining market",
+      "url": "https://tribune.net.ph/2026/12/24/fast-food-giants-to-drive-p921-b-dining-market",
+      "date": "2026-12-24"
+    },
+    {
+      "name": "BusinessMirror",
+      "title": "'More restaurants will open in PHL despite headwinds'",
+      "url": "https://businessmirror.com.ph/2026/12/24/more-restaurants-will-open-in-phl-despite-headwinds/",
+      "date": "2026-12-24"
+    }
+  ],
+  "seoTitle": "フィリピン外食市場、2027年は5%増予測",
+  "seoDescription": "米農務省はフィリピンの外食市場が2027年に5%増の9,210億ペソになると予測。業態別の構成、物価の影響、日系企業の機会を解説。",
+  "tags": [
+    "フィリピン",
+    "外食",
+    "米農務省",
+    "ジョリビー",
+    "ファストフード",
+    "食品"
+  ],
+  "publishAt": "2026-12-25T15:30:00+09:00",
+  "language": "ja",
+  "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/philippines-food-service-market-2027-p921-billion-usda-forecast.png"
+}

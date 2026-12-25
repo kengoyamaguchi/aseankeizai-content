@@ -1,0 +1,52 @@
+{
+  "slug": "philippines-dti-rebar-standard-pns-49-2026-mandatory-from-april-30-2027",
+  "title": "フィリピン、鉄筋の新規格を2027年4月30日から全面適用 旧規格品は販売できず",
+  "country": "フィリピン",
+  "category": "企業・産業",
+  "articleType": "news",
+  "lead": "フィリピン貿易産業省（DTI）は、鉄筋コンクリートに使う棒鋼について、新しい国家規格「PNS 49:2026」への適合を2027年4月30日から全面的に求める。国産品も輸入品も対象で、基準を満たさない製品は販売や使用ができなくなる。建設会社や開発会社の調達にも影響する。",
+  "summaryHtml": "<ul><li>旧規格の「PNS 49:2020」から切り替える。新しい認証の要件は2027年1月1日に発効する。</li><li>メーカーに与えられる対応の期間は、1月からの4カ月間である。</li><li>販売店や流通業者は、旧規格の在庫を調べてメーカーに報告する。</li><li>4月30日から市場の監視と取り締まりを始める。</li></ul>",
+  "bodyHtml": "<h3>作る側だけの規則ではない</h3><p>新しい規格で責任を負うのは鉄鋼メーカーだけではない。流通業者や金物店、建設会社、開発会社も対象になる。製造や販売に加え、使用も禁じられるためだ。現場に届いた鉄筋が旧規格のままなら、工事を進める側も問題を抱える。</p><p>中身も厳しくなるとみられる。7月時点の草案をめぐる報道によると、耐震向けでない最も低い等級の「グレード33」や一般の鉄筋は、構造用に使えなくなる。</p><p>規格を所管するのは、同省のフィリピン規格局（BPS）である。同局は回状で、規格番号の切り替えと、旧番号の製品を市場から引き揚げる手順を示した。引き揚げの開始は4月29日と報じられている。</p><h3>移行の期間は業界の要望より長い</h3><p>移行の長さは争点だった。業界団体のフィリピン鉄鋼協会（PISI）は7月、即時の実施か、長くても3カ月の移行を求めていた。草案の段階で示されていた9カ月の移行期間の終わりは2027年4月30日で、結果としてこの日付が維持された。</p><p>同協会は7月、国内の生産能力は年約800万トン、市場の需要は約400万トンと推計し、供給は足りると主張した。能力に余裕があるとすれば、対応の遅れたメーカーや旧規格の在庫を持つ業者には、値引きして売り切ろうとする動きが出る可能性がある。</p><h3>工期が4月をまたぐ工事は確認を</h3><p>日系の建設会社や開発会社がまず確かめたいのは、2027年4月30日より後に鉄筋を使う工事の有無である。すでに発注した分が旧規格なら、納入の時期や、交換の費用を誰が持つかを契約で確認しておく必要がある。</p><p>輸入する場合は、認証を取り直す期間も見込む。相場より安い鉄筋を勧められたときは、規格の番号と認証の表示を確かめたい。施工済みの部分の扱いなど細かな運用は、今回確認した報道では分からず、当局の説明を待つ必要がある。</p>",
+  "dataFigure": "4月30日",
+  "dataLabel": "新規格の全面適用が始まる日（2027年）",
+  "dataSource": "フィリピン貿易産業省、BusinessWorld 2026年12月23日",
+  "sources": [
+    {
+      "name": "BusinessWorld",
+      "title": "Rebar classified under old standard to be pulled from market starting April",
+      "url": "https://bworldonline.com/economy/2026/12/23/803219/rebar-classified-under-old-standard-to-be-pulled-from-market-starting-april/",
+      "date": "2026-12-23"
+    },
+    {
+      "name": "Context.ph",
+      "title": "DTI bans non-compliant steel bars starting April 2027",
+      "url": "https://context.ph/2026/12/23/dti-bans-non-compliant-steel-bars-starting-april-2027/",
+      "date": "2026-12-23"
+    },
+    {
+      "name": "Newswav（The Manila Times 配信）",
+      "title": "DTI reminds manufacturers about mandatory steel bar certification rules",
+      "url": "https://newswav.com/article/dti-reminds-manufacturers-about-mandatory-steel-bar-certification-rules-A2612_EPplyL",
+      "date": "2026-12-24"
+    },
+    {
+      "name": "The Philippine Star",
+      "title": "Faster transition to stricter steel rebar standards urged",
+      "url": "https://www.philstar.com/business/2026/07/27/2544866/faster-transition-stricter-steel-rebar-standards-urged",
+      "date": "2026-07-27"
+    }
+  ],
+  "seoTitle": "フィリピン、鉄筋の新規格を4月末に全面適用",
+  "seoDescription": "フィリピンが鉄筋の新規格PNS 49:2026を2027年4月30日から全面適用。旧規格品の扱いと、建設・開発会社の調達での確認点を解説。",
+  "tags": [
+    "フィリピン",
+    "鉄筋",
+    "PNS 49:2026",
+    "貿易産業省",
+    "建設",
+    "鉄鋼"
+  ],
+  "publishAt": "2026-12-25T14:50:00+09:00",
+  "language": "ja",
+  "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/philippines-dti-rebar-standard-pns-49-2026-mandatory-from-april-30-2027.png"
+}

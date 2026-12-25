@@ -1,0 +1,60 @@
+{
+  "slug": "singapore-mas-composition-penalties-six-payment-institutions-s1-32-million-aml",
+  "title": "シンガポール金融管理局、送金6社に計132万Sドルの制裁金 資金洗浄対策の不備で",
+  "country": "シンガポール",
+  "category": "金融・市場",
+  "articleType": "news",
+  "lead": "シンガポール金融管理局（MAS）は12月23日、国境をまたぐ送金を扱う主要決済機関6社に、計132万シンガポールドル（約1億6,500万円）の制裁金を科したと発表した。検査で、資金洗浄とテロ資金供与を防ぐ手続きの不備が見つかった。送金会社を使う企業にも、確認が厳しくなる形で影響が及ぶ可能性がある。",
+  "summaryHtml": "<ul><li>6社は、資金洗浄とテロ資金供与の対策を定めたMASの通知（PSN01）に違反したとされた。</li><li>最も多いのはファスト・アンド・セーフ・レミッタンス（Fast and Safe Remittance）の43万シンガポールドル（約5,360万円）。</li><li>不備の時期は2020年から2023年8月までで、会社ごとに異なる。</li><li>各社は是正の計画を立てており、MASが進み具合を監視する。</li></ul>",
+  "bodyHtml": "<h3>問われたのは確認と送金情報の不備</h3><p>指摘の中心は、顧客の本人確認、資金洗浄などに関する情報源との照合、送金人の情報の付記である。資産や資金の出所を確かめる手続きが足りない例もあった。発表は管理上の義務の違反を指摘したもので、6社が資金洗浄に関与したとはしていない。</p><p>6社の制裁金は合わせて132万シンガポールドルになる。MASは、不備によって各社が金融犯罪の経路に使われる危険にさらされ、資金の流れを追いにくくなったと説明した。送金人の情報が欠けると、受け取り側の金融機関も取引の背景を確かめられない。1社の漏れが、送金の経路全体に響く。</p><h3>6社の金額</h3><p>43万シンガポールドルに続くのは、JCグローバルの屋号を使うベズ・インペックス（Bez Impex）の35万シンガポールドル（約4,360万円）、アトランティック・パートナーズ・アジア（Atlantic Partners Asia）の19万シンガポールドル（約2,370万円）である。ATTレミット（ATT Remit）が14万シンガポールドル、OFXシンガポール（OFX Singapore）が12万シンガポールドル、ペイアウト・フロンティア（Payoutt Frontier）が9万シンガポールドルと続く。</p><p>2025年6月にも、主要決済機関5社に計96万シンガポールドル（約1.2億円）の制裁金が科された。対象の会社が異なるため、金額の増加だけで違反が広がったとはいえない。ただ、送金を扱う決済機関への検査が続いていることは読み取れる。</p><h3>企業は書類の準備を早めに</h3><p>MASは、検査で見つかった共通の課題と、当局が求める水準をまとめた文書を公表する予定である。対象の6社に限らず、送金や決済の会社が手続きを見直すきっかけになるとみられる。</p><p>日系企業の現地法人が送金会社を使う場合、実質的な支配者や資金の出所を示す書類を、追加で求められる場面が増える可能性がある。株主の構成や取引の目的を説明する資料をそろえておけば、送金の遅れを避けやすい。委託先を選ぶときは、手数料と速さに加え、確認の体制も比べたい。</p>",
+  "dataFigure": "132万Sドル",
+  "dataLabel": "主要決済機関6社への制裁金の総額",
+  "dataSource": "シンガポール金融管理局、2026年12月23日",
+  "chart": {
+    "bars": [
+      {
+        "label": "今回6社",
+        "value": 132,
+        "display": "132万"
+      },
+      {
+        "label": "25年6月",
+        "value": 96,
+        "display": "96万"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "name": "シンガポール金融管理局（MAS）",
+      "title": "MAS Imposes Composition Penalties against Six Major Payment Institutions",
+      "url": "https://www.mas.gov.sg/regulation/enforcement/enforcement-actions/2026/mas-imposes-composition-penalties-against-six-major-payment-institutions",
+      "date": "2026-12-23"
+    },
+    {
+      "name": "Caproasia",
+      "title": "Singapore MAS Issues $1 Million (S$1.3 Million) Fines on 6 Major Payment Institutions (MPIs) for Money Laundering Breaches",
+      "url": "https://www.caproasia.com/2026/12/23/singapore-mas-issues-1-million-s1-3-million-fines-on-6-major-payment-institutions-mpis-for-money-laundering-breaches-6-institutions-fined-are-1-fast-and-safe-remittance-2-bez-impex-jc-globa/",
+      "date": "2026-12-23"
+    },
+    {
+      "name": "シンガポール金融管理局（MAS）",
+      "title": "MAS Imposes Composition Penalties against Five Major Payment Institutions",
+      "url": "https://www.mas.gov.sg/regulation/enforcement/enforcement-actions/2025/mas-imposes-composition-penalties-against-five-major-payment-institutions",
+      "date": "2025-06-27"
+    }
+  ],
+  "seoTitle": "MAS、送金6社に計132万Sドルの制裁金",
+  "seoDescription": "シンガポール金融管理局が送金6社に計132万Sドルの制裁金。資金洗浄対策のどこに不備があったか、企業の送金実務への影響を解説。",
+  "tags": [
+    "シンガポール",
+    "MAS",
+    "資金洗浄対策",
+    "国際送金",
+    "決済",
+    "OFX"
+  ],
+  "publishAt": "2026-12-25T14:30:00+09:00",
+  "language": "ja",
+  "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/singapore-mas-composition-penalties-six-payment-institutions-s1-32-million-aml.png"
+}

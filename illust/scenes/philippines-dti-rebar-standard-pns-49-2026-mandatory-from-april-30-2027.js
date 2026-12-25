@@ -1,0 +1,4 @@
+module.exports = (L, a) => { const { C } = L;
+const bars = [0,1,2,3,4].map(i => `<rect x="${370 + i * 8}" y="${548 - i * 22}" width="350" height="15" rx="7" fill="${i % 2 ? '#7C8792' : '#5F6B77'}"/>` + Array.from({ length: 15 }, (_, k) => `<path d="M${386 + i * 8 + k * 22} ${548 - i * 22} l8 15" stroke="#C2CAD1" stroke-width="3"/>`).join('')).join('');
+const site = `<g stroke="#7A6A5A" stroke-width="7">` + [110,170,230,290].map(x => `<path d="M${x} 260 V520"/>`).join('') + `</g><rect x="90" y="330" width="220" height="18" fill="#B7B1A6"/><rect x="90" y="430" width="220" height="18" fill="#B7B1A6"/><rect x="90" y="520" width="220" height="16" fill="#9C968B"/>`;
+return { sun: [640, 130, 46], body: L.hills(430, '#B4C4CF') + L.skyline('ph', 560, 475, 0.75, '#CBD5E1') + L.ground(475, '#D5CBA8') + site + bars + L.person(790, 570, 1.25, C.blue, C.gold) + L.doc(920, 460, 1.1, 4, 5, [1]) + L.stamp(985, 465, 1) + L.flag('ph', 1085, 290, 0.95, 195) }; };

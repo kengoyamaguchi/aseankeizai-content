@@ -1,0 +1,2 @@
+module.exports = (L, a) => { const { C } = L;
+return { sun: [980, 125, 50], body: L.hills(420, '#AFC3B8') + L.skyline('id', 600, 470, 0.7, '#C9D3CB') + L.ground(470, '#D5CBA8') + L.palm(75, 500, 1.1) + L.shop(150, 520, 1.6, C.blue) + L.stall(440, 530, 1.05, C.red) + L.person(570, 545, 1.1, C.gold) + L.person(635, 545, 1.1, C.teal) + L.car(820, 575, 1.15, C.navy) + L.flag('id', 1080, 300, 0.95, 179) }; };

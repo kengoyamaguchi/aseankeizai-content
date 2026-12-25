@@ -1,0 +1,2 @@
+module.exports = (L, a) => { const { C } = L;
+return { sun: [880, 125, 46], body: L.hills(430, '#B7C6D1') + L.skyline('sg', 800, 480, 0.8, '#CBD5E1') + L.ground(480, '#D8CDB6') + L.bank(230, 520, 1.15) + L.route([[420, 420], [560, 250], [720, 400]], C.navy, true) + L.note(560, 250, 0.8, -8, C.green) + L.doc(480, 540, 0.9, -4, 5, [2, 4]) + L.magnifier(610, 470, 0.9) + L.warn(800, 480, 0.9) + L.person(1015, 565, 1.2, C.teal) + L.flag('sg', 1085, 290, 0.95, 200) }; };

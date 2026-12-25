@@ -31,6 +31,7 @@
 
 ## タイ
 
+- [読める・日付あり] thansettakij.com の一覧（/category/finance、/category/economy）は Chrome でリンクと日時が取れた。kaohoon.com の個別記事も Chrome で読めた（2026-12-25）
 - [読める・日付あり] siamrath.co.th の個別記事（WebFetch）。kaohoon.com の個別記事は Chrome なら読めた（2026-12-25）
 - [読めない] https://www.thaienquirer.com、https://aseannow.com — 403。ch7.com/en は見出しのみ（2026-12-25）
 - [読める・日付あり] news1live.com、ryt9.com、toyota-tsusho.com、logi-today.com の個別ページ（WebFetch）。matichon.co.th は今回も Chrome で読めた（2026-12-25）
@@ -51,6 +52,8 @@
 
 ## インドネシア
 
+- [読める・日付あり] beritasatu.com、tekno.kompas.com、topbusiness.id、dewanekonomi.go.id の個別ページ（2026-12-25）
+- [読めない] https://kemensos.go.id、https://ekraf.go.id、https://www.pikiran-rakyat.com — 403（2026-12-25）
 - [読める・日付あり] news.ddtc.co.id、nasional.kompas.com、health.detik.com の個別記事。jdih.kemenkeu.go.id の規則ページ（本文 PDF は文字が取れないので画像として読む）（2026-12-25）
 - [日付なし] katadata.co.id の個別記事 — 本文は読めるが日付が取れない（2026-12-25）
 - [読める・日付あり] idntimes.com、idxchannel.com、jakartaglobe.id、investortrust.id、setkab.go.id の個別記事（2026-12-25）
@@ -73,6 +76,7 @@
 
 ## ベトナム
 
+- [読める・日付あり] voh.com.vn の個別記事、www.uob.com.vn の発表ページ。theinvestor.vn と viet-jo.com は一覧も読めた（2026-12-25）
 - [読める・日付あり] haiphong.gov.vn、en.vneconomy.vn、thoibaonganhang.vn、doanhnghieptiepthi.vn の個別記事。豪州の航空の話題は abc.net.au、airwaysmag.com、flighthacks.com.au（2026-12-25）
 - [読めない] https://www.vietnam.vn、https://australianaviation.com.au — 403（2026-12-25）
 - [読める・日付あり] cafef.vn、kenh14.vn、k-tai.watch.impress.co.jp の個別記事（2026-12-25）
@@ -87,6 +91,7 @@
 
 ## フィリピン
 
+- [読める・日付あり] fas.usda.gov/data/gain/… の要約ページは Chrome なら読めた（WebFetch は403、報告書 PDF は未読）。newswav.com の配信記事（2026-12-25）
 - [読める・日付あり] insiderph.com、www.sunstar.com.ph の個別記事（WebFetch）（2026-12-25）
 - [読めない] https://manilastandard.net、https://bilyonaryo.com の個別記事 — 403（2026-12-25）
 - [読める・日付あり] https://business.inquirer.net の個別記事は Chrome なら読めた。WebFetch は403（2026-12-25）
@@ -106,6 +111,7 @@
 
 ## マレーシア
 
+- [読める・日付あり] thesun.my の個別記事。malaymail.com の個別記事は今回 WebFetch が403、Chrome なら読めた。scoop.my は403（2026-12-25）
 - [読める・日付あり] malaysiakini.com、aljazeera.com の個別記事（WebFetch）。nst.com.my の個別記事と thestar.com.my/business の一覧は Chrome なら読めるものがある（2026-12-25）
 - [読める・日付あり] newswav.com（DagangNews の配信）の個別記事（2026-12-25）
 - [読める・日付あり] mediaselangor.com/en の個別記事（2026-12-25）
@@ -122,6 +128,7 @@
 
 ## シンガポール
 
+- [読める・日付あり] mas.gov.sg/regulation/enforcement/enforcement-actions/… の個別ページ（WebFetch。一覧は Chrome）。caproasia.com は Chrome なら読めた（WebFetch は403）（2026-12-25）
 - [読める・日付あり] cda.gov.sg の resources の個別ページ、sg.finance.yahoo.com の個別記事（WebFetch）。theedgesingapore.com のトップは Chrome で見出しが取れる（2026-12-25）
 - [読めない] https://www.ggrasia.com の個別記事 — 403（2026-12-25）
 - [読める] eco-business.com、mothership.sg の個別記事（2026-12-25）
@@ -129,7 +136,7 @@
 - [読める・日付あり] police.gov.sg の media-hub の個別ページ、etfexpress.com、mondovisione.com の個別記事。LTA の発表一覧は Chrome で読めた（2026-12-25）
 - [読める・日付あり] cpf.gov.sg の制度の説明ページ（日付は無いものがある）（2026-12-24）
 - [読める・日付あり] ea-cdn.eurolandir.com のセムコープ発表 PDF、kitco.com のロイター配信（2026-12-24）
-- [読めない] https://www.sgx.com/research-education/market-updates — Chrome でも時間切れ（2026-12-24）
+- [読める・日付あり] https://www.sgx.com/research-education/market-updates — Chrome で一覧・本文とも読めた（2026-12-25。12-24 は時間切れだった）
 - [読める・日付あり] sg.news.yahoo.com（Straits Times、EdgeProp の配信）、stackedhomes.com、hdb.gov.sg/hdb-pulse/news の個別ページ（HDB の本文は短い）（2026-12-24）
 - [読める・日付あり] asiaone.com の個別記事、https://onemotoring.lta.gov.sg/content/onemotoring/home/buying/coe-open-bidding.html（COE の結果）、lta.gov.sg の個別の発表（2026-12-24）
 - [読める・日付あり] https://www.straitstimes.com は Chrome なら一覧・本文とも読めた。WebFetch は403（2026-12-24）

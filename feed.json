@@ -1,7 +1,670 @@
 {
-  "generatedAt": "2026-12-25T11:39:43+09:00",
+  "generatedAt": "2026-12-25T13:39:16+09:00",
   "site": "東南アジア経済新聞",
   "articles": [
+    {
+      "slug": "malaysia-capital-a-ikhlas-com-stake-60-to-16-3-percent-rm21-5-million",
+      "title": "エアアジア親会社キャピタルA、ムスリム旅行サイトの持ち分を60%から16.3%に縮小へ",
+      "country": "マレーシア",
+      "category": "観光・航空",
+      "articleType": "news",
+      "lead": "エアアジアの親会社キャピタルA（Capital A）は、ムスリム向け旅行サイト「イクラス・ドットコム（Ikhlas.com）」の運営会社の持ち分を60%から16.3%に下げる計画を明らかにした。創業者と新しい投資家が2,150万リンギ（約8.3億円）を出し、運営会社はキャピタルAの子会社から外れる。",
+      "summaryHtml": "<ul><li>創業者のイクラス・カマルディン（Ikhlas Kamarudin）氏は40%から49.8%に増え、筆頭株主になる。</li><li>新しい投資家アルチェジェイド・ホールディングス（Alchejade Holdings）は33.8%を持つ。</li><li>キャピタルAは完了から1年以内に、700万リンギ（約2.7億円）を追加で出資できる。</li><li>完了には承認と正式な契約が必要で、株式引き受けの書面の日付から2カ月以内を見込む。</li></ul>",
+      "bodyHtml": "<h3>売却ではなく、増資で比率が下がる</h3><p>キャピタルAの持ち分は、傘下のエアアジア・ムーブ（AirAsia Move）を通じた間接保有である。今回、同社が株を売るのではない。運営会社が新しい株を発行し、ほかの2者が引き受けるため、同社の比率が60%から16.3%に薄まる。アルチェジェイドが現金1,000万リンギ（約3.9億円）を払い込む。イクラス氏は貸付金650万リンギ（約2.5億円）を株に換え、現金500万リンギ（約1.9億円）も加える。</p><p>したがって、2,150万リンギのうち新たに入る現金は1,500万リンギ（約5.8億円）である。キャピタルAに売却代金が入るわけではない。同社は、グループの業績に重要な影響はないとしている。</p><h3>関連当事者の取引</h3><p>イクラス氏は、キャピタルAの執行会長カマルディン・ムラヌン（Kamarudin Meranun）氏の息子に当たる。カマルディン氏は利害関係があるため、この案件に関する取締役会などの審議をすべて棄権した。関連当事者の取引では、株の値段の決め方と承認の手順が、少数株主にとっての確認点になる。1株の価格は70.92センとされた。</p><p>追加の出資枠を使えば、キャピタルAの持ち分は約32.4%に戻る。支配権は手放しつつ、事業が伸びたときに関わる余地を残した形である。</p><h3>ムスリム旅行の市場</h3><p>運営会社は調達した資金を、販路の拡大、小巡礼（ウムラ）や旅行の実店舗、犠牲祭に使う家畜の調達に充てる。巡礼の旅行は金額が大きく、対面で相談したい客も多いとみられ、店舗の強化は理にかなう。</p><p>訪日客の誘致では、礼拝場所や食事に配慮した旅程を扱う会社が、送客の窓口になりうる。日系の旅行会社や宿泊施設は、出資の構成が変わったあと、同社の販路や提携先がどう広がるかを見ておきたい。</p>",
+      "dataFigure": "16.3%",
+      "dataLabel": "増資後のキャピタルAの持ち分（現在は60%）",
+      "dataSource": "キャピタルAの発表、The Edge Malaysia 2026年12月24日",
+      "chart": {
+        "bars": [
+          {
+            "label": "創業者",
+            "value": 49.8,
+            "display": "49.8%"
+          },
+          {
+            "label": "新投資家",
+            "value": 33.8,
+            "display": "33.8%"
+          },
+          {
+            "label": "キャピタルA",
+            "value": 16.3,
+            "display": "16.3%"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "name": "The Edge Malaysia",
+          "title": "Capital A gives up majority control of chairman's son-founded Ikhlas.com as new investor comes in",
+          "url": "https://theedgemalaysia.com/node/831008",
+          "date": "2026-12-24"
+        },
+        {
+          "name": "The Star（Bernama 配信）",
+          "title": "Capital A's ikhlas.com to undertake RM21.5mil capitalisation, investment exercise",
+          "url": "https://www.thestar.com.my/business/business-news/2026/12/24/capital-as-ikhlascom-to-undertake-rm215mil-capitalisation-investment-exercise",
+          "date": "2026-12-24"
+        }
+      ],
+      "seoTitle": "キャピタルA、旅行サイトの持ち分を縮小へ",
+      "seoDescription": "エアアジア親会社のキャピタルAが、ムスリム向け旅行サイトの持ち分を60%から16.3%に縮小へ。増資の仕組みと今後の見どころを解説。",
+      "tags": [
+        "マレーシア",
+        "キャピタルA",
+        "エアアジア",
+        "Ikhlas.com",
+        "ムスリム旅行",
+        "ウムラ"
+      ],
+      "publishAt": "2026-12-25T16:00:00+09:00",
+      "language": "ja",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/malaysia-capital-a-ikhlas-com-stake-60-to-16-3-percent-rm21-5-million.png"
+    },
+    {
+      "slug": "indonesia-kadin-year-end-holiday-spending-rp126-5-trillion-2026-2027-forecast",
+      "title": "インドネシアの年末年始消費、商工会議所は126.5兆ルピアと予測 購買力の回復には慎重論も",
+      "country": "インドネシア",
+      "category": "消費・小売",
+      "articleType": "news",
+      "lead": "インドネシア商工会議所（Kadin）は、年末年始の消費額を126.5兆ルピア（約1.1兆円）と予測した。前の年に示した予測の107.56兆ルピアを約18%上回る。ただ、民間の調査機関はより低い数字を示しており、休暇の消費が家計の回復を意味するかには慎重な見方がある。",
+      "summaryHtml": "<ul><li>商工会議所は、1億2,778万人、約3,195万世帯の移動を前提に計算した。</li><li>1世帯の支出は396万ルピア（約3万5,000円）で、前の年の想定より10%多い。</li><li>調査機関Indefの予測は118兆〜121兆ルピアで、商工会議所より低い。</li><li>政府は8,834億ルピア（約79億円）を投じ、鉄道や船、航空券の運賃を割り引く。</li></ul>",
+      "bodyHtml": "<h3>伸びの過半は1世帯当たりの想定</h3><p>商工会議所の予測は、前の年の107.56兆ルピアから今回の126.5兆ルピアに増えた。移動する世帯の数と、1世帯の支出の両方を多く見積もった結果である。前の年の前提は1億1,950万人、約2,988万世帯、1世帯360万ルピア（約3万2,000円）だった。世帯数で約7%、支出で10%の上積みになる。</p><p>これは実績ではなく、移動の見通しに平均支出を掛けた試算である。前の年の数字も予測であり、「18%増」を売り上げの伸びと受け取ると見誤る。</p><h3>三つの試算、118兆〜127兆ルピア</h3><p>政府側では、ドラジャド・ハリ・ウィボウォ（Dradjad Hari Wibowo）経済担当調整副大臣が、1人100万ルピア（約8,900円）以上の支出を前提に127兆ルピアという数字を示した。Indefを含めた三つの試算の開きは最大9兆ルピアになる。</p><p>取引が増えても、購買力の回復を意味するとは限らないと、現地経済紙のKontanは指摘する。Indefは、高い金利と中間層への圧力のなかで、家計が支出先をより慎重に選ぶ傾向があるとみる。使い道を選んでいるなら、旅行や外食にお金が回る分、耐久財などの支出が削られることもありうる。</p><h3>1月の反動まで見て判断を</h3><p>2026年1〜9月の成長率は5.45%だった。約5.6%とされる通年の目標に届くには、10〜12月期に5%以上の成長が要る。政府の運賃割引は鉄道と国営ペルニの船で30%、フェリーで21%に上る。移動の費用を下げ、旅先での支出を促す効果が期待される。</p><p>日系の小売りや外食、消費財の企業は、予測の総額より、帰省先の地方都市や観光地にどれだけ需要が移るかをみたい。都市部の店では客足が落ちる可能性もある。在庫や人員は、年明けの反動減まで含めて組む必要がある。購買力の実態は、1月以降の売れ行きでより確かに分かるとみられる。</p>",
+      "dataFigure": "126.5兆ルピア",
+      "dataLabel": "年末年始の消費額の予測",
+      "dataSource": "インドネシア商工会議所、Jakarta Globe 2026年12月24日",
+      "chart": {
+        "bars": [
+          {
+            "label": "前年予測",
+            "value": 107.56,
+            "display": "107.56兆"
+          },
+          {
+            "label": "今回予測",
+            "value": 126.5,
+            "display": "126.5兆"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "name": "Jakarta Globe",
+          "title": "Christmas, New Year Holidays Expected to Generate $6.86 B in Spending",
+          "url": "https://jakartaglobe.id/business/christmas-new-year-holidays-expected-to-generate-686-b-in-spending",
+          "date": "2026-12-24"
+        },
+        {
+          "name": "Kontan",
+          "title": "Belanja Nataru Berpotensi Tembus Rp 127 Triliun, Daya Beli Masih Tertekan",
+          "url": "https://nasional.kontan.co.id/news/belanja-nataru-berpotensi-tembus-rp-127-triliun-daya-beli-masih-tertekan",
+          "date": "2026-12-23"
+        },
+        {
+          "name": "IDN Times",
+          "title": "Kadin Proyeksi Uang Beredar Rp126,5 Triliun saat Nataru 2026/2027",
+          "url": "https://www.idntimes.com/business/economy/kadin-proyeksi-uang-beredar-rp126-5-triliun-saat-nataru-2026-2027-00-9rgjk-b50c8d",
+          "date": "2026-12-21"
+        },
+        {
+          "name": "CNBC Indonesia",
+          "title": "Pengusaha Proyeksi Perputaran Uang pada Libur Nataru Capai Rp107,56 T",
+          "url": "https://www.cnbcindonesia.com/market/20251218075118-17-695251/pengusaha-proyeksi-perputaran-uang-pada-libur-nataru-capai-rp10756-t",
+          "date": "2025-12-18"
+        }
+      ],
+      "seoTitle": "インドネシア年末年始消費、126.5兆ルピア予測",
+      "seoDescription": "インドネシア商工会議所は年末年始の消費を126.5兆ルピアと予測。調査機関の試算との差、購買力への見方、日系小売りの注意点を解説。",
+      "tags": [
+        "インドネシア",
+        "年末年始",
+        "個人消費",
+        "Kadin",
+        "Indef",
+        "小売り"
+      ],
+      "publishAt": "2026-12-25T15:50:00+09:00",
+      "language": "ja",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/indonesia-kadin-year-end-holiday-spending-rp126-5-trillion-2026-2027-forecast.png"
+    },
+    {
+      "slug": "vietnam-japanese-firms-overtime-cap-easing-vgcl-44-hour-week-canon-dialogue",
+      "title": "在ベトナム日系企業、残業上限の緩和を要望 労働総同盟は週44時間への短縮を提案",
+      "country": "ベトナム",
+      "category": "経済",
+      "articleType": "news",
+      "lead": "ベトナム労働総同盟（VGCL）と在ベトナムの日系企業団体が12月21日、賃金と雇用をめぐる対話を開いた。日系企業は月40時間の残業上限の緩和を求め、労組側は週48時間の所定労働時間を44時間に縮めるよう提案した。製造業の人繰りと人件費に関わる論点である。",
+      "summaryHtml": "<ul><li>日系企業団体の2025年の調査では、164社のうち86社が残業上限の緩和を望んだ。</li><li>残業の上限は月40時間、年200時間。繊維・衣料や電子など一部の業種は年300時間まで認められる。</li><li>労組側は週44時間への短縮を求め、条件が整えば40時間へ下げる考えも示した。</li><li>キヤノンベトナム（Canon Vietnam）は、2026年に延べ4万人の採用が必要になり、3万9,000人が離職したと説明した。</li></ul>",
+      "bodyHtml": "<h3>年の枠より月の上限が壁に</h3><p>日系企業側が問題にしたのは、年間の総枠よりも月ごとの上限である。キヤノンベトナム社長のオカモト・シゲユキ（Shigeyuki Okamoto）氏は、年300時間の枠があっても、月40時間の上限があるため繁忙期に対応できないと述べた。輸出向けの工場は受注の波が大きく、忙しい月に残業を寄せられるかどうかで納期の守りやすさが変わる。</p><p>同社は北部の3工場で2万人超を雇う。同氏によると、人手不足で約6,000万ドル（約97億円）分の輸出受注への対応が難しくなっている。採用と離職がほぼ同じ規模で続けば、教育の費用がかさみ、熟練者も育ちにくい。残業の緩和を求める声の背景には、人が定着しないという別の問題もあるとみられる。</p><h3>労組は短縮と待遇改善を求める</h3><p>労働総同盟の提案は向きが逆である。所得を守り、生産性を上げながら、所定労働時間を週48時間から44時間に減らすよう求めた。すでに動いている企業もある。労組側によると、週の労働時間が48時間を下回る企業は、2025年の173社から2026年は220社に増えた。</p><p>食事手当の下限も論点になった。労組側は1食当たり最低2万5,000ドン（約150円）とし、段階的に3万5,000ドン（約210円）へ引き上げるよう提案した。いずれも労使の対話で出た要望や提案であり、制度の変更が決まったわけではない。</p><h3>日系企業は二つの場合に備えを</h3><p>ベトナムへの日本の投資は11月末で約6,000件、登録資本は810億ドル（約13.1兆円）に上り、国・地域別で3位である。影響を受ける企業の裾野は広い。</p><p>仮に所定労働時間だけが短くなり、残業の上限が今のままなら、1人当たりの稼働時間は減り、割増賃金の対象も増える。逆に月の上限が緩めば、繁忙期の増員を抑えられる。進出企業は、交代勤務の組み方や省人化投資の採算を、両方の場合で試算しておく必要がある。採用では、賃金だけでなく労働時間の短さが競争条件になりつつある点にも注意したい。</p>",
+      "dataFigure": "86社",
+      "dataLabel": "残業上限の緩和を望む日系企業（164社中）",
+      "dataSource": "在ベトナム日系企業団体の2025年調査、The Investor 2026年12月23日",
+      "sources": [
+        {
+          "name": "The Investor",
+          "title": "Vietnam's labor union pushes shorter workweek as Japanese firms seek flexible overtime rules",
+          "url": "https://theinvestor.vn/vietnams-labor-union-pushes-shorter-workweek-as-japanese-firms-seek-flexible-overtime-rules-d20754.html",
+          "date": "2026-12-23"
+        },
+        {
+          "name": "VnExpress",
+          "title": "Doanh nghiệp Nhật Bản muốn nới lỏng giờ làm thêm",
+          "url": "https://vnexpress.net/doanh-nghiep-nhat-muon-noi-tran-gio-lam-them-5158408.html",
+          "date": "2026-12-21"
+        },
+        {
+          "name": "Nhân Dân",
+          "title": "Thúc đẩy hợp tác, mang lại lợi ích thiết thực cho người lao động và doanh nghiệp",
+          "url": "https://nhandan.vn/thuc-day-hop-tac-mang-lai-loi-ich-thiet-thuc-cho-nguoi-lao-dong-va-doanh-nghiep-post1012114.html",
+          "date": "2026-12-21"
+        },
+        {
+          "name": "Tuổi Trẻ",
+          "title": "Doanh nghiệp Nhật lo thiếu lao động, đề xuất nới quy định làm thêm giờ",
+          "url": "https://tuoitre.vn/doanh-nghiep-nhat-lo-thieu-lao-dong-de-xuat-noi-quy-dinh-lam-them-gio-100261221131457541.htm",
+          "date": "2026-12-21"
+        }
+      ],
+      "seoTitle": "在ベトナム日系企業、残業上限の緩和を要望",
+      "seoDescription": "在ベトナムの日系企業が月40時間の残業上限の緩和を要望。労働総同盟は週44時間への短縮を提案した。論点と日系工場への影響を解説。",
+      "tags": [
+        "ベトナム",
+        "残業規制",
+        "労働時間",
+        "ベトナム労働総同盟",
+        "日系企業",
+        "キヤノンベトナム"
+      ],
+      "publishAt": "2026-12-25T15:40:00+09:00",
+      "language": "ja",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/vietnam-japanese-firms-overtime-cap-easing-vgcl-44-hour-week-canon-dialogue.png"
+    },
+    {
+      "slug": "philippines-food-service-market-2027-p921-billion-usda-forecast",
+      "title": "フィリピンの外食市場、2027年は5%増の9,210億ペソ予測 米農務省、店舗は10.4万店に",
+      "country": "フィリピン",
+      "category": "消費・小売",
+      "articleType": "news",
+      "lead": "米農務省（USDA）は、フィリピンの外食市場が2027年に約9,210億ペソ（約2.3兆円）となり、2026年より5%増えるとの予測をまとめた。増加の多くは物価の上昇による。ファストフードなどの業態が売り上げの6割超を占め、コスト高のなかでも出店は続くとみる。",
+      "summaryHtml": "<ul><li>ドル換算の市場規模は約140億ドルである。</li><li>店舗の数は2.2%増の10万4,431店になる見通し。</li><li>注文カウンター型の「限定サービス」が売り上げの62%を占め、店舗は5.2%増の2万5,092店。</li><li>光熱費やガスの値上がりを受け、人員や仕入れを減らした店もある。</li></ul>",
+      "bodyHtml": "<h3>伸びの中身は値上げが中心</h3><p>市場規模が9,210億ペソに達し、伸び率は5%。数字だけをみれば堅調だが、来店客が同じ割合で増えるわけではない。増加の多くは価格の上昇による。店舗の数の伸びが2.2%にとどまることも、成長の一部が単価の上昇であることをうかがわせる。</p><p>家計は節約を強めており、値上げを続けられる店と、続けられない店の差が開く可能性がある。</p><h3>大手チェーンに集まる売り上げ</h3><p>業態別の構成は、限定サービスが62%、着席型のフルサービスが15%、屋台・売店が12%、カフェ・バーが11%である。2025年の限定サービスの売り上げのうち、ジョリビー（Jollibee）が35%、マクドナルド（McDonald’s）が19%を占めた。</p><p>大手はフランチャイズで店を増やし、宅配アプリも需要を支える。後から入る企業が価格と店舗の数で正面から競うのは難しい。</p><h3>日系の外食・食品企業には</h3><p>日系の外食企業には、フルサービスの15%という枠だけで市場を測らず、空港やバスターミナル、商業施設で短時間に食べられる形を組み合わせる余地がある。交通拠点の外食は6%増の約760億ペソ（約1,930億円）と見込まれる。</p><p>食材を売る企業にとっては、出店が続くことは追い風になる。ただ、店側は原価に敏感になっている。人手や光熱費を減らせる加工済みの食材や、省エネの厨房機器のほうが、提案は通りやすいとみられる。</p><p>なお、本紙が確認したのは報告書の要約と各紙の報道である。報告書は米国産の食品の輸出を後押しする目的で作られている。市場の見方には、その立場が反映されうる点も考えに入れて読みたい。</p>",
+      "dataFigure": "9,210億ペソ",
+      "dataLabel": "2027年のフィリピン外食市場の予測",
+      "dataSource": "米農務省の予測、GMA News 2026年12月24日",
+      "chart": {
+        "bars": [
+          {
+            "label": "限定型",
+            "value": 62,
+            "display": "62%"
+          },
+          {
+            "label": "着席型",
+            "value": 15,
+            "display": "15%"
+          },
+          {
+            "label": "屋台・売店",
+            "value": 12,
+            "display": "12%"
+          },
+          {
+            "label": "カフェ等",
+            "value": 11,
+            "display": "11%"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "name": "米農務省 海外農業局",
+          "title": "Philippines: Food Service - Hotel Restaurant Institutional Annual",
+          "url": "https://www.fas.usda.gov/data/gain/2026/12/philippines-food-service-hotel-restaurant-institutional-annual",
+          "date": "2026-12-18"
+        },
+        {
+          "name": "GMA News",
+          "title": "Michelin raised PH food service standards; sales seen to reach $14B in 2027 -USDA",
+          "url": "https://www.gmanetwork.com/news/money/economy/1013613/michelin-raised-ph-food-service-standards-sales-seen-to-reach-14b-in-2027-usda/story/",
+          "date": "2026-12-24"
+        },
+        {
+          "name": "BusinessWorld",
+          "title": "PHL retail food industry seen growing 5% in 2027",
+          "url": "https://bworldonline.com/economy/2026/12/23/803221/phl-retail-food-industry-seen-growing-5-in-2027/",
+          "date": "2026-12-23"
+        },
+        {
+          "name": "Daily Tribune",
+          "title": "Fast-food giants to drive P921-B dining market",
+          "url": "https://tribune.net.ph/2026/12/24/fast-food-giants-to-drive-p921-b-dining-market",
+          "date": "2026-12-24"
+        },
+        {
+          "name": "BusinessMirror",
+          "title": "'More restaurants will open in PHL despite headwinds'",
+          "url": "https://businessmirror.com.ph/2026/12/24/more-restaurants-will-open-in-phl-despite-headwinds/",
+          "date": "2026-12-24"
+        }
+      ],
+      "seoTitle": "フィリピン外食市場、2027年は5%増予測",
+      "seoDescription": "米農務省はフィリピンの外食市場が2027年に5%増の9,210億ペソになると予測。業態別の構成、物価の影響、日系企業の機会を解説。",
+      "tags": [
+        "フィリピン",
+        "外食",
+        "米農務省",
+        "ジョリビー",
+        "ファストフード",
+        "食品"
+      ],
+      "publishAt": "2026-12-25T15:30:00+09:00",
+      "language": "ja",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/philippines-food-service-market-2027-p921-billion-usda-forecast.png"
+    },
+    {
+      "slug": "malaysia-mn-holdings-tnb-substation-contracts-rm161-million-skudai-kl-north",
+      "title": "マレーシアのMNホールディングス、変電所工事2件を1.61億リンギで受注 発注元は国営系TNB",
+      "country": "マレーシア",
+      "category": "エネルギー・環境",
+      "articleType": "news",
+      "lead": "マレーシアの電力工事会社MNホールディングス（MN Holdings）は12月24日、電力大手テナガ・ナショナル（TNB）から変電所の改修工事2件を受注したと発表した。総額は1億6,099万リンギ（約62億円）。データセンターや工場の電力需要を見込む送電網の更新が、工事会社の受注につながっている。",
+      "summaryHtml": "<ul><li>受注したのは、子会社MNユーティリティーズ・エンジニアリングとペンビナアン・タジリ（Pembinaan Tajri）の共同企業体で、比率は80対20。</li><li>ジョホール州スクダイの改修が8,419万リンギ（約33億円）、工期は540日。</li><li>クアラルンプール北部の設備更新が7,680万リンギ（約30億円）、工期は730日。</li><li>契約の発効は12月23日で、工期は着工日から数える。</li></ul>",
+      "bodyHtml": "<h3>老朽設備の更新と能力の増強</h3><p>2件とも、275キロボルトの電気を132キロボルトに落として送り出す基幹の変電所が対象である。クアラルンプール北部では、275キロボルトの機器を取り換え、容量240MVAの変圧器を新設する。スクダイでは改修の第1期として、132キロボルトの設備や地中ケーブル、架空線、土木工事を担う。</p><p>2件の総額1億6,099万リンギ（約1.61億リンギ）のうち、比率どおりならMNホールディングス側の取り分は約1億2,880万リンギ（約50億円）になる。金額は売上・サービス税を含む。比率は今後調整される可能性がある。見出しの受注額がすべて同社の売り上げになるわけではない点は、押さえておきたい。</p><h3>ジョホールの電力需要</h3><p>スクダイは、シンガポールに近いジョホール州南部にある。同社は、TNBの設備投資に加え、データセンターと工業向けの電力需要、送電網の近代化を追い風に挙げた。先行きについては、慎重ながらも楽観的だとしている。</p><p>発電所を増やしても、変電所や送電線の能力が足りなければ電気は届かない。今回の2件は、増える需要を受け止めるための送り出し側の工事と位置づけられる。</p><h3>進出企業は受電の時期を確認</h3><p>工期は540日と730日で、着工が2027年に入れば、完成は2028年以降になる可能性がある。工場やデータセンターを計画する企業は、用地や建屋だけでなく、いつ、どれだけの電力を受けられるかを早めにTNBと詰める必要がある。</p><p>日系の電機メーカーや工事会社にとっては、変圧器や開閉装置、ケーブルの需要が続くかどうかが関心事になる。TNBが同じような更新をどの地域で、どの順番で出すかが、今後の受注の広がりを左右するとみられる。</p>",
+      "dataFigure": "1.61億リンギ",
+      "dataLabel": "TNBから受注した変電所工事2件の総額",
+      "dataSource": "MNホールディングスの発表、The Star 2026年12月24日",
+      "chart": {
+        "bars": [
+          {
+            "label": "スクダイ",
+            "value": 84.19,
+            "display": "8,419万"
+          },
+          {
+            "label": "KL北部",
+            "value": 76.8,
+            "display": "7,680万"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "name": "The Star",
+          "title": "MN Holdings secures RM161mil power infrastructure contracts from TNB",
+          "url": "https://www.thestar.com.my/business/business-news/2026/12/24/mn-holdings-secures-rm161mil-power-infrastructure-contracts-from-tnb",
+          "date": "2026-12-24"
+        },
+        {
+          "name": "The Edge Malaysia",
+          "title": "MN Holdings JV bags RM161 mil in power infrastructure contracts from Tenaga",
+          "url": "https://theedgemalaysia.com/node/831006",
+          "date": "2026-12-24"
+        },
+        {
+          "name": "DagangNews",
+          "title": "Usaha sama MN Holdings raih dua kontrak pencawang TNB bernilai RM161 juta",
+          "url": "https://www.dagangnews.com/article/terkini/usaha-sama-mn-holdings-raih-dua-kontrak-pencawang-tnb-bernilai-rm161-juta-79903",
+          "date": "2026-12-24"
+        }
+      ],
+      "seoTitle": "MNホールディングス、TNBの変電所工事を受注",
+      "seoDescription": "マレーシアのMNホールディングスがTNBの変電所工事2件を総額1.61億リンギで受注。工事の内容と電力需要、進出企業の注意点を解説。",
+      "tags": [
+        "マレーシア",
+        "TNB",
+        "MNホールディングス",
+        "変電所",
+        "送電網",
+        "ジョホール",
+        "データセンター"
+      ],
+      "publishAt": "2026-12-25T15:20:00+09:00",
+      "language": "ja",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/malaysia-mn-holdings-tnb-substation-contracts-rm161-million-skudai-kl-north.png"
+    },
+    {
+      "slug": "vietnam-shenzhou-gain-lucky-textile-technology-centre-ho-chi-minh-city-cu-chi",
+      "title": "中国の縫製大手シェンジョウ、ホーチミンに繊維の技術開発センターを計画 工場も自動化へ",
+      "country": "ベトナム",
+      "category": "企業・産業",
+      "articleType": "news",
+      "lead": "ユニクロやナイキの縫製を請け負う中国のシェンジョウ・インターナショナル（Shenzhou International）が、ホーチミン市に繊維の技術開発センターを設ける計画を示した。12月22日に同社会長が市のトップと面会した。生産拠点だったベトナムに、開発の役割も持たせる動きである。",
+      "summaryHtml": "<ul><li>計画したのは同社と子会社ゲイン・ラッキー・ベトナム（Gain Lucky Vietnam）。製品の研究と技術の導入を担う。</li><li>市内クチの工場は、自動化と環境基準への対応に向けて改修する意向で、市が協力する。</li><li>同社は2013年にタイニン省で最初の工場を建て、後にクチへ広げた。</li><li>投資額と完成時期は報じられていない。</li></ul>",
+      "bodyHtml": "<h3>縫うだけの拠点からの転換</h3><p>同社は生地の生産から縫製までを一貫して手がける。2025年の売上高は310億元近く（約7,500億円）で、前の年から8%増えた。衣料の年産能力は6億点、従業員は約10万9,000人に上る。顧客にはユニクロのほか、ナイキ、アディダス、プーマが並ぶ。</p><p>これまでベトナムは、主に生産を担う場所だった。ここに開発機能が加われば、試作から量産までの距離が縮まる。発注側のブランドにとっても、素材の相談や見本の確認を現地で済ませやすくなる可能性がある。</p><h3>生地の現地生産が土台に</h3><p>開発拠点を置く背景には、生地の現地生産が育ってきたこともあるとみられる。タイニンの第2生地工場は1日200トンの能力で設計され、2026年の半期報告では1日100トンに達した。設計能力の半分に当たる。残る半分を立ち上げる過程で、開発機能が生きる場面は多いとみられる。</p><p>2025年5月には、米エイブリィ・デニソン（Avery Dennison）との合弁工場もクチのドンナム工業団地で開業した。生地、縫製、関連資材が近くに集まれば、納期の短縮につながる。</p><h3>日系アパレルは調達先の変化を注視</h3><p>ホーチミン市は繊維・縫製を技術力の高い産業に育てる方針を掲げる。会長のマー・ジエンロン（Ma Jianrong）氏と面会したのは、市の党委員会書記チャン・ルー・クアン（Trần Lưu Quang）氏だった。</p><p>日系のアパレルや商社にとっては、ベトナムで頼める仕事の幅が広がるかが焦点になる。一方、大手が技術者や熟練工の採用を増やせば、周辺の日系工場の人材確保は難しくなる恐れもある。計画はまだ構想の段階である。投資額や人員、開設時期が示されて初めて、影響の大きさを測れる。</p>",
+      "dataFigure": "310億元",
+      "dataLabel": "シェンジョウの2025年の売上高（概数）",
+      "dataSource": "CafeF、2026年12月24日",
+      "sources": [
+        {
+          "name": "The Investor",
+          "title": "China's Shenzhou Group plans textile technical development hub in southern Vietnam",
+          "url": "https://theinvestor.vn/chinas-shenzhou-group-plans-textile-technical-development-hub-in-southern-vietnam-d20764.html",
+          "date": "2026-12-24"
+        },
+        {
+          "name": "CafeF",
+          "title": "Tỷ phú từng là công nhân may, đứng sau đế chế cung ứng cho Nike, Adidas, Uniqlo vừa có đề xuất mới tại Việt Nam",
+          "url": "https://cafef.vn/ty-phu-tung-la-cong-nhan-may-dung-sau-de-che-cung-ung-cho-nike-adidas-uniqlo-vua-co-de-xuat-moi-tai-viet-nam-188261224081745494.chn",
+          "date": "2026-12-24"
+        },
+        {
+          "name": "VOH",
+          "title": "TP. Hồ Chí Minh định hướng phát triển ngành dệt may theo hướng công nghệ cao",
+          "url": "https://voh.com.vn/kinh-te/tp-ho-chi-minh-dinh-huong-phat-trien-nganh-det-may-theo-huong-cong-nghe-cao-687739.html",
+          "date": "2026-12-22"
+        }
+      ],
+      "seoTitle": "縫製大手シェンジョウ、ホーチミンに開発拠点",
+      "seoDescription": "ユニクロなどの縫製を請け負う中国シェンジョウが、ホーチミン市に繊維の技術開発センターを計画。狙いと日系アパレルへの影響を解説。",
+      "tags": [
+        "ベトナム",
+        "シェンジョウ",
+        "ゲイン・ラッキー",
+        "繊維",
+        "縫製",
+        "ホーチミン",
+        "ユニクロ"
+      ],
+      "publishAt": "2026-12-25T15:10:00+09:00",
+      "language": "ja",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/vietnam-shenzhou-gain-lucky-textile-technology-centre-ho-chi-minh-city-cu-chi.png"
+    },
+    {
+      "slug": "indonesia-perlinsos-digital-social-aid-34-million-households-face-recognition",
+      "title": "インドネシア、社会扶助の登録に顔認証 3,400万世帯超が登録、2027年に配分の基準へ",
+      "country": "インドネシア",
+      "category": "IT・スタートアップ",
+      "articleType": "news",
+      "lead": "インドネシア政府が進める社会扶助の新しい登録制度「プルリンソス・デジタル（Perlinsos Digital）」に、3,400万世帯超が登録した。顔認証で本人を確かめ、省庁のデータを突き合わせて受給の可否を判定する。早ければ2027年4〜6月期から配分の基準に使う計画である。",
+      "summaryHtml": "<ul><li>8つの省庁・機関のデータを統合し、受給者は担当者の判断ではなくシステムが決める。</li><li>土地証明、車両登録、国営電力PLNの契約、労働者社会保障の加入などの情報と照らし合わせる。</li><li>登録の約9割は支援員を通じたもので、自分で登録した世帯は約1割だった。</li><li>登録は12月31日まで。すでに受給している世帯も全員が登録し直す。</li></ul>",
+      "bodyHtml": "<h3>狙いは配り間違いを減らすこと</h3><p>現在の主な受給者は、条件付き現金給付（PKH）が1,000万世帯、食料支援が1,800万世帯である。一方、所得が低い側の4割に当たる層への支援に必要な数は約3,600万世帯とされる。本来の対象に届かない世帯があり、逆に対象でない世帯が受け取る例もあることが、制度を作り直す理由になっている。</p><p>サイフラ・ユスフ（Saifullah Yusuf）社会相によると、受給者のデータは中央統計局（BPS）が管理し、3カ月ごとに確定する。登録した世帯がすべて受給者になるわけではない。3,400万という数は、審査の入り口に立った世帯の数とみるのが正しい。</p><h3>試験導入から全国へ</h3><p>社会相は22日、登録が3,400万世帯を超え、3,500万に近づいたと説明した。制度は試験導入を経て12月10日に正式に発足した。発足の時点で、登録はすでに3,200万世帯を超えていた。</p><p>それを支えたのは人の手である。約250万人の支援員が登録を助けた。スマートフォンを持たない人や操作に慣れない人が多い層を対象にする以上、電子化しても対面の窓口は欠かせない。行政の電子化を手がける企業にとって、示唆の多い例といえる。</p><h3>企業には二つの関わり</h3><p>一つは購買力への影響である。日用品や食品を売る企業にとって、給付の対象が入れ替われば、地域や所得層ごとの需要も変わりうる。配分が切り替われば、その前後は低価格品の売れ行きを注意してみたい。</p><p>もう一つは、本人確認とデータ連携の広がりである。省庁をまたぐ照合が定着すれば、ほかの行政手続きにも応用される可能性がある。その半面、顔の情報を含む大量の個人データを扱うため、誤判定への異議申し立てや情報の保護をどう設計するかが、制度の信頼を左右するとみられる。</p>",
+      "dataFigure": "3,400万世帯",
+      "dataLabel": "新制度への登録世帯数（12月22日時点、超）",
+      "dataSource": "インドネシア社会相の説明、BeritaSatu 2026年12月23日",
+      "sources": [
+        {
+          "name": "CNBC Indonesia",
+          "title": "Gus Ipul Ungkap 34 Juta KPM Masuk Sistem, Penerima Bansos Bisa Berubah",
+          "url": "https://www.cnbcindonesia.com/news/20261223172617-4-796896/gus-ipul-ungkap-34-juta-kpm-masuk-sistem-penerima-bansos-bisa-berubah",
+          "date": "2026-12-23"
+        },
+        {
+          "name": "BeritaSatu",
+          "title": "Bansos Berbasis AI Berlaku mulai 2027, 35 Juta KK Terdata",
+          "url": "https://www.beritasatu.com/nasional/3050636/bansos-berbasis-ai-berlaku-mulai-2027-35-juta-kk-terdata",
+          "date": "2026-12-23"
+        },
+        {
+          "name": "Kompas Tekno",
+          "title": "Cara Daftar Perlinsos Digital via HP biar Dapat Bansos",
+          "url": "https://tekno.kompas.com/read/2026/12/23/12350087/cara-daftar-perlinsos-digital-via-hp-biar-dapat-bansos",
+          "date": "2026-12-23"
+        },
+        {
+          "name": "国家経済評議会（DEN）",
+          "title": "Peluncuran Perlinsos Digital Tandai Transformasi Tata Kelola Pemerintahan dan Potensi Efisiensi Rp1.200 Triliun",
+          "url": "https://dewanekonomi.go.id/informasi/peluncuran-perlinsos-digital-tandai-transformasi-tata-kelola-pemerintahan-dan-potensi-efisiensi-rp1200-triliun",
+          "date": "2026-12-10"
+        }
+      ],
+      "seoTitle": "インドネシア、社会扶助の登録に顔認証",
+      "seoDescription": "インドネシアの社会扶助の新登録制度に3,400万世帯超が登録。顔認証と省庁データの照合で受給者を決める仕組みと、企業への影響を解説。",
+      "tags": [
+        "インドネシア",
+        "社会扶助",
+        "顔認証",
+        "電子行政",
+        "BPS",
+        "サイフラ・ユスフ"
+      ],
+      "publishAt": "2026-12-25T15:00:00+09:00",
+      "language": "ja",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/indonesia-perlinsos-digital-social-aid-34-million-households-face-recognition.png"
+    },
+    {
+      "slug": "philippines-dti-rebar-standard-pns-49-2026-mandatory-from-april-30-2027",
+      "title": "フィリピン、鉄筋の新規格を2027年4月30日から全面適用 旧規格品は販売できず",
+      "country": "フィリピン",
+      "category": "企業・産業",
+      "articleType": "news",
+      "lead": "フィリピン貿易産業省（DTI）は、鉄筋コンクリートに使う棒鋼について、新しい国家規格「PNS 49:2026」への適合を2027年4月30日から全面的に求める。国産品も輸入品も対象で、基準を満たさない製品は販売や使用ができなくなる。建設会社や開発会社の調達にも影響する。",
+      "summaryHtml": "<ul><li>旧規格の「PNS 49:2020」から切り替える。新しい認証の要件は2027年1月1日に発効する。</li><li>メーカーに与えられる対応の期間は、1月からの4カ月間である。</li><li>販売店や流通業者は、旧規格の在庫を調べてメーカーに報告する。</li><li>4月30日から市場の監視と取り締まりを始める。</li></ul>",
+      "bodyHtml": "<h3>作る側だけの規則ではない</h3><p>新しい規格で責任を負うのは鉄鋼メーカーだけではない。流通業者や金物店、建設会社、開発会社も対象になる。製造や販売に加え、使用も禁じられるためだ。現場に届いた鉄筋が旧規格のままなら、工事を進める側も問題を抱える。</p><p>中身も厳しくなるとみられる。7月時点の草案をめぐる報道によると、耐震向けでない最も低い等級の「グレード33」や一般の鉄筋は、構造用に使えなくなる。</p><p>規格を所管するのは、同省のフィリピン規格局（BPS）である。同局は回状で、規格番号の切り替えと、旧番号の製品を市場から引き揚げる手順を示した。引き揚げの開始は4月29日と報じられている。</p><h3>移行の期間は業界の要望より長い</h3><p>移行の長さは争点だった。業界団体のフィリピン鉄鋼協会（PISI）は7月、即時の実施か、長くても3カ月の移行を求めていた。草案の段階で示されていた9カ月の移行期間の終わりは2027年4月30日で、結果としてこの日付が維持された。</p><p>同協会は7月、国内の生産能力は年約800万トン、市場の需要は約400万トンと推計し、供給は足りると主張した。能力に余裕があるとすれば、対応の遅れたメーカーや旧規格の在庫を持つ業者には、値引きして売り切ろうとする動きが出る可能性がある。</p><h3>工期が4月をまたぐ工事は確認を</h3><p>日系の建設会社や開発会社がまず確かめたいのは、2027年4月30日より後に鉄筋を使う工事の有無である。すでに発注した分が旧規格なら、納入の時期や、交換の費用を誰が持つかを契約で確認しておく必要がある。</p><p>輸入する場合は、認証を取り直す期間も見込む。相場より安い鉄筋を勧められたときは、規格の番号と認証の表示を確かめたい。施工済みの部分の扱いなど細かな運用は、今回確認した報道では分からず、当局の説明を待つ必要がある。</p>",
+      "dataFigure": "4月30日",
+      "dataLabel": "新規格の全面適用が始まる日（2027年）",
+      "dataSource": "フィリピン貿易産業省、BusinessWorld 2026年12月23日",
+      "sources": [
+        {
+          "name": "BusinessWorld",
+          "title": "Rebar classified under old standard to be pulled from market starting April",
+          "url": "https://bworldonline.com/economy/2026/12/23/803219/rebar-classified-under-old-standard-to-be-pulled-from-market-starting-april/",
+          "date": "2026-12-23"
+        },
+        {
+          "name": "Context.ph",
+          "title": "DTI bans non-compliant steel bars starting April 2027",
+          "url": "https://context.ph/2026/12/23/dti-bans-non-compliant-steel-bars-starting-april-2027/",
+          "date": "2026-12-23"
+        },
+        {
+          "name": "Newswav（The Manila Times 配信）",
+          "title": "DTI reminds manufacturers about mandatory steel bar certification rules",
+          "url": "https://newswav.com/article/dti-reminds-manufacturers-about-mandatory-steel-bar-certification-rules-A2612_EPplyL",
+          "date": "2026-12-24"
+        },
+        {
+          "name": "The Philippine Star",
+          "title": "Faster transition to stricter steel rebar standards urged",
+          "url": "https://www.philstar.com/business/2026/07/27/2544866/faster-transition-stricter-steel-rebar-standards-urged",
+          "date": "2026-07-27"
+        }
+      ],
+      "seoTitle": "フィリピン、鉄筋の新規格を4月末に全面適用",
+      "seoDescription": "フィリピンが鉄筋の新規格PNS 49:2026を2027年4月30日から全面適用。旧規格品の扱いと、建設・開発会社の調達での確認点を解説。",
+      "tags": [
+        "フィリピン",
+        "鉄筋",
+        "PNS 49:2026",
+        "貿易産業省",
+        "建設",
+        "鉄鋼"
+      ],
+      "publishAt": "2026-12-25T14:50:00+09:00",
+      "language": "ja",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/philippines-dti-rebar-standard-pns-49-2026-mandatory-from-april-30-2027.png"
+    },
+    {
+      "slug": "thailand-senate-panel-short-selling-zero-plus-tick-set-sec-13-items-30-days",
+      "title": "タイ上院委、空売り規制の緩和を追及 取引所とSECに13項目の報告を30日以内に要求",
+      "country": "タイ",
+      "category": "金融・市場",
+      "articleType": "news",
+      "lead": "タイ上院の経済・金融・財政委員会は12月22日、空売り規制の緩和をめぐり、タイ証券取引所（SET）と証券取引委員会（SEC）から事情を聞いた。11月の緩和後に株価が下がったことを問題視し、13項目の報告を30日以内に出すよう求めた。取引所は、緩和が下落の原因ではないと反論している。",
+      "summaryHtml": "<ul><li>取引所は11月16日、空売りの価格条件を緩める「ゼロプラス・ティック」を導入した。</li><li>売買に占める空売りの比率は、導入前の平均3.47%から、導入後は12.90%に上がった。</li><li>11月30日には、より厳しい「アップティック・ルール」に戻した。この措置は2027年6月30日まで続く。</li><li>委員会側は、意見公募の回答が71件にとどまった点も疑問視した。</li></ul>",
+      "bodyHtml": "<h3>争点は下落の原因</h3><p>委員会側は、緩和のあとに株価指数が100ポイント近く下がり、時価総額が1.2兆バーツ（約5.7兆円）超減ったと指摘した。これに対し取引所のロンラック・パナパウティクン（รองรักษ์ พนาปวุฒิกุล）副社長は、同じ時期に米国の半導体の輸出規制など外からの悪材料が重なったと説明した。</p><p>数字の上では、空売りが増えたことは確かである。11月26日には比率が14.80%と期間中の最高になった。ただ、空売りの増加と株安が同時に起きても、どちらがどちらの原因かは直ちには決まらない。13項目の報告で、この切り分けがどこまで示されるかが焦点になる。</p><h3>ルールは2024年から行き来</h3><p>アップティック・ルールは、直前の取引より高い値段でなければ空売りの注文を出せない仕組みである。ゼロプラス・ティックは、一定の条件で直前と同じ値段の注文も認める。タイでは2001年から後者が基本だったが、2024年7月に前者へ切り替わった。今年11月に後者へ戻し、2週間で再び前者にした。この措置は当初12月30日までの予定だったが、取引所は6カ月の延長を決めた。</p><p>5月に行った意見公募の71件には、取引所の会員である証券会社38社のうち36社が含まれる。回答者の91%が価格条件の案に賛成した。個人投資家の声が十分に届いたのかという委員会側の疑問に対し、取引所は、会員の大半を含む関係者が回答し、反対の意見も含めて検討したと説明している。制度を変えるときの説明の仕方が問われている。</p><h3>投資家が見るのは予見のしやすさ</h3><p>SECのポンアノン・ブサラトラグーン（พรอนงค์ บุษราตระกูล）事務局長は、延長の理由として、頻繁なルール変更を望まない投資家や海外の証券会社に明確さを示すことを挙げた。空売りの仕組みそのものは、国際的な株価指数での位置づけを保つためにも必要だとの立場である。</p><p>タイ株を運用や持ち合いで保有する日系企業にとって、直ちに手続きが変わる話ではない。ただ、2027年6月30日の期限の前に、規制を続けるか緩めるかの議論が再び起きるとみられる。上場子会社を持つ企業は、株価の変動が大きくなる局面での投資家への説明を準備しておきたい。</p>",
+      "dataFigure": "12.90%",
+      "dataLabel": "緩和後（11月16〜27日）の空売り比率の平均",
+      "dataSource": "タイ証券取引所、InfoQuest 2026年12月23日",
+      "chart": {
+        "bars": [
+          {
+            "label": "緩和前",
+            "value": 3.47,
+            "display": "3.47%"
+          },
+          {
+            "label": "緩和後",
+            "value": 12.9,
+            "display": "12.90%"
+          },
+          {
+            "label": "最高の日",
+            "value": 14.8,
+            "display": "14.80%"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "name": "InfoQuest",
+          "title": "ตลท.แจงปมขายชอร์ต Zero Plus Tick ไม่ได้ทำหุ้นร่วง ยันอิงสถิติทุกมาตรการ เปิดไส้ในเฮียริ่ง 71 รายทั่วถึงทุกกลุ่มผู้เกี่ยวข้อง",
+          "url": "https://www.infoquest.co.th/2026/697558",
+          "date": "2026-12-23"
+        },
+        {
+          "name": "THE STANDARD",
+          "title": "ก.ล.ต.-ตลท. แจงปม ‘Short Sell’ ยืด Uptick Rule อีก 6 เดือน",
+          "url": "https://thestandard.co/sec-set-clarify-short-sell-uptick/",
+          "date": "2026-12-23"
+        },
+        {
+          "name": "Thansettakij",
+          "title": "กมธ.การเงินวุฒิสภาจี้ ก.ล.ต.-ตลท. รับผิดปมชอร์ตเซล สั่งแจง 13 ประเด็นใน 30 วัน",
+          "url": "https://www.thansettakij.com/finance/676447",
+          "date": "2026-12-23"
+        },
+        {
+          "name": "MGR Online",
+          "title": "กมธ.วุฒิฯ ซัดปมชอร์ตเซล Zero plus ทำมาร์เก็ตแคปตลาดหุ้นวูบกว่า 1.2 ล้านลบ. จี้ ก.ล.ต.-ตลท.สั่งส่งรายงาน 13 รายการใน 30 วัน",
+          "url": "https://mgronline.com/stockmarket/detail/9690000120417",
+          "date": "2026-12-23"
+        }
+      ],
+      "seoTitle": "タイ上院委、空売り規制の緩和を追及",
+      "seoDescription": "タイ上院委員会が空売り規制の緩和をめぐり取引所とSECに13項目の報告を要求。規制の経緯、双方の主張、投資家への影響を解説。",
+      "tags": [
+        "タイ",
+        "空売り",
+        "タイ証券取引所",
+        "SEC",
+        "アップティック・ルール",
+        "上院"
+      ],
+      "publishAt": "2026-12-25T14:40:00+09:00",
+      "language": "ja",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/thailand-senate-panel-short-selling-zero-plus-tick-set-sec-13-items-30-days.png"
+    },
+    {
+      "slug": "singapore-mas-composition-penalties-six-payment-institutions-s1-32-million-aml",
+      "title": "シンガポール金融管理局、送金6社に計132万Sドルの制裁金 資金洗浄対策の不備で",
+      "country": "シンガポール",
+      "category": "金融・市場",
+      "articleType": "news",
+      "lead": "シンガポール金融管理局（MAS）は12月23日、国境をまたぐ送金を扱う主要決済機関6社に、計132万シンガポールドル（約1億6,500万円）の制裁金を科したと発表した。検査で、資金洗浄とテロ資金供与を防ぐ手続きの不備が見つかった。送金会社を使う企業にも、確認が厳しくなる形で影響が及ぶ可能性がある。",
+      "summaryHtml": "<ul><li>6社は、資金洗浄とテロ資金供与の対策を定めたMASの通知（PSN01）に違反したとされた。</li><li>最も多いのはファスト・アンド・セーフ・レミッタンス（Fast and Safe Remittance）の43万シンガポールドル（約5,360万円）。</li><li>不備の時期は2020年から2023年8月までで、会社ごとに異なる。</li><li>各社は是正の計画を立てており、MASが進み具合を監視する。</li></ul>",
+      "bodyHtml": "<h3>問われたのは確認と送金情報の不備</h3><p>指摘の中心は、顧客の本人確認、資金洗浄などに関する情報源との照合、送金人の情報の付記である。資産や資金の出所を確かめる手続きが足りない例もあった。発表は管理上の義務の違反を指摘したもので、6社が資金洗浄に関与したとはしていない。</p><p>6社の制裁金は合わせて132万シンガポールドルになる。MASは、不備によって各社が金融犯罪の経路に使われる危険にさらされ、資金の流れを追いにくくなったと説明した。送金人の情報が欠けると、受け取り側の金融機関も取引の背景を確かめられない。1社の漏れが、送金の経路全体に響く。</p><h3>6社の金額</h3><p>43万シンガポールドルに続くのは、JCグローバルの屋号を使うベズ・インペックス（Bez Impex）の35万シンガポールドル（約4,360万円）、アトランティック・パートナーズ・アジア（Atlantic Partners Asia）の19万シンガポールドル（約2,370万円）である。ATTレミット（ATT Remit）が14万シンガポールドル、OFXシンガポール（OFX Singapore）が12万シンガポールドル、ペイアウト・フロンティア（Payoutt Frontier）が9万シンガポールドルと続く。</p><p>2025年6月にも、主要決済機関5社に計96万シンガポールドル（約1.2億円）の制裁金が科された。対象の会社が異なるため、金額の増加だけで違反が広がったとはいえない。ただ、送金を扱う決済機関への検査が続いていることは読み取れる。</p><h3>企業は書類の準備を早めに</h3><p>MASは、検査で見つかった共通の課題と、当局が求める水準をまとめた文書を公表する予定である。対象の6社に限らず、送金や決済の会社が手続きを見直すきっかけになるとみられる。</p><p>日系企業の現地法人が送金会社を使う場合、実質的な支配者や資金の出所を示す書類を、追加で求められる場面が増える可能性がある。株主の構成や取引の目的を説明する資料をそろえておけば、送金の遅れを避けやすい。委託先を選ぶときは、手数料と速さに加え、確認の体制も比べたい。</p>",
+      "dataFigure": "132万Sドル",
+      "dataLabel": "主要決済機関6社への制裁金の総額",
+      "dataSource": "シンガポール金融管理局、2026年12月23日",
+      "chart": {
+        "bars": [
+          {
+            "label": "今回6社",
+            "value": 132,
+            "display": "132万"
+          },
+          {
+            "label": "25年6月",
+            "value": 96,
+            "display": "96万"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "name": "シンガポール金融管理局（MAS）",
+          "title": "MAS Imposes Composition Penalties against Six Major Payment Institutions",
+          "url": "https://www.mas.gov.sg/regulation/enforcement/enforcement-actions/2026/mas-imposes-composition-penalties-against-six-major-payment-institutions",
+          "date": "2026-12-23"
+        },
+        {
+          "name": "Caproasia",
+          "title": "Singapore MAS Issues $1 Million (S$1.3 Million) Fines on 6 Major Payment Institutions (MPIs) for Money Laundering Breaches",
+          "url": "https://www.caproasia.com/2026/12/23/singapore-mas-issues-1-million-s1-3-million-fines-on-6-major-payment-institutions-mpis-for-money-laundering-breaches-6-institutions-fined-are-1-fast-and-safe-remittance-2-bez-impex-jc-globa/",
+          "date": "2026-12-23"
+        },
+        {
+          "name": "シンガポール金融管理局（MAS）",
+          "title": "MAS Imposes Composition Penalties against Five Major Payment Institutions",
+          "url": "https://www.mas.gov.sg/regulation/enforcement/enforcement-actions/2025/mas-imposes-composition-penalties-against-five-major-payment-institutions",
+          "date": "2025-06-27"
+        }
+      ],
+      "seoTitle": "MAS、送金6社に計132万Sドルの制裁金",
+      "seoDescription": "シンガポール金融管理局が送金6社に計132万Sドルの制裁金。資金洗浄対策のどこに不備があったか、企業の送金実務への影響を解説。",
+      "tags": [
+        "シンガポール",
+        "MAS",
+        "資金洗浄対策",
+        "国際送金",
+        "決済",
+        "OFX"
+      ],
+      "publishAt": "2026-12-25T14:30:00+09:00",
+      "language": "ja",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/singapore-mas-composition-penalties-six-payment-institutions-s1-32-million-aml.png"
+    },
+    {
+      "slug": "thailand-ekniti-working-groups-seven-industries-5-37-trillion-baht-2030",
+      "title": "タイ、7産業の投資促進へ作業部会 2030年に5.37兆バーツの収入創出を目標",
+      "country": "タイ",
+      "category": "経済",
+      "articleType": "news",
+      "lead": "タイ政府は12月23日、新しい投資を育てる小委員会を開き、7産業の施策を進める作業部会の設置を決めた。小委員長のエークニティ・ニティタンプラパート（Ekniti Nitithanprapas）副首相兼財務相は、2030年までに7産業で5.37兆バーツ（約25.6兆円）の収入を生み出す目標を示した。",
+      "summaryHtml": "<ul><li>作業部会は、新規投資と産業の転換、AI経済、環境配慮型の経済、移行のための金融などに分かれる。</li><li>新規投資の部会はタイ投資委員会（BOI）、AIは国家経済社会開発評議会（NESDC）の事務局長が率いる。</li><li>産業界の2027年の目標は、1.34兆バーツ（約6.4兆円）の収入増である。</li><li>政府は成長率3%超、国内総生産（GDP）に占める投資の比率30%も掲げる。</li></ul>",
+      "bodyHtml": "<h3>委員会の決定から担当者のいる計画へ</h3><p>今回の小委員会は、14日の官民合同経済委員会を受けたものである。14日には、産業界が出した早期施策の原則が認められた。今回の会合の意味は、誰が責任を持つかを決めた点にある。作業部会の数は報道によって異なり、4つとするものと、保健相が率いる医療を加えて5つとするものがある。</p><p>BOIのナリット・トゥートサティーラサック（Narit Therdsteerasukdi）事務局長は、民間が主導して政府が支える方針で、政府は規制やインフラ、資金の壁を取り除くと説明した。官庁の事務方のトップらを部会の議長に充てたのは、省庁をまたぐ調整を早める狙いとみられる。</p><h3>2030年に5.37兆バーツの目標</h3><p>産業界の目標は2027年に1.34兆バーツ、2030年までに5.37兆バーツである。すでに決まった投資の合計でも、政府の税収でもない。達成の度合いは、政府が何を実績として数えるかでも変わる。</p><p>より具体的なのは分野ごとの数字である。自動車部品の高度な技術への投資は278億バーツ（約1,330億円）、農業・食品では、高付加価値のペットフードで2027年に130億バーツ（約620億円）の追加投資を目指す。電子では、データセンターの需要を取り込み、「メード・イン・タイランド」の認証を受けた製品の利用比率を31.5%から41.5%に引き上げる。</p><h3>日系の部品・電子は条件の確認を</h3><p>日系企業に関わりが深いのは、自動車部品と電子である。先端の部品に向けた設備の更新を考えている部品メーカーは、BOIの部会が出す支援の条件を早めにつかみたい。既存の工場の改修が対象になるか、新しい投資に限られるかで、使い勝手は大きく変わる。</p><p>電子で認証品の利用を増やす目標は、現地で部品を作る企業には受注の機会になりうる。逆に、輸入部品を組み立てる企業は、認証の基準が変われば調達の見直しを迫られる可能性がある。政府は1年以内に成果を示したい考えで、2027年前半に出る個別の制度が最初の判断材料になるとみられる。</p>",
+      "dataFigure": "5.37兆バーツ",
+      "dataLabel": "2030年までの7産業の収入創出目標",
+      "dataSource": "タイ副首相兼財務相の説明、Thansettakij 2026年12月23日",
+      "chart": {
+        "bars": [
+          {
+            "label": "2027年",
+            "value": 1.34,
+            "display": "1.34兆"
+          },
+          {
+            "label": "2030年",
+            "value": 5.37,
+            "display": "5.37兆"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "name": "Thansettakij",
+          "title": "‘เอกนิติ’ ตั้ง 4 คณะทำงาน ปั้น 7 อุตสาหกรรม ดันรายได้ลงทุน 5.37 ล้านล้าน",
+          "url": "https://www.thansettakij.com/economy/676500",
+          "date": "2026-12-23"
+        },
+        {
+          "name": "Kaohoon",
+          "title": "“เอกนิติ” เร่งเครื่อง Quick Big Win ตั้งเป้ารายได้ 7 อุตสาหกรรม แตะ 5.37 ล้านลบ. ปี 73",
+          "url": "https://www.kaohoon.com/news/local/891549",
+          "date": "2026-12-23"
+        },
+        {
+          "name": "Post Today",
+          "title": "เอกนิติ เร่งเครื่อง 7 อุตสาหกรรม ดันรายได้เพิ่ม 5.37 ลลบ.ปี 73 ลุย 3 ภารกิจลงทุน",
+          "url": "https://www.posttoday.com/business/753754",
+          "date": "2026-12-23"
+        }
+      ],
+      "seoTitle": "タイ、7産業の投資促進へ作業部会を設置",
+      "seoDescription": "タイ政府が7産業の投資促進へ作業部会を設置。2030年に5.37兆バーツの収入創出を目指す計画の中身と、日系の部品・電子企業への影響を解説。",
+      "tags": [
+        "タイ",
+        "投資促進",
+        "BOI",
+        "エークニティ",
+        "自動車部品",
+        "電子",
+        "NESDC"
+      ],
+      "publishAt": "2026-12-25T14:20:00+09:00",
+      "language": "ja",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/thailand-ekniti-working-groups-seven-industries-5-37-trillion-baht-2030.png"
+    },
     {
       "slug": "singapore-cda-mers-precautionary-measures-xinjiang-travellers-health-declaration",
       "title": "シンガポール、新疆からの渡航者に健康申告を拡大 現地のMERS受け全入国地点で注意喚起",
@@ -42536,187 +43199,6 @@
       "publishAt": "2026-11-25T15:00:00+09:00",
       "language": "ja",
       "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/indonesia-msci-standalone-downgrade-proposal-unchanged-consultation-apr-2027.png"
-    },
-    {
-      "slug": "thailand-fti-rejects-erc-ft-options-jan-apr-2027-power-tariff-up-to-5-02-baht",
-      "title": "タイ工業連盟、2027年1〜4月の電気料金2案を拒否 最高案は1ユニット5.02バーツ",
-      "country": "タイ",
-      "category": "エネルギー・環境",
-      "articleType": "news",
-      "lead": "タイのエネルギー規制委員会（ERC）が公聴会にかけた2027年1〜4月の電気料金案について、タイ工業連盟（FTI）は11月23日の執行委員会で2案とも拒否した。二層制の案では家庭以外の料金が1ユニット4.73バーツ（約22円）に上がる。データセンターなど新規の需要家には、輸入LNGの追加費用を映した料金を求めた。",
-      "summaryHtml": "<ul><li>ERCは2027年1〜4月の燃料調整料金（Ft）で2案を示し、11月18〜24日に意見を募った。11月13日の国家エネルギー政策委員会（NEPC）の決議を受けた対応で、ガス価格上昇の影響を和らげる措置が背景にある。</li><li>第1案は二層制。家庭、小規模事業、農業用ポンプはFt16.23サタンで、料金は1ユニット3.86バーツ（約18円）のまま。それ以外はFt103.34サタンで、4.73バーツ（約22円）に上がる。</li><li>第2案は一律。Ftは132.48サタン、料金は5.02バーツ（約24円）。タイ発電公社（EGAT）の未回収費用364億3,000万バーツ（約1,710億円、2026年8月末）を含む。</li><li>FTIは2案とも拒否した。新規需要家への追加費用を映した料金、安価なガスの調達、効率化など5項目を提言した。</li></ul>",
-      "bodyHtml": "<h3>ERCの2案の違い</h3><p>ネーション紙によると、ERCの事務局は2027年1〜4月のFtについて、11月18日から24日まで意見を募っている。11月13日のNEPCの決議で、ガス価格の上昇の影響を和らげる措置が決まり、タイ湾のガスを処理する分離工場の産出分は、まず家庭、小規模事業、農業用ポンプに回す方針が示された。2案はいずれも、平均の基準料金を1ユニット3.69バーツ（約17円）として組み立てられている。</p><p>第1案はEGATの提案による二層制だ。家庭、小規模事業、農業用ポンプにはFt16.23サタン（1バーツ＝100サタン）をかけ、料金は3.86バーツのまま据え置く。それ以外の中大型の事業者などにはFt103.34サタンをかけ、4.73バーツに引き上げる。第2案は通常の算定式にそのまま従い、すべての需要家に同じ料金をかける。EGATの未回収費用（2026年8月末で364億3,000万バーツ、Ftで53.84サタン分）と、燃料・購入電力費の変動分78.64サタンを合わせてFtは132.48サタン、料金は5.02バーツになる。過去の精算で積み上がった充当用の資金は、これまでの期の補填に使い切っており、今回の見直しでは2027年1〜4月のFtの相殺に回せない、と同紙は書いている。</p><h3>FTIの主張</h3><p>FTIによると、執行委員会は11月23日の会合で2案とも拒否することを決めた。副会長のイサレス・ラタナディロク・ナ・プーケット（Isares Rattanadilok Na Phuket）氏は、NEPCとERCに、実際の発電費用を映した解決策を求めた。政府が家庭の料金を据え置くなら、「direct subsidies from the state budget」、つまり国家予算からの直接補助を使うべきだとも述べ、第1案の二層制は内部補助にあたると批判した。</p><p>FTIは5項目を提言している。データセンターなど新規の需要家には、輸入液化天然ガス（LNG）の追加費用を映した料金とする。安価な天然ガスの調達を急ぐ。発電・配電の非効率を減らし、再生可能エネルギーとLNG代替を前提に仕組みを組み替える。内部補助のない原価主義の料金にする。家庭への支援は中央予算か精算資金で直接行う。需要家を、新規の需要と、既存の需要に分ける案も示した。</p><h3>産業界への影響と見通し</h3><p>カオフーン・インターナショナルが伝えたFSSIAの分析によると、小売り各社の電気代は平均で売上高の約2%で、生活必需品を扱うハイパーマーケットやモールは2〜3.5%と重い。工業向けの料金が2027年を通して4.73バーツのままなら、BJCとCPAXTの利益は7〜8%押し下げられる見通しだ。通年の料金が10%（1ユニット約0.4バーツ）上がるごとに、業界全体の利益は平均約2%減るという。</p><p>タイに工場や販売拠点を持つ日系企業にとっては、1〜4月の電気料金が二層制で上がるか、一律で上がるかで、コストが変わる。ただし、最終的な料金はERCの決定を待つ必要がある。本稿の換算は1バーツ＝約4.7円の概算による。</p>",
-      "dataFigure": "5.02バーツ",
-      "dataLabel": "ERC第2案（一律）の1ユニット当たり電気料金、2027年1〜4月",
-      "dataSource": "ネーション紙、2026年11月24日",
-      "chart": {
-        "bars": [
-          {
-            "label": "基準",
-            "value": 3.69,
-            "display": "3.69バーツ"
-          },
-          {
-            "label": "案1家庭",
-            "value": 3.86,
-            "display": "3.86バーツ"
-          },
-          {
-            "label": "案1他",
-            "value": 4.73,
-            "display": "4.73バーツ"
-          },
-          {
-            "label": "案2一律",
-            "value": 5.02,
-            "display": "5.02バーツ"
-          }
-        ]
-      },
-      "sources": [
-        {
-          "name": "ネーション（The Nation）",
-          "title": "Thai industry rejects 2027 power hikes, urges end to cross-subsidies",
-          "url": "https://www.nationthailand.com/business/economy/40073862",
-          "date": "2026-11-24"
-        },
-        {
-          "name": "カオフーン・インターナショナル",
-          "title": "Finansia Sees Thai Industrial Power Tariff Hike Posing Greater Risk to Hypermarket Retailers",
-          "url": "https://www.kaohooninternational.com/markets/595047",
-          "date": "2026-11-19"
-        }
-      ],
-      "seoTitle": "タイ工業連盟、2027年1〜4月の電気料金2案を拒否",
-      "seoDescription": "タイ工業連盟が11月23日、ERCの2027年1〜4月の電気料金2案を拒否。二層制で家庭外は4.73バーツ、一律案は5.02バーツ。データセンターへの割増を提案した。",
-      "tags": [
-        "タイ工業連盟",
-        "FTI",
-        "ERC",
-        "EGAT",
-        "燃料調整料金",
-        "電気料金",
-        "データセンター",
-        "NEPC"
-      ],
-      "publishAt": "2026-11-25T13:00:00+09:00",
-      "language": "ja",
-      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/thailand-fti-rejects-erc-ft-options-jan-apr-2027-power-tariff-up-to-5-02-baht.png"
-    },
-    {
-      "slug": "singapore-gdp-q3-2026-6-1-percent-2026-forecast-raised-around-6-percent",
-      "title": "シンガポール、2026年成長率見通しを約6%に上方修正 7〜9月は前年比6.1%増",
-      "country": "シンガポール",
-      "category": "経済",
-      "articleType": "news",
-      "lead": "シンガポール政府が2026年通年の成長率見通しを約6%に引き上げたと、ロイターが11月24日に報じた。7〜9月期のGDPは前年同期比6.1%増で、速報値の5.4%を上回った。AI関連の電子機器や機械の輸出が牽引し、2027年は2.5〜4.5%と鈍化を見込む。",
-      "summaryHtml": "<ul><li>7〜9月期のGDPは前年同期比6.1%増。速報値は5.4%、ロイターの民間予測の平均は5.6%だった。季節調整済みの前期比は1.5%増（速報値は1.1%増）。</li><li>2026年通年の見通しは約6.0%。8月に4.5〜5.5%へ引き上げており（その前は2.0〜4.0%）、今回は再度の上方修正となる。</li><li>2027年は2.5〜4.5%を見込む。AI投資の勢いは続くが、伸びは鈍る見方だ。</li><li>非石油地場輸出（NODX）の2026年見通しは、前年比30〜32%増に上げた（従来は14〜16%増）。</li></ul>",
-      "bodyHtml": "<h3>7〜9月期の中身</h3><p>ロイターの報道によると、7〜9月期のGDPは前年同期比6.1%増となり、速報値5.4%と、同社がまとめた民間予測の平均5.6%を上回った。季節調整済みの前期比は1.5%増で、速報値の1.1%増から上方に改定された。政府の発表では、AI関連の生産と輸出が、データセンターの建設需要などを背景に8月以降さらに加速した。ヴェトナムのVnExpressが配信した記事は、牽引役として卸売業と製造業を挙げている。</p><h3>通年見通しと2027年</h3><p>政府は2026年の見通しを約6%とした。8月には4.5〜5.5%へ引き上げていた。2027年については、エネルギー・貿易産業省（METI）が2.5〜4.5%の成長を見込む。同省のベー・スワン・ギン（Beh Swan Gin）次官は、AI投資の勢いは2026年の残りも続くが、新規投資の伸びは今年の高さから和らぐとの見方を示した。米国や中国など主な貿易相手の成長も2027年は鈍るという。エンタープライズ・シンガポールは、NODXの2026年見通しを30〜32%増へ引き上げた。電子機器と特殊機械に加え、船舶関連の大口輸出が寄与した。</p><h3>リスクと見方</h3><p>リスクとして、記事は米国の先端半導体の出荷規制を挙げる。マレーシアやタイなど域内の一部の経済への出荷を制限する規則と、中国企業向けに計算資源を提供する海外のデータセンターへの新たな要件が出ており、ベー次官はシンガポールへの影響を初期の評価で「管理できる範囲」と述べた。また、メイバンクのエコノミスト、チュア・ハク・ビン氏は、見通しの引き上げは「largely technical」（主に技術的）なものだと評し、小売りや飲食が低調で、現代的なサービス業の雇用も弱い、K字型の回復が課題になるとみる。OCBCのセリーナ・リン氏は、10月のコア物価が1.5%と落ち着いていることから、中央銀行は1月の政策会合で金融政策を据え置くとみている。</p><h3>日系企業への含み</h3><p>シンガポールに拠点を置く日系メーカーや商社にとって、域内のAI関連需要の強さは、電子部品や機械の取引に追い風となる。一方で、2027年の鈍化見通しと米国の半導体規制の動向は、投資や在庫の判断に影響しうる。今回の数字はロイターの報道にもとづき、政府の原文は本稿の作成時点で確認できていない。</p>",
-      "dataFigure": "6.1%",
-      "dataLabel": "7〜9月期のGDP成長率（前年同期比）",
-      "dataSource": "ロイター（シンガポール政府発表）、2026年11月24日",
-      "chart": {
-        "bars": [
-          {
-            "label": "速報値",
-            "value": 5.4,
-            "display": "5.4%"
-          },
-          {
-            "label": "予測平均",
-            "value": 5.6,
-            "display": "5.6%"
-          },
-          {
-            "label": "改定値",
-            "value": 6.1,
-            "display": "6.1%"
-          }
-        ]
-      },
-      "sources": [
-        {
-          "name": "ロイター（ザ・スター掲載）",
-          "title": "Singapore raises 2026 growth forecast after 6.1% Q3 expansion",
-          "url": "https://www.thestar.com.my/business/business-news/2026/11/24/singapore-raises-2026-growth-forecast-after-61-q3-expansion",
-          "date": "2026-11-24"
-        },
-        {
-          "name": "ロイター（VnExpress掲載）",
-          "title": "Singapore raises 2026 growth forecast to about 6%",
-          "url": "https://e.vnexpress.net/news/business/economy/singapore-raises-2026-growth-forecast-to-about-6-5148382.html",
-          "date": "2026-11-24"
-        }
-      ],
-      "seoTitle": "シンガポール、2026年成長率を約6%に上方修正",
-      "seoDescription": "シンガポールの7〜9月期GDPは前年比6.1%増。政府は2026年の見通しを約6%に引き上げ、2027年は2.5〜4.5%を見込む。AI関連輸出が牽引した。",
-      "tags": [
-        "シンガポール",
-        "GDP",
-        "成長率見通し",
-        "NODX",
-        "AI関連需要",
-        "エンタープライズ・シンガポール",
-        "メイバンク",
-        "OCBC"
-      ],
-      "publishAt": "2026-11-25T12:30:00+09:00",
-      "language": "ja",
-      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/singapore-gdp-q3-2026-6-1-percent-2026-forecast-raised-around-6-percent.png"
-    },
-    {
-      "slug": "malaysia-miti-advises-data-centres-against-hosting-seven-us-entity-list-firms",
-      "title": "マレーシア政府、データセンターに米輸出規制リストの7事業体の受け入れ自粛を助言へ",
-      "country": "マレーシア",
-      "category": "IT・スタートアップ",
-      "articleType": "news",
-      "lead": "マレーシアの投資・貿易・産業省（MITI）は11月24日、米商務省が前日に輸出管理の対象リストへ加えた7事業体について、国内のデータセンター事業者に受け入れを控えるよう助言すると発表した。米国の半導体規制が強まるなか、データセンターの拠点としての信頼を保つ動きとみられる。",
-      "summaryHtml": "<ul><li>米商務省産業安全保障局（BIS）は11月23日、最終規則で7事業体をエンティティー・リストに加えた。</li><li>MITIは24日、データセンター事業者に、7事業体の受け入れ、スペースの貸し出し、サービス提供を控えるよう助言すると発表した。ザ・スターによると、マレーシア投資開発庁（MIDA）が全事業者に通知を出す。</li><li>7事業体のうちマレーシア企業は、ザ・スターが2社（Speedmatrix Sdn BhdとMSFusion Sdn Bhd）、フリー・マレーシア・トゥデー（FMT）が3社（PT Megaspeed Internationalを含む）と報じ、食い違う。</li><li>MITIはMIDAの記録から、PT Megaspeed Internationalはマレーシアに存在せず、データセンターの運営者でも利用者でもないと説明した。</li></ul>",
-      "bodyHtml": "<h3>MITIの発表の内容</h3><p>MITIの発表によると、助言の対象は、米商務省産業安全保障局（BIS）が11月23日の最終規則でエンティティー・リストに加えた7事業体だ。MIDAが国内のすべてのデータセンター事業者に通知を出し、これらの事業体をホスティング（受け入れ）の対象とすることや、スペースの貸し出し、サービスの提供を控えるよう求める、とザ・スターは伝えた。FMTの記事は、通知を出す主体を明記していない。助言の根拠として示されたのはBISの規則だけで、マレーシア国内の法令の条文は挙げられていない。MITIは、マレーシアが輸出規制を回避する経路に使われることは認めず、法に違反した者には措置を取ると表明した。</p><h3>事業体の名前と国籍をめぐる報道の違い</h3><p>7事業体のうち、マレーシアに関わる企業の数は報道ごとに異なる。ザ・スターはマレーシア企業を2社、スピードマトリックス（Speedmatrix Sdn Bhd）とMSフュージョン（MSFusion Sdn Bhd）とし、前者はシンガポールで設立されたメガスピード・インターナショナル（Megaspeed International Pte Ltd）の完全子会社だと伝えた。FMTはこの2社にPT Megaspeed Internationalを加えた3社とする。MITIはPT Megaspeed Internationalについて、MIDAの記録ではマレーシアの事業体でもなく、データセンターの運営者や利用者でもないと説明している。両社の関係は、いずれの記事にも詳しい説明がない。FMTによると、MITIはスピードマトリックスをすでに調べていると以前に述べていた。BISがこれらを加えた理由は、本稿の出典では確認できていない。</p><h3>背景にある米国の半導体規制</h3><p>マレー・メールが伝えた民主行動党（DAP）顧問のリム・グアンエン（Lim Guan Eng）氏の声明によると、米国が導入した新しい許可制は11月19日に発効し、先端半導体のマレーシア、シンガポール、インドネシア、タイ、ブラジルへの輸出や再輸出、移転に許可を求める。証券会社HLIBは11月19日のマレーシア株の取引中の解説で、米国の規制強化がKLCI（FBMクアラルンプール総合指数）の重しになっていると指摘した（ベルナマ通信）。AIやデータセンターへの不安が相場の重しになっているという。</p><h3>日系企業への含み</h3><p>マレーシアのデータセンターを利用する日系企業は、契約先の事業者がこの助言にどう対応するかを確認する必要が出る。取引先や利用者に7事業体が含まれていないか、事業者側が点検を進めるとみられる。ただし、助言は法的な拘束力を持つ命令なのか、対応の期限があるのかは、本稿の出典に記載がない。MIDAの通知の文面が公表され次第、確認したい。</p>",
-      "dataFigure": "7事業体",
-      "dataLabel": "米商務省が11月23日にエンティティー・リストへ加えた事業体の数",
-      "dataSource": "ザ・スター、2026年11月24日",
-      "sources": [
-        {
-          "name": "ザ・スター",
-          "title": "Miti: Data centre operators to be advised against hosting US-blacklisted entities",
-          "url": "https://www.thestar.com.my/news/nation/2026/11/24/miti-data-centre-operators-to-be-advised-against-hosting-us-blacklisted-entities",
-          "date": "2026-11-24"
-        },
-        {
-          "name": "フリー・マレーシア・トゥデー",
-          "title": "Miti to advise data centres against hosting US-blacklisted firms",
-          "url": "https://www.freemalaysiatoday.com/category/nation/2026/11/24/miti-to-advise-data-centres-against-hosting-us-blacklisted-firms",
-          "date": "2026-11-24"
-        },
-        {
-          "name": "マレー・メール",
-          "title": "With Nvidia CEO back, Lim Guan Eng urges PM Anwar to press Trump to lift chip curbs on Malaysia",
-          "url": "https://www.malaymail.com/news/malaysia/2026/11/24/with-nvidia-ceo-back-lim-guan-eng-urges-pm-anwar-to-press-trump-to-lift-chip-curbs-on-malaysia/244499",
-          "date": "2026-11-24"
-        },
-        {
-          "name": "ベルナマ通信",
-          "title": "Bursa Malaysia Slightly Lower At Midday Amid Choppy Regional Markets",
-          "url": "https://bernama.com/en/news.php?id=2636563",
-          "date": "2026-11-19"
-        }
-      ],
-      "seoTitle": "マレーシア、DCに米リスト7事業体の受け入れ自粛を助言",
-      "seoDescription": "マレーシアのMITIが11月24日、米商務省がエンティティー・リストに加えた7事業体を、国内データセンターが受け入れないよう助言すると発表。MIDAが通知を出す。",
-      "tags": [
-        "MITI",
-        "MIDA",
-        "エンティティー・リスト",
-        "データセンター",
-        "米商務省",
-        "Speedmatrix",
-        "MSFusion",
-        "Megaspeed"
-      ],
-      "publishAt": "2026-11-25T12:00:00+09:00",
-      "language": "ja",
-      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/malaysia-miti-advises-data-centres-against-hosting-seven-us-entity-list-firms.png"
     }
   ]
 }

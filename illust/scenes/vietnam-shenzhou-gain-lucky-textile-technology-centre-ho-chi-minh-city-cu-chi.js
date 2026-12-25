@@ -1,0 +1,4 @@
+module.exports = (L, a) => { const { C } = L;
+const roll = (x, y, c) => `<rect x="${x}" y="${y - 44}" width="150" height="44" rx="8" fill="${c}"/><ellipse cx="${x + 150}" cy="${y - 22}" rx="11" ry="22" fill="#F4EBDD"/><ellipse cx="${x + 150}" cy="${y - 22}" rx="4" ry="8" fill="#9A8060"/>`;
+const shirt = `<path d="M560 330 L610 300 Q640 326 670 300 L720 330 L700 376 L680 366 L680 470 L600 470 L600 366 L580 376 Z" fill="${C.teal}"/><path d="M610 300 Q640 326 670 300" fill="none" stroke="#FFFFFF" stroke-width="5"/><path d="M570 200 H710 M640 200 V280 M640 280 L590 306 M640 280 L690 306" stroke="${C.navy}" stroke-width="5" fill="none"/>`;
+return { sun: [880, 130, 48], body: L.skyline('vn', 930, 480, 0.85, '#C3CFDA') + L.ground(480, '#D8CDB6') + L.factory(100, 500, 1.7) + shirt + roll(390, 575, C.red) + roll(400, 529, C.gold) + L.person(790, 575, 1.2, '#F7F4EE', C.navy) + L.magnifier(740, 330, 0.8) + L.flag('vn', 1080, 300, 0.95, 189) }; };

@@ -1,0 +1,61 @@
+{
+  "slug": "malaysia-mn-holdings-tnb-substation-contracts-rm161-million-skudai-kl-north",
+  "title": "マレーシアのMNホールディングス、変電所工事2件を1.61億リンギで受注 発注元は国営系TNB",
+  "country": "マレーシア",
+  "category": "エネルギー・環境",
+  "articleType": "news",
+  "lead": "マレーシアの電力工事会社MNホールディングス（MN Holdings）は12月24日、電力大手テナガ・ナショナル（TNB）から変電所の改修工事2件を受注したと発表した。総額は1億6,099万リンギ（約62億円）。データセンターや工場の電力需要を見込む送電網の更新が、工事会社の受注につながっている。",
+  "summaryHtml": "<ul><li>受注したのは、子会社MNユーティリティーズ・エンジニアリングとペンビナアン・タジリ（Pembinaan Tajri）の共同企業体で、比率は80対20。</li><li>ジョホール州スクダイの改修が8,419万リンギ（約33億円）、工期は540日。</li><li>クアラルンプール北部の設備更新が7,680万リンギ（約30億円）、工期は730日。</li><li>契約の発効は12月23日で、工期は着工日から数える。</li></ul>",
+  "bodyHtml": "<h3>老朽設備の更新と能力の増強</h3><p>2件とも、275キロボルトの電気を132キロボルトに落として送り出す基幹の変電所が対象である。クアラルンプール北部では、275キロボルトの機器を取り換え、容量240MVAの変圧器を新設する。スクダイでは改修の第1期として、132キロボルトの設備や地中ケーブル、架空線、土木工事を担う。</p><p>2件の総額1億6,099万リンギ（約1.61億リンギ）のうち、比率どおりならMNホールディングス側の取り分は約1億2,880万リンギ（約50億円）になる。金額は売上・サービス税を含む。比率は今後調整される可能性がある。見出しの受注額がすべて同社の売り上げになるわけではない点は、押さえておきたい。</p><h3>ジョホールの電力需要</h3><p>スクダイは、シンガポールに近いジョホール州南部にある。同社は、TNBの設備投資に加え、データセンターと工業向けの電力需要、送電網の近代化を追い風に挙げた。先行きについては、慎重ながらも楽観的だとしている。</p><p>発電所を増やしても、変電所や送電線の能力が足りなければ電気は届かない。今回の2件は、増える需要を受け止めるための送り出し側の工事と位置づけられる。</p><h3>進出企業は受電の時期を確認</h3><p>工期は540日と730日で、着工が2027年に入れば、完成は2028年以降になる可能性がある。工場やデータセンターを計画する企業は、用地や建屋だけでなく、いつ、どれだけの電力を受けられるかを早めにTNBと詰める必要がある。</p><p>日系の電機メーカーや工事会社にとっては、変圧器や開閉装置、ケーブルの需要が続くかどうかが関心事になる。TNBが同じような更新をどの地域で、どの順番で出すかが、今後の受注の広がりを左右するとみられる。</p>",
+  "dataFigure": "1.61億リンギ",
+  "dataLabel": "TNBから受注した変電所工事2件の総額",
+  "dataSource": "MNホールディングスの発表、The Star 2026年12月24日",
+  "chart": {
+    "bars": [
+      {
+        "label": "スクダイ",
+        "value": 84.19,
+        "display": "8,419万"
+      },
+      {
+        "label": "KL北部",
+        "value": 76.8,
+        "display": "7,680万"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "name": "The Star",
+      "title": "MN Holdings secures RM161mil power infrastructure contracts from TNB",
+      "url": "https://www.thestar.com.my/business/business-news/2026/12/24/mn-holdings-secures-rm161mil-power-infrastructure-contracts-from-tnb",
+      "date": "2026-12-24"
+    },
+    {
+      "name": "The Edge Malaysia",
+      "title": "MN Holdings JV bags RM161 mil in power infrastructure contracts from Tenaga",
+      "url": "https://theedgemalaysia.com/node/831006",
+      "date": "2026-12-24"
+    },
+    {
+      "name": "DagangNews",
+      "title": "Usaha sama MN Holdings raih dua kontrak pencawang TNB bernilai RM161 juta",
+      "url": "https://www.dagangnews.com/article/terkini/usaha-sama-mn-holdings-raih-dua-kontrak-pencawang-tnb-bernilai-rm161-juta-79903",
+      "date": "2026-12-24"
+    }
+  ],
+  "seoTitle": "MNホールディングス、TNBの変電所工事を受注",
+  "seoDescription": "マレーシアのMNホールディングスがTNBの変電所工事2件を総額1.61億リンギで受注。工事の内容と電力需要、進出企業の注意点を解説。",
+  "tags": [
+    "マレーシア",
+    "TNB",
+    "MNホールディングス",
+    "変電所",
+    "送電網",
+    "ジョホール",
+    "データセンター"
+  ],
+  "publishAt": "2026-12-25T15:20:00+09:00",
+  "language": "ja",
+  "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/malaysia-mn-holdings-tnb-substation-contracts-rm161-million-skudai-kl-north.png"
+}
