@@ -1,0 +1,65 @@
+{
+  "slug": "philippines-boi-green-lane-january-november-2026-p568-billion-29-projects",
+  "title": "フィリピンの投資優先審査、1〜11月に29件5,681.7億ペソを認定 再エネが83%",
+  "country": "フィリピン",
+  "category": "政治・政策",
+  "articleType": "news",
+  "lead": "フィリピン投資委員会（BOI）は、許認可を優先して処理する「グリーンレーン」に、2026年1〜11月で29件、計5,681.7億ペソ（約1.44兆円）の事業を認定した。金額の83%を再生可能エネルギーが占める。許可の審査は平均13.73日で、行政の標準より短い。",
+  "summaryHtml": "<ul><li>再生可能エネルギーは22件で4,698.1億ペソ（約1.19兆円）だった。</li><li>デジタル基盤は2件で784.3億ペソ（約1,980億円）、製造業は2件で182.9億ペソ（約463億円）である。</li><li>29件が生む雇用は5万2,613人と見込まれる。</li><li>2023年の制度開始からの累計は251件、6兆5,400億ペソ（約16.5兆円）に達した。</li></ul>",
+  "bodyHtml": "<h3>審査は標準の半分以下の日数</h3><p>グリーンレーンは、2023年の大統領令18号に基づき、国が戦略的とみなす投資の許認可を優先して進める制度である。認定を受けた事業の許可146件を処理するのにかかった日数は、平均13.73日だった。行政サービスの基準で定める30.9日より55.56%短い。</p><p>フィリピンでは事業を始めるまでに多くの官庁や自治体の許可が要る。日数が読みやすくなることは、工期や資金の計画を立てるうえで金額の優遇とは別の利点になる。</p><h3>2カ月で3件、約1,126億ペソを上積み</h3><p>1〜11月の認定は5,681.7億ペソで、再エネが金額の83%を占めた。9月末の時点では、2026年の認定は26件、4,556.1億ペソ（約1.15兆円）だった。その後の2カ月で3件、約1,126億ペソ（約2,850億円）が加わった計算になる。件数は少ないが、1件あたりの規模が大きい。</p><p>偏りも目立つ。再エネを除くと7件しかなく、製造業は2件にとどまる。食料安全保障は2件で9.8億ペソ（約25億円）、官民連携（PPP）・インフラ・水の分野は1件で6.7億ペソ（約17億円）と、金額は小さい。</p><h3>認定額と実際の投資は別、日系企業の使い方</h3><p>読み方には注意が要る。認定額は計画の金額であり、投じられた資金ではない。累計251件のうち、投資促進機関に登録を済ませたのは135件、3兆5,200億ペソ（約8.9兆円）である。残る116件、3兆200億ペソ（約7.6兆円）は、引き合いや登録を検討している段階にある。</p><p>累計の内訳では、フィリピン企業の事業が182件で73%を占め、外国企業は69件だった。外国企業の製造業での認定は3件と少ない。それでも日系企業にとって、発電やデータ関連の設備を伴う大型の計画では、許認可の期間を縮める手段として検討に値するとみられる。今後は、認定された計画のうちどれだけが着工に進むかが注目される。</p>",
+  "dataFigure": "83%",
+  "dataLabel": "1〜11月の認定額に占める再エネの割合",
+  "dataSource": "フィリピン投資委員会（フィリピン・スター）、2026年12月25日",
+  "chart": {
+    "bars": [
+      {
+        "label": "再エネ",
+        "value": 4698.1,
+        "display": "4,698.1億"
+      },
+      {
+        "label": "デジタル",
+        "value": 784.3,
+        "display": "784.3億"
+      },
+      {
+        "label": "製造業",
+        "value": 182.9,
+        "display": "182.9億"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "name": "Philippine Daily Inquirer",
+      "title": "Renewables drive P568.17-B add to green lane intake",
+      "url": "https://business.inquirer.net/627861/renewables-drive-p568-17-b-add-to-green-lane-intake",
+      "date": "2026-12-25"
+    },
+    {
+      "name": "The Philippine Star",
+      "title": "BOI grants green lane status to P568 billion investments",
+      "url": "https://www.philstar.com/business/2026/12/25/2578946/boi-grants-green-lane-status-p568-billion-investments",
+      "date": "2026-12-25"
+    },
+    {
+      "name": "The Philippine Star",
+      "title": "P6.43 trillion green lane investments approved",
+      "url": "https://www.philstar.com/business/2026/10/11/2562284/p643-trillion-green-lane-investments-approved",
+      "date": "2026-10-11"
+    }
+  ],
+  "seoTitle": "比の投資優先審査、1〜11月に29件認定",
+  "seoDescription": "フィリピン投資委員会が1〜11月に29件、5,681.7億ペソをグリーンレーンに認定。審査日数、分野の偏り、日系企業の使い方を解説。",
+  "tags": [
+    "フィリピン",
+    "投資委員会",
+    "BOI",
+    "グリーンレーン",
+    "許認可",
+    "再生可能エネルギー"
+  ],
+  "publishAt": "2026-12-25T11:00:00+09:00",
+  "language": "ja",
+  "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/philippines-boi-green-lane-january-november-2026-p568-billion-29-projects.png"
+}

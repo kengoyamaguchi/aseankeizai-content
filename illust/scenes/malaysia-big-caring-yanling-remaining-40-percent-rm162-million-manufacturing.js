@@ -1,0 +1,3 @@
+module.exports = (L, a) => { const { C } = L;
+const pill = (x, y, c) => `<g transform="rotate(-25 ${x} ${y})"><rect x="${x - 42}" y="${y - 18}" width="84" height="36" rx="18" fill="${c}"/><path d="M${x} ${y - 18} h24 a18 18 0 0 1 0 36 h-24 Z" fill="#FFFFFF"/></g>`;
+return { sun: [900, 120, 46], body: L.hills(440, '#B9C6D3') + L.skyline('my', 960, 500, 0.8, '#CBD5E1') + L.ground(500) + L.factory(120, 545, 1.5) + L.route([[380, 440], [480, 380], [590, 440]], C.gold, true) + L.shop(610, 545, 1.7, C.teal) + pill(440, 320, C.red) + pill(540, 300, C.gold) + L.parcel(450, 560, 0.9, C.gold) + L.person(840, 555, 1, C.blue) + L.flag('my', 1085, 320, 0.9, 200) }; };

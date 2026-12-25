@@ -1,7 +1,502 @@
 {
-  "generatedAt": "2026-12-25T07:32:38+09:00",
+  "generatedAt": "2026-12-25T09:34:23+09:00",
   "site": "東南アジア経済新聞",
   "articles": [
+    {
+      "slug": "singapore-public-sector-emissions-3-6-million-tonnes-2025-peak-target-greengov",
+      "title": "シンガポール公共部門の排出量は360万トン 2025年ごろの頭打ち目標は達成困難に",
+      "country": "シンガポール",
+      "category": "エネルギー・環境",
+      "lead": "シンガポールのサステナビリティ・環境省は12月23日、公共部門の2025年度の温室効果ガス排出量が約360万トンで、前年度より0.6%減ったと年次報告で公表した。ただ公共サービスの拡大や低炭素電力の輸入の遅れから、2025年ごろに頭打ちにする目標の達成は難しいとした。民間の脱炭素の計画にも関わる。",
+      "summaryHtml": "<ul><li>報告「GreenGov.SG」の対象は2025年4月〜2026年3月である。</li><li>排出量は2020年度に比べると9.6%少ない。</li><li>電力の使用は前年度より1.7%、水の使用は0.7%増えた。</li><li>公共部門は2045年ごろ、国全体は2050年の実質ゼロを目指す。</li></ul>",
+      "bodyHtml": "<h3>焼却工場の閉鎖が減少の背景に</h3><p>公共部門の排出量は約360万トンで、2020年度より9.6%、前年度より0.6%少ない。ただし2020年度との差には、2022年2月のトゥアス焼却工場の閉鎖が大きく影響している。環境専門メディアのエコビジネスが政府の報告書から計算したところ、サステナビリティ・環境省と傘下機関を除く省庁とその傘下機関の排出量は、2020年度より約5.4%増えた。</p><p>同省は、公共サービスとインフラの拡大により、排出量は今後数年増え続けるとみる。省エネが進んでいないわけではない。床面積あたりの電力使用量の指標は、2018〜2020年度の基準値より5.4%改善した。使い方の効率は上がっても、施設やサービスの量の増加に追いついていない構図である。</p><h3>電力輸入と炭素貯留の遅れが響く</h3><p>もう一つの理由は、国外に頼る対策の遅れである。政府が12月21日に国連へ出した隔年透明性報告書によると、低炭素電力の輸入は2029年から段階的に始まる可能性があり、国境を越えて二酸化炭素を回収・貯留する事業（CCS）は2035年以降となる。2024年の報告では、どちらも2028〜2030年と見込んでいた。</p><p>影響は公共部門にとどまらない。同じ報告書で政府は、国全体の排出量を2028年に頭打ちにする従来の計画は達成できないとし、少なくとも2035年までは増えるとの見通しを示した。国全体の2024年の排出量は5,594万トンである。</p><h3>日系企業への影響と見通し</h3><p>ストレーツ・タイムズの取材に応じた米エンキAI（Enki AI）のエルハン・エレン（Erhan Eren）最高経営責任者は、公共部門の排出の64%が電力消費に由来し、輸入は天然ガスを大規模に置き換える主な手段だと指摘する。電力の輸入が遅れれば、現地に工場やデータセンターを持つ企業が、購入する電力の排出を減らす時期も後ろにずれる可能性がある。脱炭素の目標を国の電源の変化に頼っている企業は、前提を確かめておきたい。</p><p>炭素税は現在1トンあたり45Sドル（約5,580円）である。頭打ちの時期が遅れるなかで、費用の負担をどう設計するかは製造業の採算に響く。一方、省エネ設備や水処理、排出の管理に強みを持つ日系企業には、公共施設の改修などで需要が生まれる余地がある。同省が見直すとしている公共部門の排出の道筋が、いつどのような数字で示されるかが注目される。</p>",
+      "dataFigure": "360万トン",
+      "dataLabel": "公共部門の温室効果ガス排出量（2025年度、CO2換算）",
+      "dataSource": "サステナビリティ・環境省（ストレーツ・タイムズ）、2026年12月23日",
+      "sources": [
+        {
+          "name": "The Straits Times",
+          "title": "S'pore public sector unlikely to meet 2025 climate target due to growth in services, infrastructure",
+          "url": "https://www.straitstimes.com/singapore/environment/spore-public-sector-unlikely-to-meet-2025-climate-target-due-to-growth-in-services-infrastructure",
+          "date": "2026-12-23"
+        },
+        {
+          "name": "AsiaOne",
+          "title": "Singapore public sector cuts emissions by 9.6%, exceeds water-saving target",
+          "url": "https://www.asiaone.com/singapore/singapore-public-sector-emissions-water-sustainability",
+          "date": "2026-12-23"
+        },
+        {
+          "name": "Eco-Business",
+          "title": "Singapore's public sector emissions dip 9.6 per cent, but closed incinerator masks wider rise",
+          "url": "https://www.eco-business.com/news/singapores-public-sector-emissions-dip-96-per-cent-but-closed-incinerator-masks-wider-rise/",
+          "date": "2026-12-24"
+        }
+      ],
+      "seoTitle": "シンガポール公共部門、排出目標は達成困難",
+      "seoDescription": "シンガポール公共部門の排出量は約360万トン。2025年ごろの頭打ち目標が難しくなった理由と、電力輸入の遅れ、日系企業への影響を解説。",
+      "tags": [
+        "シンガポール",
+        "温室効果ガス",
+        "GreenGov.SG",
+        "サステナビリティ・環境省",
+        "低炭素電力",
+        "炭素税"
+      ],
+      "publishAt": "2026-12-25T11:30:00+09:00",
+      "language": "ja",
+      "articleType": "news",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/singapore-public-sector-emissions-3-6-million-tonnes-2025-peak-target-greengov.png"
+    },
+    {
+      "slug": "philippines-exports-2027-record-hope-dti-trade-fairs-30-january-october-84-7b",
+      "title": "フィリピン貿易産業相、2027年も輸出の記録更新に期待 展示会参加を30件に拡大",
+      "country": "フィリピン",
+      "category": "貿易・物流",
+      "articleType": "news",
+      "lead": "フィリピンのロケ貿易産業相は、2027年も物品輸出の好調が続くとの期待を示した。2026年1〜10月の輸出は847.1億ドル（約13.7兆円）で、すでに2025年通年を上回っている。政府は国際展示会への参加を20件から30件に増やし、農産加工品や中小企業の輸出も伸ばす考えだ。",
+      "summaryHtml": "<ul><li>1〜10月の物品輸出は前年同期の705.3億ドルから20.1%増えた。</li><li>貿易産業省は、2026年の年間輸出が1,000億ドル（約16.1兆円）に届くと自信を示す。</li><li>2027年の具体的な伸び率の目標は示していない。</li><li>展示会では特にチリ、カナダ、欧州連合（EU）に関心を寄せる。</li></ul>",
+      "bodyHtml": "<h3>10カ月で前年の通年を超える</h3><p>クリスティーナ・ロケ（Cristina Roque）貿易産業相は、計画どおりに進めれば2027年も記録を更新し、2028年まで高い水準を保てるとの見方を示した。一方で、2026年並みの伸び率を続けるのは難しいとも認めた。比べる前年の水準が高くなり、世界情勢の課題も残るためである。</p><p>フィリピン統計庁の速報値によると、2026年1〜10月の物品輸出は847.1億ドルで、2025年通年の844.8億ドルを10カ月で超えた。10月は単月で105.7億ドル（約1.71兆円）と、前年同月より41.8%多く、初めて100億ドルを上回った。1〜10月の前年同期は705.3億ドルだった。</p><h3>けん引役は電子製品、農産加工品に広げる</h3><p>好調を支えるのは電子製品である。10月は74.0億ドルで、輸出全体の70%を占めた。裏を返せば、半導体の需要が鈍れば輸出全体が揺らぎやすい。展示会を増やし、農産品や農産加工品に伸びしろを求めるのは、柱を増やす試みとみられる。</p><p>先例はある。11月に香港で開かれた美容関連の展示会では、フィリピンの代表団が農産品を原料とするパーソナルケア製品などで8.3億ペソ（約21億円）を売り上げた。前年は1.3億ペソ（約3.3億円）だった。ロケ氏は中小企業に対し、まず輸出企業に部材や製品を納める形で加わるよう促している。</p><h3>輸入も急増、日系企業への影響</h3><p>注意したいのは輸入の伸びである。10月の輸入は50.4%増の175.2億ドル（約2.83兆円）に膨らみ、貿易赤字は69.5億ドル（約1.12兆円）と過去最大になった。輸出の記録更新が、そのまま貿易収支の改善につながっているわけではない。</p><p>10月の輸出先で日本は米国、ベトナム、香港、中国に次ぐ5位で、6億2,893万ドル（約1,010億円）だった。電子部品や自動車部品を現地で作る日系企業にとって、輸出の促進策は追い風になりうる。フィリピンは2026年にアラブ首長国連邦（UAE）とチリとの自由貿易協定に署名しており、現地の工場から第三国へ出す際の選択肢も広がる可能性がある。2027年は、伸びが電子製品以外に広がるかが注目される。</p>",
+      "dataFigure": "847.1億ドル",
+      "dataLabel": "2026年1〜10月の物品輸出額",
+      "dataSource": "フィリピン統計庁の速報値（フィリピン国営通信）、2026年11月27日",
+      "chart": {
+        "bars": [
+          {
+            "label": "25年",
+            "value": 705.3,
+            "display": "705.3億"
+          },
+          {
+            "label": "26年",
+            "value": 847.1,
+            "display": "847.1億"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "name": "Philippine Daily Inquirer",
+          "title": "DTI bets on sustained export boom in 2027",
+          "url": "https://business.inquirer.net/627866/dti-bets-on-sustained-export-boom-in-2027",
+          "date": "2026-12-25"
+        },
+        {
+          "name": "The Manila Times",
+          "title": "Trade chief upbeat on exports prospects",
+          "url": "https://www.manilatimes.net/2026/12/25/business/top-business/trade-chief-upbeat-on-exports-prospects/2497251",
+          "date": "2026-12-25"
+        },
+        {
+          "name": "Philippine News Agency",
+          "title": "PH exports surpass $10-B mark in October",
+          "url": "https://www.pna.gov.ph/article/ph-exports-surpass-10-b-mark-in-october",
+          "date": "2026-11-27"
+        },
+        {
+          "name": "BusinessMirror",
+          "title": "50.4% import bill hike widens October trade gap",
+          "url": "https://businessmirror.com.ph/2026/11/28/50-4-import-bill-hike-widens-october-trade-gap/",
+          "date": "2026-11-28"
+        }
+      ],
+      "seoTitle": "フィリピン、2027年も輸出の記録更新に期待",
+      "seoDescription": "フィリピン貿易産業相が2027年も輸出の記録更新に期待。1〜10月は847.1億ドルで前年通年超え。展示会の拡大策と日系企業への影響を解説。",
+      "tags": [
+        "フィリピン",
+        "輸出",
+        "貿易産業省",
+        "クリスティーナ・ロケ",
+        "電子製品",
+        "自由貿易協定"
+      ],
+      "publishAt": "2026-12-25T11:20:00+09:00",
+      "language": "ja",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/philippines-exports-2027-record-hope-dti-trade-fairs-30-january-october-84-7b.png"
+    },
+    {
+      "slug": "malaysia-big-caring-yanling-remaining-40-percent-rm162-million-manufacturing",
+      "title": "マレーシア薬局最大手ビッグ・ケアリング、製造会社の残り40%を1.62億リンギで取得",
+      "country": "マレーシア",
+      "category": "消費・小売",
+      "articleType": "news",
+      "lead": "マレーシアの薬局最大手ビッグ・ケアリング・グループは12月23日、医薬品や栄養補助食品を作るヤンリンの残り40%を取得する契約を結んだ。金額は1億6,213万リンギ（約63億円）である。11月に上場したばかりの同社が、小売りに加えて製造への関与を強める。",
+      "summaryHtml": "<ul><li>買い手はビッグ・ケアリングの90%子会社で、取得後はヤンリンの全株を持つ。</li><li>ビッグ・ケアリングの実質的な持ち分は54%から90%に上がる。</li><li>少数株主2人が11月20日に株式を売る権利を使ったことを受けた取引である。</li><li>完了は契約から30日以内を見込む。</li></ul>",
+      "bodyHtml": "<h3>上場前に決めていた約束を実行</h3><p>取得するのはヤンリン・ホールディングス（Yanling Holdings）の残り40%で、現金1億6,213万リンギを支払う。傘下には医薬品や栄養補助食品の製造会社がある。売り手の少数株主2人は、あらかじめ定めた条件で株式を売る権利（プットオプション）を持っていた。上場前に結び、目論見書でも開示した契約上の義務のため、株主の承認は要らない。</p><p>ビッグ・ケアリング（Big Caring Group）は11月19日に上場し、その翌日に権利が行使された。会社が上場後に新しく打ち出した買収ではなく、決まっていた約束の履行という性格が強い。</p><h3>3年余りで評価額は大きく上昇</h3><p>今回の価格は、ヤンリン全体を4億532万リンギ（約157億円）と評価する。2026年6月期の調整後純利益2,702万リンギ（約10億円）の15倍にあたる。最初の60%は2023年8月に6,300万リンギ（約24億円）で買っており、全体に直すと1億500万リンギ（約41億円）の評価だった計算になる。</p><p>業績への影響は限られる。会社の試算では、2026年6月期を基準にした帰属純利益は1億9,163万リンギ（約74億円）から1億9,427万リンギ（約75億円）に増える。一方、負債の比率を示すギアリングは1.0倍から1.1倍に上がる。</p><h3>自社で作り、自社の店で売る</h3><p>同社の店舗は全国に668店あり、2025年の薬局小売りのシェアは24.2%だった。今後3〜5年は年40〜50店を出す計画である。店舗網が広がるほど、自社グループで作った商品を並べられる棚も増える。製造への持ち分を高めることで、その利益をより多く取り込める。</p><p>2026年7〜9月期の売上高は11.1億リンギ（約431億円）、既存店の売上高は8.3%増だった。マレーシアで健康食品や日用品を売る日系メーカーにとって、同社は有力な販路であると同時に、自社系列の商品を持つ競争相手にもなりうる。棚の割り当てや取引の条件がどう変わるかが注目される。</p>",
+      "dataFigure": "40%",
+      "dataLabel": "ビッグ・ケアリング側が取得するヤンリンの株式",
+      "dataSource": "ザ・エッジ・マレーシア、2026年12月23日",
+      "chart": {
+        "bars": [
+          {
+            "label": "取得前",
+            "value": 54,
+            "display": "54%"
+          },
+          {
+            "label": "取得後",
+            "value": 90,
+            "display": "90%"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "name": "The Edge Malaysia",
+          "title": "Big Caring unit to buy remaining 40% stake in manufacturing arm for RM162 mil",
+          "url": "https://theedgemalaysia.com/node/830882",
+          "date": "2026-12-23"
+        },
+        {
+          "name": "DagangNews（Newswav）",
+          "title": "Big Caring ambil alih baki 40% pegangan dalam Yanling Holdings pada harga RM162.13 juta",
+          "url": "https://newswav.com/article/big-caring-ambil-alih-baki-40-pegangan-dalam-yanling-holdings-pada-harga-rm-A2612_fw2c7O",
+          "date": "2026-12-24"
+        },
+        {
+          "name": "The Star",
+          "title": "Big Caring's Yanling deal to lift earnings",
+          "url": "https://www.thestar.com.my/business/business-news/2026/12/25/big-carings-yanling-deal-to-lift-earnings",
+          "date": "2026-12-25"
+        },
+        {
+          "name": "The Star",
+          "title": "Big Caring thinks big",
+          "url": "https://www.thestar.com.my/business/business-news/2026/11/20/big-caring-thinks-big",
+          "date": "2026-11-20"
+        },
+        {
+          "name": "The Edge Malaysia",
+          "title": "MBSB Research values Big Caring at 11% premium to IPO price, citing faster growth than retail peers",
+          "url": "https://theedgemalaysia.com/node/824647",
+          "date": "2026-11-05"
+        }
+      ],
+      "seoTitle": "ビッグ・ケアリング、製造会社の40%取得",
+      "seoDescription": "マレーシア薬局最大手ビッグ・ケアリングが製造会社ヤンリンの残り40%を1.62億リンギで取得。評価額の変化と日系メーカーへの影響を解説。",
+      "tags": [
+        "マレーシア",
+        "ビッグ・ケアリング",
+        "ヤンリン",
+        "薬局",
+        "栄養補助食品",
+        "M&A"
+      ],
+      "publishAt": "2026-12-25T11:10:00+09:00",
+      "language": "ja",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/malaysia-big-caring-yanling-remaining-40-percent-rm162-million-manufacturing.png"
+    },
+    {
+      "slug": "philippines-boi-green-lane-january-november-2026-p568-billion-29-projects",
+      "title": "フィリピンの投資優先審査、1〜11月に29件5,681.7億ペソを認定 再エネが83%",
+      "country": "フィリピン",
+      "category": "政治・政策",
+      "articleType": "news",
+      "lead": "フィリピン投資委員会（BOI）は、許認可を優先して処理する「グリーンレーン」に、2026年1〜11月で29件、計5,681.7億ペソ（約1.44兆円）の事業を認定した。金額の83%を再生可能エネルギーが占める。許可の審査は平均13.73日で、行政の標準より短い。",
+      "summaryHtml": "<ul><li>再生可能エネルギーは22件で4,698.1億ペソ（約1.19兆円）だった。</li><li>デジタル基盤は2件で784.3億ペソ（約1,980億円）、製造業は2件で182.9億ペソ（約463億円）である。</li><li>29件が生む雇用は5万2,613人と見込まれる。</li><li>2023年の制度開始からの累計は251件、6兆5,400億ペソ（約16.5兆円）に達した。</li></ul>",
+      "bodyHtml": "<h3>審査は標準の半分以下の日数</h3><p>グリーンレーンは、2023年の大統領令18号に基づき、国が戦略的とみなす投資の許認可を優先して進める制度である。認定を受けた事業の許可146件を処理するのにかかった日数は、平均13.73日だった。行政サービスの基準で定める30.9日より55.56%短い。</p><p>フィリピンでは事業を始めるまでに多くの官庁や自治体の許可が要る。日数が読みやすくなることは、工期や資金の計画を立てるうえで金額の優遇とは別の利点になる。</p><h3>2カ月で3件、約1,126億ペソを上積み</h3><p>1〜11月の認定は5,681.7億ペソで、再エネが金額の83%を占めた。9月末の時点では、2026年の認定は26件、4,556.1億ペソ（約1.15兆円）だった。その後の2カ月で3件、約1,126億ペソ（約2,850億円）が加わった計算になる。件数は少ないが、1件あたりの規模が大きい。</p><p>偏りも目立つ。再エネを除くと7件しかなく、製造業は2件にとどまる。食料安全保障は2件で9.8億ペソ（約25億円）、官民連携（PPP）・インフラ・水の分野は1件で6.7億ペソ（約17億円）と、金額は小さい。</p><h3>認定額と実際の投資は別、日系企業の使い方</h3><p>読み方には注意が要る。認定額は計画の金額であり、投じられた資金ではない。累計251件のうち、投資促進機関に登録を済ませたのは135件、3兆5,200億ペソ（約8.9兆円）である。残る116件、3兆200億ペソ（約7.6兆円）は、引き合いや登録を検討している段階にある。</p><p>累計の内訳では、フィリピン企業の事業が182件で73%を占め、外国企業は69件だった。外国企業の製造業での認定は3件と少ない。それでも日系企業にとって、発電やデータ関連の設備を伴う大型の計画では、許認可の期間を縮める手段として検討に値するとみられる。今後は、認定された計画のうちどれだけが着工に進むかが注目される。</p>",
+      "dataFigure": "83%",
+      "dataLabel": "1〜11月の認定額に占める再エネの割合",
+      "dataSource": "フィリピン投資委員会（フィリピン・スター）、2026年12月25日",
+      "chart": {
+        "bars": [
+          {
+            "label": "再エネ",
+            "value": 4698.1,
+            "display": "4,698.1億"
+          },
+          {
+            "label": "デジタル",
+            "value": 784.3,
+            "display": "784.3億"
+          },
+          {
+            "label": "製造業",
+            "value": 182.9,
+            "display": "182.9億"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "name": "Philippine Daily Inquirer",
+          "title": "Renewables drive P568.17-B add to green lane intake",
+          "url": "https://business.inquirer.net/627861/renewables-drive-p568-17-b-add-to-green-lane-intake",
+          "date": "2026-12-25"
+        },
+        {
+          "name": "The Philippine Star",
+          "title": "BOI grants green lane status to P568 billion investments",
+          "url": "https://www.philstar.com/business/2026/12/25/2578946/boi-grants-green-lane-status-p568-billion-investments",
+          "date": "2026-12-25"
+        },
+        {
+          "name": "The Philippine Star",
+          "title": "P6.43 trillion green lane investments approved",
+          "url": "https://www.philstar.com/business/2026/10/11/2562284/p643-trillion-green-lane-investments-approved",
+          "date": "2026-10-11"
+        }
+      ],
+      "seoTitle": "比の投資優先審査、1〜11月に29件認定",
+      "seoDescription": "フィリピン投資委員会が1〜11月に29件、5,681.7億ペソをグリーンレーンに認定。審査日数、分野の偏り、日系企業の使い方を解説。",
+      "tags": [
+        "フィリピン",
+        "投資委員会",
+        "BOI",
+        "グリーンレーン",
+        "許認可",
+        "再生可能エネルギー"
+      ],
+      "publishAt": "2026-12-25T11:00:00+09:00",
+      "language": "ja",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/philippines-boi-green-lane-january-november-2026-p568-billion-29-projects.png"
+    },
+    {
+      "slug": "thailand-bangkok-18-new-rail-routes-265-km-land-traffic-committee-december-2026",
+      "title": "タイ、バンコク圏の鉄道新計画18路線を了承 約265kmを3段階、2路線を先行",
+      "country": "タイ",
+      "category": "不動産・インフラ",
+      "lead": "タイの陸上交通管理委員会は12月23日、バンコク首都圏の鉄道開発計画18路線を了承した。延長は約265kmで、必要性と準備の度合いにより3つの群に分ける。先行する2路線はいずれも都市鉄道レッドラインの延伸である。沿線の開発や通勤に影響するが、個別路線の予算や開業年は示されていない。",
+      "summaryHtml": "<ul><li>先行するA1群は2路線、29.34kmである。</li><li>A2群は7路線、103.45kmで、2029年までの実施を目指す。</li><li>B群は9路線、132.35kmで、2029年に実現の可能性を検討する。</li><li>会合の結果はピパット副首相兼運輸相が公表した。</li></ul>",
+      "bodyHtml": "<h3>先行はレッドラインの延伸</h3><p>18路線の計画は鉄道政策委員会がすでに承認しており、今回は陸上交通管理委員会が異議なしとした。会合の結果は、ピパット・ラチャキットプラカーン（Phiphat Ratchakitprakarn）副首相兼運輸相が明らかにした。</p><p>最も優先度が高いA1群の2路線は、北郊のランシットとタマサート大学ランシット校を結ぶ区間と、西部のタリンチャンから郊外のサラヤと、都心側のシリラートへそれぞれ延びる区間である。</p><p>A2群には、ケーラーイとラムサリを結ぶブラウンライン、ワチャラポンとトンローを結ぶグレーライン、バンナーとスワンナプーム空港を結ぶシルバーラインなどが入った。B群には、ディンデーンとサトーンを結ぶ路線などが並ぶ。</p><h3>19路線案からの組み替えと、延長の発表値の差</h3><p>2025年7月に鉄道輸送局が示した案は19路線、事業費5,800億バーツ（約2.8兆円）で、最優先の群には4路線（約51.4km）が入っていた。このうちブラウンライン（22.10km）は、今回A2群に移った。タリンチャンからサラヤとシリラートへの2区間は、今回は1路線として数えられている。このため、A1群が2路線・29.34kmになっても、レッドラインの延伸の区間は当時の案と変わらない。</p><p>18路線の延長は約265kmだが、細かい数字は報道によって異なる。マティチョン紙は264.34km、MGRオンラインとインフォクエストは265.14kmと伝えた。3つの群を足すと265.14kmになる。</p><h3>日系企業への影響と見通し</h3><p>委員会の了承は、着工や閣議の決定を意味しない。計画の時期がそのまま開業の時期になるとは限らない点に注意が要る。</p><p>それでも、路線の優先順位が示された意味は小さくない。A2群のグレーラインが達するトンローは日本人が多く住む地区で、シルバーラインは実現すれば空港への新しい経路になる。不動産や小売の企業には、出店や用地を考える際の材料になる。車両、信号、建設に関わる日系企業にとっては、A1群の2路線で事業の方式と入札の時期がいつ示されるかが、当面の注目点となる。</p>",
+      "dataFigure": "18路線",
+      "dataLabel": "了承されたバンコク首都圏の鉄道計画",
+      "dataSource": "タイ陸上交通管理委員会（マティチョン）、2026年12月23日",
+      "chart": {
+        "bars": [
+          {
+            "label": "A1群",
+            "value": 29.34,
+            "display": "29.34km"
+          },
+          {
+            "label": "A2群",
+            "value": 103.45,
+            "display": "103.45km"
+          },
+          {
+            "label": "B群",
+            "value": 132.35,
+            "display": "132.35km"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "name": "Matichon",
+          "title": "คจร. เคาะขยายรถไฟฟ้าสายใหม่ 18 เส้นทาง เชื่อมกทม.-ปริมณฑล",
+          "url": "https://www.matichon.co.th/economy/news_6025082",
+          "date": "2026-12-24"
+        },
+        {
+          "name": "InfoQuest",
+          "title": "คจร.เคาะแผนโครงข่ายรถไฟฟ้า กทม.-ปริมณฑล 18 เส้นทาง เร่งสปีดขยายสายสีแดงพร้อมเดินหน้าสายสีทอง คลองสาน-ประชาธิปก",
+          "url": "https://www.infoquest.co.th/2026/698068",
+          "date": "2026-12-24"
+        },
+        {
+          "name": "Thansettakij",
+          "title": "มติคจร. เคาะแผนเพิ่มโครงข่ายรถไฟฟ้า กทม.-ปริมณฑล 18 เส้นทาง",
+          "url": "https://www.thansettakij.com/economy/megaproject/676498",
+          "date": "2026-12-23"
+        },
+        {
+          "name": "MGR Online",
+          "title": "คจร.เคาะพัฒนารถไฟฟ้า18 เส้นทาง 265 กม. ลุยขยายครอบคลุม กทม.-ปริมณฑล",
+          "url": "https://mgronline.com/business/detail/9690000120771",
+          "date": "2026-12-24"
+        },
+        {
+          "name": "Thansettakij",
+          "title": "กรมรางลุย 19 รถไฟฟ้าสายใหม่ กทม.-ปริมณฑล 245 กม. 5.8 แสนล้าน",
+          "url": "https://www.thansettakij.com/economy/megaproject/633510",
+          "date": "2025-07-21"
+        }
+      ],
+      "seoTitle": "バンコク圏の鉄道新計画18路線を了承",
+      "seoDescription": "タイの陸上交通管理委員会がバンコク首都圏の鉄道18路線、約265kmの計画を了承。3つの群の中身、過去の案との違い、日系企業への影響を解説。",
+      "tags": [
+        "タイ",
+        "バンコク",
+        "都市鉄道",
+        "レッドライン",
+        "陸上交通管理委員会",
+        "ピパット運輸相"
+      ],
+      "publishAt": "2026-12-25T10:50:00+09:00",
+      "language": "ja",
+      "articleType": "news",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/thailand-bangkok-18-new-rail-routes-265-km-land-traffic-committee-december-2026.png"
+    },
+    {
+      "slug": "thailand-toyota-tsusho-lizhong-recycled-aluminium-alloy-joint-venture-rayong",
+      "title": "豊田通商、タイで再生アルミ合金に参入 中国・立中集団の合弁に1.8億バーツ出資",
+      "country": "タイ",
+      "category": "企業・産業",
+      "lead": "豊田通商は、中国アルミ大手の立中集団とタイで再生アルミ合金の事業を始める。1億8,000万バーツ（約8.6億円）を出し、合弁会社の30%を取得する。発表は12月21日で、工場は2027年10月に動き出す予定である。タイの自動車部品メーカーにとって、再生材の新しい調達先になりうる。",
+      "summaryHtml": "<ul><li>合弁会社は中通アルミで、立中集団側が70%を持つ。</li><li>工場はラヨーン県のアマタの工業団地に置き、敷地は9万4,000平方メートルである。</li><li>生産能力は段階的に引き上げ、合計で約10万トン超を目指す。</li><li>製品は再生アルミ合金のインゴットと、鍛造ホイール用のビレットである。</li></ul>",
+      "bodyHtml": "<h3>中国大手の会社に30%を出資</h3><p>合弁会社の中通アルミ（Zhongtong Aluminum Alloy (Thailand) Co., Ltd.）は、立中集団の傘下にある河北新立中有色金属集団が2026年3月に設立した。豊田通商は1億8,000万バーツを投じて30%を握り、残る70%は立中側が持つ。出資比率からみて、豊田通商は少数株主として加わる形である。</p><p>工場は2027年10月の操業開始を予定する。鍛造ホイールの材料になるアルミビレットの製造事業への参入は、豊田通商にとって初めてとなる。</p><h3>原料はまずタイと周辺国のスクラップ</h3><p>主な原料にはタイと周辺国で回収するアルミのスクラップを使う。将来は北米をはじめ世界各国で回収したスクラップの活用も進める。両社は中国とメキシコを起点に、ほかの地域への展開も検討する。</p><p>原料の確保では、タイの政策も関わる。タイの閣議は、鉄、銅、アルミのスクラップの輸出に50%の関税を1年間かける案を承認した。国内の再生原料の不足を和らげることが目的の一つで、国内で溶かして製品にする工場には、原料を集めやすくなる方向に働くとみられる。ただし措置は官報掲載の翌日から1年の時限で、工場の操業開始後も続くかは示されていない。</p><h3>日系の部品メーカーへの影響</h3><p>再生アルミは一般に、鉱石から作る新しい地金に比べて製造時の二酸化炭素の排出が少ない。部品の調達でも排出の削減が問われるなか、現地で再生材を買えることは日系の部品メーカーにとって利点になりうる。</p><p>日系の商社が中国の大手と組めば、日系と中国系の双方に販路を広げやすいとみられる。一方、アルミ合金をすでに供給している企業にとっては、合計約10万トン超という規模は競争の激化につながる可能性がある。操業の時期と、能力をどの速さで引き上げるかが注目される。</p>",
+      "dataFigure": "30%",
+      "dataLabel": "豊田通商が取得する合弁会社の持ち分",
+      "dataSource": "豊田通商、2026年12月21日",
+      "sources": [
+        {
+          "name": "豊田通商",
+          "title": "豊田通商、中国アルミ大手・立中集団とタイで再生アルミ合金事業に参入",
+          "url": "https://www.toyota-tsusho.com/press/detail/261221_006991.html",
+          "date": "2026-12-21"
+        },
+        {
+          "name": "IBTimes Japan",
+          "title": "Toyota Tsusho signs recycled aluminum joint venture deal in Thailand",
+          "url": "https://jp.ibtimes.com/toyota-tsusho-signs-recycled-aluminum-joint-venture-deal-thailand-105596",
+          "date": "2026-12-23"
+        },
+        {
+          "name": "財経新聞",
+          "title": "豊田通商、立中集団傘下と合弁でタイの再生アルミ合金事業に参入",
+          "url": "https://www.zaikei.co.jp/article/20261222/883697.html",
+          "date": "2026-12-22"
+        },
+        {
+          "name": "LOGI-TODAY",
+          "title": "豊田通商、タイで再生アルミ合金の合弁事業に参入",
+          "url": "https://www.logi-today.com/1034869",
+          "date": "2026-12-22"
+        },
+        {
+          "name": "The Nation",
+          "title": "Thailand to tax scrap metal exports at 50% to curb toxic waste",
+          "url": "https://www.nationthailand.com/business/economy/40074696",
+          "date": "2026-12-16"
+        }
+      ],
+      "seoTitle": "豊田通商、タイで再生アルミ合金に参入",
+      "seoDescription": "豊田通商が中国・立中集団のタイ合弁に30%出資し、再生アルミ合金に参入。2027年10月操業予定。原料の事情と日系部品メーカーへの影響を解説。",
+      "tags": [
+        "タイ",
+        "豊田通商",
+        "立中集団",
+        "再生アルミ",
+        "ラヨーン県",
+        "自動車部品"
+      ],
+      "publishAt": "2026-12-25T10:40:00+09:00",
+      "language": "ja",
+      "articleType": "news",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/thailand-toyota-tsusho-lizhong-recycled-aluminium-alloy-joint-venture-rayong.png"
+    },
+    {
+      "slug": "indonesia-galang-batang-special-economic-zone-expansion-rp166-93-trillion-bintan",
+      "title": "インドネシア、ビンタン島の経済特区拡張を承認 8年で166.9兆ルピアの投資計画",
+      "country": "インドネシア",
+      "category": "不動産・インフラ",
+      "lead": "インドネシアの国家経済特区（KEK）評議会は12月23日、ビンタン島のガランバタン経済特区を広げる案を承認した。拡張に伴う投資計画は8年間で166兆9,300億ルピア（約1.47兆円）にのぼる。リアウ諸島州ビンタンのアルミ産業の拠点が大きくなるが、確定には大統領の政令が要る。",
+      "summaryHtml": "<ul><li>追加の面積は2,741.4ヘクタールで、拡張後は合計4,991.83ヘクタールになる。</li><li>雇用は10年で13万7,922人を見込み、うち直接の雇用は3万9,406人である。</li><li>アルミの生産は2027年に25万トン、2028年に50万トンを目標に置く。</li><li>開発と管理はGBKEKインダストリ・パーク社が担う。</li></ul>",
+      "bodyHtml": "<h3>アルミナからアルミへ、加工を深める</h3><p>評議会の議長を務めるアイルランガ・ハルタルト（Airlangga Hartarto）経済担当調整相のもとで、拡張案が承認された。ガランバタン（Galang Batang）は、アルミの原料になるアルミナを年約200万トン生産する能力を持つ。今後はアルミそのものの生産も目標に掲げ、国内で加工を深める。</p><p>デジタル経済や研究、技術開発も投資分野に挙がり、データセンターも候補の一つである。政府は、その運営には通信網の整備が欠かせないと強調している。</p><h3>これまでの実績と計画の差</h3><p>2026年7〜9月期までの累計の投資実績は45兆6,300億ルピア（約4,020億円）で、1万6,873人が働く。特区は2017年に指定され、2018年12月に開所した。当時の投資の見込みは36兆2,500億ルピア（約3,190億円）だったため、実績はすでに当初の見込みを上回っている。</p><p>一方、今回の計画は8年で166兆9,300億ルピアと、過去の実績よりはるかに大きい。評議会は、GBKEKインダストリ・パーク（PT GBKEK Industri Park）に投資の約束を果たすよう求めている。数字は計画の段階であり、実行の速さを見極める必要がある。</p><h3>次は大統領の政令、日系企業への影響</h3><p>評議会は拡張をプラボウォ大統領に勧告し、政令で確定する。クンダル、グレシック、バンテン州の教育・技術・国際保健の特区を広げる案は検証中で、次回以降の会合で扱う。特区の拡張はガランバタンだけの話ではなく、各地で続く可能性がある。</p><p>日系企業にとっては、二つの見方ができる。アルミを使う自動車部品や建材のメーカーには、現地での調達先が増える可能性がある。工場の用地を探す企業にとっては、ビンタンの特区が選択肢の一つになりうる。ただし評議会は開発会社に対し、基盤の整備や労働力の確保への対応も求めている。政令がいつ出るか、どの区画から開発が始まるかが注目される。</p>",
+      "dataFigure": "166.9兆ルピア",
+      "dataLabel": "ガランバタン経済特区の拡張に伴う8年間の投資計画",
+      "dataSource": "国家KEK評議会（コンタン）、2026年12月23日",
+      "sources": [
+        {
+          "name": "Kontan",
+          "title": "Pemerintah Perluas KEK Galang Batang, Investasi Rp 166,93 Triliun Disiapkan",
+          "url": "https://nasional.kontan.co.id/news/pemerintah-perluas-kek-galang-batang-investasi-rp-16693-triliun-disiapkan",
+          "date": "2026-12-24"
+        },
+        {
+          "name": "IDN Times",
+          "title": "Perluasan KEK Galang Batang Disetujui, Bidik Investasi Rp166,93 Triliun",
+          "url": "https://www.idntimes.com/business/economy/perluasan-kek-galang-batang-disetujui-bidik-investasi-rp166-93-t-00-bvq5c-c8z11l",
+          "date": "2026-12-24"
+        },
+        {
+          "name": "IDX Channel",
+          "title": "KEK Galang Batang Dibidik Investasi Rp166,93 Triliun, Serap 137 Ribu Pekerja",
+          "url": "https://www.idxchannel.com/economics/kek-galang-batang-dibidik-investasi-rp16693-triliun-serap-137-ribu-pekerja",
+          "date": "2026-12-24"
+        },
+        {
+          "name": "Sekretariat Kabinet",
+          "title": "Sudah Telan Investasi Rp5,6 Triliun, Menko Perekonomian Resmikan KEK Galang",
+          "url": "https://setkab.go.id/sudah-telan-investasi-rp56-triliun-menko-perekonomian-resmikan-kek-galang/",
+          "date": "2018-12-10"
+        }
+      ],
+      "seoTitle": "ビンタン島の経済特区、拡張を承認",
+      "seoDescription": "インドネシアがビンタン島ガランバタン経済特区の拡張を承認。8年で約1.47兆円の投資計画の中身、過去の実績、日系企業への影響を解説。",
+      "tags": [
+        "インドネシア",
+        "経済特区",
+        "KEK",
+        "ガランバタン",
+        "ビンタン島",
+        "アルミニウム",
+        "アイルランガ・ハルタルト"
+      ],
+      "publishAt": "2026-12-25T10:30:00+09:00",
+      "language": "ja",
+      "articleType": "news",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/indonesia-galang-batang-special-economic-zone-expansion-rp166-93-trillion-bintan.png"
+    },
+    {
+      "slug": "vietnam-kddi-vnpt-dayup-digital-mobile-brand-povo-model-launch",
+      "title": "KDDI、ベトナムで携帯ブランド「dayup」開始 VNPTと組みpovoの仕組みを展開",
+      "country": "ベトナム",
+      "category": "IT・スタートアップ",
+      "articleType": "news",
+      "lead": "KDDIは12月24日、ベトナム国営通信大手VNPTと共同で、デジタル携帯ブランド「dayup（デイアップ）」の提供を始めたと発表した。サービスは12月12日に始まっている。日本のオンライン専用ブランド「povo」の運営ノウハウを使い、通信網と販売網はVNPTが受け持つ。",
+      "summaryHtml": "<ul><li>料金は日・週・月に加え、6日間、16日間、26日間の周期からも選べる。</li><li>使い残したデータを繰り越す機能や、家族とデータを分け合う機能を備える。</li><li>本人確認はオンラインで済み、eSIMなら最短で即日開通する。</li><li>小売店のバックホアサイン（Bách hóa XANH）の全国約5,000店でも申し込める。</li></ul>",
+      "bodyHtml": "<h3>設備を持たずに運営の知見で参入</h3><p>dayupは、KDDIとKDDI Digital Life、ベトナム郵政通信グループ（VNPT）の3社による事業である。日本側はpovoで培った運営の方法、技術、サービスの設計を出し、VNPTは全国の通信インフラと販売網を出す。カフェエフ（CafeF）によると、VNPTの既存の4G・5G網を使い、新しい網は作らない。</p><p>通信の設備に大きな資金を投じず、サービスの作り方を持ち込む形の海外展開といえる。KDDIとVNPTは2025年1月に協議を始め、2026年3月に事業協力の契約を結んだ。協議の開始から提供まで2年弱かかった計算になる。</p><h3>普及率135%の市場で使い方に合わせる</h3><p>ケータイWatchによると、ベトナムの携帯回線の普及率は人口比で135%に達し、5Gの人口カバー率は93.4%である。主流は料金を先に払うプリペイド型だ。回線が行き渡った市場では、新規の契約よりも他社からの乗り換えや2回線目の需要が中心になるとみられる。</p><p>そこでdayupは、料金の周期を細かく分け、時間単位でデータを買い足せるようにした。KDDIは、多様な料金プランやデータの繰り越し機能の提供はベトナムの通信サービスで初めてだとしている（提供開始時点、同社調べ）。対象の場所で手続きをするとポイントがもらえる位置情報サービスも用意した。</p><h3>駐在員と日系企業への影響</h3><p>外国人もパスポートで契約できる。ただし契約手続きはベトナム国内の回線からに限られ、アプリの入手にはアップルやグーグルのアカウントの居住地をベトナムに設定する必要がある。物理的なSIMも手数料を払えば選べる。</p><p>12月24日にハノイで開いた発表式には、ホー・クオック・ズン（Hồ Quốc Dũng）副首相も出席した。VNPTの2026年の連結総収入は67兆5,420億ドン（約4,120億円）の見込みで、2027年は73兆4,000億ドン（約4,480億円）を目標に置く。新ブランドがどこまで寄与するかは示されていない。日本で作ったサービスの運営方法が、現地の国営企業との協業で通用するかを見る事例として、加入者数の公表が注目される。</p>",
+      "dataFigure": "135%",
+      "dataLabel": "ベトナムの携帯回線の普及率（人口比）",
+      "dataSource": "ケータイWatch、2026年12月24日",
+      "sources": [
+        {
+          "name": "KDDI Digital Life",
+          "title": "povoモデルを活用したデジタルモバイルブランド「dayup」をベトナムで提供開始",
+          "url": "https://k-dl.co/povo%e3%83%a2%e3%83%87%e3%83%ab%e3%82%92%e6%b4%bb%e7%94%a8%e3%81%97%e3%81%9f%e3%83%87%e3%82%b8%e3%82%bf%e3%83%ab%e3%83%a2%e3%83%90%e3%82%a4%e3%83%ab%e3%83%96%e3%83%a9%e3%83%b3%e3%83%89%e3%80%8cdayup/",
+          "date": "2026-12-24"
+        },
+        {
+          "name": "ケータイ Watch",
+          "title": "KDDIがベトナムでオンライン専用プラン「dayup」を提供開始、日本人も使える“ベトナム版povo”",
+          "url": "https://k-tai.watch.impress.co.jp/docs/news/2167356.html",
+          "date": "2026-12-24"
+        },
+        {
+          "name": "Nhân Dân",
+          "title": "VNPT và KDDI chính thức ra mắt thương hiệu di động số dayup",
+          "url": "https://nhandan.vn/vnpt-va-kddi-chinh-thuc-ra-mat-thuong-hieu-di-dong-so-dayup-post1012979.html",
+          "date": "2026-12-24"
+        },
+        {
+          "name": "CafeF",
+          "title": "VNPT bắt tay ‘ông lớn’ viễn thông Nhật Bản có 74 triệu thuê bao, ra mắt mạng di động số dayup",
+          "url": "https://cafef.vn/vnpt-bat-tay-ong-lon-vien-thong-nhat-ban-co-74-trieu-thue-bao-ra-mat-mang-di-dong-so-dayup-188261224211051388.chn",
+          "date": "2026-12-24"
+        },
+        {
+          "name": "Báo Tin tức",
+          "title": "VNPT phải làm chủ công nghệ lõi, giải quyết bài toán lớn của đất nước",
+          "url": "https://baotintuc.vn/vnpt-phai-lam-chu-cong-nghe-loi-giai-quyet-bai-toan-lon-cua-dat-nuoc-post1413790.html",
+          "date": "2026-12-24"
+        }
+      ],
+      "seoTitle": "KDDI、ベトナムで携帯「dayup」開始",
+      "seoDescription": "KDDIがVNPTと組み、ベトナムで携帯ブランド「dayup」を開始。povoの仕組みを使った料金の特徴、市場の背景、駐在員の使い方を解説。",
+      "tags": [
+        "ベトナム",
+        "KDDI",
+        "VNPT",
+        "dayup",
+        "povo",
+        "eSIM"
+      ],
+      "publishAt": "2026-12-25T10:20:00+09:00",
+      "language": "ja",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/vietnam-kddi-vnpt-dayup-digital-mobile-brand-povo-model-launch.png"
+    },
     {
       "slug": "malaysia-ekve-expressway-section-2-opens-ampang-ukay-perdana-39km-complete",
       "title": "マレーシアの東クランバレー高速道路、全長39kmが開通 第2区間は1月23日まで無料",

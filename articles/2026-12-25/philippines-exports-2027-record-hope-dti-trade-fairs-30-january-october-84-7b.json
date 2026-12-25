@@ -1,0 +1,66 @@
+{
+  "slug": "philippines-exports-2027-record-hope-dti-trade-fairs-30-january-october-84-7b",
+  "title": "フィリピン貿易産業相、2027年も輸出の記録更新に期待 展示会参加を30件に拡大",
+  "country": "フィリピン",
+  "category": "貿易・物流",
+  "articleType": "news",
+  "lead": "フィリピンのロケ貿易産業相は、2027年も物品輸出の好調が続くとの期待を示した。2026年1〜10月の輸出は847.1億ドル（約13.7兆円）で、すでに2025年通年を上回っている。政府は国際展示会への参加を20件から30件に増やし、農産加工品や中小企業の輸出も伸ばす考えだ。",
+  "summaryHtml": "<ul><li>1〜10月の物品輸出は前年同期の705.3億ドルから20.1%増えた。</li><li>貿易産業省は、2026年の年間輸出が1,000億ドル（約16.1兆円）に届くと自信を示す。</li><li>2027年の具体的な伸び率の目標は示していない。</li><li>展示会では特にチリ、カナダ、欧州連合（EU）に関心を寄せる。</li></ul>",
+  "bodyHtml": "<h3>10カ月で前年の通年を超える</h3><p>クリスティーナ・ロケ（Cristina Roque）貿易産業相は、計画どおりに進めれば2027年も記録を更新し、2028年まで高い水準を保てるとの見方を示した。一方で、2026年並みの伸び率を続けるのは難しいとも認めた。比べる前年の水準が高くなり、世界情勢の課題も残るためである。</p><p>フィリピン統計庁の速報値によると、2026年1〜10月の物品輸出は847.1億ドルで、2025年通年の844.8億ドルを10カ月で超えた。10月は単月で105.7億ドル（約1.71兆円）と、前年同月より41.8%多く、初めて100億ドルを上回った。1〜10月の前年同期は705.3億ドルだった。</p><h3>けん引役は電子製品、農産加工品に広げる</h3><p>好調を支えるのは電子製品である。10月は74.0億ドルで、輸出全体の70%を占めた。裏を返せば、半導体の需要が鈍れば輸出全体が揺らぎやすい。展示会を増やし、農産品や農産加工品に伸びしろを求めるのは、柱を増やす試みとみられる。</p><p>先例はある。11月に香港で開かれた美容関連の展示会では、フィリピンの代表団が農産品を原料とするパーソナルケア製品などで8.3億ペソ（約21億円）を売り上げた。前年は1.3億ペソ（約3.3億円）だった。ロケ氏は中小企業に対し、まず輸出企業に部材や製品を納める形で加わるよう促している。</p><h3>輸入も急増、日系企業への影響</h3><p>注意したいのは輸入の伸びである。10月の輸入は50.4%増の175.2億ドル（約2.83兆円）に膨らみ、貿易赤字は69.5億ドル（約1.12兆円）と過去最大になった。輸出の記録更新が、そのまま貿易収支の改善につながっているわけではない。</p><p>10月の輸出先で日本は米国、ベトナム、香港、中国に次ぐ5位で、6億2,893万ドル（約1,010億円）だった。電子部品や自動車部品を現地で作る日系企業にとって、輸出の促進策は追い風になりうる。フィリピンは2026年にアラブ首長国連邦（UAE）とチリとの自由貿易協定に署名しており、現地の工場から第三国へ出す際の選択肢も広がる可能性がある。2027年は、伸びが電子製品以外に広がるかが注目される。</p>",
+  "dataFigure": "847.1億ドル",
+  "dataLabel": "2026年1〜10月の物品輸出額",
+  "dataSource": "フィリピン統計庁の速報値（フィリピン国営通信）、2026年11月27日",
+  "chart": {
+    "bars": [
+      {
+        "label": "25年",
+        "value": 705.3,
+        "display": "705.3億"
+      },
+      {
+        "label": "26年",
+        "value": 847.1,
+        "display": "847.1億"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "name": "Philippine Daily Inquirer",
+      "title": "DTI bets on sustained export boom in 2027",
+      "url": "https://business.inquirer.net/627866/dti-bets-on-sustained-export-boom-in-2027",
+      "date": "2026-12-25"
+    },
+    {
+      "name": "The Manila Times",
+      "title": "Trade chief upbeat on exports prospects",
+      "url": "https://www.manilatimes.net/2026/12/25/business/top-business/trade-chief-upbeat-on-exports-prospects/2497251",
+      "date": "2026-12-25"
+    },
+    {
+      "name": "Philippine News Agency",
+      "title": "PH exports surpass $10-B mark in October",
+      "url": "https://www.pna.gov.ph/article/ph-exports-surpass-10-b-mark-in-october",
+      "date": "2026-11-27"
+    },
+    {
+      "name": "BusinessMirror",
+      "title": "50.4% import bill hike widens October trade gap",
+      "url": "https://businessmirror.com.ph/2026/11/28/50-4-import-bill-hike-widens-october-trade-gap/",
+      "date": "2026-11-28"
+    }
+  ],
+  "seoTitle": "フィリピン、2027年も輸出の記録更新に期待",
+  "seoDescription": "フィリピン貿易産業相が2027年も輸出の記録更新に期待。1〜10月は847.1億ドルで前年通年超え。展示会の拡大策と日系企業への影響を解説。",
+  "tags": [
+    "フィリピン",
+    "輸出",
+    "貿易産業省",
+    "クリスティーナ・ロケ",
+    "電子製品",
+    "自由貿易協定"
+  ],
+  "publishAt": "2026-12-25T11:20:00+09:00",
+  "language": "ja",
+  "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/philippines-exports-2027-record-hope-dti-trade-fairs-30-january-october-84-7b.png"
+}

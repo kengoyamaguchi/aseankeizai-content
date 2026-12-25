@@ -1,0 +1,72 @@
+{
+  "slug": "malaysia-big-caring-yanling-remaining-40-percent-rm162-million-manufacturing",
+  "title": "マレーシア薬局最大手ビッグ・ケアリング、製造会社の残り40%を1.62億リンギで取得",
+  "country": "マレーシア",
+  "category": "消費・小売",
+  "articleType": "news",
+  "lead": "マレーシアの薬局最大手ビッグ・ケアリング・グループは12月23日、医薬品や栄養補助食品を作るヤンリンの残り40%を取得する契約を結んだ。金額は1億6,213万リンギ（約63億円）である。11月に上場したばかりの同社が、小売りに加えて製造への関与を強める。",
+  "summaryHtml": "<ul><li>買い手はビッグ・ケアリングの90%子会社で、取得後はヤンリンの全株を持つ。</li><li>ビッグ・ケアリングの実質的な持ち分は54%から90%に上がる。</li><li>少数株主2人が11月20日に株式を売る権利を使ったことを受けた取引である。</li><li>完了は契約から30日以内を見込む。</li></ul>",
+  "bodyHtml": "<h3>上場前に決めていた約束を実行</h3><p>取得するのはヤンリン・ホールディングス（Yanling Holdings）の残り40%で、現金1億6,213万リンギを支払う。傘下には医薬品や栄養補助食品の製造会社がある。売り手の少数株主2人は、あらかじめ定めた条件で株式を売る権利（プットオプション）を持っていた。上場前に結び、目論見書でも開示した契約上の義務のため、株主の承認は要らない。</p><p>ビッグ・ケアリング（Big Caring Group）は11月19日に上場し、その翌日に権利が行使された。会社が上場後に新しく打ち出した買収ではなく、決まっていた約束の履行という性格が強い。</p><h3>3年余りで評価額は大きく上昇</h3><p>今回の価格は、ヤンリン全体を4億532万リンギ（約157億円）と評価する。2026年6月期の調整後純利益2,702万リンギ（約10億円）の15倍にあたる。最初の60%は2023年8月に6,300万リンギ（約24億円）で買っており、全体に直すと1億500万リンギ（約41億円）の評価だった計算になる。</p><p>業績への影響は限られる。会社の試算では、2026年6月期を基準にした帰属純利益は1億9,163万リンギ（約74億円）から1億9,427万リンギ（約75億円）に増える。一方、負債の比率を示すギアリングは1.0倍から1.1倍に上がる。</p><h3>自社で作り、自社の店で売る</h3><p>同社の店舗は全国に668店あり、2025年の薬局小売りのシェアは24.2%だった。今後3〜5年は年40〜50店を出す計画である。店舗網が広がるほど、自社グループで作った商品を並べられる棚も増える。製造への持ち分を高めることで、その利益をより多く取り込める。</p><p>2026年7〜9月期の売上高は11.1億リンギ（約431億円）、既存店の売上高は8.3%増だった。マレーシアで健康食品や日用品を売る日系メーカーにとって、同社は有力な販路であると同時に、自社系列の商品を持つ競争相手にもなりうる。棚の割り当てや取引の条件がどう変わるかが注目される。</p>",
+  "dataFigure": "40%",
+  "dataLabel": "ビッグ・ケアリング側が取得するヤンリンの株式",
+  "dataSource": "ザ・エッジ・マレーシア、2026年12月23日",
+  "chart": {
+    "bars": [
+      {
+        "label": "取得前",
+        "value": 54,
+        "display": "54%"
+      },
+      {
+        "label": "取得後",
+        "value": 90,
+        "display": "90%"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "name": "The Edge Malaysia",
+      "title": "Big Caring unit to buy remaining 40% stake in manufacturing arm for RM162 mil",
+      "url": "https://theedgemalaysia.com/node/830882",
+      "date": "2026-12-23"
+    },
+    {
+      "name": "DagangNews（Newswav）",
+      "title": "Big Caring ambil alih baki 40% pegangan dalam Yanling Holdings pada harga RM162.13 juta",
+      "url": "https://newswav.com/article/big-caring-ambil-alih-baki-40-pegangan-dalam-yanling-holdings-pada-harga-rm-A2612_fw2c7O",
+      "date": "2026-12-24"
+    },
+    {
+      "name": "The Star",
+      "title": "Big Caring's Yanling deal to lift earnings",
+      "url": "https://www.thestar.com.my/business/business-news/2026/12/25/big-carings-yanling-deal-to-lift-earnings",
+      "date": "2026-12-25"
+    },
+    {
+      "name": "The Star",
+      "title": "Big Caring thinks big",
+      "url": "https://www.thestar.com.my/business/business-news/2026/11/20/big-caring-thinks-big",
+      "date": "2026-11-20"
+    },
+    {
+      "name": "The Edge Malaysia",
+      "title": "MBSB Research values Big Caring at 11% premium to IPO price, citing faster growth than retail peers",
+      "url": "https://theedgemalaysia.com/node/824647",
+      "date": "2026-11-05"
+    }
+  ],
+  "seoTitle": "ビッグ・ケアリング、製造会社の40%取得",
+  "seoDescription": "マレーシア薬局最大手ビッグ・ケアリングが製造会社ヤンリンの残り40%を1.62億リンギで取得。評価額の変化と日系メーカーへの影響を解説。",
+  "tags": [
+    "マレーシア",
+    "ビッグ・ケアリング",
+    "ヤンリン",
+    "薬局",
+    "栄養補助食品",
+    "M&A"
+  ],
+  "publishAt": "2026-12-25T11:10:00+09:00",
+  "language": "ja",
+  "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/malaysia-big-caring-yanling-remaining-40-percent-rm162-million-manufacturing.png"
+}

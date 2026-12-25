@@ -1,0 +1,58 @@
+{
+  "slug": "vietnam-kddi-vnpt-dayup-digital-mobile-brand-povo-model-launch",
+  "title": "KDDI、ベトナムで携帯ブランド「dayup」開始 VNPTと組みpovoの仕組みを展開",
+  "country": "ベトナム",
+  "category": "IT・スタートアップ",
+  "articleType": "news",
+  "lead": "KDDIは12月24日、ベトナム国営通信大手VNPTと共同で、デジタル携帯ブランド「dayup（デイアップ）」の提供を始めたと発表した。サービスは12月12日に始まっている。日本のオンライン専用ブランド「povo」の運営ノウハウを使い、通信網と販売網はVNPTが受け持つ。",
+  "summaryHtml": "<ul><li>料金は日・週・月に加え、6日間、16日間、26日間の周期からも選べる。</li><li>使い残したデータを繰り越す機能や、家族とデータを分け合う機能を備える。</li><li>本人確認はオンラインで済み、eSIMなら最短で即日開通する。</li><li>小売店のバックホアサイン（Bách hóa XANH）の全国約5,000店でも申し込める。</li></ul>",
+  "bodyHtml": "<h3>設備を持たずに運営の知見で参入</h3><p>dayupは、KDDIとKDDI Digital Life、ベトナム郵政通信グループ（VNPT）の3社による事業である。日本側はpovoで培った運営の方法、技術、サービスの設計を出し、VNPTは全国の通信インフラと販売網を出す。カフェエフ（CafeF）によると、VNPTの既存の4G・5G網を使い、新しい網は作らない。</p><p>通信の設備に大きな資金を投じず、サービスの作り方を持ち込む形の海外展開といえる。KDDIとVNPTは2025年1月に協議を始め、2026年3月に事業協力の契約を結んだ。協議の開始から提供まで2年弱かかった計算になる。</p><h3>普及率135%の市場で使い方に合わせる</h3><p>ケータイWatchによると、ベトナムの携帯回線の普及率は人口比で135%に達し、5Gの人口カバー率は93.4%である。主流は料金を先に払うプリペイド型だ。回線が行き渡った市場では、新規の契約よりも他社からの乗り換えや2回線目の需要が中心になるとみられる。</p><p>そこでdayupは、料金の周期を細かく分け、時間単位でデータを買い足せるようにした。KDDIは、多様な料金プランやデータの繰り越し機能の提供はベトナムの通信サービスで初めてだとしている（提供開始時点、同社調べ）。対象の場所で手続きをするとポイントがもらえる位置情報サービスも用意した。</p><h3>駐在員と日系企業への影響</h3><p>外国人もパスポートで契約できる。ただし契約手続きはベトナム国内の回線からに限られ、アプリの入手にはアップルやグーグルのアカウントの居住地をベトナムに設定する必要がある。物理的なSIMも手数料を払えば選べる。</p><p>12月24日にハノイで開いた発表式には、ホー・クオック・ズン（Hồ Quốc Dũng）副首相も出席した。VNPTの2026年の連結総収入は67兆5,420億ドン（約4,120億円）の見込みで、2027年は73兆4,000億ドン（約4,480億円）を目標に置く。新ブランドがどこまで寄与するかは示されていない。日本で作ったサービスの運営方法が、現地の国営企業との協業で通用するかを見る事例として、加入者数の公表が注目される。</p>",
+  "dataFigure": "135%",
+  "dataLabel": "ベトナムの携帯回線の普及率（人口比）",
+  "dataSource": "ケータイWatch、2026年12月24日",
+  "sources": [
+    {
+      "name": "KDDI Digital Life",
+      "title": "povoモデルを活用したデジタルモバイルブランド「dayup」をベトナムで提供開始",
+      "url": "https://k-dl.co/povo%e3%83%a2%e3%83%87%e3%83%ab%e3%82%92%e6%b4%bb%e7%94%a8%e3%81%97%e3%81%9f%e3%83%87%e3%82%b8%e3%82%bf%e3%83%ab%e3%83%a2%e3%83%90%e3%82%a4%e3%83%ab%e3%83%96%e3%83%a9%e3%83%b3%e3%83%89%e3%80%8cdayup/",
+      "date": "2026-12-24"
+    },
+    {
+      "name": "ケータイ Watch",
+      "title": "KDDIがベトナムでオンライン専用プラン「dayup」を提供開始、日本人も使える“ベトナム版povo”",
+      "url": "https://k-tai.watch.impress.co.jp/docs/news/2167356.html",
+      "date": "2026-12-24"
+    },
+    {
+      "name": "Nhân Dân",
+      "title": "VNPT và KDDI chính thức ra mắt thương hiệu di động số dayup",
+      "url": "https://nhandan.vn/vnpt-va-kddi-chinh-thuc-ra-mat-thuong-hieu-di-dong-so-dayup-post1012979.html",
+      "date": "2026-12-24"
+    },
+    {
+      "name": "CafeF",
+      "title": "VNPT bắt tay ‘ông lớn’ viễn thông Nhật Bản có 74 triệu thuê bao, ra mắt mạng di động số dayup",
+      "url": "https://cafef.vn/vnpt-bat-tay-ong-lon-vien-thong-nhat-ban-co-74-trieu-thue-bao-ra-mat-mang-di-dong-so-dayup-188261224211051388.chn",
+      "date": "2026-12-24"
+    },
+    {
+      "name": "Báo Tin tức",
+      "title": "VNPT phải làm chủ công nghệ lõi, giải quyết bài toán lớn của đất nước",
+      "url": "https://baotintuc.vn/vnpt-phai-lam-chu-cong-nghe-loi-giai-quyet-bai-toan-lon-cua-dat-nuoc-post1413790.html",
+      "date": "2026-12-24"
+    }
+  ],
+  "seoTitle": "KDDI、ベトナムで携帯「dayup」開始",
+  "seoDescription": "KDDIがVNPTと組み、ベトナムで携帯ブランド「dayup」を開始。povoの仕組みを使った料金の特徴、市場の背景、駐在員の使い方を解説。",
+  "tags": [
+    "ベトナム",
+    "KDDI",
+    "VNPT",
+    "dayup",
+    "povo",
+    "eSIM"
+  ],
+  "publishAt": "2026-12-25T10:20:00+09:00",
+  "language": "ja",
+  "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/vietnam-kddi-vnpt-dayup-digital-mobile-brand-povo-model-launch.png"
+}

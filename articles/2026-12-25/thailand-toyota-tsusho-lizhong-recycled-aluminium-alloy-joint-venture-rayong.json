@@ -1,0 +1,58 @@
+{
+  "slug": "thailand-toyota-tsusho-lizhong-recycled-aluminium-alloy-joint-venture-rayong",
+  "title": "豊田通商、タイで再生アルミ合金に参入 中国・立中集団の合弁に1.8億バーツ出資",
+  "country": "タイ",
+  "category": "企業・産業",
+  "lead": "豊田通商は、中国アルミ大手の立中集団とタイで再生アルミ合金の事業を始める。1億8,000万バーツ（約8.6億円）を出し、合弁会社の30%を取得する。発表は12月21日で、工場は2027年10月に動き出す予定である。タイの自動車部品メーカーにとって、再生材の新しい調達先になりうる。",
+  "summaryHtml": "<ul><li>合弁会社は中通アルミで、立中集団側が70%を持つ。</li><li>工場はラヨーン県のアマタの工業団地に置き、敷地は9万4,000平方メートルである。</li><li>生産能力は段階的に引き上げ、合計で約10万トン超を目指す。</li><li>製品は再生アルミ合金のインゴットと、鍛造ホイール用のビレットである。</li></ul>",
+  "bodyHtml": "<h3>中国大手の会社に30%を出資</h3><p>合弁会社の中通アルミ（Zhongtong Aluminum Alloy (Thailand) Co., Ltd.）は、立中集団の傘下にある河北新立中有色金属集団が2026年3月に設立した。豊田通商は1億8,000万バーツを投じて30%を握り、残る70%は立中側が持つ。出資比率からみて、豊田通商は少数株主として加わる形である。</p><p>工場は2027年10月の操業開始を予定する。鍛造ホイールの材料になるアルミビレットの製造事業への参入は、豊田通商にとって初めてとなる。</p><h3>原料はまずタイと周辺国のスクラップ</h3><p>主な原料にはタイと周辺国で回収するアルミのスクラップを使う。将来は北米をはじめ世界各国で回収したスクラップの活用も進める。両社は中国とメキシコを起点に、ほかの地域への展開も検討する。</p><p>原料の確保では、タイの政策も関わる。タイの閣議は、鉄、銅、アルミのスクラップの輸出に50%の関税を1年間かける案を承認した。国内の再生原料の不足を和らげることが目的の一つで、国内で溶かして製品にする工場には、原料を集めやすくなる方向に働くとみられる。ただし措置は官報掲載の翌日から1年の時限で、工場の操業開始後も続くかは示されていない。</p><h3>日系の部品メーカーへの影響</h3><p>再生アルミは一般に、鉱石から作る新しい地金に比べて製造時の二酸化炭素の排出が少ない。部品の調達でも排出の削減が問われるなか、現地で再生材を買えることは日系の部品メーカーにとって利点になりうる。</p><p>日系の商社が中国の大手と組めば、日系と中国系の双方に販路を広げやすいとみられる。一方、アルミ合金をすでに供給している企業にとっては、合計約10万トン超という規模は競争の激化につながる可能性がある。操業の時期と、能力をどの速さで引き上げるかが注目される。</p>",
+  "dataFigure": "30%",
+  "dataLabel": "豊田通商が取得する合弁会社の持ち分",
+  "dataSource": "豊田通商、2026年12月21日",
+  "sources": [
+    {
+      "name": "豊田通商",
+      "title": "豊田通商、中国アルミ大手・立中集団とタイで再生アルミ合金事業に参入",
+      "url": "https://www.toyota-tsusho.com/press/detail/261221_006991.html",
+      "date": "2026-12-21"
+    },
+    {
+      "name": "IBTimes Japan",
+      "title": "Toyota Tsusho signs recycled aluminum joint venture deal in Thailand",
+      "url": "https://jp.ibtimes.com/toyota-tsusho-signs-recycled-aluminum-joint-venture-deal-thailand-105596",
+      "date": "2026-12-23"
+    },
+    {
+      "name": "財経新聞",
+      "title": "豊田通商、立中集団傘下と合弁でタイの再生アルミ合金事業に参入",
+      "url": "https://www.zaikei.co.jp/article/20261222/883697.html",
+      "date": "2026-12-22"
+    },
+    {
+      "name": "LOGI-TODAY",
+      "title": "豊田通商、タイで再生アルミ合金の合弁事業に参入",
+      "url": "https://www.logi-today.com/1034869",
+      "date": "2026-12-22"
+    },
+    {
+      "name": "The Nation",
+      "title": "Thailand to tax scrap metal exports at 50% to curb toxic waste",
+      "url": "https://www.nationthailand.com/business/economy/40074696",
+      "date": "2026-12-16"
+    }
+  ],
+  "seoTitle": "豊田通商、タイで再生アルミ合金に参入",
+  "seoDescription": "豊田通商が中国・立中集団のタイ合弁に30%出資し、再生アルミ合金に参入。2027年10月操業予定。原料の事情と日系部品メーカーへの影響を解説。",
+  "tags": [
+    "タイ",
+    "豊田通商",
+    "立中集団",
+    "再生アルミ",
+    "ラヨーン県",
+    "自動車部品"
+  ],
+  "publishAt": "2026-12-25T10:40:00+09:00",
+  "language": "ja",
+  "articleType": "news",
+  "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/thailand-toyota-tsusho-lizhong-recycled-aluminium-alloy-joint-venture-rayong.png"
+}
