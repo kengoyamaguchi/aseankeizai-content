@@ -3,6 +3,7 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import { JapanNewsMeta } from "@/components/JapanNewsList";
 import { Sidebar } from "@/components/Sidebar";
+import { ViewBeacon } from "@/components/ViewBeacon";
 import {
   JAPAN_NEWS_NAME, JAPAN_NEWS_PATH, japanNewsBySlug, japanNewsPath, placeLabel, publishedJapanNews,
   relatedJapanNews, SOURCE_KIND_LABEL,
@@ -142,6 +143,7 @@ export default async function Page({ params }: Props) {
         )}
       </div>
       <Sidebar variant="article" />
+      <ViewBeacon slug={n.slug} kind="japan" />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
     </main>
   );

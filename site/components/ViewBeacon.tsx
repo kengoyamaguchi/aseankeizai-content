@@ -3,7 +3,7 @@
 import { useEffect } from "react";
 
 /** 記事の閲覧を1回数える。同じタブで読み直しても、30分は数え直さない */
-export function ViewBeacon({ slug }: { slug: string }) {
+export function ViewBeacon({ slug, kind = "article" }: { slug: string; kind?: "article" | "japan" }) {
   useEffect(() => {
     // X の投稿からの着地を数える（記事リンクに utm_source=x が付いている）
     let src: string | null = null;
@@ -12,7 +12,7 @@ export function ViewBeacon({ slug }: { slug: string }) {
     } catch {
       // 読めなくても閲覧は数える
     }
-    const key = `pv:${slug}`;
+    const key = kind === "japan" ? `pv:japan:${slug}` : `pv:${slug}`;
     try {
       const last = Number(sessionStorage.getItem(key) ?? 0);
       if (Date.now() - last < 30 * 60_000) return;
@@ -23,9 +23,9 @@ export function ViewBeacon({ slug }: { slug: string }) {
     fetch("/api/view/", {
       method: "POST",
       headers: { "content-type": "application/json" },
-      body: JSON.stringify({ slug, ...(src === "x" ? { src } : {}) }),
+      body: JSON.stringify({ slug, ...(kind === "japan" ? { kind } : {}), ...(src === "x" ? { src } : {}) }),
       keepalive: true,
     }).catch(() => {});
-  }, [slug]);
+  }, [slug, kind]);
   return null;
 }
