@@ -17,3 +17,4 @@
 2026-12-25T19:49+09:00 見た 16130件 新しい候補 16件 本文を見た 45件 失敗: 本文 https://toshiba.semicon-storage.com/jp/company/news/news-topics/2026/12/corporate-20261225-1.html: HTTPError
 2026-12-26T02:51+09:00 見た 16125件 新しい候補 3件 本文を見た 3件 失敗: 本文 https://toshiba.semicon-storage.com/jp/company/news/news-topics/2026/12/corporate-20261225-1.html: HTTPError
 2026-12-26T08:03+09:00 見た 15634件 新しい候補 0件 本文を見た 1件 失敗: 本文 https://toshiba.semicon-storage.com/jp/company/news/news-topics/2026/12/corporate-20261225-1.html: HTTPError
+2026-12-26T12:08+09:00 見た 15629件 新しい候補 2件 本文を見た 12件 失敗: 本文 https://toshiba.semicon-storage.com/jp/company/news/news-topics/2026/12/corporate-20261225-1.html: HTTPError
