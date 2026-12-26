@@ -1,0 +1,54 @@
+{
+  "slug": "vietnam-zhongji-innolight-terahop-bac-ninh-capital-2-227-trillion-dong",
+  "title": "中国の光部品大手イノライト、ベトナム法人の資本金を2兆2,270億ドンへ増額",
+  "country": "ベトナム",
+  "category": "企業・産業",
+  "articleType": "news",
+  "lead": "中国の光通信部品大手、中際旭創（Zhongji Innolight）のベトナム法人が、資本金を2兆2,270億ドン（約136億円）へとほぼ倍に増やした。グループは2026年6月、北部バクニン省に約7億ドル（約1,130億円）の工場を提案しており、AI向けデータセンター部品の生産拠点づくりが注目される。",
+  "summaryHtml": "<ul><li>増資したのは、2026年9月に設立されたテラホップ・ベトナム（TeraHop Việt Nam）。</li><li>資本金は当初の1兆1,790億ドン（約72億円）から、12月初めに引き上げた。</li><li>シンガポールのテラホップ（TeraHop Pte. Ltd.）が全額を出資する。</li><li>事業は光トランシーバーの製造で、所在地はバクニン省のイエンフォン2工業団地。</li></ul>",
+  "bodyHtml": "<h3>設立から約3カ月で増資</h3><p>資本金は設立時の1兆1,790億ドンから2兆2,270億ドンに増えた。現地メディアのジ・インベスター（The Investor）とCafeFが12月25日、企業の登記情報をもとに伝えた。両社の報道は同じ登記に基づくとみられ、中際旭創による説明は確認できていない。</p><p>光トランシーバーは、データセンターでサーバーをつなぎ、高速のデータ通信を可能にする部品である。The Investorによると、AI基盤への投資とデータセンターの増強を背景に、需要は2022年以降急速に伸びている。親会社の中際旭創は深圳証券取引所に上場しており、CafeFは米エヌビディア（Nvidia）への供給企業と紹介している。</p><h3>7億ドルの工場は提案の段階</h3><p>同社は2026年6月、約30ヘクタールの用地に約7億ドルを投じる工場をバクニン省に提案した。雇用は2万人を見込む。実現すれば、東南アジアではタイに続く2番目の製造拠点となる。</p><p>ただし、この計画が認可されたとの情報は今回の報道にはない。今回増えたのは現地法人の資本金で、増資後もドル換算では約8,570万ドルにとどまる。計画の総額とは区別して見る必要がある。それでも、設立から間もない増資は、準備が続いていることを示す材料とみられる。</p><h3>人材と用地の競争に影響も</h3><p>バクニン省にはサムスン、アムコー（Amkor）、ゴアテック（Goertek）、ラックスシェア（Luxshare）などが拠点を置く。半導体の供給網に関わる企業は約80社にのぼる。</p><p>計画どおり2万人規模の雇用が生まれれば、省内では技術者や工員の採用競争が強まる可能性がある。周辺に工場を持つ日系企業は、賃金や定着率への影響を見ておきたい。一方で、精密部品や検査装置、工場設備を扱う企業には、取引先が増える余地もある。投資認可の時期と着工の有無が、次の節目となる。</p>",
+  "dataFigure": "2兆2,270億ドン",
+  "dataLabel": "増資後のベトナム法人の資本金（当初は1兆1,790億ドン）",
+  "dataSource": "The Investor、CafeF、2026年12月25日",
+  "chart": {
+    "bars": [
+      {
+        "label": "設立時",
+        "value": 1.179,
+        "display": "1兆1,790億"
+      },
+      {
+        "label": "増資後",
+        "value": 2.227,
+        "display": "2兆2,270億"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "name": "The Investor",
+      "title": "China's Zhongji Innolight doubles registered capital of northern Vietnam subsidiary",
+      "url": "https://theinvestor.vn/chinas-zhongji-innolight-doubles-registered-capital-of-northern-vietnam-subsidiary-d20774.html",
+      "date": "2026-12-25"
+    },
+    {
+      "name": "CafeF",
+      "title": "Công ty Trung Quốc là nhà cung ứng cho Nvidia, Google, Meta muốn đầu tư 700 triệu USD tại Việt Nam, vừa tăng gấp đôi vốn điều lệ",
+      "url": "https://cafef.vn/cong-ty-trung-quoc-la-nha-cung-ung-cho-nvidia-google-meta-muon-dau-tu-700-trieu-usd-tai-viet-nam-vua-tang-gap-doi-von-dieu-le-188261225002235567.chn",
+      "date": "2026-12-25"
+    }
+  ],
+  "seoTitle": "中際旭創、ベトナム法人の資本金を倍増",
+  "seoDescription": "中国の光通信部品大手、中際旭創がベトナム・バクニン省の現地法人の資本金を2兆2,270億ドンに増額。7億ドルの工場計画の現状と、日系企業の採用や取引への影響を解説。",
+  "tags": [
+    "ベトナム",
+    "中際旭創",
+    "Zhongji Innolight",
+    "バクニン省",
+    "光トランシーバー",
+    "データセンター"
+  ],
+  "publishAt": "2026-12-26T21:30:00+09:00",
+  "language": "ja",
+  "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/vietnam-zhongji-innolight-terahop-bac-ninh-capital-2-227-trillion-dong.png"
+}

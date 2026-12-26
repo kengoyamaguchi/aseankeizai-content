@@ -1,0 +1,3 @@
+module.exports = (L, a) => { const { C } = L;
+const road = `<rect x="0" y="372" width="1200" height="34" fill="#6B768C"/><rect x="0" y="360" width="1200" height="12" fill="#D9DEE8"/><path d="M20 390 H1180" stroke="#F7F4EE" stroke-width="4" stroke-dasharray="36 24"/>` + [120, 360, 600, 840, 1080].map(x => `<rect x="${x - 16}" y="406" width="32" height="124" fill="#A3ADC4"/><rect x="${x - 44}" y="406" width="88" height="16" fill="#8A93A6"/>`).join('');
+return { sun: [1080, 120, 46], body: L.skyline('vn', 960, 360, 0.8, '#C5D0DC') + L.ground(530, '#A9BC8A') + road + L.car(250, 372, 0.8, C.red) + L.car(560, 372, 0.8, C.teal) + L.car(820, 372, 0.8, C.gold) + L.palm(230, 545, 0.65) + L.palm(720, 545, 0.65) + L.flag('vn', 960, 440, 0.9, 100) }; };

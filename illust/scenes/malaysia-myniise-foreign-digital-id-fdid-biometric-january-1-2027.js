@@ -1,0 +1,4 @@
+module.exports = (L, a) => { const { C } = L;
+const f = [18, 30, 42].map(r => `<path d="M${-r} 14 V0 A${r} ${r} 0 0 1 ${r} 0 V14" fill="none" stroke="${C.teal}" stroke-width="6" stroke-linecap="round"/>`).join('') + `<path d="M0 -4 V18" stroke="${C.teal}" stroke-width="6" stroke-linecap="round"/>`;
+const gate = `<rect x="700" y="380" width="34" height="150" rx="6" fill="${C.navy}"/><rect x="860" y="380" width="34" height="150" rx="6" fill="${C.navy}"/><rect x="734" y="430" width="56" height="70" rx="4" fill="#A9C6DE"/><rect x="804" y="430" width="56" height="70" rx="4" fill="#A9C6DE"/><circle cx="717" cy="402" r="9" fill="${C.gold}"/><circle cx="877" cy="402" r="9" fill="${C.gold}"/>`;
+return { body: L.skyline('my', 960, 530, 0.85, '#C5D0C0') + L.floor(530) + L.phone(280, 386, 1.2, f) + L.person(470, 530, 1.15, C.teal) + L.person(590, 530, 1.15, C.gold) + gate + L.plane(700, 200, 0.9) + L.flag('my', 1080, 330, 1, 200) }; };

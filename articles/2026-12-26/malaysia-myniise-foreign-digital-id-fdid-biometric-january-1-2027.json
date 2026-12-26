@@ -1,0 +1,52 @@
+{
+  "slug": "malaysia-myniise-foreign-digital-id-fdid-biometric-january-1-2027",
+  "title": "マレーシア、入国アプリの外国人利用者に生体認証ID 2027年1月1日からFDIDを付与",
+  "country": "マレーシア",
+  "category": "IT・スタートアップ",
+  "articleType": "news",
+  "lead": "マレーシア内務省は12月25日、出入国アプリ「MyNIISe」を使う外国人に、生体情報と結び付いたデジタルID「FDID」を2027年1月1日から導入すると発表した。本人確認とログインに使う固有の番号で、既存の利用者には自動で発行される。駐在員や出張者の入国手続きにも関わる変更となる。",
+  "summaryHtml": "<ul><li>FDID（Foreign Digital Identification）は、1人に1つの番号を割り当てる仕組み。</li><li>既存の利用者は再登録が要らず、番号は登録済みのメールアドレスに届く。</li><li>新しく使い始める人は、生体情報の登録が必要になる。</li><li>アプリの利用は義務ではなく、従来どおり旅券で審査を受けることもできる。</li></ul>",
+  "bodyHtml": "<h3>なりすまし対策と本人確認の強化が狙い</h3><p>英字紙スター（The Star）などによると、内務省は導入の目的として、本人確認の精度とデータの安全性を高め、身分の偽造や悪用を減らすことを挙げた。MyNIISeは、統合出入国管理システム（NIISe）につながるスマートフォン向けのアプリである。生体情報にひも付く番号を使うことで、1人の利用者に複数の登録が生じる事態も防ぎやすくなるとみられる。</p><p>地元メディアのローヤット（Lowyat.NET）が10月に伝えたところでは、10月13日時点の登録者は約150万人だった。内訳はマレーシア人が99万8,000人、シンガポール人が42万1,000人、その他の外国人が11万2,000人で、日本人を含む「その他」の利用はまだ限られている。</p><h3>到着カードの提出も1月から段階的に</h3><p>同じ1月1日からは、入国前に旅行情報と健康状態を申告するデジタル到着カード（MDAC）も、MyNIISeアプリかNIISeのウェブサイトで段階的に提出できるようになる。アプリで提出できるのはICチップ付き旅券の利用者で、ICのない旅券の場合はウェブサイトを使う。永住者や長期滞在パスの保有者は旅行情報の申告を免除されるが、健康状態の申告は必要となる。</p><p>つまり年明けには、本人確認の方法と到着カードの提出先という二つの変更が重なる。旅券やビザ、滞在許可証を携行する義務は、これまでと変わらない。</p><h3>日系企業は出張者への案内を</h3><p>現地に拠点を持つ日系企業では、出張者や駐在員の家族に、変更点を前もって伝えておくと混乱を避けやすい。すでにアプリを使っている人は、登録したメールアドレスが今も受信できるかを確かめておきたい。勤務先のアドレスで登録し、異動や退職で使えなくなっている場合は注意が要る。</p><p>内務省は、アプリを公式の配信ストアから入手し、本人確認の情報を第三者に渡さないよう呼びかけている。制度の切り替え時期は、偽のアプリや案内メールが出回りやすい。番号の通知を装った連絡への注意も、社内の案内に含めておくのが望ましい。</p>",
+  "dataFigure": "1月1日",
+  "dataLabel": "外国人向けデジタルID「FDID」の導入日（2027年）",
+  "dataSource": "マレーシア内務省、2026年12月25日発表",
+  "sources": [
+    {
+      "name": "The Star",
+      "title": "Biometric digital IDs for foreign MyNIISe users in M'sia from Jan 1",
+      "url": "https://www.thestar.com.my/news/nation/2026/12/25/biometric-digital-ids-for-foreign-myniise-users-in-m039sia-from-jan-1",
+      "date": "2026-12-25"
+    },
+    {
+      "name": "DayakDaily",
+      "title": "Home Ministry to introduce foreign digital ID for non-citizens from Jan 1",
+      "url": "https://dayakdaily.com/home-ministry-to-introduce-foreign-digital-id-for-non-citizens-from-jan-1/",
+      "date": "2026-12-25"
+    },
+    {
+      "name": "The Star",
+      "title": "Digital arrival card submission via MyNIISe 2.0 to be introduced in stages from Jan 1",
+      "url": "https://thestar.com.my/news/nation/2026/12/16/digital-arrival-card-submission-via-myniise-20-to-be-introduced-in-stage-from-jan-1",
+      "date": "2026-12-16"
+    },
+    {
+      "name": "Lowyat.NET",
+      "title": "Govt Targets January 2027 For Wider MyNIISe Rollout",
+      "url": "https://www.lowyat.net/2026/408597/govt-january-2027-wider-myniise-rollout/",
+      "date": "2026-10-28"
+    }
+  ],
+  "seoTitle": "マレーシア入国アプリ、外国人に生体ID",
+  "seoDescription": "マレーシア内務省が出入国アプリMyNIISeの外国人利用者に、生体認証のデジタルID「FDID」を2027年1月1日から導入。既存利用者の手続きと出張者の注意点を解説。",
+  "tags": [
+    "マレーシア",
+    "MyNIISe",
+    "FDID",
+    "出入国管理",
+    "デジタルID",
+    "MDAC"
+  ],
+  "publishAt": "2026-12-26T20:30:00+09:00",
+  "language": "ja",
+  "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/malaysia-myniise-foreign-digital-id-fdid-biometric-january-1-2027.png"
+}

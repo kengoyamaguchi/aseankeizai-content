@@ -1,0 +1,52 @@
+{
+  "slug": "philippines-da-suspends-live-cattle-buffalo-imports-4-countries-lumpy-skin",
+  "title": "フィリピン農業省、4カ国からの生きた牛と水牛の輸入を停止 肉と乳製品は条件付きで継続",
+  "country": "フィリピン",
+  "category": "貿易・物流",
+  "articleType": "news",
+  "lead": "フィリピン農業省（DA）が、カンボジア、インドネシア、マレーシア、チュニジアの4カ国から生きた牛と水牛を輸入することを一時停止した。家畜の感染症であるランピースキン病の侵入を防ぐためだ。肉や乳製品は条件を満たせば輸入を続けられ、食品を扱う企業は品目ごとの確認が必要になる。",
+  "summaryHtml": "<ul><li>農業省の通達第76号に基づく措置で、12月25日に現地各紙が報じた。</li><li>停止の対象は、生きた牛と水牛のほか、胚、精液、原皮（生の皮）。加工した皮は証明書を条件に認める。</li><li>骨格筋の肉、ゼラチン、コラーゲンなどは、既存の輸入条件を満たせば対象外となる。</li><li>牛乳・乳製品は、低温殺菌などの処理を輸出国の獣医当局が証明する必要がある。</li></ul>",
+  "bodyHtml": "<h3>国際機関への発生報告を受けた措置</h3><p>通達はフランシスコ・ティウ・ラウレル（Francisco P. Tiu Laurel Jr.）農相が12月18日に署名した。対象の4カ国は、検査で確認したランピースキン病の発生を国際獣疫事務局（WOAH）に報告していた。フィリピン政府は、国内の牛と水牛への感染を防ぐ狙いで、感染を広げるおそれのある品目の輸入を止めた。</p><p>報道では、停止をいつ解除するかは示されていない。4カ国からの輸入頭数や金額にも触れておらず、国内の牛肉の供給や価格にどの程度響くかは、現時点では判断しにくい。</p><h3>品目で分かれる扱い</h3><p>今回の措置は、牛に関わる製品を一律に止めるものではない。規制は大きく三つに分かれる。生きた動物や胚、精液、原皮は停止、骨格筋の肉やゼラチン、獣脂などは従来の条件で輸入可能、乳製品や加工した皮・副産物は処理の証明などを条件に認める、という整理である。</p><p>マニラ・タイムズ（The Manila Times）によると、熱処理した血粉、肉粉、骨粉は、65度以上で30分以上の処理が求められる。条件付きで認める品目では、ウイルスを不活化する処理を経たことの証明が線引きになる。</p><h3>証明書の確認が実務の要点に</h3><p>日系の食品会社や商社で、対象国から乳製品や、肉粉・骨粉などの飼料原料をフィリピンに運ぶ企業は、輸出国側で発行される証明書の記載が条件に合うかを確かめておきたい。品目が停止の対象外でも、書類が整わなければ通関に時間がかかるおそれがある。</p><p>対象国のうちインドネシア、マレーシア、カンボジアは同じ東南アジアにあり、域内で原料を融通する企業には関係しやすい。皮革を扱う企業では、原皮の調達先の見直しが必要になる場合もある。今後は、対象国の追加や解除の時期、国内での感染の有無が注目される。</p>",
+  "dataFigure": "4カ国",
+  "dataLabel": "生きた牛と水牛の輸入を停止した対象国の数",
+  "dataSource": "フィリピン農業省の通達第76号、2026年12月18日付",
+  "sources": [
+    {
+      "name": "Department of Agriculture",
+      "title": "Department Circular No. 76, Series of 2026: Temporary Ban on the Importation of Live Cattle and Buffalo, Embryos, Skin and Semen Originating from Cambodia, Indonesia, Malaysia and Tunisia",
+      "url": "https://www.da.gov.ph/wp-content/uploads/2026/12/dc76_s2026.pdf",
+      "date": "2026-12-18"
+    },
+    {
+      "name": "The Manila Times",
+      "title": "DA halts cattle, buffalo imports from 4 countries",
+      "url": "https://www.manilatimes.net/2026/12/25/news/national/da-halts-cattle-buffalo-imports-from-4-countries/2497385",
+      "date": "2026-12-25"
+    },
+    {
+      "name": "Daily Tribune",
+      "title": "DA bans cattle imports over disease outbreak",
+      "url": "https://tribune.net.ph/2026/12/25/da-bans-cattle-imports-over-disease-outbreak",
+      "date": "2026-12-26"
+    },
+    {
+      "name": "The Philippine Star",
+      "title": "Philippines bans buffalo, cattle imports from 4 countries",
+      "url": "https://www.philstar.com/business/2026/12/25/2578933/philippines-bans-buffalo-cattle-imports-4-countries",
+      "date": "2026-12-25"
+    }
+  ],
+  "seoTitle": "フィリピン、4カ国の生きた牛の輸入停止",
+  "seoDescription": "フィリピン農業省がカンボジア、インドネシア、マレーシア、チュニジアからの生きた牛と水牛の輸入を停止。肉や乳製品の扱いと、食品・商社の実務への影響を解説。",
+  "tags": [
+    "フィリピン",
+    "農業省",
+    "牛",
+    "輸入規制",
+    "ランピースキン病",
+    "食品"
+  ],
+  "publishAt": "2026-12-26T21:50:00+09:00",
+  "language": "ja",
+  "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/philippines-da-suspends-live-cattle-buffalo-imports-4-countries-lumpy-skin.png"
+}

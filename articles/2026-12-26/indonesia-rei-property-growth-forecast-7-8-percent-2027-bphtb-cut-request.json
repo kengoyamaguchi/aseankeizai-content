@@ -1,0 +1,58 @@
+{
+  "slug": "indonesia-rei-property-growth-forecast-7-8-percent-2027-bphtb-cut-request",
+  "title": "インドネシア不動産業界、2027年は7〜8%成長を予測 取得税の半減など支援策を要望",
+  "country": "インドネシア",
+  "category": "不動産・インフラ",
+  "articleType": "news",
+  "lead": "インドネシアの不動産業界団体REI（Real Estate Indonesia）は、2027年の不動産業の成長率を7〜8%と見込む。バンバン・エカジャヤ（Bambang Ekajaya）副会長が示した。ただ、足元の新築販売は減り、利上げで住宅ローンの負担増も見込まれるため、住宅取得にかかる税の軽減を政府に求めている。",
+  "summaryHtml": "<ul><li>予測の前提は、2027年の経済成長率が5.5〜6%となること。</li><li>要望の一つは、住宅の付加価値税を政府が負担する制度の2027年末までの適用。</li><li>もう一つは、土地建物取得税（BPHTB）の5%から2.5%への一時的な引き下げ。</li><li>中央銀行の調査では、2026年7〜9月の新築住宅販売は前年同期比8.43%減だった。</li></ul>",
+  "bodyHtml": "<h3>経済成長率を上回る伸びを想定</h3><p>経済メディアのインベスター（Investor.id）が12月25日に伝えた。REIは、不動産業の成長率がこれまで経済全体を1.5〜2ポイント上回ってきたと説明する。7〜8%という数字は、この経験則を2027年の成長見通しに当てはめたものだ。</p><p>さらに、西ジャワ州のワリニとスバン、中ジャワ州のバタンで構想されるスマートシティ計画が実現すれば、成長率は10〜11%に届く可能性があるという。計画の規模は約500億ドル（約8.1兆円）とされる。ただし、これは大型開発が順調に進んだ場合の数字で、基本の見通しとは分けて受け止める必要がある。</p><h3>足元は販売減と金利上昇が重荷</h3><p>現状は、強気の見通しほど明るくない。インドネシア中央銀行の調査によると、2026年7〜9月の住宅価格指数の伸びは前年同期比0.58%と、4〜6月の0.69%から鈍った。購入の70.68%は住宅ローンを利用しており、需要は金利の影響を受けやすい。</p><p>その金利は上向いている。政策金利は11月と12月に合わせて0.5ポイント引き上げられ、6.25%となった。REIは、民間の住宅ローン金利への影響が2027年1〜3月ごろに表れるとみる。税の軽減を求める背景には、返済負担の増加を取得費の引き下げで和らげる狙いがあるとみられる。REIの試算では、二つの措置を合わせると住宅の取得費は最大13.5%下がる。</p><h3>日系の住宅・建材企業は税制の行方に注目</h3><p>今回の数字は業界団体の予測であり、政府や中央銀行の見通しではない。BPHTBは地方税のため、引き下げには中央政府だけでなく自治体の判断も関わる。要望がそのまま実現するとは限らない。一方、付加価値税の負担については、政府も12月、2027年に続ける方針を示している。</p><p>現地で住宅開発や建材、住宅設備を手がける日系企業にとっては、税の軽減が決まるかどうかで、年前半の販売時期や価格の設定が変わり得る。購入を検討する人が制度の決定を待って買い控える可能性もある。1〜3月の住宅ローン金利と、税制に関する政府の発表を合わせて見ていきたい。</p>",
+  "dataFigure": "7〜8%",
+  "dataLabel": "REIが見込む2027年の不動産業の成長率",
+  "dataSource": "REI（Real Estate Indonesia）、2026年12月25日報道",
+  "sources": [
+    {
+      "name": "Investor.id",
+      "title": "REI Pede Properti Tumbuh 8% pada 2027",
+      "url": "https://investor.id/business/467226/rei-pede-properti-tumbuh-8-pada-2027",
+      "date": "2026-12-25"
+    },
+    {
+      "name": "JournalArta",
+      "title": "Cicilan KPR Terancam Naik, REI Dorong Diskon Biaya Rumah 13,5% untuk 2027",
+      "url": "https://journalarta.com/news/2026/12/26/cicilan-kpr-terancam-naik-rei-dorong-diskon-biaya-rumah-135-untuk-2027/",
+      "date": "2026-12-26"
+    },
+    {
+      "name": "Bank Indonesia",
+      "title": "Survei Harga Properti Residensial Triwulan III 2026: Harga Properti Residensial Tumbuh Terbatas",
+      "url": "https://www.bi.go.id/id/publikasi/ruang-media/news-release/Pages/sp_2824426.aspx",
+      "date": "2026-11-06"
+    },
+    {
+      "name": "Beritasatu",
+      "title": "Bunga KPR Naik, Cicilan Rumah Rp 600 Juta Bisa Naik Rp 700.000",
+      "url": "https://www.beritasatu.com/ekonomi/3050508/bunga-kpr-naik-cicilan-rumah-rp-600-juta-bisa-naik-rp-700000",
+      "date": "2026-12-22"
+    },
+    {
+      "name": "IKPI",
+      "title": "Pemerintah Tebar Insentif Ekonomi 2027, dari PPN DTP hingga Diskon Iuran",
+      "url": "https://ikpi.or.id/articles/pemerintah-tebar-insentif-ekonomi-2027-dari-ppn-dtp-hingga-diskon-iuran",
+      "date": "2026-12-09"
+    }
+  ],
+  "seoTitle": "インドネシア不動産、27年は7〜8%成長予測",
+  "seoDescription": "インドネシアの業界団体REIが2027年の不動産業の成長率を7〜8%と予測。住宅販売の減少と利上げの中で求める税の軽減策と、日系の住宅・建材企業への影響を解説。",
+  "tags": [
+    "インドネシア",
+    "REI",
+    "不動産",
+    "住宅ローン",
+    "BPHTB",
+    "付加価値税"
+  ],
+  "publishAt": "2026-12-26T21:40:00+09:00",
+  "language": "ja",
+  "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/indonesia-rei-property-growth-forecast-7-8-percent-2027-bphtb-cut-request.png"
+}

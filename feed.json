@@ -1,7 +1,163 @@
 {
-  "generatedAt": "2026-12-26T17:38:02+09:00",
+  "generatedAt": "2026-12-26T19:37:52+09:00",
   "site": "東南アジア経済新聞",
   "articles": [
+    {
+      "slug": "malaysia-aquawalk-bangkok-mall-aquarium-jv-rm178-6-million-index-creative",
+      "title": "マレーシアの水族館運営アクアウォーク、バンコクに進出へ 1億7,860万リンギを想定",
+      "country": "マレーシア",
+      "category": "企業・産業",
+      "articleType": "news",
+      "lead": "マレーシアの水族館運営会社アクアウォーク・グループ（Aquawalk Group）は、タイの2社とバンコクに水族館を開く覚書を結んだ。想定する投資額は約1億7,860万リンギ（約69億円）で、同社が合弁会社の60%を持つ。開業は2029年1〜3月期までを目標とする。",
+      "summaryHtml": "<ul><li>相手は、催事企画のインデックス・クリエイティブ・ビレッジと、商業施設を開発するバンコク・モール・デベロップメント。</li><li>場所はバンナー・トラート通りの「バンコク・モール」で、広さは約1万6,000平方メートル。</li><li>出資比率はアクアウォーク60%、インデックス30%、バンコク・モール10%。</li><li>想定投資額には、開業前の費用と運転資金を含まない。</li></ul>",
+      "bodyHtml": "<h3>水族館と体験型の演出を組み合わせる</h3><p>アクアウォークが12月24日にマレーシア証券取引所へ開示した内容を、英字紙スター（The Star）とジ・エッジ（The Edge Malaysia）が伝えた。同社はクアラルンプール中心部の「アクエリアKLCC」と、タイ南部の「アクエリア・プーケット」を運営している。タイでの2施設目を首都に置くことになる。</p><p>計画では、水族館に水をテーマにした没入型の体験施設を組み合わせる。アクアウォークが開発と運営を主導し、インデックスがデジタル演出を受け持つ。バンコク・モール側は建物の区画を整備して引き渡し、賃借権を提供する。3社の得意分野を分けた体制といえる。</p><h3>自社の出資は約5,360万リンギ</h3><p>合弁会社への出資は、全体で約8,930万リンギ（約35億円）を予定する。このうち60%にあたる約5,360万リンギ（約21億円）をアクアウォークが負担する。想定投資額の約1億7,860万リンギ（約69億円）のうち、約半分を出資でまかなう計算で、残りは借り入れなど別の方法で調達するとみられる。</p><p>建物を自前で建てず、商業施設の区画を借りる方式は、初期の負担を抑えやすい。半面、集客は施設全体のにぎわいに左右される。バンコク・モールの開発の進み具合が、水族館の開業時期にも影響しそうだ。</p><h3>覚書の段階、正式契約が次の節目</h3><p>今回結んだのは覚書であり、正式な契約はこれからとなる。投資額や出資比率、開業時期は、今後の協議で変わる可能性がある。</p><p>同社はマレーシアのコタキナバルとインドネシアの東ジャワでも開発を進めている。複数の案件が並行するため、資金と人材の配分が課題になるとみられる。商業施設に体験型の集客施設を入れる動きは、東南アジアに出店する日系の小売業や娯楽業にとっても参考になる。演出機器や水処理設備などを扱う企業には、商機につながる可能性もある。</p>",
+      "dataFigure": "約69億円",
+      "dataLabel": "バンコクの水族館の想定投資額（約1億7,860万リンギ）",
+      "dataSource": "アクアウォーク・グループの開示、2026年12月24日",
+      "sources": [
+        {
+          "name": "The Star",
+          "title": "Aquawalk plans Bangkok aquarium venture",
+          "url": "https://www.thestar.com.my/business/business-news/2026/12/25/aquawalk-plans-bangkok-aquarium-venture",
+          "date": "2026-12-25"
+        },
+        {
+          "name": "The Star",
+          "title": "Aquawalk Group teams up with Thai firms for proposed Bangkok aquarium project",
+          "url": "https://www.thestar.com.my/business/business-news/2026/12/24/aquawalk-group-teams-up-with-thai-firms-for-proposed-bangkok-aquarium-project",
+          "date": "2026-12-24"
+        },
+        {
+          "name": "The Edge Malaysia",
+          "title": "Aquawalk plans to invest RM54 mil in Bangkok aquarium project as it widens Thai footprint",
+          "url": "https://theedgemalaysia.com/node/830998",
+          "date": "2026-12-24"
+        }
+      ],
+      "seoTitle": "アクアウォーク、バンコクに水族館計画",
+      "seoDescription": "マレーシアのアクアウォークがタイ2社とバンコクに水族館を開く覚書を締結。想定投資額は約1億7,860万リンギ、開業目標は2029年1〜3月期。計画の中身と課題を解説。",
+      "tags": [
+        "マレーシア",
+        "Aquawalk",
+        "水族館",
+        "バンコク",
+        "Index Creative Village",
+        "合弁"
+      ],
+      "publishAt": "2026-12-26T22:00:00+09:00",
+      "language": "ja",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/malaysia-aquawalk-bangkok-mall-aquarium-jv-rm178-6-million-index-creative.png"
+    },
+    {
+      "slug": "philippines-da-suspends-live-cattle-buffalo-imports-4-countries-lumpy-skin",
+      "title": "フィリピン農業省、4カ国からの生きた牛と水牛の輸入を停止 肉と乳製品は条件付きで継続",
+      "country": "フィリピン",
+      "category": "貿易・物流",
+      "articleType": "news",
+      "lead": "フィリピン農業省（DA）が、カンボジア、インドネシア、マレーシア、チュニジアの4カ国から生きた牛と水牛を輸入することを一時停止した。家畜の感染症であるランピースキン病の侵入を防ぐためだ。肉や乳製品は条件を満たせば輸入を続けられ、食品を扱う企業は品目ごとの確認が必要になる。",
+      "summaryHtml": "<ul><li>農業省の通達第76号に基づく措置で、12月25日に現地各紙が報じた。</li><li>停止の対象は、生きた牛と水牛のほか、胚、精液、原皮（生の皮）。加工した皮は証明書を条件に認める。</li><li>骨格筋の肉、ゼラチン、コラーゲンなどは、既存の輸入条件を満たせば対象外となる。</li><li>牛乳・乳製品は、低温殺菌などの処理を輸出国の獣医当局が証明する必要がある。</li></ul>",
+      "bodyHtml": "<h3>国際機関への発生報告を受けた措置</h3><p>通達はフランシスコ・ティウ・ラウレル（Francisco P. Tiu Laurel Jr.）農相が12月18日に署名した。対象の4カ国は、検査で確認したランピースキン病の発生を国際獣疫事務局（WOAH）に報告していた。フィリピン政府は、国内の牛と水牛への感染を防ぐ狙いで、感染を広げるおそれのある品目の輸入を止めた。</p><p>報道では、停止をいつ解除するかは示されていない。4カ国からの輸入頭数や金額にも触れておらず、国内の牛肉の供給や価格にどの程度響くかは、現時点では判断しにくい。</p><h3>品目で分かれる扱い</h3><p>今回の措置は、牛に関わる製品を一律に止めるものではない。規制は大きく三つに分かれる。生きた動物や胚、精液、原皮は停止、骨格筋の肉やゼラチン、獣脂などは従来の条件で輸入可能、乳製品や加工した皮・副産物は処理の証明などを条件に認める、という整理である。</p><p>マニラ・タイムズ（The Manila Times）によると、熱処理した血粉、肉粉、骨粉は、65度以上で30分以上の処理が求められる。条件付きで認める品目では、ウイルスを不活化する処理を経たことの証明が線引きになる。</p><h3>証明書の確認が実務の要点に</h3><p>日系の食品会社や商社で、対象国から乳製品や、肉粉・骨粉などの飼料原料をフィリピンに運ぶ企業は、輸出国側で発行される証明書の記載が条件に合うかを確かめておきたい。品目が停止の対象外でも、書類が整わなければ通関に時間がかかるおそれがある。</p><p>対象国のうちインドネシア、マレーシア、カンボジアは同じ東南アジアにあり、域内で原料を融通する企業には関係しやすい。皮革を扱う企業では、原皮の調達先の見直しが必要になる場合もある。今後は、対象国の追加や解除の時期、国内での感染の有無が注目される。</p>",
+      "dataFigure": "4カ国",
+      "dataLabel": "生きた牛と水牛の輸入を停止した対象国の数",
+      "dataSource": "フィリピン農業省の通達第76号、2026年12月18日付",
+      "sources": [
+        {
+          "name": "Department of Agriculture",
+          "title": "Department Circular No. 76, Series of 2026: Temporary Ban on the Importation of Live Cattle and Buffalo, Embryos, Skin and Semen Originating from Cambodia, Indonesia, Malaysia and Tunisia",
+          "url": "https://www.da.gov.ph/wp-content/uploads/2026/12/dc76_s2026.pdf",
+          "date": "2026-12-18"
+        },
+        {
+          "name": "The Manila Times",
+          "title": "DA halts cattle, buffalo imports from 4 countries",
+          "url": "https://www.manilatimes.net/2026/12/25/news/national/da-halts-cattle-buffalo-imports-from-4-countries/2497385",
+          "date": "2026-12-25"
+        },
+        {
+          "name": "Daily Tribune",
+          "title": "DA bans cattle imports over disease outbreak",
+          "url": "https://tribune.net.ph/2026/12/25/da-bans-cattle-imports-over-disease-outbreak",
+          "date": "2026-12-26"
+        },
+        {
+          "name": "The Philippine Star",
+          "title": "Philippines bans buffalo, cattle imports from 4 countries",
+          "url": "https://www.philstar.com/business/2026/12/25/2578933/philippines-bans-buffalo-cattle-imports-4-countries",
+          "date": "2026-12-25"
+        }
+      ],
+      "seoTitle": "フィリピン、4カ国の生きた牛の輸入停止",
+      "seoDescription": "フィリピン農業省がカンボジア、インドネシア、マレーシア、チュニジアからの生きた牛と水牛の輸入を停止。肉や乳製品の扱いと、食品・商社の実務への影響を解説。",
+      "tags": [
+        "フィリピン",
+        "農業省",
+        "牛",
+        "輸入規制",
+        "ランピースキン病",
+        "食品"
+      ],
+      "publishAt": "2026-12-26T21:50:00+09:00",
+      "language": "ja",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/philippines-da-suspends-live-cattle-buffalo-imports-4-countries-lumpy-skin.png"
+    },
+    {
+      "slug": "indonesia-rei-property-growth-forecast-7-8-percent-2027-bphtb-cut-request",
+      "title": "インドネシア不動産業界、2027年は7〜8%成長を予測 取得税の半減など支援策を要望",
+      "country": "インドネシア",
+      "category": "不動産・インフラ",
+      "articleType": "news",
+      "lead": "インドネシアの不動産業界団体REI（Real Estate Indonesia）は、2027年の不動産業の成長率を7〜8%と見込む。バンバン・エカジャヤ（Bambang Ekajaya）副会長が示した。ただ、足元の新築販売は減り、利上げで住宅ローンの負担増も見込まれるため、住宅取得にかかる税の軽減を政府に求めている。",
+      "summaryHtml": "<ul><li>予測の前提は、2027年の経済成長率が5.5〜6%となること。</li><li>要望の一つは、住宅の付加価値税を政府が負担する制度の2027年末までの適用。</li><li>もう一つは、土地建物取得税（BPHTB）の5%から2.5%への一時的な引き下げ。</li><li>中央銀行の調査では、2026年7〜9月の新築住宅販売は前年同期比8.43%減だった。</li></ul>",
+      "bodyHtml": "<h3>経済成長率を上回る伸びを想定</h3><p>経済メディアのインベスター（Investor.id）が12月25日に伝えた。REIは、不動産業の成長率がこれまで経済全体を1.5〜2ポイント上回ってきたと説明する。7〜8%という数字は、この経験則を2027年の成長見通しに当てはめたものだ。</p><p>さらに、西ジャワ州のワリニとスバン、中ジャワ州のバタンで構想されるスマートシティ計画が実現すれば、成長率は10〜11%に届く可能性があるという。計画の規模は約500億ドル（約8.1兆円）とされる。ただし、これは大型開発が順調に進んだ場合の数字で、基本の見通しとは分けて受け止める必要がある。</p><h3>足元は販売減と金利上昇が重荷</h3><p>現状は、強気の見通しほど明るくない。インドネシア中央銀行の調査によると、2026年7〜9月の住宅価格指数の伸びは前年同期比0.58%と、4〜6月の0.69%から鈍った。購入の70.68%は住宅ローンを利用しており、需要は金利の影響を受けやすい。</p><p>その金利は上向いている。政策金利は11月と12月に合わせて0.5ポイント引き上げられ、6.25%となった。REIは、民間の住宅ローン金利への影響が2027年1〜3月ごろに表れるとみる。税の軽減を求める背景には、返済負担の増加を取得費の引き下げで和らげる狙いがあるとみられる。REIの試算では、二つの措置を合わせると住宅の取得費は最大13.5%下がる。</p><h3>日系の住宅・建材企業は税制の行方に注目</h3><p>今回の数字は業界団体の予測であり、政府や中央銀行の見通しではない。BPHTBは地方税のため、引き下げには中央政府だけでなく自治体の判断も関わる。要望がそのまま実現するとは限らない。一方、付加価値税の負担については、政府も12月、2027年に続ける方針を示している。</p><p>現地で住宅開発や建材、住宅設備を手がける日系企業にとっては、税の軽減が決まるかどうかで、年前半の販売時期や価格の設定が変わり得る。購入を検討する人が制度の決定を待って買い控える可能性もある。1〜3月の住宅ローン金利と、税制に関する政府の発表を合わせて見ていきたい。</p>",
+      "dataFigure": "7〜8%",
+      "dataLabel": "REIが見込む2027年の不動産業の成長率",
+      "dataSource": "REI（Real Estate Indonesia）、2026年12月25日報道",
+      "sources": [
+        {
+          "name": "Investor.id",
+          "title": "REI Pede Properti Tumbuh 8% pada 2027",
+          "url": "https://investor.id/business/467226/rei-pede-properti-tumbuh-8-pada-2027",
+          "date": "2026-12-25"
+        },
+        {
+          "name": "JournalArta",
+          "title": "Cicilan KPR Terancam Naik, REI Dorong Diskon Biaya Rumah 13,5% untuk 2027",
+          "url": "https://journalarta.com/news/2026/12/26/cicilan-kpr-terancam-naik-rei-dorong-diskon-biaya-rumah-135-untuk-2027/",
+          "date": "2026-12-26"
+        },
+        {
+          "name": "Bank Indonesia",
+          "title": "Survei Harga Properti Residensial Triwulan III 2026: Harga Properti Residensial Tumbuh Terbatas",
+          "url": "https://www.bi.go.id/id/publikasi/ruang-media/news-release/Pages/sp_2824426.aspx",
+          "date": "2026-11-06"
+        },
+        {
+          "name": "Beritasatu",
+          "title": "Bunga KPR Naik, Cicilan Rumah Rp 600 Juta Bisa Naik Rp 700.000",
+          "url": "https://www.beritasatu.com/ekonomi/3050508/bunga-kpr-naik-cicilan-rumah-rp-600-juta-bisa-naik-rp-700000",
+          "date": "2026-12-22"
+        },
+        {
+          "name": "IKPI",
+          "title": "Pemerintah Tebar Insentif Ekonomi 2027, dari PPN DTP hingga Diskon Iuran",
+          "url": "https://ikpi.or.id/articles/pemerintah-tebar-insentif-ekonomi-2027-dari-ppn-dtp-hingga-diskon-iuran",
+          "date": "2026-12-09"
+        }
+      ],
+      "seoTitle": "インドネシア不動産、27年は7〜8%成長予測",
+      "seoDescription": "インドネシアの業界団体REIが2027年の不動産業の成長率を7〜8%と予測。住宅販売の減少と利上げの中で求める税の軽減策と、日系の住宅・建材企業への影響を解説。",
+      "tags": [
+        "インドネシア",
+        "REI",
+        "不動産",
+        "住宅ローン",
+        "BPHTB",
+        "付加価値税"
+      ],
+      "publishAt": "2026-12-26T21:40:00+09:00",
+      "language": "ja",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/indonesia-rei-property-growth-forecast-7-8-percent-2027-bphtb-cut-request.png"
+    },
     {
       "slug": "philippines-ipophl-ai-copyright-registration-rules-being-finalized-pascua",
       "title": "フィリピン知財庁、AI作品の著作権登録ルールを最終調整 人とAIの寄与の申告を求める案",
@@ -46,6 +202,118 @@
       "publishAt": "2026-12-26T21:30:00+09:00",
       "language": "ja",
       "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/philippines-ipophl-ai-copyright-registration-rules-being-finalized-pascua.png"
+    },
+    {
+      "slug": "vietnam-zhongji-innolight-terahop-bac-ninh-capital-2-227-trillion-dong",
+      "title": "中国の光部品大手イノライト、ベトナム法人の資本金を2兆2,270億ドンへ増額",
+      "country": "ベトナム",
+      "category": "企業・産業",
+      "articleType": "news",
+      "lead": "中国の光通信部品大手、中際旭創（Zhongji Innolight）のベトナム法人が、資本金を2兆2,270億ドン（約136億円）へとほぼ倍に増やした。グループは2026年6月、北部バクニン省に約7億ドル（約1,130億円）の工場を提案しており、AI向けデータセンター部品の生産拠点づくりが注目される。",
+      "summaryHtml": "<ul><li>増資したのは、2026年9月に設立されたテラホップ・ベトナム（TeraHop Việt Nam）。</li><li>資本金は当初の1兆1,790億ドン（約72億円）から、12月初めに引き上げた。</li><li>シンガポールのテラホップ（TeraHop Pte. Ltd.）が全額を出資する。</li><li>事業は光トランシーバーの製造で、所在地はバクニン省のイエンフォン2工業団地。</li></ul>",
+      "bodyHtml": "<h3>設立から約3カ月で増資</h3><p>資本金は設立時の1兆1,790億ドンから2兆2,270億ドンに増えた。現地メディアのジ・インベスター（The Investor）とCafeFが12月25日、企業の登記情報をもとに伝えた。両社の報道は同じ登記に基づくとみられ、中際旭創による説明は確認できていない。</p><p>光トランシーバーは、データセンターでサーバーをつなぎ、高速のデータ通信を可能にする部品である。The Investorによると、AI基盤への投資とデータセンターの増強を背景に、需要は2022年以降急速に伸びている。親会社の中際旭創は深圳証券取引所に上場しており、CafeFは米エヌビディア（Nvidia）への供給企業と紹介している。</p><h3>7億ドルの工場は提案の段階</h3><p>同社は2026年6月、約30ヘクタールの用地に約7億ドルを投じる工場をバクニン省に提案した。雇用は2万人を見込む。実現すれば、東南アジアではタイに続く2番目の製造拠点となる。</p><p>ただし、この計画が認可されたとの情報は今回の報道にはない。今回増えたのは現地法人の資本金で、増資後もドル換算では約8,570万ドルにとどまる。計画の総額とは区別して見る必要がある。それでも、設立から間もない増資は、準備が続いていることを示す材料とみられる。</p><h3>人材と用地の競争に影響も</h3><p>バクニン省にはサムスン、アムコー（Amkor）、ゴアテック（Goertek）、ラックスシェア（Luxshare）などが拠点を置く。半導体の供給網に関わる企業は約80社にのぼる。</p><p>計画どおり2万人規模の雇用が生まれれば、省内では技術者や工員の採用競争が強まる可能性がある。周辺に工場を持つ日系企業は、賃金や定着率への影響を見ておきたい。一方で、精密部品や検査装置、工場設備を扱う企業には、取引先が増える余地もある。投資認可の時期と着工の有無が、次の節目となる。</p>",
+      "dataFigure": "2兆2,270億ドン",
+      "dataLabel": "増資後のベトナム法人の資本金（当初は1兆1,790億ドン）",
+      "dataSource": "The Investor、CafeF、2026年12月25日",
+      "chart": {
+        "bars": [
+          {
+            "label": "設立時",
+            "value": 1.179,
+            "display": "1兆1,790億"
+          },
+          {
+            "label": "増資後",
+            "value": 2.227,
+            "display": "2兆2,270億"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "name": "The Investor",
+          "title": "China's Zhongji Innolight doubles registered capital of northern Vietnam subsidiary",
+          "url": "https://theinvestor.vn/chinas-zhongji-innolight-doubles-registered-capital-of-northern-vietnam-subsidiary-d20774.html",
+          "date": "2026-12-25"
+        },
+        {
+          "name": "CafeF",
+          "title": "Công ty Trung Quốc là nhà cung ứng cho Nvidia, Google, Meta muốn đầu tư 700 triệu USD tại Việt Nam, vừa tăng gấp đôi vốn điều lệ",
+          "url": "https://cafef.vn/cong-ty-trung-quoc-la-nha-cung-ung-cho-nvidia-google-meta-muon-dau-tu-700-trieu-usd-tai-viet-nam-vua-tang-gap-doi-von-dieu-le-188261225002235567.chn",
+          "date": "2026-12-25"
+        }
+      ],
+      "seoTitle": "中際旭創、ベトナム法人の資本金を倍増",
+      "seoDescription": "中国の光通信部品大手、中際旭創がベトナム・バクニン省の現地法人の資本金を2兆2,270億ドンに増額。7億ドルの工場計画の現状と、日系企業の採用や取引への影響を解説。",
+      "tags": [
+        "ベトナム",
+        "中際旭創",
+        "Zhongji Innolight",
+        "バクニン省",
+        "光トランシーバー",
+        "データセンター"
+      ],
+      "publishAt": "2026-12-26T21:30:00+09:00",
+      "language": "ja",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/vietnam-zhongji-innolight-terahop-bac-ninh-capital-2-227-trillion-dong.png"
+    },
+    {
+      "slug": "thailand-egco-completes-45-percent-astoria-energy-ii-new-york-615mw",
+      "title": "タイ発電大手EGCO、NYのガス火力615MWの約45%を取得 米国の持ち分出力は2,152MWに",
+      "country": "タイ",
+      "category": "エネルギー・環境",
+      "articleType": "news",
+      "lead": "タイの発電大手EGCOグループは、米ニューヨーク市のガス火力発電所アストリア・エナジー2（Astoria Energy II）の持ち分約45%の取得を12月24日に完了した。同社の米国での持ち分出力は計約2,152MWになる。電力需要が伸びる米国で、稼働中の資産を積み増す動きだ。",
+      "summaryHtml": "<ul><li>取得したのは、出力615MWの天然ガス複合火力発電所の45.0549%。</li><li>発電所は2011年に稼働し、ニューヨーク電力公社（NYPA）と長期の契約を結んでいる。</li><li>売り手は、米ハーバート・マネジメント系のファンドが保有するガルフ・パシフィック・パワー（Gulf Pacific Power）。</li><li>EGCOは、完了日から持ち分に応じた利益と配当を計上するとしている。</li></ul>",
+      "bodyHtml": "<h3>9月の契約から約3カ月で完了</h3><p>タイ経済紙ターンセータキット（Thansettakij）などが12月25日に報じた。EGCOは子会社のEGCO New Yorkを通じて間接的に持ち分を取得した。売買契約は9月16日に結んでおり、約3カ月で手続きを終えたことになる。</p><p>取得額は、各社の報道の多くが触れていない。証券情報サイトのフンスマート（Hoonsmart）は163億3,500万バーツ（約780億円）と伝えている。615MWに持ち分をかけると、今回加わる出力は約277MWとなる。</p><h3>新設ではなく稼働中の資産を選ぶ</h3><p>発電所はニューヨーク市クイーンズ区にある。すでに動いている設備を買えば、工事の遅れや費用の膨張を避けながら、早く収益に結び付けられる。長期契約の相手が公的な電力会社である点も、収入の見通しを立てやすくする要素とみられる。</p><p>EGCOは、NYPAとの契約により収入とキャッシュフローは安定し、燃料価格の変動の影響を受けないと説明している。ただ、稼働から約15年がたつ設備でもあり、契約が満了した後の条件が長期の採算を左右しそうだ。契約の期限は、確認できた資料には示されていない。</p><h3>米国を第2の戦略市場に</h3><p>今回の取得で、米国での持ち分出力はガス火力と再生可能エネルギーを合わせて約2,152MWになった。EGCOは米国を第2の戦略市場と位置づけ、資産を入れ替えながら投資を進めている。12月には、同じ米国のガス火力リンデン・コジェンでも追加取得を終え、持ち分を50%に高めたばかりだ。人工知能（AI）やデータセンターの普及で米国の電力需要が伸びるとの見方が、投資を後押ししている。</p><p>タイの電力会社が海外に収益源を広げる流れは、日系企業にも無縁ではない。米国で発電事業を手がける商社や電力会社にとって、EGCOは案件によって競争相手にも共同出資者にもなり得る。今後は、米国資産の利益がEGCOの業績にどの程度表れるか、次の資産売却や取得があるかが注目される。</p>",
+      "dataFigure": "2,152MW",
+      "dataLabel": "取得完了後のEGCOの米国での持ち分出力",
+      "dataSource": "EGCOグループ、2026年12月25日報道",
+      "sources": [
+        {
+          "name": "Thansettakij",
+          "title": "EGCO ปิดดีลซื้อโรงไฟฟ้านิวยอร์ก 615 เมกฯ ดันกำลังผลิตในสหรัฐฯพุ่ง 2,152 เมกฯ",
+          "url": "https://www.thansettakij.com/economy/energy/676605",
+          "date": "2026-12-25"
+        },
+        {
+          "name": "MGR Online",
+          "title": "EGCO Group ปิดดีลถือหุ้น 45% โรงไฟฟ้าก๊าซ CCGT 615 MW ในนิวยอร์ก",
+          "url": "https://mgronline.com/stockmarket/detail/9690000121146",
+          "date": "2026-12-25"
+        },
+        {
+          "name": "Mitihoon",
+          "title": "EGCO Group Completes Acquisition of 45% Stake in Astoria Energy II, 615-MW Gas-Fired Power Plant in New York City",
+          "url": "https://mitihoon.com/2026/12/25/707756",
+          "date": "2026-12-25"
+        },
+        {
+          "name": "Hoonsmart",
+          "title": "EGCO ปิดดีลโรงไฟฟ้านิวยอร์ก มูลค่า 1.6 หมื่นล.-รับรู้รายได้ทันที",
+          "url": "https://hoonsmart.com/archives/454932",
+          "date": "2026-12-25"
+        },
+        {
+          "name": "EGCO Group",
+          "title": "EGCO Group Continues Asset Recycling Strategy, Expands US Base with 45% Acquisition of 615 MW CCGT Power Plant “Astoria Energy II” in the Heart of New York City",
+          "url": "https://www.egco.com/en/newsroom/press-releases/604/egco-group-continues-asset-recycling-strategy-expands-us-base-with-45-acquisition-of-615-mw-ccgt-power-plant-astoria-energy-ii-in-the-heart-of-new-york-city",
+          "date": "2026-09-18"
+        }
+      ],
+      "seoTitle": "EGCO、NYのガス火力の約45%を取得",
+      "seoDescription": "タイ発電大手EGCOがニューヨーク市のガス火力発電所アストリア・エナジー2の約45%を取得。米国の持ち分出力は2,152MWに。取得の狙いと今後の焦点を解説。",
+      "tags": [
+        "タイ",
+        "EGCO",
+        "Astoria Energy II",
+        "ガス火力",
+        "ニューヨーク",
+        "海外投資"
+      ],
+      "publishAt": "2026-12-26T21:20:00+09:00",
+      "language": "ja",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/thailand-egco-completes-45-percent-astoria-energy-ii-new-york-615mw.png"
     },
     {
       "slug": "indonesia-power-plants-emission-monitoring-plan-deadline-december-31-2026-esdm",
@@ -145,6 +413,64 @@
       "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/malaysia-plus-juru-sungai-dua-package-2-berjaya-crbc-jv-penang-2030.png"
     },
     {
+      "slug": "thailand-rama-3-dao-khanong-expressway-9km-opens-free-until-september-2027",
+      "title": "バンコク南西部の高速道路、約9kmが開通 2027年9月まで無料でラマ2世通りの渋滞緩和へ",
+      "country": "タイ",
+      "category": "不動産・インフラ",
+      "articleType": "news",
+      "lead": "タイ高速道路公社（EXAT）は12月25日、バンコク南西部のラマ3〜ダオカノン高速道路のうち約9kmを、無料の試験運用として開放した。国道局の高速道路M82とつながり、渋滞の激しいラマ2世通りの迂回路になる。政府は同通りの交通量の30〜35%を分散できるとみている。",
+      "summaryHtml": "<ul><li>開放したのは、バーンモット料金所からサメーダム料金所までの約9km。</li><li>通れるのは四輪車で、制限速度は時速80km。二輪車は通行できない。</li><li>ラマ2世通りの交通量は1日平均約20万台にのぼる。</li><li>無料で通れるのは2027年9月までの予定。</li></ul>",
+      "bodyHtml": "<h3>南部への幹線に迂回路</h3><p>ターンセータキット（Thansettakij）などタイの現地メディアによると、25日午後2時から一般車両の通行が始まった。出入口は4カ所ある。ラマ2世通りはバンコクと南部を結ぶ幹線で、長年続く高架工事が渋滞の一因となってきた。今回の開通で、バンコク市内からM82を通って西へ抜ける経路が使えるようになった。</p><p>政府の見込みどおり交通量の30〜35%が移れば、1日約20万台のうち6万〜7万台が高速道路側に回る計算になる。ただし、これは事前の見通しで、実際の効果は開通後の交通量を見て確かめる必要がある。</p><h3>周辺の工事は2027年4月まで続く</h3><p>渋滞がすぐに解消するとは限らない。M82の残る2つの工区と、ダオカノン料金所前の工事は、2027年4月に完了する予定だ。それまでは、工事に伴う車線の規制が残る可能性がある。</p><p>英字紙ネーション（The Nation）は12月初め、2027年9月ごろに全線が本格的に供用され、有料に切り替わる見込みだと伝えていた。料金の水準は、確認できた報道には示されていない。2022年12月の報道では、事業全体の延長は18.7km、投資額は約300億バーツ（約1,430億円）とされ、当時は2024年末の全線開通を目標にしていた。計画は当初より大きく遅れている。</p><h3>物流の経路と費用を見直す機会に</h3><p>ラマ2世通りは、サムットサコーン県方面への移動に使われる。同県や西部に拠点や取引先を持つ日系企業にとって、所要時間の見通しが立ちやすくなれば、配送の回数や従業員の通勤にも余裕が生まれる。</p><p>無料の期間は、新しい経路の所要時間を試すのに適した時期でもある。有料になった後は、短縮できる時間と通行料金を比べて経路を選ぶことになる。料金の発表と、2027年4月とされる残りの工事が予定どおり終わるかが次の焦点だ。</p>",
+      "dataFigure": "約9km",
+      "dataLabel": "12月25日に無料で開放された区間の長さ",
+      "dataSource": "タイ高速道路公社（EXAT）、2026年12月25日報道",
+      "sources": [
+        {
+          "name": "Thansettakij",
+          "title": "คมนาคม เปิดวิ่งฟรียาว 9 เดือน ขึ้น “ทางด่วนพระราม 3\" เชื่อมพระราม 2",
+          "url": "https://www.thansettakij.com/economy/megaproject/676587",
+          "date": "2026-12-25"
+        },
+        {
+          "name": "Post Today",
+          "title": "เปิดแล้ว! ทางยกระดับพระราม 3 เชื่อม M82 วิ่งฟรีรีบปีใหม่",
+          "url": "https://www.posttoday.com/general-news/753847",
+          "date": "2026-12-25"
+        },
+        {
+          "name": "Pattaya Mail",
+          "title": "Bangkok expressway section opens free until September 2027 to ease Rama II traffic",
+          "url": "https://www.pattayamail.com/thailandnews/bangkok-expressway-section-opens-free-until-september-2027-to-ease-rama-ii-traffic-576035",
+          "date": "2026-12-26"
+        },
+        {
+          "name": "The Nation",
+          "title": "Phiphat targets December 25 to end decades of Rama II Road construction",
+          "url": "https://www.nationthailand.com/news/general/40074212",
+          "date": "2026-12-03"
+        },
+        {
+          "name": "Matichon",
+          "title": "‘ด่วนพระราม 3-ดาวคะนอง’ สร้างเร็วกว่าแผน จ่อเปิดใช้ ‘สะพานขึง’ กลางปี’66",
+          "url": "https://www.matichon.co.th/economy/news_3727361",
+          "date": "2022-12-15"
+        }
+      ],
+      "seoTitle": "ラマ3高速の9km開通、27年9月まで無料",
+      "seoDescription": "バンコク南西部のラマ3〜ダオカノン高速道路の約9kmが開通し、2027年9月まで無料。ラマ2世通りの渋滞緩和の見込みと残る工事、物流への影響を解説。",
+      "tags": [
+        "タイ",
+        "バンコク",
+        "高速道路",
+        "EXAT",
+        "ラマ2世通り",
+        "物流"
+      ],
+      "publishAt": "2026-12-26T21:10:00+09:00",
+      "language": "ja",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/thailand-rama-3-dao-khanong-expressway-9km-opens-free-until-september-2027.png"
+    },
+    {
       "slug": "philippines-naia-nnic-p6-8-billion-upgrades-2026-taxiway-juliet-extension",
       "title": "マニラ空港の運営会社、今年の改修に68億ペソ 誘導路を延伸し離着陸の枠拡大へ",
       "country": "フィリピン",
@@ -204,6 +530,57 @@
       "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/philippines-naia-nnic-p6-8-billion-upgrades-2026-taxiway-juliet-extension.png"
     },
     {
+      "slug": "vietnam-hcmc-ring-road-3-elevated-17km-opens-december-28-2026",
+      "title": "ホーチミン市の環状3号線、高架約17kmが12月28日開通へ 当面は1.5トン超トラック不可",
+      "country": "ベトナム",
+      "category": "不動産・インフラ",
+      "articleType": "news",
+      "lead": "ホーチミン市の環状3号線（Vành đai 3）で、高架区間の約17kmが12月28日午前9時ごろに開通する見通しとなった。事業主体の市交通工事建設投資事業管理委員会が24日に発表した。ただし当面は積載1.5トン超のトラックが通れず、物流面の効果は当面限られる。",
+      "summaryHtml": "<ul><li>開通するのはタンバン交差点から、ホーチミン～ロンタイン～ザウザイ高速道路との交差点までの約17km。</li><li>第1段階では、積載1.5トン超のトラック、16席超のバス、二輪車などは通行できない。</li><li>通行対象を見直す第2段階は、2027年7～9月期以降の見込み。</li><li>環状3号線の事業全体は約76km、総投資額は75兆3,000億ドン超（約4,590億円）。</li></ul>",
+      "bodyHtml": "<h3>各方向2車線、本線の最高速度は80km</h3><p>VnExpressなどによると、市建設局は12月25日、条件付きの交通運用計画を承認した。道路は上下線が分離され、各方向に幅3.75mの車線が2本ある。制限速度は本線が最高80km、高速道路との交差点の支線は最高40kmとなる。</p><p>注意したいのは、開通の時点では設備がすべてそろうわけではない点だ。国道1号につながるランプは工事が続いており、そこからは出入りできない。走れる車も乗用車などの小型車が中心になる。</p><h3>通行車種の拡大は2027年7〜9月期以降</h3><p>第2段階への移行は、残る工事の完了と、当局による交通計画の変更承認が条件となる。時期は早くても2027年7～9月期とされている。追加される車種に大型のトラックが含まれるかは示されていない。このため、部品や製品を積載1.5トン超のトラックで運ぶ企業は、当面は今の経路を使い続けることになる。恩恵を先に受けるのは、乗用車での移動や小口の配送とみられる。</p><p>一方、小型車が高架へ移れば、並行する一般道の混雑が和らぐ可能性はある。どの程度の効果が出るかは、開通後の交通量を見て判断する必要がある。</p><h3>西側は資材不足で遅れ</h3><p>環状3号線は2023年6月に着工した。ホーチミン市、ドンナイ市、タイニン省を通り、全体は約76kmに及ぶ。総投資額は、現地紙ダウトゥ（Báo Đầu tư）が75兆3,000億ドン超、VnExpressが75兆4,000億ドン近くと伝えており、媒体によってわずかに差がある。</p><p>残る区間のうち、西側の32.6kmは資材不足で工事が遅れている。VnExpressは全線の完成見込みを2027年としているが、資材の調達が進むかどうかが左右しそうだ。</p><p>近郊の工業団地に拠点を持つ日系企業にとって、環状道路は市の中心部を通らずに各地を結ぶ経路になる。物流計画に織り込む際は、今回の部分開通ではなく、積載1.5トン超のトラックの通行が認められるかどうかとその時期、そして西側を含む全線の完成時期を基準に考えるのが現実的だ。</p>",
+      "dataFigure": "約17km",
+      "dataLabel": "12月28日に開通する見通しの高架区間",
+      "dataSource": "ホーチミン市交通工事建設投資事業管理委員会、2026年12月24日発表",
+      "sources": [
+        {
+          "name": "Tuổi Trẻ",
+          "title": "17km đoạn trên cao vành đai 3 TP.HCM từ nút giao Tân Vạn đến HLD: Thông xe lúc 9h ngày 28-12",
+          "url": "https://tuoitre.vn/17km-doan-tren-cao-vanh-dai-3-tphcm-tu-nut-giao-tan-van-den-hld-thong-xe-luc-9h-ngay-28-12-100261224170408324.htm",
+          "date": "2026-12-24"
+        },
+        {
+          "name": "VietnamPlus",
+          "title": "Dự kiến khai thác đoạn trên cao Vành đai 3 Thành phố Hồ Chí Minh từ ngày 28/12",
+          "url": "https://www.vietnamplus.vn/du-kien-khai-thac-doan-tren-cao-vanh-dai-3-thanh-pho-ho-chi-minh-tu-ngay-2812-post1156787.vnp",
+          "date": "2026-12-25"
+        },
+        {
+          "name": "Báo Đầu tư",
+          "title": "Ngày 28/12, thông xe 17 km đoạn trên cao đường Vành đai 3, TP.HCM",
+          "url": "https://baodautu.vn/ngay-2812-thong-xe-17-km-doan-tren-cao-duong-vanh-dai-3-tphcm-d764544.html",
+          "date": "2026-12-25"
+        },
+        {
+          "name": "VnExpress",
+          "title": "Ôtô đi thế nào khi 17 km Vành đai 3 TP HCM trên cao thông xe?",
+          "url": "https://vnexpress.net/oto-di-the-nao-khi-17-km-vanh-dai-3-tp-hcm-tren-cao-thong-xe-5160133.html",
+          "date": "2026-12-26"
+        }
+      ],
+      "seoTitle": "ホーチミン環状3号線、17kmが28日開通へ",
+      "seoDescription": "ホーチミン市の環状3号線で高架約17kmが12月28日に開通する見通し。積載1.5トン超のトラックは当面通れない。総投資額や西側区間の遅れ、日系企業の物流への影響を解説。",
+      "tags": [
+        "ベトナム",
+        "ホーチミン市",
+        "環状3号線",
+        "物流",
+        "高速道路"
+      ],
+      "publishAt": "2026-12-26T21:00:00+09:00",
+      "language": "ja",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/vietnam-hcmc-ring-road-3-elevated-17km-opens-december-28-2026.png"
+    },
+    {
       "slug": "thailand-the-mall-korat-to-close-january-19-2027-land-lease-talks-fail",
       "title": "タイのザ・モール・コラート、2027年1月19日に閉店 用地の賃借交渉がまとまらず",
       "country": "タイ",
@@ -255,6 +632,110 @@
       "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/thailand-the-mall-korat-to-close-january-19-2027-land-lease-talks-fail.png"
     },
     {
+      "slug": "philippines-fuel-price-hike-forecast-after-two-weeks-rollback-jetti-dec-2026",
+      "title": "フィリピンの燃料、来週は値上がりの見通し ガソリンは最大1.30ペソ、2週続いた値下げから反転",
+      "country": "フィリピン",
+      "category": "エネルギー・環境",
+      "articleType": "news",
+      "lead": "フィリピンの燃料価格が、来週は値上がりに転じる見通しとなった。石油販売会社ジェッティ・ペトロリアム（Jetti Petroleum）のレオ・ベリャス（Leo Bellas）社長が12月25日、ガソリンで1リットル当たり1.10〜1.30ペソ（約2.8〜3.3円）の上昇を見込むと述べた。直前の2週は値下げが続いていた。",
+      "summaryHtml": "<ul><li>軽油の値上げ幅は1リットル当たり0.30〜0.50ペソ（約0.8〜1.3円）の見込み。</li><li>見通しは民間企業によるもので、エネルギー省（DOE）の正式な発表ではない。</li><li>12月22日には、軽油が3.25ペソ、ガソリンが0.40ペソ、灯油が2.70ペソ下がったばかりだった。</li><li>石油製品の在庫は12月18日時点で44.82日分あった。</li></ul>",
+      "bodyHtml": "<h3>アジアの供給減と運賃上昇が背景</h3><p>国営フィリピン通信（PNA）によると、ベリャス氏は、1リットル当たり1.10〜1.30ペソ（約2.8〜3.3円）と見込むガソリンの値上がりの要因として、アジアの供給過剰が和らいだことを挙げた。東南アジアで製油所が止まり、北アジアでも一部の製油所が生産を調整しているという。軽油については、製油所の操業障害が続いていることに加え、運賃と原料原油の値上がりを指摘した。</p><p>原油は週の初め、ホルムズ海峡の船舶や中東のエネルギー施設への攻撃を受けて上昇した。その後は、トランプ米大統領が当面イランへの新たな軍事行動を予定していないと述べたことで、上げ幅が縮んだ。中東情勢が小売価格に波及しやすい状況が続いている。</p><h3>軽油の上げ幅は前週の下げ幅を下回る</h3><p>今回の見通しどおりなら、軽油の値上げは前週の値下げ3.25ペソ（約8.3円）の一部を打ち消すにとどまる。反対にガソリンは、前週の値下げ0.40ペソ（約1.0円）を上回る値上がりとなる計算だ。燃料の種類によって、企業の負担の変わり方は異なる。</p><p>ビジネスワールド（BusinessWorld）が伝えた12月22日の値下げ後のマニラ首都圏と周辺の価格は、1リットル当たりガソリンが59.30〜81.35ペソ（約151〜207円）、軽油が69.75〜85.85ペソ（約177〜218円）だった。価格には幅がある。</p><h3>物流費の見積もりは幅を持たせて</h3><p>今回の数字には、海上運賃、保険料、バイオ燃料の週ごとの変動が含まれていない。実際の改定幅は各社の発表で変わる可能性がある。</p><p>軽油はトラック輸送や自家発電に使われるため、製造業や小売業の費用に響きやすい。現地に拠点を持つ日系企業では、輸送会社との契約に燃料費の調整条項があるかどうかで影響の出方が変わる。2週続いた値下げから一転して値上がりが見込まれており、価格は週ごとに改定されるため、年明けの予算では一定の幅を見込んでおくのが無難とみられる。</p><p>当面の焦点は、来週の正式な改定幅と、中東情勢を受けた原油価格の動きになる。</p>",
+      "dataFigure": "1.30ペソ",
+      "dataLabel": "来週のガソリン値上げ幅の見通し（上限、1リットル当たり）",
+      "dataSource": "ジェッティ・ペトロリアム社長の見通し、2026年12月25日",
+      "sources": [
+        {
+          "name": "Philippine News Agency",
+          "title": "Fuel price hikes expected next week after 2 consecutive rollbacks",
+          "url": "https://www.pna.gov.ph/article/fuel-price-hikes-expected-next-week-after-2-consecutive-rollbacks",
+          "date": "2026-12-25"
+        },
+        {
+          "name": "The Manila Times",
+          "title": "Fuel prices to go up next week – industry source",
+          "url": "https://www.manilatimes.net/2026/12/26/news/national/fuel-prices-to-go-up-next-week-industry-source/2497603",
+          "date": "2026-12-26"
+        },
+        {
+          "name": "BusinessWorld",
+          "title": "Fuel prices set to retreat by up to P3.25 per liter ahead of Christmas",
+          "url": "https://bworldonline.com/economy/2026/12/21/802682/fuel-prices-set-to-retreat-by-up-to-p3-25-per-liter-ahead-of-christmas/",
+          "date": "2026-12-21"
+        },
+        {
+          "name": "Power Philippines",
+          "title": "DOE announces PHP 3.25 diesel rollback ahead of Christmas, fuel supply at nearly 45 days",
+          "url": "https://powerphilippines.com/doe-announces-php-3-25-diesel-rollback-ahead-of-christmas-fuel-supply-at-nearly-45-days/",
+          "date": "2026-12-21"
+        }
+      ],
+      "seoTitle": "フィリピンの燃料、来週は値上がりへ",
+      "seoDescription": "フィリピンの燃料価格は来週、ガソリンが最大1.30ペソ、軽油が最大0.50ペソ上がる見通し。2週続いた値下げからの反転の背景と、物流費への影響を解説。",
+      "tags": [
+        "フィリピン",
+        "燃料価格",
+        "ガソリン",
+        "軽油",
+        "Jetti Petroleum",
+        "エネルギー省"
+      ],
+      "publishAt": "2026-12-26T20:50:00+09:00",
+      "language": "ja",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/philippines-fuel-price-hike-forecast-after-two-weeks-rollback-jetti-dec-2026.png"
+    },
+    {
+      "slug": "indonesia-adhi-karya-danantara-1-trillion-rupiah-bank-guarantee-support",
+      "title": "インドネシア国営建設アディ・カルヤ、ダナンタラ系が1兆ルピアの保証で入札を支援",
+      "country": "インドネシア",
+      "category": "企業・産業",
+      "articleType": "news",
+      "lead": "インドネシアの国営建設会社アディ・カルヤ（Adhi Karya）が、政府系投資機関ダナンタラ傘下の資産運用会社から1兆ルピア（約89億円）の保証支援を受ける。契約は12月22日に結んだ。財務の立て直しを進めながら、新しいインフラ工事の入札に必要な銀行保証を確保する狙いがある。",
+      "summaryHtml": "<ul><li>支援するのは、アディ・カルヤ株の63.69%を持つダナンタラ・アセット・マネジメント（DAM）。</li><li>現金の注入ではなく、国営銀行団が出す銀行保証枠をDAMが裏付ける形をとる。</li><li>支援額は2026年6月末の自己資本の30.42%にあたる。</li><li>条件案では保証料は0%で、対象は粗利益率12%以上の案件に限る。</li></ul>",
+      "bodyHtml": "<h3>現金ではなく信用を補う</h3><p>現地紙コンタン（Kontan）やコンパス（Kompas.com）などが12月25〜26日に報じた。会社は、入札への参加や案件の保証要件を満たすには銀行保証が必要だが、担保に使える手元資金が限られ、制約になっていたとしている。1兆ルピアの支援は、この部分を大株主が補うものといえる。</p><p>保証枠は、新規案件の入札や履行のほか、再建期間中の事業の継続にも使う。条件案では、市場平均で年0.56%ほどの保証料を求めない。市場より有利な条件で、株主が再建を後押しする形になる。</p><h3>最悪の場合は負債比率が1,100%超に</h3><p>会社は、支援によって2027〜2029年の売上高が累計で約6兆5,700億ルピア（約585億円）上積みされると見込む。税引き後利益の押し上げ効果は3,228億ルピア（約29億円）と試算した。</p><p>もっとも、危険がないわけではない。保証がすべて請求される最悪の場合、自己資本に対する負債の倍率は736.56%から1,102.33%に上がる。それでも自己資本は約2兆2,900億ルピア（約204億円）のプラスを保つとしている。対象を採算の良い案件に絞ったのは、受注を増やすために低採算の工事を抱え込む事態を避けるためとみられる。</p><h3>協業する企業は保証の条件を確認</h3><p>アディ・カルヤが新規のインフラ案件に加われば、日系の建設会社や設備会社が共同企業体や下請けの相手として向き合う可能性がある。株主の支援で入札に参加しやすくなれば、案件が前に進みやすくなる利点がある。</p><p>一方で、対象として報じられている前払金保証や履行保証が、下請けなどへの支払いまで保証するとは示されていない。協業を検討する企業は、支払い条件や前払い金の扱い、保証の対象範囲を個別に確かめる必要がある。今後は、実際にどれだけの案件を獲得できるかと、財務の改善が進むかが焦点になる。</p>",
+      "dataFigure": "1兆ルピア",
+      "dataLabel": "ダナンタラ系によるアディ・カルヤへの保証支援の額（約89億円）",
+      "dataSource": "アディ・カルヤの開示、2026年12月25日報道",
+      "sources": [
+        {
+          "name": "Kontan",
+          "title": "Adhi Karya (ADHI) Dapat Dukungan Penjaminan Bank Garansi Rp 1 Triliun dari Danantara",
+          "url": "https://investasi.kontan.co.id/news/adhi-karya-adhi-dapat-dukungan-penjaminan-bank-garansi-rp-1-triliun-dari-danantara",
+          "date": "2026-12-26"
+        },
+        {
+          "name": "Kompas.com",
+          "title": "Danantara Beri Jaminan Rp 1 Triliun untuk Adhi Karya (ADHI), Ini Tujuannya",
+          "url": "https://money.kompas.com/read/2026/12/25/174000626/danantara-beri-jaminan-rp-1-triliun-untuk-adhi-karya-adhi-ini-tujuannya",
+          "date": "2026-12-25"
+        },
+        {
+          "name": "Investor.id",
+          "title": "ADHI Dapat Jaminan Rp 1 Triliun dari Danantara, Bidik Proyek Baru",
+          "url": "https://investor.id/market/467219/adhi-dapat-jaminan-rp-1-triliun-dari-danantara-bidik-proyek-baru",
+          "date": "2026-12-25"
+        },
+        {
+          "name": "IDX Channel",
+          "title": "ADHI Terima Fasilitas Dukungan Likuiditas Pendanaan Rp1 Triliun dari Danantara",
+          "url": "https://www.idxchannel.com/market-news/adhi-terima-fasilitas-dukungan-likuiditas-pendanaan-rp1-triliun-dari-danantara",
+          "date": "2026-12-25"
+        }
+      ],
+      "seoTitle": "アディ・カルヤ、1兆ルピアの保証支援",
+      "seoDescription": "インドネシア国営建設アディ・カルヤが、ダナンタラ系から1兆ルピアの保証支援を受ける。支援の仕組みと財務への影響、協業する日系企業の確認点を解説。",
+      "tags": [
+        "インドネシア",
+        "アディ・カルヤ",
+        "ダナンタラ",
+        "銀行保証",
+        "建設",
+        "国営企業"
+      ],
+      "publishAt": "2026-12-26T20:40:00+09:00",
+      "language": "ja",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/indonesia-adhi-karya-danantara-1-trillion-rupiah-bank-guarantee-support.png"
+    },
+    {
       "slug": "vietnam-draft-decree-ban-single-use-plastics-dine-in-restaurants-end-2030",
       "title": "ベトナム、飲食店内の使い捨てプラ使用を2030年末から禁止へ 政令の修正案",
       "country": "ベトナム",
@@ -298,6 +779,58 @@
       "publishAt": "2026-12-26T20:40:00+09:00",
       "language": "ja",
       "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/vietnam-draft-decree-ban-single-use-plastics-dine-in-restaurants-end-2030.png"
+    },
+    {
+      "slug": "malaysia-myniise-foreign-digital-id-fdid-biometric-january-1-2027",
+      "title": "マレーシア、入国アプリの外国人利用者に生体認証ID 2027年1月1日からFDIDを付与",
+      "country": "マレーシア",
+      "category": "IT・スタートアップ",
+      "articleType": "news",
+      "lead": "マレーシア内務省は12月25日、出入国アプリ「MyNIISe」を使う外国人に、生体情報と結び付いたデジタルID「FDID」を2027年1月1日から導入すると発表した。本人確認とログインに使う固有の番号で、既存の利用者には自動で発行される。駐在員や出張者の入国手続きにも関わる変更となる。",
+      "summaryHtml": "<ul><li>FDID（Foreign Digital Identification）は、1人に1つの番号を割り当てる仕組み。</li><li>既存の利用者は再登録が要らず、番号は登録済みのメールアドレスに届く。</li><li>新しく使い始める人は、生体情報の登録が必要になる。</li><li>アプリの利用は義務ではなく、従来どおり旅券で審査を受けることもできる。</li></ul>",
+      "bodyHtml": "<h3>なりすまし対策と本人確認の強化が狙い</h3><p>英字紙スター（The Star）などによると、内務省は導入の目的として、本人確認の精度とデータの安全性を高め、身分の偽造や悪用を減らすことを挙げた。MyNIISeは、統合出入国管理システム（NIISe）につながるスマートフォン向けのアプリである。生体情報にひも付く番号を使うことで、1人の利用者に複数の登録が生じる事態も防ぎやすくなるとみられる。</p><p>地元メディアのローヤット（Lowyat.NET）が10月に伝えたところでは、10月13日時点の登録者は約150万人だった。内訳はマレーシア人が99万8,000人、シンガポール人が42万1,000人、その他の外国人が11万2,000人で、日本人を含む「その他」の利用はまだ限られている。</p><h3>到着カードの提出も1月から段階的に</h3><p>同じ1月1日からは、入国前に旅行情報と健康状態を申告するデジタル到着カード（MDAC）も、MyNIISeアプリかNIISeのウェブサイトで段階的に提出できるようになる。アプリで提出できるのはICチップ付き旅券の利用者で、ICのない旅券の場合はウェブサイトを使う。永住者や長期滞在パスの保有者は旅行情報の申告を免除されるが、健康状態の申告は必要となる。</p><p>つまり年明けには、本人確認の方法と到着カードの提出先という二つの変更が重なる。旅券やビザ、滞在許可証を携行する義務は、これまでと変わらない。</p><h3>日系企業は出張者への案内を</h3><p>現地に拠点を持つ日系企業では、出張者や駐在員の家族に、変更点を前もって伝えておくと混乱を避けやすい。すでにアプリを使っている人は、登録したメールアドレスが今も受信できるかを確かめておきたい。勤務先のアドレスで登録し、異動や退職で使えなくなっている場合は注意が要る。</p><p>内務省は、アプリを公式の配信ストアから入手し、本人確認の情報を第三者に渡さないよう呼びかけている。制度の切り替え時期は、偽のアプリや案内メールが出回りやすい。番号の通知を装った連絡への注意も、社内の案内に含めておくのが望ましい。</p>",
+      "dataFigure": "1月1日",
+      "dataLabel": "外国人向けデジタルID「FDID」の導入日（2027年）",
+      "dataSource": "マレーシア内務省、2026年12月25日発表",
+      "sources": [
+        {
+          "name": "The Star",
+          "title": "Biometric digital IDs for foreign MyNIISe users in M'sia from Jan 1",
+          "url": "https://www.thestar.com.my/news/nation/2026/12/25/biometric-digital-ids-for-foreign-myniise-users-in-m039sia-from-jan-1",
+          "date": "2026-12-25"
+        },
+        {
+          "name": "DayakDaily",
+          "title": "Home Ministry to introduce foreign digital ID for non-citizens from Jan 1",
+          "url": "https://dayakdaily.com/home-ministry-to-introduce-foreign-digital-id-for-non-citizens-from-jan-1/",
+          "date": "2026-12-25"
+        },
+        {
+          "name": "The Star",
+          "title": "Digital arrival card submission via MyNIISe 2.0 to be introduced in stages from Jan 1",
+          "url": "https://thestar.com.my/news/nation/2026/12/16/digital-arrival-card-submission-via-myniise-20-to-be-introduced-in-stage-from-jan-1",
+          "date": "2026-12-16"
+        },
+        {
+          "name": "Lowyat.NET",
+          "title": "Govt Targets January 2027 For Wider MyNIISe Rollout",
+          "url": "https://www.lowyat.net/2026/408597/govt-january-2027-wider-myniise-rollout/",
+          "date": "2026-10-28"
+        }
+      ],
+      "seoTitle": "マレーシア入国アプリ、外国人に生体ID",
+      "seoDescription": "マレーシア内務省が出入国アプリMyNIISeの外国人利用者に、生体認証のデジタルID「FDID」を2027年1月1日から導入。既存利用者の手続きと出張者の注意点を解説。",
+      "tags": [
+        "マレーシア",
+        "MyNIISe",
+        "FDID",
+        "出入国管理",
+        "デジタルID",
+        "MDAC"
+      ],
+      "publishAt": "2026-12-26T20:30:00+09:00",
+      "language": "ja",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/malaysia-myniise-foreign-digital-id-fdid-biometric-january-1-2027.png"
     },
     {
       "slug": "philippines-ube-imports-for-processing-to-continue-p300-million-expansion",
@@ -43002,113 +43535,6 @@
         "観光"
       ],
       "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/thailand-rajadamnern-phuket-muay-thai-stadium-1bn-baht-opening-2029.png"
-    },
-    {
-      "slug": "thailand-civil-service-early-retirement-deferred-20bn-baht-nov-24-2026",
-      "language": "ja",
-      "title": "タイ閣議、公務員の早期退職案を延期 初期費用は200億バーツ超、年金負担を精査へ",
-      "country": "タイ",
-      "category": "政治・政策",
-      "articleType": "news",
-      "lead": "タイ政府は11月24日の閣議で、公務員の早期退職制度案の承認を見送った。アヌティン首相（Anutin Charnvirakul）は初期費用が200億バーツ超（約940億円）になると述べ、生涯の年金負担を含めて本当に節約になるかを示すよう関係省庁に求めた。",
-      "summaryHtml": "<ul><li>タイ閣議は11月24日、公務員の早期退職制度案の承認を延期した。首相は却下ではなく差し戻しとの立場を示した（ネーション紙、パタヤ・メール紙）。</li><li>首相は初期費用を200億バーツ超（約940億円）と説明し、年金や人材流出を含めて節約になるかの検証を求めた。</li><li>退職者への年金は現在の収入の70%以上にあたる水準が続くと、首相は述べた。</li><li>10月30日の時点で、政府は5年間で3万人の削減を掲げ、2027年10月1日より前の開始をめざしていた（ネーション紙）。</li><li>決定の時期は示されていない。</li></ul>",
-      "bodyHtml": "<h3>閣議が見送った理由</h3><p>ネーション紙（Nation Thailand）によると、タイ内閣は11月24日、公務員の早期退職制度案について原則承認を見送った。アヌティン首相は政府庁舎で記者団に対し、公務員委員会事務局（Office of the Civil Service Commission、OCSC）が提出した金額、支給の計算式、対象の条件を関係省庁に見直させたと述べた。パタヤ・メール紙によれば、首相は案を却下したのではなく、関係省庁に差し戻して再検討させたと説明し、できるだけ早く修正して再提出するよう求めた。</p><p>首相が示した懸念の中心は費用対効果である。初期費用は200億バーツ超（約940億円、1バーツ＝約4.7円）とされ、これに加えて退職者への年金が生涯続く。首相は、年金が現在の収入の少なくとも70%程度にのぼるとの見方を示した。民間企業なら早期退職の一時金を払えば雇用主の義務は基本的に終わるが、公務員は年金があるため計算が異なる、というのが首相の説明である。</p><h3>ポストの廃止が焦点に</h3><p>もう一つの論点は、退職で空いたポストが本当に消えるかどうかである。ネーション紙によると、首相は各省庁に、制度で廃止したポストを定員表に戻さないことを示すよう求めた。省庁が2年以内に新たな人員の増員を申請すれば、節約効果が薄れると警告したという。パタヤ・メール紙も、省庁が後から補充を求めれば、国は同じ人件費を払いながら効率は上がらない、との首相の問題意識を伝えている。</p><p>制度の骨格は、10月30日にパコーン副首相（Pakorn Nilprapunt）が説明していた。ネーション紙によれば、5年間で公務員3万人を減らし、毎年5%ずつ削減する計画である。当初の対象は50歳以上で、応募が足りなければ40歳以上に広げる余地がある。退職者は政府機関に戻らない合意書に署名し、戻れば一時金の返還を求められる。開始は2027年10月1日より前とされた。</p><h3>金額の数字は報道で食い違う</h3><p>一時金の水準は、出典によって表現が異なる。ネーション紙の11月24日付の記事は、OCSCの草案（10月30日付）では8〜18か月分の給与としている。パタヤ・メール紙は月給の最大18倍と書いた。10月30日のネーション紙では、パコーン副首相が上限は月給の15倍で、20倍にはしないと述べていた。計算式は今回の見直しの対象に含まれており、確定した数字はまだない。</p><h3>日系企業への影響と見通し</h3><p>公務員改革は、タイ政府が財政の負担を抑えるために進める施策の一つである。日系企業の事業に直接かかわる話ではないが、許認可を担う官庁の人員体制や、政府の支出の優先順位は、中長期の事業環境に影響しうる。今回の延期で、2027年10月前の開始という計画が遅れるかどうかは、首相が再検討の期限を示していないため分からない。再提出される案で、年金を含めた総額の試算がどう示されるかが注目される。</p>",
-      "dataFigure": "200億バーツ",
-      "dataLabel": "早期退職案の初期費用（首相は200億バーツ超と説明）",
-      "dataSource": "アヌティン首相の発言、ネーション紙、2026年11月24日",
-      "sources": [
-        {
-          "name": "Nation Thailand",
-          "title": "Cabinet defers early retirement plan on November 24 as cost estimate tops 20bn baht",
-          "url": "https://www.nationthailand.com/news/policy/40073874",
-          "date": "2026-11-24"
-        },
-        {
-          "name": "Pattaya Mail",
-          "title": "Thailand's early retirement plan faces fresh scrutiny over 20-billion-baht cost",
-          "url": "https://www.pattayamail.com/thailandnews/thailands-early-retirement-plan-faces-fresh-scrutiny-over-20-billion-baht-cost-572982",
-          "date": "2026-11-25"
-        },
-        {
-          "name": "Nation Thailand",
-          "title": "Thailand plans 30,000 civil service exits over five years",
-          "url": "https://www.nationthailand.com/news/general/40072931",
-          "date": "2026-10-30"
-        }
-      ],
-      "seoTitle": "タイ閣議、公務員の早期退職案を延期",
-      "seoDescription": "タイ内閣は11月24日、公務員の早期退職制度案の承認を延期した。首相は初期費用を200億バーツ超と説明し、年金負担を含めた検証を求めた。計画の経緯と数字の食い違いを整理する。",
-      "publishAt": "2026-11-26T19:15:00+09:00",
-      "tags": [
-        "タイ",
-        "アヌティン首相",
-        "公務員改革",
-        "早期退職",
-        "OCSC",
-        "パコーン副首相",
-        "年金"
-      ],
-      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/thailand-civil-service-early-retirement-deferred-20bn-baht-nov-24-2026.png"
-    },
-    {
-      "slug": "malaysia-johari-19-percent-tariff-ceiling-art-talks-first-quarter-2027",
-      "title": "マレーシア、米関税は19%超えぬよう要求 過剰生産能力の協議は2027年1〜3月期まで",
-      "country": "マレーシア",
-      "category": "貿易・物流",
-      "articleType": "news",
-      "lead": "マレーシアのジョハリ投資・貿易・産業相は11月26日、米国との相互貿易協定（ART）で約束された19%を、関税の合計が超えてはならないと述べた。USTRは同国に最大18%の関税案を示したが、過剰生産能力をめぐる協議は2027年1〜3月期まで続く。",
-      "summaryHtml": "<ul><li>ジョハリ・アブドル・ガニ投資・貿易・産業相は26日、米国向けの関税の合計はARTで合意した19%を超えてはならないと述べた。</li><li>USTRは25日、マレーシアに最大18%の関税案を示した。協議が不十分なら最大25%とする代替案もある。</li><li>同相によると、米国は18〜25%の幅を非公式に伝えたが、マレーシアの立場は変わらない。協議は2027年1〜3月期まで続く。</li><li>意見書の期限は2027年1月5日、公聴会は1月25日。</li></ul>",
-      "bodyHtml": "<h3>19%の上限をめぐる発言</h3><p>ジョハリ・アブドル・ガニ投資・貿易・産業相（Johari Abdul Ghani）は11月26日、記者団に語った。通信社ベルナマによると、同相は「我々は最初にARTに署名し、19%を約束された」と述べ、米国の関税の総額が19%を超えてはならないとの立場を示した。協議は2027年1〜3月期まで続くため、説明と主張の時間は残っているとも語った。</p><p>米国側は、過剰生産能力の評価に基づく税率として18〜25%の幅をマレーシアに伝えたという。同相は、この幅を示されても立場は変わらないとした。過剰生産能力については、米国がまだ最終的な方針を固めておらず、実施の仕方も詰めている段階だと説明した。マレーシア投資貿易産業省（MITI）は、同国に過剰生産能力はないと一貫して主張してきた。</p><h3>USTRの案と、示されていない点</h3><p>USTRは11月25日、構造的な過剰生産能力をめぐる通商法301条の調査で、14経済圏への関税案を公表した。ベーカー・マッケンジー（Baker McKenzie）の整理では、マレーシアは既存の301条関税を織り込んだ最大18%で、協議の結果が不十分なら最大25%とする代替案が付いた。インドネシア、タイ、カンボジアも同じ水準である。シンガポールは最大20%、ベトナムは最大35%とされた。</p><p>提案の18%は、ARTの19%を下回る数字である。一方で、代替案の25%は19%を上回る。ただし、19%と301条の関税がどう組み合わさるかは、本紙が開いた出典では確認できない。法律事務所は、通知が「織り込む」計算の方法を明示していないと指摘している。ジョハリ氏は、強制労働をめぐる301条の関税は10%で確定したとも述べた。</p><h3>対象分野と今後の日程</h3><p>ベルナマによると、過剰生産能力の調査では鉄鋼が精査の対象となり得る。過剰な生産能力が他国の輸出の経由地となることへの懸念があるためである。半導体は、現段階では評価の対象外だと同相は語った。日系を含む電気・電子分野の対米輸出に影響が及ぶかどうかは、最終的な品目の範囲しだいとみられる。</p><p>手続きは、意見書と公聴会への出席申請が2027年1月5日、公聴会が1月25日にワシントンで開かれる。最終判断は2027年初めになる見通しである。USTRは、マレーシアを含む一部の通知で、繊維・衣料に低い税率を適用する仕組みについても意見を求めている。マレーシア政府は引き続きUSTRと協議する考えで、日系を含む輸出企業は、19%の約束がどこまで最終案に反映されるかを注視することになる。</p>",
-      "dataFigure": "19%",
-      "dataLabel": "マレーシアが関税の合計の上限とするARTの税率",
-      "dataSource": "ジョハリ投資・貿易・産業相、2026年11月26日",
-      "chart": {
-        "bars": [
-          {
-            "label": "ART",
-            "value": 19,
-            "display": "19%"
-          },
-          {
-            "label": "提案上限",
-            "value": 18,
-            "display": "最大18%"
-          },
-          {
-            "label": "代替案",
-            "value": 25,
-            "display": "最大25%"
-          }
-        ]
-      },
-      "sources": [
-        {
-          "name": "Malay Mail（Bernama）",
-          "title": "Malaysia wants US to honour 19pc tariff deal, Miti says, as fresh duties loom",
-          "url": "https://www.malaymail.com/news/malaysia/2026/11/26/malaysia-wants-us-to-honour-19pc-tariff-deal-miti-says-as-fresh-duties-loom/244867",
-          "date": "2026-11-26"
-        },
-        {
-          "name": "Baker McKenzie Global Import Blog",
-          "title": "US: USTR Proposes Section 301 Tariffs on 14 Economies Over \"Structural Excess Capacity\"",
-          "url": "https://globalimportblog.bakermckenzie.com/2026/11/25/us-ustr-proposes-section-301-tariffs-on-14-economies-over-structural-excess-capacity/",
-          "date": "2026-11-25"
-        }
-      ],
-      "seoTitle": "マレーシア、米関税は19%超えぬよう要求",
-      "seoDescription": "ジョハリ貿易相は11月26日、米国の関税の合計はARTの19%を超えてはならないと述べた。USTRの案は最大18%で、協議は2027年1〜3月期まで続く。",
-      "publishAt": "2026-11-26T17:45:00+09:00",
-      "tags": [
-        "マレーシア",
-        "ジョハリ貿易相",
-        "USTR",
-        "通商法301条",
-        "相互貿易協定",
-        "関税",
-        "過剰生産能力"
-      ],
-      "language": "ja",
-      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/malaysia-johari-19-percent-tariff-ceiling-art-talks-first-quarter-2027.png"
     }
   ]
 }

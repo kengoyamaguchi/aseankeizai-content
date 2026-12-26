@@ -1,0 +1,3 @@
+module.exports = (L, a) => { const { C } = L;
+const bld = `<rect x="150" y="300" width="190" height="230" fill="#D9DEE8"/>` + [0,1,2,3].map(i => `<rect x="150" y="${300 + i * 58}" width="190" height="9" fill="#8A93A6"/>`).join('') + [0,1,2,3].map(i => `<rect x="${150 + i * 60}" y="300" width="10" height="230" fill="#8A93A6"/>`).join('');
+return { sun: [700, 130, 44], body: L.skyline('id', 960, 530, 0.85, '#D6C9B0') + L.ground(530, '#C9B68A') + bld + L.crane(430, 530, 1.3, C.red) + L.doc(610, 420, 1, -3, 5, [2]) + L.stamp(660, 420, 0.8) + L.safe(790, 530, 0.95) + L.flag('id', 1080, 330, 1, 200) }; };

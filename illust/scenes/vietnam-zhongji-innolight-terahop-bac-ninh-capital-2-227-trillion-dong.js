@@ -1,0 +1,3 @@
+module.exports = (L, a) => { const { C } = L;
+const mod = L.g(570, 440, 1, `<rect x="-90" y="-26" width="150" height="52" rx="6" fill="#A3ADC4"/><rect x="60" y="-18" width="40" height="36" rx="4" fill="${C.gold}"/><rect x="-74" y="-12" width="90" height="24" rx="4" fill="${C.navy}"/><path d="M100 -8 C150 -8 160 -50 220 -50 M100 8 C160 8 170 30 220 30" stroke="${C.teal}" stroke-width="7" fill="none"/>`);
+return { sun: [560, 130, 42], body: L.hills(470, '#A8B9C9') + L.ground(530, '#B9C79A') + L.factory(110, 530, 1.7) + mod + L.rack(800, 530, 1.2) + L.coins(960, 530, 4, 0.9) + L.coins(1030, 530, 8, 0.9) + L.flag('vn', 1090, 320, 1, 210) }; };
