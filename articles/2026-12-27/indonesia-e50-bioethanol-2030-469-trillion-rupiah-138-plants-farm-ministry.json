@@ -1,0 +1,70 @@
+{
+  "slug": "indonesia-e50-bioethanol-2030-469-trillion-rupiah-138-plants-farm-ministry",
+  "country": "インドネシア",
+  "category": "エネルギー・環境",
+  "title": "インドネシア農業省、E50に469兆ルピア必要と試算 エタノール工場138カ所を計画",
+  "lead": "インドネシア農業省は、ガソリンにバイオエタノールを50%混ぜる「E50」を2030年に実現するため、約469兆ルピア（約4兆1,700億円）の投資が要ると見積もった。工場138カ所を建て、295万ヘクタールの農地を使う構想だ。今の生産力は小さく、自動車業界にも対応を迫る。",
+  "summaryHtml": "<ul><li>投資の内訳は、工場の建設が404兆ルピア（約3兆6,000億円）、農園の開発が65兆ルピア（約5,800億円）。</li><li>工場138カ所は、サトウキビが36、キャッサバが62、トウモロコシが40の内訳になる。</li><li>生産力は年1,465万キロリットル、必要な農地は295万ヘクタールと見込む。</li><li>工程は2027年に作付けと工場建設、28年にE10、29年にE30、30年にE50へ進む想定。</li><li>国家エネルギー評議会の委員は、E50に年約1,900万キロリットルが要るが、今の生産は約7万キロリットルだと指摘する。</li></ul>",
+  "bodyHtml": "<h3>農家の売り先と価格の保証が前提</h3><p>計画の数字は、ムハンマド・サレ・ムスタファ（Muhammad Saleh Mustafa）農業副大臣がジャカルタでの協議で述べた内容とともに、現地メディアが12月25日に相次いで報じた。副大臣は、原料ごとの費用の違いを踏まえて価格の算定式を試算する必要があると指摘し、農家の収穫物が確実に買い取られる仕組みも求めた。</p><p>工場が完成しても原料が足りなければ動かせない。副大臣は、土地と種苗、資材の準備を早くから進めるよう求めた。現地報道によると、雇用は栽培から加工、流通までで約680万人分を生む可能性がある。ただし469兆ルピアは必要額の見積もりで、だれがどれだけ出すのかは報道では示されていない。</p><h3>政府内でも食い違う工場数と日程</h3><p>計画の姿はまだ固まっていない。ブライアン・ユリアルト（Brian Yuliarto）高等教育・科学技術相は10月、E50には年産6万キロリットルの工場が320カ所要ると述べた。今回の138カ所とは差が大きく、1カ所あたりの規模の想定が違うとみられる。</p><p>日程にもずれがある。バフリル・ラハダリア（Bahlil Lahadalia）エネルギー・鉱物資源相は以前、E10を2027年、E20を2028年に始める目標を示していた。農業省の想定ではE10が2028年で、1年遅い。農業省の見込む生産力の1,465万キロリットルも、国家エネルギー評議会（DEN）の委員が挙げる必要量の1,900万キロリットルに届かない。</p><h3>日系の自動車と部品、対応車の準備が課題に</h3><p>影響が大きいのは自動車である。DENのウングル・プリヤント（Unggul Priyanto）委員は、今走っている車の多くはE10までを前提に設計されており、E20以上では高い濃度に対応した車（フレックス燃料車）が必要になると説明した。車、工場、原料の3つがそろわなければ実現は難しいとも述べた。</p><p>インドネシアの新車市場で大きな存在感を持つ日系メーカーにとっては、混合率を上げる時期が車種の計画を左右する。部品会社や給油設備の会社にも関わる話とみられる。一方、工場の建設や発酵、蒸留の技術を持つ企業には、受注の機会になりうる。</p><p>農地の確保も難題になる。委員は、農地を増やさなければ食料の生産に響くと警告した。2027年に作付けと工場建設がどこまで始まるか、そして買い取り価格と混合の義務がいつ法令で定まるかが、計画の実現性を測る目安になる。</p>",
+  "dataFigure": "469兆ルピア",
+  "dataLabel": "E50の実現に必要な投資の見積もり（約4兆1,700億円）",
+  "dataSource": "インドネシア農業省、2026年12月",
+  "chart": {
+    "bars": [
+      {
+        "label": "サトウキビ",
+        "value": 36,
+        "display": "36カ所"
+      },
+      {
+        "label": "キャッサバ",
+        "value": 62,
+        "display": "62カ所"
+      },
+      {
+        "label": "トウモロコシ",
+        "value": 40,
+        "display": "40カ所"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "name": "IDX Channel",
+      "title": "RI Bidik Implementasi E50 pada 2030, Kebutuhan Investasi Capai Rp469 Triliun",
+      "url": "https://www.idxchannel.com/economics/ri-bidik-implementasi-e50-pada-2030-kebutuhan-investasi-capai-rp469-triliun",
+      "date": "2026-12-25"
+    },
+    {
+      "name": "JawaPos",
+      "title": "Kementan: Pengembangan Bioetanol Harus Menguntungkan Petani",
+      "url": "https://www.jawapos.com/energi/2612250034/kementan-pengembangan-bioetanol-harus-menguntungkan-petani?page=all",
+      "date": "2026-12-25"
+    },
+    {
+      "name": "Warta Ekonomi",
+      "title": "E50 Dibidik 2030, DEN Ungkap Kebutuhan Bioetanol Capai 19 Juta KL",
+      "url": "https://wartaekonomi.co.id/read656322/e50-dibidik-2030-den-ungkap-kebutuhan-bioetanol-capai-19-juta-kl",
+      "date": "2026-12-21"
+    },
+    {
+      "name": "Investortrust",
+      "title": "Mendiktisaintek Sebut Program E50 Diproyeksikan Butuh 320 Pabrik Etanol Baru",
+      "url": "https://www.investortrust.id/business/120536/mendiktisainetk-sebut-program-e50-diproyeksikan-butuh-320-pabrik-etanol-baru",
+      "date": "2026-10-26"
+    }
+  ],
+  "seoTitle": "インドネシアE50、469兆ルピアの投資試算",
+  "seoDescription": "インドネシア農業省が2030年のE50に469兆ルピアの投資と工場138カ所が要ると試算した。政府内で食い違う日程や工場数、日系自動車メーカーへの影響を整理する。",
+  "tags": [
+    "インドネシア",
+    "E50",
+    "バイオエタノール",
+    "農業省",
+    "自動車"
+  ],
+  "articleType": "news",
+  "language": "ja",
+  "publishAt": "2026-12-27T00:40:00+09:00",
+  "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/indonesia-e50-bioethanol-2030-469-trillion-rupiah-138-plants-farm-ministry.png"
+}

@@ -1,0 +1,81 @@
+{
+  "slug": "vietnam-central-bank-1-billion-usd-fx-swap-7-day-year-end-dong-liquidity",
+  "country": "ベトナム",
+  "category": "金融・市場",
+  "title": "ベトナム国家銀行、最大10億ドルのスワップで年末の資金供給 期間は7日に短縮",
+  "lead": "ベトナム国家銀行（中央銀行、SBV）は12月25日、銀行からドルを買って一定期間後に売り戻す為替スワップを、最大10億ドル（約1,619億円）の規模で提示した。期間は7日と前回の14日から縮め、年越しの決済に備える。翌日物の金利が4.2%に上がるなか、ドンの資金を補う狙いだ。",
+  "summaryHtml": "<ul><li>国家銀行は直物で1ドル=2万4,478ドンでドルを買い、7日後に2万4,482ドンで売り戻す。</li><li>全額が成立すれば、12月28日に24兆4,780億ドン（約1,493億円）が銀行に入る。</li><li>期間は12月16日が63日、22日が14日、今回が7日と短くなっている。</li><li>銀行の費用は年率換算で約0.85%。22日と同じ水準で、それより前の回の2%超を大きく下回る。</li><li>12月24日の銀行間金利は翌日物が4.2%、2週間物が8.75%だった。</li></ul>",
+  "bodyHtml": "<h3>年をまたぐ7日間をつなぐ</h3><p>今回の取引は12月28日に資金を渡し、2027年1月4日に満期を迎える。年末年始の決済をちょうどまたぐ設計である。1つの金融機関が申し込める上限は全体の80%、8億ドル（約1,295億円）と定めた。提示されたのは上限の額で、実際にいくら成立したかは、参照した報道の時点では分かっていない。</p><p>為替スワップは、中央銀行が銀行の持つドルを一時的に預かり、代わりにドンを渡す取引にあたる。売値と買値の差は1ドルあたり4ドンしかなく、年率換算した交換の費用は約0.85%と、足元の銀行間金利を下回る。国家銀行は、公開市場操作では銀行が有価証券を担保に使うのに対し、スワップはその手持ちを保ったままドンを補えると説明している。</p><h3>金利は期間によって大きな差</h3><p>資金の需給はなお張り詰めている。現地紙ダウトゥー（Báo Đầu tư）によると、銀行間の翌日物金利は12月24日に2%から4.2%へ跳ね上がった。2週間物は8.75%、1カ月物は8.73%で、1週間物の4.25%の2倍を超える。年明け後までの資金を確保したい銀行が多いことをうかがわせる。</p><p>国家銀行は公開市場操作も使う。24日は金利4.5%で資金を貸し出し、満期分を差し引いて13兆4,850億ドン（約823億円）を供給した。同紙が伝えた国家銀行の説明では、2026年の公開市場操作は約320回、延べ約2,800兆ドン（約17兆円）に達し、為替スワップも約200億ドル（約3.2兆円）を実施した。</p><h3>ドン建ての借り入れに注意、旧正月前の需要も</h3><p>この時期は貸し出しも伸びている。国家銀行が12月23日に示したところでは、21日時点の与信は前年末より15.5%増え、目安の15%を上回った。一方で預金も15.62%増えたと伝えられており、今回の金利上昇をどこまで与信の伸びで説明できるかは分からない。</p><p>日系企業では、ドン建てで運転資金を借りる現地法人が影響を受けやすい。銀行間の金利の上昇がすぐに企業向けの金利へ及ぶとは限らないが、1月は旧正月前の賞与や仕入れで資金需要が膨らみやすい時期にあたる。借り換えの時期が近い企業は、銀行に条件と枠を早めに確かめておくのが安全だろう。1月4日の満期の後、国家銀行が追加の供給に動くかどうかが当面の焦点になる。</p>",
+  "dataFigure": "10億ドル",
+  "dataLabel": "為替スワップの提示額の上限（約1,619億円）",
+  "dataSource": "ベトナム国家銀行、2026年12月25日",
+  "chart": {
+    "bars": [
+      {
+        "label": "翌日物",
+        "value": 4.2,
+        "display": "4.2%"
+      },
+      {
+        "label": "1週間",
+        "value": 4.25,
+        "display": "4.25%"
+      },
+      {
+        "label": "2週間",
+        "value": 8.75,
+        "display": "8.75%"
+      },
+      {
+        "label": "1カ月",
+        "value": 8.73,
+        "display": "8.73%"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "name": "The Investor",
+      "title": "Vietnam central bank offers $1 bln FX swap to boost banking liquidity",
+      "url": "https://theinvestor.vn/vietnam-central-bank-offers-1-bln-fx-swap-to-boost-banking-liquidity-d20775.html",
+      "date": "2026-12-25"
+    },
+    {
+      "name": "Báo Đầu tư",
+      "title": "NHNN tiếp tục hoán đổi ngoại tệ thêm 1 tỷ USD, cung thêm tiền đồng ra hệ thống dịp cuối năm",
+      "url": "https://baodautu.vn/nhnn-tiep-tuc-hoan-doi-ngoai-te-them-1-ty-usd-cung-them-tien-dong-ra-he-thong-dip-cuoi-nam-d764782.html",
+      "date": "2026-12-25"
+    },
+    {
+      "name": "CafeF",
+      "title": "Ngân hàng Nhà nước dự kiến bơm thêm gần 24.500 tỷ đồng cho hệ thống ngân hàng trước thềm năm mới 2027",
+      "url": "https://cafef.vn/ngan-hang-nha-nuoc-du-kien-bom-them-gan-24500-ty-dong-cho-he-thong-ngan-hang-truoc-them-nam-moi-2027-188261225152826455.chn",
+      "date": "2026-12-25"
+    },
+    {
+      "name": "VietnamPlus",
+      "title": "Banking credit growth exceeds 15% target in 2026",
+      "url": "https://en.vietnamplus.vn/banking-credit-growth-exceeds-15-target-in-2026-post357733.vnp",
+      "date": "2026-12-23"
+    },
+    {
+      "name": "VnExpress",
+      "title": "176.000 tỷ đồng đã giải ngân cho 18 dự án lớn",
+      "url": "https://vnexpress.net/176-000-ty-dong-da-giai-ngan-cho-18-du-an-lon-5159316.html",
+      "date": "2026-12-23"
+    }
+  ],
+  "seoTitle": "ベトナム中銀、10億ドルのスワップ提示",
+  "seoDescription": "ベトナム国家銀行が最大10億ドルの7日物為替スワップを提示し、年末のドン資金を供給する。銀行間金利の上昇、取引の仕組み、日系現地法人の資金繰りへの影響を解説する。",
+  "tags": [
+    "ベトナム",
+    "ベトナム国家銀行",
+    "為替スワップ",
+    "銀行間金利",
+    "ドン"
+  ],
+  "articleType": "news",
+  "language": "ja",
+  "publishAt": "2026-12-27T01:30:00+09:00",
+  "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/vietnam-central-bank-1-billion-usd-fx-swap-7-day-year-end-dong-liquidity.png"
+}

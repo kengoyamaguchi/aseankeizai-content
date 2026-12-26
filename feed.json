@@ -1,7 +1,445 @@
 {
-  "generatedAt": "2026-12-26T21:35:24+09:00",
+  "generatedAt": "2026-12-26T23:33:33+09:00",
   "site": "東南アジア経済新聞",
   "articles": [
+    {
+      "slug": "malaysia-ahmads-fried-chicken-closes-nationwide-last-four-outlets-jan-25-2027",
+      "country": "マレーシア",
+      "category": "消費・小売",
+      "title": "マレーシアの鶏唐揚げ店「アフマズ」、全国で営業終了 最後の4店は1月25日閉店",
+      "lead": "マレーシアの地場ファストフード「アフマズ・フライドチキン（Ahmad's Fried Chicken）」が12月26日、4店を除く全国の店の営業を終えた。残る4店も2027年1月25日に閉じる。国際ブランドの不買運動を追い風に58店まで広げた。会社は以前の告知で、提携店の拡大に社内の支援体制が追い付いていなかったと説明していた。",
+      "summaryHtml": "<ul><li>創業者がSNSの声明で発表した。立て直しを何度か試みたが、続けられないと判断した。</li><li>残るのはサイバージャヤ、スティアワンサ、プトラジャヤ、トゥンジョンの4店で、2027年1月25日に閉店する。</li><li>新型コロナ禍の時期に、夫婦が屋台1店で始めた。</li><li>初のレストラン型の店は2024年12月に開き、2026年4月に全国58店となった。</li><li>会社は以前の告知で、提携店の制度の拡大が社内の支援体制を上回ったと説明していた。</li></ul>",
+      "bodyHtml": "<h3>屋台1店から58店のチェーンに</h3><p>創業者はライラトゥル・サラジャナ・モハド・イスマイル（Lailatul Sarahjana Mohd Ismail）氏とモハド・タウフィク・カイルディン（Mohd Taufik Khairuddin）氏の夫婦である。ネグリ・スンビラン州スナワンの大型店マイディンの屋台から始め、ブランド名は夫の幼いころの愛称から取った。</p><p>現地メディアのラクヤット・ポスト（The Rakyat Post）によると、2024年12月に最初のレストラン型の店を開いた後、7カ月で30店を増やした。2026年4月には58店に達している。レストランの展開を始めてから約1年4カ月という速さである。声明で創業者は、自らの過ちを認め、弱さに責任を負う必要があるとして、従業員や取引先、客に感謝と謝罪を伝えた。</p><h3>追い風だった不買運動の勢いが弱まる</h3><p>急成長の背景には、KFCやマクドナルドなど国際ブランドに対する消費者の不買運動があった。国産の代わりの店として注目を集めたが、同メディアは、その勢いが薄れたと伝える。会社のウェブサイトには2026年の早い時期に再編の告知が載り、提携店の制度が、社内の支えが整う前に大きくなったと説明していた。今回の発表より前に、閉店したり別のブランドに替わったりした店もあったという。</p><p>同じ時期に伸びた地場のダルサ・フライドチキン（DarSA Fried Chicken）も、2026年1月に主要な店を閉めた。経営、資金、運営の重荷が重なったためと伝えられる。社会の出来事をきっかけに集まった客を、味や価格、サービスで常連に変えられるかどうかが、地場チェーンの共通の課題だったとみられる。</p><h3>外食の日系企業がくみ取れる点</h3><p>マレーシアで提携先に店舗の運営を任せる外食企業にとって、今回の事例は他人事ではない。出店の速さと、教育や品質管理、食材の供給といった本部の力の釣り合いが崩れる危うさを示す。加盟店が増えるほど本部の収入は見えやすく伸びるが、支える費用は遅れて膨らむ。</p><p>取引の面でも影響がありうる。鶏肉や包材の納入業者、店舗の貸主、提携店の運営者には、未回収の代金や契約の整理という問題が残るおそれがある。ただし、負債の額や従業員の数、26日に閉じた店の数は、参照した報道では示されていない。58店は4月時点の数で、その後に減っていたとみられる点にも注意が要る。</p><p>空いた店舗には、別の飲食チェーンが入る可能性もある。残る4店の閉店後に、会社が取引先や提携店への対応をどう説明するかが注目される。</p>",
+      "dataFigure": "58店",
+      "dataLabel": "アフマズ・フライドチキンの店舗数（2026年4月時点）",
+      "dataSource": "The Rakyat Post、2026年12月26日",
+      "sources": [
+        {
+          "name": "New Straits Times",
+          "title": "Homegrown Ahmad's Fried Chicken ends operations",
+          "url": "https://www.nst.com.my/news/nation/2026/12/1606383/homegrown-ahmads-fried-chicken-ends-operations",
+          "date": "2026-12-26"
+        },
+        {
+          "name": "The Rakyat Post",
+          "title": "Ahmad's Fried Chicken Shuts Nationwide, Four Left Open Until January",
+          "url": "https://www.therakyatpost.com/news/malaysia/2026/12/26/ahmads-fried-chicken-shuts-nationwide-four-left-open-until-january/",
+          "date": "2026-12-26"
+        },
+        {
+          "name": "Utusan Malaysia",
+          "title": "Ahmad's Fried Chicken tamatkan operasi semua cawangan di seluruh Malaysia",
+          "url": "https://www.utusan.com.my/berita/2026/12/ahmads-fried-chicken-tamatkan-operasi-semua-cawangan-di-seluruh-malaysia/",
+          "date": "2026-12-26"
+        }
+      ],
+      "seoTitle": "マレーシアの鶏唐揚げ「アフマズ」営業終了",
+      "seoDescription": "マレーシアの地場ファストフード、アフマズ・フライドチキンが全国の営業を終え、残る4店も2027年1月25日に閉店する。58店への急拡大の経緯と、外食企業がくみ取れる点を整理する。",
+      "tags": [
+        "マレーシア",
+        "Ahmad's Fried Chicken",
+        "外食",
+        "フランチャイズ",
+        "不買運動"
+      ],
+      "articleType": "news",
+      "language": "ja",
+      "publishAt": "2026-12-27T01:40:00+09:00",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/malaysia-ahmads-fried-chicken-closes-nationwide-last-four-outlets-jan-25-2027.png"
+    },
+    {
+      "slug": "vietnam-central-bank-1-billion-usd-fx-swap-7-day-year-end-dong-liquidity",
+      "country": "ベトナム",
+      "category": "金融・市場",
+      "title": "ベトナム国家銀行、最大10億ドルのスワップで年末の資金供給 期間は7日に短縮",
+      "lead": "ベトナム国家銀行（中央銀行、SBV）は12月25日、銀行からドルを買って一定期間後に売り戻す為替スワップを、最大10億ドル（約1,619億円）の規模で提示した。期間は7日と前回の14日から縮め、年越しの決済に備える。翌日物の金利が4.2%に上がるなか、ドンの資金を補う狙いだ。",
+      "summaryHtml": "<ul><li>国家銀行は直物で1ドル=2万4,478ドンでドルを買い、7日後に2万4,482ドンで売り戻す。</li><li>全額が成立すれば、12月28日に24兆4,780億ドン（約1,493億円）が銀行に入る。</li><li>期間は12月16日が63日、22日が14日、今回が7日と短くなっている。</li><li>銀行の費用は年率換算で約0.85%。22日と同じ水準で、それより前の回の2%超を大きく下回る。</li><li>12月24日の銀行間金利は翌日物が4.2%、2週間物が8.75%だった。</li></ul>",
+      "bodyHtml": "<h3>年をまたぐ7日間をつなぐ</h3><p>今回の取引は12月28日に資金を渡し、2027年1月4日に満期を迎える。年末年始の決済をちょうどまたぐ設計である。1つの金融機関が申し込める上限は全体の80%、8億ドル（約1,295億円）と定めた。提示されたのは上限の額で、実際にいくら成立したかは、参照した報道の時点では分かっていない。</p><p>為替スワップは、中央銀行が銀行の持つドルを一時的に預かり、代わりにドンを渡す取引にあたる。売値と買値の差は1ドルあたり4ドンしかなく、年率換算した交換の費用は約0.85%と、足元の銀行間金利を下回る。国家銀行は、公開市場操作では銀行が有価証券を担保に使うのに対し、スワップはその手持ちを保ったままドンを補えると説明している。</p><h3>金利は期間によって大きな差</h3><p>資金の需給はなお張り詰めている。現地紙ダウトゥー（Báo Đầu tư）によると、銀行間の翌日物金利は12月24日に2%から4.2%へ跳ね上がった。2週間物は8.75%、1カ月物は8.73%で、1週間物の4.25%の2倍を超える。年明け後までの資金を確保したい銀行が多いことをうかがわせる。</p><p>国家銀行は公開市場操作も使う。24日は金利4.5%で資金を貸し出し、満期分を差し引いて13兆4,850億ドン（約823億円）を供給した。同紙が伝えた国家銀行の説明では、2026年の公開市場操作は約320回、延べ約2,800兆ドン（約17兆円）に達し、為替スワップも約200億ドル（約3.2兆円）を実施した。</p><h3>ドン建ての借り入れに注意、旧正月前の需要も</h3><p>この時期は貸し出しも伸びている。国家銀行が12月23日に示したところでは、21日時点の与信は前年末より15.5%増え、目安の15%を上回った。一方で預金も15.62%増えたと伝えられており、今回の金利上昇をどこまで与信の伸びで説明できるかは分からない。</p><p>日系企業では、ドン建てで運転資金を借りる現地法人が影響を受けやすい。銀行間の金利の上昇がすぐに企業向けの金利へ及ぶとは限らないが、1月は旧正月前の賞与や仕入れで資金需要が膨らみやすい時期にあたる。借り換えの時期が近い企業は、銀行に条件と枠を早めに確かめておくのが安全だろう。1月4日の満期の後、国家銀行が追加の供給に動くかどうかが当面の焦点になる。</p>",
+      "dataFigure": "10億ドル",
+      "dataLabel": "為替スワップの提示額の上限（約1,619億円）",
+      "dataSource": "ベトナム国家銀行、2026年12月25日",
+      "chart": {
+        "bars": [
+          {
+            "label": "翌日物",
+            "value": 4.2,
+            "display": "4.2%"
+          },
+          {
+            "label": "1週間",
+            "value": 4.25,
+            "display": "4.25%"
+          },
+          {
+            "label": "2週間",
+            "value": 8.75,
+            "display": "8.75%"
+          },
+          {
+            "label": "1カ月",
+            "value": 8.73,
+            "display": "8.73%"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "name": "The Investor",
+          "title": "Vietnam central bank offers $1 bln FX swap to boost banking liquidity",
+          "url": "https://theinvestor.vn/vietnam-central-bank-offers-1-bln-fx-swap-to-boost-banking-liquidity-d20775.html",
+          "date": "2026-12-25"
+        },
+        {
+          "name": "Báo Đầu tư",
+          "title": "NHNN tiếp tục hoán đổi ngoại tệ thêm 1 tỷ USD, cung thêm tiền đồng ra hệ thống dịp cuối năm",
+          "url": "https://baodautu.vn/nhnn-tiep-tuc-hoan-doi-ngoai-te-them-1-ty-usd-cung-them-tien-dong-ra-he-thong-dip-cuoi-nam-d764782.html",
+          "date": "2026-12-25"
+        },
+        {
+          "name": "CafeF",
+          "title": "Ngân hàng Nhà nước dự kiến bơm thêm gần 24.500 tỷ đồng cho hệ thống ngân hàng trước thềm năm mới 2027",
+          "url": "https://cafef.vn/ngan-hang-nha-nuoc-du-kien-bom-them-gan-24500-ty-dong-cho-he-thong-ngan-hang-truoc-them-nam-moi-2027-188261225152826455.chn",
+          "date": "2026-12-25"
+        },
+        {
+          "name": "VietnamPlus",
+          "title": "Banking credit growth exceeds 15% target in 2026",
+          "url": "https://en.vietnamplus.vn/banking-credit-growth-exceeds-15-target-in-2026-post357733.vnp",
+          "date": "2026-12-23"
+        },
+        {
+          "name": "VnExpress",
+          "title": "176.000 tỷ đồng đã giải ngân cho 18 dự án lớn",
+          "url": "https://vnexpress.net/176-000-ty-dong-da-giai-ngan-cho-18-du-an-lon-5159316.html",
+          "date": "2026-12-23"
+        }
+      ],
+      "seoTitle": "ベトナム中銀、10億ドルのスワップ提示",
+      "seoDescription": "ベトナム国家銀行が最大10億ドルの7日物為替スワップを提示し、年末のドン資金を供給する。銀行間金利の上昇、取引の仕組み、日系現地法人の資金繰りへの影響を解説する。",
+      "tags": [
+        "ベトナム",
+        "ベトナム国家銀行",
+        "為替スワップ",
+        "銀行間金利",
+        "ドン"
+      ],
+      "articleType": "news",
+      "language": "ja",
+      "publishAt": "2026-12-27T01:30:00+09:00",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/vietnam-central-bank-1-billion-usd-fx-swap-7-day-year-end-dong-liquidity.png"
+    },
+    {
+      "slug": "philippines-digital-banks-deposits-double-280-68-billion-pesos-september-2026",
+      "country": "フィリピン",
+      "category": "金融・市場",
+      "title": "フィリピンのデジタル銀行、預金が1年で2.3倍の2,806.8億ペソ 口座は6,219万に",
+      "lead": "フィリピンの店舗を持たないデジタル銀行の預金が、2026年9月末で2,806.8億ペソ（約7,130億円）と1年前の約2.3倍に増えた。中央銀行（BSP）のデータを現地紙が伝えた。口座数も倍増したが、7月に農村銀行から業態を変えた1行が加わった影響も含むとみられる。",
+      "summaryHtml": "<ul><li>デジタル銀行の預金は1年前の1,195.5億ペソ（約3,040億円）から2,806.8億ペソに増えた。</li><li>口座数は3,070万から6,219万になり、銀行全体の口座の純増の約84%を占めた。</li><li>農村銀行と協同組合銀行の預金の合計2,818.2億ペソ（約7,160億円）にほぼ並んだ。</li><li>銀行全体の預金は22.64兆ペソ（約57.5兆円）で、前年比の伸びは7.5%だった。</li><li>預金の71.1%は残高500万ペソ（約1,270万円）を超える口座に集まる。</li></ul>",
+      "bodyHtml": "<h3>口座の増加をけん引、残高はまだ小さい</h3><p>現地紙フィリピン・スター（The Philippine Star）によると、銀行全体の口座数は1年で22.4%増え、9月末に2億391万となった。増えた分の大半はデジタル銀行である。一方、デジタル銀行の預金が銀行全体に占める割合は約1.2%にとどまる。口座の数では存在感を高めたが、お金の量ではまだ小さい。</p><p>1口座あたりの平均残高を単純に計算すると、デジタル銀行は約4,500ペソ（約1万1,000円）、銀行全体は約11万1,000ペソ（約28万円）で、大きな開きがある。国全体でも、残高5,000ペソ（約1万2,700円）以下の口座が口座数の約82%を占めるのに対し、預金額では0.26%にすぎない。少額の利用者が銀行に入り始めた段階とみられる。</p><h3>7行目の参入、伸びには業態変更の分も</h3><p>数字を読むときには注意が要る。シンガポール企業の傘下にあるマリバンク・フィリピン（MariBank Philippines、旧シーバンク）が7月18日、農村銀行からデジタル銀行に移った。以前からスマートフォン中心の営業をしており、9月末のデジタル銀行の数字には、同行がすでに持っていた預金と口座が含まれるとみられる。参照した報道には同行を除いた増加率がなく、2.3倍のすべてが新しい利用者によるものとはいえない。</p><p>デジタル銀行の免許を持つのは、マヤ銀行（Maya Bank）やゴータイム銀行（GoTyme Bank）、マリバンクなど7行である。中央銀行は上限を10行と定めており、残る枠は3つある。ただし、枠があっても承認が約束されるわけではなく、事業の仕組みや資本、経営陣などの審査を受ける。</p><h3>日系企業には集客と決済の接点</h3><p>個人向けの商売をする企業にとって、6,000万を超える口座は無視できない接点である。小売りや消費者金融、通信販売では、デジタル銀行の口座からの支払いに対応することや、分割払いで組むことが選択肢になる。1人が複数の口座を持つこともあるため、口座数をそのまま利用者数とみなすのは避けたい。</p><p>地方の銀行と組んできた企業には、預金の流れの変化も気になる点である。農村銀行と協同組合銀行の合計にデジタル銀行の残高がほぼ並んだことは、少額の預金をめぐる競争が地方にも及びつつあることをうかがわせる。</p><p>今後は、集めた預金を貸し出しに回して利益を出せるかが問われる。利用者を集めるための高い金利や販促には費用がかかる。次に公表される12月末のデータで、業態変更の影響が落ち着いた後も増加が続くかどうかを確かめたい。</p>",
+      "dataFigure": "2,806.8億",
+      "dataLabel": "デジタル銀行の預金残高（ペソ、2026年9月末）",
+      "dataSource": "フィリピン中央銀行、The Philippine Star、2026年12月26日",
+      "chart": {
+        "bars": [
+          {
+            "label": "25年9月",
+            "value": 1195.5,
+            "display": "1,195.5億"
+          },
+          {
+            "label": "26年9月",
+            "value": 2806.8,
+            "display": "2,806.8億"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "name": "The Philippine Star",
+          "title": "Bank deposits up 7.5 percent to P22.6 trillion in September",
+          "url": "https://www.philstar.com/business/2026/12/26/2579082/bank-deposits-75-percent-p226-trillion-september",
+          "date": "2026-12-26"
+        },
+        {
+          "name": "FurtherAsia",
+          "title": "Philippine digital bank deposits double to P281B",
+          "url": "https://furtherasia.com/philippine-digital-bank-deposits-double-to-p281b/",
+          "date": "2026-12-26"
+        },
+        {
+          "name": "The Philippine Star",
+          "title": "MariBank becomes 7th digital bank in Philippines",
+          "url": "https://www.philstar.com/business/2026/07/25/2544422/maribank-becomes-7th-digital-bank-philippines",
+          "date": "2026-07-25"
+        }
+      ],
+      "seoTitle": "フィリピンのデジタル銀行、預金が2.3倍に",
+      "seoDescription": "フィリピンのデジタル銀行の預金が2026年9月末に2,806.8億ペソと1年で約2.3倍になった。口座数の倍増、マリバンクの業態変更の影響、日系企業との接点を整理する。",
+      "tags": [
+        "フィリピン",
+        "デジタル銀行",
+        "フィリピン中央銀行",
+        "MariBank",
+        "預金"
+      ],
+      "articleType": "news",
+      "language": "ja",
+      "publishAt": "2026-12-27T01:20:00+09:00",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/philippines-digital-banks-deposits-double-280-68-billion-pesos-september-2026.png"
+    },
+    {
+      "slug": "thailand-450-baht-tourist-fee-land-sea-review-33-million-visitors-2027-target",
+      "country": "タイ",
+      "category": "観光・航空",
+      "title": "タイ、450バーツの入国手数料で陸路・水路分を見直しへ 国境経済への影響に配慮",
+      "lead": "タイの国家観光政策委員会は12月25日、外国人旅行者から集める450バーツ（約2,150円）の入国手数料のうち、陸路・水路分の徴収方法を見直すよう観光・スポーツ相に指示した。国境地域の経済への影響を心配する民間の声を受けたもので、空路は航空券への上乗せも検討する。",
+      "summaryHtml": "<ul><li>委員会はスパジー副首相兼商務相が議長を務め、観光・スポーツ相に3つの論点の再検討を指示した。</li><li>論点は、陸路・水路の徴収が国境経済に与える影響、基金の透明性、空路の徴収方法である。</li><li>手数料は閣議が原則承認済みで、空路は官報掲載の180日後、陸路・水路はその1年後に始める計画だった。</li><li>2026年の外国人旅行者は12月19日までで3,025万人、通年では約3,153万人の見込み。</li><li>2027年は外国人3,300万人、国内旅行と合わせた観光収入は約2.82兆バーツ（約13.5兆円）を見込む。</li></ul>",
+      "bodyHtml": "<h3>決まったのは「再検討」、撤回ではない</h3><p>ラリダー（Lalida Perisvivatana）副報道官の説明によると、委員会の議長を務めたスパジー・スタムパン（Suphajee Suthumpun）副首相兼商務相は、スラサック・パンチャルーンウォラクン（Surasak Phancharoenworakul）観光・スポーツ相に対し、明確な結論をまとめるよう求めた。検討の結果は、改めて同じ委員会に報告される。</p><p>手数料は12月15日の閣議が原則として承認した。1人450バーツを払えば30日以内は何度でも出入国でき、保険も付く。政府が見込む年間の収入は約149億バーツ（約711億円）である。今回の指示は、この仕組みを取りやめるものではない。ただ、陸路・水路の始め方や時期が当初の計画から変わる余地は出てきた。</p><h3>国境の町と空港、別々の悩み</h3><p>見直しの背景には、国境をまたぐ往来の性格がある。国境地域では人の出入りが頻繁で、会合では民間の代表から、地域の経済と観光への影響を心配する意見が出た。1回の支出が小さい客ほど、一律450バーツの負担感は重くなるとみられる。</p><p>空路では混雑が課題になる。タイの経済通信社インフォクエスト（InfoQuest）によると、観光の繁忙期にスワンナプーム空港へ到着する旅客は1日約10万人だが、入国審査場の処理能力は約7万人にとどまる。手数料の支払いを航空券に組み込む案が検討されるのは、審査場の前に新しい列をつくらないためである。副首相は運輸省に対し、空港運営会社（AOT）と組んで、自動ゲートへの誘導員を増やすなどの対策を急ぐよう求めた。</p><h3>2027年の目標は3,300万人、出張者も動向の確認を</h3><p>同じ会合では観光の見通しも示された。2026年は1月1日から12月19日までに外国人が3,025万人訪れ、約1.48兆バーツ（約7.1兆円）の収入をもたらした。タイ国政府観光庁は通年で約3,153万人とみる。2027年の見込みは3,300万人で、2026年の見込みに比べ5%弱の増加にあたる。負担を増やす手数料と、旅行者を増やす目標をどう両立させるかが問われる。</p><p>日系企業にとっては、出張費と旅行商品の価格に関わる話である。就労許可証を持つ駐在員は閣議承認時の案で免除の対象とされたが、短期の出張者は免除の一覧に見当たらなかった。航空券への上乗せが決まれば、払い忘れの心配は減る一方、免除される人への返金の手順が必要になるとみられる。官報に載る最終的な内容と、開始日の確認が欠かせない。</p>",
+      "dataFigure": "450バーツ",
+      "dataLabel": "外国人旅行者の入国手数料（1人あたり、約2,150円）",
+      "dataSource": "タイ政府副報道官の発表、2026年12月26日",
+      "sources": [
+        {
+          "name": "The Nation",
+          "title": "Thailand reviews THB450 tourist fee amid concerns over border tourism",
+          "url": "https://www.nationthailand.com/news/general/40075087",
+          "date": "2026-12-26"
+        },
+        {
+          "name": "InfoQuest",
+          "title": "บอร์ด ททช.สั่งทบทวนค่าเหยียบแผ่นดินทางบก-น้ำ คาดจบปี 69 นทท.ต่างชาติ 31.53 ล้านคน เปิดเจรจาขยาย Tomorrowland เป็น 2 สัปดาห์",
+          "url": "https://www.infoquest.co.th/2026/699065",
+          "date": "2026-12-26"
+        },
+        {
+          "name": "Thai PBS World",
+          "title": "Cabinet approves flat ฿450 foreign tourist entry fee",
+          "url": "https://www.thaipbsworld.com/travel-tourism/574302",
+          "date": "2026-12-15"
+        }
+      ],
+      "seoTitle": "タイの450バーツ入国手数料、陸路分を見直しへ",
+      "seoDescription": "タイの国家観光政策委員会が、450バーツの入国手数料の陸路・水路分の見直しを指示した。空路は航空券への上乗せを検討。2027年の外国人旅行者の見込みと出張者への影響を整理する。",
+      "tags": [
+        "タイ",
+        "入国手数料",
+        "観光振興基金",
+        "スワンナプーム空港",
+        "スパジー・スタムパン"
+      ],
+      "articleType": "news",
+      "language": "ja",
+      "publishAt": "2026-12-27T01:10:00+09:00",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/thailand-450-baht-tourist-fee-land-sea-review-33-million-visitors-2027-target.png"
+    },
+    {
+      "slug": "vietnam-pm-long-thanh-airport-phase-2-investor-review-acv-public-investment-2027",
+      "country": "ベトナム",
+      "category": "不動産・インフラ",
+      "title": "ベトナム首相、ロンタイン空港2期の投資主体を再検討へ ACV以外も選択肢に",
+      "lead": "ベトナムのレ・ミン・フン（Le Minh Hung）首相は12月26日、ロンタイン国際空港の第2期について、実施方法と担い手を評価し直すよう建設省と財務省に求めた。第1期を担うベトナム空港総公社（ACV）が続けて投資するとは限らないとした。2027年は公共投資の全額執行も掲げる。",
+      "summaryHtml": "<ul><li>首相は建設省の年末の会議で、ロンタイン空港の第2期はACVが投資を続けるとは限らないと述べた。</li><li>投資の形を変えるには、権限を持つ機関と国会への報告が必要になる。</li><li>2027年の公共投資は100%の執行を目指す。2026年は計画を下回ったと認めた。</li><li>2026年に新たに395kmの高速道路が開通し、約2,643kmへの投資が続いている。</li><li>建設部門の付加価値は2026年に約11.8%増え、GDP成長率を2ポイント超押し上げた見込み。</li></ul>",
+      "bodyHtml": "<h3>2期の担い手、白紙で評価</h3><p>現地紙ダンチー（Dan Tri）によると、首相はハノイで開かれた会議で、まず第1期の進み具合を細かく点検し、実現できる日程を固めるよう指示した。第2期については、費用を抑えつつ質を確保できる最も適した形を選び直すよう求めた。ドンナイ省やホーチミン市など、周辺の都市計画とのつながりも重視する。</p><p>第1期をめぐっては、建設省が12月に開業を2027年10月へ延ばす案を政府に報告した。25日には実機を使った初の運用試験も行われた。開業の遅れが焦点となるなかで、首相が次の段階の投資主体にまで踏み込んだ形である。ACVを外すと決めたわけではなく、民間や官民連携（PPP）を使うかどうかも示していない。</p><h3>公共投資は全額執行、遅れには責任を問う</h3><p>首相は会議で、建設分野の課題も率直に挙げた。公共投資の執行は計画を下回り、一部の事業は遅れている。国内の建設会社の力は大型事業に十分ではなく、PPPによる民間資金の取り込みも限られるとした。2027年は全額の執行を目標とし、遅れや予算の超過には責任を厳しく問う。</p><p>一方で、進み具合を執行率だけで測らず、工期、質、使われ方を物差しにするよう求めた。用地、資金、資材、人員の条件がそろってから投資を決めるという考え方も示した。重点事業には、ロンタインとザービンの両空港、南北高速鉄道、2027年のアジア太平洋経済協力会議（APEC）に関わる施設、国際中継港が並ぶ。</p><h3>物流費はGDPの17〜18%、日系企業の見どころ</h3><p>現地紙サイゴン・ザイフォン（SGGP）によると、ベトナムの物流費は国内総生産（GDP）の17〜18%で、国際平均の10〜11%を大きく上回る。首相は税関や専門検査の手続きを見直し、費用を下げるよう指示した。輸出入の多い日系の製造業には、道路や港の整備と並んで効き目のある分野とみられる。</p><p>建設や鉄道に関わる企業にとっては、技術移転の条件が鍵になる。首相は大型事業を技術の受け入れと習得に結び付け、とくに高速鉄道でその方針を徹底するよう求めた。国内企業の連合を優先する計画づくりも指示しており、外国企業には現地企業との組み方が問われそうだ。</p><p>ロンタイン空港の第2期では、投資主体の見直しが参入の機会になる可能性がある半面、枠組みが固まるまで発注の時期は読みにくい。建設省と財務省の評価がいつまとまり、国会に何が報告されるかが次の注目点である。</p>",
+      "dataFigure": "100%",
+      "dataLabel": "2027年の公共投資の執行目標",
+      "dataSource": "ベトナム通信（VietnamPlus）、2026年12月26日",
+      "sources": [
+        {
+          "name": "VietnamPlus",
+          "title": "PM urges infrastructure breakthroughs to power double-digit growth",
+          "url": "https://en.vietnamplus.vn/pm-urges-infrastructure-breakthroughs-to-power-double-digit-growth-post357881.vnp",
+          "date": "2026-12-26"
+        },
+        {
+          "name": "Dân trí",
+          "title": "Thủ tướng: Tập trung nguồn lực triển khai đường sắt tốc độ cao Bắc - Nam",
+          "url": "https://dantri.com.vn/kinh-doanh/thu-tuong-tap-trung-nguon-luc-trien-khai-duong-sat-toc-do-cao-bac-nam-20261226151541255.htm",
+          "date": "2026-12-26"
+        },
+        {
+          "name": "Sài Gòn Giải Phóng",
+          "title": "Thủ tướng Lê Minh Hưng: Tạo đột phá hạ tầng, nâng cao năng lực ngành xây dựng",
+          "url": "https://www.sggp.org.vn/thu-tuong-le-minh-hung-tao-dot-pha-ha-tang-nang-cao-nang-luc-nganh-xay-dung-post888641.html",
+          "date": "2026-12-26"
+        }
+      ],
+      "seoTitle": "ロンタイン空港2期、投資主体を再検討へ",
+      "seoDescription": "ベトナム首相がロンタイン空港第2期の投資主体の再検討を指示し、ACVに限らないとした。2027年の公共投資100%執行、物流費の削減、日系企業への影響を整理する。",
+      "tags": [
+        "ベトナム",
+        "ロンタイン空港",
+        "ACV",
+        "公共投資",
+        "南北高速鉄道",
+        "レ・ミン・フン"
+      ],
+      "articleType": "news",
+      "language": "ja",
+      "publishAt": "2026-12-27T01:00:00+09:00",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/vietnam-pm-long-thanh-airport-phase-2-investor-review-acv-public-investment-2027.png"
+    },
+    {
+      "slug": "thailand-old-car-trade-in-draft-rules-scrap-certificate-first-come-150000-units",
+      "country": "タイ",
+      "category": "企業・産業",
+      "title": "タイの旧車買い替え補助、先着15万台で廃車証明が納車の条件 物品税局の告示案",
+      "lead": "タイで2027年1月4日に始まる旧車の買い替え補助について、物品税局の告示案の中身が明らかになった。権利は先着順の15万台分で、販売店は旧車の廃車買い取り証明を登録するまで新車を渡せない。参加の意向を示した6社のうち4社は日系で、販売現場の準備が急がれる。",
+      "summaryHtml": "<ul><li>値引きは1台8万バーツ（約38万円）以上で、政府が4万バーツ（約19万円）、メーカーが4万バーツ以上を出す。</li><li>予算は60億バーツ（約286億円）、上限は15万台。システムで権利が確定した順に割り当てる。</li><li>新車を渡せるのは、参加する解体業者の廃車買い取り証明がシステムに登録された後に限る。</li><li>メーカーは通常の値引きや販促を、今回の補助と相殺したり取りやめたりできない。</li><li>不正があれば、メーカーは1台4万バーツに年5%の利息を付けて返すよう求められる。</li></ul>",
+      "bodyHtml": "<h3>旧車の処分が先、納車は後</h3><p>タイの経済紙ターンセタキット（Thansettakij）が、財務省筋の話として告示案の内容を伝えた。利用者はまず販売店で、本人確認アプリ「ThaID」を使って登録する。権利が確定したら売買契約を結び、旧車を解体業者に売って引き渡す。販売店が新車を渡せるのは、解体業者が出す買い取り証明を登録してからである。</p><p>旧車は車体番号と原動機番号を永久に抹消し、再び公道に戻せない。解体業者は車を転売できず、番号の付いた車体や部品を売ることも禁じられる。廃車の代金は補助とは別に利用者が受け取る。利用できるのは20歳以上のタイ国籍の個人で、1人1台に限る。対象の旧車は2012年末までに初めて登録した乗用車や自家用トラックで、当年分までの税を納めていることが条件になる。</p><h3>対象の新車と、守るべき期限</h3><p>買える新車は、タイで生産または組み立てたピックアップと、ピックアップを基にした多目的車（PPV）である。完成車の輸入は対象にならない。エンジン車は排ガス基準ユーロ5か6を満たし、二酸化炭素の排出量が1キロあたり185グラム以下であることが求められる。</p><p>期限は3段階に分かれる。権利の利用と新車の登録は2027年9月30日まで、メーカーによる補助金の申請は10月31日まで、政府貯蓄銀行からメーカーへの支払いは12月31日までである。15万台に達すればその時点で受け付けを終える。辞退や取り消しで枠が空けば、追加で受け付けることもある。</p><h3>日系4社に資金と書類の負担</h3><p>物品税局が12月21日に示した参加の意向があるメーカーは、トヨタ自動車、いすゞ自動車、日産自動車、三菱自動車の日系4社と、米フォード・モーター、中国の長城汽車（GWM）である。対象がピックアップとPPVに絞られているため、これらを扱う日系各社には販売の追い風になりうる。</p><p>ただし案の通りなら、値引きは販売の時点で行い、政府の4万バーツは後からメーカーに支払われる。立て替えの期間が生じるうえ、書類に不備があれば受け取れないおそれがある。返還を求められる相手もメーカーとされており、販売店や解体業者の手続きをどう管理するかが実務の焦点になる。解体業者による買い取り証明の発行と登録が遅れれば、納車も滞る。</p><p>告示はまだ案の段階で、最終的な条件は変わる可能性がある。物品税局は12月中に参加企業の署名を終える方針で、開始まで残り約1週間である。販売店や部品会社は、正式な告示と対象車種の一覧、解体業者の名簿を確かめてから動く必要がある。</p>",
+      "dataFigure": "15万台",
+      "dataLabel": "旧車買い替え補助の上限（先着順）",
+      "dataSource": "タイ物品税局の告示案、ターンセタキット、2026年12月26日",
+      "sources": [
+        {
+          "name": "Thansettakij",
+          "title": "เปิดร่างประกาศ ‘รถเก่าแลกใหม่’ มาก่อนได้ก่อน ต้องมีใบรับซื้อซากก่อนรับรถใหม่",
+          "url": "https://www.thansettakij.com/economy/676677",
+          "date": "2026-12-26"
+        },
+        {
+          "name": "Post Today",
+          "title": "สรรพสามิต เผยรถเก่าแลกใหม่-มอไซค์พลัสคืบ 90% จ่อลงนาม 15 ค่าย เริ่ม 4 ม.ค. 70",
+          "url": "https://www.posttoday.com/smart-life/753625",
+          "date": "2026-12-21"
+        },
+        {
+          "name": "The Bangkok Insight",
+          "title": "สรรพสามิต พร้อมลุย รถเก่าแลกใหม่ - มอเตอร์ไซค์ช่วยไทยพลัส 4 ม.ค.นี้",
+          "url": "https://www.thebangkokinsight.com/news/business/economics/1733680/",
+          "date": "2026-12-21"
+        }
+      ],
+      "seoTitle": "タイの旧車買い替え補助、先着15万台の条件",
+      "seoDescription": "タイで2027年1月4日に始まる旧車買い替え補助の告示案が判明。先着15万台、廃車証明が納車の条件となる。値引きの負担、期限、日系メーカーの実務への影響を整理する。",
+      "tags": [
+        "タイ",
+        "旧車買い替え",
+        "物品税局",
+        "ピックアップ",
+        "トヨタ自動車",
+        "いすゞ自動車"
+      ],
+      "articleType": "news",
+      "language": "ja",
+      "publishAt": "2026-12-27T00:50:00+09:00",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/thailand-old-car-trade-in-draft-rules-scrap-certificate-first-come-150000-units.png"
+    },
+    {
+      "slug": "indonesia-e50-bioethanol-2030-469-trillion-rupiah-138-plants-farm-ministry",
+      "country": "インドネシア",
+      "category": "エネルギー・環境",
+      "title": "インドネシア農業省、E50に469兆ルピア必要と試算 エタノール工場138カ所を計画",
+      "lead": "インドネシア農業省は、ガソリンにバイオエタノールを50%混ぜる「E50」を2030年に実現するため、約469兆ルピア（約4兆1,700億円）の投資が要ると見積もった。工場138カ所を建て、295万ヘクタールの農地を使う構想だ。今の生産力は小さく、自動車業界にも対応を迫る。",
+      "summaryHtml": "<ul><li>投資の内訳は、工場の建設が404兆ルピア（約3兆6,000億円）、農園の開発が65兆ルピア（約5,800億円）。</li><li>工場138カ所は、サトウキビが36、キャッサバが62、トウモロコシが40の内訳になる。</li><li>生産力は年1,465万キロリットル、必要な農地は295万ヘクタールと見込む。</li><li>工程は2027年に作付けと工場建設、28年にE10、29年にE30、30年にE50へ進む想定。</li><li>国家エネルギー評議会の委員は、E50に年約1,900万キロリットルが要るが、今の生産は約7万キロリットルだと指摘する。</li></ul>",
+      "bodyHtml": "<h3>農家の売り先と価格の保証が前提</h3><p>計画の数字は、ムハンマド・サレ・ムスタファ（Muhammad Saleh Mustafa）農業副大臣がジャカルタでの協議で述べた内容とともに、現地メディアが12月25日に相次いで報じた。副大臣は、原料ごとの費用の違いを踏まえて価格の算定式を試算する必要があると指摘し、農家の収穫物が確実に買い取られる仕組みも求めた。</p><p>工場が完成しても原料が足りなければ動かせない。副大臣は、土地と種苗、資材の準備を早くから進めるよう求めた。現地報道によると、雇用は栽培から加工、流通までで約680万人分を生む可能性がある。ただし469兆ルピアは必要額の見積もりで、だれがどれだけ出すのかは報道では示されていない。</p><h3>政府内でも食い違う工場数と日程</h3><p>計画の姿はまだ固まっていない。ブライアン・ユリアルト（Brian Yuliarto）高等教育・科学技術相は10月、E50には年産6万キロリットルの工場が320カ所要ると述べた。今回の138カ所とは差が大きく、1カ所あたりの規模の想定が違うとみられる。</p><p>日程にもずれがある。バフリル・ラハダリア（Bahlil Lahadalia）エネルギー・鉱物資源相は以前、E10を2027年、E20を2028年に始める目標を示していた。農業省の想定ではE10が2028年で、1年遅い。農業省の見込む生産力の1,465万キロリットルも、国家エネルギー評議会（DEN）の委員が挙げる必要量の1,900万キロリットルに届かない。</p><h3>日系の自動車と部品、対応車の準備が課題に</h3><p>影響が大きいのは自動車である。DENのウングル・プリヤント（Unggul Priyanto）委員は、今走っている車の多くはE10までを前提に設計されており、E20以上では高い濃度に対応した車（フレックス燃料車）が必要になると説明した。車、工場、原料の3つがそろわなければ実現は難しいとも述べた。</p><p>インドネシアの新車市場で大きな存在感を持つ日系メーカーにとっては、混合率を上げる時期が車種の計画を左右する。部品会社や給油設備の会社にも関わる話とみられる。一方、工場の建設や発酵、蒸留の技術を持つ企業には、受注の機会になりうる。</p><p>農地の確保も難題になる。委員は、農地を増やさなければ食料の生産に響くと警告した。2027年に作付けと工場建設がどこまで始まるか、そして買い取り価格と混合の義務がいつ法令で定まるかが、計画の実現性を測る目安になる。</p>",
+      "dataFigure": "469兆ルピア",
+      "dataLabel": "E50の実現に必要な投資の見積もり（約4兆1,700億円）",
+      "dataSource": "インドネシア農業省、2026年12月",
+      "chart": {
+        "bars": [
+          {
+            "label": "サトウキビ",
+            "value": 36,
+            "display": "36カ所"
+          },
+          {
+            "label": "キャッサバ",
+            "value": 62,
+            "display": "62カ所"
+          },
+          {
+            "label": "トウモロコシ",
+            "value": 40,
+            "display": "40カ所"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "name": "IDX Channel",
+          "title": "RI Bidik Implementasi E50 pada 2030, Kebutuhan Investasi Capai Rp469 Triliun",
+          "url": "https://www.idxchannel.com/economics/ri-bidik-implementasi-e50-pada-2030-kebutuhan-investasi-capai-rp469-triliun",
+          "date": "2026-12-25"
+        },
+        {
+          "name": "JawaPos",
+          "title": "Kementan: Pengembangan Bioetanol Harus Menguntungkan Petani",
+          "url": "https://www.jawapos.com/energi/2612250034/kementan-pengembangan-bioetanol-harus-menguntungkan-petani?page=all",
+          "date": "2026-12-25"
+        },
+        {
+          "name": "Warta Ekonomi",
+          "title": "E50 Dibidik 2030, DEN Ungkap Kebutuhan Bioetanol Capai 19 Juta KL",
+          "url": "https://wartaekonomi.co.id/read656322/e50-dibidik-2030-den-ungkap-kebutuhan-bioetanol-capai-19-juta-kl",
+          "date": "2026-12-21"
+        },
+        {
+          "name": "Investortrust",
+          "title": "Mendiktisaintek Sebut Program E50 Diproyeksikan Butuh 320 Pabrik Etanol Baru",
+          "url": "https://www.investortrust.id/business/120536/mendiktisainetk-sebut-program-e50-diproyeksikan-butuh-320-pabrik-etanol-baru",
+          "date": "2026-10-26"
+        }
+      ],
+      "seoTitle": "インドネシアE50、469兆ルピアの投資試算",
+      "seoDescription": "インドネシア農業省が2030年のE50に469兆ルピアの投資と工場138カ所が要ると試算した。政府内で食い違う日程や工場数、日系自動車メーカーへの影響を整理する。",
+      "tags": [
+        "インドネシア",
+        "E50",
+        "バイオエタノール",
+        "農業省",
+        "自動車"
+      ],
+      "articleType": "news",
+      "language": "ja",
+      "publishAt": "2026-12-27T00:40:00+09:00",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/indonesia-e50-bioethanol-2030-469-trillion-rupiah-138-plants-farm-ministry.png"
+    },
+    {
+      "slug": "singapore-bus-mrt-fares-up-7-percent-december-26-adult-card-12-13-cents",
+      "country": "シンガポール",
+      "category": "消費・小売",
+      "title": "シンガポールのバス・鉄道が7%値上げ、大人カードは最大13セント増 26日実施",
+      "lead": "シンガポールで12月26日、バスと鉄道の運賃が全体で7%上がった。大人のカード運賃は1回あたり12〜13セント（約15円）高くなる。エネルギー価格の高騰が主因で、政府は低所得世帯向けの補助券を増やす。通勤手当を支える企業や駐在員の家計にも関わる。",
+      "summaryHtml": "<ul><li>大人のカード運賃は3.2kmまでが12セント、それを超えると13セント上がり、最低額は1.40Sドル（約175円）になる。</li><li>学生、高齢者、障害者の割引カードは5セント、現金払いは大人が20セント、割引対象が10セント上がる。</li><li>値上げ率は7%で、認められる上限の14.7%の半分に満たない。残りは先送りする。</li><li>月間定期券の価格は据え置き、大人は122Sドル（約1万5,200円）のままとする。</li><li>低所得世帯向けの補助券は60Sドルから80Sドル（約1万円）に増やし、12月28日から使える。</li></ul>",
+      "bodyHtml": "<h3>上限の半分に抑え、残りは先送り</h3><p>値上げは公共交通評議会（PTC）が9月29日に決めていた。毎年の見直しに使う計算式では最大14.7%まで上げられたが、PTCは7%にとどめ、7.7%分を次回以降に持ち越した。ジャネット・アン（Janet Ang）会長は、上昇分を一度にすべて求めるのは避けたかったと説明している。上げ幅の7%は2023年と並び、それ以来の大きさになる。</p><p>主な原因は、中東の紛争に伴うエネルギー価格の上昇である。PTCによると、2025年7月から2026年6月までの1年間に平均で21%上がった。先送りした分を埋めるため、政府は2027年に約2億Sドル（約249億円）を追加で補助する。運行会社のSBSトランジット・レールとSMRTトレインズも、増収見込みの30%、計2,394万Sドル（約30億円）を支援の基金に出す。</p><h3>通勤の負担増は月5〜6Sドル、定期券は国民と永住者向け</h3><p>現地メディアのプラバシ・エクスプレス（PravasiExpress）の試算では、月に22日、電車やバスで往復する大人の負担は月5.28〜5.72Sドル（約660〜710円）増える。この試算に、通勤以外の移動は含まれていない。</p><p>PTCは、さらに約11万人が月間定期券に切り替えれば安くなり、節約額は平均で月26Sドル（約3,200円）ほどになるとみる。ただし大人の月間定期券を買えるのは国民と永住者で、就労ビザで働く駐在員は対象にならない。補助券も、世帯に国民か永住者が少なくとも1人いることが条件である。外国人の従業員は値上げの影響をそのまま受けやすい。</p><h3>企業は通勤手当と採用の条件を確認</h3><p>1回あたりの上げ幅は小さく、日系企業の人件費を大きく動かすほどではないとみられる。それでも、交通費を実費で精算する会社や、シフト勤務の従業員が多い小売り、飲食、物流の現場では、手当の額や精算の設定を見直すきっかけになる。給与の低い働き手向けの割引制度「ワークフェア」のカードを使う約19万人は、運賃が変わらない。</p><p>家計全体でみると、交通費の上昇は他の値上がりと重なる。11月のコア物価の上昇率は1.9%に高まっていた。運賃の引き上げは12月の後半から効き始めるため、統計に表れるのは主に2027年1月分からになりそうだ。</p><p>次の焦点は、先送りした7.7%分の扱いである。エネルギー価格が下がれば負担は和らぐが、高止まりすれば2027年の見直しで再び値上げの圧力になる。補助券の対象は、所得の基準を1人あたり月2,100Sドル（約26万円）に広げたことで約6万世帯増え、全世帯の約4割になる。</p>",
+      "dataFigure": "7%",
+      "dataLabel": "バス・鉄道運賃の全体の値上げ率（12月26日実施）",
+      "dataSource": "シンガポール公共交通評議会、2026年9月29日決定",
+      "sources": [
+        {
+          "name": "PravasiExpress",
+          "title": "Singapore bus and MRT fares increase from tomorrow: What commuters need to know",
+          "url": "https://pravasiexpress.com/singapore-bus-and-mrt-fares-increase-from-tomorrow-what-commuters-need-to-know/",
+          "date": "2026-12-25"
+        },
+        {
+          "name": "シンガポール運輸省（MOT）",
+          "title": "Joint Press Release by MOT and PA: Increase in Value of Public Transport Vouchers from $60 to $80",
+          "url": "https://www.mot.gov.sg/news-resources/newsroom/joint-press-release-by-mot-and-pa---increase-in-value-of-public-transport-vouchers-from--60-to--80/",
+          "date": "2026-09-29"
+        },
+        {
+          "name": "AsiaOne",
+          "title": "Up to 13 cents more: Adult bus, train fares to increase from Dec 26",
+          "url": "https://asiaone.com/singapore/bus-mrt-fares-rise-up-to-13-cents-dec-2026",
+          "date": "2026-09-29"
+        }
+      ],
+      "seoTitle": "シンガポールのバス・鉄道運賃、7%値上げ",
+      "seoDescription": "シンガポールのバスと鉄道の運賃が12月26日に7%上がった。大人カードは12〜13セント増。定期券や補助券の条件、駐在員と日系企業の通勤手当への影響を整理する。",
+      "tags": [
+        "シンガポール",
+        "公共交通評議会",
+        "MRT",
+        "運賃",
+        "SMRT",
+        "SBSトランジット"
+      ],
+      "articleType": "news",
+      "language": "ja",
+      "publishAt": "2026-12-27T00:30:00+09:00",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/singapore-bus-mrt-fares-up-7-percent-december-26-adult-card-12-13-cents.png"
+    },
     {
       "slug": "philippines-holiday-shoppers-81-percent-discount-driven-infobip-survey-2026",
       "title": "フィリピンの年末商戦、81%が値引きを重視 民間調査で71%は買い物にAIを活用",

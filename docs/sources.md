@@ -31,6 +31,7 @@
 
 ## タイ
 
+- [読める・日付あり] nationthailand.com、infoquest.co.th、thansettakij.com、posttoday.com、thebangkokinsight.com、thaipbsworld.com の個別記事は WebFetch で読めた（2026-12-26 夜）
 - [読める・日付あり] nationtv.tv、hoonvision.com、brandbuffet.in.th の個別記事（WebFetch）。thansettakij.com は今回も WebFetch で読めた。mgronline.com/stockmarket と infoquest.co.th/stock の一覧は Chrome でも記事がほとんど取れない（2026-12-26）
 - [読める・日付あり] mitihoon.com、hoonsmart.com、infoquest.co.th、pattayamail.com、egco.com の発表ページ（WebFetch）。matichon.co.th は Chrome。bangkokbiznews.com と dailynews.co.th は今回も403（2026-12-26）
 - [読める・日付あり] komchadluek.net、thebangkokinsight.com、marketeeronline.co の個別記事（WebFetch）。matichon.co.th は Chrome でも、記事によってボット検証で読めないものがある（2026-12-26）
@@ -56,6 +57,7 @@
 
 ## インドネシア
 
+- [読める・日付あり] idxchannel.com、jawapos.com、wartaekonomi.co.id、investortrust.id、nasional.kompas.com の個別記事（WebFetch）。thejakartapost.com は403、setkab.go.id の一覧は古いコピー（2026-12-26 夜）
 - [読める・日付あり] cnnindonesia.com、news.detik.com、rri.co.id、metrotvnews.com、radarbatu.jawapos.com の個別記事（WebFetch）。kitabisa.com と ekonomi.bisnis.com は403（2026-12-26）
 - [読める・日付あり] akurat.co、journalarta.com、ikpi.or.id の個別記事（WebFetch）。cnbcindonesia.com は Chrome でも読み込みに時間がかかる。finance.detik.com の一覧は応答なし（2026-12-26）
 - [読める・日付あり] ecobiz.asia、listrikindonesia.com、periskop.id、investor.id、hukumonline.com、radarbali.jawapos.com の個別記事と kontan.co.id の各一覧（WebFetch）。tokyobrief.com は WebFetch が403、Chrome なら読めた。ekbis.sindonews.com は403（2026-12-26）
@@ -84,6 +86,7 @@
 
 ## ベトナム
 
+- [読める・日付あり] en.vietnamplus.vn、dantri.com.vn、sggp.org.vn、baodautu.vn、cafef.vn、theinvestor.vn、vir.com.vn の個別記事（WebFetch）（2026-12-26 夜）
 - [読める・日付あり] en.sggp.org.vn、en.nhandan.vn、tapchicongthuong.vn、voh.com.vn、mekongasean.vn、trungtamwto.vn、technode.global の個別記事（WebFetch）（2026-12-26）
 - [読める・日付あり] baodautu.vn、thanhnien.vn、voh.com.vn、dtinews.dantri.com.vn の個別記事（WebFetch）。news.laodong.vn は本文が空（2026-12-26）
 - [読める・日付あり] daidoanket.vn の個別記事、vnexpress.net/kinh-doanh と e.vnexpress.net/news/business、vir.com.vn の一覧（WebFetch）（2026-12-26）
@@ -103,6 +106,7 @@
 
 ## フィリピン
 
+- [読める・日付あり] philstar.com、furtherasia.com、context.ph、avgeek.ph の個別記事（WebFetch）。business.inquirer.net と mb.com.ph は Chrome でもボット検証、manilastandard.net は403（2026-12-26 夜）
 - [読める・日付あり] philstar.com、context.ph、tribune.net.ph、businessmirror.com.ph の個別記事（WebFetch）（2026-12-26）
 - [読める・日付あり] da.gov.ph の Department Circulars 一覧と通達 PDF（PDF は応答なしのこともある）、context.ph、tribune.net.ph/business の一覧（WebFetch）。bworldonline.com は Chrome（2026-12-26）
 - [読める・日付あり] da.gov.ph、dzrh.com.ph（日付なし）、manilatimes.net の個別記事（WebFetch）。ipophil.gov.ph は Chrome なら読めた。business.inquirer.net は今回 Chrome でもボット検証（2026-12-26）
@@ -127,6 +131,7 @@
 
 ## マレーシア
 
+- [読める・日付あり] thestar.com.my、freemalaysiatoday.com、therakyatpost.com、utusan.com.my、malaysiakini.com の個別記事（WebFetch）。nst.com.my、malaymail.com、bnm.gov.my は Chrome なら読めた（2026-12-26 夜）
 - [読める・日付あり] krinstitute.org（WebFetch）、bharian.com.my の個別記事（Chrome）。theedgemalaysia.com/categories/corporate は Chrome で本文が空、/categories/malaysia と /categories/economy は読めた（2026-12-26）
 - [読める・日付あり] thestar.com.my、dayakdaily.com、theedgemalaysia.com/node/… の個別記事（WebFetch）。nst.com.my は WebFetch で本文が空、dosm.gov.my の一覧は出ない（2026-12-26）
 - [読める・日付あり] thestar.com.my、theedgemalaysia.com/node/…、nst.com.my の個別記事と thesun.my/business の一覧（Chrome）。soyacincau.com のトップと businesstoday.com.my はボット検証（2026-12-26）
@@ -148,6 +153,7 @@
 
 ## シンガポール
 
+- [読める・日付あり] pravasiexpress.com、asiaone.com、mot.gov.sg の個別ページ（WebFetch）。theindependent.sg は Chrome。ptc.gov.sg は Chrome でも本文が取れない（2026-12-26 夜）
 - [読める・日付あり] businesstimes.com.sg の一覧と個別記事、theindependent.sg の個別記事は Chrome なら読めた（WebFetch は不可）。mof.gov.sg と SRS 統計の PDF は WebFetch で読めた（日付なし）。manifoldtimes.com は403（2026-12-26）
 - [読める・日付あり] thecattlesite.com の個別記事（WebFetch）、fas.usda.gov の要約ページと prtimes.com の検索結果（Chrome）。ccs.gov.sg と zaobao.com.sg は Chrome でも本文が取れない（2026-12-26）
 - [読める・日付あり] mtalvernia.sg の声明、technode.global（WebFetch）、nhghealth.com.sg の発表（Chrome）。sgx.com の market-updates は今回も本文が空（2026-12-26）
