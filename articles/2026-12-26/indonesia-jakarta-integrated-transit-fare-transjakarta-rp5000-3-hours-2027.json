@@ -1,0 +1,58 @@
+{
+  "slug": "indonesia-jakarta-integrated-transit-fare-transjakarta-rp5000-3-hours-2027",
+  "title": "ジャカルタの公共交通に統合運賃 バスは3時間5,000ルピア、MRT込みは上限1万ルピア",
+  "country": "インドネシア",
+  "category": "経済",
+  "lead": "ジャカルタ州政府は2027年1月2日から、バスのトランスジャカルタや都市高速鉄道（MRT）などに統合運賃を適用する。バスは1回3,500ルピア（約31円）から、3時間で上限5,000ルピア（約45円）に改める。乗り継ぎの多い通勤者の負担は軽くなる場合もある。",
+  "summaryHtml": "<ul><li>州運輸局長のブディ・アワルディン（Budi Awaluddin）氏が12月26日に説明した。根拠は州知事規則2026年第31号。</li><li>対象はトランスジャカルタ、乗り合いのミクロトランス（Mikrotrans）、LRTジャカルタ、MRTジャカルタ。</li><li>MRTやLRTを含む移動は、基本2,500ルピアに1kmごと250ルピアを足し、3時間で1万ルピアを上限とする。</li><li>規則の適用は1月1日だが、同日は1ルピアの特別運賃とするため、新運賃は2日から始まる。</li><li>無料で乗れる人の区分は15から21に広げる。</li></ul>",
+  "bodyHtml": "<h3>1回ごとの課金から、3時間の上限制へ</h3><p>これまでトランスジャカルタは、改札にカードをかざすたびに3,500ルピアがかかった。新しい仕組みでは、市内のトランスジャカルタとミクロトランスは、3時間以内なら乗り継いでも5,000ルピアで収まる。ミクロトランスだけなら2,000ルピア（約18円）、首都圏を結ぶトランスジャボデタベック（Transjabodetabek）は1万ルピア（約89円）が上限となる。1回だけ乗る人には値上げ、乗り継ぐ人には値下げになりうる設計である。MRTなどをまたぐ運賃は、2022年の州知事決定などで段階的に整えてきた枠組みを全面的に実施するものとなる。</p><p>月間の定期も設ける。トランスジャカルタだけなら20万ルピア（約1,780円）、MRTなどもまたいで使う型は40万ルピア（約3,560円）とする。ほぼ毎日乗る人には、支出の見通しが立てやすくなる。</p><h3>2005年から据え置き、補助金が膨らむ</h3><p>バスの運賃は2005年から変わっていなかった。メトロTVの4月の報道によると、運賃収入で賄えるのは運行費の約14%にとどまり、乗客1人の1回の利用に9,000〜1万ルピアの補助が必要とされた。2026年度予算のトランスジャカルタ向け補助金は約3兆7,000億ルピア（約330億円）と伝えられている。</p><p>一方で利用は増えており、2025年の利用者は過去最高の4億1,300万人に達した。利用が伸びるほど補助も膨らむ構造で、州の財政負担は大きいとみられる。無料の対象を広げつつ通常の運賃を見直すのは、支援を必要な層に絞る狙いとみられる。</p><h3>日系企業は通勤手当の点検を</h3><p>ジャカルタに拠点を置く日系企業にとっては、現地従業員の通勤費が変わる点が実務に関わる。バス1本で通う人は負担が増える一方、乗り継ぐ人は経路によって変わるため、一律の手当では実態とずれるおそれがある。1月の給与計算に向け、経路ごとに確かめておきたい。</p><p>鉄道とバスの運賃がつながれば、駅から離れた職場や店舗にも通いやすくなる。MRTの沿線に出店や事務所を検討する企業には、人の流れの変化が判断の材料になる。3時間の数え方や対象外の路線など、細かな条件は開始前の告知を確かめる必要がある。</p>",
+  "dataFigure": "5000ルピア",
+  "dataLabel": "トランスジャカルタの新運賃（3時間の上限、約45円）",
+  "dataSource": "ジャカルタ州運輸局、2026年12月26日",
+  "sources": [
+    {
+      "name": "CNBC Indonesia",
+      "title": "Tarif Transjakarta Jadi Rp 5.000 per 3 Jam Berlaku 2 Januari 2027",
+      "url": "https://www.cnbcindonesia.com/news/20261226154451-4-797342/tarif-transjakarta-jadi-rp-5000-per-3-jam-berlaku-2-januari-2027",
+      "date": "2026-12-26"
+    },
+    {
+      "name": "CNN Indonesia",
+      "title": "Tarif Transjakarta Jadi Rp5.000 per 3 Jam Mulai 2 Januari 2027",
+      "url": "https://www.cnnindonesia.com/nasional/20261226161306-20-1443145/tarif-transjakarta-jadi-rp5000-per-3-jam-mulai-2-januari-2027",
+      "date": "2026-12-26"
+    },
+    {
+      "name": "RRI.co.id",
+      "title": "Tarif Baru Transportasi Jakarta 2027, TransJakarta Rp5.000 dan MRT Rp10.000",
+      "url": "https://rri.co.id/regional/3010672/tarif-baru-transportasi-jakarta-2027-transjakarta-rp5000-dan-mrt-rp10000",
+      "date": "2026-12-26"
+    },
+    {
+      "name": "detikNews",
+      "title": "Tarif Integrasi Transjakarta Rp 5.000 Mulai 2 Januari 2027, Berlaku 3 Jam",
+      "url": "https://news.detik.com/berita/d-8814386/tarif-integrasi-transjakarta-rp-5-000-mulai-2-januari-2027-berlaku-3-jam",
+      "date": "2026-12-26"
+    },
+    {
+      "name": "Metro TV News",
+      "title": "Pemprov DKI Masih Kaji Kenaikan Tarif TransJakarta",
+      "url": "https://www.metrotvnews.com/read/NA0Cr80x-pemprov-dki-masih-kaji-kenaikan-tarif-transjakarta",
+      "date": "2026-04-28"
+    }
+  ],
+  "seoTitle": "ジャカルタ公共交通、1月から統合運賃",
+  "seoDescription": "ジャカルタ州が2027年1月2日から公共交通の統合運賃を始める。バスは3時間5,000ルピア、MRT込みは上限1万ルピア。日系企業の通勤手当への影響も解説。",
+  "tags": [
+    "インドネシア",
+    "ジャカルタ",
+    "トランスジャカルタ",
+    "MRTジャカルタ",
+    "公共交通",
+    "運賃"
+  ],
+  "articleType": "news",
+  "language": "ja",
+  "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/indonesia-jakarta-integrated-transit-fare-transjakarta-rp5000-3-hours-2027.png",
+  "publishAt": "2026-12-26T22:40:00+09:00"
+}

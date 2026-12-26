@@ -1,7 +1,384 @@
 {
-  "generatedAt": "2026-12-26T19:37:52+09:00",
+  "generatedAt": "2026-12-26T21:35:24+09:00",
   "site": "東南アジア経済新聞",
   "articles": [
+    {
+      "slug": "philippines-holiday-shoppers-81-percent-discount-driven-infobip-survey-2026",
+      "title": "フィリピンの年末商戦、81%が値引きを重視 民間調査で71%は買い物にAIを活用",
+      "country": "フィリピン",
+      "category": "消費・小売",
+      "lead": "フィリピンの年末の買い物では、消費者の81%が値引きを購入のきっかけに挙げた。通信サービス会社インフォビップ（Infobip）の調査を現地紙が12月26日に報じた。11月の物価上昇率が7.4%と高いなか、価格と情報の届け方が小売りの売れ行きを左右しそうだ。",
+      "summaryHtml": "<ul><li>81%が値引きを、48%が送料無料を購入の動機に挙げた。</li><li>84%が企業からのセールの知らせを受け取りたいと答えた。</li><li>67%が11月初めまでに買い始める予定とし、内訳は10月以前が28%、11月初めが39%だった。</li><li>71%が、お得な商品を探すのにAIを使うと答えた。</li></ul>",
+      "bodyHtml": "<h3>物価高で「安いときに買う」</h3><p>背景には物価高がある。11月の物価上昇率は7.4%で、10月の7.8%からは鈍ったものの、1〜11月の平均も5.8%と高い。値引きの時期を待ち、早めに買い始める動きは、限られた予算で年末を乗り切るための工夫とみられる。</p><p>もっとも、財布のひもが一様に固いわけではない。調査は商戦を前に予定や希望を尋ねたもので、フィリピンの回答者の55%は、ブラックフライデー前後の商戦で支出を増やす予定とした。インフォビップのグライ・オズトゥルク（Guray Ozturk）氏は現地紙ビジネスミラーに対し、イーストウエスト・アジアス（EastWest Ageas）の報告書を引き、56%が基本的な支出を優先するよう家計を見直したと説明した。報告書の調査の対象や時期は示されていないが、使う先を絞り込んでいるとみられる。</p><h3>知らせの手段はメールが首位</h3><p>インフォビップの調査で目を引くのは、企業からの知らせを歓迎する声の多さである。受け取る手段では89%がメールを望み、対話アプリのバイバー（Viber）は26%だった。お得な商品を探すのにAIを使う人も7割に上り、検索や比較の入り口が変わりつつあることをうかがわせる。</p><p>ただし、同社は企業向けに通知や対話の仕組みを売る会社であり、結果は割り引いて見る必要がある。調査は9市場の計1,708人が対象で、フィリピンだけの人数は公表資料から確認できない。</p><h3>日系の小売り・消費財は時期の前倒しを</h3><p>フィリピンで商品を売る日系企業にとっては、販促の時期が論点になる。3分の2が11月初めまでに買い始めるなら、12月に入ってからの値引きでは出遅れる。10月から在庫と販促費を配分しておくことが選択肢になる。</p><p>一方、値引きの競争は利益率を削る。送料無料は48%が動機に挙げており、値下げの幅を抑えて配送で差を付ける方法も考えられる。物価の伸びが2027年に落ち着くかどうかで、値引き頼みの買い方が続くかが決まりそうだ。</p>",
+      "dataFigure": "81%",
+      "dataLabel": "年末の買い物で値引きを購入の動機に挙げた人の割合",
+      "dataSource": "Infobip の調査、2026年12月26日報道",
+      "chart": {
+        "bars": [
+          {
+            "label": "知らせ希望",
+            "value": 84,
+            "display": "84%"
+          },
+          {
+            "label": "値引き",
+            "value": 81,
+            "display": "81%"
+          },
+          {
+            "label": "AI活用",
+            "value": 71,
+            "display": "71%"
+          },
+          {
+            "label": "早めに購入",
+            "value": 67,
+            "display": "67%"
+          },
+          {
+            "label": "送料無料",
+            "value": 48,
+            "display": "48%"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "name": "The Philippine Star",
+          "title": "Filipino holiday shoppers driven by discounts – survey",
+          "url": "https://www.philstar.com/business/2026/12/26/2579093/filipino-holiday-shoppers-driven-discounts-survey",
+          "date": "2026-12-26"
+        },
+        {
+          "name": "Infobip",
+          "title": "Shopping season 2026 consumer survey and predictions: What shoppers expect before they buy",
+          "url": "https://www.infobip.com/blog/shopping-season-survey",
+          "date": "日付なし"
+        },
+        {
+          "name": "BusinessMirror",
+          "title": "Inflation, slow growth force Filipino shoppers to rethink holiday spending",
+          "url": "https://businessmirror.com.ph/2026/12/15/inflation-slow-growth-force-filipino-shoppers-to-rethink-holiday-spending/",
+          "date": "2026-12-15"
+        }
+      ],
+      "seoTitle": "フィリピン年末商戦、81%が値引き重視",
+      "seoDescription": "フィリピンの年末商戦で81%が値引きを購入の動機に挙げた。Infobipの調査から、物価高のもとでの買い方と日系の小売り・消費財企業への示唆を読む。",
+      "tags": [
+        "フィリピン",
+        "年末商戦",
+        "Infobip",
+        "小売り",
+        "物価",
+        "EC"
+      ],
+      "articleType": "news",
+      "language": "ja",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/philippines-holiday-shoppers-81-percent-discount-driven-infobip-survey-2026.png",
+      "publishAt": "2026-12-26T23:10:00+09:00"
+    },
+    {
+      "slug": "vietnam-jcb-contactless-payments-ho-chi-minh-city-metro-line-1-sacombank",
+      "title": "JCB、ホーチミン市メトロ1号線でタッチ決済に対応 全14駅でカード乗車が可能に",
+      "country": "ベトナム",
+      "category": "IT・スタートアップ",
+      "lead": "ジェーシービー（JCB）の海外事業会社が、ベトナムのホーチミン市メトロ1号線でカードのタッチ決済に対応した。現地銀行のサコムバンク（Sacombank）、運行会社のHURC1と組んだ。日本の援助で建てられた路線で、日本発の決済ブランドが改札でも使えるようになる。",
+      "summaryHtml": "<ul><li>対象はベンタン〜スオイティエン間の19.7km、全14駅。12月22日に発表した。</li><li>JCBの非接触カードを改札にかざすだけで乗り降りできる。乗車と降車は同じカードを使う。</li><li>Apple Payに登録したJCBカードは、2027年1月22日から使える予定。</li><li>ハノイの都市鉄道でも、2027年初めの導入を目指している。</li></ul>",
+      "bodyHtml": "<h3>切符を買わずにカードで乗車</h3><p>利用者は切符を買わず、手持ちのJCBカードを改札にかざして乗車する。乗る際に6,000ドン（約37円）の確認用の仮の課金が出る場合があり、発行銀行により7〜30日で戻るという。少額だが、経費の精算でカード明細を使う出張者は知っておきたい点である。</p><p>1号線の改札では、ビザ（Visa）やマスターカード（Mastercard）、ベトナムの国内決済網ナパス（Napas）がすでにタッチ決済に対応している。JCBは後から加わる形で、主要ブランドとの差を埋める意味合いが強いとみられる。</p><h3>2年間で延べ4,530万回の利用</h3><p>1号線は2024年12月に開業した。日本の政府開発援助（ODA）が建設を支え、現地誌ベトナム・インベストメント・レビュー（VIR）によると、開業から2年間の利用は4,530万回を超えた。日々の通勤に使う市民が増えれば、改札は決済ブランドにとって利用の頻度を高める接点になる。</p><p>JCBはハノイの都市鉄道の運行会社ハノイ・メトロ（Hanoi Metro）とも10月に合意しており、2027年初めの導入を目指す。二大都市の鉄道で使えるようになれば、日本からの旅行者や駐在員の移動も便利になる。</p><h3>日系の店舗にも波及の余地</h3><p>駅でカードを使う習慣が広がれば、沿線の小売店や飲食店でもタッチ決済の需要が高まる可能性がある。沿線に店を構える日系企業は、対応するブランドと決済端末を確かめておくとよい。</p><p>一方で、改札では他の決済ブランドのタッチ決済に加え、運行会社のアプリのQRコード乗車券も引き続き使える。交通での対応が、現地でのJCBカードの発行や日常の買い物での利用にどこまでつながるかは、今後の数字を見る必要がある。まずは1月のApple Payへの対応と、ハノイでの導入時期が注目される。</p>",
+      "dataFigure": "14駅",
+      "dataLabel": "JCBのタッチ決済に対応するホーチミン市メトロ1号線の駅数",
+      "dataSource": "VIR、2026年12月25日",
+      "sources": [
+        {
+          "name": "Vietnam Investment Review",
+          "title": "JCB Contactless payments launch on Ho Chi Minh City metro",
+          "url": "https://vir.com.vn/jcb-contactless-payments-launch-on-ho-chi-minh-city-metro-167805.html",
+          "date": "2026-12-25"
+        },
+        {
+          "name": "TechNode Global",
+          "title": "JCB launches contactless payments on HCMC Metro",
+          "url": "https://technode.global/2026/12/22/jcb-contactless-payments-ho-chi-minh-city-metro-line-1/",
+          "date": "2026-12-22"
+        }
+      ],
+      "seoTitle": "JCB、ホーチミン市メトロでタッチ決済",
+      "seoDescription": "JCBがホーチミン市メトロ1号線の全14駅でタッチ決済に対応した。使い方やApple Payの対応時期、ハノイへの展開、日系企業への影響を解説する。",
+      "tags": [
+        "ベトナム",
+        "JCB",
+        "ホーチミン市メトロ",
+        "タッチ決済",
+        "サコムバンク",
+        "HURC1"
+      ],
+      "articleType": "news",
+      "language": "ja",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/vietnam-jcb-contactless-payments-ho-chi-minh-city-metro-line-1-sacombank.png",
+      "publishAt": "2026-12-26T23:00:00+09:00"
+    },
+    {
+      "slug": "singapore-srs-retirement-scheme-s23-88-billion-516376-accounts-year-end-deadline",
+      "title": "シンガポールの退職積立SRS、累計238.8億Sドル 年内の拠出期限は12月31日",
+      "country": "シンガポール",
+      "category": "金融・市場",
+      "articleType": "explainer",
+      "lead": "シンガポールの任意の退職積立「補助退職金制度（SRS）」は、2026年分の拠出期限が12月31日に迫る。財務省の統計では、累計の拠出額は2025年末で238.8億Sドル（約2兆9,800億円）、口座は約51.6万に増えた。外国人も使え、日本人駐在員にも関わりうる制度である。",
+      "summaryHtml": "<ul><li>2025年末の口座数は51万6,376で、1年前の46万6,849から約10.6%増えた。</li><li>累計の拠出額は238.8億Sドルで、1年前の205.8億Sドルから約16%増えた。</li><li>年間の拠出上限は国民と永住者が1万5,300Sドル（約191万円）、外国人が3万5,700Sドル（約445万円）。</li><li>資産の21%は現金のまま置かれている。</li><li>口座を持つ人の内訳は国民が80%、永住者が14%、外国人が6%。</li></ul>",
+      "bodyHtml": "<h3>拠出は所得から控除、早い引き出しには罰金</h3><p>SRSは、強制加入の中央積立基金（CPF）を補う任意の制度である。拠出した額は所得税の課税所得から差し引かれ、毎年12月31日が締め切りとなる。ただし、個人所得税の控除には合計で8万Sドル（約1,000万円）の上限があり、拠出した分がすべて控除されるとは限らない。</p><p>引き出しの条件は時期で大きく違う。法定の退職年齢より前に引き出すと、原則として全額が課税対象となり、5%の罰金もかかる。退職年齢以後は、引き出した額の50%だけが課税対象になる。現地紙ビジネス・タイムズ（The Business Times）によると、法定の退職年齢は2026年7月1日から64歳になった。ただし各人に適用されるのは、最初に拠出した時点の法定退職年齢である。</p><h3>4年で膨らんだ拠出額、現金の比率は21%</h3><p>財務省の統計で累計の拠出額をたどると、2021年末の143.6億Sドルから22年末は163.3億Sドル、23年末は184.3億Sドル、24年末は205.8億Sドルと増え、25年末は238.8億Sドルと4年で約1.7倍になった。口座を持つ人の年齢別では36〜45歳が29%と最も多く、18〜35歳も26%を占める。老後が近い世代だけでなく、働き盛りの層が節税と積立を兼ねて使っている様子がうかがえる。</p><p>一方で、資産の21%は現金のままで、前の年の19%から増えた。同紙によると、この現金は約50億Sドル（約6,200億円）にあたり、付く金利は年0.05%にとどまる。この資金の受け皿として関心を寄せる事業者も増えている。資産運用サービスのエンダウアス（Endowus）は、SRSで買える商品を未公開株や非公開の融資などに広げた。対象は一定の条件を満たす投資家に限られ、手数料がかかるほか、解約に制限がある場合もある。</p><h3>駐在員は帰国後の扱いまで確認を</h3><p>外国人の拠出上限は国民の2倍を超えるが、口座を持つ人に占める割合は6%と小さい。内国歳入庁（IRAS）によると、外国人には別の扱いもある。最初の拠出から10年以上口座を保ち、引き出し時点まで連続10年間、国民でも永住者でもないなどの条件を満たせば、全額を一括で引き出す場合に限り罰金はかからず、課税対象は50%となる。</p><p>日系企業の人事担当者も、従業員から制度の問い合わせを受ける場面がありそうだ。シンガポールで控除を受けられても、帰国後に日本でどう課税されるかは別の問題であり、この記事で参照した資料には説明がない。利用を考える場合は、期限だけを理由に急がず、両国の税務に詳しい専門家に確かめる必要がある。</p>",
+      "dataFigure": "238.8億Sドル",
+      "dataLabel": "SRSの累計拠出額（2025年末、約2兆9,800億円）",
+      "dataSource": "シンガポール財務省の統計、2025年12月末時点",
+      "chart": {
+        "bars": [
+          {
+            "label": "2021年",
+            "value": 143.6,
+            "display": "143.6億"
+          },
+          {
+            "label": "2022年",
+            "value": 163.3,
+            "display": "163.3億"
+          },
+          {
+            "label": "2023年",
+            "value": 184.3,
+            "display": "184.3億"
+          },
+          {
+            "label": "2024年",
+            "value": 205.8,
+            "display": "205.8億"
+          },
+          {
+            "label": "2025年",
+            "value": 238.8,
+            "display": "238.8億"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "name": "The Business Times",
+          "title": "Alternative investments can be one way of tapping SRS funds: Endowus",
+          "url": "https://www.businesstimes.com.sg/wealth/wealth-investing/alternative-investments-can-be-one-way-tapping-srs-funds-endowus",
+          "date": "2026-12-26"
+        },
+        {
+          "name": "シンガポール財務省（MOF）",
+          "title": "SRS statistics（2025年12月末まで）",
+          "url": "https://isomer-user-content.by.gov.sg/153/5ef2612c-de4a-4297-952e-bd41541be79d/compiled-srs-statistics-2025.pdf",
+          "date": "日付なし"
+        },
+        {
+          "name": "シンガポール財務省（MOF）",
+          "title": "Supplementary Retirement Scheme",
+          "url": "https://www.mof.gov.sg/news-resources/supplementary-retirement-scheme/",
+          "date": "日付なし"
+        },
+        {
+          "name": "シンガポール内国歳入庁（IRAS）",
+          "title": "Tax on SRS withdrawals",
+          "url": "https://www.iras.gov.sg/taxes/individual-income-tax/basics-of-individual-income-tax/special-tax-schemes/tax-on-srs-withdrawals",
+          "date": "日付なし"
+        }
+      ],
+      "seoTitle": "シンガポールSRS、累計238.8億Sドル",
+      "seoDescription": "シンガポールの任意の退職積立SRSの2026年分の拠出期限は12月31日。累計拠出額や上限、引き出し条件を財務省の資料で整理し、駐在員の確認点を解説する。",
+      "tags": [
+        "シンガポール",
+        "SRS",
+        "補助退職金制度",
+        "退職積立",
+        "所得税",
+        "駐在員"
+      ],
+      "language": "ja",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/singapore-srs-retirement-scheme-s23-88-billion-516376-accounts-year-end-deadline.png",
+      "publishAt": "2026-12-26T22:50:00+09:00"
+    },
+    {
+      "slug": "indonesia-jakarta-integrated-transit-fare-transjakarta-rp5000-3-hours-2027",
+      "title": "ジャカルタの公共交通に統合運賃 バスは3時間5,000ルピア、MRT込みは上限1万ルピア",
+      "country": "インドネシア",
+      "category": "経済",
+      "lead": "ジャカルタ州政府は2027年1月2日から、バスのトランスジャカルタや都市高速鉄道（MRT）などに統合運賃を適用する。バスは1回3,500ルピア（約31円）から、3時間で上限5,000ルピア（約45円）に改める。乗り継ぎの多い通勤者の負担は軽くなる場合もある。",
+      "summaryHtml": "<ul><li>州運輸局長のブディ・アワルディン（Budi Awaluddin）氏が12月26日に説明した。根拠は州知事規則2026年第31号。</li><li>対象はトランスジャカルタ、乗り合いのミクロトランス（Mikrotrans）、LRTジャカルタ、MRTジャカルタ。</li><li>MRTやLRTを含む移動は、基本2,500ルピアに1kmごと250ルピアを足し、3時間で1万ルピアを上限とする。</li><li>規則の適用は1月1日だが、同日は1ルピアの特別運賃とするため、新運賃は2日から始まる。</li><li>無料で乗れる人の区分は15から21に広げる。</li></ul>",
+      "bodyHtml": "<h3>1回ごとの課金から、3時間の上限制へ</h3><p>これまでトランスジャカルタは、改札にカードをかざすたびに3,500ルピアがかかった。新しい仕組みでは、市内のトランスジャカルタとミクロトランスは、3時間以内なら乗り継いでも5,000ルピアで収まる。ミクロトランスだけなら2,000ルピア（約18円）、首都圏を結ぶトランスジャボデタベック（Transjabodetabek）は1万ルピア（約89円）が上限となる。1回だけ乗る人には値上げ、乗り継ぐ人には値下げになりうる設計である。MRTなどをまたぐ運賃は、2022年の州知事決定などで段階的に整えてきた枠組みを全面的に実施するものとなる。</p><p>月間の定期も設ける。トランスジャカルタだけなら20万ルピア（約1,780円）、MRTなどもまたいで使う型は40万ルピア（約3,560円）とする。ほぼ毎日乗る人には、支出の見通しが立てやすくなる。</p><h3>2005年から据え置き、補助金が膨らむ</h3><p>バスの運賃は2005年から変わっていなかった。メトロTVの4月の報道によると、運賃収入で賄えるのは運行費の約14%にとどまり、乗客1人の1回の利用に9,000〜1万ルピアの補助が必要とされた。2026年度予算のトランスジャカルタ向け補助金は約3兆7,000億ルピア（約330億円）と伝えられている。</p><p>一方で利用は増えており、2025年の利用者は過去最高の4億1,300万人に達した。利用が伸びるほど補助も膨らむ構造で、州の財政負担は大きいとみられる。無料の対象を広げつつ通常の運賃を見直すのは、支援を必要な層に絞る狙いとみられる。</p><h3>日系企業は通勤手当の点検を</h3><p>ジャカルタに拠点を置く日系企業にとっては、現地従業員の通勤費が変わる点が実務に関わる。バス1本で通う人は負担が増える一方、乗り継ぐ人は経路によって変わるため、一律の手当では実態とずれるおそれがある。1月の給与計算に向け、経路ごとに確かめておきたい。</p><p>鉄道とバスの運賃がつながれば、駅から離れた職場や店舗にも通いやすくなる。MRTの沿線に出店や事務所を検討する企業には、人の流れの変化が判断の材料になる。3時間の数え方や対象外の路線など、細かな条件は開始前の告知を確かめる必要がある。</p>",
+      "dataFigure": "5000ルピア",
+      "dataLabel": "トランスジャカルタの新運賃（3時間の上限、約45円）",
+      "dataSource": "ジャカルタ州運輸局、2026年12月26日",
+      "sources": [
+        {
+          "name": "CNBC Indonesia",
+          "title": "Tarif Transjakarta Jadi Rp 5.000 per 3 Jam Berlaku 2 Januari 2027",
+          "url": "https://www.cnbcindonesia.com/news/20261226154451-4-797342/tarif-transjakarta-jadi-rp-5000-per-3-jam-berlaku-2-januari-2027",
+          "date": "2026-12-26"
+        },
+        {
+          "name": "CNN Indonesia",
+          "title": "Tarif Transjakarta Jadi Rp5.000 per 3 Jam Mulai 2 Januari 2027",
+          "url": "https://www.cnnindonesia.com/nasional/20261226161306-20-1443145/tarif-transjakarta-jadi-rp5000-per-3-jam-mulai-2-januari-2027",
+          "date": "2026-12-26"
+        },
+        {
+          "name": "RRI.co.id",
+          "title": "Tarif Baru Transportasi Jakarta 2027, TransJakarta Rp5.000 dan MRT Rp10.000",
+          "url": "https://rri.co.id/regional/3010672/tarif-baru-transportasi-jakarta-2027-transjakarta-rp5000-dan-mrt-rp10000",
+          "date": "2026-12-26"
+        },
+        {
+          "name": "detikNews",
+          "title": "Tarif Integrasi Transjakarta Rp 5.000 Mulai 2 Januari 2027, Berlaku 3 Jam",
+          "url": "https://news.detik.com/berita/d-8814386/tarif-integrasi-transjakarta-rp-5-000-mulai-2-januari-2027-berlaku-3-jam",
+          "date": "2026-12-26"
+        },
+        {
+          "name": "Metro TV News",
+          "title": "Pemprov DKI Masih Kaji Kenaikan Tarif TransJakarta",
+          "url": "https://www.metrotvnews.com/read/NA0Cr80x-pemprov-dki-masih-kaji-kenaikan-tarif-transjakarta",
+          "date": "2026-04-28"
+        }
+      ],
+      "seoTitle": "ジャカルタ公共交通、1月から統合運賃",
+      "seoDescription": "ジャカルタ州が2027年1月2日から公共交通の統合運賃を始める。バスは3時間5,000ルピア、MRT込みは上限1万ルピア。日系企業の通勤手当への影響も解説。",
+      "tags": [
+        "インドネシア",
+        "ジャカルタ",
+        "トランスジャカルタ",
+        "MRTジャカルタ",
+        "公共交通",
+        "運賃"
+      ],
+      "articleType": "news",
+      "language": "ja",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/indonesia-jakarta-integrated-transit-fare-transjakarta-rp5000-3-hours-2027.png",
+      "publishAt": "2026-12-26T22:40:00+09:00"
+    },
+    {
+      "slug": "vietnam-seafood-exports-2026-record-12-5-billion-usd-vasep-up-11-percent",
+      "title": "ベトナムの水産物輸出、2026年は過去最高の約125億ドルへ エビが約50億ドルで最大",
+      "country": "ベトナム",
+      "category": "貿易・物流",
+      "lead": "ベトナム水産物輸出加工協会（VASEP）は12月25日、2026年の水産物輸出額が約125億ドル（約2兆200億円）と、前年比で11%近く増えて過去最高になる見込みだと明らかにした。日本は主要な輸出先の一つで、調達や加工に携わる日系企業にも関わりが深い。",
+      "summaryHtml": "<ul><li>2026年の輸出額は約125億ドルの見込みで、前年から11%近く増える。</li><li>品目別ではエビが約50億ドル、ナマズの一種パンガシウスが24億ドル近く、マグロが約10億ドル。</li><li>VASEPが12月25日にホーチミン市で開いた総括会議には約400人が参加し、ホー・クオック・ズン（Ho Quoc Dung）副首相も出席した。</li><li>副首相は2桁成長を目指すよう業界に求めた。</li></ul>",
+      "bodyHtml": "<h3>エビが全体の約4割</h3><p>主力のエビは約50億ドル（約8,100億円）で、全体のおよそ4割を占める計算になる。パンガシウスは24億ドル近く（約3,900億円）、マグロは約10億ドル（約1,600億円）だった。いずれも年末を前にした見込みの値で、確定値ではない。パンガシウスは、12月4日の会議で当局が示した2026年の見込み（約23億ドル）を上回り、2027年の目標とされた24億ドルに迫る。</p><p>地域別では、ホーチミン市やカマウ省、カントー市など6つの省・市で輸出額が10億ドルを超えた。産地と加工場が集まる南部が輸出を支える構図が続いている。</p><h3>中国向けが伸び、米国向けは横ばい</h3><p>市場ごとの勢いには差がある。ベトナムのWTO関連機関のサイトが12月2日に載せた記事によると、1〜11月の中国・香港向けは29億ドル近く（約4,700億円）で28.6%増えた。ASEAN向けも21.3%増えた一方、米国向けは18億ドル近く（約2,900億円）でほぼ横ばいだった。通年の記録は、中国など近隣市場の伸びに支えられた面が大きいとみられる。</p><p>業界が抱える課題も多い。米国の関税や貿易救済措置に加え、海洋哺乳類の保護を理由とした米国の輸入規制、違法な漁業を巡る欧州連合（EU）の警告「イエローカード」への対応が残る。副首相は、加工度の引き上げや原料の産地を追跡できる体制づくりを求めた。</p><h3>日本は3位の輸出先 調達価格と産地証明が焦点</h3><p>ベトナム通信社系のVietnamPlusによると、1〜10月の時点で日本は中国、米国に次ぐ3位の輸出先だった。日本は手間をかけた加工品に向く市場とみられている。ベトナムに加工を委託する食品会社や商社にとって、産地が中国などへの販売を増やせば、原料の確保で競合が強まる可能性がある。</p><p>費用の面では、エビの生産コストがエクアドルやインドより20〜30%高いとされる。値上げの要請や供給元の切り替えに備え、調達先ごとの費用を見直しておく意味は大きい。産地の追跡体制が整えば、輸入する側の確認作業が軽くなることも期待される。2027年は、米国の関税や輸入規制の影響を抑えつつ、2桁成長に届くかが注目される。</p>",
+      "dataFigure": "約125億ドル",
+      "dataLabel": "2026年のベトナムの水産物輸出額（見込み）",
+      "dataSource": "ベトナム水産物輸出加工協会（VASEP）、2026年12月25日",
+      "chart": {
+        "bars": [
+          {
+            "label": "エビ",
+            "value": 50,
+            "display": "約50億ドル"
+          },
+          {
+            "label": "ナマズ類",
+            "value": 24,
+            "display": "約24億ドル"
+          },
+          {
+            "label": "マグロ",
+            "value": 10,
+            "display": "約10億ドル"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "name": "SGGP English",
+          "title": "Vietnam's seafood exports hit record US$12.5 billion in 2026",
+          "url": "https://en.sggp.org.vn/vietnams-seafood-exports-hit-record-us125-billion-in-2026-post131879.html",
+          "date": "2026-12-26"
+        },
+        {
+          "name": "Nhân Dân",
+          "title": "Viet Nam's seafood exports reach 12.5 billion USD in 2026",
+          "url": "https://en.nhandan.vn/viet-nams-seafood-exports-reach-125-billion-usd-in-2026-post170794.html",
+          "date": "2026-12-26"
+        },
+        {
+          "name": "Tạp chí Công Thương",
+          "title": "Kim ngạch xuất khẩu thủy sản năm 2026 đạt khoảng 12,5 tỷ USD, tăng gần 11%",
+          "url": "https://tapchicongthuong.vn/kim-ngach-xuat-khau-thuy-san-nam-2026-dat-khoang-12-5-ty-usd--tang-gan-11-576984.htm",
+          "date": "2026-12-26"
+        },
+        {
+          "name": "Trung tâm WTO",
+          "title": "Xuất khẩu thủy sản cả năm xác lập kỷ lục mới",
+          "url": "https://trungtamwto.vn/tin-tuc/34102-xuat-khau-thuy-san-ca-nam-xac-lap-ky-luc-moi",
+          "date": "2026-12-02"
+        },
+        {
+          "name": "VietnamPlus",
+          "title": "Vietnamese seafood exports close in on 12 bln USD record",
+          "url": "https://en.vietnamplus.vn/vietnamese-seafood-exports-close-in-on-12-bln-usd-record-post355469.vnp",
+          "date": "2026-11-16"
+        }
+      ],
+      "seoTitle": "ベトナム水産物輸出、約125億ドルで過去最高へ",
+      "seoDescription": "ベトナムの2026年の水産物輸出額は約125億ドルで過去最高の見込み。品目別・市場別の動きと、日本の調達企業への影響を解説する。",
+      "tags": [
+        "ベトナム",
+        "VASEP",
+        "水産物輸出",
+        "エビ",
+        "パンガシウス",
+        "日本向け輸出"
+      ],
+      "articleType": "news",
+      "language": "ja",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/vietnam-seafood-exports-2026-record-12-5-billion-usd-vasep-up-11-percent.png",
+      "publishAt": "2026-12-26T22:30:00+09:00"
+    },
+    {
+      "slug": "thailand-ev-motorcycle-subsidy-draft-rules-5-million-baht-bank-guarantee-2027",
+      "title": "タイの電動バイク補助、メーカーに500万バーツの保証を求める案 違反なら補助を返還",
+      "country": "タイ",
+      "category": "企業・産業",
+      "lead": "タイ物品税局が、2027年1月4日に受け付けを始める電動バイク購入補助の告示案で、参加メーカーに500万バーツ（約2,385万円）の銀行保証を求めていることが分かった。現地経済紙ターンセータキット（Thansettakij）が12月26日、財務省筋の話として報じた。違反時の返還義務も設ける。",
+      "summaryHtml": "<ul><li>補助は1台1万7,000バーツ（約8万1,000円）で、上限は40万台、予算は68億バーツ（約324億円）。</li><li>メーカーは2027年6月30日までに規則を守る確約書と対象車種の一覧を出し、提出から30日以内に500万バーツの銀行保証を差し入れる。</li><li>補助の順番は、予約や契約の日ではなく、車両の登録が済んだ日時で決める。</li><li>違反が確認されれば認定を遡って取り消し、メーカーは1台1万7,000バーツを年5%の延滞利息とともに30日以内に返す。</li></ul>",
+      "bodyHtml": "<h3>閣議承認に続き、参加企業の義務が具体的に</h3><p>予算と台数の枠は12月15日の閣議で承認されていた。今回明らかになったのは、企業が負う義務の中身である。メーカーには500万バーツ（約2,385万円）の無条件の銀行保証を求め、有効期限は2028年3月31日とする。違反で返還を求められても期限内に返さなければ、当局は訴訟を経ずに保証から回収できる。告示はまだ案の段階で、内容は変わる可能性がある。</p><p>案によると、第1期は1月4日〜3月31日に最大20万台を受け付ける。第2期も最大20万台だが、第1期の結果を審査の委員会に報告し、必要な手続きを終えてから9月30日まで受け付ける。閣議承認の時点では4〜9月と報じられていた。補助の対象となる車両は、すべて9月30日までに登録を終える必要がある。対象はタイ国内で生産か組み立てをした新車で、電池はリチウムイオンの48ボルト以上とし、容量3キロワット時以上か、1回の充電で75キロメートル以上走ることを条件とする。</p><h3>販売店の行為にもメーカーが責任</h3><p>補助の分は、契約の日に値引きか頭金として買い手に渡す。補助に合わせて希望小売価格を上げたり、もともとの値引きと相殺したりすることは禁じる。メーカーは6月30日までに販売店を届け出て登録し、販売店の行為はメーカーの行為とみなされる。</p><p>書類の負担も重い。請求書には車台番号と電池の製造番号を記し、記録は5年以上残す。補助金の請求は10月31日まで、支払いは12月31日までとする。企業が先に値引きを負担し、後から補助を受け取る流れとなるため、販売が増えるほど運転資金の手当てが必要になるとみられる。</p><h3>ホンダも参加を表明 販売網の管理が鍵</h3><p>12月17日時点の報道では、参加を表明したメーカーは9社で、ホンダ（Honda）やヤディア（Yadea）などが含まれる。販売店を多く抱える企業ほど、店ごとに価格や書類を確かめる体制づくりが重い課題となる。</p><p>順番が登録の日時で決まる点は、販売の現場にも影響する。契約しても登録が遅れれば枠に入れないおそれがあり、在庫と登録の手続きを早く回せる店ほど有利になる。部品や電池を納める日系企業は、第1期の3カ月に注文が集中する可能性を見込んでおきたい。告示が正式に出た段階で、保証額や期限が案のとおりかを確かめる必要がある。</p>",
+      "dataFigure": "500万バーツ",
+      "dataLabel": "電動バイク補助でメーカーに求める銀行保証の額（案、約2,385万円）",
+      "dataSource": "タイ物品税局の告示案、2026年12月26日報道",
+      "sources": [
+        {
+          "name": "Thansettakij",
+          "title": "สรรพสามิต กางกติกา ‘มอเตอร์ไซค์ช่วยไทยพลัส’ แจก 1.7 หมื่น 4 แสนคัน คุมสเปคเข้ม",
+          "url": "https://www.thansettakij.com/economy/676676",
+          "date": "2026-12-26"
+        },
+        {
+          "name": "Thansettakij",
+          "title": "สรรพสามิตเปิด 15 ค่ายรถ ร่วมรถเก่าแลกใหม่-มอเตอร์ไซค์ช่วยไทยพลัส",
+          "url": "https://www.thansettakij.com/economy/676048",
+          "date": "2026-12-17"
+        },
+        {
+          "name": "Nation TV",
+          "title": "เปิดชื่อ 15 ค่ายรถ ร่วม “รถเก่าแลกใหม่-มอเตอร์ไซค์ช่วยไทยพลัส”",
+          "url": "https://www.nationtv.tv/business/economy/378987704",
+          "date": "2026-12-17"
+        }
+      ],
+      "seoTitle": "タイの電動バイク補助、メーカーに保証義務",
+      "seoDescription": "タイの電動バイク購入補助で、メーカーに500万バーツの銀行保証を求める告示案が判明。返還義務や登録順の仕組み、日系企業への影響を解説する。",
+      "tags": [
+        "タイ",
+        "電動バイク",
+        "物品税局",
+        "補助金",
+        "ホンダ",
+        "EV"
+      ],
+      "articleType": "news",
+      "language": "ja",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/thailand-ev-motorcycle-subsidy-draft-rules-5-million-baht-bank-guarantee-2027.png",
+      "publishAt": "2026-12-26T22:20:00+09:00"
+    },
     {
       "slug": "malaysia-aquawalk-bangkok-mall-aquarium-jv-rm178-6-million-index-creative",
       "title": "マレーシアの水族館運営アクアウォーク、バンコクに進出へ 1億7,860万リンギを想定",
@@ -43231,310 +43608,6 @@
         "消費財"
       ],
       "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/vietnam-masan-consumer-10-month-revenue-27249-billion-dong-up-13-percent.png"
-    },
-    {
-      "slug": "vietnam-politburo-van-phong-special-economic-zone-conclusion-128-nov-2026",
-      "language": "ja",
-      "title": "ベトナム政治局、カインホア省バンフォンの特別経済区設置を了承 優遇はズンクアット並み",
-      "country": "ベトナム",
-      "category": "政治・政策",
-      "articleType": "news",
-      "lead": "ベトナム共産党政治局は11月20日付の結論第128号で、中南部カインホア省のバンフォン（Vân Phong）に特別経済区を設ける方針に同意した。投資優遇はクアンガイ省のズンクアット経済区並みとし、都市開発法で認められる最高水準も適用できる。制度の詳細は、政府党委員会が今後詰める。",
-      "summaryHtml": "<ul><li>政治局は11月20日付の結論第128号で、カインホア省のバンフォン特別経済区を設置する方針に同意した。</li><li>優遇措置は、クアンガイ省のズンクアット経済区と同じ最大限の優遇を認め、都市開発法の最高水準も加える。</li><li>11月13日の政治局会議で、カインホア省党委員会の提案と関係機関の意見を検討した。</li><li>政府党委員会は、同省党委員会と協力して計画案の見直しと完成を進める。</li><li>出典には、面積、投資額、時期の記載がない。</li></ul>",
-      "bodyHtml": "<h3>政治局の結論の中身</h3><p>ベトナム通信社（VNA）系のBnewsによると、結論第128号（128-KL/TW）は11月20日付で、政治局を代表して党書記局常務のチャン・カム・トゥ（Trần Cẩm Tú）氏が署名した。政治局は11月13日の会議で、カインホア省党委員会が10月29日付と11月10日付の文書で出した提案と、関係機関の意見を検討した。そのうえで、バンフォン特別経済区（Khu kinh tế đặc biệt Vân Phong）の設置方針に同意した。ベトナムの国営通信VietnamPlusはこれを、国際競争力の高い新たな成長の中心を築く道を開くものと伝えている。</p><p>優遇の水準は、クアンガイ省のズンクアット（Dung Quất）経済区の最大限の制度・政策に準じる。加えて、都市開発法の枠内で認められる最高の優遇も使える。具体的な税率や補助の中身は、出典に書かれていない。なお、この話は11月22日にベトナムのZnewsも報じており、26日にBnewsとVietnamPlusが結論の全体を伝えた。</p><h3>これから詰める課題</h3><p>結論は設置の確定ではなく、方針への同意である。Bnewsによると、政府党委員会は、カインホア省党委員会と協力し、関係機関を指導して、計画案の見直しと完成を続ける。詰めるべき点は大きく3つある。1つ目は、海洋国家づくりや物流、新たな成長の極といった国家目標の中での、バンフォンの位置づけと強みである。2つ目は、権限を地方へ大きく移しつつ、統制も効かせる運営・統治の仕組みである。3つ目は、戦略的な投資家を呼び込む優遇の制度と基準で、資源や工程の実現性、社会経済上の効果も確かめる。国防・安全保障、環境、文化、住民の暮らしとの両立も求められた。</p><p>省の権限を超える課題は、所管の機関に報告する。カインホア省党委員会の常務委員会は、目標や影響を周知し、住民の暮らしや権利に関わる政策は公開して透明性を保つ役割を負う。</p><h3>日系企業にとっての見方</h3><p>面積や投資額、時期が示されていないため、現時点で事業環境への影響を測るのは難しい。優遇の水準がズンクアット並みとされた点から、製造業や港湾、物流への投資を検討する企業にとっては、新たな立地の選択肢になる可能性がある。ただし、細かな優遇の中身や運営の仕組みは今後の計画案で決まるとみられ、日系企業が判断できるのはその公表後になる。政府党委員会がどの時期に計画案をまとめるかが、まず注目される。</p>",
-      "dataFigure": "128-KL/TW",
-      "dataLabel": "バンフォン特別経済区に同意した政治局の結論番号",
-      "dataSource": "ベトナム共産党政治局、2026年11月20日付",
-      "sources": [
-        {
-          "name": "Bnews（ベトナム通信社）",
-          "title": "Kết luận của Bộ Chính trị về chủ trương thành lập Khu kinh tế đặc biệt Vân Phong, tỉnh Khánh Hoà",
-          "url": "https://bnews.vn/ket-luan-cua-bo-chinh-tri-ve-chu-truong-thanh-lap-khu-kinh-te-dac-biet-van-phong-tinh-khanh-hoa/445658.html",
-          "date": "2026-11-26"
-        },
-        {
-          "name": "VietnamPlus",
-          "title": "Politburo agrees in principle to establish Van Phong Special Economic Zone",
-          "url": "https://en.vietnamplus.vn/politburo-agrees-in-principle-to-establish-van-phong-special-economic-zone-post356079.vnp",
-          "date": "2026-11-26"
-        },
-        {
-          "name": "Znews",
-          "title": "Bộ Chính trị đồng ý thành lập Khu kinh tế đặc biệt Vân Phong",
-          "url": "https://znews.vn/bo-chinh-tri-dong-y-thanh-lap-khu-kinh-te-dac-biet-van-phong-post1698241.html",
-          "date": "2026-11-22"
-        }
-      ],
-      "seoTitle": "ベトナム政治局、バンフォン特別経済区に同意",
-      "seoDescription": "ベトナム政治局は11月20日付の結論第128号で、カインホア省バンフォンの特別経済区設置に同意。優遇はズンクアット並み。制度の詳細は政府党委員会が今後詰める。",
-      "publishAt": "2026-11-26T21:30:00+09:00",
-      "tags": [
-        "ベトナム",
-        "バンフォン",
-        "Vân Phong",
-        "カインホア省",
-        "特別経済区",
-        "ズンクアット",
-        "政治局"
-      ],
-      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/vietnam-politburo-van-phong-special-economic-zone-conclusion-128-nov-2026.png"
-    },
-    {
-      "slug": "philippines-psei-5493-41-nov-25-2026-third-straight-gain-foreign-selling",
-      "language": "ja",
-      "title": "フィリピンPSEi、25日は0.68%高の5,493.41 3日続伸も外国人は4日連続の売り越し",
-      "country": "フィリピン",
-      "category": "金融・市場",
-      "articleType": "news",
-      "lead": "フィリピン株価指数PSEiは11月25日、前日比0.68%（37.27ポイント）高の5,493.41で取引を終え、3営業日続けて上昇した。割安株への買いが入った一方、外国人投資家は4日連続で売り越し、値下がり銘柄の数が値上がりを上回った。",
-      "summaryHtml": "<ul><li>PSEiは11月25日に0.68%（37.27ポイント）高の5,493.41で引けた。全株指数は0.37%高の3,053.91だった（フィリピン・スター紙）。</li><li>24日は1.93%高の5,456.14、23日は0.87%高の5,353.07で、直前の週の急落から3営業日続けて戻した（マニラ・タイムズ紙）。</li><li>上げを引っ張ったのは国際コンテナ・ターミナル・サービス（ICTSI）、SMインベストメンツ、メラルコだった。</li><li>外国人投資家の売買は138.74百万ペソ（約3.5億円）の売り越しで、4営業日連続である。</li><li>値下がりは97銘柄、値上がりは82銘柄だった。売買代金は79億ペソ（約197億円）だった。</li></ul>",
-      "bodyHtml": "<h3>3営業日続伸、5,500に迫る</h3><p>フィリピン・スター紙（The Philippine Star）によると、PSEiは11月25日、前日比37.27ポイント（0.68%）高の5,493.41で取引を終えた。全株指数は11.16ポイント（0.37%）高の3,053.91だった。マニラ・タイムズ紙（The Manila Times）の集計では、24日は1.93%高の5,456.14、23日は0.87%（46.30ポイント）高の5,353.07で、いずれも前の週の急落のあとの戻りである。25日は指数が5,500にあと一歩まで来た。</p><p>レジーナ・キャピタル・デベロップメント（Regina Capital Development）のルイス・リムリンガン（Luis Limlingan）氏は、割安株を拾う買いが指数を5,500に近づけたと述べた。加えて、近く予定されるMSCI（モルガン・スタンレー・キャピタル・インターナショナル）の指数見直しを前にした売買の動きや、ペソ高が心理を支えたと指摘した。ファースト・メトロ証券（First Metro Securities）は、域内の他の市場が下げるなかで、米国の関税や人工知能（AI）関連の値動きへの懸念を投資家が受け流したと見ている。</p><h3>中身は一部の大型株頼み</h3><p>ファースト・メトロ証券によると、値上がりの中心はICTSI、SMインベストメンツ（SM Investments）、メラルコ（Meralco）だった。ICTSIは6.85%高の780ペソ、メラルコは5.83%高の381ペソ、SMインベストメンツは5.09%高の567.50ペソで引けた。一方で、値下がり銘柄は97、値上がりは82、変わらずは53と、全体では下げる銘柄のほうが多かった。外国人投資家は同証券の集計で138.74百万ペソの売り越しとなり、4営業日連続の売り越しである。売買代金は79億ペソ（約197億円、1ペソ＝約2.49円）で、前日の97.3億ペソより減った。ただし、マニラ・タイムズ紙が伝えた24日の売買代金（ブロック取引を除く67.1億ペソ）とは集計の方法が異なるとみられ、単純には比べられない。</p><h3>金融政策と日系企業への見方</h3><p>マニラ・タイムズ紙によると、24日のペソは1ドル＝63.775ペソで、前日より7センタボ高かった。RCBCのチーフエコノミスト、マイケル・リカフォート（Michael Ricafort）氏は、12月17日の次回の金融政策決定会合で利上げの可能性を示すBSPのタカ派的な発信がペソを支えたと述べた。リムリンガン氏はこれを、成長の鈍化を受けて利上げが以前ほど強硬でなくなるとの合図だと受け止め、安心材料と位置づけた。受け止め方が割れており、BSPの総裁は追加の利上げを排除していない。</p><p>フィリピンに拠点を持つ日系企業にとっては、株価の戻りよりも、物価と金利、ペソの動きが事業環境を左右するとみられる。リムリンガン氏は、戻りを広げるには持続的な買いが必要だと述べた。外国人の売り越しが続くなかで、指数が5,500を超えて定着できるかが当面の焦点になる。</p>",
-      "dataFigure": "5,493.41",
-      "dataLabel": "PSEiの終値（11月25日、前日比0.68%高）",
-      "dataSource": "フィリピン・スター紙、2026年11月26日",
-      "chart": {
-        "bars": [
-          {
-            "label": "23日",
-            "value": 5353.07,
-            "display": "5,353"
-          },
-          {
-            "label": "24日",
-            "value": 5456.14,
-            "display": "5,456"
-          },
-          {
-            "label": "25日",
-            "value": 5493.41,
-            "display": "5,493"
-          }
-        ]
-      },
-      "sources": [
-        {
-          "name": "The Philippine Star",
-          "title": "Bargain hunting lifts stocks anew",
-          "url": "https://www.philstar.com/business/2026/11/26/2572604/bargain-hunting-lifts-stocks-anew",
-          "date": "2026-11-26"
-        },
-        {
-          "name": "The Manila Times",
-          "title": "Peso closes higher; PSEi extends rebound on bargain-hunting",
-          "url": "https://www.manilatimes.net/2026/11/25/business/top-business/peso-closes-higher-psei-extends-rebound-on-bargain-hunting/2477598",
-          "date": "2026-11-25"
-        }
-      ],
-      "seoTitle": "PSEi、25日は0.68%高の5,493.41で3日続伸",
-      "seoDescription": "フィリピン株価指数PSEiは11月25日、0.68%高の5,493.41で3営業日続伸。割安株買いで5,500に迫ったが、外国人は4日連続の売り越し。上げをけん引した銘柄と金融政策の見方を整理する。",
-      "publishAt": "2026-11-26T21:15:00+09:00",
-      "tags": [
-        "フィリピン",
-        "PSEi",
-        "ICTSI",
-        "メラルコ",
-        "SMインベストメンツ",
-        "MSCI",
-        "ペソ"
-      ],
-      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/philippines-psei-5493-41-nov-25-2026-third-straight-gain-foreign-selling.png"
-    },
-    {
-      "slug": "singapore-singtel-govtech-open-digital-platform-one-comcentre-mou-nov-2026",
-      "language": "ja",
-      "title": "シングテルとGovTech、新社屋One Comcentreでスマートビル基盤を導入へ 覚書に署名",
-      "country": "シンガポール",
-      "category": "IT・スタートアップ",
-      "articleType": "news",
-      "lead": "シンガポール通信大手シングテル（Singtel）と政府技術庁GovTechは11月26日、新社屋「One Comcentre」にオープン・デジタル・プラットフォーム（ODP）を導入し、AIを使ったスマートビルの用途を探る覚書に署名した。同ビルは2028年末の完成予定で、通信機能を加えたODPを使う初の建物になる見通しである。",
-      "summaryHtml": "<ul><li>シングテルとGovTechは11月26日、スマートビル分野の協力に関する覚書（MOU）に署名した。</li><li>対象はシングテルの新開発「One Comcentre」で、GovTechと産業用地開発公社JTCが共同開発したODPを導入する。</li><li>シングテルは5G+の通信、ネットワークの知見、AIの技術を提供する。</li><li>One Comcentreの完成は2028年末の予定で、通信機能を強化したODPを使う最初の建物になる見込みである。</li><li>両者は、ODPはそれ自体がAIではなく、運用上の判断を自ら下すものではないと説明している。</li></ul>",
-      "bodyHtml": "<h3>覚書の内容とODPの位置づけ</h3><p>シングテルによると、同社と政府技術庁（GovTech Singapore）は26日、覚書に署名した。内容は、同社の新開発One Comcentreにオープン・デジタル・プラットフォーム（Open Digital Platform、ODP）を導入し、AIを活用したスマートビルの用途を共同で探るというものである。ODPはGovTechと産業用地開発公社JTC（JTC Corporation）が共同で開発した統合基盤で、ロボットや建物の設備といった別々のシステムが、共通のインターフェースを通じてつながり、データをやり取りできるようにする。シングテルは5G+の通信、ネットワークの知見、AIの技術を持ち込む。</p><p>TechNode Globalの報道によると、この案件は、建物の設備、通信網、フィジカルAI（現実の機械や設備を動かすAI）を結びつける実証の場と位置づけられている。One Comcentreは旧Comcentre本社に代わる、オーチャード・ロード沿いの複合ビルで、2028年末の完成を予定する。通信機能を強化した版のODPを使う最初の建物になる見込みである。</p><h3>検討する用途と既存の導入例</h3><p>TechNodeによれば、両者が検討するのは、予防的な設備保守、配送、清掃、警備の巡回といった分野である。建物の設備情報をリアルタイムで映すデジタルツイン（現実の建物を仮想空間に再現したもの）も対象に入る。シングテルは、共用部で複数のロボットを動かす際にネットワークをどう使えるかも調べる。その場合も、出入りと運用の監督は建物の運営者が担うとしている。</p><p>ODPはすでに別の場所で使われている。TechNodeは、プンゴル・デジタル・ディストリクトで2万以上のセンサーやシステムをつないでいるほか、JTCサミットとウッドランズ・ノース・コーストにも導入されていると伝えた。海事港湾庁の海事デジタルツインにも、その設計を応用した。今回の案件は、これに通信事業者の機能を重ねる最初の試みにあたる。</p><h3>誤解されやすい点と、日系企業への見方</h3><p>両者は、ODPは「それ自体がAIシステムではない」と説明している。運用の判断を自動で下す仕組みでもない。名前にあるオープンは、相互に接続でき、機能を足していける設計を指し、建物のデータを一般に公開するという意味ではない。</p><p>出典に費用や参加企業の追加の記載はなく、事業規模や今後の公募の有無は分からない。共通の接続規格が広がれば、シンガポールでビル管理、ロボット、センサー、通信機器を扱う日系企業にとって、個別の仕様に合わせる負担が減るとみられる。一方で、実際にどの機器が接続の対象になるかは今後の詳細発表を待つ必要がある。2028年末の完成までに、実証の範囲がどこまで広がるかが注目される。</p>",
-      "dataFigure": "2028年末",
-      "dataLabel": "One Comcentreの完成予定時期",
-      "dataSource": "TechNode Global、2026年11月26日",
-      "sources": [
-        {
-          "name": "Singtel",
-          "title": "Singtel and GovTech Singapore partner to advance AI-enabled smart buildings with the Open Digital Platform",
-          "url": "https://www.singtel.com/about-us/media-centre/news-releases/singtel-and-govtech-singapore-partner-to-advance-ai-enabled-smart-buildings-with-the-open-digital-platform",
-          "date": "2026-11-26"
-        },
-        {
-          "name": "TechNode Global",
-          "title": "Singtel and GovTech plan AI-enabled smart-building platform at One Comcentre",
-          "url": "https://technode.global/2026/11/26/singtel-govtech-smart-buildings/",
-          "date": "2026-11-26"
-        }
-      ],
-      "seoTitle": "シングテルとGovTech、スマートビルで覚書",
-      "seoDescription": "シングテルとGovTechは11月26日、新社屋One ComcentreにオープンデジタルプラットフォームODPを導入する覚書に署名。2028年末完成予定で、通信機能を加えた初の建物になる。",
-      "publishAt": "2026-11-26T21:00:00+09:00",
-      "tags": [
-        "シンガポール",
-        "シングテル",
-        "Singtel",
-        "GovTech",
-        "JTC",
-        "オープン・デジタル・プラットフォーム",
-        "スマートビル"
-      ],
-      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/singapore-singtel-govtech-open-digital-platform-one-comcentre-mou-nov-2026.png"
-    },
-    {
-      "slug": "malaysia-cimb-3q-2026-net-profit-rm1-87bn-special-dividend-rm596m",
-      "language": "ja",
-      "title": "マレーシアCIMB、7〜9月の純利益は18.7億リンギ 前年同期比で約10%減、特別配当も発表",
-      "country": "マレーシア",
-      "category": "金融・市場",
-      "articleType": "news",
-      "lead": "マレーシアの銀行大手CIMBグループ・ホールディングス（CIMB Group Holdings）は11月25日、2026年7〜9月期の純利益が18.7億リンギ（約726億円）だったと発表した。前年同期の20.7億リンギから減った一方、5.96億リンギ（約231億円）の特別配当を決めた。",
-      "summaryHtml": "<ul><li>CIMBの7〜9月期の純利益は18.7億リンギ（約726億円）で、前年同期の20.7億リンギを下回った（マレーシア証券取引所への届け出、バーナマ通信）。</li><li>営業収益は54.2億リンギ（約2,103億円）で、前年同期の59.4億リンギから減った。純金利収益と手数料、トレーディング収益の減少が理由とされた。</li><li>特別配当は5.96億リンギ（約231億円）で、2026年度末までに払う。</li><li>9〜10月に4.46億リンギ（約173億円）の自社株買いをした。2026年の配当は累計27.2億リンギ、1株25.15セン。</li><li>先行きは慎重で、地政学の動きと原油価格の変動を不確実要因に挙げた。</li></ul>",
-      "bodyHtml": "<h3>減益の中身</h3><p>マレーシア・メール紙（Malay Mail）が伝えたバーナマ通信の記事によると、CIMBグループは11月25日、マレーシア証券取引所（ブルサ・マレーシア）へ2026年7〜9月期決算を届け出た。純利益は18.7億リンギ（約726億円、1リンギ＝約38.8円）で、前年同期の20.7億リンギより減った。比べると約10%の減益にあたり、これは本紙の概算である。営業収益は54.2億リンギで、前年同期の59.4億リンギから約8.8%減った。</p><p>届け出は減収の理由を二つ挙げた。一つは、純金利マージン（貸出と預金の利ざや）が縮み、純金利収益が減ったことである。もう一つは、手数料収入とトレーディング収益が弱く、金利以外の収益が減ったことである。一方で、富裕層向けの商品販売と資金運用部門の顧客向け販売の収益は堅調だったという。届け出の本文は8.8%の減少を「前期比」と書いているが、比べている数字は前年同期なので、本紙は前年同期との比較として扱った。</p><h3>株主還元は厚く</h3><p>CIMBは、5.96億リンギ（約231億円）の特別配当を決め、2026年度末までに支払う。9〜10月には4.46億リンギ（約173億円）の自社株買いも実施した。2026年の配当は累計で27.2億リンギ（約1,055億円）、1株あたり25.15セン（約9.8円）になる。バーナマ通信が2025年11月に伝えた前年の発表では、特別配当は1株7セン、総額7.54億リンギ（約293億円）だった。今回の5.96億リンギは、金額では前年を下回る。前年の発表が示した前年同期の純利益は20.8億リンギ、営業収益は59.5億リンギで、今回の届け出の比較値（20.7億リンギ、59.4億リンギ）とわずかに違う。理由は届け出の範囲では説明されておらず、本紙は今回の届け出の数字を使った。特別配当の原資や、今後の還元方針について、届け出の範囲では詳しい説明は示されていない。</p><h3>先行きと日系企業への示唆</h3><p>CIMBは先行きについて慎重な見方を示した。地政学の動きと原油価格の変動が不確実性を高めるとし、域内の貿易と富裕層向けの事業に力を入れる。資金調達コストの最適化と、慎重な貸借対照表の拡大も掲げた。利ざやが縮んでいる点は、銀行の収益にとって逆風である。マレーシアで借り入れや決済に銀行を使う日系企業にとっては、金利環境の変化が資金調達の条件に及ぶかどうかが注目される。ただし、届け出に個別の貸出金利や貸出残高の数字はなく、影響の大きさは今後の決算や中央銀行の金融政策で確かめる必要がある。</p>",
-      "dataFigure": "18.7億リンギ",
-      "dataLabel": "CIMBグループの7〜9月期の純利益（前年同期は20.7億リンギ）",
-      "dataSource": "CIMBグループの届け出、マレーシア・メール紙、2026年11月25日",
-      "chart": {
-        "bars": [
-          {
-            "label": "前年同期",
-            "value": 2.07,
-            "display": "20.7億"
-          },
-          {
-            "label": "今期",
-            "value": 1.87,
-            "display": "18.7億"
-          }
-        ]
-      },
-      "sources": [
-        {
-          "name": "Malay Mail",
-          "title": "CIMB Group posts lower 3Q net profit of RM1.87b, declares RM596m special dividend",
-          "url": "https://www.malaymail.com/news/money/2026/11/25/cimb-group-posts-lower-3q-net-profit-of-rm187b-declares-rm596m-special-dividend/244717",
-          "date": "2026-11-25"
-        },
-        {
-          "name": "BERNAMA",
-          "title": "CIMB Group 3Q Net Profit Rises To RM2.08 Bln, Declares Special Dividend Of Seven Sen",
-          "url": "https://www.bernama.com/lite/news.php?id=2496445",
-          "date": "2025-11-28"
-        }
-      ],
-      "seoTitle": "CIMB、7〜9月の純利益は18.7億リンギ",
-      "seoDescription": "マレーシアのCIMBグループは11月25日、7〜9月期の純利益が18.7億リンギで前年同期から約10%減ったと発表。5.96億リンギの特別配当も決めた。減益の理由と株主還元を整理する。",
-      "publishAt": "2026-11-26T20:45:00+09:00",
-      "tags": [
-        "マレーシア",
-        "CIMB",
-        "銀行決算",
-        "特別配当",
-        "純金利マージン",
-        "自社株買い",
-        "ブルサ・マレーシア"
-      ],
-      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/malaysia-cimb-3q-2026-net-profit-rm1-87bn-special-dividend-rm596m.png"
-    },
-    {
-      "slug": "philippines-gir-98-billion-remolona-scary-senate-hearing-nov-24-2026",
-      "language": "ja",
-      "title": "フィリピン中銀総裁、外貨準備の減少を怖いと発言 総国際準備は980億ドルに",
-      "country": "フィリピン",
-      "category": "経済",
-      "articleType": "news",
-      "lead": "フィリピン中央銀行（BSP）のエリ・レモロナ総裁は11月24日の上院の予算審議で、総国際準備が1,130億ドルから980億ドル（約15.7兆円）に減ったことについて怖いと述べた。同時に、輸入6か月分にあたる水準はやや安全だとも説明した。",
-      "summaryHtml": "<ul><li>総国際準備は980億ドル（約15.7兆円）で、上院議員が示した以前の1,130億ドルから減った（フィリピン・スター紙）。</li><li>レモロナ総裁は、980億ドルは輸入6か月分、短期債務の3倍にあたり、なおやや安全と述べた。以前は1,040億ドルを、より安全な水準としていた。</li><li>総裁は、輸出が稼ぐドルを輸入が使い切ることが根本の問題だと指摘した。</li><li>10月の物価上昇率は7.8%で、2月の2.4%から上がった。総裁は追加利上げを排除しなかった。</li><li>ペソは11月24日に1ドル＝63.775ペソで引けた（マニラ・タイムズ紙）。</li></ul>",
-      "bodyHtml": "<h3>上院の審議で示された数字</h3><p>フィリピン・スター紙（The Philippine Star）によると、BSPのエリ・レモロナ（Eli Remolona）総裁は11月24日、上院の予算審議に出席した。イメー・マルコス（Imee Marcos）上院議員が、総国際準備が1,130億ドルから980億ドルへ減ったと指摘し、見方をただした。総裁は怖いと答えた。一方で、980億ドル（約15.7兆円、1ドル＝約159.7円）はなおやや安全な水準だと述べ、輸入6か月分、短期対外債務の3倍にあたると説明した。マルコス議員は、総裁が以前、より安全な目標として1,040億ドルを挙げたことにも触れた。</p><p>総裁は、準備が減る根本の理由を、輸出が稼いだドルを輸入が使うことだと述べた。減少の期間や、為替介入に使った額は、同紙の記事に示されていない。</p><h3>物価と利上げをめぐる発言</h3><p>同じ審議で、マルコス議員は、10月の物価上昇率が7.8%に達し、2月の2.4%から大きく上がったと指摘した。BSPは3月以降に4回の利上げをしたと同議員は述べている。総裁は、利上げの効果が出るまでに約1年かかるとし、政策金利を最も効果的な手段と位置づけた。追加の利上げを否定せず、金利はすでに高いが物価も高いと話した。本紙の別の記事で伝えたとおり、総裁は同じ週に、成長が弱ければ引き締めは以前ほど強くならないとの趣旨も述べており、発言の強さには幅がある。</p><p>政府側の見通しについて、同紙はラルフ・レクト（Ralph Recto）行政長官の発言を伝えた。完全な回復は2027年1〜3月期か4〜6月期になると見ている。公共事業道路省（DPWH）の資本支出は、2025年の約1兆ペソから2026年は5,400億ペソ（約1,350億円、1ペソ＝約2.49円）に減ったが、来年は約1,000億ペソ上積みされる見込みだという。</p><h3>為替と日系企業</h3><p>マニラ・タイムズ紙によると、11月24日のペソは前日比7センタボ高の1ドル＝63.775ペソで引けた。取引は12億1,700万ドルだった。ペソ建てで売る日系企業にとって、準備の減少は、為替の変動が大きくなる要因として意識されるとみられる。輸入部材に頼る製造業やエネルギー関連では、調達コストの上振れに注意が要る。次の金融政策決定会合は12月17日で、準備の推移と物価の統計が判断材料になる。現時点で、準備がさらに減るかどうかは、出典の範囲では分からない。</p>",
-      "dataFigure": "980億ドル",
-      "dataLabel": "フィリピンの総国際準備（上院審議でのBSP総裁の説明、11月24日）",
-      "dataSource": "フィリピン・スター紙、2026年11月25日",
-      "chart": {
-        "bars": [
-          {
-            "label": "以前",
-            "value": 113,
-            "display": "1,130億ドル"
-          },
-          {
-            "label": "目標",
-            "value": 104,
-            "display": "1,040億ドル"
-          },
-          {
-            "label": "現在",
-            "value": 98,
-            "display": "980億ドル"
-          }
-        ]
-      },
-      "sources": [
-        {
-          "name": "The Philippine Star",
-          "title": "BSP chief on peso situation: It's scary",
-          "url": "https://www.philstar.com/headlines/2026/11/25/2572513/bsp-chief-peso-situation-its-scary",
-          "date": "2026-11-25"
-        },
-        {
-          "name": "The Manila Times",
-          "title": "Peso closes higher; PSEi extends rebound on bargain-hunting",
-          "url": "https://www.manilatimes.net/2026/11/25/business/top-business/peso-closes-higher-psei-extends-rebound-on-bargain-hunting/2477598",
-          "date": "2026-11-25"
-        }
-      ],
-      "seoTitle": "BSP総裁、総国際準備の減少を怖いと発言",
-      "seoDescription": "フィリピン中銀のレモロナ総裁は11月24日の上院審議で、総国際準備が1,130億ドルから980億ドルに減ったことを怖いと述べた。輸入6か月分の水準や物価、利上げの発言を整理する。",
-      "publishAt": "2026-11-26T20:15:00+09:00",
-      "tags": [
-        "フィリピン",
-        "BSP",
-        "レモロナ総裁",
-        "総国際準備",
-        "ペソ",
-        "インフレ",
-        "上院"
-      ],
-      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/philippines-gir-98-billion-remolona-scary-senate-hearing-nov-24-2026.png"
-    },
-    {
-      "slug": "thailand-rajadamnern-phuket-muay-thai-stadium-1bn-baht-opening-2029",
-      "language": "ja",
-      "title": "プーケットに10億バーツ超のムエタイ競技場 ラジャダムナン、2029年初めに開業へ",
-      "country": "タイ",
-      "category": "観光・航空",
-      "articleType": "news",
-      "lead": "タイの商業施設開発会社セントラル・パタナ（Central Pattana、CPN）とムエタイの殿堂ラジャダムナンは11月25日、プーケットに10億バーツ超（約47億円）の競技場を建てると発表した。2029年初めの開業をめざし、年100万人の外国人客を見込む。",
-      "summaryHtml": "<ul><li>CPNとラジャダムナン・ワールドシリーズ（RWS）は11月25日、複合商業施設セントラル・プーケット内に競技場を建設すると発表した（ネーション紙）。</li><li>投資額は10億バーツ超（約47億円）で、開業は2029年初めの予定である。面積は9,000平方メートル、観客は約2,500人。</li><li>年間100万人の外国人客の呼び込みを目標に掲げた。</li><li>プーケットの2025年の来訪者は1,412万人超、観光収入は5,450億バーツ超（約2.6兆円）だった。</li><li>設計は米国のポピュラス（Populous）と日本の日建設計（Nikken Sekkei）が担う。</li></ul>",
-      "bodyHtml": "<h3>ムエタイの殿堂が首都の外へ</h3><p>ネーション紙（Nation Thailand）によると、CPNとRWS（運営はグローバル・スポーツ・ベンチャーズ、Global Sports Ventures）は11月25日、プーケットの複合施設セントラル・プーケットに「ラジャダムナン・スタジアム・プーケット」を建てる計画を発表した。ラジャダムナンはバンコクで1945年に開場した競技場で、首都の外に拠点を出すのは80年超の歴史で初めてという。バンコク・ポスト紙の報道を伝えたバーナマ通信の一覧も、投資額が10億バーツを超え、開業が2029年初めになる見通しだと報じた。</p><p>計画では、競技場は9,000平方メートルで、観客は約2,500人。プロのムエタイの試合に加え、文化の公演、飲食店、バー、ムエタイ博物館を併設する。投影映像と実際の試合を組み合わせた約4時間の体験型の催しも用意する。設計には、米国のポピュラスと、東京ドームなどを手がけた日建設計が名を連ねる。</p><h3>年100万人の外国人客は大きい目標か</h3><p>目標は、年間100万人の外国人客を呼び込むことである。ネーション紙が伝えたプーケット県の数字は、2025年の来訪者が1,412万人超、観光収入が5,450億バーツ超（約2.6兆円、1バーツ＝約4.7円）。2026年1〜9月は1,025万人超で、外国人客が来訪者の74%、観光収入の92%超を占めた。仮に1〜9月の外国人比率74%をそのまま当てはめると約760万人で、これは本紙の概算である。競技場の目標が単独で達成可能かは、記事に根拠が示されておらず、入場料や滞在日数などの前提も書かれていない。</p><p>RWSのタインチャイ・ピシットワッタナン最高経営責任者（Thainchai Pisitwuttinan）は、プーケットへの拡大は観客層を広げ、選手や合宿所に機会をつくると述べた。プーケットのチャロン地区には、ボクシングやフィットネスの合宿所が集まる通りがあり、ムエタイの練習地として知られる。タイ国政府観光庁（TAT）の2027年戦略が掲げる、高単価の旅行者の取り込みとも合うと記事は説明した。</p><h3>日系企業への示唆と今後</h3><p>CPNによると、セントラル・プーケットの総事業費は260億バーツ超（約1,220億円）。同社は高級ブランドの売り場を倍増させる計画で、カルティエ（Cartier）が2027年に出店する予定である。12月1日には飲食区画アンダマン・テーブルが開く。日系の旅行会社、ホテル、小売り、不動産各社にとっては、買い物と宿泊に偏りがちなプーケットの需要に、スポーツと娯楽が加わる動きとして注目される。ただし開業は3年後で、チケット価格や運営の収益モデルは公表されていない。需要の見通しは、今後の発表を待つ必要がある。</p>",
-      "dataFigure": "10億バーツ超",
-      "dataLabel": "プーケットに建てるムエタイ競技場の投資額（2029年初め開業予定）",
-      "dataSource": "セントラル・パタナとRWSの発表、ネーション紙、2026年11月25日",
-      "sources": [
-        {
-          "name": "Nation Thailand",
-          "title": "Rajadamnern heads to Phuket with billion-baht Muay Thai stadium, targeting 1 million tourists a year",
-          "url": "https://www.nationthailand.com/business/property/40073906",
-          "date": "2026-11-25"
-        },
-        {
-          "name": "BERNAMA",
-          "title": "Top News Headlines In Indonesia, Laos, Myanmar, Philippines, Singapore, Thailand & Vietnam: Nov 26, 2026",
-          "url": "https://www.bernama.com/en/world/news.php?id=2639565",
-          "date": "2026-11-26"
-        }
-      ],
-      "seoTitle": "プーケットに10億バーツ超のムエタイ競技場",
-      "seoDescription": "セントラル・パタナとラジャダムナンは11月25日、プーケットに10億バーツ超のムエタイ競技場を建てると発表。2029年初め開業、年100万人の外国人客が目標。数字と見通しを整理する。",
-      "publishAt": "2026-11-26T19:45:00+09:00",
-      "tags": [
-        "タイ",
-        "プーケット",
-        "ムエタイ",
-        "ラジャダムナン",
-        "セントラル・パタナ",
-        "日建設計",
-        "観光"
-      ],
-      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/thailand-rajadamnern-phuket-muay-thai-stadium-1bn-baht-opening-2029.png"
     }
   ]
 }

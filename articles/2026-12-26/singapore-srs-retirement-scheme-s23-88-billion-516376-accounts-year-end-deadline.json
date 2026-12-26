@@ -1,0 +1,81 @@
+{
+  "slug": "singapore-srs-retirement-scheme-s23-88-billion-516376-accounts-year-end-deadline",
+  "title": "シンガポールの退職積立SRS、累計238.8億Sドル 年内の拠出期限は12月31日",
+  "country": "シンガポール",
+  "category": "金融・市場",
+  "articleType": "explainer",
+  "lead": "シンガポールの任意の退職積立「補助退職金制度（SRS）」は、2026年分の拠出期限が12月31日に迫る。財務省の統計では、累計の拠出額は2025年末で238.8億Sドル（約2兆9,800億円）、口座は約51.6万に増えた。外国人も使え、日本人駐在員にも関わりうる制度である。",
+  "summaryHtml": "<ul><li>2025年末の口座数は51万6,376で、1年前の46万6,849から約10.6%増えた。</li><li>累計の拠出額は238.8億Sドルで、1年前の205.8億Sドルから約16%増えた。</li><li>年間の拠出上限は国民と永住者が1万5,300Sドル（約191万円）、外国人が3万5,700Sドル（約445万円）。</li><li>資産の21%は現金のまま置かれている。</li><li>口座を持つ人の内訳は国民が80%、永住者が14%、外国人が6%。</li></ul>",
+  "bodyHtml": "<h3>拠出は所得から控除、早い引き出しには罰金</h3><p>SRSは、強制加入の中央積立基金（CPF）を補う任意の制度である。拠出した額は所得税の課税所得から差し引かれ、毎年12月31日が締め切りとなる。ただし、個人所得税の控除には合計で8万Sドル（約1,000万円）の上限があり、拠出した分がすべて控除されるとは限らない。</p><p>引き出しの条件は時期で大きく違う。法定の退職年齢より前に引き出すと、原則として全額が課税対象となり、5%の罰金もかかる。退職年齢以後は、引き出した額の50%だけが課税対象になる。現地紙ビジネス・タイムズ（The Business Times）によると、法定の退職年齢は2026年7月1日から64歳になった。ただし各人に適用されるのは、最初に拠出した時点の法定退職年齢である。</p><h3>4年で膨らんだ拠出額、現金の比率は21%</h3><p>財務省の統計で累計の拠出額をたどると、2021年末の143.6億Sドルから22年末は163.3億Sドル、23年末は184.3億Sドル、24年末は205.8億Sドルと増え、25年末は238.8億Sドルと4年で約1.7倍になった。口座を持つ人の年齢別では36〜45歳が29%と最も多く、18〜35歳も26%を占める。老後が近い世代だけでなく、働き盛りの層が節税と積立を兼ねて使っている様子がうかがえる。</p><p>一方で、資産の21%は現金のままで、前の年の19%から増えた。同紙によると、この現金は約50億Sドル（約6,200億円）にあたり、付く金利は年0.05%にとどまる。この資金の受け皿として関心を寄せる事業者も増えている。資産運用サービスのエンダウアス（Endowus）は、SRSで買える商品を未公開株や非公開の融資などに広げた。対象は一定の条件を満たす投資家に限られ、手数料がかかるほか、解約に制限がある場合もある。</p><h3>駐在員は帰国後の扱いまで確認を</h3><p>外国人の拠出上限は国民の2倍を超えるが、口座を持つ人に占める割合は6%と小さい。内国歳入庁（IRAS）によると、外国人には別の扱いもある。最初の拠出から10年以上口座を保ち、引き出し時点まで連続10年間、国民でも永住者でもないなどの条件を満たせば、全額を一括で引き出す場合に限り罰金はかからず、課税対象は50%となる。</p><p>日系企業の人事担当者も、従業員から制度の問い合わせを受ける場面がありそうだ。シンガポールで控除を受けられても、帰国後に日本でどう課税されるかは別の問題であり、この記事で参照した資料には説明がない。利用を考える場合は、期限だけを理由に急がず、両国の税務に詳しい専門家に確かめる必要がある。</p>",
+  "dataFigure": "238.8億Sドル",
+  "dataLabel": "SRSの累計拠出額（2025年末、約2兆9,800億円）",
+  "dataSource": "シンガポール財務省の統計、2025年12月末時点",
+  "chart": {
+    "bars": [
+      {
+        "label": "2021年",
+        "value": 143.6,
+        "display": "143.6億"
+      },
+      {
+        "label": "2022年",
+        "value": 163.3,
+        "display": "163.3億"
+      },
+      {
+        "label": "2023年",
+        "value": 184.3,
+        "display": "184.3億"
+      },
+      {
+        "label": "2024年",
+        "value": 205.8,
+        "display": "205.8億"
+      },
+      {
+        "label": "2025年",
+        "value": 238.8,
+        "display": "238.8億"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "name": "The Business Times",
+      "title": "Alternative investments can be one way of tapping SRS funds: Endowus",
+      "url": "https://www.businesstimes.com.sg/wealth/wealth-investing/alternative-investments-can-be-one-way-tapping-srs-funds-endowus",
+      "date": "2026-12-26"
+    },
+    {
+      "name": "シンガポール財務省（MOF）",
+      "title": "SRS statistics（2025年12月末まで）",
+      "url": "https://isomer-user-content.by.gov.sg/153/5ef2612c-de4a-4297-952e-bd41541be79d/compiled-srs-statistics-2025.pdf",
+      "date": "日付なし"
+    },
+    {
+      "name": "シンガポール財務省（MOF）",
+      "title": "Supplementary Retirement Scheme",
+      "url": "https://www.mof.gov.sg/news-resources/supplementary-retirement-scheme/",
+      "date": "日付なし"
+    },
+    {
+      "name": "シンガポール内国歳入庁（IRAS）",
+      "title": "Tax on SRS withdrawals",
+      "url": "https://www.iras.gov.sg/taxes/individual-income-tax/basics-of-individual-income-tax/special-tax-schemes/tax-on-srs-withdrawals",
+      "date": "日付なし"
+    }
+  ],
+  "seoTitle": "シンガポールSRS、累計238.8億Sドル",
+  "seoDescription": "シンガポールの任意の退職積立SRSの2026年分の拠出期限は12月31日。累計拠出額や上限、引き出し条件を財務省の資料で整理し、駐在員の確認点を解説する。",
+  "tags": [
+    "シンガポール",
+    "SRS",
+    "補助退職金制度",
+    "退職積立",
+    "所得税",
+    "駐在員"
+  ],
+  "language": "ja",
+  "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/singapore-srs-retirement-scheme-s23-88-billion-516376-accounts-year-end-deadline.png",
+  "publishAt": "2026-12-26T22:50:00+09:00"
+}

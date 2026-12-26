@@ -1,0 +1,77 @@
+{
+  "slug": "vietnam-seafood-exports-2026-record-12-5-billion-usd-vasep-up-11-percent",
+  "title": "ベトナムの水産物輸出、2026年は過去最高の約125億ドルへ エビが約50億ドルで最大",
+  "country": "ベトナム",
+  "category": "貿易・物流",
+  "lead": "ベトナム水産物輸出加工協会（VASEP）は12月25日、2026年の水産物輸出額が約125億ドル（約2兆200億円）と、前年比で11%近く増えて過去最高になる見込みだと明らかにした。日本は主要な輸出先の一つで、調達や加工に携わる日系企業にも関わりが深い。",
+  "summaryHtml": "<ul><li>2026年の輸出額は約125億ドルの見込みで、前年から11%近く増える。</li><li>品目別ではエビが約50億ドル、ナマズの一種パンガシウスが24億ドル近く、マグロが約10億ドル。</li><li>VASEPが12月25日にホーチミン市で開いた総括会議には約400人が参加し、ホー・クオック・ズン（Ho Quoc Dung）副首相も出席した。</li><li>副首相は2桁成長を目指すよう業界に求めた。</li></ul>",
+  "bodyHtml": "<h3>エビが全体の約4割</h3><p>主力のエビは約50億ドル（約8,100億円）で、全体のおよそ4割を占める計算になる。パンガシウスは24億ドル近く（約3,900億円）、マグロは約10億ドル（約1,600億円）だった。いずれも年末を前にした見込みの値で、確定値ではない。パンガシウスは、12月4日の会議で当局が示した2026年の見込み（約23億ドル）を上回り、2027年の目標とされた24億ドルに迫る。</p><p>地域別では、ホーチミン市やカマウ省、カントー市など6つの省・市で輸出額が10億ドルを超えた。産地と加工場が集まる南部が輸出を支える構図が続いている。</p><h3>中国向けが伸び、米国向けは横ばい</h3><p>市場ごとの勢いには差がある。ベトナムのWTO関連機関のサイトが12月2日に載せた記事によると、1〜11月の中国・香港向けは29億ドル近く（約4,700億円）で28.6%増えた。ASEAN向けも21.3%増えた一方、米国向けは18億ドル近く（約2,900億円）でほぼ横ばいだった。通年の記録は、中国など近隣市場の伸びに支えられた面が大きいとみられる。</p><p>業界が抱える課題も多い。米国の関税や貿易救済措置に加え、海洋哺乳類の保護を理由とした米国の輸入規制、違法な漁業を巡る欧州連合（EU）の警告「イエローカード」への対応が残る。副首相は、加工度の引き上げや原料の産地を追跡できる体制づくりを求めた。</p><h3>日本は3位の輸出先 調達価格と産地証明が焦点</h3><p>ベトナム通信社系のVietnamPlusによると、1〜10月の時点で日本は中国、米国に次ぐ3位の輸出先だった。日本は手間をかけた加工品に向く市場とみられている。ベトナムに加工を委託する食品会社や商社にとって、産地が中国などへの販売を増やせば、原料の確保で競合が強まる可能性がある。</p><p>費用の面では、エビの生産コストがエクアドルやインドより20〜30%高いとされる。値上げの要請や供給元の切り替えに備え、調達先ごとの費用を見直しておく意味は大きい。産地の追跡体制が整えば、輸入する側の確認作業が軽くなることも期待される。2027年は、米国の関税や輸入規制の影響を抑えつつ、2桁成長に届くかが注目される。</p>",
+  "dataFigure": "約125億ドル",
+  "dataLabel": "2026年のベトナムの水産物輸出額（見込み）",
+  "dataSource": "ベトナム水産物輸出加工協会（VASEP）、2026年12月25日",
+  "chart": {
+    "bars": [
+      {
+        "label": "エビ",
+        "value": 50,
+        "display": "約50億ドル"
+      },
+      {
+        "label": "ナマズ類",
+        "value": 24,
+        "display": "約24億ドル"
+      },
+      {
+        "label": "マグロ",
+        "value": 10,
+        "display": "約10億ドル"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "name": "SGGP English",
+      "title": "Vietnam's seafood exports hit record US$12.5 billion in 2026",
+      "url": "https://en.sggp.org.vn/vietnams-seafood-exports-hit-record-us125-billion-in-2026-post131879.html",
+      "date": "2026-12-26"
+    },
+    {
+      "name": "Nhân Dân",
+      "title": "Viet Nam's seafood exports reach 12.5 billion USD in 2026",
+      "url": "https://en.nhandan.vn/viet-nams-seafood-exports-reach-125-billion-usd-in-2026-post170794.html",
+      "date": "2026-12-26"
+    },
+    {
+      "name": "Tạp chí Công Thương",
+      "title": "Kim ngạch xuất khẩu thủy sản năm 2026 đạt khoảng 12,5 tỷ USD, tăng gần 11%",
+      "url": "https://tapchicongthuong.vn/kim-ngach-xuat-khau-thuy-san-nam-2026-dat-khoang-12-5-ty-usd--tang-gan-11-576984.htm",
+      "date": "2026-12-26"
+    },
+    {
+      "name": "Trung tâm WTO",
+      "title": "Xuất khẩu thủy sản cả năm xác lập kỷ lục mới",
+      "url": "https://trungtamwto.vn/tin-tuc/34102-xuat-khau-thuy-san-ca-nam-xac-lap-ky-luc-moi",
+      "date": "2026-12-02"
+    },
+    {
+      "name": "VietnamPlus",
+      "title": "Vietnamese seafood exports close in on 12 bln USD record",
+      "url": "https://en.vietnamplus.vn/vietnamese-seafood-exports-close-in-on-12-bln-usd-record-post355469.vnp",
+      "date": "2026-11-16"
+    }
+  ],
+  "seoTitle": "ベトナム水産物輸出、約125億ドルで過去最高へ",
+  "seoDescription": "ベトナムの2026年の水産物輸出額は約125億ドルで過去最高の見込み。品目別・市場別の動きと、日本の調達企業への影響を解説する。",
+  "tags": [
+    "ベトナム",
+    "VASEP",
+    "水産物輸出",
+    "エビ",
+    "パンガシウス",
+    "日本向け輸出"
+  ],
+  "articleType": "news",
+  "language": "ja",
+  "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/vietnam-seafood-exports-2026-record-12-5-billion-usd-vasep-up-11-percent.png",
+  "publishAt": "2026-12-26T22:30:00+09:00"
+}

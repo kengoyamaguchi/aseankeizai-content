@@ -1,0 +1,75 @@
+{
+  "slug": "philippines-holiday-shoppers-81-percent-discount-driven-infobip-survey-2026",
+  "title": "フィリピンの年末商戦、81%が値引きを重視 民間調査で71%は買い物にAIを活用",
+  "country": "フィリピン",
+  "category": "消費・小売",
+  "lead": "フィリピンの年末の買い物では、消費者の81%が値引きを購入のきっかけに挙げた。通信サービス会社インフォビップ（Infobip）の調査を現地紙が12月26日に報じた。11月の物価上昇率が7.4%と高いなか、価格と情報の届け方が小売りの売れ行きを左右しそうだ。",
+  "summaryHtml": "<ul><li>81%が値引きを、48%が送料無料を購入の動機に挙げた。</li><li>84%が企業からのセールの知らせを受け取りたいと答えた。</li><li>67%が11月初めまでに買い始める予定とし、内訳は10月以前が28%、11月初めが39%だった。</li><li>71%が、お得な商品を探すのにAIを使うと答えた。</li></ul>",
+  "bodyHtml": "<h3>物価高で「安いときに買う」</h3><p>背景には物価高がある。11月の物価上昇率は7.4%で、10月の7.8%からは鈍ったものの、1〜11月の平均も5.8%と高い。値引きの時期を待ち、早めに買い始める動きは、限られた予算で年末を乗り切るための工夫とみられる。</p><p>もっとも、財布のひもが一様に固いわけではない。調査は商戦を前に予定や希望を尋ねたもので、フィリピンの回答者の55%は、ブラックフライデー前後の商戦で支出を増やす予定とした。インフォビップのグライ・オズトゥルク（Guray Ozturk）氏は現地紙ビジネスミラーに対し、イーストウエスト・アジアス（EastWest Ageas）の報告書を引き、56%が基本的な支出を優先するよう家計を見直したと説明した。報告書の調査の対象や時期は示されていないが、使う先を絞り込んでいるとみられる。</p><h3>知らせの手段はメールが首位</h3><p>インフォビップの調査で目を引くのは、企業からの知らせを歓迎する声の多さである。受け取る手段では89%がメールを望み、対話アプリのバイバー（Viber）は26%だった。お得な商品を探すのにAIを使う人も7割に上り、検索や比較の入り口が変わりつつあることをうかがわせる。</p><p>ただし、同社は企業向けに通知や対話の仕組みを売る会社であり、結果は割り引いて見る必要がある。調査は9市場の計1,708人が対象で、フィリピンだけの人数は公表資料から確認できない。</p><h3>日系の小売り・消費財は時期の前倒しを</h3><p>フィリピンで商品を売る日系企業にとっては、販促の時期が論点になる。3分の2が11月初めまでに買い始めるなら、12月に入ってからの値引きでは出遅れる。10月から在庫と販促費を配分しておくことが選択肢になる。</p><p>一方、値引きの競争は利益率を削る。送料無料は48%が動機に挙げており、値下げの幅を抑えて配送で差を付ける方法も考えられる。物価の伸びが2027年に落ち着くかどうかで、値引き頼みの買い方が続くかが決まりそうだ。</p>",
+  "dataFigure": "81%",
+  "dataLabel": "年末の買い物で値引きを購入の動機に挙げた人の割合",
+  "dataSource": "Infobip の調査、2026年12月26日報道",
+  "chart": {
+    "bars": [
+      {
+        "label": "知らせ希望",
+        "value": 84,
+        "display": "84%"
+      },
+      {
+        "label": "値引き",
+        "value": 81,
+        "display": "81%"
+      },
+      {
+        "label": "AI活用",
+        "value": 71,
+        "display": "71%"
+      },
+      {
+        "label": "早めに購入",
+        "value": 67,
+        "display": "67%"
+      },
+      {
+        "label": "送料無料",
+        "value": 48,
+        "display": "48%"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "name": "The Philippine Star",
+      "title": "Filipino holiday shoppers driven by discounts – survey",
+      "url": "https://www.philstar.com/business/2026/12/26/2579093/filipino-holiday-shoppers-driven-discounts-survey",
+      "date": "2026-12-26"
+    },
+    {
+      "name": "Infobip",
+      "title": "Shopping season 2026 consumer survey and predictions: What shoppers expect before they buy",
+      "url": "https://www.infobip.com/blog/shopping-season-survey",
+      "date": "日付なし"
+    },
+    {
+      "name": "BusinessMirror",
+      "title": "Inflation, slow growth force Filipino shoppers to rethink holiday spending",
+      "url": "https://businessmirror.com.ph/2026/12/15/inflation-slow-growth-force-filipino-shoppers-to-rethink-holiday-spending/",
+      "date": "2026-12-15"
+    }
+  ],
+  "seoTitle": "フィリピン年末商戦、81%が値引き重視",
+  "seoDescription": "フィリピンの年末商戦で81%が値引きを購入の動機に挙げた。Infobipの調査から、物価高のもとでの買い方と日系の小売り・消費財企業への示唆を読む。",
+  "tags": [
+    "フィリピン",
+    "年末商戦",
+    "Infobip",
+    "小売り",
+    "物価",
+    "EC"
+  ],
+  "articleType": "news",
+  "language": "ja",
+  "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/philippines-holiday-shoppers-81-percent-discount-driven-infobip-survey-2026.png",
+  "publishAt": "2026-12-26T23:10:00+09:00"
+}

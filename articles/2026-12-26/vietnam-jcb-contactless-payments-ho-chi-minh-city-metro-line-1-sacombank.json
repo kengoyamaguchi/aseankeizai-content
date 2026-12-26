@@ -1,0 +1,40 @@
+{
+  "slug": "vietnam-jcb-contactless-payments-ho-chi-minh-city-metro-line-1-sacombank",
+  "title": "JCB、ホーチミン市メトロ1号線でタッチ決済に対応 全14駅でカード乗車が可能に",
+  "country": "ベトナム",
+  "category": "IT・スタートアップ",
+  "lead": "ジェーシービー（JCB）の海外事業会社が、ベトナムのホーチミン市メトロ1号線でカードのタッチ決済に対応した。現地銀行のサコムバンク（Sacombank）、運行会社のHURC1と組んだ。日本の援助で建てられた路線で、日本発の決済ブランドが改札でも使えるようになる。",
+  "summaryHtml": "<ul><li>対象はベンタン〜スオイティエン間の19.7km、全14駅。12月22日に発表した。</li><li>JCBの非接触カードを改札にかざすだけで乗り降りできる。乗車と降車は同じカードを使う。</li><li>Apple Payに登録したJCBカードは、2027年1月22日から使える予定。</li><li>ハノイの都市鉄道でも、2027年初めの導入を目指している。</li></ul>",
+  "bodyHtml": "<h3>切符を買わずにカードで乗車</h3><p>利用者は切符を買わず、手持ちのJCBカードを改札にかざして乗車する。乗る際に6,000ドン（約37円）の確認用の仮の課金が出る場合があり、発行銀行により7〜30日で戻るという。少額だが、経費の精算でカード明細を使う出張者は知っておきたい点である。</p><p>1号線の改札では、ビザ（Visa）やマスターカード（Mastercard）、ベトナムの国内決済網ナパス（Napas）がすでにタッチ決済に対応している。JCBは後から加わる形で、主要ブランドとの差を埋める意味合いが強いとみられる。</p><h3>2年間で延べ4,530万回の利用</h3><p>1号線は2024年12月に開業した。日本の政府開発援助（ODA）が建設を支え、現地誌ベトナム・インベストメント・レビュー（VIR）によると、開業から2年間の利用は4,530万回を超えた。日々の通勤に使う市民が増えれば、改札は決済ブランドにとって利用の頻度を高める接点になる。</p><p>JCBはハノイの都市鉄道の運行会社ハノイ・メトロ（Hanoi Metro）とも10月に合意しており、2027年初めの導入を目指す。二大都市の鉄道で使えるようになれば、日本からの旅行者や駐在員の移動も便利になる。</p><h3>日系の店舗にも波及の余地</h3><p>駅でカードを使う習慣が広がれば、沿線の小売店や飲食店でもタッチ決済の需要が高まる可能性がある。沿線に店を構える日系企業は、対応するブランドと決済端末を確かめておくとよい。</p><p>一方で、改札では他の決済ブランドのタッチ決済に加え、運行会社のアプリのQRコード乗車券も引き続き使える。交通での対応が、現地でのJCBカードの発行や日常の買い物での利用にどこまでつながるかは、今後の数字を見る必要がある。まずは1月のApple Payへの対応と、ハノイでの導入時期が注目される。</p>",
+  "dataFigure": "14駅",
+  "dataLabel": "JCBのタッチ決済に対応するホーチミン市メトロ1号線の駅数",
+  "dataSource": "VIR、2026年12月25日",
+  "sources": [
+    {
+      "name": "Vietnam Investment Review",
+      "title": "JCB Contactless payments launch on Ho Chi Minh City metro",
+      "url": "https://vir.com.vn/jcb-contactless-payments-launch-on-ho-chi-minh-city-metro-167805.html",
+      "date": "2026-12-25"
+    },
+    {
+      "name": "TechNode Global",
+      "title": "JCB launches contactless payments on HCMC Metro",
+      "url": "https://technode.global/2026/12/22/jcb-contactless-payments-ho-chi-minh-city-metro-line-1/",
+      "date": "2026-12-22"
+    }
+  ],
+  "seoTitle": "JCB、ホーチミン市メトロでタッチ決済",
+  "seoDescription": "JCBがホーチミン市メトロ1号線の全14駅でタッチ決済に対応した。使い方やApple Payの対応時期、ハノイへの展開、日系企業への影響を解説する。",
+  "tags": [
+    "ベトナム",
+    "JCB",
+    "ホーチミン市メトロ",
+    "タッチ決済",
+    "サコムバンク",
+    "HURC1"
+  ],
+  "articleType": "news",
+  "language": "ja",
+  "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/vietnam-jcb-contactless-payments-ho-chi-minh-city-metro-line-1-sacombank.png",
+  "publishAt": "2026-12-26T23:00:00+09:00"
+}

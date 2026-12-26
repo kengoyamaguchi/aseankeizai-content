@@ -1,0 +1,3 @@
+module.exports = (L, a) => { const { C } = L;
+const bag = (x, y, s, c) => L.g(x, y, s, `<rect x="-26" y="-54" width="52" height="54" fill="${c}"/><path d="M-12 -54 Q0 -80 12 -54" stroke="${C.gray}" stroke-width="4" fill="none"/>`);
+return { body: L.floor(500) + L.shop(90, 530, 2.1, C.teal) + L.tag(480, 260, 0.95, -8) + L.person(420, 560, 1.2, C.navy) + bag(480, 560, 1, C.gold) + L.person(590, 560, 1.2, C.red) + bag(650, 560, 1, C.teal) + L.phone(820, 410, 1.15, `<rect x="-40" y="-70" width="80" height="26" rx="6" fill="${C.gold}"/><rect x="-40" y="-34" width="80" height="26" rx="6" fill="#D9DEE8"/><rect x="-40" y="2" width="80" height="26" rx="6" fill="#D9DEE8"/>`) + L.parcel(970, 532, 1) + L.flag('ph', 1080, 300, 1, 200) }; };

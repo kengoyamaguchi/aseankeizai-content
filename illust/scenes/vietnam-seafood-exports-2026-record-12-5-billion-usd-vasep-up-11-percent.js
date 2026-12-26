@@ -1,0 +1,4 @@
+module.exports = (L, a) => { const { C } = L;
+const fish = (x, y, s, c) => L.g(x, y, s, `<ellipse cx="0" cy="0" rx="58" ry="24" fill="${c}"/><path d="M50 0 L88 -24 L88 24 Z" fill="${c}"/><circle cx="-36" cy="-6" r="4" fill="#fff"/><path d="M-20 -18 Q-10 0 -20 18" stroke="#fff" stroke-width="3" fill="none"/>`);
+const table = `<rect x="110" y="440" width="380" height="18" fill="#8A93A6"/><rect x="130" y="458" width="14" height="82" fill="#6B7489"/><rect x="456" y="458" width="14" height="82" fill="#6B7489"/>`;
+return { sun: [620, 130, 46], body: L.sea(400, [[640, 430, 60], [980, 440, 50]]) + L.cship(860, 400, 0.95, 1) + L.ground(480, '#D9C9A4') + table + fish(200, 414, 0.9, C.blue) + fish(380, 414, 0.9, C.teal) + L.person(550, 545, 1.05, C.navy, C.gold) + L.parcel(700, 540, 1.1) + L.parcel(800, 540, 1.1) + L.flag('vn', 1080, 330, 1, 210) }; };
