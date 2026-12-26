@@ -1,7 +1,704 @@
 {
-  "generatedAt": "2026-12-26T23:33:33+09:00",
+  "generatedAt": "2026-12-27T07:42:33+09:00",
   "site": "東南アジア経済新聞",
   "articles": [
+    {
+      "slug": "vietnam-rice-exports-8-1-million-tonnes-december-15-2026-philippines-safeguard",
+      "country": "ベトナム",
+      "category": "貿易・物流",
+      "title": "ベトナムのコメ輸出、12月15日までに810万トン 最大市場フィリピンに20%関税案",
+      "lead": "ベトナムのコメ輸出が、12月15日までに810万トンに達した。前年の同じ時期より5.59%多いが、金額は39億6,000万ドル（約6,400億円）で0.88%の増加にとどまる。輸出の約4割を占めるフィリピンでは、輸入米に20%のセーフガード税を課す案が出ている。",
+      "summaryHtml": "<ul><li>12月15日までの輸出は810万トンで5.59%増、金額は39億6,000万ドル（約6,400億円）で0.88%増。税関の速報値で、商工省が12月25日にホーチミン市で開いた総括会議で示した。</li><li>平均の輸出価格は1トン488.54ドル（約7万9,000円）だった。</li><li>フィリピン向けは328万トンで、全体の40.7%を占める。中国とガーナが続く。</li><li>2027年に輸出へ回せるコメは約823万トンで、4分の3を高品質米と香り米が占める見通し。</li></ul>",
+      "bodyHtml": "<h3>量は増えても金額は伸びない</h3><p>量の伸びに比べて金額の伸びが小さいのは、1トン当たりの価格が前年より下がったことを意味する。商工省は、香り米や高品質米、特産米の割合を高めることで、輸出の付加価値を上げようとしている。</p><p>会議を主宰したルオン・ホアン・タイ（Lương Hoàng Thái）商工次官は、課題を市場、規格、生産の3つに分けて説明した。輸出国どうしの競争が激しくなり、輸入国も通商政策を変えている。食品の安全や産地の追跡、温暖化ガスの排出に関する要求も厳しくなった。生産の面では、気候変動や塩水の浸入が響く。</p><h3>フィリピン依存がリスクに</h3><p>目先の懸念はフィリピンの動きだ。同国の関税委員会は、輸入米に20%のセーフガード税を課すよう勧告した。まだ提案の段階で、導入が決まったわけではない。次官は、影響を見極めて対応策を用意する必要があると述べた。</p><p>ベトナムのコメの4割が1つの国に向かうため、税が導入されれば輸出価格や契約の条件に影響するとみられる。買い手が値下げを求めるか、中国やアフリカ向けに振り向けるかが焦点になりそうだ。</p><h3>2027年は上半期に516万トン</h3><p>農業環境省の見通しでは、2027年に輸出へ回せる量のうち、516万トンが上半期に出る。米農務省は、2027年の世界のコメ貿易が2.2%増の5,989万トンになると予測しており、市場全体は緩やかに広がる。</p><p>制度も変わった。政府は9月に、コメの輸出入に関する政令365号を出し、商工省が10月に細則を定めた。食品や外食、商社など、ベトナム米や加工品を扱う日系企業には、香り米へのシフトと産地の追跡の強化が、調達の条件と価格を見直すきっかけになりうる。収穫が集中する2027年2〜3月に、フィリピンの判断と相場がどう重なるかが当面の注目点だ。</p>",
+      "dataFigure": "810万トン",
+      "dataLabel": "12月15日までのベトナムのコメ輸出量",
+      "dataSource": "ベトナム税関の速報値、2026年12月25日発表",
+      "chart": {
+        "bars": [
+          {
+            "label": "輸出全体",
+            "value": 810,
+            "display": "810万トン"
+          },
+          {
+            "label": "比向け",
+            "value": 328,
+            "display": "328万トン"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "name": "Công Thương",
+          "title": "Bộ Công Thương tổng kết xuất khẩu gạo 2026, định hướng thị trường 2027",
+          "url": "https://congthuong.vn/bo-cong-thuong-tong-ket-xuat-khau-gao-2026-dinh-huong-thi-truong-2027-486649.html",
+          "date": "2026-12-25"
+        },
+        {
+          "name": "Báo Đầu tư",
+          "title": "Việt Nam xuất khẩu 8,1 triệu tấn gạo, riêng Philippines nhập gần 3,3 triệu tấn",
+          "url": "https://baodautu.vn/viet-nam-xuat-khau-81-trieu-tan-gao-rieng-philippines-nhap-gan-33-trieu-tan-d765634.html",
+          "date": "2026-12-26"
+        }
+      ],
+      "seoTitle": "ベトナムのコメ輸出810万トン、比に関税案",
+      "seoDescription": "ベトナムのコメ輸出が12月15日までに810万トンに達した。金額の伸びは0.88%にとどまる。4割を占めるフィリピンの20%関税案と2027年の供給見通しを解説する。",
+      "tags": [
+        "ベトナム",
+        "コメ輸出",
+        "フィリピン",
+        "セーフガード",
+        "商工省"
+      ],
+      "articleType": "news",
+      "language": "ja",
+      "publishAt": "2026-12-27T10:26:00+09:00",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/vietnam-rice-exports-8-1-million-tonnes-december-15-2026-philippines-safeguard.png"
+    },
+    {
+      "slug": "malaysia-air-astana-almaty-langkawi-direct-flights-december-2026",
+      "country": "マレーシア",
+      "category": "観光・航空",
+      "title": "エア・アスタナ、アルマトイ―ランカウイ直行便を就航 マレーシア路線は6年ぶり",
+      "lead": "カザフスタンの航空大手エア・アスタナが、最大都市アルマトイとマレーシアのランカウイ島を結ぶ直行便を始めた。初便は満席で、12月26日朝に166人を乗せて到着した。同社のマレーシア路線は約6年ぶりで、週3便を飛ばす。",
+      "summaryHtml": "<ul><li>初便の乗客は166人で満席だった。火、金、日曜の週3便で、機材はエアバスA321LRを使う。</li><li>同社は2009年10月からクアラルンプール線を運航していたが、新型コロナの流行で2020年3月に運休した。</li><li>カザフスタンの駐マレーシア大使は、今後3カ月で6,000人超がランカウイを訪れ、4,160万リンギ（約16億円）の経済効果があるとの見通しを示した。</li><li>カザフスタンの観光公社カザフ・ツーリズムも12月26日、ランカウイに事務所を開いた。</li></ul>",
+      "bodyHtml": "<h3>クアラルンプールより先に島へ</h3><p>エア・アスタナ（Air Astana）のイェルボラト・バイサリコフ（Yerbolat Baisalykov）上級副社長は、初便の搭乗率が100%だったことを、行き先としての人気の表れとみる。グループは2026年に24の路線を新しく開いた。</p><p>首都より島が先になった背景には、機材の事情があるとみられる。イブラヒム・ジャンリエル（Ibrahim Canliel）最高経営責任者は6月、クアラルンプールは小型の通路1本の機材では届かず、大型機が必要になると説明していた。大型機の数には限りがあり、ほかの行き先のほうが採算もよいという。ランカウイは今の機材で直接飛べる。</p><h3>中央アジアで最大の送客国</h3><p>カザフスタンはマレーシアにとって中央アジアで最大の市場である。マレーシア政府観光局によると、2026年1〜6月の来訪者は2万6,296人で、前年同期の2万3,527人から11.8%増えた。マリク・ムルザリン（Malik Murzalin）駐マレーシア大使によると、エア・アスタナは3カ月で6,000人超を運ぶ考えを示しており、増便の用意もある。この規模からみても小さくない数だ。</p><p>カザフスタンの国民はビザなしで最長30日滞在できる。</p><h3>冬の需要をどう定着させるか</h3><p>この路線はカザフスタンの航空当局が季節便と説明しており、通年で続くかどうかは分からない。寒さの厳しい時期に暖かい島へ向かう需要を取り込む形で、ホテルや飲食、島内の交通には客層を広げる機会になる。特定の国だけに頼らない集客につながるかが問われる。</p><p>日系企業への直接の関わりは報じられていない。ただ、ランカウイで宿泊や小売り、旅行の手配に関わる企業には、ロシア語やカザフ語の案内、食事や支払い方法への対応が課題になるとみられる。中央アジアとの間に直行便ができたことで、観光だけでなく商用の往来が増えるかも注目される。3カ月後の実績と、次の冬の運航計画が判断の材料になる。</p>",
+      "dataFigure": "26,296人",
+      "dataLabel": "カザフスタンからマレーシアへの来訪者（2026年1〜6月）",
+      "dataSource": "マレーシア政府観光局、Bernama、2026年11月27日",
+      "chart": {
+        "bars": [
+          {
+            "label": "25年1-6月",
+            "value": 23527,
+            "display": "23,527人"
+          },
+          {
+            "label": "26年1-6月",
+            "value": 26296,
+            "display": "26,296人"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "name": "New Straits Times",
+          "title": "Air Astana returns to Malaysia with direct Langkawi flights",
+          "url": "https://www.nst.com.my/business/corporate/2026/12/1606622/air-astana-returns-malaysia-direct-langkawi-flights",
+          "date": "2026-12-26"
+        },
+        {
+          "name": "New Straits Times",
+          "title": "Langkawi eyes RM41.6mil boost from Kazakh tourists",
+          "url": "https://www.nst.com.my/news/regional/2026/12/1606570/langkawi-eyes-rm416mil-boost-kazakh-tourists",
+          "date": "2026-12-26"
+        },
+        {
+          "name": "Trend News Agency",
+          "title": "Kazakhstan's Air Astana launches direct flights to Malaysia's Langkawi",
+          "url": "https://www.trend.az/casia/kazakhstan/4261787.html",
+          "date": "2026-12-26"
+        },
+        {
+          "name": "Bernama",
+          "title": "Almaty-Langkawi Direct Flights To Boost Two-Way Tourism, Says Kazakh Ambassador",
+          "url": "https://www.bernama.com/en/world/news.php?id=2640416",
+          "date": "2026-11-27"
+        }
+      ],
+      "seoTitle": "エア・アスタナ、ランカウイ直行便を就航",
+      "seoDescription": "エア・アスタナがアルマトイ―ランカウイの直行便を始めた。マレーシア路線は約6年ぶりで週3便。初便は166人で満席。島を選んだ理由と観光への効果、今後の見どころを解説する。",
+      "tags": [
+        "マレーシア",
+        "エア・アスタナ",
+        "ランカウイ",
+        "カザフスタン",
+        "直行便",
+        "観光"
+      ],
+      "articleType": "news",
+      "language": "ja",
+      "publishAt": "2026-12-27T10:16:00+09:00",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/malaysia-air-astana-almaty-langkawi-direct-flights-december-2026.png"
+    },
+    {
+      "slug": "singapore-beverage-container-return-scheme-cartons-exempt-nea-packaging-shift",
+      "country": "シンガポール",
+      "category": "エネルギー・環境",
+      "title": "シンガポールの飲料容器の預かり金、紙パックは対象外 環境庁は容器の移行を監視",
+      "lead": "シンガポールで10月に全面実施された飲料容器の預かり金制度をめぐり、対象外の紙パックへ飲料会社が移る可能性が論点になっている。国家環境庁（NEA）は、制度が容器の変更を招いたと結論づけるのは早いとしつつ、市場の動きを監視している。",
+      "summaryHtml": "<ul><li>制度は150ミリリットル〜3リットルのペットボトルと金属缶が対象で、10セント（約12円）の預かり金を上乗せする。</li><li>生産者は預かり金とは別に、対象の容器1本当たり3〜4セント（約4〜5円）の費用を負担する。</li><li>シンガポール環境評議会（SEC）は11月の報告書で、生産者が規制を避けるため紙やガラスへ移る恐れを指摘した。</li><li>NEAの2021〜2025年のデータでは、紙パックへの一貫した移行はみられない。</li></ul>",
+      "bodyHtml": "<h3>一部の容器だけに課す難しさ</h3><p>預かり金は、空の容器を回収機に返すと戻る。2026年4月に始まり、9月までの移行期間を経て、10月1日から全面的に適用された。NEAによると、回収機は国内に1,000台を超え、実施から1年以内に返却の拠点を2,000に増やす。</p><p>SECのチャン・コックチュン（Cheang Kok Chung）事務局長は、一部の容器だけに義務を課すと、対象外の素材への置き換えを促しかねないとみる。SECは、別の素材を採用する生産者をすでに確認したとしている。一方、シンガポール国立大学のジョバン・タン（Jovan Tan）講師は、理屈の上では起こりうるが、移行の証拠は見ていないと述べた。</p><h3>容器を変える理由は1つではない</h3><p>NEAは、原材料やエネルギー、製造の費用など、容器を変える理由はさまざまだと説明する。紙容器大手のテトラパックなども、充填の技術や設備、社員の訓練が関わり、簡単には切り替えられないとする。炭酸飲料は紙パックに向かない。</p><p>環境への効果も一様ではない。紙パックは炭素の排出が少ない場合があるが、紙と樹脂を重ね、アルミを含むものもあるため再生が難しい。国内には専用の再生施設がなく、処理は海外に頼る。</p><h3>包装全体への拡大が次の論点</h3><p>シンガポールの家庭や商店などから出るごみのリサイクル率は、2019年の17%から2025年には11%に下がった。唯一の埋め立て処分場は2035年ごろに満杯になる見通しで、SECは生産者の責任をすべての包装に広げるよう求めている。政府は、まず飲料容器の制度の成果を見極める姿勢だ。</p><p>NEAは2022年の文書で、紙パックやガラスを加えると大型の回収機が必要になり、物流も複雑になるとしていた。ただ、対象の範囲は今後見直していくとしている。</p><p>シンガポールで飲料や食品を売る日系企業は、容器の選び方が費用と規制の両方に関わることになる。対象外だからという理由だけで紙パックを選ぶと、範囲が広がった時に再び変更を迫られる恐れがある。制度の見直しの時期と、包装全体への料金の議論を合わせて追う必要がありそうだ。</p>",
+      "dataFigure": "10セント",
+      "dataLabel": "飲料容器1本当たりの預かり金（約12円）",
+      "dataSource": "シンガポール国家環境庁（NEA）、2026年12月",
+      "sources": [
+        {
+          "name": "CNA",
+          "title": "Could drink makers switch to cartons? Beverage container return scheme puts packaging in spotlight",
+          "url": "https://www.channelnewsasia.com/singapore/bcrs-drink-container-carton-6736326",
+          "date": "2026-12-27"
+        },
+        {
+          "name": "シンガポール国家環境庁（NEA）",
+          "title": "Beverage Container Return Scheme (BCRS)",
+          "url": "https://www.nea.gov.sg/our-services/waste-management/beverage-container-return-scheme",
+          "date": "2026-12-27"
+        },
+        {
+          "name": "Eco-Business",
+          "title": "Singapore Environment Council calls for expanded EPR scheme, with island’s only landfill full by 2035",
+          "url": "https://www.eco-business.com/news/singapore-environment-council-calls-for-expanded-epr-scheme-with-islands-only-landfill-full-by-2035/",
+          "date": "2026-11-26"
+        }
+      ],
+      "seoTitle": "シンガポールの容器預かり金、紙パック論点",
+      "seoDescription": "シンガポールの飲料容器の預かり金制度で、対象外の紙パックへの移行が論点になっている。環境庁の見方、専門家の指摘、包装全体への規制拡大の議論と企業への影響をまとめる。",
+      "tags": [
+        "シンガポール",
+        "BCRS",
+        "国家環境庁",
+        "容器包装",
+        "リサイクル",
+        "シンガポール環境評議会"
+      ],
+      "articleType": "news",
+      "language": "ja",
+      "publishAt": "2026-12-27T10:06:00+09:00",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/singapore-beverage-container-return-scheme-cartons-exempt-nea-packaging-shift.png"
+    },
+    {
+      "slug": "philippines-dotr-ride-hailing-surge-pricing-probe-more-tnvs-slots-2027",
+      "country": "フィリピン",
+      "category": "政治・政策",
+      "title": "フィリピン運輸省、配車アプリの年末の値上げを調査 2027年に車両の枠を拡大へ",
+      "lead": "フィリピン運輸省は、年末の配車アプリの運賃が急に上がったとの報告を受け、上限を超えていないか調査を始めた。違反があれば会社と運転手の両方を処分する。供給不足が根にあるとして、2027年に配車サービスの車両とバイクタクシーの枠を増やす方針も示した。",
+      "summaryHtml": "<ul><li>需要が供給を上回る時の割増運賃は認められているが、政府が定める上限がある。</li><li>ディゾン運輸長官は、上限を超えた場合、初回の違反で運転手の免許を停止し、会社に罰金を科すと警告した。</li><li>9月の改定で、初乗り運賃はセダンが65ペソ（約165円）、AUV（多目的車）が75ペソ（約190円）になった。</li><li>増やす車両の台数は、まだ示されていない。</li></ul>",
+      "bodyHtml": "<h3>割増には上限、通報も呼び掛け</h3><p>ビベンシオ・ディゾン（Vivencio “Vince” Dizon）運輸長官が12月25日、ラジオ番組で明らかにした。運輸省には、認められた範囲を超える値上げがあったとの報告が数多く届いているという。長官は利用者に、請求された運賃、配車会社の名前、車のナンバーを添えて、同省のSNSに知らせるよう求めた。</p><p>配車サービスの車両はTNVSと呼ばれ、陸上交通許認可規制委員会（LTFRB）が枠を管理する。初乗りは車種で異なり、小型のハッチバックが55ペソ（約140円）、上位の車種が165ペソ（約420円）だ。</p><h3>値上げの原因は車の不足</h3><p>長官は、需要が多くても車が十分にあれば割増運賃は起きないとして、枠の拡大を根本の解決策に位置づけた。2027年にLTFRBとともに進める。車が増えれば渋滞がひどくなるとの懸念には、大型の公共交通が完成するまでほかに選択肢がないと答えた。自家用車を持ち出したくない人の移動手段が足りないとの認識も示した。</p><h3>駐在員の移動と物流にも関わる</h3><p>マニラ首都圏では、鉄道の整備が続く間、配車アプリが出張者や駐在員、会社員の日常の足になっている。割増の上限が厳しく守られれば運賃は読みやすくなるが、供給が増えなければ、混雑する時間に車がつかまりにくい状況は残るとみられる。</p><p>枠の拡大は、車両の販売や自動車ローン、保険の需要にもつながりうる。日系の自動車メーカーは同国の市場で存在感が大きく、どの車種が登録の対象になるかは関心の的になりそうだ。一方で、配車会社や運転手には、処分の強化が負担になる。調査の結果と、追加する枠の台数、既存のタクシーやバスとの調整が、次に見るべき点になる。</p>",
+      "dataFigure": "65ペソ",
+      "dataLabel": "セダンの配車サービスの初乗り運賃（約165円、9月改定）",
+      "dataSource": "LTFRB、Philstar、2026年12月27日",
+      "chart": {
+        "bars": [
+          {
+            "label": "小型車",
+            "value": 55,
+            "display": "55ペソ"
+          },
+          {
+            "label": "セダン",
+            "value": 65,
+            "display": "65ペソ"
+          },
+          {
+            "label": "AUV",
+            "value": 75,
+            "display": "75ペソ"
+          },
+          {
+            "label": "上位車種",
+            "value": 165,
+            "display": "165ペソ"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "name": "Philstar",
+          "title": "DOTr eyes additional TNVS to address surge pricing",
+          "url": "https://www.philstar.com/headlines/2026/12/27/2579389/dotr-eyes-additional-tnvs-address-surge-pricing",
+          "date": "2026-12-27"
+        },
+        {
+          "name": "GMA News",
+          "title": "DOTr probes surge pricing of ride-hailing services amid holiday season",
+          "url": "https://www.gmanetwork.com/news/topstories/nation/1013688/dotr-probes-surge-pricing-of-ride-hailing-services-amid-holiday-season/story/",
+          "date": "2026-12-25"
+        }
+      ],
+      "seoTitle": "比運輸省、配車アプリの割増運賃を調査",
+      "seoDescription": "フィリピン運輸省が年末の配車アプリの値上げを調べている。上限を超えれば会社と運転手を処分する。2027年に車両の枠を増やす方針で、運賃の仕組みと影響を整理する。",
+      "tags": [
+        "フィリピン",
+        "配車アプリ",
+        "TNVS",
+        "運輸省",
+        "LTFRB",
+        "ディゾン"
+      ],
+      "articleType": "news",
+      "language": "ja",
+      "publishAt": "2026-12-27T09:56:00+09:00",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/philippines-dotr-ride-hailing-surge-pricing-probe-more-tnvs-slots-2027.png"
+    },
+    {
+      "slug": "thailand-ekniti-2027-growth-target-above-3-percent-private-investment-16-2",
+      "country": "タイ",
+      "category": "経済",
+      "title": "タイ財務相、2027年は3%超の成長を目標 民間投資は7〜9月に16.2%増",
+      "lead": "タイのエークニティ副首相兼財務相は12月25日、2026年の経済成長率が約2.5%になるとの見通しを示し、2027年は3%を超える成長を目標に掲げた。短期の消費刺激から投資へ軸足を移し、回復から取り残された小規模事業者や低所得層の底上げを図る。",
+      "summaryHtml": "<ul><li>2026年の成長率の見通しは約2.5%。2027年の目標は、国家経済社会開発評議会（NESDC）が11月に示した2〜3%の予測を上回る。</li><li>2026年の成長率は1〜3月が3.1%、4〜6月が2.4%、7〜9月が2.9%だった。</li><li>民間投資は7〜9月に前年同期比16.2%増え、約14年ぶりの高い伸びになった。</li><li>投資委員会（BOI）の奨励案件の実投資額は1〜9月に7,965億4,000万バーツ（約3兆8,000億円）で、27%増えた。</li></ul>",
+      "bodyHtml": "<h3>消費の下支えから投資へ</h3><p>エークニティ・ニティタンプラパート（Ekniti Nitithanprapas）氏は、低い成長率と投資、高い家計債務と公的債務をタイ経済の慢性的な病にたとえた。2026年はこれに、3月以降の戦争とエネルギー高、生活費の上昇という急な痛みが重なったと振り返った。</p><p>回復を引っ張ったのは民間投資である。伸び率は1〜3月が10.1%、4〜6月が13.5%、7〜9月が16.2%と3四半期続けて2桁になった。同氏は、投資の手続きを早めるBOIの制度、タイ・ファストパスの効果を挙げた。</p><p>格付け会社の見方も変わった。ムーディーズとフィッチは2026年、格付けをそれぞれBaa1とBBB+に据え置いたまま、見通しをネガティブから安定的に改めた。</p><h3>1,100万人の福祉カードを100万店で</h3><p>2027年の重点は、大きな産業が伸びる一方で小規模事業者や低所得層が苦しむK字型の回復を直すことにある。約1,100万人の福祉カード保有者が、2027年の初めから100万を超える店でQRコードを使って支払えるようにする計画だ。消費者を大手チェーンだけでなく、市場の露店や小さな商店にも向かわせる狙いとみられる。</p><h3>目標と予測の差をどう埋めるか</h3><p>3%超は政府の目標であり、予測ではない。NESDCの予測の上限を超えるため、投資の勢いが続くことが前提になる。2026年の成長率についても、別の報道は財務相の見方を約2.8%と伝えており、数字には幅がある。</p><p>日系企業にとっては、投資の手続きの速さと、個人消費の戻り方の2つが判断の材料になる。BOI案件の実投資が増えていることは、工場の新設や部材の需要につながるとみられる。一方、家計債務が重いままなら、自動車や耐久消費財の販売の回復は遅れかねない。2027年初めの福祉カードの拡充と、公的債務を抑えながらの財政運営が次の注目点になる。</p>",
+      "dataFigure": "16.2%",
+      "dataLabel": "2026年7〜9月期の民間投資の伸び率（前年同期比）",
+      "dataSource": "The Nation、2026年12月26日",
+      "chart": {
+        "bars": [
+          {
+            "label": "1-3月",
+            "value": 10.1,
+            "display": "10.1%"
+          },
+          {
+            "label": "4-6月",
+            "value": 13.5,
+            "display": "13.5%"
+          },
+          {
+            "label": "7-9月",
+            "value": 16.2,
+            "display": "16.2%"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "name": "The Nation",
+          "title": "Ekniti sees 2.5% GDP growth in 2026, targets over 3% in 2027",
+          "url": "https://www.nationthailand.com/business/economy/40075076",
+          "date": "2026-12-26"
+        },
+        {
+          "name": "PPTV HD36",
+          "title": "เศรษฐกิจไทยต้องคาร์ดิโอ! ปี 69 ประคองพ้นหล่ม ปี 70 เร่งรีดไขมัน-สร้างกล้ามเนื้อใหม่",
+          "url": "https://www.pptvhd36.com/wealth/economic/289408",
+          "date": "2026-12-26"
+        },
+        {
+          "name": "Thansettakij",
+          "title": "'เอกนิติ' คาดปีนี้เศรษฐกิจโต 2.5% กางแผนปี 70 ดึง K ขาล่างฟื้น ดันจีดีพีโต 3%พลัส",
+          "url": "https://www.thansettakij.com/economy/676621",
+          "date": "2026-12-25"
+        }
+      ],
+      "seoTitle": "タイ財務相、2027年は3%超成長を目標",
+      "seoDescription": "タイのエークニティ財務相が2027年に3%超の成長を目標に掲げた。民間投資は7〜9月に16.2%増。投資重視への転換と福祉カードの拡充、日系企業が見るべき点を解説する。",
+      "tags": [
+        "タイ",
+        "エークニティ",
+        "経済成長率",
+        "BOI",
+        "民間投資",
+        "福祉カード"
+      ],
+      "articleType": "news",
+      "language": "ja",
+      "publishAt": "2026-12-27T09:46:00+09:00",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/thailand-ekniti-2027-growth-target-above-3-percent-private-investment-16-2.png"
+    },
+    {
+      "slug": "indonesia-ojk-nasional-re-ban-new-reinsurance-solvency-december-2026",
+      "country": "インドネシア",
+      "category": "金融・市場",
+      "title": "インドネシアOJK、国営系再保険ナショナルReの新規引き受けを禁止 健全性の基準に届かず",
+      "lead": "インドネシア金融サービス庁（OJK）は、国営保険グループ傘下の再保険会社、レアスランシ・ナショナル・インドネシア（Nasional Re）に新規の引き受けを禁じた。支払い余力や最低資本の基準を満たしていないためで、12月21日から原因が解消するまで続く。既存の契約の義務は残る。",
+      "summaryHtml": "<ul><li>対象は通常の事業とイスラム金融方式の部門の両方で、新しい再保険と再保証の引き受けがすべて止まる。</li><li>通常の事業では、支払い余力、投資の充足率、最低資本の3つが基準に届かなかった。</li><li>現地メディアによると、11月末の支払い余力の比率はマイナス286.90%で、最低基準の120%を大きく下回る。</li><li>会社は、すでに結んだ再保険と再保証の契約の義務を引き続き果たさなければならない。</li></ul>",
+      "bodyHtml": "<h3>12月24日に公表</h3><p>処分は12月21日付の文書S-92/D.05/2026号によるもので、OJKは24日にサイトで公表した。OJKで保証や年金基金、特別監督を担当するアセップ・イスカンダル（Asep Iskandar）局長が内容を説明している。イスラム金融方式の部門では、会社の自己資金にかかる支払い余力が基準に満たなかった。</p><p>再保険は、保険会社が引き受けたリスクの一部をさらに別の会社に移す仕組みである。引き受け手が1社減れば、元の保険会社は移す先を探し直すか、自社で抱えるリスクを増やすことになる。</p><h3>利益は増えたが資本はマイナス</h3><p>現地メディアのエコノポスト（The Econopost）は、月次の財務報告をもとに会社の状況を伝えた。通常の事業の資本は11月末でマイナス1兆5,400億ルピア（約137億円）だった。前年11月のマイナス2兆3,300億ルピア（約207億円）からは縮んだが、過去の損失の累積が重い。</p><p>一方で1〜11月の税引き後利益は5,795億9,000万ルピア（約52億円）と、前年同期の953億2,000万ルピア（約8億5,000万円）から大きく増えた。支払う保険金が減ったためで、同じ期間に正味の収入保険料も2兆400億ルピア（約182億円）から1兆2,400億ルピア（約110億円）に縮んでいる。事業を小さくして利益は出たものの、資本の穴を埋めるには足りなかった形だ。</p><h3>保険の手配を確認する機会に</h3><p>同社は国営の信用保険会社アスクリンド（Askrindo）を通じて、国営保険の持ち株会社IFGの傘下にある。資本を増やすのか、ほかの再保険会社と一緒にするのか、確認できた報道では、株主の対応は示されていない。</p><p>日系企業への直接の影響は報じられていない。ただ、工場や在庫、貨物の保険を現地の保険会社で契約している企業は、その背後の再保険をどこが引き受けているか、2027年の更新の時に代理店へ確かめておくと安心材料になる。OJKが基準に届かない会社にどう対応するかは、引き続き注目される。</p>",
+      "dataFigure": "-286.90%",
+      "dataLabel": "通常事業の支払い余力の比率（11月末、最低基準は120%）",
+      "dataSource": "The Econopost、2026年12月26日",
+      "sources": [
+        {
+          "name": "Kontan",
+          "title": "OJK Batasi Seluruh Kegiatan Usaha Reasuransi Nasional Indonesia, Ini Sebabnya",
+          "url": "https://keuangan.kontan.co.id/news/ojk-batasi-seluruh-kegiatan-usaha-reasuransi-nasional-indonesia-ini-sebabnya",
+          "date": "2026-12-25"
+        },
+        {
+          "name": "Investortrust",
+          "title": "Modal dan Solvabilitas Bermasalah, Nasional Re Dilarang Garap Bisnis Baru",
+          "url": "https://investortrust.id/financial/126686/modal-dan-solvabilitas-bermasalah-nasional-re-dilarang-garap-bisnis-baru",
+          "date": "2026-12-25"
+        },
+        {
+          "name": "The Econopost",
+          "title": "Di Balik Sanksi OJK ke Nasional Re, Ekuitas Negatif saat Laba Melonjak",
+          "url": "https://www.theeconopost.com/di-balik-sanksi-ojk-ke-nasional-re-ekuitas-negatif-saat-laba-melonjak/",
+          "date": "2026-12-26"
+        }
+      ],
+      "seoTitle": "インドネシア、国営系再保険の新規引受禁止",
+      "seoDescription": "インドネシアOJKが国営系の再保険会社ナショナルReに新規の引き受けを禁じた。支払い余力と最低資本が基準に届かず。財務の状況と、保険を手配する企業が確かめたい点を整理する。",
+      "tags": [
+        "インドネシア",
+        "OJK",
+        "Nasional Re",
+        "再保険",
+        "IFG",
+        "支払い余力"
+      ],
+      "articleType": "news",
+      "language": "ja",
+      "publishAt": "2026-12-27T09:36:00+09:00",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/indonesia-ojk-nasional-re-ban-new-reinsurance-solvency-december-2026.png"
+    },
+    {
+      "slug": "vietnam-group-i-minerals-plan-decision-2599-rare-earth-processing-investment",
+      "country": "ベトナム",
+      "category": "企業・産業",
+      "title": "ベトナム、重要鉱物の新計画を承認 レアアースの採掘許可は加工事業とセットに",
+      "lead": "ベトナム政府は12月25日、ボーキサイトやチタン、レアアース、石炭などを対象とする新しい鉱物計画を首相決定で承認した。レアアースなどの新しい採掘許可は、加工事業と結び付ける。2050年までに必要な新規投資は約1,082兆ドン（約6兆6,000億円）と見積もった。",
+      "summaryHtml": "<ul><li>計画の期間は2021〜2030年で、2050年までの展望を含む。ウランなどの放射性鉱物は対象から外した。</li><li>レアアースの新しい採掘許可は、製品までの加工事業を伴うことが条件になる。</li><li>チタンの探査・採掘の新規許可は顔料の生産と、クロム鉱石は少なくともフェロクロムまでの加工と結び付ける。</li><li>必要な新規投資は計約1,082兆ドン（約6兆6,000億円）。石炭以外が661兆4,630億ドン（約4兆350億円）、石炭が420兆8,610億ドン（約2兆5,700億円）。</li></ul>",
+      "bodyHtml": "<h3>採掘を加工や使い道と結び付ける</h3><p>決定にはファム・ザー・トゥック（Phạm Gia Túc）筆頭副首相が署名した。計画は、採掘を加工施設や鉱物の使い道と結び付けることを原則とする。レアアースでは、探査から採掘、分離、個別の酸化物の生産までをまとめて投資するよう促し、環境と放射線の安全の確保も条件にした。</p><p>ニッケル、銅、金の採掘も加工への投資と一体で進める。中部高原と南東部のボーキサイトは、採掘の規模をアルミナとアルミニウムの生産、輸送、電力、水のインフラに合わせる。精錬で出る赤泥は、持続的に処理する方法を求めた。技術が古く環境を汚す小規模な施設は減らし、最終的になくす方針だ。</p><h3>輸出より国内需要を優先</h3><p>採掘・加工した鉱物は主に国内の需要に充てる。石炭の輸出は、国内で使わないか使い切れない高品位のものに限り、首相が毎年指示する。鉱物を原料として輸入したい海外の企業には、選択肢が狭い計画といえる。</p><h3>投資額は2023年の計画と同水準</h3><p>2023年7月に承認された前の計画でも、2030年までに約440兆ドン、2031〜2050年に221兆ドン超の投資が必要とされていた。今回の石炭以外の見積もりは、2030年までが440兆4,820億ドン、その後が220兆9,810億ドンで、規模はほぼ変わらない。焦点は金額よりも、許可の条件をどう運用するかである。</p><p>出典には日系企業の名前は出てこない。ただ、レアアースは電気自動車のモーターなどに使われ、調達先の分散は日本の製造業にとっても課題である。今回の計画に沿えば、ベトナムで原料を確保するには、分離・精製の技術や資金を持ち込む形の参加が現実的になるとみられる。個別の鉱区の許可がいつ、どの企業に出るかが次の焦点になる。</p>",
+      "dataFigure": "1,082兆ドン",
+      "dataLabel": "2050年までの新規投資の必要額（約6兆6,000億円）",
+      "dataSource": "ベトナム首相決定、2026年12月25日",
+      "chart": {
+        "bars": [
+          {
+            "label": "石炭以外",
+            "value": 661.463,
+            "display": "661兆ドン"
+          },
+          {
+            "label": "石炭",
+            "value": 420.861,
+            "display": "421兆ドン"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "name": "Báo Chính phủ（ベトナム政府）",
+          "title": "Quy hoạch khoáng sản nhóm I thời kỳ 2021 - 2030, tầm nhìn đến năm 2050",
+          "url": "https://baochinhphu.vn/quy-hoach-khoang-san-nhom-i-thoi-ky-2021-2030-tam-nhin-den-nam-2050-102261226101259134.htm",
+          "date": "2026-12-26"
+        },
+        {
+          "name": "Công lý",
+          "title": "Cần hơn 1 triệu tỷ đồng thực hiện Quy hoạch khoáng sản nhóm I",
+          "url": "https://congly.vn/can-hon-1-trieu-ty-dong-thuc-hien-quy-hoach-khoang-san-nhom-i-553794.html",
+          "date": "2026-12-26"
+        },
+        {
+          "name": "Công Thương",
+          "title": "Quy hoạch khoáng sản nhóm I thời kỳ 2021 - 2030, tầm nhìn đến năm 2050",
+          "url": "https://congthuong.vn/quy-hoach-khoang-san-nhom-i-thoi-ky-2021-2030-tam-nhin-den-nam-2050-486832.html",
+          "date": "2026-12-26"
+        },
+        {
+          "name": "VnEconomy",
+          "title": "Master plan on mineral exploitation approved",
+          "url": "https://en.vneconomy.vn/master-plan-on-mineral-exploitation-approved.htm",
+          "date": "2023-07-26"
+        }
+      ],
+      "seoTitle": "ベトナム、レアアース採掘に加工を義務付け",
+      "seoDescription": "ベトナムが重要鉱物の新計画を承認した。レアアースやチタンの新規採掘は加工事業とセットが条件。必要投資は約1,082兆ドン。前計画との違いと調達への影響を整理する。",
+      "tags": [
+        "ベトナム",
+        "レアアース",
+        "ボーキサイト",
+        "鉱物計画",
+        "ファム・ザー・トゥック",
+        "重要鉱物"
+      ],
+      "articleType": "news",
+      "language": "ja",
+      "publishAt": "2026-12-27T09:26:00+09:00",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/vietnam-group-i-minerals-plan-decision-2599-rare-earth-processing-investment.png"
+    },
+    {
+      "slug": "malaysia-mycc-bid-rigging-procurement-officers-joint-training-15-agencies",
+      "country": "マレーシア",
+      "category": "政治・政策",
+      "title": "マレーシア、公共入札の談合防止へ調達担当者を合同訓練 競争委が15機関と覚書",
+      "lead": "マレーシアの国内取引・生活費省は12月26日、公共入札の談合を早く見抜くため、競争委員会（MyCC）と政府機関が調達担当者の合同訓練に進むと発表した。MyCCはこれまでに15の機関と覚書を結んだ。摘発だけでなく、予防と早期の発見に力を入れる。",
+      "summaryHtml": "<ul><li>競争委員会は15機関と覚書を結んだ。2025年10月に始めた政府横断の取り組みの一環で、最も新しい覚書は12月9日に結んだ。</li><li>柱は担当者の訓練、談合の兆候を示す助言と評価の報告、調達の監視と通報の仕組みづくりの3つ。</li><li>相手には財務、教育、保健、内務、公共事業、投資貿易産業などの省が並ぶ。</li><li>MyCCは10月時点で、30億リンギ（約1,160億円）を超える入札に関わる510社を調べていた。</li></ul>",
+      "bodyHtml": "<h3>調達担当者を最初の防衛線に</h3><p>アルミザン・モハマド・アリ（Armizan Mohd Ali）国内取引・生活費相は声明で、調達の担当者を談合と戦う最初の防衛線と位置づけ、公金と公正な競争を守るには能力を高めることが欠かせないと述べた。次の段階では、覚書を結んだ機関と合同で訓練し、談合の初期の兆候に気づけるようにする。</p><p>競争法に基づくMyCCの取り締まりを、予防と早期の発見で補う位置づけである。</p><h3>10月には30件の入札で調査</h3><p>談合の疑いは広い範囲に及ぶ。大臣は10月の下院で、学校や公立大学への食料の供給と清掃の入札30件、計1億830万リンギ（約42億円）をめぐり、18の事業者を調べていると説明した。入札書類をまとめて作ったり、提示する価格の情報を交換したりした疑いがあるという。最終の決定の前に、事業者には意見を述べる機会が与えられている。</p><p>MyCCは58社に談合の疑いで措置を取り、制裁金は計9,849万リンギ（約38億円）に上る。この額には決定案の段階のものも含まれる。</p><h3>入札に加わる企業も備えを</h3><p>覚書の相手には、大きな工事や設備、情報システムを発注する省が含まれる。監視が強まれば、入札に加わる企業には、価格の決め方や競合他社との接触の記録がこれまで以上に問われるとみられる。</p><p>日系企業への直接の言及はない。しかし、現地の企業と組んで公共事業に参加する場合や、下請けとして複数の応札者に見積もりを出す場合は、情報の扱いで疑いを招かない注意が要る。共同で応札する時の役割の分担を文書に残し、現地の社員に競争法の研修をしておくことが備えになる。</p><p>マレーシア政府は公開入札を優先する方針を掲げる。訓練がいつ始まり、通報の仕組みがどんな形になるかは、まだ具体的に示されていない。</p>",
+      "dataFigure": "15機関",
+      "dataLabel": "競争委員会（MyCC）が談合防止の覚書を結んだ政府機関",
+      "dataSource": "マレーシア国内取引・生活費省、2026年12月26日",
+      "sources": [
+        {
+          "name": "Malay Mail（Bernama）",
+          "title": "Procurement officers are ‘first line of defence’ against bid-rigging cartels, says Armizan",
+          "url": "https://www.malaymail.com/news/malaysia/2026/12/26/procurement-officers-are-first-line-of-defence-against-bid-rigging-cartels-says-armizan/248516",
+          "date": "2026-12-26"
+        },
+        {
+          "name": "The Star",
+          "title": "18 firms probed for bid-rigging involving tenders worth RM108.3mil, says Armizan",
+          "url": "https://www.thestar.com.my/news/nation/2026/10/28/18-firms-probed-for-bid-rigging-involving-tenders-worth-rm1083mil-says-armizan",
+          "date": "2026-10-28"
+        }
+      ],
+      "seoTitle": "マレーシア、公共入札の談合防止で合同訓練",
+      "seoDescription": "マレーシアの競争委員会が15の政府機関と覚書を結び、調達担当者の合同訓練に進む。10月時点の調査や制裁金の規模、公共入札に加わる企業が備えたい点を整理する。",
+      "tags": [
+        "マレーシア",
+        "競争委員会",
+        "MyCC",
+        "談合",
+        "公共調達",
+        "アルミザン"
+      ],
+      "articleType": "news",
+      "language": "ja",
+      "publishAt": "2026-12-27T09:16:00+09:00",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/malaysia-mycc-bid-rigging-procurement-officers-joint-training-15-agencies.png"
+    },
+    {
+      "slug": "philippines-world-bank-1-85-billion-loans-jobs-disaster-training-december-2026",
+      "country": "フィリピン",
+      "category": "経済",
+      "title": "世界銀行、フィリピンに計18.5億ドルを融資 雇用改革と防災、半導体などの職業訓練に",
+      "lead": "世界銀行は、フィリピン向けに計18.5億ドル（約3,000億円）の融資3件を承認した。雇用を増やす改革、災害への備え、職業訓練の3本立てとなる。このうち雇用改革の融資では、2030年までに待遇のよい雇用が約39万5,000人分増えると見込む。",
+      "summaryHtml": "<ul><li>総額は18.5億ドル（約3,000億円）。最も大きいのは成長と雇用の改革を支える10億ドル（約1,600億円）で、財政運営や資本市場、技能の改革に充てる。</li><li>災害や公衆衛生の緊急時にすぐ引き出せる資金として、6億ドル（約970億円）を用意する。</li><li>職業訓練には2.5億ドル（約400億円）を充て、2027〜2032年に実施する。</li><li>エネルギー高の影響を受ける約600万の貧困・脆弱世帯への現金給付も支える。</li></ul>",
+      "bodyHtml": "<h3>投資の費用を下げて雇用を増やす</h3><p>職業訓練の融資は12月18日に承認され、ほかの2件は22日に発表された。10億ドルの融資は、起業や廃業の手続きを簡単にし、公共調達を改める政府の取り組みを後押しする。職場での訓練や、学校での学習の遅れを取り戻す取り組みも対象になる。世界銀行は、こうした改革で投資の費用が下がり、2030年までに待遇のよい雇用が約39万5,000人分増えるとみている。</p><p>同行でフィリピンなどを担当するザファー・ムスタファオール（Zafer Mustafaoğlu）局長は、対外環境が厳しくなるなかで、十分な数の良い仕事を生み、弱い立場の世帯を守ることが優先課題だと述べた。フィリピンは上位中所得国の仲間入りをしたばかりで、成長を暮らしの改善につなげられるかが問われている。</p><h3>300万人が使う技能の証明アプリ</h3><p>職業訓練の事業は、技術教育技能開発庁（TESDA）が担う。対象は情報通信、半導体、建設、農漁業など、人手の需要が伸びる分野だ。資格や修了の記録を携帯電話に保存できるスキルズ・パスポートを改良し、約300万人の利用を見込む。このうち約30万人の学習者は、優先分野の講座に使える訓練の補助を受ける見通しだ。</p><h3>首都圏の大地震にも備える</h3><p>6億ドルの防災融資は、火山や地震、津波の監視と早期の警報、緊急時の調達、通信と電力の強化を支える。マニラ首都圏で大きな地震が起きた場合への備えも柱の1つになる。条件に合う災害が起きれば、政府が素早く資金を引き出せる仕組みを付けた。</p><p>融資は返済が必要な借り入れでもある。現地紙デーリー・トリビューンは、外部の資金を確保できる半面、政府の債務が増える点に注意が必要だと指摘した。</p><p>日系企業への直接の言及はないが、半導体や電子部品の工場を持つ企業には、訓練を受けた人材が増えることが採用の助けになりうる。手続きの簡素化や停電・通信障害への備えも、拠点を運営する企業に関わる。改革が法令や予算にどう落とし込まれるか、訓練の対象が実際の求人と合うかが、効果を測る目安になる。</p>",
+      "dataFigure": "18.5億ドル",
+      "dataLabel": "世界銀行が承認したフィリピン向け融資3件の合計（約3,000億円）",
+      "dataSource": "世界銀行の発表（Philstar報道）、2026年12月27日",
+      "chart": {
+        "bars": [
+          {
+            "label": "雇用改革",
+            "value": 10,
+            "display": "10億ドル"
+          },
+          {
+            "label": "防災",
+            "value": 6,
+            "display": "6億ドル"
+          },
+          {
+            "label": "職業訓練",
+            "value": 2.5,
+            "display": "2.5億ドル"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "name": "Philstar",
+          "title": "Philippines secures $1.85 billion in World Bank loans",
+          "url": "https://www.philstar.com/business/2026/12/27/2579251/philippines-secures-185-billion-world-bank-loans",
+          "date": "2026-12-27"
+        },
+        {
+          "name": "Daily Tribune",
+          "title": "World Bank approves $1.6-B Philippine loans",
+          "url": "https://tribune.net.ph/2026/12/25/world-bank-approves-16-b-philippine-loans",
+          "date": "2026-12-26"
+        }
+      ],
+      "seoTitle": "世銀、フィリピンに18.5億ドルを融資",
+      "seoDescription": "世界銀行がフィリピン向けに計18.5億ドルの融資3件を承認した。雇用改革、防災、半導体などの職業訓練が柱。内訳と政府債務への影響、企業が注目したい点を解説する。",
+      "tags": [
+        "フィリピン",
+        "世界銀行",
+        "TESDA",
+        "職業訓練",
+        "防災",
+        "半導体"
+      ],
+      "articleType": "news",
+      "language": "ja",
+      "publishAt": "2026-12-27T09:06:00+09:00",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/philippines-world-bank-1-85-billion-loans-jobs-disaster-training-december-2026.png"
+    },
+    {
+      "slug": "indonesia-banks-cut-digital-transfer-limits-year-end-bi-fast-cyber-risk",
+      "country": "インドネシア",
+      "category": "IT・スタートアップ",
+      "title": "インドネシアの主要銀行、年末年始にデジタル送金の上限を下げ BCAは1日2.5億ルピアに",
+      "lead": "インドネシアの主要銀行が、年末年始の休みに合わせてデジタル送金の上限を一時的に下げている。長い休みの間のサイバー犯罪に備える措置で、多くは2027年1月5日まで続く。法人向けのサービスも対象で、現地法人の支払いや駐在員の送金に影響が出うる。",
+      "summaryHtml": "<ul><li>最大手級のBCAは12月25日〜1月5日、個人向けアプリの一般顧客の1日の合計上限を5億ルピア（約445万円）から2.5億ルピア（約220万円）に下げた。優先顧客は10億ルピアから5億ルピアになる。</li><li>即時送金網BI-FASTの上限は、BCAやBNIなどで1件2.5億ルピアから1億ルピア（約89万円）になった。</li><li>メイバンク・インドネシアの法人向けサービスでは、BI-FASTの1日の上限が200億ルピア（約1億7,800万円）から5億ルピアに下がった。</li><li>期間が終われば、上限は自動で元に戻る。</li></ul>",
+      "bodyHtml": "<h3>10行がそろって制限</h3><p>現地メディアの集計では、上限を下げた銀行は少なくとも10行に上る。国営のマンディリ銀行は、アプリのオンライン送金の1日の上限を2.5億ルピアから1億ルピアに下げた。期間は12月24〜27日と1月1〜3日に分かれる。国営BTNは法人向けサービスで、BI-FASTの1日の上限を10億ルピア（約890万円）から1.5億ルピア（約134万円）にした。</p><p>制限の内容は銀行ごとに違う。対象は他行への送金だけではなく、同じ銀行の口座どうしの送金やQRコード決済に及ぶ例もある。期間の始まりも12月19日から25日までばらつく。</p><h3>中央銀行も取引の制限を要請</h3><p>当局も対策を呼び掛けている。インドネシア中央銀行（Bank Indonesia）のラムダン・デニー・プラコソ（Ramdan Denny Prakoso）広報局長は12月24日、リスクが高まった場合や利用者の属性に合わない取引について、金額や時間帯を制限するよう決済事業者に呼び掛けた。金融サービス庁（OJK）や国家サイバー暗号庁とも連携する。</p><p>中央銀行は事業者に、不正を見つける仕組みの強化や、障害が起きた時の復旧の準備も求めている。利用者には、個人情報を守り、正規の窓口だけを使うよう注意を促した。</p><h3>経理は支払日の前倒しも選択肢</h3><p>インドネシアに拠点を持つ企業は、年末年始の仕入れ代金や給与、経費の支払いが新しい上限に収まるかを確かめておく必要がある。上限を超える場合は、支払いを数日に分けるか、窓口での手続きに切り替えることが考えられる。上限や期間は銀行とサービスで違うため、使う口座ごとに確かめたい。</p><p>利便性を下げてでも安全を優先する動きは、休みのたびの慣行になる可能性がある。即時送金が企業の決済に深く入り込んだだけに、上限の変更をどれだけ早く、分かりやすく知らせるかが銀行の課題になるとみられる。</p>",
+      "dataFigure": "2.5億ルピア",
+      "dataLabel": "BCAアプリの一般顧客の1日の合計上限（約220万円、従来の半分）",
+      "dataSource": "detikFinance（BCAの告知を基に）、2026年12月26日",
+      "chart": {
+        "bars": [
+          {
+            "label": "従来",
+            "value": 5,
+            "display": "5億ルピア"
+          },
+          {
+            "label": "期間中",
+            "value": 2.5,
+            "display": "2.5億ルピア"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "name": "detikFinance",
+          "title": "Bank Turunkan Limit Transaksi Sepanjang Libur Nataru, Ini Daftarnya",
+          "url": "https://finance.detik.com/moneter/d-8814321/bank-turunkan-limit-transaksi-sepanjang-libur-nataru-ini-daftarnya",
+          "date": "2026-12-26"
+        },
+        {
+          "name": "Suara.com",
+          "title": "Libur Nataru, 10 Bank Kompak Pangkas Limit Transfer! Ada Apa?",
+          "url": "https://www.suara.com/bisnis/2026/12/26/165539/libur-nataru-10-bank-kompak-pangkas-limit-transfer-ada-apa",
+          "date": "2026-12-26"
+        },
+        {
+          "name": "Periskop",
+          "title": "BI Minta Penyelenggara Pembayaran Batasi Transaksi Berisiko Jelang Nataru",
+          "url": "https://periskop.id/perbankan/20261224/bi-batasi-transaksi-berisiko-nataru",
+          "date": "2026-12-24"
+        }
+      ],
+      "seoTitle": "インドネシアの銀行、送金上限を一時下げ",
+      "seoDescription": "インドネシアの主要銀行が年末年始にデジタル送金の上限を下げた。BCAは1日2.5億ルピア、法人向けも対象。各行の上限と期間、中央銀行の要請、企業の支払いへの影響をまとめる。",
+      "tags": [
+        "インドネシア",
+        "BCA",
+        "BI-FAST",
+        "インドネシア中央銀行",
+        "サイバーセキュリティ",
+        "送金"
+      ],
+      "articleType": "news",
+      "language": "ja",
+      "publishAt": "2026-12-27T08:56:00+09:00",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/indonesia-banks-cut-digital-transfer-limits-year-end-bi-fast-cyber-risk.png"
+    },
+    {
+      "slug": "singapore-arkadiah-lts-capital-alliance-forest-carbon-flood-risk-ai",
+      "country": "シンガポール",
+      "category": "IT・スタートアップ",
+      "title": "LTS、シンガポールの環境AI企業アーカディアに出資 森林クレジットと洪水対策で提携",
+      "lead": "コンサルティングのエル・ティー・エス（LTS、東京・港）は12月25日、シンガポールの環境AI企業アーカディア・テクノロジーに出資し、資本業務提携を結んだと発表した。日本の森林に由来するクレジットづくりと、東南アジアの洪水対策で組む。出資額は明らかにしていない。",
+      "summaryHtml": "<ul><li>提携は12月18日付。アーカディアは衛星画像とレーザー計測、AIで森林などの自然環境をデジタル上に再現する。</li><li>日本では、森林が吸収するCO2をもとにしたJ-クレジットの創出を共同で支援する。</li><li>東南アジアでは、洪水リスクの評価と早期警戒システムの共同提案や実証を検討する。</li><li>両社は、米国のデータセンターを対象とした洪水リスク評価の実証を終えている。</li></ul>",
+      "bodyHtml": "<h3>小さな森林を束ねる技術</h3><p>アーカディア（Arkadiah Technology）はシンガポールに本社を置く。独自の基盤NatureOSで、森林にたまった炭素の量の計算や、削減量の測定・報告・検証をデジタルで行う。サービスは10カ国の顧客が使っているという。2024年1月には、東南アジアの投資会社ゴールデン・ゲート・ベンチャーズ（Golden Gate Ventures）が主導する初期の資金調達を終えた。</p><p>日本の森林は小さな区画に分かれて所有され、現地での計測に費用がかかるため、クレジットの事業が成り立ちにくい場合がある。LTSが森林の所有者や林業者、買い手の企業をつなぎ、アーカディアが解析で調査の手間を減らす。候補地ごとに、クレジットの量と採算も試算する。</p><p>背景には、日本の排出量取引制度（GX-ETS）が義務の段階に入ったことがある。リューベン・ライ（Reuben Lai）最高経営責任者は、日本の小さな森林の所有者がJ-クレジットの市場に参加できるようにしたいとの考えを示した。</p><h3>東南アジアではデータセンターの浸水に備え</h3><p>もう1つの柱は防災である。アーカディアの詳しい地理データと、LTSの子会社ME-Lab Japanが持つ衛星・気象データの分析を組み合わせる。浸水の恐れを建物や設備の単位で見積もり、避難や操業の判断を助ける仕組みを目指す。</p><p>両社は、実証の成果をもとに、東南アジアなどのデータセンター事業者にもサービスを広げたい考えだ。大雨の被害が多い地域で施設が増えるほど、立地を選ぶ段階や保険の交渉で、こうした評価の需要が高まるとみられる。</p><h3>シンガポールを技術の入り口に</h3><p>日本企業にとってシンガポールは、東南アジアの市場への入り口であると同時に、環境や気候の技術を持つ新興企業と出会う場にもなっている。今回は、シンガポールの技術を日本の森林に使い、日本の分析力を東南アジアの防災に使うという、双方向の組み合わせに特徴がある。</p><p>ただ、内容は両社の発表に基づくもので、売上高の目標や個別の案件は示されていない。日本でクレジットの登録まで進む森林が出てくるか、東南アジアで有償の契約が取れるかが、提携の実りを測る目安になる。</p>",
+      "dataFigure": "10カ国",
+      "dataLabel": "アーカディアのサービスを使う顧客の国の数",
+      "dataSource": "LTSの発表、2026年12月25日",
+      "sources": [
+        {
+          "name": "PR TIMES（LTS）",
+          "title": "LTS、シンガポールのArkadiahと資本業務提携",
+          "url": "https://prtimes.com/main/html/rd/p/000000446.000032743.html",
+          "date": "2026-12-25"
+        },
+        {
+          "name": "LTS",
+          "title": "LTS、シンガポールのArkadiahと資本業務提携",
+          "url": "https://lt-s.jp/news/pressrelease/2026-12-25",
+          "date": "2026-12-25"
+        },
+        {
+          "name": "TNGlobal",
+          "title": "Singapore’s Arkadiah Technology closes seed funding round led by Golden Gate Ventures",
+          "url": "https://technode.global/2024/01/26/singapores-arkadiah-technology-closes-seed-funding-round-led-by-golden-gate-ventures/",
+          "date": "2024-01-26"
+        }
+      ],
+      "seoTitle": "LTS、シンガポール環境AI企業に出資",
+      "seoDescription": "LTSがシンガポールの環境AI企業アーカディアに出資した。日本の森林由来J-クレジットと東南アジアの洪水リスク評価で協業する。提携の中身と今後の見どころを整理する。",
+      "tags": [
+        "シンガポール",
+        "LTS",
+        "Arkadiah",
+        "J-クレジット",
+        "洪水リスク",
+        "資本業務提携"
+      ],
+      "articleType": "news",
+      "language": "ja",
+      "publishAt": "2026-12-27T08:46:00+09:00",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/singapore-arkadiah-lts-capital-alliance-forest-carbon-flood-risk-ai.png"
+    },
+    {
+      "slug": "vietnam-factories-labour-shortage-tet-ho-chi-minh-city-50000-workers-jcci",
+      "country": "ベトナム",
+      "category": "経済",
+      "title": "ベトナムの工場で年末の人手不足 ホーチミン市は最大5万人の追加需要、日系も競争激化を指摘",
+      "lead": "旧正月（テト）前の繁忙期を迎え、ベトナムの工業団地で人手不足が目立っている。ホーチミン市は旧正月までに4万5,000〜5万人の追加の働き手が要ると見込む。在ベトナム日本商工会議所の会頭は、技術者だけでなく生産現場でも人材の奪い合いが激しいと指摘した。",
+      "summaryHtml": "<ul><li>ホーチミン市内務局は、旧正月に向けて4万5,000〜5万人の追加が必要と推計する。人数は受注の量で変わる。</li><li>同市の月給は、一般の工員で320〜400ドル（約5万2,000〜6万5,000円）、技術職で600ドル（約9万7,000円）が目安という。</li><li>北部ハイフォンでは、LGディスプレーが約6,000人、下着大手のレジーナ・ミラクルが3,000人を必要としている。</li><li>働き手は大都市や海外へ移り、農村に残る人は年齢が高いか技能が限られるとの声がある。</li></ul>",
+      "bodyHtml": "<h3>日系が悩む、育てた社員の流出</h3><p>在ベトナム日本商工会議所（JCCI）のツチバシ・アキト（Tsuchibashi Akito）会頭は、現地紙ベトナム・インベストメント・レビュー（VIR）の12月25日の記事で、先端の製造業が急に拡大し、採用と定着が難しくなったと説明した。技術者や管理職だけでなく、生産現場の働き手の獲得競争も激しい。時間と費用をかけて育てた社員がより給料の高い職場へ移り、技能や経験が社内にたまらないという。</p><p>ホーチミン市の不足は今に始まったものではない。11月の時点でも、別の現地紙が旧正月前に5万人近い働き手が必要だと報じていた。背景には人の移動がある。北部フンイエン省の新電元工業の現地法人、シンデンゲン・ベトナム（Shindengen Vietnam）の人事担当者によると、若者は大都市や海外での仕事を選び、合わないと感じれば職場を変えることもいとわない。</p><h3>遠隔地まで出向く採用も</h3><p>企業は集め方を変え始めた。南部ドンナイ省のTKGテグァン・ビナ（TKG Taekwang Vina）は、担当者と社員を遠隔地に送り、地元の役所と組んで候補者を探す。採用した人には住居や生活費を補助し、最初の3カ月はコメや麺も配る。費用はかさむが効果があり、長く続ける方針だ。</p><p>それでも必要な人数は大きい。電子部品のアンパス・インターナショナル（Ampas International）は最大2,000人の採用を目指す。高級家具のロッチデール・スピアーズ（Rochdale Spears）は400人を急いで探すが、目立った成果は出ていない。</p><h3>住宅や通勤まで含めた競争に</h3><p>賃金だけでは差がつきにくい。JCCIの会頭は、手ごろな住宅、交通、医療、教育の環境が、工業団地の魅力と長期の人材確保を左右すると述べた。民間が労働者向けの住宅を建てやすくする住宅法の改正の議論も歓迎している。</p><p>日系の工場にとっては、賞与や賃上げの水準に加え、寮や通勤、育成後の処遇まで含めた設計が問われる局面とみられる。旧正月の休み明けに従業員がどれだけ戻るかも、2027年初めの生産計画を左右しそうだ。</p>",
+      "dataFigure": "最大5万人",
+      "dataLabel": "ホーチミン市で旧正月までに追加で必要な働き手",
+      "dataSource": "ホーチミン市内務局の推計、2026年12月",
+      "sources": [
+        {
+          "name": "Vietnam Investment Review",
+          "title": "Factories struggle to hire workers as year-end demand peaks",
+          "url": "https://vir.com.vn/factories-struggle-to-hire-workers-as-year-end-demand-peaks-167822.html",
+          "date": "2026-12-25"
+        },
+        {
+          "name": "Thời báo Ngân hàng",
+          "title": "TP. Hồ Chí Minh cần thêm gần 50.000 lao động dịp cận Tết",
+          "url": "https://thoibaonganhang.vn/tp-ho-chi-minh-can-them-gan-50000-lao-dong-dip-can-tet-191016.html",
+          "date": "2026-11-20"
+        }
+      ],
+      "seoTitle": "ベトナム工場、年末の人手不足が深刻",
+      "seoDescription": "ベトナムの工業団地で旧正月前の人手不足が目立つ。ホーチミン市は最大5万人の追加が必要と推計。日本商工会議所の会頭は人材競争の激化を指摘する。賃金の目安と各社の対策をまとめる。",
+      "tags": [
+        "ベトナム",
+        "人手不足",
+        "日本商工会議所",
+        "ホーチミン市",
+        "工業団地",
+        "旧正月"
+      ],
+      "articleType": "news",
+      "language": "ja",
+      "publishAt": "2026-12-27T08:36:00+09:00",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/vietnam-factories-labour-shortage-tet-ho-chi-minh-city-50000-workers-jcci.png"
+    },
+    {
+      "slug": "thailand-efta-fta-january-1-2027-92-5-percent-tariff-lines-industrial-goods",
+      "country": "タイ",
+      "category": "貿易・物流",
+      "title": "タイとEFTAのFTA、2027年1月1日に発効 欧州4カ国が92.5%の品目で関税を撤廃・削減",
+      "lead": "タイと欧州自由貿易連合（EFTA）の自由貿易協定（FTA）が、2027年1月1日に発効する。タイ商務省が発表した。タイにとって欧州の国と結ぶ初めてのFTAで、タイ産の工業製品と水産品は原産地規則を満たせば、EFTA向けが発効と同時に無税になる。",
+      "summaryHtml": "<ul><li>EFTAはスイス、ノルウェー、アイスランド、リヒテンシュタインの4カ国で、全締約国が批准を終えた。</li><li>EFTA側はタイ産品の92.5%の品目で関税をなくすか下げる。タイ側はEFTA産品の85.26%が対象で、最長15年かけて段階的に下げる品目もある。</li><li>タイ産のコメ、熱帯の野菜や果物、ココナツミルクも発効と同時に無税になる。</li><li>2025年の貿易額は155億9,200万ドル（約2兆5,200億円）で、前年から32.3%増えた。</li></ul>",
+      "bodyHtml": "<h3>工業製品と水産品はすぐに無税</h3><p>協定は2025年1月23日に署名された。商務省貿易交渉局のチョティマー・イアムサワディクン（Chotima Iemsawasdikul）局長によると、タイの工業製品と水産品は全品目が発効時に関税免除の対象になる。ただし無税で輸出するには、協定が定める原産地規則を満たす必要がある。</p><p>輸出で恩恵を受ける品目として、宝飾品、時計と部品、電気製品、コンピューター部品、化学品、ゴム・プラスチック製品、自動車と部品などが挙がる。タイ側では、時計メーカーが輸入する部品や、食品メーカーが使うチーズやチョコレートなどの調達費が下がる可能性がある。</p><h3>貿易は輸出が78.6%増、収支はわずかに赤字</h3><p>EFTAは2025年、タイにとって13番目の貿易相手だった。タイからの輸出は75億5,000万ドル（約1兆2,200億円）で78.6%増、輸入は80億4,200万ドル（約1兆3,000億円）で6.3%増だった。輸出の主力は宝飾品や時計で、水産缶詰、配電盤・制御盤が続く。伸び率は大きく、関税の撤廃で工業製品や食品にどこまで広がるかが注目される。</p><h3>製造業60分野で全額出資を認める</h3><p>投資の面では、EFTAの投資家がタイの67のサービス分野で過半の出資を、60の製造業分野で全額出資をできるようになる。製造業には水産加工、乳製品、航空機、時計、プラスチック製品、自動車部品などが含まれる。タイ企業はEFTA側の90を超えるサービス分野で全額出資が可能になる。</p><p>出典の資料には、日系企業への直接の言及はない。ただ、タイで自動車部品や電気製品をつくる企業は、原産地規則を満たせば資本の国籍を問わず協定税率を使えるとみられる。スイスやノルウェー向けの取引がある企業は、自社の製品が規則に合うか、証明の手続きを含めて早めに確かめておきたい。欧州企業のタイ進出が増えれば、部品や食品加工の分野で競争と取引の両方が広がる可能性もある。</p>",
+      "dataFigure": "92.5%",
+      "dataLabel": "EFTA側が関税を撤廃・削減するタイ産品の品目の割合",
+      "dataSource": "タイ商務省、2026年12月25日",
+      "sources": [
+        {
+          "name": "Naewna",
+          "title": "กรมเจรจาฯ’ แจ้งข่าวดี! นับถอยหลัง FTA ไทย-เอฟตา เตรียมมีผลใช้บังคับ 1 ม.ค. 70",
+          "url": "https://www.naewna.com/n/breaking/299740/",
+          "date": "2026-12-25"
+        },
+        {
+          "name": "The Nation",
+          "title": "EFTA to cut duties on 92.5% of Thai product lines from Jan 1",
+          "url": "https://www.nationthailand.com/business/trade/40075044",
+          "date": "2026-12-25"
+        },
+        {
+          "name": "タイ商務省",
+          "title": "‘กรมเจรจาฯ’ แจ้งข่าวดี! นับถอยหลัง FTA ไทย-เอฟตา เตรียมมีผลใช้บังคับ 1 ม.ค. 70",
+          "url": "https://www.moc.go.th/th/gallery/article/detail/5/9730432",
+          "date": "2026-12-25"
+        }
+      ],
+      "seoTitle": "タイ・EFTAのFTA、27年1月1日に発効",
+      "seoDescription": "タイとEFTA4カ国のFTAが2027年1月1日に発効する。92.5%の品目で関税を撤廃・削減し、タイ産の工業製品と水産品は即時無税に。製造業60分野の出資規制の緩和と企業への影響を整理する。",
+      "tags": [
+        "タイ",
+        "EFTA",
+        "FTA",
+        "タイ商務省",
+        "スイス",
+        "原産地規則"
+      ],
+      "articleType": "news",
+      "language": "ja",
+      "publishAt": "2026-12-27T08:26:00+09:00",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/thailand-efta-fta-january-1-2027-92-5-percent-tariff-lines-industrial-goods.png"
+    },
     {
       "slug": "malaysia-ahmads-fried-chicken-closes-nationwide-last-four-outlets-jan-25-2027",
       "country": "マレーシア",

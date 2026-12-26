@@ -1,0 +1,46 @@
+{
+  "slug": "singapore-beverage-container-return-scheme-cartons-exempt-nea-packaging-shift",
+  "country": "シンガポール",
+  "category": "エネルギー・環境",
+  "title": "シンガポールの飲料容器の預かり金、紙パックは対象外 環境庁は容器の移行を監視",
+  "lead": "シンガポールで10月に全面実施された飲料容器の預かり金制度をめぐり、対象外の紙パックへ飲料会社が移る可能性が論点になっている。国家環境庁（NEA）は、制度が容器の変更を招いたと結論づけるのは早いとしつつ、市場の動きを監視している。",
+  "summaryHtml": "<ul><li>制度は150ミリリットル〜3リットルのペットボトルと金属缶が対象で、10セント（約12円）の預かり金を上乗せする。</li><li>生産者は預かり金とは別に、対象の容器1本当たり3〜4セント（約4〜5円）の費用を負担する。</li><li>シンガポール環境評議会（SEC）は11月の報告書で、生産者が規制を避けるため紙やガラスへ移る恐れを指摘した。</li><li>NEAの2021〜2025年のデータでは、紙パックへの一貫した移行はみられない。</li></ul>",
+  "bodyHtml": "<h3>一部の容器だけに課す難しさ</h3><p>預かり金は、空の容器を回収機に返すと戻る。2026年4月に始まり、9月までの移行期間を経て、10月1日から全面的に適用された。NEAによると、回収機は国内に1,000台を超え、実施から1年以内に返却の拠点を2,000に増やす。</p><p>SECのチャン・コックチュン（Cheang Kok Chung）事務局長は、一部の容器だけに義務を課すと、対象外の素材への置き換えを促しかねないとみる。SECは、別の素材を採用する生産者をすでに確認したとしている。一方、シンガポール国立大学のジョバン・タン（Jovan Tan）講師は、理屈の上では起こりうるが、移行の証拠は見ていないと述べた。</p><h3>容器を変える理由は1つではない</h3><p>NEAは、原材料やエネルギー、製造の費用など、容器を変える理由はさまざまだと説明する。紙容器大手のテトラパックなども、充填の技術や設備、社員の訓練が関わり、簡単には切り替えられないとする。炭酸飲料は紙パックに向かない。</p><p>環境への効果も一様ではない。紙パックは炭素の排出が少ない場合があるが、紙と樹脂を重ね、アルミを含むものもあるため再生が難しい。国内には専用の再生施設がなく、処理は海外に頼る。</p><h3>包装全体への拡大が次の論点</h3><p>シンガポールの家庭や商店などから出るごみのリサイクル率は、2019年の17%から2025年には11%に下がった。唯一の埋め立て処分場は2035年ごろに満杯になる見通しで、SECは生産者の責任をすべての包装に広げるよう求めている。政府は、まず飲料容器の制度の成果を見極める姿勢だ。</p><p>NEAは2022年の文書で、紙パックやガラスを加えると大型の回収機が必要になり、物流も複雑になるとしていた。ただ、対象の範囲は今後見直していくとしている。</p><p>シンガポールで飲料や食品を売る日系企業は、容器の選び方が費用と規制の両方に関わることになる。対象外だからという理由だけで紙パックを選ぶと、範囲が広がった時に再び変更を迫られる恐れがある。制度の見直しの時期と、包装全体への料金の議論を合わせて追う必要がありそうだ。</p>",
+  "dataFigure": "10セント",
+  "dataLabel": "飲料容器1本当たりの預かり金（約12円）",
+  "dataSource": "シンガポール国家環境庁（NEA）、2026年12月",
+  "sources": [
+    {
+      "name": "CNA",
+      "title": "Could drink makers switch to cartons? Beverage container return scheme puts packaging in spotlight",
+      "url": "https://www.channelnewsasia.com/singapore/bcrs-drink-container-carton-6736326",
+      "date": "2026-12-27"
+    },
+    {
+      "name": "シンガポール国家環境庁（NEA）",
+      "title": "Beverage Container Return Scheme (BCRS)",
+      "url": "https://www.nea.gov.sg/our-services/waste-management/beverage-container-return-scheme",
+      "date": "2026-12-27"
+    },
+    {
+      "name": "Eco-Business",
+      "title": "Singapore Environment Council calls for expanded EPR scheme, with island’s only landfill full by 2035",
+      "url": "https://www.eco-business.com/news/singapore-environment-council-calls-for-expanded-epr-scheme-with-islands-only-landfill-full-by-2035/",
+      "date": "2026-11-26"
+    }
+  ],
+  "seoTitle": "シンガポールの容器預かり金、紙パック論点",
+  "seoDescription": "シンガポールの飲料容器の預かり金制度で、対象外の紙パックへの移行が論点になっている。環境庁の見方、専門家の指摘、包装全体への規制拡大の議論と企業への影響をまとめる。",
+  "tags": [
+    "シンガポール",
+    "BCRS",
+    "国家環境庁",
+    "容器包装",
+    "リサイクル",
+    "シンガポール環境評議会"
+  ],
+  "articleType": "news",
+  "language": "ja",
+  "publishAt": "2026-12-27T10:06:00+09:00",
+  "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/singapore-beverage-container-return-scheme-cartons-exempt-nea-packaging-shift.png"
+}

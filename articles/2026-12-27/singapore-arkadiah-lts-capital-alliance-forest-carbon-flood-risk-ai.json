@@ -1,0 +1,46 @@
+{
+  "slug": "singapore-arkadiah-lts-capital-alliance-forest-carbon-flood-risk-ai",
+  "country": "シンガポール",
+  "category": "IT・スタートアップ",
+  "title": "LTS、シンガポールの環境AI企業アーカディアに出資 森林クレジットと洪水対策で提携",
+  "lead": "コンサルティングのエル・ティー・エス（LTS、東京・港）は12月25日、シンガポールの環境AI企業アーカディア・テクノロジーに出資し、資本業務提携を結んだと発表した。日本の森林に由来するクレジットづくりと、東南アジアの洪水対策で組む。出資額は明らかにしていない。",
+  "summaryHtml": "<ul><li>提携は12月18日付。アーカディアは衛星画像とレーザー計測、AIで森林などの自然環境をデジタル上に再現する。</li><li>日本では、森林が吸収するCO2をもとにしたJ-クレジットの創出を共同で支援する。</li><li>東南アジアでは、洪水リスクの評価と早期警戒システムの共同提案や実証を検討する。</li><li>両社は、米国のデータセンターを対象とした洪水リスク評価の実証を終えている。</li></ul>",
+  "bodyHtml": "<h3>小さな森林を束ねる技術</h3><p>アーカディア（Arkadiah Technology）はシンガポールに本社を置く。独自の基盤NatureOSで、森林にたまった炭素の量の計算や、削減量の測定・報告・検証をデジタルで行う。サービスは10カ国の顧客が使っているという。2024年1月には、東南アジアの投資会社ゴールデン・ゲート・ベンチャーズ（Golden Gate Ventures）が主導する初期の資金調達を終えた。</p><p>日本の森林は小さな区画に分かれて所有され、現地での計測に費用がかかるため、クレジットの事業が成り立ちにくい場合がある。LTSが森林の所有者や林業者、買い手の企業をつなぎ、アーカディアが解析で調査の手間を減らす。候補地ごとに、クレジットの量と採算も試算する。</p><p>背景には、日本の排出量取引制度（GX-ETS）が義務の段階に入ったことがある。リューベン・ライ（Reuben Lai）最高経営責任者は、日本の小さな森林の所有者がJ-クレジットの市場に参加できるようにしたいとの考えを示した。</p><h3>東南アジアではデータセンターの浸水に備え</h3><p>もう1つの柱は防災である。アーカディアの詳しい地理データと、LTSの子会社ME-Lab Japanが持つ衛星・気象データの分析を組み合わせる。浸水の恐れを建物や設備の単位で見積もり、避難や操業の判断を助ける仕組みを目指す。</p><p>両社は、実証の成果をもとに、東南アジアなどのデータセンター事業者にもサービスを広げたい考えだ。大雨の被害が多い地域で施設が増えるほど、立地を選ぶ段階や保険の交渉で、こうした評価の需要が高まるとみられる。</p><h3>シンガポールを技術の入り口に</h3><p>日本企業にとってシンガポールは、東南アジアの市場への入り口であると同時に、環境や気候の技術を持つ新興企業と出会う場にもなっている。今回は、シンガポールの技術を日本の森林に使い、日本の分析力を東南アジアの防災に使うという、双方向の組み合わせに特徴がある。</p><p>ただ、内容は両社の発表に基づくもので、売上高の目標や個別の案件は示されていない。日本でクレジットの登録まで進む森林が出てくるか、東南アジアで有償の契約が取れるかが、提携の実りを測る目安になる。</p>",
+  "dataFigure": "10カ国",
+  "dataLabel": "アーカディアのサービスを使う顧客の国の数",
+  "dataSource": "LTSの発表、2026年12月25日",
+  "sources": [
+    {
+      "name": "PR TIMES（LTS）",
+      "title": "LTS、シンガポールのArkadiahと資本業務提携",
+      "url": "https://prtimes.com/main/html/rd/p/000000446.000032743.html",
+      "date": "2026-12-25"
+    },
+    {
+      "name": "LTS",
+      "title": "LTS、シンガポールのArkadiahと資本業務提携",
+      "url": "https://lt-s.jp/news/pressrelease/2026-12-25",
+      "date": "2026-12-25"
+    },
+    {
+      "name": "TNGlobal",
+      "title": "Singapore’s Arkadiah Technology closes seed funding round led by Golden Gate Ventures",
+      "url": "https://technode.global/2024/01/26/singapores-arkadiah-technology-closes-seed-funding-round-led-by-golden-gate-ventures/",
+      "date": "2024-01-26"
+    }
+  ],
+  "seoTitle": "LTS、シンガポール環境AI企業に出資",
+  "seoDescription": "LTSがシンガポールの環境AI企業アーカディアに出資した。日本の森林由来J-クレジットと東南アジアの洪水リスク評価で協業する。提携の中身と今後の見どころを整理する。",
+  "tags": [
+    "シンガポール",
+    "LTS",
+    "Arkadiah",
+    "J-クレジット",
+    "洪水リスク",
+    "資本業務提携"
+  ],
+  "articleType": "news",
+  "language": "ja",
+  "publishAt": "2026-12-27T08:46:00+09:00",
+  "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/singapore-arkadiah-lts-capital-alliance-forest-carbon-flood-risk-ai.png"
+}

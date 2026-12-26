@@ -1,0 +1,60 @@
+{
+  "slug": "indonesia-banks-cut-digital-transfer-limits-year-end-bi-fast-cyber-risk",
+  "country": "インドネシア",
+  "category": "IT・スタートアップ",
+  "title": "インドネシアの主要銀行、年末年始にデジタル送金の上限を下げ BCAは1日2.5億ルピアに",
+  "lead": "インドネシアの主要銀行が、年末年始の休みに合わせてデジタル送金の上限を一時的に下げている。長い休みの間のサイバー犯罪に備える措置で、多くは2027年1月5日まで続く。法人向けのサービスも対象で、現地法人の支払いや駐在員の送金に影響が出うる。",
+  "summaryHtml": "<ul><li>最大手級のBCAは12月25日〜1月5日、個人向けアプリの一般顧客の1日の合計上限を5億ルピア（約445万円）から2.5億ルピア（約220万円）に下げた。優先顧客は10億ルピアから5億ルピアになる。</li><li>即時送金網BI-FASTの上限は、BCAやBNIなどで1件2.5億ルピアから1億ルピア（約89万円）になった。</li><li>メイバンク・インドネシアの法人向けサービスでは、BI-FASTの1日の上限が200億ルピア（約1億7,800万円）から5億ルピアに下がった。</li><li>期間が終われば、上限は自動で元に戻る。</li></ul>",
+  "bodyHtml": "<h3>10行がそろって制限</h3><p>現地メディアの集計では、上限を下げた銀行は少なくとも10行に上る。国営のマンディリ銀行は、アプリのオンライン送金の1日の上限を2.5億ルピアから1億ルピアに下げた。期間は12月24〜27日と1月1〜3日に分かれる。国営BTNは法人向けサービスで、BI-FASTの1日の上限を10億ルピア（約890万円）から1.5億ルピア（約134万円）にした。</p><p>制限の内容は銀行ごとに違う。対象は他行への送金だけではなく、同じ銀行の口座どうしの送金やQRコード決済に及ぶ例もある。期間の始まりも12月19日から25日までばらつく。</p><h3>中央銀行も取引の制限を要請</h3><p>当局も対策を呼び掛けている。インドネシア中央銀行（Bank Indonesia）のラムダン・デニー・プラコソ（Ramdan Denny Prakoso）広報局長は12月24日、リスクが高まった場合や利用者の属性に合わない取引について、金額や時間帯を制限するよう決済事業者に呼び掛けた。金融サービス庁（OJK）や国家サイバー暗号庁とも連携する。</p><p>中央銀行は事業者に、不正を見つける仕組みの強化や、障害が起きた時の復旧の準備も求めている。利用者には、個人情報を守り、正規の窓口だけを使うよう注意を促した。</p><h3>経理は支払日の前倒しも選択肢</h3><p>インドネシアに拠点を持つ企業は、年末年始の仕入れ代金や給与、経費の支払いが新しい上限に収まるかを確かめておく必要がある。上限を超える場合は、支払いを数日に分けるか、窓口での手続きに切り替えることが考えられる。上限や期間は銀行とサービスで違うため、使う口座ごとに確かめたい。</p><p>利便性を下げてでも安全を優先する動きは、休みのたびの慣行になる可能性がある。即時送金が企業の決済に深く入り込んだだけに、上限の変更をどれだけ早く、分かりやすく知らせるかが銀行の課題になるとみられる。</p>",
+  "dataFigure": "2.5億ルピア",
+  "dataLabel": "BCAアプリの一般顧客の1日の合計上限（約220万円、従来の半分）",
+  "dataSource": "detikFinance（BCAの告知を基に）、2026年12月26日",
+  "chart": {
+    "bars": [
+      {
+        "label": "従来",
+        "value": 5,
+        "display": "5億ルピア"
+      },
+      {
+        "label": "期間中",
+        "value": 2.5,
+        "display": "2.5億ルピア"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "name": "detikFinance",
+      "title": "Bank Turunkan Limit Transaksi Sepanjang Libur Nataru, Ini Daftarnya",
+      "url": "https://finance.detik.com/moneter/d-8814321/bank-turunkan-limit-transaksi-sepanjang-libur-nataru-ini-daftarnya",
+      "date": "2026-12-26"
+    },
+    {
+      "name": "Suara.com",
+      "title": "Libur Nataru, 10 Bank Kompak Pangkas Limit Transfer! Ada Apa?",
+      "url": "https://www.suara.com/bisnis/2026/12/26/165539/libur-nataru-10-bank-kompak-pangkas-limit-transfer-ada-apa",
+      "date": "2026-12-26"
+    },
+    {
+      "name": "Periskop",
+      "title": "BI Minta Penyelenggara Pembayaran Batasi Transaksi Berisiko Jelang Nataru",
+      "url": "https://periskop.id/perbankan/20261224/bi-batasi-transaksi-berisiko-nataru",
+      "date": "2026-12-24"
+    }
+  ],
+  "seoTitle": "インドネシアの銀行、送金上限を一時下げ",
+  "seoDescription": "インドネシアの主要銀行が年末年始にデジタル送金の上限を下げた。BCAは1日2.5億ルピア、法人向けも対象。各行の上限と期間、中央銀行の要請、企業の支払いへの影響をまとめる。",
+  "tags": [
+    "インドネシア",
+    "BCA",
+    "BI-FAST",
+    "インドネシア中央銀行",
+    "サイバーセキュリティ",
+    "送金"
+  ],
+  "articleType": "news",
+  "language": "ja",
+  "publishAt": "2026-12-27T08:56:00+09:00",
+  "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/indonesia-banks-cut-digital-transfer-limits-year-end-bi-fast-cyber-risk.png"
+}

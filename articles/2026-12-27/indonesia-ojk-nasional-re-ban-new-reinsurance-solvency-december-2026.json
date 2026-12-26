@@ -1,0 +1,46 @@
+{
+  "slug": "indonesia-ojk-nasional-re-ban-new-reinsurance-solvency-december-2026",
+  "country": "インドネシア",
+  "category": "金融・市場",
+  "title": "インドネシアOJK、国営系再保険ナショナルReの新規引き受けを禁止 健全性の基準に届かず",
+  "lead": "インドネシア金融サービス庁（OJK）は、国営保険グループ傘下の再保険会社、レアスランシ・ナショナル・インドネシア（Nasional Re）に新規の引き受けを禁じた。支払い余力や最低資本の基準を満たしていないためで、12月21日から原因が解消するまで続く。既存の契約の義務は残る。",
+  "summaryHtml": "<ul><li>対象は通常の事業とイスラム金融方式の部門の両方で、新しい再保険と再保証の引き受けがすべて止まる。</li><li>通常の事業では、支払い余力、投資の充足率、最低資本の3つが基準に届かなかった。</li><li>現地メディアによると、11月末の支払い余力の比率はマイナス286.90%で、最低基準の120%を大きく下回る。</li><li>会社は、すでに結んだ再保険と再保証の契約の義務を引き続き果たさなければならない。</li></ul>",
+  "bodyHtml": "<h3>12月24日に公表</h3><p>処分は12月21日付の文書S-92/D.05/2026号によるもので、OJKは24日にサイトで公表した。OJKで保証や年金基金、特別監督を担当するアセップ・イスカンダル（Asep Iskandar）局長が内容を説明している。イスラム金融方式の部門では、会社の自己資金にかかる支払い余力が基準に満たなかった。</p><p>再保険は、保険会社が引き受けたリスクの一部をさらに別の会社に移す仕組みである。引き受け手が1社減れば、元の保険会社は移す先を探し直すか、自社で抱えるリスクを増やすことになる。</p><h3>利益は増えたが資本はマイナス</h3><p>現地メディアのエコノポスト（The Econopost）は、月次の財務報告をもとに会社の状況を伝えた。通常の事業の資本は11月末でマイナス1兆5,400億ルピア（約137億円）だった。前年11月のマイナス2兆3,300億ルピア（約207億円）からは縮んだが、過去の損失の累積が重い。</p><p>一方で1〜11月の税引き後利益は5,795億9,000万ルピア（約52億円）と、前年同期の953億2,000万ルピア（約8億5,000万円）から大きく増えた。支払う保険金が減ったためで、同じ期間に正味の収入保険料も2兆400億ルピア（約182億円）から1兆2,400億ルピア（約110億円）に縮んでいる。事業を小さくして利益は出たものの、資本の穴を埋めるには足りなかった形だ。</p><h3>保険の手配を確認する機会に</h3><p>同社は国営の信用保険会社アスクリンド（Askrindo）を通じて、国営保険の持ち株会社IFGの傘下にある。資本を増やすのか、ほかの再保険会社と一緒にするのか、確認できた報道では、株主の対応は示されていない。</p><p>日系企業への直接の影響は報じられていない。ただ、工場や在庫、貨物の保険を現地の保険会社で契約している企業は、その背後の再保険をどこが引き受けているか、2027年の更新の時に代理店へ確かめておくと安心材料になる。OJKが基準に届かない会社にどう対応するかは、引き続き注目される。</p>",
+  "dataFigure": "-286.90%",
+  "dataLabel": "通常事業の支払い余力の比率（11月末、最低基準は120%）",
+  "dataSource": "The Econopost、2026年12月26日",
+  "sources": [
+    {
+      "name": "Kontan",
+      "title": "OJK Batasi Seluruh Kegiatan Usaha Reasuransi Nasional Indonesia, Ini Sebabnya",
+      "url": "https://keuangan.kontan.co.id/news/ojk-batasi-seluruh-kegiatan-usaha-reasuransi-nasional-indonesia-ini-sebabnya",
+      "date": "2026-12-25"
+    },
+    {
+      "name": "Investortrust",
+      "title": "Modal dan Solvabilitas Bermasalah, Nasional Re Dilarang Garap Bisnis Baru",
+      "url": "https://investortrust.id/financial/126686/modal-dan-solvabilitas-bermasalah-nasional-re-dilarang-garap-bisnis-baru",
+      "date": "2026-12-25"
+    },
+    {
+      "name": "The Econopost",
+      "title": "Di Balik Sanksi OJK ke Nasional Re, Ekuitas Negatif saat Laba Melonjak",
+      "url": "https://www.theeconopost.com/di-balik-sanksi-ojk-ke-nasional-re-ekuitas-negatif-saat-laba-melonjak/",
+      "date": "2026-12-26"
+    }
+  ],
+  "seoTitle": "インドネシア、国営系再保険の新規引受禁止",
+  "seoDescription": "インドネシアOJKが国営系の再保険会社ナショナルReに新規の引き受けを禁じた。支払い余力と最低資本が基準に届かず。財務の状況と、保険を手配する企業が確かめたい点を整理する。",
+  "tags": [
+    "インドネシア",
+    "OJK",
+    "Nasional Re",
+    "再保険",
+    "IFG",
+    "支払い余力"
+  ],
+  "articleType": "news",
+  "language": "ja",
+  "publishAt": "2026-12-27T09:36:00+09:00",
+  "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/indonesia-ojk-nasional-re-ban-new-reinsurance-solvency-december-2026.png"
+}

@@ -1,0 +1,64 @@
+{
+  "slug": "philippines-dotr-ride-hailing-surge-pricing-probe-more-tnvs-slots-2027",
+  "country": "フィリピン",
+  "category": "政治・政策",
+  "title": "フィリピン運輸省、配車アプリの年末の値上げを調査 2027年に車両の枠を拡大へ",
+  "lead": "フィリピン運輸省は、年末の配車アプリの運賃が急に上がったとの報告を受け、上限を超えていないか調査を始めた。違反があれば会社と運転手の両方を処分する。供給不足が根にあるとして、2027年に配車サービスの車両とバイクタクシーの枠を増やす方針も示した。",
+  "summaryHtml": "<ul><li>需要が供給を上回る時の割増運賃は認められているが、政府が定める上限がある。</li><li>ディゾン運輸長官は、上限を超えた場合、初回の違反で運転手の免許を停止し、会社に罰金を科すと警告した。</li><li>9月の改定で、初乗り運賃はセダンが65ペソ（約165円）、AUV（多目的車）が75ペソ（約190円）になった。</li><li>増やす車両の台数は、まだ示されていない。</li></ul>",
+  "bodyHtml": "<h3>割増には上限、通報も呼び掛け</h3><p>ビベンシオ・ディゾン（Vivencio “Vince” Dizon）運輸長官が12月25日、ラジオ番組で明らかにした。運輸省には、認められた範囲を超える値上げがあったとの報告が数多く届いているという。長官は利用者に、請求された運賃、配車会社の名前、車のナンバーを添えて、同省のSNSに知らせるよう求めた。</p><p>配車サービスの車両はTNVSと呼ばれ、陸上交通許認可規制委員会（LTFRB）が枠を管理する。初乗りは車種で異なり、小型のハッチバックが55ペソ（約140円）、上位の車種が165ペソ（約420円）だ。</p><h3>値上げの原因は車の不足</h3><p>長官は、需要が多くても車が十分にあれば割増運賃は起きないとして、枠の拡大を根本の解決策に位置づけた。2027年にLTFRBとともに進める。車が増えれば渋滞がひどくなるとの懸念には、大型の公共交通が完成するまでほかに選択肢がないと答えた。自家用車を持ち出したくない人の移動手段が足りないとの認識も示した。</p><h3>駐在員の移動と物流にも関わる</h3><p>マニラ首都圏では、鉄道の整備が続く間、配車アプリが出張者や駐在員、会社員の日常の足になっている。割増の上限が厳しく守られれば運賃は読みやすくなるが、供給が増えなければ、混雑する時間に車がつかまりにくい状況は残るとみられる。</p><p>枠の拡大は、車両の販売や自動車ローン、保険の需要にもつながりうる。日系の自動車メーカーは同国の市場で存在感が大きく、どの車種が登録の対象になるかは関心の的になりそうだ。一方で、配車会社や運転手には、処分の強化が負担になる。調査の結果と、追加する枠の台数、既存のタクシーやバスとの調整が、次に見るべき点になる。</p>",
+  "dataFigure": "65ペソ",
+  "dataLabel": "セダンの配車サービスの初乗り運賃（約165円、9月改定）",
+  "dataSource": "LTFRB、Philstar、2026年12月27日",
+  "chart": {
+    "bars": [
+      {
+        "label": "小型車",
+        "value": 55,
+        "display": "55ペソ"
+      },
+      {
+        "label": "セダン",
+        "value": 65,
+        "display": "65ペソ"
+      },
+      {
+        "label": "AUV",
+        "value": 75,
+        "display": "75ペソ"
+      },
+      {
+        "label": "上位車種",
+        "value": 165,
+        "display": "165ペソ"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "name": "Philstar",
+      "title": "DOTr eyes additional TNVS to address surge pricing",
+      "url": "https://www.philstar.com/headlines/2026/12/27/2579389/dotr-eyes-additional-tnvs-address-surge-pricing",
+      "date": "2026-12-27"
+    },
+    {
+      "name": "GMA News",
+      "title": "DOTr probes surge pricing of ride-hailing services amid holiday season",
+      "url": "https://www.gmanetwork.com/news/topstories/nation/1013688/dotr-probes-surge-pricing-of-ride-hailing-services-amid-holiday-season/story/",
+      "date": "2026-12-25"
+    }
+  ],
+  "seoTitle": "比運輸省、配車アプリの割増運賃を調査",
+  "seoDescription": "フィリピン運輸省が年末の配車アプリの値上げを調べている。上限を超えれば会社と運転手を処分する。2027年に車両の枠を増やす方針で、運賃の仕組みと影響を整理する。",
+  "tags": [
+    "フィリピン",
+    "配車アプリ",
+    "TNVS",
+    "運輸省",
+    "LTFRB",
+    "ディゾン"
+  ],
+  "articleType": "news",
+  "language": "ja",
+  "publishAt": "2026-12-27T09:56:00+09:00",
+  "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/philippines-dotr-ride-hailing-surge-pricing-probe-more-tnvs-slots-2027.png"
+}

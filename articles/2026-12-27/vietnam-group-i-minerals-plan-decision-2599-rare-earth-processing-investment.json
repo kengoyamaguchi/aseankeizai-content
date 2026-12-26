@@ -1,0 +1,66 @@
+{
+  "slug": "vietnam-group-i-minerals-plan-decision-2599-rare-earth-processing-investment",
+  "country": "ベトナム",
+  "category": "企業・産業",
+  "title": "ベトナム、重要鉱物の新計画を承認 レアアースの採掘許可は加工事業とセットに",
+  "lead": "ベトナム政府は12月25日、ボーキサイトやチタン、レアアース、石炭などを対象とする新しい鉱物計画を首相決定で承認した。レアアースなどの新しい採掘許可は、加工事業と結び付ける。2050年までに必要な新規投資は約1,082兆ドン（約6兆6,000億円）と見積もった。",
+  "summaryHtml": "<ul><li>計画の期間は2021〜2030年で、2050年までの展望を含む。ウランなどの放射性鉱物は対象から外した。</li><li>レアアースの新しい採掘許可は、製品までの加工事業を伴うことが条件になる。</li><li>チタンの探査・採掘の新規許可は顔料の生産と、クロム鉱石は少なくともフェロクロムまでの加工と結び付ける。</li><li>必要な新規投資は計約1,082兆ドン（約6兆6,000億円）。石炭以外が661兆4,630億ドン（約4兆350億円）、石炭が420兆8,610億ドン（約2兆5,700億円）。</li></ul>",
+  "bodyHtml": "<h3>採掘を加工や使い道と結び付ける</h3><p>決定にはファム・ザー・トゥック（Phạm Gia Túc）筆頭副首相が署名した。計画は、採掘を加工施設や鉱物の使い道と結び付けることを原則とする。レアアースでは、探査から採掘、分離、個別の酸化物の生産までをまとめて投資するよう促し、環境と放射線の安全の確保も条件にした。</p><p>ニッケル、銅、金の採掘も加工への投資と一体で進める。中部高原と南東部のボーキサイトは、採掘の規模をアルミナとアルミニウムの生産、輸送、電力、水のインフラに合わせる。精錬で出る赤泥は、持続的に処理する方法を求めた。技術が古く環境を汚す小規模な施設は減らし、最終的になくす方針だ。</p><h3>輸出より国内需要を優先</h3><p>採掘・加工した鉱物は主に国内の需要に充てる。石炭の輸出は、国内で使わないか使い切れない高品位のものに限り、首相が毎年指示する。鉱物を原料として輸入したい海外の企業には、選択肢が狭い計画といえる。</p><h3>投資額は2023年の計画と同水準</h3><p>2023年7月に承認された前の計画でも、2030年までに約440兆ドン、2031〜2050年に221兆ドン超の投資が必要とされていた。今回の石炭以外の見積もりは、2030年までが440兆4,820億ドン、その後が220兆9,810億ドンで、規模はほぼ変わらない。焦点は金額よりも、許可の条件をどう運用するかである。</p><p>出典には日系企業の名前は出てこない。ただ、レアアースは電気自動車のモーターなどに使われ、調達先の分散は日本の製造業にとっても課題である。今回の計画に沿えば、ベトナムで原料を確保するには、分離・精製の技術や資金を持ち込む形の参加が現実的になるとみられる。個別の鉱区の許可がいつ、どの企業に出るかが次の焦点になる。</p>",
+  "dataFigure": "1,082兆ドン",
+  "dataLabel": "2050年までの新規投資の必要額（約6兆6,000億円）",
+  "dataSource": "ベトナム首相決定、2026年12月25日",
+  "chart": {
+    "bars": [
+      {
+        "label": "石炭以外",
+        "value": 661.463,
+        "display": "661兆ドン"
+      },
+      {
+        "label": "石炭",
+        "value": 420.861,
+        "display": "421兆ドン"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "name": "Báo Chính phủ（ベトナム政府）",
+      "title": "Quy hoạch khoáng sản nhóm I thời kỳ 2021 - 2030, tầm nhìn đến năm 2050",
+      "url": "https://baochinhphu.vn/quy-hoach-khoang-san-nhom-i-thoi-ky-2021-2030-tam-nhin-den-nam-2050-102261226101259134.htm",
+      "date": "2026-12-26"
+    },
+    {
+      "name": "Công lý",
+      "title": "Cần hơn 1 triệu tỷ đồng thực hiện Quy hoạch khoáng sản nhóm I",
+      "url": "https://congly.vn/can-hon-1-trieu-ty-dong-thuc-hien-quy-hoach-khoang-san-nhom-i-553794.html",
+      "date": "2026-12-26"
+    },
+    {
+      "name": "Công Thương",
+      "title": "Quy hoạch khoáng sản nhóm I thời kỳ 2021 - 2030, tầm nhìn đến năm 2050",
+      "url": "https://congthuong.vn/quy-hoach-khoang-san-nhom-i-thoi-ky-2021-2030-tam-nhin-den-nam-2050-486832.html",
+      "date": "2026-12-26"
+    },
+    {
+      "name": "VnEconomy",
+      "title": "Master plan on mineral exploitation approved",
+      "url": "https://en.vneconomy.vn/master-plan-on-mineral-exploitation-approved.htm",
+      "date": "2023-07-26"
+    }
+  ],
+  "seoTitle": "ベトナム、レアアース採掘に加工を義務付け",
+  "seoDescription": "ベトナムが重要鉱物の新計画を承認した。レアアースやチタンの新規採掘は加工事業とセットが条件。必要投資は約1,082兆ドン。前計画との違いと調達への影響を整理する。",
+  "tags": [
+    "ベトナム",
+    "レアアース",
+    "ボーキサイト",
+    "鉱物計画",
+    "ファム・ザー・トゥック",
+    "重要鉱物"
+  ],
+  "articleType": "news",
+  "language": "ja",
+  "publishAt": "2026-12-27T09:26:00+09:00",
+  "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/vietnam-group-i-minerals-plan-decision-2599-rare-earth-processing-investment.png"
+}
