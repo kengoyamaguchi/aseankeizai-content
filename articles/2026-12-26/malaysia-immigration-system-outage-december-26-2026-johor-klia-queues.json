@@ -1,0 +1,77 @@
+{
+  "slug": "malaysia-immigration-system-outage-december-26-2026-johor-klia-queues",
+  "title": "マレーシアの出入国システムに障害、ほぼ全114カ所に影響 ジョホールの検問所で長い列",
+  "country": "マレーシア",
+  "category": "観光・航空",
+  "articleType": "news",
+  "lead": "マレーシアで12月26日午前9時半ごろ、出入国審査のシステムに障害が起き、各地の検問所で係官が手作業の審査に切り替えた。地元紙スターは、ほぼ全ての114カ所に影響したとの当局者の話を伝えた。シンガポールと結ぶジョホール州の検問所やクアラルンプール国際空港で列が延び、正午ごろには復旧した。",
+  "summaryHtml": "<ul><li>影響を受けたのは「MyBorderPass」「NIISe」「myIMMs」の各システム。</li><li>最長で約2時間の待ち時間が出たと報じられた。</li><li>114カ所の内訳は海が56、陸が30、空港が28。</li><li>原因は確定しておらず、当局者は主データセンターの障害を疑っているという。</li></ul>",
+  "bodyHtml": "<h3>年末の繁忙期に陸海空で一斉に手作業</h3><p>影響が大きくなったのは、年末の休暇で人の移動が増える土曜の朝に重なったためだ。シンガポールとの往来を担うスルタン・イスカンダル・ビルと第2連絡橋の検問所のほか、クアラルンプール国際空港の2つのターミナルでも列ができた。</p><p>マレーシアの審査は自動ゲートやQRコードの利用が進んでいる。平時の処理が速くなる一方、中枢のシステムが止まると全国の拠点が同時に遅れる弱点が、改めて表に出たといえる。</p><h3>自動ゲートの障害は繰り返し発生</h3><p>スターによると、ジョホール州の2つの陸路検問所で起きた自動ゲートの大きな障害は、この3年で6回目になる。2025年7月には約200基に影響し、復旧に24時間以上かかった。マレー・メールも、2026年5月にデータセンターの障害で全国の審査が約5時間、手作業になったと伝えている。</p><p>入国管理局のザカリア・シャーバン（Zakaria Shaaban）長官は、午前9時40分ごろに不具合が起き、その後復旧したと認めた。旅券の申請や更新にも影響したという。ただ、原因の説明と再発防止策はまだ示されていない。予備の系統をどう確保するかが問われる。</p><h3>1月から外国人向けのデジタルIDも</h3><p>内務省は25日、入国手続きのアプリ「MyNIISe」を使う外国人に、生体情報と結び付けたデジタルIDを2027年1月1日から発行すると発表した。登録済みの利用者は、改めて登録する必要がない。アプリの利用は任意で、IDは旅券やビザの代わりにはならない。</p><p>ジョホール州とシンガポールを行き来する日系企業の社員や出張者にとって、検問所の停止は会議や納品の遅れに直結する。年始にかけては混雑も見込まれるため、移動の時間に余裕を持たせ、旅券をすぐ示せるようにしておきたい。システムへの依存が深まるほど、障害時の代替手順の整備が重要になる。</p>",
+  "dataFigure": "114カ所",
+  "dataLabel": "国内の検問所の総数（ほぼ全てに影響）",
+  "dataSource": "The Star、2026年12月26日",
+  "chart": {
+    "bars": [
+      {
+        "label": "海",
+        "value": 56,
+        "display": "56カ所"
+      },
+      {
+        "label": "陸",
+        "value": 30,
+        "display": "30カ所"
+      },
+      {
+        "label": "空港",
+        "value": 28,
+        "display": "28カ所"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "name": "The Star",
+      "title": "Technical glitch causes chaos at border checkpoints, thousands stranded in long queues",
+      "url": "https://www.thestar.com.my/news/nation/2026/12/26/technical-glitch-causes-chaos-at-border-checkpoints-thousands-stranded-in-long-queues",
+      "date": "2026-12-26"
+    },
+    {
+      "name": "Malay Mail",
+      "title": "Immigration system breakdown sparks holiday travel chaos at Johor Bahru checkpoints",
+      "url": "https://www.malaymail.com/news/malaysia/2026/12/26/immigration-system-breakdown-sparks-holiday-travel-chaos-at-johor-bahru-checkpoints/248547",
+      "date": "2026-12-26"
+    },
+    {
+      "name": "AsiaOne",
+      "title": "Massive queues hit Johor-Singapore checkpoints",
+      "url": "https://www.asiaone.com/malaysia/malaysia-immigration-system-technical-glitch-singapore-checkpoints",
+      "date": "2026-12-26"
+    },
+    {
+      "name": "The Star",
+      "title": "Biometric digital IDs for foreign MyNIISe users in M’sia from Jan 1",
+      "url": "https://www.thestar.com.my/news/nation/2026/12/25/biometric-digital-ids-for-foreign-myniise-users-in-m039sia-from-jan-1",
+      "date": "2026-12-25"
+    },
+    {
+      "name": "New Straits Times",
+      "title": "Immigration confirms system disruption, says services back to normal",
+      "url": "https://www.nst.com.my/news/nation/2026/12/1606556/immigration-confirms-system-disruption-says-services-back-normal",
+      "date": "2026-12-26"
+    }
+  ],
+  "seoTitle": "マレーシア出入国システムに障害",
+  "seoDescription": "マレーシアで12月26日、出入国審査システムに障害。114カ所のほぼ全てに影響し、ジョホールや空港で長い列。過去の障害と1月からのデジタルIDも解説。",
+  "tags": [
+    "マレーシア",
+    "出入国管理",
+    "NIISe",
+    "ジョホール",
+    "クアラルンプール国際空港",
+    "デジタルID"
+  ],
+  "publishAt": "2026-12-26T17:50:00+09:00",
+  "language": "ja",
+  "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/malaysia-immigration-system-outage-december-26-2026-johor-klia-queues.png"
+}

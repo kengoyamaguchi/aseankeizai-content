@@ -1,0 +1,46 @@
+{
+  "slug": "vietnam-long-thanh-airport-first-operational-trial-real-aircraft-vietjet-orat",
+  "title": "ベトナムのロンタイン空港、実機で初の運用試験 約200人が旅客役、開業日は未定",
+  "country": "ベトナム",
+  "category": "観光・航空",
+  "articleType": "news",
+  "lead": "ベトナム空港社（ACV）は12月25日、ホーチミン市近郊で建設を進めるロンタイン国際空港で、実際の航空機を使った運用試験を初めて行った。ベトジェットのA321型機が着陸し、約200人が旅客役として搭乗や入国の手続きを確かめた。商業運航の開始時期は正式に決まっていない。",
+  "summaryHtml": "<ul><li>ベトジェット機はタンソンニャット空港から旅客を乗せずに飛来し、バンコク線を想定した手順を試した。</li><li>模擬の手荷物200個を使い、保安検査や生体認証、出入国審査、税関の流れも確認した。</li><li>開業準備の試験は62の場面を想定し、第1段階の32場面を終えている。</li><li>当初は12月24日に商業運航を始める予定だった。</li></ul>",
+  "bodyHtml": "<h3>設備の点検から一連の流れの確認へ</h3><p>今回の試験は、ORAT（運用準備・移行）と呼ばれる開業準備の一部である。A321型機を降ろし、滑走路や誘導路、駐機場、旅客ターミナル、管制塔を同時に動かし、航空会社と空港、検査機関の連携を試した。設備が単独で動くかどうかを確かめる段階から、旅客と荷物の流れ全体を検証する段階に進んだ。</p><p>同空港ではこれまで、航行を助ける設備や灯火の点検飛行が行われてきた。今回の意味は、旅客の手続きまで含めて実機で通したことにある。</p><h3>予定した24日の開業は見送り</h3><p>VIETJOによると、ターミナルなど一部の整備が遅れ、当初予定していた12月24日の商業運航は始まらなかった。国内の航空3社が延期を求め、ACVは2027年10月に始める案を示している。建設省は実情に合うとの見解だが、正式な決定には至っていない。</p><p>運用試験が順調でも、それだけで開業の時期が早まるとは限らない。残る工事に加え、空港へのアクセスや航空会社の移転準備が整うかどうかも条件になるとみられる。</p><h3>第1期で年2,500万人、貨物120万トン</h3><p>ロンタイン空港は3期に分けて整備し、総投資額は160億ドル（約2兆5,900億円）を超える。第1期だけでも54億ドル（約8,740億円）超を投じ、年間で旅客2,500万人、貨物120万トンを扱う計画である。全期の完成後は旅客1億人、貨物500万トンに広がる。</p><p>ドンナイ省やホーチミン市の周辺に工場を置く日系企業にとって、貨物の処理能力の拡大は航空輸送の選択肢を増やす。一方、開業がずれ込めば、しばらくは既存のタンソンニャット空港を前提に出張や輸送を組む必要がある。物流拠点の移転や契約の見直しは、開業日の正式決定を待って判断するのが現実的だろう。</p>",
+  "dataFigure": "約200人",
+  "dataLabel": "運用試験に旅客役で参加した人数",
+  "dataSource": "SGGPなど、2026年12月25日",
+  "sources": [
+    {
+      "name": "SGGP",
+      "title": "Sân bay Long Thành lần đầu thử nghiệm khai thác với chuyến bay thực tế",
+      "url": "https://www.sggp.org.vn/san-bay-long-thanh-lan-dau-thu-nghiem-khai-thac-voi-chuyen-bay-thuc-te-post888447.html",
+      "date": "2026-12-25"
+    },
+    {
+      "name": "Tạp chí Hàng không",
+      "title": "Cảng HKQT Long Thành vượt qua bài kiểm tra với tàu bay thật",
+      "url": "https://tapchihangkhong.vn/cang-hkqt-long-thanh-vuot-qua-bai-kiem-tra-voi-tau-bay-that-d16105.html",
+      "date": "2026-12-25"
+    },
+    {
+      "name": "VIETJO",
+      "title": "ロンタイン空港で総合運用試験、ベトジェット機が着陸　開業は未定",
+      "url": "https://www.viet-jo.com/news/economy/261225124909.html",
+      "date": "2026-12-25"
+    }
+  ],
+  "seoTitle": "ロンタイン空港、実機で初の運用試験",
+  "seoDescription": "ベトナムのロンタイン国際空港で12月25日、実機を使う初の運用試験を実施。約200人が旅客役を務めた。開業時期の見通しと日系企業への影響を解説。",
+  "tags": [
+    "ベトナム",
+    "ロンタイン国際空港",
+    "ACV",
+    "ベトジェット",
+    "ORAT",
+    "ホーチミン"
+  ],
+  "publishAt": "2026-12-26T19:20:00+09:00",
+  "language": "ja",
+  "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/vietnam-long-thanh-airport-first-operational-trial-real-aircraft-vietjet-orat.png"
+}

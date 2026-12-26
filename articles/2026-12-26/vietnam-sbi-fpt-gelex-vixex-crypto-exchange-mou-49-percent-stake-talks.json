@@ -1,0 +1,46 @@
+{
+  "slug": "vietnam-sbi-fpt-gelex-vixex-crypto-exchange-mou-49-percent-stake-talks",
+  "title": "SBI、ベトナムの暗号資産取引所準備会社へ出資協議 FPTなどと合計49%を検討",
+  "country": "ベトナム",
+  "category": "金融・市場",
+  "articleType": "news",
+  "lead": "SBIホールディングスは12月25日、ベトナムで暗号資産取引所の開業を準備するVIXEX（VIX Crypto Asset Exchange）の運営に向け、同社とFPT、GELEXグループの3社と基本合意書を結んだと発表した。SBIグループが関連会社やFPTなどとともに、合計でVIXEX株の49%に相当する出資を協議・検討する。",
+  "summaryHtml": "<ul><li>出資は協議・検討の段階で、関係当局の承認が前提となる。</li><li>VIXEXは2025年8月設立で、本社はハノイ。取引所の免許はまだ取得していない。</li><li>同社は、暗号資産市場の試験制度で財務省の第1次審査を通過した5社の1社。</li><li>GELEXは当事者間の連絡や調整を担う。</li></ul>",
+  "bodyHtml": "<h3>財務相への提案から4社の合意へ</h3><p>SBIの北尾会長兼社長とFPTの会長は12月22日にベトナムの財務相と会談し、暗号資産取引所の構築に加わる意向を示したと現地で報じられていた。今回は具体的な会社名と出資の検討比率が示され、話が一段進んだ形である。ただ、49%はSBIの単独の持ち分ではなく、関連会社やパートナー企業、FPTを含めた合計の数字である。各社の内訳は明らかになっていない。</p><p>北尾吉孝会長兼社長は、4社の力を合わせ、安全性と信頼性を重んじた市場づくりを目指す考えを示した。</p><h3>参入枠は最大5社、資本金10兆ドン以上</h3><p>ベトナムは2025年9月の政府決議で、暗号資産市場の試験制度を始めた。暗号資産専門メディアのJinaCoinによると、期間は5年、事業者は最大5社に限られる。払込資本金は10兆ドン（約610億円）以上、外国投資家の出資は合計49%以下といった条件がある。</p><p>資本の要件が重く、外資が過半を握れない制度のため、海外勢は現地の有力企業と組むことが参入の前提になる。IT大手のFPTと、電力機器から不動産、発電まで手がけるGELEXが加わる枠組みは、こうした条件に沿ったものといえる。GELEXの2026年9月末の連結総資産は83.4兆ドン（約5,090億円）に上る。</p><h3>焦点は免許の取得と出資比率の確定</h3><p>SBIは2026年7月にシンガポールの暗号資産事業者コインハコ（Coinhako）を連結子会社にしており、東南アジアで取引基盤を広げている。ベトナムが加われば、域内の拠点を結ぶ構想に近づく。</p><p>一方、実現までの不確定要素は多い。VIXEXの免許取得、当局による出資の承認、各社の持ち分の確定という段階が残る。試験制度のもとで取引の範囲や利用者保護のルールがどう運用されるかも注目点で、日系の金融機関やIT企業にとっては、制度の細部を見極める時期が続くとみられる。</p>",
+  "dataFigure": "49%",
+  "dataLabel": "SBI側とFPTなどが検討する出資の合計比率",
+  "dataSource": "SBIホールディングス、2026年12月25日",
+  "sources": [
+    {
+      "name": "SBIホールディングス",
+      "title": "ベトナムにおける暗号資産取引所準備会社VIXEXの運営に向けた基本合意書（MOU）締結のお知らせ",
+      "url": "https://www.sbigroup.co.jp/news/2026/1225_16820.html",
+      "date": "2026-12-25"
+    },
+    {
+      "name": "Vietnam Investment Review",
+      "title": "SBI Holdings, FPT, GELEX, and VIXEX collaborate to advance blockchain economy",
+      "url": "https://vir.com.vn/sbi-holdings-fpt-gelex-and-vixex-collaborate-to-advance-blockchain-economy-167976.html",
+      "date": "2026-12-26"
+    },
+    {
+      "name": "JinaCoin",
+      "title": "SBI、ベトナムの暗号資産取引所準備会社と基本合意",
+      "url": "https://jinacoin.ne.jp/sbi-vixex-20261226/",
+      "date": "2026-12-26"
+    }
+  ],
+  "seoTitle": "SBI、ベトナム暗号資産取引所へ出資協議",
+  "seoDescription": "SBIがFPT、GELEXと、ベトナムの暗号資産取引所準備会社VIXEXの運営で基本合意。合計49%の出資を検討する。免許の条件と残る課題を解説。",
+  "tags": [
+    "ベトナム",
+    "SBIホールディングス",
+    "FPT",
+    "GELEX",
+    "VIXEX",
+    "暗号資産"
+  ],
+  "publishAt": "2026-12-26T17:40:00+09:00",
+  "language": "ja",
+  "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/vietnam-sbi-fpt-gelex-vixex-crypto-exchange-mou-49-percent-stake-talks.png"
+}

@@ -1,0 +1,60 @@
+{
+  "slug": "philippines-instapay-pesonet-january-november-2026-p31-92-trillion-up-44-percent",
+  "title": "フィリピンの銀行間送金、1〜11月は44.7%増の31.92兆ペソ 件数は前年同期の2倍に",
+  "country": "フィリピン",
+  "category": "金融・市場",
+  "articleType": "news",
+  "lead": "フィリピンの銀行間の電子送金「InstaPay」と「PESONet」の合計額が、2026年1〜11月に31.92兆ペソ（約81兆円）となった。フィリピン中央銀行（BSP）のデータで、前年同期より44.7%多く、2025年通年の24.74兆ペソを既に上回る。件数は81.7億件と約2倍に増えた。",
+  "summaryHtml": "<ul><li>即時送金のInstaPayは59.2%増の16.25兆ペソで、1件の上限は5万ペソ（約12万7,000円）。</li><li>まとめて処理するPESONetは32.3%増の15.67兆ペソだった。</li><li>11月の件数は8億1,542万件と過去最高だった一方、金額は3.26兆ペソで10月の過去最高を2.1%下回った。</li><li>小口決済に占めるデジタル決済の比率は、2025年に件数で64.7%だった。</li></ul>",
+  "bodyHtml": "<h3>小口の即時送金が件数を押し上げ</h3><p>1〜11月の合計額は31.92兆ペソで、前年同期の22.05兆ペソから44.7%増えた。2025年通年の24.74兆ペソを、1カ月を残して超えた計算になる。件数も40.6億件から81.7億件に伸びた。2つの仕組みは役割が違う。InstaPayは個人間の送金や店頭の支払いに向く即時型で、PESONetは企業の支払いなど、より大きな金額をまとめて送る場合に使う。金額はほぼ半々だが、件数はInstaPayが80.4億件と大半を占め、PESONetは約1.3億件にとどまる。</p><p>件数の伸びが金額の伸びを上回っているのは、1回当たりの送金額が小さくなっているためだ。まとめて払う使い方から、日々の少額の支払いを電子送金で済ませる使い方へと、利用が広がっていることがうかがえる。</p><h3>大手行の手数料無料化が追い風</h3><p>背景には手数料の引き下げがある。デイリー・トリビューンによると、中央銀行は2026年、余力のある銀行にオンライン送金の手数料をなくすよう促し、ユニオンバンク（UnionBank）、BDO、BPIが無料にした。少額の送金では手数料の割合が大きくなるだけに、無料化の効果は出やすい。</p><p>もっとも、銀行にとっては手数料収入の減少につながる。利用の拡大を、預金の獲得や融資などほかの収益に結び付けられるかどうかが、無料化を続けるうえでの鍵になるとみられる。</p><h3>企業の支払い業務の見直しにも</h3><p>現地に拠点を持つ日系企業にとって、電子送金の普及は、給与や経費、仕入れ代金の支払い方を見直す材料になる。現金や小切手の取り扱いを減らせれば、事務の負担や紛失の危険を抑えられる。小売りや外食では、銀行口座やアプリからの支払いを受け付ける体制が、集客にも関わってくる。</p><p>一方で、即時送金は誤送金や詐欺の被害が起きると取り戻しにくい。送金先の確認や承認の手順を整えることも欠かせない。12月は賞与や年末の買い物で送金が増えやすい時期であり、通年の金額がどこまで伸びるかが次の注目点となる。</p>",
+  "dataFigure": "31.92兆ペソ",
+  "dataLabel": "1〜11月の銀行間電子送金の合計額",
+  "dataSource": "フィリピン中央銀行のデータ、2026年12月25日報道",
+  "chart": {
+    "bars": [
+      {
+        "label": "前年同期",
+        "value": 22.05,
+        "display": "22.05兆"
+      },
+      {
+        "label": "1-11月",
+        "value": 31.92,
+        "display": "31.92兆"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "name": "Philstar",
+      "title": "InstaPay, PESONet transfers hit P31.9 trillion in end-November",
+      "url": "https://www.philstar.com/business/2026/12/25/2578930/instapay-pesonet-transfers-hit-p319-trillion-end-november",
+      "date": "2026-12-25"
+    },
+    {
+      "name": "The Manila Times（Newswav 配信）",
+      "title": "Digital payments more than double in Jan-Nov",
+      "url": "https://newswav.com/article/digital-payments-more-than-double-in-jan-nov-A2612_OXThEu",
+      "date": "2026-12-26"
+    },
+    {
+      "name": "Daily Tribune",
+      "title": "Digital payments hit P28.66T as transfers surge 45%",
+      "url": "https://tribune.net.ph/2026/12/01/digital-payments-hit-p2866t-as-transfers-surge-45",
+      "date": "2026-12-01"
+    }
+  ],
+  "seoTitle": "フィリピンの電子送金31.92兆ペソ",
+  "seoDescription": "フィリピンの銀行間電子送金は2026年1〜11月に44.7%増の31.92兆ペソ。件数は約2倍。手数料無料化の背景と企業の支払い業務への影響を解説。",
+  "tags": [
+    "フィリピン",
+    "InstaPay",
+    "PESONet",
+    "フィリピン中央銀行",
+    "デジタル決済",
+    "電子送金"
+  ],
+  "publishAt": "2026-12-26T18:20:00+09:00",
+  "language": "ja",
+  "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/philippines-instapay-pesonet-january-november-2026-p31-92-trillion-up-44-percent.png"
+}

@@ -1,0 +1,72 @@
+{
+  "slug": "malaysia-gps-backs-anwar-until-parliament-dissolved-zahid-deputy-pm-resignation",
+  "title": "マレーシアのサラワク連合GPS、議会解散まで政権支持 首相は副首相の辞任受け入れを助言",
+  "country": "マレーシア",
+  "category": "政治・政策",
+  "articleType": "news",
+  "lead": "マレーシアのサラワク州の与党連合GPSは12月26日、議会が解散されるまでアンワル・イブラヒム（Anwar Ibrahim）首相の政権を支持すると表明した。首相は前日、ザヒド副首相の辞任を受け入れるよう国王に助言したと明らかにした。国民戦線（BN）の支持撤回後も、政権は過半数を保つ見通しとなった。",
+  "summaryHtml": "<ul><li>GPS会長でサラワク州首相のアバン・ジョハリ（Abang Johari Openg）氏が表明した。</li><li>BNの30議席が抜けても政府側は126議席で、単純過半数の112を14上回ると報じられている。</li><li>ザヒド（Ahmad Zahid Hamidi）氏の辞任で、副首相はGPSのファディラ・ユソフ（Fadillah Yusof）氏1人になる。</li><li>BNの中核政党UMNOは、2027年1月9日に臨時党大会を開く。</li></ul>",
+  "bodyHtml": "<h3>GPSの支持表明で当面の過半数を確保</h3><p>BNとUMNOは12月21日、統一政府への支持を撤回した。23日にはUMNOが閣僚と副大臣の辞表の提出を公表したが、24日に国王が全員の留任を指示し、異例の状態が続いている。</p><p>この局面でGPSが支持を続けると明言した意味は大きい。政府側の余裕は14議席で、大きな連合がもう1つ離れれば過半数が揺らぐ計算になる。アバン・ジョハリ氏は、任期満了に伴う解散まで約1年だとし、閣僚の留任を求めた国王の意向にも従う考えを示した。</p><h3>副首相は1人体制に</h3><p>アンワル首相は25日、ザヒド氏の辞表が首相の指導力への不信を理由にしていたことから、辞任を受け入れるよう国王に助言したと述べた。もう1つの副首相の職は、いまのところ空席である。</p><p>一方、UMNO副総裁のジョハリ・アブドル・ガニ（Johari Abdul Ghani）投資貿易産業相は職にとどまる意向を示している。党の方針と個々の閣僚の判断が分かれており、1月9日の党大会で留任組の扱いがどう決まるかが、次の節目になる。</p><h3>企業がみるべきは政策の継続性</h3><p>日系企業にとっての関心は、通商や投資の窓口と、予算の執行が滞らないかどうかである。過半数が保たれ、投資貿易産業相も続投する意向を示しているため、直ちに政策が止まる可能性は低いとみられる。</p><p>ただし、閣僚の顔ぶれが党の判断に左右される状態は続く。許認可や優遇措置の交渉を抱える企業は、担当閣僚だけでなく、実務を担う省庁や投資機関との連絡を保っておきたい。党大会の結論と、国王が副首相の人事をどう扱うかを見極める時期が当面続く。</p>",
+  "dataFigure": "126議席",
+  "dataLabel": "BN離脱後の政府側の議席数（過半数112）",
+  "dataSource": "The Edge Malaysia、2026年12月25日",
+  "chart": {
+    "bars": [
+      {
+        "label": "政府側",
+        "value": 126,
+        "display": "126議席"
+      },
+      {
+        "label": "過半数",
+        "value": 112,
+        "display": "112議席"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "name": "The Star",
+      "title": "GPS to continue supporting Anwar-led govt for stability, says Abang Jo",
+      "url": "https://www.thestar.com.my/news/nation/2026/12/26/gps-to-continue-supporting-anwar-led-govt-for-stability-says-abang-jo",
+      "date": "2026-12-26"
+    },
+    {
+      "name": "Free Malaysia Today",
+      "title": "Abang Jo denies meeting Zahid, reiterates backing for unity govt",
+      "url": "https://www.freemalaysiatoday.com/category/nation/2026/12/26/abang-jo-denies-meeting-zahid-reiterates-backing-for-unity-govt",
+      "date": "2026-12-26"
+    },
+    {
+      "name": "The Edge Malaysia",
+      "title": "Anwar: I advised King to accept Zahid’s resignation",
+      "url": "https://theedgemalaysia.com/node/831043",
+      "date": "2026-12-25"
+    },
+    {
+      "name": "The Star",
+      "title": "I advised King to accept Ahmad Zahid’s resignation, says Anwar",
+      "url": "https://www.thestar.com.my/news/nation/2026/12/25/i-advised-king-to-accept-ahmad-zahid039s-resignation-says-anwar",
+      "date": "2026-12-25"
+    },
+    {
+      "name": "Free Malaysia Today",
+      "title": "Umno to raise Agong’s decree at Jan 9 special assembly",
+      "url": "https://www.freemalaysiatoday.com/category/nation/2026/12/24/umno-to-decide-on-political-future-at-jan-9-special-assembly",
+      "date": "2026-12-24"
+    }
+  ],
+  "seoTitle": "GPS、アンワル政権を解散まで支持",
+  "seoDescription": "サラワク連合GPSが議会解散までアンワル政権の支持を表明。首相は副首相の辞任受け入れを国王に助言した。議席の余裕と日系企業への影響を解説。",
+  "tags": [
+    "マレーシア",
+    "アンワル・イブラヒム",
+    "GPS",
+    "アバン・ジョハリ",
+    "UMNO",
+    "国民戦線"
+  ],
+  "publishAt": "2026-12-26T18:50:00+09:00",
+  "language": "ja",
+  "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/malaysia-gps-backs-anwar-until-parliament-dissolved-zahid-deputy-pm-resignation.png"
+}

@@ -1,0 +1,72 @@
+{
+  "slug": "malaysia-maybank2u-web-suspended-until-further-notice-transfer-limits-cut-cimb",
+  "title": "マレーシアのメイバンク、ウェブ取引の停止を無期限に延長 海外送金の1日上限も下げ",
+  "country": "マレーシア",
+  "category": "金融・市場",
+  "articleType": "news",
+  "lead": "マレーシアの銀行大手メイバンク（Maybank）は12月26日、ネット銀行「Maybank2u」のウェブ版の停止を、追って通知するまで延長した。海外送金の1日の上限も、10万リンギの利用者は3万リンギ（約116万円）に、15万リンギの利用者は5万リンギに下げた。CIMB銀行も送金上限の初期値を引き下げている。",
+  "summaryHtml": "<ul><li>メイバンクのアプリ「MAE」とATM、支店は引き続き使える。</li><li>CIMBはアプリなどの1日の送金上限の初期値を5,000リンギから1,000リンギ（約3万9,000円）に下げた。</li><li>CIMBの対象は、上限を自分で変更したことがない顧客に限られる。</li><li>中央銀行は26日、銀行システムは健全で預金は安全だと改めて表明した。</li></ul>",
+  "bodyHtml": "<h3>夜間の停止から無期限の停止へ</h3><p>メイバンクは当初、ウェブ版を2027年1月4日まで毎日夜間に止めるとしていた。その後、停止を26日朝まで延ばし、今回は再開の時期を示さない措置に切り替えた。オンライン決済のFPXも、1日の上限を5万リンギから3万リンギに下げている。海外送金の新しい上限は、従来10万リンギの利用者が3万リンギ、15万リンギの利用者が5万リンギ（約194万円）である。</p><p>各行は19日から、即時送金の1回当たりの金額を1万リンギ（約39万円）までに抑えてきた。金額や時間帯の制限から、取引手段そのものの制限へと対応が広がった格好である。</p><h3>中銀は代わりの手段を案内</h3><p>中央銀行のバンク・ネガラ・マレーシア（Bank Negara Malaysia）は、アプリが止まった場合はウェブ版を、即時送金の上限が下がっている場合は銀行間送金のIBGを使うよう案内した。自行のATMが使えなければ、他行のATMから手数料なしで現金を引き出せる。</p><p>国家サイバーセキュリティ庁や法執行機関とも連携し、脅威の検知と封じ込めにあたるという。利用者の不安が預金の引き出しに向かうのを防ぐ狙いもあるとみられる。</p><h3>日系企業は月末・年始の支払いに備えを</h3><p>現地で事業を営む企業にとっては、年末の支払いや給与の振り込みへの影響が気になるところだ。CIMBでは、法人向けの「OCTO Biz」と「BizChannel@CIMB」のウェブも、2027年1月4日まで毎日午前0時から6時まで使えない。日中の取引には影響しないが、締め切り間際の処理は避けたい。</p><p>駐在員が個人口座から日本へ送金する場合も、上限の引き下げで一度に送れる額が減る可能性がある。CIMBでは上限を引き上げられるものの、12時間の待機期間がある。制限の内容は銀行ごとに違い、短い間隔で変わっている。取引銀行の公式の案内を確かめ、支払日に余裕を持たせておくのが無難だろう。</p>",
+  "dataFigure": "3万リンギ",
+  "dataLabel": "海外送金の新しい1日上限（従来10万リンギの場合）",
+  "dataSource": "Malay Mail、2026年12月26日",
+  "chart": {
+    "bars": [
+      {
+        "label": "従来",
+        "value": 10,
+        "display": "10万"
+      },
+      {
+        "label": "変更後",
+        "value": 3,
+        "display": "3万"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "name": "Malay Mail",
+      "title": "Still waiting for Maybank2u to come back online? Bank extends downtime indefinitely, slashes daily transfer limits by up to 70pc",
+      "url": "https://www.malaymail.com/news/money/2026/12/26/still-waiting-for-maybank2u-to-come-back-online-bank-extends-downtime-indefinitely-slashes-daily-transfer-limits-by-up-to-70pc/248533",
+      "date": "2026-12-26"
+    },
+    {
+      "name": "Malay Mail",
+      "title": "Malaysia’s cyber threat alert: What Waspada means for online banking, ATM services and your money",
+      "url": "https://www.malaymail.com/news/malaysia/2026/12/23/malaysias-cyber-threat-alert-what-waspada-means-for-online-banking-atm-services-and-your-money/248153",
+      "date": "2026-12-23"
+    },
+    {
+      "name": "The Edge Malaysia",
+      "title": "CIMB cuts default daily transfer limit amid cybersecurity concerns",
+      "url": "https://theedgemalaysia.com/node/831042",
+      "date": "2026-12-25"
+    },
+    {
+      "name": "Malay Mail",
+      "title": "CIMB temporarily limits online banking hours in proactive customer safeguard, OCTO app still available",
+      "url": "https://www.malaymail.com/news/money/2026/12/25/cimb-temporarily-limits-online-banking-hours-in-proactive-customer-safeguard-octo-app-still-available/248464",
+      "date": "2026-12-25"
+    },
+    {
+      "name": "Free Malaysia Today",
+      "title": "Banking system strong, depositors’ savings safe, says BNM",
+      "url": "https://www.freemalaysiatoday.com/category/nation/2026/12/26/banking-system-strong-depositors-savings-safe-says-bnm",
+      "date": "2026-12-26"
+    }
+  ],
+  "seoTitle": "メイバンク、ウェブ取引を無期限停止",
+  "seoDescription": "マレーシアのメイバンクがウェブ版ネット銀行の停止を無期限に延長し、送金上限も引き下げ。CIMBの制限、中銀の案内、日系企業の備えを解説。",
+  "tags": [
+    "マレーシア",
+    "メイバンク",
+    "CIMB",
+    "バンク・ネガラ・マレーシア",
+    "サイバーセキュリティ",
+    "送金"
+  ],
+  "publishAt": "2026-12-26T17:10:00+09:00",
+  "language": "ja",
+  "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/malaysia-maybank2u-web-suspended-until-further-notice-transfer-limits-cut-cimb.png"
+}

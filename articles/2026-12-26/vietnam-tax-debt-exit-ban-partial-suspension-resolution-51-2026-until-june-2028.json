@@ -1,0 +1,71 @@
+{
+  "slug": "vietnam-tax-debt-exit-ban-partial-suspension-resolution-51-2026-until-june-2028",
+  "title": "ベトナム、税滞納の出国差し止めを一部停止 登録住所に不在の少額滞納者が対象",
+  "country": "ベトナム",
+  "category": "政治・政策",
+  "articleType": "news",
+  "lead": "ベトナム政府は12月25日付の決議51号（51/2026/NQ-CP）で、税の滞納を理由とする出国差し止めを、少額の滞納者の一部について停止した。登録住所で活動していないと通知された事業者の代表者らが対象で、同日施行した。政策は原則として2028年6月30日まで適用する。",
+  "summaryHtml": "<ul><li>登録住所で活動していないと通知された事業の代表者らは、滞納税の元本が、個人事業主・事業世帯で5,000万ドン（約31万円）未満、企業・協同組合で5億ドン（約305万円）未満なら差し止めを止める。</li><li>すでに出した差し止めの通知は取り消し、出入国管理当局と本人に知らせる。</li><li>脱税や税の不正と認定された者は対象外。</li><li>休業中や登録住所に不在の納税者の申告遅れなどに対する過料も、期間を区切って軽くする。</li></ul>",
+  "bodyHtml": "<h3>対象は「登録住所に不在」の事業者が中心</h3><p>決議51号は、滞納者全員の出国を認めるものではない。中心となるのは、税務当局が「登録した住所で活動していない」と通知した事業の事業主や法定代表者、実質的支配者で、滞納額が基準を下回る人である。国外に定住するベトナム人についても別に緩和の規定を置いた。</p><p>国営通信系のメディアが伝えた税務当局の集計では、2007年7月から2026年10月末までに出された差し止めの通知は25万件を超え、このうち登録住所を離れた事業の関係者が24万件超を占めた。一方、措置の後に自主的に納税した人は3万人弱にとどまる。手続きの負担に比べ、徴収の効果が限られていたことがうかがえる。</p><h3>休業・不在の納税者の過料は通常の15〜70%に</h3><p>申告書の提出遅れなどの過料も下げる。対象は、税番号を閉じずに休業しているか、2026年10月23日時点で登録住所で活動していない納税者に限り、脱税などの不正は除く。このうち申告方式の事業世帯や個人は、2028年6月30日まで通常の15%とする。それ以外の対象者は2027年6月30日までが30%、2027年下半期が50%、2028年上半期が70%と、軽減の幅を段階的に縮める。</p><p>10年以上放置された税番号については、税の滞納が無く、30日間の公表などの条件を満たせば失効させる。休眠状態の登録を整理し、税務当局の管理を実態に近づける狙いとみられる。</p><h3>駐在員の個人の滞納は緩和の対象外</h3><p>日系企業が誤解しやすいのは、外国人の扱いである。日本語メディアのVIETJOによると、外国人個人が税を滞納した場合の出国差し止めは、今回の緩和に含まれない。駐在員や出張者は、離任や一時帰国の前に個人所得税の納付状況を確かめる必要がある点に変わりはない。</p><p>取引先に小規模な事業者を抱える企業にとっては、相手の税番号や登録住所の状態を点検する機会にもなる。措置は期限付きであり、2028年7月以降の扱いは決まっていない。運用が各地の税務当局でそろうかどうかも注目される。</p>",
+  "dataFigure": "5,000万ドン",
+  "dataLabel": "登録住所に不在の事業世帯などの停止基準（未満）",
+  "dataSource": "ベトナム政府決議51号、2026年12月25日",
+  "chart": {
+    "bars": [
+      {
+        "label": "27上期",
+        "value": 30,
+        "display": "30%"
+      },
+      {
+        "label": "27下期",
+        "value": 50,
+        "display": "50%"
+      },
+      {
+        "label": "28上期",
+        "value": 70,
+        "display": "70%"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "name": "ベトナム政府政策ポータル",
+      "title": "TOÀN VĂN: Nghị quyết 51/2026/NQ-CP",
+      "url": "https://xaydungchinhsach.chinhphu.vn/toan-van-nghi-quyet-51-2026-nq-cp-ve-chinh-sach-dac-thu-trong-thuc-hien-phap-luat-quan-ly-thue-de-thao-go-kho-khan-cho-nguoi-nop-thue-119261226083441763.htm",
+      "date": "2026-12-26"
+    },
+    {
+      "name": "Báo Tin tức",
+      "title": "Nới điều kiện tạm hoãn xuất cảnh, giảm mức phạt thuế",
+      "url": "https://baotintuc.vn/noi-dieu-kien-tam-hoan-xuat-canh-giam-muc-phat-thue-post1414135.html",
+      "date": "2026-12-26"
+    },
+    {
+      "name": "Nhân Dân",
+      "title": "Chính phủ ban hành chính sách đặc thù tháo gỡ khó khăn về tạm hoãn xuất cảnh, xử lý mã số thuế tồn đọng",
+      "url": "https://nhandan.vn/chinh-phu-ban-hanh-chinh-sach-dac-thu-thao-go-kho-khan-ve-tam-hoan-xuat-canh-xu-ly-ma-so-thue-ton-dong-post1013457.html",
+      "date": "2026-12-26"
+    },
+    {
+      "name": "VIETJO",
+      "title": "税金滞納に伴う出国停止措置を一部緩和",
+      "url": "https://www.viet-jo.com/news/law/261226094442.html",
+      "date": "2026-12-26"
+    }
+  ],
+  "seoTitle": "ベトナム、税滞納の出国差し止め緩和",
+  "seoDescription": "ベトナム政府が決議51号で、税滞納による出国差し止めを一部停止。対象は登録住所に不在の少額滞納者などで2028年6月末まで。過料の軽減と外国人の扱いも解説。",
+  "tags": [
+    "ベトナム",
+    "出国差し止め",
+    "税務",
+    "決議51号",
+    "事業世帯",
+    "個人所得税"
+  ],
+  "publishAt": "2026-12-26T18:30:00+09:00",
+  "language": "ja",
+  "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/vietnam-tax-debt-exit-ban-partial-suspension-resolution-51-2026-until-june-2028.png"
+}

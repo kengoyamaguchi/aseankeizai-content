@@ -1,0 +1,3 @@
+module.exports = (L, a) => { const { C } = L;
+const term=`<path d="M70 520 L70 420 Q260 330 450 420 L450 520 Z" fill="#7C8FA3"/><rect x="90" y="440" width="340" height="60" fill="#DCE8F0"/>`+[0,1,2,3,4].map(i=>`<rect x="${150+i*56}" y="440" width="6" height="60" fill="#7C8FA3"/>`).join('');
+return { sun: [1060, 130, 46], body: L.clouds([[620,140,0.9]]) + L.hills(450, '#AFC3B8') + L.ground(520, '#C9CDD2') + term + `<rect x="0" y="585" width="1200" height="8" fill="#F7F1E6"/>` + L.plane(700, 340, 1.7) + L.person(530, 565, 1.0, C.navy) + L.person(590, 565, 1.0, C.gold) + L.person(650, 565, 1.0, C.teal) + L.tower(940, 540, 1.0) + L.flag('vn', 1080, 330, 1, 190) }; };

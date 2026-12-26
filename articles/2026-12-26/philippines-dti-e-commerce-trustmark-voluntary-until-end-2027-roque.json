@@ -1,0 +1,66 @@
+{
+  "slug": "philippines-dti-e-commerce-trustmark-voluntary-until-end-2027-roque",
+  "title": "フィリピンのEC認証マーク、2027年末まで任意を継続 申請2.8万件に交付は4,278件",
+  "country": "フィリピン",
+  "category": "IT・スタートアップ",
+  "articleType": "news",
+  "lead": "フィリピン貿易産業省（DTI）は、オンライン販売者向けの認証マーク「トラストマーク」の取得を、2027年末まで任意とする方針だ。クリスティーナ・ロケ（Cristina Roque）貿易産業相の発言として12月26日に地元紙が伝えた。申請は2万7,993件に上るが、交付は4,278件にとどまっている。",
+  "summaryHtml": "<ul><li>トラストマークは、適正な取引慣行と国内の法令を守る販売者に付ける電子の印。</li><li>2025年9月に義務化したが、販売者の反発を受けて翌10月に任意へ戻していた。</li><li>これまでの任意期間は2026年末までだった。</li><li>手数料は資産規模に応じて年130〜1,130ペソ（約330〜2,870円）。</li></ul>",
+  "bodyHtml": "<h3>義務化から1カ月で撤回した経緯</h3><p>制度の出発点は、オンライン取引をめぐる苦情の増加だった。政府は消費者が安心して買える店を見分けられるよう、マークの取得を義務付けた。しかし、業界団体は零細・中小の販売者にとって書類と費用の負担が重いと批判し、制度は短期間で任意に戻った。</p><p>任意の期間はその後も延ばされ、今回さらに1年延びる方向となった。ロケ氏は2028年までの自身の任期中は任意が望ましいとの考えも示したが、これは意向であり、2028年以降の扱いが決まったわけではない。</p><h3>交付は申請の約15%にとどまる</h3><p>普及の壁は、申請の少なさだけではない。12月14日時点の申請は2万7,993件（約2.8万件）、交付は4,278件で、割合は約15%である。ロケ氏は差が大きい理由を調べているという。書類の不備なのか、審査の遅れなのかが分からなければ、販売者は取得にかかる時間を見通しにくい。</p><p>DTIへの事業者名の登録は、実店舗だけの事業も含めて12月中旬に105万件に達した。これと比べても、マークを持つ販売者はごくわずかである。消費者が店を選ぶ目安として働くには、交付の件数を増やし、認知を高める必要がある。</p><h3>域内の電子商取引の協定も視野に</h3><p>ロケ氏は、ASEANのデジタル経済枠組み協定（DEFA）が実施されれば、マークの取得が有利に働く可能性があるとみている。国境を越えて売る際に、信頼できる販売者だと示す手段になりうるという考えである。</p><p>フィリピンでネット販売を手がける日系企業にとっては、2027年中に取得を迫られる可能性が下がった。マニラ・タイムズは、DTIが制度を見直す間は申請の受け付けを止めているとも伝えており、受け付けの状況をまず確かめたい。費用は小さいため、取得するかどうかは、審査にかかる手間と、販売サイトに表示する効果を比べて決めることになる。出店先のECモールが独自に取得を求めるかどうかや、正式な省令の内容も確認しておきたい。</p>",
+  "dataFigure": "4,278件",
+  "dataLabel": "トラストマークの交付件数（申請2万7,993件）",
+  "dataSource": "フィリピン貿易産業省、2026年12月14日時点",
+  "chart": {
+    "bars": [
+      {
+        "label": "申請",
+        "value": 27993,
+        "display": "2.8万件"
+      },
+      {
+        "label": "交付",
+        "value": 4278,
+        "display": "4,278件"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "name": "Philstar",
+      "title": "E-commerce trustmark to remain voluntary until end-2027",
+      "url": "https://www.philstar.com/business/2026/12/26/2579086/e-commerce-trustmark-remain-voluntary-until-end-2027",
+      "date": "2026-12-26"
+    },
+    {
+      "name": "Philippine Daily Inquirer",
+      "title": "DTI: E-commerce trustmark still voluntary in 2027",
+      "url": "https://business.inquirer.net/627960/dti-e-commerce-trustmark-still-voluntary-in-2027",
+      "date": "2026-12-26"
+    },
+    {
+      "name": "The Manila Times（Newswav 配信）",
+      "title": "Trustmark to stay voluntary",
+      "url": "https://newswav.com/article/trustmark-to-stay-voluntary-roque-A2612_tm4k0R",
+      "date": "2026-12-26"
+    },
+    {
+      "name": "Context.ph",
+      "title": "DTI extends trustmark voluntary phase deadline",
+      "url": "https://context.ph/2025/12/22/dti-extends-trustmark-voluntary-phase-deadline/",
+      "date": "2025-12-22"
+    }
+  ],
+  "seoTitle": "フィリピンEC認証、2027年末まで任意",
+  "seoDescription": "フィリピン貿易産業省がEC事業者の認証マークを2027年末まで任意とする方針。申請2.8万件に対し交付は4,278件。経緯と日系企業への影響を解説。",
+  "tags": [
+    "フィリピン",
+    "電子商取引",
+    "トラストマーク",
+    "貿易産業省",
+    "クリスティーナ・ロケ",
+    "DEFA"
+  ],
+  "publishAt": "2026-12-26T19:00:00+09:00",
+  "language": "ja",
+  "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/philippines-dti-e-commerce-trustmark-voluntary-until-end-2027-roque.png"
+}

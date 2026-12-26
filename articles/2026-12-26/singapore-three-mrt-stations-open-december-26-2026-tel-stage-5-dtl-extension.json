@@ -1,0 +1,72 @@
+{
+  "slug": "singapore-three-mrt-stations-open-december-26-2026-tel-stage-5-dtl-extension",
+  "title": "シンガポールのMRT、東部に新駅3駅が開業 トムソン線は29駅・42.8kmに",
+  "country": "シンガポール",
+  "category": "不動産・インフラ",
+  "articleType": "news",
+  "lead": "シンガポールの都市鉄道MRTで12月26日、東部のベドック・サウス、スンゲイ・ベドック、シリンの3駅が開業した。トムソン・イーストコースト線（TEL）は29駅・42.8kmとなり、当初計画の5段階の整備が完了した。オフィスが集まるチャンギ・ビジネスパークへの移動時間も短くなる。",
+  "summaryHtml": "<ul><li>TELの第5段階が約2.1km、ダウンタウン線（DTL）の延伸が約2.2kmで、合わせて4.3km。</li><li>スンゲイ・ベドック駅で両線を乗り換えられる。</li><li>DTLは37駅・44.6kmになった。</li><li>TEL向けの車両91編成は、川崎重工業（Kawasaki Heavy Industries）と中国企業の連合が2014年に受注した。</li></ul>",
+  "bodyHtml": "<h3>ハブロックからビジネスパークへ最大25分短縮</h3><p>今回の開業で、東部とほかの地域の間の移動が短くなる。陸上交通庁（LTA）によると、ハブロック駅からチャンギ・ビジネスパークまでの所要時間は、70分から約45分に縮まる。マリンパレードからタンピネスへも最大10分短くなる。</p><p>2つの路線がスンゲイ・ベドック駅で結ばれ、東部の移動の選択肢が増える。TELは29駅・42.8kmに広がり、同線の駅から徒歩10分以内に住む世帯は24万を超える。通勤の経路が増えることは、既存の路線の混雑を和らげる効果も期待できる。</p><h3>当初予定から遅れ、難工事も</h3><p>第5段階は当初2024年の予定だったが、新型コロナウイルスの影響で2025年に延び、開業は2026年12月となった。現場の条件も厳しかった。スンゲイ・ベドック駅の予定地は軍の施設と一部が重なり、施設を取り壊したうえで、トンネル工事のために地中の基礎を撤去する必要があった。</p><p>近くでは、鉄道3路線の車庫を3層に積み重ね、隣に5階建てのバス車庫を置く総合車両基地も整備された。土地の使用を約44ヘクタール、建設費を約20億シンガポールドル（約2,490億円）節約できたという。限られた国土で交通の施設を集約する手法として、ほかの都市の参考にもなりそうだ。</p><h3>空港第5ターミナルへ延伸、日系にも商機</h3><p>TELは今後、チャンギ空港の第5ターミナルまで延びる。LTAは長期的に1日約100万人の利用を見込む。DTLも、南北線につなぐ延伸を2035年に完成させる計画である。</p><p>日本企業との関わりも深い。TEL向けの車両91編成は2014年に、川崎重工業と中国の青島四方の連合が7億4,900万シンガポールドル（約934億円）で受注し、川崎重工業が車両全体の設計を担った。延伸が続けば、車両や信号、保守の需要も見込まれる。</p><p>チャンギ・ビジネスパークやその周辺に拠点を置く企業にとっては、通勤圏が広がり、人材の採用やオフィスの立地を考える際の条件が変わる。沿線の賃料や店舗の出店に影響が及ぶかどうかも、今後の注目点となる。</p>",
+  "dataFigure": "42.8km",
+  "dataLabel": "トムソン・イーストコースト線の開業後の総延長",
+  "dataSource": "シンガポール陸上交通庁、2026年11月4日",
+  "chart": {
+    "bars": [
+      {
+        "label": "TEL",
+        "value": 42.8,
+        "display": "42.8km"
+      },
+      {
+        "label": "DTL",
+        "value": 44.6,
+        "display": "44.6km"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "name": "The Straits Times",
+      "title": "Cheers as three new MRT stations open in the east, marking completion of TEL",
+      "url": "https://www.straitstimes.com/singapore/transport/cheers-as-three-new-mrt-stations-open-in-the-east-marking-completion-of-tel",
+      "date": "2026-12-26"
+    },
+    {
+      "name": "シンガポール陸上交通庁（LTA）",
+      "title": "Thomson-East Coast Line Stage 5 and Downtown Line 3 Extension to Open for Passenger Service from 26 December 2026",
+      "url": "https://www.lta.gov.sg/content/ltagov/en/newsroom/2026/11/news-releases/tel5-dtl3e-passenger-service-26-dec-2026.html",
+      "date": "2026-11-04"
+    },
+    {
+      "name": "AsiaOne",
+      "title": "LTA overcomes challenging ground conditions to complete TEL5, DTL3 extension ahead of Dec 26 opening",
+      "url": "https://www.asiaone.com/singapore/lta-complete-tel5-dtl3-extension-dec-26",
+      "date": "2026-12-11"
+    },
+    {
+      "name": "The Straits Times",
+      "title": "East Coast Integrated Depot to begin full operations on Dec 26 as new TEL, DTL stations open",
+      "url": "https://www.straitstimes.com/singapore/transport/east-coast-integrated-depot-to-fully-open-on-dec-26-with-new-tel-and-dtl-stations",
+      "date": "2026-12-22"
+    },
+    {
+      "name": "Railway Gazette",
+      "title": "First Thomson-East Coast Line train arrives in Singapore",
+      "url": "https://railwaygazette.com/modes/first-thomson-east-coast-line-train-arrives-in-singapore/46757.article",
+      "date": "2018-07-04"
+    }
+  ],
+  "seoTitle": "シンガポールMRT、東部に新駅3駅",
+  "seoDescription": "シンガポールのMRTで12月26日、東部に3駅が開業。トムソン・イーストコースト線は29駅・42.8kmに。移動時間の短縮と日系企業との関わりを解説。",
+  "tags": [
+    "シンガポール",
+    "MRT",
+    "トムソン・イーストコースト線",
+    "ダウンタウン線",
+    "LTA",
+    "川崎重工業"
+  ],
+  "publishAt": "2026-12-26T18:10:00+09:00",
+  "language": "ja",
+  "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/singapore-three-mrt-stations-open-december-26-2026-tel-stage-5-dtl-extension.png"
+}

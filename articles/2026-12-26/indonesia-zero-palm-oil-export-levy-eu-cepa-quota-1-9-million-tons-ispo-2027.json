@@ -1,0 +1,59 @@
+{
+  "slug": "indonesia-zero-palm-oil-export-levy-eu-cepa-quota-1-9-million-tons-ispo-2027",
+  "title": "インドネシア、EU向けパーム油の輸出課徴金をゼロに 2027年は190万トンの枠内",
+  "country": "インドネシア",
+  "category": "貿易・物流",
+  "articleType": "news",
+  "lead": "インドネシア政府は、欧州連合（EU）との包括的経済連携協定（IEU-CEPA）の関税割当枠で輸出するパーム油について、輸出課徴金を2027年1月1日から1トン当たりゼロにする方針を決めた。枠の申請には、持続可能性認証（ISPO）に基づく取引票が必須になる。",
+  "summaryHtml": "<ul><li>パーム油農園基金管理庁（BPDP）の運営委員会が12月23日の会合で承認した。</li><li>2027年の枠は、パーム原油と派生品が190万トン、パーム核油と派生品が14万トン。10年目まで年3%ずつ増える。</li><li>アイルランガ・ハルタルト（Airlangga Hartarto）経済調整相は、EUと双方が一定の枠で負担を外し合う措置だと説明した。外されなければ9〜18%、約5兆ルピア（約445億円）の負担になるという。</li><li>認証の情報システム「SI-ISPO」を1月1日に稼働させる。</li></ul>",
+  "bodyHtml": "<h3>ゼロになるのは輸出国側の課徴金</h3><p>今回の決定は、EU側の関税ではなく、インドネシアが自国の輸出に課す課徴金を対象とする。協定でEUの関税が下がっても、輸出時の課徴金が残れば価格面の利点は薄れる。輸出国側の負担も外し、協定の効果を引き出す狙いとみられる。</p><p>ただし、対象は割当枠の中に限られる。インドネシアのEU向け輸出は現状で年約300万トンとされ、パーム原油と派生品の初年度の枠を大きく上回る。枠の外の取引まで無税になるわけではない点に注意が要る。</p><h3>申請にはISPOの取引票が必要</h3><p>EU向けの枠を申請する企業は、ISPOの認証に基づく取引票（LT-ISPO）を用意しなければならない。BPDPは検査会社スコフィンド（Sucofindo）とSI-ISPOの受け入れ試験を終えた。料金の規則が出るまでは、利用料を当面無料とする。</p><p>認証の対象は農園だけでなく、下流の産業やバイオエネルギーにも広がっている。小規模農家の認証費用はBPDPが負担する。原料の調達先が小規模農家に分散している企業ほど、取引票をそろえる準備に時間がかかる可能性がある。</p><h3>財務相令の改正と森林破壊規則が残る課題</h3><p>実施には、課徴金を定める2025年の財務相令30号の改正が必要で、政府は1月1日より前の完了を目指している。発効直後に使う企業は、改正令の公布と枠の申請手順を確かめておきたい。</p><p>業界の見方は手放しではない。インドネシアパーム油協会（GAPKI）は11月、協定で輸出が年50万〜100万トン増える可能性を示す一方、EUの森林破壊防止規則（EUDR）との関係がはっきりせず、非関税の障壁が残れば増加は保証されないと指摘した。現地でパーム油や油脂製品を扱う日系企業にとっても、認証と産地情報の管理が欧州向け取引の条件になる流れは押さえておくべきだろう。</p>",
+  "dataFigure": "190万トン",
+  "dataLabel": "2027年のEU向けパーム原油・派生品の枠",
+  "dataSource": "インドネシア経済調整省の会合の報道、2026年12月24日",
+  "sources": [
+    {
+      "name": "Liputan6",
+      "title": "Ekspor Sawit ke Uni Eropa Bebas Pungutan, Indonesia Siapkan Kuota 1,9 Juta MT",
+      "url": "https://www.liputan6.com/bisnis/read/8359781/ekspor-sawit-ke-uni-eropa-bebas-pungutan-indonesia-siapkan-kuota-19-juta-mt",
+      "date": "2026-12-24"
+    },
+    {
+      "name": "IDN Times",
+      "title": "Tarif Ekspor Sawit ke Uni Eropa Jadi Rp0 Mulai 2027",
+      "url": "https://www.idntimes.com/business/economy/tarif-ekspor-sawit-ke-uni-eropa-jadi-rp0-mulai-2027-00-bvq5c-rks9q2",
+      "date": "2026-12-24"
+    },
+    {
+      "name": "InvestorTrust",
+      "title": "Komite Pengarah BPDP Setujui Pembebasan Pungutan Ekspor Sawit ke Uni Eropa dan Penguatan ISPO",
+      "url": "https://investortrust.id/macro/126604/komite-pengarah-bpdp-setujui-pembebasan-pungutan-ekspor-sawit-ke-uni-eropa-dan-penguatan-ispo",
+      "date": "2026-12-24"
+    },
+    {
+      "name": "Suara.com",
+      "title": "Sawit RI Dapat Diskon Rp5 Triliun ke Eropa, Tapi Ada Syaratnya!",
+      "url": "https://www.suara.com/bisnis/2026/12/24/144923/sawit-ri-dapat-diskon-rp5-triliun-ke-eropa-tapi-ada-syaratnya",
+      "date": "2026-12-24"
+    },
+    {
+      "name": "GAPKI",
+      "title": "IEU-CEPA Berpotensi Tambah Ekspor Sawit ke Uni Eropa hingga 1 Juta Ton",
+      "url": "https://gapki.id/news/2026/11/25/ieu-cepa-ekspor-sawit-uni-eropa-1-juta-ton-gapki-eudr/",
+      "date": "2026-11-25"
+    }
+  ],
+  "seoTitle": "インドネシア、EU向けパーム油課徴金ゼロ",
+  "seoDescription": "インドネシアがEU向けパーム油の輸出課徴金を2027年1月から枠内でゼロに。190万トンの枠とISPO取引票の条件、残る課題を解説。",
+  "tags": [
+    "インドネシア",
+    "パーム油",
+    "IEU-CEPA",
+    "ISPO",
+    "BPDP",
+    "EUDR",
+    "GAPKI"
+  ],
+  "publishAt": "2026-12-26T17:30:00+09:00",
+  "language": "ja",
+  "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/indonesia-zero-palm-oil-export-levy-eu-cepa-quota-1-9-million-tons-ispo-2027.png"
+}
