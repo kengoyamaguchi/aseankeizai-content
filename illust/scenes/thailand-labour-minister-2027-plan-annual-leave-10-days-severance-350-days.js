@@ -1,0 +1,4 @@
+module.exports = (L, a) => { const { C } = L;
+const cells = Array.from({ length: 15 }, (_, i) => `<rect x="${466 + (i % 5) * 46}" y="${262 + Math.floor(i / 5) * 46}" width="36" height="36" rx="5" fill="${i < 6 ? C.navy : i < 10 ? C.gold : '#E1E8F0'}"/>`).join('');
+const cal = `<rect x="440" y="180" width="272" height="236" rx="12" fill="#FFFFFF" stroke="${C.navy}" stroke-width="5"/><path d="M440 192 Q440 180 452 180 H700 Q712 180 712 192 V236 H440 Z" fill="${C.red}"/><rect x="500" y="164" width="12" height="34" rx="6" fill="${C.navy}"/><rect x="640" y="164" width="12" height="34" rx="6" fill="${C.navy}"/>` + cells;
+return { body: L.skyline('th', 960, 530, 0.8, '#D6C9B0') + L.floor(530) + L.factory(70, 530, 1.1) + cal + L.person(480, 530, 0.8, C.navy, C.gold) + L.person(580, 530, 0.8, C.teal, C.gold) + L.person(680, 530, 0.8, C.blue) + L.flag('th', 1090, 320, 1, 210) }; };

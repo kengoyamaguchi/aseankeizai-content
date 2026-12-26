@@ -1,0 +1,58 @@
+{
+  "slug": "singapore-mount-alvernia-hospital-it-security-incident-csa-assisting",
+  "title": "シンガポールのマウント・アルベルニア病院、ITの安全に関わる事案を公表 当局が対処を助言",
+  "country": "シンガポール",
+  "category": "IT・スタートアップ",
+  "articleType": "news",
+  "lead": "シンガポールの私立病院マウント・アルベルニア病院（Mount Alvernia Hospital）が12月26日、ITの安全に関わる事案に対応していると公表した。患者の情報や診療への影響の有無は明らかにしていない。24日には公的医療グループのNHGヘルスも、不正アクセスを公表したばかりだ。",
+  "summaryHtml": "<ul><li>病院は調査を進めて必要な措置を取っており、情報が分かり次第更新するとしている。</li><li>サイバーセキュリティ庁（CSA）は事案を把握し、問題の是正に向けて病院に助言した。</li><li>24日には公的医療グループのNHGヘルスが、約110万人分の個人データへの不正アクセスを公表した。</li><li>CSAは21日に国のサイバー脅威の警戒レベルを引き上げ、23日に公表していた。</li></ul>",
+  "bodyHtml": "<h3>公表された内容は限られる</h3><p>病院の声明は短く、事案の種類や発生の時期、影響を受けたシステムには触れていない。外部からの攻撃なのか、情報が流出したのかも現時点では分からない。CNAによると、病院は事案の性質や、患者データ・業務への影響の有無を明らかにしていない。同病院はトムソン通りにあり、産科や小児科、24時間対応の急病外来などを備える。</p><p>患者にとっては、病院からの連絡を装う電話やメッセージに注意し、公式サイトの更新を確かめることが当面の対応になる。</p><h3>医療と交通で公表が続く</h3><p>シンガポールでは大規模な事案の公表が続く。NHGヘルスの件では、顧客関係を管理するシステムに保管されていた氏名や連絡先、身分証番号などが対象となった。診療記録やカード情報は含まれないという。ストレーツ・タイムズによると、チャンギ空港グループでも12月、約170万人分の旅客データが盗まれた。</p><p>保健省は11月、医療に関わる6つの組織でサイバー事案があったと説明している。患者の診療が中断したり、安全が損なわれたりした証拠はないとしていた。今回の病院の事案とこれらの件との関連を示す情報は出ていない。</p><h3>企業に求められる備えも重くなる</h3><p>当局の姿勢は厳しさを増している。個人情報保護委員会（PDPC）は今週、個人データを守れなかった組織への執行を強める方針を示した。病院や空港に限らず、シンガポールで顧客や従業員の情報を扱う企業全般に関わる動きである。</p><p>現地に拠点を持つ日系企業は、健康診断や医療保険の手続きを通じて、従業員の情報を外部の医療機関や事業者に預けている場合がある。どの委託先に、どの項目を渡しているかを一覧にしておけば、事案が起きた際に影響を素早く見極められる。顧客管理など外部のシステムの閲覧権限の見直しも有効だろう。まずは病院が続報で、影響の範囲と診療体制をどこまで明らかにするかが注目される。</p>",
+  "dataFigure": "約110万人",
+  "dataLabel": "NHGヘルスが24日に公表した不正アクセスの対象者数",
+  "dataSource": "NHGヘルスの公表、CNA 2026年12月26日報道",
+  "sources": [
+    {
+      "name": "Mount Alvernia Hospital",
+      "title": "Statement on IT Security Incident",
+      "url": "https://mtalvernia.sg/news/it-security-incident/",
+      "date": "2026-12-26"
+    },
+    {
+      "name": "CNA",
+      "title": "Mount Alvernia Hospital investigating 'IT security incident'",
+      "url": "https://www.channelnewsasia.com/singapore/mount-alvernia-hospital-it-security-incident-6737371",
+      "date": "2026-12-26"
+    },
+    {
+      "name": "The Straits Times",
+      "title": "Mount Alvernia hospital experiencing IT security incident",
+      "url": "https://www.straitstimes.com/singapore/mount-alvernia-hospital-experiencing-it-security-incident",
+      "date": "2026-12-26"
+    },
+    {
+      "name": "NHG Health",
+      "title": "Cybersecurity Incident Involving Customer Relationship Management System",
+      "url": "https://www.nhghealth.com.sg/news/Cybersecurity-Incident-Involving-Customer-Relationship-Management-System",
+      "date": "2026-12-24"
+    },
+    {
+      "name": "The Straits Times",
+      "title": "CSA tells Singapore leaders to shore up cyberdefences now as it raises alert threat level",
+      "url": "https://www.straitstimes.com/singapore/csa-tells-singapore-leaders-to-shore-up-cyberdefences-now-as-it-raises-alert-threat-level",
+      "date": "2026-12-23"
+    }
+  ],
+  "seoTitle": "マウント・アルベルニア病院でIT事案",
+  "seoDescription": "シンガポールのマウント・アルベルニア病院がITの安全に関わる事案を公表。影響の範囲は明らかにしていない。相次ぐ個人データの事案と当局の対応、企業の備えを解説。",
+  "tags": [
+    "シンガポール",
+    "マウント・アルベルニア病院",
+    "サイバーセキュリティ",
+    "CSA",
+    "NHGヘルス",
+    "個人情報保護"
+  ],
+  "publishAt": "2026-12-26T20:10:00+09:00",
+  "language": "ja",
+  "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/singapore-mount-alvernia-hospital-it-security-incident-csa-assisting.png"
+}

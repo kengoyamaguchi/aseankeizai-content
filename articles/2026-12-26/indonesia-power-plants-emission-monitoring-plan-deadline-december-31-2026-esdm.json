@@ -1,0 +1,51 @@
+{
+  "slug": "indonesia-power-plants-emission-monitoring-plan-deadline-december-31-2026-esdm",
+  "title": "インドネシア、発電の排出監視計画は12月31日期限 資源産業の自家発電も対象",
+  "country": "インドネシア",
+  "category": "エネルギー・環境",
+  "articleType": "news",
+  "lead": "インドネシアのエネルギー・鉱物資源省（ESDM）は、発電事業者に対し、温室効果ガスの排出監視計画（RME）を12月31日までに提出するよう求めた。発電分野の排出量取引を広げる新規則に基づく手続きで、一部の産業の自家発電も含まれる。提出しない事業者は制裁を受ける可能性がある。",
+  "summaryHtml": "<ul><li>排出量取引の参加対象は、設備容量5MW以上で年間排出量が二酸化炭素換算1万5,000トン以上の発電設備。自家発電は鉱物加工、石炭、石油・ガスの産業と一体のものを含む。</li><li>石炭のほか、ガスやディーゼルの発電も含み、国営電力PLNの系統に接続しているかは問わない。</li><li>適用は2027年と2028年の段階制とする。</li><li>排出量が基準に届かない5MW以上の設備は除外を申請できるが、計画の提出は必要となる。</li></ul>",
+  "bodyHtml": "<h3>発電ユニットごとに計画を提出</h3><p>根拠となるのは、2026年のエネルギー鉱物資源相令13号である。Ecobizによると、同省は12月23日の説明会で、提出の期限と手順を示した。計画には、発電ユニットごとの総発電量の見通しと、排出量の目標水準を記す。報告には専用のシステム「APPLE-GATRIK」を使う。第三者による検証は、排出量に加えて発電量にも広がる。</p><p>排出量取引では、各設備に割り当てられた排出枠と実際の排出量の差を売買する。発電量と排出量の数字が正しくなければ制度が成り立たないため、監視計画は取引の土台に当たる。同省のエリ・ヌルチャヒヤント（Eri Nurcahyanto）局長も、事業者が入念に準備すべき基礎だと強調した。</p><h3>資源産業の自家発電に注意</h3><p>見落としやすいのが自家発電だ。鉱物の加工、石炭、石油・ガスの事業と一体の発電設備も対象に入る。こうした産業と一体の5MW以上の設備は、系統に接続していなくても手続きが要るかどうかを確かめなければならない。排出量が少なく除外を申請する場合も、まず計画を出し、遵守の対象となる年の翌年1月10日までに申請する流れになる。</p><p>提出しなかった場合の制裁について、報道では種類や金額は示されていない。期限まで日がないだけに、対象になりうる事業者は、所管の窓口への確認を急ぐ必要がある。</p><h3>取引の規模はまだ小さい</h3><p>発電分野の排出量取引は2023年2月に始まった。コンタンによると、2023〜2024年の取引量は年平均で約700万トン、取引額は約850億ルピア（約7億6,000万円）にとどまる。対象が広がれば市場の厚みは増すが、排出枠の配分が緩ければ価格は上がりにくい。</p><p>日系企業は、現地の発電事業への出資や、資源の加工拠点などを通じて制度に関わる。自社の設備が直接の対象でなくても、発電側の費用が将来の電力の調達価格に影響する可能性はある。2027年以降に排出枠がどの水準で割り当てられるかが、費用の大きさを見極めるうえでの焦点となる。</p>",
+  "dataFigure": "5MW以上",
+  "dataLabel": "排出監視計画の提出が必要な発電設備の容量",
+  "dataSource": "インドネシア・エネルギー鉱物資源省、2026年12月24日報道",
+  "sources": [
+    {
+      "name": "Listrik Indonesia",
+      "title": "Perusahaan Pembangkit Listrik Awas Kena Sanksi, Batas Pelaporan RME Emisi 31 Desember 2026",
+      "url": "https://listrikindonesia.com/detail/22151/perusahaan-pembangkit-listrik-awas-kena-sanksi-batas-pelaporan-rme-emisi-31-desember-2026",
+      "date": "2026-12-26"
+    },
+    {
+      "name": "Kontan",
+      "title": "Pembangkit Listrik Wajib Lapor Rencana Emisi Gas Rumah Kaca Paling Lambat 31 Desember",
+      "url": "https://industri.kontan.co.id/news/pembangkit-listrik-wajib-lapor-rencana-emisi-gas-rumah-kaca-paling-lambat-31-desember",
+      "date": "2026-12-25"
+    },
+    {
+      "name": "Ecobiz",
+      "title": "Perdagangan Karbon, ESDM: Pembangkit Listrik Wajib Laporkan Rencana Monitoring Emisi Paling Lambat 31 Desember",
+      "url": "https://ecobiz.asia/perdagangan-karbon-esdm-pembangkit-listrik-wajib-laporkan-rencana-monitoring-emisi-paling-lambat-31-desember/",
+      "date": "2026-12-24"
+    },
+    {
+      "name": "Kontan",
+      "title": "ESDM Rilis Aturan Baru untuk Perkuat Perdagangan Emisi Subsektor Pembangkit Listrik",
+      "url": "https://industri.kontan.co.id/news/esdm-rilis-aturan-baru-untuk-perkuat-perdagangan-emisi-subsektor-pembangkit-listrik",
+      "date": "2026-12-17"
+    }
+  ],
+  "seoTitle": "インドネシア、発電の排出計画は年末期限",
+  "seoDescription": "インドネシアの発電事業者は排出監視計画を12月31日までに提出する必要がある。鉱物加工などと一体の自家発電も対象。除外の条件と日系企業への影響を解説。",
+  "tags": [
+    "インドネシア",
+    "排出量取引",
+    "エネルギー鉱物資源省",
+    "自家発電",
+    "炭素市場"
+  ],
+  "publishAt": "2026-12-26T21:20:00+09:00",
+  "language": "ja",
+  "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/indonesia-power-plants-emission-monitoring-plan-deadline-december-31-2026-esdm.png"
+}

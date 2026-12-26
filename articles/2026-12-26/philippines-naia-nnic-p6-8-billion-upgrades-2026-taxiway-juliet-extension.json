@@ -1,0 +1,59 @@
+{
+  "slug": "philippines-naia-nnic-p6-8-billion-upgrades-2026-taxiway-juliet-extension",
+  "title": "マニラ空港の運営会社、今年の改修に68億ペソ 誘導路を延伸し離着陸の枠拡大へ",
+  "country": "フィリピン",
+  "category": "不動産・インフラ",
+  "articleType": "news",
+  "lead": "マニラの空の玄関、ニノイ・アキノ国際空港（NAIA）を運営するNNIC（New NAIA Infra Corp.）が、今年の改修に68億ペソ（約173億円）を投じたと国営フィリピン通信（PNA）が伝えた。延伸した誘導路は12月10日に運用を始め、離着陸の処理能力の向上を目指す。",
+  "summaryHtml": "<ul><li>誘導路「ジュリエット（Juliet）」の延伸には11億ペソ（約28億円）をかけ、元は460メートルだった長さを大幅に延ばした。</li><li>1時間当たりの離着陸は40回から48回への引き上げを目標とする。</li><li>自動チェックイン機や電子ゲートを増やし、第3ターミナルでは新しい搭乗橋の設置を進めている。</li><li>年末年始の繁忙期は2027年1月5日までで、利用者は316万人の見込み。</li></ul>",
+  "bodyHtml": "<h3>地上の渋滞を減らす誘導路</h3><p>改修費68億ペソのうち、目玉となるのが誘導路の延伸だ。延伸した誘導路は、第3ターミナルと主滑走路の間を結ぶ。Philstarによると、到着機と出発機の動線を分けやすくなり、副滑走路からの出発も増やせる見通しだ。滑走路を新設できない都市部の空港では、機体が地上で待つ時間をどれだけ削れるかが処理能力を左右する。大がかりな拡張に比べて少ない費用で効果を狙う改修といえる。</p><p>1時間当たり48回の離着陸が実現すれば、従来の40回から2割増える計算になる。ただし、目標の達成には、管制の運用や航空会社のダイヤの調整も必要になるとみられる。</p><h3>民営化から2年余り、設備の更新が進む</h3><p>NNICが運営を引き継いだのは2024年9月である。マニラ国際空港公団（MIAA）のエリック・イネス（Eric Ines）総支配人は、エレベーターやエスカレーター、座席、手荷物カート、飲食店などの改善を挙げた。第2ターミナルには新しいバス搭乗口も設けた。</p><p>イネス氏によると、次の段階として、駐機場の追加と、主に国内線が使う第5ターミナルの計画も詰めている。空港の年間の旅客能力は6,200万人への引き上げが求められており、いまの改修だけで届くかどうかは見通せない。</p><h3>出張や貨物の計画にも関わる</h3><p>フィリピンに拠点を置く日系企業にとって、マニラ空港の混雑は、出張の日程や乗り継ぎ、旅客機で運ぶ貨物の遅れに直結してきた。誘導路の効果が定時運航の改善として表れれば、移動計画を立てやすくなる。</p><p>当面の試金石は年末年始の繁忙期だ。BusinessMirrorが22日に伝えた見込みでは、1月3日に旅客が18万1,000人を超えてピークを迎える。この時期の出張や帰任では、時間に余裕を持った移動が無難だろう。繁忙期を越えた後に、離着陸の枠がどこまで実際に増えるかが注目される。</p>",
+  "dataFigure": "68億ペソ",
+  "dataLabel": "2026年のマニラ空港の改修費",
+  "dataSource": "NNIC、フィリピン通信 2026年12月25日報道",
+  "chart": {
+    "bars": [
+      {
+        "label": "従来",
+        "value": 40,
+        "display": "40回"
+      },
+      {
+        "label": "目標",
+        "value": 48,
+        "display": "48回"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "name": "Philippine News Agency",
+      "title": "NAIA upgrades keep moving forward with new infra investments",
+      "url": "https://www.pna.gov.ph/article/naia-upgrades-keep-moving-forward-with-new-infra-investments",
+      "date": "2026-12-25"
+    },
+    {
+      "name": "Philstar",
+      "title": "NAIA opens P1.1 billion expanded taxiway",
+      "url": "https://www.philstar.com/business/2026/12/26/2579092/naia-opens-p11-billion-expanded-taxiway",
+      "date": "2026-12-26"
+    },
+    {
+      "name": "BusinessMirror",
+      "title": "Naia to handle 3.16M passengers over Christmas, New Year holidays",
+      "url": "https://businessmirror.com.ph/2026/12/22/naia-to-handle-3-16m-passengers-over-christmas-new-year-holidays/",
+      "date": "2026-12-22"
+    }
+  ],
+  "seoTitle": "マニラ空港、今年の改修に68億ペソ",
+  "seoDescription": "マニラ空港の運営会社NNICが今年の改修に68億ペソを投資。誘導路の延伸で1時間48回の離着陸を目指す。第5ターミナル計画と出張・貨物への影響を解説。",
+  "tags": [
+    "フィリピン",
+    "マニラ空港",
+    "NAIA",
+    "NNIC",
+    "空港民営化"
+  ],
+  "publishAt": "2026-12-26T21:00:00+09:00",
+  "language": "ja",
+  "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/philippines-naia-nnic-p6-8-billion-upgrades-2026-taxiway-juliet-extension.png"
+}

@@ -1,0 +1,3 @@
+module.exports = (L, a) => { const { C } = L;
+const hosp = `<rect x="90" y="270" width="280" height="260" fill="#EDF1F6"/><rect x="90" y="256" width="280" height="18" fill="${C.navy}"/>` + [0,1,2,3].map(i => [0,1].map(j => `<rect x="${112 + i * 64}" y="${376 + j * 50}" width="42" height="32" rx="3" fill="#A9C6DE"/>`).join('')).join('') + `<rect x="204" y="476" width="52" height="54" fill="${C.navy}"/><path d="M222 292 H238 V310 H256 V326 H238 V344 H222 V326 H204 V310 H222 Z" fill="${C.teal}"/>`;
+return { body: L.skyline('sg', 960, 530, 0.8, '#C5D0DC') + L.floor(530) + hosp + L.rack(480, 530, 1.1) + L.warn(610, 330, 0.9) + L.magnifier(700, 400, 0.9) + L.person(790, 530, 1.05, C.navy) + L.flag('sg', 1095, 320, 1, 210) }; };

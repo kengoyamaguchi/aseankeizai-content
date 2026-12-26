@@ -1,0 +1,4 @@
+module.exports = (L, a) => { const { C } = L;
+const road = `<path d="M0 500 H1200 V610 H0 Z" fill="#6B768C"/><path d="M0 552 H1200" stroke="#F7F4EE" stroke-width="8"/><path d="M20 526 H1180 M20 580 H1180" stroke="${C.gold}" stroke-width="5" stroke-dasharray="40 28"/>`;
+const over = `<rect x="560" y="356" width="24" height="144" fill="#A3ADC4"/><rect x="760" y="356" width="24" height="144" fill="#A3ADC4"/><rect x="500" y="330" width="350" height="28" fill="#8A93A6"/><path d="M500 330 H850" stroke="${C.navy}" stroke-width="5"/>`;
+return { sun: [980, 120, 46], body: L.hills(470, '#A8B9C9') + L.ground(470, '#B9C79A') + L.factory(70, 490, 1.0) + over + L.crane(420, 490, 0.9) + road + L.car(170, 545, 0.8, C.red) + L.car(480, 545, 0.8, C.teal) + L.car(820, 600, 0.8, C.blue) + L.palm(950, 490, 0.9) + L.flag('my', 1090, 310, 1, 160) }; };

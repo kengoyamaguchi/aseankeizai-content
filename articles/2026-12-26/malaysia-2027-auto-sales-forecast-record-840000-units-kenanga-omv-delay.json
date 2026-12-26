@@ -1,0 +1,47 @@
+{
+  "slug": "malaysia-2027-auto-sales-forecast-record-840000-units-kenanga-omv-delay",
+  "title": "マレーシアの新車販売、2027年は過去最高84万台の予測 物品税の見直し延期が追い風に",
+  "country": "マレーシア",
+  "category": "消費・小売",
+  "articleType": "news",
+  "lead": "マレーシアの調査会社ケナンガ・リサーチ（Kenanga Research）が、2027年の新車販売を過去最高の84万台と予測した。同社の2026年の見込みより3.6%多い。物品税の算定方法の見直しが延期され、国産2社の新型車も販売を押し上げるとみる。一方、値引き競争による利益の圧迫も続きそうだ。",
+  "summaryHtml": "<ul><li>これまでの最高は2025年の82万752台。</li><li>ほかの調査会社の2027年予測は、TAリサーチが82万台、BIMBリサーチが81万台と幅がある。</li><li>2026年1〜11月の販売は74万1,505台で、前年同期より約2%多い。</li><li>11月の乗用車販売はトヨタが11.2%増の6,472台、ホンダが41.5%減の3,735台と、日系で明暗が分かれた。</li></ul>",
+  "bodyHtml": "<h3>値上がり要因の先送りが需要を支える</h3><p>The Starが25日に伝えた。84万台は、ケナンガの2026年の見込みを3.6%上回る。根拠の一つは、物品税の計算に使う車両価格（OMV）の新しい規則が、2027年12月31日まで再び延期されたことだ。当初の案では、国内で組み立てる車の価格が10〜30%上がると見込まれていた。値上がりが先に延びれば、消費者は当面、今の価格帯で車を選べる。</p><p>新型車も寄与する。国産のプロトン（Proton）は1月に小型の多目的スポーツ車（SUV）を投入し、プロドゥア（Perodua）は1〜3月期に主力車「マイヴィ（Myvi）」を全面改良する見込みだ。販売は、連休の多い1〜3月期に弱く、4〜6月期に最も強くなるとみている。</p><h3>国産2社が7割、外国ブランドは苦戦</h3><p>もっとも、市場全体の伸びが各社に等しく及ぶわけではない。11月の乗用車販売では、国産2社が約73%を占めた。非国産ブランドは合計で前年同月より20.7%少ない1万7,203台にとどまる。マレーシア自動車協会（MAA）は、11月の販売全体が6%減った理由に、完成車の輸入許可の要件が変わったことを挙げた。</p><p>中国系の動きも競争を激しくする。比亜迪（BYD）はケダ州クリムにあるイノコム（Inokom）の工場で現地組み立てを始める計画で、最初の車種はプラグインハイブリッドのピックアップトラックになる見込みだ。ケナンガは値引きによる利益率への圧力を指摘しており、台数の最高更新が収益の改善に直結するとは限らない。</p><h3>電動化は「ハイブリッド先行」に</h3><p>日系メーカーにとって注目されるのは、電動車の売れ方の変化である。11月の電気自動車（EV）の登録は前年同月比29.9%減の3,798台だった一方、ハイブリッド車は過去最高の5,739台となり、2カ月続けてEVを上回った。ハイブリッドの品ぞろえを持つ企業には追い風になりうる。</p><p>現地組み立てが広がれば、部品や素材を供給する日系企業にも商機が生まれる可能性がある。半面、2027年末には物品税の規則の延期期限が来る。期限の前後に駆け込み需要と反動が出る可能性があり、84万台に届くかどうかと同時に、2028年以降の価格がどう決まるかも見ておく必要がある。</p>",
+  "dataFigure": "84万台",
+  "dataLabel": "2027年の新車販売の予測（過去最高の見通し）",
+  "dataSource": "ケナンガ・リサーチ、The Star 2026年12月25日報道",
+  "sources": [
+    {
+      "name": "The Star",
+      "title": "Auto sales set for record high in 2027",
+      "url": "https://www.thestar.com.my/business/business-news/2026/12/25/auto-sales-set-for-record-high-in-2027",
+      "date": "2026-12-25"
+    },
+    {
+      "name": "The Star",
+      "title": "Auto sector sales in 2027 projected at 820,000 units",
+      "url": "https://www.thestar.com.my/business/business-news/2026/12/22/auto-sector-sales-in-2027-projected-at-820000-units",
+      "date": "2026-12-22"
+    },
+    {
+      "name": "Malay Mail",
+      "title": "MAA: New import rules put the brakes on Malaysia's vehicle sales, down 6pc in Nov",
+      "url": "https://www.malaymail.com/news/money/2026/12/18/maa-new-import-rules-put-the-brakes-on-malaysias-vehicle-sales-down-6pc-in-nov/247643",
+      "date": "2026-12-18"
+    }
+  ],
+  "seoTitle": "マレーシア新車販売、27年84万台予測",
+  "seoDescription": "マレーシアの2027年の新車販売は過去最高の84万台との予測。物品税の見直し延期と新型車が支えに。日系メーカーの明暗とハイブリッドの伸びを解説。",
+  "tags": [
+    "マレーシア",
+    "新車販売",
+    "ケナンガ",
+    "プロトン",
+    "プロドゥア",
+    "BYD",
+    "ハイブリッド車"
+  ],
+  "publishAt": "2026-12-26T20:00:00+09:00",
+  "language": "ja",
+  "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/malaysia-2027-auto-sales-forecast-record-840000-units-kenanga-omv-delay.png"
+}

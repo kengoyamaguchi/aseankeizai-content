@@ -1,7 +1,682 @@
 {
-  "generatedAt": "2026-12-26T16:38:45+09:00",
+  "generatedAt": "2026-12-26T17:38:02+09:00",
   "site": "東南アジア経済新聞",
   "articles": [
+    {
+      "slug": "philippines-ipophl-ai-copyright-registration-rules-being-finalized-pascua",
+      "title": "フィリピン知財庁、AI作品の著作権登録ルールを最終調整 人とAIの寄与の申告を求める案",
+      "country": "フィリピン",
+      "category": "政治・政策",
+      "articleType": "news",
+      "lead": "フィリピン知的財産庁（IPOPHL）が、人工知能（AI）を使った作品の著作権登録に関する規則の改定を最終調整している。改定案は、作品のどこが人の手によるもので、どこがAIの生成かを作者に申告させる仕組みを設ける。制作にAIを使う広告やコンテンツ、ソフト開発の企業の実務に関わる。",
+      "summaryHtml": "<ul><li>テオドロ・パスクア（Teodoro Pascua）長官が、報告書のまとめと実施規則の改定を進めていると述べた。</li><li>公開の協議を3回開き、寄せられた意見を反映する。</li><li>9月に示した指針の草案は、AIを使った作品を人の関わり方に応じて4つに分けている。</li><li>現行法が著作権者と認めるのは人に限られる。</li></ul>",
+      "bodyHtml": "<h3>AIの利用だけでは登録を妨げない</h3><p>マニラ・タイムズによると、改定する規則では、AIが生成した作品やAIシステムそのものを登録できるかどうかも扱う。長官は、特に新進の芸術家への影響を念頭に、所有や作者性、同意をめぐる課題を挙げた。一方で、技術の進歩を妨げる意図はないとの姿勢も示している。施行の時期は明らかになっていない。</p><p>知的財産庁は9月に、AIに関わる作品の登録指針の草案も示している。今回の規則の改定に草案の内容がどこまで反映されるかは、明らかになっていない。草案は、AIを使ったという理由だけで登録を拒まない。そのうえで、保護が及ぶのは人の創作的な寄与がある部分に限るとした。一律の判定基準は設けず、個別に判断する。</p><h3>簡単な指示だけの出力は対象外</h3><p>草案の4分類は、AIを補助に使った作品、AIで手を加えた作品、人とAIの部分が混在する作品、AIの生成物である。例えば、人が作詞してAIが作曲した歌は混在型に当たる。簡単な指示を与えただけで出力されたものは、人の表現が含まれない範囲で登録の対象にならない。</p><p>AIシステムの登録では、提出されたプログラムの表現だけを保護の対象とし、学習データや出力は含めない。登録を認めても、学習データの利用が適法だと判断したことにはならない点も明記した。登録と、学習段階の権利侵害の問題とを切り分けた形だ。</p><h3>制作過程の記録が備えになる</h3><p>フィリピンに制作や開発の業務を委託する日系企業にとっては、納品物にどの程度AIが使われているかを把握する必要性が高まりそうだ。人の寄与を説明できなければ、登録や権利の主張で不利になる場面も考えられる。委託契約でAIの利用の申告を求め、制作の過程や指示の履歴を残しておくことが、現実的な備えになるとみられる。</p><p>もっとも、最終的な規則の文言はまだ公表されていない。9月の草案の4分類が規則にも反映されるのか、申告が不十分だった場合にどう扱うのか。この2点が、企業が社内の手順を固めるうえでの焦点となる。</p>",
+      "dataFigure": "4分類",
+      "dataLabel": "9月の指針草案によるAI関連作品の区分",
+      "dataSource": "フィリピン知的財産庁、2026年9月17日",
+      "sources": [
+        {
+          "name": "The Manila Times",
+          "title": "Copyright rules for works made with AI being finalized",
+          "url": "https://www.manilatimes.net/2026/12/26/business/top-business/copyright-rules-for-works-made-with-ai-being-finalized-ipophl-chief/2497535",
+          "date": "2026-12-26"
+        },
+        {
+          "name": "フィリピン知的財産庁",
+          "title": "IPOPHL's new draft guidelines put human creativity at the center of copyright registration for AI-related works",
+          "url": "https://www.ipophil.gov.ph/news/ipophls-new-draft-guidelines-put-human-creativity-at-the-center-of-copyright-registration-for-ai-related-works/",
+          "date": "2026-09-17"
+        },
+        {
+          "name": "Newsbytes.PH",
+          "title": "IPOPHL: AI-generated works need human contribution to qualify for copyright",
+          "url": "https://newsbytes.ph/2026/09/19/ipophl-ai-generated-works-need-human-contribution-to-qualify-for-copyright/",
+          "date": "2026-09-19"
+        }
+      ],
+      "seoTitle": "フィリピン、AI作品の著作権規則を調整",
+      "seoDescription": "フィリピン知的財産庁がAIを使った作品の著作権登録の規則を最終調整。人とAIの寄与の申告を求める案。草案の4分類と、制作を委託する企業への影響を解説。",
+      "tags": [
+        "フィリピン",
+        "著作権",
+        "AI",
+        "IPOPHL",
+        "知的財産"
+      ],
+      "publishAt": "2026-12-26T21:30:00+09:00",
+      "language": "ja",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/philippines-ipophl-ai-copyright-registration-rules-being-finalized-pascua.png"
+    },
+    {
+      "slug": "indonesia-power-plants-emission-monitoring-plan-deadline-december-31-2026-esdm",
+      "title": "インドネシア、発電の排出監視計画は12月31日期限 資源産業の自家発電も対象",
+      "country": "インドネシア",
+      "category": "エネルギー・環境",
+      "articleType": "news",
+      "lead": "インドネシアのエネルギー・鉱物資源省（ESDM）は、発電事業者に対し、温室効果ガスの排出監視計画（RME）を12月31日までに提出するよう求めた。発電分野の排出量取引を広げる新規則に基づく手続きで、一部の産業の自家発電も含まれる。提出しない事業者は制裁を受ける可能性がある。",
+      "summaryHtml": "<ul><li>排出量取引の参加対象は、設備容量5MW以上で年間排出量が二酸化炭素換算1万5,000トン以上の発電設備。自家発電は鉱物加工、石炭、石油・ガスの産業と一体のものを含む。</li><li>石炭のほか、ガスやディーゼルの発電も含み、国営電力PLNの系統に接続しているかは問わない。</li><li>適用は2027年と2028年の段階制とする。</li><li>排出量が基準に届かない5MW以上の設備は除外を申請できるが、計画の提出は必要となる。</li></ul>",
+      "bodyHtml": "<h3>発電ユニットごとに計画を提出</h3><p>根拠となるのは、2026年のエネルギー鉱物資源相令13号である。Ecobizによると、同省は12月23日の説明会で、提出の期限と手順を示した。計画には、発電ユニットごとの総発電量の見通しと、排出量の目標水準を記す。報告には専用のシステム「APPLE-GATRIK」を使う。第三者による検証は、排出量に加えて発電量にも広がる。</p><p>排出量取引では、各設備に割り当てられた排出枠と実際の排出量の差を売買する。発電量と排出量の数字が正しくなければ制度が成り立たないため、監視計画は取引の土台に当たる。同省のエリ・ヌルチャヒヤント（Eri Nurcahyanto）局長も、事業者が入念に準備すべき基礎だと強調した。</p><h3>資源産業の自家発電に注意</h3><p>見落としやすいのが自家発電だ。鉱物の加工、石炭、石油・ガスの事業と一体の発電設備も対象に入る。こうした産業と一体の5MW以上の設備は、系統に接続していなくても手続きが要るかどうかを確かめなければならない。排出量が少なく除外を申請する場合も、まず計画を出し、遵守の対象となる年の翌年1月10日までに申請する流れになる。</p><p>提出しなかった場合の制裁について、報道では種類や金額は示されていない。期限まで日がないだけに、対象になりうる事業者は、所管の窓口への確認を急ぐ必要がある。</p><h3>取引の規模はまだ小さい</h3><p>発電分野の排出量取引は2023年2月に始まった。コンタンによると、2023〜2024年の取引量は年平均で約700万トン、取引額は約850億ルピア（約7億6,000万円）にとどまる。対象が広がれば市場の厚みは増すが、排出枠の配分が緩ければ価格は上がりにくい。</p><p>日系企業は、現地の発電事業への出資や、資源の加工拠点などを通じて制度に関わる。自社の設備が直接の対象でなくても、発電側の費用が将来の電力の調達価格に影響する可能性はある。2027年以降に排出枠がどの水準で割り当てられるかが、費用の大きさを見極めるうえでの焦点となる。</p>",
+      "dataFigure": "5MW以上",
+      "dataLabel": "排出監視計画の提出が必要な発電設備の容量",
+      "dataSource": "インドネシア・エネルギー鉱物資源省、2026年12月24日報道",
+      "sources": [
+        {
+          "name": "Listrik Indonesia",
+          "title": "Perusahaan Pembangkit Listrik Awas Kena Sanksi, Batas Pelaporan RME Emisi 31 Desember 2026",
+          "url": "https://listrikindonesia.com/detail/22151/perusahaan-pembangkit-listrik-awas-kena-sanksi-batas-pelaporan-rme-emisi-31-desember-2026",
+          "date": "2026-12-26"
+        },
+        {
+          "name": "Kontan",
+          "title": "Pembangkit Listrik Wajib Lapor Rencana Emisi Gas Rumah Kaca Paling Lambat 31 Desember",
+          "url": "https://industri.kontan.co.id/news/pembangkit-listrik-wajib-lapor-rencana-emisi-gas-rumah-kaca-paling-lambat-31-desember",
+          "date": "2026-12-25"
+        },
+        {
+          "name": "Ecobiz",
+          "title": "Perdagangan Karbon, ESDM: Pembangkit Listrik Wajib Laporkan Rencana Monitoring Emisi Paling Lambat 31 Desember",
+          "url": "https://ecobiz.asia/perdagangan-karbon-esdm-pembangkit-listrik-wajib-laporkan-rencana-monitoring-emisi-paling-lambat-31-desember/",
+          "date": "2026-12-24"
+        },
+        {
+          "name": "Kontan",
+          "title": "ESDM Rilis Aturan Baru untuk Perkuat Perdagangan Emisi Subsektor Pembangkit Listrik",
+          "url": "https://industri.kontan.co.id/news/esdm-rilis-aturan-baru-untuk-perkuat-perdagangan-emisi-subsektor-pembangkit-listrik",
+          "date": "2026-12-17"
+        }
+      ],
+      "seoTitle": "インドネシア、発電の排出計画は年末期限",
+      "seoDescription": "インドネシアの発電事業者は排出監視計画を12月31日までに提出する必要がある。鉱物加工などと一体の自家発電も対象。除外の条件と日系企業への影響を解説。",
+      "tags": [
+        "インドネシア",
+        "排出量取引",
+        "エネルギー鉱物資源省",
+        "自家発電",
+        "炭素市場"
+      ],
+      "publishAt": "2026-12-26T21:20:00+09:00",
+      "language": "ja",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/indonesia-power-plants-emission-monitoring-plan-deadline-december-31-2026-esdm.png"
+    },
+    {
+      "slug": "malaysia-plus-juru-sungai-dua-package-2-berjaya-crbc-jv-penang-2030",
+      "title": "マレーシアのPLUS、ペナン渋滞緩和の第2工区をベルジャヤとCRBCの連合に発注",
+      "country": "マレーシア",
+      "category": "不動産・インフラ",
+      "articleType": "news",
+      "lead": "マレーシアの高速道路会社PLUS（Projek Lebuhraya Usahasama Bhd）は26日、ペナン州の渋滞緩和事業の第2工区を、ベルジャヤ・コンストラクション（Berjaya Construction）とCRBC（M）ホールディングスの共同事業体に発注したと発表した。2030年10月の完成を予定する。",
+      "summaryHtml": "<ul><li>対象はジュル（Juru）料金所付近の5.039キロ。直通の車線と、出入り用の車線を分ける工事を含む。</li><li>準備工事は2027年1月8日に始め、工期は45カ月。完成予定日は2030年10月7日とする。</li><li>事業全体は17.3キロで、1日約20万人の利用者に恩恵が及ぶ見込み。</li><li>主契約者は、契約額の60%以上をブミプトラ（マレー系など）の下請けに出す義務を負う。</li></ul>",
+      "bodyHtml": "<h3>直通と出入りの車を分ける</h3><p>事業の名称は「ジュル―スンガイ・ドゥア交通分散計画」という。ペナン州の本土側を南北に通る区間で、長距離の通過車両と、近隣の出入り口を使う車両の流れを分け、合流や車線変更による詰まりを減らす。PLUSは公開入札で発注先を選んだ。報道された発表内容に、契約額は含まれていない。</p><p>自動車メディアのpaultan.orgが8月に伝えたPLUSの説明では、完成すれば区間の移動時間は約1時間から20分に短くなる。第1工区の進捗は7月末時点で34.63%だった。</p><h3>工区ごとの発注が年末に相次ぐ</h3><p>12月23日には、ガダン・ホールディングス（Gadang Holdings）が第2工区と同じ時期に入札が始まった第5工区を2億8,015万リンギ（約109億円）で受注したことが報じられた。こちらも開始日は1月8日、完成目標は2030年10月7日である。複数の工区が同じ日程で動き出すことになり、工事は年明けから一段と本格化するとみられる。</p><p>一方で、並行して進む工事は、建設資材や作業員の確保をめぐる競合を生みやすい。ブミプトラの下請けへの発注義務もあり、主契約者には多くの協力会社の工程を束ねる力が求められる。用地の取得や既存の車線を使いながらの施工が、日程を左右する要因になるとみられる。</p><h3>完成までの4年は通勤と配送に注意</h3><p>ペナン州は電機や半導体の工場が集まる地域で、日系企業も拠点を構える。本土側の幹線の混雑が和らげば、部品や製品の輸送時間が読みやすくなり、従業員の通勤の負担も軽くなる。</p><p>ただし、効果が出るのは2030年以降だ。それまでの約4年は、工事に伴う車線の規制や迂回で、かえって所要時間が延びる時期もありうる。物流の担当者は、出荷の時間帯の分散や代替の経路を検討しておくとよい。1月8日の準備工事の開始後にPLUSが示す交通規制の計画が、まず確認すべき情報となる。</p>",
+      "dataFigure": "5.039km",
+      "dataLabel": "第2工区の対象区間の長さ",
+      "dataSource": "PLUSの発表、2026年12月26日",
+      "sources": [
+        {
+          "name": "The Edge Malaysia（Bernama 配信）",
+          "title": "PLUS awards Package 2 of Juru-Sungai Dua project to Berjaya-CRBC JV",
+          "url": "https://theedgemalaysia.com/node/831057",
+          "date": "2026-12-26"
+        },
+        {
+          "name": "The Star",
+          "title": "Gadang bags RM280mil PLUS highway contract",
+          "url": "https://www.thestar.com.my/business/business-news/2026/12/23/gadang-bags-rm280mil-plus-highway-contract",
+          "date": "2026-12-23"
+        },
+        {
+          "name": "paultan.org",
+          "title": "Juru-Sungai Dua traffic dispersal project Package 1 at 34.6% overall completion, tender opened for next phase",
+          "url": "https://paultan.org/2026/08/05/juru-sungai-dua-traffic-dispersal-project-package-1-at-34-6-overall-completion-tender-opened-for-next-phase/",
+          "date": "2026-08-05"
+        }
+      ],
+      "seoTitle": "PLUS、ペナン渋滞緩和の第2工区を発注",
+      "seoDescription": "マレーシアのPLUSがペナン州の渋滞緩和事業の第2工区を発注。5.039キロを45カ月で整備し2030年10月に完成予定。物流や通勤への影響を解説。",
+      "tags": [
+        "マレーシア",
+        "PLUS",
+        "ペナン",
+        "高速道路",
+        "ベルジャヤ",
+        "CRBC"
+      ],
+      "publishAt": "2026-12-26T21:10:00+09:00",
+      "language": "ja",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/malaysia-plus-juru-sungai-dua-package-2-berjaya-crbc-jv-penang-2030.png"
+    },
+    {
+      "slug": "philippines-naia-nnic-p6-8-billion-upgrades-2026-taxiway-juliet-extension",
+      "title": "マニラ空港の運営会社、今年の改修に68億ペソ 誘導路を延伸し離着陸の枠拡大へ",
+      "country": "フィリピン",
+      "category": "不動産・インフラ",
+      "articleType": "news",
+      "lead": "マニラの空の玄関、ニノイ・アキノ国際空港（NAIA）を運営するNNIC（New NAIA Infra Corp.）が、今年の改修に68億ペソ（約173億円）を投じたと国営フィリピン通信（PNA）が伝えた。延伸した誘導路は12月10日に運用を始め、離着陸の処理能力の向上を目指す。",
+      "summaryHtml": "<ul><li>誘導路「ジュリエット（Juliet）」の延伸には11億ペソ（約28億円）をかけ、元は460メートルだった長さを大幅に延ばした。</li><li>1時間当たりの離着陸は40回から48回への引き上げを目標とする。</li><li>自動チェックイン機や電子ゲートを増やし、第3ターミナルでは新しい搭乗橋の設置を進めている。</li><li>年末年始の繁忙期は2027年1月5日までで、利用者は316万人の見込み。</li></ul>",
+      "bodyHtml": "<h3>地上の渋滞を減らす誘導路</h3><p>改修費68億ペソのうち、目玉となるのが誘導路の延伸だ。延伸した誘導路は、第3ターミナルと主滑走路の間を結ぶ。Philstarによると、到着機と出発機の動線を分けやすくなり、副滑走路からの出発も増やせる見通しだ。滑走路を新設できない都市部の空港では、機体が地上で待つ時間をどれだけ削れるかが処理能力を左右する。大がかりな拡張に比べて少ない費用で効果を狙う改修といえる。</p><p>1時間当たり48回の離着陸が実現すれば、従来の40回から2割増える計算になる。ただし、目標の達成には、管制の運用や航空会社のダイヤの調整も必要になるとみられる。</p><h3>民営化から2年余り、設備の更新が進む</h3><p>NNICが運営を引き継いだのは2024年9月である。マニラ国際空港公団（MIAA）のエリック・イネス（Eric Ines）総支配人は、エレベーターやエスカレーター、座席、手荷物カート、飲食店などの改善を挙げた。第2ターミナルには新しいバス搭乗口も設けた。</p><p>イネス氏によると、次の段階として、駐機場の追加と、主に国内線が使う第5ターミナルの計画も詰めている。空港の年間の旅客能力は6,200万人への引き上げが求められており、いまの改修だけで届くかどうかは見通せない。</p><h3>出張や貨物の計画にも関わる</h3><p>フィリピンに拠点を置く日系企業にとって、マニラ空港の混雑は、出張の日程や乗り継ぎ、旅客機で運ぶ貨物の遅れに直結してきた。誘導路の効果が定時運航の改善として表れれば、移動計画を立てやすくなる。</p><p>当面の試金石は年末年始の繁忙期だ。BusinessMirrorが22日に伝えた見込みでは、1月3日に旅客が18万1,000人を超えてピークを迎える。この時期の出張や帰任では、時間に余裕を持った移動が無難だろう。繁忙期を越えた後に、離着陸の枠がどこまで実際に増えるかが注目される。</p>",
+      "dataFigure": "68億ペソ",
+      "dataLabel": "2026年のマニラ空港の改修費",
+      "dataSource": "NNIC、フィリピン通信 2026年12月25日報道",
+      "chart": {
+        "bars": [
+          {
+            "label": "従来",
+            "value": 40,
+            "display": "40回"
+          },
+          {
+            "label": "目標",
+            "value": 48,
+            "display": "48回"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "name": "Philippine News Agency",
+          "title": "NAIA upgrades keep moving forward with new infra investments",
+          "url": "https://www.pna.gov.ph/article/naia-upgrades-keep-moving-forward-with-new-infra-investments",
+          "date": "2026-12-25"
+        },
+        {
+          "name": "Philstar",
+          "title": "NAIA opens P1.1 billion expanded taxiway",
+          "url": "https://www.philstar.com/business/2026/12/26/2579092/naia-opens-p11-billion-expanded-taxiway",
+          "date": "2026-12-26"
+        },
+        {
+          "name": "BusinessMirror",
+          "title": "Naia to handle 3.16M passengers over Christmas, New Year holidays",
+          "url": "https://businessmirror.com.ph/2026/12/22/naia-to-handle-3-16m-passengers-over-christmas-new-year-holidays/",
+          "date": "2026-12-22"
+        }
+      ],
+      "seoTitle": "マニラ空港、今年の改修に68億ペソ",
+      "seoDescription": "マニラ空港の運営会社NNICが今年の改修に68億ペソを投資。誘導路の延伸で1時間48回の離着陸を目指す。第5ターミナル計画と出張・貨物への影響を解説。",
+      "tags": [
+        "フィリピン",
+        "マニラ空港",
+        "NAIA",
+        "NNIC",
+        "空港民営化"
+      ],
+      "publishAt": "2026-12-26T21:00:00+09:00",
+      "language": "ja",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/philippines-naia-nnic-p6-8-billion-upgrades-2026-taxiway-juliet-extension.png"
+    },
+    {
+      "slug": "thailand-the-mall-korat-to-close-january-19-2027-land-lease-talks-fail",
+      "title": "タイのザ・モール・コラート、2027年1月19日に閉店 用地の賃借交渉がまとまらず",
+      "country": "タイ",
+      "category": "消費・小売",
+      "articleType": "news",
+      "lead": "タイの商業施設大手ザ・モール・グループ（The Mall Group）は、東北部ナコンラチャシマ県の「ザ・モール・コラート」を2027年1月19日で閉店すると発表した。敷地の一部の賃借更新で地主と折り合えなかった。2000年の開業から約26年続いた地域の大型店が、現在地での営業を終える。",
+      "summaryHtml": "<ul><li>交渉がまとまらなかったのは、テープナコン（Thepnakorn）グループが持つ20ライ（3.2ヘクタール）の土地。</li><li>同社は11月末にテナントへ閉店を通知した後、12月1日に営業の継続を表明していた。</li><li>閉店の日までは通常どおり営業し、従業員とテナントを支援するとしている。</li><li>地元の商工会議所会頭は、3,000人超に影響するとの見方を示した。</li></ul>",
+      "bodyHtml": "<h3>2つの地主の土地にまたがる施設</h3><p>施設は約52ライ（約8.3ヘクタール）の敷地に立ち、複数の地主から土地を借りている。ポスト・トゥデイによると、交渉は約2年に及んだ。残りの土地を持つチャートチャイ（Cherdchai）家とは合意したが、テープナコン側とは条件が合わなかった。施設が2つの土地にまたがるため、片方だけでは現在の形を保てない。</p><p>The Nationが12月中旬に現地報道を引いて伝えたところでは、テープナコン側の土地を30年借りる賃料として示された額は、当初の48億バーツ（約229億円）超から約20億バーツ（約95億円）まで下がったが、それでも合意に至らなかった。開業時の投資は54億バーツ（約258億円）超で、賃料の水準が採算を大きく左右する規模だったことがうかがえる。</p><h3>地域経済の不振とは別との見方</h3><p>会社は、県の経済力や購買力への信頼は変わらないと説明している。マティチョンによると、スワット（Suwat Liptapanlop）元副首相も、地主との商談の結果であり、地域の景気の悪さを示すものと受け取らないでほしいと述べた。</p><p>コラートはバンコクと東北部を結ぶ要衝で、高速道路M6の全線開通による往来の増加も見込まれている。会社は将来の事業機会を望むとしているが、県内で新たに店を出す時期や、チャートチャイ側の土地を使う拡張構想の扱いは示していない。</p><h3>テナントには移転先の確保が課題に</h3><p>入居する店舗は、年末商戦の直後に移転か撤退を判断しなければならない。競合する商業施設に客とテナントが流れ、売り場の空きや賃料に影響が及ぶ可能性がある。</p><p>今回の件は、土地を長期で借りて店を出す事業の弱点も示した。地主が複数いる場合、一者との交渉が不調に終わるだけで、施設全体が立ち行かなくなる場合がある。タイで借地に店舗や工場を構える企業は、契約の満了日と更新の条件、地主ごとの期限のずれを早めに点検しておきたい。雇用の受け皿づくりと、閉店後の土地の使い道が当面の焦点となる。</p>",
+      "dataFigure": "約26年",
+      "dataLabel": "ザ・モール・コラートの営業期間（2000年8月開業）",
+      "dataSource": "ザ・モール・グループ、The Nation 2026年12月25日報道",
+      "sources": [
+        {
+          "name": "The Nation",
+          "title": "The Mall Korat to close after 26 years as lease talks fail",
+          "url": "https://www.nationthailand.com/business/corporate/40075047",
+          "date": "2026-12-25"
+        },
+        {
+          "name": "Matichon",
+          "title": "สุวัจน์ ยัน เดอะมอลล์โคราชปิด ไม่เกี่ยวเศรษฐกิจซบ จ่อหารือ 2 ห้างใหญ่ รองรับ พนง.ตกงานกว่า3พันคน",
+          "url": "https://www.matichon.co.th/economy/news_6027542",
+          "date": "2026-12-26"
+        },
+        {
+          "name": "PostToday",
+          "title": "ปิดตำนาน 26 ปี “เดอะมอลล์โคราช” เจรจาไม่เป็นผล บริการวันสุดท้าย 19 ม.ค.70",
+          "url": "https://www.posttoday.com/business/753823",
+          "date": "2026-12-25"
+        },
+        {
+          "name": "The Nation",
+          "title": "The Mall Korat plans major expansion with Cherdchai after lease talks fail",
+          "url": "https://www.nationthailand.com/business/corporate/40074654",
+          "date": "2026-12-15"
+        }
+      ],
+      "seoTitle": "ザ・モール・コラート、1月19日閉店",
+      "seoDescription": "タイ東北部の大型商業施設ザ・モール・コラートが2027年1月19日に閉店。用地の賃借交渉がまとまらなかった経緯と、テナントや借地への影響を解説。",
+      "tags": [
+        "タイ",
+        "ザ・モール・グループ",
+        "ナコンラチャシマ",
+        "商業施設",
+        "借地"
+      ],
+      "publishAt": "2026-12-26T20:50:00+09:00",
+      "language": "ja",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/thailand-the-mall-korat-to-close-january-19-2027-land-lease-talks-fail.png"
+    },
+    {
+      "slug": "vietnam-draft-decree-ban-single-use-plastics-dine-in-restaurants-end-2030",
+      "title": "ベトナム、飲食店内の使い捨てプラ使用を2030年末から禁止へ 政令の修正案",
+      "country": "ベトナム",
+      "category": "エネルギー・環境",
+      "articleType": "news",
+      "lead": "ベトナム農業環境省（Bộ Nông nghiệp và Môi trường）は12月24日、飲食店の店内で使い捨てプラスチック製品を使うことを2030年12月31日から禁じる政令の修正案について、2回目の意見募集を始めた。外食や小売、包装材の事業に影響する内容だが、まだ草案の段階にある。",
+      "summaryHtml": "<ul><li>店内飲食でのストロー、皿、ナイフ、スプーンなどの使用が対象。ベトナムのエコラベル認証品は除く。</li><li>スーパーやホテルなどは、使い捨てプラ製品を無料で配らないよう求める案となっている。</li><li>トレーやカップなどには、製品に含まれるプラスチック1キロ当たり1,500ドン（約9円）の拠出を課す案を示した。</li><li>厚さ30マイクロメートル未満の分解しにくい袋などは、新規投資や能力増強を原則として認めない方向。</li></ul>",
+      "bodyHtml": "<h3>規制の重点を「製造」から「使用」へ</h3><p>修正案は、環境保護法の一部を詳しく定める政令の案だ。11月に示された前の案は、ストローや発泡プラスチックの食品容器などの生産・輸入を2030年末以降に止める内容が柱だった。今回は生産・輸入の停止案を改め、店で使う段階の規制に置き換えた。使う側の飲食店が直接の対象になる点が大きな変化といえる。</p><p>背景にはプラスチックごみの多さがある。VnExpressが世界銀行のデータとして伝えたところでは、ベトナムのプラスチックごみは年間約310万トンで、うち6割を使い捨て製品が占める。VIRは、同国が海洋プラスチック汚染の排出源の上位5カ国に入ると伝えている。</p><h3>拠出金は5年ごとに見直し</h3><p>費用面の負担も盛り込まれた。トレーやカップ、ナイフ、スプーン、皿、綿棒、薄手の袋などは、1キロ当たり1,500ドンの拠出の対象となる。金額は5年ごとに見直し、1回の引き上げ幅は前の期間の15%を上限とする。誰がどの段階で拠出するのかは、報道では明らかになっていない。</p><p>製造業への影響も小さくない。厚さ30マイクロメートル未満の分解しにくい袋と使い捨てプラ製品については、新たな投資や増設を認めない方向が示された。ただし、エコラベルの認証品と輸出向けの製品は除かれる。マイクロプラスチックを含む歯磨き粉やせっけん、化粧品などの製造・輸入業者にも、管理と削減を求める。</p><h3>外食・小売は代替品の確保が課題</h3><p>ベトナムで店舗を展開する日系の外食・小売企業にとっては、食器を洗って繰り返し使う方式への切り替えや、認証を得た代替素材の調達が検討課題になる。期限まで約4年あるとはいえ、洗い場の設備や店舗の設計は出店時に決まるため、これから開く店ほど早めの判断が求められる。包装材のメーカーには、認証品への需要が広がる機会にもなりうる。</p><p>案の内容は、意見募集を経て変わる可能性がある。店内飲食以外の持ち帰りや宅配の扱い、違反した場合の罰則、エコラベルの認証基準がどこまで明確になるかが、今後の焦点となる。</p>",
+      "dataFigure": "310万トン",
+      "dataLabel": "ベトナムのプラスチックごみの年間量（うち6割が使い捨て）",
+      "dataSource": "世界銀行のデータ、VnExpress 2026年12月24日報道",
+      "sources": [
+        {
+          "name": "VnExpress",
+          "title": "Đề xuất cấm dùng nhựa một lần tại quán cà phê, hàng ăn từ cuối năm 2030",
+          "url": "https://vnexpress.net/de-xuat-cam-dung-nhua-mot-lan-tai-quan-ca-phe-hang-an-tu-cuoi-nam-2030-5159898.html",
+          "date": "2026-12-24"
+        },
+        {
+          "name": "Vietnam Investment Review",
+          "title": "Proposal to ban single-use plastics at F&B outlets from end-2030",
+          "url": "https://vir.com.vn/proposal-to-ban-single-use-plastics-at-fb-outlets-from-end-2030-167959.html",
+          "date": "2026-12-25"
+        },
+        {
+          "name": "Đại Đoàn Kết",
+          "title": "Đề xuất dừng sản xuất, nhập khẩu một số đồ nhựa dùng một lần từ năm 2030",
+          "url": "https://daidoanket.vn/de-xuat-dung-san-xuat-nhap-khau-mot-so-do-nhua-dung-mot-lan-tu-nam-2030.html",
+          "date": "2026-11-06"
+        }
+      ],
+      "seoTitle": "ベトナム、店内の使い捨てプラ禁止案",
+      "seoDescription": "ベトナムが飲食店内の使い捨てプラ使用を2030年末から禁じる政令の修正案を公表。拠出金や投資制限の内容と、外食・小売への影響を解説。",
+      "tags": [
+        "ベトナム",
+        "使い捨てプラスチック",
+        "農業環境省",
+        "環境保護法",
+        "外食"
+      ],
+      "publishAt": "2026-12-26T20:40:00+09:00",
+      "language": "ja",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/vietnam-draft-decree-ban-single-use-plastics-dine-in-restaurants-end-2030.png"
+    },
+    {
+      "slug": "philippines-ube-imports-for-processing-to-continue-p300-million-expansion",
+      "title": "フィリピン、加工用ウベの輸入を継続へ 3億ペソで作付け1,000ヘクタール拡大を計画",
+      "country": "フィリピン",
+      "category": "企業・産業",
+      "articleType": "news",
+      "lead": "フィリピン農業省（DA）のフランシスコ・ティウ・ラウレル（Francisco Tiu Laurel Jr.）長官は、紫ヤムイモ「ウベ（ube）」の加工業者向けの輸入を引き続き認める考えを示した。苗の不足などで国内生産が需要に追いつかないためだ。一方で、苗に使える生のウベの輸出は禁じている。",
+      "summaryHtml": "<ul><li>冷凍ウベの輸入は2025年に約54トンで、ほぼ全量がベトナム産だった。日本からも調達している。</li><li>政府は2027年の予算3億ペソ（約7億6,000万円）で苗を増やし、少なくとも1,000ヘクタールの作付け拡大を目指す。</li><li>米農務省は3,410万ドル（約55億円）を供与し、5年間で農家1万2,500人を支援する。</li><li>主な産地はボホール、ベンゲット、バタンガス、ケソンの各州。</li></ul>",
+      "bodyHtml": "<h3>原料は輸入、苗は国内に</h3><p>ウベは鮮やかな紫色が特徴の芋で、フィリピンではアイスクリームや菓子の材料として親しまれてきた。Philstarによると、長官は加工用であれば輸入を認めるべきだとの考えを示した。フィリピン統計庁（PSA）のデータでは、2025年の冷凍ウベの輸入は約5万4,065キロで、うち5万3,944キロをベトナム産が占める。</p><p>輸入の量そのものはまだ小さい。それでも「本場」のフィリピンが海外産に頼る構図は、加工業者の需要に国内の生産体制が追いついていないことを映す。政府は繁殖に使えるウベを国外に出さない措置も取っている。海外での栽培が広がれば、産地としての強みが薄れかねないとの警戒があるとみられる。</p><h3>最大の壁は苗の不足</h3><p>増産の鍵を握るのは苗である。農業省は2027年の3億ペソの予算で苗の増殖を進める考えで、事業の初年度に1,000ヘクタールの作付けを見込む。10月の発表では、1ヘクタール当たりの費用を約85万ペソ（約216万円）とし、大量栽培に向く10品種を選んだとしている。芋を小さく切って増やす方法や組織培養も使う。</p><p>米国の支援も加わる。米農務省の供与は、非営利団体テクノサーブ（TechnoServe）を通じて実施され、農家の支援に充てる。農業省は、この事業で行う調査を業界の行程表づくりにも役立てる考えだ。</p><h3>日本の食品会社には調達先の選択に</h3><p>ウベを使った菓子や飲料を手がける日系の食品・外食企業にとって、当面はフィリピン国内でも原料の確保が課題になりそうだ。現地で加工する場合に輸入の冷凍品を使える状態が続くことは、供給の安定という点で安心材料といえる。</p><p>一方、「フィリピン産」を売りにする商品では、産地の確認や農家との契約栽培が重みを増す。苗の増殖から収穫、加工までには時間がかかるため、国内産がすぐに潤沢になるとは考えにくい。3億ペソの事業が計画どおりに進み、農家に苗が行き渡るかどうかが、輸入への依存を減らせるかを左右する。</p>",
+      "dataFigure": "約54トン",
+      "dataLabel": "2025年の冷凍ウベの輸入量",
+      "dataSource": "フィリピン統計庁、Philstar 2026年12月26日報道",
+      "sources": [
+        {
+          "name": "Philstar",
+          "title": "DA to continue allowing ube imports for processing",
+          "url": "https://www.philstar.com/business/2026/12/26/2579091/da-continue-allowing-ube-imports-processing",
+          "date": "2026-12-26"
+        },
+        {
+          "name": "フィリピン農業省",
+          "title": "DA welcomes USD34.1M US grant to develop Philippine ube industry",
+          "url": "https://www.da.gov.ph/da-welcomes-usd34-1m-us-grant-to-develop-philippine-ube-industry/",
+          "date": "2026-10-25"
+        },
+        {
+          "name": "GMA News Online",
+          "title": "DA seeks P300-M budget for ube production expansion",
+          "url": "https://www.gmanetwork.com/news/money/economy/1004903/da-seeks-p300-m-budget-for-ube-production-expansion/story/",
+          "date": "2026-10-06"
+        }
+      ],
+      "seoTitle": "フィリピン、加工用ウベの輸入を継続",
+      "seoDescription": "フィリピン農業省は加工用ウベの輸入を引き続き認める方針。苗の不足が背景で、3億ペソで作付け拡大を計画。日系食品企業の原料調達への影響を解説。",
+      "tags": [
+        "フィリピン",
+        "ウベ",
+        "フィリピン農業省",
+        "食品加工",
+        "ティウ・ラウレル"
+      ],
+      "publishAt": "2026-12-26T20:30:00+09:00",
+      "language": "ja",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/philippines-ube-imports-for-processing-to-continue-p300-million-expansion.png"
+    },
+    {
+      "slug": "indonesia-constitutional-court-limits-national-strategic-projects-psn-land",
+      "title": "インドネシア憲法裁、国家戦略事業PSNの優遇を制限 民間は用地を自力で取得",
+      "country": "インドネシア",
+      "category": "政治・政策",
+      "articleType": "news",
+      "lead": "インドネシアの憲法裁判所が、政府が指定する「国家戦略プロジェクト（PSN）」の優遇を制限する判断を示した。用地取得で国の支援を使えるのは国有企業と地方公営企業に限られ、民間の事業者は自力で土地を確保することになる。政府は進行中の事業は止めないとしている。",
+      "summaryHtml": "<ul><li>憲法裁は12月22日の判決（112/PUU-XXIII/2025）で、申し立ての一部を認めた。</li><li>雇用創出法の「規制の調整」や事業の「容易化と迅速化」の文言に条件を付けた。政府の裁量が広がりすぎるおそれを理由に挙げた。</li><li>報道によると、判決はPSN向けの用地取得の主体を国有企業と地方公営企業に限った。</li><li>アイルランガ・ハルタルト（Airlangga Hartarto）経済担当調整相は、既存の事業を中止しないと述べた。</li><li>政府は新しい規則をつくらず、実施の方法を調整する方針。</li></ul>",
+      "bodyHtml": "<h3>「迅速化」の名の下の裁量に歯止め</h3><p>PSNは、政府が重要と位置付けたインフラや産業の事業を指定し、許認可や用地の手続きを後押しする仕組みである。法律専門メディアのHukumonlineによると、憲法裁が問題にしたのは、優遇の範囲を定めた文言の曖昧さだった。何をどこまで調整し、早められるのかが法律に書かれていなければ、政府の裁量に歯止めがかからないという考え方だ。</p><p>判決は、PSNの制度そのものを無効にしたわけではない。制度は残しつつ、文言を条件付きで解釈するよう求めた。コンタンによると、判決は用地取得についても、PSN向けに行えるのは国有企業と地方公営企業に限るとした。運用の幅を狭めた形といえる。</p><h3>民間の開発は時間と費用が増す可能性</h3><p>実務への影響が大きいのは用地である。CNBCインドネシアによると、アイルランガ氏は、用地取得の支援を受けられるのは国有企業と地方公営企業だけで、民間は自ら取得すると説明した。空間計画の変更には地方議会の承認が必要で、環境への配慮も引き続き求められる。</p><p>民間の開発業者は、地権者と個別に交渉することになる。土地の値上がりや、一部の地権者との交渉の長期化が、事業の採算と日程に響くおそれがある。国有企業と組む利点が相対的に高まり、事業の枠組みの見直しが進む可能性もある。</p><h3>進出企業は用地の経緯の確認を</h3><p>対象となる事業の数は報道によって異なり、CNBCインドネシアは約100件、コンタンの見出しは数百件とする。政府は継続を明言したが、判決後に手続きが残る事業で何が変わるのかは、まだ具体的に示されていない。</p><p>工業団地への入居やインフラ事業への参画を検討する日系企業は、対象の事業がPSNに指定されているか、用地の取得が終わっているか、誰が取得の主体かを確かめておきたい。指定を前提に工程を組んでいる案件では、遅れを見込んだ契約条件も検討に値する。規則を新設せずに実施の方法だけで対応するという政府の方針が、現場の手続きをどこまで明確にできるかが注目される。</p>",
+      "dataFigure": "約100件",
+      "dataLabel": "政府が継続するとした国家戦略プロジェクト",
+      "dataSource": "CNBCインドネシア、2026年12月25日報道",
+      "sources": [
+        {
+          "name": "CNBC Indonesia",
+          "title": "Airlangga Buka Suara soal Nasib 100-an Proyek PSN Usai Putusan MK",
+          "url": "https://cnbcindonesia.com/tech/20261225154315-37-797204/airlangga-buka-suara-soal-nasib-100-an-proyek-psn-usai-putusan-mk",
+          "date": "2026-12-25"
+        },
+        {
+          "name": "Kontan",
+          "title": "Ada Putusan MK soal PSN, Bagaimana Nasib Ratusan Proyek yang Sudah Jalan?",
+          "url": "https://nasional.kontan.co.id/news/ada-putusan-mk-soal-psn-bagaimana-nasib-ratusan-proyek-yang-sudah-jalan",
+          "date": "2026-12-25"
+        },
+        {
+          "name": "Hukumonline",
+          "title": "MK Batasi Kewenangan Pemerintah dalam Pelaksanaan Proyek Strategis Nasional",
+          "url": "https://www.hukumonline.com/berita/a/mk-batasi-kewenangan-pemerintah-dalam-pelaksanaan-proyek-strategis-nasional-lt6b2b45467d2a8/",
+          "date": "2026-12-23"
+        }
+      ],
+      "seoTitle": "インドネシア憲法裁、PSNの優遇を制限",
+      "seoDescription": "インドネシア憲法裁が国家戦略プロジェクトの優遇を制限。民間は用地を自力で取得する。政府の対応と、工業団地やインフラに関わる日系企業への影響を解説。",
+      "tags": [
+        "インドネシア",
+        "国家戦略プロジェクト",
+        "PSN",
+        "憲法裁判所",
+        "用地取得"
+      ],
+      "publishAt": "2026-12-26T20:20:00+09:00",
+      "language": "ja",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/indonesia-constitutional-court-limits-national-strategic-projects-psn-land.png"
+    },
+    {
+      "slug": "singapore-mount-alvernia-hospital-it-security-incident-csa-assisting",
+      "title": "シンガポールのマウント・アルベルニア病院、ITの安全に関わる事案を公表 当局が対処を助言",
+      "country": "シンガポール",
+      "category": "IT・スタートアップ",
+      "articleType": "news",
+      "lead": "シンガポールの私立病院マウント・アルベルニア病院（Mount Alvernia Hospital）が12月26日、ITの安全に関わる事案に対応していると公表した。患者の情報や診療への影響の有無は明らかにしていない。24日には公的医療グループのNHGヘルスも、不正アクセスを公表したばかりだ。",
+      "summaryHtml": "<ul><li>病院は調査を進めて必要な措置を取っており、情報が分かり次第更新するとしている。</li><li>サイバーセキュリティ庁（CSA）は事案を把握し、問題の是正に向けて病院に助言した。</li><li>24日には公的医療グループのNHGヘルスが、約110万人分の個人データへの不正アクセスを公表した。</li><li>CSAは21日に国のサイバー脅威の警戒レベルを引き上げ、23日に公表していた。</li></ul>",
+      "bodyHtml": "<h3>公表された内容は限られる</h3><p>病院の声明は短く、事案の種類や発生の時期、影響を受けたシステムには触れていない。外部からの攻撃なのか、情報が流出したのかも現時点では分からない。CNAによると、病院は事案の性質や、患者データ・業務への影響の有無を明らかにしていない。同病院はトムソン通りにあり、産科や小児科、24時間対応の急病外来などを備える。</p><p>患者にとっては、病院からの連絡を装う電話やメッセージに注意し、公式サイトの更新を確かめることが当面の対応になる。</p><h3>医療と交通で公表が続く</h3><p>シンガポールでは大規模な事案の公表が続く。NHGヘルスの件では、顧客関係を管理するシステムに保管されていた氏名や連絡先、身分証番号などが対象となった。診療記録やカード情報は含まれないという。ストレーツ・タイムズによると、チャンギ空港グループでも12月、約170万人分の旅客データが盗まれた。</p><p>保健省は11月、医療に関わる6つの組織でサイバー事案があったと説明している。患者の診療が中断したり、安全が損なわれたりした証拠はないとしていた。今回の病院の事案とこれらの件との関連を示す情報は出ていない。</p><h3>企業に求められる備えも重くなる</h3><p>当局の姿勢は厳しさを増している。個人情報保護委員会（PDPC）は今週、個人データを守れなかった組織への執行を強める方針を示した。病院や空港に限らず、シンガポールで顧客や従業員の情報を扱う企業全般に関わる動きである。</p><p>現地に拠点を持つ日系企業は、健康診断や医療保険の手続きを通じて、従業員の情報を外部の医療機関や事業者に預けている場合がある。どの委託先に、どの項目を渡しているかを一覧にしておけば、事案が起きた際に影響を素早く見極められる。顧客管理など外部のシステムの閲覧権限の見直しも有効だろう。まずは病院が続報で、影響の範囲と診療体制をどこまで明らかにするかが注目される。</p>",
+      "dataFigure": "約110万人",
+      "dataLabel": "NHGヘルスが24日に公表した不正アクセスの対象者数",
+      "dataSource": "NHGヘルスの公表、CNA 2026年12月26日報道",
+      "sources": [
+        {
+          "name": "Mount Alvernia Hospital",
+          "title": "Statement on IT Security Incident",
+          "url": "https://mtalvernia.sg/news/it-security-incident/",
+          "date": "2026-12-26"
+        },
+        {
+          "name": "CNA",
+          "title": "Mount Alvernia Hospital investigating 'IT security incident'",
+          "url": "https://www.channelnewsasia.com/singapore/mount-alvernia-hospital-it-security-incident-6737371",
+          "date": "2026-12-26"
+        },
+        {
+          "name": "The Straits Times",
+          "title": "Mount Alvernia hospital experiencing IT security incident",
+          "url": "https://www.straitstimes.com/singapore/mount-alvernia-hospital-experiencing-it-security-incident",
+          "date": "2026-12-26"
+        },
+        {
+          "name": "NHG Health",
+          "title": "Cybersecurity Incident Involving Customer Relationship Management System",
+          "url": "https://www.nhghealth.com.sg/news/Cybersecurity-Incident-Involving-Customer-Relationship-Management-System",
+          "date": "2026-12-24"
+        },
+        {
+          "name": "The Straits Times",
+          "title": "CSA tells Singapore leaders to shore up cyberdefences now as it raises alert threat level",
+          "url": "https://www.straitstimes.com/singapore/csa-tells-singapore-leaders-to-shore-up-cyberdefences-now-as-it-raises-alert-threat-level",
+          "date": "2026-12-23"
+        }
+      ],
+      "seoTitle": "マウント・アルベルニア病院でIT事案",
+      "seoDescription": "シンガポールのマウント・アルベルニア病院がITの安全に関わる事案を公表。影響の範囲は明らかにしていない。相次ぐ個人データの事案と当局の対応、企業の備えを解説。",
+      "tags": [
+        "シンガポール",
+        "マウント・アルベルニア病院",
+        "サイバーセキュリティ",
+        "CSA",
+        "NHGヘルス",
+        "個人情報保護"
+      ],
+      "publishAt": "2026-12-26T20:10:00+09:00",
+      "language": "ja",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/singapore-mount-alvernia-hospital-it-security-incident-csa-assisting.png"
+    },
+    {
+      "slug": "malaysia-2027-auto-sales-forecast-record-840000-units-kenanga-omv-delay",
+      "title": "マレーシアの新車販売、2027年は過去最高84万台の予測 物品税の見直し延期が追い風に",
+      "country": "マレーシア",
+      "category": "消費・小売",
+      "articleType": "news",
+      "lead": "マレーシアの調査会社ケナンガ・リサーチ（Kenanga Research）が、2027年の新車販売を過去最高の84万台と予測した。同社の2026年の見込みより3.6%多い。物品税の算定方法の見直しが延期され、国産2社の新型車も販売を押し上げるとみる。一方、値引き競争による利益の圧迫も続きそうだ。",
+      "summaryHtml": "<ul><li>これまでの最高は2025年の82万752台。</li><li>ほかの調査会社の2027年予測は、TAリサーチが82万台、BIMBリサーチが81万台と幅がある。</li><li>2026年1〜11月の販売は74万1,505台で、前年同期より約2%多い。</li><li>11月の乗用車販売はトヨタが11.2%増の6,472台、ホンダが41.5%減の3,735台と、日系で明暗が分かれた。</li></ul>",
+      "bodyHtml": "<h3>値上がり要因の先送りが需要を支える</h3><p>The Starが25日に伝えた。84万台は、ケナンガの2026年の見込みを3.6%上回る。根拠の一つは、物品税の計算に使う車両価格（OMV）の新しい規則が、2027年12月31日まで再び延期されたことだ。当初の案では、国内で組み立てる車の価格が10〜30%上がると見込まれていた。値上がりが先に延びれば、消費者は当面、今の価格帯で車を選べる。</p><p>新型車も寄与する。国産のプロトン（Proton）は1月に小型の多目的スポーツ車（SUV）を投入し、プロドゥア（Perodua）は1〜3月期に主力車「マイヴィ（Myvi）」を全面改良する見込みだ。販売は、連休の多い1〜3月期に弱く、4〜6月期に最も強くなるとみている。</p><h3>国産2社が7割、外国ブランドは苦戦</h3><p>もっとも、市場全体の伸びが各社に等しく及ぶわけではない。11月の乗用車販売では、国産2社が約73%を占めた。非国産ブランドは合計で前年同月より20.7%少ない1万7,203台にとどまる。マレーシア自動車協会（MAA）は、11月の販売全体が6%減った理由に、完成車の輸入許可の要件が変わったことを挙げた。</p><p>中国系の動きも競争を激しくする。比亜迪（BYD）はケダ州クリムにあるイノコム（Inokom）の工場で現地組み立てを始める計画で、最初の車種はプラグインハイブリッドのピックアップトラックになる見込みだ。ケナンガは値引きによる利益率への圧力を指摘しており、台数の最高更新が収益の改善に直結するとは限らない。</p><h3>電動化は「ハイブリッド先行」に</h3><p>日系メーカーにとって注目されるのは、電動車の売れ方の変化である。11月の電気自動車（EV）の登録は前年同月比29.9%減の3,798台だった一方、ハイブリッド車は過去最高の5,739台となり、2カ月続けてEVを上回った。ハイブリッドの品ぞろえを持つ企業には追い風になりうる。</p><p>現地組み立てが広がれば、部品や素材を供給する日系企業にも商機が生まれる可能性がある。半面、2027年末には物品税の規則の延期期限が来る。期限の前後に駆け込み需要と反動が出る可能性があり、84万台に届くかどうかと同時に、2028年以降の価格がどう決まるかも見ておく必要がある。</p>",
+      "dataFigure": "84万台",
+      "dataLabel": "2027年の新車販売の予測（過去最高の見通し）",
+      "dataSource": "ケナンガ・リサーチ、The Star 2026年12月25日報道",
+      "sources": [
+        {
+          "name": "The Star",
+          "title": "Auto sales set for record high in 2027",
+          "url": "https://www.thestar.com.my/business/business-news/2026/12/25/auto-sales-set-for-record-high-in-2027",
+          "date": "2026-12-25"
+        },
+        {
+          "name": "The Star",
+          "title": "Auto sector sales in 2027 projected at 820,000 units",
+          "url": "https://www.thestar.com.my/business/business-news/2026/12/22/auto-sector-sales-in-2027-projected-at-820000-units",
+          "date": "2026-12-22"
+        },
+        {
+          "name": "Malay Mail",
+          "title": "MAA: New import rules put the brakes on Malaysia's vehicle sales, down 6pc in Nov",
+          "url": "https://www.malaymail.com/news/money/2026/12/18/maa-new-import-rules-put-the-brakes-on-malaysias-vehicle-sales-down-6pc-in-nov/247643",
+          "date": "2026-12-18"
+        }
+      ],
+      "seoTitle": "マレーシア新車販売、27年84万台予測",
+      "seoDescription": "マレーシアの2027年の新車販売は過去最高の84万台との予測。物品税の見直し延期と新型車が支えに。日系メーカーの明暗とハイブリッドの伸びを解説。",
+      "tags": [
+        "マレーシア",
+        "新車販売",
+        "ケナンガ",
+        "プロトン",
+        "プロドゥア",
+        "BYD",
+        "ハイブリッド車"
+      ],
+      "publishAt": "2026-12-26T20:00:00+09:00",
+      "language": "ja",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/malaysia-2027-auto-sales-forecast-record-840000-units-kenanga-omv-delay.png"
+    },
+    {
+      "slug": "vietnam-vat-cut-ends-december-31-2026-rate-back-to-10-percent-eurocham",
+      "title": "ベトナム、付加価値税の2%減税を年末で終了 2027年1月1日から10%に戻る",
+      "country": "ベトナム",
+      "category": "経済",
+      "articleType": "news",
+      "lead": "ベトナムで8%に下げられてきた付加価値税（VAT）の税率が、2027年1月1日から10%に戻る。財務省（Bộ Tài chính）が、延長を求めた欧州商工会議所（EuroCham）への回答で、減税を続けない方針を示した。幅広い商品とサービスの税率が年明けに一斉に変わる。",
+      "summaryHtml": "<ul><li>減税の根拠は国会決議204/2025/QH15で、期限は2026年末。</li><li>財務省は、付加価値税法が標準税率を10%と定めており、減税は一時的な経済変動への対応策だと説明した。</li><li>金融、不動産、電気通信などはもともと減税の対象外で、税率は変わらない。</li><li>2%の減税は2022年2月に始まり、中断を挟んで延長を重ねてきた。</li></ul>",
+      "bodyHtml": "<h3>「一時的な措置」と財務省</h3><p>現地メディアのVnEconomyやVIETJOによると、財務省は12月22日付の公文書20931/BTC-CSTで欧州商工会議所に回答した。同会議所は、VATの減税と石油製品・航空燃料の税優遇を2027年以降も続けるよう求めていた。財務省は、2024年に成立した付加価値税法（48/2024/QH15）が標準税率を10%と定めていることを挙げ、減税は恒久的な制度ではないとの立場を示した。</p><p>対象の商品とサービスの税率は現在8%で、年明けに10%へ戻る。減税は新型コロナ後の景気回復策として2022年2月に始まり、同年末でいったん終わった。その後、2023年7月に再開し、延長を繰り返してきた。2025年7月からの今回の延長は18カ月に及んだ。財務省は、物価の抑制や国内消費、雇用に効果があったと評価する一方、措置が長引いているとも指摘している。</p><h3>税収への影響は大きい</h3><p>減税には相応の財政負担が伴う。2025年5月に政府が国会へ延長を提案した際の見込みでは、2025年下半期と2026年を合わせた減収額は約121兆7,400億ドン（約7,400億円）だった。このうち2026年分は約82兆2,000億ドン（約5,000億円）を占める。いずれも提案時の試算で、実績ではないが、減税をやめれば税収を押し上げる要因になるとみられる。</p><p>消費者から見れば、税抜き価格が同じなら、税込みの支払額は約1.9%増える計算だ。事業者が上昇分をすべて価格に転嫁するか、一部を負担するかで、年明けの物価と消費への影響は変わってくる。</p><h3>請求書と価格表示の切り替えが必要に</h3><p>現地で事業を営む日系企業も、年明けまでに会計システムや電子請求書の税率、店頭の税込み価格の表示を確かめておきたい。年をまたぐ契約や納品では、どの時点の税率が適用されるかを、取引先や税務の専門家と早めにすり合わせる必要がある。</p><p>一方、電気通信、金融・証券・保険、不動産、金属製品などは減税の対象外だったため、今回の変更による税率の上昇はない。自社の扱う品目がどちらに当たるかの確認が出発点になる。財務省は今後も物価や経済指標を見ながら支援策を検討するとしており、景気が弱含んだ場合に別の形の支援が出るかどうかが注目される。</p>",
+      "dataFigure": "10%",
+      "dataLabel": "2027年1月1日からの付加価値税率（現在は8%）",
+      "dataSource": "ベトナム財務省の回答、2026年12月25日報道",
+      "chart": {
+        "bars": [
+          {
+            "label": "現在",
+            "value": 8,
+            "display": "8%"
+          },
+          {
+            "label": "27年1月",
+            "value": 10,
+            "display": "10%"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "name": "VnExpress",
+          "title": "Thuế VAT với nhiều hàng hóa, dịch vụ trở lại mức 10% từ đầu 2027",
+          "url": "https://vnexpress.net/thue-vat-voi-nhieu-hang-hoa-dich-vu-tro-lai-muc-10-tu-dau-2027-5160306.html",
+          "date": "2026-12-25"
+        },
+        {
+          "name": "VnEconomy",
+          "title": "Hàng hóa, dịch vụ trở lại thuế VAT 10% ngay đầu năm 2027",
+          "url": "https://vneconomy.vn/hang-hoa-dich-vu-tro-lai-thue-vat-10-ngay-dau-nam-2027.htm",
+          "date": "2026-12-25"
+        },
+        {
+          "name": "VIETJO",
+          "title": "VAT減税措置、12月31日で終了",
+          "url": "https://www.viet-jo.com/news/economy/261225170526.html",
+          "date": "2026-12-26"
+        },
+        {
+          "name": "Tuổi Trẻ",
+          "title": "Trình Quốc hội giảm thuế VAT đến hết 2026, dự kiến giảm thu khoảng 121.740 tỉ đồng",
+          "url": "https://tuoitre.vn/trinh-quoc-hoi-giam-thue-vat-den-het-2026-du-kien-giam-thu-khoang-121-740-ti-dong-20250513113940732.htm",
+          "date": "2025-05-13"
+        }
+      ],
+      "seoTitle": "ベトナムのVAT、2027年から10%に",
+      "seoDescription": "ベトナムの付加価値税の2%減税が2026年末で終了し、2027年1月1日から税率は10%に戻る。財務省の説明と対象外の分野、日系企業の実務への影響を解説。",
+      "tags": [
+        "ベトナム",
+        "付加価値税",
+        "VAT",
+        "ベトナム財務省",
+        "EuroCham"
+      ],
+      "publishAt": "2026-12-26T19:50:00+09:00",
+      "language": "ja",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/vietnam-vat-cut-ends-december-31-2026-rate-back-to-10-percent-eurocham.png"
+    },
+    {
+      "slug": "thailand-labour-minister-2027-plan-annual-leave-10-days-severance-350-days",
+      "title": "タイ労働相、有給休暇を6日から10日に増やす法改正案 2027年初めに最低賃金も協議へ",
+      "country": "タイ",
+      "category": "政治・政策",
+      "articleType": "news",
+      "lead": "タイのジュラパン・アモンウィワット（Julapun Amornvivat）労働相が、年次有給休暇を6日から10日に増やすことを柱とする労働者保護法の改正案を準備していると明らかにした。勤続15年以上20年未満の解雇補償も引き上げる。閣議に出す前の段階だが、実現すれば企業の人件費に響く。",
+      "summaryHtml": "<ul><li>改正案には、年12日の家族看護休暇（賃金の50%を支給）や生理休暇も盛り込む。</li><li>勤続15年以上20年未満の解雇補償は350日分とし、20年以上は400日分のまま据え置く。</li><li>新しい賃金委員会が2027年初めに最低賃金を協議する見込み。</li><li>高齢者と学生の時給は、55バーツ（約262円）への引き上げを雇用主に促す。</li></ul>",
+      "bodyHtml": "<h3>休暇と解雇補償を2本の改正案で</h3><p>労働相が12月24日に示した2027年の政策の一つである。The Nationによると、改正案は2本に分かれる。1本目は休暇が中心で、有給休暇を現在の6日から10日に増やし、家族の看護のための休暇を手厚くするほか、授乳や搾乳のための休憩を1回30分以上、1日2回以上設ける。生理休暇は、日数と賃金の扱いを労使の合意に委ねる。</p><p>2本目は、解雇補償の区分の見直しが目玉になる。勤続15年以上20年未満の従業員に350日分を支払う区分を設け、20年以上との差を縮める。従業員の福祉基金による貯蓄の促進も掲げた。</p><h3>賃金は年初に協議</h3><p>最低賃金については、労働相が新しい賃金委員会の任命に署名しており、2027年初めの協議を見込む。労働相は年初の引き上げに自信を示しているが、引き上げ幅や実施日は示されていない。</p><p>これとは別に、高齢者と学生の時給を引き上げるよう促す告示も準備する。現在の目安は高齢者が45バーツ、学生が40バーツで、いずれも55バーツを目指す。こちらは雇用主に協力を求めるもので、法定の最低賃金とは性格が異なる。小売りや外食のように短時間で働く人を多く雇う業種ほど、影響を受けやすいとみられる。</p><h3>日系企業は就業規則の点検を</h3><p>タイに拠点を置く日系企業のうち、法定を上回る10日以上の有給休暇を既に設けている会社への影響は限られる。10日に満たない会社では、要員計画と就業規則の見直しが必要になる。休暇が4日増えれば、交代制の工場では代わりの人員の確保も課題になる。</p><p>長く勤める従業員が多い企業では、解雇補償の見直しが退職関連の費用の見積もりに影響しうる。勤続15年以上20年未満の人数を把握しておけば、法案が動いた際に負担を試算しやすい。</p><p>もっとも、改正には閣議と国会での手続きが必要で、内容が変わる余地は残る。閣議への提出時期と、施行までの準備期間がどの程度取られるかが次の焦点となる。</p>",
+      "dataFigure": "10日",
+      "dataLabel": "改正案が示す年次有給休暇の日数（現在は6日）",
+      "dataSource": "タイ労働省、2026年12月24日",
+      "chart": {
+        "bars": [
+          {
+            "label": "現在",
+            "value": 6,
+            "display": "6日"
+          },
+          {
+            "label": "改正案",
+            "value": 10,
+            "display": "10日"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "name": "The Nation",
+          "title": "Julapun outlines four labour reforms with wage rise expected in 2027",
+          "url": "https://www.nationthailand.com/business/economy/40075094",
+          "date": "2026-12-26"
+        },
+        {
+          "name": "The Standard",
+          "title": "จุลพันธ์เปิดสิทธิแรงงานปี 70 เพิ่มวันพักร้อนเป็น 10 วัน-สิทธิลาปวดประจำเดือน",
+          "url": "https://thestandard.co/julapun-labor-rights-plan-2027/",
+          "date": "2026-12-24"
+        },
+        {
+          "name": "Siamrath",
+          "title": "\"จุลพันธ์\" ส่งความสุขปี 70 กระทรวงแรงงาน เพิ่มสิทธิ สร้างรายได้ ยกระดับทักษะ เพิ่มวันลาพักร้อน เพิ่มค่าจ้าง \"ผู้สูงอายุ-นักศึกษา\"",
+          "url": "https://siamrath.co.th/quality-of-life/343814",
+          "date": "2026-12-24"
+        }
+      ],
+      "seoTitle": "タイ、有給休暇を10日に増やす改正案",
+      "seoDescription": "タイの労働相が年次有給休暇を6日から10日に増やす改正案を準備。解雇補償の見直しや最低賃金の協議も。日系企業の就業規則と人件費への影響を解説。",
+      "tags": [
+        "タイ",
+        "有給休暇",
+        "労働者保護法",
+        "最低賃金",
+        "ジュラパン",
+        "労働省"
+      ],
+      "publishAt": "2026-12-26T19:40:00+09:00",
+      "language": "ja",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/thailand-labour-minister-2027-plan-annual-leave-10-days-severance-350-days.png"
+    },
+    {
+      "slug": "indonesia-tokio-marine-life-sale-to-lippo-life-ojk-approval-2027",
+      "title": "東京海上、インドネシアの生保子会社を売却へ リッポー系が2027年上半期に取得完了見込み",
+      "country": "インドネシア",
+      "category": "金融・市場",
+      "articleType": "news",
+      "lead": "東京海上グループが、インドネシアの生命保険子会社トキオ・マリン・ライフ・インシュアランス・インドネシア（TMLI）を、財閥リッポー系のリッポー・ライフ（PT Lippo Life Assurance）に譲渡する。金融庁（OJK）は既に承認しており、2027年上半期の完了を見込む。",
+      "summaryHtml": "<ul><li>OJKの承認書は12月21日付。株式の移転の手続きはこれから進める。</li><li>買い手は、上場企業マルチポラール（PT Multipolar Tbk）の子会社2社。</li><li>TMLIは、日常業務と保険金の支払いを続け、契約者の権利は変わらないと説明している。</li><li>売却額は公表されていない。</li></ul>",
+      "bodyHtml": "<h3>インドネシアの生保事業を手放す</h3><p>Tokyo Briefによると、東京海上日動火災保険が12月22日、保有するTMLIの全株式をリッポー・ライフに売ることで合意した。東京海上日動の議決権比率は98.10%からゼロになる。取得には、マルチポラール傘下のメディカ・エコシス・デジタル（PT Medika Ekosis Digital）も加わり、個人株主の持ち分を引き受ける。</p><p>完了の時期については、報道によって表現が分かれる。Tokyo Briefは株式の移転を2027年3月19日の予定と伝え、TMLIの発表を報じたIDX Channelは2027年上半期とする。リッポー・ライフは6カ月以内の完了を見込む。いずれも来年前半という点では一致している。</p><h3>買い手は病院網との連携を描く</h3><p>コンタンによると、リッポー・ライフは取得後、病院大手シロアム（Siloam Hospitals）を含むグループの医療・金融事業との統合を進める予定だ。生命保険や医療保険は、病院での受診や支払いの情報と結び付けることで、商品の設計や顧客への案内がしやすくなる。自前の病院網を持つ財閥にとって、保険会社の取得は相乗効果を狙いやすい投資といえる。</p><p>一方、外資の保険会社にとって、インドネシアは人口の多さから成長が期待される半面、販売網の確保が難しい市場でもある。東京海上側が売却を決めた理由は、確認できた報道では明らかになっていない。</p><h3>契約者と勤務先の企業が確かめたい点</h3><p>TMLIは契約者の権利は変わらないとしており、株主の交代だけで保険契約の内容が変わるわけではない。それでも、同社の団体保険などを従業員の福利厚生に使っている企業は、窓口や請求の手続き、社名の変更の有無を早めに確かめておくと安心だ。</p><p>今回の対象は生命保険の子会社である。日系企業が工場や物流で使う損害保険の契約とは会社が異なり、分けて考える必要がある。今後は、完了後の経営体制と、既存の契約を引き継ぐ際の案内がどこまで具体的に示されるかが焦点となる。</p>",
+      "dataFigure": "2027年上半期",
+      "dataLabel": "インドネシア生保子会社の譲渡完了の見込み",
+      "dataSource": "TMLIの発表、IDX Channel 2026年12月24日報道",
+      "sources": [
+        {
+          "name": "Investor.id",
+          "title": "Akuisisi Tokio Marine Life oleh MLPL Ditargetkan Rampung Semester I-2027",
+          "url": "https://investor.id/market/467237/akuisisi-tokio-marine-life-oleh-mlpl-ditargetkan-rampung-semester-i2027",
+          "date": "2026-12-25"
+        },
+        {
+          "name": "Kontan",
+          "title": "OJK Restui Akuisisi Tokio Marine Life oleh Lippo Life, Transaksi Rampung 6 Bulan",
+          "url": "https://keuangan.kontan.co.id/news/ojk-restui-akuisisi-tokio-marine-life-oleh-lippo-life-transaksi-rampung-6-bulan",
+          "date": "2026-12-24"
+        },
+        {
+          "name": "IDX Channel",
+          "title": "Tokio Marine Alihkan Saham ke Lippo Life, Rampung Semester I-2027",
+          "url": "https://www.idxchannel.com/market-news/tokio-marine-alihkan-saham-ke-lippo-life-rampung-semester-i-2027",
+          "date": "2026-12-24"
+        },
+        {
+          "name": "Tokyo Brief",
+          "title": "Tokio Marine agrees to sell Indonesian life insurer to Lippo Life",
+          "url": "https://tokyobrief.com/articles/tokio-marine-agrees-sell-indonesian-life-insurer-lippo-life",
+          "date": "2026-12-23"
+        },
+        {
+          "name": "Periskop",
+          "title": "Multipolar (MLPL) Kantongi Restu OJK Ambil Alih Tokio Marine Life Insurance Indonesia",
+          "url": "https://periskop.id/pasar-modal/20261223/multipolar-mlpl-akuisisi-tokio-marine-life-insurance-indonesia",
+          "date": "2026-12-23"
+        }
+      ],
+      "seoTitle": "東京海上、インドネシア生保子会社売却へ",
+      "seoDescription": "東京海上グループがインドネシアの生保子会社をリッポー系に譲渡へ。金融庁は承認済みで、2027年上半期に完了の見込み。契約者や企業への影響を解説。",
+      "tags": [
+        "インドネシア",
+        "東京海上",
+        "リッポー",
+        "生命保険",
+        "OJK",
+        "マルチポラール"
+      ],
+      "publishAt": "2026-12-26T19:30:00+09:00",
+      "language": "ja",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/indonesia-tokio-marine-life-sale-to-lippo-life-ojk-approval-2027.png"
+    },
     {
       "slug": "vietnam-long-thanh-airport-first-operational-trial-real-aircraft-vietjet-orat",
       "title": "ベトナムのロンタイン空港、実機で初の運用試験 約200人が旅客役、開業日は未定",
@@ -42434,73 +43109,6 @@
       ],
       "language": "ja",
       "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/malaysia-johari-19-percent-tariff-ceiling-art-talks-first-quarter-2027.png"
-    },
-    {
-      "slug": "thailand-ustr-301-proposed-tariff-18-percent-suphajee-nov-2026",
-      "title": "米国、タイに最大18%の関税案 商務相は「想定内」 意見書は2027年1月5日まで",
-      "country": "タイ",
-      "category": "貿易・物流",
-      "articleType": "news",
-      "lead": "米通商代表部（USTR）は11月25日、通商法301条に基づく過剰生産能力の調査で、タイに最大18%の関税を課す案を示した。スパチー副首相兼商務相は想定の範囲内と述べ、相互貿易協定（ART）の早期署名を急ぐ考えを示した。意見書の期限は2027年1月5日、公聴会は1月25日である。",
-      "summaryHtml": "<ul><li>USTRは11月25日、過剰生産能力をめぐる301条調査で、タイなど14経済圏への関税案を公表した。タイは最大18%で、協議が不十分なら最大25%とする代替案も付いた。</li><li>18%は既存の301条関税を織り込んだ上限で、上乗せの18%ではない。強制労働をめぐる関税の現行12.5%は当面続く。</li><li>スパチー商務相は、11月17日の首脳共同声明でARTの主要部分が実質合意に達したとして、18%は想定内と述べた。</li><li>タイの2025年の対米輸出は2兆3,700億バーツ（約11兆円）で、輸出全体の約25%を占める。</li><li>意見書は2027年1月5日、公聴会は1月25日。最終判断は2027年初めの見通し。</li></ul>",
-      "bodyHtml": "<h3>提案の中身と税率の読み方</h3><p>USTRは11月25日、構造的な過剰生産能力と製造業の生産をめぐる301条調査のうち、16件中14件について判断と関税案を公表した。タイには最大18%を課す案で、法律事務所ベーカー・マッケンジー（Baker McKenzie）の整理では、既存の301条関税を織り込んだ水準である。協議や約束が不十分と判断された場合の代替案は最大25%とされた。</p><p>タイの現地紙ネーションによると、強制労働をめぐる301条の関税は現行の12.5%が当面続く。18%は積み増し後の上限であり、さらに18%が加わるわけではない。バンコクの米大使館関係者も、示された税率は固定の関税ではなく上限だと説明したと伝えられた。いずれも提案の段階で、発効していない。</p><h3>近隣国との比較と商務相の受け止め</h3><p>近隣国では、マレーシア、インドネシア、カンボジアがタイと同じ最大18%、シンガポールが最大20%、ベトナムが最大35%である。日本、韓国、台湾、スイスは最大15%だが、これらは最恵国（MFN）税率も織り込む計算で、基準が異なるため単純には比べられない。</p><p>スパチー副首相兼商務相（Suphajee Suthumpun）は、18%は想定の範囲内だと述べた。11月17日にアヌティン首相とトランプ米大統領がASEAN首脳会議の場で署名した共同声明を挙げ、ARTの主要部分は実質的に合意したと説明した。協議が整わなければ25%となり、近隣国より7ポイント高い条件で輸出する恐れがあったという。一方でタイ政府は、USTRの認定に異議を唱えている。補助金で過剰生産を促してはおらず、投資奨励はWTOの義務に沿うとの立場である。</p><h3>日系企業への影響と今後の日程</h3><p>米国はタイ最大の輸出市場である。商務省の説明では、2025年の対米輸出は2兆3,700億バーツ（約11兆円、1バーツ＝約4.7円で換算）で、輸出全体の約25%に当たる。2026年は3兆バーツ（約14兆円）に達する見通しという。農産物は約1,700億バーツ（約8,000億円）、ゴム・ゴム製品は少なくとも1,600億バーツ（約7,500億円）で、対米貿易は125万人超の雇用を支えるとされる。</p><p>対米輸出向けに生産する日系企業にとって、最終税率は採算に直結するとみられる。ただし、自動車・同部品、鉄鋼、半導体など232条の関税がかかる品目は、今回の301条案の対象から除かれる。対象外の品目一覧は官報の別表にあり、個別の影響は確認が必要である。</p><p>日程は、意見書と公聴会への出席申請が2027年1月5日、公聴会が1月25日である。最終判断はその後で、2027年初めになる見通しとされる。タイ政府は追加の資料を示して最低水準を目指すとともに、影響を受ける企業への支援策を用意する方針である。ARTの発効には、法的な精査、閣議承認、署名、国民への意見聴取、国会承認、国内法の改正、批准が必要で、日程は示されていない。</p>",
-      "dataFigure": "最大18%",
-      "dataLabel": "USTRが示したタイ産品への関税案（不調時は最大25%）",
-      "dataSource": "米通商代表部の発表を伝えたネーション紙、2026年11月26日",
-      "chart": {
-        "bars": [
-          {
-            "label": "現行",
-            "value": 12.5,
-            "display": "12.5%"
-          },
-          {
-            "label": "提案上限",
-            "value": 18,
-            "display": "最大18%"
-          },
-          {
-            "label": "不調時",
-            "value": 25,
-            "display": "最大25%"
-          }
-        ]
-      },
-      "sources": [
-        {
-          "name": "The Nation",
-          "title": "US proposes 18% tariff ceiling on Thai goods, Commerce Ministry insists trade talks are paying off",
-          "url": "https://www.nationthailand.com/business/economy/40073945",
-          "date": "2026-11-26"
-        },
-        {
-          "name": "Kaohoon International",
-          "title": "Thailand Sees Export Competitiveness Intact as US Proposes 18% Tariff Cap",
-          "url": "https://www.kaohooninternational.com/economics/595519",
-          "date": "2026-11-26"
-        },
-        {
-          "name": "Baker McKenzie Global Import Blog",
-          "title": "US: USTR Proposes Section 301 Tariffs on 14 Economies Over \"Structural Excess Capacity\"",
-          "url": "https://globalimportblog.bakermckenzie.com/2026/11/25/us-ustr-proposes-section-301-tariffs-on-14-economies-over-structural-excess-capacity/",
-          "date": "2026-11-25"
-        }
-      ],
-      "seoTitle": "米、タイに最大18%の関税案 商務相は想定内",
-      "seoDescription": "USTRは11月25日、301条調査でタイに最大18%の関税案を示した。商務相は想定内と述べた。意見書は2027年1月5日、公聴会は1月25日。",
-      "publishAt": "2026-11-26T17:15:00+09:00",
-      "tags": [
-        "タイ",
-        "USTR",
-        "通商法301条",
-        "関税",
-        "スパチー商務相",
-        "相互貿易協定",
-        "過剰生産能力",
-        "対米輸出"
-      ],
-      "language": "ja",
-      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/thailand-ustr-301-proposed-tariff-18-percent-suphajee-nov-2026.png"
     }
   ]
 }

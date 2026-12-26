@@ -1,0 +1,3 @@
+module.exports = (L, a) => { const { C } = L;
+const umb = (x, y, s, c) => L.g(x, y, s, `<path d="M-90 -110 C-80 -190 80 -190 90 -110 C70 -124 45 -124 30 -110 C15 -124 -15 -124 -30 -110 C-45 -124 -70 -124 -90 -110 Z" fill="${c}"/><path d="M0 -168 L0 -10 C0 12 30 12 30 -8" fill="none" stroke="${C.navy}" stroke-width="8" stroke-linecap="round"/>`);
+return { body: L.skyline('id', 990, 530, 0.95, '#CBD5E1') + L.floor(530) + L.blocks(70, 530, [[0,70,190],[80,56,130]], '#5B6B85') + umb(300, 380, 1.1, C.blue) + L.arrow(490, 350, 0.9, 'right', C.gold) + L.doc(620, 340, 0.8, -4, 5, [2]) + L.stamp(690, 400, 0.8) + L.blocks(760, 530, [[0,64,150],[74,70,210]], C.teal) + L.flag('id', 1090, 320, 1, 210) }; };

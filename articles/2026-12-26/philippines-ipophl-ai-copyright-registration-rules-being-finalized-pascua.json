@@ -1,0 +1,45 @@
+{
+  "slug": "philippines-ipophl-ai-copyright-registration-rules-being-finalized-pascua",
+  "title": "フィリピン知財庁、AI作品の著作権登録ルールを最終調整 人とAIの寄与の申告を求める案",
+  "country": "フィリピン",
+  "category": "政治・政策",
+  "articleType": "news",
+  "lead": "フィリピン知的財産庁（IPOPHL）が、人工知能（AI）を使った作品の著作権登録に関する規則の改定を最終調整している。改定案は、作品のどこが人の手によるもので、どこがAIの生成かを作者に申告させる仕組みを設ける。制作にAIを使う広告やコンテンツ、ソフト開発の企業の実務に関わる。",
+  "summaryHtml": "<ul><li>テオドロ・パスクア（Teodoro Pascua）長官が、報告書のまとめと実施規則の改定を進めていると述べた。</li><li>公開の協議を3回開き、寄せられた意見を反映する。</li><li>9月に示した指針の草案は、AIを使った作品を人の関わり方に応じて4つに分けている。</li><li>現行法が著作権者と認めるのは人に限られる。</li></ul>",
+  "bodyHtml": "<h3>AIの利用だけでは登録を妨げない</h3><p>マニラ・タイムズによると、改定する規則では、AIが生成した作品やAIシステムそのものを登録できるかどうかも扱う。長官は、特に新進の芸術家への影響を念頭に、所有や作者性、同意をめぐる課題を挙げた。一方で、技術の進歩を妨げる意図はないとの姿勢も示している。施行の時期は明らかになっていない。</p><p>知的財産庁は9月に、AIに関わる作品の登録指針の草案も示している。今回の規則の改定に草案の内容がどこまで反映されるかは、明らかになっていない。草案は、AIを使ったという理由だけで登録を拒まない。そのうえで、保護が及ぶのは人の創作的な寄与がある部分に限るとした。一律の判定基準は設けず、個別に判断する。</p><h3>簡単な指示だけの出力は対象外</h3><p>草案の4分類は、AIを補助に使った作品、AIで手を加えた作品、人とAIの部分が混在する作品、AIの生成物である。例えば、人が作詞してAIが作曲した歌は混在型に当たる。簡単な指示を与えただけで出力されたものは、人の表現が含まれない範囲で登録の対象にならない。</p><p>AIシステムの登録では、提出されたプログラムの表現だけを保護の対象とし、学習データや出力は含めない。登録を認めても、学習データの利用が適法だと判断したことにはならない点も明記した。登録と、学習段階の権利侵害の問題とを切り分けた形だ。</p><h3>制作過程の記録が備えになる</h3><p>フィリピンに制作や開発の業務を委託する日系企業にとっては、納品物にどの程度AIが使われているかを把握する必要性が高まりそうだ。人の寄与を説明できなければ、登録や権利の主張で不利になる場面も考えられる。委託契約でAIの利用の申告を求め、制作の過程や指示の履歴を残しておくことが、現実的な備えになるとみられる。</p><p>もっとも、最終的な規則の文言はまだ公表されていない。9月の草案の4分類が規則にも反映されるのか、申告が不十分だった場合にどう扱うのか。この2点が、企業が社内の手順を固めるうえでの焦点となる。</p>",
+  "dataFigure": "4分類",
+  "dataLabel": "9月の指針草案によるAI関連作品の区分",
+  "dataSource": "フィリピン知的財産庁、2026年9月17日",
+  "sources": [
+    {
+      "name": "The Manila Times",
+      "title": "Copyright rules for works made with AI being finalized",
+      "url": "https://www.manilatimes.net/2026/12/26/business/top-business/copyright-rules-for-works-made-with-ai-being-finalized-ipophl-chief/2497535",
+      "date": "2026-12-26"
+    },
+    {
+      "name": "フィリピン知的財産庁",
+      "title": "IPOPHL's new draft guidelines put human creativity at the center of copyright registration for AI-related works",
+      "url": "https://www.ipophil.gov.ph/news/ipophls-new-draft-guidelines-put-human-creativity-at-the-center-of-copyright-registration-for-ai-related-works/",
+      "date": "2026-09-17"
+    },
+    {
+      "name": "Newsbytes.PH",
+      "title": "IPOPHL: AI-generated works need human contribution to qualify for copyright",
+      "url": "https://newsbytes.ph/2026/09/19/ipophl-ai-generated-works-need-human-contribution-to-qualify-for-copyright/",
+      "date": "2026-09-19"
+    }
+  ],
+  "seoTitle": "フィリピン、AI作品の著作権規則を調整",
+  "seoDescription": "フィリピン知的財産庁がAIを使った作品の著作権登録の規則を最終調整。人とAIの寄与の申告を求める案。草案の4分類と、制作を委託する企業への影響を解説。",
+  "tags": [
+    "フィリピン",
+    "著作権",
+    "AI",
+    "IPOPHL",
+    "知的財産"
+  ],
+  "publishAt": "2026-12-26T21:30:00+09:00",
+  "language": "ja",
+  "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/philippines-ipophl-ai-copyright-registration-rules-being-finalized-pascua.png"
+}

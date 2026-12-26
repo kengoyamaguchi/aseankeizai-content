@@ -1,0 +1,4 @@
+module.exports = (L, a) => { const { C } = L;
+const term = `<path d="M60 440 L60 370 C160 320 340 320 440 370 L440 440 Z" fill="#DCE4EE"/><path d="M60 370 C160 320 340 320 440 370 L440 382 C340 334 160 334 60 382 Z" fill="${C.navy}"/>` + [0,1,2,3,4,5,6].map(i => `<rect x="${82+i*50}" y="390" width="36" height="34" rx="3" fill="#A9C6DE"/>`).join('') + `<rect x="500" y="290" width="26" height="150" fill="#C9D1DC"/><path d="M476 290 L486 250 L540 250 L550 290 Z" fill="${C.navy}"/>`;
+const way = `<rect x="0" y="470" width="1200" height="44" fill="#7F8797"/><path d="M20 492 H1180" stroke="${C.gold}" stroke-width="5" stroke-dasharray="34 22"/><rect x="0" y="548" width="1200" height="60" fill="#5B6B85"/><path d="M20 578 H1180" stroke="#FFFFFF" stroke-width="6" stroke-dasharray="50 34"/>`;
+return { sun: [980, 110, 40], body: L.skyline('ph', 900, 440, 0.7, '#CBD5E1') + L.ground(440, '#B9C79A') + term + way + L.plane(720, 210, 1.1) + L.flag('ph', 1090, 280, 1, 160) }; };

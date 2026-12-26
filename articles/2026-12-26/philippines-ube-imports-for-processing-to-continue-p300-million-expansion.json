@@ -1,0 +1,45 @@
+{
+  "slug": "philippines-ube-imports-for-processing-to-continue-p300-million-expansion",
+  "title": "フィリピン、加工用ウベの輸入を継続へ 3億ペソで作付け1,000ヘクタール拡大を計画",
+  "country": "フィリピン",
+  "category": "企業・産業",
+  "articleType": "news",
+  "lead": "フィリピン農業省（DA）のフランシスコ・ティウ・ラウレル（Francisco Tiu Laurel Jr.）長官は、紫ヤムイモ「ウベ（ube）」の加工業者向けの輸入を引き続き認める考えを示した。苗の不足などで国内生産が需要に追いつかないためだ。一方で、苗に使える生のウベの輸出は禁じている。",
+  "summaryHtml": "<ul><li>冷凍ウベの輸入は2025年に約54トンで、ほぼ全量がベトナム産だった。日本からも調達している。</li><li>政府は2027年の予算3億ペソ（約7億6,000万円）で苗を増やし、少なくとも1,000ヘクタールの作付け拡大を目指す。</li><li>米農務省は3,410万ドル（約55億円）を供与し、5年間で農家1万2,500人を支援する。</li><li>主な産地はボホール、ベンゲット、バタンガス、ケソンの各州。</li></ul>",
+  "bodyHtml": "<h3>原料は輸入、苗は国内に</h3><p>ウベは鮮やかな紫色が特徴の芋で、フィリピンではアイスクリームや菓子の材料として親しまれてきた。Philstarによると、長官は加工用であれば輸入を認めるべきだとの考えを示した。フィリピン統計庁（PSA）のデータでは、2025年の冷凍ウベの輸入は約5万4,065キロで、うち5万3,944キロをベトナム産が占める。</p><p>輸入の量そのものはまだ小さい。それでも「本場」のフィリピンが海外産に頼る構図は、加工業者の需要に国内の生産体制が追いついていないことを映す。政府は繁殖に使えるウベを国外に出さない措置も取っている。海外での栽培が広がれば、産地としての強みが薄れかねないとの警戒があるとみられる。</p><h3>最大の壁は苗の不足</h3><p>増産の鍵を握るのは苗である。農業省は2027年の3億ペソの予算で苗の増殖を進める考えで、事業の初年度に1,000ヘクタールの作付けを見込む。10月の発表では、1ヘクタール当たりの費用を約85万ペソ（約216万円）とし、大量栽培に向く10品種を選んだとしている。芋を小さく切って増やす方法や組織培養も使う。</p><p>米国の支援も加わる。米農務省の供与は、非営利団体テクノサーブ（TechnoServe）を通じて実施され、農家の支援に充てる。農業省は、この事業で行う調査を業界の行程表づくりにも役立てる考えだ。</p><h3>日本の食品会社には調達先の選択に</h3><p>ウベを使った菓子や飲料を手がける日系の食品・外食企業にとって、当面はフィリピン国内でも原料の確保が課題になりそうだ。現地で加工する場合に輸入の冷凍品を使える状態が続くことは、供給の安定という点で安心材料といえる。</p><p>一方、「フィリピン産」を売りにする商品では、産地の確認や農家との契約栽培が重みを増す。苗の増殖から収穫、加工までには時間がかかるため、国内産がすぐに潤沢になるとは考えにくい。3億ペソの事業が計画どおりに進み、農家に苗が行き渡るかどうかが、輸入への依存を減らせるかを左右する。</p>",
+  "dataFigure": "約54トン",
+  "dataLabel": "2025年の冷凍ウベの輸入量",
+  "dataSource": "フィリピン統計庁、Philstar 2026年12月26日報道",
+  "sources": [
+    {
+      "name": "Philstar",
+      "title": "DA to continue allowing ube imports for processing",
+      "url": "https://www.philstar.com/business/2026/12/26/2579091/da-continue-allowing-ube-imports-processing",
+      "date": "2026-12-26"
+    },
+    {
+      "name": "フィリピン農業省",
+      "title": "DA welcomes USD34.1M US grant to develop Philippine ube industry",
+      "url": "https://www.da.gov.ph/da-welcomes-usd34-1m-us-grant-to-develop-philippine-ube-industry/",
+      "date": "2026-10-25"
+    },
+    {
+      "name": "GMA News Online",
+      "title": "DA seeks P300-M budget for ube production expansion",
+      "url": "https://www.gmanetwork.com/news/money/economy/1004903/da-seeks-p300-m-budget-for-ube-production-expansion/story/",
+      "date": "2026-10-06"
+    }
+  ],
+  "seoTitle": "フィリピン、加工用ウベの輸入を継続",
+  "seoDescription": "フィリピン農業省は加工用ウベの輸入を引き続き認める方針。苗の不足が背景で、3億ペソで作付け拡大を計画。日系食品企業の原料調達への影響を解説。",
+  "tags": [
+    "フィリピン",
+    "ウベ",
+    "フィリピン農業省",
+    "食品加工",
+    "ティウ・ラウレル"
+  ],
+  "publishAt": "2026-12-26T20:30:00+09:00",
+  "language": "ja",
+  "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/philippines-ube-imports-for-processing-to-continue-p300-million-expansion.png"
+}
