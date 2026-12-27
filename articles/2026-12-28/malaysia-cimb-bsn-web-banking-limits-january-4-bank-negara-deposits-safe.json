@@ -1,0 +1,72 @@
+{
+  "slug": "malaysia-cimb-bsn-web-banking-limits-january-4-bank-negara-deposits-safe",
+  "country": "マレーシア",
+  "category": "金融・市場",
+  "title": "マレーシアのCIMBと国民貯蓄銀、ウェブ取引を1月4日まで制限 中銀は「預金は安全」",
+  "lead": "マレーシアで、銀行のウェブ取引の制限が広がっている。大手のCIMB銀行は12月25日から利用できる時間を絞り、国民貯蓄銀行（BSN）は28日に個人向けのウェブ版を止めた。いずれも2027年1月4日まで続く。中央銀行は銀行システムは健全だと表明したが、年末年始の支払いには注意が要る。",
+  "summaryHtml": "<ul><li>CIMBのウェブ版は、個人・法人向けとも毎日午前6時〜午後11時59分に限って使える。</li><li>CIMBは初期設定の1日の送金上限を、ウェブ版・アプリとも5,000リンギから1,000リンギ（約3万9,000円）に下げた。</li><li>BSNは個人向けウェブ版を28日午前0時に停止した。アプリ、ATM、支店は使える。</li><li>中央銀行は26日の声明で、預金は安全だと説明し、代わりの送金手段を示した。</li></ul>",
+  "bodyHtml": "<h3>アプリは継続、上限は大きく下げ</h3><p>制限の中心はウェブ版で、スマートフォンのアプリは両行とも使える。CIMBで見落としやすいのは送金の上限である。初期設定のままの顧客は、QR送金を含めて1日1,000リンギまでとなり、従来の5,000リンギ（約19.4万円）から8割下がった。この引き下げはアプリにも及ぶ。自分で上限を変えたことがある顧客は対象外で、対象になった顧客もアプリから5万リンギ（約194万円）まで引き上げられる。ただし、反映まで12時間の待ち時間がある。</p><p>ウェブ版の時間制限は1月4日までだが、送金の上限には終了日が示されておらず、「追って通知するまで」続く。</p><p>BSNは、停止を銀行サービスの安全を強化する取り組みの一環と説明している。法人向けのBSNeBizのウェブ版は、平日の午前8時〜午後8時だけ使え、祝日は止まる。</p><h3>背景にサイバー警戒の引き上げ</h3><p>マレーシアでは国家安全保障会議がサイバー脅威の警戒レベルを引き上げ、銀行が相次いで守りを固めている。即時送金には1回1万リンギ（約39万円）の暫定上限があり、メイバンク（Maybank）もウェブ版を一時停止した。CIMBは今回の措置を、顧客を守る対策の一環と説明している。今回の2行の制限で、影響を受ける利用者の幅はさらに広がる。</p><p>中央銀行のバンク・ネガラ・マレーシア（BNM）は、アプリが止まったときはウェブを、即時送金の上限に届くときは銀行間GIRO（IBG）を使えると説明した。止まっているATMの代わりに他行のATMを使う場合、手数料はかからない。両行の制限について、不正アクセスや預金の被害があったとの発表は、確認できた範囲では見当たらない。</p><h3>企業は支払いの時間帯に注意</h3><p>日系企業では、法人向けウェブ版で給与や仕入れ代金を払う担当者への影響が大きいとみられる。CIMBの法人向けウェブ版も深夜から早朝は使えず、BSNの法人向けウェブ版は夜間、週末、祝日に使えない。BSNの法人向けアプリは引き続き利用できる。月末と年始の支払いは、日中に前倒しするのが安全だ。</p><p>駐在員個人にとっては、家賃など1,000リンギを超える送金が課題になる。上限の引き上げに12時間かかるため、支払日の前日までに手続きを済ませておきたい。1月4日に制限が予定どおり解けるかどうかは、各行の発表で確かめる必要がある。</p>",
+  "dataFigure": "1,000リンギ",
+  "dataLabel": "CIMBの1日の送金上限（初期設定、引き下げ後）",
+  "dataSource": "CIMB銀行の告知（マレー・メール報道）、2026年12月25日",
+  "chart": {
+    "bars": [
+      {
+        "label": "変更前",
+        "value": 5000,
+        "display": "5,000"
+      },
+      {
+        "label": "変更後",
+        "value": 1000,
+        "display": "1,000"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "name": "Malay Mail",
+      "title": "CIMB temporarily limits online banking hours in proactive customer safeguard, OCTO app still available",
+      "url": "https://www.malaymail.com/news/money/2026/12/25/cimb-temporarily-limits-online-banking-hours-in-proactive-customer-safeguard-octo-app-still-available/248464",
+      "date": "2026-12-25"
+    },
+    {
+      "name": "Lowyat.NET",
+      "title": "CIMB Issues Notice Of Changes To Services, Transaction Limits",
+      "url": "https://www.lowyat.net/2026/412247/cimb-issues-notice-of-changes-to-services-transaction-limits/",
+      "date": "2026-12-26"
+    },
+    {
+      "name": "Sinar Harian",
+      "title": "Laman web myBSN tidak dapat diakses mulai tengah malam ini hingga 4 Januari",
+      "url": "https://www.sinarharian.com.my/article/810188/berita/semasa/laman-web-mybsn-tidak-dapat-diakses-mulai-tengah-malam-ini-hingga-4-januari",
+      "date": "2026-12-27"
+    },
+    {
+      "name": "The Star",
+      "title": "Bank Negara: Banking system remains strong, depositors' savings safe",
+      "url": "https://www.thestar.com.my/business/business-news/2026/12/26/bank-negara-banking-system-remains-strong-depositors-savings-safe",
+      "date": "2026-12-26"
+    },
+    {
+      "name": "Free Malaysia Today",
+      "title": "RHB, Maybank report digital banking disruptions amid heightened cyber threat",
+      "url": "https://www.freemalaysiatoday.com/category/nation/2026/12/24/rhb-maybank-report-digital-banking-disruptions-amid-heightened-cyber-threat",
+      "date": "2026-12-24"
+    }
+  ],
+  "seoTitle": "マレーシアCIMBとBSN、ウェブ取引を制限",
+  "seoDescription": "マレーシアのCIMB銀行と国民貯蓄銀行がウェブ取引を2027年1月4日まで制限。CIMBは送金の初期上限を1,000リンギに下げた。中銀の説明と、企業の支払いでの注意点をまとめる。",
+  "tags": [
+    "マレーシア",
+    "CIMB",
+    "BSN",
+    "バンク・ネガラ・マレーシア",
+    "ネット銀行",
+    "サイバーセキュリティー"
+  ],
+  "articleType": "news",
+  "language": "ja",
+  "publishAt": "2026-12-28T08:30:00+09:00",
+  "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/malaysia-cimb-bsn-web-banking-limits-january-4-bank-negara-deposits-safe.png"
+}

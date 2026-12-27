@@ -1,0 +1,70 @@
+{
+  "slug": "singapore-hdb-mop-flats-2027-18939-units-up-40-percent-resale-prices",
+  "country": "シンガポール",
+  "category": "不動産・インフラ",
+  "title": "シンガポールHDB、2027年に1万8,939戸が転売可能に 40%増で中古価格の重しか",
+  "lead": "シンガポールの公営住宅（HDB）で、2027年に5年間の最低居住期間（MOP）を終える住戸が1万8,939戸に上る。ストレーツ・タイムズ紙が不動産各社の分析として報じたもので、2026年の1万3,480戸から40%増える。中古価格は3四半期続けて下がっており、転売できる住戸の増加が一段の重しになるとの見方が出ている。",
+  "summaryHtml": "<ul><li>2027年にMOPを迎えるのは11タウンの28団地。イーシュンが3,638戸で最も多い。</li><li>間取り別では4室が7,962戸、2室が5,577戸、5室が3,304戸、3室が2,096戸。</li><li>2028年はさらに増え、約2万1,400戸になる見通し。</li><li>100万Sドル（約1.2億円）以上の中古取引は、2026年1〜9月に1,497件あった。</li></ul>",
+  "bodyHtml": "<h3>5年の縛りが解ける住戸が増える</h3><p>HDBの住戸は、原則として5年住まなければ市場で売れない。この期間を終える住戸は2026年の1万3,480戸から2027年は1万8,939戸へと40%増え、約5,500戸多くなる。地区別ではイーシュンが最も多く、タンピネスが2,691戸、プンゴルが2,672戸で続く。不動産会社リアリオン（Realion）の資料では、ゲイランも1,815戸ある。</p><p>新築の供給も続く。政府は2027年に約2万戸の新築を売り出す計画で、2025〜27年の合計は5万9,000戸を超え、当初の目標の5万5,000戸を上回る。中古と新築の両方で選択肢が広がることになる。</p><h3>価格は3四半期連続で下落</h3><p>HDBの中古価格は、2026年1〜3月期から7〜9月期まで3四半期続けて前の期を下回った。下落は2019年4〜6月期以来である。ただし下げ幅は小さく、急落というより、上昇が止まって横ばいに近い状態といえる。</p><p>高額の取引はむしろ増えた。100万Sドル以上の取引は1〜9月で全体の7.36%を占め、2025年通年の6.35%を上回る。立地の良い新しい住戸には買い手がつき、それ以外は値が伸びにくいという二極化がうかがえる。</p><p>不動産会社ERAのユージン・リム（Eugene Lim）氏は、供給の増加が価格の伸びを抑えるとみる。一方、不動産情報サイト99.coのルクマン・ハキム（Luqman Hakim）氏によると、MOPを迎えた年に実際に転売される住戸は、過去の例では3〜8%にとどまり、翌年末までに14〜18%へ増える。同氏は、影響が本格的に表れるのは2028年になる可能性があるとみる。</p><h3>現地社員の住まいと消費に波及</h3><p>日系企業との直接の接点は大きくないが、現地で働く社員の住まいには関わる。中古価格が落ち着けば、住宅の取得を考える若い世代の負担は軽くなりうる。勤務先の近くへ移り住む動きが出れば、採用や定着にも影響する可能性がある。</p><p>商機が見込めるのは内装、家具、家電である。住み替えが増えれば、改装や買い替えの需要が生まれやすい。イーシュンやタンピネスなど住戸が集まる地区の動きは、出店や販促を考える小売企業にとっても目安となりそうだ。</p>",
+  "dataFigure": "1万8,939戸",
+  "dataLabel": "2027年に最低居住期間を終えるHDB住戸",
+  "dataSource": "不動産各社の分析（ストレーツ・タイムズ報道）、2026年12月28日",
+  "chart": {
+    "bars": [
+      {
+        "label": "イーシュン",
+        "value": 3638,
+        "display": "3,638戸"
+      },
+      {
+        "label": "タンピネス",
+        "value": 2691,
+        "display": "2,691戸"
+      },
+      {
+        "label": "プンゴル",
+        "value": 2672,
+        "display": "2,672戸"
+      },
+      {
+        "label": "ゲイラン",
+        "value": 1815,
+        "display": "1,815戸"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "name": "The Straits Times",
+      "title": "Nearly 19,000 HDB flats to hit MOP in 2027; many in Yishun, Tampines, Punggol",
+      "url": "https://www.straitstimes.com/singapore/housing/nearly-19000-hdb-flats-to-hit-mop-in-2027-many-in-yishun-tampines-punggol",
+      "date": "2026-12-28"
+    },
+    {
+      "name": "Yahoo News Singapore",
+      "title": "20,000 BTO flats to be launched in 2027; record 7,400 two-room flexi units for singles, seniors",
+      "url": "https://sg.news.yahoo.com/20-000-bto-flats-launched-103000740.html",
+      "date": "2026-12-10"
+    },
+    {
+      "name": "Realion (OrangeTee & ETC)",
+      "title": "HDB Resale Market Outlook 2026",
+      "url": "https://www.orangetee.com/ResearchHubFiles/Items/582/20251120141338-7bea9593HDB%20Market%20Outlook%202026_final.pdf",
+      "date": "2025-11-20"
+    }
+  ],
+  "seoTitle": "HDB、2027年に1万8,939戸が転売可能",
+  "seoDescription": "シンガポールの公営住宅HDBで、2027年に転売できるようになる住戸は1万8,939戸と前年比40%増。3四半期続けて下がる中古価格への影響と、日系企業に関わる点を解説する。",
+  "tags": [
+    "シンガポール",
+    "HDB",
+    "中古住宅",
+    "MOP",
+    "イーシュン",
+    "タンピネス"
+  ],
+  "articleType": "news",
+  "language": "ja",
+  "publishAt": "2026-12-28T09:10:00+09:00",
+  "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/singapore-hdb-mop-flats-2027-18939-units-up-40-percent-resale-prices.png"
+}

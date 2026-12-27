@@ -1,0 +1,86 @@
+{
+  "slug": "vietnam-2026-foreign-visitors-24-million-estimate-misses-25-million-target",
+  "country": "ベトナム",
+  "category": "観光・航空",
+  "title": "ベトナムの外国人客、2026年は約2,400万人の見込み 13%増も目標2,500万人に届かず",
+  "lead": "ベトナムを訪れる外国人は2026年に約2,400万人となる見込みで、前年より約13%増える。ベトナム国家観光局の推計を現地メディアが報じた。ただ、年間目標の2,500万人には約100万人足りない。2027年の目標は2,800万〜2,900万人で、伸びをさらに速める必要がある。",
+  "summaryHtml": "<ul><li>2026年の外国人客は約2,400万人の見込みで、年間目標の96%にあたる。</li><li>観光収入は約1,125兆ドン（約6.9兆円）と、前年より12.5%増える見通し。</li><li>中国と韓国の2カ国で全体の約4割を占め、ロシアが3位に入った。</li><li>2027年は外国人2,800万〜2,900万人、国内旅行者1億5,500万人を目指す。</li></ul>",
+  "bodyHtml": "<h3>伸びは2桁、市場には偏り</h3><p>世界の観光は勢いを欠いている。国連の観光機関は、2026年の国際観光客の伸びの予測を1〜2%に引き下げた。地政学の不安定さや旅行費用の上昇が理由で、ベトナムの約13%増は際立つ。</p><p>もっとも、市場ごとの差は大きい。1〜11月の実績では、中国が482万人、韓国が365万人で、日本は82万6,000人と9.5%増えた。韓国からの客は7.2%減った一方、ロシアは131.1%増の137万人と2倍を超えた。台湾は117万人だった。主力の韓国の減少を、ロシアなど欧州の急増が補った形である。</p><h3>2027年は17〜21%の伸びが必要</h3><p>2026年は目標の2,500万人に届かない見込みとなった。2,400万人を起点にすると、2027年の目標に届くには約17〜21%の伸びが要る。2026年の約13%を上回る速さだ。2027年はアジア太平洋経済協力会議（APEC）の開催年で、ラム・ティ・フオン・タイン（Lâm Thị Phương Thanh）文化・スポーツ・観光相は、ハノイ、ダナン、ホーチミン市を成長の拠点とし、フーコックを新しい拠点に育てるよう求めた。</p><p>旅行会社ベストプライス・トラベル（BestPrice Travel）のブイ・タイン・トゥ（Bùi Thanh Tú）氏は、APECを好機であると同時に試練だとみる。客の数が目標に近づいても、1人あたりの支出が伸びなければ収入は増えにくい。2026年の収入の伸びは12.5%と、客数の伸びとほぼ同じだった。</p><h3>日越の協力年が追い風に</h3><p>日系企業にとっては、2027〜2028年が日越の観光協力年にあたる点が注目される。日本からの客は増えているが、中国の約6分の1にとどまり、伸びる余地がある。航空、旅行、ホテルに加え、決済や小売りにも商機が広がる可能性がある。</p><p>一方で、特定の国に頼る集客には、その国の景気や航空便の増減に振られる弱さがある。韓国の減少はその一例とみることもできる。ホテルや店舗を計画する企業は、全体の客数だけでなく、進出先の都市の国別の客層を確かめておきたい。</p>",
+  "dataFigure": "2,400万人",
+  "dataLabel": "2026年の外国人客数（見込み）",
+  "dataSource": "ベトナム国家観光局（DTiNews報道）、2026年12月27日",
+  "chart": {
+    "bars": [
+      {
+        "label": "中国",
+        "value": 482,
+        "display": "482万人"
+      },
+      {
+        "label": "韓国",
+        "value": 365,
+        "display": "365万人"
+      },
+      {
+        "label": "ロシア",
+        "value": 137,
+        "display": "137万人"
+      },
+      {
+        "label": "台湾",
+        "value": 117,
+        "display": "117万人"
+      },
+      {
+        "label": "日本",
+        "value": 82.6,
+        "display": "82.6万人"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "name": "DTiNews",
+      "title": "Vietnam expects 24 million international visitors in 2026",
+      "url": "https://dtinews.dantri.com.vn/lifestyle/vietnam-expects-24-million-international-visitors-in-2026-20261227143317214.htm",
+      "date": "2026-12-27"
+    },
+    {
+      "name": "VietnamPlus",
+      "title": "Vietnam eyes breakthrough tourism growth as APEC 2027 host",
+      "url": "https://en.vietnamplus.vn/vietnam-eyes-breakthrough-tourism-growth-as-apec-2027-host-post357889.vnp",
+      "date": "2026-12-26"
+    },
+    {
+      "name": "Báo Tin tức",
+      "title": "Du lịch Việt Nam trước cơ hội bứt phá từ APEC 2027",
+      "url": "https://baotintuc.vn/du-lich-viet-nam-truoc-co-hoi-but-pha-tu-apec-2027-post1414187.html",
+      "date": "2026-12-26"
+    },
+    {
+      "name": "VietnamPlus",
+      "title": "Vietnam welcomes 21.6 million foreign visitors in 11 months",
+      "url": "https://en.vietnamplus.vn/vietnam-welcomes-216-million-foreign-visitors-in-11-months-post356504.vnp",
+      "date": "2026-12-03"
+    },
+    {
+      "name": "Vietnam Investment Review",
+      "title": "Vietnam sets new tourist arrival records in first 11 months of 2026",
+      "url": "https://vir.com.vn/vietnam-sets-new-tourist-arrival-records-in-first-11-months-of-2026-167006.html",
+      "date": "2026-12-10"
+    }
+  ],
+  "seoTitle": "ベトナムの外国人客、2026年2,400万人",
+  "seoDescription": "ベトナムの外国人客は2026年に約2,400万人の見込みで、13%増でも目標の2,500万人に届かない。国別の動き、2027年目標に必要な伸び、日越観光協力年と日系企業への影響を解説する。",
+  "tags": [
+    "ベトナム",
+    "訪問外国人",
+    "観光",
+    "APEC 2027",
+    "日越観光協力年"
+  ],
+  "articleType": "news",
+  "language": "ja",
+  "publishAt": "2026-12-28T09:00:00+09:00",
+  "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/vietnam-2026-foreign-visitors-24-million-estimate-misses-25-million-target.png"
+}

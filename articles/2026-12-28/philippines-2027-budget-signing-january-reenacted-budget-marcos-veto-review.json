@@ -1,0 +1,81 @@
+{
+  "slug": "philippines-2027-budget-signing-january-reenacted-budget-marcos-veto-review",
+  "country": "フィリピン",
+  "category": "政治・政策",
+  "title": "フィリピンの7.2兆ペソ予算、署名は1月にずれ込みへ 大統領が精査、年初は前年度予算で執行",
+  "lead": "フィリピンの2027年度予算（総額7.2兆ペソ、約18.3兆円）の成立が、年明けにずれ込む見通しとなった。大統領府は12月27日、マルコス大統領が法案を精査していると説明した。署名までは前年度の予算で支出をつなぐ。国会が加えた公共事業への批判もあり、拒否権を使うかどうかが焦点になる。",
+  "summaryHtml": "<ul><li>上下両院は12月23日に予算案を批准し、法案は大統領の署名を待っている。</li><li>署名は1月4日までに行われる可能性があるが、精査が終わり次第とされる。</li><li>署名までの間は、前年度予算の再執行でつなぐ。期間は3〜4日の見込み。</li><li>公共事業道路省の予算は、両院協議会の案で6,491億ペソ（約1.65兆円）となった。</li></ul>",
+  "bodyHtml": "<h3>急がず精査、空白は数日の想定</h3><p>予算の総額は7.2兆ペソ（約18.3兆円）である。大統領府のカストロ（Clarissa Castro）報道官は27日のラジオ番組で、署名の時期は精査の完了次第だと述べた。レクト（Ralph Recto）官房長官も、署名を急がないため、年初は前年度予算の再執行になりうるとの見方を示している。</p><p>再執行では、前の年の予算をもとに支出を続ける。ガッチャリアン（Sherwin Gatchalian）上院議長は、1月1〜3日が金曜から日曜にあたるため業務への影響はないとみる。想定どおり数日で終われば、経済への影響は小さいとみられる。</p><h3>焦点は国会が加えた公共事業</h3><p>大統領は、政府の支出の優先順位に合わない項目には拒否権を使う用意があるとしている。市民団体が疑問を示した医療扶助事業の403.7億ペソ（約1,025億円）も検討の対象になる。</p><p>公共事業をめぐっては、ティニオ（Antonio Tinio）下院議員が、それまでのどの案にも無かった467件、125.9億ペソ（約320億円）分の事業が両院協議会で加わったと主張している。これは同議員の集計で、確認できた報道に両院協議会や公共事業道路省の反論は載っていない。</p><p>公共事業道路省の予算は、政府案の6,426億ペソが下院で6,541億ペソに増え、上院で6,067億ペソに減り、最後は6,491億ペソと政府案を上回った。金額の差は1%ほどだが、どの事業に配るかが問われている。</p><h3>日系企業は執行の遅れに目配り</h3><p>フィリピンの7〜9月期の成長率は2.1%にとどまった。公共投資の立て直しが急がれるなかで、予算の成立が大きく遅れれば、新しい工事の発注も後ろにずれかねない。建設資材や建機、設備を扱う日系企業には、1月上旬の署名と、拒否権の対象になる事業の一覧が当面の確認点となる。</p><p>その先の変化もある。予算管理省は2028年度の予算づくりから、インフラ事業に位置情報を付けて所在を確かめる方針を示した。事業の選び方が透明になれば、受注を目指す企業には計画を読みやすくなる利点がありそうだ。</p>",
+  "dataFigure": "7.2兆ペソ",
+  "dataLabel": "フィリピンの2027年度予算の総額",
+  "dataSource": "ビジネスワールド報道、2026年12月27日",
+  "chart": {
+    "bars": [
+      {
+        "label": "政府案",
+        "value": 6426,
+        "display": "6,426億"
+      },
+      {
+        "label": "下院案",
+        "value": 6541,
+        "display": "6,541億"
+      },
+      {
+        "label": "上院案",
+        "value": 6067,
+        "display": "6,067億"
+      },
+      {
+        "label": "両院協議会",
+        "value": 6491,
+        "display": "6,491億"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "name": "BusinessWorld",
+      "title": "2027 national budget to test Marcos admin's reform pledge",
+      "url": "https://bworldonline.com/the-nation/2026/12/27/803370/2027-national-budget-to-test-marcos-admins-reform-pledge/",
+      "date": "2026-12-27"
+    },
+    {
+      "name": "BusinessMirror",
+      "title": "Marcos studying ’27 budget, noting watchdogs’ gripes",
+      "url": "https://businessmirror.com.ph/2026/12/28/marcos-studying-27-budget-noting-watchdogs-gripes/",
+      "date": "2026-12-28"
+    },
+    {
+      "name": "Daily Tribune",
+      "title": "Bicam’s 2027 budget inserts total P12.6B",
+      "url": "https://tribune.net.ph/2026/12/25/bicams-2027-budget-inserts-total-p126b",
+      "date": "2026-12-26"
+    },
+    {
+      "name": "GMA News",
+      "title": "Win Gatchalian: No operational impact if PH starts 2027 under reenacted budget",
+      "url": "http://www.gmanetwork.com/news/topstories/nation/1013623/win-gatchalian-no-operational-impact-if-ph-starts-2027-under-reenacted-budget/story",
+      "date": "2026-12-24"
+    },
+    {
+      "name": "The Manila Times",
+      "title": "DBM tightens project screening for 2028 budget",
+      "url": "https://www.manilatimes.net/2026/12/28/business/dbm-tightens-project-screening-for-2028-budget/2497973",
+      "date": "2026-12-28"
+    }
+  ],
+  "seoTitle": "フィリピン7.2兆ペソ予算、署名は1月へ",
+  "seoDescription": "フィリピンの2027年度予算は大統領の精査が続き、署名は1月にずれ込む見通し。年初は前年度予算でつなぐ。拒否権の焦点と、公共事業に関わる日系企業の確認点を解説する。",
+  "tags": [
+    "フィリピン",
+    "2027年度予算",
+    "マルコス大統領",
+    "公共事業道路省",
+    "拒否権"
+  ],
+  "articleType": "news",
+  "language": "ja",
+  "publishAt": "2026-12-28T08:40:00+09:00",
+  "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/philippines-2027-budget-signing-january-reenacted-budget-marcos-veto-review.png"
+}

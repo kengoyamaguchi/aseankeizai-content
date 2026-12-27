@@ -1,0 +1,76 @@
+{
+  "slug": "singapore-employment-pass-minimum-salary-6000-january-1-2027-s-pass-3600",
+  "country": "シンガポール",
+  "category": "政治・政策",
+  "title": "シンガポール、就労ビザの最低月給を1月1日に6,000Sドルへ 45歳以上は1万1,500Sドル",
+  "lead": "シンガポールで2027年1月1日から、専門職向け就労ビザ「エンプロイメント・パス（EP）」の最低月給が、金融以外の業種で5,600Sドルから6,000Sドル（約74.8万円）に上がる。新しく申請する人が対象で、更新は2028年からとなる。必要な月給は年齢とともに上がり、日本からの駐在員の派遣や現地採用の費用に響く。",
+  "summaryHtml": "<ul><li>EPの最低月給は、金融以外が6,000Sドル、金融が6,600Sドル（約82.3万円）になる。</li><li>45歳以上では、金融以外で1万700Sドルから1万1,500Sドル（約143万円）に上がる。</li><li>中技能者向けのSパスは、金融以外で3,300Sドルから3,600Sドル（約44.9万円）に上がる。</li><li>更新では、2028年1月1日以降に期限を迎えるパスから新しい基準を使う。</li></ul>",
+  "bodyHtml": "<h3>年齢で変わる必要額</h3><p>入り口の基準を5,600Sドルから6,000Sドルへ上げる方針は、人材開発省（MOM）が2026年の予算審議で示していたもので、年明けに適用が始まる。金融以外の業種では、30歳で7,750Sドル、35歳で9,000Sドル、40歳で1万250Sドル以上が必要になる。入り口の6,000Sドルだけを見て判断すると、中堅の駐在員では基準に届かない場合がある。</p><p>MOMはEPの基準を、現地の専門職や管理職などの賃金の上位3分の1に合わせている。現地の賃金が上がれば、外国人に求める給与も上がる仕組みだ。</p><p>Sパスも一段と上がる見通しである。MOMの資料は、2030年ごろに最低月給が4,000〜4,500Sドル程度になるとしている。</p><h3>給与のほかに点数の審査も</h3><p>EPには給与の基準に加え、学歴や社員の国籍の多様性などを点数にする審査「COMPASS（コンパス）」がある。1月1日からは、審査に使う学歴・資格の一覧も新しくなる。ストレーツ・タイムズ紙によると、人手不足の職種の一覧も改まり、量子分野の科学者や技術者などが加わる一方、富裕層やファミリーオフィス向けの金融アドバイザーは外れる。</p><p>高度人材の枠も変わる。AIとテック分野の人材に向けた「ONE Pass（AI and Tech）」が1月に始まり、従来の「Tech.Pass」に置き換わる。月収3万Sドル（約374万円）以上などが条件で、申請は1月28日から受け付ける。</p><h3>日系企業は申請の時期を確認</h3><p>日系企業にとって影響が大きいのは、年明けに交代する駐在員と、新しく採る外国人社員である。1月1日以降の新規申請は新基準になるため、基本給と手当の組み方を申請の前に見直す必要がありそうだ。今いる社員の更新は2028年の期限分からで、1年の準備期間がある。</p><p>同紙は、2027年末に職場公正法が施行される見通しも伝えている。外国人の給与基準と、採用や処遇の公正さを求める規則がともに厳しくなる方向で、駐在員に頼る体制の見直しを促す可能性がある。</p>",
+  "dataFigure": "6,000Sドル",
+  "dataLabel": "EPの最低月給（金融以外、2027年1月1日から）",
+  "dataSource": "シンガポール人材開発省、2026年11月3日更新",
+  "chart": {
+    "bars": [
+      {
+        "label": "30歳",
+        "value": 7750,
+        "display": "7,750"
+      },
+      {
+        "label": "35歳",
+        "value": 9000,
+        "display": "9,000"
+      },
+      {
+        "label": "40歳",
+        "value": 10250,
+        "display": "10,250"
+      },
+      {
+        "label": "45歳以上",
+        "value": 11500,
+        "display": "11,500"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "name": "The Straits Times",
+      "title": "New year, new rules: What's ahead for Singapore workers and bosses in 2027",
+      "url": "https://www.straitstimes.com/business/new-year-new-rules-whats-ahead-for-singapore-workers-and-bosses-in-2027",
+      "date": "2026-12-28"
+    },
+    {
+      "name": "シンガポール人材開発省（MOM）",
+      "title": "Eligibility for Employment Pass",
+      "url": "https://www.mom.gov.sg/passes-and-permits/employment-pass/eligibility",
+      "date": "2026-11-03"
+    },
+    {
+      "name": "シンガポール人材開発省（MOM）",
+      "title": "Factsheet: Foreign Workforce Policy Announcements at COS 2026",
+      "url": "https://www.mom.gov.sg/-/media/mom/documents/press-releases/2026/factsheet-on-foreign-workforce-policies-03032026.pdf",
+      "date": "2026-03-03"
+    },
+    {
+      "name": "EY",
+      "title": "Singapore to open applications for the new ONE Pass AI and Tech track from 28 January 2027",
+      "url": "https://taxnews.ey.com/news/2026-1975-singapore-to-open-applications-for-the-new-one-pass-ai-and-tech-track-from-28-january-2027",
+      "date": "2026-09-17"
+    }
+  ],
+  "seoTitle": "シンガポールEP最低月給、1月に6,000Sドル",
+  "seoDescription": "シンガポールの就労ビザEPの最低月給が2027年1月1日に6,000Sドルへ上がる。45歳以上は1万1,500Sドル。年齢別の基準、Sパス、更新の時期と日系企業の備えを解説する。",
+  "tags": [
+    "シンガポール",
+    "エンプロイメント・パス",
+    "Sパス",
+    "COMPASS",
+    "人材開発省",
+    "駐在員"
+  ],
+  "articleType": "news",
+  "language": "ja",
+  "publishAt": "2026-12-28T08:20:00+09:00",
+  "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/canva/singapore-employment-pass-minimum-salary-6000-january-1-2027-s-pass-3600.jpg"
+}

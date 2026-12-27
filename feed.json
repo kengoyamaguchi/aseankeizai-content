@@ -1,7 +1,652 @@
 {
-  "generatedAt": "2026-12-28T04:02:17+09:00",
+  "generatedAt": "2026-12-28T07:32:09+09:00",
   "site": "東南アジア経済新聞",
   "articles": [
+    {
+      "slug": "indonesia-kai-year-end-train-tickets-3-65-million-up-12-3-percent-air-down",
+      "country": "インドネシア",
+      "category": "観光・航空",
+      "title": "インドネシア国鉄、年末年始の切符365万枚を販売 12.3%増、空の便は24日まで5.6%減",
+      "lead": "インドネシア国鉄（KAI）の年末年始の切符の販売が、12月27日朝の時点で365万1,573枚となり、前年より12.30%増えた。公共交通の利用者も26日までに1,162万人と前年を上回ったが、航空は24日までの累計で5.61%減った。鉄道の伸びと、空の便の出足の鈍さが対照的だ。",
+      "summaryHtml": "<ul><li>KAIの販売は、12月17日〜1月3日に出発する列車が対象。長距離は299万7,770枚だった。</li><li>近郊・地域の列車は65万3,803枚で、28.83%増と伸びが目立つ。</li><li>公共交通の利用者は、12月18〜26日で前年より2.15%多い1,162万2,114人。</li><li>26日の定時運航率は、都市間の鉄道が100%、国内線の航空が80.60%だった。</li></ul>",
+      "bodyHtml": "<h3>300万枚の突破は3日早く</h3><p>27日朝までの販売は365万1,573枚（約365万枚）で、前年を12.30%（約12.3%）上回る。KAIの販売は12月23日に300万枚を超え、前年より3日早かった。長距離の列車は9.24%増で、枚数の8割強を占める。近郊・地域の列車は枚数こそ少ないが、伸び率は長距離の3倍に達した。帰省だけでなく、近い距離の行楽にも鉄道が使われているとみられる。</p><p>運輸省の集計では、26日までの鉄道の利用者は約395万人で8.07%増えた。フェリーの約191万人（4.35%増）、バスなど道路の約226万人（1.49%増）、海運の約118万人（0.05%増）を上回り、増加率を示した手段の中で最も高い。</p><h3>空の便は出足が鈍い</h3><p>航空は様子が違う。24日までの7日間の利用者は185万人で、前年を5.61%下回った。26日までの累計は約231万人だが、前年と比べた増減は報道に示されていない。クリスマスの後に持ち直したかどうかは、まだ判断できない。</p><p>鉄道が選ばれる理由を、出典は説明していない。ただ、26日の定時運航率には約20ポイントの差がある。時間の読みやすさは、鉄道の強みの一つとみてよさそうだ。</p><h3>出張と物流は1月3日まで余裕を</h3><p>KAIの年末年始の期間は1月3日の出発分まで続く。ジャカルタとジャワ島の各都市を行き来する駐在員や出張者は、長距離の列車の空席を早めに確かめておきたい。空の便を使う場合は、国内線の2割ほどが定時に動かなかった日があることを織り込み、乗り継ぎに余裕を持たせるのが安全だ。</p><p>観光や小売りの企業には、駅の人出が商機になる。近郊の列車の伸びが休暇の後も続けば、駅の周辺での出店や広告の価値が高まる可能性がある。年明けにまとまる全期間の実績で、航空が前年の水準まで戻るかが次の見どころとなる。</p>",
+      "dataFigure": "365万枚",
+      "dataLabel": "KAIの年末年始の切符販売（27日朝時点）",
+      "dataSource": "インドネシア国鉄（インベスタートラスト報道）、2026年12月27日",
+      "chart": {
+        "bars": [
+          {
+            "label": "鉄道",
+            "value": 395,
+            "display": "395万人"
+          },
+          {
+            "label": "航空",
+            "value": 231,
+            "display": "231万人"
+          },
+          {
+            "label": "道路",
+            "value": 226,
+            "display": "226万人"
+          },
+          {
+            "label": "フェリー",
+            "value": 191,
+            "display": "191万人"
+          },
+          {
+            "label": "海運",
+            "value": 118,
+            "display": "118万人"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "name": "Investortrust",
+          "title": "KAI Catat 3,65 Juta Tiket Nataru Terjual, Naik 12,30%",
+          "url": "https://investortrust.id/national/126748/kai-catat-3-65-juta-tiket-nataru-terjual-naik-12-30",
+          "date": "2026-12-27"
+        },
+        {
+          "name": "Kontan",
+          "title": "Pergerakan Penumpang Angkutan Umum Capai 11,62 Juta Orang hingga H+1 Natal 2026",
+          "url": "https://nasional.kontan.co.id/news/pergerakan-penumpang-angkutan-umum-capai-1162-juta-orang-hingga-h1-natal-2026",
+          "date": "2026-12-27"
+        },
+        {
+          "name": "CNBC Indonesia",
+          "title": "Penumpang Angkutan Umum Tembus 11,6 Juta Orang di Libur Natal",
+          "url": "https://www.cnbcindonesia.com/news/20261227200149-4-797520/penumpang-angkutan-umum-tembus-116-juta-orang-di-libur-natal",
+          "date": "2026-12-27"
+        },
+        {
+          "name": "CNBC Indonesia",
+          "title": "Sampai Malam Natal, 9 Juta Warga Bepergian Naik Angkutan Umum",
+          "url": "https://www.cnbcindonesia.com/news/20261225210641-4-797257/sampai-malam-natal-9-juta-warga-bepergian-naik-angkutan-umum",
+          "date": "2026-12-25"
+        }
+      ],
+      "seoTitle": "インドネシア国鉄、年末年始の切符12%増",
+      "seoDescription": "インドネシア国鉄の年末年始の切符販売は27日朝で365万枚と12.3%増。公共交通は26日までに1,162万人。航空は24日まで5.6%減った。移動手段の変化と出張・物流での注意点を解説する。",
+      "tags": [
+        "インドネシア",
+        "国鉄KAI",
+        "年末年始",
+        "航空",
+        "公共交通",
+        "ジャカルタ"
+      ],
+      "articleType": "news",
+      "language": "ja",
+      "publishAt": "2026-12-28T09:40:00+09:00",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/indonesia-kai-year-end-train-tickets-3-65-million-up-12-3-percent-air-down.png"
+    },
+    {
+      "slug": "indonesia-bgn-close-mbg-kitchens-without-hygiene-certificate-3515-of-27485",
+      "country": "インドネシア",
+      "category": "政治・政策",
+      "title": "インドネシアの無償給食、衛生証明のない調理場は恒久閉鎖へ 8月時点で3,515カ所が未取得",
+      "lead": "インドネシアの国家栄養庁（BGN）のスダルヨノ（Sudaryono）長官は、12月26日に伝えられた発言で、無償給食を作る調理場のうち、衛生証明を持たない施設はすべて恒久的に閉鎖すると述べた。8月時点の政府の評価では、稼働する2万7,485カ所のうち3,515カ所が未取得だった。食材や設備を納める企業にも影響が及びうる。",
+      "summaryHtml": "<ul><li>長官は東ジャワ州の行事で発言し、汚れや悪臭のある調理場の通報を住民に呼びかけた。</li><li>8月時点の未取得の施設は、全体の約13%にあたり、324の県・市に散らばる。</li><li>民間団体JPPIは、2026年の食中毒などの被害者を約3万3,940人と集計した。</li><li>給食事業の予算執行は、11月末で約194.3兆ルピア（約1.7兆円）に達した。</li></ul>",
+      "bodyHtml": "<h3>衛生証明を営業の条件に</h3><p>無償給食（MBG）はプラボウォ政権の看板政策で、「SPPG」と呼ばれる調理場が各地で食事を作る。長官は、調理場の上の階にアナツバメが巣を作っている、隣が鶏舎やくず鉄店であるといった例を挙げ、環境の悪い施設を問題にした。</p><p>ただ、2万7,485カ所のうち3,515カ所という数字は8月時点のもので、いまの状況とは異なる可能性がある。調査機関の専門家は現地紙コンタンに、証明の取得率が1月の約32%から11月に91%へ上がったとする報告を紹介し、機関によってデータに違いがあるとも指摘した。今回の発言で実際に何カ所が閉鎖されるかは示されていない。</p><h3>被害の数字には見方の違い</h3><p>民間の教育監視団体JPPIによると、2026年の食中毒などの事案は449件に上る。政府の公式統計ではなく、同団体の集計である。BGNは、独自の監視の指数が2025年の5.3から2026年12月に0.5へ下がり、改善したと説明する。これに対しJPPIは、指数は比率で被害者の数を表さず、学校の休みで配布が止まった影響もあると反論した。</p><p>調査機関コア・インドネシア（Core Indonesia）のユスフ（Yusuf Rendy Manilet）氏は、証明を稼働の前に求めるべきだとしたうえで、重い違反や繰り返す違反は恒久閉鎖とし、手続きの不備には改善の期限を設ける案を示した。一律に閉めれば、給食が届かない地域が出るおそれもある。</p><h3>納入企業は取引先の証明を確認</h3><p>食品、調味料、厨房設備、冷蔵、衛生用品を扱う企業には関わりうる話だ。調理場が閉鎖されれば納入先を失う一方、基準を満たすための改修や検査の需要は増える可能性がある。</p><p>取引を考える企業は、相手の調理場が衛生証明を持つかを契約の前に確かめておきたい。事故が起きたときに原因の食材を追えるよう、納入の記録を残すことも大切になる。年明けに学校が再開した後、閉鎖の実績と未取得の施設の最新の数が公表されるかが次の注目点である。</p>",
+      "dataFigure": "3,515カ所",
+      "dataLabel": "衛生証明が未取得の調理場（2026年8月時点）",
+      "dataSource": "インドネシア政府の評価（コンタン報道）、2026年12月27日",
+      "sources": [
+        {
+          "name": "Kompas.com",
+          "title": "Kepala BGN: Dapur SPPG Tanpa Sertifikat Higiene Ditutup Permanen",
+          "url": "https://nasional.kompas.com/read/2026/12/26/11060941/kepala-bgn-dapur-sppg-tanpa-sertifikat-higiene-ditutup-permanen",
+          "date": "2026-12-26"
+        },
+        {
+          "name": "Kontan",
+          "title": "Ada 33.940 Korban Insiden MBG di 2026, Ekonom Minta BGN Tak Cuma Andalkan Sertifikasi",
+          "url": "https://nasional.kontan.co.id/news/ada-33940-korban-insiden-mbg-di-2026-ekonom-minta-bgn-tak-cuma-andalkan-sertifikasi",
+          "date": "2026-12-27"
+        },
+        {
+          "name": "Owrite",
+          "title": "BGN Sebut Angka Keracunan MBG Menyusut, JPPI: Klaim Menyesatkan",
+          "url": "https://www.owrite.id/nasional/2026/12/22/bgn-sebut-angka-keracunan-mbg-menyusut-jppi-klaim-menyesatkan/",
+          "date": "2026-12-22"
+        }
+      ],
+      "seoTitle": "インドネシア給食、証明なき調理場を閉鎖",
+      "seoDescription": "インドネシア国家栄養庁の長官が、衛生証明のない無償給食の調理場を恒久閉鎖すると発言。8月時点で3,515カ所が未取得だった。被害の集計をめぐる見方の違いと、納入企業への影響を解説する。",
+      "tags": [
+        "インドネシア",
+        "無償給食",
+        "MBG",
+        "国家栄養庁",
+        "SPPG",
+        "食品衛生"
+      ],
+      "articleType": "news",
+      "language": "ja",
+      "publishAt": "2026-12-28T09:30:00+09:00",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/indonesia-bgn-close-mbg-kitchens-without-hygiene-certificate-3515-of-27485.png"
+    },
+    {
+      "slug": "philippines-mufg-2027-gdp-forecast-5-percent-inflation-outlier-policy-rate-hold",
+      "country": "フィリピン",
+      "category": "経済",
+      "title": "三菱UFJ銀、フィリピンの2027年成長率を5%と予測 物価高はアジアで突出、利下げは見込まず",
+      "lead": "三菱UFJ銀行は、フィリピンの経済成長率が2026年の3.2%から2027年に5%へ回復するとみている。同行の調査責任者が現地紙ビジネスワールドの取材で語った。投資の持ち直しなどを理由に挙げる。一方で物価の上昇はアジアで突出しているとし、中央銀行は当面、政策金利を下げないとの見方を示した。",
+      "summaryHtml": "<ul><li>予測の5%は、政府が掲げる2027年の目標5〜6%の下限にあたる。</li><li>7〜9月期の成長率は2.1%で、5四半期続けて減速した。</li><li>11月の物価上昇率は7.4%、1〜11月の平均は5.8%だった。</li><li>中央銀行は12月17日に0.25%利上げし、政策金利を5.75%とした。</li></ul>",
+      "bodyHtml": "<h3>回復の鍵は公共工事と投資</h3><p>取材に答えたのは、同行でアジアの市場調査を率いるリン・リー（Lin Li）氏である。案件の承認が進むこと、投資が持ち直すこと、比べる前年の水準が低いことを回復の理由に挙げた。同行は11月末の見通しでも同じ成長率を示していた。</p><p>足元は弱い。1〜9月の平均成長率は2.5%で、公共建設は7〜9月期に15.1%減り、6四半期続けて前年を下回った。国内総生産の7割を超える家計消費も2.4%増にとどまる。2026年が3.2%で着地したとしても、コロナ禍を除けば2009年以来の低い伸びとなる。</p><h3>予測は3.0%から5.3%まで開く</h3><p>ほかの機関の予測には幅がある。2027年の成長率を国際通貨基金（IMF）は5.3%、アジア開発銀行は4.7%、世界銀行は4.6%とみる。政府系のフィリピン開発研究所（PIDS）は基本の想定で3.0%と、最も慎重だ。三菱UFJ銀の5%は高いほうに入る。</p><p>差が開くのは、公共投資と民間投資がいつ戻るかの読みが分かれるためとみられる。PIDSに近い展開なら、2027年も政府目標の5〜6%に届かないことになる。</p><p>金利の見通しは慎重になった。11月末の時点では、同行のロイド・チャン（Lloyd Chan）シニア通貨アナリストが、2027年下半期に緩和へ転じ、年末に5.25%へ下がると予測していた。今回の取材でリー氏は、利上げを終えた後は1年据え置くとみて、緩和を見込まないと述べた。</p><h3>日系企業は高金利の長期化に備え</h3><p>リー氏は、物価の鈍化がはっきりするのは2027年後半とみている。この見方に沿えば、現地で資金を借りる企業の金利負担は1年近く高止まりする。賃上げの要求や仕入れ費用の上昇も続きやすく、消費財や小売りの企業は値上げと販売数量のつり合いに悩む場面が増えそうだ。</p><p>一方、5%成長が実現すれば、公共工事や設備投資に関わる企業には追い風となる。2027年度予算の成立と執行の速さ、年明けに出る10〜12月期の成長率が、強気と慎重のどちらの予測に近いかを見極める最初の材料になる。</p>",
+      "dataFigure": "5%",
+      "dataLabel": "フィリピンの2027年成長率予測",
+      "dataSource": "三菱UFJ銀行（ビジネスワールド報道）、2026年12月27日",
+      "chart": {
+        "bars": [
+          {
+            "label": "IMF",
+            "value": 5.3,
+            "display": "5.3%"
+          },
+          {
+            "label": "三菱UFJ銀",
+            "value": 5,
+            "display": "5%"
+          },
+          {
+            "label": "アジア開銀",
+            "value": 4.7,
+            "display": "4.7%"
+          },
+          {
+            "label": "世界銀行",
+            "value": 4.6,
+            "display": "4.6%"
+          },
+          {
+            "label": "PIDS",
+            "value": 3,
+            "display": "3.0%"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "name": "BusinessWorld",
+          "title": "Philippines to emerge from slowdown in 2027 — MUFG",
+          "url": "https://bworldonline.com/top-stories/2026/12/27/803359/philippines-to-emerge-from-slowdown-in-2027-mufg/",
+          "date": "2026-12-27"
+        },
+        {
+          "name": "BusinessMirror",
+          "title": "2027 recovery seen too weak to hit old growth trajectory",
+          "url": "https://businessmirror.com.ph/2026/12/22/2027-recovery-seen-too-weak-to-hit-old-growth-trajectory/",
+          "date": "2026-12-22"
+        },
+        {
+          "name": "BusinessWorld",
+          "title": "MUFG sees peso at P63 in 2027 as economy rebounds",
+          "url": "https://bworldonline.com/banking-finance/2026/11/30/797599/mufg-sees-peso-at-p63-in-2027-as-economy-rebounds/",
+          "date": "2026-11-30"
+        }
+      ],
+      "seoTitle": "三菱UFJ銀、比の27年成長率を5%と予測",
+      "seoDescription": "三菱UFJ銀行はフィリピンの2027年成長率を5%と予測。物価高はアジアで突出し、利下げは見込まない。IMFやPIDSなど他機関との差と、日系企業への影響を解説する。",
+      "tags": [
+        "フィリピン",
+        "三菱UFJ銀行",
+        "GDP",
+        "物価",
+        "政策金利",
+        "PIDS"
+      ],
+      "articleType": "news",
+      "language": "ja",
+      "publishAt": "2026-12-28T09:20:00+09:00",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/philippines-mufg-2027-gdp-forecast-5-percent-inflation-outlier-policy-rate-hold.png"
+    },
+    {
+      "slug": "singapore-hdb-mop-flats-2027-18939-units-up-40-percent-resale-prices",
+      "country": "シンガポール",
+      "category": "不動産・インフラ",
+      "title": "シンガポールHDB、2027年に1万8,939戸が転売可能に 40%増で中古価格の重しか",
+      "lead": "シンガポールの公営住宅（HDB）で、2027年に5年間の最低居住期間（MOP）を終える住戸が1万8,939戸に上る。ストレーツ・タイムズ紙が不動産各社の分析として報じたもので、2026年の1万3,480戸から40%増える。中古価格は3四半期続けて下がっており、転売できる住戸の増加が一段の重しになるとの見方が出ている。",
+      "summaryHtml": "<ul><li>2027年にMOPを迎えるのは11タウンの28団地。イーシュンが3,638戸で最も多い。</li><li>間取り別では4室が7,962戸、2室が5,577戸、5室が3,304戸、3室が2,096戸。</li><li>2028年はさらに増え、約2万1,400戸になる見通し。</li><li>100万Sドル（約1.2億円）以上の中古取引は、2026年1〜9月に1,497件あった。</li></ul>",
+      "bodyHtml": "<h3>5年の縛りが解ける住戸が増える</h3><p>HDBの住戸は、原則として5年住まなければ市場で売れない。この期間を終える住戸は2026年の1万3,480戸から2027年は1万8,939戸へと40%増え、約5,500戸多くなる。地区別ではイーシュンが最も多く、タンピネスが2,691戸、プンゴルが2,672戸で続く。不動産会社リアリオン（Realion）の資料では、ゲイランも1,815戸ある。</p><p>新築の供給も続く。政府は2027年に約2万戸の新築を売り出す計画で、2025〜27年の合計は5万9,000戸を超え、当初の目標の5万5,000戸を上回る。中古と新築の両方で選択肢が広がることになる。</p><h3>価格は3四半期連続で下落</h3><p>HDBの中古価格は、2026年1〜3月期から7〜9月期まで3四半期続けて前の期を下回った。下落は2019年4〜6月期以来である。ただし下げ幅は小さく、急落というより、上昇が止まって横ばいに近い状態といえる。</p><p>高額の取引はむしろ増えた。100万Sドル以上の取引は1〜9月で全体の7.36%を占め、2025年通年の6.35%を上回る。立地の良い新しい住戸には買い手がつき、それ以外は値が伸びにくいという二極化がうかがえる。</p><p>不動産会社ERAのユージン・リム（Eugene Lim）氏は、供給の増加が価格の伸びを抑えるとみる。一方、不動産情報サイト99.coのルクマン・ハキム（Luqman Hakim）氏によると、MOPを迎えた年に実際に転売される住戸は、過去の例では3〜8%にとどまり、翌年末までに14〜18%へ増える。同氏は、影響が本格的に表れるのは2028年になる可能性があるとみる。</p><h3>現地社員の住まいと消費に波及</h3><p>日系企業との直接の接点は大きくないが、現地で働く社員の住まいには関わる。中古価格が落ち着けば、住宅の取得を考える若い世代の負担は軽くなりうる。勤務先の近くへ移り住む動きが出れば、採用や定着にも影響する可能性がある。</p><p>商機が見込めるのは内装、家具、家電である。住み替えが増えれば、改装や買い替えの需要が生まれやすい。イーシュンやタンピネスなど住戸が集まる地区の動きは、出店や販促を考える小売企業にとっても目安となりそうだ。</p>",
+      "dataFigure": "1万8,939戸",
+      "dataLabel": "2027年に最低居住期間を終えるHDB住戸",
+      "dataSource": "不動産各社の分析（ストレーツ・タイムズ報道）、2026年12月28日",
+      "chart": {
+        "bars": [
+          {
+            "label": "イーシュン",
+            "value": 3638,
+            "display": "3,638戸"
+          },
+          {
+            "label": "タンピネス",
+            "value": 2691,
+            "display": "2,691戸"
+          },
+          {
+            "label": "プンゴル",
+            "value": 2672,
+            "display": "2,672戸"
+          },
+          {
+            "label": "ゲイラン",
+            "value": 1815,
+            "display": "1,815戸"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "name": "The Straits Times",
+          "title": "Nearly 19,000 HDB flats to hit MOP in 2027; many in Yishun, Tampines, Punggol",
+          "url": "https://www.straitstimes.com/singapore/housing/nearly-19000-hdb-flats-to-hit-mop-in-2027-many-in-yishun-tampines-punggol",
+          "date": "2026-12-28"
+        },
+        {
+          "name": "Yahoo News Singapore",
+          "title": "20,000 BTO flats to be launched in 2027; record 7,400 two-room flexi units for singles, seniors",
+          "url": "https://sg.news.yahoo.com/20-000-bto-flats-launched-103000740.html",
+          "date": "2026-12-10"
+        },
+        {
+          "name": "Realion (OrangeTee & ETC)",
+          "title": "HDB Resale Market Outlook 2026",
+          "url": "https://www.orangetee.com/ResearchHubFiles/Items/582/20251120141338-7bea9593HDB%20Market%20Outlook%202026_final.pdf",
+          "date": "2025-11-20"
+        }
+      ],
+      "seoTitle": "HDB、2027年に1万8,939戸が転売可能",
+      "seoDescription": "シンガポールの公営住宅HDBで、2027年に転売できるようになる住戸は1万8,939戸と前年比40%増。3四半期続けて下がる中古価格への影響と、日系企業に関わる点を解説する。",
+      "tags": [
+        "シンガポール",
+        "HDB",
+        "中古住宅",
+        "MOP",
+        "イーシュン",
+        "タンピネス"
+      ],
+      "articleType": "news",
+      "language": "ja",
+      "publishAt": "2026-12-28T09:10:00+09:00",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/singapore-hdb-mop-flats-2027-18939-units-up-40-percent-resale-prices.png"
+    },
+    {
+      "slug": "vietnam-2026-foreign-visitors-24-million-estimate-misses-25-million-target",
+      "country": "ベトナム",
+      "category": "観光・航空",
+      "title": "ベトナムの外国人客、2026年は約2,400万人の見込み 13%増も目標2,500万人に届かず",
+      "lead": "ベトナムを訪れる外国人は2026年に約2,400万人となる見込みで、前年より約13%増える。ベトナム国家観光局の推計を現地メディアが報じた。ただ、年間目標の2,500万人には約100万人足りない。2027年の目標は2,800万〜2,900万人で、伸びをさらに速める必要がある。",
+      "summaryHtml": "<ul><li>2026年の外国人客は約2,400万人の見込みで、年間目標の96%にあたる。</li><li>観光収入は約1,125兆ドン（約6.9兆円）と、前年より12.5%増える見通し。</li><li>中国と韓国の2カ国で全体の約4割を占め、ロシアが3位に入った。</li><li>2027年は外国人2,800万〜2,900万人、国内旅行者1億5,500万人を目指す。</li></ul>",
+      "bodyHtml": "<h3>伸びは2桁、市場には偏り</h3><p>世界の観光は勢いを欠いている。国連の観光機関は、2026年の国際観光客の伸びの予測を1〜2%に引き下げた。地政学の不安定さや旅行費用の上昇が理由で、ベトナムの約13%増は際立つ。</p><p>もっとも、市場ごとの差は大きい。1〜11月の実績では、中国が482万人、韓国が365万人で、日本は82万6,000人と9.5%増えた。韓国からの客は7.2%減った一方、ロシアは131.1%増の137万人と2倍を超えた。台湾は117万人だった。主力の韓国の減少を、ロシアなど欧州の急増が補った形である。</p><h3>2027年は17〜21%の伸びが必要</h3><p>2026年は目標の2,500万人に届かない見込みとなった。2,400万人を起点にすると、2027年の目標に届くには約17〜21%の伸びが要る。2026年の約13%を上回る速さだ。2027年はアジア太平洋経済協力会議（APEC）の開催年で、ラム・ティ・フオン・タイン（Lâm Thị Phương Thanh）文化・スポーツ・観光相は、ハノイ、ダナン、ホーチミン市を成長の拠点とし、フーコックを新しい拠点に育てるよう求めた。</p><p>旅行会社ベストプライス・トラベル（BestPrice Travel）のブイ・タイン・トゥ（Bùi Thanh Tú）氏は、APECを好機であると同時に試練だとみる。客の数が目標に近づいても、1人あたりの支出が伸びなければ収入は増えにくい。2026年の収入の伸びは12.5%と、客数の伸びとほぼ同じだった。</p><h3>日越の協力年が追い風に</h3><p>日系企業にとっては、2027〜2028年が日越の観光協力年にあたる点が注目される。日本からの客は増えているが、中国の約6分の1にとどまり、伸びる余地がある。航空、旅行、ホテルに加え、決済や小売りにも商機が広がる可能性がある。</p><p>一方で、特定の国に頼る集客には、その国の景気や航空便の増減に振られる弱さがある。韓国の減少はその一例とみることもできる。ホテルや店舗を計画する企業は、全体の客数だけでなく、進出先の都市の国別の客層を確かめておきたい。</p>",
+      "dataFigure": "2,400万人",
+      "dataLabel": "2026年の外国人客数（見込み）",
+      "dataSource": "ベトナム国家観光局（DTiNews報道）、2026年12月27日",
+      "chart": {
+        "bars": [
+          {
+            "label": "中国",
+            "value": 482,
+            "display": "482万人"
+          },
+          {
+            "label": "韓国",
+            "value": 365,
+            "display": "365万人"
+          },
+          {
+            "label": "ロシア",
+            "value": 137,
+            "display": "137万人"
+          },
+          {
+            "label": "台湾",
+            "value": 117,
+            "display": "117万人"
+          },
+          {
+            "label": "日本",
+            "value": 82.6,
+            "display": "82.6万人"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "name": "DTiNews",
+          "title": "Vietnam expects 24 million international visitors in 2026",
+          "url": "https://dtinews.dantri.com.vn/lifestyle/vietnam-expects-24-million-international-visitors-in-2026-20261227143317214.htm",
+          "date": "2026-12-27"
+        },
+        {
+          "name": "VietnamPlus",
+          "title": "Vietnam eyes breakthrough tourism growth as APEC 2027 host",
+          "url": "https://en.vietnamplus.vn/vietnam-eyes-breakthrough-tourism-growth-as-apec-2027-host-post357889.vnp",
+          "date": "2026-12-26"
+        },
+        {
+          "name": "Báo Tin tức",
+          "title": "Du lịch Việt Nam trước cơ hội bứt phá từ APEC 2027",
+          "url": "https://baotintuc.vn/du-lich-viet-nam-truoc-co-hoi-but-pha-tu-apec-2027-post1414187.html",
+          "date": "2026-12-26"
+        },
+        {
+          "name": "VietnamPlus",
+          "title": "Vietnam welcomes 21.6 million foreign visitors in 11 months",
+          "url": "https://en.vietnamplus.vn/vietnam-welcomes-216-million-foreign-visitors-in-11-months-post356504.vnp",
+          "date": "2026-12-03"
+        },
+        {
+          "name": "Vietnam Investment Review",
+          "title": "Vietnam sets new tourist arrival records in first 11 months of 2026",
+          "url": "https://vir.com.vn/vietnam-sets-new-tourist-arrival-records-in-first-11-months-of-2026-167006.html",
+          "date": "2026-12-10"
+        }
+      ],
+      "seoTitle": "ベトナムの外国人客、2026年2,400万人",
+      "seoDescription": "ベトナムの外国人客は2026年に約2,400万人の見込みで、13%増でも目標の2,500万人に届かない。国別の動き、2027年目標に必要な伸び、日越観光協力年と日系企業への影響を解説する。",
+      "tags": [
+        "ベトナム",
+        "訪問外国人",
+        "観光",
+        "APEC 2027",
+        "日越観光協力年"
+      ],
+      "articleType": "news",
+      "language": "ja",
+      "publishAt": "2026-12-28T09:00:00+09:00",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/vietnam-2026-foreign-visitors-24-million-estimate-misses-25-million-target.png"
+    },
+    {
+      "slug": "thailand-bangkok-rail-17-45-baht-common-fare-602538-registrations-january-1",
+      "country": "タイ",
+      "category": "不動産・インフラ",
+      "title": "バンコク圏の鉄道、上限45バーツの共通運賃を1月1日開始 登録60万人、対象はタイ国籍者",
+      "lead": "バンコク圏の8路線で2027年1月1日、乗り継いでも1回45バーツ（約215円）を上限とする共通運賃が始まる。タイ運輸省の鉄道局によると、事前登録は12月26日までに60万人を超えた。対象はタイ国籍者に限られ、日本人の駐在員は使えないが、現地社員の通勤費には関わる。",
+      "summaryHtml": "<ul><li>登録者は12月15〜26日の累計で60万2,538人。うち58万6,810人が17〜45バーツ型を選んだ。</li><li>初乗りは17バーツ（約81円）以下で、指定の17駅で乗り換えれば初乗り料金を重ねて取らない。</li><li>赤と紫の2路線だけを対象に、1日40バーツ（約191円）の乗り放題も選べる。</li><li>実施期間は2027年1月1日から12月31日までの1年間。</li></ul>",
+      "bodyHtml": "<h3>払い戻し型の割引</h3><p>割引は改札で安くなる形ではない。利用者はいったん通常の運賃を払い、差額を政府が3日以内に返す。登録したEMV方式の非接触カードを使い、広く普及するラビットカードは対象外となる。乗り換えは30分以内、全体で180分以内という条件も付く。</p><p>効果が大きいのは、長い距離を乗る人や路線を乗り継ぐ人だ。グリーンラインの運賃は現在、最高で65バーツ（約310円）かかる。上限の45バーツなら3割ほど安くなる。</p><h3>登録は60万人、想定の約500万人に距離</h3><p>初日の15日は、午前の時点で約40万人が登録していたが、その後の伸びは緩やかだ。政府が当初見込んだ対象者は約500万人で、開始前の登録はその1割強にとどまる。26日からは「パオタン（Paotang）」アプリで登録結果の通知が始まった。</p><p>設備の面にも課題が残る。グリーンラインの全改札にEMV対応の読み取り機を置くには約18カ月かかる見通しとされ、開始の時点では使える改札が限られる可能性がある。</p><p>政府は運賃の補填などに58億700万バーツ（約277億円）の枠を用意した。開始から6カ月後に成果を内閣へ報告する予定で、2028年以降も続けるかを判断する材料になるとみられる。</p><h3>日系企業は通勤手当の扱いを確認</h3><p>バンコクに拠点を置く日系企業では、タイ人社員の通勤費が下がる可能性がある。実費で通勤手当を払う会社は、通常運賃と払い戻し後のどちらを基準にするか、扱いを決めておく必要がありそうだ。</p><p>中長期では、郊外の駅の周辺に住んで都心へ通う人が増えるかどうかが注目される。ただし制度は1年の期限付きで、住まいや出店の判断に織り込むには早い。まずは年明けの利用者数と、払い戻しが滞りなく進むかが見どころとなる。</p>",
+      "dataFigure": "45バーツ",
+      "dataLabel": "共通運賃の1回あたりの上限額",
+      "dataSource": "タイ運輸省鉄道局（マティチョン報道）、2026年12月27日",
+      "sources": [
+        {
+          "name": "Matichon（マティチョン）",
+          "title": "เป๋าตัง แจ้งสิทธิแล้ว รถไฟฟ้า 17-45 บาท เริ่มใช้ 1 ม.ค.70 เผยยอดลงทะเบียนทะลุ 6 แสนคน",
+          "url": "https://www.matichon.co.th/economy/news_6028917",
+          "date": "2026-12-27"
+        },
+        {
+          "name": "MGR Online",
+          "title": "อัปเดต!ลงทะเบียนรถไฟฟ้า17–45 บาท สะสมกว่า 6 แสนคน ระบบ'เป๋าตัง'ทยอยแจ้งสิทธิ",
+          "url": "https://mgronline.com/business/detail/9690000121566",
+          "date": "2026-12-27"
+        },
+        {
+          "name": "The Nation",
+          "title": "Bangkok rail fares capped at 45 baht from January 1! Register via Paotang from December 15",
+          "url": "https://www.nationthailand.com/thailand/bangkok/40073942",
+          "date": "2026-11-26"
+        },
+        {
+          "name": "Thansettakij（ターンセータキット）",
+          "title": "\"พิพัฒน์\" เปิดยอดลงทะเบียนรถไฟฟ้า 17-45 บาทวันแรก 4 แสนคน",
+          "url": "https://www.thansettakij.com/economy/megaproject/675955",
+          "date": "2026-12-15"
+        },
+        {
+          "name": "Thai PBS Policy Watch",
+          "title": "1 ม.ค. 70 เริ่มใช้ ตั๋วร่วมรถไฟฟ้า ในกทม.-ปริมณฑล ราคา 17-45 บาท",
+          "url": "https://policywatch.thaipbs.or.th/article/economy-315",
+          "date": "2026-11-03"
+        }
+      ],
+      "seoTitle": "バンコク鉄道の共通運賃、上限45バーツ",
+      "seoDescription": "バンコク圏の8路線で2027年1月1日、1回45バーツを上限とする共通運賃が始まる。登録は60万人超で対象はタイ国籍者。払い戻しの仕組みと、日系企業の通勤手当への影響を解説する。",
+      "tags": [
+        "タイ",
+        "バンコク",
+        "共通運賃",
+        "グリーンライン",
+        "Paotang",
+        "通勤手当"
+      ],
+      "articleType": "news",
+      "language": "ja",
+      "publishAt": "2026-12-28T08:50:00+09:00",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/thailand-bangkok-rail-17-45-baht-common-fare-602538-registrations-january-1.png"
+    },
+    {
+      "slug": "philippines-2027-budget-signing-january-reenacted-budget-marcos-veto-review",
+      "country": "フィリピン",
+      "category": "政治・政策",
+      "title": "フィリピンの7.2兆ペソ予算、署名は1月にずれ込みへ 大統領が精査、年初は前年度予算で執行",
+      "lead": "フィリピンの2027年度予算（総額7.2兆ペソ、約18.3兆円）の成立が、年明けにずれ込む見通しとなった。大統領府は12月27日、マルコス大統領が法案を精査していると説明した。署名までは前年度の予算で支出をつなぐ。国会が加えた公共事業への批判もあり、拒否権を使うかどうかが焦点になる。",
+      "summaryHtml": "<ul><li>上下両院は12月23日に予算案を批准し、法案は大統領の署名を待っている。</li><li>署名は1月4日までに行われる可能性があるが、精査が終わり次第とされる。</li><li>署名までの間は、前年度予算の再執行でつなぐ。期間は3〜4日の見込み。</li><li>公共事業道路省の予算は、両院協議会の案で6,491億ペソ（約1.65兆円）となった。</li></ul>",
+      "bodyHtml": "<h3>急がず精査、空白は数日の想定</h3><p>予算の総額は7.2兆ペソ（約18.3兆円）である。大統領府のカストロ（Clarissa Castro）報道官は27日のラジオ番組で、署名の時期は精査の完了次第だと述べた。レクト（Ralph Recto）官房長官も、署名を急がないため、年初は前年度予算の再執行になりうるとの見方を示している。</p><p>再執行では、前の年の予算をもとに支出を続ける。ガッチャリアン（Sherwin Gatchalian）上院議長は、1月1〜3日が金曜から日曜にあたるため業務への影響はないとみる。想定どおり数日で終われば、経済への影響は小さいとみられる。</p><h3>焦点は国会が加えた公共事業</h3><p>大統領は、政府の支出の優先順位に合わない項目には拒否権を使う用意があるとしている。市民団体が疑問を示した医療扶助事業の403.7億ペソ（約1,025億円）も検討の対象になる。</p><p>公共事業をめぐっては、ティニオ（Antonio Tinio）下院議員が、それまでのどの案にも無かった467件、125.9億ペソ（約320億円）分の事業が両院協議会で加わったと主張している。これは同議員の集計で、確認できた報道に両院協議会や公共事業道路省の反論は載っていない。</p><p>公共事業道路省の予算は、政府案の6,426億ペソが下院で6,541億ペソに増え、上院で6,067億ペソに減り、最後は6,491億ペソと政府案を上回った。金額の差は1%ほどだが、どの事業に配るかが問われている。</p><h3>日系企業は執行の遅れに目配り</h3><p>フィリピンの7〜9月期の成長率は2.1%にとどまった。公共投資の立て直しが急がれるなかで、予算の成立が大きく遅れれば、新しい工事の発注も後ろにずれかねない。建設資材や建機、設備を扱う日系企業には、1月上旬の署名と、拒否権の対象になる事業の一覧が当面の確認点となる。</p><p>その先の変化もある。予算管理省は2028年度の予算づくりから、インフラ事業に位置情報を付けて所在を確かめる方針を示した。事業の選び方が透明になれば、受注を目指す企業には計画を読みやすくなる利点がありそうだ。</p>",
+      "dataFigure": "7.2兆ペソ",
+      "dataLabel": "フィリピンの2027年度予算の総額",
+      "dataSource": "ビジネスワールド報道、2026年12月27日",
+      "chart": {
+        "bars": [
+          {
+            "label": "政府案",
+            "value": 6426,
+            "display": "6,426億"
+          },
+          {
+            "label": "下院案",
+            "value": 6541,
+            "display": "6,541億"
+          },
+          {
+            "label": "上院案",
+            "value": 6067,
+            "display": "6,067億"
+          },
+          {
+            "label": "両院協議会",
+            "value": 6491,
+            "display": "6,491億"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "name": "BusinessWorld",
+          "title": "2027 national budget to test Marcos admin's reform pledge",
+          "url": "https://bworldonline.com/the-nation/2026/12/27/803370/2027-national-budget-to-test-marcos-admins-reform-pledge/",
+          "date": "2026-12-27"
+        },
+        {
+          "name": "BusinessMirror",
+          "title": "Marcos studying ’27 budget, noting watchdogs’ gripes",
+          "url": "https://businessmirror.com.ph/2026/12/28/marcos-studying-27-budget-noting-watchdogs-gripes/",
+          "date": "2026-12-28"
+        },
+        {
+          "name": "Daily Tribune",
+          "title": "Bicam’s 2027 budget inserts total P12.6B",
+          "url": "https://tribune.net.ph/2026/12/25/bicams-2027-budget-inserts-total-p126b",
+          "date": "2026-12-26"
+        },
+        {
+          "name": "GMA News",
+          "title": "Win Gatchalian: No operational impact if PH starts 2027 under reenacted budget",
+          "url": "http://www.gmanetwork.com/news/topstories/nation/1013623/win-gatchalian-no-operational-impact-if-ph-starts-2027-under-reenacted-budget/story",
+          "date": "2026-12-24"
+        },
+        {
+          "name": "The Manila Times",
+          "title": "DBM tightens project screening for 2028 budget",
+          "url": "https://www.manilatimes.net/2026/12/28/business/dbm-tightens-project-screening-for-2028-budget/2497973",
+          "date": "2026-12-28"
+        }
+      ],
+      "seoTitle": "フィリピン7.2兆ペソ予算、署名は1月へ",
+      "seoDescription": "フィリピンの2027年度予算は大統領の精査が続き、署名は1月にずれ込む見通し。年初は前年度予算でつなぐ。拒否権の焦点と、公共事業に関わる日系企業の確認点を解説する。",
+      "tags": [
+        "フィリピン",
+        "2027年度予算",
+        "マルコス大統領",
+        "公共事業道路省",
+        "拒否権"
+      ],
+      "articleType": "news",
+      "language": "ja",
+      "publishAt": "2026-12-28T08:40:00+09:00",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/philippines-2027-budget-signing-january-reenacted-budget-marcos-veto-review.png"
+    },
+    {
+      "slug": "malaysia-cimb-bsn-web-banking-limits-january-4-bank-negara-deposits-safe",
+      "country": "マレーシア",
+      "category": "金融・市場",
+      "title": "マレーシアのCIMBと国民貯蓄銀、ウェブ取引を1月4日まで制限 中銀は「預金は安全」",
+      "lead": "マレーシアで、銀行のウェブ取引の制限が広がっている。大手のCIMB銀行は12月25日から利用できる時間を絞り、国民貯蓄銀行（BSN）は28日に個人向けのウェブ版を止めた。いずれも2027年1月4日まで続く。中央銀行は銀行システムは健全だと表明したが、年末年始の支払いには注意が要る。",
+      "summaryHtml": "<ul><li>CIMBのウェブ版は、個人・法人向けとも毎日午前6時〜午後11時59分に限って使える。</li><li>CIMBは初期設定の1日の送金上限を、ウェブ版・アプリとも5,000リンギから1,000リンギ（約3万9,000円）に下げた。</li><li>BSNは個人向けウェブ版を28日午前0時に停止した。アプリ、ATM、支店は使える。</li><li>中央銀行は26日の声明で、預金は安全だと説明し、代わりの送金手段を示した。</li></ul>",
+      "bodyHtml": "<h3>アプリは継続、上限は大きく下げ</h3><p>制限の中心はウェブ版で、スマートフォンのアプリは両行とも使える。CIMBで見落としやすいのは送金の上限である。初期設定のままの顧客は、QR送金を含めて1日1,000リンギまでとなり、従来の5,000リンギ（約19.4万円）から8割下がった。この引き下げはアプリにも及ぶ。自分で上限を変えたことがある顧客は対象外で、対象になった顧客もアプリから5万リンギ（約194万円）まで引き上げられる。ただし、反映まで12時間の待ち時間がある。</p><p>ウェブ版の時間制限は1月4日までだが、送金の上限には終了日が示されておらず、「追って通知するまで」続く。</p><p>BSNは、停止を銀行サービスの安全を強化する取り組みの一環と説明している。法人向けのBSNeBizのウェブ版は、平日の午前8時〜午後8時だけ使え、祝日は止まる。</p><h3>背景にサイバー警戒の引き上げ</h3><p>マレーシアでは国家安全保障会議がサイバー脅威の警戒レベルを引き上げ、銀行が相次いで守りを固めている。即時送金には1回1万リンギ（約39万円）の暫定上限があり、メイバンク（Maybank）もウェブ版を一時停止した。CIMBは今回の措置を、顧客を守る対策の一環と説明している。今回の2行の制限で、影響を受ける利用者の幅はさらに広がる。</p><p>中央銀行のバンク・ネガラ・マレーシア（BNM）は、アプリが止まったときはウェブを、即時送金の上限に届くときは銀行間GIRO（IBG）を使えると説明した。止まっているATMの代わりに他行のATMを使う場合、手数料はかからない。両行の制限について、不正アクセスや預金の被害があったとの発表は、確認できた範囲では見当たらない。</p><h3>企業は支払いの時間帯に注意</h3><p>日系企業では、法人向けウェブ版で給与や仕入れ代金を払う担当者への影響が大きいとみられる。CIMBの法人向けウェブ版も深夜から早朝は使えず、BSNの法人向けウェブ版は夜間、週末、祝日に使えない。BSNの法人向けアプリは引き続き利用できる。月末と年始の支払いは、日中に前倒しするのが安全だ。</p><p>駐在員個人にとっては、家賃など1,000リンギを超える送金が課題になる。上限の引き上げに12時間かかるため、支払日の前日までに手続きを済ませておきたい。1月4日に制限が予定どおり解けるかどうかは、各行の発表で確かめる必要がある。</p>",
+      "dataFigure": "1,000リンギ",
+      "dataLabel": "CIMBの1日の送金上限（初期設定、引き下げ後）",
+      "dataSource": "CIMB銀行の告知（マレー・メール報道）、2026年12月25日",
+      "chart": {
+        "bars": [
+          {
+            "label": "変更前",
+            "value": 5000,
+            "display": "5,000"
+          },
+          {
+            "label": "変更後",
+            "value": 1000,
+            "display": "1,000"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "name": "Malay Mail",
+          "title": "CIMB temporarily limits online banking hours in proactive customer safeguard, OCTO app still available",
+          "url": "https://www.malaymail.com/news/money/2026/12/25/cimb-temporarily-limits-online-banking-hours-in-proactive-customer-safeguard-octo-app-still-available/248464",
+          "date": "2026-12-25"
+        },
+        {
+          "name": "Lowyat.NET",
+          "title": "CIMB Issues Notice Of Changes To Services, Transaction Limits",
+          "url": "https://www.lowyat.net/2026/412247/cimb-issues-notice-of-changes-to-services-transaction-limits/",
+          "date": "2026-12-26"
+        },
+        {
+          "name": "Sinar Harian",
+          "title": "Laman web myBSN tidak dapat diakses mulai tengah malam ini hingga 4 Januari",
+          "url": "https://www.sinarharian.com.my/article/810188/berita/semasa/laman-web-mybsn-tidak-dapat-diakses-mulai-tengah-malam-ini-hingga-4-januari",
+          "date": "2026-12-27"
+        },
+        {
+          "name": "The Star",
+          "title": "Bank Negara: Banking system remains strong, depositors' savings safe",
+          "url": "https://www.thestar.com.my/business/business-news/2026/12/26/bank-negara-banking-system-remains-strong-depositors-savings-safe",
+          "date": "2026-12-26"
+        },
+        {
+          "name": "Free Malaysia Today",
+          "title": "RHB, Maybank report digital banking disruptions amid heightened cyber threat",
+          "url": "https://www.freemalaysiatoday.com/category/nation/2026/12/24/rhb-maybank-report-digital-banking-disruptions-amid-heightened-cyber-threat",
+          "date": "2026-12-24"
+        }
+      ],
+      "seoTitle": "マレーシアCIMBとBSN、ウェブ取引を制限",
+      "seoDescription": "マレーシアのCIMB銀行と国民貯蓄銀行がウェブ取引を2027年1月4日まで制限。CIMBは送金の初期上限を1,000リンギに下げた。中銀の説明と、企業の支払いでの注意点をまとめる。",
+      "tags": [
+        "マレーシア",
+        "CIMB",
+        "BSN",
+        "バンク・ネガラ・マレーシア",
+        "ネット銀行",
+        "サイバーセキュリティー"
+      ],
+      "articleType": "news",
+      "language": "ja",
+      "publishAt": "2026-12-28T08:30:00+09:00",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/malaysia-cimb-bsn-web-banking-limits-january-4-bank-negara-deposits-safe.png"
+    },
+    {
+      "slug": "singapore-employment-pass-minimum-salary-6000-january-1-2027-s-pass-3600",
+      "country": "シンガポール",
+      "category": "政治・政策",
+      "title": "シンガポール、就労ビザの最低月給を1月1日に6,000Sドルへ 45歳以上は1万1,500Sドル",
+      "lead": "シンガポールで2027年1月1日から、専門職向け就労ビザ「エンプロイメント・パス（EP）」の最低月給が、金融以外の業種で5,600Sドルから6,000Sドル（約74.8万円）に上がる。新しく申請する人が対象で、更新は2028年からとなる。必要な月給は年齢とともに上がり、日本からの駐在員の派遣や現地採用の費用に響く。",
+      "summaryHtml": "<ul><li>EPの最低月給は、金融以外が6,000Sドル、金融が6,600Sドル（約82.3万円）になる。</li><li>45歳以上では、金融以外で1万700Sドルから1万1,500Sドル（約143万円）に上がる。</li><li>中技能者向けのSパスは、金融以外で3,300Sドルから3,600Sドル（約44.9万円）に上がる。</li><li>更新では、2028年1月1日以降に期限を迎えるパスから新しい基準を使う。</li></ul>",
+      "bodyHtml": "<h3>年齢で変わる必要額</h3><p>入り口の基準を5,600Sドルから6,000Sドルへ上げる方針は、人材開発省（MOM）が2026年の予算審議で示していたもので、年明けに適用が始まる。金融以外の業種では、30歳で7,750Sドル、35歳で9,000Sドル、40歳で1万250Sドル以上が必要になる。入り口の6,000Sドルだけを見て判断すると、中堅の駐在員では基準に届かない場合がある。</p><p>MOMはEPの基準を、現地の専門職や管理職などの賃金の上位3分の1に合わせている。現地の賃金が上がれば、外国人に求める給与も上がる仕組みだ。</p><p>Sパスも一段と上がる見通しである。MOMの資料は、2030年ごろに最低月給が4,000〜4,500Sドル程度になるとしている。</p><h3>給与のほかに点数の審査も</h3><p>EPには給与の基準に加え、学歴や社員の国籍の多様性などを点数にする審査「COMPASS（コンパス）」がある。1月1日からは、審査に使う学歴・資格の一覧も新しくなる。ストレーツ・タイムズ紙によると、人手不足の職種の一覧も改まり、量子分野の科学者や技術者などが加わる一方、富裕層やファミリーオフィス向けの金融アドバイザーは外れる。</p><p>高度人材の枠も変わる。AIとテック分野の人材に向けた「ONE Pass（AI and Tech）」が1月に始まり、従来の「Tech.Pass」に置き換わる。月収3万Sドル（約374万円）以上などが条件で、申請は1月28日から受け付ける。</p><h3>日系企業は申請の時期を確認</h3><p>日系企業にとって影響が大きいのは、年明けに交代する駐在員と、新しく採る外国人社員である。1月1日以降の新規申請は新基準になるため、基本給と手当の組み方を申請の前に見直す必要がありそうだ。今いる社員の更新は2028年の期限分からで、1年の準備期間がある。</p><p>同紙は、2027年末に職場公正法が施行される見通しも伝えている。外国人の給与基準と、採用や処遇の公正さを求める規則がともに厳しくなる方向で、駐在員に頼る体制の見直しを促す可能性がある。</p>",
+      "dataFigure": "6,000Sドル",
+      "dataLabel": "EPの最低月給（金融以外、2027年1月1日から）",
+      "dataSource": "シンガポール人材開発省、2026年11月3日更新",
+      "chart": {
+        "bars": [
+          {
+            "label": "30歳",
+            "value": 7750,
+            "display": "7,750"
+          },
+          {
+            "label": "35歳",
+            "value": 9000,
+            "display": "9,000"
+          },
+          {
+            "label": "40歳",
+            "value": 10250,
+            "display": "10,250"
+          },
+          {
+            "label": "45歳以上",
+            "value": 11500,
+            "display": "11,500"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "name": "The Straits Times",
+          "title": "New year, new rules: What's ahead for Singapore workers and bosses in 2027",
+          "url": "https://www.straitstimes.com/business/new-year-new-rules-whats-ahead-for-singapore-workers-and-bosses-in-2027",
+          "date": "2026-12-28"
+        },
+        {
+          "name": "シンガポール人材開発省（MOM）",
+          "title": "Eligibility for Employment Pass",
+          "url": "https://www.mom.gov.sg/passes-and-permits/employment-pass/eligibility",
+          "date": "2026-11-03"
+        },
+        {
+          "name": "シンガポール人材開発省（MOM）",
+          "title": "Factsheet: Foreign Workforce Policy Announcements at COS 2026",
+          "url": "https://www.mom.gov.sg/-/media/mom/documents/press-releases/2026/factsheet-on-foreign-workforce-policies-03032026.pdf",
+          "date": "2026-03-03"
+        },
+        {
+          "name": "EY",
+          "title": "Singapore to open applications for the new ONE Pass AI and Tech track from 28 January 2027",
+          "url": "https://taxnews.ey.com/news/2026-1975-singapore-to-open-applications-for-the-new-one-pass-ai-and-tech-track-from-28-january-2027",
+          "date": "2026-09-17"
+        }
+      ],
+      "seoTitle": "シンガポールEP最低月給、1月に6,000Sドル",
+      "seoDescription": "シンガポールの就労ビザEPの最低月給が2027年1月1日に6,000Sドルへ上がる。45歳以上は1万1,500Sドル。年齢別の基準、Sパス、更新の時期と日系企業の備えを解説する。",
+      "tags": [
+        "シンガポール",
+        "エンプロイメント・パス",
+        "Sパス",
+        "COMPASS",
+        "人材開発省",
+        "駐在員"
+      ],
+      "articleType": "news",
+      "language": "ja",
+      "publishAt": "2026-12-28T08:20:00+09:00",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/canva/singapore-employment-pass-minimum-salary-6000-january-1-2027-s-pass-3600.jpg"
+    },
     {
       "slug": "philippines-financial-system-assets-39-05-trillion-pesos-october-2026",
       "country": "フィリピン",
@@ -45830,138 +46475,6 @@
       ],
       "publishAt": "2026-11-28T08:00:00+09:00",
       "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/vietnam-securities-30th-anniversary-market-cap-120-percent-gdp-2030.png"
-    },
-    {
-      "slug": "thailand-october-2026-exports-27-5-percent-28th-month-forecast-19",
-      "language": "ja",
-      "title": "タイの10月輸出は27.5%増の368億ドル 28か月連続増 通年見通しは19%増に上方修正",
-      "country": "タイ",
-      "category": "貿易・物流",
-      "articleType": "news",
-      "lead": "タイ商務省は11月27日、10月の輸出が前年同月比27.5%増の368億6,000万ドルだったと発表した。5年超で最も速い伸びで、28か月連続のプラスである。商務省は2026年通年の伸びの見通しを19%に引き上げた。",
-      "summaryHtml": "<ul><li>10月の輸出は368億6,000万ドル（約5兆8,700億円）で、前年同月比27.5%増だった。9月は24.0%増で、28か月連続の増加となった。</li><li>石油関連、金、軍需関連を除いた輸出は24.5%増だった。農産品、農産加工品、工業品の3分野がそろって伸びたのは15か月ぶりという。</li><li>輸入は53.2%増の492億ドル（約7兆8,400億円）で、10月の貿易赤字は123億4,000万ドル（約1兆9,700億円）だった。1〜10月の輸出は20.4%増の3,414億5,000万ドル（約54兆4,000億円）。</li><li>商務省は2026年通年の輸出の伸びを19%と見込む。カオフーンによると見通しは17〜21%の幅で、19%はその中央である。2027年は高い比較基準の影響で3.5%前後に鈍る見通しとされた。</li></ul>",
-      "bodyHtml": "<h3>10月の輸出：電子機器が牽引</h3><p>商務省の貿易政策戦略室（TPSO）のナンタポン・チラレースポン（Nantapong Chiralerspong）室長は11月27日、10月の貿易統計を発表した。カオフーン・インターナショナル（Kaohoon International）によれば、輸出は368億6,000万ドルで前年同月比27.5%増となり、28か月連続で前年を上回った。新華社は、9月の24.0%増から伸びが加速したと伝えている。分野別では、工業品が28.0%増、農産品が6.9%増、農産加工品が1.4%増で、3分野がそろって伸びたのは15か月ぶりである。</p><p>品目では、AV機器・同部品が1,050.9%増、電話機・同部品が120.6%増、コンピューター機器・同部品が56.8%増と、AI関連の電子機器が大きく伸びた。一方、自動車・同部品は17.6%減だった。農産・農産加工品では、砂糖が31.5%増、ゴムが30.3%増となった。新華社は、押し上げ要因としてAI関連の電子機器に加え、エネルギー価格の高止まりによる石油関連の輸出増や、年末需要を挙げている。</p><h3>輸入の急増と貿易赤字</h3><p>輸入はそれ以上に増え、10月は53.2%増の492億ドルに達した。10月の貿易赤字は123億4,000万ドルである。1〜10月の累計では、輸出が20.4%増の3,414億5,000万ドル、輸入が39.6%増の3,974億9,000万ドル（約63兆3,000億円）、赤字は560億4,000万ドル（約8兆9,300億円）となった。カオフーンによると、10月の米国との貿易は50億4,000万ドルの黒字、中国との貿易は118億9,000万ドルの赤字で、通信機器などが双方に最も影響した。電子部品を輸入して加工・再輸出する構造のため、輸出の増加とともに輸入も膨らんでいるとみられる。</p><h3>通年見通しと日系企業への示唆</h3><p>商務省は通年の輸出の伸びを19%に引き上げた。カオフーンは、17〜21%の幅の中央が19%で、年末2か月に電子機器の好調が加速すれば21%に届く可能性は「比較的高い」と伝えている。新華社は「19%超」と書いており、表現に差がある。9月時点では、15〜16%の見通しだった。2027年は高い比較基準のため、伸びは3.5%前後に鈍ると見ている。リスクとして、中東情勢、高い金利、米国の通商措置、バーツ相場が挙げられた。カオフーンは、米エヌビディアのサーバー出荷が東南アジアで停止されたとの報道があることにも触れ、実際に遅れが出ればデータセンターやAI関連の投資に響くとしている。この報道は未確認である。</p><p>タイでは自動車の輸出が減り、電子機器が全体を押し上げる構図が鮮明になった。タイで電子部品や機器を生産・調達する日系企業にとって、AI関連の需要は追い風である一方、輸入依存の高まりや米国の通商措置の影響を見極める必要があるとみられる。円換算は、日本銀行が公表した11月17日の円相場（1ドル＝約159.3円）で計算した。</p>",
-      "dataFigure": "27.5%",
-      "dataLabel": "タイの10月の輸出（前年同月比、28か月連続増）",
-      "dataSource": "タイ商務省貿易政策戦略室、2026年11月27日",
-      "chart": {
-        "bars": [
-          {
-            "label": "輸出全体",
-            "value": 27.5,
-            "display": "27.5%"
-          },
-          {
-            "label": "工業品",
-            "value": 28,
-            "display": "28.0%"
-          },
-          {
-            "label": "農産品",
-            "value": 6.9,
-            "display": "6.9%"
-          },
-          {
-            "label": "農産加工",
-            "value": 1.4,
-            "display": "1.4%"
-          }
-        ]
-      },
-      "sources": [
-        {
-          "name": "Kaohoon International",
-          "title": "Thai Exports Jump 28% in October as Tech Supply Chain Drives Growth",
-          "url": "https://www.kaohooninternational.com/economics/595638",
-          "date": "2026-11-27"
-        },
-        {
-          "name": "新華社（Xinhua）",
-          "title": "Thailand's exports surge 27.5 pct in October, fastest in over 5 years",
-          "url": "https://english.news.cn/20261127/50ced5414e3a460787efc4c12022bdfb/c.html",
-          "date": "2026-11-27"
-        },
-        {
-          "name": "Kaohoon International",
-          "title": "Market Roundup 27 November 2026",
-          "url": "https://www.kaohooninternational.com/markets/595651",
-          "date": "2026-11-27"
-        }
-      ],
-      "seoTitle": "タイの10月輸出27.5%増 28か月連続",
-      "seoDescription": "タイ商務省は10月の輸出が前年同月比27.5%増の368億6,000万ドルと発表。28か月連続の増加で、2026年通年の伸びを19%に引き上げた。",
-      "tags": [
-        "タイ",
-        "商務省",
-        "輸出",
-        "AI関連電子機器",
-        "ナンタポン室長",
-        "貿易赤字",
-        "バーツ"
-      ],
-      "publishAt": "2026-11-28T07:30:00+09:00",
-      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/thailand-october-2026-exports-27-5-percent-28th-month-forecast-19.png"
-    },
-    {
-      "slug": "vietnam-us-trade-talks-largely-concluded-tariff-below-35-percent",
-      "language": "ja",
-      "title": "ベトナム首相、対米互恵貿易協定の交渉は大筋決着と説明 関税は上限35%を大きく下回る見通し",
-      "country": "ベトナム",
-      "category": "貿易・物流",
-      "articleType": "news",
-      "lead": "ベトナムのレ・ミン・フン首相は11月27日、米国との互恵貿易協定の交渉を大筋で終えたと述べた。米通商代表部（USTR）が25日に示した最大35%の関税案について、実際の税率は上限を大きく下回るとの見方を示した。",
-      "summaryHtml": "<ul><li>首相は27日、ハノイで開かれた証券業の30周年式典で、米国との互恵的で公正、均衡の取れた貿易協定の交渉を大筋で終え、署名に向けた技術的な詰めを進めていると説明した。</li><li>首相は、適用される関税率はUSTRが最近示した上限を大きく下回るとした。具体的な税率と署名の時期は示していない。</li><li>USTRは25日、通商法301条に基づく過剰生産能力の調査で、ベトナムに最大35%の関税を提案した。商工省は、協定が結ばれれば20%に下がりうると説明している。</li><li>ザ・インベスターによると、公聴会は2027年1月25日に始まる見通しで、最終決定は2月から3月11日までの間とされる。</li><li>VnExpressは国家統計局の数字として、1〜10月の輸出入総額が約1兆ドル（約159兆円）に達したと伝えた。</li></ul>",
-      "bodyHtml": "<h3>首相の発言：署名に向けた技術面の詰め</h3><p>ベトナムのレ・ミン・フン（Le Minh Hung）首相は27日、ハノイで開かれた証券業の30周年記念式典で、米国との互恵貿易協定（ART）に触れた。VnExpress International（11月27日付）によると、首相は「両国は協定に署名できるよう技術面の詳細を詰めている」と述べ、適用される関税率は米国が発表した上限案を大きく下回るとした。ザ・インベスター（The Investor、同日付）は、ベトナムが最近強い約束を示し、交渉を大筋で終えたという首相の説明を伝えている。いずれの記事も、具体的な税率や署名の日付は示していない。</p><p>交渉の経緯については、ザ・インベスターが次のように整理している。商工省の担当者は10月7日の記者会見で、2025年4月以来、正式な交渉を7回重ね、ほとんどの内容で合意したと説明した。ファム・ザー・トゥック（Pham Gia Tuc）副首相は10月14日、ハノイでの米越ビジネスサミットで、最終案文を米側に送ったと述べた。商工省のルオン・ホアン・タイ（Luong Hoang Thai）次官は26日、ベトナムは国として可能な最大限の水準の約束をしたと語った。VnExpressによれば、次官は、約束の内容は既存の自由貿易協定（FTA）に並ぶ水準で、一部はそれを上回るとも述べた。</p><h3>USTR案の中身と今後の手続き</h3><p>USTRは11月25日、14の経済圏を対象にした通商法301条の調査で予備的な判断を公表し、ベトナムには最大35%の追加関税を提案した。ベトナム商工省は、この案はまだ発効しておらず、米越の協定がまとまれば税率は20%に下がりうると説明している。ザ・インベスターによると、USTRは約2,121品目（HSコード8桁）を対象から外す案も示した。税率が既存の301条・232条の関税とどう重なるかは、公聴会で詰められる。</p><p>手続きの日程は、公聴会が2027年1月25日に始まり、最終決定は早ければ2月、遅くとも3月11日と同紙は伝える。VnExpressは「早ければ2月」とだけ書いており、日付の細部は出典で差がある。また、同紙によれば、米国は7月から、強制労働による製品をめぐって60の経済圏に関税を課しており、ベトナムの税率は12.5%である。ベトナム政府は11月21日に、2026〜2030年の貿易黒字を管理する計画を決議した。商工省は、この計画と協定の中身が、米側が上限を下回る税率を決める根拠になりうるとみている。</p><h3>日系企業への影響と注目点</h3><p>VnExpressは国家統計局の数字として、1〜10月の輸出入総額が約1兆ドル（約159兆円）に達し、2025年通年を上回ったと伝える。同じ記事は、最大の輸出先である米国向けの輸出額を1,594億ドル（約25兆4,000億円）としている。ただし、この米国向けの数字の対象期間は記事から明確には読み取れない。ベトナムで衣料、履物、電子機器などを生産し、米国へ輸出する日系企業にとって、最終的な税率は価格や調達の見直しを左右する。</p><p>現時点では、首相が示したのは「上限を大きく下回る」という方向性にとどまり、税率は確定していない。協定の署名時期、公聴会での除外品目、既存関税との重なり方が決まるまでは、見通しを持ちにくい状況が続くとみられる。注目されるのは、署名の発表が公聴会の開始より前になるか、そして最終決定で20%前後の水準が示されるかである。円換算は、日本銀行が公表した11月17日の円相場（1ドル＝約159.3円）で計算した。</p>",
-      "dataFigure": "最大35%",
-      "dataLabel": "USTRがベトナムに提案した関税の上限（協定締結で20%に低下しうる）",
-      "dataSource": "米通商代表部の提案、ベトナム商工省の説明、2026年11月27日",
-      "chart": {
-        "bars": [
-          {
-            "label": "USTR案",
-            "value": 35,
-            "display": "最大35%"
-          },
-          {
-            "label": "協定の場合",
-            "value": 20,
-            "display": "20%"
-          }
-        ]
-      },
-      "sources": [
-        {
-          "name": "VnExpress International",
-          "title": "US tariff on Vietnamese goods to be well below 35%: PM",
-          "url": "https://e.vnexpress.net/news/business/economy/us-tariff-on-vietnamese-goods-to-be-well-below-35-pm-5149646.html",
-          "date": "2026-11-27"
-        },
-        {
-          "name": "The Investor",
-          "title": "Vietnam has largely concluded reciprocal trade deal talks with US: PM",
-          "url": "https://theinvestor.vn/vietnam-has-largely-concluded-reciprocal-trade-deal-talks-with-us-pm-d20535.html",
-          "date": "2026-11-27"
-        },
-        {
-          "name": "DTiNews（Dan Tri）",
-          "title": "Vietnam, US largely conclude reciprocal trade deal talks, PM says",
-          "url": "https://dtinews.dantri.com.vn/vietnam-today/vietnam-us-largely-conclude-reciprocal-trade-deal-talks-pm-says-20261127125445786.htm",
-          "date": "2026-11-27"
-        }
-      ],
-      "seoTitle": "ベトナム首相、対米貿易協定は大筋決着",
-      "seoDescription": "ベトナムのフン首相は11月27日、米国との互恵貿易協定の交渉を大筋で終えたと説明。USTRが示した最大35%の関税は上限を大きく下回る見通しとした。",
-      "tags": [
-        "ベトナム",
-        "レ・ミン・フン首相",
-        "USTR",
-        "互恵貿易協定",
-        "通商法301条",
-        "商工省",
-        "関税"
-      ],
-      "publishAt": "2026-11-28T07:00:00+09:00",
-      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/vietnam-us-trade-talks-largely-concluded-tariff-below-35-percent.png"
     }
   ]
 }

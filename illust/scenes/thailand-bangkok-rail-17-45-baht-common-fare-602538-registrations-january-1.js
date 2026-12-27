@@ -1,0 +1,7 @@
+module.exports = (L, a) => { const { C } = L; return {
+  sun: [1090, 110, 46],
+  body: L.clouds([[620, 130, 0.8], [880, 180, 0.6]]) + L.skyline('th', 130, 470, 0.8, '#CBD5E1') + L.blocks(800, 470, [[0, 80, 170], [95, 70, 220], [180, 85, 140]], '#B9C6D8') + L.ground(470, '#C9CDD3')
+    + '<path d="M0 370 H1200 V396 H0 Z" fill="#8D97A8"/><path d="M200 396 H236 V500 H200 Z M560 396 H596 V500 H560 Z M960 396 H996 V500 H960 Z" fill="#A9B3C1"/><rect x="250" y="290" width="640" height="78" rx="16" fill="#F3F6FA" stroke="#1F3A5F" stroke-width="5"/><path d="M252 342 H888 V354 H252 Z" fill="#0F766E"/><g fill="#1F3A5F"><rect x="275" y="304" width="70" height="30" rx="4"/><rect x="365" y="304" width="70" height="30" rx="4"/><rect x="455" y="304" width="70" height="30" rx="4"/><rect x="545" y="304" width="70" height="30" rx="4"/><rect x="635" y="304" width="70" height="30" rx="4"/><rect x="725" y="304" width="70" height="30" rx="4"/><rect x="815" y="304" width="55" height="30" rx="4"/></g>'
+    + '<rect x="640" y="500" width="60" height="95" rx="8" fill="#1F3A5F"/><rect x="800" y="500" width="60" height="95" rx="8" fill="#1F3A5F"/><circle cx="670" cy="524" r="12" fill="#C9A24B"/><circle cx="830" cy="524" r="12" fill="#C9A24B"/><path d="M700 545 H735 V562 H700 Z M765 545 H800 V562 H765 Z" fill="#C0392B"/>'
+    + L.person(420, 600, 1.05, C.teal) + L.person(520, 600, 1.05, C.navy) + L.person(930, 600, 1.05, C.red),
+}; };

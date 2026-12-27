@@ -1,0 +1,75 @@
+{
+  "slug": "philippines-mufg-2027-gdp-forecast-5-percent-inflation-outlier-policy-rate-hold",
+  "country": "フィリピン",
+  "category": "経済",
+  "title": "三菱UFJ銀、フィリピンの2027年成長率を5%と予測 物価高はアジアで突出、利下げは見込まず",
+  "lead": "三菱UFJ銀行は、フィリピンの経済成長率が2026年の3.2%から2027年に5%へ回復するとみている。同行の調査責任者が現地紙ビジネスワールドの取材で語った。投資の持ち直しなどを理由に挙げる。一方で物価の上昇はアジアで突出しているとし、中央銀行は当面、政策金利を下げないとの見方を示した。",
+  "summaryHtml": "<ul><li>予測の5%は、政府が掲げる2027年の目標5〜6%の下限にあたる。</li><li>7〜9月期の成長率は2.1%で、5四半期続けて減速した。</li><li>11月の物価上昇率は7.4%、1〜11月の平均は5.8%だった。</li><li>中央銀行は12月17日に0.25%利上げし、政策金利を5.75%とした。</li></ul>",
+  "bodyHtml": "<h3>回復の鍵は公共工事と投資</h3><p>取材に答えたのは、同行でアジアの市場調査を率いるリン・リー（Lin Li）氏である。案件の承認が進むこと、投資が持ち直すこと、比べる前年の水準が低いことを回復の理由に挙げた。同行は11月末の見通しでも同じ成長率を示していた。</p><p>足元は弱い。1〜9月の平均成長率は2.5%で、公共建設は7〜9月期に15.1%減り、6四半期続けて前年を下回った。国内総生産の7割を超える家計消費も2.4%増にとどまる。2026年が3.2%で着地したとしても、コロナ禍を除けば2009年以来の低い伸びとなる。</p><h3>予測は3.0%から5.3%まで開く</h3><p>ほかの機関の予測には幅がある。2027年の成長率を国際通貨基金（IMF）は5.3%、アジア開発銀行は4.7%、世界銀行は4.6%とみる。政府系のフィリピン開発研究所（PIDS）は基本の想定で3.0%と、最も慎重だ。三菱UFJ銀の5%は高いほうに入る。</p><p>差が開くのは、公共投資と民間投資がいつ戻るかの読みが分かれるためとみられる。PIDSに近い展開なら、2027年も政府目標の5〜6%に届かないことになる。</p><p>金利の見通しは慎重になった。11月末の時点では、同行のロイド・チャン（Lloyd Chan）シニア通貨アナリストが、2027年下半期に緩和へ転じ、年末に5.25%へ下がると予測していた。今回の取材でリー氏は、利上げを終えた後は1年据え置くとみて、緩和を見込まないと述べた。</p><h3>日系企業は高金利の長期化に備え</h3><p>リー氏は、物価の鈍化がはっきりするのは2027年後半とみている。この見方に沿えば、現地で資金を借りる企業の金利負担は1年近く高止まりする。賃上げの要求や仕入れ費用の上昇も続きやすく、消費財や小売りの企業は値上げと販売数量のつり合いに悩む場面が増えそうだ。</p><p>一方、5%成長が実現すれば、公共工事や設備投資に関わる企業には追い風となる。2027年度予算の成立と執行の速さ、年明けに出る10〜12月期の成長率が、強気と慎重のどちらの予測に近いかを見極める最初の材料になる。</p>",
+  "dataFigure": "5%",
+  "dataLabel": "フィリピンの2027年成長率予測",
+  "dataSource": "三菱UFJ銀行（ビジネスワールド報道）、2026年12月27日",
+  "chart": {
+    "bars": [
+      {
+        "label": "IMF",
+        "value": 5.3,
+        "display": "5.3%"
+      },
+      {
+        "label": "三菱UFJ銀",
+        "value": 5,
+        "display": "5%"
+      },
+      {
+        "label": "アジア開銀",
+        "value": 4.7,
+        "display": "4.7%"
+      },
+      {
+        "label": "世界銀行",
+        "value": 4.6,
+        "display": "4.6%"
+      },
+      {
+        "label": "PIDS",
+        "value": 3,
+        "display": "3.0%"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "name": "BusinessWorld",
+      "title": "Philippines to emerge from slowdown in 2027 — MUFG",
+      "url": "https://bworldonline.com/top-stories/2026/12/27/803359/philippines-to-emerge-from-slowdown-in-2027-mufg/",
+      "date": "2026-12-27"
+    },
+    {
+      "name": "BusinessMirror",
+      "title": "2027 recovery seen too weak to hit old growth trajectory",
+      "url": "https://businessmirror.com.ph/2026/12/22/2027-recovery-seen-too-weak-to-hit-old-growth-trajectory/",
+      "date": "2026-12-22"
+    },
+    {
+      "name": "BusinessWorld",
+      "title": "MUFG sees peso at P63 in 2027 as economy rebounds",
+      "url": "https://bworldonline.com/banking-finance/2026/11/30/797599/mufg-sees-peso-at-p63-in-2027-as-economy-rebounds/",
+      "date": "2026-11-30"
+    }
+  ],
+  "seoTitle": "三菱UFJ銀、比の27年成長率を5%と予測",
+  "seoDescription": "三菱UFJ銀行はフィリピンの2027年成長率を5%と予測。物価高はアジアで突出し、利下げは見込まない。IMFやPIDSなど他機関との差と、日系企業への影響を解説する。",
+  "tags": [
+    "フィリピン",
+    "三菱UFJ銀行",
+    "GDP",
+    "物価",
+    "政策金利",
+    "PIDS"
+  ],
+  "articleType": "news",
+  "language": "ja",
+  "publishAt": "2026-12-28T09:20:00+09:00",
+  "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/philippines-mufg-2027-gdp-forecast-5-percent-inflation-outlier-policy-rate-hold.png"
+}
