@@ -36,6 +36,7 @@ WordPress への取り込み（`wp-import`）は2026年12月に止めました�
 7. 執筆：各記事を `articles/YYYY-MM-DD/<slug>.json`（日付は公開日、JST）に `schema/article.schema.json` のとおり保存する。調査の報告は鵜呑みにせず、数字・名前・日付を出典と照らし直す。
 8. 図版とイラスト：`python3 scripts/make_images.py articles/YYYY-MM-DD` — 図版（`images/<slug>.png`）を作り `heroImage` を入れる。
 次に記事ごとに `illust/scenes/<slug>.js` に場面を書き（書き方・部品・禁止事項は `illust/README.md`、見本は `illust/examples.js`）、`node scripts/make_illust.js articles/YYYY-MM-DD` を実行する。`images/illust/<slug>.png` ができ、`heroImage` がイラストに替わる。できた PNG を Read で開いて確かめる。実在の人物の顔・企業ロゴ・数字・文字は描かない。描けない記事は図版のままでよい。
+その回でいちばん強い記事1本は、`docs/canva.md` の手順で Canva の絵に差し替える（1日10本まで。使えなければイラストのまま）。
 9. 照合：書いた記事を出典と突き合わせる（Claude Code では執筆とは別の `fact-checker`）。見出し・リード・本文・`dataFigure`・`seoTitle`・チャートの数字の一致、円換算の再計算、billion と億の換算、名前と日付、名誉毀損・情報漏えい・投資助言。
 10. 検査：`python3 scripts/validate.py articles/YYYY-MM-DD`（`lint_numbers.py` と `lint_illust.js` を含む）— この回の記事がすべて OK になるまで直す。直せない記事は削除する。警告は実行ログに残し、通すか直すかを決める。
 11. 公開：`python3 scripts/build_feed.py` — `feed.json` を作り直す。`git pull --rebase origin main` のあと、`images/`・`illust/scenes/`・`runs/` を含めて `main` に commit・push。メッセージは `Articles YYYY-MM-DD HH:MM (n)`。メッセージ、Slack、メールは送らない。

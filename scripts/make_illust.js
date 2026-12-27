@@ -85,7 +85,9 @@ function main() {
     const pngPath = path.join(OUT, `${a.slug}.png`);
     fs.writeFileSync(svgPath, svg);
     if (!toPng(svgPath, pngPath, env)) { failed++; continue; }
-    a.heroImage = RAW + `${a.slug}.png`;
+    // Canva の絵を取り込み済みの記事は、描き直してもそちらを使う（scripts/make_canva_hero.py）
+    const canva = path.join(ROOT, 'images', 'canva', `${a.slug}.jpg`);
+    a.heroImage = fs.existsSync(canva) ? RAW.replace('/illust/', '/canva/') + `${a.slug}.jpg` : RAW + `${a.slug}.png`;
     fs.writeFileSync(f, JSON.stringify(a, null, 2) + '\n');
     console.log(`${rel}: images/illust/${a.slug}.png`);
     made++;

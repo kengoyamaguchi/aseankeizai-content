@@ -118,6 +118,7 @@ export default async function ArticlePage({ params }: Props) {
           </p>
           {/* 旧記事のアイキャッチは見出しを書いた画像なので出さない。新しい記事はイラストを出す */}
           {a.heroImage && !a.legacy && <img className="hero" src={a.heroImage} alt="" width={1200} height={630} />}
+          {a.heroImage?.includes("/images/canva/") && !a.legacy && <p className="hero-note">イラスト：AIで作成</p>}
           {a.legacy ? (
             // 旧サイトの記事は、リード・含意・出典まで WordPress の本文に入っている
             <div className="body legacy" dangerouslySetInnerHTML={{ __html: cleanLegacyHtml(a.bodyHtml) }} />

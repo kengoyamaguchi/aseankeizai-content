@@ -573,6 +573,7 @@ html { -webkit-text-size-adjust: 100%; }
 
 /* 記事ページ：新サイトの記事 JSON にある要素（要点・数字の囲み・出典・訂正・タグ） */
 .article .hero { width: 100%; height: auto; aspect-ratio: 1200 / 630; object-fit: cover; background: var(--tint); margin: 16px 0 6px; border: 1px solid var(--rule); }
+.article .hero-note { margin: 0 0 6px; text-align: right; font-size: 11px; color: var(--ink-4); }
 .article .summary { background: var(--tint-blue); border-top: 3px solid var(--navy); padding: 12px 18px; margin: 20px 0 24px; }
 .article .summary h2 { font-size: 12px; font-weight: 700; color: var(--navy); letter-spacing: 0.06em; margin: 0 0 4px; }
 .article .summary ul { margin: 0; padding-left: 1.2em; }

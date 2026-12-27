@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-27T12:34:31+09:00",
+  "generatedAt": "2026-12-27T13:24:21+09:00",
   "site": "東南アジア経済新聞",
   "articles": [
     {
@@ -1342,7 +1342,7 @@
       "articleType": "news",
       "language": "ja",
       "publishAt": "2026-12-27T01:20:00+09:00",
-      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/philippines-digital-banks-deposits-double-280-68-billion-pesos-september-2026.png"
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/canva/philippines-digital-banks-deposits-double-280-68-billion-pesos-september-2026.jpg"
     },
     {
       "slug": "thailand-450-baht-tourist-fee-land-sea-review-33-million-visitors-2027-target",
@@ -1925,7 +1925,7 @@
       ],
       "articleType": "news",
       "language": "ja",
-      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/vietnam-seafood-exports-2026-record-12-5-billion-usd-vasep-up-11-percent.png",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/canva/vietnam-seafood-exports-2026-record-12-5-billion-usd-vasep-up-11-percent.jpg",
       "publishAt": "2026-12-26T22:30:00+09:00"
     },
     {
@@ -45040,60 +45040,6 @@
         "ビニャン"
       ],
       "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/philippines-pldt-epldt-ayalaland-laguna-data-center-acquisition-p1-73-billion.png"
-    },
-    {
-      "slug": "indonesia-oecd-accession-three-laws-80-percent-cormann-no-2028-promise",
-      "language": "ja",
-      "title": "インドネシア、OECD加盟へ3法改正を準備 進捗は約8割と政府 事務総長は2028年を確約せず",
-      "country": "インドネシア",
-      "category": "政治・政策",
-      "articleType": "news",
-      "lead": "インドネシア政府は11月25日、経済協力開発機構（OECD）への加盟手続きが約8割まで進んだと明らかにし、汚職、競争、統計の3法の改正を急ぐ方針を示した。政府は2028年の加盟を目標とするが、来訪したコーマン事務総長は期日を約束しなかった。",
-      "summaryHtml": "<ul><li>アイルランガ・ハルタルト経済担当調整相は11月25日、OECD加盟手続きは約80%まで進んだと述べた。審査は25の分野にわたる。</li><li>改正を準備するのは汚職撲滅法（外国公務員への贈賄の処罰を含む）、競争法、統計法の3つ。</li><li>コーマン事務総長は、加盟の時期を定めた日程はないと述べ、2028年の加盟は確約しなかった（CNNインドネシア）。</li><li>財務副大臣によると、財政・金融分野のOECD法的文書42件のうち、約68%が「完全に整合」している。</li><li>11月26日にはプラボウォ大統領が事務総長と会談し、競争法と統計法の改正を2027年の完了目標としていると、ジャワ・ポストが伝えた。</li></ul>",
-      "bodyHtml": "<h3>約8割は政府の推計、2028年は政府の目標</h3><p>CNNインドネシアとカタデータによると、アイルランガ・ハルタルト（Airlangga Hartarto）経済担当調整相は11月25日、ジャカルタの調整省でOECDのマティアス・コーマン（Mathias Cormann）事務総長と共同で記者会見を開いた。同調整相は、OECD加盟の審査が25の分野で進み、全体の約80%が終わったとの見方を示した。ジャカルタ・ポストも、同調整相が同じ数字を挙げたと伝えている。この数字は政府自身の見積もりで、OECDが認定した進捗率ではない。</p><p>政府は2028年の加盟を目標に掲げる。一方、CNNインドネシアによると、コーマン事務総長は2028年の加盟を確約せず、日程は定められていないと述べた。手続きの速さは、政府が作業を続け、OECDの調査結果と勧告に対応できるかにかかっているという。同事務総長は、インドネシアが東南アジアで最初に加盟手続きを始めた国であり、手続きは「より速く、より集中的になっている」とも述べたと、カタデータは書いている。</p><h3>3つの法律を改正、外国公務員への贈賄も対象に</h3><p>政府が改正を準備するのは、汚職撲滅法、競争法、統計法の3つである。CNNインドネシアによると、汚職撲滅法は法務省と汚職撲滅委員会（KPK）、競争法は貿易省と商業競争監視委員会（KPPU）、統計法は中央統計局（BPS）が財務省と進める。ジャワ・ポストによると、汚職撲滅法の改正では、外国公務員への贈賄を処罰する規定を整え、OECDの外国公務員贈賄防止条約に合わせる。カタデータは、インドネシアがこの条約への加盟を準備していると伝えている。</p><p>ジャワ・ポストによると、競争法と統計法の改正は2027年の完了が目標である。カタデータによると、コーマン事務総長は、2026年末までにOECDの各委員会で計19回の協議を終え、2027年にさらに約40回を予定していると述べた。財務副大臣のジュダ・アグン（Juda Agung）氏は、財政・金融分野のOECD法的文書42件のうち、約68%が「完全に整合」し、残りは「部分的に整合」だと説明した。今後の焦点は、国会での3法の審議と、残る委員会の審査である。</p><h3>日系企業への影響</h3><p>競争法は企業結合の審査や価格協定の取り締まりの基準にかかわり、統計法はデータの公表や共有の扱いにかかわる。外国公務員への贈賄を処罰する規定が国内法に入れば、インドネシアの公務員との取引に伴うコンプライアンス（法令順守）の水準が、国際基準に近づくことになる。現地で事業を営む日系企業にとっては、改正の内容と施行時期が、M&A（合併・買収）の届出や社内の贈収賄対策の見直しに響く可能性があり、国会の審議を注視する必要がある。ただし、改正案の具体的な条文は出典で確認できておらず、影響の大きさは今後の審議次第とみられる。</p><p>事務総長が日程を示さなかったことから、2028年という政府の目標時期は、審査の進み具合によって前後する可能性もある。</p>",
-      "dataFigure": "約80%",
-      "dataLabel": "OECD加盟手続きの進捗（政府の見積もり、審査は25分野）",
-      "dataSource": "インドネシア経済担当調整相の発言、2026年11月25日",
-      "sources": [
-        {
-          "name": "CNNインドネシア",
-          "title": "OECD Tak Janji RI Gabung 2028, Airlangga Klaim Progres 80 Persen",
-          "url": "https://www.cnnindonesia.com/ekonomi/20261125125335-92-1431301/oecd-tak-janji-ri-gabung-2028-airlangga-klaim-progres-80-persen",
-          "date": "2026-11-25"
-        },
-        {
-          "name": "カタデータ",
-          "title": "Pemerintah Targetkan RI Masuk OECD pada 2028, Prosesnya Sudah 80%",
-          "url": "https://katadata.co.id/finansial/makro/6b067bd120bda/pemerintah-targetkan-ri-masuk-oecd-pada-2028-prosesnya-sudah-80",
-          "date": "2026-11-25"
-        },
-        {
-          "name": "ジャワ・ポスト",
-          "title": "Prabowo Terima Sekjen OECD, Targetkan Indonesia Jadi Anggota Pertama dari ASEAN pada 2028",
-          "url": "https://www.jawapos.com/politik/2611260525/prabowo-terima-sekjen-oecd-targetkan-indonesia-jadi-anggota-pertama-dari-asean-pada-2028?page=all",
-          "date": "2026-11-26"
-        },
-        {
-          "name": "The Jakarta Post",
-          "title": "Indonesia pushes legal overhaul as OECD accession 'hits 80%'",
-          "url": "http://www.thejakartapost.com/business/2026/11/26/indonesia-pushes-legal-overhaul-as-oecd-accession-hits-80",
-          "date": "2026-11-26"
-        }
-      ],
-      "seoTitle": "インドネシア、OECD加盟へ3法改正を準備",
-      "seoDescription": "インドネシア政府はOECD加盟手続きが約8割進んだと発表し、汚職・競争・統計の3法を改正する方針。事務総長は2028年を確約せず。日系企業への影響を整理する。",
-      "publishAt": "2026-11-27T13:00:00+09:00",
-      "tags": [
-        "インドネシア",
-        "OECD",
-        "アイルランガ・ハルタルト",
-        "マティアス・コーマン",
-        "KPPU",
-        "汚職撲滅法",
-        "競争法",
-        "統計法"
-      ],
-      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/indonesia-oecd-accession-three-laws-80-percent-cormann-no-2028-promise.png"
     }
   ]
 }
