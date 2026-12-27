@@ -1,0 +1,71 @@
+{
+  "slug": "indonesia-waskita-karya-restructuring-toll-road-unit-capital-injection-2027",
+  "country": "インドネシア",
+  "category": "企業・産業",
+  "title": "インドネシア国営建設ワスキタ、有料道路子会社に資本注入へ 負債72兆ルピアの再建策",
+  "lead": "インドネシアの国営企業規制庁（BP BUMN）と政府系投資機関ダナンタラ（Danantara）は、国営建設大手ワスキタ・カルヤの再建策を詰めている。有料道路子会社に資本を注入し、債務を減らす。負債は9月末で72兆ルピア（約6,400億円）に上り、2027年の正常化をめざす。",
+  "summaryHtml": "<ul><li>資本を入れる先は子会社のワスキタ・トール・ロード（WTR）で、目的は同社の債務の圧縮。注入の額と時期は明らかになっていない。</li><li>9月末の連結負債は72兆ルピア（約6,400億円）、総資産は73.1兆ルピア（約6,500億円）。自己資本は約1兆ルピア（約89億円）まで減った。</li><li>独立した評価人が資産を査定し、債務もすべて検証したうえで、次の手順を決める。検察も手続きに関わる。</li><li>再建は、国営建設会社の統合に向けた準備の一部でもある。</li></ul>",
+  "bodyHtml": "<h3>親会社ではなく道路子会社へ</h3><p>BP BUMN長官でダナンタラの最高執行責任者（COO）を兼ねるドニー・オスカリア（Dony Oskaria）氏が、12月23日にジャカルタでワスキタ・カルヤ（Waskita Karya）の経営陣と会い、方針を示した。資金は親会社の問題を片づけるためではなく、子会社ワスキタ・トール・ロード（Waskita Toll Road、WTR）の債務を減らすために使うという。</p><p>同氏は、決算書の見栄えを整えるだけの財務操作を退け、事業の実態と資金繰りに基づく再建を求めた。まず会社の価値を測り、それを土台に取引を組み立てる。査定が済むまで、注入の規模は固まらないとみられる。</p><h3>自己資本は1兆ルピアに</h3><p>総資産と負債の差である自己資本は、2025年末から2.7兆ルピア（約240億円）減った。主な原因は当期の損失だ。同じ規模の赤字がもう一度出れば、債務超過に陥る計算になる。</p><p>経営側は、採算の悪い過去の案件と受注残が利益を削っていると説明した。建設業界全体の不振も重なっている。</p><h3>9路線の売却は2034年まで</h3><p>ワスキタは残る有料道路9路線、計約453キロを2034年までに段階的に手放す計画だ。投資額は約14兆ルピア（約1,250億円）に当たる。売却は、21の銀行と結んだ26.3兆ルピア（約2,340億円）の債務再編契約にも組み込まれている。</p><p>ジャワ島のプマラン―バタンとパスルアン―プロボリンゴの2路線では、買い手候補による査定が進む。ただ、会社側は成立の時期を約束していない。</p><h3>日系企業への影響</h3><p>道路の売却は、インフラ投資を手がける商社や運営会社には参入の機会になりうる。一方、国営建設会社と組む日系の建設会社や資材会社は、統合の過程で契約の相手や支払いの条件が変わらないか、注意が要る。資産査定の結果と、注入額がいつ示されるかが次の焦点となる。</p>",
+  "dataFigure": "72兆ルピア",
+  "dataLabel": "ワスキタ・カルヤの連結負債（2026年9月末）",
+  "dataSource": "ワスキタ・カルヤの公開説明会、2026年12月15日",
+  "chart": {
+    "bars": [
+      {
+        "label": "総資産",
+        "value": 73.1,
+        "display": "73.1兆"
+      },
+      {
+        "label": "負債",
+        "value": 72,
+        "display": "72兆"
+      },
+      {
+        "label": "自己資本",
+        "value": 1,
+        "display": "約1兆"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "name": "detikFinance",
+      "title": "Danantara Bakal Suntik Modal ke Anak Usaha Waskita, Utang Dipangkas",
+      "url": "https://finance.detik.com/berita-ekonomi-bisnis/d-8813554/danantara-bakal-suntik-modal-ke-anak-usaha-waskita-utang-dipangkas",
+      "date": "2026-12-25"
+    },
+    {
+      "name": "Warta Ekonomi",
+      "title": "Waskita Karya Bakal Dirombak Total! Danantara Suntik Modal ke Anak Usaha",
+      "url": "https://wartaekonomi.co.id/read657049/waskita-karya-bakal-dirombak-total-danantara-suntik-modal-ke-anak-usaha",
+      "date": "2026-12-25"
+    },
+    {
+      "name": "CNN Indonesia",
+      "title": "BP BUMN Matangkan Restrukturisasi Waskita Karya, Fokus Penataan Aset",
+      "url": "https://www.cnnindonesia.com/ekonomi/20261225122316-92-1442872/bp-bumn-matangkan-restrukturisasi-waskita-karya-fokus-penataan-aset",
+      "date": "2026-12-25"
+    },
+    {
+      "name": "Kontan",
+      "title": "Waskita Karya Bidik Divestasi 9 Ruas Jalan Tol Senilai Rp 14 Triliun hingga 2034",
+      "url": "https://industri.kontan.co.id/news/waskita-karya-bidik-divestasi-9-ruas-jalan-tol-senilai-rp-14-triliun-hingga-2034",
+      "date": "2026-12-16"
+    }
+  ],
+  "seoTitle": "インドネシア国営ワスキタ、道路子会社に資本注入へ",
+  "seoDescription": "インドネシアの国営建設ワスキタ・カルヤの再建策。有料道路子会社に資本を入れて債務を減らし、2027年の正常化をめざす。負債72兆ルピアの内訳と9路線の売却計画を解説する。",
+  "tags": [
+    "インドネシア",
+    "ワスキタ・カルヤ",
+    "ダナンタラ",
+    "有料道路",
+    "国営企業",
+    "債務再編"
+  ],
+  "articleType": "news",
+  "language": "ja",
+  "publishAt": "2026-12-27T13:40:00+09:00",
+  "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/indonesia-waskita-karya-restructuring-toll-road-unit-capital-injection-2027.png"
+}

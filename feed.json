@@ -1,7 +1,467 @@
 {
-  "generatedAt": "2026-12-27T07:42:33+09:00",
+  "generatedAt": "2026-12-27T12:34:31+09:00",
   "site": "東南アジア経済新聞",
   "articles": [
+    {
+      "slug": "malaysia-boost-ewallet-partial-resumption-duitnow-qr-unavailable-december-2026",
+      "country": "マレーシア",
+      "category": "IT・スタートアップ",
+      "title": "マレーシアの電子財布Boost、停止から約10日で一部再開 共通QRと送金は使えず",
+      "lead": "マレーシアの電子財布Boost（ブースト）が、12月15日からの停止を経て一部の機能を再開した。残高の確認や入金はできるが、国内共通の「DuitNow QR」での支払いや個人間の送金は止まったままだ。全面再開の時期は示されず、店頭の決済や経費の支払いに影響が残る。",
+      "summaryHtml": "<ul><li>使えるのは、ログインと残高確認、入金、Boost独自のQRを見せる支払い、オンライン決済など。</li><li>DuitNow QR、個人間送金、請求書の支払い、携帯料金、後払いの「PayFlex」は使えない。</li><li>アプリは毎日午前0時〜6時に利用できない。</li><li>停止は追加の安全対策のためと説明した。資金と個人情報は安全だとしている。</li></ul>",
+      "bodyHtml": "<h3>戻ったのは基本の機能だけ</h3><p>Boostは12月15日の夜、安全対策を強めるために電子財布を一時止めると告知した。約10日後に再開したものの、告知のページに並ぶ機能の多くは「使えない」のままである。</p><p>特に響くのがDuitNow QRだ。銀行や電子財布の違いを越えて使える共通のQRコードで、店は1つの表示で各社の客を受け入れられる。いまのBoostは、利用者が自分のコードを見せ、店が読み取る方式に限られる。Boostの加盟店でなければ支払いは難しいとみられる。</p><p>後払いのPayFlexも利用できず、会社は期間中の延滞料を免除するとしている。デジタル銀行のBoost Bankは別のアプリで、通常どおり動いている。</p><h3>止めた理由の詳細は不明</h3><p>会社は、停止のきっかけも、追加する対策の中身も明らかにしていない。資金や個人情報に被害が出たという発表は無い。</p><p>停止の後には、国家安全保障会議がサイバー脅威の警戒水準を引き上げ、複数の銀行も取引の時間や海外からの接続を制限した。Boostの停止との関係を示す情報は無いが、デジタル決済の使い勝手が年末に落ちている点は共通する。</p><h3>日系企業への影響</h3><p>小売りや外食の店では、Boostで払おうとする客に別の手段を案内する場面が続きそうだ。駐在員や出張者も、電子財布を1つに絞らず、カードや現金、別の財布を用意しておくと安心できる。</p><p>従業員の立て替えや少額の支払いに使っている企業は、深夜の停止時間と、使えない機能を確かめておきたい。残る機能がいつ戻るか、会社が理由をどこまで説明するかが、利用者の信頼を左右することになる。</p>",
+      "dataFigure": "約10日",
+      "dataLabel": "Boostの電子財布が全面停止していた期間",
+      "dataSource": "Lowyat.NET、2026年12月26日",
+      "sources": [
+        {
+          "name": "Boost",
+          "title": "Boost Wallet Service Update",
+          "url": "https://myboost.co/announcement/boost-wallet-service-update",
+          "date": "2026-12-27"
+        },
+        {
+          "name": "Lowyat.NET",
+          "title": "Boost Wallet Is Back Online; Features Are Progressively Being Reinstated",
+          "url": "https://www.lowyat.net/2026/412241/boost-wallet-back-features-reinstated/",
+          "date": "2026-12-26"
+        },
+        {
+          "name": "Malay Mail",
+          "title": "Boost eWallet resumes after Dec 15 security suspension; DuitNow QR, money transfers remain offline",
+          "url": "https://www.malaymail.com/news/money/2026/12/25/boost-ewallet-resumes-after-dec-15-security-suspension-duitnow-qr-money-transfers-remain-offline/248468",
+          "date": "2026-12-25"
+        },
+        {
+          "name": "SoyaCincau",
+          "title": "Boost eWallet temporarily suspended for extra security measures, Boost Bank unaffected",
+          "url": "https://soyacincau.com/2026/12/16/boost-ewallet-services-suspended-security-measures/",
+          "date": "2026-12-16"
+        }
+      ],
+      "seoTitle": "マレーシアの電子財布Boost、一部再開",
+      "seoDescription": "マレーシアの電子財布Boostが12月15日からの停止を経て一部再開した。共通のDuitNow QRと個人間送金は使えない。使える機能と、店舗や駐在員への影響を解説する。",
+      "tags": [
+        "マレーシア",
+        "Boost",
+        "電子財布",
+        "DuitNow QR",
+        "キャッシュレス決済",
+        "サイバーセキュリティ"
+      ],
+      "articleType": "news",
+      "language": "ja",
+      "publishAt": "2026-12-27T14:30:00+09:00",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/malaysia-boost-ewallet-partial-resumption-duitnow-qr-unavailable-december-2026.png"
+    },
+    {
+      "slug": "thailand-foreign-workers-4-2-million-november-2026-myanmar-78-percent-cambodia",
+      "country": "タイ",
+      "category": "政治・政策",
+      "title": "タイの外国人就労者419.8万人、ミャンマー人が78%に カンボジア人は1年で36%減",
+      "lead": "タイで就労許可を持つ外国人は2026年11月に419.8万人で、このうち78%をミャンマー人が占めた。カンボジア人は25万4,079人と、1年前より36%少ない。工場や建設の現場を支える人材が1つの国に偏り、国の受け入れ政策が企業の人繰りを左右する構図が強まっている。",
+      "summaryHtml": "<ul><li>労働省雇用局の登録は計419万8,249人。ミャンマー人が328万2,685人で、ラオス人35万7,018人、カンボジア人25万4,079人と続く。</li><li>カンボジア人は2025年11月の39万6,930人から14万2,851人減った。前の月と比べても3.1%少ない。</li><li>都県別ではバンコクが91万5,155人で最も多く、サムットサコン、チョンブリ、サムットプラカンが続く。</li><li>統計は就労許可のある人だけを数え、登録外の労働者は含まない。</li></ul>",
+      "bodyHtml": "<h3>国境の緊張と更新の停止が響く</h3><p>就労許可を持つ外国人419.8万人のうち、ミャンマー人は78%を占め、ほかの国籍をすべて足した数の3倍を超える。対照的に、カンボジア人は1年で36%減った。およその人数はミャンマー328.3万人、ラオス35.7万人、カンボジア25.4万人となる。</p><p>カンボジア人が減った背景には、両国の国境での衝突と、その後も続く緊張がある。タイ政府は2026年2月、約10万人のカンボジア人の許可更新を、安全保障上の審査のために保留した。3月には新規の受け入れをしない方針を改めて示している。</p><p>直近1カ月の減少は、2国間の協定に基づいて採用された人にほぼ集中した。協定の枠で働く人は8万829人から7万2,796人に減った。</p><p>前年との比較には注意が要る。2025年11月の集計には、電子就労許可システムの記録が入っていない。同じ方式で集計した10月と11月を比べても、減少は続いていた。</p><h3>農業や漁業で人手が不足</h3><p>影響は農業、建設、漁業、東部国境の近くのサービス業に出ている。チャンタブリ県のリュウガン農家は以前から収穫の人手不足を訴えており、漁業団体はミャンマー人の採用を急ぐよう求めている。雇用主は、すでに国内にいるミャンマー、ラオス、ベトナムの労働者の引き留めに力を入れる。</p><h3>日系の工場が多い県にも集中</h3><p>外国人就労者の45%超は、バンコクと周辺・東部の3県に集まる。このうちチョンブリ県は32万6,278人、サムットプラカン県は30万4,557人で、どちらも日系の工場が多い地域だ。</p><p>自社で直接雇っていなくても、部品の下請けや物流、食堂、清掃の委託先が外国人に頼っていることは多いとみられる。許可の更新期限や受け入れの方針が変わると、委託先を通じて操業に響く。取引先の就労許可の状況を確かめ、特定の国に偏らない採用を考えておくことが備えになる。</p>",
+      "dataFigure": "419.8万人",
+      "dataLabel": "就労許可を持つ外国人（2026年11月）",
+      "dataSource": "タイ労働省雇用局（IOM報告などによる）",
+      "chart": {
+        "bars": [
+          {
+            "label": "ミャンマー",
+            "value": 328.3,
+            "display": "328.3万"
+          },
+          {
+            "label": "ラオス",
+            "value": 35.7,
+            "display": "35.7万"
+          },
+          {
+            "label": "カンボジア",
+            "value": 25.4,
+            "display": "25.4万"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "name": "The Nation",
+          "title": "Myanmar nationals hold nearly 80% of Thai work permits as Cambodian numbers fall 36% year on year",
+          "url": "https://www.nationthailand.com/business/economy/40075077",
+          "date": "2026-12-26"
+        },
+        {
+          "name": "Komchadluek",
+          "title": "เปิดสถิติแรงงานต่างด้าวในไทย เมียนมาครองเกือบ 80% ส่วนแรงงานกัมพูชาหดตัว",
+          "url": "https://www.komchadluek.net/news/general-news/627338",
+          "date": "2026-12-25"
+        },
+        {
+          "name": "Nation TV",
+          "title": "เปิดข้อมูลแรงงานต่างด้าวในไทย \"เมียนมา\" อันดับ 1 \"กัมพูชา\" หดตัว เกิดอะไรขึ้น?",
+          "url": "https://www.nationtv.tv/blogs/nation-story/story/378988088",
+          "date": "2026-12-26"
+        }
+      ],
+      "seoTitle": "タイの外国人就労者419.8万人、78%がミャンマー人",
+      "seoDescription": "タイで就労許可を持つ外国人は2026年11月に419.8万人。ミャンマー人が78%を占め、カンボジア人は1年で36%減った。減少の背景と、日系工場の多い県への影響を解説する。",
+      "tags": [
+        "タイ",
+        "外国人労働者",
+        "就労許可",
+        "ミャンマー",
+        "カンボジア",
+        "労働省"
+      ],
+      "articleType": "news",
+      "language": "ja",
+      "publishAt": "2026-12-27T14:20:00+09:00",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/thailand-foreign-workers-4-2-million-november-2026-myanmar-78-percent-cambodia.png"
+    },
+    {
+      "slug": "philippines-apeco-aurora-ecozone-japan-investment-mission-first-quarter-2027",
+      "country": "フィリピン",
+      "category": "不動産・インフラ",
+      "title": "フィリピンのオーロラ経済区、2027年1〜3月に日本へ誘致団 JBICなどと協議",
+      "lead": "フィリピンの太平洋岸にあるオーロラ経済区の運営庁（APECO）は、2027年1〜3月にトップが日本を訪れ、投資を呼び込む。国際協力銀行（JBIC）などと面会を重ねており、防衛、エネルギー、デジタル基盤の案件を探る。協議を実際の投資に変えられるかが課題となる。",
+      "summaryHtml": "<ul><li>訪日するのは、APECOのジル・タワイ（Gil Taway IV）総裁兼最高経営責任者（CEO）。カナダへの訪問も予定し、米国は検討中。</li><li>事前に会った相手はJBICのほか、IPSの現地子会社インフィニバン（InfiniVAN）、エネルギー企業のChiyoda、Asahi Tax Corp.。</li><li>経済区はルソン島東部カシグランの1万2,923ヘクタール。</li><li>12.6億ペソ（約32億円）のドローン施設の構想があり、米国系企業と探索段階の合意を結んでいる。</li></ul>",
+      "bodyHtml": "<h3>協議の段階、投資の約束はまだ無い</h3><p>APECOは2026年に得た引き合いを、2027年に具体的な案件へ進めたい考えだ。日本側の企業や金融機関は経済区の機会に関心を示したとされるが、投資の決定や金額は公表されていない。JBICなどとの面会も、融資や出資を約束したものではない。</p><p>日本企業の具体的な動きとして公表されているのは、東京証券取引所に上場するIPSの子会社インフィニバンとの覚書だ。2026年3月に結び、国際海底ケーブルと経済区を陸路の回線でつなぐ構想を検討している。通信網を整え、データセンターを呼び込む狙いがある。</p><h3>港の事業化調査は2028年まで</h3><p>経済区の将来を左右するのが、カシグラン港の計画だ。当初の20ヘクタールから500ヘクタールに広げ、積み替えや再輸出の拠点にする構想を描く。事業化調査には、政府の資金1億7,800万ペソ（約4.5億円）がついた。</p><p>日程では、調査の委託先を2027年4月に決め、2028年10月に全体の調査を終える。官民連携（PPP）の入札は2029年5月に公告する予定だ。貨物がどれだけ集まるか、採算が合うかは、この調査で確かめることになる。</p><h3>日系企業にとっての見どころ</h3><p>太平洋に面した立地は、海底ケーブルの陸揚げや防衛関連の産業では強みになりうる。半面、マニラ首都圏周辺の工業団地に比べ、港や電力などの基盤はこれから整える段階だ。</p><p>進出を考える企業は、経済区の優遇策の内容と、電力や道路の整備日程を見極める必要がある。港の計画が入札に進むまで少なくとも2年余りかかるため、当面は通信やエネルギーの案件が先行するとみられる。</p>",
+      "dataFigure": "12,923ha",
+      "dataLabel": "オーロラ経済区（APECO）の面積",
+      "dataSource": "APECO（Context.ph、2026年12月27日）",
+      "sources": [
+        {
+          "name": "Context.ph",
+          "title": "APECO targets Japan, Canada, US investment missions in 2027",
+          "url": "https://context.ph/2026/12/27/apeco-targets-japan-canada-us-investment-missions-in-2027/",
+          "date": "2026-12-27"
+        },
+        {
+          "name": "Context.ph",
+          "title": "APECO secures P178M for Casiguran seaport study",
+          "url": "https://context.ph/2026/12/09/apeco-secures-p178m-for-casiguran-seaport-study/",
+          "date": "2026-12-09"
+        },
+        {
+          "name": "Daily Tribune",
+          "title": "Japanese firm explores Aurora's digital infra",
+          "url": "https://tribune.net.ph/2026/03/29/japanese-firm-explores-auroras-digital-infra",
+          "date": "2026-03-30"
+        }
+      ],
+      "seoTitle": "比オーロラ経済区、2027年に日本へ誘致団",
+      "seoDescription": "フィリピンのオーロラ経済区（APECO）は2027年1〜3月に総裁が訪日し、投資を呼び込む。JBICなどと面会した。カシグラン港の計画と日系企業にとっての見どころを解説する。",
+      "tags": [
+        "フィリピン",
+        "APECO",
+        "オーロラ州",
+        "JBIC",
+        "IPS",
+        "InfiniVAN",
+        "経済区",
+        "カシグラン港"
+      ],
+      "articleType": "news",
+      "language": "ja",
+      "publishAt": "2026-12-27T14:10:00+09:00",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/philippines-apeco-aurora-ecozone-japan-investment-mission-first-quarter-2027.png"
+    },
+    {
+      "slug": "malaysia-rehda-2027-housing-outlook-unsold-homes-rm19-55-billion-costs",
+      "country": "マレーシア",
+      "category": "不動産・インフラ",
+      "title": "マレーシア住宅業界、2027年は「慎重ながら楽観」 完成後の売れ残りは3万3,598戸",
+      "lead": "マレーシア不動産住宅開発業者協会（REHDA）は、2027年の住宅市場について慎重ながらも楽観的な見方を示した。政府の購入支援と大型の鉄道整備が需要を支えるとみる。一方で建設費は高く、完成しても売れていない住宅は7〜9月期に3万3,598戸へ増えた。",
+      "summaryHtml": "<ul><li>REHDAのザイニ・ユソフ（Zaini Yusoff）会長が国営通信ベルナマに語った。支えに挙げたのは、2027年度予算の支援策と、東海岸鉄道やジョホールバル―シンガポール間の鉄道など。</li><li>懸念は、西アジア情勢による原油高、資材の値上がり、州と連邦の規制に対応する費用。</li><li>完成後の売れ残りは195.5億リンギ（約7,590億円）分。4〜6月期より戸数で1.5%、金額で10%増えた。</li><li>政府は200億リンギ（約7,760億円）の住宅融資保証を用意し、初めて買う約8万人が対象になる見込み。</li></ul>",
+      "bodyHtml": "<h3>支援策は初めて買う人に集中</h3><p>予算案では、初めて住宅を買う人の印紙税を50万リンギ（約1,940万円）まで全額免除とした。50万リンギを超え75万リンギ（約2,910万円）までの物件は、超えた分の半額を免除する。対象は2027年1月から2030年末までに結ぶ売買契約だ。</p><p>7〜9月期の平均価格は50万7,809リンギ（約1,970万円）で、支援の範囲は平均的な住宅をほぼ覆う。需要を押し上げる効果は、この価格帯に出やすいとみられる。</p><h3>取引は横ばい、新規物件の売れ行きは鈍い</h3><p>不動産全体の取引は、2026年上半期に18万7,320件と前年より4.5%減った。7〜9月期は10万8,990件で0.7%増に転じたが、住宅価格指数の伸びは0.5%にとどまる。</p><p>供給側は強気だ。7〜9月期に売り出された新築は1万9,642戸で、前年の1万1,533戸から大きく増えた。一方、同じ7〜9月期の時点での販売率は7.1%にとどまる。在庫が積み上がっているところに新しい物件が加わっている。</p><p>完成後の売れ残り3万3,598戸には、安い住宅も多い。30万リンギ（約1,160万円）以下が1万388戸と、全体の約3割を占める。値段だけでなく、場所や需要とのずれも原因とみられる。</p><h3>日系企業への影響</h3><p>マレーシアで住宅開発に加わる日系の不動産会社や住宅メーカーには、支援策は追い風だ。ただ、資材と規制対応の費用が上がれば利益は薄くなる。鉄道の駅に近い物件と、そうでない物件の差も広がりそうだ。</p><p>不動産会社ジュワイIQI（Juwai IQI）のチーフエコノミスト、シャン・サイード（Shan Saeed）氏は、雇用が増える地域を選ぶ姿勢が重要だと指摘する。2027年は市場全体の伸びよりも、立地と価格帯の見極めが結果を分けることになりそうだ。</p>",
+      "dataFigure": "3万3,598戸",
+      "dataLabel": "完成後に売れ残っている住宅（2026年7〜9月期）",
+      "dataSource": "マレーシア国家不動産情報センター（NAPIC）、2026年11月",
+      "sources": [
+        {
+          "name": "Bernama",
+          "title": "Infrastructure Projects, Incentives To Boost 2027 Property Market - REHDA Malaysia",
+          "url": "https://www.bernama.com/en/business/news.php?id=2652249",
+          "date": "2026-12-27"
+        },
+        {
+          "name": "Berita Harian",
+          "title": "Selangor catat kediaman siap belum terjual tertinggi",
+          "url": "https://www.bharian.com.my/amp/bisnes/lain-lain/2026/11/1715052/bhplus",
+          "date": "2026-11-15"
+        },
+        {
+          "name": "The Star",
+          "title": "Budget 2027: Govt proposes stamp duty exemptions for first-time homebuyers",
+          "url": "https://www.thestar.com.my/business/business-news/2026/10/09/budget-2027-govt-proposes-stamp-duty-exemptions-for-first-time-homebuyers",
+          "date": "2026-10-09"
+        }
+      ],
+      "seoTitle": "マレーシア住宅、売れ残り3万3,598戸",
+      "seoDescription": "マレーシアの住宅業界団体REHDAは2027年の市場を慎重ながら楽観視する。購入支援と鉄道整備が支えだが、完成後の売れ残りは3万3,598戸。取引の数字と日系企業への影響を解説する。",
+      "tags": [
+        "マレーシア",
+        "REHDA",
+        "住宅市場",
+        "印紙税",
+        "NAPIC",
+        "2027年度予算"
+      ],
+      "articleType": "news",
+      "language": "ja",
+      "publishAt": "2026-12-27T14:00:00+09:00",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/malaysia-rehda-2027-housing-outlook-unsold-homes-rm19-55-billion-costs.png"
+    },
+    {
+      "slug": "vietnam-air-passengers-93-million-2026-estimate-11-3-percent-airport-capacity",
+      "country": "ベトナム",
+      "category": "観光・航空",
+      "title": "ベトナムの航空旅客、2026年は9,300万人の見込み 11.3%増、5空港を新設中",
+      "lead": "ベトナム建設省は12月26日、2026年の航空旅客が前年比11.3%増の約9,300万人になるとの推計を示した。貨物は20%増の約180万トンを見込む。燃料高のなかでも需要は伸びており、空港の新設と拡張が追いつくかが、出張や物流の使い勝手を左右する。",
+      "summaryHtml": "<ul><li>2026年の推計は旅客が約9,300万人で11.3%増、貨物が約180万トンで20%増。1〜11月は8,450万人、160万トンだった。</li><li>管制した運航は約100万3,000回で、初めて年100万回を超える見通し。</li><li>稼働中の空港は22カ所、処理能力は合わせて年約1億2,700万人。5カ所を新設し、6カ所を拡張している。</li><li>2027年は、ロンタインとザービンの両空港、フーコック島のAPEC関連施設を重点に置く。</li></ul>",
+      "bodyHtml": "<h3>10月の予測はわずかに下回る</h3><p>建設省が年末の総括会議で報告した。伸び率は2桁を保ったが、民間航空局が10月に示した予測は約9,400万人、13%増で、今回の推計はこれに少し届かない。中東の紛争で燃料が値上がりしたことが、業界の重荷になっていた。</p><p>一方、貨物は10月の予測の160万トン超を上回りそうだ。伸び率でも旅客を上回る。</p><h3>能力の増強は2030年が節目</h3><p>新設の柱は、南部のロンタイン（Long Thành）と北部のザービン（Gia Bình）だ。ロンタインは第1期が年2,500万人で、2030年に5,000万人へ広げる。ただし建設省は、商業運航の開始を2027年10月に延ばす案を示しており、開業の時期はまだ固まっていない。ザービンは同じ年に3,000万人の能力を持つ計画である。</p><p>既存の空港では、ダナンを約2,000万人、カムランを約1,900万人に引き上げる。フーコック島は約1,000万人分の新ターミナルを建て、2030年に計約1,400万人とする。いずれも計画の数字で、完成の時期は工事の進み具合による。</p><h3>空の混雑をどうさばくか</h3><p>空港が増えても、近い空港どうしで空域を分け合う難しさは残る。航空管制を担う国営のベトナム航空管制総公社（VATM）は、ロンタインとホーチミン市のタンソンニャット、ザービンとハノイのノイバイが同時に動けるよう、航路を組み直す。</p><p>会議では、格安航空ベトジェットのグエン・ティ・フオン・タオ（Nguyễn Thị Phương Thảo）会長が、ロンタインとザービンを国際的な航空経済の拠点に育てる案を出した。まだ企業側の提案の段階だ。</p><h3>日系企業への影響</h3><p>便数が増えれば、出張の日程や航空貨物の手配はしやすくなる。ただ、当面は主要空港の混雑が続くとみられる。ホーチミン市周辺に拠点を置く企業は、国際線がどちらの空港に割り振られるか、市内との道路や鉄道がいつつながるかを確かめておきたい。</p>",
+      "dataFigure": "9,300万人",
+      "dataLabel": "2026年の航空旅客の推計（前年比11.3%増）",
+      "dataSource": "ベトナム建設省、2026年12月26日",
+      "sources": [
+        {
+          "name": "Báo Điện tử Chính phủ",
+          "title": "Vận tải hành khách, hàng hóa tăng trưởng hai con số trong năm 2026",
+          "url": "https://baochinhphu.vn/van-tai-hanh-khach-hang-hoa-tang-truong-hai-con-so-trong-nam-2026-10226122610583038.htm",
+          "date": "2026-12-26"
+        },
+        {
+          "name": "Mekong ASEAN",
+          "title": "Từ mở rộng mạng lưới sân bay đến phát triển kinh tế hàng không",
+          "url": "https://mekongasean.vn/tu-mo-rong-mang-luoi-san-bay-den-phat-trien-kinh-te-hang-khong-63294.html",
+          "date": "2026-12-26"
+        },
+        {
+          "name": "Việt Nam News",
+          "title": "Air transport market forecast to grow 13% in 2026 despite fuel price volatility",
+          "url": "https://vietnamnews.vn/economy/1801545/air-transport-market-forecast-to-grow-13-in-2026-despite-fuel-price-volatility.html",
+          "date": "2026-10-09"
+        },
+        {
+          "name": "SGGP",
+          "title": "Sân bay Long Thành lần đầu thử nghiệm khai thác với chuyến bay thực tế",
+          "url": "https://www.sggp.org.vn/san-bay-long-thanh-lan-dau-thu-nghiem-khai-thac-voi-chuyen-bay-thuc-te-post888447.html",
+          "date": "2026-12-25"
+        }
+      ],
+      "seoTitle": "ベトナムの航空旅客、2026年は9,300万人へ",
+      "seoDescription": "ベトナム建設省は2026年の航空旅客を前年比11.3%増の約9,300万人と推計した。貨物は20%増。ロンタインやザービンなど空港の新設・拡張計画と日系企業への影響を解説する。",
+      "tags": [
+        "ベトナム",
+        "航空旅客",
+        "ロンタイン空港",
+        "ザービン空港",
+        "ベトジェット",
+        "建設省"
+      ],
+      "articleType": "news",
+      "language": "ja",
+      "publishAt": "2026-12-27T13:50:00+09:00",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/vietnam-air-passengers-93-million-2026-estimate-11-3-percent-airport-capacity.png"
+    },
+    {
+      "slug": "indonesia-waskita-karya-restructuring-toll-road-unit-capital-injection-2027",
+      "country": "インドネシア",
+      "category": "企業・産業",
+      "title": "インドネシア国営建設ワスキタ、有料道路子会社に資本注入へ 負債72兆ルピアの再建策",
+      "lead": "インドネシアの国営企業規制庁（BP BUMN）と政府系投資機関ダナンタラ（Danantara）は、国営建設大手ワスキタ・カルヤの再建策を詰めている。有料道路子会社に資本を注入し、債務を減らす。負債は9月末で72兆ルピア（約6,400億円）に上り、2027年の正常化をめざす。",
+      "summaryHtml": "<ul><li>資本を入れる先は子会社のワスキタ・トール・ロード（WTR）で、目的は同社の債務の圧縮。注入の額と時期は明らかになっていない。</li><li>9月末の連結負債は72兆ルピア（約6,400億円）、総資産は73.1兆ルピア（約6,500億円）。自己資本は約1兆ルピア（約89億円）まで減った。</li><li>独立した評価人が資産を査定し、債務もすべて検証したうえで、次の手順を決める。検察も手続きに関わる。</li><li>再建は、国営建設会社の統合に向けた準備の一部でもある。</li></ul>",
+      "bodyHtml": "<h3>親会社ではなく道路子会社へ</h3><p>BP BUMN長官でダナンタラの最高執行責任者（COO）を兼ねるドニー・オスカリア（Dony Oskaria）氏が、12月23日にジャカルタでワスキタ・カルヤ（Waskita Karya）の経営陣と会い、方針を示した。資金は親会社の問題を片づけるためではなく、子会社ワスキタ・トール・ロード（Waskita Toll Road、WTR）の債務を減らすために使うという。</p><p>同氏は、決算書の見栄えを整えるだけの財務操作を退け、事業の実態と資金繰りに基づく再建を求めた。まず会社の価値を測り、それを土台に取引を組み立てる。査定が済むまで、注入の規模は固まらないとみられる。</p><h3>自己資本は1兆ルピアに</h3><p>総資産と負債の差である自己資本は、2025年末から2.7兆ルピア（約240億円）減った。主な原因は当期の損失だ。同じ規模の赤字がもう一度出れば、債務超過に陥る計算になる。</p><p>経営側は、採算の悪い過去の案件と受注残が利益を削っていると説明した。建設業界全体の不振も重なっている。</p><h3>9路線の売却は2034年まで</h3><p>ワスキタは残る有料道路9路線、計約453キロを2034年までに段階的に手放す計画だ。投資額は約14兆ルピア（約1,250億円）に当たる。売却は、21の銀行と結んだ26.3兆ルピア（約2,340億円）の債務再編契約にも組み込まれている。</p><p>ジャワ島のプマラン―バタンとパスルアン―プロボリンゴの2路線では、買い手候補による査定が進む。ただ、会社側は成立の時期を約束していない。</p><h3>日系企業への影響</h3><p>道路の売却は、インフラ投資を手がける商社や運営会社には参入の機会になりうる。一方、国営建設会社と組む日系の建設会社や資材会社は、統合の過程で契約の相手や支払いの条件が変わらないか、注意が要る。資産査定の結果と、注入額がいつ示されるかが次の焦点となる。</p>",
+      "dataFigure": "72兆ルピア",
+      "dataLabel": "ワスキタ・カルヤの連結負債（2026年9月末）",
+      "dataSource": "ワスキタ・カルヤの公開説明会、2026年12月15日",
+      "chart": {
+        "bars": [
+          {
+            "label": "総資産",
+            "value": 73.1,
+            "display": "73.1兆"
+          },
+          {
+            "label": "負債",
+            "value": 72,
+            "display": "72兆"
+          },
+          {
+            "label": "自己資本",
+            "value": 1,
+            "display": "約1兆"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "name": "detikFinance",
+          "title": "Danantara Bakal Suntik Modal ke Anak Usaha Waskita, Utang Dipangkas",
+          "url": "https://finance.detik.com/berita-ekonomi-bisnis/d-8813554/danantara-bakal-suntik-modal-ke-anak-usaha-waskita-utang-dipangkas",
+          "date": "2026-12-25"
+        },
+        {
+          "name": "Warta Ekonomi",
+          "title": "Waskita Karya Bakal Dirombak Total! Danantara Suntik Modal ke Anak Usaha",
+          "url": "https://wartaekonomi.co.id/read657049/waskita-karya-bakal-dirombak-total-danantara-suntik-modal-ke-anak-usaha",
+          "date": "2026-12-25"
+        },
+        {
+          "name": "CNN Indonesia",
+          "title": "BP BUMN Matangkan Restrukturisasi Waskita Karya, Fokus Penataan Aset",
+          "url": "https://www.cnnindonesia.com/ekonomi/20261225122316-92-1442872/bp-bumn-matangkan-restrukturisasi-waskita-karya-fokus-penataan-aset",
+          "date": "2026-12-25"
+        },
+        {
+          "name": "Kontan",
+          "title": "Waskita Karya Bidik Divestasi 9 Ruas Jalan Tol Senilai Rp 14 Triliun hingga 2034",
+          "url": "https://industri.kontan.co.id/news/waskita-karya-bidik-divestasi-9-ruas-jalan-tol-senilai-rp-14-triliun-hingga-2034",
+          "date": "2026-12-16"
+        }
+      ],
+      "seoTitle": "インドネシア国営ワスキタ、道路子会社に資本注入へ",
+      "seoDescription": "インドネシアの国営建設ワスキタ・カルヤの再建策。有料道路子会社に資本を入れて債務を減らし、2027年の正常化をめざす。負債72兆ルピアの内訳と9路線の売却計画を解説する。",
+      "tags": [
+        "インドネシア",
+        "ワスキタ・カルヤ",
+        "ダナンタラ",
+        "有料道路",
+        "国営企業",
+        "債務再編"
+      ],
+      "articleType": "news",
+      "language": "ja",
+      "publishAt": "2026-12-27T13:40:00+09:00",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/indonesia-waskita-karya-restructuring-toll-road-unit-capital-injection-2027.png"
+    },
+    {
+      "slug": "philippines-erc-battery-storage-2027-power-shortage-visayas-red-alerts",
+      "country": "フィリピン",
+      "category": "エネルギー・環境",
+      "title": "フィリピン、2027年の電力不足に蓄電池で備え ビサヤの需給警報は11月までに193回",
+      "lead": "フィリピンのエネルギー規制委員会（ERC）は、2027年の電力不足を防ぐため、蓄電池の配備を増やす方針を示した。同国中部のビサヤ地方の電力系統では、2026年に需給の警報が11月24日までに計193回出ている。乾期の停電は、現地の工場やオフィスの操業に直結する。",
+      "summaryHtml": "<ul><li>ERCのフランシス・サトゥルニノ・フアン（Francis Saturnino Juan）委員長がラジオ番組で、発電所が止まった場合の備えの1つに蓄電池を挙げた。</li><li>委員長によると、送電会社NGCPは2027年1〜3月に系統の安定に使う蓄電設備を契約済み。多くをビサヤに置く。</li><li>ビサヤの2026年の警報は、深刻なレッドアラートが56回、イエローアラートが137回（11月24日時点）。</li><li>エネルギー省は、約200メガワットの蓄電池でビサヤの警報がほぼ半減すると試算している。</li></ul>",
+      "bodyHtml": "<h3>余った電気を午後と夜に回す</h3><p>仕組みは単純だ。需要の少ない時間帯に余った電気をためておき、需給が厳しくなる午後から夜に放出する。委員長は、乾期に需要が膨らんだときの供給不足を和らげられるとみている。</p><p>ただし、蓄電池は電気を生み出すわけではない。委員長も従来の発電所が引き続き欠かせないと述べたうえで、老朽化で信頼性の落ちた設備が多いことを認めた。発電所の停止が重なれば、蓄電池だけでは補いきれない。</p><h3>ビサヤに警報が集中</h3><p>イエローアラートは予備の電力が少なくなったとき、レッドアラートは供給が需要に届かないときに出る。11月24日までの56回という回数は、ビサヤで実際に電気が足りない場面が繰り返されたことを示す。</p><p>予備の電力を確保する費用にも差がある。蓄電池の契約とは示されていないが、NGCPがイースト・アジア・ユーティリティーズ（East Asia Utilities Corp.）と結んだ5年の調整力契約は、1キロワット時5.28ペソ（約13円）で暫定承認を受けた。これに対し、ビサヤの予備力市場の平均価格は約21ペソ（約53円）だ。この比較では、事前の契約で確保するほうが安い。</p><h3>日系企業への影響</h3><p>ビサヤは、セブ州を中心に日系企業も拠点を置く地域だ。2027年の乾期までに蓄電池がどれだけ動き出すかで、計画停電の危険は変わる。契約した蓄電池の容量や事業者は示されておらず、エネルギー省が試算の前提とした約200メガワットにどこまで近づくかは分からない。</p><p>自家発電の燃料や点検の時期、停電に弱い工程の見直しは、乾期の前に済ませておきたい。蓄電池や制御機器を扱う企業には、契約の拡大が商機になる可能性もある。</p>",
+      "dataFigure": "193回",
+      "dataLabel": "ビサヤ系統の需給警報（2026年、11月24日まで）",
+      "dataSource": "NGCPのデータ（The Philippine Star、2026年12月9日）",
+      "chart": {
+        "bars": [
+          {
+            "label": "レッド",
+            "value": 56,
+            "display": "56回"
+          },
+          {
+            "label": "イエロー",
+            "value": 137,
+            "display": "137回"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "name": "GMA News",
+          "title": "ERC eyes battery storage as buffer vs. power supply woes in 2027",
+          "url": "https://www.gmanetwork.com/news/money/economy/1013797/erc-eyes-battery-storage-to-avert-power-shortages-in-2027/story/",
+          "date": "2026-12-26"
+        },
+        {
+          "name": "The Philippine Star",
+          "title": "Power woes spur calls for faster solar, battery rollout",
+          "url": "https://www.philstar.com/business/2026/12/09/2575473/power-woes-spur-calls-faster-solar-battery-rollout",
+          "date": "2026-12-09"
+        }
+      ],
+      "seoTitle": "フィリピン、2027年の電力不足に蓄電池で備え",
+      "seoDescription": "フィリピンのエネルギー規制委員会は2027年の電力不足に備え、蓄電池の配備を増やす。ビサヤの需給警報は11月24日までに193回。仕組みと費用、日系企業への影響を解説する。",
+      "tags": [
+        "フィリピン",
+        "エネルギー規制委員会",
+        "蓄電池",
+        "NGCP",
+        "ビサヤ",
+        "電力不足"
+      ],
+      "articleType": "news",
+      "language": "ja",
+      "publishAt": "2026-12-27T13:30:00+09:00",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/philippines-erc-battery-storage-2027-power-shortage-visayas-red-alerts.png"
+    },
+    {
+      "slug": "thailand-new-year-fuel-discount-1-baht-e20-b20-parts-subsidy-january-4-2027",
+      "country": "タイ",
+      "category": "エネルギー・環境",
+      "title": "タイ、年末年始に燃料を1リットル1バーツ値引き E20・B20対応の部品交換補助も1月4日開始",
+      "lead": "タイのエネルギー省は12月26日、年末年始に燃料を1リットル当たり1バーツ（約4.8円）値引きすると説明した。2027年1月4日には、バイオ燃料のE20とB20に対応する部品への交換を補助する事業も始める。帰省の負担を軽くし、輸入燃料への依存も減らす狙いだ。",
+      "summaryHtml": "<ul><li>値引きは12月30日〜2027年1月4日の給油が対象。国営石油PTTが準備を進めており、ほかの給油所も特典を出す見込み。</li><li>部品交換の補助は1人当たり約2,000〜4,000バーツ（約9,500〜1万9,000円）で、車種によって変わる。次官はとくに二輪車を挙げた。</li><li>トヨタ、スズキなど4社のサービス拠点が交換を受け持つ。</li><li>登録は1月4日から受け付け、件数の上限は設けない。細かな条件は同日に公表する。</li></ul>",
+      "bodyHtml": "<h3>値引きの終了日には食い違いも</h3><p>エネルギー省のチャンタノン・ワンナケチョン（ฉันทานนท์ วรรณเขจร）次官が明らかにした。値引き分は、通常価格のレシートから給油した量を割り出して計算する。40リットル入れれば40バーツ（約190円）安くなる。</p><p>終了日については、25日の現地報道に1月3日までの5日間とするものがあった。ここでは次官が26日に示した1月4日までを採ったが、社用車などで使う場合は、PTTの店頭の案内で確かめたい。対象になる油種も、まだはっきりしない。</p><h3>バイオ燃料はすでに割安</h3><p>E20はエタノールを20%混ぜたガソリン、B20はバイオディーゼルを20%混ぜた軽油を指す。12月25日の店頭価格はE20が1リットル29.60バーツ（約141円）で、ガソホール95の38.19バーツ（約182円）より2割ほど安い。B20も32.20バーツ（約154円）と、通常の軽油の38.64バーツ（約184円）を下回る。</p><p>ただし、使うには車の側が対応している必要がある。補助は、一部の部品を交換する費用を支えるものだ。原料のサトウキビ、キャッサバ、パーム油の売り先を国内で広げる意味もある。</p><h3>日系メーカーの整備網が受け皿に</h3><p>4社のうち名前が挙がったのは、日系のトヨタとスズキだ。補助が始まれば、整備の拠点や部品メーカーには仕事が増える可能性がある。</p><p>ただし、1人で何台まで使えるか、登録上の所有者に限るかといった条件は決まっていない。営業車や配送車を多く持つ企業が使えるかどうかも、1月4日の公表を待つ必要がある。</p>",
+      "dataFigure": "1バーツ",
+      "dataLabel": "年末年始の燃料の値引き幅（1リットル当たり）",
+      "dataSource": "タイ・エネルギー省、2026年12月26日",
+      "chart": {
+        "bars": [
+          {
+            "label": "E20",
+            "value": 29.6,
+            "display": "29.60バーツ"
+          },
+          {
+            "label": "ガソ95",
+            "value": 38.19,
+            "display": "38.19バーツ"
+          },
+          {
+            "label": "B20",
+            "value": 32.2,
+            "display": "32.20バーツ"
+          },
+          {
+            "label": "軽油",
+            "value": 38.64,
+            "display": "38.64バーツ"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "name": "Thansettakij",
+          "title": "เฮ ลดราคาน้ำมัน 1 บาท วันที่ 30 ธ.ค.69-4 ม.ค.70 ของขวัญปีใหม่ กระทรวงพลังงาน",
+          "url": "https://www.thansettakij.com/economy/676649",
+          "date": "2026-12-26"
+        },
+        {
+          "name": "Thailand Business News",
+          "title": "Thailand's Energy Ministry Plans 1-Baht Fuel Cut, E20/B20 Support",
+          "url": "https://www.thailand-business-news.com/news/347799-thailands-energy-ministry-plans-1-baht-fuel-cut-e20-b20-support",
+          "date": "2026-12-25"
+        },
+        {
+          "name": "MGR Online",
+          "title": "ของขวัญปีใหม่ ! ปตท.ลดราคาน้ำมัน 1บาท/ลิตร เป็นเวลา 5วัน ตั้งแต่30 ธ.ค.69-3ม.ค.70",
+          "url": "https://mgronline.com/business/detail/9690000121165",
+          "date": "2026-12-25"
+        }
+      ],
+      "seoTitle": "タイ、年末年始に燃料1バーツ値引き",
+      "seoDescription": "タイのエネルギー省は12月30日〜1月4日に燃料を1リットル1バーツ値引きする。E20・B20対応の部品交換補助も1月4日に登録を始める。条件と日系メーカーへの影響を解説する。",
+      "tags": [
+        "タイ",
+        "エネルギー省",
+        "PTT",
+        "E20",
+        "B20",
+        "バイオ燃料",
+        "トヨタ",
+        "スズキ"
+      ],
+      "articleType": "news",
+      "language": "ja",
+      "publishAt": "2026-12-27T13:20:00+09:00",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/thailand-new-year-fuel-discount-1-baht-e20-b20-parts-subsidy-january-4-2027.png"
+    },
     {
       "slug": "vietnam-rice-exports-8-1-million-tonnes-december-15-2026-philippines-safeguard",
       "country": "ベトナム",
@@ -44634,115 +45094,6 @@
         "統計法"
       ],
       "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/indonesia-oecd-accession-three-laws-80-percent-cormann-no-2028-promise.png"
-    },
-    {
-      "slug": "vietnam-hcmc-labour-federation-tet-2027-bonus-plan-disclosure-nov-30",
-      "language": "ja",
-      "title": "ホーチミン市労連、2027年テト賞与の計画を11月30日までに公表するよう企業に要請",
-      "country": "ベトナム",
-      "category": "経済",
-      "articleType": "news",
-      "lead": "ホーチミン市労働総連盟（LĐLĐ TPHCM）は、2027年のテト（旧正月）の賞与について、企業に11月30日までに計画を公表するよう求めている。産業団地の労働組合は12月3日までに、賞与の平均額などを中間報告する。受注の鈍化や原材料高のなかでも、賞与を維持する企業が多いと現地紙は伝える。",
-      "summaryHtml": "<ul><li>ホーチミン市労連は、企業にテト賞与の計画（金額と支給時期）を11月30日までに公表するよう求めた。未定の企業は、公表の時期を示す必要がある。</li><li>産業団地の労組などは、企業数・労働者数、賞与の平均・最高・最低額、賃金の未払いを12月3日までに中間報告する。2回目の報告は2027年1月15日前である。</li><li>食品会社コルサ・ミリケット（Colusa - Miliket）は、市況の低迷と原材料高のなかでも賞与を維持し、水準は一般に給与の約3カ月分だという。</li><li>記者の取材では、賞与の計画は平均で給与の約1カ月分の企業が多く、生産と業績によって変わる。</li><li>労連は、余力のある企業に、11月か12月の賞与の前倒し・一部前払いも呼びかけた。</li></ul>",
-      "bodyHtml": "<h3>公表の目安は11月30日、中間報告は12月3日</h3><p>タインフォー（Tiền Phong）紙は11月27日、ホーチミン市の企業がテト賞与をやりくりしている様子を報じた。ホーチミン市労働総連盟（LĐLĐ TPHCM、以下労連）の幹部は11月26日午後の記者説明で、10月から各級の労働組合に、賃金とテト賞与の点検を指示してきたと述べた。特に経営が苦しい企業に注目しているという。労連は、企業が賞与の計画を11月30日までに公表するよう労組から働きかけることを求めている。金額がまだ決まっていない企業は、正式に発表する時期を示す必要がある。</p><p>労連の指示では、産業団地の労組や作業班は12月3日までに、対象の企業数と労働者数、賞与の平均・最高・最低額、賃金の未払いの状況を中間報告する。2回目の報告は2027年1月15日の前である。ストライキにつながるおそれのある重大な事案は、直ちに報告する。労連は市の内務局（Sở Nội vụ）と協議し、2027年のテトの賃金・賞与の状況を公表する日を決める予定だと、同紙は伝えている。11月4日付のバオ・ファップ・ルアット（Báo Pháp luật）も、同じ労連の副委員長フンタイクアン（Phùng Thái Quang）氏が、計画を11月30日までに公表するよう企業に求めたと報じており、要請の内容は一致している。</p><h3>賞与は維持、水準は企業ごとに差</h3><p>タインフォー紙によると、食品会社コルサ・ミリケット（Công ty CP LTTP Colusa - Miliket）の労組副委員長ファム・ミン・ヒエン（Phạm Minh Hiển）氏は、今年は市場が低調で、取引先の注文が遅く、原材料の多くが値上がり傾向にあると述べた。それでも賞与は維持し、水準は一般に給与の約3カ月分だという。新入社員の月給は700万〜800万ドン（約4万3,000〜5万円）、正社員の平均は1,000万〜1,200万ドン（約6万2,000〜7万4,000円）で、換算は11月18日時点の参考レート（1ドン＝約0.0062円）による。</p><p>縫製会社ドニー（Dony）の社長ファム・クアン・アイン（Phạm Quang Anh）氏は、例年、旧暦の年末の25〜27日ごろに賞与を払っており、今年も同様になりそうだと話した。月々の手取りが人材の定着には最も重要で、賞与は年間の成績に応じて決めるべきだという考えも示した。ビンタン区の食品加工会社の社長グエン・ティ・チャン（Nguyễn Thị Trang）氏は、13カ月目の給与に加えて、給与の1〜2カ月分の賞与を維持すると述べ、昇給案を2026年の終わりごろに発表する見通しとした。記者の取材では、多くの企業の賞与は平均で給与の約1カ月分で、生産と業績に左右される。調査名や企業の割合は、出典に示されていない。</p><h3>前倒し支給の呼びかけと日系企業への影響</h3><p>労連は、早期の支援として、最初の組で会員・労働者300人に1人100万ドン（約6,200円）を振り込み、35万ドン（約2,200円）相当の贈り物を渡した。費用は合計で4億ドン（約250万円）を超える。副委員長のフンタイクアン氏は、余力のある企業に、11月または12月の賞与の前倒しや一部前払いを求めている。</p><p>ベトナムに工場を持つ日系企業を含め、労組のある企業は、賞与の計画と支給時期を早めに固め、労組に伝えることが求められるとみられる。出典は日系企業には触れていないため、個別の対応は拠点の労組や所管の窓口に確認する必要がある。支給時期の前倒しは、年末にかけての資金繰りや、旧正月前後の人員の確保にも関わる。労連が12月3日の中間報告をもとに、賞与の全体像をいつ公表するかが注目される。</p>",
-      "dataFigure": "11月30日",
-      "dataLabel": "テト賞与の計画の公表を求める期限（ホーチミン市労連）",
-      "dataSource": "Tiền Phong、2026年11月27日",
-      "sources": [
-        {
-          "name": "Tiền Phong",
-          "title": "Doanh nghiệp xoay xở thưởng Tết",
-          "url": "https://tienphong.vn/doanh-nghiep-xoay-xo-thuong-tet-post1897877.tpo",
-          "date": "2026-11-27"
-        },
-        {
-          "name": "Báo Pháp luật",
-          "title": "TP Hồ Chí Minh: Vận động doanh nghiệp thưởng Tết sớm, công khai kế hoạch trước ngày 30/11",
-          "url": "https://baophapluat.vn/tp-ho-chi-minh-van-dong-doanh-nghiep-thuong-tet-som-cong-khai-ke-hoach-truoc-ngay-30-11.html",
-          "date": "2026-11-04"
-        }
-      ],
-      "seoTitle": "ホーチミン市労連、テト賞与の公表を11月30日までに要請",
-      "seoDescription": "ホーチミン市労連は2027年のテト賞与の計画を11月30日までに公表するよう企業に求め、12月3日に中間報告を集める。コルサ・ミリケットなど各社の賞与水準と日系企業への影響を整理する。",
-      "publishAt": "2026-11-27T12:00:00+09:00",
-      "tags": [
-        "ベトナム",
-        "ホーチミン市",
-        "テト",
-        "賞与",
-        "ホーチミン市労働総連盟",
-        "Colusa - Miliket",
-        "Dony",
-        "労務"
-      ],
-      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/vietnam-hcmc-labour-federation-tet-2027-bonus-plan-disclosure-nov-30.png"
-    },
-    {
-      "slug": "vietnam-masan-consumer-10-month-revenue-27249-billion-dong-up-13-percent",
-      "language": "ja",
-      "title": "マサン・コンシューマー、1〜10月売上は27兆2,490億ドン 前年同期比13%増、同社推計",
-      "country": "ベトナム",
-      "category": "消費・小売",
-      "articleType": "news",
-      "lead": "ベトナムの消費財メーカー、マサン・コンシューマー（Masan Consumer、MCH）は、2026年1〜10月の売上高が27兆2,490億ドン（約1,690億円）と、前年同期比13%増になったとの推計を明らかにした。通年計画に沿った水準とされる。値上げが販売数量に響く一方、取扱店の拡大が成長を支えている。",
-      "summaryHtml": "<ul><li>1〜10月の売上高は27兆2,490億ドンで、前年同期比13%増。同社経営陣の推計値で、CafeFは通年の事業計画に沿った水準と伝えた。</li><li>プレミアム商品と市場シェアの拡大が、成長の約75%を占めた。</li><li>即席食品は21%増、調味料のチンスー（CHIN-SU）は14.2%増、ナムグー（Nam Ngư）は19.2%増、ボトル飲料は8.2%増だった。</li><li>6分野以上の商品を扱う販売店は、7〜9月に約4万3,000店から約5万7,000店へ増えた。</li><li>第4四半期から飲料と即席食品で値上げしており、販売数量には一部響いたが、利益率の下支えになるという。</li></ul>",
-      "bodyHtml": "<h3>1〜10月は13%増、利益の数字は示されず</h3><p>ベトナムの経済紙CafeFは11月27日、マサン・コンシューマー（Masan Consumer、ホーチミン証券取引所のMCH）の1〜10月の業績を報じた。同紙は、ベトナムの報道機関タインニエンベト（Thanh Niên Việt）の記事を出どころとして示している。それによると、売上高は27兆2,490億ドンで前年同期比13%増である。本紙が11月18日時点の参考レート（1ドン＝約0.0062円）で換算すると、約1,690億円にあたる。数字は同社の経営陣（Ban Điều hành）による推計で、監査を受けた確定値ではない。利益の金額や伸び率は出典に書かれておらず、10月の利益率が1〜9月の水準に保たれたという記述にとどまる。</p><p>同社の公表資料を見ると、通年の売上高の伸びの目標は11〜15%である（マサン・グループの紹介記事、1〜3月期の決算時点）。1〜3月期の売上高は8,472億ドンで、13.1%増だった。7〜9月期の売上高は8兆7,400億ドンで、16.3%増と、3年間で最も速い伸びだったと、ベトナム・ニュース（Viet Nam News）が伝えている。1〜10月の13%増は、この目標の範囲内に入る。</p><h3>即席食品と調味料がけん引、飲料は回復途上</h3><p>CafeFによると、成長の約75%は、高価格帯の商品への移行と市場シェアの拡大によるものである。分野別では、即席食品が21%増で、袋麺のオマチ（Omachi）が貢献した。調味料ではチンスーが14.2%増、ナムグーが19.2%増で、ナムグーは7〜9月期の市場シェアを維持した。ボトル飲料は8.2%増と、4〜6月期からの回復が続く。8月に商品を刷新した飲料ブランドのブップノン（BUPNON）は、10月に前年同期比で約30%伸びた。日用品・パーソナルケアは17.3%増、海外事業は14.9%増である。</p><p>流通面では、同社が「リテール・スプリーム（Retail Supreme）」と呼ぶ、店ごとに品ぞろえを調整する仕組みを進めている。6分野以上の商品を扱う販売店は、CafeFによると7〜9月に約4万3,000店から約5万7,000店へ、約33%増えた。ただし、マサン・グループの紹介記事は、同じ約5万7,000店という数字を1〜3月期末の実績として書いており、出典どうしで時期の説明が食い違う。どちらが正確かは、本紙では確認できていない。</p><h3>値上げと慎重な消費、日系企業への示唆</h3><p>同社は第4四半期の初めから、ボトル飲料と即席食品で価格を引き上げた。CafeFは、これが販売数量に一部響く一方、第4四半期の利益率を支えると書いている。経営陣は、原材料費の上昇と消費者の慎重な支出が続くなかで、商品開発や流通の効率、海外展開に力を入れる考えを示した。具体的な通年の数値目標は、同紙の記事には示されていない。</p><p>ベトナムで食品や日用品を売る日系メーカーにとっては、地場の大手が値上げと店頭網の拡大を同時に進めていることになり、棚の確保や価格設定で競争が厳しくなるとみられる。一方、消費者の慎重さが続くなかで高価格帯の商品が伸びているのは、品質を訴求できる企業には追い風になりうる。ただし、これは1社の推計値であり、市場全体の動きと断定はできない。今後は、同社の10〜12月期と通年の確定値が注目される。</p>",
-      "dataFigure": "+13%",
-      "dataLabel": "マサン・コンシューマーの1〜10月の売上高の伸び（前年同期比、同社推計）",
-      "dataSource": "CafeF、2026年11月27日",
-      "chart": {
-        "bars": [
-          {
-            "label": "1-3月",
-            "value": 13.1,
-            "display": "13.1%"
-          },
-          {
-            "label": "7-9月",
-            "value": 16.3,
-            "display": "16.3%"
-          },
-          {
-            "label": "1-10月",
-            "value": 13,
-            "display": "13%"
-          }
-        ]
-      },
-      "sources": [
-        {
-          "name": "CafeF",
-          "title": "Masan Consumer vượt 27.000 tỷ đồng doanh thu, sức bật từ các thương hiệu chủ lực",
-          "url": "https://cafef.vn/masan-consumer-vuot-27000-ty-dong-doanh-thu-suc-bat-tu-cac-thuong-hieu-chu-luc-188261126234504551.chn",
-          "date": "2026-11-27"
-        },
-        {
-          "name": "Masan Group",
-          "title": "What Is Driving Masan Consumer's Growth in 2026",
-          "url": "https://www.masangroup.com/news/masan-news/what-is-driving-masan-consumers-growth-in-2026/",
-          "date": "2026（日付の記載なし）"
-        },
-        {
-          "name": "Viet Nam News",
-          "title": "Masan's earnings more than double in Q3",
-          "url": "https://vietnamnews.vn/economy/1802648/masan-s-earnings-more-than-double-in-q3.html",
-          "date": "2026（日付の記載なし）"
-        }
-      ],
-      "seoTitle": "マサン・コンシューマー、1〜10月売上13%増",
-      "seoDescription": "ベトナムのマサン・コンシューマーの1〜10月の売上高は27兆2,490億ドン（約1,690億円）、前年同期比13%増。値上げと販売店の拡大、日系の食品・日用品メーカーへの示唆を整理する。",
-      "publishAt": "2026-11-27T11:30:00+09:00",
-      "tags": [
-        "ベトナム",
-        "マサン・コンシューマー",
-        "Masan Consumer",
-        "MCH",
-        "チンスー",
-        "ナムグー",
-        "オマチ",
-        "消費財"
-      ],
-      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/vietnam-masan-consumer-10-month-revenue-27249-billion-dong-up-13-percent.png"
     }
   ]
 }

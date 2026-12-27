@@ -1,0 +1,46 @@
+{
+  "slug": "malaysia-rehda-2027-housing-outlook-unsold-homes-rm19-55-billion-costs",
+  "country": "マレーシア",
+  "category": "不動産・インフラ",
+  "title": "マレーシア住宅業界、2027年は「慎重ながら楽観」 完成後の売れ残りは3万3,598戸",
+  "lead": "マレーシア不動産住宅開発業者協会（REHDA）は、2027年の住宅市場について慎重ながらも楽観的な見方を示した。政府の購入支援と大型の鉄道整備が需要を支えるとみる。一方で建設費は高く、完成しても売れていない住宅は7〜9月期に3万3,598戸へ増えた。",
+  "summaryHtml": "<ul><li>REHDAのザイニ・ユソフ（Zaini Yusoff）会長が国営通信ベルナマに語った。支えに挙げたのは、2027年度予算の支援策と、東海岸鉄道やジョホールバル―シンガポール間の鉄道など。</li><li>懸念は、西アジア情勢による原油高、資材の値上がり、州と連邦の規制に対応する費用。</li><li>完成後の売れ残りは195.5億リンギ（約7,590億円）分。4〜6月期より戸数で1.5%、金額で10%増えた。</li><li>政府は200億リンギ（約7,760億円）の住宅融資保証を用意し、初めて買う約8万人が対象になる見込み。</li></ul>",
+  "bodyHtml": "<h3>支援策は初めて買う人に集中</h3><p>予算案では、初めて住宅を買う人の印紙税を50万リンギ（約1,940万円）まで全額免除とした。50万リンギを超え75万リンギ（約2,910万円）までの物件は、超えた分の半額を免除する。対象は2027年1月から2030年末までに結ぶ売買契約だ。</p><p>7〜9月期の平均価格は50万7,809リンギ（約1,970万円）で、支援の範囲は平均的な住宅をほぼ覆う。需要を押し上げる効果は、この価格帯に出やすいとみられる。</p><h3>取引は横ばい、新規物件の売れ行きは鈍い</h3><p>不動産全体の取引は、2026年上半期に18万7,320件と前年より4.5%減った。7〜9月期は10万8,990件で0.7%増に転じたが、住宅価格指数の伸びは0.5%にとどまる。</p><p>供給側は強気だ。7〜9月期に売り出された新築は1万9,642戸で、前年の1万1,533戸から大きく増えた。一方、同じ7〜9月期の時点での販売率は7.1%にとどまる。在庫が積み上がっているところに新しい物件が加わっている。</p><p>完成後の売れ残り3万3,598戸には、安い住宅も多い。30万リンギ（約1,160万円）以下が1万388戸と、全体の約3割を占める。値段だけでなく、場所や需要とのずれも原因とみられる。</p><h3>日系企業への影響</h3><p>マレーシアで住宅開発に加わる日系の不動産会社や住宅メーカーには、支援策は追い風だ。ただ、資材と規制対応の費用が上がれば利益は薄くなる。鉄道の駅に近い物件と、そうでない物件の差も広がりそうだ。</p><p>不動産会社ジュワイIQI（Juwai IQI）のチーフエコノミスト、シャン・サイード（Shan Saeed）氏は、雇用が増える地域を選ぶ姿勢が重要だと指摘する。2027年は市場全体の伸びよりも、立地と価格帯の見極めが結果を分けることになりそうだ。</p>",
+  "dataFigure": "3万3,598戸",
+  "dataLabel": "完成後に売れ残っている住宅（2026年7〜9月期）",
+  "dataSource": "マレーシア国家不動産情報センター（NAPIC）、2026年11月",
+  "sources": [
+    {
+      "name": "Bernama",
+      "title": "Infrastructure Projects, Incentives To Boost 2027 Property Market - REHDA Malaysia",
+      "url": "https://www.bernama.com/en/business/news.php?id=2652249",
+      "date": "2026-12-27"
+    },
+    {
+      "name": "Berita Harian",
+      "title": "Selangor catat kediaman siap belum terjual tertinggi",
+      "url": "https://www.bharian.com.my/amp/bisnes/lain-lain/2026/11/1715052/bhplus",
+      "date": "2026-11-15"
+    },
+    {
+      "name": "The Star",
+      "title": "Budget 2027: Govt proposes stamp duty exemptions for first-time homebuyers",
+      "url": "https://www.thestar.com.my/business/business-news/2026/10/09/budget-2027-govt-proposes-stamp-duty-exemptions-for-first-time-homebuyers",
+      "date": "2026-10-09"
+    }
+  ],
+  "seoTitle": "マレーシア住宅、売れ残り3万3,598戸",
+  "seoDescription": "マレーシアの住宅業界団体REHDAは2027年の市場を慎重ながら楽観視する。購入支援と鉄道整備が支えだが、完成後の売れ残りは3万3,598戸。取引の数字と日系企業への影響を解説する。",
+  "tags": [
+    "マレーシア",
+    "REHDA",
+    "住宅市場",
+    "印紙税",
+    "NAPIC",
+    "2027年度予算"
+  ],
+  "articleType": "news",
+  "language": "ja",
+  "publishAt": "2026-12-27T14:00:00+09:00",
+  "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/malaysia-rehda-2027-housing-outlook-unsold-homes-rm19-55-billion-costs.png"
+}

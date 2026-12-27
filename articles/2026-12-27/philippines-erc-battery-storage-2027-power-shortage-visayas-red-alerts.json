@@ -1,0 +1,54 @@
+{
+  "slug": "philippines-erc-battery-storage-2027-power-shortage-visayas-red-alerts",
+  "country": "フィリピン",
+  "category": "エネルギー・環境",
+  "title": "フィリピン、2027年の電力不足に蓄電池で備え ビサヤの需給警報は11月までに193回",
+  "lead": "フィリピンのエネルギー規制委員会（ERC）は、2027年の電力不足を防ぐため、蓄電池の配備を増やす方針を示した。同国中部のビサヤ地方の電力系統では、2026年に需給の警報が11月24日までに計193回出ている。乾期の停電は、現地の工場やオフィスの操業に直結する。",
+  "summaryHtml": "<ul><li>ERCのフランシス・サトゥルニノ・フアン（Francis Saturnino Juan）委員長がラジオ番組で、発電所が止まった場合の備えの1つに蓄電池を挙げた。</li><li>委員長によると、送電会社NGCPは2027年1〜3月に系統の安定に使う蓄電設備を契約済み。多くをビサヤに置く。</li><li>ビサヤの2026年の警報は、深刻なレッドアラートが56回、イエローアラートが137回（11月24日時点）。</li><li>エネルギー省は、約200メガワットの蓄電池でビサヤの警報がほぼ半減すると試算している。</li></ul>",
+  "bodyHtml": "<h3>余った電気を午後と夜に回す</h3><p>仕組みは単純だ。需要の少ない時間帯に余った電気をためておき、需給が厳しくなる午後から夜に放出する。委員長は、乾期に需要が膨らんだときの供給不足を和らげられるとみている。</p><p>ただし、蓄電池は電気を生み出すわけではない。委員長も従来の発電所が引き続き欠かせないと述べたうえで、老朽化で信頼性の落ちた設備が多いことを認めた。発電所の停止が重なれば、蓄電池だけでは補いきれない。</p><h3>ビサヤに警報が集中</h3><p>イエローアラートは予備の電力が少なくなったとき、レッドアラートは供給が需要に届かないときに出る。11月24日までの56回という回数は、ビサヤで実際に電気が足りない場面が繰り返されたことを示す。</p><p>予備の電力を確保する費用にも差がある。蓄電池の契約とは示されていないが、NGCPがイースト・アジア・ユーティリティーズ（East Asia Utilities Corp.）と結んだ5年の調整力契約は、1キロワット時5.28ペソ（約13円）で暫定承認を受けた。これに対し、ビサヤの予備力市場の平均価格は約21ペソ（約53円）だ。この比較では、事前の契約で確保するほうが安い。</p><h3>日系企業への影響</h3><p>ビサヤは、セブ州を中心に日系企業も拠点を置く地域だ。2027年の乾期までに蓄電池がどれだけ動き出すかで、計画停電の危険は変わる。契約した蓄電池の容量や事業者は示されておらず、エネルギー省が試算の前提とした約200メガワットにどこまで近づくかは分からない。</p><p>自家発電の燃料や点検の時期、停電に弱い工程の見直しは、乾期の前に済ませておきたい。蓄電池や制御機器を扱う企業には、契約の拡大が商機になる可能性もある。</p>",
+  "dataFigure": "193回",
+  "dataLabel": "ビサヤ系統の需給警報（2026年、11月24日まで）",
+  "dataSource": "NGCPのデータ（The Philippine Star、2026年12月9日）",
+  "chart": {
+    "bars": [
+      {
+        "label": "レッド",
+        "value": 56,
+        "display": "56回"
+      },
+      {
+        "label": "イエロー",
+        "value": 137,
+        "display": "137回"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "name": "GMA News",
+      "title": "ERC eyes battery storage as buffer vs. power supply woes in 2027",
+      "url": "https://www.gmanetwork.com/news/money/economy/1013797/erc-eyes-battery-storage-to-avert-power-shortages-in-2027/story/",
+      "date": "2026-12-26"
+    },
+    {
+      "name": "The Philippine Star",
+      "title": "Power woes spur calls for faster solar, battery rollout",
+      "url": "https://www.philstar.com/business/2026/12/09/2575473/power-woes-spur-calls-faster-solar-battery-rollout",
+      "date": "2026-12-09"
+    }
+  ],
+  "seoTitle": "フィリピン、2027年の電力不足に蓄電池で備え",
+  "seoDescription": "フィリピンのエネルギー規制委員会は2027年の電力不足に備え、蓄電池の配備を増やす。ビサヤの需給警報は11月24日までに193回。仕組みと費用、日系企業への影響を解説する。",
+  "tags": [
+    "フィリピン",
+    "エネルギー規制委員会",
+    "蓄電池",
+    "NGCP",
+    "ビサヤ",
+    "電力不足"
+  ],
+  "articleType": "news",
+  "language": "ja",
+  "publishAt": "2026-12-27T13:30:00+09:00",
+  "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/philippines-erc-battery-storage-2027-power-shortage-visayas-red-alerts.png"
+}

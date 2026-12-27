@@ -1,0 +1,52 @@
+{
+  "slug": "malaysia-boost-ewallet-partial-resumption-duitnow-qr-unavailable-december-2026",
+  "country": "マレーシア",
+  "category": "IT・スタートアップ",
+  "title": "マレーシアの電子財布Boost、停止から約10日で一部再開 共通QRと送金は使えず",
+  "lead": "マレーシアの電子財布Boost（ブースト）が、12月15日からの停止を経て一部の機能を再開した。残高の確認や入金はできるが、国内共通の「DuitNow QR」での支払いや個人間の送金は止まったままだ。全面再開の時期は示されず、店頭の決済や経費の支払いに影響が残る。",
+  "summaryHtml": "<ul><li>使えるのは、ログインと残高確認、入金、Boost独自のQRを見せる支払い、オンライン決済など。</li><li>DuitNow QR、個人間送金、請求書の支払い、携帯料金、後払いの「PayFlex」は使えない。</li><li>アプリは毎日午前0時〜6時に利用できない。</li><li>停止は追加の安全対策のためと説明した。資金と個人情報は安全だとしている。</li></ul>",
+  "bodyHtml": "<h3>戻ったのは基本の機能だけ</h3><p>Boostは12月15日の夜、安全対策を強めるために電子財布を一時止めると告知した。約10日後に再開したものの、告知のページに並ぶ機能の多くは「使えない」のままである。</p><p>特に響くのがDuitNow QRだ。銀行や電子財布の違いを越えて使える共通のQRコードで、店は1つの表示で各社の客を受け入れられる。いまのBoostは、利用者が自分のコードを見せ、店が読み取る方式に限られる。Boostの加盟店でなければ支払いは難しいとみられる。</p><p>後払いのPayFlexも利用できず、会社は期間中の延滞料を免除するとしている。デジタル銀行のBoost Bankは別のアプリで、通常どおり動いている。</p><h3>止めた理由の詳細は不明</h3><p>会社は、停止のきっかけも、追加する対策の中身も明らかにしていない。資金や個人情報に被害が出たという発表は無い。</p><p>停止の後には、国家安全保障会議がサイバー脅威の警戒水準を引き上げ、複数の銀行も取引の時間や海外からの接続を制限した。Boostの停止との関係を示す情報は無いが、デジタル決済の使い勝手が年末に落ちている点は共通する。</p><h3>日系企業への影響</h3><p>小売りや外食の店では、Boostで払おうとする客に別の手段を案内する場面が続きそうだ。駐在員や出張者も、電子財布を1つに絞らず、カードや現金、別の財布を用意しておくと安心できる。</p><p>従業員の立て替えや少額の支払いに使っている企業は、深夜の停止時間と、使えない機能を確かめておきたい。残る機能がいつ戻るか、会社が理由をどこまで説明するかが、利用者の信頼を左右することになる。</p>",
+  "dataFigure": "約10日",
+  "dataLabel": "Boostの電子財布が全面停止していた期間",
+  "dataSource": "Lowyat.NET、2026年12月26日",
+  "sources": [
+    {
+      "name": "Boost",
+      "title": "Boost Wallet Service Update",
+      "url": "https://myboost.co/announcement/boost-wallet-service-update",
+      "date": "2026-12-27"
+    },
+    {
+      "name": "Lowyat.NET",
+      "title": "Boost Wallet Is Back Online; Features Are Progressively Being Reinstated",
+      "url": "https://www.lowyat.net/2026/412241/boost-wallet-back-features-reinstated/",
+      "date": "2026-12-26"
+    },
+    {
+      "name": "Malay Mail",
+      "title": "Boost eWallet resumes after Dec 15 security suspension; DuitNow QR, money transfers remain offline",
+      "url": "https://www.malaymail.com/news/money/2026/12/25/boost-ewallet-resumes-after-dec-15-security-suspension-duitnow-qr-money-transfers-remain-offline/248468",
+      "date": "2026-12-25"
+    },
+    {
+      "name": "SoyaCincau",
+      "title": "Boost eWallet temporarily suspended for extra security measures, Boost Bank unaffected",
+      "url": "https://soyacincau.com/2026/12/16/boost-ewallet-services-suspended-security-measures/",
+      "date": "2026-12-16"
+    }
+  ],
+  "seoTitle": "マレーシアの電子財布Boost、一部再開",
+  "seoDescription": "マレーシアの電子財布Boostが12月15日からの停止を経て一部再開した。共通のDuitNow QRと個人間送金は使えない。使える機能と、店舗や駐在員への影響を解説する。",
+  "tags": [
+    "マレーシア",
+    "Boost",
+    "電子財布",
+    "DuitNow QR",
+    "キャッシュレス決済",
+    "サイバーセキュリティ"
+  ],
+  "articleType": "news",
+  "language": "ja",
+  "publishAt": "2026-12-27T14:30:00+09:00",
+  "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/malaysia-boost-ewallet-partial-resumption-duitnow-qr-unavailable-december-2026.png"
+}

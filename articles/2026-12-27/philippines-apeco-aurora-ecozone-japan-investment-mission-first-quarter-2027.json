@@ -1,0 +1,48 @@
+{
+  "slug": "philippines-apeco-aurora-ecozone-japan-investment-mission-first-quarter-2027",
+  "country": "フィリピン",
+  "category": "不動産・インフラ",
+  "title": "フィリピンのオーロラ経済区、2027年1〜3月に日本へ誘致団 JBICなどと協議",
+  "lead": "フィリピンの太平洋岸にあるオーロラ経済区の運営庁（APECO）は、2027年1〜3月にトップが日本を訪れ、投資を呼び込む。国際協力銀行（JBIC）などと面会を重ねており、防衛、エネルギー、デジタル基盤の案件を探る。協議を実際の投資に変えられるかが課題となる。",
+  "summaryHtml": "<ul><li>訪日するのは、APECOのジル・タワイ（Gil Taway IV）総裁兼最高経営責任者（CEO）。カナダへの訪問も予定し、米国は検討中。</li><li>事前に会った相手はJBICのほか、IPSの現地子会社インフィニバン（InfiniVAN）、エネルギー企業のChiyoda、Asahi Tax Corp.。</li><li>経済区はルソン島東部カシグランの1万2,923ヘクタール。</li><li>12.6億ペソ（約32億円）のドローン施設の構想があり、米国系企業と探索段階の合意を結んでいる。</li></ul>",
+  "bodyHtml": "<h3>協議の段階、投資の約束はまだ無い</h3><p>APECOは2026年に得た引き合いを、2027年に具体的な案件へ進めたい考えだ。日本側の企業や金融機関は経済区の機会に関心を示したとされるが、投資の決定や金額は公表されていない。JBICなどとの面会も、融資や出資を約束したものではない。</p><p>日本企業の具体的な動きとして公表されているのは、東京証券取引所に上場するIPSの子会社インフィニバンとの覚書だ。2026年3月に結び、国際海底ケーブルと経済区を陸路の回線でつなぐ構想を検討している。通信網を整え、データセンターを呼び込む狙いがある。</p><h3>港の事業化調査は2028年まで</h3><p>経済区の将来を左右するのが、カシグラン港の計画だ。当初の20ヘクタールから500ヘクタールに広げ、積み替えや再輸出の拠点にする構想を描く。事業化調査には、政府の資金1億7,800万ペソ（約4.5億円）がついた。</p><p>日程では、調査の委託先を2027年4月に決め、2028年10月に全体の調査を終える。官民連携（PPP）の入札は2029年5月に公告する予定だ。貨物がどれだけ集まるか、採算が合うかは、この調査で確かめることになる。</p><h3>日系企業にとっての見どころ</h3><p>太平洋に面した立地は、海底ケーブルの陸揚げや防衛関連の産業では強みになりうる。半面、マニラ首都圏周辺の工業団地に比べ、港や電力などの基盤はこれから整える段階だ。</p><p>進出を考える企業は、経済区の優遇策の内容と、電力や道路の整備日程を見極める必要がある。港の計画が入札に進むまで少なくとも2年余りかかるため、当面は通信やエネルギーの案件が先行するとみられる。</p>",
+  "dataFigure": "12,923ha",
+  "dataLabel": "オーロラ経済区（APECO）の面積",
+  "dataSource": "APECO（Context.ph、2026年12月27日）",
+  "sources": [
+    {
+      "name": "Context.ph",
+      "title": "APECO targets Japan, Canada, US investment missions in 2027",
+      "url": "https://context.ph/2026/12/27/apeco-targets-japan-canada-us-investment-missions-in-2027/",
+      "date": "2026-12-27"
+    },
+    {
+      "name": "Context.ph",
+      "title": "APECO secures P178M for Casiguran seaport study",
+      "url": "https://context.ph/2026/12/09/apeco-secures-p178m-for-casiguran-seaport-study/",
+      "date": "2026-12-09"
+    },
+    {
+      "name": "Daily Tribune",
+      "title": "Japanese firm explores Aurora's digital infra",
+      "url": "https://tribune.net.ph/2026/03/29/japanese-firm-explores-auroras-digital-infra",
+      "date": "2026-03-30"
+    }
+  ],
+  "seoTitle": "比オーロラ経済区、2027年に日本へ誘致団",
+  "seoDescription": "フィリピンのオーロラ経済区（APECO）は2027年1〜3月に総裁が訪日し、投資を呼び込む。JBICなどと面会した。カシグラン港の計画と日系企業にとっての見どころを解説する。",
+  "tags": [
+    "フィリピン",
+    "APECO",
+    "オーロラ州",
+    "JBIC",
+    "IPS",
+    "InfiniVAN",
+    "経済区",
+    "カシグラン港"
+  ],
+  "articleType": "news",
+  "language": "ja",
+  "publishAt": "2026-12-27T14:10:00+09:00",
+  "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/philippines-apeco-aurora-ecozone-japan-investment-mission-first-quarter-2027.png"
+}
