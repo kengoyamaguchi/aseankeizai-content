@@ -1,0 +1,46 @@
+{
+  "slug": "malaysia-sarawak-energy-new-economy-ministry-abang-johari-petros-green-energy",
+  "country": "マレーシア",
+  "category": "エネルギー・環境",
+  "title": "マレーシア・サラワク州、エネルギー・新経済省を州首相が統括 ガスと再エネを一体で所管",
+  "lead": "マレーシアのサラワク州は27日、新内閣を発表した。アバン・ジョハリ州首相は、10年近く兼ねた財務相を副首相に譲り、エネルギー・新経済省を率いる。石油・ガスの供給からグリーンエネルギー、州の政府系ファンドまでを、州首相の下で一体で扱う体制となる。",
+  "summaryHtml": "<ul><li>エネルギー・新経済省の第2大臣には、州営電力サラワク・エナジー（Sarawak Energy）の会長イブラヒム・バキ氏（Ibrahim Baki）が就く。</li><li>同省は、州営石油会社ペトロス（PETROS）による石油・ガスの流通と供給、グリーンエネルギー、廃棄物発電を受け持つ。</li><li>財務相は、インフラ・港湾開発相を兼ねるダグラス・ウガ副首相（Douglas Uggah Embas）が務める。</li><li>通商・産業相にはアブドゥル・カリム氏（Abdul Karim Rahman Hamzah）が就いた。</li></ul>",
+  "bodyHtml": "<h3>政府系ファンドとエネルギーを同じ省に</h3><p>新経済の部門はこれまで財務と組み合わされていた。今回はエネルギーと一つになり、州の政府系ファンド、州営航空エアボルネオ（AirBorneo）、都市交通の自動運行システム（ART）、低炭素技術の拠点をめざすタンジュン・エンバン地区の開発も受け持つ。</p><p>アバン・ジョハリ氏（Abang Johari Tun Openg）の与党連合GPSは、州議会選で82議席のうち77議席を得た。3期目に入り、力を入れる事業を自らの手元に集めた形だ。新内閣の実績は2027年1〜3月期に点検するという。</p><h3>デジタル省も新設</h3><p>州はデジタル・通信省も設け、人工知能（AI）、サイバーセキュリティー、データの管理を担わせる。大臣にはレン・タリフ・サレー氏（Len Talif Salleh）が就く。港湾などのインフラには運輸の担当が加わった。</p><p>アワン・テンガ・アリ・ハサン副首相（Awang Tengah Ali Hasan）は、通商・産業の担当を離れ、土地開発や住宅、環境を担当する。企業の誘致と用地の手続きで、窓口となる大臣が替わることになる。</p><h3>日系企業は窓口の確認を</h3><p>サラワク州でガスや電力、製造業に関わる日系企業にとって、実務への影響は二つある。一つは、エネルギー事業の判断が州首相の省に集まることだ。石油・ガスの供給とグリーンエネルギーの案件をまとめて協議しやすくなる可能性がある半面、案件が州首相の優先順位に左右されやすくなるとみられる。</p><p>もう一つは、担当者の交代である。投資の許認可や工業団地の協議を進めている企業は、担当の省と責任者を改めて確かめておきたい。1〜3月期の点検までに、エネルギー分野でどの事業を優先するかを示すかが注目される。</p>",
+  "dataFigure": "77議席",
+  "dataLabel": "サラワク州議会選で与党連合GPSが得た議席（82議席中）",
+  "dataSource": "DayakDaily、2026年12月27日",
+  "sources": [
+    {
+      "name": "The Edge Malaysia",
+      "title": "Abang Johari hands Sarawak finance portfolio to Uggah after nearly a decade",
+      "url": "https://theedgemalaysia.com/node/831073",
+      "date": "2026-12-27"
+    },
+    {
+      "name": "DayakDaily",
+      "title": "Abang Johari unveils new Sarawak Cabinet lineup with 14 ministers, 33 deputies",
+      "url": "https://dayakdaily.com/abang-johari-unveils-new-sarawak-cabinet-lineup-with-14-ministers-33-deputies/",
+      "date": "2026-12-27"
+    },
+    {
+      "name": "Free Malaysia Today",
+      "title": "Abang Jo swaps finance for energy in expanded S’wak Cabinet",
+      "url": "https://www.freemalaysiatoday.com/category/nation/2026/12/27/abang-jo-swaps-finance-for-energy-in-expanded-s-wak-cabinet",
+      "date": "2026-12-27"
+    }
+  ],
+  "seoTitle": "サラワク州、州首相がエネルギー・新経済省を統括",
+  "seoDescription": "マレーシアのサラワク州が新内閣を発表。アバン・ジョハリ州首相が財務相を退き、ガスと再エネ、政府系ファンドを扱う省を率いる。担当の変更と、日系企業が確かめたい窓口を解説する。",
+  "tags": [
+    "マレーシア",
+    "サラワク州",
+    "アバン・ジョハリ",
+    "PETROS",
+    "サラワク・エナジー",
+    "再生可能エネルギー"
+  ],
+  "articleType": "news",
+  "language": "ja",
+  "publishAt": "2026-12-28T00:40:00+09:00",
+  "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/malaysia-sarawak-energy-new-economy-ministry-abang-johari-petros-green-energy.png"
+}

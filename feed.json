@@ -1,7 +1,362 @@
 {
-  "generatedAt": "2026-12-27T13:44:52+09:00",
+  "generatedAt": "2026-12-27T21:41:11+09:00",
   "site": "東南アジア経済新聞",
   "articles": [
+    {
+      "slug": "malaysia-sarawak-energy-new-economy-ministry-abang-johari-petros-green-energy",
+      "country": "マレーシア",
+      "category": "エネルギー・環境",
+      "title": "マレーシア・サラワク州、エネルギー・新経済省を州首相が統括 ガスと再エネを一体で所管",
+      "lead": "マレーシアのサラワク州は27日、新内閣を発表した。アバン・ジョハリ州首相は、10年近く兼ねた財務相を副首相に譲り、エネルギー・新経済省を率いる。石油・ガスの供給からグリーンエネルギー、州の政府系ファンドまでを、州首相の下で一体で扱う体制となる。",
+      "summaryHtml": "<ul><li>エネルギー・新経済省の第2大臣には、州営電力サラワク・エナジー（Sarawak Energy）の会長イブラヒム・バキ氏（Ibrahim Baki）が就く。</li><li>同省は、州営石油会社ペトロス（PETROS）による石油・ガスの流通と供給、グリーンエネルギー、廃棄物発電を受け持つ。</li><li>財務相は、インフラ・港湾開発相を兼ねるダグラス・ウガ副首相（Douglas Uggah Embas）が務める。</li><li>通商・産業相にはアブドゥル・カリム氏（Abdul Karim Rahman Hamzah）が就いた。</li></ul>",
+      "bodyHtml": "<h3>政府系ファンドとエネルギーを同じ省に</h3><p>新経済の部門はこれまで財務と組み合わされていた。今回はエネルギーと一つになり、州の政府系ファンド、州営航空エアボルネオ（AirBorneo）、都市交通の自動運行システム（ART）、低炭素技術の拠点をめざすタンジュン・エンバン地区の開発も受け持つ。</p><p>アバン・ジョハリ氏（Abang Johari Tun Openg）の与党連合GPSは、州議会選で82議席のうち77議席を得た。3期目に入り、力を入れる事業を自らの手元に集めた形だ。新内閣の実績は2027年1〜3月期に点検するという。</p><h3>デジタル省も新設</h3><p>州はデジタル・通信省も設け、人工知能（AI）、サイバーセキュリティー、データの管理を担わせる。大臣にはレン・タリフ・サレー氏（Len Talif Salleh）が就く。港湾などのインフラには運輸の担当が加わった。</p><p>アワン・テンガ・アリ・ハサン副首相（Awang Tengah Ali Hasan）は、通商・産業の担当を離れ、土地開発や住宅、環境を担当する。企業の誘致と用地の手続きで、窓口となる大臣が替わることになる。</p><h3>日系企業は窓口の確認を</h3><p>サラワク州でガスや電力、製造業に関わる日系企業にとって、実務への影響は二つある。一つは、エネルギー事業の判断が州首相の省に集まることだ。石油・ガスの供給とグリーンエネルギーの案件をまとめて協議しやすくなる可能性がある半面、案件が州首相の優先順位に左右されやすくなるとみられる。</p><p>もう一つは、担当者の交代である。投資の許認可や工業団地の協議を進めている企業は、担当の省と責任者を改めて確かめておきたい。1〜3月期の点検までに、エネルギー分野でどの事業を優先するかを示すかが注目される。</p>",
+      "dataFigure": "77議席",
+      "dataLabel": "サラワク州議会選で与党連合GPSが得た議席（82議席中）",
+      "dataSource": "DayakDaily、2026年12月27日",
+      "sources": [
+        {
+          "name": "The Edge Malaysia",
+          "title": "Abang Johari hands Sarawak finance portfolio to Uggah after nearly a decade",
+          "url": "https://theedgemalaysia.com/node/831073",
+          "date": "2026-12-27"
+        },
+        {
+          "name": "DayakDaily",
+          "title": "Abang Johari unveils new Sarawak Cabinet lineup with 14 ministers, 33 deputies",
+          "url": "https://dayakdaily.com/abang-johari-unveils-new-sarawak-cabinet-lineup-with-14-ministers-33-deputies/",
+          "date": "2026-12-27"
+        },
+        {
+          "name": "Free Malaysia Today",
+          "title": "Abang Jo swaps finance for energy in expanded S’wak Cabinet",
+          "url": "https://www.freemalaysiatoday.com/category/nation/2026/12/27/abang-jo-swaps-finance-for-energy-in-expanded-s-wak-cabinet",
+          "date": "2026-12-27"
+        }
+      ],
+      "seoTitle": "サラワク州、州首相がエネルギー・新経済省を統括",
+      "seoDescription": "マレーシアのサラワク州が新内閣を発表。アバン・ジョハリ州首相が財務相を退き、ガスと再エネ、政府系ファンドを扱う省を率いる。担当の変更と、日系企業が確かめたい窓口を解説する。",
+      "tags": [
+        "マレーシア",
+        "サラワク州",
+        "アバン・ジョハリ",
+        "PETROS",
+        "サラワク・エナジー",
+        "再生可能エネルギー"
+      ],
+      "articleType": "news",
+      "language": "ja",
+      "publishAt": "2026-12-28T00:40:00+09:00",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/malaysia-sarawak-energy-new-economy-ministry-abang-johari-petros-green-energy.png"
+    },
+    {
+      "slug": "vietnam-vifc-hcmc-first-bank-licenses-techcombank-international-mb-global",
+      "country": "ベトナム",
+      "category": "金融・市場",
+      "title": "ベトナム国際金融センター、初の銀行2行に免許 テクコムバンクとMBの子会社",
+      "lead": "ベトナムのホーチミン市にある国際金融センター（VIFC-HCMC）は27日、初めての会員銀行となる2行に設立と営業の免許を交付した。地場銀行テクコムバンクと軍隊商業銀行（MB）の全額出資子会社だ。口座の開設や決済を担う銀行ができ、センターでの最初の取引に向けた土台が整う。",
+      "summaryHtml": "<ul><li>免許を得たのはテクコムバンク・インターナショナル（Techcombank International）とMBグローバル（MB Global）で、資本金は各3兆ドン（約183億円）。</li><li>テクコムバンクはシンガポールのUOBと、最大1億ドル（約162億円）の資金調達を手配する覚書を交わした。</li><li>MBも台湾の台北富邦商業銀行（Taipei Fubon Commercial Bank）と、約1億ドルの調達で覚書を結んだ。</li><li>MBグローバルは2027年3月の開業を見込む。</li></ul>",
+      "bodyHtml": "<h3>会員24社、銀行が空白だった</h3><p>センターはこれまでに24の会員を認めたが、銀行は1行も無かった。投資家や案件が集まっても、口座を開き、資金を受け取り、支払いをする窓口が欠けていた。</p><p>センターの運営機関トップを務めるチュオン・ミン・フイ・ブー（Trương Minh Huy Vũ）ホーチミン市人民委員会副主席は、免許の交付が最初の取引に道を開くと述べた。債券、投資ファンドなどの市場づくりにもつながるという。2030年までに会員全体で92億ドル（約1兆4,900億円）の資金調達を見込む。</p><h3>2行で異なる狙い</h3><p>テクコムバンク・インターナショナルは、国境をまたぐ金融サービス、資産運用、大型インフラ向けの中長期の資金調達に力を入れる。MBグローバルは、国際決済、貿易金融、資金の仲介を柱とする。</p><p>二つの覚書による資金も、国内のインフラ事業に振り向ける想定だ。もっとも、覚書は調達の手配で協力する取り決めで、融資の実行が確定したものではない。</p><h3>日系企業は使い勝手の見極めを</h3><p>貿易や設備投資で外貨を使う日系企業にとって、資金調達や決済の選択肢が増える可能性がある。外国の銀行と組んだ融資が根づけば、インフラ事業に加わる企業にも利点があるとみられる。</p><p>ただ、どの企業がどの条件で使えるのか、為替や送金の扱いが一般の銀行とどう違うのかは、今後のサービスの中身を見なければ分からない。ブー氏は、法的な枠組みはおおむね整い、2027年は制度を実際に動かす年になるとの認識を示した。開業の時期と、最初の取引の内容が次の注目点となる。</p>",
+      "dataFigure": "3兆ドン",
+      "dataLabel": "新設2行それぞれの資本金",
+      "dataSource": "Tuoi Tre News、2026年12月27日",
+      "sources": [
+        {
+          "name": "Tuoi Tre News",
+          "title": "Vietnam International Financial Center in Ho Chi Minh City licenses first two member banks",
+          "url": "https://news.tuoitre.vn/vietnam-international-financial-center-in-ho-chi-minh-city-licenses-first-two-member-banks-103261227174952101.htm",
+          "date": "2026-12-27"
+        },
+        {
+          "name": "VnExpress",
+          "title": "Hai ngân hàng đầu tiên được cấp phép ở trung tâm tài chính",
+          "url": "https://vnexpress.net/hai-ngan-hang-dau-tien-duoc-cap-phep-o-trung-tam-tai-chinh-5160651.html",
+          "date": "2026-12-27"
+        },
+        {
+          "name": "Báo Điện tử Chính phủ（ベトナム政府電子新聞）",
+          "title": "MB GLOBAL được trao giấy phép thành lập và hoạt động tại Trung tâm Tài chính quốc tế Việt Nam",
+          "url": "https://baochinhphu.vn/mb-global-duoc-trao-giay-phep-thanh-lap-va-hoat-dong-tai-trung-tam-tai-chinh-quoc-te-viet-nam-102261227145358065.htm",
+          "date": "2026-12-27"
+        }
+      ],
+      "seoTitle": "ベトナム国際金融センター、初の銀行2行に免許",
+      "seoDescription": "ホーチミン市の国際金融センターが、テクコムバンクとMBの子会社に初の銀行免許を交付した。資本金は各3兆ドン。UOBや台北富邦との資金調達の覚書と、日系企業への影響を解説する。",
+      "tags": [
+        "ベトナム",
+        "国際金融センター",
+        "VIFC-HCMC",
+        "テクコムバンク",
+        "MB",
+        "UOB"
+      ],
+      "articleType": "news",
+      "language": "ja",
+      "publishAt": "2026-12-28T00:30:00+09:00",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/vietnam-vifc-hcmc-first-bank-licenses-techcombank-international-mb-global.png"
+    },
+    {
+      "slug": "vietnam-vung-ang-lng-terminal-groundbreaking-pv-gas-3-million-tonnes-2030",
+      "country": "ベトナム",
+      "category": "エネルギー・環境",
+      "title": "ベトナム中部ブンアンでLNG基地が着工 年300万トン、2030年1〜3月に稼働へ",
+      "lead": "ベトナム国営石油ガス大手の傘下PVガス（PV GAS）は27日、中部ハティン省のブンアン経済区で液化天然ガス（LNG）の輸入基地に着工した。能力は年300万トン、投資額は30兆ドン（約1,830億円）を超える。電力需要の伸びに応える火力発電の燃料を支える。",
+      "summaryHtml": "<ul><li>能力は第1期で年300万トン。南部にある既存のティバイ（Thị Vải）基地の3倍に当たる。</li><li>タンク2基で計40万立方メートルを貯蔵し、最大12万3,000重量トンのLNG船を受け入れる。</li><li>工期は39カ月で、2030年1〜3月期の稼働を見込む。</li><li>当初はブンアン3、クアンチャック2、クアンチャック3の三つの発電所にガスを送る。</li></ul>",
+      "bodyHtml": "<h3>ペトロベトナム2カ所目の拠点</h3><p>着工式にはファム・ザー・トゥック筆頭副首相（Phạm Gia Túc）が出席した。政府の電子新聞は、国内最大のLNG基地と伝えている。親会社のペトロベトナム（Petrovietnam）は、2023年に動き出したティバイ基地に続く中部の中核と位置づけ、北部にも3カ所目を設ける計画だ。</p><p>投資額について、国営通信VNAは約30兆2,280億ドンとしている。ドル換算は、政府の電子新聞が約11.4億ドル、VNAが11.6億ドルと、媒体で差がある。</p><h3>発電所だけでなく工業団地にも</h3><p>PVガスは、基地からブンアン経済区内の工場へガスを配る管を敷く方針を示した。さらに、北のゲアン省とタインホア省の発電所や工場へ管を延ばすほか、西への支線で内陸の工業団地にも届ける構想もある。実現すれば、輸入ガスを直接使える地域が中部に広がる。</p><p>商工省のグエン・ベト・ソン次官（Nguyễn Việt Sơn）は、大型の基地に集約すれば、小さな基地を各地に造るより投資と運営の費用を抑えられると説明した。LNG火力は出力を調整しやすく、太陽光や風力を補う電源としても期待されている。</p><h3>成否は発電所との足並み</h3><p>課題は工程だ。ペトロベトナムのレ・マイン・クオン社長（Lê Mạnh Cường）は、基地、ガス管、発電所の完成時期をそろえる必要があり、一つでも遅れれば全体が待たされるとの認識を示した。</p><p>ベトナム中部や北部で工場を営む日系企業にとって、この計画は2030年以降の電力供給を占う材料になる。ただ、LNGは輸入に頼る燃料で、国際価格や為替の動きが発電の費用に響きやすい。供給の余裕が増しても、電気料金が下がるとは限らないとみられる。</p><p>一方、ガス管、冷熱の利用、発電設備などの分野では、日本企業に商機が生まれる可能性がある。ガスの供給契約と発電所の着工が予定どおり進むかが注目される。</p>",
+      "dataFigure": "300万トン",
+      "dataLabel": "ブンアンLNG基地の年間能力（第1期）",
+      "dataSource": "ベトナム政府電子新聞、2026年12月27日",
+      "sources": [
+        {
+          "name": "Báo Điện tử Chính phủ（ベトナム政府電子新聞）",
+          "title": "Phó Thủ tướng Thường trực Phạm Gia Túc dự lễ khởi công kho cảng LNG lớn nhất cả nước",
+          "url": "https://baochinhphu.vn/pho-thu-tuong-thuong-truc-pham-gia-tuc-du-le-khoi-cong-kho-cang-lng-lon-nhat-ca-nuoc-102261227162353903.htm",
+          "date": "2026-12-27"
+        },
+        {
+          "name": "VietnamPlus（VNA）",
+          "title": "Construction begins on Vung Ang LNG terminal project in Ha Tinh",
+          "url": "https://en.vietnamplus.vn/construction-begins-on-vung-ang-lng-terminal-project-in-ha-tinh-post357920.vnp",
+          "date": "2026-12-27"
+        }
+      ],
+      "seoTitle": "ベトナム中部でLNG基地着工、年300万トン",
+      "seoDescription": "PVガスがベトナム中部ブンアンでLNG輸入基地に着工した。能力は年300万トン、2030年1〜3月期の稼働を見込む。発電所や工業団地への供給計画と、日系企業への影響を解説する。",
+      "tags": [
+        "ベトナム",
+        "LNG",
+        "PVガス",
+        "ペトロベトナム",
+        "ブンアン経済区",
+        "ハティン省"
+      ],
+      "articleType": "news",
+      "language": "ja",
+      "publishAt": "2026-12-28T00:20:00+09:00",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/vietnam-vung-ang-lng-terminal-groundbreaking-pv-gas-3-million-tonnes-2030.png"
+    },
+    {
+      "slug": "singapore-police-csa-artex-ai-tools-data-breaches-overseas-suspects-identified",
+      "country": "シンガポール",
+      "category": "IT・スタートアップ",
+      "title": "シンガポールの情報流出、AI攻撃ツール「ARTEX」を悪用 警察が一部関係者を特定",
+      "lead": "シンガポール警察とサイバーセキュリティ庁（CSA）は27日、相次ぐ情報流出でAIを使う攻撃ツールが悪用されていたとの共同声明を出した。使ったのは海外を拠点とする者とみている。警察は、一部の攻撃に関わった可能性のある人物の身元も特定した。",
+      "summaryHtml": "<ul><li>悪用されたのは「エージェント型攻撃フレームワーク（AOF）」と呼ばれるソフトウエアで、とくにARTEX（アーテックス）が目立った。</li><li>AOFはAIと攻撃用の道具を組み合わせ、弱点の探索から侵入、データの持ち出しまでを自動で進められる。</li><li>狙われたのは、外部から見える場所に置かれた認証情報、設定の誤り、守りの弱いアプリやAPIといった基本的な弱点だった。</li><li>警察は海外の捜査機関に協力を求めている。捜査中を理由に、詳しい内容は明らかにしていない。</li></ul>",
+      "bodyHtml": "<h3>正規の検査用ツールが攻撃に</h3><p>AOFは、本来は自社の守りを試すための検査に使われるものだ。それが犯罪者の手に渡ると、攻撃の手順づくり、実行、結果の分析、やり方の修正までをAIに任せられる。複数の組織を同時に狙えるため、攻撃の速さと規模が増す。両機関はARTEXのほか、CyberStrikeAI、Cairnを例に挙げた。</p><p>シンガポールではこの1カ月、公的医療グループのNHGヘルス（NHG Health）、飲食のコウフ（Koufu）、質屋・金融のマネーマックス（MoneyMax）などが相次いで情報流出を公表した。NHGヘルスの件では、約110万人の個人情報が不正に見られた。ただ、報道された範囲では、両機関はどの事案でARTEXが使われたかを示していない。</p><h3>基本の対策が問われる</h3><p>声明が示した弱点は、特別に高度なものではない。両機関は企業に、多要素認証の徹底、インターネットにつなぐ必要のない機器の切り離し、重要なデータの控えをネットワークから切り離して保管することを求めた。弱点の定期的な点検、深刻な欠陥の速やかな修正、漏れたおそれのあるパスワードやAPIキーの取り替えも挙げている。</p><p>流出した情報は、詐欺にも使われる。過去の取引内容を知っている相手でも、本物とは限らない。警察は、旅行やホテルの予約、政府職員のなりすましなどを例に、警戒を呼びかけた。</p><h3>日本企業にも同じ手口</h3><p>ビジネス・タイムズ紙によると、ARTEXは韓国の銀行や日本企業を狙った一連の攻撃でも使われたとされる。シンガポールに地域統括拠点を置く日系企業にとって、人ごとではない。</p><p>攻撃が自動化されれば、規模の小さい現地法人や、本社の目が届きにくい古いシステムも見つかりやすくなるとみられる。まず確かめたいのは、外部に公開しているシステムの一覧、使われていないアカウント、委託先とつながるAPIだ。侵害が疑われるときは、被害の拡大を止め、記録を残し、CSAに報告するよう両機関は求めている。社内の連絡手順を休暇の前に見直しておく意味は大きい。</p><p>今後は、海外の捜査機関との協力が摘発につながるかが注目される。</p>",
+      "dataFigure": "約110万人",
+      "dataLabel": "NHGヘルスの情報流出で個人情報が不正に見られた人数",
+      "dataSource": "AsiaOne、2026年12月27日",
+      "sources": [
+        {
+          "name": "The Business Times",
+          "title": "Recent data breaches involved use of AI tools such as Artex by suspects overseas: police, CSA",
+          "url": "https://www.businesstimes.com.sg/singapore/recent-data-breaches-involved-use-ai-tools-such-artex-suspects-overseas-police-csa",
+          "date": "2026-12-27"
+        },
+        {
+          "name": "AsiaOne",
+          "title": "AI tools used in recent data breaches; police identify linked suspects",
+          "url": "https://www.asiaone.com/singapore/csa-police-ai-data-breaches",
+          "date": "2026-12-27"
+        },
+        {
+          "name": "Yahoo News Singapore（The Straits Times 配信）",
+          "title": "Recent data breaches involved use of AI tools such as Artex by suspects overseas: Police, CSA",
+          "url": "https://sg.news.yahoo.com/recent-data-breaches-involved-ai-025405821.html",
+          "date": "2026-12-27"
+        }
+      ],
+      "seoTitle": "シンガポール情報流出、AI攻撃ツールARTEX悪用",
+      "seoDescription": "シンガポール警察とCSAは、相次ぐ情報流出でAI攻撃ツールARTEXなどが悪用されたと発表した。使ったのは海外の者とみて、関与した可能性のある人物も一部特定した。狙われた基本的な弱点と、日系の現地法人が確かめたい対策を解説する。",
+      "tags": [
+        "シンガポール",
+        "サイバーセキュリティ",
+        "ARTEX",
+        "CSA",
+        "情報流出",
+        "AI"
+      ],
+      "articleType": "news",
+      "language": "ja",
+      "publishAt": "2026-12-28T00:10:00+09:00",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/singapore-police-csa-artex-ai-tools-data-breaches-overseas-suspects-identified.png"
+    },
+    {
+      "slug": "malaysia-zahid-says-return-deputy-pm-king-audience-general-election-by-june-2027",
+      "country": "マレーシア",
+      "category": "政治・政策",
+      "title": "マレーシアUMNO、政権復帰を表明 「国王は27年6月までの総選挙要請」と説明、首相は確認せず",
+      "lead": "マレーシアの与党連合・国民戦線（BN）を率いるザヒド氏は27日、国王に謁見し、副首相の職務に戻ると表明した。次の総選挙は遅くとも2027年6月までに、というのが国王の意向だとも述べた。アンワル首相は復帰も時期も確認しておらず、28日に国王と会う。",
+      "summaryHtml": "<ul><li>ザヒド氏（Ahmad Zahid Hamidi）はBNの議長で、中核政党UMNOの総裁を務める。BNの閣僚と副大臣も元の職に戻ると説明した。</li><li>BNは21日にアンワル政権への支持を撤回していた。ザヒド氏は、党の名誉を守るための判断で、政権を倒す意図は無かったと述べた。</li><li>アンワル首相（Anwar Ibrahim）は、閣僚の任命と議会の解散は、首相の助言と国王の権限に限られると強調した。</li><li>UMNOは2027年1月9日の臨時党大会を予定どおり開き、総選挙への準備を話し合う。</li></ul>",
+      "bodyHtml": "<h3>支持撤回から6日で方針転換</h3><p>混乱は、BNの支持撤回と閣僚の一斉辞任の表明で始まった。24日には国王が全閣僚に職にとどまるよう求めたが、首相は25日、ザヒド氏の副首相辞任を受け入れるよう国王に助言したと明かし、副首相はファディラ・ユソフ氏（Fadillah Yusof）1人だと説明していた。</p><p>ザヒド氏は27日、ジョホール州の王宮でイブラヒム国王（Sultan Ibrahim）に謁見した後、SNSで復帰を表明した。国の安定と行政の継続を優先する国王の命に従うとしている。</p><h3>首相との食い違い</h3><p>ただし、復帰が確定したとは言い切れない。首相は27日の投稿で、ザヒド氏の復帰にも、2027年6月という選挙の期限にも触れず、確認を避けた。議会の過半数は保っており、早期の解散は必要ないというのが、これまでの首相の立場だ。</p><p>人事の整理も残る。首相は21日に内閣改造を発表し、ザヒド氏が持っていた農村・地域開発相にはサイフディン氏（Saifuddin Nasution Ismail）を充てた。副首相の後任に指名されたUMNOのハレド・ノルディン氏（Mohamed Khaled Nordin）は、22日の宣誓式を欠席し、23日には国防相の辞任も表明した。ザヒド氏が元の職に戻るなら、農村・地域開発相の扱いを含め、改造の一部を決め直す必要がある。</p><h3>日系企業への影響</h3><p>日系企業にとっては、閣僚の一斉離脱で行政が滞る懸念が和らぐ材料になる。投資の優遇や許認可を担う省庁で、責任者が定まりやすくなるとみられる。</p><p>半面、2027年前半に総選挙があるとの見方が強まれば、補助金や税、外国人労働者の制度といった、有権者や企業の負担に関わる決定は先送りされやすい。大型の投資や制度の変更を前提にした計画では、選挙の時期によって日程がずれる場合も想定しておきたい。</p><p>当面の焦点は、28日の首相と国王の会談の結果である。副首相の人事と選挙の時期について、首相府や王宮が何を発表するかで、次の展開が決まる。</p>",
+      "dataFigure": "2027年6月",
+      "dataLabel": "ザヒド氏が国王の意向として示した総選挙の期限",
+      "dataSource": "Free Malaysia Today、2026年12月27日",
+      "sources": [
+        {
+          "name": "The Edge Malaysia",
+          "title": "Anwar to meet King on Monday, stresses PM’s advisory role on Cabinet appointments, Parliament dissolution",
+          "url": "https://theedgemalaysia.com/node/831078",
+          "date": "2026-12-27"
+        },
+        {
+          "name": "Free Malaysia Today",
+          "title": "After meeting Agong, Zahid says he’ll return as DPM",
+          "url": "https://www.freemalaysiatoday.com/category/nation/2026/12/27/after-meeting-king-zahid-says-he-ll-return-as-dpm",
+          "date": "2026-12-27"
+        },
+        {
+          "name": "Malay Mail",
+          "title": "Zahid says BN returning to govt after audience with King, GE16 by June 2027",
+          "url": "https://www.malaymail.com/news/malaysia/2026/12/27/zahid-says-bn-returning-to-govt-after-audience-with-king-ge16-by-june-2027/248625",
+          "date": "2026-12-27"
+        },
+        {
+          "name": "The Rakyat Post",
+          "title": "Zahid Agrees To Stay On As DPM After Meeting Agong, Just Days After Resigning",
+          "url": "https://www.therakyatpost.com/news/2026/12/27/zahid-agrees-to-stay-on-as-dpm-after-meeting-agong-just-days-after-resigning/",
+          "date": "2026-12-27"
+        },
+        {
+          "name": "The Rakyat Post",
+          "title": "Mohamed Khaled Resigns As Defence Minister After Skipping Deputy PM Swearing-In",
+          "url": "https://www.therakyatpost.com/news/2026/12/23/mohamed-khaled-resigns-as-defence-minister-after-skipping-deputy-pm-swearing-in/",
+          "date": "2026-12-23"
+        }
+      ],
+      "seoTitle": "マレーシアUMNOが政権復帰を表明、首相は確認せず",
+      "seoDescription": "マレーシアのザヒド氏が国王との謁見後、副首相への復帰と2027年6月までの総選挙に言及した。アンワル首相は確認を避け、28日に国王と会う。経緯と日系企業への影響を解説する。",
+      "tags": [
+        "マレーシア",
+        "UMNO",
+        "国民戦線",
+        "ザヒド",
+        "アンワル",
+        "総選挙",
+        "イブラヒム国王"
+      ],
+      "articleType": "news",
+      "language": "ja",
+      "publishAt": "2026-12-28T00:00:00+09:00",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/canva/malaysia-zahid-says-return-deputy-pm-king-audience-general-election-by-june-2027.jpg"
+    },
+    {
+      "slug": "thailand-m6-motorway-53100-outbound-cars-overtakes-mittraphap-toll-april-2027",
+      "country": "タイ",
+      "category": "不動産・インフラ",
+      "title": "タイの高速道路M6、下りの交通量が試行開放後で初の国道超え 1日5万3,100台",
+      "lead": "タイ政府は27日、バンコク近郊と東北部を結ぶ高速道路M6の26日の交通量を公表した。東北部へ向かう下りの一部区間は5万3,100台で、試行開放を始めてから初めて、並行する国道を上回った。M6は25日から全線196kmを24時間、無料で試行開放している。2027年4月に有料化する計画だ。",
+      "summaryHtml": "<ul><li>M6はアユタヤ県のバンパイン（Bang Pa-in）とナコンラチャシマを結ぶ。26日のサラブリ―ナコンラチャシマ間の下りは、並行するミットラパープ通り（国道2号）との合計の54%を占めた。</li><li>同じ日のバンパイン―サラブリ間の下りは6万3,550台で、並行するパホンヨーティン通り（国道1号）との合計の49%を占めた。</li><li>上りでM6が占めた割合は、国道1号との合計で33%、国道2号との合計で38%だった。</li><li>試行中に通れるのは四輪車だけで、制限速度は時速80km。出入口は9カ所ある。</li></ul>",
+      "bodyHtml": "<h3>週末だけの開放から常時へ</h3><p>バンパインとパクチョンの間は、8月21日から金曜正午〜日曜深夜に限って開放していた。パクチョンからナコンラチャシマのバイパスまでは、すでに終日通れた。今回、週末だけだった区間も常時の開放に切り替わり、全線196kmを一般道に下りずに走り通せるようになった。</p><p>ピパット副首相兼運輸相（Phiphat Ratchakitprakarn）は開放の前に、移動時間と費用の削減や、国道の混雑の緩和につながるとの見方を示している。観光だけでなく、東北部の事業や取引にも利点があるという。</p><h3>年末の帰省で需要が集中</h3><p>26日の数字は、年末の帰省で東北部へ向かう車が増える時期のものだ。下りの5万3,100台に対し、同じ区間の上りは1万4,504台にとどまる。平日の業務利用がどの程度になるかは、休暇が明けた後の数字を待つ必要がある。無料であることも利用を押し上げているとみられる。</p><h3>トラックはまだ使えない</h3><p>日系企業にとって注意が要るのは、試行中の通行が四輪車に限られる点だ。大型トラックによる部品や製品の輸送を、すぐに切り替えられるわけではない。当面の利点は、社用車での出張や、国道が空くことによる間接的な効果が中心になるとみられる。</p><p>東北部に工場や取引先を持つ企業は、有料化の時期、料金、トラックの扱いの3点を確かめたうえで、輸送経路と費用を見直すことになる。道路局（Department of Highways）は試行の状況を点検しながら、本格的な供用に備える。4月の計画どおりに料金の徴収が始まるかが次の焦点だ。</p>",
+      "dataFigure": "53,100台",
+      "dataLabel": "M6サラブリ―ナコンラチャシマ間の下り交通量（12月26日）",
+      "dataSource": "タイ首相府・道路局、2026年12月27日",
+      "sources": [
+        {
+          "name": "MGR Online",
+          "title": "แห่ใช้ M 6 เปิดยอดวิ่งตลอดสาย กว่า 5.3 หมื่นคัน ช่วงสระบุรี–นครราชสีมา สูงกว่าถนนมิตรภาพ",
+          "url": "https://mgronline.com/business/detail/9690000121519",
+          "date": "2026-12-27"
+        },
+        {
+          "name": "InfoQuest",
+          "title": "รัฐบาลเผยรถเข้า-ออกกทม. … M6 ขาออกแซงถนนมิตรภาพครั้งแรก",
+          "url": "https://infoquest.co.th/2026/699116",
+          "date": "2026-12-27"
+        },
+        {
+          "name": "The Nation",
+          "title": "Drivers can use all 196km of the M6 toll-free from Dec 25",
+          "url": "https://www.nationthailand.com/news/general/40075003",
+          "date": "2026-12-24"
+        },
+        {
+          "name": "Pattaya Mail",
+          "title": "196km M6 motorway linking Ayutthaya and Nakhon Ratchasima opens free on December 25",
+          "url": "https://www.pattayamail.com/news/196km-m6-motorway-linking-ayutthaya-and-nakhon-ratchasima-opens-free-on-december-25-573800",
+          "date": "2026-12-03"
+        }
+      ],
+      "seoTitle": "タイ高速道路M6、下り5万3,100台で国道超え",
+      "seoDescription": "タイの高速道路M6が全線196kmの無料試行を開始。12月26日の下りは一部区間で5万3,100台と、開放後初めて並行国道を上回った。2027年4月の有料化計画と、日系企業が注意すべき通行制限を解説する。",
+      "tags": [
+        "タイ",
+        "高速道路M6",
+        "ナコンラチャシマ",
+        "道路局",
+        "東北部",
+        "物流"
+      ],
+      "articleType": "news",
+      "language": "ja",
+      "publishAt": "2026-12-27T22:50:00+09:00",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/thailand-m6-motorway-53100-outbound-cars-overtakes-mittraphap-toll-april-2027.png"
+    },
+    {
+      "slug": "indonesia-pp-44-2026-resource-export-proceeds-rupiah-conversion-cap-100-percent",
+      "country": "インドネシア",
+      "category": "貿易・物流",
+      "title": "インドネシア、資源輸出で得た外貨のルピア交換上限を50%から100%に 輸出停止処分も解除",
+      "lead": "インドネシア政府が、天然資源の輸出で得た外貨をルピアに交換できる上限を50%から100%に引き上げたことが分かった。11月30日付の政令2026年第44号の内容を、現地メディアが12月27日に報じた。鉱業や農園などの資源を輸出する企業は、ルピアの資金繰りの自由度が増す。",
+      "summaryHtml": "<ul><li>政令は11月30日に公布され、12月1日に施行された。天然資源の輸出外貨（DHE SDA）に関する2023年の政令の4度目の改正となる。</li><li>交換の対象は、専用口座に入れた資金の全額まで。全額を交換する義務はない。</li><li>交換は、外国為替を扱う国有銀行で、中央銀行の規定に沿って行う。</li><li>従来の上限を守らず輸出手続きを止められていた企業は、義務を果たしたとみなされ、停止が解かれる。</li></ul>",
+      "bodyHtml": "<h3>外貨を持ち込ませ、使いやすくする</h3><p>インドネシアは資源の輸出企業に、代金を国内の専用口座に入れるよう義務づけている。経済紙ワルタ・エコノミによると、対象は石油・ガスを含む鉱業、農園、林業、漁業の4分野だ。石油・ガス以外の企業は、原則として代金の100%を12カ月以上、国内に置かなければならない。</p><p>問題は、賃金や国内の仕入れに使うルピアだった。交換が50%までに限られると、手元に外貨があっても、ルピアを別に借りる必要が出かねない。政府は改正の理由に、企業の運転資金の柔軟さと、国内の外貨・ルピアの流動性の強化を挙げている。</p><h3>交換しない分の使い道</h3><p>ルピアに換えない外貨も、使い道は認められている。税金など政府への支払い、配当、原材料・資本財・サービスの調達、設備や運転資金の借入金の返済である。使う際は、国有銀行に証拠の書類を出す。調達と返済では、署名入りの申告書も要る。</p><p>100%への緩和は、アイルランガ・ハルタルト経済担当調整相（Airlangga Hartarto）が11月6日に準備中だと説明していた。今回の政令第44号で制度として固まった。交換上限をめぐる過去の違反についても、中央銀行が監督中の企業を含めて義務を果たしたとみなす。上限の引き上げに合わせ、旧ルールの処分を清算する対応とみられる。</p><h3>日系企業が確かめたい点</h3><p>資源の採掘や農園、加工に出資する日系企業や商社では、現地法人の資金計画を見直す余地がある。ルピアの借入を減らせれば、金利の負担を抑えられる可能性がある。</p><p>一方、代金を国内に置く義務そのものが無くなったわけではない。交換を急げば、後で外貨が要るときに買い戻しの費用や為替の変動を負う。配当や輸入代金の予定を踏まえ、どの割合を換えるかを決める必要がある。実務では、取引する国有銀行の手続きと、必要な書類を早めに確かめておきたい。</p>",
+      "dataFigure": "100%",
+      "dataLabel": "資源輸出で得た外貨をルピアに交換できる上限（従来は50%）",
+      "dataSource": "政令2026年第44号（Kontan、2026年12月27日）",
+      "chart": {
+        "bars": [
+          {
+            "label": "改正前",
+            "value": 50,
+            "display": "50%"
+          },
+          {
+            "label": "改正後",
+            "value": 100,
+            "display": "100%"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "name": "Kontan",
+          "title": "Aturan Terbit, Pemerintah Izinkan Eksportir Tukar Seluruh DHE SDA ke Rupiah",
+          "url": "https://nasional.kontan.co.id/news/aturan-terbit-pemerintah-izinkan-eksportir-tukar-seluruh-dhe-sda-ke-rupiah",
+          "date": "2026-12-27"
+        },
+        {
+          "name": "Kontan",
+          "title": "Aturan DHE SDA Berubah, Eksportir yang Kena Sanksi Kini Bisa Bebas",
+          "url": "https://nasional.kontan.co.id/news/aturan-dhe-sda-berubah-eksportir-yang-kena-sanksi-kini-bisa-bebas",
+          "date": "2026-12-27"
+        },
+        {
+          "name": "DDTCNews",
+          "title": "Aturan Terbit, Batas Konversi DHE SDA ke Rupiah Dilonggarkan Jadi 100%",
+          "url": "https://news.ddtc.co.id/berita/nasional/1825195/aturan-terbit-batas-konversi-dhe-sda-ke-rupiah-dilonggarkan-jadi-100",
+          "date": "2026-12-27"
+        },
+        {
+          "name": "Warta Ekonomi",
+          "title": "Dolar Hasil Ekspor Tak Lagi Dibatasi, Eksportir SDA Bisa Tukar 100% ke Rupiah",
+          "url": "https://wartaekonomi.co.id/read646291/dolar-hasil-ekspor-tak-lagi-dibatasi-eksportir-sda-bisa-tukar-100-ke-rupiah",
+          "date": "2026-11-07"
+        }
+      ],
+      "seoTitle": "インドネシア資源輸出外貨、ルピア交換上限100%に",
+      "seoDescription": "インドネシアが資源輸出で得た外貨のルピア交換上限を50%から100%に引き上げた。12月1日施行の政令の内容、交換しない外貨の使い道、輸出停止の解除と、日系企業が確かめたい点を解説する。",
+      "tags": [
+        "インドネシア",
+        "DHE SDA",
+        "輸出外貨",
+        "政令2026年第44号",
+        "ルピア",
+        "資源輸出"
+      ],
+      "articleType": "news",
+      "language": "ja",
+      "publishAt": "2026-12-27T22:40:00+09:00",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/indonesia-pp-44-2026-resource-export-proceeds-rupiah-conversion-cap-100-percent.png"
+    },
     {
       "slug": "malaysia-seafood-trade-deficit-rm2-2-billion-2024-aquaculture-khazanah-research",
       "country": "マレーシア",
@@ -45040,456 +45395,6 @@
       ],
       "publishAt": "2026-11-27T23:10:00+09:00",
       "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/indonesia-manufacturing-exports-2026-forecast-252-billion-dollars-import-curbs.png"
-    },
-    {
-      "slug": "singapore-mas-cis-code-non-traditional-funds-commodity-futures-nov-26-2026",
-      "language": "ja",
-      "title": "シンガポールMAS、小口向けファンド規則を改正 商品先物ファンドに新ルート、審査は約3か月",
-      "country": "シンガポール",
-      "category": "金融・市場",
-      "articleType": "news",
-      "lead": "シンガポール通貨庁（MAS）は11月26日、個人向けファンドの規則（CISコード）を改正し、通常の投資制限の外で新型ファンドを認める第2の承認ルートを設けた。最初の対象は金や原油などの先物ファンドで、新類型の規則づくりは約3か月を見込む。",
-      "summaryHtml": "<ul><li>MASは11月26日付で改正CISコード（集団投資スキームの規則）を公表し、公表日に発効した。新しい付録として非伝統型ファンドの章が加わった。</li><li>新ルートは、通常の投資制限を定めた付録1の外で、別の保護措置を条件にファンドを認める第2の道である。</li><li>最初の対象は先物ベースの単一商品ファンド1類型で、純資産の9割以上を金・銀・プラチナ・原油・鉄鉱石のいずれかに連動させる必要がある。</li><li>新しい類型の規則づくりは、必要な情報がそろってから約3か月。キャプロアジアは従来の6〜12か月からの短縮と伝えた。</li><li>協議案では、同種の後続ファンドは規則が定まれば21日で認可するとしていた。協議は7月9日から8月10日に行われた。</li></ul>",
-      "bodyHtml": "<h3>改正の中身：投資制限の外に第2の承認ルート</h3><p>ジーエスエム・グローバル・ニュース（GSM）によると、MASは11月26日に改正したCISコードを公表し、改正は公表の日に効力を持った。キャプロアジア（Caproasia）も同日付で、改正が直ちに発効すると伝えている。CISコードは、個人投資家に販売するファンドの投資制限や運営の基準を定める規則である。今回加わった付録8（非伝統型ファンド）は、通常の投資制限（付録1）に収まらないファンドを、代わりの保護措置を条件に認める第2のルートと位置づけられる。</p><p>名称は、7月の協議案ではオルタナティブ・ファンドだった。GSMによると、ヘッジファンドや未公開市場のファンドと誤解されるとの意見が寄せられ、非伝統型に改められた。協議案を解説した法律事務所アレン・アンド・グレドヒルの記事は、判断の軸として、国際的な証券規制の原則への適合、他国で同種の商品が上場・販売されている実績、商品設計・開示・販売面の保護措置を挙げている。</p><h3>最初の対象は商品先物ファンド</h3><p>GSMによると、現時点で認められる類型は先物ベースの単一商品ファンドの1つである。純資産の90%以上を、金、銀、プラチナ、原油、鉄鉱石の5つのうち1つに連動させ、認知された先物価格指数に連動する必要がある。協議案では、単一国の国債ファンドも例に挙がっていたが、GSMが示した今回の対象は上記の1類型だけである。</p><p>時間の短縮も狙いである。GSMは、新しい類型ごとに、必要な情報を受け取ってから規則づくりに約3か月かかると書いている。キャプロアジアは、これを従来の6〜12か月からの短縮と説明し、同種の後続ファンドの承認は3週間で済むとも伝えた。協議案の段階でも、規則が決まれば同種のファンドは21日で認可すると説明されており、数字は整合する。なお、キャプロアジアの記事は一部を要約で確認したもので、MAS自身の発表文は今回開けていない。MASは、個人向けの基本的な保護（資産の保管や流動性の基準）は維持し、新型ファンドの開示強化は事業者と詰めるとされる（キャプロアジアによる要旨）。協議案は、目論見書や販促資料に、新しい付録のもとで提供されるファンドだと明記させる案を含んでいた。最終的な開示の細目は、出典で確認できていない。</p><h3>日系の運用・販売会社への見方</h3><p>シンガポールで個人向けファンドを扱う日系の運用会社や販売会社にとっては、新ルートの下で、商品先物を使った商品を、従来より早く市場に出せる可能性がある。ただ、新しい類型が増えるたびにMASが規則を作る仕組みで、一度に広がるわけではない。実際にどのファンドが申請・認可されるかは、今後の動きで決まる。</p><p>商品先物ファンドは価格変動が大きく、個人向けの販売では適合性の確認や説明の質が問われる。販売会社には、MASが求める開示と、公正な顧客対応の水準を満たす体制づくりが必要になるとみられる。次の焦点は、最初の認可事例の出現時期と、2類型目として何が加わるかである。</p>",
-      "dataFigure": "約3か月",
-      "dataLabel": "新ファンド類型の規則づくりの目安（従来は6〜12か月、キャプロアジア）",
-      "dataSource": "MAS改正CISコードの報道、2026年11月26日",
-      "sources": [
-        {
-          "name": "GSM Global News",
-          "title": "Singapore's MAS Opens a Second Track for Retail Funds, Starting With Commodity Futures Funds",
-          "url": "https://gsmglobalnews.com/article/d20261126-tg5-singapore1.html",
-          "date": "2026-11-26"
-        },
-        {
-          "name": "Caproasia",
-          "title": "Singapore MAS Issues Revised Code on Collective Investment Schemes (Effective 26/11/26) to Facilitate Retail Fund Product Innovation & Faster Launch Time for Non-Traditional Retail Funds",
-          "url": "https://www.caproasia.com/2026/11/26/singapore-mas-issues-revised-code-on-collective-investment-schemes-effective-26-11-26-to-facilitate-retail-fund-product-innovation-faster-launch-time-for-non-traditional-retail-funds/",
-          "date": "2026-11-26"
-        },
-        {
-          "name": "Allen & Gledhill",
-          "title": "MAS consults on proposed amendments to Code on Collective Investment Schemes to facilitate faster approvals of new fund types",
-          "url": "https://www.allenandgledhill.com/sg/perspectives/articles/33307/sgkh-mas-consults-on-proposed-amendments-to-code-on-collective-investment-schemes-to-facilitate-faster-approvals-of-new-fund-types",
-          "date": "2026-08-03"
-        }
-      ],
-      "seoTitle": "MAS、個人向け商品先物ファンドに新ルート",
-      "seoDescription": "シンガポールMASは改正CISコードで、金や原油などの先物ファンドを認める第2の承認ルートを新設。新類型の規則づくりは約3か月を見込む。",
-      "tags": [
-        "シンガポール",
-        "MAS",
-        "CISコード",
-        "非伝統型ファンド",
-        "商品先物ファンド",
-        "個人向けファンド",
-        "資産運用"
-      ],
-      "publishAt": "2026-11-27T21:30:00+09:00",
-      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/singapore-mas-cis-code-non-traditional-funds-commodity-futures-nov-26-2026.png"
-    },
-    {
-      "slug": "philippines-erc-orders-meralco-refund-p1-987-billion-three-months",
-      "language": "ja",
-      "title": "フィリピン規制当局、メラルコに19.87億ペソの還付命令 月200kWhの世帯は月52ペソ軽減",
-      "country": "フィリピン",
-      "category": "エネルギー・環境",
-      "articleType": "news",
-      "lead": "フィリピンのエネルギー規制委員会（ERC）は11月26日、電力大手メラルコ（Manila Electric Company）に対し、顧客へ約19億8,700万ペソ（約49億円）を3か月で還付するよう命じた。資産の評価額を見直した結果で、電気料金が上がる局面での負担軽減となる。",
-      "summaryHtml": "<ul><li>ERCは11月26日付で、メラルコに約19億8,700万ペソの還付を命じた。報道によって19.8億〜19.9億ペソと表記が分かれるが、端数処理の違いとみられる。</li><li>還付は3か月、または全額が戻るまで続く。住宅用の単価は1kWh当たり0.2611ペソで、月200kWhの標準的な世帯は月約52ペソ、3か月で約157ペソが軽減される。</li><li>理由は資産評価の見直しである。ERCは2026年の工場資産額を677億8,000万ペソと確定し、従来の料金算定で使われたほぼ700億ペソを下回った（フィルスター）。</li><li>年金・従業員給付費用8,982万ペソについて、内訳の資料が足りないとして料金への算入を認めなかった。</li><li>還付は、メラルコが命令を受け取った後の請求サイクルから始まる。メラルコ側の反応は、確認した報道には載っていない。</li></ul>",
-      "bodyHtml": "<h3>還付の規模と顧客への影響</h3><p>フィルスター（Philstar.com）によると、ERCは11月26日付の発表で、メラルコの顧客に約19億8,700万ペソ（約49億円、1ペソ＝約2.5円で換算）を3か月かけて還付するよう命じた。ニュースウォッチ・プラスは、還付は3か月、または全額が戻るまで続くと伝えている。フィルニュースは、この決定が11月26日のERCの会合で承認されたと報じた。総額は見出しで19.8億ペソ、19.9億ペソとされる例もあるが、フィルスターの本文は19億8,700万ペソとしており、丸め方の違いとみられる。</p><p>家計への効果は小さくない一方、額は限られる。フィルスターによると、住宅用の還付単価は1kWh当たり0.2611ペソで、月200kWhを使う標準的な世帯では月約52ペソ（約130円）の軽減になる。ニュースウォッチ・プラスとフィルニュースは、3か月の合計を約157ペソ（約390円）としている。還付は請求書に別の行として表示されるという。開始時期は、メラルコが命令を受け取った後の請求サイクルからである。フィルニュースは、11月に入って200kWh世帯の月額が約98ペソ上がり、1kWh当たり15.55ペソになったことも記している。今回の還付は、その値上がりの一部を打ち消す形になる。</p><h3>なぜ還付になるのか：資産評価の見直し</h3><p>フィルスターによると、ERCは2025年の最高裁判決に沿って、メラルコの工場資産の評価を新しい方式でやり直し、2026年の評価額を677億8,000万ペソ（約1,690億円）で確定した。以前の料金算定で使われた額は、ほぼ700億ペソ（約1,740億円）だったという。評価額が下がれば、料金に上乗せできる資産のコストも小さくなり、これまでに徴収した分に払い戻しが生じる。フィルニュースは、この判決を「NASECORE対ERC」と呼び、資産は実際の取得原価で評価し、正当と説明できない費用は消費者に転嫁しないという立場をERCが示したと伝えている。</p><p>もう一つの要因が年金・従業員給付である。フィルスターによると、ERCはメラルコの給付費用8,982万ペソ（約2.2億円）を、給与・給付の内訳が提出資料で不足していたとして、顧客への転嫁を認めなかった。ERCのフランシス・サトゥルニノ・フアン（Francis Saturnino Juan）委員長は11月27日、地元ラジオDZBBで、給付費用の上限は最低水準とベンチマークで算定し、それを超える分は会社が負担すると説明した（フィルスターの要約）。</p><h3>日系企業への影響と今後</h3><p>メラルコの供給地域で事業を営む日系企業にとっても関心事となる。ただ、確認できた報道が示す還付単価は住宅用のものであり、産業用や商業用の顧客への扱いは出典から読み取れなかった。工場の電気代にどの程度響くかは、ERCの正式な決定文書や、メラルコの請求書の記載を確かめる必要がある。</p><p>メラルコがこの命令に不服を申し立てるのかも、確認した報道には書かれていない。電気料金は、燃料価格の上昇やペソ安で上振れしやすい状況にある。ERCも、こうした局面での還付は適時だと説明したと、ニュースウォッチ・プラスは伝えている。還付が始まる時期と、請求書での実際の表示を注視したい。なお、ERCは別件として、ビサヤ・ミンダナオ地方の発電会社13社に信頼性基準違反の説明を求めており、メラルコ系の発電会社も含まれるとフィルスターは報じている。</p>",
-      "dataFigure": "19.87億ペソ",
-      "dataLabel": "ERCがメラルコに命じた還付額（3か月、約49億円）",
-      "dataSource": "ERC発表、フィルスター報道、2026年11月27日",
-      "sources": [
-        {
-          "name": "Philstar.com",
-          "title": "ERC orders P1.98-billion refund for Meralco customers",
-          "url": "https://www.philstar.com/headlines/2026/11/27/2573030/erc-orders-p198-billion-refund-meralco-customers",
-          "date": "2026-11-27"
-        },
-        {
-          "name": "NewsWatch Plus",
-          "title": "ERC directs Meralco to refund ₱1.99B to consumers",
-          "url": "https://newswatchplus.ph/2026/11/27/erc-directs-meralco-to-refund-%E2%82%B11-99b-to-consumers/",
-          "date": "2026-11-27"
-        },
-        {
-          "name": "PhilNews",
-          "title": "Meralco Bills — ERC Orders ₱1.98-B Refund, ₱0.2611 Per kWh Credit For 3 Months",
-          "url": "https://philnews.ph/2026/11/27/meralco-bills-erc-orders-%E2%82%B11-98-b-refund-%E2%82%B10-2611-per-kwh-credit-for-3-months",
-          "date": "2026-11-27"
-        }
-      ],
-      "seoTitle": "メラルコに19.87億ペソの還付命令",
-      "seoDescription": "フィリピンのERCは電力大手メラルコに約19.87億ペソの還付を3か月で命じた。資産評価の見直しが理由で、月200kWhの世帯は月約52ペソ軽減される。",
-      "tags": [
-        "フィリピン",
-        "メラルコ",
-        "Meralco",
-        "ERC",
-        "電気料金",
-        "還付",
-        "フランシス・フアン",
-        "規制資産"
-      ],
-      "publishAt": "2026-11-27T21:00:00+09:00",
-      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/philippines-erc-orders-meralco-refund-p1-987-billion-three-months.png"
-    },
-    {
-      "slug": "malaysia-ltat-boustead-plantations-stake-reduction-project-earth-nov-26",
-      "language": "ja",
-      "title": "マレーシア軍人基金LTAT、傘下の農園会社の持ち分削減を説明 買収時の借入返済に充当",
-      "country": "マレーシア",
-      "category": "金融・市場",
-      "articleType": "news",
-      "lead": "マレーシアの軍人基金（LTAT）は11月26日、傘下のボウステッド・プランテーションズ（Boustead Plantations、BPlant）の持ち分を減らす提案を説明した。非公開化のための借入に年最大8,000万リンギ（約31億円）の利息がかかっており、売却資金で返済する。",
-      "summaryHtml": "<ul><li>LTATのモハマド・アシュラフ・モハマド・ラディ（Mohammad Ashraf Md Radzi）最高経営責任者（CEO）は、プロジェクト・アースの一環で、公会計委員会（PAC）の勧告に沿ってBPlantの持ち分を減らすと説明した。</li><li>BPlantを非公開化するための借入は、利息が年最大8,000万リンギ（約31億円）で、BPlantからの配当を上回る。売却資金の大半は借入の返済に充てる。</li><li>戦略資産の配分を58.5%から35%に下げる。公開株式（現在10.2%）と債券（同11.8%）は、2030年までにそれぞれ20%以上にする計画である。</li><li>入札は4社が候補に残り、3社が拘束力のある提示を出した。選ばれた案は次点を2桁の差で上回ったが、相手の名前と取引額は公表していない。</li><li>LTATは18日の声明で、最終契約は未署名で、投資委員会、取締役会、規制当局の承認が必要だとした。</li></ul>",
-      "bodyHtml": "<h3>持ち分を減らす理由</h3><p>ザ・スターが配信元のベルナマの記事として伝えたところでは、LTATのモハマド・アシュラフ・モハマド・ラディCEOは26日、BPlantの持ち分を減らす提案は、ボウステッド・グループへの依存を減らすようにという公会計委員会（PAC）の勧告に沿うものだと述べた。LTATは、傘下のボウステッド・ホールディングスとともにBPlantの株を持っていたが、非公開化のために借り入れをしている。この借入の利息は年に最大8,000万リンギ（約31億円、1リンギ＝約38.8円）で、BPlantから受け取る配当は利息を下回り、収益が逆ざやになっているという。売却で得た資金の大半は、この借入の返済に充て、残りは主に債券と上場株式に回し、非上場市場や実物資産も選んで検討するとした。</p><p>この提案は、2026〜2030年の5か年計画GEMPUR30にも位置づけられる。戦略資産の配分は58.5%から35%に下がる。公開株式（現在10.2%）と債券（現在11.8%）は、2030年までにそれぞれ20%以上に上げる計画である。LTATは、BPlantの意味のある少数持ち分は残すとしており、配当を受け取る権利、取締役会での発言権、成長への関与は保たれると説明している。</p><h3>入札の手順と、報道と確認の違い</h3><p>LTATによると、入札では、ブミプトラ（マレー系などの優遇対象）企業や政府系企業から4社が候補に残り、3社が拘束力のある提示を出して2回目に進んだ。独立の評価人と財務顧問を任命し、選ばれた案は次点を2桁の差で上回ったという。具体的な数字は示されていない。優先交渉先は、国内の金融機関から資金の裏付けを示したが、名前は明らかにしていない。最終契約には、最終的な実質所有者の確認やブミプトラ要件の確認などの条件が付く。取引額は、最終契約を結んだあとに開示する。</p><p>18日にLTATは、入札者はすべて政府系企業かブミプトラ企業で、規模だけでなく、能力と取り組みで判断したと声明を出した。ザ・スターとザ・エッジ・マレーシアによると、この声明は、アチ・ジャヤ・プランテーションズ（Achi Jaya Plantations）が、SDガスリー（SD Guthrie）とトレードウィンズ・プランテーションズ（Tradewinds Plantations）を抑えて、43億リンギ（約1,670億円）でBPlantを買収する案に選ばれたとの報道が出るなかで出された。LTATはこの選定を確認しておらず、最終契約は未署名で、投資委員会、取締役会、規制当局の承認が必要だとしている。43億リンギは報道の数字であり、LTATは取引額を公表していない。</p><h3>これまでの経緯と日系企業への示唆</h3><p>ザ・エッジ・マレーシアによると、2023年10月には、ボウステッド・ホールディングスとKLクアラ・ケポン（KLK）による共同の非公開化が白紙になった。KLKに33%を11億5,000万リンギで売る案は、LTATが資産の支配を失うことへの反対が出て取り下げられた。その後、LTATは傘下企業とともに68%を持ち、残る32%の取得に約11億1,000万リンギ（約430億円）を使ったという。</p><p>パーム油の農園会社の持ち分の動きは、マレーシアでパーム油や関連原料を調達する日系の商社や食品メーカーには、取引先の株主構成の変化として映る。ただし、今回の提案は持ち分を減らすもので、事業の運営が直ちに変わるかどうかは、本紙が確認した報道では示されていない。最終契約の署名と承認、取引額の開示が、今後の注目点になる。</p>",
-      "dataFigure": "58.5→35%",
-      "dataLabel": "LTATの戦略資産の配分（計画）",
-      "dataSource": "マレーシア軍人基金（LTAT）の説明、ザ・スター、2026年11月26日",
-      "chart": {
-        "bars": [
-          {
-            "label": "変更前",
-            "value": 58.5,
-            "display": "58.5%"
-          },
-          {
-            "label": "変更後",
-            "value": 35,
-            "display": "35%"
-          }
-        ]
-      },
-      "sources": [
-        {
-          "name": "The Star",
-          "title": "LTAT's proposed Boustead Plantations stake reduction aligns with PAC recommendations, strengthens retirement fund",
-          "url": "https://www.thestar.com.my/business/business-news/2026/11/26/ltats-proposed-boustead-plantations-stake-reduction-aligns-with-pac-recommendations-strengthens-retirement-fund",
-          "date": "2026-11-26"
-        },
-        {
-          "name": "The Star",
-          "title": "LTAT: BPlant bidders met GLC or Bumiputera criteria",
-          "url": "https://www.thestar.com.my/business/business-news/2026/11/18/ltat-bplant-bidders-met-glc-or-bumiputera-criteria",
-          "date": "2026-11-18"
-        },
-        {
-          "name": "The Edge Malaysia",
-          "title": "LTAT says BPlant bidders met GLC or Bumi criteria, with assessment based on more than just size",
-          "url": "https://theedgemalaysia.com/node/826355",
-          "date": "2026-11-18"
-        }
-      ],
-      "seoTitle": "LTAT、ボウステッド農園の持ち分削減を説明",
-      "seoDescription": "マレーシアの軍人基金LTATが11月26日、傘下BPlantの持ち分削減を説明。買収時の借入の利息は年最大8,000万リンギ（約31億円）。入札や承認の状況を整理する。",
-      "publishAt": "2026-11-27T18:30:00+09:00",
-      "tags": [
-        "マレーシア",
-        "LTAT",
-        "軍人基金",
-        "ボウステッド・プランテーションズ",
-        "Boustead Plantations",
-        "BPlant",
-        "プロジェクト・アース",
-        "GEMPUR30"
-      ],
-      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/malaysia-ltat-boustead-plantations-stake-reduction-project-earth-nov-26.png"
-    },
-    {
-      "slug": "malaysia-tm-3q-2026-net-profit-rm494-million-down-28-percent-dividend-10-sen",
-      "language": "ja",
-      "title": "マレーシアのTM、7〜9月の純利益は4.94億リンギ 28%減 前年の一時益の反動、配当は10セン",
-      "country": "マレーシア",
-      "category": "企業・産業",
-      "articleType": "news",
-      "lead": "マレーシアの通信会社テレコム・マレーシア（Telekom Malaysia、TM）の7〜9月期の純利益は4億9,400万リンギ（約192億円）で、前年同期から28%減った。前年にあった技術ファンドの評価益が出なかったためで、売上高は0.3%増、EBITは11.7%増だった。",
-      "summaryHtml": "<ul><li>7〜9月期の純利益は4億9,400万リンギ（約192億円）で、前年同期の6億8,630万リンギから28%減った。TMは、前年の技術ファンドの一時的な評価益がなくなったことを理由に挙げた。</li><li>売上高は0.3%増の30億リンギ（約1,160億円）。利払い・税引き前利益（EBIT）は11.7%増の6億9,220万リンギ（約269億円）だった。</li><li>1〜9月期は、売上高が3.3%増の89億リンギ（約3,450億円）、純利益が20.8%減の11億8,000万リンギ（約458億円）である。</li><li>第3回中間配当は1株10セン。1〜9月の累計は23.5センで、総額は9億190万リンギ（約350億円）。権利落ち日は12月8日、支払いは12月23日である。</li><li>2026年通期の見通しは維持した。設備投資の売上高比は、従来の18〜20%から16〜18%に引き下げた。</li></ul>",
-      "bodyHtml": "<h3>純利益は減ったが、本業の利益は増えた</h3><p>TMが11月25日に公表した決算によると、7〜9月期の純利益は4億9,400万リンギ（約192億円、1リンギ＝約38.8円）で、前年同期の6億8,630万リンギを下回った。TMは、前年にあった技術ファンドへの投資の評価益が今期は出なかったことが、減益の理由だと説明した。ザ・スターによると、前年は税負担が軽かったことも、比較の水準を高くしている。一方、売上高は30億リンギで前年同期より0.3%増え、EBITは6億9,220万リンギと11.7%増えた。同社は、その他の利益を除く数字だと示している。TMは、Prihatin（同社の施策）関連の引当や、サッカーのワールドカップ（W杯）の放映権やスポンサーに関わる費用などでコストが増えたものの、網の更新で不要になった銅ケーブルの売却などが下支えし、EBITは増えたと説明している。</p><p>1〜9月期でみると、売上高は89億リンギ（約3,450億円）で3.3%増、純利益は11億8,000万リンギ（約458億円）で20.8%減った。TMは、以前に開示した使われていない5G容量の評価減と、前年の一時益の反動が重なったと説明している。会社が示す特殊要因を除いた数字では、EBITは1.8%増の18億2,000万リンギ、純利益は1.0%増の12億9,000万リンギだった。</p><h3>事業別の動きとデータセンター、海底ケーブル</h3><p>1〜9月期の事業別では、個人向け（Unifi）が43億6,000万リンギで4.4%増、国際向け（TMグローバル）が24億リンギで3.9%増だった。法人向けは20億4,000万リンギで、TMは「安定」と表現している。7〜9月期の個人向け売上は、ザ・スターによると2.9%増の14億6,000万リンギで、法人向けは案件の納入時期の関係で6億7,490万リンギと、前年の6億8,280万リンギを下回った。</p><p>成長の材料として、TMはデータセンターを挙げる。イスカンダル・プテリのデータセンター第2棟は、契約が100%埋まった。TMヌクセラ（TM Nxera）の初期64メガワットの区画も、70%超が契約済みである。最高経営責任者（CEO）のアマル・フザイミ・ムド・デリス（Amar Huzaimi Md Deris）氏は、超大規模事業者（ハイパースケーラー）の長期の需要を確保し、マレーシアとシンガポールのデータセンターを結ぶ越境の通信網が見込めると述べた。半島マレーシアとサバ、サラワクを結ぶ海底ケーブル「SALAM」の事業は、政府とマレーシア通信マルチメディア委員会（MCMC）の承認を受けたとの通知が届いた。</p><h3>通期の見通しと日系企業への示唆</h3><p>TMは2026年通期の見通しを変えていない。売上高は低い1桁台の伸び、EBITは2025年度と同水準を見込む。設備投資の売上高比は16〜18%に下げた。インフラ設計の効率化、為替の追い風、一部の投資を2027年に回すことが理由で、事業に大きな影響はないとしている。なお、事業別の売上の合計は、全体の89億リンギと一致しておらず、差額の説明は会社の発表資料にない。</p><p>マレーシアでデータセンターや海底ケーブルを使う日系企業にとって、TMの回線容量の拡大は、通信の選択肢が増える材料になる。一方、設備投資を抑える動きは、拡張の時期が後ろにずれる可能性を示す。7〜9月期の減益は前年の一時益の反動が主因で、EBITでみた本業の収益は増えているとみられる。ただし、通年の純利益が前年並みに戻るかどうかは、10〜12月期の結果を見る必要がある。</p>",
-      "dataFigure": "-28%",
-      "dataLabel": "TMの7〜9月期の純利益（前年同期比）",
-      "dataSource": "テレコム・マレーシア決算、2026年11月25日",
-      "chart": {
-        "bars": [
-          {
-            "label": "前年7-9月",
-            "value": 686.3,
-            "display": "RM686m"
-          },
-          {
-            "label": "4-6月",
-            "value": 365.5,
-            "display": "RM365.5m"
-          },
-          {
-            "label": "7-9月",
-            "value": 494,
-            "display": "RM494m"
-          }
-        ]
-      },
-      "sources": [
-        {
-          "name": "Telekom Malaysia",
-          "title": "TM sustains revenue growth in 9M 2026, declares third interim dividend of 10 sen",
-          "url": "https://tm.com.my/news/tm_sustains_revenue_growth_in_9m_2026",
-          "date": "2026-11-25"
-        },
-        {
-          "name": "The Star",
-          "title": "TM's 3Q net profit falls 28% to RM494mil on absence of one-off gain",
-          "url": "https://www.thestar.com.my/business/business-news/2026/11/25/tm039s-3q-net-profit-falls-28-to-rm494mil-on-absence-of-one-off-gain",
-          "date": "2026-11-25"
-        },
-        {
-          "name": "The Edge Malaysia",
-          "title": "TM's 3Q net profit falls 28% on absence of one-off gain, declares 10 sen dividend",
-          "url": "https://theedgemalaysia.com/node/827276",
-          "date": "2026-11-25"
-        }
-      ],
-      "seoTitle": "マレーシアのTM、7〜9月純利益28%減",
-      "seoDescription": "マレーシアのテレコム・マレーシア（TM）の7〜9月期純利益は4.94億リンギ（約192億円）で28%減。前年の一時益の反動。配当10セン、通期見通しは維持。",
-      "publishAt": "2026-11-27T18:00:00+09:00",
-      "tags": [
-        "マレーシア",
-        "テレコム・マレーシア",
-        "Telekom Malaysia",
-        "TM",
-        "TM Nxera",
-        "SALAM",
-        "データセンター",
-        "決算"
-      ],
-      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/malaysia-tm-3q-2026-net-profit-rm494-million-down-28-percent-dividend-10-sen.png"
-    },
-    {
-      "slug": "thailand-norse-atlantic-suspends-all-flights-bangkok-phuket-winter-routes",
-      "language": "ja",
-      "title": "ノルウェーのノース・アトランティック航空が全便停止 バンコク・プーケット直行の冬季増便に影",
-      "country": "タイ",
-      "category": "観光・航空",
-      "articleType": "news",
-      "lead": "ノルウェーの格安長距離航空会社ノース・アトランティック航空（Norse Atlantic Airways）は11月26日、全便の運航を止め、短期の資金が確保できなければ破産を申請する意向を示した。タイ便は冬のピークに向けて英国・北欧とバンコク、プーケットを結ぶ増便を計画していた。",
-      "summaryHtml": "<ul><li>同社は26日に全便を停止した。取締役会は、短期の資金調達の解決策が緊急に見つからなければ、破産を申請する意向だと取引所に説明した。</li><li>25日に財務状況が「危機的」と公表し、同日の株価は85%下落した。年初からの下落率は約99%と報じられている。</li><li>52百万ドル（約83億円）の担保付き社債の保有者と25日に協議した。投資家とは資金調達を含む買収の可能性を話し合っているが、解決策が見つかる保証はないとした。</li><li>タイ便では、ロンドン・ガトウィック―バンコクを12月から週4便、同―プーケットを新規に週3便などとする冬季の計画があった。タイ政府観光庁（TAT）は同社と英国からの誘客で連携していた。</li><li>ロイターは、イラン情勢で欧州のジェット燃料が3月に2倍超になったと伝え、業界は新型コロナ禍以来で最も厳しい混乱にあるとした。</li></ul>",
-      "bodyHtml": "<h3>全便停止までの経過</h3><p>ロイター（RTÉ配信）によると、ノース・アトランティック航空は26日、すべての便を止めたと発表した。同社は取引所への届け出で、短期の資金調達の解決策が緊急に確保できなければ、取締役会は破産を申請する意向だと述べた。前日の25日には、財務状況が「危機的」だと公表しており、これを受けて株価は同日に85%下げた。同社は買収の可能性と資金調達について投資家と協議していることを認めたが、実行できる解決策が見つかる保証はないとしている。乗客には謝罪したものの、払い戻しや代替の移動手段についての説明はなく、再開の時期も示していない。</p><p>同社は2021年に、起業家のビョルン・トーレ・ラーセン（Bjørn Tore Larsen）氏が設立した。ボーイング787を12機持ち、欧州、北米、アフリカ、アジアを結んできた。ネーション・タイランドは、同社が燃料価格の上昇に備えたヘッジをしていなかったことを弱点として挙げている。国際運輸労連（ITF）は、25日に従業員が給与を支払えないと伝えられたと述べ、各国の加盟組合と、パイロットや客室乗務員、地上職員への支援を進めるとしている。パキスタン国際航空（PIA）は、同社から航空機を借りる契約が突然停止されたため、2便を欠航にしたと発表した。</p><h3>タイ便の冬季計画への影響</h3><p>ネーション・タイランドによると、同社は2026〜27年の冬のピークに向け、英国や北欧とタイを結ぶ便を増やす計画だった。内訳は、ロンドン・ガトウィック―バンコクが12月から週4便、同―プーケットが新規で週3便、マンチェスター―バンコクが週4便、オスロ―バンコクが最大で週5便、オスロ―プーケットが最大で週2便、ストックホルム―バンコクが最大で週5便、ストックホルム―プーケットが最大で週2便である。同紙は、タイ政府観光庁（TAT）が同社と組み、英国からの冬の誘客を進めていたとも伝えた。計画した便が飛ばなければ、欧州の冬の需要の一部がほかの航空会社に移るか、取りこぼされるとみられる。ただし、他社が同じ路線で座席を増やすかどうかは、本紙が確認した範囲では報じられていない。</p><h3>燃料高と業界の厳しさ、日系企業への示唆</h3><p>ロイターは、2月末に始まった米国とイスラエルによるイランとの戦争で供給が乱れ、欧州のジェット燃料が3月に2倍超に上がり、その後も高い水準で不安定に動いていると伝えた。同通信は、世界の航空業界が新型コロナ禍以来で最悪の危機にあるとも書いている。ラトビアのエア・バルティックは、連邦破産法11条に当たる手続きに入ると発表している。</p><p>日本企業にとっては、日本発の便が直接の影響を受けるわけではない。ただ、タイの観光業は欧州の冬の客に頼る部分が大きく、ホテルや旅行、飲食、現地の運輸に関わる日系企業は、欧州からの来訪者の動向を点検する必要があるとみられる。また、燃料高で経営が傷む航空会社が相次げば、欧州とアジアの航空運賃や座席の供給にも波及しうる。同社が資金を確保して運航を再開できるかどうかが、当面の焦点である。</p>",
-      "dataFigure": "85%",
-      "dataLabel": "25日の株価の下落率（財務状況を「危機的」と公表）",
-      "dataSource": "ロイター（RTÉ配信）、2026年11月26日",
-      "sources": [
-        {
-          "name": "The Nation Thailand",
-          "title": "Norse Atlantic grounds all flights as bankruptcy looms, threatening Bangkok and Phuket services",
-          "url": "https://www.nationthailand.com/news/world/40073984",
-          "date": "2026-11-27"
-        },
-        {
-          "name": "RTÉ（ロイター配信）",
-          "title": "Norse Atlantic suspends flights, warns of bankruptcy",
-          "url": "https://www.rte.ie/news/business/2026/1126/1600721-norse-atlantic-says-financial-situation-critical/",
-          "date": "2026-11-26"
-        },
-        {
-          "name": "Skift",
-          "title": "Norse Atlantic Suspends Flights as Bankruptcy Looms",
-          "url": "https://skift.com/2026/11/26/norse-atlantic-suspends-flights-as-bankruptcy-looms/",
-          "date": "2026-11-26"
-        }
-      ],
-      "seoTitle": "ノース・アトランティック航空が全便停止",
-      "seoDescription": "ノルウェーの格安長距離航空ノース・アトランティックが11月26日に全便停止。資金が尽きれば破産申請の意向。バンコク・プーケットの冬季増便計画への影響を整理する。",
-      "publishAt": "2026-11-27T17:30:00+09:00",
-      "tags": [
-        "タイ",
-        "ノース・アトランティック航空",
-        "Norse Atlantic Airways",
-        "バンコク",
-        "プーケット",
-        "タイ政府観光庁",
-        "TAT",
-        "ジェット燃料"
-      ],
-      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/thailand-norse-atlantic-suspends-all-flights-bangkok-phuket-winter-routes.png"
-    },
-    {
-      "slug": "thailand-bangchak-phra-khanong-refinery-fire-all-four-units-shut-nov-26",
-      "language": "ja",
-      "title": "タイのバンチャク製油所で火災、工業省が精製4基の停止を命令 再開は検査の結果次第",
-      "country": "タイ",
-      "category": "エネルギー・環境",
-      "articleType": "news",
-      "lead": "タイの石油会社バンチャク（Bangchak Corporation、BCP）は、11月26日午後2時45分ごろ、バンコクのプラカノン製油所の水素化分解装置で火災が起きたと取引所に届け出た。工業省は全4基の精製ユニットの停止を命じ、再開は27日の合同検査の結果次第となる。",
-      "summaryHtml": "<ul><li>火災は26日午後2時45分ごろ、バンコクのスクンビット通りソイ62にある製油所の第4ユニット（水素化分解装置）で発生した。バンチャクは午後3時15分までに消し止めたと取引所に届け出た。</li><li>負傷者はバンチャクの届け出で9人。タイPBSワールドは救急医療センターの情報として7人と伝えており、数字は食い違う。</li><li>工業省は工場法39条に基づき、全4基の精製ユニットの一時停止を命じた。27日に工業省とエネルギー省が合同で検査する。</li><li>同製油所の最大処理能力は日量12万バレルで、シラチャ製油所と合わせた同社の合計は約30万バレルである。</li><li>原因は調査中。燃料供給への影響や再開の時期は、本紙が確認した報道では示されていない。</li></ul>",
-      "bodyHtml": "<h3>火災の経過と被害の状況</h3><p>バンチャクの幹部、ワンシリ・トロンタクルウォン（Wansiri Trongtrakulwong）氏は26日、タイ証券取引所（SET）への届け出で、火災は午後2時45分ごろに起き、3時15分までに完全に消えたと説明した。予備調査では、出火場所は水素化分解装置で、ディーゼル燃料の品質を高める設備にあたる。エネルギー相のアカナット・プロムパン（Akanat Promphan）氏は現地を視察し、火は第4ユニットの蒸留塔の周辺で、石油やガスの貯蔵タンクには及んでいないとの報告を同社から受けたと述べた。</p><p>負傷者の数は報道によって異なる。バンチャクの届け出では9人で、うち2人は届け出の時点で帰宅していた。一方、タイPBSワールドは、バンコク都の救急医療センターの情報として7人（重傷4人、中等症3人）と伝えた。エネルギー相は当初、5〜8人との概算を示している。出火の原因はいずれの報道でも確定しておらず、エネルギー省は蒸留塔につながる設備から出火したと説明する一方、バンチャクは調査中としている。周辺では一時、住民に避難を促す通知が出たが、バンコク都知事のチャッチャート・シティパン（Chadchart Sittipunt）氏が避難は不要と述べ、住民は26日のうちに戻れるようになった。</p><h3>工業省の停止命令と再開の条件</h3><p>工業省のパサコン・チャイラット（Passakorn Chairat）事務次官によると、工業事業局は工場法（1992年）39条を根拠に、操業の一時停止を命じた。対象は製油所の全4基で、ネーション・タイランドは、全体の検査が終わるまで、どのユニットも再開できないと伝えている。27日には工業省とエネルギー省が合同で検査し、原因の特定と、安全基準を満たしているかの確認を行う。必要な改修をバンチャクが終えたあとで、再開を認めるかどうかを判断する流れである。エネルギー相は、原因が確認され、安全が保証されるまで操業の再開は認めないと述べ、再発を防ぐ確信が必要だとした。</p><p>大気の調査では、工業事業局の移動測定車が風下の門の前で揮発性有機化合物（VOC）を検出し、油のにおいも確認した。同局は、深刻な健康被害が出る水準ではないが、目や鼻、のどの刺激や頭痛を起こす可能性があると説明している。風上側などの3地点では検出されなかった。汚染管理局（PCD）の測定では、一酸化炭素は検出されず、二酸化硫黄も有害な濃度ではなかった。移動測定車は26〜30日、24時間態勢で監視を続ける。</p><h3>燃料供給と日系企業への影響</h3><p>プラカノン製油所の最大処理能力は日量12万バレルで、シラチャ製油所を加えた同社の合計は約30万バレルである。バンチャクは、物的損害、事業中断、第三者への賠償を補償する保険に加入していると説明した。ただし、財務への影響額や保険金の請求額は明らかにしていない。被害を受けた人に「適切で公正な補償」をする方針は示したが、金額は出ていない。</p><p>本紙が確認した報道に、国内の燃料供給や価格への影響を示す発表はない。エネルギー相は、再開前の安全確認の重要性に関連して、油価への影響にも触れたが、具体的な数字は示さなかった。バンコク首都圏で車両や工場の燃料を調達する日系の製造・物流企業にとっては、再開の時期と、各社の調達先への波及が当面の確認点になるとみられる。再開が長引けば、他の製油所や輸入品での代替が必要になる可能性があるが、現時点で影響の有無は判断できない。27日の合同検査の結果と、同社の続報が注目される。</p>",
-      "dataFigure": "4基",
-      "dataLabel": "停止を命じられた精製ユニット",
-      "dataSource": "タイ工業省の命令、ネーション・タイランド、2026年11月27日",
-      "sources": [
-        {
-          "name": "The Nation Thailand",
-          "title": "All four Bangchak refinery units ordered shut after 26 Nov fire",
-          "url": "https://www.nationthailand.com/news/general/40073989",
-          "date": "2026-11-27"
-        },
-        {
-          "name": "The Nation Thailand",
-          "title": "Bangchak pledges compensation, launches safety investigation after Phra Khanong refinery fire",
-          "url": "https://www.nationthailand.com/business/40073988",
-          "date": "2026-11-27"
-        },
-        {
-          "name": "The Nation Thailand",
-          "title": "Energy minister inspects Bangchak oil refinery after major fire",
-          "url": "https://www.nationthailand.com/news/40073971",
-          "date": "2026-11-26"
-        },
-        {
-          "name": "The Nation Thailand",
-          "title": "Residents can return after Bangchak refinery fire as Bangkok air checks continue",
-          "url": "https://www.nationthailand.com/news/40073972",
-          "date": "2026-11-26"
-        },
-        {
-          "name": "Thai PBS World",
-          "title": "Fire at Bangchak refinery contained, seven injured",
-          "url": "https://www.thaipbsworld.com/around-thailand/573366",
-          "date": "2026-11-26"
-        }
-      ],
-      "seoTitle": "バンチャク製油所で火災、精製4基が停止",
-      "seoDescription": "タイのバンチャクがバンコクのプラカノン製油所で11月26日に火災。工業省は全4基の停止を命じ、再開は27日の合同検査次第。処理能力は日量12万バレル。",
-      "publishAt": "2026-11-27T17:00:00+09:00",
-      "tags": [
-        "タイ",
-        "バンチャク",
-        "Bangchak",
-        "BCP",
-        "プラカノン製油所",
-        "工場法",
-        "タイ工業省",
-        "製油所火災"
-      ],
-      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/thailand-bangchak-phra-khanong-refinery-fire-all-four-units-shut-nov-26.png"
-    },
-    {
-      "slug": "vietnam-quang-ngai-ly-son-island-airport-proposal-11-3-trillion-dong-2030-2045",
-      "language": "ja",
-      "title": "ベトナム中部リーソン島に空港構想 投資11.3兆ドン、民間資金で2030〜45年の整備案",
-      "country": "ベトナム",
-      "category": "観光・航空",
-      "articleType": "news",
-      "lead": "ベトナム中部クアンガイ省がリーソン島に空港を建設する案を、島の観光振興計画に盛り込んだ。投資額は11兆3,000億ドン（約700億円）で、全額を民間などの予算外の資金でまかなう想定である。ただし、現段階は提案で、承認された計画ではない。",
-      "summaryHtml": "<ul><li>クアンガイ省人民委員会の計画第436号は、リーソン島の空港に11兆3,000億ドン（約700億円、4億2,800万ドル）を投じる案を示した。</li><li>面積は約150ヘクタール、整備の時期は2030〜2045年。資金は全額、国の予算外から出す想定である。</li><li>空港は、省が優先投資を求める14事業の1つ。</li><li>同省は、島を訪れる観光客を2030年に40万人、2045年に250万人にする目標を掲げる。</li><li>ベトナムプラスは、この空港を「提案」の段階と伝えた。承認の有無は示されていない。</li></ul>",
-      "bodyHtml": "<h3>計画の中身</h3><p>ベトナム通信社（VNA）のベトナムプラスは11月26日、クアンガイ（Quảng Ngãi）省人民委員会が最近出した計画第436号（436/KH-UBND）に、リーソン（Lý Sơn）島の空港建設案が含まれていると伝えた。計画は、リーソン特別区を島と海洋の観光拠点に育てるもので、2030年までの工程表と2045年までの構想を示している。同通信社によると、空港の投資額は11兆3,000億ドン（約700億円、4億2,800万ドル）で、面積は約150ヘクタール、整備の時期は2030〜2045年とされる。資金は全額、国の予算外から調達する想定である。円換算は、本紙の直近の記事と同じ1ドン＝約0.0062円で算出した。</p><p>リーソン島は本土の沖合約17海里にあり、陸地の面積は約10.4平方キロメートルである。空港が占める面積は、島の陸地の約14.4%にあたる。空港は、省が優先して投資を呼びかける14事業の1つに入っている。同省は、島を訪れる観光客を2030年に40万人、観光収入を9,000億ドン（約56億円）とし、2045年には観光客250万人、観光収入4兆5,000億ドン（約280億円）に増やす目標を掲げる。</p><h3>過去の報道との食い違い</h3><p>島への空港構想は新しくない。ダンチ（Dân trí）系の英字紙ダン・トリ・ニュース（DTiNews）は5月27日、同省が2030年以降に、軍民共用の空港と、国際旅客港の整備を構想していると報じた。一方、英字紙ジ・インベスター（The Investor）の2025年4月の記事は、161ヘクタールの空港のために、127ヘクタール超の海面を埋め立てる計画で、年間旅客300万〜350万人、A320やA321が就航できる規格だと伝えている。同記事は、第1期の事業費を国の中央予算から約1兆ドンとし、省が建設・運営・移管（BOT）方式を提案、首相が官民連携（PPP）の方針案を作るよう指示したと書く。</p><p>今回のベトナムプラスの記事は、面積を約150ヘクタール、資金を予算外の全額としており、2025年の記事とは数字と資金の考え方が異なる。時期も、「2026〜2030年に優先」とする記事と、「2030年以降」とする記事があり、本紙では、最新の計画がどれかを確認できていない。</p><h3>日系企業への示唆</h3><p>空港が実現すれば、離島のリゾートや、海洋観光、航空・空港関連の事業に、日系企業が参画する余地が生まれる可能性がある。ただし、現時点では提案の段階で、国の承認や、事業者の選定、資金の確保は示されていない。島の環境や、軍民共用の扱いも課題になるとみられ、今後の国の審査の結果が注目される。</p>",
-      "dataFigure": "11.3兆ドン",
-      "dataLabel": "リーソン島の空港案の投資額（約700億円、提案段階）",
-      "dataSource": "ベトナム通信社（ベトナムプラス）、2026年11月26日",
-      "chart": {
-        "bars": [
-          {
-            "label": "2030年",
-            "value": 40,
-            "display": "40万人"
-          },
-          {
-            "label": "2045年",
-            "value": 250,
-            "display": "250万人"
-          }
-        ]
-      },
-      "sources": [
-        {
-          "name": "Vietnam+（ベトナム通信社）",
-          "title": "428 million USD airport proposed in Ly Son Island",
-          "url": "https://en.vietnamplus.vn/428-million-usd-airport-proposed-in-ly-son-island-post356066.vnp",
-          "date": "2026-11-26"
-        },
-        {
-          "name": "Dan Tri International",
-          "title": "Quang Ngai plans airport and cable car for Ly Son Island",
-          "url": "https://dtinews.dantri.com.vn/vietnam-today/quang-ngai-plans-airport-and-cable-car-for-ly-son-island-20260527162042837.htm",
-          "date": "2026-05-27"
-        },
-        {
-          "name": "The Investor",
-          "title": "127 hectares of sea to be reclaimed for central Vietnam island airport",
-          "url": "https://theinvestor.vn/127-hectares-of-sea-to-be-reclaimed-for-central-vietnam-island-airport-d15326.html",
-          "date": "2025-04-17"
-        }
-      ],
-      "seoTitle": "リーソン島に空港構想 投資11.3兆ドンの提案",
-      "seoDescription": "ベトナム中部クアンガイ省がリーソン島の空港案を提案。投資額11.3兆ドン（約700億円）、予算外資金で2030〜45年に整備する想定。過去の計画との違いと日系企業への示唆を整理する。",
-      "publishAt": "2026-11-27T14:30:00+09:00",
-      "tags": [
-        "ベトナム",
-        "クアンガイ省",
-        "リーソン島",
-        "空港",
-        "観光",
-        "計画第436号",
-        "ダナン",
-        "観光客"
-      ],
-      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/vietnam-quang-ngai-ly-son-island-airport-proposal-11-3-trillion-dong-2030-2045.png"
-    },
-    {
-      "slug": "vietnam-vts-submarine-cable-construction-launch-600tbps-viettel-singtel-nec",
-      "language": "ja",
-      "title": "ベトナム・タイ・星結ぶ海底ケーブルVTS着工 総延長2,500キロ、2030年第4四半期に運用へ",
-      "country": "ベトナム",
-      "category": "IT・スタートアップ",
-      "articleType": "news",
-      "lead": "ベトナム、タイ、シンガポールを結ぶ海底ケーブル「VTS」の着工式が11月26日、ホーチミン市で開かれた。ベトナムのViettelとシンガポールのSingtelが主導し、総延長は約2,500キロ、設計容量は600テラビット毎秒に上る。商用運用は2030年第4四半期の予定である。",
-      "summaryHtml": "<ul><li>VTSの着工式が11月26日、ホーチミン市ホーチャム（Hồ Tràm）のホテルで開かれた。ベトナム通信社は、ベトナムの企業が発案し主導権を握る初の国際海底ケーブルだと伝えた。</li><li>総延長は約2,500キロ、設計容量は計600Tbps。ベトナム〜シンガポールの直結区間は約1,200キロ、240Tbpsである。</li><li>商用運用は2030年第4四半期の予定。光ファイバー8対で、往復の遅延は12ミリ秒とされる。</li><li>参加するのはViettelとSingtelを中心とする企業連合で、タイからはAIS、ベトナムからはVNPTやFPT Telecomなどが加わる。施工は日本のNECが担う。</li><li>投資額は報道で示されていない。</li></ul>",
-      "bodyHtml": "<h3>何が始まったのか</h3><p>ベトナム通信社（VNA）のベトナムプラスによると、ベトナム・タイ・シンガポール（VTS）海底ケーブルの着工式が11月26日、ホーチミン市のホーチャム（Hồ Tràm）にあるホテルで開かれた。ベトナムの軍需・通信大手ヴィエッテル（Viettel）とシンガポールのシングテル（Singtel）が共同で主導する企業連合の事業である。同通信社は、ベトナムの企業が発案し、主導権を握る初の国際海底ケーブルだと伝えている。総延長は約2,500キロ、設計容量は計600テラビット毎秒（Tbps）である。ベトナムとシンガポールを直接結ぶ区間は約1,200キロで、容量は240Tbpsとされ、同通信社はこれを、現在ベトナムで稼働中の国際海底ケーブルの容量の合計の約2.5倍にあたると書いている。</p><p>運用開始の時期は、2030年第4四半期である。光ファイバーは8対で、波長分割多重（WDM）の方式を採り、往復の遅延は12ミリ秒で、現在の平均より約50%短いという。ケーブルは海底に埋設され、主な区間の深さは最大で3メートルとされる。陸揚げ局は、ホーチミン市に置かれる。ただし、海底ケーブルの専門サイトのサブマリン・ネットワークス（Submarine Networks）は、9月の記事で、ベトナム側の陸揚げ地をクイニョンまたはダナンと書いており、出典によって説明が分かれる。本紙では、どちらが最終的な計画かを確認できていない。</p><h3>参加企業と日本の関わり</h3><p>ベトナムプラスによると、企業連合には、ヴィエッテルとシングテルのほか、タイのアドバンスト・インフォ・サービス（Advanced Info Service、AIS）と、ベトナムのVNPT、FPTテレコム（FPT Telecom）、ヴィエッテルIDCが加わる。施工を請け負うのは、日本のNECとシンガポールのASEANケーブルシップ（ASEAN Cableship）である。サブマリン・ネットワークスは、シングテルがタイのガルフ・デベロップメント（Gulf Development）と、タイ側の枝線の共同開発と資金調達で提携したと伝えている。投資額や、日本側の受注額は、いずれの出典にも示されていない。</p><p>ヴィエッテルのタオ・ドゥク・タン会長兼総経理は、2030年までに、さらに5つの国際海底ケーブルを稼働させ、少なくとも2つで主導権を握り、参加するケーブルを計10にする目標を示した。科学技術省のファム・ドゥク・ロン次官は、ベトナムの国際回線の需要が年約24%増え、4年で倍になっていると説明した。</p><h3>日系企業への影響</h3><p>ベトナムの日系企業にとっては、シンガポールを経由する通信の経路が増えることで、データセンター間の接続や、クラウドの利用で、遅延の短縮と回線の冗長性の確保が期待される。ただし、運用開始は4年先で、料金や、企業が利用できる条件は示されていない。また、容量や遅延の数字は、事業者側の設計値であり、実際の性能は運用後に確かめる必要がある。今後は、投資額の開示や、各国の陸揚げ許可、工事の進み具合が注目される。</p>",
-      "dataFigure": "600Tbps",
-      "dataLabel": "VTS海底ケーブルの設計容量（総計）",
-      "dataSource": "ベトナム通信社（ベトナムプラス）、2026年11月26日",
-      "chart": {
-        "bars": [
-          {
-            "label": "全体",
-            "value": 600,
-            "display": "600Tbps"
-          },
-          {
-            "label": "越星間",
-            "value": 240,
-            "display": "240Tbps"
-          }
-        ]
-      },
-      "sources": [
-        {
-          "name": "Vietnam+（ベトナム通信社）",
-          "title": "Vietnam–Thailand–Singapore submarine cable project launched",
-          "url": "https://en.vietnamplus.vn/vietnamthailandsingapore-submarine-cable-project-launched-post356102.vnp",
-          "date": "2026-11-26"
-        },
-        {
-          "name": "Submarine Networks",
-          "title": "Singtel and Gulf Development Partner on the Vietnam-Thailand-Singapore Cable System",
-          "url": "https://www.submarinenetworks.com/en/systems/intra-asia/vts/singtel-and-gulf-development-partner-on-the-vietnam-thailand-singapore-cable-system",
-          "date": "2026-09-11"
-        }
-      ],
-      "seoTitle": "VTS海底ケーブルが着工 ベトナム・タイ・星を結ぶ",
-      "seoDescription": "ベトナム・タイ・シンガポールを結ぶ海底ケーブルVTSが11月26日に着工。総延長約2,500キロ、設計容量600Tbps、2030年第4四半期に運用へ。施工はNEC。日系企業への影響を整理する。",
-      "publishAt": "2026-11-27T14:00:00+09:00",
-      "tags": [
-        "ベトナム",
-        "VTS",
-        "海底ケーブル",
-        "Viettel",
-        "Singtel",
-        "NEC",
-        "AIS",
-        "ホーチミン市"
-      ],
-      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/vietnam-vts-submarine-cable-construction-launch-600tbps-viettel-singtel-nec.png"
     }
   ]
 }

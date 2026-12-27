@@ -1,0 +1,46 @@
+{
+  "slug": "vietnam-vifc-hcmc-first-bank-licenses-techcombank-international-mb-global",
+  "country": "ベトナム",
+  "category": "金融・市場",
+  "title": "ベトナム国際金融センター、初の銀行2行に免許 テクコムバンクとMBの子会社",
+  "lead": "ベトナムのホーチミン市にある国際金融センター（VIFC-HCMC）は27日、初めての会員銀行となる2行に設立と営業の免許を交付した。地場銀行テクコムバンクと軍隊商業銀行（MB）の全額出資子会社だ。口座の開設や決済を担う銀行ができ、センターでの最初の取引に向けた土台が整う。",
+  "summaryHtml": "<ul><li>免許を得たのはテクコムバンク・インターナショナル（Techcombank International）とMBグローバル（MB Global）で、資本金は各3兆ドン（約183億円）。</li><li>テクコムバンクはシンガポールのUOBと、最大1億ドル（約162億円）の資金調達を手配する覚書を交わした。</li><li>MBも台湾の台北富邦商業銀行（Taipei Fubon Commercial Bank）と、約1億ドルの調達で覚書を結んだ。</li><li>MBグローバルは2027年3月の開業を見込む。</li></ul>",
+  "bodyHtml": "<h3>会員24社、銀行が空白だった</h3><p>センターはこれまでに24の会員を認めたが、銀行は1行も無かった。投資家や案件が集まっても、口座を開き、資金を受け取り、支払いをする窓口が欠けていた。</p><p>センターの運営機関トップを務めるチュオン・ミン・フイ・ブー（Trương Minh Huy Vũ）ホーチミン市人民委員会副主席は、免許の交付が最初の取引に道を開くと述べた。債券、投資ファンドなどの市場づくりにもつながるという。2030年までに会員全体で92億ドル（約1兆4,900億円）の資金調達を見込む。</p><h3>2行で異なる狙い</h3><p>テクコムバンク・インターナショナルは、国境をまたぐ金融サービス、資産運用、大型インフラ向けの中長期の資金調達に力を入れる。MBグローバルは、国際決済、貿易金融、資金の仲介を柱とする。</p><p>二つの覚書による資金も、国内のインフラ事業に振り向ける想定だ。もっとも、覚書は調達の手配で協力する取り決めで、融資の実行が確定したものではない。</p><h3>日系企業は使い勝手の見極めを</h3><p>貿易や設備投資で外貨を使う日系企業にとって、資金調達や決済の選択肢が増える可能性がある。外国の銀行と組んだ融資が根づけば、インフラ事業に加わる企業にも利点があるとみられる。</p><p>ただ、どの企業がどの条件で使えるのか、為替や送金の扱いが一般の銀行とどう違うのかは、今後のサービスの中身を見なければ分からない。ブー氏は、法的な枠組みはおおむね整い、2027年は制度を実際に動かす年になるとの認識を示した。開業の時期と、最初の取引の内容が次の注目点となる。</p>",
+  "dataFigure": "3兆ドン",
+  "dataLabel": "新設2行それぞれの資本金",
+  "dataSource": "Tuoi Tre News、2026年12月27日",
+  "sources": [
+    {
+      "name": "Tuoi Tre News",
+      "title": "Vietnam International Financial Center in Ho Chi Minh City licenses first two member banks",
+      "url": "https://news.tuoitre.vn/vietnam-international-financial-center-in-ho-chi-minh-city-licenses-first-two-member-banks-103261227174952101.htm",
+      "date": "2026-12-27"
+    },
+    {
+      "name": "VnExpress",
+      "title": "Hai ngân hàng đầu tiên được cấp phép ở trung tâm tài chính",
+      "url": "https://vnexpress.net/hai-ngan-hang-dau-tien-duoc-cap-phep-o-trung-tam-tai-chinh-5160651.html",
+      "date": "2026-12-27"
+    },
+    {
+      "name": "Báo Điện tử Chính phủ（ベトナム政府電子新聞）",
+      "title": "MB GLOBAL được trao giấy phép thành lập và hoạt động tại Trung tâm Tài chính quốc tế Việt Nam",
+      "url": "https://baochinhphu.vn/mb-global-duoc-trao-giay-phep-thanh-lap-va-hoat-dong-tai-trung-tam-tai-chinh-quoc-te-viet-nam-102261227145358065.htm",
+      "date": "2026-12-27"
+    }
+  ],
+  "seoTitle": "ベトナム国際金融センター、初の銀行2行に免許",
+  "seoDescription": "ホーチミン市の国際金融センターが、テクコムバンクとMBの子会社に初の銀行免許を交付した。資本金は各3兆ドン。UOBや台北富邦との資金調達の覚書と、日系企業への影響を解説する。",
+  "tags": [
+    "ベトナム",
+    "国際金融センター",
+    "VIFC-HCMC",
+    "テクコムバンク",
+    "MB",
+    "UOB"
+  ],
+  "articleType": "news",
+  "language": "ja",
+  "publishAt": "2026-12-28T00:30:00+09:00",
+  "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/vietnam-vifc-hcmc-first-bank-licenses-techcombank-international-mb-global.png"
+}

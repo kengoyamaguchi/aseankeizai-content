@@ -1,0 +1,46 @@
+{
+  "slug": "singapore-police-csa-artex-ai-tools-data-breaches-overseas-suspects-identified",
+  "country": "シンガポール",
+  "category": "IT・スタートアップ",
+  "title": "シンガポールの情報流出、AI攻撃ツール「ARTEX」を悪用 警察が一部関係者を特定",
+  "lead": "シンガポール警察とサイバーセキュリティ庁（CSA）は27日、相次ぐ情報流出でAIを使う攻撃ツールが悪用されていたとの共同声明を出した。使ったのは海外を拠点とする者とみている。警察は、一部の攻撃に関わった可能性のある人物の身元も特定した。",
+  "summaryHtml": "<ul><li>悪用されたのは「エージェント型攻撃フレームワーク（AOF）」と呼ばれるソフトウエアで、とくにARTEX（アーテックス）が目立った。</li><li>AOFはAIと攻撃用の道具を組み合わせ、弱点の探索から侵入、データの持ち出しまでを自動で進められる。</li><li>狙われたのは、外部から見える場所に置かれた認証情報、設定の誤り、守りの弱いアプリやAPIといった基本的な弱点だった。</li><li>警察は海外の捜査機関に協力を求めている。捜査中を理由に、詳しい内容は明らかにしていない。</li></ul>",
+  "bodyHtml": "<h3>正規の検査用ツールが攻撃に</h3><p>AOFは、本来は自社の守りを試すための検査に使われるものだ。それが犯罪者の手に渡ると、攻撃の手順づくり、実行、結果の分析、やり方の修正までをAIに任せられる。複数の組織を同時に狙えるため、攻撃の速さと規模が増す。両機関はARTEXのほか、CyberStrikeAI、Cairnを例に挙げた。</p><p>シンガポールではこの1カ月、公的医療グループのNHGヘルス（NHG Health）、飲食のコウフ（Koufu）、質屋・金融のマネーマックス（MoneyMax）などが相次いで情報流出を公表した。NHGヘルスの件では、約110万人の個人情報が不正に見られた。ただ、報道された範囲では、両機関はどの事案でARTEXが使われたかを示していない。</p><h3>基本の対策が問われる</h3><p>声明が示した弱点は、特別に高度なものではない。両機関は企業に、多要素認証の徹底、インターネットにつなぐ必要のない機器の切り離し、重要なデータの控えをネットワークから切り離して保管することを求めた。弱点の定期的な点検、深刻な欠陥の速やかな修正、漏れたおそれのあるパスワードやAPIキーの取り替えも挙げている。</p><p>流出した情報は、詐欺にも使われる。過去の取引内容を知っている相手でも、本物とは限らない。警察は、旅行やホテルの予約、政府職員のなりすましなどを例に、警戒を呼びかけた。</p><h3>日本企業にも同じ手口</h3><p>ビジネス・タイムズ紙によると、ARTEXは韓国の銀行や日本企業を狙った一連の攻撃でも使われたとされる。シンガポールに地域統括拠点を置く日系企業にとって、人ごとではない。</p><p>攻撃が自動化されれば、規模の小さい現地法人や、本社の目が届きにくい古いシステムも見つかりやすくなるとみられる。まず確かめたいのは、外部に公開しているシステムの一覧、使われていないアカウント、委託先とつながるAPIだ。侵害が疑われるときは、被害の拡大を止め、記録を残し、CSAに報告するよう両機関は求めている。社内の連絡手順を休暇の前に見直しておく意味は大きい。</p><p>今後は、海外の捜査機関との協力が摘発につながるかが注目される。</p>",
+  "dataFigure": "約110万人",
+  "dataLabel": "NHGヘルスの情報流出で個人情報が不正に見られた人数",
+  "dataSource": "AsiaOne、2026年12月27日",
+  "sources": [
+    {
+      "name": "The Business Times",
+      "title": "Recent data breaches involved use of AI tools such as Artex by suspects overseas: police, CSA",
+      "url": "https://www.businesstimes.com.sg/singapore/recent-data-breaches-involved-use-ai-tools-such-artex-suspects-overseas-police-csa",
+      "date": "2026-12-27"
+    },
+    {
+      "name": "AsiaOne",
+      "title": "AI tools used in recent data breaches; police identify linked suspects",
+      "url": "https://www.asiaone.com/singapore/csa-police-ai-data-breaches",
+      "date": "2026-12-27"
+    },
+    {
+      "name": "Yahoo News Singapore（The Straits Times 配信）",
+      "title": "Recent data breaches involved use of AI tools such as Artex by suspects overseas: Police, CSA",
+      "url": "https://sg.news.yahoo.com/recent-data-breaches-involved-ai-025405821.html",
+      "date": "2026-12-27"
+    }
+  ],
+  "seoTitle": "シンガポール情報流出、AI攻撃ツールARTEX悪用",
+  "seoDescription": "シンガポール警察とCSAは、相次ぐ情報流出でAI攻撃ツールARTEXなどが悪用されたと発表した。使ったのは海外の者とみて、関与した可能性のある人物も一部特定した。狙われた基本的な弱点と、日系の現地法人が確かめたい対策を解説する。",
+  "tags": [
+    "シンガポール",
+    "サイバーセキュリティ",
+    "ARTEX",
+    "CSA",
+    "情報流出",
+    "AI"
+  ],
+  "articleType": "news",
+  "language": "ja",
+  "publishAt": "2026-12-28T00:10:00+09:00",
+  "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/singapore-police-csa-artex-ai-tools-data-breaches-overseas-suspects-identified.png"
+}

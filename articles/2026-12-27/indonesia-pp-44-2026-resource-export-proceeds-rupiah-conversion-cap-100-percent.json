@@ -1,0 +1,66 @@
+{
+  "slug": "indonesia-pp-44-2026-resource-export-proceeds-rupiah-conversion-cap-100-percent",
+  "country": "インドネシア",
+  "category": "貿易・物流",
+  "title": "インドネシア、資源輸出で得た外貨のルピア交換上限を50%から100%に 輸出停止処分も解除",
+  "lead": "インドネシア政府が、天然資源の輸出で得た外貨をルピアに交換できる上限を50%から100%に引き上げたことが分かった。11月30日付の政令2026年第44号の内容を、現地メディアが12月27日に報じた。鉱業や農園などの資源を輸出する企業は、ルピアの資金繰りの自由度が増す。",
+  "summaryHtml": "<ul><li>政令は11月30日に公布され、12月1日に施行された。天然資源の輸出外貨（DHE SDA）に関する2023年の政令の4度目の改正となる。</li><li>交換の対象は、専用口座に入れた資金の全額まで。全額を交換する義務はない。</li><li>交換は、外国為替を扱う国有銀行で、中央銀行の規定に沿って行う。</li><li>従来の上限を守らず輸出手続きを止められていた企業は、義務を果たしたとみなされ、停止が解かれる。</li></ul>",
+  "bodyHtml": "<h3>外貨を持ち込ませ、使いやすくする</h3><p>インドネシアは資源の輸出企業に、代金を国内の専用口座に入れるよう義務づけている。経済紙ワルタ・エコノミによると、対象は石油・ガスを含む鉱業、農園、林業、漁業の4分野だ。石油・ガス以外の企業は、原則として代金の100%を12カ月以上、国内に置かなければならない。</p><p>問題は、賃金や国内の仕入れに使うルピアだった。交換が50%までに限られると、手元に外貨があっても、ルピアを別に借りる必要が出かねない。政府は改正の理由に、企業の運転資金の柔軟さと、国内の外貨・ルピアの流動性の強化を挙げている。</p><h3>交換しない分の使い道</h3><p>ルピアに換えない外貨も、使い道は認められている。税金など政府への支払い、配当、原材料・資本財・サービスの調達、設備や運転資金の借入金の返済である。使う際は、国有銀行に証拠の書類を出す。調達と返済では、署名入りの申告書も要る。</p><p>100%への緩和は、アイルランガ・ハルタルト経済担当調整相（Airlangga Hartarto）が11月6日に準備中だと説明していた。今回の政令第44号で制度として固まった。交換上限をめぐる過去の違反についても、中央銀行が監督中の企業を含めて義務を果たしたとみなす。上限の引き上げに合わせ、旧ルールの処分を清算する対応とみられる。</p><h3>日系企業が確かめたい点</h3><p>資源の採掘や農園、加工に出資する日系企業や商社では、現地法人の資金計画を見直す余地がある。ルピアの借入を減らせれば、金利の負担を抑えられる可能性がある。</p><p>一方、代金を国内に置く義務そのものが無くなったわけではない。交換を急げば、後で外貨が要るときに買い戻しの費用や為替の変動を負う。配当や輸入代金の予定を踏まえ、どの割合を換えるかを決める必要がある。実務では、取引する国有銀行の手続きと、必要な書類を早めに確かめておきたい。</p>",
+  "dataFigure": "100%",
+  "dataLabel": "資源輸出で得た外貨をルピアに交換できる上限（従来は50%）",
+  "dataSource": "政令2026年第44号（Kontan、2026年12月27日）",
+  "chart": {
+    "bars": [
+      {
+        "label": "改正前",
+        "value": 50,
+        "display": "50%"
+      },
+      {
+        "label": "改正後",
+        "value": 100,
+        "display": "100%"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "name": "Kontan",
+      "title": "Aturan Terbit, Pemerintah Izinkan Eksportir Tukar Seluruh DHE SDA ke Rupiah",
+      "url": "https://nasional.kontan.co.id/news/aturan-terbit-pemerintah-izinkan-eksportir-tukar-seluruh-dhe-sda-ke-rupiah",
+      "date": "2026-12-27"
+    },
+    {
+      "name": "Kontan",
+      "title": "Aturan DHE SDA Berubah, Eksportir yang Kena Sanksi Kini Bisa Bebas",
+      "url": "https://nasional.kontan.co.id/news/aturan-dhe-sda-berubah-eksportir-yang-kena-sanksi-kini-bisa-bebas",
+      "date": "2026-12-27"
+    },
+    {
+      "name": "DDTCNews",
+      "title": "Aturan Terbit, Batas Konversi DHE SDA ke Rupiah Dilonggarkan Jadi 100%",
+      "url": "https://news.ddtc.co.id/berita/nasional/1825195/aturan-terbit-batas-konversi-dhe-sda-ke-rupiah-dilonggarkan-jadi-100",
+      "date": "2026-12-27"
+    },
+    {
+      "name": "Warta Ekonomi",
+      "title": "Dolar Hasil Ekspor Tak Lagi Dibatasi, Eksportir SDA Bisa Tukar 100% ke Rupiah",
+      "url": "https://wartaekonomi.co.id/read646291/dolar-hasil-ekspor-tak-lagi-dibatasi-eksportir-sda-bisa-tukar-100-ke-rupiah",
+      "date": "2026-11-07"
+    }
+  ],
+  "seoTitle": "インドネシア資源輸出外貨、ルピア交換上限100%に",
+  "seoDescription": "インドネシアが資源輸出で得た外貨のルピア交換上限を50%から100%に引き上げた。12月1日施行の政令の内容、交換しない外貨の使い道、輸出停止の解除と、日系企業が確かめたい点を解説する。",
+  "tags": [
+    "インドネシア",
+    "DHE SDA",
+    "輸出外貨",
+    "政令2026年第44号",
+    "ルピア",
+    "資源輸出"
+  ],
+  "articleType": "news",
+  "language": "ja",
+  "publishAt": "2026-12-27T22:40:00+09:00",
+  "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/indonesia-pp-44-2026-resource-export-proceeds-rupiah-conversion-cap-100-percent.png"
+}

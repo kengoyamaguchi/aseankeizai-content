@@ -1,0 +1,40 @@
+{
+  "slug": "vietnam-vung-ang-lng-terminal-groundbreaking-pv-gas-3-million-tonnes-2030",
+  "country": "ベトナム",
+  "category": "エネルギー・環境",
+  "title": "ベトナム中部ブンアンでLNG基地が着工 年300万トン、2030年1〜3月に稼働へ",
+  "lead": "ベトナム国営石油ガス大手の傘下PVガス（PV GAS）は27日、中部ハティン省のブンアン経済区で液化天然ガス（LNG）の輸入基地に着工した。能力は年300万トン、投資額は30兆ドン（約1,830億円）を超える。電力需要の伸びに応える火力発電の燃料を支える。",
+  "summaryHtml": "<ul><li>能力は第1期で年300万トン。南部にある既存のティバイ（Thị Vải）基地の3倍に当たる。</li><li>タンク2基で計40万立方メートルを貯蔵し、最大12万3,000重量トンのLNG船を受け入れる。</li><li>工期は39カ月で、2030年1〜3月期の稼働を見込む。</li><li>当初はブンアン3、クアンチャック2、クアンチャック3の三つの発電所にガスを送る。</li></ul>",
+  "bodyHtml": "<h3>ペトロベトナム2カ所目の拠点</h3><p>着工式にはファム・ザー・トゥック筆頭副首相（Phạm Gia Túc）が出席した。政府の電子新聞は、国内最大のLNG基地と伝えている。親会社のペトロベトナム（Petrovietnam）は、2023年に動き出したティバイ基地に続く中部の中核と位置づけ、北部にも3カ所目を設ける計画だ。</p><p>投資額について、国営通信VNAは約30兆2,280億ドンとしている。ドル換算は、政府の電子新聞が約11.4億ドル、VNAが11.6億ドルと、媒体で差がある。</p><h3>発電所だけでなく工業団地にも</h3><p>PVガスは、基地からブンアン経済区内の工場へガスを配る管を敷く方針を示した。さらに、北のゲアン省とタインホア省の発電所や工場へ管を延ばすほか、西への支線で内陸の工業団地にも届ける構想もある。実現すれば、輸入ガスを直接使える地域が中部に広がる。</p><p>商工省のグエン・ベト・ソン次官（Nguyễn Việt Sơn）は、大型の基地に集約すれば、小さな基地を各地に造るより投資と運営の費用を抑えられると説明した。LNG火力は出力を調整しやすく、太陽光や風力を補う電源としても期待されている。</p><h3>成否は発電所との足並み</h3><p>課題は工程だ。ペトロベトナムのレ・マイン・クオン社長（Lê Mạnh Cường）は、基地、ガス管、発電所の完成時期をそろえる必要があり、一つでも遅れれば全体が待たされるとの認識を示した。</p><p>ベトナム中部や北部で工場を営む日系企業にとって、この計画は2030年以降の電力供給を占う材料になる。ただ、LNGは輸入に頼る燃料で、国際価格や為替の動きが発電の費用に響きやすい。供給の余裕が増しても、電気料金が下がるとは限らないとみられる。</p><p>一方、ガス管、冷熱の利用、発電設備などの分野では、日本企業に商機が生まれる可能性がある。ガスの供給契約と発電所の着工が予定どおり進むかが注目される。</p>",
+  "dataFigure": "300万トン",
+  "dataLabel": "ブンアンLNG基地の年間能力（第1期）",
+  "dataSource": "ベトナム政府電子新聞、2026年12月27日",
+  "sources": [
+    {
+      "name": "Báo Điện tử Chính phủ（ベトナム政府電子新聞）",
+      "title": "Phó Thủ tướng Thường trực Phạm Gia Túc dự lễ khởi công kho cảng LNG lớn nhất cả nước",
+      "url": "https://baochinhphu.vn/pho-thu-tuong-thuong-truc-pham-gia-tuc-du-le-khoi-cong-kho-cang-lng-lon-nhat-ca-nuoc-102261227162353903.htm",
+      "date": "2026-12-27"
+    },
+    {
+      "name": "VietnamPlus（VNA）",
+      "title": "Construction begins on Vung Ang LNG terminal project in Ha Tinh",
+      "url": "https://en.vietnamplus.vn/construction-begins-on-vung-ang-lng-terminal-project-in-ha-tinh-post357920.vnp",
+      "date": "2026-12-27"
+    }
+  ],
+  "seoTitle": "ベトナム中部でLNG基地着工、年300万トン",
+  "seoDescription": "PVガスがベトナム中部ブンアンでLNG輸入基地に着工した。能力は年300万トン、2030年1〜3月期の稼働を見込む。発電所や工業団地への供給計画と、日系企業への影響を解説する。",
+  "tags": [
+    "ベトナム",
+    "LNG",
+    "PVガス",
+    "ペトロベトナム",
+    "ブンアン経済区",
+    "ハティン省"
+  ],
+  "articleType": "news",
+  "language": "ja",
+  "publishAt": "2026-12-28T00:20:00+09:00",
+  "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/vietnam-vung-ang-lng-terminal-groundbreaking-pv-gas-3-million-tonnes-2030.png"
+}
