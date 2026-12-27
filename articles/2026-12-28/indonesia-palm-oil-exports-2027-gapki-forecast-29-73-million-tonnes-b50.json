@@ -1,0 +1,65 @@
+{
+  "slug": "indonesia-palm-oil-exports-2027-gapki-forecast-29-73-million-tonnes-b50",
+  "country": "インドネシア",
+  "category": "貿易・物流",
+  "title": "インドネシアのパーム油輸出、2027年は約400万トン減の見通し 減産とB50が響く",
+  "lead": "インドネシアパーム油協会（GAPKI）は、2027年のパーム油輸出が前年の見込みより約400万トン少ない2,973万トンになると予測している。エルニーニョ現象の影響で生産が減るうえ、バイオディーゼルの混合率を50%とするB50で国内消費が増えるためだ。輸入国の調達に影響しそうだ。",
+  "summaryHtml": "<ul><li>輸出は2026年見込みの3,389万トンから12.27%減る予測。</li><li>生産は約3.11%減の5,987万トンで、パーム核油を含む。</li><li>国内消費は11.36%増の約3,020万トン。このうちバイオディーゼル向けが約1,740万トンを占める。</li><li>B50の継続には、パーム原油が300万〜400万トン余分に必要とされる。</li></ul>",
+  "bodyHtml": "<h3>国内消費が輸出を上回る計算</h3><p>予測どおりなら、2027年は国内消費が3,020万トンとなり、輸出の2,973万トンをわずかに上回る。GAPKIのエディ・マルトノ会長（Eddy Martono）は、国内の必要量を優先するため国内供給に問題はないとの考えを示した。裏を返せば、減産と国内需要の増加による調整は、輸出の側に集まりやすい。</p><p>生産が細る要因としては、エルニーニョ現象の影響が挙がる。協会は、小規模農家の古い木を植え替える事業を急ぐよう求めている。植え替えた木が実を付けるまでには年数がかかり、供給がすぐに戻るわけではない。</p><h3>油脂化学品の減り方が大きい</h3><p>内訳をみると、パーム原油と派生品の輸出は10.66%減の2,381万トン、せっけんや化学品の原料になるオレオケミカルは20%減の446万トンと見込む。減少率ではオレオケミカルの方が大きく、油脂化学の原料を同国から調達する企業にも関わる。</p><p>2026年通年の輸出額は、約407億ドル（約6.6兆円）となる見込みだ。数量の減少が外貨収入をどれだけ押し下げるかは、国際価格の動きによる。なお、同じ予測は11月の業界会議で示され、協会は12月8日にも説明した。27日の報道では、政府がB50の継続を確認したことを踏まえ、改めて輸出減の見通しが伝えられた。</p><h3>1月からは輸出の窓口も変わる</h3><p>2027年1月1日には、政府系のダナンタラ・スンブルダヤ・インドネシア（DSI）が輸出の仲介を一手に担う制度も始まる予定だ。協会は、DSIの手数料が業者の負担にならないよう求めている。</p><p>日本の食品、洗剤、化学の各社にとっては、供給量の減少と取引手続きの変更が同じ時期に重なる。価格の上昇に加え、輸出書類の手続きが変わって船積みに時間がかかる可能性もあり、在庫の積み増しや産地の分散を検討する動きが出るとみられる。まずは制度の開始後、輸出が滞りなく進むかが焦点となる。</p>",
+  "dataFigure": "2,973万トン",
+  "dataLabel": "2027年のパーム油輸出予測",
+  "dataSource": "インドネシアパーム油協会（GAPKI）、2026年12月8日",
+  "chart": {
+    "bars": [
+      {
+        "label": "26年輸出",
+        "value": 3389,
+        "display": "3,389万"
+      },
+      {
+        "label": "27年輸出",
+        "value": 2973,
+        "display": "2,973万"
+      },
+      {
+        "label": "27年国内",
+        "value": 3020,
+        "display": "3,020万"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "name": "Kontan",
+      "title": "B50 Tingkatkan Kebutuhan CPO, Ekspor Sawit Indonesia Diprediksi Turun 4 Juta Ton",
+      "url": "https://industri.kontan.co.id/news/b50-tingkatkan-kebutuhan-cpo-ekspor-sawit-indonesia-diprediksi-turun-4-juta-ton",
+      "date": "2026-12-27"
+    },
+    {
+      "name": "GAPKI（インドネシアパーム油協会）",
+      "title": "GAPKI Proyeksikan Produksi Sawit 2027 Turun 2 Juta Ton",
+      "url": "https://gapki.id/news/2026/12/08/gapki-proyeksikan-produksi-sawit-2027-turun-2-juta-ton/",
+      "date": "2026-12-08"
+    },
+    {
+      "name": "Kontan",
+      "title": "Ekspor Sawit Diproyeksi Turun, GAPKI Minta Biaya Layanan DSI Tak Membebani",
+      "url": "https://industri.kontan.co.id/news/ekspor-sawit-diproyeksi-turun-gapki-minta-biaya-layanan-dsi-tak-membebani",
+      "date": "2026-11-17"
+    }
+  ],
+  "seoTitle": "インドネシアのパーム油輸出、2027年は約400万トン減",
+  "seoDescription": "GAPKIは2027年のパーム油輸出を2,973万トンと予測。B50の継続で国内消費が増え、生産は減る。油脂化学品への影響、1月に始まる輸出窓口の一本化、日本企業の調達への影響を解説する。",
+  "tags": [
+    "インドネシア",
+    "パーム油",
+    "GAPKI",
+    "B50",
+    "バイオディーゼル",
+    "DSI"
+  ],
+  "articleType": "news",
+  "language": "ja",
+  "publishAt": "2026-12-28T05:20:00+09:00",
+  "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/indonesia-palm-oil-exports-2027-gapki-forecast-29-73-million-tonnes-b50.png"
+}

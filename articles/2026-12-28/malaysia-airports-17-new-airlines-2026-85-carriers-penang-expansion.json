@@ -1,0 +1,70 @@
+{
+  "slug": "malaysia-airports-17-new-airlines-2026-85-carriers-penang-expansion",
+  "country": "マレーシア",
+  "category": "観光・航空",
+  "title": "マレーシアの空港、今年17社が新規就航し計85社に ペナンの能力は1,200万人へ",
+  "lead": "マレーシア・エアポーツ（MAHB）は、国内の空港網に今年17の航空会社が新たに加わり、運航会社が計85社になったと明らかにした。2025年の約79社から増えた。ペナンやコタキナバルでは空港の拡張も進む。首都圏以外への直行便が増えれば、出張や拠点選びの幅が広がる。",
+  "summaryHtml": "<ul><li>同社のマーケティング・航空開発担当ゼネラルマネジャー、ザイヌディン・モハメド氏が国営ベルナマのテレビ番組で説明した。</li><li>ペナン国際空港の年間の処理能力は、拡張工事で650万人から1,200万人に増える。</li><li>コタキナバル国際空港も900万人から1,200万人に引き上げる。</li><li>新しい航空会社の誘致は、ペナン、ランカウイ、クチン、コタキナバルに重点を置く。</li></ul>",
+  "bodyHtml": "<h3>地方空港に直行便を呼び込む</h3><p>クアラルンプール国際空港（KLIA）は、今後も主要な拠点であり続ける。その一方で、新しい会社の誘致では、ペナンなど地方の4空港にも引き続き力を入れる。首都を経由せず観光地や産業都市に直接入る便を増やし、旅客を分散させる狙いとみられる。</p><p>ザイヌディン氏（Zainuddin Mohamed）は、航空会社が集まる理由に、観光地としての魅力と航空券の販売で収益が見込めることを挙げた。政府は観光促進の事業「Visit Malaysia 2026」を2027年末まで延ばしており、来年も誘客の後押しが続く。</p><h3>「17社増」と「85社」の読み方</h3><p>数字には注意がいる。運航会社の総数は約79社から85社で、差は6社ほどだ。新しく入った17社とは一致しないが、内訳の説明は報道に無い。撤退や休止があった可能性もあり、17社がそのまま純増になったとは読めない。</p><p>25日の報道では、17社は年末までに運航を始める見込みと伝えられていた。新しい会社の名前や便数も示されていないため、実際にどれだけ座席が増えたかは、今後の旅客統計で確かめる必要がある。</p><h3>ペナンの拡張は産業にも関わる</h3><p>処理能力の増加率はペナンが約85%、コタキナバルが約33%で、ペナンの方が大きい。ペナン州には半導体や電子部品の工場が集まり、日系企業の拠点もある。直行便が増えれば、技術者の出張や取引先の訪問で乗り継ぎの手間が減る可能性がある。</p><p>ホテル、飲食、小売りの企業にとっては、地方都市での需要を見込む材料になる。ただし、就航した会社が路線を長く保つかは、搭乗率と燃料費に左右される。工事中は空港の混雑が続くおそれもある。同社は2030年までに、マレーシアをアジア太平洋または世界で最も接続性の高い航空拠点にする目標を掲げており、路線の数だけでなく定着率が問われる。</p>",
+  "dataFigure": "85社",
+  "dataLabel": "マレーシアの空港網に乗り入れる航空会社数（2026年）",
+  "dataSource": "マレーシア・エアポーツ（マレー・メール報道）、2026年12月27日",
+  "chart": {
+    "bars": [
+      {
+        "label": "ペナン現在",
+        "value": 650,
+        "display": "650万人"
+      },
+      {
+        "label": "ペナン拡張",
+        "value": 1200,
+        "display": "1,200万"
+      },
+      {
+        "label": "KK現在",
+        "value": 900,
+        "display": "900万人"
+      },
+      {
+        "label": "KK拡張",
+        "value": 1200,
+        "display": "1,200万"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "name": "Malay Mail",
+      "title": "Malaysia draws 17 new airlines in 2026, with 85 carriers now flying here, says MAHB",
+      "url": "https://www.malaymail.com/news/malaysia/2026/12/27/malaysia-draws-17-new-airlines-in-2026-with-85-carriers-now-flying-here-says-mahb/248610",
+      "date": "2026-12-27"
+    },
+    {
+      "name": "New Straits Times",
+      "title": "[UPDATED] Malaysia Airports welcomed 17 new airlines across its network this year",
+      "url": "https://www.nst.com.my/business/corporate/2026/12/1607066/updated-malaysia-airports-welcomed-17-new-airlines-across-its",
+      "date": "2026-12-27"
+    },
+    {
+      "name": "The Star",
+      "title": "Seventeen new airlines expected to begin operations in Malaysia by year-end",
+      "url": "https://www.thestar.com.my/news/nation/2026/12/25/seventeen-new-airlines-expected-to-begin-operations-in-malaysia-by-year-end",
+      "date": "2026-12-25"
+    }
+  ],
+  "seoTitle": "マレーシアの空港、17社が新規就航し計85社",
+  "seoDescription": "マレーシアの空港網に今年17社が新たに加わり、運航会社は計85社となった。ペナンは処理能力を1,200万人に増やす。数字の読み方と、日系企業の出張や拠点への影響を解説する。",
+  "tags": [
+    "マレーシア",
+    "空港",
+    "MAHB",
+    "ペナン",
+    "コタキナバル",
+    "航空会社"
+  ],
+  "articleType": "news",
+  "language": "ja",
+  "publishAt": "2026-12-28T06:30:00+09:00",
+  "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/malaysia-airports-17-new-airlines-2026-85-carriers-penang-expansion.png"
+}

@@ -1,0 +1,46 @@
+{
+  "slug": "philippines-usda-rice-corn-output-forecast-cut-el-nino-19-21-million-tonnes",
+  "country": "フィリピン",
+  "category": "貿易・物流",
+  "title": "フィリピンのコメ生産、米農務省が1,921万トンに下方修正 輸入は570万トンの予測",
+  "lead": "米農務省の海外農業局は、フィリピンの2026/27年度（2026年7月〜2027年6月）のコメ生産が、もみベースで1,921万トンになるとの予測を示した。前年度の推定より2.1%少ない。エルニーニョ現象と資材高が響く。輸入は570万トンを見込み、食品関連企業の調達にも影響しそうだ。",
+  "summaryHtml": "<ul><li>精米に換算した生産は1,210万トンで、前年度の1,236万トンを下回る。</li><li>収穫面積は475万ヘクタールから460万ヘクタールに減る可能性がある。</li><li>コメの消費は1,765万トンで、前年度をやや上回る見通し。</li><li>トウモロコシは生産が4.2%減の785万トン、輸入が15.7%増の320万トンの予測。</li></ul>",
+  "bodyHtml": "<h3>水不足と資材高が重なる</h3><p>予測の1,921万トンは、前年度の推定1,962万トンを2.1%下回る。米農務省は減産の要因に、エルニーニョ、かんがい用水の減少、肥料と燃料の値上がり、南西モンスーンに伴う洪水を挙げた。干ばつと洪水の双方が、作付けと収量を押し下げる構図だ。</p><p>フィリピン農業省も、2026年のコメ生産が70万トン程度減るとの見方を示している。現地紙フィリピン・スターは、2025年の1,967万トンから1,880万トンに減る見通しと伝えた。米農務省とは集計の期間が違うため単純には比べられないが、減産という方向は同じだ。同国が掲げてきた2,000万トンの目標には、どちらの数字も届かない。</p><h3>農業被害は109億ペソに</h3><p>エルニーニョによる農業の被害額は109.2億ペソ（約277億円）、影響を受けた農家は35万3,867人に上る。現象は2027年1〜3月期まで続き、影響は年前半に及ぶ見通しだ。乾季の作付けで水が足りなければ、生産の予測がさらに下がる可能性もある。</p><p>精米換算の生産1,210万トンに対し、消費は1,765万トン。差は約555万トンあり、輸入の予測570万トンでほぼ埋める計算になる。国内の不作は、そのまま輸入の増加につながりやすい。</p><h3>飼料と食品の費用に注意</h3><p>日系企業にとっては、コメだけでなくトウモロコシの動きも重要だ。トウモロコシは家畜の飼料に使われ、輸入への依存が増えれば、国際価格や為替の変動が畜産物の値段に表れやすくなる。</p><p>外食や食品加工の企業は、2027年前半の仕入れ価格の上昇に備え、調達先や契約期間を見直す必要が出てくるとみられる。政府がコメの輸入量や関税をどう調整するかも、物価の行方を左右する。次の焦点は、乾季作の作付け面積と、かんがい用水の確保の状況だ。</p>",
+  "dataFigure": "1,921万トン",
+  "dataLabel": "2026/27年度のコメ生産予測（もみベース）",
+  "dataSource": "米農務省海外農業局（フィリピン・スター報道）、2026年12月28日",
+  "sources": [
+    {
+      "name": "The Philippine Star",
+      "title": "US agency downgrades Philippines rice, corn production forecast",
+      "url": "https://www.philstar.com/business/2026/12/28/2579434/us-agency-downgrades-philippines-rice-corn-production-forecast",
+      "date": "2026-12-28"
+    },
+    {
+      "name": "BusinessMirror",
+      "title": "Report: Rice output goal of 20 MMT still elusive",
+      "url": "https://businessmirror.com.ph/2026/12/28/report-rice-output-goal-of-20-mmt-still-elusive/",
+      "date": "2026-12-28"
+    },
+    {
+      "name": "The Philippine Star",
+      "title": "Agriculture reels from El Niño, high cost of production",
+      "url": "https://www.philstar.com/business/2026/12/28/2579442/agriculture-reels-el-nio-high-cost-production",
+      "date": "2026-12-28"
+    }
+  ],
+  "seoTitle": "比のコメ生産1,921万トンに下方修正",
+  "seoDescription": "米農務省がフィリピンの2026/27年度のコメ生産予測を1,921万トンに下げた。輸入は570万トンの見込み。エルニーニョと資材高の影響、トウモロコシの見通し、日系食品企業への影響を解説する。",
+  "tags": [
+    "フィリピン",
+    "コメ",
+    "トウモロコシ",
+    "米農務省",
+    "エルニーニョ",
+    "食料輸入"
+  ],
+  "articleType": "news",
+  "language": "ja",
+  "publishAt": "2026-12-28T06:20:00+09:00",
+  "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/philippines-usda-rice-corn-output-forecast-cut-el-nino-19-21-million-tonnes.png"
+}

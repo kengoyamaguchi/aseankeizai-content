@@ -1,7 +1,774 @@
 {
-  "generatedAt": "2026-12-27T21:41:11+09:00",
+  "generatedAt": "2026-12-28T04:02:17+09:00",
   "site": "東南アジア経済新聞",
   "articles": [
+    {
+      "slug": "philippines-financial-system-assets-39-05-trillion-pesos-october-2026",
+      "country": "フィリピン",
+      "category": "金融・市場",
+      "title": "フィリピンの金融総資産、10月末は39.05兆ペソで10.2%増 地方銀行は7.9%減",
+      "lead": "フィリピンの金融システムの総資産は、10月末に39.05兆ペソ（約99兆円）となり、前年同月より10.2%増えた。中央銀行の速報値で分かった。デジタル銀行が2.3倍に膨らむ一方、地方銀行・協同組合銀行は7.9%減り、伸びの偏りが目立つ。地方の企業金融への影響が注目される。",
+      "summaryHtml": "<ul><li>銀行の資産は11.8%増の32.66兆ペソで、全体の83.6%を占める。</li><li>大手のユニバーサル銀行・商業銀行は11.6%増の30.26兆ペソ。</li><li>デジタル銀行は1,550億ペソから3,602億ペソに増えた。</li><li>地方銀行・協同組合銀行は5,059億ペソから4,660億ペソに縮小した。</li></ul>",
+      "bodyHtml": "<h3>けん引役は大手銀行</h3><p>フィリピン中央銀行（Bangko Sentral ng Pilipinas）の統計では、10月末の総資産39.05兆ペソは前年同月を10.2%上回り、2025年末の37.13兆ペソと比べても5.2%多い。9月末からの1カ月では0.11%増だった。銀行資産のうち大手のユニバーサル銀行・商業銀行が9割強を占め、全体の動きはほぼ大手で決まる。</p><p>貯蓄銀行も10.5%増の1.57兆ペソと、2桁の伸びを保った。残る約6.39兆ペソはノンバンクの分だが、現地紙フィリピン・スターは3月末時点の数字、ビジネスミラーは10月までの数字と伝えており、説明が食い違う。合計の39.05兆ペソを見る際は注意が要る。</p><h3>デジタル銀行は比率1.1%</h3><p>伸び率で突出したのはデジタル銀行だ。資産は1年で約2.3倍（132.39%増）の3,602億ペソ（約9,150億円）となった。ただし銀行資産全体に占める比率は1.10%で、規模はまだ小さい。</p><p>対照的なのが7.9%減の地方銀行と協同組合銀行である。1年前はデジタル銀行の3倍を超えていたが、今は約1.3倍まで差が縮んだ。農村や中小の事業者に近い金融機関が縮み、スマートフォンを窓口とする銀行が伸びる形で、金融の担い手が移りつつあるとみられる。</p><h3>資産の増加が投資に向かうか</h3><p>政府系シンクタンク、フィリピン開発研究所（PIDS）のジョン・パオロ・リベラ氏（John Paolo R. Rivera）は、金融部門の底堅さを認めながら、借り入れ費用の高さと低い成長のもとでは、生産的な投資につながらないおそれがあると指摘した。</p><p>日系企業にとって、大手銀行の資金力が増すことは、現地通貨での借り入れや資金管理の安定につながる可能性がある。一方、地方の取引先や販売店が地方銀行の融資に頼っている場合は、資金繰りの変化に目を配る必要がある。個人向けの販売や決済では、利用者を増やすデジタル銀行との連携が選択肢になりそうだ。</p>",
+      "dataFigure": "39.05兆ペソ",
+      "dataLabel": "金融システムの総資産（2026年10月末）",
+      "dataSource": "フィリピン中央銀行の速報値（フィリピン・スター報道）、2026年12月28日",
+      "chart": {
+        "bars": [
+          {
+            "label": "デジタル前年",
+            "value": 1550,
+            "display": "1,550億"
+          },
+          {
+            "label": "デジタル今年",
+            "value": 3602,
+            "display": "3,602億"
+          },
+          {
+            "label": "地方前年",
+            "value": 5059,
+            "display": "5,059億"
+          },
+          {
+            "label": "地方今年",
+            "value": 4660,
+            "display": "4,660億"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "name": "The Philippine Star",
+          "title": "Financial system grows resources past P39 trillion in October",
+          "url": "https://www.philstar.com/business/2026/12/28/2579438/financial-system-grows-resources-past-p39-trillion-october",
+          "date": "2026-12-28"
+        },
+        {
+          "name": "BusinessMirror",
+          "title": "Financial system growth masks imbalance",
+          "url": "https://businessmirror.com.ph/2026/12/28/financial-system-growth-masks-imbalance/",
+          "date": "2026-12-28"
+        }
+      ],
+      "seoTitle": "比の金融総資産39.05兆ペソ、10.2%増",
+      "seoDescription": "フィリピンの金融システムの総資産は10月末に39.05兆ペソと10.2%増えた。デジタル銀行が2.3倍に伸びる一方、地方銀行は縮小した。偏りの背景と日系企業への影響を解説する。",
+      "tags": [
+        "フィリピン",
+        "金融",
+        "中央銀行",
+        "デジタル銀行",
+        "地方銀行",
+        "PIDS"
+      ],
+      "articleType": "news",
+      "language": "ja",
+      "publishAt": "2026-12-28T07:00:00+09:00",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/philippines-financial-system-assets-39-05-trillion-pesos-october-2026.png"
+    },
+    {
+      "slug": "indonesia-public-works-five-toll-road-ppp-projects-market-sounding-puncak-getaci",
+      "country": "インドネシア",
+      "category": "不動産・インフラ",
+      "title": "インドネシア、高速道路5案件を投資家に提示 プンチャックとゲタチは含まれず",
+      "lead": "インドネシア公共事業省が17日の会合で、官民連携で進める高速道路5案件を投資家に示した。中部ジャワや東ジャワの路線のほか、首都ヌサンタラの高速道路の運営も含む。一方、ボゴールの観光地に向かうプンチャック線と、西ジャワのゲタチ線は含まれず、大型事業の採算の難しさが表れた。",
+      "summaryHtml": "<ul><li>5案件は、プジャガン―チラチャップ、マラン―クパンジェン、スパディオ空港―キジン港、ビトゥン―スルポン、首都ヌサンタラの運営・保全。</li><li>同省のインフラ資金調達総局が12月17日に市場調査の会合を開き、投資家の意見と関心を聞いた。</li><li>ゲタチ線は来年から再検討に入る見込みで、財務省などが加わる。</li><li>プンチャック線は、山岳地のため最大で半分がトンネルになる可能性がある。</li></ul>",
+      "bodyHtml": "<h3>入札の前に関心を探る段階</h3><p>今回の会合は、入札に先立って事業の内容を説明し、民間の反応を見るためのものだ。総局長代行のデディ・グナワン氏（Dedy Gunawan）は、案件の情報を伝え、投資家の意見と関心を集める場だと説明した。5案件の事業者が決まったわけではなく、条件は今後変わりうる。</p><p>顔ぶれをみると、西カリマンタンのスパディオ空港とキジン港を結ぶ路線は物流、ジャカルタ西郊のビトゥン―スルポンは都市圏の混雑の緩和につながる路線といえる。ヌサンタラの案件は、建設ではなく運営と保全が対象とされる点で性格が異なる。</p><h3>見送られた路線と費用の壁</h3><p>バリ島のギリマヌク―メングウィ線も、今回の一覧に含まれなかった。ゲタチ線は、バンドン東部のグデバゲからタシクマラヤを経てチラチャップに至る計画だ。終点を手前に縮める方針は既報のとおりで、再検討では、まずタシクマラヤ、チアミス、あるいはガルットまでを造り、長い目でチラチャップに延ばす案がある。採算の不足を国が埋める補填が必要になる可能性もあり、国営の金融会社PT SMIが検討を担う可能性もある。</p><p>プンチャック線についてデディ氏は、提案した企業が辞退の手続き中とみられ、投資額が大きすぎるためかもしれないと述べた。道路当局が以前示したチャリンギン―プンチャック―チアンジュール高速道路の投資額は、約24.37兆ルピア（約2,170億円）だった。</p><h3>日系企業は条件の見極めから</h3><p>日本の建設、商社、道路運営の企業にとっては、2027年以降の案件を早い段階で把握できる機会になる。ただし、各案件の投資額や延長は報道では示されておらず、用地の取得、通行量の想定、ルピア建て収入の為替リスクを確かめる必要がある。</p><p>道路が開通すれば、港や工業地帯への輸送時間が縮む可能性がある。もっとも、進出先の選定に開通を織り込むのは早い。入札の日程と、国がどこまで採算を支えるかが次の焦点だ。</p>",
+      "dataFigure": "5案件",
+      "dataLabel": "投資家に示した官民連携の高速道路",
+      "dataSource": "インドネシア公共事業省（detikFinance報道）、2026年12月27日",
+      "sources": [
+        {
+          "name": "detikFinance",
+          "title": "5 Proyek Tol Baru Ditawarkan ke Investor, Ini Daftarnya",
+          "url": "https://finance.detik.com/infrastruktur/d-8815507/5-proyek-tol-baru-ditawarkan-ke-investor-ini-daftarnya",
+          "date": "2026-12-27"
+        },
+        {
+          "name": "CNN Indonesia",
+          "title": "Kementerian PU Tawarkan 5 Proyek Tol ke Investor, Ini Daftarnya",
+          "url": "https://www.cnnindonesia.com/ekonomi/20261227164327-92-1443368/kementerian-pu-tawarkan-5-proyek-tol-ke-investor-ini-daftarnya",
+          "date": "2026-12-27"
+        },
+        {
+          "name": "CNBC Indonesia",
+          "title": "Belum Ditawarkan ke Investor, Begini Nasib Tol Puncak Bogor dan Getaci",
+          "url": "https://www.cnbcindonesia.com/news/20261226133558-4-797316/belum-ditawarkan-ke-investor-begini-nasib-tol-puncak-bogor-dan-getaci",
+          "date": "2026-12-26"
+        }
+      ],
+      "seoTitle": "インドネシア、高速道路5案件を投資家に提示",
+      "seoDescription": "インドネシア公共事業省が官民連携の高速道路5案件を投資家に示した。プンチャック線とゲタチ線は含まれなかった。案件の一覧、その背景、日系の建設・商社が確かめるべき点を解説する。",
+      "tags": [
+        "インドネシア",
+        "高速道路",
+        "官民連携",
+        "公共事業省",
+        "ゲタチ",
+        "プンチャック",
+        "ヌサンタラ"
+      ],
+      "articleType": "news",
+      "language": "ja",
+      "publishAt": "2026-12-28T06:50:00+09:00",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/indonesia-public-works-five-toll-road-ppp-projects-market-sounding-puncak-getaci.png"
+    },
+    {
+      "slug": "thailand-average-wage-15964-baht-jan-sept-2026-down-0-6-percent-nesdc",
+      "country": "タイ",
+      "category": "経済",
+      "title": "タイの平均賃金、1〜9月は月1万5,964バーツで0.6%減 卸売・小売は5.9%減",
+      "lead": "タイの就業者の平均賃金が、2026年1〜9月に月1万5,964バーツ（約7万6,000円）と前年同期より0.6%減った。国家経済社会開発評議会（NESDC）の集計を現地紙が26日に分析した。民間の雇用者は小幅に増えたが、卸売・小売の落ち込みが大きく、個人消費の重荷になりそうだ。",
+      "summaryHtml": "<ul><li>四半期ごとの平均は1〜3月1万6,145バーツ、4〜6月1万5,937バーツ、7〜9月1万5,812バーツと下がった。</li><li>民間の雇用者の1〜9月の平均は、0.6%増の1万4,543バーツ。</li><li>製造業の7〜9月は1万4,760バーツで、前年同期を1.0%下回った。</li><li>7〜9月の失業率は1.02%と、前年同期の0.76%から上がった。</li></ul>",
+      "bodyHtml": "<h3>物価を引くと減り方は大きい</h3><p>1〜9月の平均は1万5,964バーツだったが、四半期を追うごとに水準は下がっている。7〜9月は前年同期比0.9%減で、現地紙ターンセータキットは、いまの統計が始まった2024年以降で最も低い水準だと伝えた。この期間の物価上昇率は2.44%あり、物価の影響を除いた実質の賃金は3.27%減った。</p><p>数字の読み方には注意がいる。全体の平均には自営業なども含まれる。民間の雇用者に限れば、1〜9月は0.6%増で、7〜9月は横ばいだった。また、調査票の変更が就業者数の比較に影響しているとの指摘もある。7〜9月の労働市場の概況は11月に公表されており、今回は業種別に掘り下げた分析である。</p><h3>業種で分かれる明暗</h3><p>卸売・小売・自動車修理の1〜9月の平均は1万9,271バーツで、5.9%減った。店舗の経営者や個人商店の収入が細っている可能性がある。反対に、専門・科学・技術の分野は2.8%増の2万6,152バーツと伸びた。</p><p>7〜9月の情報通信は3万1,480バーツで、同じ期間の製造業の2倍を超える。技能の差が賃金の差に表れているとみられる。7〜9月は、農業が1.2%増の9,304バーツ、非農業が1.6%減の1万7,699バーツだった。</p><h3>最低賃金の協議と消費に影響</h3><p>政府は2027年初めに最低賃金の協議を予定する。平均賃金の伸び悩みは引き上げを求める根拠になりうるが、企業の側からは、売り上げが弱い中での負担増を心配する声も出やすい。</p><p>日系の製造業では、技能のある人材の賃金と、一般の作業員の賃金の差が広がる可能性がある。小売りや外食では、客の実質的な所得が減っていることを前提に、価格帯や品ぞろえを組む必要がありそうだ。年明けの賃金改定では、平均値だけでなく、業種と職種ごとの動きを確かめることが欠かせない。</p>",
+      "dataFigure": "0.6%減",
+      "dataLabel": "1〜9月の平均賃金の前年同期比",
+      "dataSource": "NESDCの集計（ターンセータキット報道）、2026年12月26日",
+      "chart": {
+        "bars": [
+          {
+            "label": "1-3月",
+            "value": 16145,
+            "display": "16,145"
+          },
+          {
+            "label": "4-6月",
+            "value": 15937,
+            "display": "15,937"
+          },
+          {
+            "label": "7-9月",
+            "value": 15812,
+            "display": "15,812"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "name": "Thansettakij（ターンセータキット）",
+          "title": "ขุดลึก ‘ค่าจ้างแรงงานไทย’ … ไม่ขยับ ภาคผลิตติดลบ-ค้าปลีกหดหนัก",
+          "url": "https://www.thansettakij.com/economy/676669",
+          "date": "2026-12-26"
+        },
+        {
+          "name": "THE STANDARD",
+          "title": "สรุปสถานการณ์ ตลาดแรงงานไทย ไตรมาส 3 …: อัตราว่างงานสูงสุดรอบ 2 ปี",
+          "url": "https://thestandard.co/thailand-labor-market-unemployment-q3-2569/",
+          "date": "2026-11-23"
+        },
+        {
+          "name": "The Nation",
+          "title": "Julapun outlines four labour reforms with wage rise expected in 2027",
+          "url": "https://www.nationthailand.com/business/economy/40075094",
+          "date": "2026-12-26"
+        }
+      ],
+      "seoTitle": "タイの平均賃金、1〜9月は0.6%減",
+      "seoDescription": "タイの1〜9月の平均賃金は月1万5,964バーツと0.6%減った。民間の雇用者は微増、卸売・小売は5.9%減。業種別の差、最低賃金の協議、日系企業の賃金改定への影響を解説する。",
+      "tags": [
+        "タイ",
+        "賃金",
+        "NESDC",
+        "最低賃金",
+        "失業率",
+        "個人消費"
+      ],
+      "articleType": "news",
+      "language": "ja",
+      "publishAt": "2026-12-28T06:40:00+09:00",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/thailand-average-wage-15964-baht-jan-sept-2026-down-0-6-percent-nesdc.png"
+    },
+    {
+      "slug": "malaysia-airports-17-new-airlines-2026-85-carriers-penang-expansion",
+      "country": "マレーシア",
+      "category": "観光・航空",
+      "title": "マレーシアの空港、今年17社が新規就航し計85社に ペナンの能力は1,200万人へ",
+      "lead": "マレーシア・エアポーツ（MAHB）は、国内の空港網に今年17の航空会社が新たに加わり、運航会社が計85社になったと明らかにした。2025年の約79社から増えた。ペナンやコタキナバルでは空港の拡張も進む。首都圏以外への直行便が増えれば、出張や拠点選びの幅が広がる。",
+      "summaryHtml": "<ul><li>同社のマーケティング・航空開発担当ゼネラルマネジャー、ザイヌディン・モハメド氏が国営ベルナマのテレビ番組で説明した。</li><li>ペナン国際空港の年間の処理能力は、拡張工事で650万人から1,200万人に増える。</li><li>コタキナバル国際空港も900万人から1,200万人に引き上げる。</li><li>新しい航空会社の誘致は、ペナン、ランカウイ、クチン、コタキナバルに重点を置く。</li></ul>",
+      "bodyHtml": "<h3>地方空港に直行便を呼び込む</h3><p>クアラルンプール国際空港（KLIA）は、今後も主要な拠点であり続ける。その一方で、新しい会社の誘致では、ペナンなど地方の4空港にも引き続き力を入れる。首都を経由せず観光地や産業都市に直接入る便を増やし、旅客を分散させる狙いとみられる。</p><p>ザイヌディン氏（Zainuddin Mohamed）は、航空会社が集まる理由に、観光地としての魅力と航空券の販売で収益が見込めることを挙げた。政府は観光促進の事業「Visit Malaysia 2026」を2027年末まで延ばしており、来年も誘客の後押しが続く。</p><h3>「17社増」と「85社」の読み方</h3><p>数字には注意がいる。運航会社の総数は約79社から85社で、差は6社ほどだ。新しく入った17社とは一致しないが、内訳の説明は報道に無い。撤退や休止があった可能性もあり、17社がそのまま純増になったとは読めない。</p><p>25日の報道では、17社は年末までに運航を始める見込みと伝えられていた。新しい会社の名前や便数も示されていないため、実際にどれだけ座席が増えたかは、今後の旅客統計で確かめる必要がある。</p><h3>ペナンの拡張は産業にも関わる</h3><p>処理能力の増加率はペナンが約85%、コタキナバルが約33%で、ペナンの方が大きい。ペナン州には半導体や電子部品の工場が集まり、日系企業の拠点もある。直行便が増えれば、技術者の出張や取引先の訪問で乗り継ぎの手間が減る可能性がある。</p><p>ホテル、飲食、小売りの企業にとっては、地方都市での需要を見込む材料になる。ただし、就航した会社が路線を長く保つかは、搭乗率と燃料費に左右される。工事中は空港の混雑が続くおそれもある。同社は2030年までに、マレーシアをアジア太平洋または世界で最も接続性の高い航空拠点にする目標を掲げており、路線の数だけでなく定着率が問われる。</p>",
+      "dataFigure": "85社",
+      "dataLabel": "マレーシアの空港網に乗り入れる航空会社数（2026年）",
+      "dataSource": "マレーシア・エアポーツ（マレー・メール報道）、2026年12月27日",
+      "chart": {
+        "bars": [
+          {
+            "label": "ペナン現在",
+            "value": 650,
+            "display": "650万人"
+          },
+          {
+            "label": "ペナン拡張",
+            "value": 1200,
+            "display": "1,200万"
+          },
+          {
+            "label": "KK現在",
+            "value": 900,
+            "display": "900万人"
+          },
+          {
+            "label": "KK拡張",
+            "value": 1200,
+            "display": "1,200万"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "name": "Malay Mail",
+          "title": "Malaysia draws 17 new airlines in 2026, with 85 carriers now flying here, says MAHB",
+          "url": "https://www.malaymail.com/news/malaysia/2026/12/27/malaysia-draws-17-new-airlines-in-2026-with-85-carriers-now-flying-here-says-mahb/248610",
+          "date": "2026-12-27"
+        },
+        {
+          "name": "New Straits Times",
+          "title": "[UPDATED] Malaysia Airports welcomed 17 new airlines across its network this year",
+          "url": "https://www.nst.com.my/business/corporate/2026/12/1607066/updated-malaysia-airports-welcomed-17-new-airlines-across-its",
+          "date": "2026-12-27"
+        },
+        {
+          "name": "The Star",
+          "title": "Seventeen new airlines expected to begin operations in Malaysia by year-end",
+          "url": "https://www.thestar.com.my/news/nation/2026/12/25/seventeen-new-airlines-expected-to-begin-operations-in-malaysia-by-year-end",
+          "date": "2026-12-25"
+        }
+      ],
+      "seoTitle": "マレーシアの空港、17社が新規就航し計85社",
+      "seoDescription": "マレーシアの空港網に今年17社が新たに加わり、運航会社は計85社となった。ペナンは処理能力を1,200万人に増やす。数字の読み方と、日系企業の出張や拠点への影響を解説する。",
+      "tags": [
+        "マレーシア",
+        "空港",
+        "MAHB",
+        "ペナン",
+        "コタキナバル",
+        "航空会社"
+      ],
+      "articleType": "news",
+      "language": "ja",
+      "publishAt": "2026-12-28T06:30:00+09:00",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/malaysia-airports-17-new-airlines-2026-85-carriers-penang-expansion.png"
+    },
+    {
+      "slug": "philippines-usda-rice-corn-output-forecast-cut-el-nino-19-21-million-tonnes",
+      "country": "フィリピン",
+      "category": "貿易・物流",
+      "title": "フィリピンのコメ生産、米農務省が1,921万トンに下方修正 輸入は570万トンの予測",
+      "lead": "米農務省の海外農業局は、フィリピンの2026/27年度（2026年7月〜2027年6月）のコメ生産が、もみベースで1,921万トンになるとの予測を示した。前年度の推定より2.1%少ない。エルニーニョ現象と資材高が響く。輸入は570万トンを見込み、食品関連企業の調達にも影響しそうだ。",
+      "summaryHtml": "<ul><li>精米に換算した生産は1,210万トンで、前年度の1,236万トンを下回る。</li><li>収穫面積は475万ヘクタールから460万ヘクタールに減る可能性がある。</li><li>コメの消費は1,765万トンで、前年度をやや上回る見通し。</li><li>トウモロコシは生産が4.2%減の785万トン、輸入が15.7%増の320万トンの予測。</li></ul>",
+      "bodyHtml": "<h3>水不足と資材高が重なる</h3><p>予測の1,921万トンは、前年度の推定1,962万トンを2.1%下回る。米農務省は減産の要因に、エルニーニョ、かんがい用水の減少、肥料と燃料の値上がり、南西モンスーンに伴う洪水を挙げた。干ばつと洪水の双方が、作付けと収量を押し下げる構図だ。</p><p>フィリピン農業省も、2026年のコメ生産が70万トン程度減るとの見方を示している。現地紙フィリピン・スターは、2025年の1,967万トンから1,880万トンに減る見通しと伝えた。米農務省とは集計の期間が違うため単純には比べられないが、減産という方向は同じだ。同国が掲げてきた2,000万トンの目標には、どちらの数字も届かない。</p><h3>農業被害は109億ペソに</h3><p>エルニーニョによる農業の被害額は109.2億ペソ（約277億円）、影響を受けた農家は35万3,867人に上る。現象は2027年1〜3月期まで続き、影響は年前半に及ぶ見通しだ。乾季の作付けで水が足りなければ、生産の予測がさらに下がる可能性もある。</p><p>精米換算の生産1,210万トンに対し、消費は1,765万トン。差は約555万トンあり、輸入の予測570万トンでほぼ埋める計算になる。国内の不作は、そのまま輸入の増加につながりやすい。</p><h3>飼料と食品の費用に注意</h3><p>日系企業にとっては、コメだけでなくトウモロコシの動きも重要だ。トウモロコシは家畜の飼料に使われ、輸入への依存が増えれば、国際価格や為替の変動が畜産物の値段に表れやすくなる。</p><p>外食や食品加工の企業は、2027年前半の仕入れ価格の上昇に備え、調達先や契約期間を見直す必要が出てくるとみられる。政府がコメの輸入量や関税をどう調整するかも、物価の行方を左右する。次の焦点は、乾季作の作付け面積と、かんがい用水の確保の状況だ。</p>",
+      "dataFigure": "1,921万トン",
+      "dataLabel": "2026/27年度のコメ生産予測（もみベース）",
+      "dataSource": "米農務省海外農業局（フィリピン・スター報道）、2026年12月28日",
+      "sources": [
+        {
+          "name": "The Philippine Star",
+          "title": "US agency downgrades Philippines rice, corn production forecast",
+          "url": "https://www.philstar.com/business/2026/12/28/2579434/us-agency-downgrades-philippines-rice-corn-production-forecast",
+          "date": "2026-12-28"
+        },
+        {
+          "name": "BusinessMirror",
+          "title": "Report: Rice output goal of 20 MMT still elusive",
+          "url": "https://businessmirror.com.ph/2026/12/28/report-rice-output-goal-of-20-mmt-still-elusive/",
+          "date": "2026-12-28"
+        },
+        {
+          "name": "The Philippine Star",
+          "title": "Agriculture reels from El Niño, high cost of production",
+          "url": "https://www.philstar.com/business/2026/12/28/2579442/agriculture-reels-el-nio-high-cost-production",
+          "date": "2026-12-28"
+        }
+      ],
+      "seoTitle": "比のコメ生産1,921万トンに下方修正",
+      "seoDescription": "米農務省がフィリピンの2026/27年度のコメ生産予測を1,921万トンに下げた。輸入は570万トンの見込み。エルニーニョと資材高の影響、トウモロコシの見通し、日系食品企業への影響を解説する。",
+      "tags": [
+        "フィリピン",
+        "コメ",
+        "トウモロコシ",
+        "米農務省",
+        "エルニーニョ",
+        "食料輸入"
+      ],
+      "articleType": "news",
+      "language": "ja",
+      "publishAt": "2026-12-28T06:20:00+09:00",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/philippines-usda-rice-corn-output-forecast-cut-el-nino-19-21-million-tonnes.png"
+    },
+    {
+      "slug": "thailand-fiscal-2028-budget-requests-10-percent-cap-hiring-freeze-it-projects",
+      "country": "タイ",
+      "category": "政治・政策",
+      "title": "タイの2028年度予算、要求の増額は10%まで 採用を凍結、2億バーツ超のIT案件は審査",
+      "lead": "タイ予算局は、2028年度予算の要求で増額を前年度比10%まで（法令や契約に基づく支出などは除く）に抑え、新規採用や退職者の補充を認めない条件を各機関に通知した。25日付の通達を現地メディアが26日に報じた。2億バーツ（約9.5億円）を超えるIT案件には別の審査を課し、政府向けの事業に影響しそうだ。",
+      "summaryHtml": "<ul><li>新規採用、退職者の補充、新しい職位の設置を凍結し、報酬や手当の引き上げも認めない。</li><li>2億バーツ以下のIT案件は各機関のIT責任者の承認、それを超える案件は政府コンピューター調達委員会の審査が要る。</li><li>10億バーツ以上の新規の複数年度事業は、閣議で原則の承認を得たものに限り要求できる。</li><li>要求の提出期限は2027年2月12日。</li></ul>",
+      "bodyHtml": "<h3>赤字を減らすための締め付け</h3><p>通達は「最至急」の扱いで、12月22日の閣議決定を受けたものだ。閣議は2028年度の歳出の枠を3.915兆バーツ（約18.7兆円）、純歳入の見込みを3.262兆バーツとした。赤字は6,530億バーツで、国内総生産（GDP）の3.02%に当たる。2027年度の6,555.9億バーツ、3.16%からの縮小幅はわずかだ。</p><p>財政の枠組みは、潜在成長率を3%と想定している。成長が届かなければ赤字を減らす計画も崩れかねないため、人件費のように一度増えると戻しにくい支出を先に抑えたとみられる。</p><h3>投資の枠は残す</h3><p>10%の上限は原則として省ごとに計算し、法的な権利や契約上の義務に基づく支出、基礎的な経費は対象から外れる。一方で、資本支出には8,220億バーツを充てる。歳出全体の21%で、法律が定める下限の20%を上回る。人を増やさず、投資は続けるという配分だ。</p><p>太陽光発電を導入した機関には、光熱費を要求する際、導入の前後の電気代を少なくとも12カ月分示すよう求めた。コンピューターの保守費の要求にも、過去12カ月の使用量が要る。使っていない設備があれば、要求が通りにくくなる可能性がある。なお、通達の内容は現地紙が政府関係者の情報として伝えたもので、運用の細部は今後変わることもありうる。</p><h3>政府向け事業は提案の時期が鍵</h3><p>日系のIT企業や設備会社にとっては、案件の規模によって手続きが変わる点が重要になる。2億バーツの線を超えると審査の段階が増え、発注までの期間が延びる可能性がある。更新や保守のように、費用の削減を数字で示せる提案の方が受け入れられやすくなるとみられる。</p><p>人員の凍結は、行政の窓口にも響きうる。許認可や税関の手続きで担当者が不足すれば、処理に時間がかかるおそれがある。半面、業務の自動化や外部への委託の需要が増えることも考えられる。2月の締め切りまでに各省がどの事業を優先するかが、2028年度の政府需要を占う手掛かりとなる。</p>",
+      "dataFigure": "10%",
+      "dataLabel": "2028年度予算の要求で認める増額の上限",
+      "dataSource": "タイ予算局の通達（ターンセータキット報道）、2026年12月26日",
+      "sources": [
+        {
+          "name": "Thansettakij（ターンセータキット）",
+          "title": "สำนักงบฯ ร่อนหนังสือด่วน ออกกฎเหล็กงบปี 71 ห้ามขอเกิน 10% ฟรีซบรรจุคนทุกกรณี",
+          "url": "https://www.thansettakij.com/economy/676674",
+          "date": "2026-12-26"
+        },
+        {
+          "name": "The Nation",
+          "title": "Thai Cabinet endorses THB3.915 trillion budget plan for 2028",
+          "url": "https://www.nationthailand.com/business/economy/40074934",
+          "date": "2026-12-22"
+        }
+      ],
+      "seoTitle": "タイの2028年度予算、要求増は10%まで",
+      "seoDescription": "タイ予算局が2028年度予算の要求条件を通知した。増額は10%まで、採用は凍結、2億バーツ超のIT案件は別途審査。背景の財政赤字と、日系企業の政府向け事業への影響を解説する。",
+      "tags": [
+        "タイ",
+        "予算局",
+        "2028年度予算",
+        "財政赤字",
+        "政府調達",
+        "IT投資"
+      ],
+      "articleType": "news",
+      "language": "ja",
+      "publishAt": "2026-12-28T06:10:00+09:00",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/thailand-fiscal-2028-budget-requests-10-percent-cap-hiring-freeze-it-projects.png"
+    },
+    {
+      "slug": "vietnam-pm-guangxi-smart-border-gates-transport-china-trade-330-5-billion",
+      "country": "ベトナム",
+      "category": "貿易・物流",
+      "title": "ベトナム首相、広西にスマート国境の早期運用を提案 1〜11月の貿易は3,305億ドル",
+      "lead": "ベトナムのレ・ミン・フン首相（Lê Minh Hưng）は27日、中国の広西チワン族自治区の桂林で同自治区トップの陳剛・党委書記と会談し、スマート国境ゲートの早期運用と交通の接続を提案した。両国の1〜11月の貿易額は43.1%増の3,305億ドル（約53.5兆円）に達し、国境の物流の改善が焦点となる。",
+      "summaryHtml": "<ul><li>首相は、複合一貫輸送を含む交通の接続と通関の迅速化で、農林水産物の輸出を増やしたい考えを示した。</li><li>越境経済協力区の整備と、広西の企業によるハイテク加工などへの投資も求めた。</li><li>陳氏は、品質の高いベトナム農産物の輸入拡大と検疫の協力を強める意向を示した。</li><li>2025年の両国の貿易額は、24.8%増の2,564億ドルだった。</li></ul>",
+      "bodyHtml": "<h3>貿易の伸びに国境が追いつくか</h3><p>1〜11月の貿易額3,305億ドルは前年同期より43.1%多く、すでに2025年の1年分を約3割上回った。ベトナムから中国への輸出も43.3%増えた。2025年の時点で、中国はベトナムにとって最大の貿易相手国で、ベトナムも東南アジア諸国連合（ASEAN）の中で中国の最大の相手国に当たる。</p><p>荷物が急に増えると、国境の検査や積み替えが滞りやすい。収穫後の日持ちが短い農産物は特に影響を受ける。スマート国境ゲートは、デジタル技術などで貨物の通過を速めることを狙う仕組みとされ、首相は運用を早めるよう求めた。</p><h3>提案の段階、時期は示されず</h3><p>今回伝えられたのは、首相の提案と、陳氏（Chen Gang）の前向きな姿勢だ。スマート国境ゲートがいつ、どこで本格的に動くかは、報道では示されていない。農産物の検疫についても、対象の品目を広げるといった具体的な決定は確認できない。</p><p>首相の訪中は、メコン川流域の国々と中国が参加する首脳会議への出席が目的だ。訪中は中国の李強首相の招きによるもので、訪問中に鉄道や貿易でどのような成果が示されるかが次の焦点となる。</p><h3>北部の工場は部材の流れに注目</h3><p>広西はベトナム北部と陸でつながる。中国から部品や素材を仕入れるハノイ周辺の日系工場にとって、陸路の通関が速くなれば、在庫を減らし、納期を安定させる効果が見込める。海運や空運が混み合うときの代わりの経路としても使いやすくなる。</p><p>半面、中国への依存がさらに強まる面もある。原産地の確認や、第三国に輸出する際の規則への対応は、通関が速くなっても軽くならない。越境経済協力区が整えば、中国企業の進出が増え、土地や人材の獲得で競争が激しくなる可能性もある。物流の利点と、調達先の分散を両立させることが、日系企業の課題となりそうだ。</p>",
+      "dataFigure": "3,305億ドル",
+      "dataLabel": "ベトナムと中国の貿易額（2026年1〜11月）",
+      "dataSource": "ベトナム政府電子新聞、2026年12月27日",
+      "sources": [
+        {
+          "name": "Nhân Dân（英語版、VNA配信）",
+          "title": "PM meets Secretary of Guangxi's Party Committee in China",
+          "url": "https://en.nhandan.vn/pm-meets-secretary-of-guangxis-party-committee-in-china-post170818.html",
+          "date": "2026-12-27"
+        },
+        {
+          "name": "Báo Điện tử Chính phủ（ベトナム政府電子新聞）",
+          "title": "Hợp tác kinh tế, thương mại Việt Nam - Trung Quốc còn nhiều dư địa và động lực mới",
+          "url": "https://baochinhphu.vn/hop-tac-kinh-te-thuong-mai-viet-nam-trung-quoc-con-nhieu-du-dia-va-dong-luc-moi-102261227002224974.htm",
+          "date": "2026-12-27"
+        },
+        {
+          "name": "VietnamPlus",
+          "title": "Thủ tướng Lê Minh Hưng tiếp Bí thư Khu ủy Quảng Tây",
+          "url": "https://www.vietnamplus.vn/thu-tuong-le-minh-hung-tiep-bi-thu-khu-uy-quang-tay-trung-quoc-post1156986.vnp",
+          "date": "2026-12-27"
+        }
+      ],
+      "seoTitle": "ベトナム首相、中国・広西にスマート国境を提案",
+      "seoDescription": "ベトナム首相が中国・広西のトップと会談し、スマート国境ゲートの早期運用を提案した。1〜11月の対中貿易は3,305億ドル。提案の中身と、北部の日系工場への影響を解説する。",
+      "tags": [
+        "ベトナム",
+        "中国",
+        "広西",
+        "スマート国境",
+        "レ・ミン・フン",
+        "国境物流"
+      ],
+      "articleType": "news",
+      "language": "ja",
+      "publishAt": "2026-12-28T06:00:00+09:00",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/vietnam-pm-guangxi-smart-border-gates-transport-china-trade-330-5-billion.png"
+    },
+    {
+      "slug": "indonesia-car-prices-2027-rupiah-toyota-daihatsu-honda-byd-market-share",
+      "country": "インドネシア",
+      "category": "企業・産業",
+      "title": "インドネシアの新車、2027年に値上げの観測 ルピア安が重荷、トヨタとダイハツは慎重",
+      "lead": "インドネシアの新車価格が、ルピア安と部品コストの上昇で2027年に上がるとの観測が出ている。現地紙コンタンが27日に報じた。トヨタとダイハツの販売担当は慎重な姿勢で、上げ幅は示していない。中国勢が伸びる中、日系各社は採算とシェアの両立を迫られる。",
+      "summaryHtml": "<ul><li>業界団体ガイキンドは、値付けは各社の判断としつつ、ルピア安が続けば価格の調整を迫られるとみる。</li><li>1〜11月の出荷は84万5,539台で、通年の目標85万台まで残り4,461台。</li><li>同期間の小売りシェアは、トヨタが28.73%で首位、ダイハツが15.78%で続く。</li><li>ホンダの小売りは2025年通年の7万1,233台に対し、2026年1〜11月は4万4,474台。中国のBYDは5万4,201台だった。</li></ul>",
+      "bodyHtml": "<h3>各社は上げ幅を示さず</h3><p>ガイキンド（Gaikindo）のジョンキー・スギアルト氏（Jongkie D. Sugiarto）は、値上げの幅は分からないと説明した。現時点で値上げを決めたという発表ではなく、費用の増加から見た業界の見通しである。</p><p>トヨタの販売会社トヨタ・アストラ・モーター（Toyota Astra Motor）のバンサル・マドゥマ氏（Bansar Maduma）は、価格は原材料、生産、物流、為替、税などで決まると述べ、費用の効率化に取り組むとした。コンタンは、ルピア安がそのまま同じ割合の値上げになるわけではないと指摘する。ダイハツのトリ・ムルヨノ氏（Tri Mulyono）も、2027年モデルの価格は慎重に決めるとしている。</p><h3>台数は回復、中身は入れ替わり</h3><p>市場全体は持ち直している。2025年の販売は80万3,687台と前年を7.2%下回ったが、今年は11月までの出荷だけでこれを超えた。11月の出荷も8万4,985台と、前月より4.3%多い。</p><p>一方で、勢力図は変わりつつある。小売りのシェアを2025年通年と今年1〜11月で比べると、三菱自動車は8.4%から6.95%に、ホンダは8.5%から5.26%に下がった。スズキは7.85%だった。BYDは6.42%とホンダを上回る。トヨタは台数を前年同期比で3.86%伸ばしたものの、シェアは2025年の31.1%より低い。</p><h3>値上げの余地は狭い</h3><p>費用が増えても、競争相手が価格を据え置けば客が流れるおそれがある。日系メーカーには、値上げの時期をずらす、装備を見直す、部品の現地調達を増やすといった対応が求められそうだ。部品会社にも、値下げや効率化の要請が強まる可能性がある。</p><p>税も変数になる。自動車関連の税の計算を定める内務相令が2026年に改まり、電気自動車も車両税の対象に入った。ただし州知事は免除を決められるため、負担は地域で異なる見込みだ。1月以降の新価格と、各州の税の扱いが、2027年の販売を占う材料になる。</p>",
+      "dataFigure": "84万5539台",
+      "dataLabel": "2026年1〜11月の新車出荷台数",
+      "dataSource": "ガイキンド（CNNインドネシア報道）、2026年12月9日",
+      "chart": {
+        "bars": [
+          {
+            "label": "トヨタ",
+            "value": 28.73,
+            "display": "28.73%"
+          },
+          {
+            "label": "ダイハツ",
+            "value": 15.78,
+            "display": "15.78%"
+          },
+          {
+            "label": "スズキ",
+            "value": 7.85,
+            "display": "7.85%"
+          },
+          {
+            "label": "三菱自",
+            "value": 6.95,
+            "display": "6.95%"
+          },
+          {
+            "label": "BYD",
+            "value": 6.42,
+            "display": "6.42%"
+          },
+          {
+            "label": "ホンダ",
+            "value": 5.26,
+            "display": "5.26%"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "name": "Kontan",
+          "title": "Harga Mobil Tahun Depan Terancam Naik, Ini Biang Keroknya",
+          "url": "https://industri.kontan.co.id/news/harga-mobil-tahun-depan-terancam-naik-ini-biang-keroknya",
+          "date": "2026-12-27"
+        },
+        {
+          "name": "CNN Indonesia",
+          "title": "Penjualan Mobil November 2026 Naik, Target Gaikindo Makin Dekat",
+          "url": "https://www.cnnindonesia.com/otomotif/20261209151216-579-1436790/penjualan-mobil-november-2026-naik-target-gaikindo-makin-dekat",
+          "date": "2026-12-09"
+        },
+        {
+          "name": "detikOto",
+          "title": "Kue Penjualan Mobil Jepang Mulai Tergerus di Indonesia",
+          "url": "https://oto.detik.com/mobil/d-8798544/kue-penjualan-mobil-jepang-mulai-tergerus-di-indonesia",
+          "date": "2026-12-15"
+        },
+        {
+          "name": "GAIKINDO",
+          "title": "Pasar Mobil 2027 Dibayangi Tantangan Daya Beli dan Pajak Kendaraan",
+          "url": "https://www.gaikindo.or.id/pasar-mobil-2027-dibayangi-tantangan-daya-beli-dan-pajak-kendaraan/",
+          "date": "2026-12-08"
+        }
+      ],
+      "seoTitle": "インドネシアの新車、2027年に値上げ観測",
+      "seoDescription": "ルピア安と部品コストの上昇で、インドネシアの新車が2027年に値上がりするとの観測が出ている。トヨタとダイハツの姿勢、1〜11月の販売シェア、日系メーカーへの影響を解説する。",
+      "tags": [
+        "インドネシア",
+        "自動車",
+        "トヨタ",
+        "ダイハツ",
+        "ホンダ",
+        "BYD",
+        "ガイキンド"
+      ],
+      "articleType": "news",
+      "language": "ja",
+      "publishAt": "2026-12-28T05:50:00+09:00",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/indonesia-car-prices-2027-rupiah-toyota-daihatsu-honda-byd-market-share.png"
+    },
+    {
+      "slug": "philippines-psalm-agus-pulangi-hydro-smc-challenge-110-billion-pesos-1000-mw",
+      "country": "フィリピン",
+      "category": "エネルギー・環境",
+      "title": "フィリピンの水力7発電所の改修、サンミゲル系に最大5社対抗か 投資は約1,100億ペソ",
+      "lead": "フィリピン・ミンダナオ島の基幹電源であるアグス・プランギ水力発電所群の改修・運営事業で、国有の電力資産管理会社PSALMは、原案を出したサンミゲル系の連合に最大5社が対抗案を出すとみている。必要な投資は約1,099.8億ペソ（約2,790億円）で、2027年5月の落札を予定する。",
+      "summaryHtml": "<ul><li>PSALMは12月21日、90日間の対抗提案の募集を始めた。対抗者は少なくとも1社、多ければ5社と見込む。</li><li>投資の内訳は、利用権の前払い金800億ペソと改修費299.8億ペソ。</li><li>対象は7発電所で、設備容量は計1,001.96メガワット。老朽化のため、実際の出力は約600〜700メガワットにとどまる。</li><li>契約は25年で、さらに最長25年の延長ができる。</li></ul>",
+      "bodyHtml": "<h3>原案の提出者に「合わせる権利」</h3><p>原案を出したのは、サンミゲル・グローバル・パワー（San Miguel Global Power Holdings）が主導し、スタ・クララ・インターナショナル（Sta. Clara International Corp.）が加わる連合だ。民間が政府に事業を持ちかけ、当局がほかの企業から対抗案を募る方式で進む。</p><p>必要な投資は合わせて約1,099.8億ペソと、1,100億ペソに迫る。連合は、結果の通知から30日以内に最も高い対抗案と同じ条件を示せば、事業を獲得できる。対抗する企業にとっては、費用をかけて調査しても逆転される可能性が残る仕組みといえる。PSALM（Power Sector Assets and Liabilities Management）の見込みどおりに参加者が集まるかは、募集が締め切られるまで分からない。</p><h3>出力の回復が狙い</h3><p>計画では、2032年までに全ての設備を改修し、その後は年4,305ギガワット時以上の発電を目指す。設備容量と実際の出力の差は約300〜400メガワットあり、新しいダムを造らずに供給力を取り戻せる点に事業の意味がある。</p><p>料金について、サンミゲル側は、ミンダナオの電力協同組合に最大500メガワットを20年間、1キロワット時当たり4ペソ（約10円）を上限に優先して供給すると提案している。同8〜9ペソかかる代わりの電源と比べ、年90億〜110億ペソ（約230億〜280億円）の節約になるとも報じられている。いずれも提案に基づく数字で、対抗案と比べた評価はこれからだ。提案では、PSALMが設備の所有を続け、分配できる利益の11%を受け取る。</p><h3>日系企業は料金と設備の両面で注視</h3><p>ミンダナオで農産品の加工や製造を手がける企業にとって、水力の出力と料金は操業費に関わる。ただ、上限料金の対象として示されたのは電力協同組合で、工場の電気料金がすぐ下がるとは限らない。</p><p>改修には水車や発電機、制御設備の更新が伴うとみられ、日本の設備メーカーや商社にも参加の余地が生まれる可能性がある。9月の現地報道では、PSALMは2026年中の手続き完了を目標としていた。今回示された落札の予定は2027年5月である。工程がさらに延びないか、対抗案の顔ぶれとともに注目される。</p>",
+      "dataFigure": "1,099.8億ペソ",
+      "dataLabel": "アグス・プランギ水力の改修・運営に必要な投資額",
+      "dataSource": "PSALM（フィリピン・スター報道）、2026年12月28日",
+      "sources": [
+        {
+          "name": "The Philippine Star",
+          "title": "SMC-led group faces up to 5 rivals for Agus-Pulangi hydro",
+          "url": "https://www.philstar.com/business/2026/12/28/2579441/smc-led-group-faces-5-rivals-agus-pulangi-hydro",
+          "date": "2026-12-28"
+        },
+        {
+          "name": "BusinessMirror",
+          "title": "SMC willing to spend ₱110B on hydro plant in Mindanao",
+          "url": "https://businessmirror.com.ph/2026/12/28/smc-willing-to-spend-%e2%82%b1110b-on-hydro-plant-in-mindanao/",
+          "date": "2026-12-28"
+        },
+        {
+          "name": "Context.ph",
+          "title": "SMC-led consortium secures original proponent status for Agus-Pulangi Hydro rehab unsolicited bid",
+          "url": "https://context.ph/2026/09/03/smc-led-consortium-secures-original-proponent-status-for-agus-pulangi-hydro-rehab-unsolicited-bid/",
+          "date": "2026-09-03"
+        }
+      ],
+      "seoTitle": "比の水力7発電所改修、サンミゲル系に対抗案募集",
+      "seoDescription": "フィリピン・ミンダナオ島のアグス・プランギ水力の改修・運営事業で、PSALMが対抗案を募集。投資は約1,099.8億ペソ、落札は2027年5月の予定。仕組みと料金、日系企業への影響を解説する。",
+      "tags": [
+        "フィリピン",
+        "水力発電",
+        "PSALM",
+        "サンミゲル",
+        "ミンダナオ",
+        "アグス・プランギ"
+      ],
+      "articleType": "news",
+      "language": "ja",
+      "publishAt": "2026-12-28T05:40:00+09:00",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/philippines-psalm-agus-pulangi-hydro-smc-challenge-110-billion-pesos-1000-mw.png"
+    },
+    {
+      "slug": "thailand-logistics-foreign-investment-october-5-32-billion-baht-china-second",
+      "country": "タイ",
+      "category": "貿易・物流",
+      "title": "タイ物流業への外国投資、10月は53.2億バーツ 中国は前月の2.2倍で2位に浮上",
+      "lead": "タイの物流業への外国投資は、10月に53.23億バーツ（約254億円）となり、前月から9.4%増えた。商務省の貿易政策戦略事務局がまとめた。中国からの投資は7.09億バーツと前月の約2.2倍に増え、シンガポールに次ぐ2位となった。同局は、タイを地域の供給網の拠点とする関心の高まりを指摘した。",
+      "summaryHtml": "<ul><li>国・地域別の首位はシンガポールの15.45億バーツ。香港、ドイツ、オランダが中国に続いた。</li><li>国内資本も含む物流業への投資は252.79億バーツで、外国勢は21%を占める。</li><li>輸送手段を通じた貿易額は、前年同月比47.55%増の2兆8,621億バーツ。</li><li>空運は80.97%増の1兆1,290億バーツに膨らみ、海運の1兆4,403億バーツに迫る。</li></ul>",
+      "bodyHtml": "<h3>中国の伸びは単月の数字</h3><p>10月の外国投資は前月比9.4%増の53.23億バーツで、国・地域別では中国の7.09億バーツのあとに、香港の3.66億、ドイツの2.30億、オランダの2.16億バーツが続く。</p><p>中国の投資は9月の3.157億バーツの約2.2倍、率では124.6%増えた。ただし金額は約34億円で、1件の大型投資でも順位が動く規模だ。1カ月の伸びだけで、中国勢の攻勢が定着したと判断するのは早い。</p><p>それでも、外国からの投資全体が増えている点は変わらない。10月に新しく設立された物流会社は291社で、前年同月より3.9%多い。廃業は88社にとどまり、登録数は4万9,717社となった。前月と比べると新設は19.6%減っており、勢いには波がある。</p><h3>空運が8割増</h3><p>同じ10月は貨物の貿易額も伸びた。空運の貿易額は1年で約1.8倍になった。相手先は米国が20.73%、台湾が19.17%、中国が18.86%で、97.55%がバンコク近郊のスワンナプーム空港を通る。現地紙は、米国向けの電話の送受信機や、フラッシュメモリーの輸出を伸びの要因に挙げた。</p><p>海運は30.02%増で、レムチャバン港が75.33%を担う。相手先では中国、米国に次いで日本が8.47%を占めた。陸運も44.15%増えたが、鉄道は13.23%減と5カ月続けて前年を下回った。金額では、空運はスワンナプーム空港、海運はレムチャバン港への集中が目立つ。</p><h3>日系は保管と通関で競争に</h3><p>この統計からは、日本からの投資額は分からない。ただ、日系の物流会社は倉庫の運営や通関の代行で外国勢と競う場面が増えそうだ。荷主の側には、委託先の選択肢が広がり、料金の交渉がしやすくなる利点も考えられる。</p><p>一方、当局は欧州の一部での抗議活動による輸送の遅れと、サイバー攻撃をリスクに挙げた。空港と港に集中している分、混雑や障害が起きたときの影響も大きくなりやすい。代わりの経路と納期の余裕を確かめておくことが、荷主の課題となる。</p>",
+      "dataFigure": "53.2億バーツ",
+      "dataLabel": "物流業への外国投資額（2026年10月）",
+      "dataSource": "タイ商務省貿易政策戦略事務局（ネーション報道）、2026年12月27日",
+      "chart": {
+        "bars": [
+          {
+            "label": "シンガポール",
+            "value": 15.45,
+            "display": "15.45億"
+          },
+          {
+            "label": "中国",
+            "value": 7.09,
+            "display": "7.09億"
+          },
+          {
+            "label": "香港",
+            "value": 3.66,
+            "display": "3.66億"
+          },
+          {
+            "label": "ドイツ",
+            "value": 2.3,
+            "display": "2.30億"
+          },
+          {
+            "label": "オランダ",
+            "value": 2.16,
+            "display": "2.16億"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "name": "The Nation",
+          "title": "Chinese investment in Thai logistics jumps 124.6% in October",
+          "url": "https://www.nationthailand.com/business/economy/40075127",
+          "date": "2026-12-27"
+        },
+        {
+          "name": "Thansettakij（ターンセータキット）",
+          "title": "โลจิสติกส์ไทยเนื้อหอม ต่างชาติลงทุน 5.3 พันล้าน มูลค่าขนส่งสินค้าพุ่ง 47.55%",
+          "url": "https://www.thansettakij.com/economy/trade-agriculture/676712",
+          "date": "2026-12-27"
+        }
+      ],
+      "seoTitle": "タイ物流への外国投資、10月は53.2億バーツ",
+      "seoDescription": "タイ物流業への外国投資は10月に53.23億バーツ。中国が前月の約2.2倍で2位に入った。空運の貿易額は8割増。投資の背景と、日系の物流会社・荷主への影響を解説する。",
+      "tags": [
+        "タイ",
+        "物流",
+        "外国投資",
+        "中国",
+        "スワンナプーム空港",
+        "レムチャバン港"
+      ],
+      "articleType": "news",
+      "language": "ja",
+      "publishAt": "2026-12-28T05:30:00+09:00",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/thailand-logistics-foreign-investment-october-5-32-billion-baht-china-second.png"
+    },
+    {
+      "slug": "indonesia-palm-oil-exports-2027-gapki-forecast-29-73-million-tonnes-b50",
+      "country": "インドネシア",
+      "category": "貿易・物流",
+      "title": "インドネシアのパーム油輸出、2027年は約400万トン減の見通し 減産とB50が響く",
+      "lead": "インドネシアパーム油協会（GAPKI）は、2027年のパーム油輸出が前年の見込みより約400万トン少ない2,973万トンになると予測している。エルニーニョ現象の影響で生産が減るうえ、バイオディーゼルの混合率を50%とするB50で国内消費が増えるためだ。輸入国の調達に影響しそうだ。",
+      "summaryHtml": "<ul><li>輸出は2026年見込みの3,389万トンから12.27%減る予測。</li><li>生産は約3.11%減の5,987万トンで、パーム核油を含む。</li><li>国内消費は11.36%増の約3,020万トン。このうちバイオディーゼル向けが約1,740万トンを占める。</li><li>B50の継続には、パーム原油が300万〜400万トン余分に必要とされる。</li></ul>",
+      "bodyHtml": "<h3>国内消費が輸出を上回る計算</h3><p>予測どおりなら、2027年は国内消費が3,020万トンとなり、輸出の2,973万トンをわずかに上回る。GAPKIのエディ・マルトノ会長（Eddy Martono）は、国内の必要量を優先するため国内供給に問題はないとの考えを示した。裏を返せば、減産と国内需要の増加による調整は、輸出の側に集まりやすい。</p><p>生産が細る要因としては、エルニーニョ現象の影響が挙がる。協会は、小規模農家の古い木を植え替える事業を急ぐよう求めている。植え替えた木が実を付けるまでには年数がかかり、供給がすぐに戻るわけではない。</p><h3>油脂化学品の減り方が大きい</h3><p>内訳をみると、パーム原油と派生品の輸出は10.66%減の2,381万トン、せっけんや化学品の原料になるオレオケミカルは20%減の446万トンと見込む。減少率ではオレオケミカルの方が大きく、油脂化学の原料を同国から調達する企業にも関わる。</p><p>2026年通年の輸出額は、約407億ドル（約6.6兆円）となる見込みだ。数量の減少が外貨収入をどれだけ押し下げるかは、国際価格の動きによる。なお、同じ予測は11月の業界会議で示され、協会は12月8日にも説明した。27日の報道では、政府がB50の継続を確認したことを踏まえ、改めて輸出減の見通しが伝えられた。</p><h3>1月からは輸出の窓口も変わる</h3><p>2027年1月1日には、政府系のダナンタラ・スンブルダヤ・インドネシア（DSI）が輸出の仲介を一手に担う制度も始まる予定だ。協会は、DSIの手数料が業者の負担にならないよう求めている。</p><p>日本の食品、洗剤、化学の各社にとっては、供給量の減少と取引手続きの変更が同じ時期に重なる。価格の上昇に加え、輸出書類の手続きが変わって船積みに時間がかかる可能性もあり、在庫の積み増しや産地の分散を検討する動きが出るとみられる。まずは制度の開始後、輸出が滞りなく進むかが焦点となる。</p>",
+      "dataFigure": "2,973万トン",
+      "dataLabel": "2027年のパーム油輸出予測",
+      "dataSource": "インドネシアパーム油協会（GAPKI）、2026年12月8日",
+      "chart": {
+        "bars": [
+          {
+            "label": "26年輸出",
+            "value": 3389,
+            "display": "3,389万"
+          },
+          {
+            "label": "27年輸出",
+            "value": 2973,
+            "display": "2,973万"
+          },
+          {
+            "label": "27年国内",
+            "value": 3020,
+            "display": "3,020万"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "name": "Kontan",
+          "title": "B50 Tingkatkan Kebutuhan CPO, Ekspor Sawit Indonesia Diprediksi Turun 4 Juta Ton",
+          "url": "https://industri.kontan.co.id/news/b50-tingkatkan-kebutuhan-cpo-ekspor-sawit-indonesia-diprediksi-turun-4-juta-ton",
+          "date": "2026-12-27"
+        },
+        {
+          "name": "GAPKI（インドネシアパーム油協会）",
+          "title": "GAPKI Proyeksikan Produksi Sawit 2027 Turun 2 Juta Ton",
+          "url": "https://gapki.id/news/2026/12/08/gapki-proyeksikan-produksi-sawit-2027-turun-2-juta-ton/",
+          "date": "2026-12-08"
+        },
+        {
+          "name": "Kontan",
+          "title": "Ekspor Sawit Diproyeksi Turun, GAPKI Minta Biaya Layanan DSI Tak Membebani",
+          "url": "https://industri.kontan.co.id/news/ekspor-sawit-diproyeksi-turun-gapki-minta-biaya-layanan-dsi-tak-membebani",
+          "date": "2026-11-17"
+        }
+      ],
+      "seoTitle": "インドネシアのパーム油輸出、2027年は約400万トン減",
+      "seoDescription": "GAPKIは2027年のパーム油輸出を2,973万トンと予測。B50の継続で国内消費が増え、生産は減る。油脂化学品への影響、1月に始まる輸出窓口の一本化、日本企業の調達への影響を解説する。",
+      "tags": [
+        "インドネシア",
+        "パーム油",
+        "GAPKI",
+        "B50",
+        "バイオディーゼル",
+        "DSI"
+      ],
+      "articleType": "news",
+      "language": "ja",
+      "publishAt": "2026-12-28T05:20:00+09:00",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/indonesia-palm-oil-exports-2027-gapki-forecast-29-73-million-tonnes-b50.png"
+    },
+    {
+      "slug": "vietnam-minimum-wage-january-1-2027-7-8-percent-region-1-5-7-million-dong",
+      "country": "ベトナム",
+      "category": "経済",
+      "title": "ベトナムの最低賃金、1月1日に平均7.8%引き上げ ハノイ中心部などは月570万ドン",
+      "lead": "ベトナムで2027年1月1日、地域別の最低賃金が平均7.8%上がる。ハノイやホーチミン市の中心部などの地域1は、月531万ドンから570万ドン（約3万4,800円）になる。外資系を含む企業に適用され、日系企業も年明けまでに契約や賃金表を確かめる必要がある。",
+      "summaryHtml": "<ul><li>根拠は政令399号（399/2026/NĐ-CP）で、現行の政令293号に代わる。</li><li>月額の引き上げ幅は31万〜39万ドン（約1,900〜2,400円）。</li><li>最も低い地域4は370万ドンから404万ドンへ9.2%上がり、率では最大となる。</li><li>時給は地域1が2万5,500ドンから2万7,400ドンに変わる。</li></ul>",
+      "bodyHtml": "<h3>4地域の新しい月額</h3><p>平均の引き上げ率は7.8%。地域1は531万ドンから570万ドンに、地域2は473万ドンから508万ドン（約3万1,000円）、地域3は414万ドンから445万ドン（約2万7,100円）となる。地域1から3の上げ幅は7.3〜7.5%で、地方の地域4だけが高い。都市と地方の差を縮める方向の改定といえる。</p><p>ジェトロによると、地域2にはバクニン省やダナン市、地域3にはニンビン省やゲアン省などが入る。ただし、同じ省や市の中でも場所によって区分が異なる場合がある。会社の所在地の省名だけで判断せず、町村の単位まで確かめたい。</p><h3>工業団地では高い方を適用</h3><p>工業団地などが複数の地域にまたがる場合は、最も高い額が適用される。複数の拠点を持つ企業は、それぞれの所在地の額に従う。工場は地域2、営業所は地域1といった会社では、拠点ごとに賃金表を見直すことになる。</p><p>企業には、労働契約、団体協約、社内の規程を新しい額に合わせることも求められる。残業や夜勤の手当など、すでにある制度を削って引き上げ分を埋め合わせることはできない。対象は国内企業と外資系企業の双方で、外国人の労働者も含まれる。</p><h3>影響は最低額の人にとどまらない</h3><p>都市部の日系工場では、最低賃金を上回る給与を払っている例が多いとみられる。それでも、最低額の改定は昇給交渉の目安になりやすいとみられ、熟練者との差を保つための調整も必要になる。社会保険料の計算に関わる場合は、会社の負担も増える。</p><p>改定そのものは11月初めに決まっていた。年末年始の休みを挟むため、1月分の給与計算に間に合うよう、システムの設定と従業員への説明を済ませておくことが当面の課題となる。引き上げが続けば、人手に頼る工程の自動化や、地方への生産移転の検討を後押しする可能性がある。</p>",
+      "dataFigure": "7.8%",
+      "dataLabel": "2027年1月の最低賃金の平均引き上げ率",
+      "dataSource": "ベトナム政府電子新聞、2026年11月3日",
+      "chart": {
+        "bars": [
+          {
+            "label": "地域1",
+            "value": 570,
+            "display": "570万"
+          },
+          {
+            "label": "地域2",
+            "value": 508,
+            "display": "508万"
+          },
+          {
+            "label": "地域3",
+            "value": 445,
+            "display": "445万"
+          },
+          {
+            "label": "地域4",
+            "value": 404,
+            "display": "404万"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "name": "Tuoi Tre News（Jiji Press配信）",
+          "title": "Vietnam's new 2027 rules: how tax, wage, and import shifts will affect you",
+          "url": "https://jen.jiji.com/partners/tuoitre/2026122722944m/",
+          "date": "2026-12-27"
+        },
+        {
+          "name": "Báo Điện tử Chính phủ（ベトナム政府電子新聞）",
+          "title": "Regional minimum wages to rise by 7.8 percent from 2027",
+          "url": "https://en.baochinhphu.vn/regional-minimum-wages-to-rise-by-78-percent-from-2027-111261103161845526.htm",
+          "date": "2026-11-03"
+        },
+        {
+          "name": "Báo Điện tử Chính phủ（ベトナム政府電子新聞）",
+          "title": "Mức lương tối thiểu từ ngày 1/1/2027 đối với người lao động làm việc theo hợp đồng",
+          "url": "https://baochinhphu.vn/muc-luong-toi-thieu-tu-ngay-1-1-2027-doi-voi-nguoi-lao-dong-lam-viec-theo-hop-dong-102261103113728634.htm",
+          "date": "2026-11-03"
+        },
+        {
+          "name": "ジェトロ",
+          "title": "ベトナムの最低賃金、2027年1月に月額で平均7.8％引き上げが正式決定",
+          "url": "https://www.jetro.go.jp/biznews/2026/11/562c790f3637dfac.html",
+          "date": "2026-11-12"
+        }
+      ],
+      "seoTitle": "ベトナム最低賃金、1月1日に平均7.8%上げ",
+      "seoDescription": "ベトナムの最低賃金が2027年1月1日に平均7.8%上がる。地域1は月570万ドン。4地域の新しい額、工業団地での適用、日系企業が年明けまでに確かめる点を解説する。",
+      "tags": [
+        "ベトナム",
+        "最低賃金",
+        "政令399号",
+        "人件費",
+        "ジェトロ",
+        "労働契約"
+      ],
+      "articleType": "news",
+      "language": "ja",
+      "publishAt": "2026-12-28T05:10:00+09:00",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/canva/vietnam-minimum-wage-january-1-2027-7-8-percent-region-1-5-7-million-dong.jpg"
+    },
+    {
+      "slug": "singapore-maybank-web-banking-cyber-incident-227000-unauthorised-transfers-138",
+      "country": "シンガポール",
+      "category": "金融・市場",
+      "title": "メイバンク・シンガポール、22.7万Sドルの不正送金を公表 138人が被害、ウェブ取引は停止",
+      "lead": "メイバンク・シンガポール（Maybank Singapore）は27日、ウェブ版のネットバンキングでサイバーセキュリティー上の問題が起き、138人の口座から計22万7,000Sドル（約2,830万円）が不正に送金されたと公表した。被害は補償する。年末年始の支払いを控えた企業や駐在員は、別の手段の確認が必要になる。",
+      "summaryHtml": "<ul><li>不正な操作があった顧客は約1,160人。このうち138人で不正送金が確認された。</li><li>同行は24日に一部の個人口座で通常と異なる動きを検知し、25日からウェブ版への接続を制限している。</li><li>スマートフォンのアプリ、カード、現金自動預払機（ATM）は使える。</li><li>金融管理局（MAS）、サイバーセキュリティー庁（CSA）、警察と調査を進めている。</li></ul>",
+      "bodyHtml": "<h3>被害は補償、原因は未公表</h3><p>不正送金は合計22万7,000Sドルで、138人で割ると1人当たり約1,600Sドルになる。同行は影響を受けた顧客に連絡を取ったとしており、不正送金の損失は補償する。侵入の手口や、送金以外に個人情報が流出したかどうかは、報道の時点で示されていない。</p><p>MASは、同行の調査や封じ込め、復旧策、顧客支援の状況を緊密に確認していると説明した。国内のすべての金融機関にも、似た攻撃への予防策をとり、警戒するよう促した。1行の問題にとどめず、業界全体の備えを求めた形だ。</p><h3>送金の上限も下げる</h3><p>影響は、使えるサービスの範囲にも及ぶ。地元紙によると、同行はこれに先立ち、個人向けアプリでの即時送金や海外送金の上限を800Sドル（約10万円）に一時的に下げた。法人向けのネットバンキングでも、1日の送金の上限を5万Sドル（約623万円）とした。</p><p>同行は数日内に認証の手順を追加する可能性があり、一部の支店では営業時間を延ばす。ウェブ版がいつ全面的に再開するかは明らかになっていない。</p><h3>企業は支払いの代替手段を</h3><p>同行に口座を持つ日系企業では、月末の仕入れ代金や給与の支払いが法人向けの上限に触れるおそれがある。支払いを数日に分ける、ほかの銀行の口座を使う、支店の窓口で手続きするといった方法を、早めに確かめておきたい。</p><p>駐在員は、身に覚えのない取引がないか明細を確認することが基本になる。同行は、サービスの復旧をうたう偽の連絡にも注意を呼びかけている。銀行を名乗る連絡に記されたリンクは開かず、公式のアプリや窓口から確かめるのが安全だ。</p><p>シンガポールでは最近、金融機関などの顧客情報の流出が相次いで公表されている。ただし、今回の件とほかの事案との関係は示されていない。調査の結果と、MASが金融機関にどこまで追加の対策を求めるかが、次の焦点となる。</p>",
+      "dataFigure": "22.7万Sドル",
+      "dataLabel": "メイバンク・シンガポールの不正送金の合計額",
+      "dataSource": "同行の公表（CNA報道）、2026年12月27日",
+      "sources": [
+        {
+          "name": "CNA",
+          "title": "Maybank Singapore hit by cyber breach; S$227,000 in unauthorised fund transfers detected",
+          "url": "https://www.channelnewsasia.com/singapore/maybank-cyber-breach-227000-unauthorised-fund-transfers-6738401",
+          "date": "2026-12-27"
+        },
+        {
+          "name": "The Business Times",
+          "title": "Maybank Singapore hit by cyberattack; unauthorised fund transfers total S$227,000",
+          "url": "https://www.businesstimes.com.sg/companies-markets/banking-finance/maybank-singapore-hit-cyberattack-unauthorised-fund-transfers-total-s227000",
+          "date": "2026-12-27"
+        },
+        {
+          "name": "The Straits Times",
+          "title": "Maybank Singapore hit by cyberattack; unauthorised fund transfers total $227,000",
+          "url": "https://www.straitstimes.com/singapore/maybank-singapore-hit-by-cyberattack-unauthorised-fund-transfers-total-227000",
+          "date": "2026-12-27"
+        }
+      ],
+      "seoTitle": "メイバンク・シンガポールで22.7万Sドル不正送金",
+      "seoDescription": "メイバンク・シンガポールがウェブ版ネットバンキングでのサイバー被害を公表した。138人の口座から計22万7,000Sドルが不正送金された。送金上限の引き下げと、企業・駐在員の対応を解説する。",
+      "tags": [
+        "シンガポール",
+        "メイバンク",
+        "サイバー攻撃",
+        "不正送金",
+        "MAS",
+        "ネットバンキング"
+      ],
+      "articleType": "news",
+      "language": "ja",
+      "publishAt": "2026-12-28T05:00:00+09:00",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/singapore-maybank-web-banking-cyber-incident-227000-unauthorised-transfers-138.png"
+    },
     {
       "slug": "malaysia-sarawak-energy-new-economy-ministry-abang-johari-petros-green-energy",
       "country": "マレーシア",
@@ -45195,206 +45962,6 @@
       ],
       "publishAt": "2026-11-28T07:00:00+09:00",
       "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/vietnam-us-trade-talks-largely-concluded-tariff-below-35-percent.png"
-    },
-    {
-      "slug": "philippines-globe-backs-telco-infrastructure-sharing-pldt-four-players-too-many",
-      "language": "ja",
-      "title": "フィリピンのグローブ、通信網の共有を支持 統合は望まず PLDTは「4社は多すぎる」と主張",
-      "country": "フィリピン",
-      "category": "企業・産業",
-      "articleType": "news",
-      "lead": "フィリピン通信大手グローブ・テレコムのカール・レイモンド・クルーズ社長兼CEOは、通信各社の設備の共有を支持する考えを示した。PLDTのマヌエル・パンギリナン会長が業界再編を訴えたことを受けた発言で、統合そのものは望まない立場である。",
-      "summaryHtml": "<ul><li>グローブのクルーズ社長兼CEOは、ビジネスワールド主催のフォーラムの場で、競合が望むなら網の整備費用を分け合う考えを示した。業界の統合には賛成していない。</li><li>PLDTのパンギリナン会長は11月13日付の報道で、4社が小さな市場でひしめく現状は持続できないと述べ、再編を議論すべきだとした。</li><li>フィルスターによると、通信・ISP各社の2026年の設備投資は9月までに約850億ペソ（約2,117億円）。PLDTが366億ペソ、グローブが358億ペソ、コンバージが99億ペソである。</li><li>1〜9月の利益は、PLDTの通信コア利益が6%減の250億2,000万ペソ、グローブの純利益が7%減の165億ペソ、コンバージの純利益が9%減の81億ペソだった。</li><li>グローブは、島や山間部などの不利地域に光ファイバーや基地局を整備する通信会社への、政府の優遇策を求めた。具体的な法案や手続きは、今回の記事には出ていない。</li></ul>",
-      "bodyHtml": "<h3>発言の中身：統合ではなく共有</h3><p>フィリピン・スター紙（11月27日付）によると、グローブ・テレコム（Globe Telecom）のカール・レイモンド・クルーズ（Carl Raymond Cruz）社長兼CEOは、ビジネスワールドのフォーラムの合間に取材に応じた。同氏は、経済環境が厳しく、通信網の拡大戦略を見直す必要があると述べた。PLDTのパンギリナン会長が提起した業界再編の問題意識には同調したが、同氏自身は統合を望まず、インフラ共有を望むと話した。競合が整備費用の分担に前向きなら、グローブは検討するという。値上げが進めば網の拡大や資産の取得が難しくなるとの見方も示した。</p><p>クルーズ氏はまた、島や山間部など、地理的に孤立し条件の不利な地域（GIDA）に光ファイバーや基地局を整える通信会社を、政府が優遇すべきだと主張した。こうした地域では、基地局の運用・保守により多くの資本が要るというのが同社の説明である。</p><h3>背景：PLDT会長は「4社は多すぎる」</h3><p>デイリー・トリビューン（11月13日付）によると、PLDTのマヌエル・V・パンギリナン（Manuel V. Pangilinan）会長兼CEOは、PLDT、グローブ、コンバージ（Converge ICT Solutions）、ディト・テレコミュニティ（Dito Telecommunity）の4社が小さな市場を分け合う構図は持続できず、長期的には4社より少なくなるとの見方を示した。2027年の見通しについては、政治の不透明感、インフレ、ペソ安が消費を押し下げると慎重である。値上げで利益率を守ることはできても、費用を切り詰める顧客が安いサービスに移るおそれがある、とも指摘されている。</p><p>決算を見ると、1〜9月はPLDTの通信コア利益が6%減の250億2,000万ペソ（約623億円）、グローブの純利益が7%減の165億ペソ（約411億円）、コンバージの純利益が9%減の81億ペソ（約202億円）だった。売上は、グローブのサービス収入が6%増の1,290億ペソ（約3,212億円）、コンバージが3.9%増の342億ペソ（約852億円）で、増収でも利益が減る形になっている。ディトの親会社ディトCMEホールディングスについて、トリビューンは上期の純損失が112億9,000万ペソ（約281億円）と前年の3倍近くに膨らんだと伝える。フィルスターは損失が170億9,000万ペソに拡大したと報じるが、集計期間は確認できていない。</p><h3>設備投資の負担と今後の焦点</h3><p>フィルスターによると、通信・ISP各社の設備投資は9月までに約850億ペソに達した。内訳はPLDTが366億ペソ（約911億円）、グローブが358億ペソ（約891億円）、コンバージが99億ペソ（約247億円）である。トリビューンによれば、コンバージの2026年の投資予算は170億〜200億ペソ、PLDTは年間で550億ペソ前後とされる。利益が減る中で投資の負担が重いことが、再編や共有の議論の背景にある。</p><p>日系企業にとっては、基地局や光ファイバーの共有が進めば、通信機器や工事、データセンター関連の発注の形が変わる可能性がある。ただ、現時点で具体的な法案、当局の手続き、各社の合意は報じられておらず、共有の範囲や費用の分け方は決まっていない。ディトやコンバージの見解も今回の記事には出ていない。注目されるのは、各社が実際に基地局や光ファイバーの共有交渉に入るか、政府がGIDA向けの優遇策を示すかである。</p>",
-      "dataFigure": "約850億ペソ",
-      "dataLabel": "通信・ISP各社の2026年の設備投資（9月まで）",
-      "dataSource": "フィリピン・スター紙、2026年11月27日",
-      "chart": {
-        "bars": [
-          {
-            "label": "PLDT",
-            "value": 36.6,
-            "display": "366億ペソ"
-          },
-          {
-            "label": "グローブ",
-            "value": 35.8,
-            "display": "358億ペソ"
-          },
-          {
-            "label": "コンバージ",
-            "value": 9.9,
-            "display": "99億ペソ"
-          }
-        ]
-      },
-      "sources": [
-        {
-          "name": "The Philippine Star",
-          "title": "Globe backs proposed sharing of telco assets",
-          "url": "https://www.philstar.com/business/2026/11/27/2572843/globe-backs-proposed-sharing-telco-assets",
-          "date": "2026-11-27"
-        },
-        {
-          "name": "Daily Tribune",
-          "title": "MVP says Philippine telco market cannot sustain four players",
-          "url": "https://tribune.net.ph/2026/11/13/mvp-says-philippine-telco-market-cannot-sustain-four-players",
-          "date": "2026-11-13"
-        }
-      ],
-      "seoTitle": "グローブ、通信網の共有を支持 統合は望まず",
-      "seoDescription": "フィリピンのグローブ・テレコムのCEOは通信網の共有を支持し、統合は望まないと表明。PLDT会長は4社は多すぎると主張。通信各社の設備投資は9月までに約850億ペソ。",
-      "tags": [
-        "フィリピン",
-        "グローブ・テレコム",
-        "PLDT",
-        "パンギリナン",
-        "コンバージ",
-        "ディト",
-        "インフラ共有",
-        "通信"
-      ],
-      "publishAt": "2026-11-28T00:10:00+09:00",
-      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/philippines-globe-backs-telco-infrastructure-sharing-pldt-four-players-too-many.png"
-    },
-    {
-      "slug": "singapore-ocbc-first-dedicated-gold-vault-100-tonnes-8000-bars",
-      "language": "ja",
-      "title": "OCBC、シンガポールに初の専用金庫 保管能力は約100トン、大型バー約8,000本分",
-      "country": "シンガポール",
-      "category": "金融・市場",
-      "articleType": "news",
-      "lead": "シンガポールの大手銀行OCBC（華僑銀行）は11月26日、同行初の金専用の金庫を開いた。保管能力は約100トンで、機関投資家や富裕層の現物金の需要増に応える。シンガポールが金取引の拠点づくりを進める中での動きである。",
-      "summaryHtml": "<ul><li>OCBCは11月26日、同行初の金専用の金庫を開設した。保管能力は約100トンで、大型の金地金（1本約12.4キロ）で約8,000本分にあたると報じられた。</li><li>これまで同行は共用の保管の仕組みを使っており、新金庫はそれを補う位置づけである。金庫の場所や運営会社は報道では明らかになっていない。</li><li>OCBCは6月から、機関投資家とバンク・オブ・シンガポールの顧客向けに、現物金の売買と保管を始めていた。同行は保管する顧客数や残高を公表していない。</li><li>OCBCはシンガポール取引所（SGX）の金の店頭清算の創設6行の1つで、取引開始は2027年1〜3月期の見通しと報じられている。</li><li>シンガポール金融管理局（MAS）は11月10日、最大500トンの国家通貨金庫で外国の中央銀行の金の保管を始めている。</li></ul>",
-      "bodyHtml": "<h3>新金庫の概要：共用保管を補う専用施設</h3><p>ビジネス・タイムズの報道を転載したロングブリッジ（Longbridge）の記事と、フィンテック・ニュース・シンガポール（Fintech News Singapore）によると、OCBCは11月26日、同行初の金専用の金庫を開設した。保管能力は約100トンで、ロンドンの機関投資家向け標準である大型バー（400トロイオンス、約12.4キロ）で約8,000本分とされる。計算上も、8,000本に12.4キロを掛けると約99トンで、報じられた規模と合う。金庫の所在地や運営会社は、両紙とも明らかにしていない。</p><p>OCBCのグローバル・マーケッツ責任者ケネス・ライ（Kenneth Lai）氏は、機関投資家から金の保管への関心が高まっていると説明し、新金庫が需要への対応力を高めると述べた。同行は、すでに使っている共用の保管の仕組みに、専用施設を加えた形である。ただ、保管する顧客の数や預かり残高は公表されておらず、需要の大きさを数字で測ることはできない。</p><h3>背景：6月に現物金の取り扱いを開始</h3><p>OCBCは2026年6月8日の発表で、機関投資家と傘下の富裕層向け銀行バンク・オブ・シンガポールの顧客に対し、6月10日から現物金の売買と保管を始めると明らかにしていた。取り扱うのは大型バーと1キロの小型バーで、番号で顧客ごとに割り当てる方式である。同行は、2026年1〜3月期の世界の金地金の需要が前年同期比で50%増えたこと（世界金評議会の数字）や、バンク・オブ・シンガポールの顧客の現物金の保有額が2025年末から40%超増えたことを、拡大の理由に挙げていた。同行は、この業務を将来、他の顧客層にも広げる意向を示している。</p><p>グループ会社のライオン・グローバル・インベスターズ（Lion Global Investors）は、2026年3月にSGXに現物金ETFを上場し、4月には現物金ファンドのトークンも発行した。OCBCは、現物金を軸に、銀行、資産運用、保険にまたがる取り組みを進めている。</p><h3>拠点間競争と今後の焦点</h3><p>金の保管をめぐっては、官民の動きが重なっている。フィンテック・ニュース・シンガポールによると、MASは11月10日、最大500トンの国家通貨金庫で、外国の中央銀行や国際金融機関などの金の保管を始めた。ロングブリッジは、シンガポールにはすでに2,000トン超の商業用の保管能力があるとも伝えている。OCBCは、SGXが整備する金の店頭清算システムの創設メンバー6行の1つで、6月に覚書を結んだ。実際の取引開始は2027年1〜3月期と報じられているが、記事によってMASが見込むのかSGXが見込むのかが分かれている。</p><p>日系の金融機関や商社にとっては、シンガポールで金の保管・決済の選択肢が増えることになる。今後の注目点は、OCBCが金庫の運営体制や利用状況を公表するか、清算システムの取引開始時期が予定通りになるかである。なお、OCBC自身の11月26日付の発表文は今回確認できておらず、金庫の規模などはビジネス・タイムズ系とフィンテック・ニュースの報道による。</p>",
-      "dataFigure": "約100トン",
-      "dataLabel": "OCBCが開いた専用金庫の保管能力",
-      "dataSource": "ビジネス・タイムズ報道（ロングブリッジ転載）、2026年11月26日",
-      "chart": {
-        "bars": [
-          {
-            "label": "OCBC新",
-            "value": 100,
-            "display": "約100トン"
-          },
-          {
-            "label": "MAS最大",
-            "value": 500,
-            "display": "最大500トン"
-          }
-        ]
-      },
-      "sources": [
-        {
-          "name": "Longbridge（Business Times 転載）",
-          "title": "OCBC opens 100 tonne gold vaulting facility to meet growing institutional demand",
-          "url": "https://longbridge.com/en/news/306860499",
-          "date": "2026-11-26"
-        },
-        {
-          "name": "Fintech News Singapore",
-          "title": "OCBC Opens Its First Dedicated Gold Vault in Singapore",
-          "url": "https://fintechnews.sg/142519/wealthtech/ocbc-gold-vault-singapore/",
-          "date": "2026-11-27"
-        },
-        {
-          "name": "OCBC",
-          "title": "OCBC institutional clients and Bank of Singapore clients can transact in physical gold through OCBC's expanded gold proposition",
-          "url": "https://www.ocbc.com/group/media/release/2026/ocbc-expands-gold-proposition-with-physical-gold-offering-for-institutional-and-bos.page",
-          "date": "2026-06-08"
-        }
-      ],
-      "seoTitle": "OCBC、初の専用金庫を開設 約100トン",
-      "seoDescription": "シンガポールのOCBCは11月26日、同行初の金専用の金庫を開設した。保管能力は約100トンで、大型バー約8,000本分。機関投資家の現物金需要に応える。",
-      "tags": [
-        "シンガポール",
-        "OCBC",
-        "金",
-        "金庫",
-        "バンク・オブ・シンガポール",
-        "SGX",
-        "MAS",
-        "ケネス・ライ"
-      ],
-      "publishAt": "2026-11-27T23:40:00+09:00",
-      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/singapore-ocbc-first-dedicated-gold-vault-100-tonnes-8000-bars.png"
-    },
-    {
-      "slug": "indonesia-manufacturing-exports-2026-forecast-252-billion-dollars-import-curbs",
-      "language": "ja",
-      "title": "インドネシアの2026年製造業輸出、最大2,520億ドルの見通し 工業相は完成品輸入を絞る方針",
-      "country": "インドネシア",
-      "category": "企業・産業",
-      "articleType": "news",
-      "lead": "インドネシアのムハンマド・サルムジ工業相は11月26日、2026年の製造業輸出が2,420億〜2,520億ドル（約38.6兆〜40.2兆円）に達するとの見通しを示した。国内で作れる完成品の輸入は絞り、原材料の輸入は緩める方針も表明した。",
-      "summaryHtml": "<ul><li>工業相ムハンマド・サルムジ氏は11月26日、西ジャワ州ブカシ県のチカラン・ドライポートで、2026年の製造業輸出を2,420億〜2,520億ドルと見通した。2025年比で6.6〜10.96%の増加にあたる。</li><li>1〜9月の製造業輸出は1,823億ドル（約29.1兆円）で前年同期比8.93%増、輸出全体の82.64%を占めた。10月1日〜11月15日は396億2,000万ドルで4.05%増だった。</li><li>国内で生産できる完成品は輸入へのアクセスを絞り、原材料の輸入は緩める。稼働率は現在66.7%で、工業相は約85%への引き上げが必要だと述べた。</li><li>7〜9月期の製造業は前年同期比5.87%増で、GDP全体の5.47%増を上回った。GDPに占める比率は19.22%である。</li><li>同日、219社が110か国へ送る112兆2,800億ルピア（約61.9億ドル、約9,900億円）分の第4四半期向け輸出の出荷式を実施した。</li></ul>",
-      "bodyHtml": "<h3>見通しの中身：通年は最大2,520億ドル</h3><p>アンタラ通信によると、サルムジ工業相（Muhammad Sarmuji）は11月26日、チカラン・ドライポート（Cikarang Dry Port）で開かれた2026年第4四半期の工業製品輸出の出荷式で、通年の製造業輸出が2,420億〜2,520億ドルになるとの見通しを示した。2025年に比べ6.6〜10.96%増という計算である。同相が挙げた数字を並べると、1〜9月の累計1,823億ドルに、第4四半期の見込み600億〜700億ドルを足した水準と合う。10月1日から11月15日までの実績は396億2,000万ドル（約6.3兆円）で、前年同期より4.05%増えた。年初からの伸び（8.93%増）と比べると、足元の伸びは鈍っている。</p><p>1〜9月の業種別では、基礎金属が436億6,000万ドルで最大だった。食品が402億9,000万ドル、化学・化学製品が204億4,000万ドル、コンピューター・電子・光学機器が110億ドル、皮革・革製品・履物が71億2,000万ドルと続く。9月時点の主な輸出先は中国、米国、インドである。同相はまた、2025年の製造業の貿易黒字が389億1,000万ドルと過去3年で最大で、2024年のほぼ2倍だったと説明した。</p><h3>方針：完成品の輸入は絞り、原材料は緩める</h3><p>アンタラ通信によると、サルムジ氏は同日、ブカシ県での視察の際に、国内で生産できる完成品の輸入へのアクセスを絞る一方、原材料の輸入は緩和すると述べた。国内産業を強め、製造業の輸出を伸ばすことが狙いである。対象品目、規則の名称、実施時期は、今回確認できた出典では示されていない。同相は稼働率が現在66.7%にとどまるとし、製造業のGDP寄与を大きく高めるには約85%まで引き上げる必要があると述べた。</p><p>同相が挙げた戦略は5本柱である。下流化（資源を国内で加工して付加価値を高める政策）と産業構造の強化、機械の更新や標準化による生産性の向上、新市場の開拓と貿易協定の活用、輸出の障害の除去（許認可の簡素化や重複する規制の整理）、中小産業の輸出参加の拡大である。同日の出荷式は、219社が110か国へ向けて送る112兆2,800億ルピア（約61.9億ドル、約9,900億円）分の製品を対象とした。チカラン、メダン、グレシック、バタン、北マルク州ウェダベイの5か所を結んで実施した。</p><h3>日系企業への影響と今後の焦点</h3><p>7〜9月期の製造業は前年同期比5.87%増で、GDP全体の5.47%増を上回り、GDPの19.22%を占めた。インドネシアには自動車、電機、素材などの日系メーカーが多く進出している。原材料や部品の輸入が緩めば、現地で生産する企業にはコスト面の追い風になりうる。一方、完成品の輸入が絞られれば、日本などから完成品を輸出している企業には逆風になるとみられる。どの品目が対象になるかが、影響を左右する。</p><p>欧州連合（EU）との包括的経済連携協定（IEU-CEPA）は署名済みで、来年の発効が見込まれており、同相は欧州向けの輸出が増え続けるとの期待を示した。注目されるのは、輸入抑制の具体的な品目と時期、そして稼働率が66.7%からどこまで上がるかである。なお、112兆2,800億ルピアの出荷分（第4四半期の一部）と、第4四半期の見込み600億〜700億ドルは別の指標で、両者の関係は出典では説明されていない。</p>",
-      "dataFigure": "2,520億ドル",
-      "dataLabel": "2026年の製造業輸出の見通し上限（下限は2,420億ドル）",
-      "dataSource": "インドネシア工業省の発表、アンタラ通信、2026年11月26日",
-      "chart": {
-        "bars": [
-          {
-            "label": "基礎金属",
-            "value": 43.66,
-            "display": "436.6億ドル"
-          },
-          {
-            "label": "食品",
-            "value": 40.29,
-            "display": "402.9億ドル"
-          },
-          {
-            "label": "化学",
-            "value": 20.44,
-            "display": "204.4億ドル"
-          },
-          {
-            "label": "電子機器",
-            "value": 11,
-            "display": "110億ドル"
-          },
-          {
-            "label": "皮革・靴",
-            "value": 7.12,
-            "display": "71.2億ドル"
-          }
-        ]
-      },
-      "sources": [
-        {
-          "name": "ANTARA News",
-          "title": "Manufacturing exports projected at up to US$252 bln in 2026",
-          "url": "https://en.antaranews.com/news/445651/manufacturing-exports-projected-at-up-to-us252-bln-in-2026",
-          "date": "2026-11-26"
-        },
-        {
-          "name": "ANTARA News",
-          "title": "Indonesia curbs finished-goods imports to boost local industry",
-          "url": "https://en.antaranews.com/news/445687/indonesia-curbs-finished-goods-imports-to-boost-local-industry",
-          "date": "2026-11-26"
-        },
-        {
-          "name": "ANTARA News",
-          "title": "RI exports manufactured products worth US$6.19 bln to 110 countries",
-          "url": "https://en.antaranews.com/news/445667/ri-exports-manufactured-products-worth-us619-bln-to-110-countries",
-          "date": "2026-11-26"
-        }
-      ],
-      "seoTitle": "インドネシアの製造業輸出、2026年は最大2,520億ドル",
-      "seoDescription": "インドネシアのサルムジ工業相は2026年の製造業輸出を2,420億〜2,520億ドルと見通し、国内生産可能な完成品の輸入を絞る方針を示した。稼働率は66.7%。",
-      "tags": [
-        "インドネシア",
-        "製造業輸出",
-        "ムハンマド・サルムジ",
-        "工業省",
-        "稼働率",
-        "下流化",
-        "IEU-CEPA",
-        "輸入規制"
-      ],
-      "publishAt": "2026-11-27T23:10:00+09:00",
-      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/indonesia-manufacturing-exports-2026-forecast-252-billion-dollars-import-curbs.png"
     }
   ]
 }

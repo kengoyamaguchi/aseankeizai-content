@@ -1,0 +1,87 @@
+{
+  "slug": "indonesia-car-prices-2027-rupiah-toyota-daihatsu-honda-byd-market-share",
+  "country": "インドネシア",
+  "category": "企業・産業",
+  "title": "インドネシアの新車、2027年に値上げの観測 ルピア安が重荷、トヨタとダイハツは慎重",
+  "lead": "インドネシアの新車価格が、ルピア安と部品コストの上昇で2027年に上がるとの観測が出ている。現地紙コンタンが27日に報じた。トヨタとダイハツの販売担当は慎重な姿勢で、上げ幅は示していない。中国勢が伸びる中、日系各社は採算とシェアの両立を迫られる。",
+  "summaryHtml": "<ul><li>業界団体ガイキンドは、値付けは各社の判断としつつ、ルピア安が続けば価格の調整を迫られるとみる。</li><li>1〜11月の出荷は84万5,539台で、通年の目標85万台まで残り4,461台。</li><li>同期間の小売りシェアは、トヨタが28.73%で首位、ダイハツが15.78%で続く。</li><li>ホンダの小売りは2025年通年の7万1,233台に対し、2026年1〜11月は4万4,474台。中国のBYDは5万4,201台だった。</li></ul>",
+  "bodyHtml": "<h3>各社は上げ幅を示さず</h3><p>ガイキンド（Gaikindo）のジョンキー・スギアルト氏（Jongkie D. Sugiarto）は、値上げの幅は分からないと説明した。現時点で値上げを決めたという発表ではなく、費用の増加から見た業界の見通しである。</p><p>トヨタの販売会社トヨタ・アストラ・モーター（Toyota Astra Motor）のバンサル・マドゥマ氏（Bansar Maduma）は、価格は原材料、生産、物流、為替、税などで決まると述べ、費用の効率化に取り組むとした。コンタンは、ルピア安がそのまま同じ割合の値上げになるわけではないと指摘する。ダイハツのトリ・ムルヨノ氏（Tri Mulyono）も、2027年モデルの価格は慎重に決めるとしている。</p><h3>台数は回復、中身は入れ替わり</h3><p>市場全体は持ち直している。2025年の販売は80万3,687台と前年を7.2%下回ったが、今年は11月までの出荷だけでこれを超えた。11月の出荷も8万4,985台と、前月より4.3%多い。</p><p>一方で、勢力図は変わりつつある。小売りのシェアを2025年通年と今年1〜11月で比べると、三菱自動車は8.4%から6.95%に、ホンダは8.5%から5.26%に下がった。スズキは7.85%だった。BYDは6.42%とホンダを上回る。トヨタは台数を前年同期比で3.86%伸ばしたものの、シェアは2025年の31.1%より低い。</p><h3>値上げの余地は狭い</h3><p>費用が増えても、競争相手が価格を据え置けば客が流れるおそれがある。日系メーカーには、値上げの時期をずらす、装備を見直す、部品の現地調達を増やすといった対応が求められそうだ。部品会社にも、値下げや効率化の要請が強まる可能性がある。</p><p>税も変数になる。自動車関連の税の計算を定める内務相令が2026年に改まり、電気自動車も車両税の対象に入った。ただし州知事は免除を決められるため、負担は地域で異なる見込みだ。1月以降の新価格と、各州の税の扱いが、2027年の販売を占う材料になる。</p>",
+  "dataFigure": "84万5539台",
+  "dataLabel": "2026年1〜11月の新車出荷台数",
+  "dataSource": "ガイキンド（CNNインドネシア報道）、2026年12月9日",
+  "chart": {
+    "bars": [
+      {
+        "label": "トヨタ",
+        "value": 28.73,
+        "display": "28.73%"
+      },
+      {
+        "label": "ダイハツ",
+        "value": 15.78,
+        "display": "15.78%"
+      },
+      {
+        "label": "スズキ",
+        "value": 7.85,
+        "display": "7.85%"
+      },
+      {
+        "label": "三菱自",
+        "value": 6.95,
+        "display": "6.95%"
+      },
+      {
+        "label": "BYD",
+        "value": 6.42,
+        "display": "6.42%"
+      },
+      {
+        "label": "ホンダ",
+        "value": 5.26,
+        "display": "5.26%"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "name": "Kontan",
+      "title": "Harga Mobil Tahun Depan Terancam Naik, Ini Biang Keroknya",
+      "url": "https://industri.kontan.co.id/news/harga-mobil-tahun-depan-terancam-naik-ini-biang-keroknya",
+      "date": "2026-12-27"
+    },
+    {
+      "name": "CNN Indonesia",
+      "title": "Penjualan Mobil November 2026 Naik, Target Gaikindo Makin Dekat",
+      "url": "https://www.cnnindonesia.com/otomotif/20261209151216-579-1436790/penjualan-mobil-november-2026-naik-target-gaikindo-makin-dekat",
+      "date": "2026-12-09"
+    },
+    {
+      "name": "detikOto",
+      "title": "Kue Penjualan Mobil Jepang Mulai Tergerus di Indonesia",
+      "url": "https://oto.detik.com/mobil/d-8798544/kue-penjualan-mobil-jepang-mulai-tergerus-di-indonesia",
+      "date": "2026-12-15"
+    },
+    {
+      "name": "GAIKINDO",
+      "title": "Pasar Mobil 2027 Dibayangi Tantangan Daya Beli dan Pajak Kendaraan",
+      "url": "https://www.gaikindo.or.id/pasar-mobil-2027-dibayangi-tantangan-daya-beli-dan-pajak-kendaraan/",
+      "date": "2026-12-08"
+    }
+  ],
+  "seoTitle": "インドネシアの新車、2027年に値上げ観測",
+  "seoDescription": "ルピア安と部品コストの上昇で、インドネシアの新車が2027年に値上がりするとの観測が出ている。トヨタとダイハツの姿勢、1〜11月の販売シェア、日系メーカーへの影響を解説する。",
+  "tags": [
+    "インドネシア",
+    "自動車",
+    "トヨタ",
+    "ダイハツ",
+    "ホンダ",
+    "BYD",
+    "ガイキンド"
+  ],
+  "articleType": "news",
+  "language": "ja",
+  "publishAt": "2026-12-28T05:50:00+09:00",
+  "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/indonesia-car-prices-2027-rupiah-toyota-daihatsu-honda-byd-market-share.png"
+}

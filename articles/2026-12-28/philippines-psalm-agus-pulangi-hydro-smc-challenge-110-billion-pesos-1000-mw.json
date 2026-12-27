@@ -1,0 +1,46 @@
+{
+  "slug": "philippines-psalm-agus-pulangi-hydro-smc-challenge-110-billion-pesos-1000-mw",
+  "country": "フィリピン",
+  "category": "エネルギー・環境",
+  "title": "フィリピンの水力7発電所の改修、サンミゲル系に最大5社対抗か 投資は約1,100億ペソ",
+  "lead": "フィリピン・ミンダナオ島の基幹電源であるアグス・プランギ水力発電所群の改修・運営事業で、国有の電力資産管理会社PSALMは、原案を出したサンミゲル系の連合に最大5社が対抗案を出すとみている。必要な投資は約1,099.8億ペソ（約2,790億円）で、2027年5月の落札を予定する。",
+  "summaryHtml": "<ul><li>PSALMは12月21日、90日間の対抗提案の募集を始めた。対抗者は少なくとも1社、多ければ5社と見込む。</li><li>投資の内訳は、利用権の前払い金800億ペソと改修費299.8億ペソ。</li><li>対象は7発電所で、設備容量は計1,001.96メガワット。老朽化のため、実際の出力は約600〜700メガワットにとどまる。</li><li>契約は25年で、さらに最長25年の延長ができる。</li></ul>",
+  "bodyHtml": "<h3>原案の提出者に「合わせる権利」</h3><p>原案を出したのは、サンミゲル・グローバル・パワー（San Miguel Global Power Holdings）が主導し、スタ・クララ・インターナショナル（Sta. Clara International Corp.）が加わる連合だ。民間が政府に事業を持ちかけ、当局がほかの企業から対抗案を募る方式で進む。</p><p>必要な投資は合わせて約1,099.8億ペソと、1,100億ペソに迫る。連合は、結果の通知から30日以内に最も高い対抗案と同じ条件を示せば、事業を獲得できる。対抗する企業にとっては、費用をかけて調査しても逆転される可能性が残る仕組みといえる。PSALM（Power Sector Assets and Liabilities Management）の見込みどおりに参加者が集まるかは、募集が締め切られるまで分からない。</p><h3>出力の回復が狙い</h3><p>計画では、2032年までに全ての設備を改修し、その後は年4,305ギガワット時以上の発電を目指す。設備容量と実際の出力の差は約300〜400メガワットあり、新しいダムを造らずに供給力を取り戻せる点に事業の意味がある。</p><p>料金について、サンミゲル側は、ミンダナオの電力協同組合に最大500メガワットを20年間、1キロワット時当たり4ペソ（約10円）を上限に優先して供給すると提案している。同8〜9ペソかかる代わりの電源と比べ、年90億〜110億ペソ（約230億〜280億円）の節約になるとも報じられている。いずれも提案に基づく数字で、対抗案と比べた評価はこれからだ。提案では、PSALMが設備の所有を続け、分配できる利益の11%を受け取る。</p><h3>日系企業は料金と設備の両面で注視</h3><p>ミンダナオで農産品の加工や製造を手がける企業にとって、水力の出力と料金は操業費に関わる。ただ、上限料金の対象として示されたのは電力協同組合で、工場の電気料金がすぐ下がるとは限らない。</p><p>改修には水車や発電機、制御設備の更新が伴うとみられ、日本の設備メーカーや商社にも参加の余地が生まれる可能性がある。9月の現地報道では、PSALMは2026年中の手続き完了を目標としていた。今回示された落札の予定は2027年5月である。工程がさらに延びないか、対抗案の顔ぶれとともに注目される。</p>",
+  "dataFigure": "1,099.8億ペソ",
+  "dataLabel": "アグス・プランギ水力の改修・運営に必要な投資額",
+  "dataSource": "PSALM（フィリピン・スター報道）、2026年12月28日",
+  "sources": [
+    {
+      "name": "The Philippine Star",
+      "title": "SMC-led group faces up to 5 rivals for Agus-Pulangi hydro",
+      "url": "https://www.philstar.com/business/2026/12/28/2579441/smc-led-group-faces-5-rivals-agus-pulangi-hydro",
+      "date": "2026-12-28"
+    },
+    {
+      "name": "BusinessMirror",
+      "title": "SMC willing to spend ₱110B on hydro plant in Mindanao",
+      "url": "https://businessmirror.com.ph/2026/12/28/smc-willing-to-spend-%e2%82%b1110b-on-hydro-plant-in-mindanao/",
+      "date": "2026-12-28"
+    },
+    {
+      "name": "Context.ph",
+      "title": "SMC-led consortium secures original proponent status for Agus-Pulangi Hydro rehab unsolicited bid",
+      "url": "https://context.ph/2026/09/03/smc-led-consortium-secures-original-proponent-status-for-agus-pulangi-hydro-rehab-unsolicited-bid/",
+      "date": "2026-09-03"
+    }
+  ],
+  "seoTitle": "比の水力7発電所改修、サンミゲル系に対抗案募集",
+  "seoDescription": "フィリピン・ミンダナオ島のアグス・プランギ水力の改修・運営事業で、PSALMが対抗案を募集。投資は約1,099.8億ペソ、落札は2027年5月の予定。仕組みと料金、日系企業への影響を解説する。",
+  "tags": [
+    "フィリピン",
+    "水力発電",
+    "PSALM",
+    "サンミゲル",
+    "ミンダナオ",
+    "アグス・プランギ"
+  ],
+  "articleType": "news",
+  "language": "ja",
+  "publishAt": "2026-12-28T05:40:00+09:00",
+  "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/philippines-psalm-agus-pulangi-hydro-smc-challenge-110-billion-pesos-1000-mw.png"
+}

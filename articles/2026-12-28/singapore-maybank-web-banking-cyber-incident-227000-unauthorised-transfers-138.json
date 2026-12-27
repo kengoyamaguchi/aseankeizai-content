@@ -1,0 +1,46 @@
+{
+  "slug": "singapore-maybank-web-banking-cyber-incident-227000-unauthorised-transfers-138",
+  "country": "シンガポール",
+  "category": "金融・市場",
+  "title": "メイバンク・シンガポール、22.7万Sドルの不正送金を公表 138人が被害、ウェブ取引は停止",
+  "lead": "メイバンク・シンガポール（Maybank Singapore）は27日、ウェブ版のネットバンキングでサイバーセキュリティー上の問題が起き、138人の口座から計22万7,000Sドル（約2,830万円）が不正に送金されたと公表した。被害は補償する。年末年始の支払いを控えた企業や駐在員は、別の手段の確認が必要になる。",
+  "summaryHtml": "<ul><li>不正な操作があった顧客は約1,160人。このうち138人で不正送金が確認された。</li><li>同行は24日に一部の個人口座で通常と異なる動きを検知し、25日からウェブ版への接続を制限している。</li><li>スマートフォンのアプリ、カード、現金自動預払機（ATM）は使える。</li><li>金融管理局（MAS）、サイバーセキュリティー庁（CSA）、警察と調査を進めている。</li></ul>",
+  "bodyHtml": "<h3>被害は補償、原因は未公表</h3><p>不正送金は合計22万7,000Sドルで、138人で割ると1人当たり約1,600Sドルになる。同行は影響を受けた顧客に連絡を取ったとしており、不正送金の損失は補償する。侵入の手口や、送金以外に個人情報が流出したかどうかは、報道の時点で示されていない。</p><p>MASは、同行の調査や封じ込め、復旧策、顧客支援の状況を緊密に確認していると説明した。国内のすべての金融機関にも、似た攻撃への予防策をとり、警戒するよう促した。1行の問題にとどめず、業界全体の備えを求めた形だ。</p><h3>送金の上限も下げる</h3><p>影響は、使えるサービスの範囲にも及ぶ。地元紙によると、同行はこれに先立ち、個人向けアプリでの即時送金や海外送金の上限を800Sドル（約10万円）に一時的に下げた。法人向けのネットバンキングでも、1日の送金の上限を5万Sドル（約623万円）とした。</p><p>同行は数日内に認証の手順を追加する可能性があり、一部の支店では営業時間を延ばす。ウェブ版がいつ全面的に再開するかは明らかになっていない。</p><h3>企業は支払いの代替手段を</h3><p>同行に口座を持つ日系企業では、月末の仕入れ代金や給与の支払いが法人向けの上限に触れるおそれがある。支払いを数日に分ける、ほかの銀行の口座を使う、支店の窓口で手続きするといった方法を、早めに確かめておきたい。</p><p>駐在員は、身に覚えのない取引がないか明細を確認することが基本になる。同行は、サービスの復旧をうたう偽の連絡にも注意を呼びかけている。銀行を名乗る連絡に記されたリンクは開かず、公式のアプリや窓口から確かめるのが安全だ。</p><p>シンガポールでは最近、金融機関などの顧客情報の流出が相次いで公表されている。ただし、今回の件とほかの事案との関係は示されていない。調査の結果と、MASが金融機関にどこまで追加の対策を求めるかが、次の焦点となる。</p>",
+  "dataFigure": "22.7万Sドル",
+  "dataLabel": "メイバンク・シンガポールの不正送金の合計額",
+  "dataSource": "同行の公表（CNA報道）、2026年12月27日",
+  "sources": [
+    {
+      "name": "CNA",
+      "title": "Maybank Singapore hit by cyber breach; S$227,000 in unauthorised fund transfers detected",
+      "url": "https://www.channelnewsasia.com/singapore/maybank-cyber-breach-227000-unauthorised-fund-transfers-6738401",
+      "date": "2026-12-27"
+    },
+    {
+      "name": "The Business Times",
+      "title": "Maybank Singapore hit by cyberattack; unauthorised fund transfers total S$227,000",
+      "url": "https://www.businesstimes.com.sg/companies-markets/banking-finance/maybank-singapore-hit-cyberattack-unauthorised-fund-transfers-total-s227000",
+      "date": "2026-12-27"
+    },
+    {
+      "name": "The Straits Times",
+      "title": "Maybank Singapore hit by cyberattack; unauthorised fund transfers total $227,000",
+      "url": "https://www.straitstimes.com/singapore/maybank-singapore-hit-by-cyberattack-unauthorised-fund-transfers-total-227000",
+      "date": "2026-12-27"
+    }
+  ],
+  "seoTitle": "メイバンク・シンガポールで22.7万Sドル不正送金",
+  "seoDescription": "メイバンク・シンガポールがウェブ版ネットバンキングでのサイバー被害を公表した。138人の口座から計22万7,000Sドルが不正送金された。送金上限の引き下げと、企業・駐在員の対応を解説する。",
+  "tags": [
+    "シンガポール",
+    "メイバンク",
+    "サイバー攻撃",
+    "不正送金",
+    "MAS",
+    "ネットバンキング"
+  ],
+  "articleType": "news",
+  "language": "ja",
+  "publishAt": "2026-12-28T05:00:00+09:00",
+  "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/singapore-maybank-web-banking-cyber-incident-227000-unauthorised-transfers-138.png"
+}
