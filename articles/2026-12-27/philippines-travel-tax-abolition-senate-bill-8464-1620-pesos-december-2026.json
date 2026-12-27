@@ -1,0 +1,72 @@
+{
+  "slug": "philippines-travel-tax-abolition-senate-bill-8464-1620-pesos-december-2026",
+  "country": "フィリピン",
+  "category": "観光・航空",
+  "title": "フィリピン出国旅行税の廃止法案、上院で審議続く 1人1,620ペソ、駐在員にも負担",
+  "lead": "フィリピンで出国時にかかる旅行税の廃止法案が、上院の委員会にとどまっている。3月に下院を通ったが、財源の手当てが論点となっている。年末の出国が増えるなか、税の専門家が早期の可決を求めた。エコノミーで1,620ペソ（約4,100円）の税は、1年を超えて住む外国人にもかかる。",
+  "summaryHtml": "<ul><li>下院法案8464号は3月16日に下院の第三読会を通過した。12月27日付の報道の時点で、上院では委員会の段階にある。</li><li>税額は全額の場合、エコノミーが1,620ペソ、ファーストクラスが2,700ペソ（約6,900円）。</li><li>下院多数党院内総務のサンドロ・マルコス（Sandro Marcos）議員が、上院に早期の審議を促していると、BusinessMirrorが12月26日に伝えた。</li><li>2025年の徴収額は87億ペソ（約220億円）だった。</li></ul>",
+  "bodyHtml": "<h3>専門家が年末に可決を要求</h3><p>税務助言会社アジアン・コンサルティング・グループ（Asian Consulting Group）創業者のレイモンド・アブレア（Raymond Abrea）氏が、12月21日公開のポッドキャストで廃止を求めた。空港の電子ゲートは増えたのに税は残っている、という指摘だ。税で賄ってきた事業の費用は、国の一般予算で手当てすべきだとしている。</p><p>マルコス大統領は2月に優先法案とし、6月までの可決をめざしていたが、間に合わなかった。</p><h3>論点は年87億ペソの穴</h3><p>旅行税の収入は、観光インフラ・企業区庁（TIEZA）に50%、高等教育委員会に40%、国家文化芸術委員会に10%が配られる。Manila Timesの11月の報道によると、エルウィン・トゥルフォ（Erwin Tulfo）上院議員は、TIEZAが予算の約91%をこの税に頼り、廃止は奨学生約4万人に影響しうると説明した。観光省とTIEZAは、移行期間を置くか実施を遅らせるよう求めている。</p><p>財務省は3月の審議で、廃止により経済活動が約180億ペソ（約460億円）増える一方、税収は年に最大93億ペソ（約240億円）減るとの暫定の試算を示した。効果と減収のどちらを重く見るかで、上院の判断が分かれそうだ。</p><h3>駐在員の出張と帰国にも</h3><p>TIEZAの案内では、移民ではない外国人も、フィリピンでの滞在が1年を超えると全額の対象になる。家族4人がエコノミーで出国すれば、1回で6,480ペソ（約1万6,000円）だ。日系企業では、滞在が1年を超えた駐在員の出張や一時帰国の費用に関わる。会社の負担とするかどうかを、規程で決めておくとよい。</p><p>廃止が決まれば、日本を訪れるフィリピン人の旅費も下がり、航空会社や旅行業には追い風となる可能性がある。上院の審議は2027年1月の議会再開後に持ち越される見通しだ。それまでは今の税が続く。</p>",
+  "dataFigure": "1,620ペソ",
+  "dataLabel": "出国旅行税の全額（エコノミー、1人）",
+  "dataSource": "フィリピン観光インフラ・企業区庁（TIEZA）",
+  "chart": {
+    "bars": [
+      {
+        "label": "エコノミー",
+        "value": 1620,
+        "display": "1,620"
+      },
+      {
+        "label": "ファースト",
+        "value": 2700,
+        "display": "2,700"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "name": "Philstar",
+      "title": "Tax expert asks Senate to honor commitment to abolish travel tax",
+      "url": "https://www.philstar.com/business/2026/12/26/2579090/tax-expert-asks-senate-honor-commitment-abolish-travel-tax",
+      "date": "2026-12-26"
+    },
+    {
+      "name": "BusinessMirror",
+      "title": "With 39 of 61 Ledac bills done, House claims Marcos legislative agenda on track",
+      "url": "https://businessmirror.com.ph/2026/12/26/with-39-of-61-ledac-bills-done-house-claims-marcos-legislative-agenda-on-track/",
+      "date": "2026-12-26"
+    },
+    {
+      "name": "Philippine Canadian Inquirer",
+      "title": "Tax expert urges Senate to scrap Philippine travel tax as holiday travel peaks",
+      "url": "https://canadianinquirer.net/2026/12/27/tax-expert-urges-senate-to-scrap-philippine-travel-tax-as-holiday-travel-peaks/",
+      "date": "2026-12-27"
+    },
+    {
+      "name": "The Manila Times",
+      "title": "40K scholars at risk as Sotto questions proposed travel tax abolition",
+      "url": "https://www.manilatimes.net/2026/11/25/news/40k-scholars-at-risk-as-sotto-questions-proposed-travel-tax-abolition/2477545",
+      "date": "2026-11-25"
+    },
+    {
+      "name": "TIEZA",
+      "title": "Full Travel Tax",
+      "url": "https://tieza.gov.ph/full-travel-tax/",
+      "date": "2026-12-27"
+    }
+  ],
+  "seoTitle": "フィリピン旅行税の廃止法案、上院で審議",
+  "seoDescription": "フィリピンの出国旅行税を廃止する下院法案8464号は、上院の委員会段階にある。エコノミー1,620ペソの税は1年超滞在の外国人も対象。財源をめぐる論点と駐在員への影響を解説する。",
+  "tags": [
+    "フィリピン",
+    "旅行税",
+    "TIEZA",
+    "下院法案8464号",
+    "駐在員",
+    "上院"
+  ],
+  "articleType": "news",
+  "language": "ja",
+  "publishAt": "2026-12-27T15:50:00+09:00",
+  "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/philippines-travel-tax-abolition-senate-bill-8464-1620-pesos-december-2026.png"
+}

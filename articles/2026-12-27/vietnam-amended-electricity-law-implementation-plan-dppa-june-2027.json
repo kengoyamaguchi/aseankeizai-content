@@ -1,0 +1,52 @@
+{
+  "slug": "vietnam-amended-electricity-law-implementation-plan-dppa-june-2027",
+  "country": "ベトナム",
+  "category": "エネルギー・環境",
+  "title": "ベトナム、改正電力法の実施計画を決定 直接購入と再エネ証書の政令整備、27年6月施行",
+  "lead": "ベトナム政府は、改正電力法を実施するための計画を首相決定で定めた。発電事業者から電気を直接買う制度や再生可能エネルギー証書、電力サービス価格などの政令を整える。法律は2027年6月1日に施行する。工場の電力調達の条件が、これから固まる細則で決まる。",
+  "summaryHtml": "<ul><li>ファム・ザー・トゥック（Phạm Gia Túc）筆頭副首相が署名し、政府電子新聞が12月26日に伝えた。</li><li>改正法は11月21日に国会で可決された。採決に加わった489人のうち488人が賛成した。</li><li>一部の規定は7月1日の施行となる。</li><li>政令の対象は、電力事業の許可、電力の売買、電源の計画と投資、再エネ証書、直接購入、電力サービス価格などに及ぶ。</li></ul>",
+  "bodyHtml": "<h3>細則づくりの段階へ</h3><p>計画は、法律の周知、細則の制定、既存の法令の整理、現場の課題への対応、監督と評価を柱とする。周知は商工省が主導する。電力施設の保護と電気の安全に関する政令も改める。</p><p>商工省電力局は11月末の時点で、政府の政令3本、首相決定1本、商工相の通達5本の計9本を準備していると説明した。2027年4月より前に提出・公布する目標だった。今回の計画を伝える記事には、政令ごとの期限は示されていない。</p><h3>直接購入は費用の透明さが原則</h3><p>需要家が発電事業者から電気を買う直接電力購入（DPPA）では、参加者が払う費用を正確に計算し、公開することを求める。二重計上や、ほかの利用者への不合理な費用の転嫁は認めない。電源の種類ごとの規定は政府が定める。</p><p>再エネ証書は、1証書を1メガワット時とする市場をつくる。蓄電設備にも独自の価格の仕組みを設ける。自社の排出削減を取引先に示したい企業には、証書がどう認められるかが重要になる。</p><h3>価格と投資の課題</h3><p>料金の制度では、少なくとも2つの要素で構成する小売料金や、家庭向けの時間帯別料金を、首相が決める行程に沿って取り入れる。利用者の間で負担を移し合う内部補助も、段階的になくす方向だ。</p><p>課題も残る。商工紙によると、9月の時点で再エネ46事業の最終価格が決まっていない。第8次電力計画に載る液化天然ガス（LNG）火力は18件あるが、担当大臣は実施の難しさを認めている。</p><h3>日系企業への影響</h3><p>ベトナムで工場を動かす日系企業にとっては、直接購入に参加できる条件と、送電や調整の費用をどれだけ負担するかが判断の分かれ目になる。内部補助の見直しで、業種ごとの料金の差が変わる可能性もある。施行まで約5カ月あり、政令案への意見募集の時期と内容を追うことが当面の実務となりそうだ。</p>",
+  "dataFigure": "6月1日",
+  "dataLabel": "改正電力法の施行日（2027年）",
+  "dataSource": "ベトナム政府電子新聞、2026年12月26日",
+  "sources": [
+    {
+      "name": "Báo Điện tử Chính phủ",
+      "title": "Kế hoạch triển khai thi hành Luật sửa đổi, bổ sung một số điều của Luật Điện lực",
+      "url": "https://baochinhphu.vn/ke-hoach-trien-khai-thi-hanh-luat-sua-doi-bo-sung-mot-so-dieu-cua-luat-dien-luc-102261226153116179.htm",
+      "date": "2026-12-26"
+    },
+    {
+      "name": "Báo Tin tức",
+      "title": "Quốc hội thông qua Luật sửa đổi, bổ sung một số điều của Luật Điện lực",
+      "url": "https://baotintuc.vn/quoc-hoi-thong-qua-luat-sua-doi-bo-sung-mot-so-dieu-luat-dien-luc-post1404812.html",
+      "date": "2026-11-21"
+    },
+    {
+      "name": "Công Thương",
+      "title": "Luật Điện lực sửa đổi: Bảy nhóm thay đổi lớn từ quy hoạch tới giá điện",
+      "url": "https://congthuong.vn/luat-dien-luc-sua-doi-bay-nhom-thay-doi-lon-tu-quy-hoach-toi-gia-dien-482118.html",
+      "date": "2026-11-21"
+    },
+    {
+      "name": "Công Thương",
+      "title": "Xây dựng văn bản quy định chi tiết Luật sửa đổi, bổ sung một số điều của Luật Điện lực",
+      "url": "https://congthuong.vn/xay-dung-van-ban-quy-dinh-chi-tiet-luat-sua-doi-bo-sung-mot-so-dieu-cua-luat-dien-luc-483198.html",
+      "date": "2026-11-30"
+    }
+  ],
+  "seoTitle": "ベトナム改正電力法、実施計画を決定",
+  "seoDescription": "ベトナム政府が改正電力法の実施計画を首相決定で定めた。直接電力購入や再エネ証書の政令を整え、2027年6月1日に施行する。細則づくりの状況と、工場を持つ企業が見るべき点を解説する。",
+  "tags": [
+    "ベトナム",
+    "改正電力法",
+    "DPPA",
+    "再エネ証書",
+    "電力料金",
+    "商工省"
+  ],
+  "articleType": "news",
+  "language": "ja",
+  "publishAt": "2026-12-27T15:30:00+09:00",
+  "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/vietnam-amended-electricity-law-implementation-plan-dppa-june-2027.png"
+}

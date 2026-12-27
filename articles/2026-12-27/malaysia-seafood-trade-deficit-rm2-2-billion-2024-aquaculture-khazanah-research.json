@@ -1,0 +1,59 @@
+{
+  "slug": "malaysia-seafood-trade-deficit-rm2-2-billion-2024-aquaculture-khazanah-research",
+  "country": "マレーシア",
+  "category": "貿易・物流",
+  "title": "マレーシアの水産物、貿易赤字22億リンギ 養殖生産はピークを21.2%下回る",
+  "lead": "マレーシアの水産物貿易は、2024年に22億リンギ（約850億円）の赤字だった。カザナ研究所が12月11日付の報告書でまとめ、現地紙が25日に報じた。輸入を補うはずの養殖も、2025年の生産量はピークの2012年を21.2%下回る。食料の輸入依存を映す数字だ。",
+  "summaryHtml": "<ul><li>水産物の貿易は2012年以降、赤字が続く。赤字額は2022年の32億リンギ（約1,240億円）が最大だった。</li><li>2000〜24年の年平均の伸びは、輸出の5%に対し輸入が7.5%だった。</li><li>2024年の輸入先は中国が22.0%で最も多く、ベトナム14.2%、タイ13.3%、インドネシア12.5%と続く。</li><li>2025年の養殖生産量は500,155トン。ピークの2012年は634,376トンだった。</li></ul>",
+  "bodyHtml": "<h3>赤字は縮んだが構造は変わらず</h3><p>カザナ研究所（Khazanah Research Institute）によると、赤字は2023年に26億リンギ（約1,010億円）、2024年に22億リンギと2年続けて縮んだ。それでも、輸入が輸出より速く増える傾向は長く続いている。この数字は天然と養殖を合わせたものだ。</p><p>輸入は、エビやイカ、サバ、イワシなどが中心となる。輸出先は中国が32.6%、シンガポールが20.1%を占める。中国は最大の仕入れ先であり、最大の売り先でもある。</p><h3>養殖は量が伸びず、額は増えた</h3><p>養殖の生産量は2016年に407,387トンまで落ち込み、その後は増減を繰り返している。ただ、2025年は前年より2.3%減り、ピークとの差は21.2%ある。卸売額は2012年の27.6億リンギから2025年の44.1億リンギ（約1,710億円）に増えている。物価の上昇を含む額なので、量の停滞を価格が補った面があるとみられる。</p><p>州別では、サバ州が生産量の約44%を占めるが、中心は海藻だ。卸売額ではペナン州が首位に立つ。</p><h3>2030年の目標は40%</h3><p>政府は、水産生産に占める養殖の割合を2024年の30%から2030年に40%へ高める目標を持つ。報告書は課題として、病気、稚魚や種苗の品質のばらつき、餌などの費用高、環境への負荷を挙げた。政策の成果を測って公表する仕組みも十分でないと指摘している。なお、報告書の見解は著者のもので、研究所の公式見解とは限らない。</p><h3>日系企業への影響</h3><p>マレーシアで外食や食品加工を営む日系企業は、輸入水産物の価格と為替の影響を受けやすい状態が続く。一方、病気を防ぐ技術、餌、水質の管理、産地を追跡する仕組みは、日本企業が強みを生かせる分野だ。養殖の割合を高める目標に向けて、政府がどのような支援策を示すかが注目される。</p>",
+  "dataFigure": "22億リンギ",
+  "dataLabel": "マレーシアの水産物の貿易赤字（2024年）",
+  "dataSource": "カザナ研究所、2026年12月11日",
+  "chart": {
+    "bars": [
+      {
+        "label": "2022年",
+        "value": 32,
+        "display": "32億"
+      },
+      {
+        "label": "2023年",
+        "value": 26,
+        "display": "26億"
+      },
+      {
+        "label": "2024年",
+        "value": 22,
+        "display": "22億"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "name": "Berita Harian",
+      "title": "Rakyat kurang makan ikan, namun defisit perikanan RM2.2 bilion",
+      "url": "https://www.bharian.com.my/bisnes/lain-lain/2026/12/1775530/rakyat-kurang-makan-ikan-namun-defisit-perikanan-rm22-bilion",
+      "date": "2026-12-25"
+    },
+    {
+      "name": "Khazanah Research Institute",
+      "title": "Malaysia’s Aquaculture Sector: Growth, Policy and Resilience",
+      "url": "https://www.krinstitute.org/publications/malaysias-aquaculture-sector-growth-policy-and-resilience",
+      "date": "2026-12-11"
+    }
+  ],
+  "seoTitle": "マレーシア水産物、貿易赤字22億リンギ",
+  "seoDescription": "マレーシアの水産物貿易は2024年に22億リンギの赤字。養殖の生産量も2012年のピークを21.2%下回る。カザナ研究所の報告書から、輸入先の内訳と養殖の課題、日系企業への影響を解説する。",
+  "tags": [
+    "マレーシア",
+    "水産物",
+    "養殖",
+    "カザナ研究所",
+    "貿易赤字",
+    "食料安全保障"
+  ],
+  "articleType": "news",
+  "language": "ja",
+  "publishAt": "2026-12-27T16:00:00+09:00",
+  "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/malaysia-seafood-trade-deficit-rm2-2-billion-2024-aquaculture-khazanah-research.png"
+}

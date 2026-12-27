@@ -1,7 +1,505 @@
 {
-  "generatedAt": "2026-12-27T13:24:21+09:00",
+  "generatedAt": "2026-12-27T13:42:58+09:00",
   "site": "東南アジア経済新聞",
   "articles": [
+    {
+      "slug": "malaysia-seafood-trade-deficit-rm2-2-billion-2024-aquaculture-khazanah-research",
+      "country": "マレーシア",
+      "category": "貿易・物流",
+      "title": "マレーシアの水産物、貿易赤字22億リンギ 養殖生産はピークを21.2%下回る",
+      "lead": "マレーシアの水産物貿易は、2024年に22億リンギ（約850億円）の赤字だった。カザナ研究所が12月11日付の報告書でまとめ、現地紙が25日に報じた。輸入を補うはずの養殖も、2025年の生産量はピークの2012年を21.2%下回る。食料の輸入依存を映す数字だ。",
+      "summaryHtml": "<ul><li>水産物の貿易は2012年以降、赤字が続く。赤字額は2022年の32億リンギ（約1,240億円）が最大だった。</li><li>2000〜24年の年平均の伸びは、輸出の5%に対し輸入が7.5%だった。</li><li>2024年の輸入先は中国が22.0%で最も多く、ベトナム14.2%、タイ13.3%、インドネシア12.5%と続く。</li><li>2025年の養殖生産量は500,155トン。ピークの2012年は634,376トンだった。</li></ul>",
+      "bodyHtml": "<h3>赤字は縮んだが構造は変わらず</h3><p>カザナ研究所（Khazanah Research Institute）によると、赤字は2023年に26億リンギ（約1,010億円）、2024年に22億リンギと2年続けて縮んだ。それでも、輸入が輸出より速く増える傾向は長く続いている。この数字は天然と養殖を合わせたものだ。</p><p>輸入は、エビやイカ、サバ、イワシなどが中心となる。輸出先は中国が32.6%、シンガポールが20.1%を占める。中国は最大の仕入れ先であり、最大の売り先でもある。</p><h3>養殖は量が伸びず、額は増えた</h3><p>養殖の生産量は2016年に407,387トンまで落ち込み、その後は増減を繰り返している。ただ、2025年は前年より2.3%減り、ピークとの差は21.2%ある。卸売額は2012年の27.6億リンギから2025年の44.1億リンギ（約1,710億円）に増えている。物価の上昇を含む額なので、量の停滞を価格が補った面があるとみられる。</p><p>州別では、サバ州が生産量の約44%を占めるが、中心は海藻だ。卸売額ではペナン州が首位に立つ。</p><h3>2030年の目標は40%</h3><p>政府は、水産生産に占める養殖の割合を2024年の30%から2030年に40%へ高める目標を持つ。報告書は課題として、病気、稚魚や種苗の品質のばらつき、餌などの費用高、環境への負荷を挙げた。政策の成果を測って公表する仕組みも十分でないと指摘している。なお、報告書の見解は著者のもので、研究所の公式見解とは限らない。</p><h3>日系企業への影響</h3><p>マレーシアで外食や食品加工を営む日系企業は、輸入水産物の価格と為替の影響を受けやすい状態が続く。一方、病気を防ぐ技術、餌、水質の管理、産地を追跡する仕組みは、日本企業が強みを生かせる分野だ。養殖の割合を高める目標に向けて、政府がどのような支援策を示すかが注目される。</p>",
+      "dataFigure": "22億リンギ",
+      "dataLabel": "マレーシアの水産物の貿易赤字（2024年）",
+      "dataSource": "カザナ研究所、2026年12月11日",
+      "chart": {
+        "bars": [
+          {
+            "label": "2022年",
+            "value": 32,
+            "display": "32億"
+          },
+          {
+            "label": "2023年",
+            "value": 26,
+            "display": "26億"
+          },
+          {
+            "label": "2024年",
+            "value": 22,
+            "display": "22億"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "name": "Berita Harian",
+          "title": "Rakyat kurang makan ikan, namun defisit perikanan RM2.2 bilion",
+          "url": "https://www.bharian.com.my/bisnes/lain-lain/2026/12/1775530/rakyat-kurang-makan-ikan-namun-defisit-perikanan-rm22-bilion",
+          "date": "2026-12-25"
+        },
+        {
+          "name": "Khazanah Research Institute",
+          "title": "Malaysia’s Aquaculture Sector: Growth, Policy and Resilience",
+          "url": "https://www.krinstitute.org/publications/malaysias-aquaculture-sector-growth-policy-and-resilience",
+          "date": "2026-12-11"
+        }
+      ],
+      "seoTitle": "マレーシア水産物、貿易赤字22億リンギ",
+      "seoDescription": "マレーシアの水産物貿易は2024年に22億リンギの赤字。養殖の生産量も2012年のピークを21.2%下回る。カザナ研究所の報告書から、輸入先の内訳と養殖の課題、日系企業への影響を解説する。",
+      "tags": [
+        "マレーシア",
+        "水産物",
+        "養殖",
+        "カザナ研究所",
+        "貿易赤字",
+        "食料安全保障"
+      ],
+      "articleType": "news",
+      "language": "ja",
+      "publishAt": "2026-12-27T16:00:00+09:00",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/malaysia-seafood-trade-deficit-rm2-2-billion-2024-aquaculture-khazanah-research.png"
+    },
+    {
+      "slug": "philippines-travel-tax-abolition-senate-bill-8464-1620-pesos-december-2026",
+      "country": "フィリピン",
+      "category": "観光・航空",
+      "title": "フィリピン出国旅行税の廃止法案、上院で審議続く 1人1,620ペソ、駐在員にも負担",
+      "lead": "フィリピンで出国時にかかる旅行税の廃止法案が、上院の委員会にとどまっている。3月に下院を通ったが、財源の手当てが論点となっている。年末の出国が増えるなか、税の専門家が早期の可決を求めた。エコノミーで1,620ペソ（約4,100円）の税は、1年を超えて住む外国人にもかかる。",
+      "summaryHtml": "<ul><li>下院法案8464号は3月16日に下院の第三読会を通過した。12月27日付の報道の時点で、上院では委員会の段階にある。</li><li>税額は全額の場合、エコノミーが1,620ペソ、ファーストクラスが2,700ペソ（約6,900円）。</li><li>下院多数党院内総務のサンドロ・マルコス（Sandro Marcos）議員が、上院に早期の審議を促していると、BusinessMirrorが12月26日に伝えた。</li><li>2025年の徴収額は87億ペソ（約220億円）だった。</li></ul>",
+      "bodyHtml": "<h3>専門家が年末に可決を要求</h3><p>税務助言会社アジアン・コンサルティング・グループ（Asian Consulting Group）創業者のレイモンド・アブレア（Raymond Abrea）氏が、12月21日公開のポッドキャストで廃止を求めた。空港の電子ゲートは増えたのに税は残っている、という指摘だ。税で賄ってきた事業の費用は、国の一般予算で手当てすべきだとしている。</p><p>マルコス大統領は2月に優先法案とし、6月までの可決をめざしていたが、間に合わなかった。</p><h3>論点は年87億ペソの穴</h3><p>旅行税の収入は、観光インフラ・企業区庁（TIEZA）に50%、高等教育委員会に40%、国家文化芸術委員会に10%が配られる。Manila Timesの11月の報道によると、エルウィン・トゥルフォ（Erwin Tulfo）上院議員は、TIEZAが予算の約91%をこの税に頼り、廃止は奨学生約4万人に影響しうると説明した。観光省とTIEZAは、移行期間を置くか実施を遅らせるよう求めている。</p><p>財務省は3月の審議で、廃止により経済活動が約180億ペソ（約460億円）増える一方、税収は年に最大93億ペソ（約240億円）減るとの暫定の試算を示した。効果と減収のどちらを重く見るかで、上院の判断が分かれそうだ。</p><h3>駐在員の出張と帰国にも</h3><p>TIEZAの案内では、移民ではない外国人も、フィリピンでの滞在が1年を超えると全額の対象になる。家族4人がエコノミーで出国すれば、1回で6,480ペソ（約1万6,000円）だ。日系企業では、滞在が1年を超えた駐在員の出張や一時帰国の費用に関わる。会社の負担とするかどうかを、規程で決めておくとよい。</p><p>廃止が決まれば、日本を訪れるフィリピン人の旅費も下がり、航空会社や旅行業には追い風となる可能性がある。上院の審議は2027年1月の議会再開後に持ち越される見通しだ。それまでは今の税が続く。</p>",
+      "dataFigure": "1,620ペソ",
+      "dataLabel": "出国旅行税の全額（エコノミー、1人）",
+      "dataSource": "フィリピン観光インフラ・企業区庁（TIEZA）",
+      "chart": {
+        "bars": [
+          {
+            "label": "エコノミー",
+            "value": 1620,
+            "display": "1,620"
+          },
+          {
+            "label": "ファースト",
+            "value": 2700,
+            "display": "2,700"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "name": "Philstar",
+          "title": "Tax expert asks Senate to honor commitment to abolish travel tax",
+          "url": "https://www.philstar.com/business/2026/12/26/2579090/tax-expert-asks-senate-honor-commitment-abolish-travel-tax",
+          "date": "2026-12-26"
+        },
+        {
+          "name": "BusinessMirror",
+          "title": "With 39 of 61 Ledac bills done, House claims Marcos legislative agenda on track",
+          "url": "https://businessmirror.com.ph/2026/12/26/with-39-of-61-ledac-bills-done-house-claims-marcos-legislative-agenda-on-track/",
+          "date": "2026-12-26"
+        },
+        {
+          "name": "Philippine Canadian Inquirer",
+          "title": "Tax expert urges Senate to scrap Philippine travel tax as holiday travel peaks",
+          "url": "https://canadianinquirer.net/2026/12/27/tax-expert-urges-senate-to-scrap-philippine-travel-tax-as-holiday-travel-peaks/",
+          "date": "2026-12-27"
+        },
+        {
+          "name": "The Manila Times",
+          "title": "40K scholars at risk as Sotto questions proposed travel tax abolition",
+          "url": "https://www.manilatimes.net/2026/11/25/news/40k-scholars-at-risk-as-sotto-questions-proposed-travel-tax-abolition/2477545",
+          "date": "2026-11-25"
+        },
+        {
+          "name": "TIEZA",
+          "title": "Full Travel Tax",
+          "url": "https://tieza.gov.ph/full-travel-tax/",
+          "date": "2026-12-27"
+        }
+      ],
+      "seoTitle": "フィリピン旅行税の廃止法案、上院で審議",
+      "seoDescription": "フィリピンの出国旅行税を廃止する下院法案8464号は、上院の委員会段階にある。エコノミー1,620ペソの税は1年超滞在の外国人も対象。財源をめぐる論点と駐在員への影響を解説する。",
+      "tags": [
+        "フィリピン",
+        "旅行税",
+        "TIEZA",
+        "下院法案8464号",
+        "駐在員",
+        "上院"
+      ],
+      "articleType": "news",
+      "language": "ja",
+      "publishAt": "2026-12-27T15:50:00+09:00",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/philippines-travel-tax-abolition-senate-bill-8464-1620-pesos-december-2026.png"
+    },
+    {
+      "slug": "thailand-cp-all-exits-cambodia-7-eleven-december-25-2026-125-stores-to-23",
+      "country": "タイ",
+      "category": "消費・小売",
+      "title": "タイCP ALL、カンボジアのセブンイレブンを終了 125店から23店に減り5年で撤退",
+      "lead": "タイの小売り大手CP ALLが、カンボジアでのセブンイレブン事業を12月25日付で終えた。2021年8月の1号店から約5年での撤退となる。店舗は2025年9月末の125店から1年で23店に減っていた。売上に占める割合は1%未満で、業績への影響は限定的とみられる。",
+      "summaryHtml": "<ul><li>CP ALLは11月24日にタイ証券取引所へ終了を届け出た。理由は、セブンイレブンの商標を持つ側との合意の条件としている。</li><li>店舗数は2025年9月末の125店が最多で、2026年9月末には23店と81.6%減った。</li><li>契約は2020年に米7-Eleven, Inc.と結んだもので、期間は30年だった。</li><li>タイ国内は9月末で16,491店。2025年末から546店増えている。</li></ul>",
+      "bodyHtml": "<h3>半年で急に縮んだ店舗網</h3><p>店舗は2025年末でも112店あった。それが2026年3月末に63店、6月末に39店へと落ち込んだ。The Nationは、2025年のタイ・カンボジア国境紛争の後の厳しい事業環境を背景に挙げ、タイ製品の不買や国境閉鎖による供給の乱れを現地メディアが報じたと伝える。会社が示した理由は商標を持つ側との合意条件で、紛争を撤退の理由とは明示していない。</p><p>30年の契約は約5年で終わる形となった。なお、Thansettakijは最多の店舗数を2026年3月末の63店としており、The Nationなどの125店とは食い違う。</p><h3>収益の柱はタイ国内</h3><p>2026年1〜9月の売上高は7,950.3億バーツ（約3兆7,900億円）、純利益は227.9億バーツ（約1,090億円）だった。純利益は前年同期より8.79%多い。</p><p>一方、7〜9月期だけを見ると、純利益は61.6億バーツ（約290億円）と6.6%減った。卸売り・量販店を運営する子会社CP Axtraの事業再編に伴う閉店の費用が一因で、再編の費用を除けば7.2%の増益だった。</p><h3>ラオスと卸売りは残る</h3><p>国外のセブンイレブンでは、ラオスの35店（9月末）が残る。カンボジアでも、CP Axtraが手がける卸売店マクロ（Makro）はプノンペンに2店ある。コンビニをやめても、グループの事業がすべてなくなるわけではない。</p><h3>日系企業への影響</h3><p>カンボジアの店舗に食品や日用品を納めていた企業は、販路の見直しを迫られる。タイから周辺国へ小売網を広げる計画を持つ日系企業にとっても、国どうしの関係を含む事業環境の変化が、短い期間で店舗網を左右しうることを示す例となる。ブランドの使用契約に、途中で終える条件をどう書くかも確かめておきたい点だ。跡地の店舗を別のブランドが引き継ぐかが、今後の注目点となる。</p>",
+      "dataFigure": "23店",
+      "dataLabel": "カンボジアのセブンイレブンの店舗数（2026年9月末）",
+      "dataSource": "The Nation、2026年12月25日",
+      "chart": {
+        "bars": [
+          {
+            "label": "25年9月",
+            "value": 125,
+            "display": "125店"
+          },
+          {
+            "label": "25年末",
+            "value": 112,
+            "display": "112店"
+          },
+          {
+            "label": "26年3月",
+            "value": 63,
+            "display": "63店"
+          },
+          {
+            "label": "26年6月",
+            "value": 39,
+            "display": "39店"
+          },
+          {
+            "label": "26年9月",
+            "value": 23,
+            "display": "23店"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "name": "The Nation（時事通信の転載）",
+          "title": "CP ALL closes Cambodian 7-Eleven business after five years of operations",
+          "url": "https://jen.jiji.com/partners/nation/20261225NATION-40075043/",
+          "date": "2026-12-25"
+        },
+        {
+          "name": "Thansettakij",
+          "title": "ปิดฉาก “เซเว่น อีเลฟเว่น” 7 ปีในกัมพูชา “CPALL” หมดแรงต้าน ประกาศยุติ 25 ธ.ค. 69",
+          "url": "https://www.thansettakij.com/business/676595",
+          "date": "2026-12-25"
+        },
+        {
+          "name": "MGR Online",
+          "title": "พึ่งคนอื่นอยู่ดี!สื่อโปรเขมรหวังแบรนด์เกาหลีใต้ทดแทน",
+          "url": "https://mgronline.com/around/detail/9690000121390",
+          "date": "2026-12-27"
+        }
+      ],
+      "seoTitle": "タイCP ALL、カンボジアのセブン撤退",
+      "seoDescription": "タイのCP ALLがカンボジアのセブンイレブン事業を12月25日で終了。店舗は125店から23店に減り、約5年で撤退した。会社の説明と業績への影響、周辺国で小売りを展開する企業への示唆をまとめる。",
+      "tags": [
+        "タイ",
+        "CP ALL",
+        "セブンイレブン",
+        "カンボジア",
+        "コンビニ",
+        "CP Axtra"
+      ],
+      "articleType": "news",
+      "language": "ja",
+      "publishAt": "2026-12-27T15:40:00+09:00",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/thailand-cp-all-exits-cambodia-7-eleven-december-25-2026-125-stores-to-23.png"
+    },
+    {
+      "slug": "vietnam-amended-electricity-law-implementation-plan-dppa-june-2027",
+      "country": "ベトナム",
+      "category": "エネルギー・環境",
+      "title": "ベトナム、改正電力法の実施計画を決定 直接購入と再エネ証書の政令整備、27年6月施行",
+      "lead": "ベトナム政府は、改正電力法を実施するための計画を首相決定で定めた。発電事業者から電気を直接買う制度や再生可能エネルギー証書、電力サービス価格などの政令を整える。法律は2027年6月1日に施行する。工場の電力調達の条件が、これから固まる細則で決まる。",
+      "summaryHtml": "<ul><li>ファム・ザー・トゥック（Phạm Gia Túc）筆頭副首相が署名し、政府電子新聞が12月26日に伝えた。</li><li>改正法は11月21日に国会で可決された。採決に加わった489人のうち488人が賛成した。</li><li>一部の規定は7月1日の施行となる。</li><li>政令の対象は、電力事業の許可、電力の売買、電源の計画と投資、再エネ証書、直接購入、電力サービス価格などに及ぶ。</li></ul>",
+      "bodyHtml": "<h3>細則づくりの段階へ</h3><p>計画は、法律の周知、細則の制定、既存の法令の整理、現場の課題への対応、監督と評価を柱とする。周知は商工省が主導する。電力施設の保護と電気の安全に関する政令も改める。</p><p>商工省電力局は11月末の時点で、政府の政令3本、首相決定1本、商工相の通達5本の計9本を準備していると説明した。2027年4月より前に提出・公布する目標だった。今回の計画を伝える記事には、政令ごとの期限は示されていない。</p><h3>直接購入は費用の透明さが原則</h3><p>需要家が発電事業者から電気を買う直接電力購入（DPPA）では、参加者が払う費用を正確に計算し、公開することを求める。二重計上や、ほかの利用者への不合理な費用の転嫁は認めない。電源の種類ごとの規定は政府が定める。</p><p>再エネ証書は、1証書を1メガワット時とする市場をつくる。蓄電設備にも独自の価格の仕組みを設ける。自社の排出削減を取引先に示したい企業には、証書がどう認められるかが重要になる。</p><h3>価格と投資の課題</h3><p>料金の制度では、少なくとも2つの要素で構成する小売料金や、家庭向けの時間帯別料金を、首相が決める行程に沿って取り入れる。利用者の間で負担を移し合う内部補助も、段階的になくす方向だ。</p><p>課題も残る。商工紙によると、9月の時点で再エネ46事業の最終価格が決まっていない。第8次電力計画に載る液化天然ガス（LNG）火力は18件あるが、担当大臣は実施の難しさを認めている。</p><h3>日系企業への影響</h3><p>ベトナムで工場を動かす日系企業にとっては、直接購入に参加できる条件と、送電や調整の費用をどれだけ負担するかが判断の分かれ目になる。内部補助の見直しで、業種ごとの料金の差が変わる可能性もある。施行まで約5カ月あり、政令案への意見募集の時期と内容を追うことが当面の実務となりそうだ。</p>",
+      "dataFigure": "6月1日",
+      "dataLabel": "改正電力法の施行日（2027年）",
+      "dataSource": "ベトナム政府電子新聞、2026年12月26日",
+      "sources": [
+        {
+          "name": "Báo Điện tử Chính phủ",
+          "title": "Kế hoạch triển khai thi hành Luật sửa đổi, bổ sung một số điều của Luật Điện lực",
+          "url": "https://baochinhphu.vn/ke-hoach-trien-khai-thi-hanh-luat-sua-doi-bo-sung-mot-so-dieu-cua-luat-dien-luc-102261226153116179.htm",
+          "date": "2026-12-26"
+        },
+        {
+          "name": "Báo Tin tức",
+          "title": "Quốc hội thông qua Luật sửa đổi, bổ sung một số điều của Luật Điện lực",
+          "url": "https://baotintuc.vn/quoc-hoi-thong-qua-luat-sua-doi-bo-sung-mot-so-dieu-luat-dien-luc-post1404812.html",
+          "date": "2026-11-21"
+        },
+        {
+          "name": "Công Thương",
+          "title": "Luật Điện lực sửa đổi: Bảy nhóm thay đổi lớn từ quy hoạch tới giá điện",
+          "url": "https://congthuong.vn/luat-dien-luc-sua-doi-bay-nhom-thay-doi-lon-tu-quy-hoach-toi-gia-dien-482118.html",
+          "date": "2026-11-21"
+        },
+        {
+          "name": "Công Thương",
+          "title": "Xây dựng văn bản quy định chi tiết Luật sửa đổi, bổ sung một số điều của Luật Điện lực",
+          "url": "https://congthuong.vn/xay-dung-van-ban-quy-dinh-chi-tiet-luat-sua-doi-bo-sung-mot-so-dieu-cua-luat-dien-luc-483198.html",
+          "date": "2026-11-30"
+        }
+      ],
+      "seoTitle": "ベトナム改正電力法、実施計画を決定",
+      "seoDescription": "ベトナム政府が改正電力法の実施計画を首相決定で定めた。直接電力購入や再エネ証書の政令を整え、2027年6月1日に施行する。細則づくりの状況と、工場を持つ企業が見るべき点を解説する。",
+      "tags": [
+        "ベトナム",
+        "改正電力法",
+        "DPPA",
+        "再エネ証書",
+        "電力料金",
+        "商工省"
+      ],
+      "articleType": "news",
+      "language": "ja",
+      "publishAt": "2026-12-27T15:30:00+09:00",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/vietnam-amended-electricity-law-implementation-plan-dppa-june-2027.png"
+    },
+    {
+      "slug": "singapore-2027-asean-chair-supply-chain-pacts-new-zealand-qatar-lng-power-grid",
+      "country": "シンガポール",
+      "category": "政治・政策",
+      "title": "シンガポール、ASEAN議長国として電力網を重点に 供給網の二国間協定も広げる",
+      "lead": "シンガポールは2027年1月、東南アジア諸国連合（ASEAN）の議長国に就く。政府は域内の経済統合と電力網の接続を重点に掲げる。並行して、ニュージーランドとの供給網協定など二国間の取り決めを増やし、食料と燃料の確保を急いでいる。進出企業の調達環境にも関わる動きだ。",
+      "summaryHtml": "<ul><li>議長国としてのテーマは「深い統合、広い連携」。ウォン首相は2026年に14カ国を訪れた。</li><li>5月にニュージーランドと、法的拘束力のある供給網の強靱化協定に署名した。オーストラリアとは11月、供給を保つ協力の対象を食料や医療品などに広げた。</li><li>10月にカタールと、液化天然ガス（LNG）と低炭素技術の覚書を更新した。同国はシンガポールのLNG輸入の約25%を担う。</li><li>原子力発電は導入を決めていない。2027年に国際原子力機関（IAEA）の評価を受ける。</li></ul>",
+      "bodyHtml": "<h3>議長国の重点は統合と電力網</h3><p>The Straits Timesは12月27日、2027年の外交の見通しをまとめ、技術と人工知能（AI）を使った統合と電力網の接続が柱になると伝えた。ウォン首相は11月の演説で、金融、デジタル、エネルギーの連携を強め、単一市場へ近づける考えを示している。</p><p>2027年はASEANの創設60周年にあたる。カナダとの自由貿易協定については、首相が2027年の妥結と署名に期待を示した。</p><h3>危機の時も不要な輸出制限をしない約束</h3><p>資源と農地に乏しいシンガポールにとって、供給網の協定は安全保障そのものだ。ニュージーランドとの協定では、危機の時にも食料、燃料、医療、化学、建設の製品に不要な輸出制限をかけないと約束した。シンガポールの食料輸入の約14%はニュージーランド産で、逆に同国は燃料需要の約3分の1をシンガポールの製油所に頼る。互いに必要な物を持つ関係が土台にある。</p><p>オーストラリアとも3月、LNGや軽油などの供給を保つ協力を確かめ、11月に食料や水処理薬品、医療品にも広げた。サウジアラビアの原油は、2027年下期からジュロンの地下岩盤タンクで貯蔵する取り決めだ。</p><h3>背景にエネルギー価格の上昇</h3><p>同紙によると、2月の中東の紛争を受けて、国内の電気やガソリンの価格が上がった。米国の関税と輸出規制も先行きを読みにくくしている。政府は10月に5カ年のエネルギーインフラ計画を始めた。調達先を分け、備蓄を持ち、域内で電気を融通する、という三つの備えを同時に進める形といえる。</p><h3>日系企業への影響</h3><p>シンガポールに地域統括会社や物流拠点を置く日系企業にとっては、危機の際に燃料や食品の輸入が続くかどうかが事業継続計画の前提になる。協定の対象品目に自社の調達品が入るかを確かめておきたい。電力網の接続が進めば、隣国の再生可能エネルギーを使う選択肢も広がるとみられる。ただ、域内の合意には全加盟国の調整が要り、1年の任期でどこまで進むかは見通せない。</p>",
+      "dataFigure": "約25%",
+      "dataLabel": "シンガポールのLNG輸入に占めるカタール産の割合",
+      "dataSource": "The Straits Times、2026年12月27日",
+      "sources": [
+        {
+          "name": "The Straits Times",
+          "title": "S’pore to keep up diplomatic momentum to achieve ASEAN goals alongside domestic ones",
+          "url": "https://www.straitstimes.com/singapore/politics/spore-to-keep-up-diplomatic-momentum-to-achieve-asean-goals-alongside-domestic-ones",
+          "date": "2026-12-27"
+        },
+        {
+          "name": "The Straits Times",
+          "title": "Diplomacy not a luxury for S’pore; 2027 to be busier year to strengthen ties with others: PM Wong",
+          "url": "https://www.straitstimes.com/singapore/politics/diplomacy-not-a-luxury-for-spore-2027-to-be-busier-year-to-strengthen-ties-with-others-pm-wong",
+          "date": "2026-12-18"
+        },
+        {
+          "name": "Yahoo News Singapore",
+          "title": "Singapore to prioritise deeper integration and wider partnerships as ASEAN chair, says PM Wong",
+          "url": "https://sg.news.yahoo.com/singapore-prioritise-deeper-integration-wider-102635225.html",
+          "date": "2026-11-17"
+        }
+      ],
+      "seoTitle": "シンガポール、供給網協定を拡大",
+      "seoDescription": "2027年にASEAN議長国となるシンガポールの外交方針。電力網の接続を重点に掲げ、ニュージーランドとの供給網協定やカタールとのLNG覚書で食料と燃料を確保する。進出企業への影響を解説する。",
+      "tags": [
+        "シンガポール",
+        "ASEAN議長国",
+        "供給網",
+        "LNG",
+        "電力網",
+        "ニュージーランド"
+      ],
+      "articleType": "news",
+      "language": "ja",
+      "publishAt": "2026-12-27T15:20:00+09:00",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/singapore-2027-asean-chair-supply-chain-pacts-new-zealand-qatar-lng-power-grid.png"
+    },
+    {
+      "slug": "indonesia-vice-president-amran-investment-target-20000-trillion-rupiah-kadin",
+      "country": "インドネシア",
+      "category": "経済",
+      "title": "インドネシア副大統領の「3年で投資2京ルピア」、商工会議所は「非常に野心的」",
+      "lead": "インドネシアのアムラン副大統領が、今後3年で2京ルピア（約178兆円）の投資をめざすと報じられた。商工会議所（Kadin）は12月27日付の報道で「非常に野心的」と評し、8,000兆〜1京ルピアが現実的とした。会合の出席者の話は食い違い、目標の定義も定まっていない。",
+      "summaryHtml": "<ul><li>副大統領は12月23日、ジャカルタの私邸に経済学者と政府関係者約20人を招いた。</li><li>出席者の1人は約2京ルピアという額が示されたと認め、別の出席者は具体的な額は議論していないと述べた。</li><li>Kadinの試算では、達成に年平均6,667兆ルピア（約59兆円）が要る。2027年の政府目標は2,322兆ルピア（約21兆円）だ。</li><li>1兆ルピア（約89億円）を超える案件を支える作業部会と、投資を加速する特別チームをつくる計画がある。</li></ul>",
+      "bodyHtml": "<h3>食い違う出席者の説明</h3><p>2京ルピアという額は、経済紙Kontanが会合の内容として伝えた。政府の文書では確かめられていない。シンクタンクのピテル・アブドゥラー（Piter Abdullah）氏は、副大統領がこの額を示したと認めたうえで、期間は記憶違いでなければ3年だと同紙に語った。一方、パラマディナ大学のウィジャヤント・サミリン（Wijayanto Samirin）氏は、特定の目標額は話し合っていないと説明している。</p><p>現時点では、決まった政策目標ではなく、政権内で浮上した数字とみるのが妥当だろう。</p><h3>既存の計画との開き</h3><p>国の中期計画は、2025〜29年の5年間で13,032.8兆ルピア（約116兆円）の投資を見込む。3年で2京ルピアなら、短い期間でこの額を大きく上回ることになる。</p><p>足元では、2026年1〜9月の実現額が1,539.2兆ルピア（約14兆円）だった。通年目標2,041.3兆ルピアの75.4%で、ほぼ計画どおりの進み方だ。外資は777.8兆ルピアと、全体の約半分を占めた。</p><h3>Kadinが挙げる条件</h3><p>Kadinのエルウィン・アクサ（Erwin Aksa）副会頭は、2京ルピアが投資の約束額、実現額、国全体の設備投資のどれを指すのか、はっきりさせるべきだと指摘した。実現額で測るなら、構造改革を急いだうえで8,000兆〜1京ルピア（約71兆〜89兆円）が現実的だという。</p><p>同氏は、法律の確実さ、資金調達の費用、エネルギー価格、土地問題の解決、税制改革を条件に挙げた。案件ごとに担当者を置き、30〜60日で問題を片づける仕組みも提案している。</p><h3>日系企業は支援の仕組みに注目</h3><p>進出企業にとっては、目標の額よりも、新しい特別チームが許認可や土地の問題を実際に動かせるかが重要だ。支援の対象が1兆ルピア超の大型案件に限られれば、中堅の製造業には届きにくい。Kadinも、それより小さい投資はより多くの雇用を生む可能性があるとして、目配りを求めた。特別チームの根拠となる大統領令は準備中で、権限と対象の範囲が次の焦点となる。</p>",
+      "dataFigure": "2京ルピア",
+      "dataLabel": "副大統領が3年でめざすと報じられた投資額",
+      "dataSource": "Kontan、2026年12月25日",
+      "sources": [
+        {
+          "name": "Kontan",
+          "title": "Target Investasi Rp 20.000 Triliun Dinilai Ambisius, Ini Hitungan Realistis Kadin",
+          "url": "https://nasional.kontan.co.id/news/target-investasi-rp-20000-triliun-dinilai-ambisius-ini-hitungan-realistis-kadin",
+          "date": "2026-12-27"
+        },
+        {
+          "name": "Kontan",
+          "title": "Wapres Amran Targetkan Investasi Rp 20.000 Triliun dalam Tiga Tahun, BIsa Tercapai?",
+          "url": "https://nasional.kontan.co.id/news/wapres-amran-targetkan-investasi-rp-20000-triliun-dalam-tiga-tahun-bisa-tercapai",
+          "date": "2026-12-25"
+        },
+        {
+          "name": "Kontan",
+          "title": "Kumpulkan Ekonom, Wapres Amran Bakal Bentuk Satgas untuk Dongkrak Investasi Nasional",
+          "url": "https://nasional.kontan.co.id/news/kumpulkan-ekonom-wapres-amran-bakal-bentuk-satgas-untuk-dongkrak-investasi-nasional",
+          "date": "2026-12-24"
+        },
+        {
+          "name": "Indonesia Business Post",
+          "title": "Amran makes faster investment realization central to Indonesia’s growth strategy",
+          "url": "https://indonesiabusinesspost.com/8156/business-and-investment/amran-makes-faster-investment-realization-central-to-indonesia-s-growth-strategy",
+          "date": "2026-12-24"
+        },
+        {
+          "name": "DDTCNews",
+          "title": "Tembus Rp1.539,2 T, Realisasi Investasi Capai 75,4% Target",
+          "url": "https://news.ddtc.co.id/berita/nasional/1823444/tembus-rp15392-t-realisasi-investasi-capai-754-target",
+          "date": "2026-10-20"
+        }
+      ],
+      "seoTitle": "インドネシア副大統領、3年で投資2京ルピア",
+      "seoDescription": "インドネシアのアムラン副大統領が3年で2京ルピアの投資をめざすとの報道に、商工会議所は非常に野心的と評した。中期計画や実現額との開き、新しい支援チームの論点を解説する。",
+      "tags": [
+        "インドネシア",
+        "アムラン副大統領",
+        "Kadin",
+        "投資目標",
+        "直接投資",
+        "特別チーム"
+      ],
+      "articleType": "news",
+      "language": "ja",
+      "publishAt": "2026-12-27T15:10:00+09:00",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/indonesia-vice-president-amran-investment-target-20000-trillion-rupiah-kadin.png"
+    },
+    {
+      "slug": "singapore-food-empire-southeast-asia-overtake-russia-vietnam-freeze-dried-coffee",
+      "country": "シンガポール",
+      "category": "企業・産業",
+      "title": "シンガポールのフード・エンパイア、東南アジアが早ければ2年で最大市場に CEOが見通し",
+      "lead": "シンガポール上場で即席コーヒーを手がけるフード・エンパイアの最高経営責任者（CEO）が、東南アジアの売上高は早ければ2年でロシアを抜き、最大の市場になるとの見通しを示した。ベトナムでは8,000万ドル（約130億円）の工場を建設中で、生産の重心をアジアに移している。",
+      "summaryHtml": "<ul><li>2026年7〜9月期の売上高は1億6,140万ドル（約260億円）で、前年同期より5.8%増えた。</li><li>ロシアは5,230万ドル（約85億円）で全体の32.4%、東南アジアは3,850万ドル（約62億円）で23.9%を占める。</li><li>ベトナムは東南アジアの売上高の約60%を占め、CEOは今年の同国の売上高が1億ドル（約160億円）近くになると見込む。</li><li>ベトナムのフリーズドライコーヒー工場は2028年に試験生産に入り、2030年に稼働効率90%をめざす。</li></ul>",
+      "bodyHtml": "<h3>ロシア頼みからの転換</h3><p>スディープ・ナイア（Sudeep Nair）グループCEOが、12月27日付のThe Business Timesのインタビューで語った。フード・エンパイア（Food Empire Holdings）は2011年に、売上高の6割弱をロシアで稼いでいた。直近の四半期ではその比率が約3分の1まで下がっている。</p><p>ただし、足元の勢いはロシアの方が強い。1〜9月のロシアの売上高は1億5,550万ドル（約250億円）と16.0%増え、中央アジアも25.4%伸びた。東南アジアは1億1,780万ドル（約190億円）で、2.9%増にとどまる。会社も、東南アジアの伸びは当面緩やかになるとみている。見通しの実現には、伸びの差を逆転させる必要がある。</p><h3>ベトナム工場が要</h3><p>建設中の工場には8,000万ドルを投じる。豆の抽出液を凍らせて水分を抜くフリーズドライ製法の製品をつくる。The Investorが2024年9月に伝えた計画では、中部ビンディン省（当時）の工業団地に7.1ヘクタールの用地を取り、年5,400トンの生産能力を持つ。当時の完成予定は2028年1月だった。</p><p>投資はほかの国にも広がる。インドでは噴霧乾燥コーヒーの工場を60%拡張し、2027年末に完成する予定だ。カザフスタンのホルゴスでは、コーヒーミックスの新工場が2026年上期に生産を始めた。</p><h3>業績と残る課題</h3><p>1〜9月の売上高は4億7,650万ドル（約770億円）と11.7%増えた。1〜6月期の純利益は、一時的な評価損を除くと3,530万ドル（約57億円）で、12.2%増えている。</p><p>一方、欧州は7〜9月期に減収だった。ミャンマーからは、経済環境を理由に数年で撤退した経験もある。国ごとの事情で計画が変わりうる点は、同社に限らない。</p><h3>日系企業への影響</h3><p>ベトナムで加工の設備が増えれば、コーヒー豆の調達の競争が強まる可能性がある。食品や飲料の日系企業には競合となる一方、食品機械や包装材を納める企業には商機となりうる。工場が予定どおり2028年に動き出すかが、CEOの見通しを占う目安となるだろう。</p>",
+      "dataFigure": "23.9%",
+      "dataLabel": "売上高に占める東南アジアの比率（2026年7〜9月期）",
+      "dataSource": "The Business Times、2026年12月27日",
+      "chart": {
+        "bars": [
+          {
+            "label": "ロシア",
+            "value": 32.4,
+            "display": "32.4%"
+          },
+          {
+            "label": "東南アジア",
+            "value": 23.9,
+            "display": "23.9%"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "name": "The Business Times",
+          "title": "Asean could overtake Russia as Food Empire’s biggest market within 2 years, says its CEO",
+          "url": "https://www.businesstimes.com.sg/companies-markets/asean-could-overtake-russia-food-empires-biggest-market-within-2-years-says-its-ceo",
+          "date": "2026-12-27"
+        },
+        {
+          "name": "The Business Times",
+          "title": "Food Empire 9M revenue rises 11.7% to record US$476.5 million on Russia, Central Asia growth",
+          "url": "https://www.businesstimes.com.sg/companies-markets/food-empire-9m-revenue-rises-11-7-record-us476-5-million-russia-central-asia-growth",
+          "date": "2026-11-12"
+        },
+        {
+          "name": "TipRanks",
+          "title": "Food Empire Reports 11.7% Nine-Month Revenue Growth to US$476.5 Million",
+          "url": "https://www.tipranks.com/news/company-announcements/food-empire-reports-11-7-nine-month-revenue-growth-to-us476-5-million",
+          "date": "2026-11-12"
+        },
+        {
+          "name": "The Investor",
+          "title": "Singapore firm to deploy $80 mln freeze-dried instant coffee project in central Vietnam",
+          "url": "https://theinvestor.vn/singapore-firm-to-deploy-80-mln-freeze-dried-instant-coffee-project-in-central-vietnam-d12161.html",
+          "date": "2024-09-08"
+        }
+      ],
+      "seoTitle": "星フード・エンパイア、東南アジアが主力に",
+      "seoDescription": "シンガポール上場の即席コーヒー会社フード・エンパイアは、東南アジアが早ければ2年でロシアを抜き最大市場になると見込む。ベトナムの8,000万ドル工場など生産投資と業績、課題をまとめる。",
+      "tags": [
+        "シンガポール",
+        "フード・エンパイア",
+        "コーヒー",
+        "ベトナム",
+        "食品",
+        "工場投資"
+      ],
+      "articleType": "news",
+      "language": "ja",
+      "publishAt": "2026-12-27T15:00:00+09:00",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/singapore-food-empire-southeast-asia-overtake-russia-vietnam-freeze-dried-coffee.png"
+    },
+    {
+      "slug": "thailand-scb-eic-sme-zombie-firms-12-3-percent-one-in-three-unprofitable",
+      "country": "タイ",
+      "category": "金融・市場",
+      "title": "タイの中小企業、8社に1社が「ゾンビ企業」 SCB系調査、3社に1社は利益出ず",
+      "lead": "タイの中小企業のうち、利益で利払いを賄えない状態が続く「ゾンビ企業」が2025年に12.3%を占めた。サイアム商業銀行系の調査機関SCB EICがまとめた。中小企業向け融資の約4分の1に返済の懸念があり、同機関は一律の支援をやめ、企業の状態に応じて分けるよう提言した。",
+      "summaryHtml": "<ul><li>3年分の財務諸表がある462,615社を分析した。2023〜25年に利益が出なかった企業は約3社に1社だった。</li><li>2025年の純利益率は小企業0.93%、中企業2.64%。大企業の4.12%を下回る。</li><li>ゾンビ企業の比率は2021年の16.1%から下がったが、2019年の11.1%をなお上回る。</li><li>中小企業向け融資は7〜9月期まで17四半期続けて減り、注意先と不良債権の合計は24.8%に達した。</li></ul>",
+      "bodyHtml": "<h3>売上が増えても残らない利益</h3><p>SCB EIC（Economic Intelligence Center）は、商務省事業開発局の企業財務データとタイ中央銀行の融資データを使った。対象は3年分の決算を提出した企業に限られるため、小規模な事業者を含む全体の姿とは差がありうる。</p><p>目を引くのは、売上を伸ばしながら赤字だった企業が14%いる点だ。売上が増えず赤字だった企業の19%と合わせ、33%が利益を出せていない。売上の拡大だけでは採算の改善につながっていない。</p><h3>上位1%との差は拡大</h3><p>2025年の中小企業の売上高は、コロナ前の2019年を約3%下回る。一方、売上上位1%の企業は約30%増えた。中小企業の売上シェアは18.2%から15%に縮んだ。</p><p>ゾンビ企業の比率は2024年に12.1%、2025年に12.3%と、下げ止まっている。住宅系の不動産、宿泊、飲食に多い。2019〜23年に開業した中小企業が5年目まで残る割合は約63%だった。規模を問わない全企業の登記では、2026年1〜10月の廃業が前年同期を14%上回り、新規開業の伸びは1.2%にとどまる。</p><h3>支援は4つに分ける提案</h3><p>提言は、成長を後押しする、再建する、事業を転換する、撤退と再出発を助ける、の4類型だ。Matichon紙によると、融資の審査に取引データを使い、信用保証と組み合わせる案も盛り込んだ。</p><p>見込みの薄い企業にも同じ支援を続ければ、伸びる企業に資金が回りにくくなる。提言はこの問題への答えといえるが、あくまで民間の調査機関の案であり、政府の決定ではない。</p><h3>日系企業は取引先の体力に注意</h3><p>タイで部品や資材を地場企業から買い、あるいは地場の販売店に売る日系企業にとって、取引先の資金繰りは自社の供給や回収に直結する。売上の伸びだけでは体力を測れないことを、今回の数字は示している。利払いの負担と利益率も合わせて見る必要があるだろう。</p>",
+      "dataFigure": "12.3%",
+      "dataLabel": "タイの中小企業に占めるゾンビ企業の比率（2025年）",
+      "dataSource": "SCB EIC、2026年12月25日",
+      "chart": {
+        "bars": [
+          {
+            "label": "2019年",
+            "value": 11.1,
+            "display": "11.1%"
+          },
+          {
+            "label": "2021年",
+            "value": 16.1,
+            "display": "16.1%"
+          },
+          {
+            "label": "2024年",
+            "value": 12.1,
+            "display": "12.1%"
+          },
+          {
+            "label": "2025年",
+            "value": 12.3,
+            "display": "12.3%"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "name": "The Nation",
+          "title": "One in three Thai SMEs failed to turn a profit over 2023–25",
+          "url": "https://www.nationthailand.com/business/economy/40075099",
+          "date": "2026-12-26"
+        },
+        {
+          "name": "Matichon",
+          "title": "SCB EIC ชี้เอสเอ็มอีไทย 1 ใน 3 ขาดทุน-1 ใน 8 เข้าข่าย ‘บริษัทผีดิบ’ ชงเลิกอุ้มเหมาเข่ง-ฟื้นฟูตรงจุด",
+          "url": "https://www.matichon.co.th/economy/news_6027619",
+          "date": "2026-12-26"
+        },
+        {
+          "name": "mitihoon",
+          "title": "SCB EIC : SMEs ไทย เปราะบางแต่ยังมีโอกาสเติบโต",
+          "url": "https://www.mitihoon.com/2026/12/25/707878/",
+          "date": "2026-12-25"
+        }
+      ],
+      "seoTitle": "タイ中小企業、8社に1社がゾンビ企業",
+      "seoDescription": "サイアム商業銀行系のSCB EICによる中小企業調査。利払いを利益で賄えないゾンビ企業は12.3%、3社に1社は利益が出ていない。融資の状況と4類型の支援策、取引先を見る際の注意点を解説する。",
+      "tags": [
+        "タイ",
+        "SCB EIC",
+        "中小企業",
+        "ゾンビ企業",
+        "不良債権",
+        "与信管理"
+      ],
+      "articleType": "news",
+      "language": "ja",
+      "publishAt": "2026-12-27T14:50:00+09:00",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/thailand-scb-eic-sme-zombie-firms-12-3-percent-one-in-three-unprofitable.png"
+    },
     {
       "slug": "malaysia-boost-ewallet-partial-resumption-duitnow-qr-unavailable-december-2026",
       "country": "マレーシア",
@@ -44992,54 +45490,6 @@
         "ホーチミン市"
       ],
       "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/vietnam-vts-submarine-cable-construction-launch-600tbps-viettel-singtel-nec.png"
-    },
-    {
-      "slug": "philippines-pldt-epldt-ayalaland-laguna-data-center-acquisition-p1-73-billion",
-      "language": "ja",
-      "title": "PLDT系、アヤラ系のラグナ・データセンター事業を買収へ 売り手の調達額は最大17.3億ペソ",
-      "country": "フィリピン",
-      "category": "IT・スタートアップ",
-      "articleType": "news",
-      "lead": "フィリピンの通信大手PLDTのデータセンター部門ePLDTが、アヤラ系の物流不動産会社アヤラランド・ロジスティクス（ALLHC）のラグナ州ビニャンのデータセンター事業を買収する方向になった。売り手は最大17.3億ペソ（約43億円）を得る可能性があるが、最終価格は開示されていない。",
-      "summaryHtml": "<ul><li>ALLHCは11月23日、ePLDTと覚書を結び、データセンター事業を担う2社への出資を売却する方針を示した。</li><li>売却対象は、A-FLOW Land I Corp.の60%と、A-FLOW Properties I Corp.の50%、および共同出資者の残りの持ち分。</li><li>ALLHCは取引で最大17.3億ペソ（約43億円）を得る可能性があるが、最終的な価格は未開示（フィルスター）。</li><li>ビニャンの施設の規模は出典で食い違い、12メガワット（拡張で48メガワット）とする報道と、3棟で計36メガワットとする報道がある。</li><li>実行には、合意した条件の達成が必要。フィルスターは、証券取引委員会と競争委員会の承認が要ると伝えた。</li></ul>",
-      "bodyHtml": "<h3>何が決まったのか</h3><p>フィリピンの経済紙フィルスター（Philstar）、マニラ・タイムズ（The Manila Times）、GMAニュースによると、アヤラランド・ロジスティクス・ホールディングス（AyalaLand Logistics Holdings Corp.、ALLHC）は11月23日、PLDTのデータセンター部門ePLDTとの間で、データセンター事業の売却に関する覚書（MOA）を結んだと明らかにした。対象は、A-FLOW Land I Corp.の60%、A-FLOW Properties I Corp.の50%と、共同出資者が持つ残りの持ち分である。両社は、ラグナ州ビニャン（Biñan）のデータセンター「ML1」を保有・運営する事業会社とみられる。共同出資者の名称は、フィルスターとほかの2紙で異なって書かれており、本紙では確認できていない。</p><p>フィルスターによると、ALLHCはこの取引で17億3,000万ペソ（約43億円）を得る可能性があるが、売り手は最終的な価格をまだ開示していない。円換算は、本紙の直近の記事と同じ1ペソ＝約2.49円で算出した。ALLHCは、売却で「機会を追う財務の柔軟性」を高めるとの趣旨を示したという。マニラ・タイムズとGMAは、取引が「合意した条件」に左右されると書き、フィルスターは、証券取引委員会（SEC）と、独占禁止の審査にあたるフィリピン競争委員会（PCC）の承認が必要だと伝えた。</p><h3>施設の規模は出典で食い違う</h3><p>施設の容量は、報道によって数字が異なる。フィルスターとGMAは、ML1の設計容量を12メガワット（MW）、将来は48MWまで拡張できるとしている。GMAは、このうち6MWがすでに稼働できる状態だと書く。一方、マニラ・タイムズは、ML1は3棟からなる新設キャンパスの最初の1棟で、全体で36MW、第1期のIT負荷は6MWだとしている。どちらが正確かは、両社の開示資料で確かめる必要がある。</p><p>フィルスターは、ePLDTがデータセンターの専用建設会社であるVITRO（ヴィトロ）に、もう1つの施設を加えることになると書き、ePLDTが2027年の不動産投資信託（REIT）上場を控えて資産を積み増していると伝えた。同紙は、上場で最大242億ペソ（約603億円）を調達しうるとも書くが、この文は上場する主体を明確にしておらず、本紙では確定できない。また、同紙によると、VITROは、政府機関に機微な情報を国内で保管するよう求める大統領令が出されたことで、需要が増えると見込んでいる。この大統領令の名称や日付は、同紙には示されていない。</p><h3>日系企業への示唆</h3><p>ALLHCの1〜9月期の売上高は、GMAによると、約9%増の16億ペソ（約40億円）だった。このうち冷蔵倉庫が76%増の3億5,500万ペソ、倉庫の賃貸が5%増の5億8,500万ペソである。物流不動産が主力の同社にとって、データセンターの売却は、本業への資金の振り向けにつながるとみられる。</p><p>フィリピンで、データの国内保管や、現地のクラウド・AI向けの設備を使う日系企業にとっては、国内の事業者が設備を増やす動きは、選択肢が広がる材料になりうる。一方で、容量の食い違いや承認の進み具合を見る必要があり、実際の引き渡し時期や価格が決まるまでは、事業への影響を判断しにくい。今後は、ALLHCとePLDTによる正式契約の締結と、SECとPCCの審査の結果が注目される。</p>",
-      "dataFigure": "17.3億ペソ",
-      "dataLabel": "売り手のALLHCが調達しうる額（最終価格は未開示）",
-      "dataSource": "フィルスター、2026年11月24日",
-      "sources": [
-        {
-          "name": "Philstar",
-          "title": "PLDT unit to buy Ayala's data centers ahead of planned IPO",
-          "url": "https://www.philstar.com/business/2026/11/24/2572115/pldt-unit-buy-ayalas-data-centers-ahead-planned-ipo",
-          "date": "2026-11-24"
-        },
-        {
-          "name": "The Manila Times",
-          "title": "PLDT to buy data center business from Ayala unit",
-          "url": "https://www.manilatimes.net/2026/11/24/business/corporate-news/pldt-to-buy-data-center-business-from-ayala-unit/2476525",
-          "date": "2026-11-24"
-        },
-        {
-          "name": "GMA News",
-          "title": "PLDT looking to acquire AyalaLand Logistics' Laguna data center business",
-          "url": "https://www.gmanetwork.com/news/money/companies/1010499/pldt-looking-to-acquire-ayalaland-logistics-laguna-data-center-business/story/",
-          "date": "2026-11-23"
-        }
-      ],
-      "seoTitle": "PLDT系、アヤラ系データセンター事業を買収へ",
-      "seoDescription": "フィリピンのPLDT系ePLDTが、アヤラ系ALLHCのラグナ州ビニャンのデータセンター事業を買収する方向に。売り手の調達額は最大17.3億ペソ（約43億円）。出典の食い違いと日系企業への示唆を整理する。",
-      "publishAt": "2026-11-27T13:30:00+09:00",
-      "tags": [
-        "フィリピン",
-        "PLDT",
-        "ePLDT",
-        "アヤラランド・ロジスティクス",
-        "AyalaLand Logistics",
-        "VITRO",
-        "データセンター",
-        "ビニャン"
-      ],
-      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/philippines-pldt-epldt-ayalaland-laguna-data-center-acquisition-p1-73-billion.png"
     }
   ]
 }

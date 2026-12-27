@@ -31,6 +31,7 @@
 
 ## タイ
 
+- [読める・日付あり] nationthailand.com と mitihoon.com の個別記事、jen.jiji.com の The Nation 転載、mgronline.com/around（WebFetch）。matichon.co.th は WebFetch 403・Chrome で読めた。thansettakij.com の finance・technology・real-estate・business の一覧は Chrome で読めた（2026-12-27 午後）
 - [読める・日付あり] thailand-business-news.com、komchadluek.net、nationtv.tv、mgronline.com/business の個別記事（WebFetch）（2026-12-27 昼）
 - [読める・日付あり] moc.go.th/th/gallery/article/detail/… の商務省の発表、pptvhd36.com/wealth の個別記事（WebFetch）。nationthailand.com/business と thansettakij.com/category/economy の一覧は Chrome で日時が取れる（2026-12-27）
 - [読めない] bangkokbiznews.com は Chrome でもボット検証、moneyandbanking.co.th の個別記事は本文が空（2026-12-27）
@@ -60,6 +61,7 @@
 
 ## インドネシア
 
+- [読める・日付あり] nasional.kontan.co.id、investor.id、finance.detik.com、indonesiabusinesspost.com、news.ddtc.co.id、jpnn.com の個別記事（WebFetch）。voi.id と news.espos.id は403、investortrust.id は一部429（2026-12-27 午後）
 - [読める・日付あり] cnbcindonesia.com、cnnindonesia.com、finance.detik.com、wartaekonomi.co.id、industri.kontan.co.id の個別記事（WebFetch）（2026-12-27 昼）
 - [読めない] pembiayaan.pu.go.id（Chrome でも403）、harian.disway.id（ボット検証）、rmol.id — 403（2026-12-27）
 - [読める・日付あり] kontan.co.id の industri・keuangan・investasi・nasional の各トップ、investortrust.id のトップ、finance.detik.com/indeks?date=MM%2FDD%2F2026（WebFetch）。theiconomics.com、theeconopost.com、suara.com、periskop.id の個別記事も読めた（2026-12-27）
@@ -93,6 +95,7 @@
 
 ## ベトナム
 
+- [読める・日付あり] baochinhphu.vn、baotintuc.vn、congthuong.vn、vietnamnet.vn/en、en.nhandan.vn、theinvestor.vn、vneconomy.vn の個別記事（WebFetch）。tapchicongthuong.vn は無応答（2026-12-27 午後）
 - [読める・日付あり] baochinhphu.vn、mekongasean.vn、vietnamnews.vn、baogialai.com.vn、baodongnai.com.vn、tienphong.vn の個別記事（WebFetch）。moc.gov.vn は証明書エラー（2026-12-27 昼）
 - [読める・日付あり] congthuong.vn、congly.vn、mekongasean.vn、znews.vn、thoibaonganhang.vn、thoibaotaichinhvietnam.vn の個別記事、baochinhphu.vn/kinh-te.htm と en.vietnamplus.vn/business/ の一覧（WebFetch）。thoibaonganhang.vn と baodautu.vn は上部に閲覧日が出るので本文の日付で確かめる（2026-12-27）
 - [読める・日付あり] en.vietnamplus.vn、dantri.com.vn、sggp.org.vn、baodautu.vn、cafef.vn、theinvestor.vn、vir.com.vn の個別記事（WebFetch）（2026-12-26 夜）
@@ -115,6 +118,7 @@
 
 ## フィリピン
 
+- [読める・日付あり] philstar.com、businessmirror.com.ph、tribune.net.ph、manilatimes.net、canadianinquirer.net の個別記事と tieza.gov.ph の制度ページ（WebFetch）。psa.gov.ph は403、pna.gov.ph/latest は404（2026-12-27 午後）
 - [読める・日付あり] context.ph、gmanetwork.com、philstar.com、tribune.net.ph、powerphilippines.com、businessmirror.com.ph の個別記事（WebFetch）。business.inquirer.net は Chrome でもボット検証（2026-12-27 昼）
 - [読める・日付あり] gmanetwork.com/news/topstories、businessmirror.com.ph、pna.gov.ph/article、thephilbiznews.com の個別記事、tribune.net.ph/business と context.ph の一覧（WebFetch）。rappler.com は Chrome なら読めた（2026-12-27）
 - [読めない] mb.com.ph は Chrome でもボット検証、gmanetwork.com/news/money の一覧は出ない（2026-12-27）
@@ -143,6 +147,7 @@
 
 ## マレーシア
 
+- [読める・日付あり] bernama.com/en/business の一覧（Chrome で当日分まで）、krinstitute.org の報告書（WebFetch）。bharian.com.my の個別記事は WebFetch だと本文が空、Chrome で読めた（2026-12-27 午後）
 - [読める・日付あり] bernama.com の経済欄と個別記事、malaymail.com、myboost.co の告知は Chrome で読めた（bernama の個別記事は WebFetch では本文が空）。lowyat.net、soyacincau.com、bharian.com.my/amp の個別記事は WebFetch で読めた。theborneopost.com は Chrome でもボット検証（2026-12-27 昼）
 - [読める・日付あり] bernama.com の news.php?id=…、freemalaysiatoday.com・malaymail.com の個別記事（WebFetch）。nst.com.my の個別記事と business/corporate の一覧、theedgemalaysia.com/categories/corporate は Chrome（2026-12-27）
 - [読めない] soyacincau.com は Chrome でもボット検証、businesstoday.com.my の個別記事は403（2026-12-27）
@@ -168,6 +173,7 @@
 
 ## シンガポール
 
+- [読める・日付あり] straitstimes.com と businesstimes.com.sg の個別記事（Chrome）、sg.news.yahoo.com、tipranks.com、indiplomacy.com（WebFetch）。theedgesingapore.com と links.sgx.com の PDF は WebFetch 403（2026-12-27 午後）
 - [読める] straitstimes.com の各部門の一覧は Chrome で日時が取れる。asiaone.com の singapore・money の一覧は Chrome で読めるが日付なし。edgeprop.sg の個別記事は WebFetch が403（2026-12-27 昼）
 - [読める・日付あり] businesstimes.com.sg/breaking-news は直近72時間の新着を時刻つきで一覧できる（Chrome）。CNA の個別記事と lt-s.jp は Chrome、eco-business.com・mothership.sg・nea.gov.sg の個別ページは WebFetch（2026-12-27）
 - [読めない] theindependent.sg のカテゴリ一覧 — 404（2026-12-27）

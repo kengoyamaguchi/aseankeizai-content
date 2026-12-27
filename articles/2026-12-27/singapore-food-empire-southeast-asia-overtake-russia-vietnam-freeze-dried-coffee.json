@@ -1,0 +1,66 @@
+{
+  "slug": "singapore-food-empire-southeast-asia-overtake-russia-vietnam-freeze-dried-coffee",
+  "country": "シンガポール",
+  "category": "企業・産業",
+  "title": "シンガポールのフード・エンパイア、東南アジアが早ければ2年で最大市場に CEOが見通し",
+  "lead": "シンガポール上場で即席コーヒーを手がけるフード・エンパイアの最高経営責任者（CEO）が、東南アジアの売上高は早ければ2年でロシアを抜き、最大の市場になるとの見通しを示した。ベトナムでは8,000万ドル（約130億円）の工場を建設中で、生産の重心をアジアに移している。",
+  "summaryHtml": "<ul><li>2026年7〜9月期の売上高は1億6,140万ドル（約260億円）で、前年同期より5.8%増えた。</li><li>ロシアは5,230万ドル（約85億円）で全体の32.4%、東南アジアは3,850万ドル（約62億円）で23.9%を占める。</li><li>ベトナムは東南アジアの売上高の約60%を占め、CEOは今年の同国の売上高が1億ドル（約160億円）近くになると見込む。</li><li>ベトナムのフリーズドライコーヒー工場は2028年に試験生産に入り、2030年に稼働効率90%をめざす。</li></ul>",
+  "bodyHtml": "<h3>ロシア頼みからの転換</h3><p>スディープ・ナイア（Sudeep Nair）グループCEOが、12月27日付のThe Business Timesのインタビューで語った。フード・エンパイア（Food Empire Holdings）は2011年に、売上高の6割弱をロシアで稼いでいた。直近の四半期ではその比率が約3分の1まで下がっている。</p><p>ただし、足元の勢いはロシアの方が強い。1〜9月のロシアの売上高は1億5,550万ドル（約250億円）と16.0%増え、中央アジアも25.4%伸びた。東南アジアは1億1,780万ドル（約190億円）で、2.9%増にとどまる。会社も、東南アジアの伸びは当面緩やかになるとみている。見通しの実現には、伸びの差を逆転させる必要がある。</p><h3>ベトナム工場が要</h3><p>建設中の工場には8,000万ドルを投じる。豆の抽出液を凍らせて水分を抜くフリーズドライ製法の製品をつくる。The Investorが2024年9月に伝えた計画では、中部ビンディン省（当時）の工業団地に7.1ヘクタールの用地を取り、年5,400トンの生産能力を持つ。当時の完成予定は2028年1月だった。</p><p>投資はほかの国にも広がる。インドでは噴霧乾燥コーヒーの工場を60%拡張し、2027年末に完成する予定だ。カザフスタンのホルゴスでは、コーヒーミックスの新工場が2026年上期に生産を始めた。</p><h3>業績と残る課題</h3><p>1〜9月の売上高は4億7,650万ドル（約770億円）と11.7%増えた。1〜6月期の純利益は、一時的な評価損を除くと3,530万ドル（約57億円）で、12.2%増えている。</p><p>一方、欧州は7〜9月期に減収だった。ミャンマーからは、経済環境を理由に数年で撤退した経験もある。国ごとの事情で計画が変わりうる点は、同社に限らない。</p><h3>日系企業への影響</h3><p>ベトナムで加工の設備が増えれば、コーヒー豆の調達の競争が強まる可能性がある。食品や飲料の日系企業には競合となる一方、食品機械や包装材を納める企業には商機となりうる。工場が予定どおり2028年に動き出すかが、CEOの見通しを占う目安となるだろう。</p>",
+  "dataFigure": "23.9%",
+  "dataLabel": "売上高に占める東南アジアの比率（2026年7〜9月期）",
+  "dataSource": "The Business Times、2026年12月27日",
+  "chart": {
+    "bars": [
+      {
+        "label": "ロシア",
+        "value": 32.4,
+        "display": "32.4%"
+      },
+      {
+        "label": "東南アジア",
+        "value": 23.9,
+        "display": "23.9%"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "name": "The Business Times",
+      "title": "Asean could overtake Russia as Food Empire’s biggest market within 2 years, says its CEO",
+      "url": "https://www.businesstimes.com.sg/companies-markets/asean-could-overtake-russia-food-empires-biggest-market-within-2-years-says-its-ceo",
+      "date": "2026-12-27"
+    },
+    {
+      "name": "The Business Times",
+      "title": "Food Empire 9M revenue rises 11.7% to record US$476.5 million on Russia, Central Asia growth",
+      "url": "https://www.businesstimes.com.sg/companies-markets/food-empire-9m-revenue-rises-11-7-record-us476-5-million-russia-central-asia-growth",
+      "date": "2026-11-12"
+    },
+    {
+      "name": "TipRanks",
+      "title": "Food Empire Reports 11.7% Nine-Month Revenue Growth to US$476.5 Million",
+      "url": "https://www.tipranks.com/news/company-announcements/food-empire-reports-11-7-nine-month-revenue-growth-to-us476-5-million",
+      "date": "2026-11-12"
+    },
+    {
+      "name": "The Investor",
+      "title": "Singapore firm to deploy $80 mln freeze-dried instant coffee project in central Vietnam",
+      "url": "https://theinvestor.vn/singapore-firm-to-deploy-80-mln-freeze-dried-instant-coffee-project-in-central-vietnam-d12161.html",
+      "date": "2024-09-08"
+    }
+  ],
+  "seoTitle": "星フード・エンパイア、東南アジアが主力に",
+  "seoDescription": "シンガポール上場の即席コーヒー会社フード・エンパイアは、東南アジアが早ければ2年でロシアを抜き最大市場になると見込む。ベトナムの8,000万ドル工場など生産投資と業績、課題をまとめる。",
+  "tags": [
+    "シンガポール",
+    "フード・エンパイア",
+    "コーヒー",
+    "ベトナム",
+    "食品",
+    "工場投資"
+  ],
+  "articleType": "news",
+  "language": "ja",
+  "publishAt": "2026-12-27T15:00:00+09:00",
+  "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/singapore-food-empire-southeast-asia-overtake-russia-vietnam-freeze-dried-coffee.png"
+}
