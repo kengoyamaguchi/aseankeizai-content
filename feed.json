@@ -1,7 +1,504 @@
 {
-  "generatedAt": "2026-12-28T07:32:09+09:00",
+  "generatedAt": "2026-12-28T09:31:21+09:00",
   "site": "東南アジア経済新聞",
   "articles": [
+    {
+      "slug": "thailand-keds-distributor-pacifica-elements-ends-13-year-sales-december-27",
+      "country": "タイ",
+      "category": "消費・小売",
+      "title": "米スニーカー「ケッズ」、タイの正規代理店が販売終了 13年で幕、後継は示さず",
+      "lead": "米スニーカーブランド「ケッズ（Keds）」のタイの正規代理店パシフィカ・エレメンツは、12月27日を最後に販売とサービスを終えた。2013年から13年続いた。終了の理由や次の代理店は明らかにしていない。海外ブランドの販売を代理店に任せる形は日系の消費財でも一般的で、契約が終わる際の備えを考える材料になる。",
+      "summaryHtml": "<ul><li>パシフィカ・エレメンツは、ケッズのタイ向けフェイスブックで代理店の終了を発表した。</li><li>百貨店、専門店、オンラインで販売してきた。</li><li>ケッズは1916年に生まれた米国のブランドで、代表商品は「チャンピオン」。</li><li>2023年には、ブランドの持ち主が米国の靴小売り大手に代わった。</li></ul>",
+      "bodyHtml": "<h3>終わるのは代理店による販売</h3><p>パシフィカ・エレメンツ（Pacifica Elements）が終えるのは、正規代理店としての販売とサービスである。現地では「閉業」と伝えた報道もあるが、同社が会社をたたむわけではなく、ブランド自体がタイから撤退すると決まったわけでもない。</p><p>MGRオンラインによると、パシフィカのサイトには記事の時点で、サイアム・パラゴンやセントラル・チットロム、エンポリアムなど首都の主要な商業施設の売り場が載っていた。買った商品の保証や修理を誰が引き継ぐかも、報道からは分からない。</p><h3>持ち主の交代から3年</h3><p>ケッズは2023年2月、米ウルヴァリン・ワールドワイドが、靴小売りDSWの親会社デザイナー・ブランズへの売却を発表した。MGRオンラインは、取得の価格を約8,360万ドル（約135億円）と伝えている。</p><p>持ち主が代わると、各国の代理店との契約が見直されることは珍しくない。ただし、売却と今回の終了の関係は確認されておらず、同メディアも因果関係を断定していない。同メディアが引く企業データによると、複数のブランドを扱うパシフィカの2025年の売上高は0.72%減ったが、純利益は30.7%増えた。ケッズ単独の業績は分からないが、会社全体の不振が理由とは読み取りにくい。</p><h3>代理店契約の終わり方が課題に</h3><p>MGRオンラインは、スポーツ系やファッション系など競合ブランドが増え、価格やネット販売への対応も問われていると指摘する。代理店を通す形は在庫と店舗の負担を抑えられる半面、契約が終わると売り場と顧客との接点を一度に失いやすい。</p><p>日系の衣料や雑貨のブランドも、東南アジアでは現地の代理店に販売を任せる例が多い。契約の期間に加え、終了時の在庫の扱い、顧客の情報、修理の引き継ぎをあらかじめ決めておくことが、ブランドを守るうえで大切になる。ケッズについては、新しい代理店が決まるか、持ち主が直接売る形に変わるかが注目される。</p>",
+      "dataFigure": "13年",
+      "dataLabel": "正規代理店としての販売期間（2013〜2026年）",
+      "dataSource": "パシフィカ・エレメンツの発表、2026年12月",
+      "sources": [
+        {
+          "name": "The Nation（Jiji Press 転載）",
+          "title": "Keds' Thai distributor ends 13-year run on December 27",
+          "url": "https://jen.jiji.com/partners/nation/20261227NATION-40075124/",
+          "date": "2026-12-27"
+        },
+        {
+          "name": "MGR Online",
+          "title": "ปิดฉาก 13 ปี Keds ในไทย Pacifica ยุติตัวแทนจำหน่าย จับตา 5 ปมธุรกิจ–เจ้าของใหม่รีเซ็ตเกม",
+          "url": "https://mgronline.com/business/detail/9690000121529",
+          "date": "2026-12-27"
+        },
+        {
+          "name": "Thansettakij",
+          "title": "Keds ประกาศปิดกิจการในไทย ปิดตำนาน 13 ปี",
+          "url": "https://www.thansettakij.com/economy/676708",
+          "date": "2026-12-27"
+        }
+      ],
+      "seoTitle": "ケッズのタイ代理店が販売終了、13年で幕",
+      "seoDescription": "米スニーカー「ケッズ」のタイ正規代理店パシフィカ・エレメンツが12月27日で販売を終えた。理由と後継は未公表。ブランドの持ち主の交代と代理店契約の課題を解説する。",
+      "tags": [
+        "タイ",
+        "ケッズ",
+        "パシフィカ・エレメンツ",
+        "スニーカー",
+        "代理店",
+        "小売"
+      ],
+      "articleType": "news",
+      "language": "ja",
+      "publishAt": "2026-12-28T11:50:00+09:00",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/thailand-keds-distributor-pacifica-elements-ends-13-year-sales-december-27.png"
+    },
+    {
+      "slug": "malaysia-ev-local-assembly-rhb-byd-inokom-november-registrations-3798",
+      "country": "マレーシア",
+      "category": "企業・産業",
+      "title": "マレーシアでEVの現地組み立て拡大へ、BYDはイノコムに委託 1〜11月の登録は69%増",
+      "lead": "マレーシアで電気自動車（EV）の現地組み立てが広がる見通しだ。RHBリサーチの分析として、ベリタ・ハリアン紙が12月27日に伝えた。中国のBYDは10月に地場のイノコムを組み立ての提携先に選んだ。完成車の輸入の条件が7月に厳しくなったことが背景にあり、部品を納める日系企業の商流にも影響しうる。",
+      "summaryHtml": "<ul><li>RHBリサーチは、現地組み立ての体制を整えるEVメーカーがさらに増えると予想する。</li><li>シャオペンと長城汽車はEPマニュファクチャリング、オモダはイノコムと組む。</li><li>11月のEV登録は3,798台で、10月から17%減った。</li><li>1〜11月は69%増の6万1,900台で、全登録台数の7.9%を占めた。</li></ul>",
+      "bodyHtml": "<h3>輸入の条件が7月に厳しく</h3><p>完成車で輸入するEVの免税は2025年末で終わった。2026年7月からは、輸入できるEVが、運賃と保険料を含む価格で20万リンギ（約776万円）以上、出力180キロワット以上のものに限られた。手ごろな価格の車を売るには、国内で組み立てる必要が高まっている。</p><p>現地で組み立てたEVの免税は2027年末まで続く。海外のメーカーが自社工場を建てずに地場企業へ委託するのは、期限までに生産を間に合わせる狙いもあるとみられる。</p><h3>BYDの車種と時期は未公表</h3><p>BYDの提携先となったイノコム（Inokom）は、複合企業サイム・ダービー（Sime Darby）のグループ企業だ。RHBリサーチは、BYDからの組み立て手数料が同グループの継続的な追加収入になるとみる。BYDはマレーシアで7車種を売るが、どの車種をいつから組み立てるかは明らかにしていない。</p><h3>11月は減速、国産のプロトンが半分</h3><p>11月の登録台数は、前年の同じ月と比べても29.9%減った。首位は国産のプロトン（Proton）の2,032台で、EVの53.5%を占める。BYDは321台、テスラは295台、プロドゥアは230台、ジーカーは206台と続いた。RHBリサーチは、EV市場の力強い伸びの一部は、最近発表された政策変更を受けた前倒しの購入によるものだとみている。</p><p>10万リンギ（約388万円）を下回る手ごろな国産車が需要を支える構図で、海外勢が巻き返すには、価格を下げられる現地生産が要になるとみられる。BIMBセキュリティーズ（BIMB Securities）は、2027年のEV比率を7〜8%程度と予想しており、急な拡大は見込んでいない。</p><p>日系の部品企業には、中国系メーカーの組み立てが増えるほど新しい納入先が生まれる可能性がある。一方で、日本車が強い市場での競争は厳しくなる可能性がある。BYDの生産開始の時期と、免税が終わる2028年以降の制度が次の焦点になる。</p>",
+      "dataFigure": "3,798台",
+      "dataLabel": "11月のEV登録台数とブランド別内訳（前月比17%減）",
+      "dataSource": "マレーシア道路交通局のデータ、2026年12月",
+      "chart": {
+        "bars": [
+          {
+            "label": "プロトン",
+            "value": 2032,
+            "display": "2,032台"
+          },
+          {
+            "label": "BYD",
+            "value": 321,
+            "display": "321台"
+          },
+          {
+            "label": "テスラ",
+            "value": 295,
+            "display": "295台"
+          },
+          {
+            "label": "プロドゥア",
+            "value": 230,
+            "display": "230台"
+          },
+          {
+            "label": "ジーカー",
+            "value": 206,
+            "display": "206台"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "name": "Berita Harian",
+          "title": "Pengeluar EV perluas pemasangan tempatan",
+          "url": "https://www.bharian.com.my/bisnes/auto/2026/12/1778106/pengeluar-ev-perluas-pemasangan-tempatan",
+          "date": "2026-12-27"
+        },
+        {
+          "name": "paultan.org",
+          "title": "Malaysia EV brand sales in November 2026 - Tesla bounces back into the top three",
+          "url": "https://paultan.org/2026/12/10/malaysia-ev-brand-sales-in-november-2026-tesla-bounces-back-into-the-top-three/",
+          "date": "2026-12-10"
+        },
+        {
+          "name": "TNGlobal",
+          "title": "Affordable EVs to drive Malaysia's adoption in 2027",
+          "url": "https://technode.global/2026/12/14/affordable-evs-to-drive-malaysias-adoption-in-2027/",
+          "date": "2026-12-14"
+        }
+      ],
+      "seoTitle": "マレーシアEV、現地組み立てが拡大へ",
+      "seoDescription": "マレーシアでEVの現地組み立てが広がる見通し。BYDはイノコムに委託する。1〜11月の登録は69%増の約6.19万台。輸入規制の背景と日系部品企業への影響を解説する。",
+      "tags": [
+        "マレーシア",
+        "EV",
+        "BYD",
+        "イノコム",
+        "プロトン",
+        "現地組み立て"
+      ],
+      "articleType": "news",
+      "language": "ja",
+      "publishAt": "2026-12-28T11:30:00+09:00",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/malaysia-ev-local-assembly-rhb-byd-inokom-november-registrations-3798.png"
+    },
+    {
+      "slug": "indonesia-el-nino-2027-economic-burden-136-8-trillion-rupiah-celios-estimate",
+      "country": "インドネシア",
+      "category": "経済",
+      "title": "インドネシアのエルニーニョ負担、最大136.8兆ルピアの試算 2027年も食料高の恐れ",
+      "lead": "インドネシアの民間研究所CELIOSは、2027年まで続くエルニーニョ現象による経済の負担が、49.3兆〜136.8兆ルピア（約4,400億〜1兆2,200億円）に上るとの試算をまとめた。コメの収穫の遅れと食料高が家計を圧迫するという。食料の支出が多い世帯ほど影響が大きく、消費財を売る日系企業にとっても2027年前半の注意点になる。",
+      "summaryHtml": "<ul><li>試算の対象は2026年7月〜2027年9月で、1世帯当たりでは約65.7万〜182万ルピア（約5,800〜1万6,000円）になる。</li><li>内訳は、食料の追加支出が20兆〜99.8兆ルピア、農家の純損失が29.2兆〜31.8兆ルピア、水の購入費が0.2兆〜5.3兆ルピア。</li><li>統計局は、2026年11月〜2027年1月のコメ生産を前年同期比25.29%減の372万トンと見込む。</li><li>気象当局は、2027年5〜7月に平常の状態へ戻るとみている。</li></ul>",
+      "bodyHtml": "<h3>収穫の山が4月にずれる恐れ</h3><p>CELIOS（Center of Economic and Law Studies）の報告書は、負担の総額を49.3兆〜136.8兆ルピア（約4,400億〜1兆2,200億円）と幅を持って示した。雨季の遅れで、コメの収穫の山が例年の3月から4月にずれる可能性も指摘した。2026年11月から2027年3月までは、供給不足と値上がりに気を付ける時期だとしている。</p><p>水田の約41%は灌漑の設備が届かず、雨に頼る。0.4ヘクタールほどの小さな農家では、不作の地域で最大2,470万ルピア（約22万円）の損失が出る可能性があるという。農家の収入減と都市の食料高が同時に起きる点が、この試算の特徴だ。</p><h3>政府の統計もコメの減産を示す</h3><p>中央統計局（BPS）が12月1日に示した見通しでは、2026年通年のコメ生産は3,304万トンで、前年より165万トン、4.77%減る。年末から年初の減り方がとくに大きい。</p><p>一方、気象気候地球物理庁（BMKG）は、2027年の年間の雨量を、国土の約半分で平年並み、47.16%で平年より多いと予測する。負担が試算の上限に近づくかどうかは、年初の雨と作付けの進み方によるところが大きいとみられる。CELIOSの数字は民間の試算で、政府の見通しではない。</p><h3>家計の節約が消費に波及も</h3><p>パラマディナ大学のウィジャヤント・サミリン氏（Wijayanto Samirin）は、貧しい世帯では支出の約70%、中間層でも約40%が食料に向かうと説明し、現金の給付や食料の引換券の準備を提案した。食料が値上がりすれば、ほかの買い物が削られやすい。</p><p>CELIOSは、フードエステート（大規模な食料生産地の開発）を含む2025〜26年の食料基地事業の予算38.7兆ルピア（約3,400億円）を、被害を防ぐ対策に振り向けるよう求めた。日系の食品や日用品の企業は、原料の仕入れ値に加え、低価格品への乗り換えにも備える必要がありそうだ。</p>",
+      "dataFigure": "136.8兆ルピア",
+      "dataLabel": "エルニーニョによる経済負担の試算（上限）",
+      "dataSource": "CELIOSの報告書、2026年12月",
+      "chart": {
+        "bars": [
+          {
+            "label": "下限",
+            "value": 49.3,
+            "display": "49.3兆"
+          },
+          {
+            "label": "上限",
+            "value": 136.8,
+            "display": "136.8兆"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "name": "Kontan",
+          "title": "Ekonom Perkirakan Beban Ekonomi El Nino 2027 Bisa Mencapai Rp 136,8 Triliun",
+          "url": "https://nasional.kontan.co.id/news/ekonom-perkirakan-beban-ekonomi-el-nino-2027-bisa-mencapai-rp-1368-triliun",
+          "date": "2026-12-27"
+        },
+        {
+          "name": "Kontan",
+          "title": "El Nino 2027 Ancam Daya Beli, Warga Miskin Habiskan 70% Pengeluaran untuk Pangan",
+          "url": "https://nasional.kontan.co.id/news/el-nino-2027-ancam-daya-beli-warga-miskin-habiskan-70-pengeluaran-untuk-pangan",
+          "date": "2026-12-27"
+        },
+        {
+          "name": "RRI",
+          "title": "CELIOS Ingatkan Dampak El Nino pada Ekonomi dan Pangan hingga 2027",
+          "url": "https://rri.co.id/makro/3009285/celios-ingatkan-dampak-el-nino-pada-ekonomi-dan-pangan-hingga-2027",
+          "date": "2026-12-25"
+        },
+        {
+          "name": "Katadata",
+          "title": "Produksi Beras Indonesia Diproyeksi Susut 1,65 Juta Ton Tahun Ini",
+          "url": "https://katadata.co.id/berita/industri/6b0e91c30ce74/produksi-beras-indonesia-diproyeksi-susut-1-65-juta-ton-tahun-ini",
+          "date": "2026-12-01"
+        },
+        {
+          "name": "NU Online",
+          "title": "El Nino Sangat Kuat Bayangi Awal 2027, BMKG Ingatkan Risiko Iklim",
+          "url": "https://www.nu.or.id/nasional/el-nino-sangat-kuat-bayangi-awal-2027-bmkg-ingatkan-risiko-iklim-uB0J3",
+          "date": "2026-12-15"
+        }
+      ],
+      "seoTitle": "エルニーニョ負担、最大136.8兆ルピア",
+      "seoDescription": "インドネシアの研究所CELIOSは、2027年まで続くエルニーニョの経済負担を最大136.8兆ルピアと試算した。コメの減産、家計への影響と日系企業の注意点を解説する。",
+      "tags": [
+        "インドネシア",
+        "エルニーニョ",
+        "CELIOS",
+        "コメ",
+        "食料価格",
+        "家計"
+      ],
+      "articleType": "news",
+      "language": "ja",
+      "publishAt": "2026-12-28T11:20:00+09:00",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/indonesia-el-nino-2027-economic-burden-136-8-trillion-rupiah-celios-estimate.png"
+    },
+    {
+      "slug": "philippines-listed-firms-2027-capex-sm-investments-flat-robinsons-land-higher",
+      "country": "フィリピン",
+      "category": "企業・産業",
+      "title": "フィリピン上場企業、2027年の設備投資は慎重の見通し SMは横ばい、ロビンソンズは増額",
+      "lead": "フィリピンの上場企業が、2027年の設備投資に慎重になるとの見方が出ている。ビジネスワールド紙が12月27日に報じた。複合企業のSMインベストメンツは2026年並みとする一方、不動産のロビンソンズ・ランドは増やす方針だ。5会合続いた利上げに加え、ペソ安も投資の費用を押し上げる恐れがあり、日系の建材や設備の企業にも影響しうる。",
+      "summaryHtml": "<ul><li>SMインベストメンツは2027年の投資額をほぼ横ばいとし、出店や銀行支店の開設は続ける。</li><li>ロビンソンズ・ランドは2026年より増やすが、金額は明らかにしていない。</li><li>中央銀行は12月17日に0.25%利上げし、4月からの上げ幅は計1.5%になった。</li><li>SMプライムは11月時点で、2027年の設備投資を600億〜1,000億ペソ（約1,520億〜2,540億円）としている。</li></ul>",
+      "bodyHtml": "<h3>大手の方針は分かれる</h3><p>SMインベストメンツ（SM Investments）のフレデリック・ディブンシオ社長（Frederic C. DyBuncio）は、投資額を今年とほぼ同じ水準に保つ考えを示した。12月11日付の本紙記事の時点では、判断するには早いとしていた。モール、不動産、小売りの拡張は予定どおり進め、再生可能エネルギーの新しい事業権も狙う。傘下のSMプライムは地方でモールを増やす。同社は11月の時点で、2027年の設備投資を600億〜1,000億ペソとし、新規のオフィス開発は見合わせるとしていた。</p><p>ロビンソンズ・ランド（Robinsons Land）は2030年に向けて資産を大きく広げる計画で、買収も検討する。系列の不動産投資信託RCRも、物件の取得で拡大する方針を当局に示した。RCRは9月時点で44物件を持ち、稼働率は96%だ。</p><p>GTキャピタル（GT Capital）はカビテ州の大型開発を続ける。2027年の予算はまだ作成中で、年明けに説明するという。</p><h3>住宅と通信は抑制、電力は継続の見方</h3><p>BDOセキュリティーズのジョン・トリスタン・レイエス社長（John Tristan D. Reyes）は、収益の見通しが明確で、現金収入が安定し、資金回収の早い案件が選ばれるとみる。ドラゴンファイ証券のジャロッド・ティン氏（Jarrod Leighton M. Tin）は、住宅とコンドミニアムの開発会社が発売や土地の取得を遅らせると予想した。モールや外食、自動車販売の出店も遅れる可能性があるという。通信会社も、競争の厳しさから投資を抑える可能性がある。</p><p>反対に、電力や再エネ、水道の投資は続くとの見方だ。料金収入が見込める事業と、消費者の購買力に左右される事業で差がつく構図といえる。</p><h3>物価高とペソ安が重荷に</h3><p>11月の物価上昇率は7.4%で、3カ月ぶりに鈍ったものの、中央銀行の目標の3%を大きく上回る。借り入れの負担が重いうえ、ペソ安で輸入の機械と建材も値上がりしやすい。2028年の国政選挙の後に政策が続くかどうかも、投資を先送りする理由になりうるとの指摘がある。</p><p>日系企業では、住宅向けの建材や設備は受注の遅れに注意がいる。一方、地方のモールや電力の関連では商機が残るとみられる。各社が年明けに示す投資額で、慎重姿勢の度合いがはっきりしそうだ。</p>",
+      "dataFigure": "1.5%",
+      "dataLabel": "政策金利の4月からの上げ幅の合計",
+      "dataSource": "フィリピン中央銀行の決定（ビジネスワールド報道）、2026年12月27日",
+      "sources": [
+        {
+          "name": "BusinessWorld",
+          "title": "Listed firms seen to be more cautious with spending in 2027",
+          "url": "https://bworldonline.com/corporate/2026/12/27/803288/listed-firms-seen-to-be-more-cautious-with-spending-in-2027/",
+          "date": "2026-12-27"
+        },
+        {
+          "name": "Daily Tribune",
+          "title": "RCR eyes expansion through property acquisitions",
+          "url": "https://tribune.net.ph/2026/12/26/rcr-eyes-expansion-through-property-acquisitions-2",
+          "date": "2026-12-26"
+        },
+        {
+          "name": "Context.ph",
+          "title": "SM Prime caps 2027 spending at P100B, freezes new office projects",
+          "url": "https://context.ph/2026/11/09/sm-prime-caps-2027-spending-at-p100b-freezes-new-office-projects/",
+          "date": "2026-11-09"
+        }
+      ],
+      "seoTitle": "比上場企業の2027年投資、SMは横ばい",
+      "seoDescription": "フィリピンの上場企業は2027年の設備投資に慎重になるとの見方。SMインベストメンツは横ばい、ロビンソンズ・ランドは増額の方針だ。利上げとペソ安の影響と日系企業の注意点を解説する。",
+      "tags": [
+        "フィリピン",
+        "設備投資",
+        "SMインベストメンツ",
+        "ロビンソンズ・ランド",
+        "GTキャピタル",
+        "利上げ"
+      ],
+      "articleType": "news",
+      "language": "ja",
+      "publishAt": "2026-12-28T11:10:00+09:00",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/philippines-listed-firms-2027-capex-sm-investments-flat-robinsons-land-higher.png"
+    },
+    {
+      "slug": "singapore-2027-hiring-wage-growth-moderate-dbs-unemployment-2-1-percent",
+      "country": "シンガポール",
+      "category": "経済",
+      "title": "シンガポールの採用と賃上げ、2027年は鈍化の見通し 失業率は2.1%と低水準を維持か",
+      "lead": "シンガポールの雇用は2027年も増えるものの、採用と賃金の伸びは鈍るとの見通しを、ビジネス・タイムズ紙が12月28日に伝えた。DBS銀行は2027年の失業率を2.1%と予想する。失業率は低いままだが、企業は採る職種を選ぶ傾向を強める。現地で人を雇う日系企業の採用計画と賃金の予算に関わる。",
+      "summaryHtml": "<ul><li>DBS銀行は2026年の失業率を2.0%、2027年を2.1%と見込み、人員削減の増加は限られるとみる。</li><li>7〜9月の雇用は2万5,100人増えたが、このうち住民は4,100人だった。</li><li>今後3カ月に賃上げを予定する企業は、10月の調査で12.8%と2021年以降で最も低い。</li><li>経営者団体の6〜8月の調査では、54%が2027年に人員を増やす計画はないと答えた。</li></ul>",
+      "bodyHtml": "<h3>伸びる職種と絞る職種が分かれる</h3><p>DBS銀行のエコノミスト、チュア・ハンテン氏（Chua Han Teng）は、失業率が2026年の2.0%から2027年は2.1%へわずかに上がると予想し、医療、社会サービス、教育、行政、建設の人手の需要が2027年も続くとみる。OCBC銀行のセレナ・リン氏（Selena Ling）は、金融・専門サービスや運輸・物流の一部で採用があると予想する一方、情報通信、金融、製造では組織の再編に注意が必要だとした。</p><p>人材紹介会社の創業者は、AIやサイバーセキュリティー、技術職の求人は強いが、一般事務や人事などの管理部門では欠員の補充が中心になるとみている。職種によって採用の動きに差が出るとみられる。</p><h3>政府の統計にも慎重さ</h3><p>12月22日に伝えたとおり、人材開発省（MOM）の統計では、9月の失業率は全体で2.0%、住民で3.0%と低い。7〜9月の人員削減は4,890人で、4〜6月の4,620人から小幅に増えた。求人は9月に6万8,000件あるが、専門職や管理職向けは3万7,100件と、3月の4万3,000件から2四半期続けて減った。</p><p>10月の調査で採用を予定する企業は36.2%で、9月の42.3%から下がった。賃上げを予定する企業は9月の19.9%から12.8%に落ちた。雇用の数が増えていても、企業の姿勢はすでに慎重になっているといえる。</p><h3>AIは採用を減らす方向にも働く</h3><p>同省の調査では、AIを導入した企業の19.9%が採用を減らした一方、17.5%はAIに関わる職を新しく設けた。2027年も、仕事の中身の入れ替えが採用の選び方に影響するとみられる。</p><h3>日系企業は賃金の配分を見直す局面</h3><p>シンガポール全国雇用者連盟（SNEF）が6〜8月に300社超から集めた回答では、51%が2027年の賃金を抑えるか凍結するとした。一方、採用を計画する企業は40%で、前年の調査の33%から増えた。一律の賃上げの圧力は弱まる可能性があるが、医療や技術職など需要の強い分野では、引き続き人材の取り合いになるとみられる。</p><p>2027年は、高齢の社員の年金積立（CPF）の拠出率も上がる。55歳超60歳以下では合計35.5%になる。賃金の伸びだけでなく、制度の変更を含めた人件費の総額で予算を組む必要がありそうだ。</p>",
+      "dataFigure": "2.1%",
+      "dataLabel": "2027年の失業率の予想（全体）",
+      "dataSource": "DBS銀行（ビジネス・タイムズ報道）、2026年12月28日",
+      "chart": {
+        "bars": [
+          {
+            "label": "2026年",
+            "value": 2.0,
+            "display": "2.0%"
+          },
+          {
+            "label": "2027年",
+            "value": 2.1,
+            "display": "2.1%"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "name": "The Business Times",
+          "title": "Hiring and wage growth to moderate in 2027 as employers turn more selective",
+          "url": "https://www.businesstimes.com.sg/singapore/economy-policy/hiring-and-wage-growth-moderate-2027-employers-turn-more-selective",
+          "date": "2026-12-28"
+        },
+        {
+          "name": "シンガポール人材開発省（MOM）",
+          "title": "Labour Market Report - Third Quarter 2026",
+          "url": "https://www.mom.gov.sg/newsroom/press-releases/2026/1221-labour-market-report-3q-2026",
+          "date": "2026-12-21"
+        },
+        {
+          "name": "The Straits Times",
+          "title": "New year, new rules: What's ahead for Singapore workers and bosses in 2027",
+          "url": "https://www.straitstimes.com/business/new-year-new-rules-whats-ahead-for-singapore-workers-and-bosses-in-2027",
+          "date": "2026-12-28"
+        },
+        {
+          "name": "Vulcan Post",
+          "title": "More than half of employers in S'pore plan to freeze hiring & moderate wages: SNEF poll",
+          "url": "https://vulcanpost.com/913064/employers-in-singapore-plan-to-freeze-hiring-moderate-wages-snef-poll/",
+          "date": "2026-09-04"
+        }
+      ],
+      "seoTitle": "シンガポール、27年の採用・賃上げ鈍化予想",
+      "seoDescription": "シンガポールの採用と賃金の伸びは2027年に鈍る見通し。DBSは失業率を2.1%と予想する。職種ごとの差、AIの影響と日系企業の人件費への影響を解説する。",
+      "tags": [
+        "シンガポール",
+        "雇用",
+        "賃金",
+        "人材開発省",
+        "DBS銀行",
+        "SNEF"
+      ],
+      "articleType": "news",
+      "language": "ja",
+      "publishAt": "2026-12-28T11:00:00+09:00",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/singapore-2027-hiring-wage-growth-moderate-dbs-unemployment-2-1-percent.png"
+    },
+    {
+      "slug": "thailand-osmep-10-rising-sme-sectors-9-watch-2027-sme-gdp-2-3-percent",
+      "country": "タイ",
+      "category": "企業・産業",
+      "title": "タイの中小企業、廃棄物管理など10業種が成長 物流や卸売など9業種は利益が悪化",
+      "lead": "タイの中小企業振興局（OSMEP）は、利益が伸びている中小企業の10業種と、注意が必要な9業種を示した。環境・廃棄物管理や専門サービスが伸びる一方、運輸・物流、消費財の卸売、機械の製造販売は利益が落ちた。中小企業が生み出す国内総生産（GDP）は、2027年に2.0〜3.0%増えると見込む。日系企業の取引先の選別にも関わる。",
+      "summaryHtml": "<ul><li>成長業種は、利益が2年続けて増え、伸びが90%を超えることを条件に選んだ。</li><li>警戒する業種の平均利益は、消費財卸売が622.70%減、運輸・物流が141.62%減だった。</li><li>2025年の中小企業は328万3,650社で、全企業の99.5%を占める。</li><li>2026年1〜9月の中小企業のGDPは5兆400億バーツ（約24兆円）で、2.5%増えた。</li></ul>",
+      "bodyHtml": "<h3>伸びたのは環境、専門サービス、スポーツなど</h3><p>発表したのは、局長代行を務めるパニター・シナワトラ副局長（Panita Shinawatra）だ。平均利益の伸びは、環境・廃棄物管理が774.09%、経営コンサルティングなどの専門サービスが407.67%、スポーツ用品・サービスが232.71%、金属製品・加工・鋳造が204.25%だった。会議・展示会、デジタル技術・データ管理、健康飲料・果汁、不動産の仲介・賃貸、食品・製パン原料、酒類も入る。</p><p>この数字は平均利益の伸び率で、市場の大きさが同じだけ広がったという意味ではない。もとの利益が小さければ、伸び率は大きく出やすい。報道では集計の対象となった決算の時期や企業の範囲が明らかでなく、業種どうしの比較は目安にとどめたい。</p><h3>物流、卸売、機械は利益が悪化</h3><p>注意が必要な9業種には、ワイン製造、消費財卸売、機械・設備の製造販売、教育・技能訓練、運輸・物流、医療・保健、オンライン小売、家電・電子機器の修理、肉の加工食品が並ぶ。減少率が100%を超える業種もあるが、報道では計算方法が示されておらず、赤字に転じたかどうかまでは分からない。</p><p>中小企業の雇用は2025年に1,360万人で、全体の69.2%を占めた。2026年1〜10月の輸出は1兆5,200億バーツ（約7.3兆円）、輸入は2兆1,100億バーツ（約10兆円）だった。輸入の方が大きく、仕入れの値段の変化を受けやすい構造がうかがえる。</p><h3>2027年の成長は横ばい圏</h3><p>同局は中小企業のGDPの伸びを2026年に2.4%、2027年に2.0〜3.0%とみる。輸出、外国からの投資、政府の事業が支えになる一方、エネルギー価格、弱い購買力、エルニーニョによる暑さと干ばつを心配な点に挙げた。</p><p>日系の製造業にとって、物流会社や機械の販売会社は日々の取引先である。業種全体の利益が落ちている分野では、代金の回収条件や代わりの委託先を早めに点検しておくことが役立ちそうだ。金属加工や廃棄物管理では、提携先を探す好機になる可能性がある。</p>",
+      "dataFigure": "2.0〜3.0%",
+      "dataLabel": "中小企業GDPの2027年の伸び（見通し）",
+      "dataSource": "タイ中小企業振興局、2026年12月",
+      "chart": {
+        "bars": [
+          {
+            "label": "環境",
+            "value": 774.09,
+            "display": "+774%"
+          },
+          {
+            "label": "専門",
+            "value": 407.67,
+            "display": "+408%"
+          },
+          {
+            "label": "スポーツ",
+            "value": 232.71,
+            "display": "+233%"
+          },
+          {
+            "label": "金属加工",
+            "value": 204.25,
+            "display": "+204%"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "name": "The Nation",
+          "title": "OSMEP identifies 10 rising SME sectors and nine to watch in 2026",
+          "url": "https://www.nationthailand.com/business/economy/40075116",
+          "date": "2026-12-27"
+        },
+        {
+          "name": "Brand Buffet（主催者の発表文）",
+          "title": "สสว. จัดงาน SME Symposium",
+          "url": "https://www.brandbuffet.in.th/2026/12/sme-symposium-2569-glai/",
+          "date": "2026-12-23"
+        }
+      ],
+      "seoTitle": "タイ中小企業、成長10業種と警戒9業種",
+      "seoDescription": "タイの中小企業振興局が、利益の伸びる10業種と注意が必要な9業種を示した。廃棄物管理が伸び、物流や卸売は悪化。2027年の見通しと日系企業への影響を解説する。",
+      "tags": [
+        "タイ",
+        "中小企業",
+        "OSMEP",
+        "物流",
+        "卸売",
+        "廃棄物管理"
+      ],
+      "articleType": "news",
+      "language": "ja",
+      "publishAt": "2026-12-28T10:50:00+09:00",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/thailand-osmep-10-rising-sme-sectors-9-watch-2027-sme-gdp-2-3-percent.png"
+    },
+    {
+      "slug": "malaysia-data-centre-investment-construction-orders-2027-phillip-capital-5gw",
+      "country": "マレーシア",
+      "category": "不動産・インフラ",
+      "title": "マレーシアの建設受注、2027年もデータセンターが柱に 7〜9月の出来高は9%増",
+      "lead": "マレーシアの建設業では、2027年もデータセンター投資が受注を引っ張るとの見通しが出た。地元のフィリップ・キャピタル・リサーチが示し、スター紙が12月28日に報じた。7〜9月の建設出来高は前年同期比9.0%増の495億リンギ（約1兆9,200億円）で、非住宅が大きく伸びた。米国のAI半導体の輸出規制が不安材料となる。",
+      "summaryHtml": "<ul><li>同社は、承認済みの電力5ギガワットが年400億リンギ（約1兆5,500億円）の建設額に当たると試算した。</li><li>ガムダとサンウェイ・コンストラクションの関連受注残は、90%超が米国の顧客向けだという。</li><li>7〜9月の非住宅の出来高は21.1%増の157億リンギだった。</li><li>民間工事は12.7%増、公共工事は2.2%増だった。</li></ul>",
+      "bodyHtml": "<h3>約2年分の仕事量になるとの試算</h3><p>フィリップ・キャピタル・リサーチ（Phillip Capital Research）は、データセンターの作業部会が承認した5ギガワット分の電力をもとに、今後の建設額を見積もった。年400億リンギのペースなら、約2年分の収益の見通しが立つという。ただし調査会社の試算で、実際の発注額ではない。</p><p>データセンター以外では、ジョホール・シンガポール経済特区に関わる工事や、次の総選挙を前にした国内インフラの発注が加わるとみる。公共事業の候補には、パンボルネオ高速道路、東海岸鉄道の第2期、ジョホールバルの高架交通、首都圏の都市鉄道MRT3号線が挙がる。</p><h3>統計では民間と非住宅が伸びる</h3><p>統計局によると、7〜9月の出来高は495億リンギ（約1兆9,200億円）で、伸びは4〜6月の8.8%から9.0%へやや高まった。金額では土木が169億リンギで最も大きいが、伸びは2.2%にとどまる。専門工事は13.2%増の62億リンギ、住宅は2.7%増の107億リンギで、住宅と非住宅の差が目立つ。</p><p>民間は333億リンギで全体の67.2%を占めた。州別ではスランゴール州が112億リンギ、ジョホール州が101億リンギと続く。統計にはデータセンターだけの区分が無く、非住宅の伸びのうちどれだけが関連工事かは分からない。</p><h3>米国の規制と電力の条件が左右</h3><p>米商務省は11月、マレーシアなどへの先端AI半導体の輸出に許可を義務付ける規則を示した。米国に本社を置く企業向けには免除があり、米国の顧客が多い建設大手への影響は小さいというのが同社の見方だ。一方、SPIアセット・マネジメントのスティーブン・イネス氏（Stephen Innes）は、中国系の顧客に大きく頼る案件などで遅れが出るとの見方を示していた（11月18日付スター紙）。</p><p>日系の空調、電気設備、建材の企業には受注の機会が続くとみられる。ただ、顧客の国籍や半導体の調達の見通しが、案件の確かさを分ける要素になりそうだ。取引先の工程だけでなく、最終的な利用者まで確認しておく必要がある。</p>",
+      "dataFigure": "495億リンギ",
+      "dataLabel": "7〜9月の建設出来高（前年同期比9.0%増）",
+      "dataSource": "マレーシア統計局、2026年11月12日",
+      "chart": {
+        "bars": [
+          {
+            "label": "土木",
+            "value": 169,
+            "display": "169億"
+          },
+          {
+            "label": "非住宅",
+            "value": 157,
+            "display": "157億"
+          },
+          {
+            "label": "住宅",
+            "value": 107,
+            "display": "107億"
+          },
+          {
+            "label": "専門工事",
+            "value": 62,
+            "display": "62億"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "name": "The Star",
+          "title": "DC investments key driver in construction",
+          "url": "https://www.thestar.com.my/business/business-news/2026/12/28/dc-investments-key-driver-in-construction",
+          "date": "2026-12-28"
+        },
+        {
+          "name": "マレーシア統計局（DOSM）",
+          "title": "Construction Statistics Q3 2026",
+          "url": "https://www.dosm.gov.my/portal-main/release-content/construction-statistics-q32026",
+          "date": "2026-11-12"
+        },
+        {
+          "name": "The Star",
+          "title": "Potential US curb damper on DC boom",
+          "url": "https://www.thestar.com.my/business/business-news/2026/11/18/potential-us-curb-damper-on-dc-boom",
+          "date": "2026-11-18"
+        }
+      ],
+      "seoTitle": "マレーシア建設、データセンターが柱",
+      "seoDescription": "マレーシアの建設受注は2027年もデータセンターが柱との見通し。7〜9月の出来高は9.0%増の495億リンギ。米国のAI半導体規制の影響と日系企業の注意点を解説する。",
+      "tags": [
+        "マレーシア",
+        "データセンター",
+        "建設",
+        "ガムダ",
+        "サンウェイ・コンストラクション",
+        "AI半導体"
+      ],
+      "articleType": "news",
+      "language": "ja",
+      "publishAt": "2026-12-28T10:40:00+09:00",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/malaysia-data-centre-investment-construction-orders-2027-phillip-capital-5gw.png"
+    },
+    {
+      "slug": "vietnam-construction-ministry-housing-prices-fall-apartments-5-15-percent-2026",
+      "country": "ベトナム",
+      "category": "不動産・インフラ",
+      "title": "ベトナムの住宅価格が下落、マンションは5〜15%安 建設省は国の事業買い取りを検討",
+      "lead": "ベトナム建設省は12月26日の年末会議で、2026年の住宅価格が下がり始め、マンションは約5〜15%、戸建てと土地区画は約10〜20%下落したと報告した。成約は前年より2割近く減った。同省は貸出金利の引き下げを提言し、国が商業住宅の事業を買い取る試験制度も研究している。現地で住宅を開発する日系企業にも関わる。",
+      "summaryHtml": "<ul><li>2026年の成約は46万4,078件で、2025年から20%近く減った。</li><li>建設中の商業住宅は1,800件を超え、販売の条件を満たした事業は249件だった。</li><li>建設省は145兆ドン（約8,800億円）の優遇融資枠の実行を急ぐよう求めた。</li><li>国による事業買い取りの決議案は、2027年11月の国会提出を目指す。</li></ul>",
+      "bodyHtml": "<h3>値下がりと取引の減少が同時に進む</h3><p>会議はレ・ミン・フン首相（Lê Minh Hưng）が主宰した。報告では、マンションは約5〜15%、戸建てと土地区画は約10〜20%値下がりした。建設省は、市場の課題として流動性、在庫、金利の3つを挙げた。大都市の住宅価格は下がってもなお、住民の支払い能力に比べて高いとしている。</p><p>下落の幅は地域で差がある。建設次官は12月16日、値下がりは一部の地域で約5〜20%だと説明していた。今回の数字も、全国で一律に下がったという意味ではない。報道では、何と比べた下落率かも示されていない。</p><h3>民間調査ではハノイの8割超の事業が値下げ</h3><p>不動産サイトのバットドンサン（batdongsan.com.vn）の調査では、全国の不動産の平均の売り出し価格は1〜3月期の1平方メートル当たり9,600万ドン（約59万円）から、10〜12月期は8,300万ドン（約51万円）へ約13%下がる見込みだ。同サイトが追うマンション事業のうち、10〜12月期に前の四半期より売り出し価格を下げる見込みの事業は、ハノイで約83%、旧ホーチミン市域で約58%に上る。</p><p>建設省は、実行できる事業について返済期限の組み直しも提案した。不動産協会（VNREA）は、開発会社が銀行融資と顧客の前受け金に頼りすぎていると指摘し、不動産ファンドなど中長期の資金の拡充を求めている。金利が下がるだけでは、資金繰りの弱さは残るとみられる。</p><h3>社会住宅は拡大目標、日系企業は販売計画の点検を</h3><p>低所得者向けでは、2026年に社会住宅と賃貸住宅を合わせて約7万4,800戸が完成した。ただし、割り当てられた目標の77%にとどまる。2027年は社会住宅で17万6,000戸超の完成を目標とする。商業住宅の販売が鈍るなかで、建設の需要を下支えする可能性がある。</p><p>日系の開発会社や建材メーカーにとっては、販売の時期と価格の前提を見直す局面だ。改正住宅法は2027年7月に施行される。買い取り制度は影響の評価がこれからで、対象や価格の決め方は固まっていない。2027年は、金利と制度の両方の行方が注目される。</p>",
+      "dataFigure": "5〜15%",
+      "dataLabel": "マンション価格の下落率（2026年）",
+      "dataSource": "ベトナム建設省、2026年12月26日",
+      "sources": [
+        {
+          "name": "Tuổi Trẻ",
+          "title": "Bộ Xây dựng: Giá chung cư giảm 5-15%, nhà ở riêng lẻ và đất nền giảm 10-20%",
+          "url": "https://tuoitre.vn/bo-xay-dung-gia-chung-cu-giam-5-15-nha-o-rieng-le-va-dat-nen-giam-10-20-100261226094124258.htm",
+          "date": "2026-12-26"
+        },
+        {
+          "name": "VnExpress",
+          "title": "Bộ Xây dựng: Giá chung cư, nhà riêng lẻ giảm đến 20%",
+          "url": "https://vnexpress.net/bo-xay-dung-gia-chung-cu-nha-rieng-le-giam-den-20-5160709.html",
+          "date": "2026-12-27"
+        },
+        {
+          "name": "Dân trí",
+          "title": "Diễn biến đáng chú ý trên thị trường bất động sản năm 2026",
+          "url": "https://dantri.com.vn/bat-dong-san/dien-bien-dang-chu-y-tren-thi-truong-bat-dong-san-nam-2026-20261227075923688.htm",
+          "date": "2026-12-27"
+        },
+        {
+          "name": "Vietstock",
+          "title": "Cơ chế Nhà nước mua lại dự án nhà ở thương mại dự kiến trình Quốc hội tháng 11/2027",
+          "url": "https://vietstock.vn/2026/12/co-che-nha-nuoc-mua-lai-du-an-nha-o-thuong-mai-du-kien-trinh-quoc-hoi-thang-112027-4220-1528140.htm",
+          "date": "2026-12-27"
+        },
+        {
+          "name": "VietNamNet",
+          "title": "Vietnam's housing prices fall by up to 20% in some areas",
+          "url": "https://vietnamnet.vn/en/vietnam-s-housing-prices-fall-by-up-to-20-in-some-areas-2585884.html",
+          "date": "2026-12-17"
+        }
+      ],
+      "seoTitle": "ベトナム住宅価格、マンション5〜15%安",
+      "seoDescription": "ベトナム建設省は2026年のマンション価格が約5〜15%下落したと報告した。成約は2割近く減少。国による住宅事業の買い取り案と日系企業への影響を解説する。",
+      "tags": [
+        "ベトナム",
+        "住宅価格",
+        "建設省",
+        "マンション",
+        "社会住宅",
+        "不動産"
+      ],
+      "articleType": "news",
+      "language": "ja",
+      "publishAt": "2026-12-28T10:30:00+09:00",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/canva/vietnam-construction-ministry-housing-prices-fall-apartments-5-15-percent-2026.jpg"
+    },
     {
       "slug": "indonesia-kai-year-end-train-tickets-3-65-million-up-12-3-percent-air-down",
       "country": "インドネシア",
@@ -46319,162 +46816,6 @@
         "首都移転"
       ],
       "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/indonesia-lps-cancels-nusantara-office-jakarta-1-465-trillion-rupiah.png"
-    },
-    {
-      "slug": "malaysia-klci-nov-27-2026-1589-up-1-16-percent-regional-rally-bargain-hunting",
-      "language": "ja",
-      "title": "マレーシア株、27日のKLCIは1.16%高の1,589 域内株高に追随 素材・電力株が主導",
-      "country": "マレーシア",
-      "category": "金融・市場",
-      "articleType": "news",
-      "lead": "マレーシア取引所の主要30銘柄指数FBM KLCIは27日、前日比1.16%高の1,589.24で取引を終えた。域内株高に歩調を合わせた動きで、売買代金は前日より減った。原油高とFRB（米連邦準備制度理事会）の利上げ観測が続くなか、リンギットは横ばいで始まった。",
-      "summaryHtml": "<ul><li>FBM KLCIは27日、18.26ポイント（1.16%）高の1,589.24で引けた。前日の終値は1,570.98で、日中は1,564.52〜1,592.45で推移した。</li><li>値上がりは727銘柄、値下がりは363銘柄だった。売買代金は26億4,000万リンギ（約1,020億円）で、前日の32億9,000万リンギから減った。</li><li>プレス・メタル・アルミニウム、YTLパワー・インターナショナル、YTLの3銘柄だけで指数を12.66ポイント押し上げた。</li><li>ラケット・トレードの調査担当者は、押し目買いが続き、域内の投資家心理が改善したことが背景だと説明した。</li><li>リンギットは27日朝、1米ドル＝4.1135〜4.1200リンギットで、前日終値と同水準で始まった。</li></ul>",
-      "bodyHtml": "<h3>27日の相場：指数は1.16%高、買いは中型株にも広がる</h3><p>FBM KLCIは27日、前日終値の1,570.98を18.26ポイント上回り、1,589.24で取引を終えた。寄り付きは1,570.83とわずかに下で始まったが、その後は上げ幅を広げ、日中の高値は1,592.45だった。値上がり銘柄は727、値下がり銘柄は363で、上昇が下落の2倍ほどに上った。中型株で構成するFBM Mid 70指数は249.81ポイント高の16,018.74、新興企業向けのFBM ACE指数は193.56ポイント高の4,654.67と、いずれも大型株指数より大きく上昇しており、買いが中小型株にも及んだことがうかがえる（ベルナマ、27日付）。</p><p>売買は前日より細った。売買高は31億7,000万株、売買代金は26億4,000万リンギで、前日（33億5,000万株、32億9,000万リンギ）を下回った。上げ幅が大きいわりに売買代金が減っており、商いを伴った上昇とは言いにくい。本紙は外貨の円換算に、ベルナマが伝えた27日朝の対円・対ドルの為替（1リンギ＝約38.7円、1米ドル＝約159円）を使った。</p><h3>指数を押し上げた銘柄：素材・電力と銀行</h3><p>指数への寄与が大きかったのは、アルミ製錬のプレス・メタル・アルミニウム（Press Metal Aluminium）が0.40リンギット高の6.80リンギット（約263円）、電力・インフラのYTLパワー・インターナショナル（YTL Power International）が0.28リンギット高の3.89リンギット（約151円）、持ち株会社のYTLコーポレーション（YTL Corporation）が0.12リンギット高の1.69リンギットだった。この3銘柄で指数を12.66ポイント押し上げた。金融サービス指数も97.39ポイント上昇し、メイバンク（Maybank）は0.10リンギット高の10.34リンギット、CIMBは0.09リンギット高の7.29リンギットだった。一方、RHB銀行は0.20リンギット安の7.59リンギットと、銀行株の中でも明暗が分かれた。個別では、食品・飲料のフレイザー・アンド・ニーヴ（Fraser &amp; Neave）が0.50リンギット高の20.16リンギット、半導体検査装置のヴィトロックス（Vitrox）が0.45リンギット高の9.30リンギットで、上昇率の上位に入った。</p><h3>背景：押し目買いと域内株高、外部環境は不透明</h3><p>ラケット・トレード（Rakuten Trade）の株式調査担当副社長、トン・パク・レン（Thong Pak Leng）氏は、上昇の理由を「根強い押し目買い」と域内の投資家心理の改善に求めた。同氏は、米株先物が堅調なことや中国の資本市場支援策も支えになったとし、最近の相場調整を経て「慎重ながらも楽観的だが、選別的」な姿勢だという。AI関連への依存が小さい銀行、消費、内需関連の銘柄を好むとした。同氏が挙げた域内の動きでは、香港のハンセン指数は2.11%高の22,694.77、日経平均株価は2.11%高の58,711.11で、米10年債利回りは約4.89%、北海ブレント原油は1バレル約96ドル（約1万5,300円）だった。</p><p>為替市場は慎重だった。バンク・ムアマラット・マレーシア（Bank Muamalat Malaysia）のチーフエコノミスト、モハド・アフザニザム・アブドゥル・ラシド（Mohd Afzanizam Abdul Rashid）氏は、27日のリンギットを1米ドル＝4.10〜4.12リンギットの範囲とみた。理由には、中東（西アジア）の地政学的緊張、世界経済への懸念、ドル需要のほか、AIへの過剰投資への懸念を挙げた。同氏によると、サウジアラビアのジャザン製油所への攻撃を受けてブレント原油は2.07%高の96.57ドル（約1万5,400円）となり、12月のFRB会合での0.25ポイントの利上げは市場に「完全に織り込まれた」という。</p><p>マレーシアに進出する日系企業にとって、リンギットの対ドル相場が4.1リンギット台前半で安定していることは、ドル建ての部材調達や決済の見通しを立てやすくする。ただ、原油高と米利上げ観測が続けば、新興国通貨や株式の振れが大きくなる可能性があり、為替予約や在庫の持ち方の点検が欠かせないとみられる。今回の上昇は、リンギット安や米国の金融政策への警戒が残るなかでの1日の動きであり、来週以降も続くかは、域内の株式市場と原油の動向次第とみられる。</p>",
-      "dataFigure": "1,589.24",
-      "dataLabel": "FBM KLCIの27日終値、前日比1.16%高",
-      "dataSource": "ベルナマ、マレー・メール、2026年11月27日",
-      "sources": [
-        {
-          "name": "Bernama（ベルナマ）",
-          "title": "Bursa Malaysia Ends Higher, CI Up 1.16 Pct, In Sync With Regional Gains",
-          "url": "https://www.bernama.com/en/market/news.php?id=2640411",
-          "date": "2026-11-27"
-        },
-        {
-          "name": "Malay Mail（マレー・メール）",
-          "title": "Bursa Malaysia climbs 1.16pc to 1,589 as regional markets rally",
-          "url": "https://www.malaymail.com/news/money/2026/11/27/bursa-malaysia-climbs-116pc-to-1589-as-regional-markets-rally/245026",
-          "date": "2026-11-27"
-        },
-        {
-          "name": "Malay Mail（マレー・メール）",
-          "title": "Ringgit opens flat against US dollar as geopolitical, economic jitters keep investors cautious",
-          "url": "https://www.malaymail.com/news/money/2026/11/27/ringgit-opens-flat-against-us-dollar-as-geopolitical-economic-jitters-keep-investors-cautious/244927",
-          "date": "2026-11-27"
-        }
-      ],
-      "seoTitle": "マレーシアKLCI、27日は1.16%高の1,589",
-      "seoDescription": "マレーシアのFBM KLCIは27日、1.16%高の1,589.24で引けた。素材・電力株が主導し、リンギットは横ばい。売買代金は26億4,000万リンギ。",
-      "tags": [
-        "マレーシア",
-        "FBM KLCI",
-        "ブルサ・マレーシア",
-        "リンギット",
-        "プレス・メタル・アルミニウム",
-        "YTLパワー・インターナショナル",
-        "ラケット・トレード",
-        "原油"
-      ],
-      "publishAt": "2026-11-28T09:00:00+09:00",
-      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/malaysia-klci-nov-27-2026-1589-up-1-16-percent-regional-rally-bargain-hunting.png"
-    },
-    {
-      "slug": "indonesia-ihsg-nov-27-2026-5338-up-1-84-percent-weekly-3-73-percent",
-      "language": "ja",
-      "title": "インドネシア株価指数、27日は1.84%高の5,338 週間で3.73%上昇 外国人は買い越し",
-      "country": "インドネシア",
-      "category": "金融・市場",
-      "articleType": "news",
-      "lead": "インドネシア証券取引所のジャカルタ総合指数（IHSG）は27日、前日比1.84%高の5,338.46で取引を終えた。2日続伸で、週間では3.73%上昇した。外国人投資家は買い越しだったが、報道ごとに金額の差がある。",
-      "summaryHtml": "<ul><li>IHSGは27日、96.29ポイント（1.84%）高の5,338.46で引けた。前日の終値は5,242.17だった。ジャルナル・アルタによると、2日間の上昇率は2.72%で、週間は3.73%高である。</li><li>売買代金は8兆1,000億ルピア（約705億円）、売買高は285億8,000万株で、値上がり251銘柄、値下がり108銘柄だった。</li><li>外国人は買い越した。ジャルナル・アルタはミラエ・アセット調べで7,690億ルピア（約67億円）、コンタンは市場全体で1兆100億ルピア（約88億円）と伝え、数字は一致しない。</li><li>ルピアは27日朝の時点で1ドル＝1万8,390ルピアと弱く、スアラ紙は米国の関税案などが重しになると指摘していた。</li></ul>",
-      "bodyHtml": "<h3>27日の相場：指数は2日続伸</h3><p>IHSGは27日、始値の5,263.22から上げ幅を広げ、5,338.46で取引を終えた（ジャルナル・アルタ、27日付）。コンタンは5,338.45、1.83%高と伝えており、小数点以下に差がある。ジャルナル・アルタによると、LQ45指数は1.6%高の557.03だった。売買代金は8兆1,000億ルピア、時価総額は8,994兆5,600億ルピア（約78兆円）である。指数への寄与が大きかったのは、銘柄コードBRMS、BRPT、AMMNの3銘柄だった。域内でも香港のハンセン指数が2.11%高となった。</p><h3>外国人の買い越し：金額は出典で差</h3><p>外国人投資家は買い越した。ジャルナル・アルタはミラエ・アセットのデータとして7,690億ルピアの買い越しと伝える。一方、コンタンは「市場全体で1兆100億ルピアの買い越し」としており、集計の範囲が異なるとみられるが、記事からは差の理由は確認できない。コンタンによる買い越し上位は、バンク・セントラル・アジア（BBCA）が2,507億2,000万ルピア（約22億円）、バンク・ラクヤット・インドネシア（BBRI）が882億6,000万ルピア、BRMSが652億ルピア、アストラ・インターナショナル（ASII）が630億3,000万ルピアだった。ジャルナル・アルタでは、売り越し上位に銘柄コードBRENとBRPTが入っている。買い越しは大手銀行や自動車・複合企業に集まった一方、指数への寄与が大きかった銘柄の一部では売りも出た。</p><h3>ルピアと米関税案という重し</h3><p>前日26日の終値は5,242.17で、0.86%高だった。スアラ（Suara）の寄り付き前の記事によると、ルピアは27日朝に1ドル＝1万8,390ルピアと弱かった。同紙は背景として、米国がインドネシアに最大18%の関税を提案したことと、米国の10月の個人消費支出（PCE）物価が前年比3.8%と高く、米連邦準備制度理事会（FRB）が引き締め的な姿勢を保つとの見方を挙げた。ルピア安は株式と債券に圧力となりうるという。コンタンの相場表示は1ドル＝1万8,368ルピアだったが、時点は明記されていない。</p><p>ルピア相場と米国の関税案の行方は、当面の相場の材料になるとみられる。日系企業にとっては、ルピア安が輸入部材の調達コストに響く一方、現地通貨建ての売上の円換算を目減りさせる。ブリ・ダナレクサ証券は寄り付き前、抵抗線を5,285〜5,325とみていたが、終値はこれを上回った。円換算は、本紙の過去記事と同じ1ルピア＝約0.0087円で計算した。</p>",
-      "dataFigure": "5,338.46",
-      "dataLabel": "ジャカルタ総合指数（IHSG）の27日の終値、前日比1.84%高",
-      "dataSource": "ジャルナル・アルタ、コンタン、2026年11月27日",
-      "sources": [
-        {
-          "name": "Journal Arta（ジャルナル・アルタ）",
-          "title": "IHSG Hari Ini 27 November 2026 Naik 1,84% ke 5.338",
-          "url": "https://journalarta.com/news/2026/11/27/ihsg-hari-ini-27-november-2026-naik-184-ke-5338/",
-          "date": "2026-11-27"
-        },
-        {
-          "name": "Kontan（コンタン）",
-          "title": "Asing Net Buy Rp 1 Triliun, Cermati Saham yang Banyak Diborong di Akhir Pekan",
-          "url": "https://investasi.kontan.co.id/news/asing-net-buy-rp-1-triliun-cermati-saham-yang-banyak-diborong-di-akhir-pekan",
-          "date": "2026-11-27"
-        },
-        {
-          "name": "Suara.com（スアラ）",
-          "title": "Jelang Akhir Pekan! Rupiah Sesak di Rp18.390, IHSG Berjuang di 5.200",
-          "url": "https://www.suara.com/bisnis/2026/11/27/084227/jelang-akhir-pekan-rupiah-sesak-di-rp18390-ihsg-berjuang-di-5200",
-          "date": "2026-11-27"
-        }
-      ],
-      "seoTitle": "インドネシア株、27日は1.84%高の5,338",
-      "seoDescription": "ジャカルタ総合指数は27日、1.84%高の5,338.46で終え、週間で3.73%上昇。外国人は買い越しだが金額は報道で差がある。ルピアは1万8,390ルピア台。",
-      "tags": [
-        "インドネシア",
-        "ジャカルタ総合指数",
-        "IHSG",
-        "ルピア",
-        "外国人投資家",
-        "インドネシア証券取引所",
-        "BBCA"
-      ],
-      "publishAt": "2026-11-28T08:30:00+09:00",
-      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/indonesia-ihsg-nov-27-2026-5338-up-1-84-percent-weekly-3-73-percent.png"
-    },
-    {
-      "slug": "vietnam-securities-30th-anniversary-market-cap-120-percent-gdp-2030",
-      "language": "ja",
-      "title": "ベトナム証券業が30周年 首相は2030年の時価総額GDP比120%を目標に 外資規制の見直しも",
-      "country": "ベトナム",
-      "category": "金融・市場",
-      "articleType": "news",
-      "lead": "ベトナムの証券業は11月28日で創設30年を迎え、レ・ミン・フン首相は27日の式典で市場改革の方針を示した。2030年に株式の時価総額をGDP比120%へ高める目標を掲げ、外資の持ち株規制の見直しも求めた。",
-      "summaryHtml": "<ul><li>式典は27日にハノイで開かれた。国家証券委員会（SSC）は1996年11月28日の政令で設立され、今回、1等労働勲章を受けた。</li><li>時価総額は約1京800兆ドン（約67兆円）で2025年GDPの82%超、投資家口座は1,400万超とSSCは説明した。</li><li>首相は、2026〜2030年に中長期資金として約5,400兆ドン（約33兆5,000億円）を集める目標を示した。2030年に時価総額をGDP比120%、債券残高を同58%以上にする。</li><li>首相は市場参入の障壁や外資の持ち株比率の規制の見直し、取引・決済・情報開示の改善を挙げた。相場操縦や不正への厳正な対処も求めた。</li></ul>",
-      "bodyHtml": "<h3>式典で示された市場の規模</h3><p>ベトナムの証券業は1996年11月28日の政令第75号でSSCが設立されてから30年になる。ニャンザン（Nhan Dan）によると、記念式典は11月27日にハノイで開かれ、党・国家の指導者や省庁、企業、国際金融機関に加え、指数会社のFTSEラッセル（FTSE Russell）とMSCIも出席した。SSCのヴー・ティ・チャン・フオン（Vu Thi Chan Phuong）委員長は、時価総額が約1京800兆ドンで2025年GDPの82%超、投資家口座は1,400万を超えたと報告した。ダンチ（Dan Tri）によれば、上場企業は1,500社を超え、1〜10月の1日平均売買代金は25兆ドン（約1,550億円）を上回った。取引が始まった2000年は上場2銘柄、時価総額は約4,500億ドン（約28億円）だったという。</p><p>節目となったのは、9月21日にベトナム株がFTSEラッセルの世界指数に組み入れられ始めたことである。ダンチは、これが「二次新興市場」への格上げだと伝えている。首相は式典で、格上げは重要な成果だが、より重要なのは市場の実質的な質を高め続けることだと述べたと、ダンチは伝えている。</p><h3>首相の3つの柱：制度、資金、市場の質</h3><p>首相は3つの優先課題を示した。第1は制度の改革である。ブイエコノミー（VnEconomy）によると、政策を現代的で透明、安定的で予測しやすいものにするとし、市場参入の障壁を取り除き、外資の持ち株比率の上限を見直し、取引、決済、情報開示を改善するよう求めた。ニャンザンは、改正証券法と金融市場の包括改革案の実行を求めたと伝える。第2は、株式市場を中長期資金の主要な調達先にすることである。2026〜2030年に約5,400兆ドンを動員し、2030年に時価総額をGDP比120%、債券残高を58%以上とする目標を掲げた。基金や年金基金などの機関投資家の育成、グリーン金融の拡大も挙げた。</p><p>第3は市場の質である。上場企業の統治水準や会計・監査基準の向上、国有企業の株式化と国の持ち分売却を上場に結びつけること、条件を満たす民間企業や外資系企業の上場参加を促すことが含まれる。首相は、不正、相場操縦、不当な利得は厳しく対処すべきだと述べ、財務省とSSCに、責任と工程、測定可能な成果を明記した行動計画の策定を求めた。</p><h3>日系投資家・企業にとっての注目点</h3><p>外資の持ち株比率の上限は、ベトナム企業への出資を検討する外国の機関投資家や事業会社にとって論点になる。首相が見直しに言及したことは、方向性として注目される。ただし、記事から読み取れるのは見直す方針までで、対象業種、上限の水準、時期は示されていない。時価総額のGDP比82%から120%への引き上げは5年で大幅な拡大を要する目標であり、実現には新規上場や国有企業の売却が進むかが鍵になるとみられる。円換算は、11月18日時点の参考レート（1ドン＝約0.0062円）で計算した。</p>",
-      "dataFigure": "GDP比120%",
-      "dataLabel": "2030年の株式時価総額の目標（現在は2025年GDPの82%超）",
-      "dataSource": "ベトナム首相、国家証券委員会、2026年11月27日",
-      "chart": {
-        "bars": [
-          {
-            "label": "現在",
-            "value": 82,
-            "display": "82%超"
-          },
-          {
-            "label": "2030目標",
-            "value": 120,
-            "display": "120%"
-          }
-        ]
-      },
-      "sources": [
-        {
-          "name": "Nhan Dan（ニャンザン）",
-          "title": "Securities industry's urged to make Viet Nam trusted destination for global investment capital",
-          "url": "https://en.nhandan.vn/securities-industrys-urged-to-make-viet-nam-trusted-destination-for-global-investment-capital-post169673.html",
-          "date": "2026-11-27"
-        },
-        {
-          "name": "VnEconomy",
-          "title": "PM calls for major reforms to strengthen stock market",
-          "url": "https://en.vneconomy.vn/pm-calls-for-major-reforms-to-strengthen-stock-market.htm",
-          "date": "2026-11-27"
-        },
-        {
-          "name": "DTiNews（Dan Tri）",
-          "title": "Vietnam, US largely conclude reciprocal trade deal talks, PM says",
-          "url": "https://dtinews.dantri.com.vn/vietnam-today/vietnam-us-largely-conclude-reciprocal-trade-deal-talks-pm-says-20261127125445786.htm",
-          "date": "2026-11-27"
-        }
-      ],
-      "seoTitle": "ベトナム証券30周年、時価総額GDP比120%へ",
-      "seoDescription": "ベトナム証券業が30周年。首相は2030年に株式の時価総額をGDP比120%とする目標を示し、外資の持ち株規制の見直しも求めた。時価総額は約67兆円。",
-      "tags": [
-        "ベトナム",
-        "国家証券委員会",
-        "FTSEラッセル",
-        "レ・ミン・フン首相",
-        "外資規制",
-        "時価総額",
-        "証券法"
-      ],
-      "publishAt": "2026-11-28T08:00:00+09:00",
-      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/vietnam-securities-30th-anniversary-market-cap-120-percent-gdp-2030.png"
     }
   ]
 }

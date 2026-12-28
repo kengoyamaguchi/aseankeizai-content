@@ -1,0 +1,58 @@
+{
+  "slug": "vietnam-construction-ministry-housing-prices-fall-apartments-5-15-percent-2026",
+  "country": "ベトナム",
+  "category": "不動産・インフラ",
+  "title": "ベトナムの住宅価格が下落、マンションは5〜15%安 建設省は国の事業買い取りを検討",
+  "lead": "ベトナム建設省は12月26日の年末会議で、2026年の住宅価格が下がり始め、マンションは約5〜15%、戸建てと土地区画は約10〜20%下落したと報告した。成約は前年より2割近く減った。同省は貸出金利の引き下げを提言し、国が商業住宅の事業を買い取る試験制度も研究している。現地で住宅を開発する日系企業にも関わる。",
+  "summaryHtml": "<ul><li>2026年の成約は46万4,078件で、2025年から20%近く減った。</li><li>建設中の商業住宅は1,800件を超え、販売の条件を満たした事業は249件だった。</li><li>建設省は145兆ドン（約8,800億円）の優遇融資枠の実行を急ぐよう求めた。</li><li>国による事業買い取りの決議案は、2027年11月の国会提出を目指す。</li></ul>",
+  "bodyHtml": "<h3>値下がりと取引の減少が同時に進む</h3><p>会議はレ・ミン・フン首相（Lê Minh Hưng）が主宰した。報告では、マンションは約5〜15%、戸建てと土地区画は約10〜20%値下がりした。建設省は、市場の課題として流動性、在庫、金利の3つを挙げた。大都市の住宅価格は下がってもなお、住民の支払い能力に比べて高いとしている。</p><p>下落の幅は地域で差がある。建設次官は12月16日、値下がりは一部の地域で約5〜20%だと説明していた。今回の数字も、全国で一律に下がったという意味ではない。報道では、何と比べた下落率かも示されていない。</p><h3>民間調査ではハノイの8割超の事業が値下げ</h3><p>不動産サイトのバットドンサン（batdongsan.com.vn）の調査では、全国の不動産の平均の売り出し価格は1〜3月期の1平方メートル当たり9,600万ドン（約59万円）から、10〜12月期は8,300万ドン（約51万円）へ約13%下がる見込みだ。同サイトが追うマンション事業のうち、10〜12月期に前の四半期より売り出し価格を下げる見込みの事業は、ハノイで約83%、旧ホーチミン市域で約58%に上る。</p><p>建設省は、実行できる事業について返済期限の組み直しも提案した。不動産協会（VNREA）は、開発会社が銀行融資と顧客の前受け金に頼りすぎていると指摘し、不動産ファンドなど中長期の資金の拡充を求めている。金利が下がるだけでは、資金繰りの弱さは残るとみられる。</p><h3>社会住宅は拡大目標、日系企業は販売計画の点検を</h3><p>低所得者向けでは、2026年に社会住宅と賃貸住宅を合わせて約7万4,800戸が完成した。ただし、割り当てられた目標の77%にとどまる。2027年は社会住宅で17万6,000戸超の完成を目標とする。商業住宅の販売が鈍るなかで、建設の需要を下支えする可能性がある。</p><p>日系の開発会社や建材メーカーにとっては、販売の時期と価格の前提を見直す局面だ。改正住宅法は2027年7月に施行される。買い取り制度は影響の評価がこれからで、対象や価格の決め方は固まっていない。2027年は、金利と制度の両方の行方が注目される。</p>",
+  "dataFigure": "5〜15%",
+  "dataLabel": "マンション価格の下落率（2026年）",
+  "dataSource": "ベトナム建設省、2026年12月26日",
+  "sources": [
+    {
+      "name": "Tuổi Trẻ",
+      "title": "Bộ Xây dựng: Giá chung cư giảm 5-15%, nhà ở riêng lẻ và đất nền giảm 10-20%",
+      "url": "https://tuoitre.vn/bo-xay-dung-gia-chung-cu-giam-5-15-nha-o-rieng-le-va-dat-nen-giam-10-20-100261226094124258.htm",
+      "date": "2026-12-26"
+    },
+    {
+      "name": "VnExpress",
+      "title": "Bộ Xây dựng: Giá chung cư, nhà riêng lẻ giảm đến 20%",
+      "url": "https://vnexpress.net/bo-xay-dung-gia-chung-cu-nha-rieng-le-giam-den-20-5160709.html",
+      "date": "2026-12-27"
+    },
+    {
+      "name": "Dân trí",
+      "title": "Diễn biến đáng chú ý trên thị trường bất động sản năm 2026",
+      "url": "https://dantri.com.vn/bat-dong-san/dien-bien-dang-chu-y-tren-thi-truong-bat-dong-san-nam-2026-20261227075923688.htm",
+      "date": "2026-12-27"
+    },
+    {
+      "name": "Vietstock",
+      "title": "Cơ chế Nhà nước mua lại dự án nhà ở thương mại dự kiến trình Quốc hội tháng 11/2027",
+      "url": "https://vietstock.vn/2026/12/co-che-nha-nuoc-mua-lai-du-an-nha-o-thuong-mai-du-kien-trinh-quoc-hoi-thang-112027-4220-1528140.htm",
+      "date": "2026-12-27"
+    },
+    {
+      "name": "VietNamNet",
+      "title": "Vietnam's housing prices fall by up to 20% in some areas",
+      "url": "https://vietnamnet.vn/en/vietnam-s-housing-prices-fall-by-up-to-20-in-some-areas-2585884.html",
+      "date": "2026-12-17"
+    }
+  ],
+  "seoTitle": "ベトナム住宅価格、マンション5〜15%安",
+  "seoDescription": "ベトナム建設省は2026年のマンション価格が約5〜15%下落したと報告した。成約は2割近く減少。国による住宅事業の買い取り案と日系企業への影響を解説する。",
+  "tags": [
+    "ベトナム",
+    "住宅価格",
+    "建設省",
+    "マンション",
+    "社会住宅",
+    "不動産"
+  ],
+  "articleType": "news",
+  "language": "ja",
+  "publishAt": "2026-12-28T10:30:00+09:00",
+  "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/canva/vietnam-construction-ministry-housing-prices-fall-apartments-5-15-percent-2026.jpg"
+}

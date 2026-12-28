@@ -1,0 +1,66 @@
+{
+  "slug": "singapore-2027-hiring-wage-growth-moderate-dbs-unemployment-2-1-percent",
+  "country": "シンガポール",
+  "category": "経済",
+  "title": "シンガポールの採用と賃上げ、2027年は鈍化の見通し 失業率は2.1%と低水準を維持か",
+  "lead": "シンガポールの雇用は2027年も増えるものの、採用と賃金の伸びは鈍るとの見通しを、ビジネス・タイムズ紙が12月28日に伝えた。DBS銀行は2027年の失業率を2.1%と予想する。失業率は低いままだが、企業は採る職種を選ぶ傾向を強める。現地で人を雇う日系企業の採用計画と賃金の予算に関わる。",
+  "summaryHtml": "<ul><li>DBS銀行は2026年の失業率を2.0%、2027年を2.1%と見込み、人員削減の増加は限られるとみる。</li><li>7〜9月の雇用は2万5,100人増えたが、このうち住民は4,100人だった。</li><li>今後3カ月に賃上げを予定する企業は、10月の調査で12.8%と2021年以降で最も低い。</li><li>経営者団体の6〜8月の調査では、54%が2027年に人員を増やす計画はないと答えた。</li></ul>",
+  "bodyHtml": "<h3>伸びる職種と絞る職種が分かれる</h3><p>DBS銀行のエコノミスト、チュア・ハンテン氏（Chua Han Teng）は、失業率が2026年の2.0%から2027年は2.1%へわずかに上がると予想し、医療、社会サービス、教育、行政、建設の人手の需要が2027年も続くとみる。OCBC銀行のセレナ・リン氏（Selena Ling）は、金融・専門サービスや運輸・物流の一部で採用があると予想する一方、情報通信、金融、製造では組織の再編に注意が必要だとした。</p><p>人材紹介会社の創業者は、AIやサイバーセキュリティー、技術職の求人は強いが、一般事務や人事などの管理部門では欠員の補充が中心になるとみている。職種によって採用の動きに差が出るとみられる。</p><h3>政府の統計にも慎重さ</h3><p>12月22日に伝えたとおり、人材開発省（MOM）の統計では、9月の失業率は全体で2.0%、住民で3.0%と低い。7〜9月の人員削減は4,890人で、4〜6月の4,620人から小幅に増えた。求人は9月に6万8,000件あるが、専門職や管理職向けは3万7,100件と、3月の4万3,000件から2四半期続けて減った。</p><p>10月の調査で採用を予定する企業は36.2%で、9月の42.3%から下がった。賃上げを予定する企業は9月の19.9%から12.8%に落ちた。雇用の数が増えていても、企業の姿勢はすでに慎重になっているといえる。</p><h3>AIは採用を減らす方向にも働く</h3><p>同省の調査では、AIを導入した企業の19.9%が採用を減らした一方、17.5%はAIに関わる職を新しく設けた。2027年も、仕事の中身の入れ替えが採用の選び方に影響するとみられる。</p><h3>日系企業は賃金の配分を見直す局面</h3><p>シンガポール全国雇用者連盟（SNEF）が6〜8月に300社超から集めた回答では、51%が2027年の賃金を抑えるか凍結するとした。一方、採用を計画する企業は40%で、前年の調査の33%から増えた。一律の賃上げの圧力は弱まる可能性があるが、医療や技術職など需要の強い分野では、引き続き人材の取り合いになるとみられる。</p><p>2027年は、高齢の社員の年金積立（CPF）の拠出率も上がる。55歳超60歳以下では合計35.5%になる。賃金の伸びだけでなく、制度の変更を含めた人件費の総額で予算を組む必要がありそうだ。</p>",
+  "dataFigure": "2.1%",
+  "dataLabel": "2027年の失業率の予想（全体）",
+  "dataSource": "DBS銀行（ビジネス・タイムズ報道）、2026年12月28日",
+  "chart": {
+    "bars": [
+      {
+        "label": "2026年",
+        "value": 2.0,
+        "display": "2.0%"
+      },
+      {
+        "label": "2027年",
+        "value": 2.1,
+        "display": "2.1%"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "name": "The Business Times",
+      "title": "Hiring and wage growth to moderate in 2027 as employers turn more selective",
+      "url": "https://www.businesstimes.com.sg/singapore/economy-policy/hiring-and-wage-growth-moderate-2027-employers-turn-more-selective",
+      "date": "2026-12-28"
+    },
+    {
+      "name": "シンガポール人材開発省（MOM）",
+      "title": "Labour Market Report - Third Quarter 2026",
+      "url": "https://www.mom.gov.sg/newsroom/press-releases/2026/1221-labour-market-report-3q-2026",
+      "date": "2026-12-21"
+    },
+    {
+      "name": "The Straits Times",
+      "title": "New year, new rules: What's ahead for Singapore workers and bosses in 2027",
+      "url": "https://www.straitstimes.com/business/new-year-new-rules-whats-ahead-for-singapore-workers-and-bosses-in-2027",
+      "date": "2026-12-28"
+    },
+    {
+      "name": "Vulcan Post",
+      "title": "More than half of employers in S'pore plan to freeze hiring & moderate wages: SNEF poll",
+      "url": "https://vulcanpost.com/913064/employers-in-singapore-plan-to-freeze-hiring-moderate-wages-snef-poll/",
+      "date": "2026-09-04"
+    }
+  ],
+  "seoTitle": "シンガポール、27年の採用・賃上げ鈍化予想",
+  "seoDescription": "シンガポールの採用と賃金の伸びは2027年に鈍る見通し。DBSは失業率を2.1%と予想する。職種ごとの差、AIの影響と日系企業の人件費への影響を解説する。",
+  "tags": [
+    "シンガポール",
+    "雇用",
+    "賃金",
+    "人材開発省",
+    "DBS銀行",
+    "SNEF"
+  ],
+  "articleType": "news",
+  "language": "ja",
+  "publishAt": "2026-12-28T11:00:00+09:00",
+  "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/singapore-2027-hiring-wage-growth-moderate-dbs-unemployment-2-1-percent.png"
+}

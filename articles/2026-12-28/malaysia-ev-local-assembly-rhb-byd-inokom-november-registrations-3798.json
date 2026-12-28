@@ -1,0 +1,75 @@
+{
+  "slug": "malaysia-ev-local-assembly-rhb-byd-inokom-november-registrations-3798",
+  "country": "マレーシア",
+  "category": "企業・産業",
+  "title": "マレーシアでEVの現地組み立て拡大へ、BYDはイノコムに委託 1〜11月の登録は69%増",
+  "lead": "マレーシアで電気自動車（EV）の現地組み立てが広がる見通しだ。RHBリサーチの分析として、ベリタ・ハリアン紙が12月27日に伝えた。中国のBYDは10月に地場のイノコムを組み立ての提携先に選んだ。完成車の輸入の条件が7月に厳しくなったことが背景にあり、部品を納める日系企業の商流にも影響しうる。",
+  "summaryHtml": "<ul><li>RHBリサーチは、現地組み立ての体制を整えるEVメーカーがさらに増えると予想する。</li><li>シャオペンと長城汽車はEPマニュファクチャリング、オモダはイノコムと組む。</li><li>11月のEV登録は3,798台で、10月から17%減った。</li><li>1〜11月は69%増の6万1,900台で、全登録台数の7.9%を占めた。</li></ul>",
+  "bodyHtml": "<h3>輸入の条件が7月に厳しく</h3><p>完成車で輸入するEVの免税は2025年末で終わった。2026年7月からは、輸入できるEVが、運賃と保険料を含む価格で20万リンギ（約776万円）以上、出力180キロワット以上のものに限られた。手ごろな価格の車を売るには、国内で組み立てる必要が高まっている。</p><p>現地で組み立てたEVの免税は2027年末まで続く。海外のメーカーが自社工場を建てずに地場企業へ委託するのは、期限までに生産を間に合わせる狙いもあるとみられる。</p><h3>BYDの車種と時期は未公表</h3><p>BYDの提携先となったイノコム（Inokom）は、複合企業サイム・ダービー（Sime Darby）のグループ企業だ。RHBリサーチは、BYDからの組み立て手数料が同グループの継続的な追加収入になるとみる。BYDはマレーシアで7車種を売るが、どの車種をいつから組み立てるかは明らかにしていない。</p><h3>11月は減速、国産のプロトンが半分</h3><p>11月の登録台数は、前年の同じ月と比べても29.9%減った。首位は国産のプロトン（Proton）の2,032台で、EVの53.5%を占める。BYDは321台、テスラは295台、プロドゥアは230台、ジーカーは206台と続いた。RHBリサーチは、EV市場の力強い伸びの一部は、最近発表された政策変更を受けた前倒しの購入によるものだとみている。</p><p>10万リンギ（約388万円）を下回る手ごろな国産車が需要を支える構図で、海外勢が巻き返すには、価格を下げられる現地生産が要になるとみられる。BIMBセキュリティーズ（BIMB Securities）は、2027年のEV比率を7〜8%程度と予想しており、急な拡大は見込んでいない。</p><p>日系の部品企業には、中国系メーカーの組み立てが増えるほど新しい納入先が生まれる可能性がある。一方で、日本車が強い市場での競争は厳しくなる可能性がある。BYDの生産開始の時期と、免税が終わる2028年以降の制度が次の焦点になる。</p>",
+  "dataFigure": "3,798台",
+  "dataLabel": "11月のEV登録台数とブランド別内訳（前月比17%減）",
+  "dataSource": "マレーシア道路交通局のデータ、2026年12月",
+  "chart": {
+    "bars": [
+      {
+        "label": "プロトン",
+        "value": 2032,
+        "display": "2,032台"
+      },
+      {
+        "label": "BYD",
+        "value": 321,
+        "display": "321台"
+      },
+      {
+        "label": "テスラ",
+        "value": 295,
+        "display": "295台"
+      },
+      {
+        "label": "プロドゥア",
+        "value": 230,
+        "display": "230台"
+      },
+      {
+        "label": "ジーカー",
+        "value": 206,
+        "display": "206台"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "name": "Berita Harian",
+      "title": "Pengeluar EV perluas pemasangan tempatan",
+      "url": "https://www.bharian.com.my/bisnes/auto/2026/12/1778106/pengeluar-ev-perluas-pemasangan-tempatan",
+      "date": "2026-12-27"
+    },
+    {
+      "name": "paultan.org",
+      "title": "Malaysia EV brand sales in November 2026 - Tesla bounces back into the top three",
+      "url": "https://paultan.org/2026/12/10/malaysia-ev-brand-sales-in-november-2026-tesla-bounces-back-into-the-top-three/",
+      "date": "2026-12-10"
+    },
+    {
+      "name": "TNGlobal",
+      "title": "Affordable EVs to drive Malaysia's adoption in 2027",
+      "url": "https://technode.global/2026/12/14/affordable-evs-to-drive-malaysias-adoption-in-2027/",
+      "date": "2026-12-14"
+    }
+  ],
+  "seoTitle": "マレーシアEV、現地組み立てが拡大へ",
+  "seoDescription": "マレーシアでEVの現地組み立てが広がる見通し。BYDはイノコムに委託する。1〜11月の登録は69%増の約6.19万台。輸入規制の背景と日系部品企業への影響を解説する。",
+  "tags": [
+    "マレーシア",
+    "EV",
+    "BYD",
+    "イノコム",
+    "プロトン",
+    "現地組み立て"
+  ],
+  "articleType": "news",
+  "language": "ja",
+  "publishAt": "2026-12-28T11:30:00+09:00",
+  "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/malaysia-ev-local-assembly-rhb-byd-inokom-november-registrations-3798.png"
+}

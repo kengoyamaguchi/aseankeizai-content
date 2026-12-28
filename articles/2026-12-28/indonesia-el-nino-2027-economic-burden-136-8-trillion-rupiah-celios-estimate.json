@@ -1,0 +1,72 @@
+{
+  "slug": "indonesia-el-nino-2027-economic-burden-136-8-trillion-rupiah-celios-estimate",
+  "country": "インドネシア",
+  "category": "経済",
+  "title": "インドネシアのエルニーニョ負担、最大136.8兆ルピアの試算 2027年も食料高の恐れ",
+  "lead": "インドネシアの民間研究所CELIOSは、2027年まで続くエルニーニョ現象による経済の負担が、49.3兆〜136.8兆ルピア（約4,400億〜1兆2,200億円）に上るとの試算をまとめた。コメの収穫の遅れと食料高が家計を圧迫するという。食料の支出が多い世帯ほど影響が大きく、消費財を売る日系企業にとっても2027年前半の注意点になる。",
+  "summaryHtml": "<ul><li>試算の対象は2026年7月〜2027年9月で、1世帯当たりでは約65.7万〜182万ルピア（約5,800〜1万6,000円）になる。</li><li>内訳は、食料の追加支出が20兆〜99.8兆ルピア、農家の純損失が29.2兆〜31.8兆ルピア、水の購入費が0.2兆〜5.3兆ルピア。</li><li>統計局は、2026年11月〜2027年1月のコメ生産を前年同期比25.29%減の372万トンと見込む。</li><li>気象当局は、2027年5〜7月に平常の状態へ戻るとみている。</li></ul>",
+  "bodyHtml": "<h3>収穫の山が4月にずれる恐れ</h3><p>CELIOS（Center of Economic and Law Studies）の報告書は、負担の総額を49.3兆〜136.8兆ルピア（約4,400億〜1兆2,200億円）と幅を持って示した。雨季の遅れで、コメの収穫の山が例年の3月から4月にずれる可能性も指摘した。2026年11月から2027年3月までは、供給不足と値上がりに気を付ける時期だとしている。</p><p>水田の約41%は灌漑の設備が届かず、雨に頼る。0.4ヘクタールほどの小さな農家では、不作の地域で最大2,470万ルピア（約22万円）の損失が出る可能性があるという。農家の収入減と都市の食料高が同時に起きる点が、この試算の特徴だ。</p><h3>政府の統計もコメの減産を示す</h3><p>中央統計局（BPS）が12月1日に示した見通しでは、2026年通年のコメ生産は3,304万トンで、前年より165万トン、4.77%減る。年末から年初の減り方がとくに大きい。</p><p>一方、気象気候地球物理庁（BMKG）は、2027年の年間の雨量を、国土の約半分で平年並み、47.16%で平年より多いと予測する。負担が試算の上限に近づくかどうかは、年初の雨と作付けの進み方によるところが大きいとみられる。CELIOSの数字は民間の試算で、政府の見通しではない。</p><h3>家計の節約が消費に波及も</h3><p>パラマディナ大学のウィジャヤント・サミリン氏（Wijayanto Samirin）は、貧しい世帯では支出の約70%、中間層でも約40%が食料に向かうと説明し、現金の給付や食料の引換券の準備を提案した。食料が値上がりすれば、ほかの買い物が削られやすい。</p><p>CELIOSは、フードエステート（大規模な食料生産地の開発）を含む2025〜26年の食料基地事業の予算38.7兆ルピア（約3,400億円）を、被害を防ぐ対策に振り向けるよう求めた。日系の食品や日用品の企業は、原料の仕入れ値に加え、低価格品への乗り換えにも備える必要がありそうだ。</p>",
+  "dataFigure": "136.8兆ルピア",
+  "dataLabel": "エルニーニョによる経済負担の試算（上限）",
+  "dataSource": "CELIOSの報告書、2026年12月",
+  "chart": {
+    "bars": [
+      {
+        "label": "下限",
+        "value": 49.3,
+        "display": "49.3兆"
+      },
+      {
+        "label": "上限",
+        "value": 136.8,
+        "display": "136.8兆"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "name": "Kontan",
+      "title": "Ekonom Perkirakan Beban Ekonomi El Nino 2027 Bisa Mencapai Rp 136,8 Triliun",
+      "url": "https://nasional.kontan.co.id/news/ekonom-perkirakan-beban-ekonomi-el-nino-2027-bisa-mencapai-rp-1368-triliun",
+      "date": "2026-12-27"
+    },
+    {
+      "name": "Kontan",
+      "title": "El Nino 2027 Ancam Daya Beli, Warga Miskin Habiskan 70% Pengeluaran untuk Pangan",
+      "url": "https://nasional.kontan.co.id/news/el-nino-2027-ancam-daya-beli-warga-miskin-habiskan-70-pengeluaran-untuk-pangan",
+      "date": "2026-12-27"
+    },
+    {
+      "name": "RRI",
+      "title": "CELIOS Ingatkan Dampak El Nino pada Ekonomi dan Pangan hingga 2027",
+      "url": "https://rri.co.id/makro/3009285/celios-ingatkan-dampak-el-nino-pada-ekonomi-dan-pangan-hingga-2027",
+      "date": "2026-12-25"
+    },
+    {
+      "name": "Katadata",
+      "title": "Produksi Beras Indonesia Diproyeksi Susut 1,65 Juta Ton Tahun Ini",
+      "url": "https://katadata.co.id/berita/industri/6b0e91c30ce74/produksi-beras-indonesia-diproyeksi-susut-1-65-juta-ton-tahun-ini",
+      "date": "2026-12-01"
+    },
+    {
+      "name": "NU Online",
+      "title": "El Nino Sangat Kuat Bayangi Awal 2027, BMKG Ingatkan Risiko Iklim",
+      "url": "https://www.nu.or.id/nasional/el-nino-sangat-kuat-bayangi-awal-2027-bmkg-ingatkan-risiko-iklim-uB0J3",
+      "date": "2026-12-15"
+    }
+  ],
+  "seoTitle": "エルニーニョ負担、最大136.8兆ルピア",
+  "seoDescription": "インドネシアの研究所CELIOSは、2027年まで続くエルニーニョの経済負担を最大136.8兆ルピアと試算した。コメの減産、家計への影響と日系企業の注意点を解説する。",
+  "tags": [
+    "インドネシア",
+    "エルニーニョ",
+    "CELIOS",
+    "コメ",
+    "食料価格",
+    "家計"
+  ],
+  "articleType": "news",
+  "language": "ja",
+  "publishAt": "2026-12-28T11:20:00+09:00",
+  "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/indonesia-el-nino-2027-economic-burden-136-8-trillion-rupiah-celios-estimate.png"
+}

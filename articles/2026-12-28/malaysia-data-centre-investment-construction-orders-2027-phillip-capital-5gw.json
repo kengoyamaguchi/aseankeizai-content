@@ -1,0 +1,70 @@
+{
+  "slug": "malaysia-data-centre-investment-construction-orders-2027-phillip-capital-5gw",
+  "country": "マレーシア",
+  "category": "不動産・インフラ",
+  "title": "マレーシアの建設受注、2027年もデータセンターが柱に 7〜9月の出来高は9%増",
+  "lead": "マレーシアの建設業では、2027年もデータセンター投資が受注を引っ張るとの見通しが出た。地元のフィリップ・キャピタル・リサーチが示し、スター紙が12月28日に報じた。7〜9月の建設出来高は前年同期比9.0%増の495億リンギ（約1兆9,200億円）で、非住宅が大きく伸びた。米国のAI半導体の輸出規制が不安材料となる。",
+  "summaryHtml": "<ul><li>同社は、承認済みの電力5ギガワットが年400億リンギ（約1兆5,500億円）の建設額に当たると試算した。</li><li>ガムダとサンウェイ・コンストラクションの関連受注残は、90%超が米国の顧客向けだという。</li><li>7〜9月の非住宅の出来高は21.1%増の157億リンギだった。</li><li>民間工事は12.7%増、公共工事は2.2%増だった。</li></ul>",
+  "bodyHtml": "<h3>約2年分の仕事量になるとの試算</h3><p>フィリップ・キャピタル・リサーチ（Phillip Capital Research）は、データセンターの作業部会が承認した5ギガワット分の電力をもとに、今後の建設額を見積もった。年400億リンギのペースなら、約2年分の収益の見通しが立つという。ただし調査会社の試算で、実際の発注額ではない。</p><p>データセンター以外では、ジョホール・シンガポール経済特区に関わる工事や、次の総選挙を前にした国内インフラの発注が加わるとみる。公共事業の候補には、パンボルネオ高速道路、東海岸鉄道の第2期、ジョホールバルの高架交通、首都圏の都市鉄道MRT3号線が挙がる。</p><h3>統計では民間と非住宅が伸びる</h3><p>統計局によると、7〜9月の出来高は495億リンギ（約1兆9,200億円）で、伸びは4〜6月の8.8%から9.0%へやや高まった。金額では土木が169億リンギで最も大きいが、伸びは2.2%にとどまる。専門工事は13.2%増の62億リンギ、住宅は2.7%増の107億リンギで、住宅と非住宅の差が目立つ。</p><p>民間は333億リンギで全体の67.2%を占めた。州別ではスランゴール州が112億リンギ、ジョホール州が101億リンギと続く。統計にはデータセンターだけの区分が無く、非住宅の伸びのうちどれだけが関連工事かは分からない。</p><h3>米国の規制と電力の条件が左右</h3><p>米商務省は11月、マレーシアなどへの先端AI半導体の輸出に許可を義務付ける規則を示した。米国に本社を置く企業向けには免除があり、米国の顧客が多い建設大手への影響は小さいというのが同社の見方だ。一方、SPIアセット・マネジメントのスティーブン・イネス氏（Stephen Innes）は、中国系の顧客に大きく頼る案件などで遅れが出るとの見方を示していた（11月18日付スター紙）。</p><p>日系の空調、電気設備、建材の企業には受注の機会が続くとみられる。ただ、顧客の国籍や半導体の調達の見通しが、案件の確かさを分ける要素になりそうだ。取引先の工程だけでなく、最終的な利用者まで確認しておく必要がある。</p>",
+  "dataFigure": "495億リンギ",
+  "dataLabel": "7〜9月の建設出来高（前年同期比9.0%増）",
+  "dataSource": "マレーシア統計局、2026年11月12日",
+  "chart": {
+    "bars": [
+      {
+        "label": "土木",
+        "value": 169,
+        "display": "169億"
+      },
+      {
+        "label": "非住宅",
+        "value": 157,
+        "display": "157億"
+      },
+      {
+        "label": "住宅",
+        "value": 107,
+        "display": "107億"
+      },
+      {
+        "label": "専門工事",
+        "value": 62,
+        "display": "62億"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "name": "The Star",
+      "title": "DC investments key driver in construction",
+      "url": "https://www.thestar.com.my/business/business-news/2026/12/28/dc-investments-key-driver-in-construction",
+      "date": "2026-12-28"
+    },
+    {
+      "name": "マレーシア統計局（DOSM）",
+      "title": "Construction Statistics Q3 2026",
+      "url": "https://www.dosm.gov.my/portal-main/release-content/construction-statistics-q32026",
+      "date": "2026-11-12"
+    },
+    {
+      "name": "The Star",
+      "title": "Potential US curb damper on DC boom",
+      "url": "https://www.thestar.com.my/business/business-news/2026/11/18/potential-us-curb-damper-on-dc-boom",
+      "date": "2026-11-18"
+    }
+  ],
+  "seoTitle": "マレーシア建設、データセンターが柱",
+  "seoDescription": "マレーシアの建設受注は2027年もデータセンターが柱との見通し。7〜9月の出来高は9.0%増の495億リンギ。米国のAI半導体規制の影響と日系企業の注意点を解説する。",
+  "tags": [
+    "マレーシア",
+    "データセンター",
+    "建設",
+    "ガムダ",
+    "サンウェイ・コンストラクション",
+    "AI半導体"
+  ],
+  "articleType": "news",
+  "language": "ja",
+  "publishAt": "2026-12-28T10:40:00+09:00",
+  "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/malaysia-data-centre-investment-construction-orders-2027-phillip-capital-5gw.png"
+}
