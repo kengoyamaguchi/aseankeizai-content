@@ -1,0 +1,66 @@
+{
+  "slug": "malaysia-penang-airport-air-cargo-2026-over-20-percent-ai-chip-demand-pffla",
+  "country": "マレーシア",
+  "category": "貿易・物流",
+  "title": "マレーシア・ペナン空港の貨物量、2026年は20%超増の見通し AI半導体の需要で上振れ",
+  "lead": "マレーシアのペナン国際空港で、2026年の航空貨物の取扱量が前年を20%超上回る見通しとなった。ジ・エッジが12月28日、現地の物流業界団体の話として伝えた。AI半導体と関連部品の受注が急に増えたためで、5月時点の5%増という予想を大きく超える。",
+  "summaryHtml": "<ul><li>ペナン物流・貨物運送業者協会（PFFLA）は、2026年の航空貨物が前年より20%超増えると予想する。</li><li>取扱量は19万5,061トンとなる見込みで、2025年は15万7,308トンだった。</li><li>1〜4月の実績は前年同期比11.34%増の4万4,713トン。</li><li>同空港が扱う貨物は、価額でマレーシアの航空貨物の約70%を占める。</li></ul>",
+  "bodyHtml": "<h3>下期の急増で予想を大幅に上回る</h3><p>PFFLAは5月、2026年の取扱量を5%増の16万5,184トンと見込んでいた。今回の見込みはこれを約3万トン上回る。1〜4月の伸びは1割強だったため、その後に荷動きが速まった計算になる。原油高が続くなかでも、AI向けの需要が輸送を押し上げた。なお、年間の数字はいずれも見込みで、通年の実績ではない。</p><h3>重さより価額が大きい空港</h3><p>ペナンには多国籍の半導体・電子メーカーが集まる。軽くて高価な製品が多いため、空港の重みは重量よりも価額に表れる。統計局によると、11月のペナン州の輸出は1,258億リンギ（約4.9兆円）で、全国の53.1%を占めた。空港の混雑や遅れは、州内にとどまらず国全体の輸出に響きやすい。</p><h3>日系企業は輸送枠の確保が課題に</h3><p>ペナンに工場や調達先を持つ日系企業にとって、荷動きの急増は航空便の枠と運賃に関わる。AI関連の貨物が優先されれば、ほかの電子部品や機械の輸送が後回しになる可能性もある。出荷の予定を早めに固めることや、ほかの空港を使う経路を用意しておくことが、備えの一つになりそうだ。</p><h3>新しい貨物倉庫は2029年までに</h3><p>受け入れ能力の拡充も進む。スターの4月の報道によると、ペナン開発公社とマレーシア・エアポーツ・ホールディングスの合弁は、空港近くに物流拠点「PILA」を計画している。貨物倉庫は2029年までに稼働し、年間で最大10万トンの能力を加える見込みだ。それまでの受け入れ体制をどう確保するか、2027年も伸びが続くかが注目される。</p>",
+  "dataFigure": "19.5万トン",
+  "dataLabel": "ペナン空港の2026年の貨物取扱量（見込み）",
+  "dataSource": "The Edge Malaysia、2026年12月28日",
+  "chart": {
+    "bars": [
+      {
+        "label": "2025年",
+        "value": 15.7308,
+        "display": "15.7万トン"
+      },
+      {
+        "label": "26年見込",
+        "value": 19.5061,
+        "display": "19.5万トン"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "name": "The Edge Malaysia",
+      "title": "Penang airport cargo expected to end the year over 20% higher on AI chip demand",
+      "url": "https://theedgemalaysia.com/node/831124",
+      "date": "2026-12-28"
+    },
+    {
+      "name": "The Star",
+      "title": "Penang, Johor, Selangor account for 81.1% of Malaysia's Nov trade - DOSM",
+      "url": "https://www.thestar.com.my/business/business-news/2026/12/28/penang-johor-selangor-account-for-811-of-malaysia039s-nov-trade---dosm",
+      "date": "2026-12-28"
+    },
+    {
+      "name": "The Edge Malaysia",
+      "title": "E&E industry strength powers continued air cargo growth — Penang freight forwarders and logistics association",
+      "url": "https://theedgemalaysia.com/node/802684",
+      "date": "2026-05-07"
+    },
+    {
+      "name": "The Star",
+      "title": "Approval secured for new logistics aeropark near Penang airport",
+      "url": "https://www.thestar.com.my/metro/metro-news/2026/04/27/approval-secured-for-new-logistics-aeropark-near-penang-airport",
+      "date": "2026-04-27"
+    }
+  ],
+  "seoTitle": "ペナン空港の貨物、2026年は20%超増へ",
+  "seoDescription": "マレーシアのペナン国際空港の航空貨物は、2026年に前年より20%超増える見通し。AI半導体の需要が5月の予想を上回った。日系企業の輸送枠への影響と、2029年までに稼働する新拠点の計画を解説する。",
+  "tags": [
+    "マレーシア",
+    "ペナン国際空港",
+    "航空貨物",
+    "PFFLA",
+    "AI半導体",
+    "物流"
+  ],
+  "publishAt": "2026-12-28T17:00:00+09:00",
+  "articleType": "news",
+  "language": "ja",
+  "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/malaysia-penang-airport-air-cargo-2026-over-20-percent-ai-chip-demand-pffla.png"
+}

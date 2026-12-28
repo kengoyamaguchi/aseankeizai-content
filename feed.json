@@ -1,7 +1,553 @@
 {
-  "generatedAt": "2026-12-28T13:40:13+09:00",
+  "generatedAt": "2026-12-28T15:29:20+09:00",
   "site": "東南アジア経済新聞",
   "articles": [
+    {
+      "slug": "philippines-synergy-grid-henry-sy-jr-38-94-percent-stake-one-big-box-holdings",
+      "country": "フィリピン",
+      "category": "企業・産業",
+      "title": "フィリピン送電会社の親会社、大株主シー氏が株38.94%を自身の会社へ移管",
+      "lead": "フィリピンの送電網運営会社に出資するシナジー・グリッド（SGP）は、会長のヘンリー・シー・ジュニア氏が保有する38.94%の株式を、同氏の非公開会社に移したと、12月23日付の文書で証券取引所に開示した。会社は支配権に変更は無いとしている。政府系ファンドが11月に出資を取りやめた後の動きとなる。",
+      "summaryHtml": "<ul><li>移管したのは約20.5億株。移転先はワン・ビッグ・ボックス・ホールディングス（One Big Box Holdings Inc.）である。</li><li>取引額は246.1億ペソ（約625億円）、1株12ペソ（約30円）と報じられた。</li><li>SGPは、送電網を運営するNGCPの議決権株の60%を間接的に支配する。</li><li>会社は、支配権に変更は無いと説明している。</li></ul>",
+      "bodyHtml": "<h3>持ち主は実質的に同じ</h3><p>デイリー・トリビューンの12月28日の報道によると、シー氏（Henry Sy Jr.）は38.94%を移した後も最終的な受益所有者にとどまる。取引は、市場の通常の売買とは別に扱う特別ブロックセールで行われた。1株12ペソという価格は、報道が基準とする終値の22.10ペソを46%下回る。この終値で計算した株式の価値は約453億ペソ（約1,150億円）になる。価格の理由は報じられていない。</p><h3>全国の送電網を担う会社の親会社</h3><p>SGP（Synergy Grid & Development Philippines）は、送電会社NGCP（National Grid Corp. of the Philippines）を間接的に支配する持ち株会社である。NGCPは全国の送電網を運営しており、株主の動きは電力インフラの安定に関わる問題として注目されやすい。シー氏とロバート・コユート・ジュニア氏（Robert Coyiuto Jr.）の保有分を合わせると、SGPの約78%になる。</p><h3>政府系ファンドは11月に出資を断念</h3><p>政府系ファンドのマハルリカ投資公社（Maharlika Investment Corp.）は、SGPの20%を197億ペソ（約500億円）で取得する計画だった。2025年1月に公表したが、インサイダーPHによると2026年11月5日に取りやめを表明した。今回の移管は、公的な資本が入る道がいったん閉じた後の動きになる。ただし、2つの出来事の関係は開示や報道では示されていない。</p><h3>日系企業への影響は当面限られる</h3><p>支配権が変わらないため、送電の運営や料金に直ちに影響が出る可能性は低いとみられる。現地に工場を持つ日系企業にとっては、株主の構成よりも、送電網への投資が計画どおり進むかが重要になる。発電事業に関わる企業も、系統への接続の進み具合を見ておく必要がある。今後は、移管先の会社が持ち分をどう扱うか、公的な資本の参加が再び議論されるかが注目される。</p>",
+      "dataFigure": "38.94%",
+      "dataLabel": "シー氏が自身の会社に移したSGP株の割合",
+      "dataSource": "Daily Tribune、2026年12月28日",
+      "sources": [
+        {
+          "name": "Daily Tribune",
+          "title": "Henry Sy shifts P45.3B SGP stake at discount",
+          "url": "https://tribune.net.ph/2026/12/28/henry-sy-shifts-p453b-sgp-stake-at-discount",
+          "date": "2026-12-28"
+        },
+        {
+          "name": "InsiderPH",
+          "title": "Henry Sy Jr. transfers P45-B power stake after shelved Maharlika deal",
+          "url": "https://insiderph.com/henry-sy-jr-transfers-p45-b-power-stake-after-shelved-maharlika-deal",
+          "date": "2026-12-28"
+        }
+      ],
+      "seoTitle": "比送電会社の親会社、株38.94%を移管",
+      "seoDescription": "フィリピンの送電網運営会社に出資するシナジー・グリッドで、会長のシー氏が38.94%の株式を自身の会社へ移した。会社は支配権に変更は無いと説明する。政府系ファンドの出資断念との前後関係と影響を整理する。",
+      "tags": [
+        "フィリピン",
+        "シナジー・グリッド",
+        "NGCP",
+        "ヘンリー・シー・ジュニア",
+        "マハルリカ投資公社",
+        "送電網"
+      ],
+      "publishAt": "2026-12-28T17:40:00+09:00",
+      "articleType": "news",
+      "language": "ja",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/philippines-synergy-grid-henry-sy-jr-38-94-percent-stake-one-big-box-holdings.png"
+    },
+    {
+      "slug": "thailand-tomorrowland-two-week-extension-talks-10-billion-baht-tourism-board",
+      "country": "タイ",
+      "category": "観光・航空",
+      "title": "タイ政府、トゥモローランドの2週開催へ交渉 経済効果は約100億バーツを見込む",
+      "lead": "タイ政府は、12月に国内で初めて開かれた電子音楽の祭典「トゥモローランド」を2週間に広げるため、主催者と交渉している。12月25日の国家観光政策委員会で方針を示した。1週間で約50億バーツ（約239億円）とみる経済効果は、2週間なら約100億バーツ（約477億円）になると見込む。",
+      "summaryHtml": "<ul><li>国家観光政策委員会は12月25日、スパジー副首相兼商務相を議長に会合を開いた。</li><li>案は、1日5,000人の増員、1日7万人への拡大、週末3日間を2週続ける計6日間の開催の3つ。</li><li>これまでの1日の上限は約5万人だった。</li><li>官民が支援しやすくなるよう、閣議決定の見直しも提案する。</li></ul>",
+      "bodyHtml": "<h3>初開催から2週間で拡大の議論</h3><p>トゥモローランドはベルギー発の催しで、アジアでの初開催として12月11〜13日にタイ東部チョンブリ県で開かれた。政府はその直後に、規模を広げる議論を始めたことになる。ネーションによると、政府と主催者は2026年末までに共同声明を出す予定という。</p><p>1週間で約50億バーツ、2週間で約100億バーツという経済効果は、政府側の見込みである。開催前には、主催者が初回の効果を約61億バーツ（約291億円）と試算していた。前提の異なる数字が並んでいるため、単純に比べることはできない。</p><h3>主催者は費用の倍増を慎重に検討</h3><p>2週開催が決まったわけではない。ポスト・トゥデイの12月22日の報道によると、主催側は、週末を2回にすれば費用も2倍になるため、慎重な検討が要るとしている。2027年の計画は検討の段階にある。主催側の担当者は、一定の増員と2週末の開催を組み合わせる中間的な形もあり得るとの個人的な見方を示している。</p><h3>日系企業は宿泊と人手の逼迫に備え</h3><p>チョンブリ県には日系の工場や駐在員が多い。開催が2週続けば、宿泊料金の上昇や道路の混雑も長引くとみられる。次回も12月の開催となれば、同じ時期に出張や工場の行事を予定する企業は、日程の調整が必要になる可能性がある。宿泊や飲食、催事の運営に関わる企業には商機となる。</p><h3>共同声明の中身が次の節目</h3><p>政府は、外国人客の滞在を延ばし、ほかの地域への周遊につなげることを狙う。大型の催しで支出を増やせるかが問われる。主催者にとっても、費用に見合う集客ができるかが判断の分かれ目になる。共同声明に開催の規模と費用の分担がどこまで盛り込まれるかが、注目される。</p>",
+      "dataFigure": "100億バーツ",
+      "dataLabel": "2週開催の場合の経済効果（政府の見込み）",
+      "dataSource": "InfoQuest、2026年12月26日",
+      "chart": {
+        "bars": [
+          {
+            "label": "1週開催",
+            "value": 50,
+            "display": "50億バーツ"
+          },
+          {
+            "label": "2週開催",
+            "value": 100,
+            "display": "100億バーツ"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "name": "The Nation",
+          "title": "Thailand in talks to extend Tomorrowland music festival to two weeks",
+          "url": "https://www.nationthailand.com/news/tourism/40075103",
+          "date": "2026-12-27"
+        },
+        {
+          "name": "Thansettakij",
+          "title": "ดัน Tomorrowland ลงทุนไทย เล็งขยายจัดงาน 2 สัปดาห์",
+          "url": "https://www.thansettakij.com/economy/676686",
+          "date": "2026-12-27"
+        },
+        {
+          "name": "InfoQuest",
+          "title": "บอร์ด ททช.สั่งทบทวนค่าเหยียบแผ่นดินทางบก-น้ำ… เปิดเจรจาขยาย Tomorrowland เป็น 2 สัปดาห์",
+          "url": "https://www.infoquest.co.th/2026/699065",
+          "date": "2026-12-26"
+        },
+        {
+          "name": "Post Today",
+          "title": "Tomorrowland ปีแรก ไทยสอบผ่าน ปี 70 เล็งเพิ่มคน-ลุ้นจัดงาน 2 สัปดาห์",
+          "url": "https://www.posttoday.com/business/753648",
+          "date": "2026-12-22"
+        },
+        {
+          "name": "The Nation",
+          "title": "Safety checks for Tomorrowland Thailand's 11–13 Dec debut as organisers forecast 6.132bn baht boost",
+          "url": "https://www.nationthailand.com/news/general/40073805",
+          "date": "2026-11-23"
+        }
+      ],
+      "seoTitle": "トゥモローランド、タイで2週開催へ交渉",
+      "seoDescription": "タイ政府は音楽祭トゥモローランドの2週間開催に向けて主催者と交渉している。経済効果は約100億バーツを見込むが、主催者は費用の倍増を理由に慎重だ。3つの案と、チョンブリ県の日系企業への影響を解説する。",
+      "tags": [
+        "タイ",
+        "トゥモローランド",
+        "チョンブリ県",
+        "観光政策",
+        "スパジー副首相",
+        "音楽祭"
+      ],
+      "publishAt": "2026-12-28T17:30:00+09:00",
+      "articleType": "news",
+      "language": "ja",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/thailand-tomorrowland-two-week-extension-talks-10-billion-baht-tourism-board.png"
+    },
+    {
+      "slug": "vietnam-tet-2027-retail-stockpile-winmart-30-50-percent-price-stabilisation",
+      "country": "ベトナム",
+      "category": "消費・小売",
+      "title": "ベトナムの小売各社、テトに向け在庫積み増し ウィンマートは必需品を30〜50%増",
+      "lead": "ベトナムの小売・食品各社が、2027年2月初めのテト（旧正月）に向けて在庫を積み増している。国営ベトナム通信の電子版が12月28日に伝えた。ウィンマートは必需品の在庫を前年より30〜50%増やす。需要が集中する時期の値上がりを抑える狙いで、行政の価格安定策も並行して進む。",
+      "summaryHtml": "<ul><li>ウィンマート（WinMart）と小型店のウィンマートプラスは、必需品の在庫を前年比30〜50%増やす。</li><li>両店は数百品目を最大50%値引きする。</li><li>ベトナム小売業者協会によると、地方と企業はテト向けの供給を10〜15%増やす目標を掲げる。</li><li>ハノイ市の価格安定策には25社が参加し、安定価格で売る拠点は約1万5,900に上る。</li></ul>",
+      "bodyHtml": "<h3>半年以上前から仕入れを契約</h3><p>小売業者協会のチャン・ティ・フオン・ラン会長（Tran Thi Phuong Lan）によると、小売業者は通常の需要より30〜50%多い在庫を持ち、供給の契約は6カ月以上前に結んでいる。食品メーカーも増産に動く。菓子のハノイ製菓（Hanoi Confectionery）は、生産量が前年より10〜15%増えると見込む。</p><h3>ハノイはコメ33万トン超の需要を予測</h3><p>ハノイ市の商工局は、テトの前後を通じた需要を、コメ約33万2,000トン、豚肉約1万8,000トン、野菜約31万2,000トンと予測している。市の価格安定策には25社が加わり、約1万5,900の拠点で安定価格の商品を売る。ホーチミン市では、12月18日の報道によると、企業が約30兆ドン（約1,830億円）分の商品を用意した。このうち10兆ドン（約610億円）超が、66の企業・金融機関が参加する市の価格安定プログラム向けだ。参加企業は、テトの前と後の各30日間は販売価格を据え置くと約束している。</p><h3>日系の小売と食品は値付けに影響</h3><p>行政と大手が価格を抑えにかかることは、日系の小売や食品メーカーの値付けにも関わる。原材料や物流の費用が上がっていても、この時期の値上げは受け入れられにくいとみられる。日本からの輸入品を扱う企業は、価格で競うより、贈答品や品質の違いで選ばれる売り方が要りそうだ。</p><p>物流の面では、テト前に倉庫と配送が混み合う可能性がある。工場や飲食店を持つ企業も、休業前後の仕入れを早めに固めておきたい。</p><h3>需要が在庫に見合うか</h3><p>各社の積み増しは、消費が底堅いという見方を前提にしているとみられる。売れ残れば、テト後の値引きにつながることもあり得る。物価を抑えながら在庫をさばけるかどうかが、2027年の消費を占う手がかりとして注目される。</p>",
+      "dataFigure": "30〜50%",
+      "dataLabel": "ウィンマートが増やす必需品の在庫（前年比）",
+      "dataSource": "VietnamPlus、2026年12月28日",
+      "sources": [
+        {
+          "name": "VietnamPlus",
+          "title": "Businesses increase stockpiles to stabilise Tet goods prices",
+          "url": "https://en.vietnamplus.vn/businesses-increase-stockpiles-to-stabilise-tet-goods-prices-post357939.vnp",
+          "date": "2026-12-28"
+        },
+        {
+          "name": "Thời báo Tài chính Việt Nam",
+          "title": "Chủ động nguồn cung, giữ ổn định thị trường hàng Tết Đinh Mùi 2027",
+          "url": "https://thoibaotaichinhvietnam.vn/chu-dong-nguon-cung-giu-on-dinh-thi-truong-hang-tet-dinh-mui-2027-208722-208722.html",
+          "date": "2026-12-18"
+        },
+        {
+          "name": "Công Thương",
+          "title": "Doanh nghiệp tăng dự trữ hàng hóa, chủ động bình ổn giá dịp Tết Đinh Mùi 2027",
+          "url": "https://congthuong.vn/doanh-nghiep-tang-du-tru-hang-hoa-chu-dong-binh-on-gia-dip-tet-dinh-mui-2027-485758.html",
+          "date": "2026-12-18"
+        }
+      ],
+      "seoTitle": "ベトナムの小売、テトへ在庫30〜50%増",
+      "seoDescription": "ベトナムの小売・食品各社が2027年2月のテトに向けて在庫を積み増している。ウィンマートは必需品を30〜50%増やし、最大50%値引きする。価格安定策の規模と、日系の小売・食品企業への影響を解説する。",
+      "tags": [
+        "ベトナム",
+        "テト",
+        "ウィンマート",
+        "小売",
+        "価格安定策",
+        "ハノイ"
+      ],
+      "publishAt": "2026-12-28T17:20:00+09:00",
+      "articleType": "news",
+      "language": "ja",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/vietnam-tet-2027-retail-stockpile-winmart-30-50-percent-price-stabilisation.png"
+    },
+    {
+      "slug": "singapore-airlines-scoot-power-bank-100wh-ban-january-1-2027",
+      "country": "シンガポール",
+      "category": "観光・航空",
+      "title": "シンガポール航空とスクート、100Wh超のモバイル電池を禁止 1月1日から持ち込み不可",
+      "lead": "シンガポール航空（SIA）と傘下のスクートは2027年1月1日から、容量が100ワット時（Wh）を超えるモバイルバッテリーの機内持ち込みを禁止する。SIAが12月28日に公表した。これまでは航空会社の承認があれば160Whまで持ち込めた。出張の多い人は、手持ちの製品の容量を確かめる必要がある。",
+      "summaryHtml": "<ul><li>1月1日から、SIAとスクートの便では100Wh超のモバイルバッテリーを持ち込めない。</li><li>これまでは100〜160Whの製品も、事前の承認があれば持ち込めた。</li><li>持ち込みは1人2個まで。100Wh以下の製品に事前の承認は要らない。</li><li>受託手荷物には入れられず、機内での充電や端末への給電も禁じる。</li></ul>",
+      "bodyHtml": "<h3>国際指針の改定に合わせる</h3><p>今回の変更は、国際航空運送協会（IATA）の指針の改定に沿うものだ。2社はすでに2025年4月から、機内でモバイルバッテリーを使うことと充電することを禁じている。2026年4月15日からは、シンガポール民間航空庁（CAAS）がシンガポール発の便で1人2個までとする制限を設けた。使い方、個数、容量の順に、規制が段階的に厳しくなってきたことになる。</p><h3>収納棚には入れず、手元に置く</h3><p>持ち込める製品にも、置き場所の決まりがある。座席のポケットや前の座席の下など、手の届く場所に置き、頭上の収納棚には入れない。2個を超える分は、搭乗前に処分しなければならない。</p><h3>出張前に容量の表示を確認</h3><p>容量は製品に「Wh」で表示されていることが多い。ミリアンペア時（mAh）だけの場合は、電圧を掛けて1,000で割れば計算できる。電圧3.7ボルトなら、およそ2万7,000mAhが100Whの目安になる。スマートフォン用の多くは下回るが、ノートパソコン向けの大容量品は超えることがある。</p><p>日系企業では、出張者に貸し出す機材の確認が必要になりそうだ。撮影や点検の機器に使う電池を持ち込む場合も、扱いを航空会社に確かめておきたい。</p><h3>年始の移動は注意が必要</h3><p>開始日は年末年始の移動の時期と重なる。年内の便で持ち出した製品を、1月1日以降の便で持ち帰れないこともあり得る。乗り継ぎで別の航空会社を使う場合は、それぞれの規定を見る必要がある。ほかの航空会社にも同様の動きが広がるかが注目される。</p>",
+      "dataFigure": "100Wh",
+      "dataLabel": "モバイルバッテリーの持ち込み容量の上限",
+      "dataSource": "The Business Times、2026年12月28日",
+      "sources": [
+        {
+          "name": "The Business Times",
+          "title": "Power banks above 100Wh not allowed on SIA and Scoot flights from Jan 1",
+          "url": "https://www.businesstimes.com.sg/companies-markets/power-banks-above-100wh-not-allowed-sia-and-scoot-flights-jan-1",
+          "date": "2026-12-28"
+        },
+        {
+          "name": "AsiaOne",
+          "title": "Flying SIA or Scoot? Power banks above 100Wh banned from Jan 1, 2027",
+          "url": "https://www.asiaone.com/singapore/flying-sia-scoot-jan-1-2027-power-banks-above-100wh-banned",
+          "date": "2026-12-28"
+        },
+        {
+          "name": "Mothership",
+          "title": "Power banks above 100Wh banned on SIA & Scoot flights from Jan. 1, 2027",
+          "url": "https://mothership.sg/2026/12/power-banks-above-100wh-banned-sia-scoot-flights-2027/",
+          "date": "2026-12-28"
+        }
+      ],
+      "seoTitle": "SIAとスクート、100Wh超の電池を禁止",
+      "seoDescription": "シンガポール航空とスクートは2027年1月1日から、100Whを超えるモバイルバッテリーの持ち込みを禁止する。従来は承認があれば160Whまで可能だった。個数や置き場所の決まり、出張者の注意点をまとめる。",
+      "tags": [
+        "シンガポール",
+        "シンガポール航空",
+        "スクート",
+        "モバイルバッテリー",
+        "IATA",
+        "CAAS"
+      ],
+      "publishAt": "2026-12-28T17:10:00+09:00",
+      "articleType": "news",
+      "language": "ja",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/singapore-airlines-scoot-power-bank-100wh-ban-january-1-2027.png"
+    },
+    {
+      "slug": "malaysia-penang-airport-air-cargo-2026-over-20-percent-ai-chip-demand-pffla",
+      "country": "マレーシア",
+      "category": "貿易・物流",
+      "title": "マレーシア・ペナン空港の貨物量、2026年は20%超増の見通し AI半導体の需要で上振れ",
+      "lead": "マレーシアのペナン国際空港で、2026年の航空貨物の取扱量が前年を20%超上回る見通しとなった。ジ・エッジが12月28日、現地の物流業界団体の話として伝えた。AI半導体と関連部品の受注が急に増えたためで、5月時点の5%増という予想を大きく超える。",
+      "summaryHtml": "<ul><li>ペナン物流・貨物運送業者協会（PFFLA）は、2026年の航空貨物が前年より20%超増えると予想する。</li><li>取扱量は19万5,061トンとなる見込みで、2025年は15万7,308トンだった。</li><li>1〜4月の実績は前年同期比11.34%増の4万4,713トン。</li><li>同空港が扱う貨物は、価額でマレーシアの航空貨物の約70%を占める。</li></ul>",
+      "bodyHtml": "<h3>下期の急増で予想を大幅に上回る</h3><p>PFFLAは5月、2026年の取扱量を5%増の16万5,184トンと見込んでいた。今回の見込みはこれを約3万トン上回る。1〜4月の伸びは1割強だったため、その後に荷動きが速まった計算になる。原油高が続くなかでも、AI向けの需要が輸送を押し上げた。なお、年間の数字はいずれも見込みで、通年の実績ではない。</p><h3>重さより価額が大きい空港</h3><p>ペナンには多国籍の半導体・電子メーカーが集まる。軽くて高価な製品が多いため、空港の重みは重量よりも価額に表れる。統計局によると、11月のペナン州の輸出は1,258億リンギ（約4.9兆円）で、全国の53.1%を占めた。空港の混雑や遅れは、州内にとどまらず国全体の輸出に響きやすい。</p><h3>日系企業は輸送枠の確保が課題に</h3><p>ペナンに工場や調達先を持つ日系企業にとって、荷動きの急増は航空便の枠と運賃に関わる。AI関連の貨物が優先されれば、ほかの電子部品や機械の輸送が後回しになる可能性もある。出荷の予定を早めに固めることや、ほかの空港を使う経路を用意しておくことが、備えの一つになりそうだ。</p><h3>新しい貨物倉庫は2029年までに</h3><p>受け入れ能力の拡充も進む。スターの4月の報道によると、ペナン開発公社とマレーシア・エアポーツ・ホールディングスの合弁は、空港近くに物流拠点「PILA」を計画している。貨物倉庫は2029年までに稼働し、年間で最大10万トンの能力を加える見込みだ。それまでの受け入れ体制をどう確保するか、2027年も伸びが続くかが注目される。</p>",
+      "dataFigure": "19.5万トン",
+      "dataLabel": "ペナン空港の2026年の貨物取扱量（見込み）",
+      "dataSource": "The Edge Malaysia、2026年12月28日",
+      "chart": {
+        "bars": [
+          {
+            "label": "2025年",
+            "value": 15.7308,
+            "display": "15.7万トン"
+          },
+          {
+            "label": "26年見込",
+            "value": 19.5061,
+            "display": "19.5万トン"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "name": "The Edge Malaysia",
+          "title": "Penang airport cargo expected to end the year over 20% higher on AI chip demand",
+          "url": "https://theedgemalaysia.com/node/831124",
+          "date": "2026-12-28"
+        },
+        {
+          "name": "The Star",
+          "title": "Penang, Johor, Selangor account for 81.1% of Malaysia's Nov trade - DOSM",
+          "url": "https://www.thestar.com.my/business/business-news/2026/12/28/penang-johor-selangor-account-for-811-of-malaysia039s-nov-trade---dosm",
+          "date": "2026-12-28"
+        },
+        {
+          "name": "The Edge Malaysia",
+          "title": "E&E industry strength powers continued air cargo growth — Penang freight forwarders and logistics association",
+          "url": "https://theedgemalaysia.com/node/802684",
+          "date": "2026-05-07"
+        },
+        {
+          "name": "The Star",
+          "title": "Approval secured for new logistics aeropark near Penang airport",
+          "url": "https://www.thestar.com.my/metro/metro-news/2026/04/27/approval-secured-for-new-logistics-aeropark-near-penang-airport",
+          "date": "2026-04-27"
+        }
+      ],
+      "seoTitle": "ペナン空港の貨物、2026年は20%超増へ",
+      "seoDescription": "マレーシアのペナン国際空港の航空貨物は、2026年に前年より20%超増える見通し。AI半導体の需要が5月の予想を上回った。日系企業の輸送枠への影響と、2029年までに稼働する新拠点の計画を解説する。",
+      "tags": [
+        "マレーシア",
+        "ペナン国際空港",
+        "航空貨物",
+        "PFFLA",
+        "AI半導体",
+        "物流"
+      ],
+      "publishAt": "2026-12-28T17:00:00+09:00",
+      "articleType": "news",
+      "language": "ja",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/malaysia-penang-airport-air-cargo-2026-over-20-percent-ai-chip-demand-pffla.png"
+    },
+    {
+      "slug": "indonesia-maybank-m2u-id-web-suspended-singapore-cyber-incident-dec-25-2026",
+      "country": "インドネシア",
+      "category": "IT・スタートアップ",
+      "title": "メイバンク・インドネシア、12月25日からウェブ取引を停止 シンガポールの不正送金で予防措置",
+      "lead": "メイバンク・インドネシア（Maybank Indonesia）は、個人向けネットバンキング「M2U ID Web」を12月25日から一時停止している。シンガポール法人で不正送金が起きるなかでの予防措置で、インドネシアのシステムに影響は無いと説明する。法人向けサービスの夜間の利用も制限した。",
+      "summaryHtml": "<ul><li>M2U ID Webは、12月25日17時（西部インドネシア時間）から一時停止している。</li><li>法人向けのM2Eは、1月6日まで毎日0〜6時の接続を制限する。</li><li>M2EとM2Uの取引限度額も見直した。具体的な金額は報道に出ていない。</li><li>同行は、IT基盤はシンガポール法人とは別に運用していると説明する。</li></ul>",
+      "bodyHtml": "<h3>システムは別、停止は予防のため</h3><p>デティック・ファイナンスなどによると、広報責任者のバユ・イラワン氏（Bayu Irawan）は、シンガポールの問題はインドネシアのデジタルサービスに影響していないと説明した。IT基盤と運用は独立しており、監視を続けているという。インドネシアの顧客に被害が出たとは報じられていない。</p><h3>発端は約1,160人に影響したサイバー事案</h3><p>シンガポール法人では12月24日に一部の個人口座で通常と異なる取引が見つかった。影響を受けた顧客は約1,160人で、うち138人の口座から計22万7,000シンガポールドル（約2,830万円）が不正に移された。同行は被害を補償する方針を示し、25日からウェブ版の利用を制限している。金融管理局や警察などとの調査は続いている。</p><h3>日系企業は年末年始の送金時刻に注意</h3><p>日系企業に関わりが大きいのは、M2Eの夜間制限だ。資金移動と貿易関連の両方の機能が対象になる。制限の時間帯は日本時間の2〜8時にあたり、日本の始業前に現地の口座を操作する運用では支障が出る可能性がある。限度額の見直しもあるため、まとまった支払いは、事前に上限を確かめておく必要がありそうだ。</p><p>個人の口座を持つ駐在員は、ウェブ版の代わりになる手段を銀行に確かめておきたい。停止を装った偽の連絡にも注意が要る。</p><h3>再開の時期は示されず</h3><p>M2U ID Webをいつ再開するかは、報道の時点で明らかになっていない。M2Eの夜間制限は1月6日が期限とされるが、シンガポールでの原因の調査が長引けば、対応が見直される可能性もある。同じグループの銀行が国ごとにどう守りを固めるかが、引き続き注目される。</p>",
+      "dataFigure": "12月25日",
+      "dataLabel": "個人向けウェブ取引の停止を始めた日",
+      "dataSource": "detikFinance、2026年12月28日",
+      "sources": [
+        {
+          "name": "detikFinance",
+          "title": "Kena Serangan Siber di Singapura, Maybank di RI Nonaktifkan Internet Banking",
+          "url": "https://finance.detik.com/moneter/d-8816631/kena-serangan-siber-di-singapura-maybank-di-ri-nonaktifkan-internet-banking",
+          "date": "2026-12-28"
+        },
+        {
+          "name": "Periskop.id",
+          "title": "Maybank Indonesia Pastikan Layanan Digital Aman, M2U ID Web Dinonaktifkan Sementara",
+          "url": "https://periskop.id/perbankan/20261228/imbas-serangan-siber-maybank-singapura",
+          "date": "2026-12-28"
+        },
+        {
+          "name": "Suara.com",
+          "title": "Maybank Singapura Kena Serangan Siber, BNII Jamin Nasabah RI Aman",
+          "url": "https://www.suara.com/bisnis/2026/12/28/112858/maybank-singapura-kena-serangan-siber-bnii-jamin-nasabah-ri-aman",
+          "date": "2026-12-28"
+        },
+        {
+          "name": "Malay Mail",
+          "title": "Maybank Singapore to reimburse customers after cyber breach hits 1,160, over RM700,000 moved without authorisation",
+          "url": "https://www.malaymail.com/news/singapore/2026/12/28/maybank-singapore-to-reimburse-customers-after-cyber-breach-hits-1160-over-rm700000-moved-without-authorisation/248687",
+          "date": "2026-12-28"
+        }
+      ],
+      "seoTitle": "メイバンク・インドネシア、ウェブ取引を停止",
+      "seoDescription": "メイバンク・インドネシアは12月25日から個人向けウェブ取引を一時停止し、法人向けM2Eの夜間利用も1月6日まで制限する。シンガポールの不正送金を受けた予防措置。日系企業の送金への影響を整理する。",
+      "tags": [
+        "インドネシア",
+        "メイバンク",
+        "ネットバンキング",
+        "サイバーセキュリティ",
+        "M2E",
+        "M2U"
+      ],
+      "publishAt": "2026-12-28T16:50:00+09:00",
+      "articleType": "news",
+      "language": "ja",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/indonesia-maybank-m2u-id-web-suspended-singapore-cyber-incident-dec-25-2026.png"
+    },
+    {
+      "slug": "vietnam-arbin-energy-da-nang-battery-storage-plant-groundbreaking-117-million",
+      "country": "ベトナム",
+      "category": "企業・産業",
+      "title": "米アービン系、ベトナム・ダナンに蓄電システム工場を着工 1億1,700万ドルを投資",
+      "lead": "米国の電池試験装置メーカー、アービン系のアービン・エナジー（Arbin Energy）は12月26日、ベトナム中部ダナンのハイテクパークで工場の起工式を開いた。投資額は約1億1,700万ドル（約189億円）で、蓄電システムと電池の試験・製造装置をつくる。第1工場は2028年7〜9月期に稼働する予定だ。",
+      "summaryHtml": "<ul><li>登録投資額は約1億1,700万ドル（約189億円、約3兆500億ドン）。敷地は5.3ヘクタール超。</li><li>年間の生産能力は、蓄電システム5ギガワット時、電池試験装置500台、電池製造装置800台。</li><li>第1工場は2028年7〜9月期、第2工場は2030年7〜9月期に稼働する予定。</li><li>安定稼働後は約1,700人を雇い、うち100人超が研究開発を担う。</li></ul>",
+      "bodyHtml": "<h3>認可から約1カ月で起工</h3><p>トゥオイチェーによると、投資登録証の交付は11月17日で、およそ40日後の起工となった。アービン・インスツルメンツ（Arbin Instruments）は1991年に米テキサス州で創業した。創業者のジョン・ジャン氏（John Zhang）はアービン・エナジーの会長も務め、新工場には同社から技術を移す。電池の性能を測る装置を手がけてきた陣営が、蓄電システムそのものの生産にも乗り出す形だ。</p><p>計画は長期にわたる。2つの工場を順に動かし、全体が安定稼働に入るのは2033年1〜3月期からとしている。</p><h3>研究開発の拠点も併設</h3><p>工場には電池の認証や研究開発を担う施設も設ける計画で、年間のプロジェクト収入の1%以上を研究開発に充てる。CafeFによると、自己資金は約29%にあたる8,860億ドン（約54億円）超で、残りは金融機関から調達する。</p><h3>日系企業には取引先にも競合にも</h3><p>ダナンに電池関連の製造と評価の機能が集まれば、部材や制御機器を扱う日系企業には納入の機会が生まれる可能性がある。電池の試験を現地で済ませやすくなる利点も考えられる。一方で、蓄電システムを輸出する企業にとっては、ベトナム製の競合品が現れることになる。人材の面でも、技術者の採用競争が強まる可能性がある。</p><h3>稼働までの資金と工程が焦点</h3><p>起工は済んだが、最初の製品が出るまで1年半以上ある。資金の多くを外部から調達する計画のため、融資の進み具合が工程を左右するとみられる。蓄電システムの需要が2028年までにどこまで育つかも、投資の成否を分ける注目点となる。</p>",
+      "dataFigure": "1.17億ドル",
+      "dataLabel": "アービンのダナン新工場への投資額",
+      "dataSource": "Tuổi Trẻ、2026年12月26日",
+      "sources": [
+        {
+          "name": "Tuổi Trẻ",
+          "title": "Động thổ nhà máy pin và lưu trữ năng lượng 117 triệu USD tại Đà Nẵng",
+          "url": "https://tuoitre.vn/dong-tho-nha-may-pin-va-luu-tru-nang-luong-117-trieu-usd-tai-da-nang-10026122616091522.htm",
+          "date": "2026-12-26"
+        },
+        {
+          "name": "CafeF",
+          "title": "Từ startup trong gara chỉ có một nhân viên, doanh nghiệp Mỹ vừa động thổ nhà máy 3.050 tỷ đồng tại Việt Nam",
+          "url": "https://cafef.vn/tu-startup-trong-gara-chi-co-mot-nhan-vien-doanh-nghiep-my-vua-dong-tho-nha-may-3050-ty-dong-tai-viet-nam-188261228104109295.chn",
+          "date": "2026-12-28"
+        },
+        {
+          "name": "Báo Đà Nẵng",
+          "title": "Động thổ dự án Nhà máy Arbin Energy Đà Nẵng với tổng vốn đầu tư hơn 3.050 tỷ đồng",
+          "url": "https://baodanang.vn/dong-tho-du-an-nha-may-arbin-energy-da-nang-voi-tong-von-dau-tu-hon-3-050-ty-dong-3362822.html",
+          "date": "2026-12-26"
+        }
+      ],
+      "seoTitle": "米アービン、ダナンに蓄電池工場を着工",
+      "seoDescription": "米アービン系のアービン・エナジーがベトナム・ダナンで蓄電システム工場を着工した。投資額は約1億1,700万ドルで、第1工場は2028年7〜9月期に稼働予定。生産能力や資金計画、日系企業への影響を解説する。",
+      "tags": [
+        "ベトナム",
+        "ダナン",
+        "アービン",
+        "蓄電システム",
+        "BESS",
+        "ハイテクパーク"
+      ],
+      "publishAt": "2026-12-28T16:40:00+09:00",
+      "articleType": "news",
+      "language": "ja",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/vietnam-arbin-energy-da-nang-battery-storage-plant-groundbreaking-117-million.png"
+    },
+    {
+      "slug": "thailand-manufacturing-production-index-november-2026-7-66-percent-ai",
+      "country": "タイ",
+      "category": "経済",
+      "title": "タイの11月製造業生産指数、7.66%上昇 AI需要で加速、2027年は2.0〜2.8%を予測",
+      "lead": "タイ工業経済事務局（OIE）は12月28日、11月の製造業生産指数（MPI）が102.08となり、前年同月比7.66%上昇したと発表した。10月の0.35%上昇から大きく加速した。AIとデータセンター向けの電子部品や通信機器が伸びた一方、プラスチックや肥料は減り、業種の差が開いている。",
+      "summaryHtml": "<ul><li>11月のMPIは102.08で、前年同月比7.66%上昇。10月は99.26、0.35%上昇だった。</li><li>設備稼働率は61.05%で、10月の58.89%から上がった。</li><li>通信機器は78.26%、電子部品・回路基板は18.52%、石油精製は14.21%の上昇。</li><li>工業経済事務局は2026年のMPIを2.0%上昇と見込み、2027年は2.0〜2.8%の上昇を予測する。</li></ul>",
+      "bodyHtml": "<h3>通信機器と電子部品が急伸</h3><p>MGRオンラインなどによると、指数を押し上げたのはAIとデータセンターに関わる製品である。通信機器の生産は前年同月の1.8倍近くに増え、電子部品・回路基板も2桁の伸びとなった。石油精製の増加も全体を支えた。</p><p>洪水で生産を一時止めていた自動車関連の一部の事業者が、遅れを取り戻すために生産を急いだことも寄与した。11月の伸びには、こうした一時的な要因も含まれている。</p><h3>素材や機械は2桁の減少</h3><p>一方で、一次プラスチック・合成ゴムは10.98%、その他の汎用機械は17.97%、窒素系肥料・化合物は35.20%下がった。AI関連の好調が、素材や機械の業種にまで広がっているわけではない。</p><h3>日系企業には二極化の広がり</h3><p>設備稼働率は60%をわずかに超えた水準で、設備に余裕を残す工場はなお多いとみられる。電子部品の受注を持つ日系企業には追い風となる。一方、減少の背景は業種で異なる。インフォクエストによると、プラスチック・合成ゴムは国内の購買力の弱さや上流の定期修理、汎用機械は一部メーカーの生産ライン移転が響いた。取引先の事情を分けて見る必要がある。</p><h3>2027年は緩やかな伸びを予測</h3><p>工業経済事務局は、2026年の工業部門の国内総生産（GDP）を2.4%増と見込み、2027年はMPI、工業部門のGDPともに2.0〜2.8%の伸びを予測した。11月単月の7.66%に比べれば緩やかである。重点分野には電子、現代的な自動車、食品を挙げ、内燃機関車や化学、繊維・衣料は高度化や構造転換を進める分野とした。</p><p>12月の産業経済の早期警戒指標は、当面は正常との信号を示している。洪水からの挽回生産が一巡した後も伸びが続くかが、次の焦点となる。</p>",
+      "dataFigure": "7.66%",
+      "dataLabel": "11月の製造業生産指数の上昇率（前年同月比）",
+      "dataSource": "タイ工業経済事務局、2026年12月28日",
+      "chart": {
+        "bars": [
+          {
+            "label": "10月",
+            "value": 0.35,
+            "display": "0.35%"
+          },
+          {
+            "label": "11月",
+            "value": 7.66,
+            "display": "7.66%"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "name": "MGR Online",
+          "title": "ดัชนี MPI พ.ย. 69 ขยายตัว 7.66 % รับแรงหนุน AI–Data Center",
+          "url": "https://mgronline.com/business/detail/9690000121692",
+          "date": "2026-12-28"
+        },
+        {
+          "name": "Naewna",
+          "title": "MPI พ.ย.ขยายตัว 7.66 % รับแรงหนุน AI–Data Center",
+          "url": "https://www.naewna.com/n/business-world/302171/",
+          "date": "2026-12-28"
+        },
+        {
+          "name": "InfoQuest",
+          "title": "ดัชนี MPI พ.ย.บวก 7.66%YoY",
+          "url": "https://www.infoquest.co.th/2026/699311",
+          "date": "2026-12-28"
+        },
+        {
+          "name": "InfoQuest",
+          "title": "สศอ. เผย MPI ต.ค. บวก 0.35%",
+          "url": "https://www.infoquest.co.th/?p=687285",
+          "date": "2026-11-30"
+        }
+      ],
+      "seoTitle": "タイの11月製造業生産指数、7.66%上昇",
+      "seoDescription": "タイの11月の製造業生産指数は前年同月比7.66%上昇し、10月の0.35%から加速した。AI・データセンター向けの通信機器と電子部品が伸びた。2027年は2.0〜2.8%の上昇を予測。日系企業への影響を解説する。",
+      "tags": [
+        "タイ",
+        "製造業生産指数",
+        "MPI",
+        "工業経済事務局",
+        "データセンター",
+        "電子部品"
+      ],
+      "publishAt": "2026-12-28T16:30:00+09:00",
+      "articleType": "news",
+      "language": "ja",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/thailand-manufacturing-production-index-november-2026-7-66-percent-ai.png"
+    },
+    {
+      "slug": "malaysia-king-federal-government-status-quo-minor-cabinet-reshuffle-dec-28",
+      "country": "マレーシア",
+      "category": "政治・政策",
+      "title": "マレーシア国王、連邦政府の「現状維持」を表明 12月28日に小幅な内閣改造を承認",
+      "lead": "マレーシアのイブラヒム国王は12月28日、アンワル首相と会い、全閣僚と副大臣の職務復帰と小幅な内閣改造を認めた。首相が任期満了前の議会解散を助言するまで、連邦政府の現状を維持する。与党連合の支持撤回で揺れた政権は、当面いまの枠組みで続く見通しとなった。",
+      "summaryHtml": "<ul><li>国王はジョホールバルの王宮で、アンワル首相（Anwar Ibrahim）の拝謁を受けた。</li><li>全閣僚と副大臣が職務に戻ることを認め、首相の助言に基づく小幅な内閣改造を承認した。</li><li>首相が任期満了前の解散を助言するまで、連邦政府の現状を保つとした。</li><li>改造の対象や、解散・総選挙の時期は声明に示されていない。</li></ul>",
+      "bodyHtml": "<h3>支持撤回から1週間で区切り</h3><p>混乱の発端は、国民戦線（BN）が12月21日に政権への支持撤回を表明したことだ。首相は同日、内閣の変更を発表し、副首相にモハメド・ハレド氏（Mohamed Khaled Nordin）を指名したが、ハレド氏は22日の宣誓式を欠席し、就任を辞退した。24日には国王が全閣僚と副大臣に留任を指示している。28日の承認は、この指示を首相との会談を経て改めて形にしたものといえる。</p><p>国王は、党派政治に関する働きかけは受け付けないとの姿勢も示した。</p><h3>ザヒド氏の説明とは差が残る</h3><p>BN議長のザヒド氏（Ahmad Zahid Hamidi）は27日、自身が副首相の職務に戻り、総選挙は遅くとも2027年6月までに行うのが国王の意向だと説明していた。しかし、今回の声明は選挙の期限に触れていない。解散は首相の助言が出発点になるという点が、改めて示された形だ。</p><p>首相はザヒド氏の副首相辞任を受け入れるよう国王に助言したことを明らかにしており、同氏が復帰するかどうかも、声明では明らかにされていない。改造の内容が発表されるまで、副首相の人事は確定したとはいえない。</p><h3>日系企業は担当閣僚の確認を</h3><p>進出企業にとっては、許認可や投資の優遇策を担う省庁の体制が保たれるかが関心事になる。閣僚が職務に戻ることで、行政の空白が広がる懸念はひとまず和らぐとみられる。ただ、改造の対象は公表されておらず、所管する閣僚が代わる可能性は残る。申請中の案件がある企業は、改造の発表後に窓口を確かめておきたい。</p><h3>次の節目は1月9日の党大会</h3><p>BNの中核政党である統一マレー国民組織（UMNO）は、1月9日に臨時党大会を開く。改造の顔ぶれとともに、党が政権との関係をどう整理するかが、次の注目点となる。</p>",
+      "dataFigure": "12月28日",
+      "dataLabel": "国王が政府の現状維持と内閣改造を承認した日",
+      "dataSource": "王宮の声明（New Straits Times、2026年12月28日）",
+      "sources": [
+        {
+          "name": "New Straits Times",
+          "title": "King consents to Cabinet status quo, approves minor reshuffle",
+          "url": "https://www.nst.com.my/news/nation/2026/12/1607653/updated-king-consents-cabinet-status-quo-approves-minor-reshuffle",
+          "date": "2026-12-28"
+        },
+        {
+          "name": "Dayak Daily",
+          "title": "Agong allows all Ministers, Deputy Ministers to resume duties, approves minor Cabinet reshuffle",
+          "url": "https://dayakdaily.com/agong-allows-all-ministers-deputy-ministers-to-resume-duties-approves-minor-cabinet-reshuffle/",
+          "date": "2026-12-28"
+        },
+        {
+          "name": "Sarawak Tribune",
+          "title": "King decrees federal government status quo be maintained, consents to minor Cabinet reshuffle",
+          "url": "https://www.sarawaktribune.com/king-decrees-federal-government-status-quo-be-maintained-consents-to-minor-cabinet-reshuffle/",
+          "date": "2026-12-28"
+        },
+        {
+          "name": "The Star",
+          "title": "King decrees BN to remain, says Zahid",
+          "url": "https://www.thestar.com.my/news/nation/2026/12/28/king-decrees-bn-to-remain-says-zahid",
+          "date": "2026-12-28"
+        }
+      ],
+      "seoTitle": "マレーシア国王、小幅な内閣改造を承認",
+      "seoDescription": "マレーシア国王は12月28日、全閣僚の職務復帰と小幅な内閣改造を承認し、首相が解散を助言するまで連邦政府の現状を維持するとした。総選挙の時期は示されていない。経緯と企業への影響を整理する。",
+      "tags": [
+        "マレーシア",
+        "アンワル首相",
+        "イブラヒム国王",
+        "国民戦線",
+        "UMNO",
+        "内閣改造"
+      ],
+      "publishAt": "2026-12-28T16:20:00+09:00",
+      "articleType": "news",
+      "language": "ja",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/malaysia-king-federal-government-status-quo-minor-cabinet-reshuffle-dec-28.png"
+    },
+    {
+      "slug": "singapore-manufacturing-output-november-2026-10-8-percent-precision-54-7",
+      "country": "シンガポール",
+      "category": "企業・産業",
+      "title": "シンガポールの11月製造業生産、10.8%増に加速 AI需要で精密工学が54.7%増",
+      "lead": "シンガポール経済開発庁（EDB）が12月28日に発表した11月の製造業生産は、前年同月比10.8%増だった。10月の6.2%増（改定値）から加速し、市場予想の10%増も上回った。AI関連の需要が半導体製造装置と電子を押し上げる一方、石油化学とバイオ医薬は大きく落ち込んだ。",
+      "summaryHtml": "<ul><li>11月の製造業生産は前年同月比10.8%増。バイオ医薬を除くと14.3%増だった。</li><li>季節調整済みの前月比は1.4%増で、10月の5.5%増から伸びが縮んだ。</li><li>精密工学は54.7%増、電子は14.4%増。化学は0.8%増にとどまった。</li><li>バイオ医薬は15.4%減、輸送機械は1.9%減、一般製造は1.8%減。6部門のうち3部門が増えた。</li></ul>",
+      "bodyHtml": "<h3>半導体製造装置と情報通信がけん引</h3><p>ストレーツ・タイムズなどの報道によると、伸びの中心は精密工学である。このうち機械・システムは69.6%増で、半導体製造装置が主導した。精密モジュール・部品は6.7%増だった。部門全体の伸びは10月の55.3%増とほぼ同じ高さを保っている。</p><p>電子は10月の6.3%増から14.4%増へ広がった。全分野が増え、なかでも情報通信・民生電子は53.2%増えた。精密工学の高い伸びが続くなかで電子も勢いを増し、全体の伸びは10月の6.2%から10.8%へ高まった。</p><h3>石油化学は3カ月続けて20%超の減少</h3><p>化学は10月の3.8%増から0.8%増へ鈍った。石油化学が22.8%減り、減少率は3カ月連続で20%を超えた。需要の弱さと原料の供給障害が理由とされる。その他化学は10.5%増、特殊化学品は7.5%増で、同じ化学でも明暗が分かれた。</p><p>バイオ医薬は15.4%減で、10月の35.1%減より落ち込みは小さい。医薬品が29.8%、医療技術が5.9%減った。輸送機械では海洋・オフショアが16.3%減った一方、陸上輸送は34.5%増えた。</p><h3>日系企業は部門ごとの差に注意</h3><p>装置や電子部品に関わる日系企業には、受注環境の良さを示す数字といえる。反対に、石油化学の取引先を持つ企業では、減産が続くことを前提にした調達や販売の計画が必要になりそうだ。全体の10.8%増だけを見て、現地の景気が一様に強いと判断するのは難しい。</p><h3>前月比は鈍化、持続力が焦点</h3><p>前月比の伸びは、バイオ医薬を除くと10月の6.6%増から1%増へ縮んだ。前年と比べた伸びは大きいが、月ごとの勢いは落ち着いてきた。AI関連の需要がどこまで続くか、石油化学の原料供給が戻るかが、今後の注目点となる。本稿の数字は、EDBの発表を伝えた報道に基づく。</p>",
+      "dataFigure": "10.8%",
+      "dataLabel": "11月の製造業生産の伸び（前年同月比）",
+      "dataSource": "シンガポール経済開発庁の発表（各紙報道）、2026年12月28日",
+      "chart": {
+        "bars": [
+          {
+            "label": "10月",
+            "value": 6.2,
+            "display": "6.2%"
+          },
+          {
+            "label": "11月",
+            "value": 10.8,
+            "display": "10.8%"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "name": "The Straits Times",
+          "title": "Singapore factory output up 10.8% in November on growth in precision engineering and electronics",
+          "url": "https://www.straitstimes.com/business/economy/singapore-factory-output-up-10-8-in-november-growth-in-precision-engineering-and-electronics",
+          "date": "2026-12-28"
+        },
+        {
+          "name": "The Business Times",
+          "title": "Singapore factory output growth picks up to 10.8% in November",
+          "url": "https://www.businesstimes.com.sg/singapore/singapore-factory-output-growth-picks-10-8-november",
+          "date": "2026-12-28"
+        },
+        {
+          "name": "AsiaOne",
+          "title": "Singapore's manufacturing output jumps 10.8% in November",
+          "url": "https://www.asiaone.com/singapore-manufacturing-output-november-2026-edb",
+          "date": "2026-12-28"
+        }
+      ],
+      "seoTitle": "シンガポール11月の製造業生産、10.8%増",
+      "seoDescription": "シンガポールの11月の製造業生産は前年同月比10.8%増。AI需要で精密工学が54.7%増、電子が14.4%増となる一方、石油化学は22.8%減った。部門別の動きと日系企業への影響を解説する。",
+      "tags": [
+        "シンガポール",
+        "製造業生産",
+        "EDB",
+        "半導体製造装置",
+        "精密工学",
+        "石油化学"
+      ],
+      "publishAt": "2026-12-28T16:10:00+09:00",
+      "articleType": "news",
+      "language": "ja",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/canva/singapore-manufacturing-output-november-2026-10-8-percent-precision-54-7.jpg"
+    },
     {
       "slug": "vietnam-vneid-transport-platform-green-sm-ride-hailing-3-million-searches",
       "country": "ベトナム",
@@ -47377,62 +47923,6 @@
       ],
       "publishAt": "2026-11-28T19:00:00+09:00",
       "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/singapore-oct-2026-manufacturing-output-6-1-percent-precision-54-1.png"
-    },
-    {
-      "slug": "indonesia-lps-cancels-nusantara-office-jakarta-1-465-trillion-rupiah",
-      "language": "ja",
-      "title": "インドネシア預金保険機構、ヌサンタラの新社屋計画を取りやめ ジャカルタで約1.5兆ルピアを要求",
-      "country": "インドネシア",
-      "category": "不動産・インフラ",
-      "articleType": "news",
-      "lead": "インドネシアの預金保険機構（LPS）は11月23日の国会委員会で、新首都ヌサンタラ（IKN）に建てる予定だった社屋の計画を取りやめ、ジャカルタに本部を構える方針を示した。2027年予算で土地と建物の取得費として約1.45兆〜1.465兆ルピアを求めており、首都移転の進み具合を測る材料として注目される。",
-      "summaryHtml": "<ul><li>LPSのアンギト・アビマニュ委員長は11月23日、国会第11委員会の会合で、IKNの社屋計画を取りやめると説明した。</li><li>前年度にIKNの建物向けに確保していた予算は4,000億ルピア（約35億円）で、これをジャカルタの社屋の用意に振り向ける。</li><li>ジャカルタの社屋の2027年予算案は、CNNインドネシアが1.465兆ルピア（約127億円）、ストレーツ・タイムズが1.45兆ルピアと伝えている。</li><li>理由についてLPSは、IKNが政府の作業計画（RKP）に入らなくなったためと説明した。</li><li>買うのが既存の建物か土地かは決まっておらず、複数年にわたる見通しである。</li></ul>",
-      "bodyHtml": "<h3>何が決まり、何が決まっていないか</h3><p>預金保険機構（Lembaga Penjamin Simpanan、LPS）は、銀行預金を保護し、経営が行き詰まった銀行の処理を担う機関である。アンギト・アビマニュ（Anggito Abimanyu）委員長は11月23日、ジャカルタで開かれた国会第11委員会（Komisi XI）との会合で、ヌサンタラに社屋を建てる計画を取りやめると述べた。CNNインドネシアによると、前年度にIKNの建物のために確保していた予算は4,000億ルピアで、円換算は約35億円である。この予算はジャカルタに社屋を用意する費用へ振り向けられる。</p><p>ジャカルタの社屋について、LPSは2027年予算で土地の調達と建物の購入に充てる費用を求めている。金額は、CNNインドネシアが1.465兆ルピア（約127億円）、ストレーツ・タイムズが1.45兆ルピアと報じており、報道の間で表記に差がある。委員長は、既存の建物を買うのか、土地を買って建てるのかはまだ固まっていないと説明した。また、支出は複数年にわたる可能性が高いとした。LPSは財務省に対し、ジャカルタのスディルマン中心業務地区（SCBD）の土地を求めて書面を出していたが、委員長によれば、その土地は今のところ別の機関に割り当てられているようだという。LPSはこのため代替案の実現可能性を調べている。</p><h3>LPSが挙げた理由と、これまでの経緯</h3><p>理由についてアンギト委員長は、新政権の下でIKNが政府の作業計画（Rencana Kerja Pemerintah、RKP）に入らなくなったためと述べた。委員長は、LPSは政府の作業計画に沿って動くと説明している。ストレーツ・タイムズによれば、LPSはIKNに3棟を建てるため合計8,410億ルピア（約73億円）を投じる計画を持っており、ジョコ・ウィドド前大統領が2024年1月に起工式を行っていた。</p><p>IKN全体の進み方を示す数字もある。同紙によると、IKN庁（OIKN）は9月、2027年に確保された予算は6.7兆ルピア（約583億円）で、必要額とした22.5兆ルピア（約1,958億円）の3分の1に届かないと明らかにした。事業費は2019年に466兆ルピア（約4.1兆円）と見積もられ、建設は2022年に始まり、公務員の移転は当初2024年に始まる予定だった。プラボウォ大統領は2026年1月に就任後初めてIKNを訪れ、金融サービス庁（OJK）は同年5月に、建設と職員の移転を急ぐ作業部会を設けると発表した。</p><p>IKN庁のバスキ・ハディムルヨノ長官は、IKNは未来の都市であり、粘り強く進めなければならないと述べたと、同紙は伝えている。同紙は、LPSが25日にも改めて説明を出したと伝えているが、その中身は今回読んだ出典では確認できていない。</p><h3>日系企業への見方と今後の注目点</h3><p>IKNで建設や設備、都市サービスの案件を探ってきた日系企業にとっては、金融系の公的機関の移転が1件減ることを意味する。ただし、LPSの動きだけで首都移転全体の方向を判断するのは早く、OIKNの予算配分や他の機関の移転の進み方とあわせて見る必要がある。一方、ジャカルタ側では、まとまった規模のオフィス取得の需要が公的機関から生じる可能性がある。購入の対象が既存ビルになれば、中心部のオフィス市場では売り手側に動きが出るとみられるが、現時点で対象や時期は決まっていない。</p><p>今後の焦点は、2027年予算の審議で取得費がどう扱われるか、そして土地を求めたSCBDの用地の割り当てがどうなるかである。LPS以外の機関でも同様の見直しが出るかどうかが、IKNの進み方を見るうえで手がかりになる。</p>",
-      "dataFigure": "4,000億ルピア",
-      "dataLabel": "LPSが前年度にIKNの建物向けに確保していた予算",
-      "dataSource": "CNNインドネシア、2026年11月23日",
-      "chart": {
-        "bars": [
-          {
-            "label": "IKN前年度",
-            "value": 0.4,
-            "display": "0.4兆Rp"
-          },
-          {
-            "label": "ジャカルタ",
-            "value": 1.465,
-            "display": "1.465兆Rp"
-          }
-        ]
-      },
-      "sources": [
-        {
-          "name": "CNNインドネシア",
-          "title": "LPS Batal Bangun Gedung Rp400 M di IKN, Pilih Berkantor di Jakarta",
-          "url": "https://www.cnnindonesia.com/ekonomi/20261123175900-78-1430501/lps-batal-bangun-gedung-rp400-m-di-ikn-pilih-berkantor-di-jakarta",
-          "date": "2026-11-23"
-        },
-        {
-          "name": "Asia News Network（ストレーツ・タイムズ配信）",
-          "title": "Indonesia's new capital Nusantara faces fresh doubts as key financial agency scraps office plans",
-          "url": "https://asianews.network/indonesias-new-capital-nusantara-faces-fresh-doubts-as-key-financial-agency-scraps-office-plans/",
-          "date": "2026-11-27"
-        }
-      ],
-      "seoTitle": "預金保険機構、ヌサンタラ社屋を取りやめ",
-      "seoDescription": "インドネシアの預金保険機構LPSは11月23日、新首都ヌサンタラの社屋計画を取りやめ、ジャカルタで2027年予算に約1.45兆〜1.465兆ルピアを求めると説明した。",
-      "publishAt": "2026-11-28T15:00:00+09:00",
-      "tags": [
-        "インドネシア",
-        "LPS",
-        "預金保険機構",
-        "ヌサンタラ",
-        "IKN",
-        "アンギト・アビマニュ",
-        "OIKN",
-        "首都移転"
-      ],
-      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/indonesia-lps-cancels-nusantara-office-jakarta-1-465-trillion-rupiah.png"
     }
   ]
 }

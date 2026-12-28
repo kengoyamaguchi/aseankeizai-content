@@ -31,6 +31,7 @@
 
 ## タイ
 
+- [読める・日付あり] mgronline.com、naewna.com、infoquest.co.th、thansettakij.com、nationthailand.com、posttoday.com の個別記事（WebFetch）。infoquest.co.th は本文に掲載日が無い記事がある。bangkokbiznews.com は403。mgronline.com/cyberbiz の一覧は Chrome でも本文が取れない（2026-12-28 夕方）
 - [読める・日付あり] thaipbs.or.th、thaipbsworld.com、nationthailand.com、infoquest.co.th、thansettakij.com の個別記事（WebFetch）。dailynews.co.th、kaohoon.com は403で、Chrome は未接続のため未試行（2026-12-28 午後）
 - [読める・日付あり] nationthailand.com、thansettakij.com、infoquest.co.th、mgronline.com の個別記事（WebFetch）。kaohoon.com、khaosodenglish.com、matichon.co.th は WebFetch 403・Chrome で読めた（2026-12-28 昼）
 - [読める・日付あり] nationthailand.com、thansettakij.com、mgronline.com、posttoday.com、brandbuffet.in.th、pptvhd36.com、jen.jiji.com の個別記事（WebFetch）。biztalknews.com は403で、Chrome でもボット検証のため読めない（2026-12-28 午前）
@@ -67,6 +68,7 @@
 
 ## インドネシア
 
+- [読める・日付あり] finance.detik.com、periskop.id、suara.com、kontan.co.id の個別記事（WebFetch）（2026-12-28 夕方）
 - [読める・日付あり] kontan.co.id、investortrust.id、theiconomics.com、katadata.co.id の個別記事（WebFetch）。mediakompeten.co.id は520（2026-12-28 午後）
 - [読める・日付あり] keuangan.kontan.co.id、periskop.id、infobanknews.com、katadata.co.id、jawapos.com の個別記事（WebFetch）。cnbcindonesia.com は表示日が新しくても中身が数か月前の記事がある（2026-12-28 昼）
 - [読める・日付あり] nasional.kontan.co.id、rri.co.id、ekonomi.republika.co.id、katadata.co.id、investortrust.id、nu.or.id、owrite.id の個別記事（WebFetch）。bmkg.go.id は WebFetch 403・Chrome でも本文が途中で切れる（2026-12-28 午前）
@@ -107,6 +109,7 @@
 
 ## ベトナム
 
+- [読める・日付あり] tuoitre.vn、baodanang.vn、cafef.vn、en.vietnamplus.vn、thoibaotaichinhvietnam.vn、congthuong.vn の個別記事（WebFetch）。english.vov.vn は記事に日付が無い（2026-12-28 夕方）
 - [読める・日付あり] vnexpress.net、baogialai.com.vn、cand.vn、daibieunhandan.vn、cafef.vn の個別記事（WebFetch）（2026-12-28 午後）
 - [読める・日付あり] vietnamplus.vn、vtv.vn、viettimes.vn、znews.vn、vir.com.vn の個別記事（WebFetch）（2026-12-28 昼）
 - [読める・日付あり] tuoitre.vn、dantri.com.vn、vnexpress.net、vietstock.vn、vietnamnet.vn、nguoiquansat.vn、en.vneconomy.vn の個別記事（WebFetch）（2026-12-28 午前）
@@ -136,6 +139,7 @@
 
 ## フィリピン
 
+- [読める・日付あり] tribune.net.ph、insiderph.com、philstar.com、context.ph の個別記事（WebFetch）。bworldonline.com は WebFetch 403・Chrome で読めた。amro-asia.org の PDF は本文を文字にできない（2026-12-28 夕方）
 - [読める・日付あり] context.ph、tribune.net.ph、insiderph.com、sunstar.com.ph の個別記事（WebFetch）。rappler.com は403で、robots.txt も ClaudeBot を禁じているため開かない。inquirer.net は403（2026-12-28 午後）
 - [読めない] businessmirror.com.ph — robots.txt が、許可一覧に無いクローラーを全ページ禁止にしている。CLAUDE.md の「robots で禁止」にあたるので使わない。下の行の「読める」より、この行を優先する（2026-12-28 昼）
 - [読める・日付あり] dailyguardian.com.ph、newswatchplus.ph の個別記事（WebFetch）。mb.com.ph は Chrome でもボット検証（2026-12-28 昼）
@@ -172,6 +176,7 @@
 
 ## マレーシア
 
+- [読める・日付あり] thestar.com.my、malaymail.com、dayakdaily.com、sarawaktribune.com の個別記事（WebFetch）。theedgemalaysia.com と nst.com.my の個別記事は Chrome で読めた。malaysianow.com は403（Chrome 未試行）（2026-12-28 夕方）
 - [読める・日付あり] dosm.gov.my の発表ページと PDF、bernamabiz.com と thestar.com.my の個別記事（WebFetch）。malaymail.com は403、theedgemalaysia.com の一覧は空（2026-12-28 午後）
 - [読める・日付あり] thestar.com.my、lowyat.net の個別記事（WebFetch）。malaymail.com は WebFetch 403・Chrome で読めた。hasil.gov.my/en/e-invoice/ は404（2026-12-28 昼）
 - [読める・日付あり] thestar.com.my、paultan.org、technode.global、dosm.gov.my（HTML）の個別ページ（WebFetch）。bharian.com.my は WebFetch 403・Chrome で読めた。businesstoday.com.my は403、thesun.my/business と freemalaysiatoday.com/category/business の一覧は Chrome でも取れない（2026-12-28 午前）
@@ -204,6 +209,7 @@
 
 ## シンガポール
 
+- [読める・日付あり] asiaone.com、mothership.sg の個別記事（WebFetch）。straitstimes.com と businesstimes.com.sg の個別記事は Chrome で読めた。edb.gov.sg の月次ページは末尾に「.html」を付けた URL だとエラー。singaporeair.com は JavaScript で本文が取れない（2026-12-28 夕方）
 - [読める] edb.gov.sg/en/corporate-news/monthly-manufacturing-performance — 製造業生産の月次。発表は14:00 JST（現地13:00）。asiaone.com の個別記事も読める。businesstimes.com.sg は拒否（2026-12-28 午後）
 - [読める・日付あり] channelnewsasia.com、businesstimes.com.sg、police.gov.sg の個別記事（Chrome）。straitstimes.com の速報ページは見出しだけ（2026-12-28 昼）
 - [読める・日付あり] businesstimes.com.sg、straitstimes.com（Chrome）、mom.gov.sg の発表、caas.gov.sg の発表と制度ページ、vulcanpost.com（WebFetch）。asiaone.com/business と mothership.sg の一覧は使えない（2026-12-28 午前）

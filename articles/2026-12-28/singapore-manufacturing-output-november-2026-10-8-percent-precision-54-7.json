@@ -1,0 +1,60 @@
+{
+  "slug": "singapore-manufacturing-output-november-2026-10-8-percent-precision-54-7",
+  "country": "シンガポール",
+  "category": "企業・産業",
+  "title": "シンガポールの11月製造業生産、10.8%増に加速 AI需要で精密工学が54.7%増",
+  "lead": "シンガポール経済開発庁（EDB）が12月28日に発表した11月の製造業生産は、前年同月比10.8%増だった。10月の6.2%増（改定値）から加速し、市場予想の10%増も上回った。AI関連の需要が半導体製造装置と電子を押し上げる一方、石油化学とバイオ医薬は大きく落ち込んだ。",
+  "summaryHtml": "<ul><li>11月の製造業生産は前年同月比10.8%増。バイオ医薬を除くと14.3%増だった。</li><li>季節調整済みの前月比は1.4%増で、10月の5.5%増から伸びが縮んだ。</li><li>精密工学は54.7%増、電子は14.4%増。化学は0.8%増にとどまった。</li><li>バイオ医薬は15.4%減、輸送機械は1.9%減、一般製造は1.8%減。6部門のうち3部門が増えた。</li></ul>",
+  "bodyHtml": "<h3>半導体製造装置と情報通信がけん引</h3><p>ストレーツ・タイムズなどの報道によると、伸びの中心は精密工学である。このうち機械・システムは69.6%増で、半導体製造装置が主導した。精密モジュール・部品は6.7%増だった。部門全体の伸びは10月の55.3%増とほぼ同じ高さを保っている。</p><p>電子は10月の6.3%増から14.4%増へ広がった。全分野が増え、なかでも情報通信・民生電子は53.2%増えた。精密工学の高い伸びが続くなかで電子も勢いを増し、全体の伸びは10月の6.2%から10.8%へ高まった。</p><h3>石油化学は3カ月続けて20%超の減少</h3><p>化学は10月の3.8%増から0.8%増へ鈍った。石油化学が22.8%減り、減少率は3カ月連続で20%を超えた。需要の弱さと原料の供給障害が理由とされる。その他化学は10.5%増、特殊化学品は7.5%増で、同じ化学でも明暗が分かれた。</p><p>バイオ医薬は15.4%減で、10月の35.1%減より落ち込みは小さい。医薬品が29.8%、医療技術が5.9%減った。輸送機械では海洋・オフショアが16.3%減った一方、陸上輸送は34.5%増えた。</p><h3>日系企業は部門ごとの差に注意</h3><p>装置や電子部品に関わる日系企業には、受注環境の良さを示す数字といえる。反対に、石油化学の取引先を持つ企業では、減産が続くことを前提にした調達や販売の計画が必要になりそうだ。全体の10.8%増だけを見て、現地の景気が一様に強いと判断するのは難しい。</p><h3>前月比は鈍化、持続力が焦点</h3><p>前月比の伸びは、バイオ医薬を除くと10月の6.6%増から1%増へ縮んだ。前年と比べた伸びは大きいが、月ごとの勢いは落ち着いてきた。AI関連の需要がどこまで続くか、石油化学の原料供給が戻るかが、今後の注目点となる。本稿の数字は、EDBの発表を伝えた報道に基づく。</p>",
+  "dataFigure": "10.8%",
+  "dataLabel": "11月の製造業生産の伸び（前年同月比）",
+  "dataSource": "シンガポール経済開発庁の発表（各紙報道）、2026年12月28日",
+  "chart": {
+    "bars": [
+      {
+        "label": "10月",
+        "value": 6.2,
+        "display": "6.2%"
+      },
+      {
+        "label": "11月",
+        "value": 10.8,
+        "display": "10.8%"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "name": "The Straits Times",
+      "title": "Singapore factory output up 10.8% in November on growth in precision engineering and electronics",
+      "url": "https://www.straitstimes.com/business/economy/singapore-factory-output-up-10-8-in-november-growth-in-precision-engineering-and-electronics",
+      "date": "2026-12-28"
+    },
+    {
+      "name": "The Business Times",
+      "title": "Singapore factory output growth picks up to 10.8% in November",
+      "url": "https://www.businesstimes.com.sg/singapore/singapore-factory-output-growth-picks-10-8-november",
+      "date": "2026-12-28"
+    },
+    {
+      "name": "AsiaOne",
+      "title": "Singapore's manufacturing output jumps 10.8% in November",
+      "url": "https://www.asiaone.com/singapore-manufacturing-output-november-2026-edb",
+      "date": "2026-12-28"
+    }
+  ],
+  "seoTitle": "シンガポール11月の製造業生産、10.8%増",
+  "seoDescription": "シンガポールの11月の製造業生産は前年同月比10.8%増。AI需要で精密工学が54.7%増、電子が14.4%増となる一方、石油化学は22.8%減った。部門別の動きと日系企業への影響を解説する。",
+  "tags": [
+    "シンガポール",
+    "製造業生産",
+    "EDB",
+    "半導体製造装置",
+    "精密工学",
+    "石油化学"
+  ],
+  "publishAt": "2026-12-28T16:10:00+09:00",
+  "articleType": "news",
+  "language": "ja",
+  "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/canva/singapore-manufacturing-output-november-2026-10-8-percent-precision-54-7.jpg"
+}

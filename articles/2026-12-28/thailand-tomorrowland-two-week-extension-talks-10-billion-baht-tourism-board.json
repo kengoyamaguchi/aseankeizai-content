@@ -1,0 +1,72 @@
+{
+  "slug": "thailand-tomorrowland-two-week-extension-talks-10-billion-baht-tourism-board",
+  "country": "タイ",
+  "category": "観光・航空",
+  "title": "タイ政府、トゥモローランドの2週開催へ交渉 経済効果は約100億バーツを見込む",
+  "lead": "タイ政府は、12月に国内で初めて開かれた電子音楽の祭典「トゥモローランド」を2週間に広げるため、主催者と交渉している。12月25日の国家観光政策委員会で方針を示した。1週間で約50億バーツ（約239億円）とみる経済効果は、2週間なら約100億バーツ（約477億円）になると見込む。",
+  "summaryHtml": "<ul><li>国家観光政策委員会は12月25日、スパジー副首相兼商務相を議長に会合を開いた。</li><li>案は、1日5,000人の増員、1日7万人への拡大、週末3日間を2週続ける計6日間の開催の3つ。</li><li>これまでの1日の上限は約5万人だった。</li><li>官民が支援しやすくなるよう、閣議決定の見直しも提案する。</li></ul>",
+  "bodyHtml": "<h3>初開催から2週間で拡大の議論</h3><p>トゥモローランドはベルギー発の催しで、アジアでの初開催として12月11〜13日にタイ東部チョンブリ県で開かれた。政府はその直後に、規模を広げる議論を始めたことになる。ネーションによると、政府と主催者は2026年末までに共同声明を出す予定という。</p><p>1週間で約50億バーツ、2週間で約100億バーツという経済効果は、政府側の見込みである。開催前には、主催者が初回の効果を約61億バーツ（約291億円）と試算していた。前提の異なる数字が並んでいるため、単純に比べることはできない。</p><h3>主催者は費用の倍増を慎重に検討</h3><p>2週開催が決まったわけではない。ポスト・トゥデイの12月22日の報道によると、主催側は、週末を2回にすれば費用も2倍になるため、慎重な検討が要るとしている。2027年の計画は検討の段階にある。主催側の担当者は、一定の増員と2週末の開催を組み合わせる中間的な形もあり得るとの個人的な見方を示している。</p><h3>日系企業は宿泊と人手の逼迫に備え</h3><p>チョンブリ県には日系の工場や駐在員が多い。開催が2週続けば、宿泊料金の上昇や道路の混雑も長引くとみられる。次回も12月の開催となれば、同じ時期に出張や工場の行事を予定する企業は、日程の調整が必要になる可能性がある。宿泊や飲食、催事の運営に関わる企業には商機となる。</p><h3>共同声明の中身が次の節目</h3><p>政府は、外国人客の滞在を延ばし、ほかの地域への周遊につなげることを狙う。大型の催しで支出を増やせるかが問われる。主催者にとっても、費用に見合う集客ができるかが判断の分かれ目になる。共同声明に開催の規模と費用の分担がどこまで盛り込まれるかが、注目される。</p>",
+  "dataFigure": "100億バーツ",
+  "dataLabel": "2週開催の場合の経済効果（政府の見込み）",
+  "dataSource": "InfoQuest、2026年12月26日",
+  "chart": {
+    "bars": [
+      {
+        "label": "1週開催",
+        "value": 50,
+        "display": "50億バーツ"
+      },
+      {
+        "label": "2週開催",
+        "value": 100,
+        "display": "100億バーツ"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "name": "The Nation",
+      "title": "Thailand in talks to extend Tomorrowland music festival to two weeks",
+      "url": "https://www.nationthailand.com/news/tourism/40075103",
+      "date": "2026-12-27"
+    },
+    {
+      "name": "Thansettakij",
+      "title": "ดัน Tomorrowland ลงทุนไทย เล็งขยายจัดงาน 2 สัปดาห์",
+      "url": "https://www.thansettakij.com/economy/676686",
+      "date": "2026-12-27"
+    },
+    {
+      "name": "InfoQuest",
+      "title": "บอร์ด ททช.สั่งทบทวนค่าเหยียบแผ่นดินทางบก-น้ำ… เปิดเจรจาขยาย Tomorrowland เป็น 2 สัปดาห์",
+      "url": "https://www.infoquest.co.th/2026/699065",
+      "date": "2026-12-26"
+    },
+    {
+      "name": "Post Today",
+      "title": "Tomorrowland ปีแรก ไทยสอบผ่าน ปี 70 เล็งเพิ่มคน-ลุ้นจัดงาน 2 สัปดาห์",
+      "url": "https://www.posttoday.com/business/753648",
+      "date": "2026-12-22"
+    },
+    {
+      "name": "The Nation",
+      "title": "Safety checks for Tomorrowland Thailand's 11–13 Dec debut as organisers forecast 6.132bn baht boost",
+      "url": "https://www.nationthailand.com/news/general/40073805",
+      "date": "2026-11-23"
+    }
+  ],
+  "seoTitle": "トゥモローランド、タイで2週開催へ交渉",
+  "seoDescription": "タイ政府は音楽祭トゥモローランドの2週間開催に向けて主催者と交渉している。経済効果は約100億バーツを見込むが、主催者は費用の倍増を理由に慎重だ。3つの案と、チョンブリ県の日系企業への影響を解説する。",
+  "tags": [
+    "タイ",
+    "トゥモローランド",
+    "チョンブリ県",
+    "観光政策",
+    "スパジー副首相",
+    "音楽祭"
+  ],
+  "publishAt": "2026-12-28T17:30:00+09:00",
+  "articleType": "news",
+  "language": "ja",
+  "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/thailand-tomorrowland-two-week-extension-talks-10-billion-baht-tourism-board.png"
+}

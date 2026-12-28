@@ -1,0 +1,46 @@
+{
+  "slug": "vietnam-arbin-energy-da-nang-battery-storage-plant-groundbreaking-117-million",
+  "country": "ベトナム",
+  "category": "企業・産業",
+  "title": "米アービン系、ベトナム・ダナンに蓄電システム工場を着工 1億1,700万ドルを投資",
+  "lead": "米国の電池試験装置メーカー、アービン系のアービン・エナジー（Arbin Energy）は12月26日、ベトナム中部ダナンのハイテクパークで工場の起工式を開いた。投資額は約1億1,700万ドル（約189億円）で、蓄電システムと電池の試験・製造装置をつくる。第1工場は2028年7〜9月期に稼働する予定だ。",
+  "summaryHtml": "<ul><li>登録投資額は約1億1,700万ドル（約189億円、約3兆500億ドン）。敷地は5.3ヘクタール超。</li><li>年間の生産能力は、蓄電システム5ギガワット時、電池試験装置500台、電池製造装置800台。</li><li>第1工場は2028年7〜9月期、第2工場は2030年7〜9月期に稼働する予定。</li><li>安定稼働後は約1,700人を雇い、うち100人超が研究開発を担う。</li></ul>",
+  "bodyHtml": "<h3>認可から約1カ月で起工</h3><p>トゥオイチェーによると、投資登録証の交付は11月17日で、およそ40日後の起工となった。アービン・インスツルメンツ（Arbin Instruments）は1991年に米テキサス州で創業した。創業者のジョン・ジャン氏（John Zhang）はアービン・エナジーの会長も務め、新工場には同社から技術を移す。電池の性能を測る装置を手がけてきた陣営が、蓄電システムそのものの生産にも乗り出す形だ。</p><p>計画は長期にわたる。2つの工場を順に動かし、全体が安定稼働に入るのは2033年1〜3月期からとしている。</p><h3>研究開発の拠点も併設</h3><p>工場には電池の認証や研究開発を担う施設も設ける計画で、年間のプロジェクト収入の1%以上を研究開発に充てる。CafeFによると、自己資金は約29%にあたる8,860億ドン（約54億円）超で、残りは金融機関から調達する。</p><h3>日系企業には取引先にも競合にも</h3><p>ダナンに電池関連の製造と評価の機能が集まれば、部材や制御機器を扱う日系企業には納入の機会が生まれる可能性がある。電池の試験を現地で済ませやすくなる利点も考えられる。一方で、蓄電システムを輸出する企業にとっては、ベトナム製の競合品が現れることになる。人材の面でも、技術者の採用競争が強まる可能性がある。</p><h3>稼働までの資金と工程が焦点</h3><p>起工は済んだが、最初の製品が出るまで1年半以上ある。資金の多くを外部から調達する計画のため、融資の進み具合が工程を左右するとみられる。蓄電システムの需要が2028年までにどこまで育つかも、投資の成否を分ける注目点となる。</p>",
+  "dataFigure": "1.17億ドル",
+  "dataLabel": "アービンのダナン新工場への投資額",
+  "dataSource": "Tuổi Trẻ、2026年12月26日",
+  "sources": [
+    {
+      "name": "Tuổi Trẻ",
+      "title": "Động thổ nhà máy pin và lưu trữ năng lượng 117 triệu USD tại Đà Nẵng",
+      "url": "https://tuoitre.vn/dong-tho-nha-may-pin-va-luu-tru-nang-luong-117-trieu-usd-tai-da-nang-10026122616091522.htm",
+      "date": "2026-12-26"
+    },
+    {
+      "name": "CafeF",
+      "title": "Từ startup trong gara chỉ có một nhân viên, doanh nghiệp Mỹ vừa động thổ nhà máy 3.050 tỷ đồng tại Việt Nam",
+      "url": "https://cafef.vn/tu-startup-trong-gara-chi-co-mot-nhan-vien-doanh-nghiep-my-vua-dong-tho-nha-may-3050-ty-dong-tai-viet-nam-188261228104109295.chn",
+      "date": "2026-12-28"
+    },
+    {
+      "name": "Báo Đà Nẵng",
+      "title": "Động thổ dự án Nhà máy Arbin Energy Đà Nẵng với tổng vốn đầu tư hơn 3.050 tỷ đồng",
+      "url": "https://baodanang.vn/dong-tho-du-an-nha-may-arbin-energy-da-nang-voi-tong-von-dau-tu-hon-3-050-ty-dong-3362822.html",
+      "date": "2026-12-26"
+    }
+  ],
+  "seoTitle": "米アービン、ダナンに蓄電池工場を着工",
+  "seoDescription": "米アービン系のアービン・エナジーがベトナム・ダナンで蓄電システム工場を着工した。投資額は約1億1,700万ドルで、第1工場は2028年7〜9月期に稼働予定。生産能力や資金計画、日系企業への影響を解説する。",
+  "tags": [
+    "ベトナム",
+    "ダナン",
+    "アービン",
+    "蓄電システム",
+    "BESS",
+    "ハイテクパーク"
+  ],
+  "publishAt": "2026-12-28T16:40:00+09:00",
+  "articleType": "news",
+  "language": "ja",
+  "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/vietnam-arbin-energy-da-nang-battery-storage-plant-groundbreaking-117-million.png"
+}

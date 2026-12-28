@@ -1,0 +1,46 @@
+{
+  "slug": "singapore-airlines-scoot-power-bank-100wh-ban-january-1-2027",
+  "country": "シンガポール",
+  "category": "観光・航空",
+  "title": "シンガポール航空とスクート、100Wh超のモバイル電池を禁止 1月1日から持ち込み不可",
+  "lead": "シンガポール航空（SIA）と傘下のスクートは2027年1月1日から、容量が100ワット時（Wh）を超えるモバイルバッテリーの機内持ち込みを禁止する。SIAが12月28日に公表した。これまでは航空会社の承認があれば160Whまで持ち込めた。出張の多い人は、手持ちの製品の容量を確かめる必要がある。",
+  "summaryHtml": "<ul><li>1月1日から、SIAとスクートの便では100Wh超のモバイルバッテリーを持ち込めない。</li><li>これまでは100〜160Whの製品も、事前の承認があれば持ち込めた。</li><li>持ち込みは1人2個まで。100Wh以下の製品に事前の承認は要らない。</li><li>受託手荷物には入れられず、機内での充電や端末への給電も禁じる。</li></ul>",
+  "bodyHtml": "<h3>国際指針の改定に合わせる</h3><p>今回の変更は、国際航空運送協会（IATA）の指針の改定に沿うものだ。2社はすでに2025年4月から、機内でモバイルバッテリーを使うことと充電することを禁じている。2026年4月15日からは、シンガポール民間航空庁（CAAS）がシンガポール発の便で1人2個までとする制限を設けた。使い方、個数、容量の順に、規制が段階的に厳しくなってきたことになる。</p><h3>収納棚には入れず、手元に置く</h3><p>持ち込める製品にも、置き場所の決まりがある。座席のポケットや前の座席の下など、手の届く場所に置き、頭上の収納棚には入れない。2個を超える分は、搭乗前に処分しなければならない。</p><h3>出張前に容量の表示を確認</h3><p>容量は製品に「Wh」で表示されていることが多い。ミリアンペア時（mAh）だけの場合は、電圧を掛けて1,000で割れば計算できる。電圧3.7ボルトなら、およそ2万7,000mAhが100Whの目安になる。スマートフォン用の多くは下回るが、ノートパソコン向けの大容量品は超えることがある。</p><p>日系企業では、出張者に貸し出す機材の確認が必要になりそうだ。撮影や点検の機器に使う電池を持ち込む場合も、扱いを航空会社に確かめておきたい。</p><h3>年始の移動は注意が必要</h3><p>開始日は年末年始の移動の時期と重なる。年内の便で持ち出した製品を、1月1日以降の便で持ち帰れないこともあり得る。乗り継ぎで別の航空会社を使う場合は、それぞれの規定を見る必要がある。ほかの航空会社にも同様の動きが広がるかが注目される。</p>",
+  "dataFigure": "100Wh",
+  "dataLabel": "モバイルバッテリーの持ち込み容量の上限",
+  "dataSource": "The Business Times、2026年12月28日",
+  "sources": [
+    {
+      "name": "The Business Times",
+      "title": "Power banks above 100Wh not allowed on SIA and Scoot flights from Jan 1",
+      "url": "https://www.businesstimes.com.sg/companies-markets/power-banks-above-100wh-not-allowed-sia-and-scoot-flights-jan-1",
+      "date": "2026-12-28"
+    },
+    {
+      "name": "AsiaOne",
+      "title": "Flying SIA or Scoot? Power banks above 100Wh banned from Jan 1, 2027",
+      "url": "https://www.asiaone.com/singapore/flying-sia-scoot-jan-1-2027-power-banks-above-100wh-banned",
+      "date": "2026-12-28"
+    },
+    {
+      "name": "Mothership",
+      "title": "Power banks above 100Wh banned on SIA & Scoot flights from Jan. 1, 2027",
+      "url": "https://mothership.sg/2026/12/power-banks-above-100wh-banned-sia-scoot-flights-2027/",
+      "date": "2026-12-28"
+    }
+  ],
+  "seoTitle": "SIAとスクート、100Wh超の電池を禁止",
+  "seoDescription": "シンガポール航空とスクートは2027年1月1日から、100Whを超えるモバイルバッテリーの持ち込みを禁止する。従来は承認があれば160Whまで可能だった。個数や置き場所の決まり、出張者の注意点をまとめる。",
+  "tags": [
+    "シンガポール",
+    "シンガポール航空",
+    "スクート",
+    "モバイルバッテリー",
+    "IATA",
+    "CAAS"
+  ],
+  "publishAt": "2026-12-28T17:10:00+09:00",
+  "articleType": "news",
+  "language": "ja",
+  "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/singapore-airlines-scoot-power-bank-100wh-ban-january-1-2027.png"
+}

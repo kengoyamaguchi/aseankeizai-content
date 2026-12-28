@@ -1,0 +1,52 @@
+{
+  "slug": "indonesia-maybank-m2u-id-web-suspended-singapore-cyber-incident-dec-25-2026",
+  "country": "インドネシア",
+  "category": "IT・スタートアップ",
+  "title": "メイバンク・インドネシア、12月25日からウェブ取引を停止 シンガポールの不正送金で予防措置",
+  "lead": "メイバンク・インドネシア（Maybank Indonesia）は、個人向けネットバンキング「M2U ID Web」を12月25日から一時停止している。シンガポール法人で不正送金が起きるなかでの予防措置で、インドネシアのシステムに影響は無いと説明する。法人向けサービスの夜間の利用も制限した。",
+  "summaryHtml": "<ul><li>M2U ID Webは、12月25日17時（西部インドネシア時間）から一時停止している。</li><li>法人向けのM2Eは、1月6日まで毎日0〜6時の接続を制限する。</li><li>M2EとM2Uの取引限度額も見直した。具体的な金額は報道に出ていない。</li><li>同行は、IT基盤はシンガポール法人とは別に運用していると説明する。</li></ul>",
+  "bodyHtml": "<h3>システムは別、停止は予防のため</h3><p>デティック・ファイナンスなどによると、広報責任者のバユ・イラワン氏（Bayu Irawan）は、シンガポールの問題はインドネシアのデジタルサービスに影響していないと説明した。IT基盤と運用は独立しており、監視を続けているという。インドネシアの顧客に被害が出たとは報じられていない。</p><h3>発端は約1,160人に影響したサイバー事案</h3><p>シンガポール法人では12月24日に一部の個人口座で通常と異なる取引が見つかった。影響を受けた顧客は約1,160人で、うち138人の口座から計22万7,000シンガポールドル（約2,830万円）が不正に移された。同行は被害を補償する方針を示し、25日からウェブ版の利用を制限している。金融管理局や警察などとの調査は続いている。</p><h3>日系企業は年末年始の送金時刻に注意</h3><p>日系企業に関わりが大きいのは、M2Eの夜間制限だ。資金移動と貿易関連の両方の機能が対象になる。制限の時間帯は日本時間の2〜8時にあたり、日本の始業前に現地の口座を操作する運用では支障が出る可能性がある。限度額の見直しもあるため、まとまった支払いは、事前に上限を確かめておく必要がありそうだ。</p><p>個人の口座を持つ駐在員は、ウェブ版の代わりになる手段を銀行に確かめておきたい。停止を装った偽の連絡にも注意が要る。</p><h3>再開の時期は示されず</h3><p>M2U ID Webをいつ再開するかは、報道の時点で明らかになっていない。M2Eの夜間制限は1月6日が期限とされるが、シンガポールでの原因の調査が長引けば、対応が見直される可能性もある。同じグループの銀行が国ごとにどう守りを固めるかが、引き続き注目される。</p>",
+  "dataFigure": "12月25日",
+  "dataLabel": "個人向けウェブ取引の停止を始めた日",
+  "dataSource": "detikFinance、2026年12月28日",
+  "sources": [
+    {
+      "name": "detikFinance",
+      "title": "Kena Serangan Siber di Singapura, Maybank di RI Nonaktifkan Internet Banking",
+      "url": "https://finance.detik.com/moneter/d-8816631/kena-serangan-siber-di-singapura-maybank-di-ri-nonaktifkan-internet-banking",
+      "date": "2026-12-28"
+    },
+    {
+      "name": "Periskop.id",
+      "title": "Maybank Indonesia Pastikan Layanan Digital Aman, M2U ID Web Dinonaktifkan Sementara",
+      "url": "https://periskop.id/perbankan/20261228/imbas-serangan-siber-maybank-singapura",
+      "date": "2026-12-28"
+    },
+    {
+      "name": "Suara.com",
+      "title": "Maybank Singapura Kena Serangan Siber, BNII Jamin Nasabah RI Aman",
+      "url": "https://www.suara.com/bisnis/2026/12/28/112858/maybank-singapura-kena-serangan-siber-bnii-jamin-nasabah-ri-aman",
+      "date": "2026-12-28"
+    },
+    {
+      "name": "Malay Mail",
+      "title": "Maybank Singapore to reimburse customers after cyber breach hits 1,160, over RM700,000 moved without authorisation",
+      "url": "https://www.malaymail.com/news/singapore/2026/12/28/maybank-singapore-to-reimburse-customers-after-cyber-breach-hits-1160-over-rm700000-moved-without-authorisation/248687",
+      "date": "2026-12-28"
+    }
+  ],
+  "seoTitle": "メイバンク・インドネシア、ウェブ取引を停止",
+  "seoDescription": "メイバンク・インドネシアは12月25日から個人向けウェブ取引を一時停止し、法人向けM2Eの夜間利用も1月6日まで制限する。シンガポールの不正送金を受けた予防措置。日系企業の送金への影響を整理する。",
+  "tags": [
+    "インドネシア",
+    "メイバンク",
+    "ネットバンキング",
+    "サイバーセキュリティ",
+    "M2E",
+    "M2U"
+  ],
+  "publishAt": "2026-12-28T16:50:00+09:00",
+  "articleType": "news",
+  "language": "ja",
+  "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/indonesia-maybank-m2u-id-web-suspended-singapore-cyber-incident-dec-25-2026.png"
+}

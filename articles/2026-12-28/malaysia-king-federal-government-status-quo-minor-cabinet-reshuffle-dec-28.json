@@ -1,0 +1,52 @@
+{
+  "slug": "malaysia-king-federal-government-status-quo-minor-cabinet-reshuffle-dec-28",
+  "country": "マレーシア",
+  "category": "政治・政策",
+  "title": "マレーシア国王、連邦政府の「現状維持」を表明 12月28日に小幅な内閣改造を承認",
+  "lead": "マレーシアのイブラヒム国王は12月28日、アンワル首相と会い、全閣僚と副大臣の職務復帰と小幅な内閣改造を認めた。首相が任期満了前の議会解散を助言するまで、連邦政府の現状を維持する。与党連合の支持撤回で揺れた政権は、当面いまの枠組みで続く見通しとなった。",
+  "summaryHtml": "<ul><li>国王はジョホールバルの王宮で、アンワル首相（Anwar Ibrahim）の拝謁を受けた。</li><li>全閣僚と副大臣が職務に戻ることを認め、首相の助言に基づく小幅な内閣改造を承認した。</li><li>首相が任期満了前の解散を助言するまで、連邦政府の現状を保つとした。</li><li>改造の対象や、解散・総選挙の時期は声明に示されていない。</li></ul>",
+  "bodyHtml": "<h3>支持撤回から1週間で区切り</h3><p>混乱の発端は、国民戦線（BN）が12月21日に政権への支持撤回を表明したことだ。首相は同日、内閣の変更を発表し、副首相にモハメド・ハレド氏（Mohamed Khaled Nordin）を指名したが、ハレド氏は22日の宣誓式を欠席し、就任を辞退した。24日には国王が全閣僚と副大臣に留任を指示している。28日の承認は、この指示を首相との会談を経て改めて形にしたものといえる。</p><p>国王は、党派政治に関する働きかけは受け付けないとの姿勢も示した。</p><h3>ザヒド氏の説明とは差が残る</h3><p>BN議長のザヒド氏（Ahmad Zahid Hamidi）は27日、自身が副首相の職務に戻り、総選挙は遅くとも2027年6月までに行うのが国王の意向だと説明していた。しかし、今回の声明は選挙の期限に触れていない。解散は首相の助言が出発点になるという点が、改めて示された形だ。</p><p>首相はザヒド氏の副首相辞任を受け入れるよう国王に助言したことを明らかにしており、同氏が復帰するかどうかも、声明では明らかにされていない。改造の内容が発表されるまで、副首相の人事は確定したとはいえない。</p><h3>日系企業は担当閣僚の確認を</h3><p>進出企業にとっては、許認可や投資の優遇策を担う省庁の体制が保たれるかが関心事になる。閣僚が職務に戻ることで、行政の空白が広がる懸念はひとまず和らぐとみられる。ただ、改造の対象は公表されておらず、所管する閣僚が代わる可能性は残る。申請中の案件がある企業は、改造の発表後に窓口を確かめておきたい。</p><h3>次の節目は1月9日の党大会</h3><p>BNの中核政党である統一マレー国民組織（UMNO）は、1月9日に臨時党大会を開く。改造の顔ぶれとともに、党が政権との関係をどう整理するかが、次の注目点となる。</p>",
+  "dataFigure": "12月28日",
+  "dataLabel": "国王が政府の現状維持と内閣改造を承認した日",
+  "dataSource": "王宮の声明（New Straits Times、2026年12月28日）",
+  "sources": [
+    {
+      "name": "New Straits Times",
+      "title": "King consents to Cabinet status quo, approves minor reshuffle",
+      "url": "https://www.nst.com.my/news/nation/2026/12/1607653/updated-king-consents-cabinet-status-quo-approves-minor-reshuffle",
+      "date": "2026-12-28"
+    },
+    {
+      "name": "Dayak Daily",
+      "title": "Agong allows all Ministers, Deputy Ministers to resume duties, approves minor Cabinet reshuffle",
+      "url": "https://dayakdaily.com/agong-allows-all-ministers-deputy-ministers-to-resume-duties-approves-minor-cabinet-reshuffle/",
+      "date": "2026-12-28"
+    },
+    {
+      "name": "Sarawak Tribune",
+      "title": "King decrees federal government status quo be maintained, consents to minor Cabinet reshuffle",
+      "url": "https://www.sarawaktribune.com/king-decrees-federal-government-status-quo-be-maintained-consents-to-minor-cabinet-reshuffle/",
+      "date": "2026-12-28"
+    },
+    {
+      "name": "The Star",
+      "title": "King decrees BN to remain, says Zahid",
+      "url": "https://www.thestar.com.my/news/nation/2026/12/28/king-decrees-bn-to-remain-says-zahid",
+      "date": "2026-12-28"
+    }
+  ],
+  "seoTitle": "マレーシア国王、小幅な内閣改造を承認",
+  "seoDescription": "マレーシア国王は12月28日、全閣僚の職務復帰と小幅な内閣改造を承認し、首相が解散を助言するまで連邦政府の現状を維持するとした。総選挙の時期は示されていない。経緯と企業への影響を整理する。",
+  "tags": [
+    "マレーシア",
+    "アンワル首相",
+    "イブラヒム国王",
+    "国民戦線",
+    "UMNO",
+    "内閣改造"
+  ],
+  "publishAt": "2026-12-28T16:20:00+09:00",
+  "articleType": "news",
+  "language": "ja",
+  "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/malaysia-king-federal-government-status-quo-minor-cabinet-reshuffle-dec-28.png"
+}

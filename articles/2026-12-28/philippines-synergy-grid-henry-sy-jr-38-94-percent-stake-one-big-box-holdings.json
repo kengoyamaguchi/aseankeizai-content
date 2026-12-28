@@ -1,0 +1,40 @@
+{
+  "slug": "philippines-synergy-grid-henry-sy-jr-38-94-percent-stake-one-big-box-holdings",
+  "country": "フィリピン",
+  "category": "企業・産業",
+  "title": "フィリピン送電会社の親会社、大株主シー氏が株38.94%を自身の会社へ移管",
+  "lead": "フィリピンの送電網運営会社に出資するシナジー・グリッド（SGP）は、会長のヘンリー・シー・ジュニア氏が保有する38.94%の株式を、同氏の非公開会社に移したと、12月23日付の文書で証券取引所に開示した。会社は支配権に変更は無いとしている。政府系ファンドが11月に出資を取りやめた後の動きとなる。",
+  "summaryHtml": "<ul><li>移管したのは約20.5億株。移転先はワン・ビッグ・ボックス・ホールディングス（One Big Box Holdings Inc.）である。</li><li>取引額は246.1億ペソ（約625億円）、1株12ペソ（約30円）と報じられた。</li><li>SGPは、送電網を運営するNGCPの議決権株の60%を間接的に支配する。</li><li>会社は、支配権に変更は無いと説明している。</li></ul>",
+  "bodyHtml": "<h3>持ち主は実質的に同じ</h3><p>デイリー・トリビューンの12月28日の報道によると、シー氏（Henry Sy Jr.）は38.94%を移した後も最終的な受益所有者にとどまる。取引は、市場の通常の売買とは別に扱う特別ブロックセールで行われた。1株12ペソという価格は、報道が基準とする終値の22.10ペソを46%下回る。この終値で計算した株式の価値は約453億ペソ（約1,150億円）になる。価格の理由は報じられていない。</p><h3>全国の送電網を担う会社の親会社</h3><p>SGP（Synergy Grid & Development Philippines）は、送電会社NGCP（National Grid Corp. of the Philippines）を間接的に支配する持ち株会社である。NGCPは全国の送電網を運営しており、株主の動きは電力インフラの安定に関わる問題として注目されやすい。シー氏とロバート・コユート・ジュニア氏（Robert Coyiuto Jr.）の保有分を合わせると、SGPの約78%になる。</p><h3>政府系ファンドは11月に出資を断念</h3><p>政府系ファンドのマハルリカ投資公社（Maharlika Investment Corp.）は、SGPの20%を197億ペソ（約500億円）で取得する計画だった。2025年1月に公表したが、インサイダーPHによると2026年11月5日に取りやめを表明した。今回の移管は、公的な資本が入る道がいったん閉じた後の動きになる。ただし、2つの出来事の関係は開示や報道では示されていない。</p><h3>日系企業への影響は当面限られる</h3><p>支配権が変わらないため、送電の運営や料金に直ちに影響が出る可能性は低いとみられる。現地に工場を持つ日系企業にとっては、株主の構成よりも、送電網への投資が計画どおり進むかが重要になる。発電事業に関わる企業も、系統への接続の進み具合を見ておく必要がある。今後は、移管先の会社が持ち分をどう扱うか、公的な資本の参加が再び議論されるかが注目される。</p>",
+  "dataFigure": "38.94%",
+  "dataLabel": "シー氏が自身の会社に移したSGP株の割合",
+  "dataSource": "Daily Tribune、2026年12月28日",
+  "sources": [
+    {
+      "name": "Daily Tribune",
+      "title": "Henry Sy shifts P45.3B SGP stake at discount",
+      "url": "https://tribune.net.ph/2026/12/28/henry-sy-shifts-p453b-sgp-stake-at-discount",
+      "date": "2026-12-28"
+    },
+    {
+      "name": "InsiderPH",
+      "title": "Henry Sy Jr. transfers P45-B power stake after shelved Maharlika deal",
+      "url": "https://insiderph.com/henry-sy-jr-transfers-p45-b-power-stake-after-shelved-maharlika-deal",
+      "date": "2026-12-28"
+    }
+  ],
+  "seoTitle": "比送電会社の親会社、株38.94%を移管",
+  "seoDescription": "フィリピンの送電網運営会社に出資するシナジー・グリッドで、会長のシー氏が38.94%の株式を自身の会社へ移した。会社は支配権に変更は無いと説明する。政府系ファンドの出資断念との前後関係と影響を整理する。",
+  "tags": [
+    "フィリピン",
+    "シナジー・グリッド",
+    "NGCP",
+    "ヘンリー・シー・ジュニア",
+    "マハルリカ投資公社",
+    "送電網"
+  ],
+  "publishAt": "2026-12-28T17:40:00+09:00",
+  "articleType": "news",
+  "language": "ja",
+  "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/philippines-synergy-grid-henry-sy-jr-38-94-percent-stake-one-big-box-holdings.png"
+}

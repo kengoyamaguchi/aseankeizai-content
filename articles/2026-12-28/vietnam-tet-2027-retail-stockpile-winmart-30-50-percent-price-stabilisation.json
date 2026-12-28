@@ -1,0 +1,46 @@
+{
+  "slug": "vietnam-tet-2027-retail-stockpile-winmart-30-50-percent-price-stabilisation",
+  "country": "ベトナム",
+  "category": "消費・小売",
+  "title": "ベトナムの小売各社、テトに向け在庫積み増し ウィンマートは必需品を30〜50%増",
+  "lead": "ベトナムの小売・食品各社が、2027年2月初めのテト（旧正月）に向けて在庫を積み増している。国営ベトナム通信の電子版が12月28日に伝えた。ウィンマートは必需品の在庫を前年より30〜50%増やす。需要が集中する時期の値上がりを抑える狙いで、行政の価格安定策も並行して進む。",
+  "summaryHtml": "<ul><li>ウィンマート（WinMart）と小型店のウィンマートプラスは、必需品の在庫を前年比30〜50%増やす。</li><li>両店は数百品目を最大50%値引きする。</li><li>ベトナム小売業者協会によると、地方と企業はテト向けの供給を10〜15%増やす目標を掲げる。</li><li>ハノイ市の価格安定策には25社が参加し、安定価格で売る拠点は約1万5,900に上る。</li></ul>",
+  "bodyHtml": "<h3>半年以上前から仕入れを契約</h3><p>小売業者協会のチャン・ティ・フオン・ラン会長（Tran Thi Phuong Lan）によると、小売業者は通常の需要より30〜50%多い在庫を持ち、供給の契約は6カ月以上前に結んでいる。食品メーカーも増産に動く。菓子のハノイ製菓（Hanoi Confectionery）は、生産量が前年より10〜15%増えると見込む。</p><h3>ハノイはコメ33万トン超の需要を予測</h3><p>ハノイ市の商工局は、テトの前後を通じた需要を、コメ約33万2,000トン、豚肉約1万8,000トン、野菜約31万2,000トンと予測している。市の価格安定策には25社が加わり、約1万5,900の拠点で安定価格の商品を売る。ホーチミン市では、12月18日の報道によると、企業が約30兆ドン（約1,830億円）分の商品を用意した。このうち10兆ドン（約610億円）超が、66の企業・金融機関が参加する市の価格安定プログラム向けだ。参加企業は、テトの前と後の各30日間は販売価格を据え置くと約束している。</p><h3>日系の小売と食品は値付けに影響</h3><p>行政と大手が価格を抑えにかかることは、日系の小売や食品メーカーの値付けにも関わる。原材料や物流の費用が上がっていても、この時期の値上げは受け入れられにくいとみられる。日本からの輸入品を扱う企業は、価格で競うより、贈答品や品質の違いで選ばれる売り方が要りそうだ。</p><p>物流の面では、テト前に倉庫と配送が混み合う可能性がある。工場や飲食店を持つ企業も、休業前後の仕入れを早めに固めておきたい。</p><h3>需要が在庫に見合うか</h3><p>各社の積み増しは、消費が底堅いという見方を前提にしているとみられる。売れ残れば、テト後の値引きにつながることもあり得る。物価を抑えながら在庫をさばけるかどうかが、2027年の消費を占う手がかりとして注目される。</p>",
+  "dataFigure": "30〜50%",
+  "dataLabel": "ウィンマートが増やす必需品の在庫（前年比）",
+  "dataSource": "VietnamPlus、2026年12月28日",
+  "sources": [
+    {
+      "name": "VietnamPlus",
+      "title": "Businesses increase stockpiles to stabilise Tet goods prices",
+      "url": "https://en.vietnamplus.vn/businesses-increase-stockpiles-to-stabilise-tet-goods-prices-post357939.vnp",
+      "date": "2026-12-28"
+    },
+    {
+      "name": "Thời báo Tài chính Việt Nam",
+      "title": "Chủ động nguồn cung, giữ ổn định thị trường hàng Tết Đinh Mùi 2027",
+      "url": "https://thoibaotaichinhvietnam.vn/chu-dong-nguon-cung-giu-on-dinh-thi-truong-hang-tet-dinh-mui-2027-208722-208722.html",
+      "date": "2026-12-18"
+    },
+    {
+      "name": "Công Thương",
+      "title": "Doanh nghiệp tăng dự trữ hàng hóa, chủ động bình ổn giá dịp Tết Đinh Mùi 2027",
+      "url": "https://congthuong.vn/doanh-nghiep-tang-du-tru-hang-hoa-chu-dong-binh-on-gia-dip-tet-dinh-mui-2027-485758.html",
+      "date": "2026-12-18"
+    }
+  ],
+  "seoTitle": "ベトナムの小売、テトへ在庫30〜50%増",
+  "seoDescription": "ベトナムの小売・食品各社が2027年2月のテトに向けて在庫を積み増している。ウィンマートは必需品を30〜50%増やし、最大50%値引きする。価格安定策の規模と、日系の小売・食品企業への影響を解説する。",
+  "tags": [
+    "ベトナム",
+    "テト",
+    "ウィンマート",
+    "小売",
+    "価格安定策",
+    "ハノイ"
+  ],
+  "publishAt": "2026-12-28T17:20:00+09:00",
+  "articleType": "news",
+  "language": "ja",
+  "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/vietnam-tet-2027-retail-stockpile-winmart-30-50-percent-price-stabilisation.png"
+}
