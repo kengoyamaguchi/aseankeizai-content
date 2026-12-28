@@ -1,0 +1,46 @@
+{
+  "slug": "malaysia-foreign-ecommerce-platforms-e-invoice-lhdn-january-1-2027",
+  "country": "マレーシア",
+  "category": "消費・小売",
+  "title": "マレーシア、外国ECに電子インボイス義務 1月1日開始、指針公表から16日",
+  "lead": "マレーシアで2027年1月1日から、外国の電子商取引（EC）プラットフォームに電子インボイスの発行が義務づけられる。同国の買い手や売り手が関わる取引が対象で、発行の責任は出店者でなく運営事業者が負う。詳しい指針の公表から実施まで16日しかなく、専門家は準備期間の短さを指摘する。",
+  "summaryHtml": "<ul><li>外国のECプラットフォームは、内国歳入庁（LHDN）への登録と電子インボイスの導入を求められる。</li><li>買い手が求めれば電子インボイス、求めなければ領収書を発行する。出店者への支払いの記録も運営事業者が作る。</li><li>年間の売上か収入が300万リンギ（約1億1,600万円）未満で条件を満たす出店者は、自らの発行の免除が続く。</li><li>いまの外国EC取引のインボイスの扱いは、2027年12月31日まで続く。</li></ul>",
+  "bodyHtml": "<h3>責任は出店者でなく運営事業者に</h3><p>英字紙スター（The Star）が12月27日、制度の中身を伝えた。対象の例として、淘宝（Taobao）、アマゾン（Amazon）、拼多多（Pinduoduo）を挙げている。上院は12月21日、関連する「税徴収・管理・執行措置法案2026」を可決した。</p><p>運営事業者は、買い手向けの書類に加えて、出店者への支払いを記録する「自己発行型」の電子インボイスを作る。出店者から受け取る手数料や利用料についても、電子インボイスを出す。発行漏れの原因が運営事業者にあれば、罰則も運営事業者が負う。</p><p>リュー・チントン（Liew Chin Tong）副財務相は、外国のECでは取引の情報を得にくく、国内に登録法人や代理人が無い例もあるため、課税の執行が難しいと説明した。</p><h3>新しい税ではないが、売上は見えやすく</h3><p>スター紙によると、ネット通販への新税ではなく、消費者が買い物のたびに請求する必要もない。</p><p>一方、出店者には影響がある。マレーシア中華総商会（ACCCIM）のクーン・リンルーン（Koong Lin Loong）会計長は、免除の対象となる小規模な売り手の売上も、運営事業者が作る記録を通じてLHDNが把握できるようになると指摘した。帳簿の保管と所得の申告の責任は、免除されても残る。</p><h3>1年の並行期間、重複の整理が課題</h3><p>外国EC取引の現行の扱いは2027年末まで続くため、新旧の仕組みが1年間並ぶ。クーン氏は、記録や報告の重複をどう避けるかをLHDNが明確にする必要があるとした。</p><p>税務専門家のクリスティン・コー（Christine Koh）氏は、指針の公表が12月16日だったことを挙げ、準備期間が短いと懸念を示した。運営事業者は、システムを改修し、LHDNの電子インボイス基盤「マイインボイス（MyInvois）」とつなぐ必要がある。費用が利益に見合わなければ、小規模な事業者がマレーシア市場の扱いを見直す可能性もあるという。</p><p>政府は、電子インボイスの誤りを罰則なしで直せる自主開示の特別制度を、2027年12月31日まで延長した。</p><h3>日系企業が確かめておく点</h3><p>外国のモールを通じてマレーシアで販売する日系企業は、どの取引の記録を運営事業者が作るのか、自社の帳簿とどう突き合わせるのかを確かめておく必要があるとみられる。日本に拠点を置くECの運営事業者が対象になるかは、確認した報道に記載が無い。LHDNが新旧の仕組みの関係をどう説明するかが次の焦点となる。</p>",
+  "dataFigure": "16日",
+  "dataLabel": "指針の公表（12月16日）から実施までの期間",
+  "dataSource": "The Star、2026年12月27日",
+  "sources": [
+    {
+      "name": "The Star",
+      "title": "E-invoice rules for foreign platforms",
+      "url": "https://www.thestar.com.my/news/nation/2026/12/27/e-invoice-rules-for-foreign-platforms",
+      "date": "2026-12-27"
+    },
+    {
+      "name": "Malay Mail（Bernama）",
+      "title": "Foreign e-commerce platforms must register with LHDN, issue e-invoices from 2027",
+      "url": "https://www.malaymail.com/news/money/2026/12/21/foreign-e-commerce-platforms-must-register-with-lhdn-issue-e-invoices-from-2027/248034",
+      "date": "2026-12-21"
+    },
+    {
+      "name": "Lowyat.NET",
+      "title": "Foreign E-Commerce Platforms Must Register With LHDN, Issue E-Invoices From 2027",
+      "url": "https://www.lowyat.net/2026/412033/foreign-e-commerce-lhdn-e-invoices-2027/",
+      "date": "2026-12-22"
+    }
+  ],
+  "seoTitle": "マレーシア、外国ECに電子インボイス義務",
+  "seoDescription": "マレーシアは2027年1月1日から、外国のECプラットフォームに電子インボイスの発行を義務づける。責任は運営事業者が負う。小規模出店者の免除や、1年間の並行期間、日系企業への影響を解説する。",
+  "tags": [
+    "マレーシア",
+    "電子インボイス",
+    "内国歳入庁",
+    "EC",
+    "アマゾン",
+    "淘宝"
+  ],
+  "publishAt": "2026-12-28T12:50:00+09:00",
+  "articleType": "news",
+  "language": "ja",
+  "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/malaysia-foreign-ecommerce-platforms-e-invoice-lhdn-january-1-2027.png"
+}

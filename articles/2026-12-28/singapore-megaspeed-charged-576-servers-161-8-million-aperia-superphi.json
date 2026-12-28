@@ -1,0 +1,46 @@
+{
+  "slug": "singapore-megaspeed-charged-576-servers-161-8-million-aperia-superphi",
+  "country": "シンガポール",
+  "category": "貿易・物流",
+  "title": "シンガポール、メガスピードを起訴 サーバー576台・1億6,180万ドルの移転を共謀した疑い",
+  "lead": "シンガポールのクラウド事業者メガスピード・インターナショナルが12月28日、犯罪収益の扱いに関わる2件の罪で起訴された。別の会社と共謀し、サーバー576台を第三の会社に移した疑いである。これまで不明だった対象の取引が初めて示された。AI向け機器の流通拠点としての管理のあり方が問われる。",
+  "summaryHtml": "<ul><li>起訴内容は、アペリア・インターナショナルと共謀し、1億6,180万米ドル（約262億円）相当のサーバーをスーパーファイに移したというもの。</li><li>起訴内容では、サーバーはアペリア・インターナショナルかアペリア・クラウド・サービシズの犯罪行為による利益だったとされる。</li><li>会社側の弁護士は8週間の延期を求め、次の期日は2027年2月22日に決まった。</li><li>資金洗浄で有罪となった法人の罰金は、100万Sドル（約1億2,500万円）か犯罪収益の2倍の、いずれか高い方が上限となる。</li></ul>",
+  "bodyHtml": "<h3>24日の時点では訴因が不明</h3><p>チャンネル・ニュース・アジア（CNA）によると、メガスピード（Megaspeed International）は、汚職や薬物取引などの犯罪収益の没収を定める法律に基づいて起訴された。2件は、犯罪による利益を別の形に換えたり、移転したり、国外に持ち出したりした疑いに関わる。</p><p>本紙が24日に伝えた段階では、どの取引が対象なのかは明らかでなかった。今回、共謀の相手とされるアペリア・インターナショナル（Aperia International）と、移転先のスーパーファイ（Superphi）の名前とともに、サーバー576台、1億6,180万米ドルという規模が示された。</p><p>弁護人によると、召喚状は24日に電子メールで届いたが、訴因は付いていなかった。起訴の内容を確かめ、会社の指示を仰ぐ時間が必要だとして延期を求め、検察側は異議を唱えず、次の期日は2027年2月22日となった。起訴は疑いの段階で、有罪と決まったわけではない。</p><h3>移転先の会社も11月に起訴</h3><p>警察は11月13日、サーバーの購入をめぐる虚偽表示の詐欺事件の捜査に関連し、スーパーファイを含む2社と個人1人を資金洗浄の罪で起訴したと発表していた。スーパーファイには、アペリア・インターナショナルの犯罪収益にあたるサーバーを取得した疑いがかけられている。今回の576台との関係は、確認した発表や報道に記載が無い。いずれも疑いの段階である。</p><p>警察と税関は2025年2月、サーバー購入の虚偽申告の疑いで、メガスピードを含む複数の会社の調査を始めた。財務省も12月21日、同社など4社を調べる検査官の任命を発表した。メガスピードの決算で2025会計年度の売上高と資産が大きく増え、同社と関連する事業体の活動の範囲と規模に疑問が生じたとしている。</p><h3>米国の事件とは別の手続き</h3><p>ロイター通信によると、米検察は今月、25億米ドル（約4,050億円）を超えるサーバーの密輸に関わった疑いで中国人の実業家を起訴した。メガスピードはこの事件では起訴されておらず、米国の輸出規制への違反も否定してきた。今回のシンガポールの起訴も、輸出規制ではなく犯罪収益をめぐるものだ。</p><h3>日系企業は取引の履歴の確認を</h3><p>シンガポールの会社を通じてサーバーや半導体を売買する日系企業には、直接の取引先だけでなく、機器がどの会社から来てどこへ渡るのかを確かめる必要性が増すとみられる。元の取得に不正の疑いがあれば、後の移転までが捜査の対象になりうることを、今回の起訴は示している。</p><p>取引先の登記、支払いの流れ、最終的な使用者の記録を残しておくことが備えになる。次の期日で会社側が起訴内容にどう答えるか、検査官の調査で何が明らかになるかが注目される。</p>",
+  "dataFigure": "576台",
+  "dataLabel": "移転を共謀した疑いのあるサーバーの台数",
+  "dataSource": "起訴内容（CNA、2026年12月28日）",
+  "sources": [
+    {
+      "name": "CNA",
+      "title": "Former Nvidia customer Megaspeed charged over conspiracy to transfer servers worth US$161.8 million",
+      "url": "https://www.channelnewsasia.com/singapore/nvidia-megaspeed-charged-alleged-criminal-proceeds-6738441",
+      "date": "2026-12-28"
+    },
+    {
+      "name": "The Star（Reuters）",
+      "title": "Singapore to charge Megaspeed on Monday (Dec 28), cloud firm at centre of Nvdia chip-smuggling scandal",
+      "url": "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/12/27/singapore-to-charge-megaspeed-on-monday-dec-28-cloud-firm-at-centre-of-nvdia-chip-smuggling-scandal",
+      "date": "2026-12-27"
+    },
+    {
+      "name": "Singapore Police Force",
+      "title": "Fifth Individual and Two Additional Companies Charged In Relation To The Case Involving Fraud By False Representation On Suppliers of Servers",
+      "url": "https://www.police.gov.sg/media-hub/news/2026/11/20261113_fifth_individual_and_two_additional_companies_charged_in_relation_to_the_case_involving_fraud_by_false_representation_on_suppliers_of_servers",
+      "date": "2026-11-13"
+    }
+  ],
+  "seoTitle": "メガスピードを起訴、サーバー576台移転の疑い",
+  "seoDescription": "シンガポールでメガスピードが犯罪収益の扱いに関わる2件の罪で起訴された。サーバー576台の移転を共謀した疑い。起訴の内容、これまでの捜査、日系企業の取引確認の要点を解説する。",
+  "tags": [
+    "シンガポール",
+    "メガスピード",
+    "サーバー",
+    "犯罪収益",
+    "AI半導体",
+    "アペリア"
+  ],
+  "publishAt": "2026-12-28T12:30:00+09:00",
+  "articleType": "news",
+  "language": "ja",
+  "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/singapore-megaspeed-charged-576-servers-161-8-million-aperia-superphi.png"
+}

@@ -1,0 +1,77 @@
+{
+  "slug": "indonesia-msig-life-free-float-7-5-percent-12-5-percent-deadline-march-2027",
+  "country": "インドネシア",
+  "category": "金融・市場",
+  "title": "三井住友海上のインドネシア生保子会社、浮動株7.5%の引き上げ策を検討 期限は27年3月",
+  "lead": "三井住友海上火災保険が80%を出資するインドネシアの上場生保、MSIGライフが、浮動株比率を取引所の基準まで引き上げる方法を検討している。8月末の比率は7.5%で、2027年3月31日までに12.5%が必要だ。現地に上場子会社を持つ日系企業に共通する課題となりそうだ。",
+  "summaryHtml": "<ul><li>MSIGライフは12月23日、取引所の照会に答え、浮動株の基準を満たす複数の案を検討中だと開示した。</li><li>浮動株比率は8月31日時点で7.5%。2027年3月31日の期限までに、あと5ポイント高める必要がある。</li><li>今後3か月、この対応を除いて、上場に影響する企業行動の予定はないと説明した。</li><li>親会社の三井住友海上は、合併に伴い2027年4月1日に社名を変える予定で、80%の出資比率は変わらない。</li></ul>",
+  "bodyHtml": "<h3>「近く最善の策を決める」</h3><p>インドネシアの経済メディア、コンタン（Kontan）が12月27日に伝えた。MSIGライフ・インシュアランス・インドネシア（PT MSIG Life Insurance Indonesia、銘柄コードLIFE）は、株価の変動について取引所から21日付で説明を求められ、23日に回答を開示した。</p><p>回答で同社は、公表していない重要な事実は無いとしたうえで、浮動株の基準への対応策を近く決めると説明した。具体的な方法は示していない。10月には、ウィアント・チェン（Wianto Chen）社長が、自社株買いや第三者割当、株主割当増資は選択肢ではあるが、目指す方向ではないと述べていた。</p><h3>市場に出ている株が少ない株主構成</h3><p>カタデータ（Katadata）が10月に伝えた株主構成では、三井住友海上が80%、シナルマス・マルチアルタ（PT Sinar Mas Multiartha Tbk）が12.5%を持つ。2社だけで9割を超え、一般の投資家が売買できる株は限られる。</p><p>会社が10月の時点で、自社株買いや増資は目指す方向ではないとしている以上、既存の大株主が持ち分の一部を手放す形も考えられるが、これは本紙の見方で、会社は方針を明らかにしていない。</p><h3>基準は維持、制裁は猶予の動き</h3><p>インドネシア証券取引所の規則では、2026年3月末の時価総額が5兆ルピア（約445億円）以上で浮動株が12.5%に満たない会社は、2027年3月31日までに12.5%、2028年3月31日までに15%へ引き上げる必要がある。取引所は12月、期限を迎える83社に、達成計画の公表などを条件として制裁を猶予する方針を決めた。MSIGライフがこの83社に入るかどうかは、確認した報道に記載が無い。</p><h3>親会社は4月に社名変更</h3><p>三井住友海上は、あいおいニッセイ同和損害保険との合併に伴い、2027年4月1日に「Mitsui Sumitomo Aioi Insurance Company, Limited」へ英文の社名を改める予定だ。MSIGライフは、支配関係や出資比率に変更は無いとしている。浮動株の期限はその前日にあたり、親会社の再編と現地子会社の資本政策が同じ時期に重なる。</p><p>現地で上場する日系の子会社にとって、親会社の高い出資比率と上場の維持をどう両立させるかは共通の論点とみられる。MSIGライフが選ぶ方法と時期が注目される。</p>",
+  "dataFigure": "7.5%",
+  "dataLabel": "MSIGライフの浮動株比率（8月末）と段階的な基準",
+  "dataSource": "Infobanknews・Katadata、2026年10〜12月",
+  "chart": {
+    "bars": [
+      {
+        "label": "8月末",
+        "value": 7.5,
+        "display": "7.5%"
+      },
+      {
+        "label": "27年3月",
+        "value": 12.5,
+        "display": "12.5%"
+      },
+      {
+        "label": "28年3月",
+        "value": 15,
+        "display": "15%"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "name": "Kontan",
+      "title": "Saham LIFE Anjlok 37,93% Sebulan, MSIG Life Siapkan Langkah Penuhi Aturan Free Float",
+      "url": "https://keuangan.kontan.co.id/news/saham-life-anjlok-3793-sebulan-msig-life-siapkan-langkah-penuhi-aturan-free-float",
+      "date": "2026-12-27"
+    },
+    {
+      "name": "Periskop.id",
+      "title": "MSIG Life (LIFE) Sebut Pengendalinya Berganti Nama Mulai April 2027",
+      "url": "https://periskop.id/pasar-modal/20261223/msig-life-life-pengendali-ganti-nama-mitsui-sumitomo-aioi",
+      "date": "2026-12-23"
+    },
+    {
+      "name": "Infobanknews",
+      "title": "MSIG Life Masih Kaji Opsi Penuhi Aturan Free Float 15 Persen",
+      "url": "https://infobanknews.com/msig-life-masih-kaji-opsi-penuhi-aturan-free-float-15-persen",
+      "date": "2026-10-28"
+    },
+    {
+      "name": "Katadata",
+      "title": "Belum Penuhi Free Float 12,5%, Asuransi Sinarmas LIFE Kebut Opsi Jelang Tenggat",
+      "url": "https://katadata.co.id/finansial/bursa/6ae072adc0957/belum-penuhi-free-float-12-5-asuransi-sinarmas-life-kebut-opsi-jelang-tenggat",
+      "date": "2026-10-27"
+    },
+    {
+      "name": "Katadata",
+      "title": "BEI Tunda Sanksi 83 Emiten Tak Penuhi Free Float 15% hingga Desember 2027",
+      "url": "https://katadata.co.id/finansial/bursa/6b239920c0d32/bei-tunda-sanksi-83-emiten-tak-penuhi-free-float-15-hingga-desember-2027",
+      "date": "2026-12-17"
+    }
+  ],
+  "seoTitle": "MSIGライフ、浮動株の引き上げ策を検討",
+  "seoDescription": "三井住友海上が80%を出資するインドネシアの上場生保MSIGライフが、浮動株比率の引き上げ策を検討。8月末は7.5%で、2027年3月末までに12.5%が必要。背景と日系企業への影響を解説する。",
+  "tags": [
+    "インドネシア",
+    "MSIGライフ",
+    "三井住友海上",
+    "浮動株",
+    "インドネシア証券取引所",
+    "生命保険"
+  ],
+  "publishAt": "2026-12-28T12:40:00+09:00",
+  "articleType": "news",
+  "language": "ja",
+  "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/canva/indonesia-msig-life-free-float-7-5-percent-12-5-percent-deadline-march-2027.jpg"
+}
