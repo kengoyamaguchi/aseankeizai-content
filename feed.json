@@ -1,7 +1,336 @@
 {
-  "generatedAt": "2026-12-28T11:32:48+09:00",
+  "generatedAt": "2026-12-28T13:40:13+09:00",
   "site": "東南アジア経済新聞",
   "articles": [
+    {
+      "slug": "vietnam-vneid-transport-platform-green-sm-ride-hailing-3-million-searches",
+      "country": "ベトナム",
+      "category": "IT・スタートアップ",
+      "title": "ベトナムの国民IDアプリVNeID、交通の予約窓口に EV配車のGreen SMも接続",
+      "lead": "ベトナム公安省は12月25日、国民IDアプリ「VNeID」で航空券や鉄道、バス、配車などを探せる交通サービスを公表した。9月からの試験運用で、検索は300万回近くに達した。電気自動車の配車大手Green SMも接続を発表し、政府のアプリが交通事業者の新しい集客の入口になりつつある。",
+      "summaryHtml": "<ul><li>公安省の傘下の研究センターと、ベトナム企業のGoTRUSTが開発し、9月14日から試験運用してきた。</li><li>約3カ月のアクセスは延べ14万回超、検索は300万回近く。</li><li>航空、鉄道、長距離バス、船、市内バス、都市鉄道、配車を扱う。駐車場や充電設備も探せる。</li><li>Green SMは旅客と貨物の配車を提供する。利用者は新しいアカウントを作らずに使える。</li></ul>",
+      "bodyHtml": "<h3>別々のアプリを1つの入口に</h3><p>公安系の新聞カンザン（CAND）によると、サービスは首相の指示24号を受けたものだ。交通のアプリや予約サイトが分かれ、利用者が個人情報を何度も入力する不便を減らす狙いがある。出発地と目的地、日付を入れると、複数の乗り物を組み合わせた経路や所要時間、参考価格が出る。</p><p>ベトナム国鉄は11月9日から、全国の路線の切符をVNeIDで売っている。1回の取引は10枚までで、10分以内に支払いを終える必要がある。利用には、本人確認の水準が高い「レベル2」の電子IDが要る。</p><h3>Green SMは配車と価格の決定権を保つ</h3><p>Green SMは、ビングループ（Vingroup）会長のファム・ニャット・ブオン（Phạm Nhật Vượng）氏が設立したGSMのブランドだ。接続後も、配車と料金の仕組みは自社で動かす。VNeID側は需要を受け付け、事業者に振り分ける役割を担う。同社は、空港や駅、都市鉄道での利用が増えると期待している。</p><p>国が本人確認と入口を用意し、民間がサービスを競う形といえる。事業者には、確認済みの利用者に届く利点がある。その一方で、政府のアプリの画面での見え方や、接続の条件に左右される面も出てくるとみられる。</p><h3>日系企業は接続の条件と個人データに注意</h3><p>カンザンによると、仕組みは交通や決済の事業者の既存システムとつなげることを前提に作られている。交通、駐車場、決済などを手がける日系企業にとって、接続先の候補になりうる。GoTRUSTは今後、駐車場や充電設備、救援、現金を使わない決済を広げ、AIの案内機能も作る計画だ。</p><p>利用者の同意に基づいて本人情報を受け渡すため、参加する企業には個人データ保護とサイバーセキュリティーの法令への対応が欠かせない。外国人の駐在員が使えるかどうかは、確認した報道に記載が無い。</p><h3>試験は2027年3月まで</h3><p>公安当局は9月、試験と評価を2027年3月まで続け、その結果を正式な導入の検討に使うと説明していた。延べ14万回というアクセスは、全国向けの仕組みとしてはまだ小さいといえる。参加する事業者の数と、予約や決済まで進んだ件数が示されるかどうかが、普及を測る目安となる。</p>",
+      "dataFigure": "約300万回",
+      "dataLabel": "試験運用の約3カ月間の検索回数",
+      "dataSource": "ベトナム公安省の発表（CAND）、2026年12月25日",
+      "sources": [
+        {
+          "name": "VnExpress",
+          "title": "Green SM tích hợp dịch vụ gọi xe trên VNeID",
+          "url": "https://vnexpress.net/green-sm-tich-hop-dich-vu-goi-xe-tren-vneid-5160628.html",
+          "date": "2026-12-27"
+        },
+        {
+          "name": "Báo Gia Lai",
+          "title": "VNeID kết nối đặt vé, tìm hành trình cho nhiều phương tiện",
+          "url": "https://baogialai.com.vn/vneid-ket-noi-dat-ve-tim-hanh-trinh-cho-nhieu-phuong-tien-post609994.html",
+          "date": "2026-12-26"
+        },
+        {
+          "name": "CAND",
+          "title": "Ra mắt nền tảng giao thông tập trung trên ứng dụng VNeID",
+          "url": "https://cand.vn/ra-mat-nen-tang-giao-thong-tap-trung-tren-ung-dung-vneid-post831549.html",
+          "date": "2026-12-25"
+        },
+        {
+          "name": "CafeF",
+          "title": "Công an phát thông báo quan trọng về ứng dụng VNeID, người có tài khoản mức độ 2 cần biết kẻo lỡ quyền lợi",
+          "url": "https://cafef.vn/cong-an-phat-thong-bao-quan-trong-ve-ung-dung-vneid-nguoi-co-tai-khoan-muc-do-2-can-biet-keo-lo-quyen-loi-188260926172013789.chn",
+          "date": "2026-09-26"
+        }
+      ],
+      "seoTitle": "ベトナムVNeID、交通の予約窓口に",
+      "seoDescription": "ベトナムの国民IDアプリVNeIDが、航空や鉄道、バス、配車を探せる交通サービスを公表した。試験運用の検索は約300万回。Green SMの接続と、日系企業への影響を解説する。",
+      "tags": [
+        "ベトナム",
+        "VNeID",
+        "Green SM",
+        "GoTRUST",
+        "公安省",
+        "配車サービス",
+        "デジタルID"
+      ],
+      "publishAt": "2026-12-28T15:00:00+09:00",
+      "articleType": "news",
+      "language": "ja",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/vietnam-vneid-transport-platform-green-sm-ride-hailing-3-million-searches.png"
+    },
+    {
+      "slug": "thailand-myanmar-river-pollution-joint-water-testing-anutin-guilin-33-mines",
+      "country": "タイ",
+      "category": "エネルギー・環境",
+      "title": "タイ北部の河川汚染、ミャンマーと共同検証へ 首脳が合意、中国には33鉱山の調査を要請",
+      "lead": "タイのアヌティン首相は12月27日、中国の桂林でミャンマーのミン・アウン・フライン（Min Aung Hlaing）大統領と会談し、国境を越える河川の汚染について、データを共同で検証する方針を確認した。北部のサイ川では、8月に基準の約28倍のヒ素が検出されている。下流の水質や土壌への懸念が続くなか、原因の究明が進むかが問われる。",
+      "summaryHtml": "<ul><li>タイは、鉱山開発が水質に与える影響の調査結果を渡した。大統領は両国の共同作業部会に検討を指示した。</li><li>次の作業部会はネピドーで開く。共同での採水と分析を含む具体策を話し合う。</li><li>タイは駐タイ中国大使を通じて中国にも、コック川とサイ川の流域にある33鉱山と、中国の投資家や買い手との関係を調べるよう求めた。</li><li>サイ川では8月上旬、1リットル当たり最大0.284ミリグラムのヒ素が検出された。基準は0.01ミリグラム。</li></ul>",
+      "bodyHtml": "<h3>両国で水を採り、結果を共有</h3><p>会談は、メコン・ランチャン協力の首脳会議に合わせて開かれた。タイ公共放送（Thai PBS）によると、両国はタイ側とミャンマー側の双方で水を採り、結果を透明な形で共有することを支持した。ネーション（The Nation）によれば、アヌティン（Anutin Charnvirakul）首相は、ミャンマー側の6地点での採水への協力に謝意を示した。タイ側の検査にミャンマーの担当者を招く用意もあるという。</p><p>ただし、原因について両国の見方がそろったわけではない。首相は会談前の番組で、ミャンマー側は自らが手がける事業について、汚染を出していないと説明していると述べた。ミャンマーの鉱山との関連は疑われている段階で、確認には追加の調査が要る。</p><h3>11月には水道が一時止まった</h3><p>影響は暮らしに及んでいる。公害管理局が8月上旬に調べたサイ川の水では、ヒ素が最大で基準の約28倍に達した。11月には、サイ川の濁りが異常に強まり、チェンライ県メーサイ地区の水道が一時止まった。このときの検査ではヒ素も1リットル当たり0.30ミリグラム検出された。2つの行政区の14村が影響を受け、その後に復旧した。コック川でも3月と6月の検査で、それぞれ4地点が基準を超えた。3月の最大値は1リットル当たり0.016ミリグラムだった。一方、すべての地点で基準を超えているわけではなく、時期と場所による差が大きい。</p><h3>33鉱山を4つに分けて交渉</h3><p>タイ政府は33鉱山を、ミャンマー政府が直接関われるもの、政府に近い地方当局の管理下にあるもの、武装勢力のワ州連合軍と関係が深いもの、情報が少ないものに分けた。中国に示した優先5鉱山を手始めに、鉱山ごとの交渉を試みる考えだ。政府の手が届きにくい地域が含まれるため、調査に合意しても、対策が早く進むとは限らないとみられる。</p><h3>食品や鉱物の調達で確認が必要に</h3><p>日系企業では、北部の農産物や水産物を扱う食品会社に関わりがある。産地の水質の検査結果を確かめ、取引先に記録を求めることが、備えの一つになる。鉱物を調達する企業にとっては、中国が投資家や買い手の調査に応じるかどうかが、産地の確認を求める動きにつながる可能性がある。ネピドーでの作業部会の日程は、確認した報道では示されていない。</p>",
+      "dataFigure": "約28倍",
+      "dataLabel": "サイ川で8月に検出されたヒ素の、基準に対する倍率",
+      "dataSource": "タイ公害管理局の検査（Thai PBS）、2026年12月25日",
+      "chart": {
+        "bars": [
+          {
+            "label": "基準",
+            "value": 0.01,
+            "display": "0.01mg"
+          },
+          {
+            "label": "コック3月",
+            "value": 0.016,
+            "display": "0.016mg"
+          },
+          {
+            "label": "サイ8月",
+            "value": 0.284,
+            "display": "0.284mg"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "name": "Thai PBS",
+          "title": "นายกฯ หารือ ปธน.เมียนมา หารือแก้ปัญหามลพิษ - ความมั่นคงชายแดน",
+          "url": "https://www.thaipbs.or.th/news/content/574877",
+          "date": "2026-12-27"
+        },
+        {
+          "name": "The Nation",
+          "title": "Anutin and Min Aung Hlaing discuss river pollution at third formal meeting on Dec 27",
+          "url": "https://www.nationthailand.com/news/general/40075130",
+          "date": "2026-12-28"
+        },
+        {
+          "name": "Thai PBS World",
+          "title": "Thai PM in southern China for MLC meeting to discuss cross-border river pollution",
+          "url": "https://www.thaipbsworld.com/pollution/574879",
+          "date": "2026-12-27"
+        },
+        {
+          "name": "InfoQuest",
+          "title": "สกัดพิษลุ่มน้ำโขง! นายกฯ สั่งคุมส่งออกสารตั้งต้น จ่อถกลาว เร่งตรวจคุณภาพน้ำ-หาแหล่งสำรอง",
+          "url": "https://www.infoquest.co.th/2026/698987",
+          "date": "2026-12-26"
+        },
+        {
+          "name": "Thai PBS",
+          "title": "วิกฤต \"สารหนู-โลหะหนัก\" ปี 2569 แม่น้ำหลายสายพบสารปนเปื้อน",
+          "url": "https://www.thaipbs.or.th/news/content/574665",
+          "date": "2026-12-25"
+        }
+      ],
+      "seoTitle": "タイとミャンマー、河川汚染を共同検証へ",
+      "seoDescription": "タイとミャンマーの首脳が、国境を越える河川の汚染データを共同で検証する方針を確認した。サイ川では8月に基準の約28倍のヒ素を検出。中国に求めた33鉱山の調査と、日系企業への影響を解説する。",
+      "tags": [
+        "タイ",
+        "ミャンマー",
+        "河川汚染",
+        "ヒ素",
+        "コック川",
+        "サイ川",
+        "アヌティン"
+      ],
+      "publishAt": "2026-12-28T14:50:00+09:00",
+      "articleType": "news",
+      "language": "ja",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/thailand-myanmar-river-pollution-joint-water-testing-anutin-guilin-33-mines.png"
+    },
+    {
+      "slug": "indonesia-chandra-waste-energy-denera-serang-waste-to-energy-joint-venture-2029",
+      "country": "インドネシア",
+      "category": "エネルギー・環境",
+      "title": "インドネシアのセランごみ発電、チャンドラ・アスリ系が合弁契約 1日1,161トン処理",
+      "lead": "インドネシア石化大手チャンドラ・アスリの系列企業は12月28日、バンテン州セラン広域のごみ発電で、政府系ファンドのダナンタラ傘下の会社と合弁契約を結んだと発表した。1日に最大1,161トンのごみを処理し、2029年の完成を目指す。7月の条件付きの選定から、事業化へ一歩進んだ。",
+      "summaryHtml": "<ul><li>契約したのはチャンドラ・ウェイスト・エナジー（PT Chandra Waste Energy）と、ダナンタラ傘下のデネラ（PT Daya Energi Bersih Nusantara）。</li><li>中国の環境技術会社BGE（Beijing GeoEnviron Engineering and Technology）とは、同じ企業連合を組む。</li><li>対象はチレゴン市、セラン県、セラン市のごみ。2027年の初めに開発を始める。</li><li>12月初めの報道では、設備投資は約1.49億ドル（約241億円）と見積もられている。</li></ul>",
+      "bodyHtml": "<h3>条件付きの選定から、合弁の設立へ</h3><p>チャンドラ・ウェイスト・エナジーは、上場企業チャンドラ・ダヤ・インベスタシ（PT Chandra Daya Investasi）の子会社で、石化大手チャンドラ・アスリ・パシフィック（PT Chandra Asri Pacific）のグループに入る。チャンドラ・ウェイスト・エナジーは、事業の所有者であるダナンタラ・インベストメント・マネジメントともスポンサー契約を結んだ。1日最大1,161トンという処理能力は、7月の選定時に報じられた1,160トンとほぼ同じだ。</p><p>ダナンタラは7月、第2弾のごみ発電8件について企業連合を選んだ。この時の選定は条件付きで、事業化調査の完了、合弁会社の設立、資金調達の承認などを終えて正式な発注となる仕組みだった。今回の契約は、その条件の一つに当たるとみられる。ほかの条件をすべて満たしたかどうかは、今回の発表の報道からは確認できない。</p><h3>第2弾8件で最大25兆ルピア</h3><p>カタデータ（Katadata）によると、デネラは第2弾の8件に必要な投資を20兆〜25兆ルピア（約1,780億〜2,225億円）と見込む。約70%は、域内の銀行や海外の開発銀行からの借り入れで賄う考えだ。政府はインドネシア側の持ち分を51%以上と定めている。</p><p>企業連合には外資が目立つ。7月の選定では、フランスのスエズとヴェオリア、中国の光大などが名を連ねた。ごみ発電は、国営電力PLNの長期の電力調達計画に再生可能エネルギーとして入っている。</p><h3>日系企業には設備と環境対応の両面で関わり</h3><p>セランとチレゴンは、ジャカルタ西方の工業地帯に当たる。確認した報道に、日本企業がこの事業に加わるとの記述はない。それでも、計8件が2027年前半に着工する計画のため、発電や排ガス処理の設備、運転や保守の分野では、受注の機会が生まれる可能性がある。</p><p>一方、事業にはごみを集める側の体制も欠かせない。チャンドラ・アスリのエディ・リファイ（Edi Rivai）取締役は、分別、収集、リサイクルを川上から川下まで整える必要があるとしている。今後は、資金調達の成立と、2027年初めに予定どおり開発が始まるかが焦点になる。</p>",
+      "dataFigure": "1,161トン",
+      "dataLabel": "1日当たりのごみ処理能力（最大）",
+      "dataSource": "チャンドラ・アスリ・グループの発表（Kontan）、2026年12月28日",
+      "sources": [
+        {
+          "name": "Kontan",
+          "title": "Chandra Asri Perluas Portofolio Infrastruktur, Garap Proyek PSEL Serang Raya",
+          "url": "https://industri.kontan.co.id/news/chandra-asri-perluas-portofolio-infrastruktur-garap-proyek-psel-serang-raya",
+          "date": "2026-12-28"
+        },
+        {
+          "name": "Investortrust",
+          "title": "Anak Usaha Chandra Daya (CDIA) Gandeng Danantara Garap PSEL di Serang Raya",
+          "url": "https://investortrust.id/market/126764/anak-usaha-chandra-daya-cdia-gandeng-danantara-garap-psel-di-serang-raya",
+          "date": "2026-12-28"
+        },
+        {
+          "name": "Katadata",
+          "title": "Prajogo Pangestu Ikut Proyek PSEL Danantara, Siapkan Investasi Rp 2,74 Triliun",
+          "url": "https://katadata.co.id/finansial/korporasi/6b0f83ea51f72/prajogo-pangestu-ikut-proyek-psel-danantara-siapkan-investasi-rp-2-74-triliun",
+          "date": "2026-12-02"
+        },
+        {
+          "name": "The Star（The Jakarta Post）",
+          "title": "Indonesia names consortia for second batch of waste projects",
+          "url": "https://www.thestar.com.my/business/business-news/2026/07/16/indonesia-names-consortia-for-second-batch-of-waste-projects",
+          "date": "2026-07-16"
+        }
+      ],
+      "seoTitle": "インドネシアのセランごみ発電で合弁契約",
+      "seoDescription": "チャンドラ・アスリ系とダナンタラ傘下のデネラが、バンテン州セラン広域のごみ発電で合弁契約を結んだ。1日最大1,161トンを処理し、2029年の完成を目指す。第2弾8件の全体像と日系企業への影響を解説する。",
+      "tags": [
+        "インドネシア",
+        "ごみ発電",
+        "ダナンタラ",
+        "チャンドラ・アスリ",
+        "デネラ",
+        "セラン"
+      ],
+      "publishAt": "2026-12-28T14:40:00+09:00",
+      "articleType": "news",
+      "language": "ja",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/indonesia-chandra-waste-energy-denera-serang-waste-to-energy-joint-venture-2029.png"
+    },
+    {
+      "slug": "philippines-vista-land-8-2-billion-peso-notes-maturity-extension-dec-29-2026",
+      "country": "フィリピン",
+      "category": "不動産・インフラ",
+      "title": "ビスタランド、82億ペソの返済期限を延長 満期前日に開示、新たな期日と条件は示さず",
+      "lead": "フィリピンの住宅大手ビスタランドは12月28日、翌29日に満期を迎える82億ペソ（約208億円）の企業ノートについて、期限の延長を確保したと開示した。目先の返済は避けたが、新しい期日も条件も明らかにしていない。12月上旬に社債の支払いが遅れたばかりで、資金繰りへの関心は続く。",
+      "summaryHtml": "<ul><li>延長したのは、2016年12月に契約し、2017年5月の追加借り入れで膨らんだ企業ノート。</li><li>フィリピン証券取引所への開示は1文だけで、延長の期間や条件の変更の有無には触れていない。</li><li>9月末の現金と現金同等物は14.3億ペソ（約36億円）。1年以内に返済するノートは324億ペソ（約823億円）だった。</li><li>2027年7月までに、4.2億ドル（約680億円）のドル建て債が満期を迎える。</li></ul>",
+      "bodyHtml": "<h3>借り換えの説明から、期限の延長へ</h3><p>ビスタランド（Vista Land & Lifescapes）は、元上院議長のマニュエル・ビラー（Manuel Villar）氏が率いる上場企業だ。現地のコンテクスト（Context.ph）によると、同社はこれまで、国内の銀行を通じて借り換えを進めていると説明していた。チャイナバンク（China Banking Corp.）の未使用の融資枠から54億ペソ（約137億円）を引き出し、満期分のかなりの部分に充てる内容だ。</p><p>28日の開示は82億ペソの期限の延長を伝えたもので、この融資枠を使ったのかどうかは、確認した報道からは分からない。延長に応じた貸し手の名前も示されていない。</p><h3>12月は支払いの遅れと格下げが続いた</h3><p>同社は12月7日に満期を迎えた個人向け社債31.7億ペソ（約81億円）を期日に払えず、猶予期間の最終日の15日に、株主からの立て替え資金で決済したと説明した。格付け会社フィルレーティングス（PhilRatings）は13日、この満期分を含む総額60億ペソ（約152億円）の社債の格付けを最上位から大きく引き下げ、見通しも「ネガティブ」とした。</p><p>会社は猶予期間内の支払いであり、債務不履行には当たらないとの立場を取ってきた。今回の延長は、12月に残っていた大きな返済を先に送るものだ。負債そのものが減ったわけではない。</p><h3>取引のある日系企業は条件の開示に注目</h3><p>同社の利払いなどの負担は重い。2025年の営業外費用は37.6%増の135.2億ペソ（約343億円）で、純利益は59.15%減った。2026年1〜3月期の純利益は0.93%増の12億ペソ（約30億円）と、ほぼ横ばいだった。フィルレーティングスは、一時的な利益を除けば、2025年と2026年1〜9月は純損失だったと指摘している。</p><p>住宅や商業施設の建設、設備の納入で同社と関わる日系企業には、支払いの条件や工事の進み具合を確かめる材料になる。次の焦点は、延長後の期日と金利、担保の有無がいつ示されるかだ。2027年のドル建て債の借り換えに道筋が付くかどうかも、同社の信用を左右するとみられる。</p>",
+      "dataFigure": "82億ペソ",
+      "dataLabel": "返済期限を延長した企業ノート（図は現金などとの比較）",
+      "dataSource": "ビスタランドの開示・財務諸表（Context.ph、HeadTopics掲載のRappler記事要約）、2026年12月28日",
+      "chart": {
+        "bars": [
+          {
+            "label": "現金など",
+            "value": 14.3,
+            "display": "14.3億"
+          },
+          {
+            "label": "延長分",
+            "value": 82,
+            "display": "82億"
+          },
+          {
+            "label": "1年内",
+            "value": 324,
+            "display": "324億"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "name": "Context.ph",
+          "title": "Vista Land secures reprieve on P8.2B debt maturity",
+          "url": "https://context.ph/2026/12/28/vista-land-secures-reprieve-on-p8-2b-debt-maturity/",
+          "date": "2026-12-28"
+        },
+        {
+          "name": "HeadTopics（Rapplerの記事の要約）",
+          "title": "Vista Land Secures P8.2-Billion Notes Extension One Day Before Maturity",
+          "url": "https://ph.headtopics.com/news/vista-land-secures-p8-2-billion-notes-extension-one-day-91081539",
+          "date": "2026-12-28"
+        },
+        {
+          "name": "Daily Tribune",
+          "title": "Vista Land taps shareholders to settle P3.17-B debt",
+          "url": "https://tribune.net.ph/2026/12/16/vista-land-taps-shareholders-to-settle-p317-b-debt",
+          "date": "2026-12-16"
+        },
+        {
+          "name": "InsiderPH",
+          "title": "PhilRatings downgrades Vista Land bonds 21 notches to 'near default'",
+          "url": "https://insiderph.com/philratings-downgrades-vista-land-bonds-21-notches-to-near-default",
+          "date": "2026-12-13"
+        }
+      ],
+      "seoTitle": "ビスタランド、82億ペソの返済期限を延長",
+      "seoDescription": "フィリピンの住宅大手ビスタランドが、12月29日満期の企業ノート82億ペソの期限を延長した。新しい期日と条件は非公表。9月末の現金は14.3億ペソで、2027年にはドル建て債の満期も控える。",
+      "tags": [
+        "フィリピン",
+        "ビスタランド",
+        "Vista Land",
+        "社債",
+        "PhilRatings",
+        "不動産デベロッパー"
+      ],
+      "publishAt": "2026-12-28T14:30:00+09:00",
+      "articleType": "news",
+      "language": "ja",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/philippines-vista-land-8-2-billion-peso-notes-maturity-extension-dec-29-2026.png"
+    },
+    {
+      "slug": "malaysia-producer-price-index-november-2026-13-4-percent-mining-crude-oil",
+      "country": "マレーシア",
+      "category": "経済",
+      "title": "マレーシアの11月の生産者物価、13.4%上昇 前月比は0.8%低下、製造業の伸びは拡大",
+      "lead": "マレーシア統計局は12月28日、11月の生産者物価指数（国内生産分）が前年同月比13.4%上昇したと発表した。10月の14.0%から伸びが縮み、前月比では0.8%下がった。原油の値下がりが効いた一方、製造業や中間財の伸びは拡大しており、企業の仕入れコストの重さは続いている。",
+      "summaryHtml": "<ul><li>11月の生産者物価指数は前年同月比13.4%上昇。前月比は、10月の1.8%上昇から0.8%低下に転じた。</li><li>鉱業は58.7%上昇で、10月の75.4%から縮小。前月比では10.3%下がった。</li><li>製造業は11.1%上昇し、10月の10.4%を上回った。石油精製品などが46.4%、コンピューター・電子・光学製品が14.9%上がった。</li><li>中間財は12.9%、完成品は4.9%の上昇で、いずれも10月より伸びが大きい。</li></ul>",
+      "bodyHtml": "<h3>原油の値下がりで川上が鈍化</h3><p>統計局（DOSM）によると、10月に14.0%だった前年同月比の伸びは、11月に13.4%へ縮んだ。分野別では鉱業の鈍化が目立つ。原油採掘の指数は前月比で17.7%下がった。発表資料は国際的な原油価格を11月に1バレル95.30ドル（約1万5,400円）とし、10月の125.00ドルから下がったと説明する。供給の途絶への懸念が和らいだためという。ただ、前年11月の63.61ドルに比べると、なお高い。</p><p>農林漁業は前年同月比では0.7%上がったが、前月比では4.2%低下した。パーム原油の11月の価格は1トン4,153.50リンギ（約16万1,000円）と、10月の4,405.50リンギから下がった。</p><h3>川下には値上がりが残る</h3><p>加工の段階別に見ると、様子は違う。原材料の前年同月比は10月の34.4%から27.0%へ縮んだが、中間財は11.5%から12.9%へ、完成品は4.6%から4.9%へ広がった。前月比でも原材料は8.0%低下、中間財は1.5%上昇、完成品は0.5%上昇と、向きが分かれた。川上の値下がりが、加工品にはまだ及んでいない形とみられる。</p><h3>日系企業は部材と燃料の価格に注意</h3><p>中間財のうち、加工燃料・潤滑油は前年同月比36.7%上がった。現地で部材や燃料を買う製造業にとって、指数全体の鈍化がそのまま調達費の低下を意味するわけではない。取引先との価格の見直しでは、全体の数字よりも、品目ごとの動きを確かめる必要がありそうだ。公益分野では、電気・ガスが前年同月比7.7%、水道が2.9%上がった。</p><h3>消費者物価と金利への波及が焦点</h3><p>国営ベルナマ通信の28日の報道によると、ケナンガ投資銀行（Kenanga Investment Bank）は、消費者物価の上昇率を2026年の推定1.8%に対し、2027年は2.0%と予測した。生産者物価の転嫁を、物価の上振れ要因の一つに挙げる。政策金利は2027年1〜3月期に0.25ポイント上がり、3.00%になるとみる。これは同行の予測で、中央銀行の決定ではない。原油の値下がりが中間財にも広がるかどうかが、次の注目点となる。</p>",
+      "dataFigure": "13.4%",
+      "dataLabel": "11月の生産者物価の上昇率（前年同月比、図は分野別）",
+      "dataSource": "マレーシア統計局、2026年12月28日",
+      "chart": {
+        "bars": [
+          {
+            "label": "鉱業",
+            "value": 58.7,
+            "display": "58.7%"
+          },
+          {
+            "label": "製造業",
+            "value": 11.1,
+            "display": "11.1%"
+          },
+          {
+            "label": "電気ガス",
+            "value": 7.7,
+            "display": "7.7%"
+          },
+          {
+            "label": "水道",
+            "value": 2.9,
+            "display": "2.9%"
+          },
+          {
+            "label": "農林漁業",
+            "value": 0.7,
+            "display": "0.7%"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "name": "マレーシア統計局（DOSM）",
+          "title": "Producer Price Index (PPI) Local Production, Malaysia, November 2026",
+          "url": "https://www.dosm.gov.my/portal-main/release-content/producer-price-index--local-production-nov2026",
+          "date": "2026-12-28"
+        },
+        {
+          "name": "The Star（Bernama）",
+          "title": "Malaysia's economy to grow 5% in 2027, driven by domestic demand- Kenanga IB",
+          "url": "https://www.thestar.com.my/business/business-news/2026/12/28/malaysia039s-economy-to-grow-5-in-2027-driven-by-domestic-demand--kenanga-ib",
+          "date": "2026-12-28"
+        },
+        {
+          "name": "BernamaBiz",
+          "title": "Malaysia's PPI Rises 14 Pct In October 2026 -- DOSM",
+          "url": "https://bernamabiz.com/news.php?id=2640211",
+          "date": "2026-11-27"
+        }
+      ],
+      "seoTitle": "マレーシア11月の生産者物価、13.4%上昇",
+      "seoDescription": "マレーシアの11月の生産者物価は前年同月比13.4%上昇し、10月の14.0%から鈍化した。原油安で鉱業の伸びが縮む一方、製造業と中間財の伸びは拡大。日系企業の調達費への影響を解説する。",
+      "tags": [
+        "マレーシア",
+        "生産者物価指数",
+        "統計局",
+        "DOSM",
+        "原油価格",
+        "ケナンガ投資銀行"
+      ],
+      "publishAt": "2026-12-28T14:20:00+09:00",
+      "articleType": "news",
+      "language": "ja",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/canva/malaysia-producer-price-index-november-2026-13-4-percent-mining-crude-oil.jpg"
+    },
     {
       "slug": "thailand-thisa-savings-account-cabinet-600000-baht-deduction-january-2027",
       "country": "タイ",

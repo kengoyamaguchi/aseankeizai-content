@@ -1,0 +1,53 @@
+{
+  "slug": "vietnam-vneid-transport-platform-green-sm-ride-hailing-3-million-searches",
+  "country": "ベトナム",
+  "category": "IT・スタートアップ",
+  "title": "ベトナムの国民IDアプリVNeID、交通の予約窓口に EV配車のGreen SMも接続",
+  "lead": "ベトナム公安省は12月25日、国民IDアプリ「VNeID」で航空券や鉄道、バス、配車などを探せる交通サービスを公表した。9月からの試験運用で、検索は300万回近くに達した。電気自動車の配車大手Green SMも接続を発表し、政府のアプリが交通事業者の新しい集客の入口になりつつある。",
+  "summaryHtml": "<ul><li>公安省の傘下の研究センターと、ベトナム企業のGoTRUSTが開発し、9月14日から試験運用してきた。</li><li>約3カ月のアクセスは延べ14万回超、検索は300万回近く。</li><li>航空、鉄道、長距離バス、船、市内バス、都市鉄道、配車を扱う。駐車場や充電設備も探せる。</li><li>Green SMは旅客と貨物の配車を提供する。利用者は新しいアカウントを作らずに使える。</li></ul>",
+  "bodyHtml": "<h3>別々のアプリを1つの入口に</h3><p>公安系の新聞カンザン（CAND）によると、サービスは首相の指示24号を受けたものだ。交通のアプリや予約サイトが分かれ、利用者が個人情報を何度も入力する不便を減らす狙いがある。出発地と目的地、日付を入れると、複数の乗り物を組み合わせた経路や所要時間、参考価格が出る。</p><p>ベトナム国鉄は11月9日から、全国の路線の切符をVNeIDで売っている。1回の取引は10枚までで、10分以内に支払いを終える必要がある。利用には、本人確認の水準が高い「レベル2」の電子IDが要る。</p><h3>Green SMは配車と価格の決定権を保つ</h3><p>Green SMは、ビングループ（Vingroup）会長のファム・ニャット・ブオン（Phạm Nhật Vượng）氏が設立したGSMのブランドだ。接続後も、配車と料金の仕組みは自社で動かす。VNeID側は需要を受け付け、事業者に振り分ける役割を担う。同社は、空港や駅、都市鉄道での利用が増えると期待している。</p><p>国が本人確認と入口を用意し、民間がサービスを競う形といえる。事業者には、確認済みの利用者に届く利点がある。その一方で、政府のアプリの画面での見え方や、接続の条件に左右される面も出てくるとみられる。</p><h3>日系企業は接続の条件と個人データに注意</h3><p>カンザンによると、仕組みは交通や決済の事業者の既存システムとつなげることを前提に作られている。交通、駐車場、決済などを手がける日系企業にとって、接続先の候補になりうる。GoTRUSTは今後、駐車場や充電設備、救援、現金を使わない決済を広げ、AIの案内機能も作る計画だ。</p><p>利用者の同意に基づいて本人情報を受け渡すため、参加する企業には個人データ保護とサイバーセキュリティーの法令への対応が欠かせない。外国人の駐在員が使えるかどうかは、確認した報道に記載が無い。</p><h3>試験は2027年3月まで</h3><p>公安当局は9月、試験と評価を2027年3月まで続け、その結果を正式な導入の検討に使うと説明していた。延べ14万回というアクセスは、全国向けの仕組みとしてはまだ小さいといえる。参加する事業者の数と、予約や決済まで進んだ件数が示されるかどうかが、普及を測る目安となる。</p>",
+  "dataFigure": "約300万回",
+  "dataLabel": "試験運用の約3カ月間の検索回数",
+  "dataSource": "ベトナム公安省の発表（CAND）、2026年12月25日",
+  "sources": [
+    {
+      "name": "VnExpress",
+      "title": "Green SM tích hợp dịch vụ gọi xe trên VNeID",
+      "url": "https://vnexpress.net/green-sm-tich-hop-dich-vu-goi-xe-tren-vneid-5160628.html",
+      "date": "2026-12-27"
+    },
+    {
+      "name": "Báo Gia Lai",
+      "title": "VNeID kết nối đặt vé, tìm hành trình cho nhiều phương tiện",
+      "url": "https://baogialai.com.vn/vneid-ket-noi-dat-ve-tim-hanh-trinh-cho-nhieu-phuong-tien-post609994.html",
+      "date": "2026-12-26"
+    },
+    {
+      "name": "CAND",
+      "title": "Ra mắt nền tảng giao thông tập trung trên ứng dụng VNeID",
+      "url": "https://cand.vn/ra-mat-nen-tang-giao-thong-tap-trung-tren-ung-dung-vneid-post831549.html",
+      "date": "2026-12-25"
+    },
+    {
+      "name": "CafeF",
+      "title": "Công an phát thông báo quan trọng về ứng dụng VNeID, người có tài khoản mức độ 2 cần biết kẻo lỡ quyền lợi",
+      "url": "https://cafef.vn/cong-an-phat-thong-bao-quan-trong-ve-ung-dung-vneid-nguoi-co-tai-khoan-muc-do-2-can-biet-keo-lo-quyen-loi-188260926172013789.chn",
+      "date": "2026-09-26"
+    }
+  ],
+  "seoTitle": "ベトナムVNeID、交通の予約窓口に",
+  "seoDescription": "ベトナムの国民IDアプリVNeIDが、航空や鉄道、バス、配車を探せる交通サービスを公表した。試験運用の検索は約300万回。Green SMの接続と、日系企業への影響を解説する。",
+  "tags": [
+    "ベトナム",
+    "VNeID",
+    "Green SM",
+    "GoTRUST",
+    "公安省",
+    "配車サービス",
+    "デジタルID"
+  ],
+  "publishAt": "2026-12-28T15:00:00+09:00",
+  "articleType": "news",
+  "language": "ja",
+  "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/vietnam-vneid-transport-platform-green-sm-ride-hailing-3-million-searches.png"
+}

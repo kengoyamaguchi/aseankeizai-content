@@ -1,0 +1,71 @@
+{
+  "slug": "philippines-vista-land-8-2-billion-peso-notes-maturity-extension-dec-29-2026",
+  "country": "フィリピン",
+  "category": "不動産・インフラ",
+  "title": "ビスタランド、82億ペソの返済期限を延長 満期前日に開示、新たな期日と条件は示さず",
+  "lead": "フィリピンの住宅大手ビスタランドは12月28日、翌29日に満期を迎える82億ペソ（約208億円）の企業ノートについて、期限の延長を確保したと開示した。目先の返済は避けたが、新しい期日も条件も明らかにしていない。12月上旬に社債の支払いが遅れたばかりで、資金繰りへの関心は続く。",
+  "summaryHtml": "<ul><li>延長したのは、2016年12月に契約し、2017年5月の追加借り入れで膨らんだ企業ノート。</li><li>フィリピン証券取引所への開示は1文だけで、延長の期間や条件の変更の有無には触れていない。</li><li>9月末の現金と現金同等物は14.3億ペソ（約36億円）。1年以内に返済するノートは324億ペソ（約823億円）だった。</li><li>2027年7月までに、4.2億ドル（約680億円）のドル建て債が満期を迎える。</li></ul>",
+  "bodyHtml": "<h3>借り換えの説明から、期限の延長へ</h3><p>ビスタランド（Vista Land & Lifescapes）は、元上院議長のマニュエル・ビラー（Manuel Villar）氏が率いる上場企業だ。現地のコンテクスト（Context.ph）によると、同社はこれまで、国内の銀行を通じて借り換えを進めていると説明していた。チャイナバンク（China Banking Corp.）の未使用の融資枠から54億ペソ（約137億円）を引き出し、満期分のかなりの部分に充てる内容だ。</p><p>28日の開示は82億ペソの期限の延長を伝えたもので、この融資枠を使ったのかどうかは、確認した報道からは分からない。延長に応じた貸し手の名前も示されていない。</p><h3>12月は支払いの遅れと格下げが続いた</h3><p>同社は12月7日に満期を迎えた個人向け社債31.7億ペソ（約81億円）を期日に払えず、猶予期間の最終日の15日に、株主からの立て替え資金で決済したと説明した。格付け会社フィルレーティングス（PhilRatings）は13日、この満期分を含む総額60億ペソ（約152億円）の社債の格付けを最上位から大きく引き下げ、見通しも「ネガティブ」とした。</p><p>会社は猶予期間内の支払いであり、債務不履行には当たらないとの立場を取ってきた。今回の延長は、12月に残っていた大きな返済を先に送るものだ。負債そのものが減ったわけではない。</p><h3>取引のある日系企業は条件の開示に注目</h3><p>同社の利払いなどの負担は重い。2025年の営業外費用は37.6%増の135.2億ペソ（約343億円）で、純利益は59.15%減った。2026年1〜3月期の純利益は0.93%増の12億ペソ（約30億円）と、ほぼ横ばいだった。フィルレーティングスは、一時的な利益を除けば、2025年と2026年1〜9月は純損失だったと指摘している。</p><p>住宅や商業施設の建設、設備の納入で同社と関わる日系企業には、支払いの条件や工事の進み具合を確かめる材料になる。次の焦点は、延長後の期日と金利、担保の有無がいつ示されるかだ。2027年のドル建て債の借り換えに道筋が付くかどうかも、同社の信用を左右するとみられる。</p>",
+  "dataFigure": "82億ペソ",
+  "dataLabel": "返済期限を延長した企業ノート（図は現金などとの比較）",
+  "dataSource": "ビスタランドの開示・財務諸表（Context.ph、HeadTopics掲載のRappler記事要約）、2026年12月28日",
+  "chart": {
+    "bars": [
+      {
+        "label": "現金など",
+        "value": 14.3,
+        "display": "14.3億"
+      },
+      {
+        "label": "延長分",
+        "value": 82,
+        "display": "82億"
+      },
+      {
+        "label": "1年内",
+        "value": 324,
+        "display": "324億"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "name": "Context.ph",
+      "title": "Vista Land secures reprieve on P8.2B debt maturity",
+      "url": "https://context.ph/2026/12/28/vista-land-secures-reprieve-on-p8-2b-debt-maturity/",
+      "date": "2026-12-28"
+    },
+    {
+      "name": "HeadTopics（Rapplerの記事の要約）",
+      "title": "Vista Land Secures P8.2-Billion Notes Extension One Day Before Maturity",
+      "url": "https://ph.headtopics.com/news/vista-land-secures-p8-2-billion-notes-extension-one-day-91081539",
+      "date": "2026-12-28"
+    },
+    {
+      "name": "Daily Tribune",
+      "title": "Vista Land taps shareholders to settle P3.17-B debt",
+      "url": "https://tribune.net.ph/2026/12/16/vista-land-taps-shareholders-to-settle-p317-b-debt",
+      "date": "2026-12-16"
+    },
+    {
+      "name": "InsiderPH",
+      "title": "PhilRatings downgrades Vista Land bonds 21 notches to 'near default'",
+      "url": "https://insiderph.com/philratings-downgrades-vista-land-bonds-21-notches-to-near-default",
+      "date": "2026-12-13"
+    }
+  ],
+  "seoTitle": "ビスタランド、82億ペソの返済期限を延長",
+  "seoDescription": "フィリピンの住宅大手ビスタランドが、12月29日満期の企業ノート82億ペソの期限を延長した。新しい期日と条件は非公表。9月末の現金は14.3億ペソで、2027年にはドル建て債の満期も控える。",
+  "tags": [
+    "フィリピン",
+    "ビスタランド",
+    "Vista Land",
+    "社債",
+    "PhilRatings",
+    "不動産デベロッパー"
+  ],
+  "publishAt": "2026-12-28T14:30:00+09:00",
+  "articleType": "news",
+  "language": "ja",
+  "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/philippines-vista-land-8-2-billion-peso-notes-maturity-extension-dec-29-2026.png"
+}

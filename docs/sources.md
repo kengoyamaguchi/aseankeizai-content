@@ -31,6 +31,7 @@
 
 ## タイ
 
+- [読める・日付あり] thaipbs.or.th、thaipbsworld.com、nationthailand.com、infoquest.co.th、thansettakij.com の個別記事（WebFetch）。dailynews.co.th、kaohoon.com は403で、Chrome は未接続のため未試行（2026-12-28 午後）
 - [読める・日付あり] nationthailand.com、thansettakij.com、infoquest.co.th、mgronline.com の個別記事（WebFetch）。kaohoon.com、khaosodenglish.com、matichon.co.th は WebFetch 403・Chrome で読めた（2026-12-28 昼）
 - [読める・日付あり] nationthailand.com、thansettakij.com、mgronline.com、posttoday.com、brandbuffet.in.th、pptvhd36.com、jen.jiji.com の個別記事（WebFetch）。biztalknews.com は403で、Chrome でもボット検証のため読めない（2026-12-28 午前）
 - [読める・日付あり] infoquest.co.th、thansettakij.com、mgronline.com、nationthailand.com、policywatch.thaipbs.or.th の個別記事（WebFetch）。matichon.co.th は WebFetch 403・Chrome で読めた（2026-12-28 朝）
@@ -66,6 +67,7 @@
 
 ## インドネシア
 
+- [読める・日付あり] kontan.co.id、investortrust.id、theiconomics.com、katadata.co.id の個別記事（WebFetch）。mediakompeten.co.id は520（2026-12-28 午後）
 - [読める・日付あり] keuangan.kontan.co.id、periskop.id、infobanknews.com、katadata.co.id、jawapos.com の個別記事（WebFetch）。cnbcindonesia.com は表示日が新しくても中身が数か月前の記事がある（2026-12-28 昼）
 - [読める・日付あり] nasional.kontan.co.id、rri.co.id、ekonomi.republika.co.id、katadata.co.id、investortrust.id、nu.or.id、owrite.id の個別記事（WebFetch）。bmkg.go.id は WebFetch 403・Chrome でも本文が途中で切れる（2026-12-28 午前）
 - [読める・日付あり] nasional.kontan.co.id、cnbcindonesia.com、investortrust.id、nasional.kompas.com、jawapos.com、owrite.id の個別記事（WebFetch）。kemenhub.go.id は拒否、cnbcindonesia.com/news/indeks は404（2026-12-28 朝）
@@ -105,6 +107,7 @@
 
 ## ベトナム
 
+- [読める・日付あり] vnexpress.net、baogialai.com.vn、cand.vn、daibieunhandan.vn、cafef.vn の個別記事（WebFetch）（2026-12-28 午後）
 - [読める・日付あり] vietnamplus.vn、vtv.vn、viettimes.vn、znews.vn、vir.com.vn の個別記事（WebFetch）（2026-12-28 昼）
 - [読める・日付あり] tuoitre.vn、dantri.com.vn、vnexpress.net、vietstock.vn、vietnamnet.vn、nguoiquansat.vn、en.vneconomy.vn の個別記事（WebFetch）（2026-12-28 午前）
 - [読める・日付あり] dtinews.dantri.com.vn、en.vietnamplus.vn、baotintuc.vn、doanhnghieptiepthi.vn、vir.com.vn、baochinhphu.vn、vnexpress.net の個別記事（WebFetch）。vietnamtourism.gov.vn の統計ページは接続エラー（2026-12-28 朝）
@@ -133,6 +136,7 @@
 
 ## フィリピン
 
+- [読める・日付あり] context.ph、tribune.net.ph、insiderph.com、sunstar.com.ph の個別記事（WebFetch）。rappler.com は403で、robots.txt も ClaudeBot を禁じているため開かない。inquirer.net は403（2026-12-28 午後）
 - [読めない] businessmirror.com.ph — robots.txt が、許可一覧に無いクローラーを全ページ禁止にしている。CLAUDE.md の「robots で禁止」にあたるので使わない。下の行の「読める」より、この行を優先する（2026-12-28 昼）
 - [読める・日付あり] dailyguardian.com.ph、newswatchplus.ph の個別記事（WebFetch）。mb.com.ph は Chrome でもボット検証（2026-12-28 昼）
 - [読める・日付あり] tribune.net.ph/business の一覧と個別記事、context.ph、manilatimes.net、philstar.com の個別記事（WebFetch）。bworldonline.com は WebFetch 403・Chrome で読めた（2026-12-28 午前）
@@ -168,6 +172,7 @@
 
 ## マレーシア
 
+- [読める・日付あり] dosm.gov.my の発表ページと PDF、bernamabiz.com と thestar.com.my の個別記事（WebFetch）。malaymail.com は403、theedgemalaysia.com の一覧は空（2026-12-28 午後）
 - [読める・日付あり] thestar.com.my、lowyat.net の個別記事（WebFetch）。malaymail.com は WebFetch 403・Chrome で読めた。hasil.gov.my/en/e-invoice/ は404（2026-12-28 昼）
 - [読める・日付あり] thestar.com.my、paultan.org、technode.global、dosm.gov.my（HTML）の個別ページ（WebFetch）。bharian.com.my は WebFetch 403・Chrome で読めた。businesstoday.com.my は403、thesun.my/business と freemalaysiatoday.com/category/business の一覧は Chrome でも取れない（2026-12-28 午前）
 - [読める・日付あり] lowyat.net、sinarharian.com.my、thestar.com.my、freemalaysiatoday.com の個別記事（WebFetch）。malaymail.com、nst.com.my、bharian.com.my の個別記事は WebFetch 403・Chrome で読めた。nst.com.my/business/corporate は Chrome でも見出しのみ（2026-12-28 朝）
@@ -199,6 +204,7 @@
 
 ## シンガポール
 
+- [読める] edb.gov.sg/en/corporate-news/monthly-manufacturing-performance — 製造業生産の月次。発表は14:00 JST（現地13:00）。asiaone.com の個別記事も読める。businesstimes.com.sg は拒否（2026-12-28 午後）
 - [読める・日付あり] channelnewsasia.com、businesstimes.com.sg、police.gov.sg の個別記事（Chrome）。straitstimes.com の速報ページは見出しだけ（2026-12-28 昼）
 - [読める・日付あり] businesstimes.com.sg、straitstimes.com（Chrome）、mom.gov.sg の発表、caas.gov.sg の発表と制度ページ、vulcanpost.com（WebFetch）。asiaone.com/business と mothership.sg の一覧は使えない（2026-12-28 午前）
 - [読める・日付あり] straitstimes.com、businesstimes.com.sg、channelnewsasia.com（Chrome）、mom.gov.sg の制度ページと PDF、hdb.gov.sg の価格指数 PDF（日付なし）、taxnews.ey.com、orangetee.com の PDF（WebFetch）。edgeprop.sg は403（2026-12-28 朝）
