@@ -4,15 +4,16 @@ import { notFound } from "next/navigation";
 import { EntryMeta, Thumb } from "@/components/ArticleList";
 import { ShareButtons } from "@/components/novel/ShareButtons";
 import { articleBySlug, type Article } from "@/lib/content";
-import { allFeatures, featureBySlug, featureDate, featurePagePath, featurePath, FEATURES_PATH, isLive } from "@/lib/features";
+import { featureBySlug, featureDate, featurePagePath, featurePath, FEATURES_PATH, isLive, liveFeatures } from "@/lib/features";
 import { cleanFeatureHtml } from "@/lib/sanitize";
 import { absoluteUrl, articlePath, PUBLISHER, SITE_NAME, SITE_URL } from "@/lib/site";
 
 // 公開時刻を過ぎた特集は、次の作り直し（最大5分）で出る
 export const revalidate = 300;
-export const dynamicParams = false;
+// 公開した特集だけをビルド時に作る。公開前の特集は、公開後の最初のアクセスで作る（特集のトップと同じ）
+export const dynamicParams = true;
 export function generateStaticParams() {
-  return allFeatures.flatMap((f) => f.pages.map((p) => ({ feature: f.slug, page: p.slug })));
+  return liveFeatures().flatMap((f) => f.pages.map((p) => ({ feature: f.slug, page: p.slug })));
 }
 
 type Props = { params: Promise<{ feature: string; page: string }> };

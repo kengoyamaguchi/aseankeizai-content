@@ -2,15 +2,17 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { ShareButtons } from "@/components/novel/ShareButtons";
-import { allFeatures, featureBySlug, featurePath, FEATURES_PATH, isLive } from "@/lib/features";
+import { featureBySlug, featurePath, FEATURES_PATH, isLive, liveFeatures } from "@/lib/features";
 import { cleanFeatureHtml } from "@/lib/sanitize";
 import { absoluteUrl, PUBLISHER, SITE_NAME, SITE_URL } from "@/lib/site";
 
 // 公開時刻を過ぎた特集は、次の作り直し（最大5分）で出る
 export const revalidate = 300;
-export const dynamicParams = false;
+// 公開した特集だけをビルド時に作る。公開前の特集は作り置きせず、公開後の最初のアクセスで作る
+// （作り置きすると、公開直後の最初の読者に「見つかりません」の古いページが出るため）
+export const dynamicParams = true;
 export function generateStaticParams() {
-  return allFeatures.map((f) => ({ feature: f.slug }));
+  return liveFeatures().map((f) => ({ feature: f.slug }));
 }
 
 type Props = { params: Promise<{ feature: string }> };
