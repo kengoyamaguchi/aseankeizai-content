@@ -1,7 +1,452 @@
 {
-  "generatedAt": "2026-12-29T15:24:59+09:00",
+  "generatedAt": "2026-12-29T18:41:25+09:00",
   "site": "東南アジア経済新聞",
   "articles": [
+    {
+      "slug": "indonesia-indokripto-coin-cancels-200-billion-rupiah-bitera-data-center-stake",
+      "country": "インドネシア",
+      "category": "企業・産業",
+      "title": "インドネシアの暗号資産会社、データセンターへの出資を撤回 2,000億ルピアで10%の計画",
+      "lead": "インドネシアの上場企業インドクリプト・コイン・スメスタ（COIN）は、データセンター運営会社への2,000億ルピア（約18億円）の出資を取りやめた。12月28日に契約の終了で合意し、29日に開示した。国内外の経済情勢を考慮したという。上場後で初の買収案件で、暗号資産以外に事業を広げる第一歩とされていた。",
+      "dataFigure": "2,000億ルピア",
+      "dataLabel": "COINが取りやめたデータセンター会社への出資額",
+      "dataSource": "COINの開示、IDX Channel、2026年12月29日",
+      "summaryHtml": "<ul><li>出資先は、データセンター「ビテラ」を運営するミトラ・インフォマティカ・グミランである。</li><li>新株122万3,435株を引き受け、10%を持つ計画だった。</li><li>条件付きの契約を結んだのは11月13日で、約1か月半での撤回となった。</li><li>ビテラはジャカルタのクニンガン地区にあり、容量は30メガワットを超える。</li></ul>",
+      "bodyHtml": "<h3>「現時点では」進めないと説明</h3><p>インドクリプト（PT Indokripto Koin Semesta Tbk）のインディラ・インダ（Indira Indah）会社秘書役は、取引の計画を全体にわたって見直した結果だと説明した。両社は、いまの時点では新株の引き受けを進めないことで一致した。どの経済指標を重くみたのか、将来また協議するのかは、報道からは分からない。</p><p>同社は2025年7月に上場した。11月に契約を結んだ際には、投資先を広げ、事業の機会を増やすための戦略的な一歩と位置付けていた。</p><h3>企業価値は約2兆ルピアの計算だった</h3><p>10%で2,000億ルピアという条件から逆算すると、ミトラ社（PT Mitra Informatika Gemilang）の価値は約2兆ルピア（約178億円）となる。同社はMMSグループ・インドネシア（MMS Group Indonesia）の傘下にある。</p><p>計画していたのは既存株の買い取りではなく、新株の引き受けである。このため撤回により、ミトラ社に入るはずだった資金が入らなくなる。データセンターの運営や増設の計画に影響があるかどうかは示されていない。</p><h3>異業種からの参入に慎重さ</h3><p>データセンターは、電力設備や冷却装置に多額の先行投資がかかり、回収に時間を要する。本業と異なる企業にとっては、景気の先行きが読みにくい時期ほど、資金を長く固定する判断が難しくなる。今回の撤回も、こうした慎重さの表れとみられる。</p><p>ただし、1社の判断だけで市場全体の需要が弱まったとはいえない。現地でサーバーの設置場所を借りる日系企業や、設備を納める日系メーカーは、個々の運営会社の資金繰りと増設の時期を分けて見る必要がある。</p><p>提携や出資を検討する場合は、条件付きの契約が実行に至らないこともある点を踏まえ、解除の条件や代わりの資金の手当てを早い段階で確かめておくことが重要になる。</p>",
+      "sources": [
+        {
+          "name": "IDX Channel",
+          "title": "COIN Batalkan Rencana Ekspansi ke Bisnis Data Center",
+          "url": "https://www.idxchannel.com/market-news/coin-batalkan-rencana-ekspansi-ke-bisnis-data-center",
+          "date": "2026-12-29"
+        },
+        {
+          "name": "investor.id",
+          "title": "Batal Caplok Saham Data Center",
+          "url": "https://investor.id/market/467508/batal-caplok-saham-data-center",
+          "date": "2026-12-29"
+        },
+        {
+          "name": "Kontan",
+          "title": "COIN Akuisisi 10% Saham Pengelola Bitera, Transaksi Bernilai Rp 200 Miliar",
+          "url": "https://insight.kontan.co.id/news/coin-akuisisi-10-saham-pengelola-bitera-transaksi-bernilai-rp-200-miliar-update",
+          "date": "2026-11-18"
+        }
+      ],
+      "seoTitle": "インドクリプト、データセンター出資を撤回",
+      "seoDescription": "インドネシアの上場企業インドクリプト（COIN）が、データセンター運営会社への2,000億ルピアの出資を撤回した。計画の中身、撤回の理由、日系企業が見るべき点を解説する。",
+      "tags": [
+        "インドネシア",
+        "インドクリプト",
+        "COIN",
+        "データセンター",
+        "ビテラ",
+        "MMSグループ"
+      ],
+      "articleType": "news",
+      "language": "ja",
+      "publishAt": "2026-12-29T21:10:00+09:00",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/indonesia-indokripto-coin-cancels-200-billion-rupiah-bitera-data-center-stake.png"
+    },
+    {
+      "slug": "malaysia-mediasas-january-2027-60-private-hospitals-drg-hybrid-payment",
+      "country": "マレーシア",
+      "category": "経済",
+      "title": "マレーシアの標準医療保険MediAsas、1月開始へ 民間60病院超が参加、支払いの半分を定額に",
+      "lead": "マレーシアで2027年1月に始まる標準型の民間医療保険「MediAsas」に、第1段階で60を超える民間病院が加わる見通しとなった。加入者の治療費は、対象の区分について、支払いの半分を病気の種類ごとに決めた額で算定する。2桁の上昇が続いてきた医療費の伸びを抑えられるかが試される。",
+      "dataFigure": "60病院超",
+      "dataLabel": "MediAsasの第1段階に参加する見込みの民間病院",
+      "dataSource": "ProtectHealth、Malay Mail（Bernama）、2026年12月29日",
+      "summaryHtml": "<ul><li>加入者の対象の治療では、病院への支払いの半分を診断群分類（DRG）で決め、残り半分は従来の出来高払いとする。</li><li>事前の試行には10病院と保険会社など6社が加わり、実際の症例を使って請求を模擬した。</li><li>年間の補償上限は、基本型が10万リンギ（約388万円）、上位型が30万リンギ（約1,160万円）である。</li><li>中央銀行によると、いまある医療保険を置き換えるものではない。</li></ul>",
+      "bodyHtml": "<h3>病名の区分ごとに支払額を決める</h3><p>新しい方式は、診断群分類（DRG）と呼ばれる。似た病気や治療の患者を1つの区分にまとめ、区分ごとに決めた額をもとに病院へ支払う。検査や薬、材料を1つずつ請求する方式に比べ、費用を予測しやすい。</p><p>仕組みを担うプロテクトヘルス（ProtectHealth Corporation）は、保健省の傘下にある非営利組織である。ワン・モハマド・ハズワン（Wan Mohd Hazwan Wan Mohd Najib）最高経営責任者（CEO）は29日の番組で、参加は60〜70病院か、それ以上になるとの見方を示した。病院の準備を確かめる作業を毎日続けているという。</p><h3>値下げではなく伸びの抑制が狙い</h3><p>医療専門メディアのCodeBlueによると、マレーシア中央銀行がまとめた医療費の上昇率は2023年が12.6%、2024年が約15%だった。CEOは同メディアに対し、医療費は今後も上がるとしたうえで、来年の伸びが1桁に収まれば成功だと語っている。</p><p>請求額がすぐに下がる制度ではない点には注意が要る。当初の区分は303で、民間病院の入院・日帰り症例の約79.1%にあたる。この方式を使うのはMediAsasの加入者が対象の区分の治療を受ける場合で、複雑な症例などは従来の出来高払いが続く。対象は4〜5年目に約90%まで広がる見込みだ。</p><h3>日系企業の福利厚生にも選択肢</h3><p>MediAsasは保険会社と、イスラム式の保険であるタカフルの事業者が販売する。60歳になると、基本型の補償上限は15万リンギ（約582万円）に上がる。中央銀行によれば、過去の保険金の支払いは99%が6万リンギ（約233万円）を下回っており、多くの治療は上限内に収まる計算になる。</p><p>現地の従業員に医療保険を用意する日系企業には、標準型のMediAsasと、会社の団体保険をどう組み合わせるかが検討の課題になりうる。中央銀行は、既存の商品を取りやめるよう保険会社に指示してはいないと説明する。ただし、各社が品ぞろえを見直すことはありうるとしている。</p><p>まずは、契約中の保険の更新条件と、利用する病院が参加するかどうかを確かめたい。新しい支払い方式が保険料の伸びにどう響くかは、開始後の実績を待つ必要がある。</p>",
+      "sources": [
+        {
+          "name": "Malay Mail（Bernama）",
+          "title": "MediAsas rollout to introduce new billing model aimed at curbing medical cost inflation",
+          "url": "https://www.malaymail.com/news/malaysia/2026/12/29/mediasas-rollout-to-introduce-new-billing-model-aimed-at-curbing-medical-cost-inflation/248873",
+          "date": "2026-12-29"
+        },
+        {
+          "name": "CodeBlue",
+          "title": "DRG No Silver Bullet For Medical Inflation, But A Crucial First Step: ProtectHealth",
+          "url": "https://codeblue.galencentre.org/2026/12/drg-no-silver-bullet-for-medical-inflation-but-a-crucial-first-step-protecthealth/",
+          "date": "2026-12-16"
+        },
+        {
+          "name": "Malay Mail（Bernama）",
+          "title": "MediAsas to complement, not replace, existing medical insurance, says Bank Negara",
+          "url": "https://www.malaymail.com/news/malaysia/2026/12/02/mediasas-to-complement-not-replace-existing-medical-insurance-says-bank-negara/245673",
+          "date": "2026-12-02"
+        }
+      ],
+      "seoTitle": "マレーシア標準医療保険、60病院超が参加へ",
+      "seoDescription": "マレーシアで2027年1月に始まる標準型医療保険MediAsasに民間60病院超が参加する見通し。支払いの半分を定額にする仕組みと、日系企業の福利厚生への影響を解説する。",
+      "tags": [
+        "マレーシア",
+        "MediAsas",
+        "医療保険",
+        "DRG",
+        "ProtectHealth",
+        "マレーシア中央銀行"
+      ],
+      "articleType": "news",
+      "language": "ja",
+      "publishAt": "2026-12-29T21:00:00+09:00",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/malaysia-mediasas-january-2027-60-private-hospitals-drg-hybrid-payment.png"
+    },
+    {
+      "slug": "thailand-rubber-eudr-december-30-2026-eu-exports-up-to-90-percent-compliant",
+      "country": "タイ",
+      "category": "貿易・物流",
+      "title": "EUの森林破壊防止規則、30日に適用開始 タイは欧州向けゴムの最大90%が適合と見込む",
+      "lead": "欧州連合（EU）の森林破壊防止規則（EUDR）の適用が12月30日に始まる。天然ゴムも対象で、タイ政府はEU向けに輸出するゴムの最大90%が基準を満たすと見込む。農園の位置まで示せる原料かどうかが、欧州向けの取引の前提となる。",
+      "dataFigure": "最大90%",
+      "dataLabel": "EU向けゴムのうち規則に適合する見込みの割合",
+      "dataSource": "タイ農業・協同組合省、The Nation、2026年12月29日",
+      "summaryHtml": "<ul><li>1〜10月のEU向けゴム輸出は約22万5,968トンで、前年の同じ期間より約4,762トン多い。</li><li>タイゴム公社には農家124万人、面積で1,551万ライ（約248万ヘクタール）が登録している。</li><li>このうち土地の権利書がある農家の登録分は1,072万ライ（約7割）である。</li><li>EUの分類で、タイは低リスク国に入る。</li></ul>",
+      "bodyHtml": "<h3>「森林を壊していない」証明が必要に</h3><p>規則は、牛、カカオ、コーヒー、パーム油、天然ゴム、大豆、木材の7品目と、それらから作る一部の製品を対象とする。EU市場に最初に出す事業者は、森林破壊に関わらず、生産国の法律にも沿った品であることを確かめ、申告しなければならない。</p><p>欧州委員会の説明では、大企業と中規模企業への適用が12月30日に始まり、多くの零細・小規模企業は2027年6月30日からとなる。一方、タイ側の発表は中規模の事業者を2027年6月30日からとしており、食い違いがある。取引先の規模によって対応の時期が変わるため、欧州委員会の資料で確かめておきたい。</p><h3>産地をたどる仕組みづくり</h3><p>スリヤ・ジュンルンルアンキット（Suriya Juangroongruangkit）農業・協同組合相は、農家の登録情報と農園の地図を結び付け、原料の産地をたどれるようにすると説明した。農家から工場、輸出業者まで、供給網の全体に対応を求めている。</p><p>権利書のある農家の登録面積は、公社に登録された面積の約7割にあたる。国際的な森林認証を受けた面積は約7万2,000ライ（約1万1,500ヘクタール）と、まだごく一部である。発表は、残る約3割の扱いには触れていない。</p><p>タイゴム公社（Rubber Authority of Thailand）は、公社の取引システムを通したゴムなら100%産地をたどれるとしている。90%という数字は政府の見込みであり、欧州側の審査を経た実績ではない。</p><h3>日系メーカーは原料の分別を点検</h3><p>タイの天然ゴムを使って製品を作り、欧州に出す日系企業は、仕入れ先から位置情報や合法性の書類を受け取れるかが問われる。条件を満たす原料とそうでない原料を、工場で混ぜずに管理する仕組みも要る。</p><p>確認できる原料に需要が集まれば、価格に差がつく可能性もある。適用開始の後に、欧州の買い手がどこまで細かい資料を求めるかが注目される。</p>",
+      "sources": [
+        {
+          "name": "The Nation",
+          "title": "Suriya confident Thai rubber sector can meet EU deforestation rules",
+          "url": "https://www.nationthailand.com/pr-news/business/economy/40075198",
+          "date": "2026-12-29"
+        },
+        {
+          "name": "SpringNews",
+          "title": "'สุริยะ' ย้ำยางไทยพร้อมรับกฎ EUDR คาด 90% ของยางส่งออกไป EU ผ่านเกณฑ์",
+          "url": "https://www.springnews.co.th/news/pr-news/866182",
+          "date": "2026-12-28"
+        },
+        {
+          "name": "欧州委員会",
+          "title": "Deforestation Regulation implementation",
+          "url": "https://green-forum.ec.europa.eu/nature-and-biodiversity/deforestation-regulation-implementation_en",
+          "date": "2026-12-21"
+        }
+      ],
+      "seoTitle": "タイの欧州向けゴム、最大90%がEUDR適合へ",
+      "seoDescription": "EUの森林破壊防止規則（EUDR）が12月30日に適用開始。タイ政府は欧州向けゴムの最大90%が適合と見込む。適用時期の注意点と、日系メーカーの原料管理への影響を解説する。",
+      "tags": [
+        "タイ",
+        "EUDR",
+        "天然ゴム",
+        "タイゴム公社",
+        "スリヤ農相",
+        "欧州連合"
+      ],
+      "articleType": "news",
+      "language": "ja",
+      "publishAt": "2026-12-29T20:50:00+09:00",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/thailand-rubber-eudr-december-30-2026-eu-exports-up-to-90-percent-compliant.png"
+    },
+    {
+      "slug": "philippines-emap-fraud-prevention-uniondigital-app-outage-december-29",
+      "country": "フィリピン",
+      "category": "IT・スタートアップ",
+      "title": "フィリピン電子マネー団体、不正対策の強化を表明 中銀は相次ぐ障害で規制の順守を要求",
+      "lead": "フィリピンの電子マネー業界団体は12月28日、不正の防止とサイバー防衛を強める方針を示した。中央銀行が、相次ぐ障害を受けて金融機関に規制の順守を求めたことに応じたものだ。現地の専門メディアによると、ユニオンデジタル銀行ではアプリの停止が約1週間続いている。",
+      "dataFigure": "約1週間",
+      "dataLabel": "ユニオンデジタル銀行のアプリの停止期間",
+      "dataSource": "BitPinas、2026年12月29日",
+      "summaryHtml": "<ul><li>業界団体は、当局、銀行、通信会社、技術会社、利用者を含む国全体での取り組みを呼びかけた。</li><li>ユニオンデジタル銀行は停止を「システムの保守」と説明し、原因も復旧の時期も示していない。</li><li>同行は、別の方法で資金を引き出す手順を顧客にメールで案内し始めた。</li><li>中央銀行は、規則に従わない金融機関には制裁がありうると警告している。</li></ul>",
+      "bodyHtml": "<h3>中銀の求めに業界が歩調</h3><p>声明を出したのは、フィリピン電子マネー協会（E-Money Association of the Philippines、EMAP）である。電子ウォレットは多くの人と企業の日々の支払いを支えているとし、利用が増える年末にその信頼を守ることを最優先に挙げた。会員各社は、適時の情報提供と迅速な顧客対応にも努めるという。</p><p>一方で協会は、対策に多額の資源が要る時期だけに、決済の仕組みを長く保てるような政策も欠かせないと訴えた。安全への投資が増えるなか、事業者の負担に配慮を求めたものとみられる。</p><h3>12月15日の給料日にも不調</h3><p>同国では12月15日の給料日に、複数の銀行と電子マネーでアプリや送金の不調が重なった。フィリピン中央銀行（BSP）は21日の声明で、処理能力の不足、システムの更新、サイバー攻撃の脅威などが原因になりうると説明した。</p><p>中銀は、処理能力や更新に伴う停止なら、できるだけ事前に適時の情報を出し、速やかに解消するよう求めた。身に覚えのない取引の苦情は優先して調べ、必要な場合には資金を取り戻して返すことも指示している。</p><h3>統合を控えた銀行で長引く停止</h3><p>専門メディアのBitPinasによると、ユニオンデジタル銀行（UnionDigital Bank）の停止は29日の時点で約7日に及ぶ。親会社のユニオンバンク（Union Bank of the Philippines）は10月、同行の事業を本体に統合することを取締役会で決めており、2027年4月までの完了を目指す。同行は、今回の停止と統合の関係には触れていない。協会の声明も、同行の件には触れていない。</p><h3>日系企業は支払い手段を複数に</h3><p>現地で給与や経費をアプリ経由で支払う日系企業には、1つの銀行に頼る危うさが改めて示された形だ。別の銀行の口座や窓口での手続きなど、代わりの手段を決めておくことが現実的な備えになる。</p><p>従業員が給与の受け取りに使う銀行で停止が続けば、生活費の立て替えなどの相談が会社に寄せられることも考えられる。中銀が個別の金融機関にどのような対応を取るか、また年明けの給料日を無事に越えられるかが次の焦点となる。</p>",
+      "sources": [
+        {
+          "name": "Philstar",
+          "title": "Banking apps, GCash services go down on pre-Christmas payday",
+          "url": "https://www.philstar.com/business/2026/12/16/2577214/banking-apps-gcash-hit-disruptions-last-payday-christmas",
+          "date": "2026-12-16"
+        },
+        {
+          "name": "The Manila Times",
+          "title": "E-money players back stricter payment rules",
+          "url": "https://www.manilatimes.net/2026/12/29/business/top-business/e-money-players-back-stricter-payment-rules/2498202",
+          "date": "2026-12-29"
+        },
+        {
+          "name": "BitPinas",
+          "title": "Holiday Spending Tests Digital Bank Access as UnionDigital Outage Persists",
+          "url": "https://bitpinas.com/fintech/uniondigital-maintenance-dec2026",
+          "date": "2026-12-29"
+        },
+        {
+          "name": "Philippine News Agency",
+          "title": "BSP directs banks to ensure alternative services during system disruptions",
+          "url": "https://www.pna.gov.ph/article/bsp-directs-banks-to-ensure-alternative-services-during-system-disruptions",
+          "date": "2026-12-21"
+        }
+      ],
+      "seoTitle": "フィリピン電子マネー団体、不正対策を強化へ",
+      "seoDescription": "フィリピンの電子マネー業界団体が不正対策の強化を表明した。ユニオンデジタル銀行のアプリは約1週間停止。中銀の対応と、日系企業が備えるべき支払い手段を解説する。",
+      "tags": [
+        "フィリピン",
+        "電子マネー",
+        "EMAP",
+        "ユニオンデジタル銀行",
+        "フィリピン中央銀行",
+        "サイバーセキュリティー"
+      ],
+      "articleType": "news",
+      "language": "ja",
+      "publishAt": "2026-12-29T20:40:00+09:00",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/philippines-emap-fraud-prevention-uniondigital-app-outage-december-29.png"
+    },
+    {
+      "slug": "singapore-november-2026-domestic-supply-price-44-7-percent-producer-price-47-1",
+      "country": "シンガポール",
+      "category": "経済",
+      "title": "シンガポールの11月国内供給物価、44.7%上昇 前月比は3.0%低下、4カ月続いた上昇が止まる",
+      "lead": "シンガポール統計局が12月29日に発表した11月の国内供給物価指数は、前年同月比44.7%の上昇だった。10月の51.0%から伸びは鈍り、前月比では3.0%低下した。石油が下げた一方、石油以外は上昇が続いており、企業の仕入れ価格は高い水準にとどまる。",
+      "dataFigure": "44.7%",
+      "dataLabel": "11月の国内供給物価指数の前年同月比",
+      "dataSource": "シンガポール統計局、2026年12月29日",
+      "summaryHtml": "<ul><li>石油の指数は前月比12.5%低下したが、前年の同じ月よりは59.4%高い。</li><li>石油以外の指数は前月比0.9%上昇し、11カ月続けて上がった。</li><li>国内で作る製品の価格指数は前年同月比47.1%上昇、前月比0.6%低下だった。</li><li>輸入物価は前月比3.7%低下し、6月以来の下げとなった。</li></ul>",
+      "bodyHtml": "<h3>石油の反落が全体を押し下げ</h3><p>国内供給物価指数は、国内で作られた品と輸入品のうち、国内で使われるものの価格を測る。輸入品は運賃や保険料を含む価格、国内品は工場出荷時の価格で調べる。家計が店頭で払う値段を示す消費者物価とは別の指標である。</p><p>10月まで4カ月続いた前月比の上昇は、石油の大幅な下げで止まった。前年同月比でみた石油の伸びも、10月の88.6%から59.4%に縮まっている。その結果、全体の伸びは10月の51.0%から44.7%に鈍り、前月比は3.0%の低下となった。</p><h3>石油以外は伸びがわずかに拡大</h3><p>見落とせないのは、石油を除く指数の動きだ。前年同月比の上昇率は40.1%と、10月の39.6%をわずかに上回った。前月比の伸びは2.4%から0.9%に縮んだものの、下げには転じていない。</p><p>製造品の価格指数でも同じ傾向がみられる。石油以外は前年同月比48.7%上昇し、10月の47.9%から拡大した。燃料安だけでは、企業の負担が軽くなったとはいえない。統計局の公表資料の要約には、石油以外が上がった理由の説明はない。</p><h3>貿易の価格も下げに転じる</h3><p>輸入物価は前年同月比16.0%、輸出物価は同17.6%の上昇で、いずれも10月より伸びが鈍った。前月比では輸出物価も2.9%低下した。輸出物価の石油以外の品目は前年同月比9.1%の上昇で、国内供給物価の石油以外（40.1%）との差が大きい。指数ごとに対象の品目や重みが違うため、単純に比べることはできない。</p><h3>日系企業は燃料と部材を分けて交渉を</h3><p>シンガポールで原材料を仕入れる日系の製造業や商社は、燃料に連動する費用と、それ以外の部材の費用を分けて見る必要がある。石油の値下がりを理由に、燃料の割増料金の引き下げを求める余地が出る一方、部材では値上げの要請が続く可能性がある。</p><p>前年比の伸びは、比べる前年の水準にも左右される。次の12月分では、石油の下げが続くかどうかに加え、石油以外の前月比が低下に転じるかが焦点となる。</p>",
+      "chart": {
+        "bars": [
+          {
+            "label": "全体10月",
+            "value": 51,
+            "display": "51.0%"
+          },
+          {
+            "label": "全体11月",
+            "value": 44.7,
+            "display": "44.7%"
+          },
+          {
+            "label": "石油",
+            "value": 59.4,
+            "display": "59.4%"
+          },
+          {
+            "label": "石油以外",
+            "value": 40.1,
+            "display": "40.1%"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "name": "シンガポール統計局",
+          "title": "Singapore Manufactured Products & Domestic Supply Price Indices (2023=100), Nov 2026",
+          "url": "https://www.singstat.gov.sg/publication-resources/spore-manufactured-products-domestic-supply-price-indices-nov2026",
+          "date": "2026-12-29"
+        },
+        {
+          "name": "シンガポール統計局",
+          "title": "Import & Export Price Indices (2023=100), Nov 2026",
+          "url": "https://www.singstat.gov.sg/publication-resources/import-and-export-price-indices-nov2026",
+          "date": "2026-12-29"
+        },
+        {
+          "name": "Finimize",
+          "title": "Singapore Factory Price Growth Eases In November",
+          "url": "https://finimize.com/content/singapore-factory-price-growth-eases-in-november",
+          "date": "2026-12-29"
+        }
+      ],
+      "seoTitle": "シンガポール11月の国内供給物価、44.7%上昇",
+      "seoDescription": "シンガポールの11月の国内供給物価は前年同月比44.7%上昇、前月比は3.0%低下。石油が下げる一方で石油以外は上昇が続く。日系企業の仕入れや価格交渉への影響を解説する。",
+      "tags": [
+        "シンガポール",
+        "国内供給物価",
+        "生産者物価",
+        "輸入物価",
+        "石油価格",
+        "統計局"
+      ],
+      "articleType": "news",
+      "language": "ja",
+      "publishAt": "2026-12-29T20:30:00+09:00",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/singapore-november-2026-domestic-supply-price-44-7-percent-producer-price-47-1.png"
+    },
+    {
+      "slug": "malaysia-industrial-court-seven-banks-mufg-nube-collective-agreement-dialogue",
+      "country": "マレーシア",
+      "category": "企業・産業",
+      "title": "マレーシアの産業裁判所、MUFG銀行など7行に労働協約の順守を命令 労組と半年ごとの対話を",
+      "lead": "マレーシアの産業裁判所が、MUFG銀行を含む7つの銀行に、労働組合と結んだ協約を守るよう命じた。12月10日付の判断で、現地紙が28日に報じた。業界団体に任せず、各行が個別に労組と話し合う義務があるとした。協約の文言をどう運用するかは、ほかの業種にも関わる。",
+      "dataFigure": "7行",
+      "dataLabel": "労働協約の順守を命じられた銀行",
+      "dataSource": "New Straits Times、2026年12月28日",
+      "summaryHtml": "<ul><li>対象はメイバンク、パブリック銀行、RHB銀行、HSBC銀行、MUFG銀行、バンク・ムアマラット、バンコク銀行である。</li><li>各行は少なくとも6カ月に1回、労組と個別に対話しなければならない。</li><li>安全衛生委員会の全委員に、認証を伴う講習を受けさせることも命じた。</li><li>労組の申し立ては2024年6月5日、協約の署名は2023年4月12日だった。</li></ul>",
+      "bodyHtml": "<h3>「業界団体を通じた対話」は認めず</h3><p>争われたのは、全国銀行従業員組合（NUBE）と、銀行側の団体であるマラヤ商業銀行協会（MCBA）が結んだ第19次の労働協約である。第42条は労使の対話を、第43条は職場の安全衛生を定めている。</p><p>組合は2024年1月、各行のトップに個別の対話を求めた。これに対し協会が、加盟行との合同の会合を提案したが、組合は協約に反するとして断った。</p><p>現地紙ニュー・ストレーツ・タイムズによると、ズルヘルミー・ハサン（Zulhelmy Hasan）裁判長は、条文に義務を表す「shall」が使われている以上、個別の対話は必須だと判断した。直接の対話に応じず、協会を盾にした各行の対応は、誠実さを欠くとも認定した。</p><h3>安全衛生の講習は裏付けを求める</h3><p>銀行側は講習や啓発活動を行ってきたと主張したが、裁判所は裏付けが足りないとした。講習は国の労働安全衛生研究所（NIOSH）か、認められた外部の機関で受けさせる必要がある。組合には、各行の行動計画について情報を求める権利があるとも述べた。</p><p>報道には、判断に対する各行のコメントや、不服を申し立てるかどうかの記載はない。判断がこのまま確定するかは、現時点では分からない。</p><h3>日系企業も協約の文言を点検</h3><p>マレーシアで労組と協約を結ぶ日系企業にとっても、参考になる点は多い。業界団体や本社の窓口に対応を任せていても、協約の書き方によっては、会社自身が話し合いに応じる義務を負う可能性がある。</p><p>実務では、定期の対話や安全衛生の講習について、いつ、誰が、何を実施したかを記録に残すことが重要になる。協約の更新の際は、努力目標と義務の書き分けも確かめておきたい。</p><p>今回の判断は、個別の協約の条文に基づくものである。すべての会社に同じ頻度の対話が求められるわけではない。各行が今後どのように対話の場を設けるかが注目される。</p>",
+      "sources": [
+        {
+          "name": "New Straits Times",
+          "title": "Industrial Court orders seven banks to comply with union agreement",
+          "url": "https://www.nst.com.my/news/nation/2026/12/1607536/industrial-court-orders-seven-banks-comply-union-agreement",
+          "date": "2026-12-28"
+        },
+        {
+          "name": "DagangNews",
+          "title": "Mahkamah Perusahaan arah Maybank, Public Bank, RHB Bank, HSBC Bank, MUFG Bank, Bank Muamalat dan Bangkok Bank patuhi perjanjian NUBE",
+          "url": "https://www.dagangnews.com/article/terkini/mahkamah-perusahaan-arah-maybank-public-bank-rhb-bank-hsbc-bank-mufg-bank-bank-muamalat-dan-bangkok-bank-patuhi-perjanjian-nube-79978",
+          "date": "2026-12-29"
+        }
+      ],
+      "seoTitle": "マレーシア、MUFG銀行など7行に協約順守を命令",
+      "seoDescription": "マレーシアの産業裁判所が、MUFG銀行など7行に労働協約の順守を命じた。労組との個別の対話と安全衛生の講習を求めた判断の中身と、日系企業が点検すべき点を解説する。",
+      "tags": [
+        "マレーシア",
+        "MUFG銀行",
+        "労働協約",
+        "NUBE",
+        "産業裁判所",
+        "労使関係"
+      ],
+      "articleType": "news",
+      "language": "ja",
+      "publishAt": "2026-12-29T20:20:00+09:00",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/malaysia-industrial-court-seven-banks-mufg-nube-collective-agreement-dialogue.png"
+    },
+    {
+      "slug": "vietnam-aeon-hire-3600-staff-through-2027-tet-part-time-2000",
+      "country": "ベトナム",
+      "category": "企業・産業",
+      "title": "イオンベトナム、2027年末までに3,600人超を採用 テト商戦に2,000人、新店の要員も確保",
+      "lead": "イオンベトナム（AEON Vietnam）が、2027年末までに3,600人を超える人員を採用する計画を明らかにした。うち2,000人超はテト（旧正月）商戦向けのパートタイムである。出店を速めるなかで、待遇の改善と社内からの登用を組み合わせ、店舗を支える人手を確保する。",
+      "dataFigure": "3,600人超",
+      "dataLabel": "イオンベトナムの2027年末までの採用計画",
+      "dataSource": "Công Thương、2026年12月28日",
+      "summaryHtml": "<ul><li>テト向けは2027年2月までに採り、レジや贈答かごの包装を担ってもらう。</li><li>テト前の繁忙期20日間は、賃金を150%で支払う。</li><li>2027年はニンビン省とドンタップ省に商業施設を、ハノイに総合スーパーなどを開く予定。</li><li>2026年に社内で昇進した人は370人近くで、正社員の20人に1人にあたる。</li></ul>",
+      "bodyHtml": "<h3>過去最速の出店が人手を必要に</h3><p>イオンは2026年に、ダナン、ハイズオン、タインホア、ハロンで計4つの商業施設を開いた。ベトナム進出以来、最も速い出店ペースという。2030年までに約20億ドル（約3,200億円）を追加で投資する方針もすでに示している。</p><p>3,600人超の採用計画は、この出店を人の面から支えるものだ。季節雇用とは別に、本部、既存店、新しい拠点で、一般の従業員から管理職まで幅広く募り、地方の新店では地元での雇用を増やす。</p><h3>生鮮や総菜の担当は手当を2倍に</h3><p>待遇の見直しも進めている。2025年から正社員の年次休暇を増やし、2026年2月には生鮮、乳製品・冷凍食品、総菜、パンの売り場や、加工・配送拠点で働く正社員の職務手当を2倍にした。体力的な負担の大きい職場から手厚くした形とみられる。</p><p>テトの祝日に働くパートタイムには、300%を上乗せして支払う。社外の講座の受講料を半額補助し、人工知能（AI）を仕事に使う研修も設けた。賃金だけでなく、成長の機会で人を引き留める狙いがうかがえる。</p><h3>日系企業の採用競争にも影響か</h3><p>ベトナムでは2027年1月1日に最低賃金が平均7.8%上がる。大型店が地方で採用を増やせば、周辺の工場や飲食店と働き手を取り合う場面も考えられる。ニンビン省やドンタップ省に拠点を持つ日系企業は、テト前後の離職と合わせて、地域の賃金の動きを見ておきたい。</p><p>一方で、近隣の納入業者や物流会社には商機となりうる。計画どおりに人を集め、新店を予定の時期に開けるかが、2030年に向けた拡大の試金石となる。</p>",
+      "sources": [
+        {
+          "name": "ジェトロ",
+          "title": "ベトナムの最低賃金、2027年1月に月額で平均7.8％引き上げが正式決定",
+          "url": "https://www.jetro.go.jp/biznews/2026/11/562c790f3637dfac.html",
+          "date": "2026-11-12"
+        },
+        {
+          "name": "Công Thương",
+          "title": "AEON Việt Nam mở rộng cơ hội việc làm dịp Tết và năm 2027",
+          "url": "https://congthuong.vn/aeon-viet-nam-mo-rong-co-hoi-viec-lam-dip-tet-va-nam-2027-487041.html",
+          "date": "2026-12-28"
+        },
+        {
+          "name": "Vietnam Investment Review",
+          "title": "AEON Vietnam to hire 3,600 staff through 2027",
+          "url": "https://vir.com.vn/aeon-vietnam-to-hire-3600-staff-through-2027-168074.html",
+          "date": "2026-12-29"
+        },
+        {
+          "name": "Báo Đầu Tư",
+          "title": "AEON Việt Nam mở rộng cơ hội việc làm dịp Tết và năm 2027",
+          "url": "https://baodautu.vn/aeon-viet-nam-mo-rong-co-hoi-viec-lam-dip-tet-va-nam-2027-d768245.html",
+          "date": "2026-12-29"
+        }
+      ],
+      "seoTitle": "イオンベトナム、27年末までに3,600人超を採用",
+      "seoDescription": "イオンベトナムは2027年末までに3,600人超を採用する。うち2,000人超はテト商戦向け。待遇の改善、新店の計画、日系企業の採用への影響を解説する。",
+      "tags": [
+        "ベトナム",
+        "イオン",
+        "採用",
+        "テト",
+        "小売り",
+        "人手不足"
+      ],
+      "articleType": "news",
+      "language": "ja",
+      "publishAt": "2026-12-29T20:10:00+09:00",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/vietnam-aeon-hire-3600-staff-through-2027-tet-part-time-2000.png"
+    },
+    {
+      "slug": "singapore-ihh-healthcare-unauthorised-website-access-contact-forms-mitsui",
+      "country": "シンガポール",
+      "category": "IT・スタートアップ",
+      "title": "三井物産が筆頭株主のIHH、一部サイトに不正アクセス 問い合わせ情報など、診療は通常どおり",
+      "lead": "病院大手のIHHヘルスケア（IHH Healthcare）は12月29日、グループの一部のウェブサイトに不正アクセスがあったと明らかにした。問い合わせフォームに入力された情報の一部などが対象となった。シンガポールの病院のサイトは含まれないと説明しており、診療は通常どおり続けている。",
+      "dataFigure": "4病院",
+      "dataLabel": "予防のためサイトの利用を制限しているシンガポールの病院",
+      "dataSource": "CNA、The Business Times、2026年12月29日",
+      "summaryHtml": "<ul><li>対象は、問い合わせや意見のフォームから送られた情報の一部と、公開済みの企業・医師の情報である。</li><li>影響を受けた可能性のある人と、関係当局には連絡した。</li><li>シンガポールの4病院のサイトは、予防のため12月25日から機能を制限している。</li><li>影響を受けた人数や、完全に復旧する時期は示されていない。</li></ul>",
+      "bodyHtml": "<h3>安全性の点検中に見つかる</h3><p>IHHのリナス・サム（Linus Tham）最高情報責任者（CIO）が、現地メディアの取材に答えた。世界的にサイバー攻撃への警戒が強まるなか、オンラインの仕組みを点検していて不正アクセスを見つけたという。どの国のどのサイトだったかは、報道では明らかになっていない。</p><p>同社はグレンイーグルス病院、マウント・エリザベス病院、マウント・エリザベス・ノベナ病院、パークウェイ・イースト病院をシンガポールで運営する。この4病院のサイトでは予約や問い合わせが一時使えないが、同社は予防のための措置であり、侵害を受けたことを示すものではないと強調した。予約などは電話で受け付けている。</p><h3>医療機関で公表が相次ぐ</h3><p>シンガポールでは、医療グループNHGヘルス（NHG Health）が12月24日に、約110万人の個人情報に不正なアクセスがあったと公表した。民間のマウント・アルバーニア病院（Mount Alvernia Hospital）も28日、約1万2,300人の患者の情報が見られた可能性があると発表している。</p><p>警察とサイバーセキュリティー庁は27日の共同声明で、最近の情報流出では人工知能（AI）を使った道具が用いられたと説明した。ただし、IHHの件で使われた手口は示されておらず、ほかの事案とのつながりも分かっていない。</p><h3>日本企業の出資先でも備えが課題に</h3><p>三井物産は2026年9月の発表で、自社をIHHの筆頭株主と説明している。IHHはアジアを中心に10カ国で89の病院を展開する。海外の出資先で起きた事案について、どの段階で連絡を受け、誰が対外的に説明するかを決めておくことは、同じような投資をする日本企業に共通の課題といえる。</p><p>シンガポールの駐在員には、これらの病院を使う人も多いとみられる。同社は、個人情報を求める不審な連絡に気をつけるよう呼びかけ、暗証番号や一度限りのパスワード、銀行口座のログイン情報を尋ねることはないとしている。</p><p>社外向けのサイトを持つ企業にとっては、問い合わせフォームに入力された情報をいつまで保存し、どう管理するかを、委託先を含めて見直す契機になりそうだ。調査で影響の範囲がどこまで明らかになるかが注目される。</p>",
+      "sources": [
+        {
+          "name": "CNA",
+          "title": "IHH Healthcare, operator of Gleneagles and Mount Elizabeth hospitals, reports unauthorised website access",
+          "url": "https://www.channelnewsasia.com/singapore/gleneagles-mount-elizabeth-parkway-east-hospital-data-breach-ihh-healthcare-6740831",
+          "date": "2026-12-29"
+        },
+        {
+          "name": "The Business Times",
+          "title": "IHH sites breached: Websites of Mount Elizabeth and sister hospitals taken offline as precaution",
+          "url": "https://www.businesstimes.com.sg/singapore/ihh-sites-breached-websites-mount-elizabeth-and-sister-hospitals-taken-offline-precaution",
+          "date": "2026-12-29"
+        },
+        {
+          "name": "三井物産",
+          "title": "IHHの臨床データを起点とするアジア・米国連携",
+          "url": "https://www.mitsui.com/jp/ja/release/2026/1254110_15330.html",
+          "date": "2026-09-11"
+        }
+      ],
+      "seoTitle": "IHH、一部サイトに不正アクセス 診療は継続",
+      "seoDescription": "三井物産が筆頭株主の病院大手IHHヘルスケアが、一部サイトへの不正アクセスを公表した。対象の情報、シンガポールの病院への影響、日本企業が備えるべき点を解説する。",
+      "tags": [
+        "シンガポール",
+        "IHHヘルスケア",
+        "三井物産",
+        "不正アクセス",
+        "情報セキュリティー",
+        "病院"
+      ],
+      "articleType": "news",
+      "language": "ja",
+      "publishAt": "2026-12-29T20:00:00+09:00",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/singapore-ihh-healthcare-unauthorised-website-access-contact-forms-mitsui.png"
+    },
+    {
+      "slug": "thailand-cabinet-work-permit-renewal-2-37-million-myanmar-laos-vietnam-2029",
+      "country": "タイ",
+      "category": "政治・政策",
+      "title": "タイ閣議、外国人労働者237万人の許可更新を承認 2029年2月まで、手続きは期限前に",
+      "lead": "タイ政府は12月29日の閣議で、ミャンマー、ラオス、ベトナムから来て働く237万人超について、就労許可の更新を認める方針を承認した。更新後の期限は2029年2月13日となる。更新は自動ではなく、いまの許可が切れる前に雇用主と労働者が申請する必要がある。",
+      "dataFigure": "237万人超",
+      "dataLabel": "就労許可の更新の対象となる3か国の労働者",
+      "dataSource": "タイ首相府副報道官の発表、MGR Online、2026年12月29日",
+      "summaryHtml": "<ul><li>対象は2025年7月と12月の閣議決定に沿って働く人で、新たな受け入れではない。</li><li>いまの期限は2027年2月13日と3月31日の2つに分かれる。</li><li>費用は申請料と許可料を合わせて1,900バーツ（約9,100円）。</li><li>健康診断と、医療保険への加入か社会保険の登録が条件になる。</li></ul>",
+      "bodyHtml": "<h3>期限は2月と3月の2段階</h3><p>首相府のパッダーラット・トーンサルアイコーン（ภัทร์ดารัสมิ์ ทองสลวยกร）副報道官によると、対象の237万人超はすでにタイでの滞在と就労を認められている。期限が2027年2月13日の人と、3月31日の人の2つのグループがあり、それぞれ期限が来る前に電子システムか、労働省雇用局が定める場所で申請する。</p><p>費用の内訳は申請料が100バーツ、許可料が1,800バーツである。旅券や旅券に代わる書類の期限が切れている人は、2027年6月30日までに査証などの手続きも済ませなければならない。</p><h3>労働相「欠かせない働き手」</h3><p>ジュラパン・アモーンウィワット（Julapun Amornvivat）労働相は、タイ人が就きたがらない仕事が多く、外国人は経済に欠かせない存在だと説明した。従来の枠組みを変えずに続けることで、労働者が正規の制度から外れるのを防ぎ、医療などの支援も届きやすくする狙いだという。</p><p>期限を一度に迎える人数が多く、更新が滞れば現場の人繰りに影響する。政府は、人手不足や生産・サービスの停滞を防ぐことを狙いに挙げている。</p><h3>日系工場は派遣会社の手続きも確認を</h3><p>製造業や食品加工、建設などでこの3か国の労働者を雇う日系企業は、まず従業員ごとの許可の期限を調べ、2月組と3月組に分けて管理するのが現実的だろう。健康診断や保険の手続きにも日数がかかる。</p><p>構内で働く人を派遣会社や請負会社に頼っている場合も、更新が済んでいるかを契約先に確かめておきたい。1人あたりの費用は大きくないが、健康診断や保険の費用は別にかかる可能性がある。費用を誰が負担するかは、今回の発表では触れられていない。</p><p>更新が済めば許可はおよそ2年続き、人員計画は立てやすくなる。申請の受付開始日や電子システムの使い方など、雇用局が出す実務の案内が次の焦点となる。</p>",
+      "sources": [
+        {
+          "name": "MGR Online",
+          "title": "ครม.อนุมัติแนวทางจัดการต่างด้าวกลุ่มเดิม 3 สัญชาติ 2.37 ล.คน ต่อใบอนุญาตตามเงื่อนไข รักษากำลังแรงงานภาคธุรกิจ",
+          "url": "https://mgronline.com/politics/detail/9690000122092",
+          "date": "2026-12-29"
+        },
+        {
+          "name": "Thairath",
+          "title": "ครม. ไฟเขียวต่ออายุใบอนุญาตทำงานแรงงาน 3 สัญชาติ ยาวถึง 13 ก.พ. 2572",
+          "url": "https://www.thairath.co.th/news/politic/2980991",
+          "date": "2026-12-29"
+        },
+        {
+          "name": "Matichon",
+          "title": "ครม. ไฟเขียวต่ออายุใบอนุญาต แรงงาน 3 สัญชาติ 2.37 ล้านคน ย้ำไม่ใช่การเปิดรับใหม่",
+          "url": "https://www.matichon.co.th/politics/news_6030816",
+          "date": "2026-12-29"
+        }
+      ],
+      "seoTitle": "タイ、外国人労働者237万人の許可更新を承認",
+      "seoDescription": "タイ政府は12月29日の閣議で、ミャンマー、ラオス、ベトナムの労働者237万人超の就労許可の更新を承認した。期限、費用、条件と、日系企業が確認すべき点を解説する。",
+      "tags": [
+        "タイ",
+        "外国人労働者",
+        "就労許可",
+        "ミャンマー",
+        "ラオス",
+        "ベトナム",
+        "労働省雇用局"
+      ],
+      "articleType": "news",
+      "language": "ja",
+      "publishAt": "2026-12-29T19:50:00+09:00",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/canva/thailand-cabinet-work-permit-renewal-2-37-million-myanmar-laos-vietnam-2029.jpg"
+    },
     {
       "slug": "vietnam-airlines-tet-2027-200-extra-flights-four-new-domestic-routes",
       "country": "ベトナム",
@@ -50073,72 +50518,6 @@
       ],
       "publishAt": "2026-11-29T19:00:00+09:00",
       "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/singapore-town-hall-link-jld-white-site-awarded-s1-82-billion-nov-2026.png"
-    },
-    {
-      "slug": "malaysia-dewan-rakyat-passes-budget-2027-rm510-billion-nov-2026",
-      "language": "ja",
-      "title": "マレーシア下院、2027年度予算案を可決 総額5,100億リンギ 上院審議と国王裁可へ",
-      "country": "マレーシア",
-      "category": "政治・政策",
-      "articleType": "news",
-      "lead": "マレーシア下院は11月26日、2027年度の予算案を声による採決で可決した。総額は5,100億リンギ（約19.8兆円）で、前年の4,700億リンギから増えた。法案はこのあと上院で審議され、国王の裁可を得て成立する。",
-      "summaryHtml": "<ul><li>ザ・スター（11月26日付）によると、下院は11月26日（木）、2027年度の歳出法案を第三読会で可決した。声による採決で、賛否の票数は示されていない。</li><li>総額は5,100億リンギ（約19.8兆円）。内訳は経常支出3,768億リンギ（約14.6兆円）、開発支出830億リンギ（約3.2兆円）、政府系投資会社や官民連携などによる投資502億リンギ（約1.9兆円）である。</li><li>法案は10月9日にアンワル首相（財務相を兼務）が提出し、10月29日に政策審議を通過した。委員会審議は11月2日に始まり、28省庁を14開会日で審議した。</li><li>審議では、防衛調達、サバ州・サラワク州の開発格差、医療財源、燃料補助金などが論点になった。</li><li>法案はこのあと上院（Dewan Negara）で審議され、国王の裁可を経て成立する。下院の会期は12月8日までの予定である。</li></ul>",
-      "bodyHtml": "<h3>予算の規模と内訳</h3><p>ザ・スターによると、マレーシア下院は11月26日（木）、2027年度の歳出法案を声による採決で可決した。財務相第二のアミール・ハムザ・アジザン（Amir Hamzah Azizan）氏が第三読会を提案し、リュウ・チントン（Liew Chin Tong）財務副大臣が賛成の立場から支持した。副議長のラムリ・モハメド・ノル（Ramli Mohd Nor）氏が、賛成多数で動議は可決されたと宣言した。</p><p>同紙が報じた総額は5,100億リンギ（1リンギ＝約38.8円で換算、約19.8兆円）で、前年に示された4,700億リンギ（約18.2兆円）より約8.5%大きい。内訳は、経常支出が3,768億リンギ（約14.6兆円）、開発支出が830億リンギ（約3.2兆円）で、これとは別に、政府系投資会社（GLIC）、官民連携（PPP）、連邦の法定機関、財務大臣法人の企業による投資が502億リンギ（約1.9兆円）ある。アンワル政権（マダニ政府）にとって5回目の予算である。赤字目標や成長率の見通しは、今回参照した記事には書かれていない。</p><h3>審議の経過と主な論点</h3><p>法案は10月9日に提出され、10月29日に政策審議の段階を声による採決で通過した。ベルナマ通信配信のマレー・メール（10月30日付）は、委員会審議が11月2日から26日までの予定だと伝えていた。委員会審議では28省庁の予算を14開会日にわたって審議した。</p><p>論点の一つは防衛である。アドリー・ザハリ（Adly Zahari）国防副大臣は、沿海域戦闘艦（LCS）向けミサイルについて、ノルウェーが輸出許可を取り消した問題で法的措置を取る方針を示し、トルコなど代替の調達先も探っていると下院に説明した。サバ州とサラワク州の開発格差と1963年マレーシア協定（MA63）も取り上げられた。医療では、ズルケフリ・アハマド（Dzulkefly Ahmad）保健相が11月16日、税と社会保険を組み合わせる国民医療基金の法案を2029年までに起草する目標を示した。政府は、対象を絞った燃料補助の仕組みが漏れを減らすと、改めて説明した。</p><h3>今後の手続きと企業への関心点</h3><p>法案は上院で審議され、国王の裁可を得て成立する。マレー・メール（10月30日付）によると、アンワル首相は政府系企業の統治を強める「政府所有企業法案」を検討していると述べた。1MDB、フェルダ（Felda）、タブン・ハジ（Tabung Haji）の例が挙げられたほか、政府系企業の事業選定に政治が介入することを禁じる方針も示された。エネルギー委員会が、データセンター向けの自家発電と再生可能エネルギーの枠組みを策定中だとも説明されている。</p><p>マレーシアに拠点を持つ日系企業にとっては、予算の成立により、2027年度の税制や補助金、公共事業の枠組みが確定に向かう。個別の措置の細目は、今後の施行規則や省庁の発表で確認する必要がある。上院の審議日程は、今回の記事には示されていない。</p>",
-      "dataFigure": "5,100億RM",
-      "dataLabel": "2027年度予算の総額（約19.8兆円）",
-      "dataSource": "ザ・スター、2026年11月26日",
-      "chart": {
-        "bars": [
-          {
-            "label": "経常支出",
-            "value": 376.8,
-            "display": "3,768億RM"
-          },
-          {
-            "label": "開発支出",
-            "value": 83,
-            "display": "830億RM"
-          },
-          {
-            "label": "GLIC等",
-            "value": 50.2,
-            "display": "502億RM"
-          }
-        ]
-      },
-      "sources": [
-        {
-          "name": "The Star",
-          "title": "Dewan Rakyat passes Budget 2027 through voice vote",
-          "url": "https://www.thestar.com.my/news/nation/2026/11/26/dewan-rakyat-passes-budget-2027-through-voice-vote",
-          "date": "2026-11-26"
-        },
-        {
-          "name": "The Star",
-          "title": "Budget 2027 finally passed through a voice vote",
-          "url": "https://www.thestar.com.my/news/nation/2026/11/27/budget-2027-finally-passed-through-a-voice-vote",
-          "date": "2026-11-27"
-        },
-        {
-          "name": "Malay Mail（ベルナマ通信配信）",
-          "title": "Budget 2027 passes policy stage; committee debate from Nov 2 as govt mulls tighter GLC rules, 1MDB recovery",
-          "url": "https://www.malaymail.com/news/malaysia/2026/10/30/budget-2027-passes-policy-stage-committee-debate-from-nov-2-as-govt-mulls-tighter-glc-rules-1mdb-recovery/241207",
-          "date": "2026-10-30"
-        }
-      ],
-      "seoTitle": "マレーシア下院、2027年度予算を可決 5,100億リンギ",
-      "seoDescription": "マレーシア下院は2027年度予算案を声による採決で可決。総額は5,100億リンギ（約19.8兆円）。上院審議と国王裁可を経て成立する。防衛調達や医療財源が論点に。",
-      "tags": [
-        "マレーシア",
-        "2027年度予算",
-        "下院",
-        "アンワル首相",
-        "アミール・ハムザ",
-        "リュウ・チントン",
-        "GLIC"
-      ],
-      "publishAt": "2026-11-29T15:30:00+09:00",
-      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/malaysia-dewan-rakyat-passes-budget-2027-rm510-billion-nov-2026.png"
     }
   ]
 }

@@ -1,0 +1,46 @@
+{
+  "slug": "thailand-rubber-eudr-december-30-2026-eu-exports-up-to-90-percent-compliant",
+  "country": "タイ",
+  "category": "貿易・物流",
+  "title": "EUの森林破壊防止規則、30日に適用開始 タイは欧州向けゴムの最大90%が適合と見込む",
+  "lead": "欧州連合（EU）の森林破壊防止規則（EUDR）の適用が12月30日に始まる。天然ゴムも対象で、タイ政府はEU向けに輸出するゴムの最大90%が基準を満たすと見込む。農園の位置まで示せる原料かどうかが、欧州向けの取引の前提となる。",
+  "dataFigure": "最大90%",
+  "dataLabel": "EU向けゴムのうち規則に適合する見込みの割合",
+  "dataSource": "タイ農業・協同組合省、The Nation、2026年12月29日",
+  "summaryHtml": "<ul><li>1〜10月のEU向けゴム輸出は約22万5,968トンで、前年の同じ期間より約4,762トン多い。</li><li>タイゴム公社には農家124万人、面積で1,551万ライ（約248万ヘクタール）が登録している。</li><li>このうち土地の権利書がある農家の登録分は1,072万ライ（約7割）である。</li><li>EUの分類で、タイは低リスク国に入る。</li></ul>",
+  "bodyHtml": "<h3>「森林を壊していない」証明が必要に</h3><p>規則は、牛、カカオ、コーヒー、パーム油、天然ゴム、大豆、木材の7品目と、それらから作る一部の製品を対象とする。EU市場に最初に出す事業者は、森林破壊に関わらず、生産国の法律にも沿った品であることを確かめ、申告しなければならない。</p><p>欧州委員会の説明では、大企業と中規模企業への適用が12月30日に始まり、多くの零細・小規模企業は2027年6月30日からとなる。一方、タイ側の発表は中規模の事業者を2027年6月30日からとしており、食い違いがある。取引先の規模によって対応の時期が変わるため、欧州委員会の資料で確かめておきたい。</p><h3>産地をたどる仕組みづくり</h3><p>スリヤ・ジュンルンルアンキット（Suriya Juangroongruangkit）農業・協同組合相は、農家の登録情報と農園の地図を結び付け、原料の産地をたどれるようにすると説明した。農家から工場、輸出業者まで、供給網の全体に対応を求めている。</p><p>権利書のある農家の登録面積は、公社に登録された面積の約7割にあたる。国際的な森林認証を受けた面積は約7万2,000ライ（約1万1,500ヘクタール）と、まだごく一部である。発表は、残る約3割の扱いには触れていない。</p><p>タイゴム公社（Rubber Authority of Thailand）は、公社の取引システムを通したゴムなら100%産地をたどれるとしている。90%という数字は政府の見込みであり、欧州側の審査を経た実績ではない。</p><h3>日系メーカーは原料の分別を点検</h3><p>タイの天然ゴムを使って製品を作り、欧州に出す日系企業は、仕入れ先から位置情報や合法性の書類を受け取れるかが問われる。条件を満たす原料とそうでない原料を、工場で混ぜずに管理する仕組みも要る。</p><p>確認できる原料に需要が集まれば、価格に差がつく可能性もある。適用開始の後に、欧州の買い手がどこまで細かい資料を求めるかが注目される。</p>",
+  "sources": [
+    {
+      "name": "The Nation",
+      "title": "Suriya confident Thai rubber sector can meet EU deforestation rules",
+      "url": "https://www.nationthailand.com/pr-news/business/economy/40075198",
+      "date": "2026-12-29"
+    },
+    {
+      "name": "SpringNews",
+      "title": "'สุริยะ' ย้ำยางไทยพร้อมรับกฎ EUDR คาด 90% ของยางส่งออกไป EU ผ่านเกณฑ์",
+      "url": "https://www.springnews.co.th/news/pr-news/866182",
+      "date": "2026-12-28"
+    },
+    {
+      "name": "欧州委員会",
+      "title": "Deforestation Regulation implementation",
+      "url": "https://green-forum.ec.europa.eu/nature-and-biodiversity/deforestation-regulation-implementation_en",
+      "date": "2026-12-21"
+    }
+  ],
+  "seoTitle": "タイの欧州向けゴム、最大90%がEUDR適合へ",
+  "seoDescription": "EUの森林破壊防止規則（EUDR）が12月30日に適用開始。タイ政府は欧州向けゴムの最大90%が適合と見込む。適用時期の注意点と、日系メーカーの原料管理への影響を解説する。",
+  "tags": [
+    "タイ",
+    "EUDR",
+    "天然ゴム",
+    "タイゴム公社",
+    "スリヤ農相",
+    "欧州連合"
+  ],
+  "articleType": "news",
+  "language": "ja",
+  "publishAt": "2026-12-29T20:50:00+09:00",
+  "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/thailand-rubber-eudr-december-30-2026-eu-exports-up-to-90-percent-compliant.png"
+}

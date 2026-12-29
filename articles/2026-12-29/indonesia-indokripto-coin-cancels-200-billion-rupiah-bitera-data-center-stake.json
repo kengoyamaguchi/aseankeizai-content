@@ -1,0 +1,46 @@
+{
+  "slug": "indonesia-indokripto-coin-cancels-200-billion-rupiah-bitera-data-center-stake",
+  "country": "インドネシア",
+  "category": "企業・産業",
+  "title": "インドネシアの暗号資産会社、データセンターへの出資を撤回 2,000億ルピアで10%の計画",
+  "lead": "インドネシアの上場企業インドクリプト・コイン・スメスタ（COIN）は、データセンター運営会社への2,000億ルピア（約18億円）の出資を取りやめた。12月28日に契約の終了で合意し、29日に開示した。国内外の経済情勢を考慮したという。上場後で初の買収案件で、暗号資産以外に事業を広げる第一歩とされていた。",
+  "dataFigure": "2,000億ルピア",
+  "dataLabel": "COINが取りやめたデータセンター会社への出資額",
+  "dataSource": "COINの開示、IDX Channel、2026年12月29日",
+  "summaryHtml": "<ul><li>出資先は、データセンター「ビテラ」を運営するミトラ・インフォマティカ・グミランである。</li><li>新株122万3,435株を引き受け、10%を持つ計画だった。</li><li>条件付きの契約を結んだのは11月13日で、約1か月半での撤回となった。</li><li>ビテラはジャカルタのクニンガン地区にあり、容量は30メガワットを超える。</li></ul>",
+  "bodyHtml": "<h3>「現時点では」進めないと説明</h3><p>インドクリプト（PT Indokripto Koin Semesta Tbk）のインディラ・インダ（Indira Indah）会社秘書役は、取引の計画を全体にわたって見直した結果だと説明した。両社は、いまの時点では新株の引き受けを進めないことで一致した。どの経済指標を重くみたのか、将来また協議するのかは、報道からは分からない。</p><p>同社は2025年7月に上場した。11月に契約を結んだ際には、投資先を広げ、事業の機会を増やすための戦略的な一歩と位置付けていた。</p><h3>企業価値は約2兆ルピアの計算だった</h3><p>10%で2,000億ルピアという条件から逆算すると、ミトラ社（PT Mitra Informatika Gemilang）の価値は約2兆ルピア（約178億円）となる。同社はMMSグループ・インドネシア（MMS Group Indonesia）の傘下にある。</p><p>計画していたのは既存株の買い取りではなく、新株の引き受けである。このため撤回により、ミトラ社に入るはずだった資金が入らなくなる。データセンターの運営や増設の計画に影響があるかどうかは示されていない。</p><h3>異業種からの参入に慎重さ</h3><p>データセンターは、電力設備や冷却装置に多額の先行投資がかかり、回収に時間を要する。本業と異なる企業にとっては、景気の先行きが読みにくい時期ほど、資金を長く固定する判断が難しくなる。今回の撤回も、こうした慎重さの表れとみられる。</p><p>ただし、1社の判断だけで市場全体の需要が弱まったとはいえない。現地でサーバーの設置場所を借りる日系企業や、設備を納める日系メーカーは、個々の運営会社の資金繰りと増設の時期を分けて見る必要がある。</p><p>提携や出資を検討する場合は、条件付きの契約が実行に至らないこともある点を踏まえ、解除の条件や代わりの資金の手当てを早い段階で確かめておくことが重要になる。</p>",
+  "sources": [
+    {
+      "name": "IDX Channel",
+      "title": "COIN Batalkan Rencana Ekspansi ke Bisnis Data Center",
+      "url": "https://www.idxchannel.com/market-news/coin-batalkan-rencana-ekspansi-ke-bisnis-data-center",
+      "date": "2026-12-29"
+    },
+    {
+      "name": "investor.id",
+      "title": "Batal Caplok Saham Data Center",
+      "url": "https://investor.id/market/467508/batal-caplok-saham-data-center",
+      "date": "2026-12-29"
+    },
+    {
+      "name": "Kontan",
+      "title": "COIN Akuisisi 10% Saham Pengelola Bitera, Transaksi Bernilai Rp 200 Miliar",
+      "url": "https://insight.kontan.co.id/news/coin-akuisisi-10-saham-pengelola-bitera-transaksi-bernilai-rp-200-miliar-update",
+      "date": "2026-11-18"
+    }
+  ],
+  "seoTitle": "インドクリプト、データセンター出資を撤回",
+  "seoDescription": "インドネシアの上場企業インドクリプト（COIN）が、データセンター運営会社への2,000億ルピアの出資を撤回した。計画の中身、撤回の理由、日系企業が見るべき点を解説する。",
+  "tags": [
+    "インドネシア",
+    "インドクリプト",
+    "COIN",
+    "データセンター",
+    "ビテラ",
+    "MMSグループ"
+  ],
+  "articleType": "news",
+  "language": "ja",
+  "publishAt": "2026-12-29T21:10:00+09:00",
+  "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/indonesia-indokripto-coin-cancels-200-billion-rupiah-bitera-data-center-stake.png"
+}

@@ -1,0 +1,46 @@
+{
+  "slug": "singapore-ihh-healthcare-unauthorised-website-access-contact-forms-mitsui",
+  "country": "シンガポール",
+  "category": "IT・スタートアップ",
+  "title": "三井物産が筆頭株主のIHH、一部サイトに不正アクセス 問い合わせ情報など、診療は通常どおり",
+  "lead": "病院大手のIHHヘルスケア（IHH Healthcare）は12月29日、グループの一部のウェブサイトに不正アクセスがあったと明らかにした。問い合わせフォームに入力された情報の一部などが対象となった。シンガポールの病院のサイトは含まれないと説明しており、診療は通常どおり続けている。",
+  "dataFigure": "4病院",
+  "dataLabel": "予防のためサイトの利用を制限しているシンガポールの病院",
+  "dataSource": "CNA、The Business Times、2026年12月29日",
+  "summaryHtml": "<ul><li>対象は、問い合わせや意見のフォームから送られた情報の一部と、公開済みの企業・医師の情報である。</li><li>影響を受けた可能性のある人と、関係当局には連絡した。</li><li>シンガポールの4病院のサイトは、予防のため12月25日から機能を制限している。</li><li>影響を受けた人数や、完全に復旧する時期は示されていない。</li></ul>",
+  "bodyHtml": "<h3>安全性の点検中に見つかる</h3><p>IHHのリナス・サム（Linus Tham）最高情報責任者（CIO）が、現地メディアの取材に答えた。世界的にサイバー攻撃への警戒が強まるなか、オンラインの仕組みを点検していて不正アクセスを見つけたという。どの国のどのサイトだったかは、報道では明らかになっていない。</p><p>同社はグレンイーグルス病院、マウント・エリザベス病院、マウント・エリザベス・ノベナ病院、パークウェイ・イースト病院をシンガポールで運営する。この4病院のサイトでは予約や問い合わせが一時使えないが、同社は予防のための措置であり、侵害を受けたことを示すものではないと強調した。予約などは電話で受け付けている。</p><h3>医療機関で公表が相次ぐ</h3><p>シンガポールでは、医療グループNHGヘルス（NHG Health）が12月24日に、約110万人の個人情報に不正なアクセスがあったと公表した。民間のマウント・アルバーニア病院（Mount Alvernia Hospital）も28日、約1万2,300人の患者の情報が見られた可能性があると発表している。</p><p>警察とサイバーセキュリティー庁は27日の共同声明で、最近の情報流出では人工知能（AI）を使った道具が用いられたと説明した。ただし、IHHの件で使われた手口は示されておらず、ほかの事案とのつながりも分かっていない。</p><h3>日本企業の出資先でも備えが課題に</h3><p>三井物産は2026年9月の発表で、自社をIHHの筆頭株主と説明している。IHHはアジアを中心に10カ国で89の病院を展開する。海外の出資先で起きた事案について、どの段階で連絡を受け、誰が対外的に説明するかを決めておくことは、同じような投資をする日本企業に共通の課題といえる。</p><p>シンガポールの駐在員には、これらの病院を使う人も多いとみられる。同社は、個人情報を求める不審な連絡に気をつけるよう呼びかけ、暗証番号や一度限りのパスワード、銀行口座のログイン情報を尋ねることはないとしている。</p><p>社外向けのサイトを持つ企業にとっては、問い合わせフォームに入力された情報をいつまで保存し、どう管理するかを、委託先を含めて見直す契機になりそうだ。調査で影響の範囲がどこまで明らかになるかが注目される。</p>",
+  "sources": [
+    {
+      "name": "CNA",
+      "title": "IHH Healthcare, operator of Gleneagles and Mount Elizabeth hospitals, reports unauthorised website access",
+      "url": "https://www.channelnewsasia.com/singapore/gleneagles-mount-elizabeth-parkway-east-hospital-data-breach-ihh-healthcare-6740831",
+      "date": "2026-12-29"
+    },
+    {
+      "name": "The Business Times",
+      "title": "IHH sites breached: Websites of Mount Elizabeth and sister hospitals taken offline as precaution",
+      "url": "https://www.businesstimes.com.sg/singapore/ihh-sites-breached-websites-mount-elizabeth-and-sister-hospitals-taken-offline-precaution",
+      "date": "2026-12-29"
+    },
+    {
+      "name": "三井物産",
+      "title": "IHHの臨床データを起点とするアジア・米国連携",
+      "url": "https://www.mitsui.com/jp/ja/release/2026/1254110_15330.html",
+      "date": "2026-09-11"
+    }
+  ],
+  "seoTitle": "IHH、一部サイトに不正アクセス 診療は継続",
+  "seoDescription": "三井物産が筆頭株主の病院大手IHHヘルスケアが、一部サイトへの不正アクセスを公表した。対象の情報、シンガポールの病院への影響、日本企業が備えるべき点を解説する。",
+  "tags": [
+    "シンガポール",
+    "IHHヘルスケア",
+    "三井物産",
+    "不正アクセス",
+    "情報セキュリティー",
+    "病院"
+  ],
+  "articleType": "news",
+  "language": "ja",
+  "publishAt": "2026-12-29T20:00:00+09:00",
+  "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/singapore-ihh-healthcare-unauthorised-website-access-contact-forms-mitsui.png"
+}

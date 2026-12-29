@@ -31,6 +31,7 @@
 
 ## タイ
 
+- [読める・日付あり] mgronline.com、thairath.co.th、springnews.co.th、siamrath.co.th、nationthailand.com の個別記事と green-forum.ec.europa.eu（WebFetch）。matichon.co.th は WebFetch 403・Chrome で読めた。amarintv.com、dailynews.co.th は WebFetch 403（2026-12-29 夜）
 - [読める・日付あり] infoquest.co.th、thethaipress.com、efin.finance、posttoday.com、thansettakij.com、mgronline.com、naewna.com の個別記事（WebFetch）。infoquest.co.th の一覧は Chrome でも見出しがほとんど取れない（2026-12-29 夕方）
 - [読める・日付あり] infoquest.co.th、posttoday.com、mitihoon.com の個別記事（WebFetch）。kaohoon.com と thaipost.net は Chrome で読めた（thaipost.net は読み込みが遅く、数秒待つ）。fpo.go.th の発表一覧は Chrome で表題と日付が読める（本文は添付）。bangkokbiznews.com、thaienquirer.com は WebFetch 403（2026-12-29 午後）
 - [読める・日付あり] hoonsmart.com、thairath.co.th、thaich.net の個別記事（WebFetch）。kaohoon.com は今回も Chrome で読めた（2026-12-29 昼）
@@ -72,6 +73,7 @@
 
 ## インドネシア
 
+- [読める・日付あり] investor.id、idxchannel.com、industry.co.id、jakartaglobe.id、kontan.co.id の個別記事（WebFetch）（2026-12-29 夜）
 - [読める・日付あり] rri.co.id、periskop.id、pontianakpost.jawapos.com、finance.detik.com、investor.id、liputan6.com、wartaekonomi.co.id、aktual.com の個別記事（WebFetch）（2026-12-29 夕方）
 - [読める・日付あり] periskop.id、investor.id、beritasatu.com、finance.detik.com、cnnindonesia.com、investasi.kontan.co.id、jakartaglobe.id の個別記事（WebFetch）。en.tempo.co、voi.id は403（2026-12-29 午後）
 - [読める・日付あり] industri.kontan.co.id、akurat.co、kumparan.com、cnnindonesia.com、bcasekuritas.co.id の個別記事（WebFetch）（2026-12-29 昼）
@@ -117,6 +119,7 @@
 
 ## ベトナム
 
+- [読める・日付あり] bnews.vn、en.vietnamplus.vn、cafef.vn、congthuong.vn、baodautu.vn、vir.com.vn、viet-jo.com の個別記事（WebFetch）（2026-12-29 夜）
 - [読める・日付あり] baochinhphu.vn、vietnamplus.vn（越・英）、congthuong.vn、dantri.com.vn、baogialai.com.vn の個別記事（WebFetch）（2026-12-29 夕方）
 - [読める・日付あり] theinvestor.vn、znews.vn、baoxaydung.vn、vietnamplus.vn、tienphong.vn、baolaocai.vn、cafef.vn の個別記事（WebFetch）（2026-12-29 午後）
 - [読める・日付あり] baochinhphu.vn（政府公報）、vir.com.vn、tienphong.vn、voh.com.vn、vn.investing.com の個別記事、impacts.savills.com の調査の原典（WebFetch）。不動産会社の調査は、報道が全市場の数字を自国の数字のように書くことがあるので原典を見る（2026-12-29 昼）
@@ -151,6 +154,7 @@
 
 ## フィリピン
 
+- [読める・日付あり] context.ph、manilatimes.net、pna.gov.ph、gmanetwork.com、bitpinas.com、philstar.com の個別記事（WebFetch）。bsp.gov.ph の個別発表は Chrome でも表題と日付だけ（2026-12-29 夜）
 - [読める・日付あり] manilatimes.net、context.ph、tribune.net.ph、philstar.com の個別記事（WebFetch）。dof.gov.ph と bworldonline.com は Chrome で開いた。sc.judiciary.gov.ph は WebFetch 403・Chrome で読めた（2026-12-29 夕方）
 - [読める・日付あり] da.gov.ph、context.ph、tribune.net.ph の個別記事（WebFetch）。dof.gov.ph は WebFetch 403・Chrome で読めた。bworldonline.com は Chrome。manilastandard.net、malaya.com.ph は403、business.inquirer.net は Chrome でボット検証（2026-12-29 午後）
 - [読める・日付あり] bsp.gov.ph の発表の一覧（?TabId=1）と個別ページ、bworldonline.com の個別記事（Chrome）。context.ph、manilatimes.net、philstar.com、businessmirror.com.ph、tribune.net.ph の個別記事（WebFetch）。bnc.bilyonaryo.com は403（2026-12-29 昼）
@@ -191,6 +195,7 @@
 
 ## マレーシア
 
+- [読める・日付あり] thestar.com.my、malaymail.com、dagangnews.com、codeblue.galencentre.org の個別記事（WebFetch。malaymail.com は一部403で Chrome）。nst.com.my と bnm.gov.my は WebFetch 403・Chrome で本文まで読めた（2026-12-29 夜）
 - [読める・日付あり] marc.com.my の格付け発表、thestar.com.my、malaymail.com の個別記事（WebFetch）。bernama.com の個別記事は Chrome で読めた。theedgemalaysia.com は /categories/malaysia と /categories/economy が Chrome で読め、トップと /categories/corporate は見出しが取れない（2026-12-29 夕方）
 - [読める・日付あり] thestar.com.my、dagangnews.com の個別記事（WebFetch）。theedgemalaysia.com は Chrome。nst.com.my は WebFetch 403で、Chrome でも本文が出ない。simedarbyproperty.com は403（2026-12-29 午後）
 - [読める・日付あり] theedgemalaysia.com の一覧と個別記事（Chrome）、malaysiakini.com（冒頭のみ）、mediaselangor.com の個別記事（WebFetch）。businesstoday.com.my と malaysiagazette.com は403（2026-12-29 昼）
@@ -228,6 +233,7 @@
 
 ## シンガポール
 
+- [読める・日付あり] singstat.gov.sg の統計の発表ページ（Chrome。入口は /find-data/explore-data-themes/economy-prices/producer-and-international-trade-price-indices/latest-news-data）、mof.gov.sg、finimize.com（WebFetch）。channelnewsasia.com、businesstimes.com.sg は Chrome。ema.gov.sg の一覧は Chrome でも表示されない（2026-12-29 夜）
 - [読める・日付あり] lta.gov.sg、caas.gov.sg、mot.gov.sg の発表ページ、e.vnexpress.net の個別記事（WebFetch）。businesstimes.com.sg の breaking-news と channelnewsasia.com/latest-news は Chrome で読めた。singstat.gov.sg/ppi は中身が空（2026-12-29 夕方）
 - [読める・日付あり] oneshift.com、alvinology.com、evolt.sg の個別ページ（WebFetch）。channelnewsasia.com と spgroup.com.sg の発表一覧は Chrome で読めた。motorshow.com.sg は題名のみ（2026-12-29 午後）
 - [読める・日付あり] straitstimes.com、businesstimes.com.sg、channelnewsasia.com の個別記事（Chrome）。asiaone.com、sg.news.yahoo.com、technode.global、mof.gov.sg の発表（WebFetch）（2026-12-29 昼）

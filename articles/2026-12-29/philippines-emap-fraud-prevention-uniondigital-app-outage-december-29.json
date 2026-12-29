@@ -1,0 +1,52 @@
+{
+  "slug": "philippines-emap-fraud-prevention-uniondigital-app-outage-december-29",
+  "country": "フィリピン",
+  "category": "IT・スタートアップ",
+  "title": "フィリピン電子マネー団体、不正対策の強化を表明 中銀は相次ぐ障害で規制の順守を要求",
+  "lead": "フィリピンの電子マネー業界団体は12月28日、不正の防止とサイバー防衛を強める方針を示した。中央銀行が、相次ぐ障害を受けて金融機関に規制の順守を求めたことに応じたものだ。現地の専門メディアによると、ユニオンデジタル銀行ではアプリの停止が約1週間続いている。",
+  "dataFigure": "約1週間",
+  "dataLabel": "ユニオンデジタル銀行のアプリの停止期間",
+  "dataSource": "BitPinas、2026年12月29日",
+  "summaryHtml": "<ul><li>業界団体は、当局、銀行、通信会社、技術会社、利用者を含む国全体での取り組みを呼びかけた。</li><li>ユニオンデジタル銀行は停止を「システムの保守」と説明し、原因も復旧の時期も示していない。</li><li>同行は、別の方法で資金を引き出す手順を顧客にメールで案内し始めた。</li><li>中央銀行は、規則に従わない金融機関には制裁がありうると警告している。</li></ul>",
+  "bodyHtml": "<h3>中銀の求めに業界が歩調</h3><p>声明を出したのは、フィリピン電子マネー協会（E-Money Association of the Philippines、EMAP）である。電子ウォレットは多くの人と企業の日々の支払いを支えているとし、利用が増える年末にその信頼を守ることを最優先に挙げた。会員各社は、適時の情報提供と迅速な顧客対応にも努めるという。</p><p>一方で協会は、対策に多額の資源が要る時期だけに、決済の仕組みを長く保てるような政策も欠かせないと訴えた。安全への投資が増えるなか、事業者の負担に配慮を求めたものとみられる。</p><h3>12月15日の給料日にも不調</h3><p>同国では12月15日の給料日に、複数の銀行と電子マネーでアプリや送金の不調が重なった。フィリピン中央銀行（BSP）は21日の声明で、処理能力の不足、システムの更新、サイバー攻撃の脅威などが原因になりうると説明した。</p><p>中銀は、処理能力や更新に伴う停止なら、できるだけ事前に適時の情報を出し、速やかに解消するよう求めた。身に覚えのない取引の苦情は優先して調べ、必要な場合には資金を取り戻して返すことも指示している。</p><h3>統合を控えた銀行で長引く停止</h3><p>専門メディアのBitPinasによると、ユニオンデジタル銀行（UnionDigital Bank）の停止は29日の時点で約7日に及ぶ。親会社のユニオンバンク（Union Bank of the Philippines）は10月、同行の事業を本体に統合することを取締役会で決めており、2027年4月までの完了を目指す。同行は、今回の停止と統合の関係には触れていない。協会の声明も、同行の件には触れていない。</p><h3>日系企業は支払い手段を複数に</h3><p>現地で給与や経費をアプリ経由で支払う日系企業には、1つの銀行に頼る危うさが改めて示された形だ。別の銀行の口座や窓口での手続きなど、代わりの手段を決めておくことが現実的な備えになる。</p><p>従業員が給与の受け取りに使う銀行で停止が続けば、生活費の立て替えなどの相談が会社に寄せられることも考えられる。中銀が個別の金融機関にどのような対応を取るか、また年明けの給料日を無事に越えられるかが次の焦点となる。</p>",
+  "sources": [
+    {
+      "name": "Philstar",
+      "title": "Banking apps, GCash services go down on pre-Christmas payday",
+      "url": "https://www.philstar.com/business/2026/12/16/2577214/banking-apps-gcash-hit-disruptions-last-payday-christmas",
+      "date": "2026-12-16"
+    },
+    {
+      "name": "The Manila Times",
+      "title": "E-money players back stricter payment rules",
+      "url": "https://www.manilatimes.net/2026/12/29/business/top-business/e-money-players-back-stricter-payment-rules/2498202",
+      "date": "2026-12-29"
+    },
+    {
+      "name": "BitPinas",
+      "title": "Holiday Spending Tests Digital Bank Access as UnionDigital Outage Persists",
+      "url": "https://bitpinas.com/fintech/uniondigital-maintenance-dec2026",
+      "date": "2026-12-29"
+    },
+    {
+      "name": "Philippine News Agency",
+      "title": "BSP directs banks to ensure alternative services during system disruptions",
+      "url": "https://www.pna.gov.ph/article/bsp-directs-banks-to-ensure-alternative-services-during-system-disruptions",
+      "date": "2026-12-21"
+    }
+  ],
+  "seoTitle": "フィリピン電子マネー団体、不正対策を強化へ",
+  "seoDescription": "フィリピンの電子マネー業界団体が不正対策の強化を表明した。ユニオンデジタル銀行のアプリは約1週間停止。中銀の対応と、日系企業が備えるべき支払い手段を解説する。",
+  "tags": [
+    "フィリピン",
+    "電子マネー",
+    "EMAP",
+    "ユニオンデジタル銀行",
+    "フィリピン中央銀行",
+    "サイバーセキュリティー"
+  ],
+  "articleType": "news",
+  "language": "ja",
+  "publishAt": "2026-12-29T20:40:00+09:00",
+  "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/philippines-emap-fraud-prevention-uniondigital-app-outage-december-29.png"
+}

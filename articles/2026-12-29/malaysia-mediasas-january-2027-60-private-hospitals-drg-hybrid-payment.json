@@ -1,0 +1,46 @@
+{
+  "slug": "malaysia-mediasas-january-2027-60-private-hospitals-drg-hybrid-payment",
+  "country": "マレーシア",
+  "category": "経済",
+  "title": "マレーシアの標準医療保険MediAsas、1月開始へ 民間60病院超が参加、支払いの半分を定額に",
+  "lead": "マレーシアで2027年1月に始まる標準型の民間医療保険「MediAsas」に、第1段階で60を超える民間病院が加わる見通しとなった。加入者の治療費は、対象の区分について、支払いの半分を病気の種類ごとに決めた額で算定する。2桁の上昇が続いてきた医療費の伸びを抑えられるかが試される。",
+  "dataFigure": "60病院超",
+  "dataLabel": "MediAsasの第1段階に参加する見込みの民間病院",
+  "dataSource": "ProtectHealth、Malay Mail（Bernama）、2026年12月29日",
+  "summaryHtml": "<ul><li>加入者の対象の治療では、病院への支払いの半分を診断群分類（DRG）で決め、残り半分は従来の出来高払いとする。</li><li>事前の試行には10病院と保険会社など6社が加わり、実際の症例を使って請求を模擬した。</li><li>年間の補償上限は、基本型が10万リンギ（約388万円）、上位型が30万リンギ（約1,160万円）である。</li><li>中央銀行によると、いまある医療保険を置き換えるものではない。</li></ul>",
+  "bodyHtml": "<h3>病名の区分ごとに支払額を決める</h3><p>新しい方式は、診断群分類（DRG）と呼ばれる。似た病気や治療の患者を1つの区分にまとめ、区分ごとに決めた額をもとに病院へ支払う。検査や薬、材料を1つずつ請求する方式に比べ、費用を予測しやすい。</p><p>仕組みを担うプロテクトヘルス（ProtectHealth Corporation）は、保健省の傘下にある非営利組織である。ワン・モハマド・ハズワン（Wan Mohd Hazwan Wan Mohd Najib）最高経営責任者（CEO）は29日の番組で、参加は60〜70病院か、それ以上になるとの見方を示した。病院の準備を確かめる作業を毎日続けているという。</p><h3>値下げではなく伸びの抑制が狙い</h3><p>医療専門メディアのCodeBlueによると、マレーシア中央銀行がまとめた医療費の上昇率は2023年が12.6%、2024年が約15%だった。CEOは同メディアに対し、医療費は今後も上がるとしたうえで、来年の伸びが1桁に収まれば成功だと語っている。</p><p>請求額がすぐに下がる制度ではない点には注意が要る。当初の区分は303で、民間病院の入院・日帰り症例の約79.1%にあたる。この方式を使うのはMediAsasの加入者が対象の区分の治療を受ける場合で、複雑な症例などは従来の出来高払いが続く。対象は4〜5年目に約90%まで広がる見込みだ。</p><h3>日系企業の福利厚生にも選択肢</h3><p>MediAsasは保険会社と、イスラム式の保険であるタカフルの事業者が販売する。60歳になると、基本型の補償上限は15万リンギ（約582万円）に上がる。中央銀行によれば、過去の保険金の支払いは99%が6万リンギ（約233万円）を下回っており、多くの治療は上限内に収まる計算になる。</p><p>現地の従業員に医療保険を用意する日系企業には、標準型のMediAsasと、会社の団体保険をどう組み合わせるかが検討の課題になりうる。中央銀行は、既存の商品を取りやめるよう保険会社に指示してはいないと説明する。ただし、各社が品ぞろえを見直すことはありうるとしている。</p><p>まずは、契約中の保険の更新条件と、利用する病院が参加するかどうかを確かめたい。新しい支払い方式が保険料の伸びにどう響くかは、開始後の実績を待つ必要がある。</p>",
+  "sources": [
+    {
+      "name": "Malay Mail（Bernama）",
+      "title": "MediAsas rollout to introduce new billing model aimed at curbing medical cost inflation",
+      "url": "https://www.malaymail.com/news/malaysia/2026/12/29/mediasas-rollout-to-introduce-new-billing-model-aimed-at-curbing-medical-cost-inflation/248873",
+      "date": "2026-12-29"
+    },
+    {
+      "name": "CodeBlue",
+      "title": "DRG No Silver Bullet For Medical Inflation, But A Crucial First Step: ProtectHealth",
+      "url": "https://codeblue.galencentre.org/2026/12/drg-no-silver-bullet-for-medical-inflation-but-a-crucial-first-step-protecthealth/",
+      "date": "2026-12-16"
+    },
+    {
+      "name": "Malay Mail（Bernama）",
+      "title": "MediAsas to complement, not replace, existing medical insurance, says Bank Negara",
+      "url": "https://www.malaymail.com/news/malaysia/2026/12/02/mediasas-to-complement-not-replace-existing-medical-insurance-says-bank-negara/245673",
+      "date": "2026-12-02"
+    }
+  ],
+  "seoTitle": "マレーシア標準医療保険、60病院超が参加へ",
+  "seoDescription": "マレーシアで2027年1月に始まる標準型医療保険MediAsasに民間60病院超が参加する見通し。支払いの半分を定額にする仕組みと、日系企業の福利厚生への影響を解説する。",
+  "tags": [
+    "マレーシア",
+    "MediAsas",
+    "医療保険",
+    "DRG",
+    "ProtectHealth",
+    "マレーシア中央銀行"
+  ],
+  "articleType": "news",
+  "language": "ja",
+  "publishAt": "2026-12-29T21:00:00+09:00",
+  "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/malaysia-mediasas-january-2027-60-private-hospitals-drg-hybrid-payment.png"
+}

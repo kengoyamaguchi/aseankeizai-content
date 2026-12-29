@@ -1,0 +1,5 @@
+module.exports = (L, a) => {
+  const {C, g, sea, ground, hills, clouds, floor, skyline, bank, board, arrow, coins, doc, stamp, gavel, rack, phone, person, shop, factory, parcel, magnifier, barrier, warn, cship, flag, safe} = L;
+  const hosp = (x, y, s) => g(x, y, s, `<rect x="0" y="-250" width="300" height="250" rx="6" fill="#FFFFFF" stroke="${C.navy}" stroke-width="5"/><rect x="-14" y="-262" width="328" height="18" rx="4" fill="${C.navy}"/>` + [0,1].map(r => [0,1,2,3].map(c => (c === 1 || c === 2) && r === 0 ? '' : `<rect x="${28 + c * 66}" y="${-222 + r * 78}" width="44" height="48" rx="3" fill="#BFD6E6"/>`).join('')).join('') + `<path d="M138 -226 h24 v20 h20 v24 h-20 v20 h-24 v-20 h-20 v-24 h20 Z" fill="${C.teal}"/><rect x="118" y="-62" width="64" height="62" fill="${C.navy}"/>`);
+  return { sun: [1080, 120, 44], body: hills(460) + ground(520) + hosp(90, 545, 1.15) + person(510, 590, 1.35, C.blue) + doc(690, 480, 1.4, 0, 5, [1]) + coins(860, 565, 7, 1.3) + coins(970, 565, 7, 1.3) + flag('my', 1090, 320, 0.95, 211) };
+};

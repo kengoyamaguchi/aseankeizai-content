@@ -1,0 +1,40 @@
+{
+  "slug": "malaysia-industrial-court-seven-banks-mufg-nube-collective-agreement-dialogue",
+  "country": "マレーシア",
+  "category": "企業・産業",
+  "title": "マレーシアの産業裁判所、MUFG銀行など7行に労働協約の順守を命令 労組と半年ごとの対話を",
+  "lead": "マレーシアの産業裁判所が、MUFG銀行を含む7つの銀行に、労働組合と結んだ協約を守るよう命じた。12月10日付の判断で、現地紙が28日に報じた。業界団体に任せず、各行が個別に労組と話し合う義務があるとした。協約の文言をどう運用するかは、ほかの業種にも関わる。",
+  "dataFigure": "7行",
+  "dataLabel": "労働協約の順守を命じられた銀行",
+  "dataSource": "New Straits Times、2026年12月28日",
+  "summaryHtml": "<ul><li>対象はメイバンク、パブリック銀行、RHB銀行、HSBC銀行、MUFG銀行、バンク・ムアマラット、バンコク銀行である。</li><li>各行は少なくとも6カ月に1回、労組と個別に対話しなければならない。</li><li>安全衛生委員会の全委員に、認証を伴う講習を受けさせることも命じた。</li><li>労組の申し立ては2024年6月5日、協約の署名は2023年4月12日だった。</li></ul>",
+  "bodyHtml": "<h3>「業界団体を通じた対話」は認めず</h3><p>争われたのは、全国銀行従業員組合（NUBE）と、銀行側の団体であるマラヤ商業銀行協会（MCBA）が結んだ第19次の労働協約である。第42条は労使の対話を、第43条は職場の安全衛生を定めている。</p><p>組合は2024年1月、各行のトップに個別の対話を求めた。これに対し協会が、加盟行との合同の会合を提案したが、組合は協約に反するとして断った。</p><p>現地紙ニュー・ストレーツ・タイムズによると、ズルヘルミー・ハサン（Zulhelmy Hasan）裁判長は、条文に義務を表す「shall」が使われている以上、個別の対話は必須だと判断した。直接の対話に応じず、協会を盾にした各行の対応は、誠実さを欠くとも認定した。</p><h3>安全衛生の講習は裏付けを求める</h3><p>銀行側は講習や啓発活動を行ってきたと主張したが、裁判所は裏付けが足りないとした。講習は国の労働安全衛生研究所（NIOSH）か、認められた外部の機関で受けさせる必要がある。組合には、各行の行動計画について情報を求める権利があるとも述べた。</p><p>報道には、判断に対する各行のコメントや、不服を申し立てるかどうかの記載はない。判断がこのまま確定するかは、現時点では分からない。</p><h3>日系企業も協約の文言を点検</h3><p>マレーシアで労組と協約を結ぶ日系企業にとっても、参考になる点は多い。業界団体や本社の窓口に対応を任せていても、協約の書き方によっては、会社自身が話し合いに応じる義務を負う可能性がある。</p><p>実務では、定期の対話や安全衛生の講習について、いつ、誰が、何を実施したかを記録に残すことが重要になる。協約の更新の際は、努力目標と義務の書き分けも確かめておきたい。</p><p>今回の判断は、個別の協約の条文に基づくものである。すべての会社に同じ頻度の対話が求められるわけではない。各行が今後どのように対話の場を設けるかが注目される。</p>",
+  "sources": [
+    {
+      "name": "New Straits Times",
+      "title": "Industrial Court orders seven banks to comply with union agreement",
+      "url": "https://www.nst.com.my/news/nation/2026/12/1607536/industrial-court-orders-seven-banks-comply-union-agreement",
+      "date": "2026-12-28"
+    },
+    {
+      "name": "DagangNews",
+      "title": "Mahkamah Perusahaan arah Maybank, Public Bank, RHB Bank, HSBC Bank, MUFG Bank, Bank Muamalat dan Bangkok Bank patuhi perjanjian NUBE",
+      "url": "https://www.dagangnews.com/article/terkini/mahkamah-perusahaan-arah-maybank-public-bank-rhb-bank-hsbc-bank-mufg-bank-bank-muamalat-dan-bangkok-bank-patuhi-perjanjian-nube-79978",
+      "date": "2026-12-29"
+    }
+  ],
+  "seoTitle": "マレーシア、MUFG銀行など7行に協約順守を命令",
+  "seoDescription": "マレーシアの産業裁判所が、MUFG銀行など7行に労働協約の順守を命じた。労組との個別の対話と安全衛生の講習を求めた判断の中身と、日系企業が点検すべき点を解説する。",
+  "tags": [
+    "マレーシア",
+    "MUFG銀行",
+    "労働協約",
+    "NUBE",
+    "産業裁判所",
+    "労使関係"
+  ],
+  "articleType": "news",
+  "language": "ja",
+  "publishAt": "2026-12-29T20:20:00+09:00",
+  "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/malaysia-industrial-court-seven-banks-mufg-nube-collective-agreement-dialogue.png"
+}

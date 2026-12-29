@@ -1,0 +1,70 @@
+{
+  "slug": "singapore-november-2026-domestic-supply-price-44-7-percent-producer-price-47-1",
+  "country": "シンガポール",
+  "category": "経済",
+  "title": "シンガポールの11月国内供給物価、44.7%上昇 前月比は3.0%低下、4カ月続いた上昇が止まる",
+  "lead": "シンガポール統計局が12月29日に発表した11月の国内供給物価指数は、前年同月比44.7%の上昇だった。10月の51.0%から伸びは鈍り、前月比では3.0%低下した。石油が下げた一方、石油以外は上昇が続いており、企業の仕入れ価格は高い水準にとどまる。",
+  "dataFigure": "44.7%",
+  "dataLabel": "11月の国内供給物価指数の前年同月比",
+  "dataSource": "シンガポール統計局、2026年12月29日",
+  "summaryHtml": "<ul><li>石油の指数は前月比12.5%低下したが、前年の同じ月よりは59.4%高い。</li><li>石油以外の指数は前月比0.9%上昇し、11カ月続けて上がった。</li><li>国内で作る製品の価格指数は前年同月比47.1%上昇、前月比0.6%低下だった。</li><li>輸入物価は前月比3.7%低下し、6月以来の下げとなった。</li></ul>",
+  "bodyHtml": "<h3>石油の反落が全体を押し下げ</h3><p>国内供給物価指数は、国内で作られた品と輸入品のうち、国内で使われるものの価格を測る。輸入品は運賃や保険料を含む価格、国内品は工場出荷時の価格で調べる。家計が店頭で払う値段を示す消費者物価とは別の指標である。</p><p>10月まで4カ月続いた前月比の上昇は、石油の大幅な下げで止まった。前年同月比でみた石油の伸びも、10月の88.6%から59.4%に縮まっている。その結果、全体の伸びは10月の51.0%から44.7%に鈍り、前月比は3.0%の低下となった。</p><h3>石油以外は伸びがわずかに拡大</h3><p>見落とせないのは、石油を除く指数の動きだ。前年同月比の上昇率は40.1%と、10月の39.6%をわずかに上回った。前月比の伸びは2.4%から0.9%に縮んだものの、下げには転じていない。</p><p>製造品の価格指数でも同じ傾向がみられる。石油以外は前年同月比48.7%上昇し、10月の47.9%から拡大した。燃料安だけでは、企業の負担が軽くなったとはいえない。統計局の公表資料の要約には、石油以外が上がった理由の説明はない。</p><h3>貿易の価格も下げに転じる</h3><p>輸入物価は前年同月比16.0%、輸出物価は同17.6%の上昇で、いずれも10月より伸びが鈍った。前月比では輸出物価も2.9%低下した。輸出物価の石油以外の品目は前年同月比9.1%の上昇で、国内供給物価の石油以外（40.1%）との差が大きい。指数ごとに対象の品目や重みが違うため、単純に比べることはできない。</p><h3>日系企業は燃料と部材を分けて交渉を</h3><p>シンガポールで原材料を仕入れる日系の製造業や商社は、燃料に連動する費用と、それ以外の部材の費用を分けて見る必要がある。石油の値下がりを理由に、燃料の割増料金の引き下げを求める余地が出る一方、部材では値上げの要請が続く可能性がある。</p><p>前年比の伸びは、比べる前年の水準にも左右される。次の12月分では、石油の下げが続くかどうかに加え、石油以外の前月比が低下に転じるかが焦点となる。</p>",
+  "chart": {
+    "bars": [
+      {
+        "label": "全体10月",
+        "value": 51,
+        "display": "51.0%"
+      },
+      {
+        "label": "全体11月",
+        "value": 44.7,
+        "display": "44.7%"
+      },
+      {
+        "label": "石油",
+        "value": 59.4,
+        "display": "59.4%"
+      },
+      {
+        "label": "石油以外",
+        "value": 40.1,
+        "display": "40.1%"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "name": "シンガポール統計局",
+      "title": "Singapore Manufactured Products & Domestic Supply Price Indices (2023=100), Nov 2026",
+      "url": "https://www.singstat.gov.sg/publication-resources/spore-manufactured-products-domestic-supply-price-indices-nov2026",
+      "date": "2026-12-29"
+    },
+    {
+      "name": "シンガポール統計局",
+      "title": "Import & Export Price Indices (2023=100), Nov 2026",
+      "url": "https://www.singstat.gov.sg/publication-resources/import-and-export-price-indices-nov2026",
+      "date": "2026-12-29"
+    },
+    {
+      "name": "Finimize",
+      "title": "Singapore Factory Price Growth Eases In November",
+      "url": "https://finimize.com/content/singapore-factory-price-growth-eases-in-november",
+      "date": "2026-12-29"
+    }
+  ],
+  "seoTitle": "シンガポール11月の国内供給物価、44.7%上昇",
+  "seoDescription": "シンガポールの11月の国内供給物価は前年同月比44.7%上昇、前月比は3.0%低下。石油が下げる一方で石油以外は上昇が続く。日系企業の仕入れや価格交渉への影響を解説する。",
+  "tags": [
+    "シンガポール",
+    "国内供給物価",
+    "生産者物価",
+    "輸入物価",
+    "石油価格",
+    "統計局"
+  ],
+  "articleType": "news",
+  "language": "ja",
+  "publishAt": "2026-12-29T20:30:00+09:00",
+  "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/singapore-november-2026-domestic-supply-price-44-7-percent-producer-price-47-1.png"
+}
