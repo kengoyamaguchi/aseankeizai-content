@@ -1,0 +1,40 @@
+{
+  "slug": "vietnam-airlines-tet-2027-200-extra-flights-four-new-domestic-routes",
+  "country": "ベトナム",
+  "category": "観光・航空",
+  "title": "ベトナム航空、テトの国内線を約200便追加 ビンやハイフォン発着の4路線を新設",
+  "lead": "国営のベトナム航空は12月28日、2027年のテト（旧正月）の繁忙期に国内線を約200便増やすと発表した。中部ビンと北部ハイフォンを発着する4路線も期間中に新しく飛ばす。帰省と旅行が重なる時期で、従業員の一時帰郷や国内出張の手配に関わる。",
+  "dataFigure": "約200便",
+  "dataLabel": "テトの繁忙期に追加する国内線の便数",
+  "dataSource": "ベトナム航空の発表、ザライ紙、2026年12月29日",
+  "summaryHtml": "<ul><li>新設の4路線は、1月21日から2月20日までエアバスA321型機で飛ばす。</li><li>ビン―バンメトートは週4往復、ビン―ニャチャンは週3往復。</li><li>ビン―カントーとハイフォン―カントーは、それぞれ1日1往復。</li><li>ホーチミン市―ディエンビエンの便を、1月1日と3日に再開する。</li></ul>",
+  "bodyHtml": "<h3>グループ全体で1万2,000便を計画</h3><p>ベトナム航空、パシフィック航空、VASCOの3社からなるグループは、1月22日から2月20日までに国内線1万2,000便、230万席超を用意する計画だ。このうち約41万5,000席は、早朝と深夜の便に割り当てる。</p><p>今回の約200便とは別に、乗員付きで借りる2機による増便も発表済みだ。こちらは約450便、9万席を加える。テトの前はホーチミン市から北部や中部へ、テトの後はその逆の方向に需要が偏るため、主にこの流れに機材を充てる。</p><h3>大都市を通らない移動を増やす</h3><p>新しい4路線は、中部や北部の都市を、中部高原やメコンデルタと直接結ぶ。グエン・クアン・チュン（Nguyễn Quang Trung）副社長は、ハノイ、ダナン、ホーチミン市の間の便に加え、地方どうしの直行便に力を入れると説明した。</p><p>テトには、大都市や工業地帯で働く人が一斉に故郷へ戻る。直行便があれば、ハノイやホーチミン市での乗り継ぎを省ける。混み合う空港の負担を和らげる効果も期待できるとみられる。</p><h3>日系の工場は休暇明けの人繰りに注意</h3><p>遠方の出身者を多く雇う日系の工場にとって、帰省の足が増えることは、休暇明けに従業員が予定どおり戻るうえで助けになりうる。便は早朝や深夜にも広がるため、送迎や出勤の時間に幅を持たせる工夫も考えられる。</p><p>出張では、テトの前後に国内線の席と運賃が厳しくなりやすい。グループは、偽の航空券などを避けるため、公式の窓口で早めに予約するよう呼びかけている。日程が決まっている移動は、早めの手配が無難だ。</p><h3>定期路線になるかは需要しだい</h3><p>4路線の運航は、発表では2月20日までとなっている。期間の後も続けるかどうかは示されていない。搭乗率が高ければ、地方を結ぶ路線の採算を測る材料になる。グループは、当局の承認を前提に、需要の多い路線でさらに便を増やす用意があるとしている。</p>",
+  "sources": [
+    {
+      "name": "VietnamPlus",
+      "title": "Vietnam Airlines adds nearly 200 flights for Lunar New Year, resumes Ho Chi Minh City–Dien Bien route",
+      "url": "https://en.vietnamplus.vn/vietnam-airlines-adds-nearly-200-flights-for-lunar-new-year-resumes-ho-chi-minh-citydien-bien-route-post358006.vnp",
+      "date": "2026-12-29"
+    },
+    {
+      "name": "Báo Gia Lai",
+      "title": "Vietnam Airlines tăng gần 200 chuyến bay, mở thêm 4 đường bay dịp Tết",
+      "url": "https://baogialai.com.vn/vietnam-airlines-tang-gan-200-chuyen-bay-mo-them-4-duong-bay-dip-tet-post610180.html",
+      "date": "2026-12-29"
+    }
+  ],
+  "seoTitle": "ベトナム航空、テトの国内線200便増",
+  "seoDescription": "ベトナム航空は2027年のテトの繁忙期に国内線を約200便増やし、ビンやハイフォン発着の4路線を設ける。グループ全体の計画と、日系企業の人繰りや出張への影響を解説する。",
+  "tags": [
+    "ベトナム",
+    "ベトナム航空",
+    "テト",
+    "国内線",
+    "ハイフォン",
+    "カントー"
+  ],
+  "articleType": "news",
+  "language": "ja",
+  "publishAt": "2026-12-29T19:40:00+09:00",
+  "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/vietnam-airlines-tet-2027-200-extra-flights-four-new-domestic-routes.png"
+}

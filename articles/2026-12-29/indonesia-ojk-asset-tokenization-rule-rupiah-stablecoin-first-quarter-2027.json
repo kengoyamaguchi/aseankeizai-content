@@ -1,0 +1,52 @@
+{
+  "slug": "indonesia-ojk-asset-tokenization-rule-rupiah-stablecoin-first-quarter-2027",
+  "country": "インドネシア",
+  "category": "IT・スタートアップ",
+  "title": "インドネシアOJK、ルピア連動のステーブルコイン規則を1〜3月に 資産トークン化も準備",
+  "lead": "インドネシア金融サービス庁（OJK）は12月29日、ルピアに連動するステーブルコインの制度を2027年1〜3月に整える目標を示した。金や証券などの資産をデジタル上で小口に分ける「トークン化」の規則も準備している。デジタル金融に参入する企業の事業計画に関わる。",
+  "dataFigure": "1〜3月",
+  "dataLabel": "ルピア連動ステーブルコインの制度整備の目標時期（2027年）",
+  "dataSource": "OJK幹部の説明、detikFinance、2026年12月29日",
+  "summaryHtml": "<ul><li>コイン1単位に対し、1ルピアを裏付けとして持つ仕組みを想定する。</li><li>トークン化の対象の例は、金、証券やイスラム債（スクーク）など。</li><li>OJKは限られた条件で新事業を試す制度の結果を、規則づくりに生かす。</li><li>トークン化した資産の提供は2027年を見込む。</li></ul>",
+  "bodyHtml": "<h3>ルピアを裏付けに1対1で連動</h3><p>OJKで金融技術や暗号資産の監督を受け持つアディ・ブディアルソ（Adi Budiarso）氏が、ジャカルタの本部で開いた年末の討論会で説明した。ステーブルコインは、法定通貨などを裏付けに価値を安定させるデジタル資産だ。同氏によると、1単位を1ルピア（約0.0089円）で裏付ける商品が、すでにOJKの実証制度に入っている。</p><p>12月11日の会見では、実証中の例として「IDRP」の名を挙げ、取引の手段に使えるようにしたい考えを示していた。今回も1〜3月という目標は変わっていない。</p><h3>トークン化の規則は公布の有無が報道で分かれる</h3><p>資産のトークン化は、現実の資産の権利をデジタル上の証票に置き換え、小さな単位で売買できるようにする技術だ。アディ氏は、少額で投資したい個人や中小零細企業に機会を広げたいと述べた。</p><p>規則の進み具合は報道が食い違う。国営ラジオのRRIは、OJKが2026年末に規則を出す予定だと伝えた。一方、経済メディアの investor.id は、すでに出したと報じている。いずれの記事も規則の番号や施行日を示しておらず、本稿では公布済みとは扱わない。</p><h3>日系の金融・決済企業には商機と負担</h3><p>インドネシアで銀行、証券、決済を手がける日系企業にとって、ルピア建てのデジタル資産が制度に組み込まれれば、送金や担保の管理に使う選択肢が増える可能性がある。金やイスラム債を小口で売る事業では、現地の事業者との提携も考えられる。</p><p>ただしOJKは、同じ活動と同じ危険には同じ規制を当てはめる原則を掲げる。新しい技術であっても、既存の金融商品に近い水準の管理を求められるとみられる。investor.id によると、OJKはサイバー攻撃や量子計算の技術も課題に挙げた。</p><h3>発行者の条件と裏付け資産の管理が焦点</h3><p>今後は、だれがコインを発行できるか、裏付けの資金をどこに預けるか、利用者がいつでもルピアに戻せるかが注目点となる。外国企業の出資の条件も、今回の報道では示されていない。参入を考える企業は、規則の本文が公表されるのを待って判断することになる。</p>",
+  "sources": [
+    {
+      "name": "detikFinance",
+      "title": "OJK Kebut Stablecoin Berbasis Rupiah, Tiap Koin Dijamin Rp 1",
+      "url": "https://finance.detik.com/bursa-dan-valas/d-8818097/ojk-kebut-stablecoin-berbasis-rupiah-tiap-koin-dijamin-rp-1",
+      "date": "2026-12-29"
+    },
+    {
+      "name": "RRI",
+      "title": "OJK Siapkan Aturan Tokenisasi Aset untuk 2027 pada Akhir Tahun Ini",
+      "url": "https://rri.co.id/keuangan/3016623/ojk-siapkan-aturan-tokenisasi-aset-untuk-2027-pada-akhir-tahun-ini",
+      "date": "2026-12-29"
+    },
+    {
+      "name": "investor.id",
+      "title": "OJK Terbitkan Aturan Tokenisasi Aset untuk Perluas Akses Keuangan Digital",
+      "url": "https://investor.id/market/467536/ojk-terbitkan-aturan-tokenisasi-aset-untuk-perluas-akses-keuangan-digital",
+      "date": "2026-12-29"
+    },
+    {
+      "name": "Liputan6",
+      "title": "OJK Targetkan Aturan Tokenisasi Aset Terbit Desember 2026",
+      "url": "https://www.liputan6.com/bisnis/read/8352763/ojk-targetkan-aturan-tokenisasi-aset-terbit-desember-2026",
+      "date": "2026-12-11"
+    }
+  ],
+  "seoTitle": "OJK、ルピア連動コインの規則を1〜3月に",
+  "seoDescription": "インドネシア金融サービス庁（OJK）は、ルピア連動のステーブルコインの制度を2027年1〜3月に整える目標を示した。資産トークン化の規則の現状と、日系企業への影響を解説する。",
+  "tags": [
+    "インドネシア",
+    "OJK",
+    "ステーブルコイン",
+    "トークン化",
+    "IDRP",
+    "デジタル金融"
+  ],
+  "articleType": "news",
+  "language": "ja",
+  "publishAt": "2026-12-29T18:20:00+09:00",
+  "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/indonesia-ojk-asset-tokenization-rule-rupiah-stablecoin-first-quarter-2027.png"
+}

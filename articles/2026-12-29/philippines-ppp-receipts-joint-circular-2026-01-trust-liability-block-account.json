@@ -1,0 +1,52 @@
+{
+  "slug": "philippines-ppp-receipts-joint-circular-2026-01-trust-liability-block-account",
+  "country": "フィリピン",
+  "category": "不動産・インフラ",
+  "title": "フィリピン、PPPの収入を事業ごとの信託口座で管理 民間への支払い時期を明確に",
+  "lead": "フィリピン財務省は12月28日、官民連携（PPP）事業で得た収入の管理指針を改めたと発表した。予算管理省、監査委員会との共同通達で、対象事業ごとに専用の信託口座を設ける。有料道路や空港などに出資する民間企業にとって、契約どおりに支払いを受けられるかどうかに関わる。",
+  "dataFigure": "1事業1口座",
+  "dataLabel": "対象のPPP事業ごとに設ける信託口座",
+  "dataSource": "マニラ・タイムズ、2026年12月29日",
+  "summaryHtml": "<ul><li>通達は常設委員会の共同通達2026-01号で、財務省、予算管理省、監査委員会が出した。</li><li>口座は、事業の実施機関と財務局が共同で、政府の認可を受けた預託銀行に開く。</li><li>民間企業は、政府の取り分を契約の日程に沿って口座に入れる。</li><li>口座の開設、管理、閉鎖の手続きは、PPP契約に明記する。</li></ul>",
+  "bodyHtml": "<h3>政府の口座を通る収入が対象</h3><p>マニラ・タイムズによると、対象は国のPPP事業のうち、政府が収入を集めるか、収入が政府の口座を通り、その全部か一部が政府の取り分になるものだ。収入を民間企業への支払いなど契約上の義務に充てる事業も含む。</p><p>これらの収入を「信託負債区分口座（TLBA）」と呼ぶ専用の口座に分ける。実施機関は、出入金が契約に沿っているかを監督する。事業ごとに資金を分ければ、どの収入を誰に払うべきかを追いやすくなる。</p><h3>狙いは支払いの遅れを防ぐこと</h3><p>財務省は、政府と民間のそれぞれに属する金額を期日どおりに払う仕組みだと説明する。キャサリン・フォン（Catherine L. Fong）財務次官は、国がPPP契約の義務を果たすうえでの隙間を埋めるものだと述べた。</p><p>現地メディアのコンテクストは、政府の支払いが不確かだと、開発企業の資金繰りや借入金の返済に響くと指摘する。入金の時期が読めれば、金融機関が事業の採算を見積もりやすくなり、融資の条件が改善する余地もある。</p><h3>日系の投資家は契約の書き方を確認</h3><p>道路や空港、交通ターミナルの運営に関心を持つ日系の商社、建設会社、金融機関には、政府側の支払いの危険を測る材料が増える。指針は、口座の扱いを契約に書くよう求めている。入札に加わる企業は、口座の引き出しの条件、送金の日程、契約が終わったときの残高の扱いを確かめる必要があるとみられる。</p><p>もっとも、口座を分けても、利用者が少なく収入が足りない問題までは解決しない。需要の見通しや料金改定の遅れは、別の危険として残る。</p><h3>施行日と既存の契約への適用は未確認</h3><p>財務省の発表文と、確認した報道には、施行日や対象となる事業の名前が書かれていない。すでに結んだ契約にどう当てはめるかも、通達の本文で確かめる必要がある。実際に口座が開かれ、支払いが速まるかどうかが、制度の効き目を測る目安になる。</p>",
+  "sources": [
+    {
+      "name": "Department of Finance",
+      "title": "Gov't strengthens fiscal transparency with amended guidelines on PPP receipts",
+      "url": "https://www.dof.gov.ph/govt-strengthens-fiscal-transparency-with-amended-guidelines-on-ppp-receipts/",
+      "date": "2026-12-29"
+    },
+    {
+      "name": "The Manila Times",
+      "title": "Govt moves to close gaps in settling PPP obligations",
+      "url": "https://www.manilatimes.net/2026/12/29/business/top-business/govt-moves-to-close-gaps-in-settling-ppp-obligations/2498180",
+      "date": "2026-12-29"
+    },
+    {
+      "name": "Context.ph",
+      "title": "New PPP rules aim to unlock private infrastructure investments",
+      "url": "https://context.ph/2026/12/29/new-ppp-rules-aim-to-unlock-private-infrastructure-investments/",
+      "date": "2026-12-29"
+    },
+    {
+      "name": "BusinessWorld",
+      "title": "Guidelines set for tracking gov't revenue from PPPs",
+      "url": "https://bworldonline.com/economy/2026/12/28/803592/guidelines-set-for-tracking-govt-revenue-from-ppps/",
+      "date": "2026-12-28"
+    }
+  ],
+  "seoTitle": "フィリピン、PPP収入を専用口座で管理",
+  "seoDescription": "フィリピン財務省などは、官民連携（PPP）事業の収入を事業ごとの信託口座で管理する指針を出した。民間への支払いの流れ、契約で確かめる点、残る不明点を解説する。",
+  "tags": [
+    "フィリピン",
+    "PPP",
+    "財務省",
+    "インフラ投資",
+    "監査委員会",
+    "予算管理省"
+  ],
+  "articleType": "news",
+  "language": "ja",
+  "publishAt": "2026-12-29T18:10:00+09:00",
+  "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/philippines-ppp-receipts-joint-circular-2026-01-trust-liability-block-account.png"
+}

@@ -1,0 +1,46 @@
+{
+  "slug": "philippines-supreme-court-corporations-public-figures-libel-actual-malice-ruling",
+  "country": "フィリピン",
+  "category": "政治・政策",
+  "title": "フィリピン最高裁、企業も名誉毀損訴訟で「公人」に 慰謝料の判断に8つの要素",
+  "lead": "フィリピン最高裁は12月28日、公共の関心事に関わる企業は、名誉毀損の裁判で「公人」に当たりうるとする判決を公表した。その場合、虚偽と知っていたことなどの立証が必要になる。企業の慰謝料を判断する際の8つの要素も示した。現地で事業を営む企業の広報や法務に関わる。",
+  "dataFigure": "8項目",
+  "dataLabel": "企業への慰謝料を判断する際に考慮する要素の数",
+  "dataSource": "フィリピン最高裁判所、2026年12月28日",
+  "summaryHtml": "<ul><li>判決は大法廷が2025年10月21日に出し、最高裁が2026年12月28日に公表した。</li><li>公人かどうかは、公共の関心事への関与と、記述との関連の2段階で決める。</li><li>企業は精神的な苦痛を受けないが、評判の被害については慰謝料を認めうる。</li><li>慰謝料には、評判の被害と記事との関係を示す具体的な証拠が要る。</li></ul>",
+  "bodyHtml": "<h3>地方の電力会社を巡る記事が発端</h3><p>裁判は、カタンドゥアネス州の地方紙が載せた、電力会社サンウェスト・ウォーター・アンド・エレクトリック（SUWECO）に関する記事を巡るものだ。最高裁は、同社が州で唯一の水力発電所を運営し、電力不足のさなかに発電を担っていたことから、公人に当たると判断した。</p><p>公人とされると、名誉毀損の責任を問うには「現実の悪意」の証明が要る。記述が虚偽だと知っていたか、真偽を顧みずに載せたことを指す。最高裁は、記事が確認を欠いていたことなどから悪意を認め、発行人の有罪を維持した。</p><h3>サイバー名誉毀損から通常の罪に変更</h3><p>一方で、罪名はインターネット上の行為を重く罰するサイバー名誉毀損から、刑法の名誉毀損に改めた。起訴状に、コンピューターを使ったことが書かれていなかったためだ。罰金は7,500ペソ（約1万9,000円）から6,000ペソ（約1万5,200円）に下がった。</p><p>控訴裁が認めた慰謝料100万ペソ（約254万円）は維持した。一審は800万ペソ（約2,030万円）を命じていた。</p><h3>批判への対応で法務の見通しが変わる</h3><p>電力、水道、交通など公共性の高い事業を営む企業は、報道や投稿で批判されても、訴えて勝つための条件が重くなりうる。どの企業も一律に公人となるわけではなく、争いになった記述が公共の関心事と大きく関わるかどうかが問われる。</p><p>日系企業がインフラ事業に加わる場合も、同じ枠組みで判断される可能性がある。慰謝料を求めるなら、取引の減少や信用の低下といった被害を、記録で示す備えが要る。訴訟に頼る前に、事実関係を早く公表し、訂正を求める対応の重みが増すとみられる。</p><h3>反対意見もあり、下級審の運用が焦点</h3><p>最高裁によると、悪意の立証が足りないとして無罪を主張した判事もいた。慰謝料の基準は、今後の事件に当てはめる。被害の大きさ、記事の届いた範囲、金額の釣り合いなどを、下級審がどう評価するかが次の注目点となる。</p>",
+  "sources": [
+    {
+      "name": "Supreme Court of the Philippines",
+      "title": "SC Clarifies When Corporations Are Public Figures in Libel Cases; Sets Guidelines in Awarding Moral Damages",
+      "url": "https://sc.judiciary.gov.ph/sc-clarifies-when-corporations-are-public-figures-in-libel-cases-sets-guidelines-in-awarding-moral-damages/",
+      "date": "2026-12-28"
+    },
+    {
+      "name": "Philstar",
+      "title": "Supreme Court: Corporations can be public figures in libel cases",
+      "url": "https://www.philstar.com/business/2026/12/29/2579812/supreme-court-corporations-can-be-public-figures-libel-cases",
+      "date": "2026-12-29"
+    },
+    {
+      "name": "Daily Tribune",
+      "title": "SC rules private firms can be public figures in libel cases",
+      "url": "https://tribune.net.ph/2026/12/28/sc-rules-private-firms-can-be-public-figures-in-libel-cases",
+      "date": "2026-12-28"
+    }
+  ],
+  "seoTitle": "フィリピン最高裁、企業も公人と判断",
+  "seoDescription": "フィリピン最高裁は、公共の関心事に関わる企業は名誉毀損の裁判で公人に当たりうると判断した。立証の条件、慰謝料を判断する8つの要素、企業の広報や法務への影響を解説する。",
+  "tags": [
+    "フィリピン",
+    "最高裁判所",
+    "名誉毀損",
+    "企業法務",
+    "慰謝料",
+    "広報"
+  ],
+  "articleType": "news",
+  "language": "ja",
+  "publishAt": "2026-12-29T19:10:00+09:00",
+  "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/philippines-supreme-court-corporations-public-figures-libel-actual-malice-ruling.png"
+}

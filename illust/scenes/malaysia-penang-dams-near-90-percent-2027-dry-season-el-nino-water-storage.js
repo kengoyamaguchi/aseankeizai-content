@@ -1,0 +1,6 @@
+module.exports = (L, a) => {
+  const {C, g, frame, sea, ground, hills, clouds, floor, plane, waves, skyline, blocks, bank, board, arrow, coins, note, tag, safe, bars, doc, stamp, gavel, chip, rack, car, charger, phone, person, shop, house, factory, palm, thermo, magnifier, barrier, track, train, flag, route, turbine, bulb, brain} = L;
+  const dam = `<path d="M0 300 C120 270 260 290 380 300 L640 300 L640 560 L0 560 Z" fill="#6FA8C9"/>` + waves([[90, 340, 70], [280, 370, 80], [440, 335, 60], [180, 420, 70], [400, 440, 80]]) + `<path d="M600 262 H690 L770 560 H600 Z" fill="#B9B2A5"/><path d="M600 262 H690 V280 H600 Z" fill="#8F8879"/>` + [0,1,2,3].map(i => `<path d="M${640 + i * 14} ${330 + i * 55} H${694 + i * 14}" stroke="#8F8879" stroke-width="4"/>`).join('');
+  const tank = g(960, 540, 1, `<rect x="-70" y="-170" width="140" height="150" rx="14" fill="${C.blue}"/><rect x="-54" y="-128" width="108" height="94" rx="6" fill="#A9D3E6"/><rect x="-30" y="-186" width="60" height="18" rx="5" fill="${C.navy}"/><path d="M-50 -20 V0 M50 -20 V0" stroke="${C.navy}" stroke-width="12"/>`);
+  return { sun: [1080, 120, 60], body: hills(300) + ground(540, C.green) + dam + `<rect x="0" y="540" width="1200" height="90" fill="${C.green}"/>` + tank + person(840, 570, 1.15, C.navy, C.gold) + flag('my', 1100, 330, 0.9, 233) };
+};

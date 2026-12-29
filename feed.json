@@ -1,7 +1,648 @@
 {
-  "generatedAt": "2026-12-29T13:47:54+09:00",
+  "generatedAt": "2026-12-29T15:24:59+09:00",
   "site": "東南アジア経済新聞",
   "articles": [
+    {
+      "slug": "vietnam-airlines-tet-2027-200-extra-flights-four-new-domestic-routes",
+      "country": "ベトナム",
+      "category": "観光・航空",
+      "title": "ベトナム航空、テトの国内線を約200便追加 ビンやハイフォン発着の4路線を新設",
+      "lead": "国営のベトナム航空は12月28日、2027年のテト（旧正月）の繁忙期に国内線を約200便増やすと発表した。中部ビンと北部ハイフォンを発着する4路線も期間中に新しく飛ばす。帰省と旅行が重なる時期で、従業員の一時帰郷や国内出張の手配に関わる。",
+      "dataFigure": "約200便",
+      "dataLabel": "テトの繁忙期に追加する国内線の便数",
+      "dataSource": "ベトナム航空の発表、ザライ紙、2026年12月29日",
+      "summaryHtml": "<ul><li>新設の4路線は、1月21日から2月20日までエアバスA321型機で飛ばす。</li><li>ビン―バンメトートは週4往復、ビン―ニャチャンは週3往復。</li><li>ビン―カントーとハイフォン―カントーは、それぞれ1日1往復。</li><li>ホーチミン市―ディエンビエンの便を、1月1日と3日に再開する。</li></ul>",
+      "bodyHtml": "<h3>グループ全体で1万2,000便を計画</h3><p>ベトナム航空、パシフィック航空、VASCOの3社からなるグループは、1月22日から2月20日までに国内線1万2,000便、230万席超を用意する計画だ。このうち約41万5,000席は、早朝と深夜の便に割り当てる。</p><p>今回の約200便とは別に、乗員付きで借りる2機による増便も発表済みだ。こちらは約450便、9万席を加える。テトの前はホーチミン市から北部や中部へ、テトの後はその逆の方向に需要が偏るため、主にこの流れに機材を充てる。</p><h3>大都市を通らない移動を増やす</h3><p>新しい4路線は、中部や北部の都市を、中部高原やメコンデルタと直接結ぶ。グエン・クアン・チュン（Nguyễn Quang Trung）副社長は、ハノイ、ダナン、ホーチミン市の間の便に加え、地方どうしの直行便に力を入れると説明した。</p><p>テトには、大都市や工業地帯で働く人が一斉に故郷へ戻る。直行便があれば、ハノイやホーチミン市での乗り継ぎを省ける。混み合う空港の負担を和らげる効果も期待できるとみられる。</p><h3>日系の工場は休暇明けの人繰りに注意</h3><p>遠方の出身者を多く雇う日系の工場にとって、帰省の足が増えることは、休暇明けに従業員が予定どおり戻るうえで助けになりうる。便は早朝や深夜にも広がるため、送迎や出勤の時間に幅を持たせる工夫も考えられる。</p><p>出張では、テトの前後に国内線の席と運賃が厳しくなりやすい。グループは、偽の航空券などを避けるため、公式の窓口で早めに予約するよう呼びかけている。日程が決まっている移動は、早めの手配が無難だ。</p><h3>定期路線になるかは需要しだい</h3><p>4路線の運航は、発表では2月20日までとなっている。期間の後も続けるかどうかは示されていない。搭乗率が高ければ、地方を結ぶ路線の採算を測る材料になる。グループは、当局の承認を前提に、需要の多い路線でさらに便を増やす用意があるとしている。</p>",
+      "sources": [
+        {
+          "name": "VietnamPlus",
+          "title": "Vietnam Airlines adds nearly 200 flights for Lunar New Year, resumes Ho Chi Minh City–Dien Bien route",
+          "url": "https://en.vietnamplus.vn/vietnam-airlines-adds-nearly-200-flights-for-lunar-new-year-resumes-ho-chi-minh-citydien-bien-route-post358006.vnp",
+          "date": "2026-12-29"
+        },
+        {
+          "name": "Báo Gia Lai",
+          "title": "Vietnam Airlines tăng gần 200 chuyến bay, mở thêm 4 đường bay dịp Tết",
+          "url": "https://baogialai.com.vn/vietnam-airlines-tang-gan-200-chuyen-bay-mo-them-4-duong-bay-dip-tet-post610180.html",
+          "date": "2026-12-29"
+        }
+      ],
+      "seoTitle": "ベトナム航空、テトの国内線200便増",
+      "seoDescription": "ベトナム航空は2027年のテトの繁忙期に国内線を約200便増やし、ビンやハイフォン発着の4路線を設ける。グループ全体の計画と、日系企業の人繰りや出張への影響を解説する。",
+      "tags": [
+        "ベトナム",
+        "ベトナム航空",
+        "テト",
+        "国内線",
+        "ハイフォン",
+        "カントー"
+      ],
+      "articleType": "news",
+      "language": "ja",
+      "publishAt": "2026-12-29T19:40:00+09:00",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/vietnam-airlines-tet-2027-200-extra-flights-four-new-domestic-routes.png"
+    },
+    {
+      "slug": "malaysia-penang-dams-near-90-percent-2027-dry-season-el-nino-water-storage",
+      "country": "マレーシア",
+      "category": "エネルギー・環境",
+      "title": "マレーシア・ペナン島の2ダム、貯水率が約9割に回復 企業に48時間分の備え呼びかけ",
+      "lead": "マレーシア・ペナン州の水道会社PBAPPは12月29日、ペナン島の主な2つのダムの貯水率が約9割まで回復したと発表した。2027年の乾期に向けた水は確保しつつある。一方で非常に強いエルニーニョ現象の恐れがあるとして、企業などの利用者に48時間分の水をためるよう勧めている。",
+      "dataFigure": "91.67%",
+      "dataLabel": "テロック・バハン・ダムの有効貯水率（12月28日）",
+      "dataSource": "PBAPP、マレー・メール、2026年12月29日",
+      "summaryHtml": "<ul><li>アイル・イタム・ダムの貯水率は88.74%だった。</li><li>本土側の拡張ムンクアン・ダムは94.51%に達した。</li><li>家庭には、少なくとも24時間分の水をためるよう勧める。</li><li>国家災害管理庁は、2027年3〜5月に非常に強いエルニーニョが起きる可能性を警告している。</li></ul>",
+      "bodyHtml": "<h3>3か月足らずで水位が大きく回復</h3><p>10月1日の時点では、アイル・イタム・ダムが63.1%、テロック・バハン・ダムは57.1%だった。12月28日には、それぞれ88.74%と91.67%に上がった。この間に、2つの集水域で838ミリと1,050ミリの雨が降り、水位が戻った。</p><p>2026年の最低は、アイル・イタム・ダムが5月10日の52.3%、テロック・バハン・ダムが9月2日の57%だった。PBAPPのパスマナサン（K. Pathmanathan）最高経営責任者は、ペナンは2027年の乾期を迎えるうえで良い位置にあると述べた。</p><h3>本土の浄水を島へ送り、ダムを温存</h3><p>PBAPPは雨の少ない1〜4月と6〜8月に、本土側のスンガイ・ドゥア浄水場から島へ水を送り、ダムの水を使う量を抑えてきた。乾いた時期にも島のダムに余裕を残すための対策だ。</p><p>ただし、この方法は本土側の浄水場と送水の設備に頼る。貯水率が高くても、設備の故障や工事があれば断水は起こりうる。PBAPPが水をためるよう求めるのも、突然の供給の乱れに備えるためだ。</p><h3>工場は貯水槽と操業計画の点検を</h3><p>ペナンは半導体や電子部品の工場が集まる地域で、日系企業も拠点を置く。洗浄や冷却に水を使う工場では、短い断水でも生産に響くおそれがある。48時間分という目安に対し、自社の貯水槽で何時間操業できるかを確かめておきたい。</p><p>取引先の工場や従業員の寮、食堂の備えも点検の対象になる。給水車の手配や、水の使用を減らした場合の生産の順番を決めておけば、乾期の供給の乱れに対応しやすい。今回の発表は、工業用水の制限を予告したものではない。</p><h3>3月以降の気温と雨量が分かれ目</h3><p>パスマナサン氏は、世界気象機関の予測として、非常に強いエルニーニョ現象が2027年の初めまで続く見通しを紹介した。国家災害管理庁の警告では、気温が40度を超える可能性もあるという。3月以降の雨の量とダムの減り方が、追加の節水策が必要になるかどうかを左右する。</p>",
+      "chart": {
+        "bars": [
+          {
+            "label": "10月1日",
+            "value": 57.1,
+            "display": "57.1%"
+          },
+          {
+            "label": "12月28日",
+            "value": 91.67,
+            "display": "91.67%"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "name": "Malay Mail",
+          "title": "Penang island dams back at around 90pc, water operator warns of possible Super El Niño",
+          "url": "https://www.malaymail.com/news/malaysia/2026/12/29/penang-island-dams-back-at-around-90pc-water-operator-warns-of-possible-super-el-nino/248829",
+          "date": "2026-12-29"
+        },
+        {
+          "name": "Bernama",
+          "title": "Capacity Of Penang Dams Near 90 Pct, Sufficient Supply To Face 2027 Dry Season",
+          "url": "https://www.bernama.com/en/general/news.php?id=2652897",
+          "date": "2026-12-29"
+        }
+      ],
+      "seoTitle": "ペナン島の2ダム、貯水率が約9割に",
+      "seoDescription": "マレーシア・ペナン島の主な2ダムの貯水率が約9割に回復した。2027年の乾期とエルニーニョへの備え、企業に勧める48時間分の貯水、日系の工場が確かめたい点を解説する。",
+      "tags": [
+        "マレーシア",
+        "ペナン州",
+        "PBAPP",
+        "水資源",
+        "エルニーニョ",
+        "工業用水"
+      ],
+      "articleType": "news",
+      "language": "ja",
+      "publishAt": "2026-12-29T19:30:00+09:00",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/malaysia-penang-dams-near-90-percent-2027-dry-season-el-nino-water-storage.png"
+    },
+    {
+      "slug": "indonesia-maganghub-2027-internship-150000-quota-unchanged-labor-ministry",
+      "country": "インドネシア",
+      "category": "経済",
+      "title": "インドネシアの国の実習制度、2027年も枠は15万人 応募は120万人、採用は3〜4割",
+      "lead": "インドネシアのヤシエルリ（Yassierli）労働相は12月29日、新卒者向けの国の実習制度「マガンハブ（MagangHub）」を2027年も続けると表明した。枠は2026年と同じ15万人。労働省によると2026年の応募は120万人に達した。企業には、採用の前に若手の力を見る機会となる。",
+      "dataFigure": "15万人",
+      "dataLabel": "2027年のマガンハブの受け入れ枠",
+      "dataSource": "インドネシア労働省、RRI、2026年12月29日",
+      "summaryHtml": "<ul><li>実習の期間は6か月で、企業のほか省庁などの政府機関も受け入れる。</li><li>実習を受けた人の3〜4割が、同じ企業に採用された。</li><li>企業が受け入れられる実習生は、自社の従業員の20%までとなる。</li><li>障害のある新卒者にも参加の機会を設ける。</li></ul>",
+      "bodyHtml": "<h3>応募は枠の8倍</h3><p>労働省のデータを伝えたメディア、ペリスコープによると、120万人の応募者のうち書類の要件を満たしたのは48万9,000人だった。5,953の企業と政府機関で選考を受けた。枠の15万人は応募者の12.5%に当たる。</p><p>需要が大きいのに枠を増やさない理由は、報道では説明されていない。2027年の制度は4月に始まる計画だと、経済担当調整省の資料を基に同メディアは伝えた。応募や企業の登録の日程は、今後の発表が待たれる。</p><h3>大卒の失業率は全体を上回る</h3><p>背景には、学歴のある若者の就職難がある。ペリスコープが引いた中央統計庁（BPS）のデータでは、2026年8月の失業者は738万人、失業率は4.75%だった。4年制の専門課程や大学、大学院を出た人では5.09%と、全体の平均より高い。</p><p>ヤシエルリ氏は、新卒者を経験のある人材に変えることが制度の目的だと説明する。実習生は仕事に加わり、成果をまとめた作品集もつくる。世界経済の先行きが読めず、企業が採用に慎重になっていることも認めた。</p><h3>日系企業には見極めの機会、管理の負担も</h3><p>現地で大卒の技術者や事務職を採る日系企業にとって、6か月の実習は、面接だけでは分からない適性を見る機会になりうる。3〜4割という採用の割合は、受け入れ企業が実習を選考の手段としても使っていることをうかがわせる。</p><p>ただし、実習生を通常の労働力の代わりとして扱うと、制度の目的から外れるおそれがある。従業員の20%という上限に加え、指導役の配置、仕事の範囲、修了後の採用の条件を先に決めておくことが望ましい。</p><h3>残る6〜7割の就職先が課題</h3><p>実習先に採用されなかった人が、別の企業で職を得たかどうかは明らかになっていない。制度の効果を測るには、修了者のその後の追跡が欠かせない。2027年は、枠の数だけでなく、就職の結果がどこまで公表されるかも注目される。</p>",
+      "chart": {
+        "bars": [
+          {
+            "label": "枠",
+            "value": 15,
+            "display": "15万人"
+          },
+          {
+            "label": "応募",
+            "value": 120,
+            "display": "120万人"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "name": "RRI",
+          "title": "Kemnaker Lanjutkan MagangHub 2027, Sediakan 150 Ribu Kesempatan Pemagangan",
+          "url": "https://rri.co.id/nasional/3016649/kemnaker-lanjutkan-maganghub-2027-sediakan-150-ribu-kesempatan-pemagangan",
+          "date": "2026-12-29"
+        },
+        {
+          "name": "Periskop.id",
+          "title": "Kuota MagangHub 2027 Tetap 150 Ribu meski Peminat Tembus 1,2 Juta",
+          "url": "https://periskop.id/nasional/20261229/kuota-maganghub-2027-150-ribu-peminat",
+          "date": "2026-12-29"
+        },
+        {
+          "name": "Pontianak Post",
+          "title": "Magang Nasional 2027 Berlanjut, Pemerintah Siapkan Kuota 150 Ribu Peserta",
+          "url": "https://pontianakpost.jawapos.com/nasional/2612290077/magang-nasional-2027-berlanjut-pemerintah-siapkan-kuota-150-ribu-peserta",
+          "date": "2026-12-29"
+        }
+      ],
+      "seoTitle": "インドネシアの実習制度、27年も15万人",
+      "seoDescription": "インドネシアは新卒者向けの国の実習制度「マガンハブ」を2027年も15万人の枠で続ける。120万人が応募した背景、大卒の失業率、日系企業が受け入れる際の注意点を解説する。",
+      "tags": [
+        "インドネシア",
+        "マガンハブ",
+        "労働省",
+        "新卒採用",
+        "ヤシエルリ労働相",
+        "雇用"
+      ],
+      "articleType": "news",
+      "language": "ja",
+      "publishAt": "2026-12-29T19:20:00+09:00",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/indonesia-maganghub-2027-internship-150000-quota-unchanged-labor-ministry.png"
+    },
+    {
+      "slug": "philippines-supreme-court-corporations-public-figures-libel-actual-malice-ruling",
+      "country": "フィリピン",
+      "category": "政治・政策",
+      "title": "フィリピン最高裁、企業も名誉毀損訴訟で「公人」に 慰謝料の判断に8つの要素",
+      "lead": "フィリピン最高裁は12月28日、公共の関心事に関わる企業は、名誉毀損の裁判で「公人」に当たりうるとする判決を公表した。その場合、虚偽と知っていたことなどの立証が必要になる。企業の慰謝料を判断する際の8つの要素も示した。現地で事業を営む企業の広報や法務に関わる。",
+      "dataFigure": "8項目",
+      "dataLabel": "企業への慰謝料を判断する際に考慮する要素の数",
+      "dataSource": "フィリピン最高裁判所、2026年12月28日",
+      "summaryHtml": "<ul><li>判決は大法廷が2025年10月21日に出し、最高裁が2026年12月28日に公表した。</li><li>公人かどうかは、公共の関心事への関与と、記述との関連の2段階で決める。</li><li>企業は精神的な苦痛を受けないが、評判の被害については慰謝料を認めうる。</li><li>慰謝料には、評判の被害と記事との関係を示す具体的な証拠が要る。</li></ul>",
+      "bodyHtml": "<h3>地方の電力会社を巡る記事が発端</h3><p>裁判は、カタンドゥアネス州の地方紙が載せた、電力会社サンウェスト・ウォーター・アンド・エレクトリック（SUWECO）に関する記事を巡るものだ。最高裁は、同社が州で唯一の水力発電所を運営し、電力不足のさなかに発電を担っていたことから、公人に当たると判断した。</p><p>公人とされると、名誉毀損の責任を問うには「現実の悪意」の証明が要る。記述が虚偽だと知っていたか、真偽を顧みずに載せたことを指す。最高裁は、記事が確認を欠いていたことなどから悪意を認め、発行人の有罪を維持した。</p><h3>サイバー名誉毀損から通常の罪に変更</h3><p>一方で、罪名はインターネット上の行為を重く罰するサイバー名誉毀損から、刑法の名誉毀損に改めた。起訴状に、コンピューターを使ったことが書かれていなかったためだ。罰金は7,500ペソ（約1万9,000円）から6,000ペソ（約1万5,200円）に下がった。</p><p>控訴裁が認めた慰謝料100万ペソ（約254万円）は維持した。一審は800万ペソ（約2,030万円）を命じていた。</p><h3>批判への対応で法務の見通しが変わる</h3><p>電力、水道、交通など公共性の高い事業を営む企業は、報道や投稿で批判されても、訴えて勝つための条件が重くなりうる。どの企業も一律に公人となるわけではなく、争いになった記述が公共の関心事と大きく関わるかどうかが問われる。</p><p>日系企業がインフラ事業に加わる場合も、同じ枠組みで判断される可能性がある。慰謝料を求めるなら、取引の減少や信用の低下といった被害を、記録で示す備えが要る。訴訟に頼る前に、事実関係を早く公表し、訂正を求める対応の重みが増すとみられる。</p><h3>反対意見もあり、下級審の運用が焦点</h3><p>最高裁によると、悪意の立証が足りないとして無罪を主張した判事もいた。慰謝料の基準は、今後の事件に当てはめる。被害の大きさ、記事の届いた範囲、金額の釣り合いなどを、下級審がどう評価するかが次の注目点となる。</p>",
+      "sources": [
+        {
+          "name": "Supreme Court of the Philippines",
+          "title": "SC Clarifies When Corporations Are Public Figures in Libel Cases; Sets Guidelines in Awarding Moral Damages",
+          "url": "https://sc.judiciary.gov.ph/sc-clarifies-when-corporations-are-public-figures-in-libel-cases-sets-guidelines-in-awarding-moral-damages/",
+          "date": "2026-12-28"
+        },
+        {
+          "name": "Philstar",
+          "title": "Supreme Court: Corporations can be public figures in libel cases",
+          "url": "https://www.philstar.com/business/2026/12/29/2579812/supreme-court-corporations-can-be-public-figures-libel-cases",
+          "date": "2026-12-29"
+        },
+        {
+          "name": "Daily Tribune",
+          "title": "SC rules private firms can be public figures in libel cases",
+          "url": "https://tribune.net.ph/2026/12/28/sc-rules-private-firms-can-be-public-figures-in-libel-cases",
+          "date": "2026-12-28"
+        }
+      ],
+      "seoTitle": "フィリピン最高裁、企業も公人と判断",
+      "seoDescription": "フィリピン最高裁は、公共の関心事に関わる企業は名誉毀損の裁判で公人に当たりうると判断した。立証の条件、慰謝料を判断する8つの要素、企業の広報や法務への影響を解説する。",
+      "tags": [
+        "フィリピン",
+        "最高裁判所",
+        "名誉毀損",
+        "企業法務",
+        "慰謝料",
+        "広報"
+      ],
+      "articleType": "news",
+      "language": "ja",
+      "publishAt": "2026-12-29T19:10:00+09:00",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/philippines-supreme-court-corporations-public-figures-libel-actual-malice-ruling.png"
+    },
+    {
+      "slug": "singapore-saf-levy-starts-january-1-2027-japan-economy-2-80-dollars",
+      "country": "シンガポール",
+      "category": "観光・航空",
+      "title": "シンガポール発の航空券、1月1日出発分から環境燃料の賦課金 日本行きは2.80Sドル",
+      "lead": "シンガポールを2027年1月1日以降に出発する旅客に、持続可能な航空燃料（SAF）の費用を賄う賦課金がかかる。日本を含む北東アジア行きは、エコノミークラスで1人2.80シンガポールドル（約350円）。出張や一時帰国の航空券に上乗せされ、企業の旅費にも関わる。",
+      "dataFigure": "2.80Sドル",
+      "dataLabel": "北東アジア行きエコノミークラスの賦課金（1人）",
+      "dataSource": "シンガポール民間航空庁、2025年11月10日",
+      "summaryHtml": "<ul><li>対象は、2026年10月1日以降に売られた航空券。</li><li>ビジネスとファーストの賦課金は、エコノミーの4倍になる。</li><li>シンガポールで乗り継ぐだけの旅客は対象にならない。</li><li>航空会社は、運賃の内訳に賦課金を別の項目として示す。</li></ul>",
+      "bodyHtml": "<h3>行き先と座席で1〜41.60Sドル</h3><p>賦課金は行き先を4つに分けて決める。エコノミーとプレミアムエコノミーの額は、東南アジアが1シンガポールドル（約125円）、北東アジアや南アジア、豪州が2.80シンガポールドル、欧州や中東、アフリカなどが6.40シンガポールドル（約800円）、米州が10.40シンガポールドル（約1,300円）だ。</p><p>ビジネスとファーストでは、日本行きが11.20シンガポールドル（約1,400円）、米州行きは41.60シンガポールドル（約5,190円）になる。経由便では、シンガポールを出て最初に着く場所で区分が決まる。</p><h3>中東情勢で3か月延期</h3><p>シンガポール民間航空庁（CAAS）は当初、2026年10月1日の出発分から始める予定だった。中東の紛争が航空会社と旅客に及ぼす影響を考え、開始を3か月遅らせた。運輸省は4月の国会答弁で、金額は変えないと説明している。</p><p>貨物はさらに先になる。関係する事業者が多く、契約の形もさまざまなため、2028年1月1日の出発分からとした。航空貨物を使う企業の負担は、当面は増えない。</p><h3>集めた資金で燃料を共同購入</h3><p>賦課金は法律に基づく基金に入り、SAFや、その環境価値の購入に充てる。CAASが全額を出資する非営利会社SAFCoが、徴収と調達を担う。最初の燃料は2027年半ばに届く見込みだ。</p><p>SAFは使用済みの食用油などからつくり、通常の航空燃料より価格が高い。料金を先に固定する方式のため、燃料の相場が動いても旅客の負担はすぐには変わらない。</p><h3>日系企業は旅費の管理と環境の開示を確認</h3><p>1回の出張で増える額は小さいが、往来の多い企業では積み重なる。日本との出張が年100回、すべてエコノミーなら、シンガポール発の分で280シンガポールドル（約3万4,900円）の計算になる。旅費の規程や見積もりの項目に、賦課金を加えておくとよい。</p><p>環境価値の一部は、出張に伴う排出を減らしたい企業にも販売される。温暖化ガスの排出量を開示する企業には、削減の手段が1つ増える。調達の費用が想定からずれた場合に、将来の賦課金がどう見直されるかが今後の注目点だ。</p>",
+      "chart": {
+        "bars": [
+          {
+            "label": "東南アジア",
+            "value": 1.0,
+            "display": "1.00Sドル"
+          },
+          {
+            "label": "北東アジア",
+            "value": 2.8,
+            "display": "2.80Sドル"
+          },
+          {
+            "label": "欧州等",
+            "value": 6.4,
+            "display": "6.40Sドル"
+          },
+          {
+            "label": "米州",
+            "value": 10.4,
+            "display": "10.40Sドル"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "name": "Civil Aviation Authority of Singapore",
+          "title": "CAAS to Start Sustainable Aviation Fuel Levy for Origin-Destination Passengers, General and Business Aviation Flights from 1 October 2026 for Flights Departing from 1 January 2027",
+          "url": "https://www.caas.gov.sg/resources/media-and-publication/newsroom/caas-to-start-sustainable-aviation-fuel-levy-for-origin-destination-passengers-from-1-october-2026-for-flights-departing-from-1-january-2027/",
+          "date": "2026-09-03"
+        },
+        {
+          "name": "Civil Aviation Authority of Singapore",
+          "title": "New Sustainable Aviation Fuel Levy to Apply From 1 April 2026 for Flights Departing From 1 October 2026",
+          "url": "https://www.caas.gov.sg/resources/media-and-publication/newsroom/new-sustainable-aviation-fuel-levy-to-apply-from-1-april-2026-for-flights-departing-from-1-october-2026/",
+          "date": "2025-11-10"
+        },
+        {
+          "name": "Ministry of Transport",
+          "title": "Review of Implementation Timeline for and Quantum of Sustainable Aviation Fuel Levy Amid Rising Fuel Prices",
+          "url": "https://www.mot.gov.sg/news-resources/newsroom/review-of-implementation-timeline-for-and-quantum-of-sustainable-aviation-fuel-levy-amid-rising-fuel-prices/",
+          "date": "2026-04-07"
+        },
+        {
+          "name": "Travelling for Business",
+          "title": "Singapore SAF levy: what you'll pay from 1 January",
+          "url": "https://travellingforbusiness.co.uk/news/singapore-saf-levy-january-2027/",
+          "date": "2026-12-28"
+        }
+      ],
+      "seoTitle": "シンガポール発航空券にSAF賦課金",
+      "seoDescription": "シンガポール発の航空券に、2027年1月1日出発分から持続可能な航空燃料の賦課金がかかる。日本行きの金額、対象となる旅客、延期の経緯、企業の旅費への影響を解説する。",
+      "tags": [
+        "シンガポール",
+        "SAF",
+        "民間航空庁",
+        "CAAS",
+        "航空券",
+        "出張"
+      ],
+      "articleType": "news",
+      "language": "ja",
+      "publishAt": "2026-12-29T19:00:00+09:00",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/singapore-saf-levy-starts-january-1-2027-japan-economy-2-80-dollars.png"
+    },
+    {
+      "slug": "thailand-cabinet-2027-inflation-target-1-3-percent-approved-december-29",
+      "country": "タイ",
+      "category": "経済",
+      "title": "タイ閣議、2027年のインフレ目標を1〜3%に決定 前年と同じ幅、11月は3.13%で上限超え",
+      "lead": "タイ政府は12月29日の閣議で、2027年のインフレ率の目標を1〜3%とすることを承認した。2026年と同じ幅で、中央銀行が金融政策を運営する際の枠組みになる。11月の消費者物価は前年同月比3.13%の上昇と上限を超えており、そのなかで目標の幅を据え置いた。",
+      "dataFigure": "1〜3%",
+      "dataLabel": "タイの2027年のインフレ目標",
+      "dataSource": "タイ閣議の決定、efinanceThai、2026年12月29日",
+      "summaryHtml": "<ul><li>目標は財務省とタイ中央銀行が協議して合意し、閣議に諮った。</li><li>財務相は閣議に先立ち、物価の伸びは管理できる水準だと説明していた。</li><li>10年物国債の利回りは約2%で、低い水準にある。</li><li>アヌティン首相は、2027年の景気は投資や輸出を中心に上向くとの見方を示した。</li></ul>",
+      "bodyHtml": "<h3>据え置きで政策の連続性を保つ</h3><p>インフレ目標は、物価がどの範囲で動けば望ましいかを示し、タイ中央銀行（Bank of Thailand）が政策金利などを判断する際のよりどころとなる。幅を変えなかったことで、政策の考え方は2026年から続くことになる。</p><p>エクニティ・ニティタンプラパート（Ekniti Nitithanprapas）副首相兼財務相は、目標の設定は経済の安定を保つためだと説明していた。国債の利回りの低さを挙げ、国の信用や財政の規律への信頼は保たれているとの認識も示した。</p><h3>足元の物価は上限をわずかに上回る</h3><p>新華社が伝えたタイ商務省の発表によると、11月の総合消費者物価の上昇率は3.13%だった。10月の3.90%からは鈍ったものの、目標の上限である3%をなお上回る。変動の大きい食品とエネルギーを除く指数の伸びは1.59%にとどまる。</p><p>上振れの主因が燃料などの変動しやすい品目であれば、金利を動かしても抑えにくい。目標の幅を広げたり動かしたりせず、一時的な変動として様子を見る余地を残した形とみられる。</p><h3>首相は投資と輸出の拡大に自信</h3><p>アヌティン・チャーンウィラクン（Anutin Charnvirakul）首相は閣議の後、投資、輸出、生産、雇用がいずれも伸びるとの見通しを語った。2027年の初めに複数の国と通商の協定を結ぶ予定があることも理由に挙げた。成長率の具体的な数字は示していない。</p><h3>日系企業は賃金と価格の交渉の目安に</h3><p>タイに拠点を持つ日系企業にとって、1〜3%という幅は、賃上げ率や取引価格を話し合う際の目安の1つになる。実際の物価が上限を超える月が続けば、従業員や仕入れ先から上乗せを求められる可能性がある。</p><p>逆に燃料価格が下がれば、目標の下限に近づくこともありうる。次は、12月分の消費者物価と、中央銀行の金融政策委員会が物価の先行きをどう説明するかが注目される。</p>",
+      "chart": {
+        "bars": [
+          {
+            "label": "10月",
+            "value": 3.9,
+            "display": "3.90%"
+          },
+          {
+            "label": "11月",
+            "value": 3.13,
+            "display": "3.13%"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "name": "efinanceThai",
+          "title": "“อนุทิน” มั่นใจเศรษฐกิจไทยปี 70 ฟื้นตัวต่อเนื่อง ชี้ลงทุน-ส่งออก-จ้างงานขยายตัว-เคาะกรอบเงินเฟ้อ 1-3%",
+          "url": "https://www.efin.finance/th/stock/news/detail/_1t1AA",
+          "date": "2026-12-29"
+        },
+        {
+          "name": "PostToday",
+          "title": "เปิดแฟ้ม ครม.ส่งท้ายปี 69 ชงเงินเฟ้อ 1-3% ต่ออายุแรงงานต่างด้าว",
+          "url": "https://www.posttoday.com/politics/753987",
+          "date": "2026-12-29"
+        },
+        {
+          "name": "Thansettakij",
+          "title": "คลัง-ธปท. วางกรอบเงินเฟ้อปี 70 ที่ 1-3% มั่นใจเสถียรภาพเศรษฐกิจไทย",
+          "url": "https://www.thansettakij.com/economy/676290",
+          "date": "2026-12-21"
+        },
+        {
+          "name": "新華社",
+          "title": "Thailand's headline inflation eases to 3.13 pct in November",
+          "url": "https://english.news.cn/20261204/80461a0c09924508b4c9b48603241e57/c.html",
+          "date": "2026-12-04"
+        }
+      ],
+      "seoTitle": "タイ、27年のインフレ目標は1〜3%",
+      "seoDescription": "タイ政府は12月29日の閣議で2027年のインフレ目標を1〜3%と決めた。2026年から据え置いた背景、上限を超えた11月の物価、日系企業の賃金や価格交渉への影響を解説する。",
+      "tags": [
+        "タイ",
+        "インフレ目標",
+        "タイ中央銀行",
+        "アヌティン首相",
+        "エクニティ財務相",
+        "消費者物価"
+      ],
+      "articleType": "news",
+      "language": "ja",
+      "publishAt": "2026-12-29T18:50:00+09:00",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/thailand-cabinet-2027-inflation-target-1-3-percent-approved-december-29.png"
+    },
+    {
+      "slug": "vietnam-pm-culture-industry-12-percent-growth-tourism-law-2027-directive",
+      "country": "ベトナム",
+      "category": "政治・政策",
+      "title": "ベトナム首相、文化産業と観光の法案を急ぐよう指示 税優遇の指針は2027年1〜3月に",
+      "lead": "ベトナムのレ・ミン・フン（Lê Minh Hưng）首相は12月29日、文化・スポーツ・観光省の会議で、文化産業の発展に関する法案と観光法案の国会提出を急ぐよう指示した。税の優遇策の指針も2027年1〜3月にまとめさせる。文化産業は同年に12%以上の成長を目指す方針で、コンテンツや観光の事業環境に関わる。",
+      "dataFigure": "12%以上",
+      "dataLabel": "2027年の文化産業の成長率の目標",
+      "dataSource": "ベトナム政府公報、2026年12月29日",
+      "summaryHtml": "<ul><li>2026年の文化産業の伸びは、10〜10.2%ほどになる見込み。</li><li>2027年に、文化産業の国家ブランドを少なくとも2つ発表する。</li><li>財務省は、予算の2%以上を文化に充てる際の指針と税の優遇策を、1〜3月にまとめる。</li><li>観光の統計の指標とデジタル基盤の整備は、2027年前半に進める。</li></ul>",
+      "bodyHtml": "<h3>法案は早ければ次の国会会議に</h3><p>首相は、文化産業発展法案と観光法案の準備を速めるよう文化・スポーツ・観光省に指示した。質が確保できれば、第16期国会の第3回会議に出すことを検討する。法案の中身や施行の時期は、今回の発言では明らかになっていない。</p><p>文化を成長の柱に据える方針は、共産党政治局の決議80号に基づく。首相は、創作から生産、流通、市場づくりまでをつなげ、知的財産の保護を土台にするよう求めた。海外の権利者の知的財産を守ると同時に、国内の創作者も保護し後押しする考えを示した。</p><h3>観光は量の拡大と質の向上を両立</h3><p>2026年の観光は、外国人客が約2,400万人で13.2%増えた。それでも目標の2,500万人には届かなかった。観光収入は12.5%増の約1,125兆ドン（約6.9兆円）を見込む。2027年は約1,230兆ドン（約7.5兆円）を目指す。文化産業の12%以上と合わせ、数字の目標は12月上旬に示されたものと変わらず、今回は法案と税制の期限が加わった。</p><p>首相は、旅行者の支出額や滞在日数、地域間の連携に弱さが残ると指摘した。2027年は、多く使い長く滞在する客層を優先する。各地方には、目玉となる文化・観光の商品を少なくとも1つ選ぶよう求めた。</p><h3>日系のコンテンツ、旅行会社に広がる余地</h3><p>音楽、映像、ゲーム、催事を扱う日系企業には、税の優遇や著作権の扱いが定まれば、現地で事業を組み立てやすくなる可能性がある。旅行会社やホテルにとっては、富裕層や長期滞在の客に向けた商品づくりが、政策の方向と重なる。</p><p>半面、首相は著作権の市場や流通の力に課題があることも認めた。優遇策が国内企業に限られるのか、外資にも及ぶのかは、財務省の指針を見る必要がある。</p><h3>APEC開催地の準備も優先</h3><p>2027年にはアジア太平洋経済協力会議（APEC）の関連行事がベトナムで開かれる。首相は、アンザン省とクアンチ省に、APECと国家観光年の準備を万全にするよう求めた。1〜3月に出る予定の税と予算の指針、そして法案の提出時期が、政策の実行力を測る最初の目安となる。</p>",
+      "sources": [
+        {
+          "name": "Báo Chính phủ",
+          "title": "Thủ tướng: Xác lập văn hóa là trụ cột phát triển, động lực tăng trưởng mới hiện diện trong mọi quyết sách quốc gia",
+          "url": "https://baochinhphu.vn/thu-tuong-xac-lap-van-hoa-la-tru-cot-phat-trien-dong-luc-tang-truong-moi-hien-dien-trong-moi-quyet-sach-quoc-gia-102261229121331453.htm",
+          "date": "2026-12-29"
+        },
+        {
+          "name": "VietnamPlus",
+          "title": "Thủ tướng Lê Minh Hưng: Phát triển văn hóa trở thành nguồn lực nội sinh và động lực phát triển đất nước",
+          "url": "https://www.vietnamplus.vn/thu-tuong-le-minh-hung-phat-trien-van-hoa-tro-thanh-nguon-luc-noi-sinh-va-dong-luc-phat-trien-dat-nuoc-post1157274.vnp",
+          "date": "2026-12-29"
+        },
+        {
+          "name": "Dân trí",
+          "title": "Thủ tướng yêu cầu tăng trưởng công nghiệp văn hóa từ 12% năm 2027",
+          "url": "https://dantri.com.vn/giai-tri/thu-tuong-yeu-cau-tang-truong-cong-nghiep-van-hoa-tu-12-nam-2027-20261229112304130.htm",
+          "date": "2026-12-29"
+        }
+      ],
+      "seoTitle": "ベトナム、文化産業と観光の法案を急ぐ",
+      "seoDescription": "ベトナムのフン首相は、文化産業と観光の法案の国会提出を急ぐよう指示した。税の優遇策の日程、2027年の成長目標、日系のコンテンツ・旅行会社への影響を解説する。",
+      "tags": [
+        "ベトナム",
+        "レ・ミン・フン首相",
+        "文化産業",
+        "観光法",
+        "知的財産",
+        "APEC 2027"
+      ],
+      "articleType": "news",
+      "language": "ja",
+      "publishAt": "2026-12-29T18:40:00+09:00",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/vietnam-pm-culture-industry-12-percent-growth-tourism-law-2027-directive.png"
+    },
+    {
+      "slug": "malaysia-tan-chong-motor-marc-rating-affirmed-negative-outlook-december-2026",
+      "country": "マレーシア",
+      "category": "金融・市場",
+      "title": "マレーシアのタン・チョン・モーター、格付け見通しはネガティブを維持 市場シェア0.9%",
+      "lead": "マレーシアの格付け会社MARCレーティングスは12月28日、自動車大手タン・チョン・モーター・ホールディングス（Tan Chong Motor Holdings）のイスラム中期債の格付けを据え置き、弱含みを示す見通し（ネガティブ）も変えなかった。日産自動車などと組む同社は赤字が縮んだものの、売上高の減少が続いている。",
+      "dataFigure": "0.9%",
+      "dataLabel": "タン・チョンの国内市場シェア（2026年9月末時点）",
+      "dataSource": "MARCレーティングス、2026年12月28日",
+      "summaryHtml": "<ul><li>格付けの対象は、総額15億リンギ（約582億円）のイスラム中期債の発行枠。</li><li>2026年1〜9月の売上高は14億リンギ（約543億円）で、前年同期より14.5%減った。</li><li>同じ期間の税引き前損失は4,780万リンギ（約18億5,000万円）に縮小した。</li><li>負債資本倍率は2025年末の0.47倍から、2026年9月末に0.39倍へ下がった。</li></ul>",
+      "bodyHtml": "<h3>据え置きの理由と残る弱さ</h3><p>MARCは据え置きの理由に、国内の自動車業界での長い実績と、提携先の広さを挙げた。提携先は日産、広州汽車集団（GAC）、上汽通用五菱汽車だ。格付けの「AIS」（イスラム債のA格）は変わらず、今回は格下げではない。</p><p>一方で見通しをネガティブとするのは、業績と競争力の弱さが残るためだ。国内の市場シェアは2026年9月末で約0.9%にとどまる。中国系の新しいブランドは、まだ立ち上げの段階にある。五菱の電気自動車ビンゴ（Bingo）の販売は、2025年12月の発売から2026年9月末までで698台にとどまった。</p><h3>プロドゥアとの契約で工場の稼働を補う</h3><p>明るい材料は、国民車メーカーのプロドゥア（Perodua）との契約だ。タン・チョンの子会社は、同社の電気自動車の塗装を請け負い、セレンダ工場の組立ラインと置き場の一部を貸す。期間は3年で、2年の延長ができる。工場は2026年10月に1交代から2交代へ移った。</p><p>MARCは、日産車の生産に賃料などの収入が加わり、工場の採算が改善に向かうとみる。契約には最低量の保証もある。ただし、プロドゥアの電気自動車の販売は想定を下回っており、利益への貢献はまだ小さいという。</p><h3>借入金は減り、2027年の返済に備え</h3><p>財務は改善した。2026年6月に1億5,000万リンギ（約58億円）の中期債を返し、その大半を土地の売却代金で賄った。中期債の残高は1億6,000万リンギ（約62億円）で、うち1億2,500万リンギ（約49億円）が2027年に満期を迎える。9月末の現金と現金同等物は3億400万リンギ（約118億円）あり、MARCは手元の資金を十分とみている。</p><h3>日系の部品会社は生産量の配分に注目</h3><p>マレーシアの日産車の生産や販売に関わる部品会社、物流会社にとって、取引先の信用力は取引条件を決める材料になる。工場を他社の生産に使う動きは、国内の販売量だけでは設備を埋めにくい現状を映しているとみられる。</p><p>今後は、プロドゥア向けの受託が安定した利益になるか、日産車の販売が持ち直すかが焦点となる。MARCも、業績の持続的な回復はまだ確かめられていないとしている。</p>",
+      "chart": {
+        "bars": [
+          {
+            "label": "25年末",
+            "value": 0.47,
+            "display": "0.47倍"
+          },
+          {
+            "label": "26年9月",
+            "value": 0.39,
+            "display": "0.39倍"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "name": "MARC Ratings",
+          "title": "MARC Ratings affirms Tan Chong Motor's IMTN rating; maintains Negative outlook",
+          "url": "https://www.marc.com.my/rating-announcements/marc-ratings-affirms-tan-chong-motors-imtn-rating-maintains-negative-outlook/",
+          "date": "2026-12-28"
+        },
+        {
+          "name": "The Star",
+          "title": "Challenging outlook for Tan Chong",
+          "url": "https://www.thestar.com.my/business/business-news/2026/12/29/challenging-outlook-for-tan-chong",
+          "date": "2026-12-29"
+        }
+      ],
+      "seoTitle": "タン・チョン、格付け見通しは弱含み維持",
+      "seoDescription": "マレーシアの自動車大手タン・チョン・モーターの格付け見通しがネガティブに据え置かれた。日産などと組む同社の業績、プロドゥアとの契約、2027年の債務返済を解説する。",
+      "tags": [
+        "マレーシア",
+        "タン・チョン・モーター",
+        "MARC",
+        "日産自動車",
+        "プロドゥア",
+        "自動車"
+      ],
+      "articleType": "news",
+      "language": "ja",
+      "publishAt": "2026-12-29T18:30:00+09:00",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/malaysia-tan-chong-motor-marc-rating-affirmed-negative-outlook-december-2026.png"
+    },
+    {
+      "slug": "indonesia-ojk-asset-tokenization-rule-rupiah-stablecoin-first-quarter-2027",
+      "country": "インドネシア",
+      "category": "IT・スタートアップ",
+      "title": "インドネシアOJK、ルピア連動のステーブルコイン規則を1〜3月に 資産トークン化も準備",
+      "lead": "インドネシア金融サービス庁（OJK）は12月29日、ルピアに連動するステーブルコインの制度を2027年1〜3月に整える目標を示した。金や証券などの資産をデジタル上で小口に分ける「トークン化」の規則も準備している。デジタル金融に参入する企業の事業計画に関わる。",
+      "dataFigure": "1〜3月",
+      "dataLabel": "ルピア連動ステーブルコインの制度整備の目標時期（2027年）",
+      "dataSource": "OJK幹部の説明、detikFinance、2026年12月29日",
+      "summaryHtml": "<ul><li>コイン1単位に対し、1ルピアを裏付けとして持つ仕組みを想定する。</li><li>トークン化の対象の例は、金、証券やイスラム債（スクーク）など。</li><li>OJKは限られた条件で新事業を試す制度の結果を、規則づくりに生かす。</li><li>トークン化した資産の提供は2027年を見込む。</li></ul>",
+      "bodyHtml": "<h3>ルピアを裏付けに1対1で連動</h3><p>OJKで金融技術や暗号資産の監督を受け持つアディ・ブディアルソ（Adi Budiarso）氏が、ジャカルタの本部で開いた年末の討論会で説明した。ステーブルコインは、法定通貨などを裏付けに価値を安定させるデジタル資産だ。同氏によると、1単位を1ルピア（約0.0089円）で裏付ける商品が、すでにOJKの実証制度に入っている。</p><p>12月11日の会見では、実証中の例として「IDRP」の名を挙げ、取引の手段に使えるようにしたい考えを示していた。今回も1〜3月という目標は変わっていない。</p><h3>トークン化の規則は公布の有無が報道で分かれる</h3><p>資産のトークン化は、現実の資産の権利をデジタル上の証票に置き換え、小さな単位で売買できるようにする技術だ。アディ氏は、少額で投資したい個人や中小零細企業に機会を広げたいと述べた。</p><p>規則の進み具合は報道が食い違う。国営ラジオのRRIは、OJKが2026年末に規則を出す予定だと伝えた。一方、経済メディアの investor.id は、すでに出したと報じている。いずれの記事も規則の番号や施行日を示しておらず、本稿では公布済みとは扱わない。</p><h3>日系の金融・決済企業には商機と負担</h3><p>インドネシアで銀行、証券、決済を手がける日系企業にとって、ルピア建てのデジタル資産が制度に組み込まれれば、送金や担保の管理に使う選択肢が増える可能性がある。金やイスラム債を小口で売る事業では、現地の事業者との提携も考えられる。</p><p>ただしOJKは、同じ活動と同じ危険には同じ規制を当てはめる原則を掲げる。新しい技術であっても、既存の金融商品に近い水準の管理を求められるとみられる。investor.id によると、OJKはサイバー攻撃や量子計算の技術も課題に挙げた。</p><h3>発行者の条件と裏付け資産の管理が焦点</h3><p>今後は、だれがコインを発行できるか、裏付けの資金をどこに預けるか、利用者がいつでもルピアに戻せるかが注目点となる。外国企業の出資の条件も、今回の報道では示されていない。参入を考える企業は、規則の本文が公表されるのを待って判断することになる。</p>",
+      "sources": [
+        {
+          "name": "detikFinance",
+          "title": "OJK Kebut Stablecoin Berbasis Rupiah, Tiap Koin Dijamin Rp 1",
+          "url": "https://finance.detik.com/bursa-dan-valas/d-8818097/ojk-kebut-stablecoin-berbasis-rupiah-tiap-koin-dijamin-rp-1",
+          "date": "2026-12-29"
+        },
+        {
+          "name": "RRI",
+          "title": "OJK Siapkan Aturan Tokenisasi Aset untuk 2027 pada Akhir Tahun Ini",
+          "url": "https://rri.co.id/keuangan/3016623/ojk-siapkan-aturan-tokenisasi-aset-untuk-2027-pada-akhir-tahun-ini",
+          "date": "2026-12-29"
+        },
+        {
+          "name": "investor.id",
+          "title": "OJK Terbitkan Aturan Tokenisasi Aset untuk Perluas Akses Keuangan Digital",
+          "url": "https://investor.id/market/467536/ojk-terbitkan-aturan-tokenisasi-aset-untuk-perluas-akses-keuangan-digital",
+          "date": "2026-12-29"
+        },
+        {
+          "name": "Liputan6",
+          "title": "OJK Targetkan Aturan Tokenisasi Aset Terbit Desember 2026",
+          "url": "https://www.liputan6.com/bisnis/read/8352763/ojk-targetkan-aturan-tokenisasi-aset-terbit-desember-2026",
+          "date": "2026-12-11"
+        }
+      ],
+      "seoTitle": "OJK、ルピア連動コインの規則を1〜3月に",
+      "seoDescription": "インドネシア金融サービス庁（OJK）は、ルピア連動のステーブルコインの制度を2027年1〜3月に整える目標を示した。資産トークン化の規則の現状と、日系企業への影響を解説する。",
+      "tags": [
+        "インドネシア",
+        "OJK",
+        "ステーブルコイン",
+        "トークン化",
+        "IDRP",
+        "デジタル金融"
+      ],
+      "articleType": "news",
+      "language": "ja",
+      "publishAt": "2026-12-29T18:20:00+09:00",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/indonesia-ojk-asset-tokenization-rule-rupiah-stablecoin-first-quarter-2027.png"
+    },
+    {
+      "slug": "philippines-ppp-receipts-joint-circular-2026-01-trust-liability-block-account",
+      "country": "フィリピン",
+      "category": "不動産・インフラ",
+      "title": "フィリピン、PPPの収入を事業ごとの信託口座で管理 民間への支払い時期を明確に",
+      "lead": "フィリピン財務省は12月28日、官民連携（PPP）事業で得た収入の管理指針を改めたと発表した。予算管理省、監査委員会との共同通達で、対象事業ごとに専用の信託口座を設ける。有料道路や空港などに出資する民間企業にとって、契約どおりに支払いを受けられるかどうかに関わる。",
+      "dataFigure": "1事業1口座",
+      "dataLabel": "対象のPPP事業ごとに設ける信託口座",
+      "dataSource": "マニラ・タイムズ、2026年12月29日",
+      "summaryHtml": "<ul><li>通達は常設委員会の共同通達2026-01号で、財務省、予算管理省、監査委員会が出した。</li><li>口座は、事業の実施機関と財務局が共同で、政府の認可を受けた預託銀行に開く。</li><li>民間企業は、政府の取り分を契約の日程に沿って口座に入れる。</li><li>口座の開設、管理、閉鎖の手続きは、PPP契約に明記する。</li></ul>",
+      "bodyHtml": "<h3>政府の口座を通る収入が対象</h3><p>マニラ・タイムズによると、対象は国のPPP事業のうち、政府が収入を集めるか、収入が政府の口座を通り、その全部か一部が政府の取り分になるものだ。収入を民間企業への支払いなど契約上の義務に充てる事業も含む。</p><p>これらの収入を「信託負債区分口座（TLBA）」と呼ぶ専用の口座に分ける。実施機関は、出入金が契約に沿っているかを監督する。事業ごとに資金を分ければ、どの収入を誰に払うべきかを追いやすくなる。</p><h3>狙いは支払いの遅れを防ぐこと</h3><p>財務省は、政府と民間のそれぞれに属する金額を期日どおりに払う仕組みだと説明する。キャサリン・フォン（Catherine L. Fong）財務次官は、国がPPP契約の義務を果たすうえでの隙間を埋めるものだと述べた。</p><p>現地メディアのコンテクストは、政府の支払いが不確かだと、開発企業の資金繰りや借入金の返済に響くと指摘する。入金の時期が読めれば、金融機関が事業の採算を見積もりやすくなり、融資の条件が改善する余地もある。</p><h3>日系の投資家は契約の書き方を確認</h3><p>道路や空港、交通ターミナルの運営に関心を持つ日系の商社、建設会社、金融機関には、政府側の支払いの危険を測る材料が増える。指針は、口座の扱いを契約に書くよう求めている。入札に加わる企業は、口座の引き出しの条件、送金の日程、契約が終わったときの残高の扱いを確かめる必要があるとみられる。</p><p>もっとも、口座を分けても、利用者が少なく収入が足りない問題までは解決しない。需要の見通しや料金改定の遅れは、別の危険として残る。</p><h3>施行日と既存の契約への適用は未確認</h3><p>財務省の発表文と、確認した報道には、施行日や対象となる事業の名前が書かれていない。すでに結んだ契約にどう当てはめるかも、通達の本文で確かめる必要がある。実際に口座が開かれ、支払いが速まるかどうかが、制度の効き目を測る目安になる。</p>",
+      "sources": [
+        {
+          "name": "Department of Finance",
+          "title": "Gov't strengthens fiscal transparency with amended guidelines on PPP receipts",
+          "url": "https://www.dof.gov.ph/govt-strengthens-fiscal-transparency-with-amended-guidelines-on-ppp-receipts/",
+          "date": "2026-12-29"
+        },
+        {
+          "name": "The Manila Times",
+          "title": "Govt moves to close gaps in settling PPP obligations",
+          "url": "https://www.manilatimes.net/2026/12/29/business/top-business/govt-moves-to-close-gaps-in-settling-ppp-obligations/2498180",
+          "date": "2026-12-29"
+        },
+        {
+          "name": "Context.ph",
+          "title": "New PPP rules aim to unlock private infrastructure investments",
+          "url": "https://context.ph/2026/12/29/new-ppp-rules-aim-to-unlock-private-infrastructure-investments/",
+          "date": "2026-12-29"
+        },
+        {
+          "name": "BusinessWorld",
+          "title": "Guidelines set for tracking gov't revenue from PPPs",
+          "url": "https://bworldonline.com/economy/2026/12/28/803592/guidelines-set-for-tracking-govt-revenue-from-ppps/",
+          "date": "2026-12-28"
+        }
+      ],
+      "seoTitle": "フィリピン、PPP収入を専用口座で管理",
+      "seoDescription": "フィリピン財務省などは、官民連携（PPP）事業の収入を事業ごとの信託口座で管理する指針を出した。民間への支払いの流れ、契約で確かめる点、残る不明点を解説する。",
+      "tags": [
+        "フィリピン",
+        "PPP",
+        "財務省",
+        "インフラ投資",
+        "監査委員会",
+        "予算管理省"
+      ],
+      "articleType": "news",
+      "language": "ja",
+      "publishAt": "2026-12-29T18:10:00+09:00",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/philippines-ppp-receipts-joint-circular-2026-01-trust-liability-block-account.png"
+    },
+    {
+      "slug": "singapore-vep-fee-50-dollars-foreign-registered-cars-january-1-2027",
+      "country": "シンガポール",
+      "category": "不動産・インフラ",
+      "title": "シンガポール、外国登録車の入境料を1日50Sドルに 1月1日から、10日の無料枠も廃止",
+      "lead": "シンガポール陸上交通庁（LTA）は2027年1月1日、外国で登録した車の入境許可料を引き上げる。乗用車は1日35シンガポールドル（約4,360円）から50シンガポールドル（約6,230円）になる。年10日の無料枠もなくなり、マレーシアから車で通う人や企業の費用が増える。",
+      "dataFigure": "50Sドル",
+      "dataLabel": "外国登録の乗用車の入境許可料（1日、2027年1月1日から）",
+      "dataSource": "シンガポール陸上交通庁、2026年2月6日",
+      "summaryHtml": "<ul><li>二輪車は1日4シンガポールドルから7シンガポールドルに上がる。</li><li>貨物車の許可料は月40シンガポールドルから70シンガポールドルになる。</li><li>平日の無料時間帯は廃止し、週末と祝日の無料は残す。</li><li>車載器のない外国登録車には、道路課金を定額で求める。</li></ul>",
+      "bodyHtml": "<h3>値上げ幅は乗用車で43%</h3><p>今回の改定は、LTAが2026年2月に発表していた。乗用車は1日35シンガポールドルが50シンガポールドルになる。入境許可料（VEP）の上げ幅は乗用車で約43%、二輪車で75%、貨物車の許可料（GVP）も75%となる。LTAは、シンガポール登録車との所有・利用費用の差が広がったため、費用の釣り合いを取ると説明している。</p><p>実際の負担は、料金の上げ幅だけでは測れない。これまで使えた年10日の無料日と平日の無料時間帯がなくなるためだ。無料の時間に合わせて出入りしてきた利用者ほど、影響は大きくなる。</p><h3>車載器がなければ道路課金は定額</h3><p>同じ日に、道路課金は新しい方式「ERP 2」に移る。外国登録車に車載器（OBU）の搭載義務はない。ただし、車載器のない車は、課金がある日にシンガポールの道路を走ると、二輪車で3シンガポールドル（約370円）、その他の車両で10シンガポールドル（約1,250円）を1日ごとに払う。</p><p>車載器を付ける場合の価格は、2026年12月31日まで158.70シンガポールドル（約1万9,800円）で、取り付け費は別にかかる。走る頻度や時間帯によって、定額と車載器のどちらが有利かは変わる。</p><h3>越境で働く人と物流に負担</h3><p>ベトナムの英字メディア、VnExpress International によると、マレーシアとシンガポールを結ぶ土手道は1日30万人超が使う。同メディアは、毎日通勤するマレーシア人や越境タクシーの運転手から、負担増を心配する声が出ていると伝えた。</p><p>ジョホール州に工場や倉庫を置き、シンガポールの拠点と行き来する日系企業にも関わる。乗用車で平日に20日入境すると、許可料だけで月1,000シンガポールドル（約12万4,700円）になる計算だ。社用車の使い方や、通勤手当の見直しを迫られる企業も出るとみられる。</p><h3>鉄道への切り替えが進むか</h3><p>両国の間では、ジョホールバルとシンガポールを結ぶ鉄道「RTSリンク」の開業が控える。VnExpress International が紹介したタクシー運転手は、開業で乗客が2割ほど減ると予想している。車の費用が上がることで、通勤や出張を鉄道に切り替える動きが広がるかどうかが注目される。貨物は鉄道で代えにくく、運賃への転嫁が焦点になりそうだ。</p>",
+      "chart": {
+        "bars": [
+          {
+            "label": "現行",
+            "value": 35,
+            "display": "35Sドル"
+          },
+          {
+            "label": "改定後",
+            "value": 50,
+            "display": "50Sドル"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "name": "Land Transport Authority",
+          "title": "Updates for Foreign-Registered Vehicles Entering Singapore",
+          "url": "https://www.lta.gov.sg/content/ltagov/en/newsroom/2026/2/news-releases/updates-foreign-registered-vehicles-entering-singapore.html",
+          "date": "2026-02-06"
+        },
+        {
+          "name": "VnExpress International",
+          "title": "Malaysians working in Singapore brace for higher commuting costs in 2027",
+          "url": "https://e.vnexpress.net/news/business/economy/malaysians-working-in-singapore-brace-for-higher-commuting-costs-in-2027-5160507.html",
+          "date": "2026-12-28"
+        }
+      ],
+      "seoTitle": "シンガポール、外国車の入境料50Sドルに",
+      "seoDescription": "シンガポールは2027年1月1日、外国登録の乗用車の入境許可料を1日35Sドルから50Sドルに上げる。無料枠の廃止、道路課金の定額制、ジョホールとの往来への影響を解説する。",
+      "tags": [
+        "シンガポール",
+        "VEP",
+        "陸上交通庁",
+        "LTA",
+        "ジョホール",
+        "ERP 2",
+        "越境通勤"
+      ],
+      "articleType": "news",
+      "language": "ja",
+      "publishAt": "2026-12-29T18:00:00+09:00",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/singapore-vep-fee-50-dollars-foreign-registered-cars-january-1-2027.png"
+    },
+    {
+      "slug": "thailand-cabinet-patent-act-amendment-december-29-examination-request-3-years",
+      "country": "タイ",
+      "category": "IT・スタートアップ",
+      "title": "タイ閣議、特許法の改正案を承認 審査請求の期限は出願から3年以内に短縮",
+      "lead": "タイ政府は12月29日の閣議で、商務省が提出した特許法の改正案を承認した。発明の新規性の審査を求める期限を、出願の公告から5年以内から、タイでの出願日から3年以内に改める。意匠の国際出願への対応も盛り込んだ。今後、国会の審議に進む。",
+      "dataFigure": "3年",
+      "dataLabel": "改正案が定める審査請求の期限（タイでの出願日から）",
+      "dataSource": "タイ商務省の説明、InfoQuest、2026年12月29日",
+      "summaryHtml": "<ul><li>最初の出願公告は、出願日から18か月の時点とする。</li><li>大学や科学機関が審査に協力し、第三者も審査の参考になる資料を出せるようにする。</li><li>特許のライセンス契約は登録をやめ、主な事項の届け出に切り替える。</li><li>遺伝資源や地域の伝統知識を使う発明には、出所の開示を義務付ける。</li></ul>",
+      "bodyHtml": "<h3>審査請求の起算点も変わる</h3><p>承認は、スパジー・スタムパン（Suphajee Suthumpun）副首相兼商務相が明らかにした。現行制度では、出願の公告日から5年以内に審査を求める。改正案では起算点がタイでの出願日に移り、期間も3年に縮まる。短くなるのは請求の期限であり、審査が3年で終わると定めたものではない。</p><p>最初の公告の時期も出願から18か月と決める。出願の内容がいつ公になるかを見通しやすくなる。外部の機関の協力や第三者の資料提供は、審査の質を保ちながら処理を速める狙いとみられる。</p><h3>意匠は102か国への一括出願に備える</h3><p>改正案は、意匠の国際登録に関するハーグ協定への加盟に備える内容でもある。加盟すれば、タイの事業者は国ごとに出願せず、102の加盟国を対象に一括で保護を求められるようになる。商務省の知的財産局が出願の受け付け窓口を担う。加盟の時期は、今回の発表では示されていない。</p><p>出願手数料は上限を見直す。そのうえで省令を定め、中小企業やスタートアップを中心に負担を軽くする方針だ。引き下げの幅は明らかになっていない。</p><h3>日系メーカーは出願の管理を見直す可能性</h3><p>タイで特許を出願する日系メーカーには、権利化するかどうかを決める時期が早まる可能性がある。特許の管理を現地の代理人に任せている企業は、期限の数え方が変わる点に注意が要る。すでに出願した案件に新しい期限が及ぶかどうかは、報道では示されていない。</p><p>ライセンス契約の手続きが届け出に変われば、親会社がタイの子会社や取引先に技術を使わせる際の書類の負担は減るとみられる。一方、現地の植物や伝統知識を使う食品、化粧品、医薬品の開発では、出所の記録を残す作業が増えうる。</p><h3>成立の時期は国会審議しだい</h3><p>閣議の承認は法案の段階であり、現行の規定はまだ変わらない。法的な手続きを経て国会に提出され、可決と公布を待つことになる。施行日、経過措置、手数料を定める省令の中身が、次に確かめるべき点となる。</p>",
+      "sources": [
+        {
+          "name": "InfoQuest",
+          "title": "ครม. ไฟเขียวร่าง พ.ร.บ.สิทธิบัตร ฉบับใหม่ เพิ่มอำนวยความสะดวก-คุ้มครองนวัตกรรม เสริมแกร่งธุรกิจไทยในเวทีโลก",
+          "url": "https://www.infoquest.co.th/2026/699975",
+          "date": "2026-12-29"
+        },
+        {
+          "name": "The Thai Press",
+          "title": "ครม. ไฟเขียว ร่าง พ.ร.บ.สิทธิบัตรฉบับใหม่",
+          "url": "https://www.thethaipress.com/2026/176689",
+          "date": "2026-12-29"
+        }
+      ],
+      "seoTitle": "タイ特許法改正案、審査請求は3年以内に",
+      "seoDescription": "タイ政府は12月29日の閣議で特許法の改正案を承認した。審査請求の期限短縮、意匠の国際出願への備え、ライセンス契約の届け出制など、日系メーカーの実務に関わる点を解説する。",
+      "tags": [
+        "タイ",
+        "特許法",
+        "知的財産",
+        "ハーグ協定",
+        "商務省",
+        "スパジー副首相"
+      ],
+      "articleType": "news",
+      "language": "ja",
+      "publishAt": "2026-12-29T17:50:00+09:00",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/thailand-cabinet-patent-act-amendment-december-29-examination-request-3-years.png"
+    },
     {
       "slug": "malaysia-yong-tai-courtyard-marriott-melaka-160-million-ringgit-sale-lapses",
       "country": "マレーシア",
@@ -49498,54 +50139,6 @@
       ],
       "publishAt": "2026-11-29T15:30:00+09:00",
       "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/malaysia-dewan-rakyat-passes-budget-2027-rm510-billion-nov-2026.png"
-    },
-    {
-      "slug": "indonesia-dsi-palm-oil-export-fee-0-5-percent-jan-2027-nov-2026",
-      "language": "ja",
-      "title": "インドネシア、パーム油輸出に0.5%の手数料を計画 契約ごとに約2.2万円も 2027年1月から",
-      "country": "インドネシア",
-      "category": "貿易・物流",
-      "articleType": "news",
-      "lead": "インドネシアの新しい輸出検証会社DSIが、パーム油の輸出額の0.5%を手数料として徴収し、契約1件ごとに250万ルピア（約2.2万円）を別に課す計画だと、業界団体の幹部が説明した。ジャカルタ・ポストが11月27日に伝えた。開始は2027年1月1日の想定で、DSIは最終の料率をまだ公表していない。",
-      "summaryHtml": "<ul><li>ジャカルタ・ポスト（11月27日付）によると、インドネシア・パーム油協会（GAPKI）のユスティヌス・ランバン・セティョ・プトロ（Yustinus Lambang Setyo Putro）氏は、DSIが契約1件ごとに250万ルピア（136ドル、約2.2万円）の固定手数料と、輸出額の0.5%の検証手数料を課す計画だと述べた。</li><li>業界団体への説明は11月25日（水）の説明会で行われた。DSIの広報担当は、直ちにはコメントしなかった。</li><li>DSI（PT Danantara Sumberdaya Indonesia）は国家資産ファンド「ダナンタラ」傘下の会社で、パーム油、石炭、フェロアロイの輸出取引を検証する。移転価格の操作や過少申告への対策が狙いである。</li><li>DSIの社長は11月13日、1トンあたり10ドル未満（約1,600円未満）の手数料を目指すと述べていた。確定の料率は12月に発表される見通しと報じられている。</li><li>小規模農家の団体POPSIは、原油価格が1トン約1,000ドル（約16万円）のとき、手数料は1トン約5ドル（約800円）に当たり、生鮮果房の価格を約0.7%押し下げうると見積もっている。</li></ul>",
-      "bodyHtml": "<h3>手数料の中身と開始時期</h3><p>ジャカルタ・ポストが11月27日に伝えたところでは、GAPKIのユスティヌス氏は、輸出業者と業界団体がDSIとの説明会で手数料の案を聞かされたと話した。それによると、輸出業者がDSIのシステムに登録する契約1件ごとに250万ルピア（約2.2万円）の固定手数料がかかる。これに加えて、輸出額の0.5%が検証手数料として課される。徴収は1月1日からとされ、同紙の別の記事（11月18日付）から、これは2027年1月1日を指すとみられる。DSIの広報担当は、この件についての即時のコメントを控えた。</p><p>この案は、DSIのルーク・トーマス・マホニー（Luke Thomas Mahony）社長が11月13日にバリ島のインドネシア・パーム油会議で語った内容と形が異なる。同社長は1トンあたり10ドル未満の1桁ドルの手数料を目指すと話し、最終の料率は翌月に発表するとしていた。1トン1,000ドルの原油に0.5%を掛けると5ドルで、この範囲に収まる計算になる（当編集部の試算）。ただ、契約ごとの固定手数料を加えた総額がどうなるかは、GAPKIが影響を計算している段階だと報じられている。</p><h3>DSIの役割：全量輸出から「検証の窓口」へ</h3><p>DSIは国家資産ファンドのダナンタラ（Danantara）の傘下に置かれ、パーム油、石炭、フェロアロイの輸出を検証する。ジャカルタ・ポストの11月18日付の記事によると、政府は11月7日、DSIをオンラインの窓口を通じて輸出取引を審査する唯一の仲介役とすると説明した。プラボウォ（Prabowo Subianto）大統領が5月20日に「唯一の輸出者」と述べた内容よりも範囲は狭い。DSIは契約書類や輸出申告書の案を点検したうえで、税関総局に回す。</p><p>手数料の根拠について、ザ・スター（ジャカルタ・ポスト配信、11月6日付）は、DSIのシンティア・ロエスリー（Sinthya Roesly）財務担当取締役の発言として、戦略的な天然資源商品の輸出の管理に関する政令2026年第24号に基づいて課しうると伝えている。DSIの狙いは、移転価格の操作や過少申告への対策とされる。DSIは12月に契約や輸出申告書を登録するデジタル基盤を開始する予定で、2027年には商品取引所の設立も計画されており、追加の費用が生じる可能性がある。</p><h3>業界の反応と日本企業への影響</h3><p>農家側の反応は厳しい。POPSIのマンスエトゥス・ダルト（Mansuetus Darto）会長は、この手数料を負担だと述べた。1トン約5ドル（約800円）の負担は、生鮮果房の価格を約0.7%下げうるとの試算で、エルニーニョによる干ばつと収量の減少が重なる時期だと指摘した。一方、ストーンエックス（StoneX）シンガポールのチャン・カンウェイ（Cheang Kang Wei）氏は、0.5%は既存の輸出税や課徴金に比べれば小さいとしたうえで、書類手続きの手間、契約の遅れによるリスク、資金繰りの費用が輸出業者に加わると指摘した。契約や出荷が滞れば、インドなどの買い手がマレーシア産に傾く可能性もあるという。</p><p>実際、11月26日（木）にはマレーシアのパーム油相場が上昇したと報じられている。インドネシアからパーム油や関連製品を調達する日本の商社や食品・化学メーカーにとっては、契約の登録手続きや手数料の扱いが調達の費用と納期に影響するとみられる。最終の料率と実施の細目はまだ示されていない。12月に予定される料率の発表と、DSIのデジタル基盤の運用開始が、当面の注目点である。</p>",
-      "dataFigure": "0.5%",
-      "dataLabel": "パーム油の輸出額に課す検証手数料（GAPKI幹部の説明）",
-      "dataSource": "ジャカルタ・ポスト、2026年11月27日",
-      "sources": [
-        {
-          "name": "The Jakarta Post",
-          "title": "Indonesia plans fee of 0.5% of export value of palm oil, association says",
-          "url": "http://www.thejakartapost.com/business/2026/11/27/indonesia-plans-fee-of-05-of-export-value-of-palm-oil-association-says",
-          "date": "2026-11-27"
-        },
-        {
-          "name": "The Jakarta Post",
-          "title": "Oil palm farmers fear added burden from Danantara export fee",
-          "url": "https://www.thejakartapost.com/business/2026/11/18/oil-palm-farmers-fear-added-burden-from-danantara-export-fee",
-          "date": "2026-11-18"
-        },
-        {
-          "name": "The Star（ジャカルタ・ポスト／ANN配信）",
-          "title": "Danantara's plan for export fees sparks concern",
-          "url": "https://www.thestar.com.my/business/business-news/2026/11/06/danantaras-plan-for-export-fees-sparks-concern",
-          "date": "2026-11-06"
-        }
-      ],
-      "seoTitle": "インドネシア、パーム油輸出に0.5%の手数料を計画",
-      "seoDescription": "インドネシアの輸出検証会社DSIが、パーム油の輸出額の0.5%と契約ごとの固定手数料を課す計画。2027年1月から。農家団体は負担増を懸念、最終料率は12月に発表の見通し。",
-      "tags": [
-        "インドネシア",
-        "DSI",
-        "ダナンタラ",
-        "パーム油",
-        "GAPKI",
-        "POPSI",
-        "輸出手数料",
-        "StoneX"
-      ],
-      "publishAt": "2026-11-29T15:00:00+09:00",
-      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/indonesia-dsi-palm-oil-export-fee-0-5-percent-jan-2027-nov-2026.png"
     }
   ]
 }

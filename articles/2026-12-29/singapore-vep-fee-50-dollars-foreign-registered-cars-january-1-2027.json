@@ -1,0 +1,55 @@
+{
+  "slug": "singapore-vep-fee-50-dollars-foreign-registered-cars-january-1-2027",
+  "country": "シンガポール",
+  "category": "不動産・インフラ",
+  "title": "シンガポール、外国登録車の入境料を1日50Sドルに 1月1日から、10日の無料枠も廃止",
+  "lead": "シンガポール陸上交通庁（LTA）は2027年1月1日、外国で登録した車の入境許可料を引き上げる。乗用車は1日35シンガポールドル（約4,360円）から50シンガポールドル（約6,230円）になる。年10日の無料枠もなくなり、マレーシアから車で通う人や企業の費用が増える。",
+  "dataFigure": "50Sドル",
+  "dataLabel": "外国登録の乗用車の入境許可料（1日、2027年1月1日から）",
+  "dataSource": "シンガポール陸上交通庁、2026年2月6日",
+  "summaryHtml": "<ul><li>二輪車は1日4シンガポールドルから7シンガポールドルに上がる。</li><li>貨物車の許可料は月40シンガポールドルから70シンガポールドルになる。</li><li>平日の無料時間帯は廃止し、週末と祝日の無料は残す。</li><li>車載器のない外国登録車には、道路課金を定額で求める。</li></ul>",
+  "bodyHtml": "<h3>値上げ幅は乗用車で43%</h3><p>今回の改定は、LTAが2026年2月に発表していた。乗用車は1日35シンガポールドルが50シンガポールドルになる。入境許可料（VEP）の上げ幅は乗用車で約43%、二輪車で75%、貨物車の許可料（GVP）も75%となる。LTAは、シンガポール登録車との所有・利用費用の差が広がったため、費用の釣り合いを取ると説明している。</p><p>実際の負担は、料金の上げ幅だけでは測れない。これまで使えた年10日の無料日と平日の無料時間帯がなくなるためだ。無料の時間に合わせて出入りしてきた利用者ほど、影響は大きくなる。</p><h3>車載器がなければ道路課金は定額</h3><p>同じ日に、道路課金は新しい方式「ERP 2」に移る。外国登録車に車載器（OBU）の搭載義務はない。ただし、車載器のない車は、課金がある日にシンガポールの道路を走ると、二輪車で3シンガポールドル（約370円）、その他の車両で10シンガポールドル（約1,250円）を1日ごとに払う。</p><p>車載器を付ける場合の価格は、2026年12月31日まで158.70シンガポールドル（約1万9,800円）で、取り付け費は別にかかる。走る頻度や時間帯によって、定額と車載器のどちらが有利かは変わる。</p><h3>越境で働く人と物流に負担</h3><p>ベトナムの英字メディア、VnExpress International によると、マレーシアとシンガポールを結ぶ土手道は1日30万人超が使う。同メディアは、毎日通勤するマレーシア人や越境タクシーの運転手から、負担増を心配する声が出ていると伝えた。</p><p>ジョホール州に工場や倉庫を置き、シンガポールの拠点と行き来する日系企業にも関わる。乗用車で平日に20日入境すると、許可料だけで月1,000シンガポールドル（約12万4,700円）になる計算だ。社用車の使い方や、通勤手当の見直しを迫られる企業も出るとみられる。</p><h3>鉄道への切り替えが進むか</h3><p>両国の間では、ジョホールバルとシンガポールを結ぶ鉄道「RTSリンク」の開業が控える。VnExpress International が紹介したタクシー運転手は、開業で乗客が2割ほど減ると予想している。車の費用が上がることで、通勤や出張を鉄道に切り替える動きが広がるかどうかが注目される。貨物は鉄道で代えにくく、運賃への転嫁が焦点になりそうだ。</p>",
+  "chart": {
+    "bars": [
+      {
+        "label": "現行",
+        "value": 35,
+        "display": "35Sドル"
+      },
+      {
+        "label": "改定後",
+        "value": 50,
+        "display": "50Sドル"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "name": "Land Transport Authority",
+      "title": "Updates for Foreign-Registered Vehicles Entering Singapore",
+      "url": "https://www.lta.gov.sg/content/ltagov/en/newsroom/2026/2/news-releases/updates-foreign-registered-vehicles-entering-singapore.html",
+      "date": "2026-02-06"
+    },
+    {
+      "name": "VnExpress International",
+      "title": "Malaysians working in Singapore brace for higher commuting costs in 2027",
+      "url": "https://e.vnexpress.net/news/business/economy/malaysians-working-in-singapore-brace-for-higher-commuting-costs-in-2027-5160507.html",
+      "date": "2026-12-28"
+    }
+  ],
+  "seoTitle": "シンガポール、外国車の入境料50Sドルに",
+  "seoDescription": "シンガポールは2027年1月1日、外国登録の乗用車の入境許可料を1日35Sドルから50Sドルに上げる。無料枠の廃止、道路課金の定額制、ジョホールとの往来への影響を解説する。",
+  "tags": [
+    "シンガポール",
+    "VEP",
+    "陸上交通庁",
+    "LTA",
+    "ジョホール",
+    "ERP 2",
+    "越境通勤"
+  ],
+  "articleType": "news",
+  "language": "ja",
+  "publishAt": "2026-12-29T18:00:00+09:00",
+  "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/singapore-vep-fee-50-dollars-foreign-registered-cars-january-1-2027.png"
+}

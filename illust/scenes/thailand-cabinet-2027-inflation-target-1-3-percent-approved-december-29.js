@@ -1,0 +1,5 @@
+module.exports = (L, a) => {
+  const {C, g, frame, sea, ground, hills, clouds, floor, plane, waves, skyline, blocks, bank, board, arrow, coins, note, tag, safe, bars, doc, stamp, gavel, chip, rack, car, charger, phone, person, shop, house, factory, palm, thermo, magnifier, barrier, track, train, flag, route, turbine, bulb, brain} = L;
+  const band = g(560, 0, 1, `<rect x="0" y="150" width="400" height="330" rx="10" fill="#FFFFFF" stroke="${C.navy}" stroke-width="5"/><rect x="6" y="260" width="388" height="130" fill="#BFE0D6"/><path d="M6 260 H394 M6 390 H394" stroke="${C.teal}" stroke-width="4" stroke-dasharray="12 9"/><path d="M40 350 L120 330 L200 300 L280 205 L355 246" fill="none" stroke="${C.red}" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/><circle cx="355" cy="246" r="12" fill="${C.red}"/><rect x="60" y="480" width="12" height="60" fill="${C.navy}"/><rect x="328" y="480" width="12" height="60" fill="${C.navy}"/>`);
+  return { sun: [1090, 110, 42], body: floor(540) + bank(230, 540, 1.3) + thermo(480, 480, 1.2, 0.72) + band + coins(1010, 540, 4, 1) + flag('th', 1090, 320, 0.95, 232) };
+};

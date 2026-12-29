@@ -1,0 +1,54 @@
+{
+  "slug": "malaysia-tan-chong-motor-marc-rating-affirmed-negative-outlook-december-2026",
+  "country": "マレーシア",
+  "category": "金融・市場",
+  "title": "マレーシアのタン・チョン・モーター、格付け見通しはネガティブを維持 市場シェア0.9%",
+  "lead": "マレーシアの格付け会社MARCレーティングスは12月28日、自動車大手タン・チョン・モーター・ホールディングス（Tan Chong Motor Holdings）のイスラム中期債の格付けを据え置き、弱含みを示す見通し（ネガティブ）も変えなかった。日産自動車などと組む同社は赤字が縮んだものの、売上高の減少が続いている。",
+  "dataFigure": "0.9%",
+  "dataLabel": "タン・チョンの国内市場シェア（2026年9月末時点）",
+  "dataSource": "MARCレーティングス、2026年12月28日",
+  "summaryHtml": "<ul><li>格付けの対象は、総額15億リンギ（約582億円）のイスラム中期債の発行枠。</li><li>2026年1〜9月の売上高は14億リンギ（約543億円）で、前年同期より14.5%減った。</li><li>同じ期間の税引き前損失は4,780万リンギ（約18億5,000万円）に縮小した。</li><li>負債資本倍率は2025年末の0.47倍から、2026年9月末に0.39倍へ下がった。</li></ul>",
+  "bodyHtml": "<h3>据え置きの理由と残る弱さ</h3><p>MARCは据え置きの理由に、国内の自動車業界での長い実績と、提携先の広さを挙げた。提携先は日産、広州汽車集団（GAC）、上汽通用五菱汽車だ。格付けの「AIS」（イスラム債のA格）は変わらず、今回は格下げではない。</p><p>一方で見通しをネガティブとするのは、業績と競争力の弱さが残るためだ。国内の市場シェアは2026年9月末で約0.9%にとどまる。中国系の新しいブランドは、まだ立ち上げの段階にある。五菱の電気自動車ビンゴ（Bingo）の販売は、2025年12月の発売から2026年9月末までで698台にとどまった。</p><h3>プロドゥアとの契約で工場の稼働を補う</h3><p>明るい材料は、国民車メーカーのプロドゥア（Perodua）との契約だ。タン・チョンの子会社は、同社の電気自動車の塗装を請け負い、セレンダ工場の組立ラインと置き場の一部を貸す。期間は3年で、2年の延長ができる。工場は2026年10月に1交代から2交代へ移った。</p><p>MARCは、日産車の生産に賃料などの収入が加わり、工場の採算が改善に向かうとみる。契約には最低量の保証もある。ただし、プロドゥアの電気自動車の販売は想定を下回っており、利益への貢献はまだ小さいという。</p><h3>借入金は減り、2027年の返済に備え</h3><p>財務は改善した。2026年6月に1億5,000万リンギ（約58億円）の中期債を返し、その大半を土地の売却代金で賄った。中期債の残高は1億6,000万リンギ（約62億円）で、うち1億2,500万リンギ（約49億円）が2027年に満期を迎える。9月末の現金と現金同等物は3億400万リンギ（約118億円）あり、MARCは手元の資金を十分とみている。</p><h3>日系の部品会社は生産量の配分に注目</h3><p>マレーシアの日産車の生産や販売に関わる部品会社、物流会社にとって、取引先の信用力は取引条件を決める材料になる。工場を他社の生産に使う動きは、国内の販売量だけでは設備を埋めにくい現状を映しているとみられる。</p><p>今後は、プロドゥア向けの受託が安定した利益になるか、日産車の販売が持ち直すかが焦点となる。MARCも、業績の持続的な回復はまだ確かめられていないとしている。</p>",
+  "chart": {
+    "bars": [
+      {
+        "label": "25年末",
+        "value": 0.47,
+        "display": "0.47倍"
+      },
+      {
+        "label": "26年9月",
+        "value": 0.39,
+        "display": "0.39倍"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "name": "MARC Ratings",
+      "title": "MARC Ratings affirms Tan Chong Motor's IMTN rating; maintains Negative outlook",
+      "url": "https://www.marc.com.my/rating-announcements/marc-ratings-affirms-tan-chong-motors-imtn-rating-maintains-negative-outlook/",
+      "date": "2026-12-28"
+    },
+    {
+      "name": "The Star",
+      "title": "Challenging outlook for Tan Chong",
+      "url": "https://www.thestar.com.my/business/business-news/2026/12/29/challenging-outlook-for-tan-chong",
+      "date": "2026-12-29"
+    }
+  ],
+  "seoTitle": "タン・チョン、格付け見通しは弱含み維持",
+  "seoDescription": "マレーシアの自動車大手タン・チョン・モーターの格付け見通しがネガティブに据え置かれた。日産などと組む同社の業績、プロドゥアとの契約、2027年の債務返済を解説する。",
+  "tags": [
+    "マレーシア",
+    "タン・チョン・モーター",
+    "MARC",
+    "日産自動車",
+    "プロドゥア",
+    "自動車"
+  ],
+  "articleType": "news",
+  "language": "ja",
+  "publishAt": "2026-12-29T18:30:00+09:00",
+  "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/malaysia-tan-chong-motor-marc-rating-affirmed-negative-outlook-december-2026.png"
+}

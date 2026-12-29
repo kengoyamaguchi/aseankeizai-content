@@ -1,0 +1,76 @@
+{
+  "slug": "singapore-saf-levy-starts-january-1-2027-japan-economy-2-80-dollars",
+  "country": "シンガポール",
+  "category": "観光・航空",
+  "title": "シンガポール発の航空券、1月1日出発分から環境燃料の賦課金 日本行きは2.80Sドル",
+  "lead": "シンガポールを2027年1月1日以降に出発する旅客に、持続可能な航空燃料（SAF）の費用を賄う賦課金がかかる。日本を含む北東アジア行きは、エコノミークラスで1人2.80シンガポールドル（約350円）。出張や一時帰国の航空券に上乗せされ、企業の旅費にも関わる。",
+  "dataFigure": "2.80Sドル",
+  "dataLabel": "北東アジア行きエコノミークラスの賦課金（1人）",
+  "dataSource": "シンガポール民間航空庁、2025年11月10日",
+  "summaryHtml": "<ul><li>対象は、2026年10月1日以降に売られた航空券。</li><li>ビジネスとファーストの賦課金は、エコノミーの4倍になる。</li><li>シンガポールで乗り継ぐだけの旅客は対象にならない。</li><li>航空会社は、運賃の内訳に賦課金を別の項目として示す。</li></ul>",
+  "bodyHtml": "<h3>行き先と座席で1〜41.60Sドル</h3><p>賦課金は行き先を4つに分けて決める。エコノミーとプレミアムエコノミーの額は、東南アジアが1シンガポールドル（約125円）、北東アジアや南アジア、豪州が2.80シンガポールドル、欧州や中東、アフリカなどが6.40シンガポールドル（約800円）、米州が10.40シンガポールドル（約1,300円）だ。</p><p>ビジネスとファーストでは、日本行きが11.20シンガポールドル（約1,400円）、米州行きは41.60シンガポールドル（約5,190円）になる。経由便では、シンガポールを出て最初に着く場所で区分が決まる。</p><h3>中東情勢で3か月延期</h3><p>シンガポール民間航空庁（CAAS）は当初、2026年10月1日の出発分から始める予定だった。中東の紛争が航空会社と旅客に及ぼす影響を考え、開始を3か月遅らせた。運輸省は4月の国会答弁で、金額は変えないと説明している。</p><p>貨物はさらに先になる。関係する事業者が多く、契約の形もさまざまなため、2028年1月1日の出発分からとした。航空貨物を使う企業の負担は、当面は増えない。</p><h3>集めた資金で燃料を共同購入</h3><p>賦課金は法律に基づく基金に入り、SAFや、その環境価値の購入に充てる。CAASが全額を出資する非営利会社SAFCoが、徴収と調達を担う。最初の燃料は2027年半ばに届く見込みだ。</p><p>SAFは使用済みの食用油などからつくり、通常の航空燃料より価格が高い。料金を先に固定する方式のため、燃料の相場が動いても旅客の負担はすぐには変わらない。</p><h3>日系企業は旅費の管理と環境の開示を確認</h3><p>1回の出張で増える額は小さいが、往来の多い企業では積み重なる。日本との出張が年100回、すべてエコノミーなら、シンガポール発の分で280シンガポールドル（約3万4,900円）の計算になる。旅費の規程や見積もりの項目に、賦課金を加えておくとよい。</p><p>環境価値の一部は、出張に伴う排出を減らしたい企業にも販売される。温暖化ガスの排出量を開示する企業には、削減の手段が1つ増える。調達の費用が想定からずれた場合に、将来の賦課金がどう見直されるかが今後の注目点だ。</p>",
+  "chart": {
+    "bars": [
+      {
+        "label": "東南アジア",
+        "value": 1.0,
+        "display": "1.00Sドル"
+      },
+      {
+        "label": "北東アジア",
+        "value": 2.8,
+        "display": "2.80Sドル"
+      },
+      {
+        "label": "欧州等",
+        "value": 6.4,
+        "display": "6.40Sドル"
+      },
+      {
+        "label": "米州",
+        "value": 10.4,
+        "display": "10.40Sドル"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "name": "Civil Aviation Authority of Singapore",
+      "title": "CAAS to Start Sustainable Aviation Fuel Levy for Origin-Destination Passengers, General and Business Aviation Flights from 1 October 2026 for Flights Departing from 1 January 2027",
+      "url": "https://www.caas.gov.sg/resources/media-and-publication/newsroom/caas-to-start-sustainable-aviation-fuel-levy-for-origin-destination-passengers-from-1-october-2026-for-flights-departing-from-1-january-2027/",
+      "date": "2026-09-03"
+    },
+    {
+      "name": "Civil Aviation Authority of Singapore",
+      "title": "New Sustainable Aviation Fuel Levy to Apply From 1 April 2026 for Flights Departing From 1 October 2026",
+      "url": "https://www.caas.gov.sg/resources/media-and-publication/newsroom/new-sustainable-aviation-fuel-levy-to-apply-from-1-april-2026-for-flights-departing-from-1-october-2026/",
+      "date": "2025-11-10"
+    },
+    {
+      "name": "Ministry of Transport",
+      "title": "Review of Implementation Timeline for and Quantum of Sustainable Aviation Fuel Levy Amid Rising Fuel Prices",
+      "url": "https://www.mot.gov.sg/news-resources/newsroom/review-of-implementation-timeline-for-and-quantum-of-sustainable-aviation-fuel-levy-amid-rising-fuel-prices/",
+      "date": "2026-04-07"
+    },
+    {
+      "name": "Travelling for Business",
+      "title": "Singapore SAF levy: what you'll pay from 1 January",
+      "url": "https://travellingforbusiness.co.uk/news/singapore-saf-levy-january-2027/",
+      "date": "2026-12-28"
+    }
+  ],
+  "seoTitle": "シンガポール発航空券にSAF賦課金",
+  "seoDescription": "シンガポール発の航空券に、2027年1月1日出発分から持続可能な航空燃料の賦課金がかかる。日本行きの金額、対象となる旅客、延期の経緯、企業の旅費への影響を解説する。",
+  "tags": [
+    "シンガポール",
+    "SAF",
+    "民間航空庁",
+    "CAAS",
+    "航空券",
+    "出張"
+  ],
+  "articleType": "news",
+  "language": "ja",
+  "publishAt": "2026-12-29T19:00:00+09:00",
+  "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/singapore-saf-levy-starts-january-1-2027-japan-economy-2-80-dollars.png"
+}

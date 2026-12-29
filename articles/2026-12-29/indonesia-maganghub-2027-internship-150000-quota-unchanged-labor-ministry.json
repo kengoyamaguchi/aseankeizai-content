@@ -1,0 +1,60 @@
+{
+  "slug": "indonesia-maganghub-2027-internship-150000-quota-unchanged-labor-ministry",
+  "country": "インドネシア",
+  "category": "経済",
+  "title": "インドネシアの国の実習制度、2027年も枠は15万人 応募は120万人、採用は3〜4割",
+  "lead": "インドネシアのヤシエルリ（Yassierli）労働相は12月29日、新卒者向けの国の実習制度「マガンハブ（MagangHub）」を2027年も続けると表明した。枠は2026年と同じ15万人。労働省によると2026年の応募は120万人に達した。企業には、採用の前に若手の力を見る機会となる。",
+  "dataFigure": "15万人",
+  "dataLabel": "2027年のマガンハブの受け入れ枠",
+  "dataSource": "インドネシア労働省、RRI、2026年12月29日",
+  "summaryHtml": "<ul><li>実習の期間は6か月で、企業のほか省庁などの政府機関も受け入れる。</li><li>実習を受けた人の3〜4割が、同じ企業に採用された。</li><li>企業が受け入れられる実習生は、自社の従業員の20%までとなる。</li><li>障害のある新卒者にも参加の機会を設ける。</li></ul>",
+  "bodyHtml": "<h3>応募は枠の8倍</h3><p>労働省のデータを伝えたメディア、ペリスコープによると、120万人の応募者のうち書類の要件を満たしたのは48万9,000人だった。5,953の企業と政府機関で選考を受けた。枠の15万人は応募者の12.5%に当たる。</p><p>需要が大きいのに枠を増やさない理由は、報道では説明されていない。2027年の制度は4月に始まる計画だと、経済担当調整省の資料を基に同メディアは伝えた。応募や企業の登録の日程は、今後の発表が待たれる。</p><h3>大卒の失業率は全体を上回る</h3><p>背景には、学歴のある若者の就職難がある。ペリスコープが引いた中央統計庁（BPS）のデータでは、2026年8月の失業者は738万人、失業率は4.75%だった。4年制の専門課程や大学、大学院を出た人では5.09%と、全体の平均より高い。</p><p>ヤシエルリ氏は、新卒者を経験のある人材に変えることが制度の目的だと説明する。実習生は仕事に加わり、成果をまとめた作品集もつくる。世界経済の先行きが読めず、企業が採用に慎重になっていることも認めた。</p><h3>日系企業には見極めの機会、管理の負担も</h3><p>現地で大卒の技術者や事務職を採る日系企業にとって、6か月の実習は、面接だけでは分からない適性を見る機会になりうる。3〜4割という採用の割合は、受け入れ企業が実習を選考の手段としても使っていることをうかがわせる。</p><p>ただし、実習生を通常の労働力の代わりとして扱うと、制度の目的から外れるおそれがある。従業員の20%という上限に加え、指導役の配置、仕事の範囲、修了後の採用の条件を先に決めておくことが望ましい。</p><h3>残る6〜7割の就職先が課題</h3><p>実習先に採用されなかった人が、別の企業で職を得たかどうかは明らかになっていない。制度の効果を測るには、修了者のその後の追跡が欠かせない。2027年は、枠の数だけでなく、就職の結果がどこまで公表されるかも注目される。</p>",
+  "chart": {
+    "bars": [
+      {
+        "label": "枠",
+        "value": 15,
+        "display": "15万人"
+      },
+      {
+        "label": "応募",
+        "value": 120,
+        "display": "120万人"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "name": "RRI",
+      "title": "Kemnaker Lanjutkan MagangHub 2027, Sediakan 150 Ribu Kesempatan Pemagangan",
+      "url": "https://rri.co.id/nasional/3016649/kemnaker-lanjutkan-maganghub-2027-sediakan-150-ribu-kesempatan-pemagangan",
+      "date": "2026-12-29"
+    },
+    {
+      "name": "Periskop.id",
+      "title": "Kuota MagangHub 2027 Tetap 150 Ribu meski Peminat Tembus 1,2 Juta",
+      "url": "https://periskop.id/nasional/20261229/kuota-maganghub-2027-150-ribu-peminat",
+      "date": "2026-12-29"
+    },
+    {
+      "name": "Pontianak Post",
+      "title": "Magang Nasional 2027 Berlanjut, Pemerintah Siapkan Kuota 150 Ribu Peserta",
+      "url": "https://pontianakpost.jawapos.com/nasional/2612290077/magang-nasional-2027-berlanjut-pemerintah-siapkan-kuota-150-ribu-peserta",
+      "date": "2026-12-29"
+    }
+  ],
+  "seoTitle": "インドネシアの実習制度、27年も15万人",
+  "seoDescription": "インドネシアは新卒者向けの国の実習制度「マガンハブ」を2027年も15万人の枠で続ける。120万人が応募した背景、大卒の失業率、日系企業が受け入れる際の注意点を解説する。",
+  "tags": [
+    "インドネシア",
+    "マガンハブ",
+    "労働省",
+    "新卒採用",
+    "ヤシエルリ労働相",
+    "雇用"
+  ],
+  "articleType": "news",
+  "language": "ja",
+  "publishAt": "2026-12-29T19:20:00+09:00",
+  "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/indonesia-maganghub-2027-internship-150000-quota-unchanged-labor-ministry.png"
+}
