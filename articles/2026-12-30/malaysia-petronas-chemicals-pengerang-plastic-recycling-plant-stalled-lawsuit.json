@@ -1,0 +1,40 @@
+{
+  "slug": "malaysia-petronas-chemicals-pengerang-plastic-recycling-plant-stalled-lawsuit",
+  "country": "マレーシア",
+  "category": "エネルギー・環境",
+  "title": "ペトロナス・ケミカルズの樹脂再生工場、建設が停滞 請負会社と係争、年3.3万トンの計画",
+  "lead": "マレーシア国営石油系のペトロナス・ケミカルズ・グループが、ジョホール州で進めていた廃プラスチックの再生工場の計画が停滞している。ロイター通信が12月29日、裁判資料をもとに伝えた。子会社が建設の請負契約を解除し、両者は裁判で争っている。2026年上半期に予定した稼働は実現していない。",
+  "dataFigure": "年3.3万トン",
+  "dataLabel": "再生工場の計画上の処理能力",
+  "dataSource": "ペトロナス・ケミカルズの発表、2023年10月9日",
+  "summaryHtml": "<ul><li>工場はジョホール州プンゲランに置き、使用済みの樹脂を熱分解油に変えて原料に戻す計画だった。</li><li>子会社キタリは2025年1月、設計・調達・建設を担うムティアラ・エトニックとの契約を解除した。</li><li>請負会社は解除を不当として提訴し、キタリは適法だとして7,930万リンギ（約31億円）を反訴で求めている。</li><li>会社は、今後の進め方の検討を続けていると回答した。</li></ul>",
+  "bodyHtml": "<h3>「アジア最大」とうたった計画</h3><p>ペトロナス・ケミカルズ・グループ（Petronas Chemicals Group、PCG）は2023年10月、アジア最大の先進的なケミカルリサイクル工場を建てる最終投資決定をしたと発表した。処理能力は年3.3万トンである。英プラスチック・エナジー（Plastic Energy）の技術を使い、食品容器にも使える再生樹脂の原料を造る構想だった。</p><p>ロイターによると、契約が解除されてから2025年12月半ばまでの約1年間、工事は行われていなかった。控訴裁判所は、工事の再開や代わりの請負会社の起用をうかがわせるものはないとした。2024年の年次報告書は、採算の悪化を含む事業の遂行上の課題で試運転が遅れると記していたが、その後の2年分の報告書に計画への言及はない。</p><h3>裁判は続き、是非の判断はまだ</h3><p>請負会社のムティアラ・エトニック（Mutiara Etnik）は2025年9月に提訴し、解除が不当だったとの確認や、出来高の支払いなどを求めた。同社の広報担当者は、契約額が4億2,800万リンギ（約166億円）だったと述べている。</p><p>控訴裁は2026年10月2日、高等裁判所が判断を出すまで、キタリ（Kytari）が4,280万リンギ（約17億円）の銀行保証を請求したり使ったりすることを差し止めた。これは一時的な措置で、契約の解除が正しかったかどうかの判断ではない。ペトロナス・ケミカルズは、係争中を理由に解除についての説明を控えた。</p><h3>再生原料の調達計画に影響も</h3><p>ロイターは、樹脂の再生事業が世界的に不振で、計画の中止や停止が相次いでいると指摘する。一般に、使用済みの樹脂を化学的に分解する方法は、汚れや混ざりのある廃棄物も扱える半面、設備と運転の費用が重い。石油由来の樹脂との価格差が埋まらなければ、採算は取りにくい。</p><p>東南アジアで再生樹脂を調達したい食品、日用品、包装材の日系企業にとって、有力な供給源の候補が一つ見通せなくなった。再生材の利用目標を掲げる企業は、特定の計画に頼らず、機械的な再生も含めて調達先を分ける必要がありそうだ。次の審理は1月4日に予定されている。高裁の判断と、会社が示す計画の扱いを見守りたい。</p>",
+  "sources": [
+    {
+      "name": "New Straits Times（Reuters）",
+      "title": "Petronas Chemicals’ plan for plastics recycling plant stalls, documents show",
+      "url": "https://www.nst.com.my/business/corporate/2026/12/1608587/petronas-chemicals-plan-plastics-recycling-plant-stalls",
+      "date": "2026-12-29"
+    },
+    {
+      "name": "Petronas Chemicals Group",
+      "title": "PCG to Construct Asia’s Largest Advanced Chemical Recycling Plant",
+      "url": "https://www.petronas.com/pcg/media/media-releases/pcg-construct-asias-largest-advanced-chemical-recycling-plant",
+      "date": "2023-10-09"
+    }
+  ],
+  "seoTitle": "ペトロナス系の樹脂再生工場、建設が停滞",
+  "seoDescription": "ペトロナス・ケミカルズがジョホール州で計画した年3.3万トンの樹脂再生工場が、請負会社との係争で停滞している。裁判の経緯と、再生原料の調達への影響を解説する。",
+  "tags": [
+    "マレーシア",
+    "ペトロナス・ケミカルズ",
+    "プラスチック",
+    "ケミカルリサイクル",
+    "ジョホール州",
+    "プンゲラン"
+  ],
+  "articleType": "news",
+  "language": "ja",
+  "publishAt": "2026-12-30T04:50:00+09:00",
+  "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/malaysia-petronas-chemicals-pengerang-plastic-recycling-plant-stalled-lawsuit.png"
+}

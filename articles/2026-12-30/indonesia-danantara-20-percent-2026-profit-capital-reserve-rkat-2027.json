@@ -1,0 +1,39 @@
+{
+  "slug": "indonesia-danantara-20-percent-2026-profit-capital-reserve-rkat-2027",
+  "country": "インドネシア",
+  "category": "企業・産業",
+  "title": "インドネシアのダナンタラ、2026年利益の20%を資本準備金に 国庫には納めず内部に確保",
+  "lead": "インドネシアの政府系投資会社ダナンタラは、2026年に上げた利益の20%を資本準備金として積み立てる。監督委員会の委員を務めるアイルランガ経済調整相が12月28日に明らかにした。準備金は国の予算に入れず、ダナンタラが管理する。国営企業の利益の使い道を占う決定となる。",
+  "dataFigure": "20%",
+  "dataLabel": "2026年の利益から資本準備金に回す割合",
+  "dataSource": "アイルランガ経済調整相の説明（Bisnis.com報道）、2026年12月28日",
+  "summaryHtml": "<ul><li>28日の会合で、監督委員会は2027年の事業・予算計画を原則として承認した。</li><li>積み立ては2027年に、2026年の利益をもとに行う。</li><li>残る利益は国庫に移さず、一部を投資に充てる。</li><li>積み立ては国営企業法に基づくものと説明されている。</li></ul>",
+  "bodyHtml": "<h3>利益はダナンタラの中で回す</h3><p>会合は10〜12月期の定例のもので、監督委員会と運営機関がジャカルタの本部で開いた。アイルランガ・ハルタルト（Airlangga Hartarto）氏は、準備金も利益もすべてダナンタラに戻ると述べ、国の予算とは切り離して扱う考えを示した。会合では監査の計画も議題になった。</p><p>ダナンタラ（Danantara、Daya Anagata Nusantara）は、2025年の国営企業法の改正を受けて、国営企業の資産を一手に管理している。今回の説明では、準備金を除いた利益も国庫に移さず、一部を投資に充てる。準備金を厚くすることは、投資で損失が出たときに備える意味を持つ。</p><h3>「利益の20%」と「資本の20%」は別の基準</h3><p>数字の読み方には注意がいる。今回の20%は、利益のうち積み立てに回す割合である。これとは別に、ジャカルタ・ポスト紙によると、ダナンタラの資産管理を定めた2025年の政府規則第34号は、強制準備金の上限をファンドの資本の20%と定めている。前者は2026年の利益について決めた積み立ての割合、後者は規則が定める準備金の上限であり、もとになる金額が異なる。</p><p>同じ規則は、利益を準備金、内部留保、国への納付に分けられるとも定める。制度の上では国に納める道も残っており、今後も納付がないと決まったわけではない。利益の金額は、今回の説明では示されていない。</p><h3>提携先の日系企業には安心材料と確認点</h3><p>日系企業にとってダナンタラは、国営企業との共同事業を通じて関わる相手となりうる。資本の備えが厚くなれば、長期の事業を組む相手としての信用を支える材料になる。</p><p>一方で、国庫に入らない資金が増えれば、財政の側では税収への依存が強まる。利益をどの分野に投じ、どう監査するかの透明性も問われる。2027年の計画の中身と、2026年の決算の公表が、次の判断材料となる。</p>",
+  "sources": [
+    {
+      "name": "Bisnis.com",
+      "title": "Rencana Kerja Danantara 2027 Disetujui, Harus Buat Cadangan Modal 20% dari Profit",
+      "url": "https://ekonomi.bisnis.com/read/20261228/9/2032528/rencana-kerja-danantara-2027-disetujui-harus-buat-cadangan-modal-20-dari-profit",
+      "date": "2026-12-28"
+    },
+    {
+      "name": "The Jakarta Post",
+      "title": "Danantara earmarks 20 percent of profit for capital reserve",
+      "url": "https://www.thejakartapost.com/business/2026/12/29/danantara-earmarks-20-percent-of-profit-for-capital-reserve",
+      "date": "2026-12-29"
+    }
+  ],
+  "seoTitle": "ダナンタラ、2026年利益の20%を資本準備金に",
+  "seoDescription": "インドネシアの政府系投資会社ダナンタラは、2026年の利益の20%を資本準備金に積み立てる。国庫には納めない。規則の読み方と、提携する日系企業への影響を解説する。",
+  "tags": [
+    "インドネシア",
+    "ダナンタラ",
+    "国営企業",
+    "アイルランガ・ハルタルト",
+    "資本準備金"
+  ],
+  "articleType": "news",
+  "language": "ja",
+  "publishAt": "2026-12-30T05:10:00+09:00",
+  "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/indonesia-danantara-20-percent-2026-profit-capital-reserve-rkat-2027.png"
+}

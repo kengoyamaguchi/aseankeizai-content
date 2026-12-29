@@ -1,0 +1,4 @@
+module.exports = (L, a) => {
+  const {C, g, sea, ground, hills, floor, skyline, bank, arrow, coins, doc, gavel, rack, phone, person, factory, parcel, magnifier, barrier, flng, lng, crane, chip, house, train, brain, pie, thermo, pump, stall, safe, route, flag} = L;
+  return { top: '#EFEDE6', bot: '#E3DCCB', body: hills(440) + ground(500, '#C9B99A') + g(120, 540, 1.5, `<path d="M0 0 V-120 M70 0 V-120 M140 0 V-120 M0 -120 H140 M0 -60 H140 M0 0 L70 -60 L140 0 M0 -60 L70 -120 L140 -60" fill="none" stroke="#8C93A3" stroke-width="8"/>`) + barrier(110, 446, 260) + g(480, 550, 1.3, `<path d="M-22 0 V-60 L-9 -78 V-90 H9 V-78 L22 -60 V0 Z" fill="#A8CFE0"/><rect x="-11" y="-98" width="22" height="10" fill="${C.red}"/>`) + g(560, 550, 1.1, `<path d="M-22 0 V-60 L-9 -78 V-90 H9 V-78 L22 -60 V0 Z" fill="#BFD8C2"/><rect x="-11" y="-98" width="22" height="10" fill="${C.navy}"/>`) + gavel(740, 390, 1.1) + doc(920, 490, 1, 5, 5) + flag('my', 1070, 310, 1, 190) };
+};

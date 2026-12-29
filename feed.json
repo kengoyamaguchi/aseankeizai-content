@@ -1,7 +1,608 @@
 {
-  "generatedAt": "2026-12-29T18:41:25+09:00",
+  "generatedAt": "2026-12-30T02:20:56+09:00",
   "site": "東南アジア経済新聞",
   "articles": [
+    {
+      "slug": "indonesia-danantara-20-percent-2026-profit-capital-reserve-rkat-2027",
+      "country": "インドネシア",
+      "category": "企業・産業",
+      "title": "インドネシアのダナンタラ、2026年利益の20%を資本準備金に 国庫には納めず内部に確保",
+      "lead": "インドネシアの政府系投資会社ダナンタラは、2026年に上げた利益の20%を資本準備金として積み立てる。監督委員会の委員を務めるアイルランガ経済調整相が12月28日に明らかにした。準備金は国の予算に入れず、ダナンタラが管理する。国営企業の利益の使い道を占う決定となる。",
+      "dataFigure": "20%",
+      "dataLabel": "2026年の利益から資本準備金に回す割合",
+      "dataSource": "アイルランガ経済調整相の説明（Bisnis.com報道）、2026年12月28日",
+      "summaryHtml": "<ul><li>28日の会合で、監督委員会は2027年の事業・予算計画を原則として承認した。</li><li>積み立ては2027年に、2026年の利益をもとに行う。</li><li>残る利益は国庫に移さず、一部を投資に充てる。</li><li>積み立ては国営企業法に基づくものと説明されている。</li></ul>",
+      "bodyHtml": "<h3>利益はダナンタラの中で回す</h3><p>会合は10〜12月期の定例のもので、監督委員会と運営機関がジャカルタの本部で開いた。アイルランガ・ハルタルト（Airlangga Hartarto）氏は、準備金も利益もすべてダナンタラに戻ると述べ、国の予算とは切り離して扱う考えを示した。会合では監査の計画も議題になった。</p><p>ダナンタラ（Danantara、Daya Anagata Nusantara）は、2025年の国営企業法の改正を受けて、国営企業の資産を一手に管理している。今回の説明では、準備金を除いた利益も国庫に移さず、一部を投資に充てる。準備金を厚くすることは、投資で損失が出たときに備える意味を持つ。</p><h3>「利益の20%」と「資本の20%」は別の基準</h3><p>数字の読み方には注意がいる。今回の20%は、利益のうち積み立てに回す割合である。これとは別に、ジャカルタ・ポスト紙によると、ダナンタラの資産管理を定めた2025年の政府規則第34号は、強制準備金の上限をファンドの資本の20%と定めている。前者は2026年の利益について決めた積み立ての割合、後者は規則が定める準備金の上限であり、もとになる金額が異なる。</p><p>同じ規則は、利益を準備金、内部留保、国への納付に分けられるとも定める。制度の上では国に納める道も残っており、今後も納付がないと決まったわけではない。利益の金額は、今回の説明では示されていない。</p><h3>提携先の日系企業には安心材料と確認点</h3><p>日系企業にとってダナンタラは、国営企業との共同事業を通じて関わる相手となりうる。資本の備えが厚くなれば、長期の事業を組む相手としての信用を支える材料になる。</p><p>一方で、国庫に入らない資金が増えれば、財政の側では税収への依存が強まる。利益をどの分野に投じ、どう監査するかの透明性も問われる。2027年の計画の中身と、2026年の決算の公表が、次の判断材料となる。</p>",
+      "sources": [
+        {
+          "name": "Bisnis.com",
+          "title": "Rencana Kerja Danantara 2027 Disetujui, Harus Buat Cadangan Modal 20% dari Profit",
+          "url": "https://ekonomi.bisnis.com/read/20261228/9/2032528/rencana-kerja-danantara-2027-disetujui-harus-buat-cadangan-modal-20-dari-profit",
+          "date": "2026-12-28"
+        },
+        {
+          "name": "The Jakarta Post",
+          "title": "Danantara earmarks 20 percent of profit for capital reserve",
+          "url": "https://www.thejakartapost.com/business/2026/12/29/danantara-earmarks-20-percent-of-profit-for-capital-reserve",
+          "date": "2026-12-29"
+        }
+      ],
+      "seoTitle": "ダナンタラ、2026年利益の20%を資本準備金に",
+      "seoDescription": "インドネシアの政府系投資会社ダナンタラは、2026年の利益の20%を資本準備金に積み立てる。国庫には納めない。規則の読み方と、提携する日系企業への影響を解説する。",
+      "tags": [
+        "インドネシア",
+        "ダナンタラ",
+        "国営企業",
+        "アイルランガ・ハルタルト",
+        "資本準備金"
+      ],
+      "articleType": "news",
+      "language": "ja",
+      "publishAt": "2026-12-30T05:10:00+09:00",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/indonesia-danantara-20-percent-2026-profit-capital-reserve-rkat-2027.png"
+    },
+    {
+      "slug": "philippines-bsp-december-2026-inflation-forecast-6-1-to-7-1-percent",
+      "country": "フィリピン",
+      "category": "経済",
+      "title": "フィリピン中銀、12月の物価上昇率を6.1〜7.1%と予測 目標超えは10カ月連続へ",
+      "lead": "フィリピン中央銀行は12月29日、12月の消費者物価の上昇率が6.1〜7.1%になるとの予測を公表した。11月の7.4%から鈍り、2カ月続けて減速する見通しである。燃料やコメの値下がりが効くが、予測の下限でも政府の目標である2〜4%を大きく上回り、目標超えは10カ月連続となる。",
+      "dataFigure": "6.1〜7.1%",
+      "dataLabel": "12月の消費者物価上昇率の予測",
+      "dataSource": "フィリピン中央銀行、2026年12月29日",
+      "summaryHtml": "<ul><li>押し下げ要因は、国内の燃料価格の下落と、供給の改善によるコメと野菜の値下がり。</li><li>電気料金の上昇と、液化石油ガス（LPG）、肉、魚の値上がりが一部を打ち消す。</li><li>1〜11月の平均は5.8%で、中銀の通年の見通しは5.9%。</li><li>公式の統計は、フィリピン統計庁が2027年1月5日に発表する。</li></ul>",
+      "bodyHtml": "<h3>ピークは越えつつあるが水準は高い</h3><p>物価の上昇率は10月の7.8%から11月に7.4%へ下がった。12月の予測の上限である7.1%でも、11月を下回る。11月は運輸が20.1%から16.1%へ、食品・非酒類飲料が6.1%から5.6%へと鈍り、燃料と食料の値下がりが全体を押し下げた。12月もこの流れが続くと中銀はみている。</p><p>一方で、変動の大きい品目を除いたコア物価の上昇率は11月も5.4%で変わらず、2023年9月以来の高さにある。住宅・光熱費の伸びも9.3%から10%に広がった。値下がりが燃料や生鮮品に偏り、物価全体の底堅さが残っていることを示す。</p><h3>民間エコノミストは7%を予想</h3><p>リザール商業銀行（RCBC）のマイケル・リカフォート（Michael Ricafort）氏は、12月の上昇率を7%と予想する。クリスマスと新年の消費が、減速の幅を小さくした可能性があるためだ。2月までは6〜7%で推移し、3月以降に4〜5%へ下がるとの見立てを示す。強いエルニーニョ現象による農産物の不作と、ペソ安による輸入品の値上がりを上振れの要因に挙げた。</p><p>2027年の平均は、同氏が約5%、中銀が5.2%とみる。いずれも目標の上限を超えており、来年も物価高が続くという点で見方は重なる。</p><h3>賃金と価格の設定を左右</h3><p>中銀は12月17日の会合で政策金利を0.25ポイント引き上げて5.75%とした。2026年の利上げ幅は合わせて1.5ポイントに達した。12月の結果が予測の範囲に収まれば、追加の利上げを急ぐ理由は弱まるとみられるが、中銀は中東情勢とエルニーニョの影響を見極める構えを崩していない。</p><p>フィリピンで事業を営む日系企業には、借り入れの費用、賃上げの要求、店頭価格の3つに響く。燃料の値下がりで物流費の負担は和らぐ半面、電気料金は上がっている。工場や店舗の2027年の予算は、年平均の物価上昇率が目標の上限を超える前提で組むのが現実的だろう。1月5日の統計で、コア物価に変化が出るかを確かめたい。</p>",
+      "sources": [
+        {
+          "name": "GMA News",
+          "title": "BSP pegs slower December 2026 inflation at 6.1%-7.1%",
+          "url": "https://www.gmanetwork.com/news/money/economy/1013994/bsp-pegs-slower-december-2026-inflation-at-6-1-7-1/story/",
+          "date": "2026-12-29"
+        },
+        {
+          "name": "The Philippine Star",
+          "title": "Inflation likely cooled in December",
+          "url": "https://www.philstar.com/business/2026/12/30/2579884/inflation-likely-cooled-december",
+          "date": "2026-12-30"
+        },
+        {
+          "name": "Context.ph",
+          "title": "BSP sees inflation cooling to as low as 6.1%",
+          "url": "https://context.ph/2026/12/29/bsp-sees-inflation-cooling-to-as-low-as-6-1/",
+          "date": "2026-12-29"
+        }
+      ],
+      "seoTitle": "フィリピン中銀、12月の物価を6.1〜7.1%と予測",
+      "seoDescription": "フィリピン中銀は12月の物価上昇率を6.1〜7.1%と予測した。11月の7.4%から鈍るが、目標超えは10カ月連続となる見通し。コア物価や金利、日系企業への影響を解説する。",
+      "tags": [
+        "フィリピン",
+        "フィリピン中央銀行",
+        "インフレ",
+        "消費者物価",
+        "政策金利"
+      ],
+      "articleType": "news",
+      "language": "ja",
+      "chart": {
+        "bars": [
+          {
+            "label": "10月",
+            "value": 7.8,
+            "display": "7.8%"
+          },
+          {
+            "label": "11月",
+            "value": 7.4,
+            "display": "7.4%"
+          },
+          {
+            "label": "12月上限",
+            "value": 7.1,
+            "display": "7.1%"
+          },
+          {
+            "label": "12月下限",
+            "value": 6.1,
+            "display": "6.1%"
+          }
+        ]
+      },
+      "publishAt": "2026-12-30T05:00:00+09:00",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/philippines-bsp-december-2026-inflation-forecast-6-1-to-7-1-percent.png"
+    },
+    {
+      "slug": "malaysia-petronas-chemicals-pengerang-plastic-recycling-plant-stalled-lawsuit",
+      "country": "マレーシア",
+      "category": "エネルギー・環境",
+      "title": "ペトロナス・ケミカルズの樹脂再生工場、建設が停滞 請負会社と係争、年3.3万トンの計画",
+      "lead": "マレーシア国営石油系のペトロナス・ケミカルズ・グループが、ジョホール州で進めていた廃プラスチックの再生工場の計画が停滞している。ロイター通信が12月29日、裁判資料をもとに伝えた。子会社が建設の請負契約を解除し、両者は裁判で争っている。2026年上半期に予定した稼働は実現していない。",
+      "dataFigure": "年3.3万トン",
+      "dataLabel": "再生工場の計画上の処理能力",
+      "dataSource": "ペトロナス・ケミカルズの発表、2023年10月9日",
+      "summaryHtml": "<ul><li>工場はジョホール州プンゲランに置き、使用済みの樹脂を熱分解油に変えて原料に戻す計画だった。</li><li>子会社キタリは2025年1月、設計・調達・建設を担うムティアラ・エトニックとの契約を解除した。</li><li>請負会社は解除を不当として提訴し、キタリは適法だとして7,930万リンギ（約31億円）を反訴で求めている。</li><li>会社は、今後の進め方の検討を続けていると回答した。</li></ul>",
+      "bodyHtml": "<h3>「アジア最大」とうたった計画</h3><p>ペトロナス・ケミカルズ・グループ（Petronas Chemicals Group、PCG）は2023年10月、アジア最大の先進的なケミカルリサイクル工場を建てる最終投資決定をしたと発表した。処理能力は年3.3万トンである。英プラスチック・エナジー（Plastic Energy）の技術を使い、食品容器にも使える再生樹脂の原料を造る構想だった。</p><p>ロイターによると、契約が解除されてから2025年12月半ばまでの約1年間、工事は行われていなかった。控訴裁判所は、工事の再開や代わりの請負会社の起用をうかがわせるものはないとした。2024年の年次報告書は、採算の悪化を含む事業の遂行上の課題で試運転が遅れると記していたが、その後の2年分の報告書に計画への言及はない。</p><h3>裁判は続き、是非の判断はまだ</h3><p>請負会社のムティアラ・エトニック（Mutiara Etnik）は2025年9月に提訴し、解除が不当だったとの確認や、出来高の支払いなどを求めた。同社の広報担当者は、契約額が4億2,800万リンギ（約166億円）だったと述べている。</p><p>控訴裁は2026年10月2日、高等裁判所が判断を出すまで、キタリ（Kytari）が4,280万リンギ（約17億円）の銀行保証を請求したり使ったりすることを差し止めた。これは一時的な措置で、契約の解除が正しかったかどうかの判断ではない。ペトロナス・ケミカルズは、係争中を理由に解除についての説明を控えた。</p><h3>再生原料の調達計画に影響も</h3><p>ロイターは、樹脂の再生事業が世界的に不振で、計画の中止や停止が相次いでいると指摘する。一般に、使用済みの樹脂を化学的に分解する方法は、汚れや混ざりのある廃棄物も扱える半面、設備と運転の費用が重い。石油由来の樹脂との価格差が埋まらなければ、採算は取りにくい。</p><p>東南アジアで再生樹脂を調達したい食品、日用品、包装材の日系企業にとって、有力な供給源の候補が一つ見通せなくなった。再生材の利用目標を掲げる企業は、特定の計画に頼らず、機械的な再生も含めて調達先を分ける必要がありそうだ。次の審理は1月4日に予定されている。高裁の判断と、会社が示す計画の扱いを見守りたい。</p>",
+      "sources": [
+        {
+          "name": "New Straits Times（Reuters）",
+          "title": "Petronas Chemicals’ plan for plastics recycling plant stalls, documents show",
+          "url": "https://www.nst.com.my/business/corporate/2026/12/1608587/petronas-chemicals-plan-plastics-recycling-plant-stalls",
+          "date": "2026-12-29"
+        },
+        {
+          "name": "Petronas Chemicals Group",
+          "title": "PCG to Construct Asia’s Largest Advanced Chemical Recycling Plant",
+          "url": "https://www.petronas.com/pcg/media/media-releases/pcg-construct-asias-largest-advanced-chemical-recycling-plant",
+          "date": "2023-10-09"
+        }
+      ],
+      "seoTitle": "ペトロナス系の樹脂再生工場、建設が停滞",
+      "seoDescription": "ペトロナス・ケミカルズがジョホール州で計画した年3.3万トンの樹脂再生工場が、請負会社との係争で停滞している。裁判の経緯と、再生原料の調達への影響を解説する。",
+      "tags": [
+        "マレーシア",
+        "ペトロナス・ケミカルズ",
+        "プラスチック",
+        "ケミカルリサイクル",
+        "ジョホール州",
+        "プンゲラン"
+      ],
+      "articleType": "news",
+      "language": "ja",
+      "publishAt": "2026-12-30T04:50:00+09:00",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/malaysia-petronas-chemicals-pengerang-plastic-recycling-plant-stalled-lawsuit.png"
+    },
+    {
+      "slug": "thailand-cabinet-amended-crs-addendum-e-money-account-reporting-2028",
+      "country": "タイ",
+      "category": "政治・政策",
+      "title": "タイ、金融口座の情報交換を電子マネーにも拡大へ 閣議が署名を承認、2028年9月から",
+      "lead": "タイ政府は12月29日の閣議で、各国の税務当局が金融口座の情報を自動で交換する国際合意の追加文書に署名することを承認した。一定の条件を満たす電子マネーなどが新たに対象となり、金融機関が報告する項目も増える。新しい基準での交換は2028年9月に始める予定である。",
+      "dataFigure": "2028年9月",
+      "dataLabel": "新しい基準で情報交換を始める時期",
+      "dataSource": "タイ政府（MGRオンライン報道）、2026年12月29日",
+      "summaryHtml": "<ul><li>対象は、経済協力開発機構（OECD）が改めた共通報告基準（CRS）に沿った追加文書。</li><li>署名は、税務の権限を持つ当局としてエークニティ副首相兼財務相が行う。</li><li>追加で報告するのは、税務上の居住地の証明の有無や、法人を支配する人の情報など4項目。</li><li>2027年は移行期間とし、いまの基準での交換を続けられるよう相手国に同意を求める。</li></ul>",
+      "bodyHtml": "<h3>口座の「持ち主」と「種類」を詳しく報告</h3><p>CRSは、海外に置いた口座を使った税逃れを防ぐため、金融機関が非居住者の口座情報を自国の税務当局に報告し、当局どうしが毎年交換する仕組みである。タイは2021年5月に参加を閣議で決め、2023年9月に最初の交換を行った。</p><p>今回の改定では、口座の持ち主が税務上どこの居住者かを示す自己証明の有無を、報告に加える。口座の名義が法人の場合は、株主や経営幹部など、法人を実質的に支配する人の立場も対象になる。預金か保険かといった口座の種類、新規か既存か、共同名義かどうか、信託での役割も記す。</p><p>歳入局長は、デジタル化で広がった新しい金融商品を取り込むことが改定の要点だと説明した。</p><h3>期限は年内、遅れれば信用に影響</h3><p>署名と書類の提出は2026年12月中に求められている。MGRオンラインによると、間に合わなければ、相手国が情報の交換を止めることを検討し、国の信用に響くおそれがあった。財務省は、いまの法令の範囲で実施でき、新しい法律も国会の承認も要らないとしている。閣議が認めたのは署名の方針であり、署名が済んだかどうかは、開いた出典では確認できていない。</p><h3>駐在員と日系の現地法人にも関わる</h3><p>タイに口座を持つ外国人にとって、見つからない口座はさらに少なくなる。日本もCRSに参加しているため、日本の税務上の居住者がタイに口座や電子マネーの残高を持つ場合、報告の対象や項目が広がる可能性がある。赴任や帰任で居住地が変わったときは、銀行に出した自己証明の内容が今の状況と合っているかを確かめておきたい。</p><p>日系の現地法人も、銀行から支配者に関する確認書類を改めて求められることが考えられる。タイで金融や決済の事業を営む企業は、2028年9月の交換開始に向けて顧客の確認手順とシステムの見直しが必要になる。対象となる電子マネーの条件など、細かい規則の公表が次の焦点である。</p>",
+      "sources": [
+        {
+          "name": "MGR Online",
+          "title": "ครม.อนุมัติ ลงนามบทเพิ่มเติมความตกลงแลกเปลี่ยนข้อมูลบัญชีการเงินระหว่างประเทศ ยกระดับมาตรฐานภาษีสู่สากล",
+          "url": "https://mgronline.com/politics/detail/9690000122089",
+          "date": "2026-12-29"
+        },
+        {
+          "name": "HoonSmart",
+          "title": "ครม.ไฟเขียวสรรพากร ส่องบัญชีดิจิทัลข้ามชาติ ก.ย.71",
+          "url": "https://hoonsmart.com/archives/455457",
+          "date": "2026-12-29"
+        },
+        {
+          "name": "Kaohoon",
+          "title": "ครม. ไฟเขียวลงนาม CRS ใหม่ สกัดเลี่ยงภาษีข้ามพรมแดน ครอบคลุม “เงินอิเล็กทรอนิกส์”",
+          "url": "https://www.kaohoon.com/news/local/892877",
+          "date": "2026-12-29"
+        }
+      ],
+      "seoTitle": "タイ、金融口座の情報交換を電子マネーにも拡大",
+      "seoDescription": "タイ閣議が、金融口座情報の自動交換（CRS）を広げる追加文書への署名を承認した。電子マネーも対象となり2028年9月に開始予定。駐在員や日系企業への影響を解説する。",
+      "tags": [
+        "タイ",
+        "CRS",
+        "OECD",
+        "電子マネー",
+        "歳入局",
+        "税務"
+      ],
+      "articleType": "news",
+      "language": "ja",
+      "publishAt": "2026-12-30T04:40:00+09:00",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/thailand-cabinet-amended-crs-addendum-e-money-account-reporting-2028.png"
+    },
+    {
+      "slug": "singapore-sccci-budget-2027-ai-grant-foreign-worker-levy-concession-sme",
+      "country": "シンガポール",
+      "category": "政治・政策",
+      "title": "シンガポール中華総商会、AI専用の補助金を要望 外国人雇用税の期限付き軽減も",
+      "lead": "シンガポール中華総商会（SCCCI）は12月29日、2月12日に発表される2027年度予算案への提言を公表した。中小企業がAIを導入するための専用の補助金や、人手不足の職種に限った外国人雇用税の期限付き軽減を求めた。地元企業への調査では、72.3%が事業費用の増加を課題に挙げている。",
+      "dataFigure": "72.3%",
+      "dataLabel": "事業費用の増加を課題に挙げた企業の割合",
+      "dataSource": "シンガポール中華総商会、2026年12月29日",
+      "summaryHtml": "<ul><li>提言は、費用の軽減、AIの導入、多国籍企業との取引、海外展開、人手の確保の5本柱。</li><li>40%以上の法人税の軽減（リベート）を2027年も続けるよう求めた。</li><li>調査は2026年5〜8月に行い、723社が答えた。91%が中小企業だった。</li><li>2026年の先行きを楽観する企業は23%にとどまる。</li></ul>",
+      "bodyHtml": "<h3>すぐ使えるAIに絞って補助を</h3><p>調査で挙がった課題は、事業費用の増加が72.3%で最も多く、適した人材の確保が48.7%、事業の転換が35.4%で続いた。提言はこれらに沿った内容となっている。</p><p>AIについては、政府が事前に認めた導入しやすい製品を対象に、専用の補助金を設ける案を示した。導入の助言、データの整備、従業員の研修、サイバー対策の費用も含める。調査では、市販のAIツールを試している企業が45%ある一方、社内の専門知識の不足を壁に挙げた企業が50.2%に上った。道具はあっても使いこなす人がいないという中小企業の実情を映した要望である。</p><h3>清掃や警備で雇用税の軽減を求める</h3><p>外国人雇用税は、外国人を雇う企業が人数に応じて納めるもので、受け入れの数を調整する役割を持つ。総商会は、清掃、警備、造園など慢性的に人が足りない職種に限り、期限を区切って軽くするよう求めた。</p><p>無条件の緩和ではない。生産性の向上や業務の見直し、研修に取り組み、地元の雇用を保つことを条件に付けた。あわせて、より幅広い国から働き手を採用できる職種の一覧を広げることも提案している。</p><h3>海外展開の助成は最大90%に</h3><p>海外の見本市や視察団への助成は、70%から80%へ、異なる業種の団体が協力する場合は90%へ引き上げるよう求めた。調査では60%の企業が海外展開を進めており、関心のある市場はマレーシアが56.4%で、3年続けて首位だった。中小企業が多国籍企業の供給網に入るのを助ける新しい制度も提案した。</p><h3>日系企業は雇用と調達の両面で確認を</h3><p>提言は経済団体の要望であり、そのまま政策になるわけではない。ただ、費用の上昇と人材の確保は調査でも上位の課題に挙がっており、予算案でどのような手当てがなされるかが注目される。</p><p>日系企業には2つの関わりがある。清掃や警備を外部に委ねる企業にとって、雇用税の扱いは委託料に響く可能性がある。また、総商会は国内に拠点を持つ外資系企業が地元企業と組んで域内に進出する場合の優遇も求めており、実現すれば提携先を探す日系企業にも使い道がありそうだ。</p>",
+      "sources": [
+        {
+          "name": "シンガポール中華総商会（SCCCI）",
+          "title": "SCCCI Unveils Budget 2027 Recommendations to Strengthen Business Competitiveness, Accelerate AI Adoption and Expand Overseas Opportunities",
+          "url": "https://www.sccci.org.sg/upload/files/(29%20dec)Media%20Release_SCCCI%20Recommendations%20for%20Budget%202027.pdf",
+          "date": "2026-12-29"
+        },
+        {
+          "name": "The Business Times",
+          "title": "Budget 2027: SCCCI calls for foreign worker levy concessions, dedicated AI grant for SMEs",
+          "url": "https://www.businesstimes.com.sg/singapore/economy-policy/budget-2027-sccci-calls-foreign-worker-levy-concessions-dedicated-ai-grant-smes",
+          "date": "2026-12-29"
+        }
+      ],
+      "seoTitle": "中華総商会、AI補助金と外国人雇用税の軽減を要望",
+      "seoDescription": "シンガポール中華総商会が2027年度予算案への提言を公表。AI専用の補助金、外国人雇用税の期限付き軽減、海外展開の助成拡大を求めた。日系企業への影響を解説する。",
+      "tags": [
+        "シンガポール",
+        "中華総商会",
+        "2027年度予算案",
+        "外国人雇用税",
+        "AI",
+        "中小企業"
+      ],
+      "articleType": "news",
+      "language": "ja",
+      "chart": {
+        "bars": [
+          {
+            "label": "事業費用",
+            "value": 72.3,
+            "display": "72.3%"
+          },
+          {
+            "label": "人材確保",
+            "value": 48.7,
+            "display": "48.7%"
+          },
+          {
+            "label": "事業転換",
+            "value": 35.4,
+            "display": "35.4%"
+          }
+        ]
+      },
+      "publishAt": "2026-12-30T04:30:00+09:00",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/singapore-sccci-budget-2027-ai-grant-foreign-worker-levy-concession-sme.png"
+    },
+    {
+      "slug": "vietnam-state-budget-revenue-2026-3134-trillion-dong-public-debt-33-7-percent",
+      "country": "ベトナム",
+      "category": "経済",
+      "title": "ベトナムの歳入、初の3,000兆ドン超えへ 2026年は予算を23.9%上回る見込み",
+      "lead": "ベトナム財政省は12月29日、2026年の国家歳入が3,134兆ドン（約19.1兆円）に達する見込みだと報告した。予算を23.9%上回り、前年比では18.3%増える。3,000兆ドンを超えるのは初めてで、公的債務も国内総生産（GDP）比で約33.7%と低く、2027年の公共投資を支える余力となる。",
+      "dataFigure": "3,134兆ドン",
+      "dataLabel": "2026年の国家歳入（見込み）",
+      "dataSource": "ベトナム財政省、2026年12月29日",
+      "summaryHtml": "<ul><li>12月27日までの歳入は3,005兆ドン（約18.3兆円）で、すでに予算を18.81%上回った。</li><li>歳出は約2,730兆ドン（約16.7兆円）で、予算の86.3%にとどまる見込み。</li><li>税や手数料、土地賃料の減免・猶予は約429.2兆ドン（約2.6兆円）に上った。</li><li>公共投資の執行は927.4兆ドン（約5.7兆円）で、首相が割り当てた計画の96.2%を見込む。</li></ul>",
+      "bodyHtml": "<h3>2020年の2倍を超える規模に</h3><p>2026年の歳入見込みの3,134兆ドンは、予算を23.9%上回る。VnExpressによると、2020年の2倍を超える規模である。2023年に減ったあと増勢が強まり、直近の2年だけで1,000兆ドン以上増えた。歳入のGDP比は約21.3%で、2026〜2030年の平均の目標である18%を上回る。</p><p>背景には高い成長がある。実質成長率は1〜3月期が8.15%、4〜6月期が8.81%、7〜9月期が9.95%と、期を追って高まった。減税や納付の猶予を続けながら歳入が増えた点に、財政省は手応えを示している。</p><p>財政赤字はGDP比で4%を下回り、予算で見込んだ4.2%より小さくなる見通しである。公的債務は約33.7%、政府債務は約32.2%で、いずれも国会が定めた範囲に収まる。</p><h3>残る課題は「使い切る力」</h3><p>ベトナムでは、予算を付けても用地の取得や手続きの遅れで公共投資が進まないことが長年の課題だった。2026年の執行率は前年を13.5ポイント上回る見込みで、改善が進む。それでも歳出全体では予算を下回っており、お金を集める力に、使う力が追いついていない面が残る。</p><p>投資的な支出を節約して生まれた約46.5兆ドン（約2,800億円）は、ラオカイ、ハノイ、ハイフォンを結ぶ鉄道の建設に回す。北部の物流を担う路線で、沿線に工場を置く企業には輸送手段の選択肢が増える。</p><h3>外資の優遇は「実費の支援」へ</h3><p>2026年の外国直接投資は、登録額が53.6%増の590億ドル（約9.6兆円）超、実行額が約17.7%増の325億ドル（約5.3兆円）となる見込みだ。実行額は過去5年で最も多い。</p><p>日系企業が見ておきたいのは、財政省が2027年に外資優遇の中身を見直す考えを示した点である。インフラ、人材、研究開発にかかった実際の費用を支援する方向という。国際的な最低税率の導入で税の減免の効果が薄れるなか、税率の低さよりも、設備や人材育成への補助を取りにいく姿勢が求められそうだ。</p>",
+      "sources": [
+        {
+          "name": "政府電子新聞（Báo Chính phủ）",
+          "title": "Thu ngân sách vượt dự toán gần 24%, ngành Tài chính tăng tốc năm 2027",
+          "url": "https://baochinhphu.vn/thu-ngan-sach-vuot-du-toan-gan-24-nganh-tai-chinh-tang-toc-nam-2027-102261229151004508.htm",
+          "date": "2026-12-29"
+        },
+        {
+          "name": "VietnamPlus",
+          "title": "Thu ngân sách vượt 123,9% dự toán, quyết tâm giải ngân 100% vốn đầu tư công",
+          "url": "https://www.vietnamplus.vn/thu-ngan-sach-vuot-1239-du-toan-quyet-tam-giai-ngan-100-von-dau-tu-cong-post1157365.vnp",
+          "date": "2026-12-29"
+        },
+        {
+          "name": "VnExpress",
+          "title": "Thu ngân sách lần đầu vượt 3 triệu tỷ đồng",
+          "url": "https://vnexpress.net/thu-ngan-sach-lan-dau-vuot-3-trieu-ty-dong-5161586.html",
+          "date": "2026-12-29"
+        }
+      ],
+      "seoTitle": "ベトナムの歳入、初の3,000兆ドン超えへ",
+      "seoDescription": "ベトナムの2026年の国家歳入は3,134兆ドンと予算を23.9%上回る見込み。公的債務の低さ、公共投資の執行、外資優遇の見直しなど、日系企業に関わる点を解説する。",
+      "tags": [
+        "ベトナム",
+        "財政省",
+        "国家歳入",
+        "公共投資",
+        "公的債務",
+        "外国直接投資"
+      ],
+      "articleType": "news",
+      "language": "ja",
+      "publishAt": "2026-12-30T04:20:00+09:00",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/vietnam-state-budget-revenue-2026-3134-trillion-dong-public-debt-33-7-percent.png"
+    },
+    {
+      "slug": "malaysia-gamuda-lin-yun-ling-executive-chairman-justin-chin-group-md",
+      "country": "マレーシア",
+      "category": "企業・産業",
+      "title": "マレーシア建設大手ガムダ、45年ぶりに社長交代 36歳のチン氏が後任、リン氏は執行会長に",
+      "lead": "マレーシアの建設大手ガムダは12月29日、リン・ユンリン・グループ社長が執行会長に就き、36歳のジャスティン・チン氏が後任のグループ社長になる人事を発表した。30日付。1981年から経営を率いてきたリン氏が、過去最高の受注残を抱えるなかで、次の世代に実務を引き継ぐ。",
+      "dataFigure": "36歳",
+      "dataLabel": "新しいグループ社長の年齢",
+      "dataSource": "ジ・エッジ・マレーシア、2026年12月29日",
+      "summaryHtml": "<ul><li>リン氏は1978年に入社し、1981年2月10日に社長（マネジング・ディレクター）に就いた。</li><li>チン氏は2021年8月から、完全子会社ガムダ・エンジニアリングの社長を務めている。</li><li>会長だったアンブリン・ブアン氏は、独立取締役として残り、監査委員長に就く。</li><li>29日の時価総額は263億リンギ（約1兆200億円）。</li></ul>",
+      "bodyHtml": "<h3>トンネル技術者から14年で社長に</h3><p>ガムダ（Gamuda Bhd）が29日に証券取引所へ届け出た人事で、新しいグループ社長に就くのはジャスティン・チン・ジンホー（Justin Chin Jing Ho）氏（36）だ。会社の奨学金制度の出身で、2012年に首都圏の大量高速鉄道（MRT）1号線のトンネル技術者として働き始めた。その後、大型のインフラ工事やトンネル工事を手がけてきた。</p><p>リン・ユンリン（Lin Yun Ling）氏のグループ社長としての契約は、2028年半ばまでの予定だった。任期を1年半ほど残して役割を移すことになる。リン氏は「執行」の付く会長に就くため、経営の第一線から完全に離れるわけではない。同氏は株式の2.7%にあたる1億6,323万株を直接保有している。</p><h3>受注残650億リンギをどう利益に変えるか</h3><p>ガムダの経営環境は良い。本紙が12月16日に伝えたとおり、2026年8〜10月期の純利益は約20%増え、建設の受注残は過去最高の650億リンギ（約2.5兆円）に達した。オーストラリアや台湾での受注が伸びをけん引している。</p><p>その分、これからの課題は受注の獲得よりも、国や工種の異なる工事を予定の費用と工期で仕上げることに移る。現場の技術に詳しい人材を社長に据えたのは、施工の力を重んじた人選とみることができる。</p><h3>日系の建設・設備会社にも関わる人事</h3><p>マレーシアでは、鉄道や水道などの公共工事に加え、データセンターの建設が続いている。ガムダはその主要な担い手の一つで、建設機械、設備、資材を扱う日系企業には取引先にも競争相手にもなる。</p><p>同じ経営者が長く率いた会社では、交代のあとに意思決定の仕方が変わることも多い。会長と新社長の役割分担、海外事業への力の入れ方、協力会社の選び方に変化が出るかどうかが、当面の見どころとなる。</p>",
+      "sources": [
+        {
+          "name": "The Edge Malaysia",
+          "title": "Gamuda names Lin Yun Ling executive chairman, Justin Chin Jing Ho takes over MD role",
+          "url": "https://theedgemalaysia.com/node/831335",
+          "date": "2026-12-29"
+        },
+        {
+          "name": "New Straits Times（Bernama）",
+          "title": "Gamuda’s Lin Yun Ling redesignated as group executive chairman",
+          "url": "https://www.nst.com.my/business/corporate/2026/12/1608624/gamudas-lin-yun-ling-redesignated-group-executive-chairman",
+          "date": "2026-12-29"
+        }
+      ],
+      "seoTitle": "ガムダが社長交代、後任は36歳のチン氏",
+      "seoDescription": "マレーシア建設大手ガムダで、1981年から社長を務めたリン氏が執行会長に就き、36歳のジャスティン・チン氏が後任となる。受注残650億リンギの行方と日系企業への影響を解説。",
+      "tags": [
+        "マレーシア",
+        "ガムダ",
+        "リン・ユンリン",
+        "ジャスティン・チン",
+        "建設",
+        "経営者交代"
+      ],
+      "articleType": "news",
+      "language": "ja",
+      "publishAt": "2026-12-30T04:10:00+09:00",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/malaysia-gamuda-lin-yun-ling-executive-chairman-justin-chin-group-md.png"
+    },
+    {
+      "slug": "indonesia-middle-class-subsidized-mortgage-15-4-trillion-rupiah-50000-units-2027",
+      "country": "インドネシア",
+      "category": "不動産・インフラ",
+      "title": "インドネシア、中間層の住宅ローン補助に15.4兆ルピア まず5万戸、1月開始を目指す",
+      "lead": "インドネシア政府は12月29日、中間層向けの補助住宅ローンについて、2027年の必要資金を15.4兆ルピア（約1,370億円）、初回の対象を5万戸とする計画を示した。開始は1月を目指す。低所得層が中心だった住宅補助を、その上の所得層に広げる政策が実施の段階に近づいた。",
+      "dataFigure": "5万戸",
+      "dataLabel": "中間層向け補助住宅ローンの初回の目標",
+      "dataSource": "インドネシア経済調整省の説明（Beritasatu報道）、2026年12月29日",
+      "summaryHtml": "<ul><li>資金は住宅金融の流動性支援制度（FLPP）の枠組みを使い、政府が70%、銀行か国営の住宅金融会社が30%を出す。</li><li>金利は戸建てが年6%、集合住宅が年7%で、15年間は固定。返済は最長30年。</li><li>対象は初めて住宅を買う人で、手取り月収が単身で2,000万ルピア（約18万円）、夫婦で2,500万ルピア（約22万円）まで。</li><li>根拠となる大統領指示は、案を大統領に送った段階にある。</li></ul>",
+      "bodyHtml": "<h3>方針から金額と戸数の段階へ</h3><p>アイルランガ・ハルタルト（Airlangga Hartarto）経済調整相が、マルアラル・シライト（Maruarar Sirait）住宅・居住地域相との会合のあとに説明した。本紙が12日に伝えたとおり、年6%の金利や所得の上限、5万人という対象の規模は12月上旬にも報じられていた。今回は、2027年の必要資金が15.4兆ルピアと示され、1月開始の目標と、大統領指示の案が大統領に送られたことが明らかになった点が新しい。</p><p>補助の対象となる住宅の価格は最大10億ルピア（約890万円）で、新築と中古のどちらも認める。建築や改修にも最大5億ルピア（約450万円）まで使える。頭金は1%からで、10億ルピアの家なら1,000万ルピア（約9万円）で足りる計算だ。給与所得者だけでなく、自営業者や零細事業者も申し込める。</p><p>付加価値税は政府が全額を負担する。地方税にあたる土地建物の取得税は、半額に下げる方向で地方政府と協議している。</p><h3>低所得層向けの消化は目標の7割台</h3><p>住宅補助の拡大には、実行力の面で課題もある。既存の低所得層向けの補助ローンは、本紙が29日に伝えたとおり、12月下旬の時点で25万戸台と、2026年の目標の7割強にとどまる。アイルランガ氏も5万戸は最初の段階だと述べ、利用の状況を見て枠を考える構えを示した。</p><h3>建材や家電の需要を下支え</h3><p>中間層の住宅購入が増えれば、住宅開発会社や銀行に加え、建材、住宅設備、家電、家具の需要にも波及するとみられる。ジャカルタ首都圏の郊外などで住宅開発に加わる日系の不動産会社や、現地で設備や塗料、家電を売る企業にとっては、10億ルピア以下という価格帯に合う商品をそろえられるかが分かれ目となる。</p><p>一方で、15年の固定期間が終わったあとの金利の扱いや、銀行が収入の不安定な層をどう審査するかは、今回の説明でははっきりしない。まずは大統領指示がいつ出て、国営の貯蓄銀行（BTN）などで契約が始まるかが焦点となる。</p>",
+      "sources": [
+        {
+          "name": "CNBC Indonesia",
+          "title": "KPR Subsidi Kelas Menengah Ditargetkan Jalan Januari 2027",
+          "url": "https://www.cnbcindonesia.com/news/20261229134524-4-798103/kpr-subsidi-kelas-menengah-ditargetkan-jalan-januari-2027",
+          "date": "2026-12-29"
+        },
+        {
+          "name": "Beritasatu",
+          "title": "Pemerintah Siapkan KPR Subsidi untuk 50.000 Kelas Menengah",
+          "url": "https://www.beritasatu.com/ekonomi/3052328/pemerintah-siapkan-kpr-subsidi-untuk-50000-kelas-menengah",
+          "date": "2026-12-29"
+        },
+        {
+          "name": "The Jakarta Post",
+          "title": "Indonesia plans affordable mortgage program for middle-income households",
+          "url": "https://www.thejakartapost.com/business/2026/12/29/indonesia-plans-affordable-mortgage-program-for-middle-income-households",
+          "date": "2026-12-29"
+        }
+      ],
+      "seoTitle": "インドネシア、中間層の住宅ローン補助を5万戸で開始へ",
+      "seoDescription": "インドネシア政府は中間層向けの補助住宅ローンに15.4兆ルピアを充て、まず5万戸を対象に1月の開始を目指す。金利や所得の条件、住宅関連の日系企業への影響を解説する。",
+      "tags": [
+        "インドネシア",
+        "住宅ローン",
+        "FLPP",
+        "アイルランガ・ハルタルト",
+        "中間層",
+        "BTN"
+      ],
+      "articleType": "news",
+      "language": "ja",
+      "publishAt": "2026-12-30T04:00:00+09:00",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/indonesia-middle-class-subsidized-mortgage-15-4-trillion-rupiah-50000-units-2027.png"
+    },
+    {
+      "slug": "vietnam-vinamilk-ceo-mai-kieu-lien-resigns-january-21-2027",
+      "country": "ベトナム",
+      "category": "企業・産業",
+      "title": "ビナミルクのリエンCEO、1月21日に退任へ 34年超の経営に区切り、後任は未公表",
+      "lead": "ベトナム乳業最大手ビナミルクは12月29日、マイ・キエウ・リエン最高経営責任者（CEO）が2027年1月21日付で退任すると開示した。1992年から34年余り経営を担い、国内の乳製品メーカーだった同社を68カ国・地域で事業を営む企業に育てた。後任のCEOは、報道の時点で明らかになっていない。",
+      "dataFigure": "34年超",
+      "dataLabel": "リエン氏がCEOを務めた期間",
+      "dataSource": "VnExpress、2026年12月29日",
+      "summaryHtml": "<ul><li>リエン氏は12月28日に辞任届を出した。取締役会は2027年1月21日付のCEO退任を承認し、取締役の退任は同日の臨時株主総会に諮る。</li><li>理由は、会社の後継計画に沿ったものとされる。</li><li>取締役の補充候補には、国内事業を率いるグエン・マイ・チー氏が推薦された。</li><li>国内売上高は2026年1〜11月に11.6%増えた。</li></ul>",
+      "bodyHtml": "<h3>工場の技術者から経営トップへ</h3><p>マイ・キエウ・リエン（Mai Kiều Liên）氏は1976年8月、コンデンスミルクの製造を受け持つ技術者としてビナミルク（Vinamilk、Công ty Cổ phần Sữa Việt Nam）に入り、1992年12月にCEOに就いた。会社はいま16の工場と15の農場を持つ。</p><p>退任は1月21日の臨時株主総会と同じ日付である。ダンチー紙によると、総会には6つの議案が出され、辞任に伴うリエン氏の取締役退任の承認と、残る任期の取締役の追加選任が含まれる。</p><h3>取締役候補は国内事業の責任者</h3><p>候補に推されたグエン・マイ・チー（Nguyễn Mai Chi）氏は、国内事業部門の上級責任者と戦略企画の責任者を兼ねる。2022年から全社の戦略とデジタル化を、2023年末からは売上高が約18億ドル（約2,900億円）の国内事業の再編を担ってきた。それ以前は米アマゾンなどに勤めた。</p><p>カフェF（CafeF）は、会社のガバナンス報告書をもとに、同氏がリエン氏の娘だと伝えている。もっとも、推薦されたのは取締役の候補としてであり、次のCEOに決まったわけではない。候補者の最終的な名簿は総会の前に公表される。</p><h3>回復した国内販売を保てるか</h3><p>交代の時期は、国内販売が持ち直した局面と重なる。国内売上高は2021年から2023年まで3年続けて減ったあと持ち直し、2026年は11月までで2桁の伸びとなった。商品やブランドの見直しと、販売網の再編の効果とみられる。</p><p>日系企業にとってビナミルクは、乳製品の競争相手であると同時に、原料、包装材、製造設備、物流の大口の取引先になりうる会社である。長く続いた経営者の交代は、調達や提携の方針が見直されるきっかけにもなる。1月21日の総会で、後任の体制と国内・海外の成長戦略がどう示されるかが注目される。</p>",
+      "sources": [
+        {
+          "name": "VnExpress",
+          "title": "Bà Mai Kiều Liên rời ghế CEO Vinamilk",
+          "url": "https://vnexpress.net/ba-mai-kieu-lien-roi-ghe-ceo-vinamilk-5161603.html",
+          "date": "2026-12-29"
+        },
+        {
+          "name": "Dân trí",
+          "title": "Bà Mai Kiều Liên sẽ từ nhiệm chức Tổng giám đốc, thành viên HĐQT Vinamilk",
+          "url": "https://dantri.com.vn/kinh-doanh/ba-mai-kieu-lien-se-tu-nhiem-chuc-tong-giam-doc-thanh-vien-hdqt-vinamilk-20261229223407823.htm",
+          "date": "2026-12-29"
+        },
+        {
+          "name": "CafeF",
+          "title": "Con gái sinh năm 1985 của bà Mai Kiều Liên được đề cử vào HĐQT Vinamilk",
+          "url": "https://cafef.vn/con-gai-sinh-nam-1985-cua-ba-mai-kieu-lien-duoc-de-cu-vao-hdqt-vinamilk-nguoi-dung-sau-chien-dich-thay-doi-bo-nhan-dien-thuong-hieu-vinamilk-nam-2023-18826122923225345.chn",
+          "date": "2026-12-29"
+        }
+      ],
+      "seoTitle": "ビナミルクのリエンCEO、1月21日に退任へ",
+      "seoDescription": "ベトナム乳業最大手ビナミルクのマイ・キエウ・リエンCEOが2027年1月21日付で退任する。34年超の経営、取締役候補、日系企業への影響を解説する。",
+      "tags": [
+        "ベトナム",
+        "ビナミルク",
+        "マイ・キエウ・リエン",
+        "乳業",
+        "経営者交代"
+      ],
+      "articleType": "news",
+      "language": "ja",
+      "publishAt": "2026-12-30T03:50:00+09:00",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/vietnam-vinamilk-ceo-mai-kieu-lien-resigns-january-21-2027.png"
+    },
+    {
+      "slug": "philippines-trade-deficit-november-2026-6-9-billion-dollars-semiconductor",
+      "country": "フィリピン",
+      "category": "貿易・物流",
+      "title": "フィリピンの11月貿易赤字、74.2%増の69億ドル 半導体の輸入が3倍超に",
+      "lead": "フィリピン統計庁の速報によると、11月の貿易赤字は69億ドル（約1.1兆円）で、前年同月から74.2%増えた。半導体の部材と石油製品の輸入が膨らんだ。輸出も36.2%増と好調で、1〜11月の輸出額は同じ期間として1991年の統計開始以来の最高となったが、輸入の伸びが上回っている。",
+      "dataFigure": "69億ドル",
+      "dataLabel": "11月の貿易赤字（速報）",
+      "dataSource": "フィリピン統計庁（ビジネスワールド報道）、2026年12月29日",
+      "summaryHtml": "<ul><li>輸入は50%増の163.4億ドル（約2.6兆円）、輸出は36.2%増の94.4億ドル（約1.5兆円）。</li><li>赤字は10月の72.5億ドルからは4.84%縮んだ。</li><li>1〜11月の累計の赤字は615.8億ドル（約10兆円）で、前年同期より34.65%多い。</li><li>日本は輸入元で3位（6.4%）、輸出先で5位（7.2%）だった。</li></ul>",
+      "bodyHtml": "<h3>AIの追い風、輸出より輸入に強く</h3><p>11月の赤字69億ドルは、前年同月の39.6億ドル（約6,400億円）から74.2%増えた。貿易を動かしているのは電子製品である。11月の輸出は63.3%増の68.6億ドル（約1.1兆円）で、輸出全体の72.7%を占めた。このうち半導体は77.2%増の57.2億ドル（約9,300億円）に達した。</p><p>ところが輸入の勢いはそれを上回る。電子製品の輸入は157.4%増の75.8億ドル（約1.2兆円）、うち半導体は221.2%増の67億ドル（約1.1兆円）と、前年の3倍を超えた。フィリピンは部材を輸入し、組み立てと検査をして送り出す工程を主に担うため、輸出が増えれば部材の輸入も増える。</p><p>チャイナバンク・リサーチ（Chinabank Research）は、半導体の部材の輸入が輸出より速く伸びていることから、AIの好況がもたらす貿易上の利益を十分に取り込めていないと指摘した。工程の付加価値の低さが、数字に表れた形である。</p><h3>韓国が最大の輸入元、燃料高も重荷</h3><p>国別では、韓国からの輸入が44.1億ドル（約7,100億円）で最も多く、中国が42.8億ドル（約6,900億円）で続いた。日本は10.5億ドル（約1,700億円）である。輸出先は米国が首位で、日本向けは6.79億ドル（約1,100億円）だった。燃料などの輸入も72%増の20億ドル（約3,200億円）となり、赤字を広げた。</p><h3>日系の電子部品にも関わる米国の規制</h3><p>リザール商業銀行（RCBC）のマイケル・リカフォート（Michael Ricafort）氏は、輸出の増加をAI関連の電子製品への需要によるものとみて、ペソ安も輸出品の割安感につながったと説明した。</p><p>先行きには不安もある。チャイナバンク・リサーチは、1月1日に始まる見通しの米国の新たな半導体輸出規制や中国の対抗措置が、供給網と需要を揺らすおそれがあるとした。一方、2027年は原油価格の低下で輸入額が抑えられ、赤字が縮む余地があるともみている。フィリピンで電子部品を造る日系企業は、受注の強さと、部材の調達費や規制への対応を合わせて見ておく必要があるだろう。</p>",
+      "sources": [
+        {
+          "name": "BusinessWorld",
+          "title": "Philippine trade deficit balloons in November",
+          "url": "https://bworldonline.com/top-stories/2026/12/29/803853/philippine-trade-deficit-balloons-in-november/",
+          "date": "2026-12-29"
+        },
+        {
+          "name": "The Philippine Star",
+          "title": "Trade deficit widens to $6.9 billion in November",
+          "url": "https://www.philstar.com/business/2026/12/30/2579878/trade-deficit-widens-69-billion-november",
+          "date": "2026-12-30"
+        }
+      ],
+      "seoTitle": "フィリピン貿易赤字、11月は74.2%増の69億ドル",
+      "seoDescription": "フィリピンの11月の貿易赤字は74.2%増の69億ドル。輸出も好調だが、半導体の部材と燃料の輸入が上回った。AI需要の恩恵と米国の規制の影響を解説する。",
+      "tags": [
+        "フィリピン",
+        "貿易赤字",
+        "半導体",
+        "フィリピン統計庁",
+        "AI",
+        "輸出"
+      ],
+      "articleType": "news",
+      "language": "ja",
+      "chart": {
+        "bars": [
+          {
+            "label": "前年11月",
+            "value": 39.6,
+            "display": "39.6億ドル"
+          },
+          {
+            "label": "10月",
+            "value": 72.5,
+            "display": "72.5億ドル"
+          },
+          {
+            "label": "11月",
+            "value": 69,
+            "display": "69億ドル"
+          }
+        ]
+      },
+      "publishAt": "2026-12-30T03:40:00+09:00",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/philippines-trade-deficit-november-2026-6-9-billion-dollars-semiconductor.png"
+    },
+    {
+      "slug": "thailand-current-account-deficit-november-2026-7-5-billion-dollars-bot",
+      "country": "タイ",
+      "category": "経済",
+      "title": "タイの11月経常赤字、75億ドルに拡大 中銀は「懸念せず」、AI関連の輸入が膨らむ",
+      "lead": "タイ中央銀行は12月29日、11月の経常収支が75億ドル（約1.2兆円）の赤字だったと発表した。10月の72億ドルからさらに広がった。人工知能（AI）やデータセンター向けの輸入と金の輸入が主因で、中銀は将来の生産力につながる投資だとして、懸念する状況ではないと説明した。",
+      "dataFigure": "75億ドル",
+      "dataLabel": "11月の経常収支の赤字",
+      "dataSource": "タイ中央銀行、2026年12月29日",
+      "summaryHtml": "<ul><li>内訳は、貿易収支が66億ドル（約1.1兆円）、サービス・所得・移転収支が9億ドル（約1,500億円）の赤字。</li><li>金を除く輸出は前月比3.5%増、輸入は1.0%増だった。</li><li>民間消費は1.7%増えたが、民間投資は2.6%減った。</li><li>中銀は、赤字は2027年に縮み始め、2028年に黒字へ戻る可能性があるとみる。</li></ul>",
+      "bodyHtml": "<h3>赤字の中身は「投資のための輸入」</h3><p>11月の赤字は75億ドルと、10月の72億ドルを上回った。中銀のチャヤワディー・チャイアナン（Chayawadee Chai-anant）総裁補佐兼報道官は、赤字が膨らんだ理由として、金と、AI・データセンター関連の中間財の輸入を挙げた。消費に回る品ではなく、長い目で生産性を高める資本財の輸入であり、久しく見られなかった投資の上昇局面の表れだという見方である。</p><p>赤字の大きさについて、MGRオンラインは中銀の報道官の説明として「過去最大」と報じた。ただし、パタヤ・メール（Pattaya Mail）は5月31日付で、4月の赤字が76億ドルで当時の過去最大だったと伝えている。4月の数字がその後改められたかは確認できていない。</p><p>なお、中銀の貿易収支は国際収支の基準でまとめたもので、商務省が通関の統計で発表する貿易赤字とは金額が異なる。</p><h3>投資は一服、観光は人数増でも収入減</h3><p>景気全体は前月より上向いた。製造業の生産は前月比2.6%増で、AI関連の製品に加え、10月の洪水で止まった自動車工場の挽回生産が押し上げた。一方、民間投資は2.6%減った。急増していたデータセンター向けのコンピューター輸入の鈍化が主因だが、中銀は水準としてはなお高いとしている。</p><p>観光にも濃淡がある。季節の要因を除いた外国人客数は前月比5.3%増えたのに対し、観光収入は6.1%減った。平均の滞在日数が短くなったことが響いた。中銀は、恩恵がAI関連の企業や働き手に偏る「K字型」の回復の兆しも指摘している。</p><h3>日系企業は為替と米国の規制に目配りを</h3><p>経常赤字が続けば、一般にバーツには下押しの圧力がかかりやすい。タイで生産して輸出する企業には追い風となる半面、部品や燃料を輸入する企業には費用の増加につながる。</p><p>もう一つの論点は、米国の半導体輸出規制である。中銀は、中国の顧客を抱えて先端半導体を使うデータセンターはタイではまだ多くなく、構造的な影響は限られるとみる一方、投資家心理への影響は注視するとした。電源、空調、建設などでデータセンター需要を取り込む日系企業にとって、2027年の投資の勢いを占う材料となる。</p>",
+      "sources": [
+        {
+          "name": "Kaohoon",
+          "title": "ธปท. ชี้เศรษฐกิจ พ.ย. ฟื้น ส่งออก-บริโภคหนุน ลงทุนเอกชนหด 2.6% จับตา AI-สงครามการค้า",
+          "url": "https://www.kaohoon.com/news/local/892871",
+          "date": "2026-12-29"
+        },
+        {
+          "name": "MGR Online",
+          "title": "ธปท. ไม่กังวล แม้เดือน พ.ย.ขาดดุลบัญชีเดินสะพัดสูงเป็นประวัติการณ์",
+          "url": "https://mgronline.com/stockmarket/detail/9690000122121",
+          "date": "2026-12-29"
+        },
+        {
+          "name": "MGR Online",
+          "title": "แบงก์ชาติชี้เศรษฐกิจไทยฟื้น แต่ตลาดแรงงานยังเปราะบาง จับตา 4 ปัจจัยเสี่ยงปีหน้า",
+          "url": "https://mgronline.com/stockmarket/detail/9690000122078",
+          "date": "2026-12-29"
+        },
+        {
+          "name": "Pattaya Mail",
+          "title": "Record deficit, rising imports, and a tourism bet: can Thailand’s economy rebound?",
+          "url": "https://www.pattayamail.com/thailandnews/record-deficit-rising-imports-and-a-tourism-bet-can-thailands-economy-rebound-551558",
+          "date": "2026-05-31"
+        }
+      ],
+      "seoTitle": "タイの11月経常赤字、75億ドルに拡大",
+      "seoDescription": "タイの11月の経常赤字は75億ドルに広がった。AI・データセンター向けの輸入が主因で、中銀は懸念する状況ではないと説明。投資と観光の動き、日系企業への影響を解説する。",
+      "tags": [
+        "タイ",
+        "タイ中央銀行",
+        "経常収支",
+        "データセンター",
+        "AI",
+        "バーツ"
+      ],
+      "articleType": "news",
+      "language": "ja",
+      "chart": {
+        "bars": [
+          {
+            "label": "10月",
+            "value": 72,
+            "display": "72億ドル"
+          },
+          {
+            "label": "11月",
+            "value": 75,
+            "display": "75億ドル"
+          }
+        ]
+      },
+      "publishAt": "2026-12-30T03:30:00+09:00",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/thailand-current-account-deficit-november-2026-7-5-billion-dollars-bot.png"
+    },
+    {
+      "slug": "singapore-seatrium-amigo-lng-mexico-s-3-billion-epcic-process-barges",
+      "country": "シンガポール",
+      "category": "エネルギー・環境",
+      "title": "シートリアム、メキシコのLNG設備を30億Sドル超で受注 大型の新造は初めて",
+      "lead": "シンガポールの海洋設備大手シートリアムは12月29日、メキシコのアミーゴLNG計画向けに、中核設備を30億シンガポールドル（約3,700億円）超で受注したと発表した。同社が大型の液化天然ガス（LNG）設備を新造するのは初めてで、改造が中心だったLNG事業の幅を広げる。",
+      "dataFigure": "30億Sドル超",
+      "dataLabel": "アミーゴLNG向け中核設備の受注額",
+      "dataSource": "シートリアムの取引所開示（ビジネス・タイムズ報道）、2026年12月29日",
+      "summaryHtml": "<ul><li>受注したのは新造のプロセスバージ（生産設備を載せた台船）2基で、設計から試運転までを一括で担う。</li><li>設備の能力は年600万トン。年200万トンの液化系列3本と、ガス処理用のバージ1基で構成する。</li><li>着工は2027年1〜3月、引き渡しは2029年10〜12月を目標とする。</li><li>発注元は、シンガポールに本社を置くLNGアライアンスの子会社。</li></ul>",
+      "bodyHtml": "<h3>改造から新造へ、LNG事業を広げる</h3><p>シートリアム（Seatrium）はこれまで、浮体式LNG設備（FLNG）について、ゴラールLNG（Golar LNG）向けの「ヒリ・エピセヨ」と「ギミ」の2隻を改造で仕上げた実績を持つ。今回は船の改造ではなく、設備そのものを新しく造り、受注額は30億シンガポールドル超と大きい。契約の範囲は設計、調達、建造、据え付け、試運転に及ぶ。</p><p>両社は12月に基本合意書を結んでおり、それが正式な契約に進んだ。ジ・エッジ・シンガポールによると、年初からの受注額は50億シンガポールドル（約6,200億円）を超えた。単純計算では今回の1件が過半を占めるとみられ、受注残の積み増しに大きく効く。</p><h3>パナマ運河を通らずアジアへ</h3><p>アミーゴLNGは、メキシコ太平洋岸のソノラ州グアイマスに置かれる。米国のパーミアン盆地で採れる天然ガスを国境をまたぐパイプラインで受け取り、液化してアジアと中南米に輸出する計画だ。太平洋側から出荷するため、アジア向けの船はパナマ運河を通らずに済む。</p><p>米国産のガスを使うLNGは、メキシコ湾岸から運ぶとパナマ運河の混雑や通航の制約を受けやすい。太平洋岸の輸出拠点は、日本を含むアジアの買い手にとって調達経路を分ける選択肢になりうる。ただし、今回開いた出典に日本企業の関与や購入契約への言及はない。</p><h3>最終投資決定はこれから</h3><p>注意したいのは、計画全体の最終投資決定（FID）がまだ済んでいない点である。LNGアライアンス（LNG Alliance）のムトゥ・チェジアン（Muthu Chezhian）最高経営責任者は、今回の発注をFIDに向けた節目と位置づけ、メキシコと米国の主な許認可は得ていると説明した。</p><p>シートリアムにとっては、初めて手がける規模の新造を、約3年で予定どおりの費用と工期に収められるかが試される。機器や鋼材、制御装置を納める日系の企業には、シートリアムの造船所を通じた商機が生まれる可能性がある。FIDの時期と資金調達のめどが、次の確認点となる。</p>",
+      "sources": [
+        {
+          "name": "The Business Times",
+          "title": "Seatrium secures S$3 billion contract for Mexico’s Amigo LNG project",
+          "url": "https://www.businesstimes.com.sg/companies-markets/seatrium-secures-s3-billion-contract-mexicos-amigo-lng-project",
+          "date": "2026-12-29"
+        },
+        {
+          "name": "The Edge Singapore",
+          "title": "Seatrium wins $3 bil Amigo LNG project contract",
+          "url": "https://www.theedgesingapore.com/news/contracts/seatrium-wins-3-bil-amigo-lng-project-contract",
+          "date": "2026-12-29"
+        },
+        {
+          "name": "MarineLink",
+          "title": "Seatrium Secures $2.3B Contract for Mexico’s Amigo LNG Project",
+          "url": "https://www.marinelink.com/news/seatrium-secures-b-contract-mexicos-amigo-545382",
+          "date": "2026-12-29"
+        }
+      ],
+      "seoTitle": "シートリアム、メキシコLNG設備を30億Sドル超で受注",
+      "seoDescription": "シートリアムがメキシコのアミーゴLNG向け中核設備を30億シンガポールドル超で受注した。大型LNG設備の新造は初めて。計画の概要と残る課題を解説する。",
+      "tags": [
+        "シンガポール",
+        "シートリアム",
+        "LNG",
+        "アミーゴLNG",
+        "LNGアライアンス",
+        "メキシコ"
+      ],
+      "articleType": "news",
+      "language": "ja",
+      "publishAt": "2026-12-30T03:20:00+09:00",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/canva/singapore-seatrium-amigo-lng-mexico-s-3-billion-epcic-process-barges.jpg"
+    },
     {
       "slug": "indonesia-indokripto-coin-cancels-200-billion-rupiah-bitera-data-center-stake",
       "country": "インドネシア",
@@ -50306,218 +50907,6 @@
       ],
       "publishAt": "2026-11-30T07:30:00+09:00",
       "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/thailand-boi-2027-incentives-minimum-investment-20-million-baht-fastpass.png"
-    },
-    {
-      "slug": "vietnam-fruit-vegetable-exports-9-2-billion-11-months-2026",
-      "language": "ja",
-      "title": "ベトナムの果物・野菜輸出、1〜11月は92億ドル超 目標100億ドルに接近 ドリアンが柱",
-      "country": "ベトナム",
-      "category": "貿易・物流",
-      "articleType": "news",
-      "lead": "ベトナムの果物・野菜の輸出額が2026年1〜11月に92億ドル（約1.47兆円）を超え、年間目標の100億ドルに近づいた。ベトナム通信社（VNA）が11月27日に伝えた。最大の稼ぎ頭はドリアンで、中国向けへの依存と産地管理が課題とされる。",
-      "summaryHtml": "<ul><li>VNAによると、1〜11月の果物・野菜の輸出額は92億ドル超（約1.47兆円）で、年間目標は100億ドル（約1.6兆円）である。</li><li>11月単月の輸出額は推計9億1,318万ドル（約1,458億円）で、前月比9.96%減、前年同月比30.2%増だった。</li><li>1〜10月の市場別では、中国が54億ドル超（約8,600億円）で前年同期比20%増、米国が5億5,600万ドル超で22%増、日本が2億9,400万ドル超で12%増だった。</li><li>ドリアンは1〜9月に34億5,000万ドル（約5,510億円）で、うち約33億ドルが中国向けだった。</li><li>ドリアンの栽培地コードは11月2日時点で1,577件、梱包施設コードは274件に上る。</li></ul>",
-      "bodyHtml": "<h3>92億ドル超、年間目標まであと8億ドル弱</h3><p>ベトナム通信社（VNA、Vietnam News Agency）の記事（ベトナムプラスが11月27日に配信）によると、2026年1〜11月の果物・野菜の輸出額は92億ドルを超えた。年間目標の100億ドルまでは、単純計算で8億ドル弱を残す。ただ、11月単月の輸出額は推計9億1,318万ドルで、前月比では9.96%減った。前年同月比では30.2%増と大きく伸びており、月ごとの振れはあるものの、年間では目標圏内に入ったといえる。数字は、ベトナム果物・野菜協会（Vinafruit）のザン・フック・グエン（Dang Phuc Nguyen）事務局長が示した。円換算は、当編集部が1ドル＝約159.7円で計算した。</p><p>市場別の動きをみると、1〜10月の輸出先の上位は中国、米国、日本、韓国、オランダの順だった。中国は54億ドル超で前年同期比20%増となり、突出した最大の買い手である。米国は5億5,600万ドル超（約888億円）で22%増、日本は2億9,400万ドル超（約470億円）で12%増だった。日本は米国に次ぐ3番目の市場だが、金額では中国の1割に満たない。</p><h3>ドリアンが全体の柱、依存の高さが課題</h3><p>品目別では、ドリアンが最大の輸出品である。2026年1〜9月の輸出額は34億5,000万ドルで、このうち約33億ドルが中国向けだった。ドリアンの輸出額は、2021年の1億7,770万ドルから2025年には38億6,000万ドル近く（約6,160億円）へ増え、果物・野菜の輸出全体の45.1%を占めるに至った。生鮮のドリアンは28か国・地域へ、冷凍は20か国超へ輸出されている。ドリアンに続くのは、ドラゴンフルーツ、バナナ、ココナツ、マンゴーである。</p><p>バナナの1〜9月の輸出額は3億1,000万ドル（約495億円）弱で、前年同期比1.7%増にとどまった。栽培面積は約16万3,000ヘクタールある一方、2025年の輸出額は4億2,000万ドル近くだった。記事は、栽培面積の15〜30%を標準化できれば、年10億〜20億ドルの市場機会があるとの見方を紹介している。品目を広げ、ドリアンへの偏りを薄める余地があるという趣旨である。</p><h3>中国向けの管理強化と今後の注目点</h3><p>課題として記事が挙げるのは、生産の分散、農家と企業の連携の弱さ、中国への依存の高さである。タイ、マレーシア、フィリピンとの競争も強まっているという。このため、当局は産地や梱包施設のコード管理を進めている。11月2日時点で、有効なドリアンの栽培地コードは1,577件、梱包施設コードは274件で、対象面積は約4万7,000ヘクタール、推定の生産量は約117万5,000トンである。植物生産・保護局は、中国海関総署に栽培地コード576件と梱包施設コード303件の追加承認を求めた。あわせて、中国側から指摘を受けた栽培地86件と梱包施設83件の是正結果も提出したとされる。</p><p>日本の輸入業者や小売にとっては、ベトナム産の青果の供給は、中国向けの輸出規制や承認の動きに左右される面があるとみられる。中国向けの承認が滞れば、他市場へ回る数量が増える可能性もあるが、記事にそうした見通しは示されていない。12月の輸出実績が年間目標の100億ドルに届くかと、中国向けの追加の承認がどう進むかが、当面の注目点である。</p>",
-      "dataFigure": "92億ドル超",
-      "dataLabel": "ベトナムの果物・野菜の輸出額（2026年1〜11月）",
-      "dataSource": "ベトナム通信社（VNA）、2026年11月27日",
-      "chart": {
-        "bars": [
-          {
-            "label": "中国",
-            "value": 54,
-            "display": "54億ドル超"
-          },
-          {
-            "label": "米国",
-            "value": 5.56,
-            "display": "5.56億ドル超"
-          },
-          {
-            "label": "日本",
-            "value": 2.94,
-            "display": "2.94億ドル超"
-          }
-        ]
-      },
-      "sources": [
-        {
-          "name": "VietnamPlus（VNA）",
-          "title": "Vietnam's fruit, vegetable exports approach 10 bln USD in 11 months",
-          "url": "https://en.vietnamplus.vn/vietnams-fruit-vegetable-exports-approach-10-bln-usd-in-11-months-post356132.vnp",
-          "date": "2026-11-27"
-        },
-        {
-          "name": "VietnamPlus（VNA）",
-          "title": "Afternoon briefing on November 27",
-          "url": "https://en.vietnamplus.vn/afternoon-briefing-on-november-27-post356176.vnp",
-          "date": "2026-11-27"
-        }
-      ],
-      "seoTitle": "ベトナムの果物・野菜輸出、1〜11月は92億ドル超",
-      "seoDescription": "ベトナムの果物・野菜の輸出額が1〜11月に92億ドル超となり、年間目標100億ドルに接近。ドリアンが柱で中国向けが大半。日本は3位の市場。",
-      "tags": [
-        "ベトナム",
-        "果物・野菜輸出",
-        "ドリアン",
-        "Vinafruit",
-        "中国",
-        "バナナ",
-        "ベトナム通信社"
-      ],
-      "publishAt": "2026-11-29T23:00:00+09:00",
-      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/vietnam-fruit-vegetable-exports-9-2-billion-11-months-2026.png"
-    },
-    {
-      "slug": "indonesia-foreign-tourists-longer-stays-spending-1336-dollars-jan-sep-2026",
-      "language": "ja",
-      "title": "インドネシア、訪問客1人の消費は1,336ドルに6.2%増 滞在は10.54泊に延びる 1〜9月",
-      "country": "インドネシア",
-      "category": "観光・航空",
-      "articleType": "news",
-      "lead": "インドネシアのウィディヤンティ観光相は11月28日、外国人旅行者の滞在が延び、1人あたりの消費も増えていると発表した。1〜9月の外国人客は1,201万人で前年同期比5.01%増。年末に向け、国内線の付加価値税の免除などの刺激策も続ける。",
-      "summaryHtml": "<ul><li>ウィディヤンティ・プトリ・ワルダナ（Widiyanti Putri Wardhana）観光相は28日、1〜9月の外国人客の平均滞在は10.54泊で、2025年通年の9.92泊より長いと述べた（国営アンタラ通信）。</li><li>1人あたりの平均消費額は1,336ドル（約21.3万円）で、前年同期の1,259ドルより6.18%多い。</li><li>1〜9月の外国人客は1,201万人で5.01%増。国内旅行は9億3,880万回で4.1%増だった。</li><li>年末に向け、国内線エコノミー席の付加価値税を政府が全額負担し、鉄道は3割引、船は基本運賃を3割引とする。</li></ul>",
-      "bodyHtml": "<h3>滞在の延びと消費の増加</h3><p>アンタラによると、観光相は声明で、外国人客の平均滞在日数と1人あたりの消費額がともに前年を上回ったと述べた。滞在は2025年通年の9.92泊から、2026年1〜9月は10.54泊に延びた。ただし比べているのは通年と9か月であり、期間がそろっていない点に注意が要る。消費額は同期間どうしの比較で、1人あたり1,259ドル（約20.1万円）から1,336ドル（日本銀行公表の為替相場、1ドル＝約159.7円で換算して約21.3万円）に増えた。2025年通年の1,267ドルも上回っている。</p><p>民間系の報道でも傾向は同じである。インベスタートラストが統計局の発表をもとに伝えたところでは、7〜9月期の1回あたり平均消費は1,374.48ドルで、4〜6月期より6.96%増えた。平均滞在は11.01泊だった。集計の方法が観光省の数字と異なるため、数値は直接比べられないが、滞在と消費がともに増える方向は一致する。</p><h3>数は回復途上、9月は伸び悩み</h3><p>同報道によると、1〜9月の外国人客は1,200万5,400人で、2020年以降の9か月累計として最多となった。ただし2019年の同期（1,210万人）には届いていない。9月単月は142万7,114人で前年同月比2.31%増にとどまり、8月からは10.79%減った。同月の国別ではマレーシアが16.76%、豪州が12.43%、中国が10.76%、シンガポールが9.42%と続く。アンタラは、近隣の東南アジアで客が減った国があるなかで、インドネシアの底堅さを示すものだとしている。</p><h3>年末の刺激策と日系企業への影響</h3><p>政府は年末に向け、国内の移動を後押しする。国内線エコノミー席の付加価値税の全額を政府が負担し、鉄道のエコノミー席は3割引、船のエコノミー席は基本運賃を3割引とする。ジャカルタ州政府と組む「#PurpleJakarta」の宣伝も、12月のジャカルタ公演に合わせて進める。1〜9月の国内旅行は9億3,880万回で、年間目標の10億回に近づいている。</p><p>日系企業にとっては、客数の伸びより、滞在日数と消費の増加が、ホテル、小売、旅行や決済などの収益に響くとみられる。一方で、9月の伸びは小さく、季節要因と合わせて10〜12月の動向が目安になる。観光相が挙げた外貨収入や国内総生産への寄与の数字は、算出の期間が記事に示されていないため、今後の統計局の公表で確かめたい。注目されるのは、年末の刺激策が国内旅行をどこまで押し上げるかである。</p>",
-      "dataFigure": "10.54泊",
-      "dataLabel": "外国人客の平均滞在日数（1〜9月）",
-      "dataSource": "アンタラ通信、2026年11月28日",
-      "chart": {
-        "bars": [
-          {
-            "label": "2025年",
-            "value": 1259,
-            "display": "1,259ドル"
-          },
-          {
-            "label": "2026年",
-            "value": 1336,
-            "display": "1,336ドル"
-          }
-        ]
-      },
-      "sources": [
-        {
-          "name": "ANTARA（アンタラ通信）",
-          "title": "Indonesia sees longer stays, higher spending by foreign tourists",
-          "url": "https://en.antaranews.com/news/445995/indonesia-sees-longer-stays-higher-spending-by-foreign-tourists",
-          "date": "2026-11-28"
-        },
-        {
-          "name": "InvestorTrust",
-          "title": "Indonesia Foreign Tourist Arrivals Top 12 Million Through September as Spending per Visit Rises",
-          "url": "https://investortrust.id/business/121403/indonesia-foreign-tourist-arrivals-top-12-million-through-september-as-spending-per-visit-rises?page=english-edition",
-          "date": "2026-11-03"
-        }
-      ],
-      "seoTitle": "インドネシア、訪問客の滞在と消費が増加",
-      "seoDescription": "インドネシアの観光相は、1〜9月の外国人客の平均滞在が10.54泊、1人あたり消費が1,336ドルで前年同期比6.18%増と発表した。年末の刺激策も続ける。",
-      "tags": [
-        "インドネシア",
-        "ウィディヤンティ観光相",
-        "外国人旅行者",
-        "観光",
-        "付加価値税",
-        "国内線",
-        "インバウンド"
-      ],
-      "publishAt": "2026-11-29T21:20:00+09:00",
-      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/indonesia-foreign-tourists-longer-stays-spending-1336-dollars-jan-sep-2026.png"
-    },
-    {
-      "slug": "indonesia-hafid-us-ai-chip-export-controls-three-measures-nov-2026",
-      "language": "ja",
-      "title": "インドネシア通信デジタル相、米のAI半導体規制で3方針 データセンターに顧客確認を求める",
-      "country": "インドネシア",
-      "category": "IT・スタートアップ",
-      "articleType": "news",
-      "lead": "インドネシアのムティア・ハフィド通信デジタル相は11月27日、米国が打ち出したAI半導体の輸出許可規則への対応として、省庁間の調整、データセンター事業者への顧客確認の徹底、米当局との対話の3点を進めると表明した。短期的には、AIインフラを整える企業に不透明感が出る可能性があると認めた。",
-      "summaryHtml": "<ul><li>ムティア・ハフィド（Meutya Hafid）通信デジタル相は27日、西ジャワ州ブカシで記者の質問に答え、3つの方針を示した（国営アンタラ通信）。</li><li>米商務省産業安全保障局（BIS）が11月16日に出した暫定最終規則は、インドネシア、マレーシア、シンガポール、タイ、ブラジルの5か国向けに、一部のAI半導体とサーバーを輸出する際の許可を求める。</li><li>英フィナンシャル・タイムズ（FT）は26日、エヌビディア（Nvidia）が東南アジア4か国向けのサーバー出荷を止めたと報じた。停止が一時的か恒久的かは不明だと、アンタラは伝えている。</li><li>インドネシアの1〜7月の半導体輸入額は33億ドル（約5,270億円）で、前年同期比21.8%増だった（統計局のデータとして報じられた）。</li></ul>",
-      "bodyHtml": "<h3>通信デジタル相が示した3つの方針</h3><p>アンタラによると、ハフィド氏は27日、規則が短期的にはAIインフラやデータセンターを整える企業に不透明感をもたらしうると述べたうえで、政府として3点を進めるとした。第1に、関係省庁と調整して国としての立場をそろえる。第2に、デジタル基盤の悪用を防ぐため、規制の執行と管理を強める。データセンター事業者には、顧客が誰で、計算資源を何に使うかを把握するよう求めた。第3に、米当局と対話し、規則の運用と許可の要件を確かめて、順守する企業が必要な技術を使い続けられるようにする。同氏は、国民が使うAIサービスの大半、たとえば商品の推薦機能などは規則の対象外だとも説明した。</p><h3>出荷停止の報道と規則の中身</h3><p>規則は11月16日に出された。許可の審査は個別に行われ、輸出自体はできる。一方、FTの報道をエンガジェットが引いたところでは、エヌビディアがインドネシア、マレーシア、シンガポール、タイ向けのAIサーバー出荷を止め、製造パートナーのデル（Dell）とスーパーマイクロ（Supermicro）が顧客に通知したという。インドネシアの通信デジタル省は、当事者の企業から直接の公式な通知は受けていないとし、出荷停止の影響を産業界と評価する方針である。報道の真偽と期間は、現時点では確認できていない。</p><p>インドネシアの経済調整省の報道官は17日、新規則の内容と投資への影響を精査すると述べていた（ビジネス・タイムズ経由、カタダタ）。同国は半導体を輸入に頼る面が強く、カタダタが引いた統計局のデータでは、1〜7月の輸入額は33億ドル（日本銀行公表の為替相場、1ドル＝約159.7円で換算して約5,270億円）に上った。</p><h3>制度の空白と日系企業への影響</h3><p>カタダタによると、ISEASユソフ・イシャク研究所のマリア・モニカ・ウィハルジャ氏は、シンガポールとマレーシアには輸出管理法や戦略物資の管理の枠組みがあるのに対し、インドネシアには専用の輸出管理制度がなく、税関や輸出入、分野ごとの規則に分かれていると指摘した。データセンターは、ファンドや大手クラウドなど多様な出資者が関わり、実際に誰が運営を握るかを追いにくいという。ハフィド氏が求めた顧客確認は、この空白を運用で埋める試みとみることができる。同紙は、エヌビディア製チップの中国向け転用疑惑を巡る米連邦捜査局（FBI）の調査要請を、同国の警察が認めたとも伝えている。</p><p>日系企業にとっては、現地でデータセンターを運営する事業者や、サーバー、冷却設備、電源を納める企業が、許可の要否と調達時期を個別に確かめる必要が出るとみられる。新規案件は許可の不確実性で数か月遅れる可能性があるとの専門家の見方も出ている。注目されるのは、インドネシア政府が米側とどのような運用の取り決めを結ぶか、そして顧客確認の義務をどの法令に位置づけるかである。</p>",
-      "dataFigure": "3方針",
-      "dataLabel": "通信デジタル相が示したAI半導体規制への対応",
-      "dataSource": "アンタラ通信、2026年11月27日",
-      "sources": [
-        {
-          "name": "ANTARA（アンタラ通信）",
-          "title": "Indonesia prepares 3 measures to address US AI chip export controls",
-          "url": "https://en.antaranews.com/news/445911/indonesia-prepares-3-measures-to-address-us-ai-chip-export-controls",
-          "date": "2026-11-27"
-        },
-        {
-          "name": "Katadata",
-          "title": "AS Perketat Ekspor Cip Nvidia Imbas Skandal, RI Waspadai Dampak ke Data Center",
-          "url": "https://katadata.co.id/digital/teknologi/6afd41afd5aba/as-perketat-ekspor-cip-nvidia-imbas-skandal-ri-waspadai-dampak-ke-data-center",
-          "date": "2026-11-18"
-        }
-      ],
-      "seoTitle": "インドネシア、米AI半導体規制で3方針",
-      "seoDescription": "インドネシアのハフィド通信デジタル相は、米国のAI半導体の輸出許可規則に対し、省庁間調整、顧客確認の徹底、米当局との対話の3方針を表明した。",
-      "tags": [
-        "インドネシア",
-        "ムティア・ハフィド",
-        "AI半導体",
-        "輸出規制",
-        "データセンター",
-        "エヌビディア",
-        "米商務省"
-      ],
-      "publishAt": "2026-11-29T20:50:00+09:00",
-      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/indonesia-hafid-us-ai-chip-export-controls-three-measures-nov-2026.png"
-    },
-    {
-      "slug": "singapore-town-hall-link-jld-white-site-awarded-s1-82-billion-nov-2026",
-      "language": "ja",
-      "title": "シンガポール都市再開発庁、ジュロン湖地区の複合用地を18.2億Sドルで売却 入札2社、2位と39%差",
-      "country": "シンガポール",
-      "category": "不動産・インフラ",
-      "articleType": "news",
-      "lead": "シンガポール都市再開発庁（URA）は11月24日、ジュロン湖地区のタウンホール・リンク用地を、18億2,375万Sドル（約2,240億円）を提示した共同体に売却すると発表した。入札は2社で、2位との差は約39%だった。17日の締め切り直後は、政府が売却するかどうか不透明との見方もあった。",
-      "summaryHtml": "<ul><li>URAは11月24日、ジュロン湖地区（JLD）のタウンホール・リンク用地を最高札の共同体に売却すると発表した。提示額は18億2,375万4,999Sドル（約2,240億円）で、延べ床面積1平方メートル当たり9,797.81Sドルである。</li><li>用地は99年の借地権付きで、敷地面積は3万7,227.7平方メートル、最大延べ床面積は18万6,139平方メートル。オフィス4万平方メートル以上、最大1,200戸の住宅、商業・ホテルなど4万4,000平方メートルを見込む。</li><li>EdgeProp（11月17日付）によると、入札は2社で、2位はシム・リアン・グループ（Sim Lian Group）の約13億1,300万Sドル。最高札は2位を約38.9%上回った。</li><li>URAが示した落札者はサンシャイン・アベニュー（Sunshine Avenue Pte. Ltd.）など4社の共同体である。報道ではキャピタランド・デベロップメント、ファー・イースト・オーガニゼーション、シン・ホールディングスの3社連合が最高札と伝えられていた。</li><li>URAは、ジュロン・イースト駅と2032年開業予定のクロス・アイランド線の駅を結ぶ歩行者動線の改善や、地区冷房施設の整備の調整も担う。</li></ul>",
-      "bodyHtml": "<h3>2社が応札、最高札は2位を約39%上回る</h3><p>URAの発表によると、タウンホール・リンク用地の入札は2026年7月3日に始まり、11月17日に締め切られた。最高札の提示額は18億2,375万4,999Sドルで、1Sドル＝約123円で換算すると約2,240億円になる。URAは延べ床面積1平方メートル当たり9,797.81Sドルと示しており、1平方フィート当たりに直すと約910Sドルである。EdgeProp（17日付）は、この水準を1平方フィート当たり910Sドル（容積率ベース）と伝えている。</p><p>同紙によると、応札は2社だった。2位はシム・リアン・グループで、約13億1,300万Sドル（約1,610億円）である。最高札はこれを約38.9%上回る。ナイト・フランクのテイ氏は17日の時点で、入札額が政府の留保価格に届かない可能性もあり、売却されるかは分からないとも述べていた。ナイト・フランク・シンガポールのレナード・テイ（Leonard Tay）調査部長は、差の大きさは開発業者の用地評価に開きがあることを示すと述べた。一方、プロップネックのウォン・シウイン（Wong Siew Ying）氏は、投下資本が大きいため応札が2社にとどまったのは意外ではないと話した。同氏によると、2021年以降に10億Sドル以上で売却された政府売却地10件の応札は平均で約3社だった。</p><h3>用地の条件と落札者</h3><p>用地は「ホワイト・サイト」と呼ばれ、用途を限定しない。借地権は99年で、URAは4万平方メートル以上のオフィス、最大1,200戸の民間住宅、小売り・サービスアパート・ホテル・スポーツなどの用途4万4,000平方メートルを見込む。オフィスの設置が義務づけられている点について、ナイト・フランクのテイ氏は、郊外型オフィスの人気はまだ試されていないと指摘した。</p><p>URAが公表した落札者は、サンシャイン・アベニューなど4つの特別目的会社による共同体である。親会社名はURAの発表には書かれていない。ただ、EdgePropが17日に伝えた最高札の額は、URAが示した額と一致しており、当該の3社連合に相当するとみられる。3社のうちファー・イースト・オーガニゼーションとシン・ホールディングスは、今回が新たな共同事業のパートナーだと同紙は伝えている。</p><h3>前回の頓挫と今後の見通し</h3><p>JLDではこれまでに、2024年3月に締め切られたマスターデベロッパー用地（6.5ヘクタール）の入札で、キャピタランド、シティ・デベロップメンツ（CDL）、フレーザーズ・プロパティ、三菱地所、三井不動産の5社連合が約25億Sドル（容積率ベースで1平方フィート当たり約640Sドル）を提示した。EdgePropによると、URAは同年9月にこの案を採用せず、用地を約半分の規模に縮小した。今回の用地はその再編後の第1弾にあたる。落札者の構成として、日系の2社は報じられていない。</p><p>周辺の住宅市場では、2025年6月にCDLが落札したレイクサイド・ドライブ用地が6億700万Sドル（約747億円、1平方フィート当たり1,132Sドル）だった。EdgePropによると、その後の分譲物件「ルーセルン・グランド」は10月初めの発売で570戸のうち約61%が成約し、11月17日時点で約73%まで進んだ。ハットンズ・アジアのマーク・イップ（Mark Yip）CEOは、中央部以外のホワイト・サイトとしては、金額で過去最大になる可能性が高いとみている。プロップネックのウォン氏は、新築住宅が1平方フィート当たり平均2,800Sドルを上回りうると見積もったが、2024年と今回の用地は単純には比べられないとも述べた。事業の着工時期や住宅の発売時期は、これまでの発表や報道では示されていない。オフィスの供給は2028年に山を迎えるとの予測もあり、開発業者がオフィスと住宅の配分をどう進めるかが、今後の注目点になる。</p>",
-      "dataFigure": "S$18.2億",
-      "dataLabel": "タウンホール・リンク用地の最高札（約2,240億円）",
-      "dataSource": "シンガポール都市再開発庁（URA）、2026年11月24日",
-      "chart": {
-        "bars": [
-          {
-            "label": "最高入札",
-            "value": 18.24,
-            "display": "S$18.2億"
-          },
-          {
-            "label": "2位入札",
-            "value": 13.13,
-            "display": "S$13.1億"
-          }
-        ]
-      },
-      "sources": [
-        {
-          "name": "シンガポール都市再開発庁（URA）",
-          "title": "Tender award for URA sale site at Town Hall Link (Jurong Lake District)",
-          "url": "https://www.ura.gov.sg/news/media/pr26-83/",
-          "date": "2026-11-24"
-        },
-        {
-          "name": "EdgeProp Singapore",
-          "title": "CapitaLand-Far East Organization-Sing Holdings consortium tops Town Hall Link tender with $1.82 bil bid",
-          "url": "https://www.edgeprop.sg/property-news/capitaland-sing-holdings-far-east-consortium-tops-town-hall-link-white-site-tender-910-psf-ppr",
-          "date": "2026-11-17"
-        }
-      ],
-      "seoTitle": "ジュロン湖地区の複合用地、18.2億Sドルで売却",
-      "seoDescription": "シンガポールのURAは11月24日、ジュロン湖地区タウンホール・リンク用地を約18.2億Sドル（約2,240億円）で売却すると発表。入札は2社で、2位との差は約39%だった。",
-      "tags": [
-        "シンガポール",
-        "URA",
-        "ジュロン湖地区",
-        "タウンホール・リンク",
-        "キャピタランド",
-        "ファー・イースト・オーガニゼーション",
-        "シン・ホールディングス",
-        "シム・リアン・グループ"
-      ],
-      "publishAt": "2026-11-29T19:00:00+09:00",
-      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/singapore-town-hall-link-jld-white-site-awarded-s1-82-billion-nov-2026.png"
     }
   ]
 }

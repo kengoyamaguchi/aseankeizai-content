@@ -1,0 +1,59 @@
+{
+  "slug": "singapore-sccci-budget-2027-ai-grant-foreign-worker-levy-concession-sme",
+  "country": "シンガポール",
+  "category": "政治・政策",
+  "title": "シンガポール中華総商会、AI専用の補助金を要望 外国人雇用税の期限付き軽減も",
+  "lead": "シンガポール中華総商会（SCCCI）は12月29日、2月12日に発表される2027年度予算案への提言を公表した。中小企業がAIを導入するための専用の補助金や、人手不足の職種に限った外国人雇用税の期限付き軽減を求めた。地元企業への調査では、72.3%が事業費用の増加を課題に挙げている。",
+  "dataFigure": "72.3%",
+  "dataLabel": "事業費用の増加を課題に挙げた企業の割合",
+  "dataSource": "シンガポール中華総商会、2026年12月29日",
+  "summaryHtml": "<ul><li>提言は、費用の軽減、AIの導入、多国籍企業との取引、海外展開、人手の確保の5本柱。</li><li>40%以上の法人税の軽減（リベート）を2027年も続けるよう求めた。</li><li>調査は2026年5〜8月に行い、723社が答えた。91%が中小企業だった。</li><li>2026年の先行きを楽観する企業は23%にとどまる。</li></ul>",
+  "bodyHtml": "<h3>すぐ使えるAIに絞って補助を</h3><p>調査で挙がった課題は、事業費用の増加が72.3%で最も多く、適した人材の確保が48.7%、事業の転換が35.4%で続いた。提言はこれらに沿った内容となっている。</p><p>AIについては、政府が事前に認めた導入しやすい製品を対象に、専用の補助金を設ける案を示した。導入の助言、データの整備、従業員の研修、サイバー対策の費用も含める。調査では、市販のAIツールを試している企業が45%ある一方、社内の専門知識の不足を壁に挙げた企業が50.2%に上った。道具はあっても使いこなす人がいないという中小企業の実情を映した要望である。</p><h3>清掃や警備で雇用税の軽減を求める</h3><p>外国人雇用税は、外国人を雇う企業が人数に応じて納めるもので、受け入れの数を調整する役割を持つ。総商会は、清掃、警備、造園など慢性的に人が足りない職種に限り、期限を区切って軽くするよう求めた。</p><p>無条件の緩和ではない。生産性の向上や業務の見直し、研修に取り組み、地元の雇用を保つことを条件に付けた。あわせて、より幅広い国から働き手を採用できる職種の一覧を広げることも提案している。</p><h3>海外展開の助成は最大90%に</h3><p>海外の見本市や視察団への助成は、70%から80%へ、異なる業種の団体が協力する場合は90%へ引き上げるよう求めた。調査では60%の企業が海外展開を進めており、関心のある市場はマレーシアが56.4%で、3年続けて首位だった。中小企業が多国籍企業の供給網に入るのを助ける新しい制度も提案した。</p><h3>日系企業は雇用と調達の両面で確認を</h3><p>提言は経済団体の要望であり、そのまま政策になるわけではない。ただ、費用の上昇と人材の確保は調査でも上位の課題に挙がっており、予算案でどのような手当てがなされるかが注目される。</p><p>日系企業には2つの関わりがある。清掃や警備を外部に委ねる企業にとって、雇用税の扱いは委託料に響く可能性がある。また、総商会は国内に拠点を持つ外資系企業が地元企業と組んで域内に進出する場合の優遇も求めており、実現すれば提携先を探す日系企業にも使い道がありそうだ。</p>",
+  "sources": [
+    {
+      "name": "シンガポール中華総商会（SCCCI）",
+      "title": "SCCCI Unveils Budget 2027 Recommendations to Strengthen Business Competitiveness, Accelerate AI Adoption and Expand Overseas Opportunities",
+      "url": "https://www.sccci.org.sg/upload/files/(29%20dec)Media%20Release_SCCCI%20Recommendations%20for%20Budget%202027.pdf",
+      "date": "2026-12-29"
+    },
+    {
+      "name": "The Business Times",
+      "title": "Budget 2027: SCCCI calls for foreign worker levy concessions, dedicated AI grant for SMEs",
+      "url": "https://www.businesstimes.com.sg/singapore/economy-policy/budget-2027-sccci-calls-foreign-worker-levy-concessions-dedicated-ai-grant-smes",
+      "date": "2026-12-29"
+    }
+  ],
+  "seoTitle": "中華総商会、AI補助金と外国人雇用税の軽減を要望",
+  "seoDescription": "シンガポール中華総商会が2027年度予算案への提言を公表。AI専用の補助金、外国人雇用税の期限付き軽減、海外展開の助成拡大を求めた。日系企業への影響を解説する。",
+  "tags": [
+    "シンガポール",
+    "中華総商会",
+    "2027年度予算案",
+    "外国人雇用税",
+    "AI",
+    "中小企業"
+  ],
+  "articleType": "news",
+  "language": "ja",
+  "chart": {
+    "bars": [
+      {
+        "label": "事業費用",
+        "value": 72.3,
+        "display": "72.3%"
+      },
+      {
+        "label": "人材確保",
+        "value": 48.7,
+        "display": "48.7%"
+      },
+      {
+        "label": "事業転換",
+        "value": 35.4,
+        "display": "35.4%"
+      }
+    ]
+  },
+  "publishAt": "2026-12-30T04:30:00+09:00",
+  "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/singapore-sccci-budget-2027-ai-grant-foreign-worker-levy-concession-sme.png"
+}

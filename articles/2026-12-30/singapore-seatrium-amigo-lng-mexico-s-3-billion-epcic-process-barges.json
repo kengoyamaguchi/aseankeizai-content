@@ -1,0 +1,46 @@
+{
+  "slug": "singapore-seatrium-amigo-lng-mexico-s-3-billion-epcic-process-barges",
+  "country": "シンガポール",
+  "category": "エネルギー・環境",
+  "title": "シートリアム、メキシコのLNG設備を30億Sドル超で受注 大型の新造は初めて",
+  "lead": "シンガポールの海洋設備大手シートリアムは12月29日、メキシコのアミーゴLNG計画向けに、中核設備を30億シンガポールドル（約3,700億円）超で受注したと発表した。同社が大型の液化天然ガス（LNG）設備を新造するのは初めてで、改造が中心だったLNG事業の幅を広げる。",
+  "dataFigure": "30億Sドル超",
+  "dataLabel": "アミーゴLNG向け中核設備の受注額",
+  "dataSource": "シートリアムの取引所開示（ビジネス・タイムズ報道）、2026年12月29日",
+  "summaryHtml": "<ul><li>受注したのは新造のプロセスバージ（生産設備を載せた台船）2基で、設計から試運転までを一括で担う。</li><li>設備の能力は年600万トン。年200万トンの液化系列3本と、ガス処理用のバージ1基で構成する。</li><li>着工は2027年1〜3月、引き渡しは2029年10〜12月を目標とする。</li><li>発注元は、シンガポールに本社を置くLNGアライアンスの子会社。</li></ul>",
+  "bodyHtml": "<h3>改造から新造へ、LNG事業を広げる</h3><p>シートリアム（Seatrium）はこれまで、浮体式LNG設備（FLNG）について、ゴラールLNG（Golar LNG）向けの「ヒリ・エピセヨ」と「ギミ」の2隻を改造で仕上げた実績を持つ。今回は船の改造ではなく、設備そのものを新しく造り、受注額は30億シンガポールドル超と大きい。契約の範囲は設計、調達、建造、据え付け、試運転に及ぶ。</p><p>両社は12月に基本合意書を結んでおり、それが正式な契約に進んだ。ジ・エッジ・シンガポールによると、年初からの受注額は50億シンガポールドル（約6,200億円）を超えた。単純計算では今回の1件が過半を占めるとみられ、受注残の積み増しに大きく効く。</p><h3>パナマ運河を通らずアジアへ</h3><p>アミーゴLNGは、メキシコ太平洋岸のソノラ州グアイマスに置かれる。米国のパーミアン盆地で採れる天然ガスを国境をまたぐパイプラインで受け取り、液化してアジアと中南米に輸出する計画だ。太平洋側から出荷するため、アジア向けの船はパナマ運河を通らずに済む。</p><p>米国産のガスを使うLNGは、メキシコ湾岸から運ぶとパナマ運河の混雑や通航の制約を受けやすい。太平洋岸の輸出拠点は、日本を含むアジアの買い手にとって調達経路を分ける選択肢になりうる。ただし、今回開いた出典に日本企業の関与や購入契約への言及はない。</p><h3>最終投資決定はこれから</h3><p>注意したいのは、計画全体の最終投資決定（FID）がまだ済んでいない点である。LNGアライアンス（LNG Alliance）のムトゥ・チェジアン（Muthu Chezhian）最高経営責任者は、今回の発注をFIDに向けた節目と位置づけ、メキシコと米国の主な許認可は得ていると説明した。</p><p>シートリアムにとっては、初めて手がける規模の新造を、約3年で予定どおりの費用と工期に収められるかが試される。機器や鋼材、制御装置を納める日系の企業には、シートリアムの造船所を通じた商機が生まれる可能性がある。FIDの時期と資金調達のめどが、次の確認点となる。</p>",
+  "sources": [
+    {
+      "name": "The Business Times",
+      "title": "Seatrium secures S$3 billion contract for Mexico’s Amigo LNG project",
+      "url": "https://www.businesstimes.com.sg/companies-markets/seatrium-secures-s3-billion-contract-mexicos-amigo-lng-project",
+      "date": "2026-12-29"
+    },
+    {
+      "name": "The Edge Singapore",
+      "title": "Seatrium wins $3 bil Amigo LNG project contract",
+      "url": "https://www.theedgesingapore.com/news/contracts/seatrium-wins-3-bil-amigo-lng-project-contract",
+      "date": "2026-12-29"
+    },
+    {
+      "name": "MarineLink",
+      "title": "Seatrium Secures $2.3B Contract for Mexico’s Amigo LNG Project",
+      "url": "https://www.marinelink.com/news/seatrium-secures-b-contract-mexicos-amigo-545382",
+      "date": "2026-12-29"
+    }
+  ],
+  "seoTitle": "シートリアム、メキシコLNG設備を30億Sドル超で受注",
+  "seoDescription": "シートリアムがメキシコのアミーゴLNG向け中核設備を30億シンガポールドル超で受注した。大型LNG設備の新造は初めて。計画の概要と残る課題を解説する。",
+  "tags": [
+    "シンガポール",
+    "シートリアム",
+    "LNG",
+    "アミーゴLNG",
+    "LNGアライアンス",
+    "メキシコ"
+  ],
+  "articleType": "news",
+  "language": "ja",
+  "publishAt": "2026-12-30T03:20:00+09:00",
+  "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/canva/singapore-seatrium-amigo-lng-mexico-s-3-billion-epcic-process-barges.jpg"
+}
