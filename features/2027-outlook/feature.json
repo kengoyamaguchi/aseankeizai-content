@@ -1,0 +1,108 @@
+{
+  "slug": "2027-outlook",
+  "title": "2027年の東南アジアを読む",
+  "titleParts": [
+    "2027年の",
+    "東南アジアを読む"
+  ],
+  "coverTitle": [
+    "2027年の",
+    "東南アジアを",
+    "読む"
+  ],
+  "sub": "高い目標とAI特需の2年目、試される実行力",
+  "lead": "27年の東南アジアは、高い成長目標と、AI特需の2年目という追い風で始まる。一方で、通貨安と物価高、米国の規制、電力不足という不安も抱える。景気、政治、通貨と金利、AI投資、インフラの5つのテーマで1年を展望し、1月から変わる決まりを国別にまとめた。",
+  "note": "5つのテーマを1本ずつ読み応えのある記事にまとめ、6カ国の比較表と日本企業への影響を添えました。「1月から変わること」は国別の早見です。",
+  "kicker": "全6テーマ",
+  "pagesLabel": "テーマ別の記事",
+  "pageUnit": "テーマ",
+  "publishAt": "2027-01-01T06:00:00+09:00",
+  "cover": "cover.jpg",
+  "og": "og.jpg",
+  "pages": [
+    {
+      "slug": "growth",
+      "label": "景気",
+      "title": "成長率の予測、政府の目標と国際機関の差を読む",
+      "summary": "ベトナムは10%以上、インドネシアは6%を掲げる。国際機関の予測はどちらも下回る。AI特需の翌年、輸出国は減速する。",
+      "hero": "growth.jpg",
+      "heroAlt": "工場と港、伸びていく街並みのイラスト",
+      "related": [
+        "philippines-mufg-2027-gdp-forecast-5-percent-inflation-outlier-policy-rate-hold",
+        "thailand-ekniti-2027-growth-target-above-3-percent-private-investment-16-2",
+        "thailand-bot-holds-policy-rate-1-percent-gdp-2027-2-4-percent-forecast",
+        "philippines-bsp-remolona-2027-recovery-rate-hike-pause-inflation-condition"
+      ]
+    },
+    {
+      "slug": "politics",
+      "label": "政治",
+      "title": "総選挙がありうるのはマレーシア、火種は各国に",
+      "summary": "27年に国政選挙の可能性があるのはマレーシアだけである。ただ、連立の揺らぎや予算の遅れなど、政策の進み方を左右する材料は各国に残る。",
+      "hero": "politics.jpg",
+      "heroAlt": "議事堂と投票所のある街のイラスト",
+      "related": [
+        "singapore-budget-2027-february-12-second-finance-minister-jeffrey-siow",
+        "malaysia-king-federal-government-status-quo-minor-cabinet-reshuffle-dec-28",
+        "vietnam-politburo-conclusion-150-cut-state-payroll-10-percent-by-2031",
+        "philippines-2027-budget-signing-january-reenacted-budget-marcos-veto-review"
+      ]
+    },
+    {
+      "slug": "money",
+      "label": "通貨と金利",
+      "title": "通貨安と物価高、利上げの国と据え置きの国",
+      "summary": "インドネシアとフィリピンは通貨安と物価高で利上げを重ねた。タイは1%の低金利を保つ。27年は米国の金利と原油、天候が左右する。",
+      "hero": "money.jpg",
+      "heroAlt": "両替所の並ぶ市場と銀行の建物のイラスト",
+      "related": [
+        "indonesia-el-nino-2027-economic-burden-136-8-trillion-rupiah-celios-estimate",
+        "philippines-mufg-2027-gdp-forecast-5-percent-inflation-outlier-policy-rate-hold",
+        "vietnam-central-bank-1-billion-usd-fx-swap-7-day-year-end-dong-liquidity",
+        "vietnam-vat-cut-ends-december-31-2026-rate-back-to-10-percent-eurocham"
+      ]
+    },
+    {
+      "slug": "ai",
+      "label": "AI投資",
+      "title": "AI投資は続くのか、試されるのは電力と米国の規制",
+      "summary": "データセンターと半導体への投資は27年も続く。ただ、電力は足りず、米国は先端半導体の販売に許可を求め始めた。失速すれば打撃は大きい。",
+      "hero": "ai.jpg",
+      "heroAlt": "データセンターと送電線のイラスト",
+      "related": [
+        "thailand-boi-delta-electronics-13-6-billion-baht-ai-server-power-bangpoo",
+        "malaysia-data-centre-investment-construction-orders-2027-phillip-capital-5gw",
+        "singapore-2027-asean-chair-supply-chain-pacts-new-zealand-qatar-lng-power-grid",
+        "philippines-erc-battery-storage-2027-power-shortage-visayas-red-alerts"
+      ]
+    },
+    {
+      "slug": "infrastructure",
+      "label": "インフラ",
+      "title": "国境の鉄道が2月に開業、空港と都市鉄道は遅れとの競争",
+      "summary": "マレーシアとシンガポールを結ぶ鉄道が2月に開業する見通しだ。ベトナムの新空港は10月に延びる案が出た。フィリピンは鉄道に過去最高の予算をつけた。",
+      "hero": "infrastructure.jpg",
+      "heroAlt": "橋を渡る列車と新しい空港のイラスト",
+      "related": [
+        "thailand-bangkok-rail-17-45-baht-common-fare-602538-registrations-january-1",
+        "thailand-m6-motorway-53100-outbound-cars-overtakes-mittraphap-toll-april-2027",
+        "vietnam-air-passengers-93-million-2026-estimate-11-3-percent-airport-capacity",
+        "vietnam-hcmc-ring-road-3-elevated-17km-opens-december-28-2026"
+      ]
+    },
+    {
+      "slug": "january",
+      "label": "1月から変わること",
+      "title": "1月から変わること、6カ国の税・賃金・料金・規制",
+      "summary": "ベトナムは最低賃金が上がり、付加価値税が10%に戻る。シンガポールは就労ビザの最低月給が上がる。年明けに変わる決まりを国別にまとめた。",
+      "hero": "january.jpg",
+      "heroAlt": "年明けの街を走るトラックと商店のイラスト",
+      "related": [
+        "indonesia-subsidized-fuel-2027-price-undecided-cash-transfer-option-december-28",
+        "singapore-one-pass-ai-tech-track-january-28-2027-replaces-tech-pass",
+        "malaysia-cybercrimes-act-2026-effective-january-1-2027-service-providers",
+        "indonesia-zero-odol-overloaded-trucks-january-1-2027-logistics-cost-4-58-percent"
+      ]
+    }
+  ]
+}
