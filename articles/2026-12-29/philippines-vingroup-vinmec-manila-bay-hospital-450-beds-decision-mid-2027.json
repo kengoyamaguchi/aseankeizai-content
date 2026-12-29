@@ -1,0 +1,40 @@
+{
+  "slug": "philippines-vingroup-vinmec-manila-bay-hospital-450-beds-decision-mid-2027",
+  "country": "フィリピン",
+  "category": "企業・産業",
+  "title": "越ビングループ、マニラ湾岸に約450床の病院を検討 2027年半ばに結論の見通し",
+  "lead": "フィリピン貿易産業省は、ベトナムの複合企業ビングループ（Vingroup）がマニラ湾の地区に約450床の病院を計画していると明らかにした。2027年半ばまでに結論を出す見通しだ。実現すれば傘下の医療会社ビンメック（Vinmec）の初進出となり、EV工場に続く投資が医療に広がる。",
+  "dataFigure": "約450床",
+  "dataLabel": "マニラ湾の地区で検討中の病院の規模",
+  "dataSource": "フィリピン貿易産業省（BusinessWorld 報道）、2026年12月28日",
+  "summaryHtml": "<ul><li>病院には、療養しながら過ごせる個室のヴィラも設ける構想だ。</li><li>現地メディアのContext.phは、マニラ湾沿いの400ヘクタールの用地を検討していると報じた。</li><li>テーマパークの開発も検討するが、詳しい内容は公表されていない。</li><li>投資額、工期、現地の提携先はいずれも公表されていない。</li></ul>",
+  "bodyHtml": "<h3>用地の取得方法も未定</h3><p>マリア・クリスティーナ・ロケ（Maria Cristina A. Roque）貿易産業相が12月に記者団に語った。Context.phによると、同社は用地を買うか借りるかを含めて2027年5月までに計画を固めたい考えで、フィリピン企業との提携にも前向きだという。</p><p>ビンメックはベトナムで12の病院と7つの診療所、1つの研究センターを運営する。ロケ氏は、フィリピンの看護師や医師を雇うことになると述べた。約450床の病院が動き出せば、海外で働く医療人材が多い同国にとって、国内の働き口が増える効果が考えられる。</p><h3>EV工場に続く2つ目の柱</h3><p>ビングループは自動車子会社のビンファスト（VinFast）を通じ、ルソン島中部のニュークラークシティで500ヘクタールの生産拠点を計画している。11月26日に基地転換開発公社（BCDA）と土地の賃借に向けた条件書に署名し、2027年1〜3月の着工を目指す。</p><p>ビンファストはEV産業向けの優遇制度「EVIS」も申請する予定だ。制度の総額は600億ペソ（約1,524億円）で、4社の枠に各150億ペソ（約381億円）を用意する。病院の構想はこの工場とは別の事業となる。</p><h3>日系企業には競争と商機の両面</h3><p>マニラ首都圏の私立病院には、患者と医療人材の両方で新たな競争相手が現れる可能性がある。駐在員の受診先を手配する企業にとっては、選択肢が増えることにもなる。</p><p>建設、医療機器、病院運営の支援を手がける日系企業には受注の機会となりうる。もっとも、発注の時期や調達の方針は示されておらず、現段階で需要を見込むのは早い。EV、医療、娯楽を並行して進める場合に、資金と人材をどう配分するかも見極めたい。</p><h3>5月に向けた用地の選定が焦点</h3><p>今回の内容は、フィリピン政府側の説明に基づく。確認した報道には、ビングループ自身の発表は含まれていない。まずは用地と現地の提携先が決まるか、投資額が示されるかが、構想の確度を測る目安となる。</p>",
+  "sources": [
+    {
+      "name": "BusinessWorld",
+      "title": "Vingroup considering PHL hospital investment",
+      "url": "https://bworldonline.com/economy/2026/12/28/803596/vingroup-considering-phl-hospital-investment/",
+      "date": "2026-12-28"
+    },
+    {
+      "name": "Context.ph",
+      "title": "Vingroup eyes 400-hectare Manila Bay site for hospital, theme park",
+      "url": "https://context.ph/2026/12/29/vingroup-eyes-400-hectare-manila-bay-site-for-hospital-theme-park/",
+      "date": "2026-12-29"
+    }
+  ],
+  "seoTitle": "ビングループ、比マニラ湾岸で病院を検討",
+  "seoDescription": "ベトナムのビングループがマニラ湾の地区で約450床の病院を検討している。用地や提携先は未定で、結論は2027年半ばの見通し。EV工場との関係と日系企業への影響を解説する。",
+  "tags": [
+    "フィリピン",
+    "ビングループ",
+    "ビンメック",
+    "ビンファスト",
+    "貿易産業省",
+    "病院"
+  ],
+  "articleType": "news",
+  "language": "ja",
+  "publishAt": "2026-12-29T16:30:00+09:00",
+  "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/philippines-vingroup-vinmec-manila-bay-hospital-450-beds-decision-mid-2027.png"
+}

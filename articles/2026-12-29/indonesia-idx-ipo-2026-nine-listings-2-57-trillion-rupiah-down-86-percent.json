@@ -1,0 +1,65 @@
+{
+  "slug": "indonesia-idx-ipo-2026-nine-listings-2-57-trillion-rupiah-down-86-percent",
+  "country": "インドネシア",
+  "category": "金融・市場",
+  "title": "インドネシアの新規上場、2026年は9社に減少 調達額は86%減の2.57兆ルピア",
+  "lead": "インドネシア証券取引所（BEI）の新規株式公開（IPO）は、2026年に12月23日時点で9社となり、前年の26社から大きく減った。調達額は2.57兆ルピア（約229億円）と86%減で、引き下げ後の目標の15社にも届いていない。新規上場を通じた資金調達と、投資家が資金を回収する道が狭まっている。",
+  "dataFigure": "9社",
+  "dataLabel": "2026年の新規上場（12月23日時点）",
+  "dataSource": "インドネシア証券取引所（periskop.id 報道）、2026年12月28日",
+  "summaryHtml": "<ul><li>前年の調達額は18.11兆ルピア（約1,610億円）で、減少率は社数の65.38%より大きかった。</li><li>年間の目標は50社から15社に引き下げられており、取引所の社長が10月28日に認めていた。</li><li>上場の準備を進める企業は5社あり、素材が3社、エネルギーとヘルスケアが各1社だ。</li><li>取引所は2027年の目標を25社としている。</li></ul>",
+  "bodyHtml": "<h3>1社あたりの規模も縮小</h3><p>9社の調達額は計2.57兆ルピアで、18.11兆ルピアを集めた前年の26社から86%減った。1社あたりの平均も約2,856億ルピア（約25億円）と、単純計算で約7,000億ルピアだった前年を下回る。社数だけでなく案件の規模も小さくなった。大型の上場が乏しかったことがうかがえる。</p><p>目標の修正は、取引所のジェフリー・ヘンドリック（Jeffrey Hendrik）社長が確認した。当初は規模の大きい「灯台型」のIPOを6社見込んでいた。確認した報道は、減少の理由について取引所の説明を示していない。</p><h3>債券は174兆ルピアを調達</h3><p>企業の資金調達が止まったわけではない。債券とイスラム債（スクーク）の発行は、12月23日までに71の発行体で計174.25兆ルピア（約1.55兆円）に達した。既存の株主に新株を割り当てる増資も49.48兆ルピア（約4,400億円）あった。</p><p>新しく上場する企業の資金調達は細ったが、信用力のある企業は債券市場を使えている。上場前の中堅企業ほど、選べる手段が限られる構図とみられる。</p><h3>合弁先や投資先の出口に影響</h3><p>現地企業に出資する日系企業や投資会社にとって、IPOは持ち分を売却する主な手段の一つだ。上場が難しい状態が続けば、事業会社への売却や既存株主による買い取りも含めて、回収の計画を見直す必要が出てくる。</p><p>合弁先が上場を前提に成長資金を集める計画を持つ場合は、延期に備えて銀行借り入れや増資の余地を確かめておきたい。上場を待つ企業との提携では、資金を確保できる時期も交渉の論点になる。</p><h3>2027年は25社を目指す</h3><p>準備中の5社は2027年に上場する可能性があるが、日程は決まっていない。企業評価を担当するサイドゥ・ソリヒン（Saidu Solihin）取締役は、各社がまだ手続きを進めている段階だと説明した。目標の25社には、これから準備を始める企業も多く必要となる。</p>",
+  "chart": {
+    "bars": [
+      {
+        "label": "25年",
+        "value": 26,
+        "display": "26社"
+      },
+      {
+        "label": "26年",
+        "value": 9,
+        "display": "9社"
+      },
+      {
+        "label": "27年目標",
+        "value": 25,
+        "display": "25社"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "name": "periskop.id",
+      "title": "Jumlah IPO BEI Merosot 65% pada 2026, Dana yang Dihimpun Anjlok 86%",
+      "url": "https://periskop.id/pasar-modal/20261228/jumlah-ipo-bei-merosot-65-pada-2026-dana-yang-dihimpun-anjlok-86",
+      "date": "2026-12-28"
+    },
+    {
+      "name": "periskop.id",
+      "title": "Target IPO BEI Dipangkas 70%, Realisasi 2026 Tetap Tak Capai Sasaran",
+      "url": "https://periskop.id/pasar-modal/20261229/target-ipo-bei-dipangkas-70-realisasi-2026-tetap-tak-capai-sasaran",
+      "date": "2026-12-29"
+    },
+    {
+      "name": "Kontan",
+      "title": "5 Perusahaan Antre IPO Saham di BEI Jelang 2027, Ini Bocoran Resmi BEI!",
+      "url": "https://investasi.kontan.co.id/news/5-perusahaan-antre-ipo-saham-di-bei-jelang-2027-ini-bocoran-resmi-bei",
+      "date": "2026-12-29"
+    }
+  ],
+  "seoTitle": "インドネシアのIPO、2026年は9社",
+  "seoDescription": "インドネシア証券取引所の2026年の新規上場は12月23日時点で9社、調達額は86%減の2.57兆ルピア。債券市場との違いと、日系企業の出資先の回収計画への影響を解説する。",
+  "tags": [
+    "インドネシア",
+    "インドネシア証券取引所",
+    "BEI",
+    "IPO",
+    "資金調達",
+    "社債"
+  ],
+  "articleType": "news",
+  "language": "ja",
+  "publishAt": "2026-12-29T17:00:00+09:00",
+  "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/indonesia-idx-ipo-2026-nine-listings-2-57-trillion-rupiah-down-86-percent.png"
+}

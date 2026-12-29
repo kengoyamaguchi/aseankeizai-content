@@ -1,0 +1,6 @@
+module.exports = (L, a) => {
+  const {C, skyline, ground, barrier, factory, parcel, doc, route, flag, g} = L;
+  const pig = (x, y, s) => g(x, y, s, `<ellipse cx="0" cy="-48" rx="62" ry="36" fill="#E8A9A0"/><rect x="-42" y="-24" width="14" height="24" fill="#D98F86"/><rect x="26" y="-24" width="14" height="24" fill="#D98F86"/><circle cx="58" cy="-58" r="26" fill="#E8A9A0"/><path d="M44 -80 L52 -98 L64 -82 Z" fill="#D98F86"/><ellipse cx="80" cy="-54" rx="9" ry="12" fill="#D98F86"/><circle cx="62" cy="-64" r="3.5" fill="#333F55"/><path d="M-62 -54 q-16 -4 -10 -16" fill="none" stroke="#D98F86" stroke-width="5"/>`);
+  const cont = (x, y, c) => `<g transform="translate(${x},${y})"><rect x="0" y="-62" width="150" height="62" fill="${c}"/>` + [20, 45, 70, 95, 120].map(d => `<path d="M${d} -54 V-8" stroke="#FFFFFF" stroke-width="4" opacity="0.45"/>`).join('') + `</g>`;
+  return { sun: [1080, 110, 44], body: skyline('ph', 960, 440, 0.7, '#CBD5E1') + ground(440, C.green) + ground(530, '#B9A47A') + cont(70, 560, C.red) + cont(70, 497, C.teal) + cont(230, 560, C.navy) + barrier(430, 500, 170) + factory(680, 550, 1.2) + pig(960, 560, 0.95) + doc(560, 330, 0.75, -6, 4) + flag('ph', 1095, 320, 0.9, 233) };
+};

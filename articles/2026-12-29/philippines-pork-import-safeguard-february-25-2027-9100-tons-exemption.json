@@ -1,0 +1,40 @@
+{
+  "slug": "philippines-pork-import-safeguard-february-25-2027-9100-tons-exemption",
+  "country": "フィリピン",
+  "category": "貿易・物流",
+  "title": "フィリピン、豚肉の輸入制限を2月25日まで延長 食品加工会社に9,100トンの例外枠",
+  "lead": "フィリピン農業省は12月28日、一部の豚肉の輸入を一時的に止める措置を30日延ばし、2027年2月25日までとしたと発表した。原料の不足を避けるため、条件を満たす加工会社には計9,100トンの輸入を認める。養豚業の保護と食品の供給の両立を図る内容で、食肉を使う企業は調達の見直しを迫られる。",
+  "dataFigure": "9,100トン",
+  "dataLabel": "加工会社に認める豚肉輸入の上限（2月25日まで）",
+  "dataSource": "フィリピン農業省、2026年12月28日",
+  "summaryHtml": "<ul><li>根拠は農業相が12月23日に出した省令35号で、もとの期限は2027年1月25日だった。</li><li>例外の対象は、食肉検査の免許を持ち、2026年1〜10月に豚肉を輸入した実績のある加工会社だ。</li><li>輸入した肉は加工用に限り、市場や小売店に回すことを禁じる。</li><li>豚の脂肪は例外に含まれない。</li></ul>",
+  "bodyHtml": "<h3>方針から正式な命令に</h3><p>農業省は12月中旬に延長の方針を示していた。今回は省令として決まり、加工会社向けの例外が加わった。現地紙デーリー・トリビューンによると、制限の期間は当初の60日から計90日となる。</p><p>延長は、輸入豚肉の関税を引き上げるよう養豚業界が求めた請願について、関税委員会が判断する時間を確保する狙いもある。豚のほほ肉を税率の高い区分に移す請願も審査の対象だ。発表によれば、この種の措置は最長200日まで延ばせる。</p><h3>会社ごとに月の上限</h3><p>9,100トンの枠は、2026年12月26日から2027年2月25日までの合計だ。農業省は会社ごとに月間のコンテナ数も決めた。ピュアフーズ・ホーメル（Purefoods Hormel）、ゼニス・フーズ（Zenith Foods）、フードスフィア（Foodsphere）は各30本まで、バージニア（Virginia）は24本まで、サンプライド（Sunpride）とレノ（Reno）は各11本となる。ほかに25社が、1〜8本の枠を割り当てられた。</p><p>フランシスコ・ティウ・ラウレル（Francisco P. Tiu Laurel Jr.）農業相は、国内の養豚農家を守る一方で、雇用を支える食品加工会社の需要にも応える必要があると説明した。</p><h3>日系の食品・外食企業は国内調達を確認</h3><p>例外は実績のある加工会社に限られる。レストランや小売り、新しく輸入を始める企業は使えない。現地で豚肉を使う日系の外食や食品会社は、仕入れ先が例外の対象かどうか、国産品に切り替えられるかを確かめたい。</p><p>輸入が絞られると、部位によっては国内の価格が上がる可能性がある。加工会社の枠も月ごとに上限があるため、一時的な需要の増加には応じにくい。鶏肉など、ほかの食材に需要が移ることも考えられる。</p><h3>次の焦点は関税の判断</h3><p>2月25日の期限までに、関税委員会が請願への結論を出すかが焦点となる。措置を再び延ばすのか、関税の引き上げに切り替えるのかで、輸入の費用は大きく変わる。輸出側の企業や商社も、通関の時期に注意が必要だ。</p>",
+  "sources": [
+    {
+      "name": "Department of Agriculture",
+      "title": "DA extends pork import safeguard, grants processors limited exemption",
+      "url": "https://www.da.gov.ph/da-extends-pork-import-safeguard-grants-processors-limited-exemption/",
+      "date": "2026-12-28"
+    },
+    {
+      "name": "Daily Tribune",
+      "title": "Gov't extends pork import safeguard, grants processors limited exemption",
+      "url": "https://tribune.net.ph/2026/12/28/govt-extends-pork-import-safeguard-grants-processors-limited-exemption",
+      "date": "2026-12-28"
+    }
+  ],
+  "seoTitle": "比の豚肉輸入制限、2月25日まで延長",
+  "seoDescription": "フィリピン農業省は豚肉の輸入を止める措置を2027年2月25日まで延ばし、加工会社に計9,100トンの例外を認めた。条件と会社別の枠、日系の食品・外食企業への影響を解説する。",
+  "tags": [
+    "フィリピン",
+    "農業省",
+    "豚肉",
+    "輸入制限",
+    "関税委員会",
+    "食品加工"
+  ],
+  "articleType": "news",
+  "language": "ja",
+  "publishAt": "2026-12-29T17:30:00+09:00",
+  "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/philippines-pork-import-safeguard-february-25-2027-9100-tons-exemption.png"
+}

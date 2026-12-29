@@ -1,0 +1,71 @@
+{
+  "slug": "indonesia-subsidized-fuel-2027-price-undecided-cash-transfer-option-december-28",
+  "country": "インドネシア",
+  "category": "エネルギー・環境",
+  "title": "インドネシアの補助金燃料、27年初めの価格は未定 現金給付への振り替えも検討対象に",
+  "lead": "インドネシアのアイルランガ経済担当調整相は12月28日、補助金付き燃料の2027年の価格について、まだ何も決まっていないと述べた。補助金を現金給付に振り替える案も検討する。価格の据え置きは12月31日が期限で、輸送費や家計に響く判断が年明けに持ち越される可能性がある。",
+  "dataFigure": "475.3兆ルピア",
+  "dataLabel": "11月末までの補助金・補償支出（エネルギー以外を含むとの報道もある）",
+  "dataSource": "インドネシア財務省のデータ（investor.id 報道）、2026年12月28日",
+  "summaryHtml": "<ul><li>補助金付きガソリン「プルタライト」は1リットル1万ルピア（約89円）、補助金付き軽油は同6,800ルピア（約61円）で、28日時点の価格は変わっていない。</li><li>スアハシル財務相は、2027年に必要な補助金と補償の額を計算し直していると説明した。</li><li>2026年のインドネシア産原油価格（ICP）は平均で1バレル約95ドルとなる見込みで、予算の前提の70ドルを大きく上回る。</li><li>1〜11月の補助金付き燃料の消費は1,710万キロリットルと、前年同期より9.5%増えた。</li></ul>",
+  "bodyHtml": "<h3>期限の直前でも結論は出ず</h3><p>アイルランガ・ハルタルト（Airlangga Hartarto）調整相は、燃料価格は政府内で議論したうえで、しかるべき時期に扱うと説明した。値上げを断食明け大祭（レバラン）の後まで待つのかとの質問にも、決まっていないと答えた。</p><p>現金給付については、まず検討するとの回答にとどまる。対象となる世帯、金額、始める時期はいずれも示されておらず、制度の導入が決まったわけではない。</p><h3>原油高で膨らむ財政負担</h3><p>政府が価格を抑える費用は重くなっている。investor.idによると、補助金と補償の支出は11月末までに475.3兆ルピア（約4.23兆円）となり、予算の106.3%に達した。同メディアは背景に原油高とルピア相場を挙げる。ベリタサトゥ（Beritasatu）は、この額にはエネルギー以外の分も含まれると伝えている。</p><p>2027年予算はエネルギー補助金を261.5兆ルピア（約2.33兆円）としている。このうち燃料と3キロ入りLPGが131.39兆ルピア、電力が130.11兆ルピアだ。ICPの前提は75ドルで、2026年の平均見込みより20ドル低い。原油が高止まりすれば、予算の積み増しか、価格や配り方の見直しを迫られる。</p><h3>日系企業は輸送費と需要の両面に注意</h3><p>価格を引き上げれば、まず通勤や小口配送の費用に影響する。補助金付き燃料を直接使わない企業でも、運送会社の運賃交渉や従業員の交通手当を通じて負担が及びうる。</p><p>現金給付への振り替えは、燃料を多く使う層から所得の低い層へ支援の重心を移す効果が考えられる。一方、燃料の値上がりが先に進めば、二輪車や日用品の需要を冷やすおそれもある。販売計画では、値上げの幅だけでなく給付の時期も合わせて見ておきたい。</p><h3>年明けの発表が焦点</h3><p>当面の焦点は、1月1日以降の価格を政府がいつ、どのような形で示すかだ。スアハシル・ナザラ（Suahasil Nazara）財務相による補助金の再計算の結果は、値上げの有無を占う材料となる。</p>",
+  "chart": {
+    "bars": [
+      {
+        "label": "26年前提",
+        "value": 70,
+        "display": "70ドル"
+      },
+      {
+        "label": "26年見込",
+        "value": 95,
+        "display": "95ドル"
+      },
+      {
+        "label": "27年前提",
+        "value": 75,
+        "display": "75ドル"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "name": "CNN Indonesia",
+      "title": "Pemerintah Kaji Opsi Alihkan Subsidi BBM ke Bantuan Langsung Tunai",
+      "url": "https://www.cnnindonesia.com/ekonomi/20261228174654-532-1443789/pemerintah-kaji-opsi-alihkan-subsidi-bbm-ke-bantuan-langsung-tunai",
+      "date": "2026-12-28"
+    },
+    {
+      "name": "Beritasatu",
+      "title": "Airlangga Sebut Belum Ada Rencana Naikkan Harga BBM Subsidi Awal 2027",
+      "url": "https://beritasatu.com/ekonomi/3052164/airlangga-sebut-belum-ada-rencana-naikkan-harga-bbm-subsidi-awal-2027",
+      "date": "2026-12-29"
+    },
+    {
+      "name": "investor.id",
+      "title": "Suahasil Hitung Ulang Subsidi Energi 2027 Seiring Kenaikan ICP",
+      "url": "https://investor.id/macroeconomy/467464/suahasil-hitung-ulang-subsidi-energi-2027-seiring-kenaikan-icp",
+      "date": "2026-12-28"
+    },
+    {
+      "name": "detikFinance",
+      "title": "Harga Minyak US$ 95, Suahasil Hitung Ulang Duit Subsidi BBM",
+      "url": "https://finance.detik.com/energi/d-8817524/harga-minyak-us-95-suahasil-hitung-ulang-duit-subsidi-bbm",
+      "date": "2026-12-28"
+    }
+  ],
+  "seoTitle": "インドネシア補助金燃料、27年価格は未定",
+  "seoDescription": "インドネシア政府は補助金付き燃料の2027年の価格を決めておらず、現金給付への振り替えも検討する。財政負担の現状と、日系企業の輸送費や需要への影響を解説する。",
+  "tags": [
+    "インドネシア",
+    "補助金付き燃料",
+    "プルタライト",
+    "アイルランガ",
+    "スアハシル",
+    "現金給付"
+  ],
+  "articleType": "news",
+  "language": "ja",
+  "publishAt": "2026-12-29T16:00:00+09:00",
+  "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/canva/indonesia-subsidized-fuel-2027-price-undecided-cash-transfer-option-december-28.jpg"
+}

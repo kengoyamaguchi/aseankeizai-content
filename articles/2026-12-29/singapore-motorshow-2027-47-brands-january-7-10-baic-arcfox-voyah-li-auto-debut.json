@@ -1,0 +1,73 @@
+{
+  "slug": "singapore-motorshow-2027-47-brands-january-7-10-baic-arcfox-voyah-li-auto-debut",
+  "country": "シンガポール",
+  "category": "企業・産業",
+  "title": "シンガポール・モーターショー、1月7日開幕で47ブランド BAICやLi Autoが初参加",
+  "lead": "シンガポール・モーターショー2027が1月7〜10日に開かれ、47の自動車ブランドが出展する。20回目の今回は、BAIC（北京汽車）やLi Auto（理想汽車）など4ブランドが同国で正式に初披露となる。新車の6割超が電気自動車（EV）になった市場で、日系を含む既存勢との競争が一段と激しくなる。",
+  "dataFigure": "47ブランド",
+  "dataLabel": "シンガポール・モーターショー2027の出展数",
+  "dataSource": "CNA、2026年12月28日",
+  "summaryHtml": "<ul><li>会場はサンテック・シンガポール国際会議展示場で、4フロアの計2万1,000平方メートルを使う。</li><li>初披露の4ブランドはBAIC、ARCFOX、VOYAH、Li Autoだ。</li><li>日系ではトヨタ、レクサス、ホンダ、日産、マツダ、スバル、スズキが出展者の一覧に載る。</li><li>一般の入場券は10シンガポールドル（約1,250円）で、7日には先行入場の券も売る。</li></ul>",
+  "bodyHtml": "<h3>10月の発表から9ブランド増</h3><p>主催はシンガポール自動車販売業者協会（MTA）で、メディア大手のメディアコープが協力する。10月に伝えられた段階では38ブランドの予定だったが、開幕を前に47に増えた。日本自動車工業会（JAMA）も催しを支援する。</p><p>比亜迪（BYD）は「ATTO 5」と「RACCO」を先行公開し、メルセデス・ベンツは電動の「Cクラス」と「GLA」を市場に投入する。リープモーター、Xpeng、Zeekrも新型車を並べる予定で、展示の話題はEVが中心となりそうだ。</p><h3>新車の62.8%がEVに</h3><p>市場の変化は速い。陸上交通庁（LTA）のデータを集計したサイト、EVoltによると、2026年1〜10月の新車登録に占めるEVの割合は62.8%で、前年同期の43.8%から大きく上がった。</p><p>同サイトの分類では、中国本土のブランドの割合は2020年の0.8%から、2026年1〜10月に48.3%へ伸びた。ブランド別の首位はBYDの1万1,247台だ。2005年にはトヨタが首位だった。なお、ブランドの国別の分類はLTAの公式なものではなく、サイト独自の集計である。</p><h3>日系メーカーと部品会社への影響</h3><p>シンガポールは車両購入権（COE）の制度で新車の台数が抑えられている。新しいブランドの参入は市場を広げるより、限られた台数の奪い合いを強める面が大きい。日系メーカーは、ハイブリッド車の強みをどう伝え、EVの品ぞろえをどこまで増やすかが問われる。</p><p>販売店や整備、保険、充電に関わる日系企業には、扱うブランドの幅を見直す契機となりうる。法人の車両を入れ替える企業にとっても、比べる相手が増える。</p><h3>初参加組の販売体制に注目</h3><p>展示会での注目が、そのまま販売につながるとは限らない。価格、保証、部品の供給、中古車としての価値が見えてくるかが、新しいブランドが定着する条件になるとみられる。</p>",
+  "chart": {
+    "bars": [
+      {
+        "label": "前年同期",
+        "value": 43.8,
+        "display": "43.8%"
+      },
+      {
+        "label": "1-10月",
+        "value": 62.8,
+        "display": "62.8%"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "name": "CNA",
+      "title": "Singapore Motorshow 2027 to feature new brands, model debuts and Mediacorp celebs",
+      "url": "https://www.channelnewsasia.com/lifestyle/living/singapore-motorshow-2027-6737011",
+      "date": "2026-12-28"
+    },
+    {
+      "name": "OneShift",
+      "title": "Singapore Motorshow 2027 Returns With 47 Brands And Some Pretty Interesting Attractions",
+      "url": "https://www.oneshift.com/articles/news/singapore-motorshow-2027-returns-with-47-brands-and-some-pretty-interesting-attractions/",
+      "date": "2026-12-28"
+    },
+    {
+      "name": "Alvinology",
+      "title": "Singapore Motorshow 2027 Returns for 20th Edition with 47 Automotive Brands, New Model Launches and Luxury Car Showcases",
+      "url": "https://alvinology.com/2026/12/29/singapore-motorshow-2027-returns-for-20th-edition-with-47-automotive-brands-new-model-launches-and-luxury-car-showcases/",
+      "date": "2026-12-29"
+    },
+    {
+      "name": "Alvinology",
+      "title": "Singapore Motorshow 2027 Returns for 20th Edition with 38 Automotive Brands and Electric Car Lucky Draw",
+      "url": "https://alvinology.com/2026/10/17/singapore-motorshow-2027-returns-for-20th-edition-with-38-automotive-brands-and-electric-car-lucky-draw/",
+      "date": "2026-10-17"
+    },
+    {
+      "name": "EVolt",
+      "title": "Singapore car registrations by brand",
+      "url": "https://evolt.sg/car-registrations/",
+      "date": "2026-12-01"
+    }
+  ],
+  "seoTitle": "星モーターショー、47ブランド出展",
+  "seoDescription": "シンガポール・モーターショー2027は1月7日に開幕し、47ブランドが出展する。BAICやLi Autoなど4ブランドの初披露と、EVが6割を超えた市場での日系勢への影響を解説する。",
+  "tags": [
+    "シンガポール",
+    "モーターショー",
+    "BAIC",
+    "Li Auto",
+    "BYD",
+    "EV",
+    "JAMA"
+  ],
+  "articleType": "news",
+  "language": "ja",
+  "publishAt": "2026-12-29T16:50:00+09:00",
+  "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/singapore-motorshow-2027-47-brands-january-7-10-baic-arcfox-voyah-li-auto-debut.png"
+}

@@ -1,7 +1,622 @@
 {
-  "generatedAt": "2026-12-29T11:45:08+09:00",
+  "generatedAt": "2026-12-29T13:47:54+09:00",
   "site": "東南アジア経済新聞",
   "articles": [
+    {
+      "slug": "malaysia-yong-tai-courtyard-marriott-melaka-160-million-ringgit-sale-lapses",
+      "country": "マレーシア",
+      "category": "観光・航空",
+      "title": "マレーシアのヨンタイ、マラッカのマリオット系ホテル売却が不成立 1億6,000万リンギ",
+      "lead": "マレーシアの不動産会社ヨンタイ（Yong Tai）は12月28日、マラッカのホテル「コートヤード・バイ・マリオット」を1億6,000万リンギ（約62億円）で売る契約が失効したと発表した。前提の条件が満たされなかった。売却代金で借入金を減らす計画だったため、財務の立て直しは別の方法を探ることになる。",
+      "dataFigure": "1億6,000万",
+      "dataLabel": "失効したホテル売却契約の金額（リンギ）",
+      "dataSource": "ヨンタイの開示（The Edge 報道）、2026年12月28日",
+      "summaryHtml": "<ul><li>契約は2024年7月31日に、子会社とサザン・エンボイ（Southern Envoy）が結んだ。</li><li>ホテルは2023年4月に開業した5つ星で、客室は248室ある。</li><li>買い手は、今も取得に関心があると伝えているという。</li><li>ヨンタイの9月末の借入金は2億1,033万リンギ（約82億円）で、現金と預金は365万リンギだった。</li></ul>",
+      "bodyHtml": "<h3>約2年5か月で白紙に</h3><p>英字経済紙エッジによると、子会社は12月24日付の書簡を受け取った。前提条件の達成に影響する最近の事情を理由に、契約が効力を失うとの内容で、子会社もこれを受け入れた。具体的な事情は示されていない。</p><p>当初は代金の大半を借入金の返済に、残りを運転資金に充てる計画だった。2026年7〜9月期は売上高65万リンギに対し、594万リンギ（約2.3億円）の純損失を計上している。1億6,000万リンギの売却代金が入らないなか、手元の資金に比べて借入金が重く、次の手立てが問われる。</p><h3>会議需要を収益の柱に</h3><p>ヨンタイは当面、ホテルを持ち続ける。ブー・クアンルーン（Boo Kuang Loon）最高経営責任者は、ホテルが継続して収入を生んでいると説明した。宴会場は劇場形式で最大1,000人を収容でき、企業の会議では宿泊、食事、宴会の売り上げをまとめて見込める。</p><p>観光の繁閑に左右されにくい会議や研修の需要を増やせるかが、稼働をならすうえで鍵となる。ホテル単独の利益や稼働率は、今回の報道では確認できなかった。</p><h3>日系の投資家には条件の点検材料</h3><p>マレーシアでホテルの取得を考える日系の投資家にとっては、契約の締結から失効まで約2年5か月かかった点が参考になる。前提条件の期限、延長の回数、失効した場合の費用の負担を、契約の段階で詰めておく必要がある。</p><p>売り手の子会社には係争もある。建設会社クルジャヤ・プロスペック（Kerjaya Prospek）の子会社が2024年8月、契約代金の残り1億514万リンギ（約41億円）が未払いだと主張して提訴した。シャーアラム高等裁判所は2025年10月、この件に関わる裁定を取り消すよう求めたヨンタイ側の申し立てを認めた。ヨンタイ側は、金額は決算に計上済みで大きな影響は見込まないとしている。買い手にとっては、係争の有無も確認の対象となる。</p><h3>再交渉か、別の資金策か</h3><p>サザン・エンボイが関心を保っているため、条件を変えて交渉が再開する余地はある。ただし、新しい契約の時期や価格は示されていない。借入金を減らす代わりの計画をいつ出すかが、次の焦点となる。</p>",
+      "sources": [
+        {
+          "name": "The Edge Malaysia",
+          "title": "Yong Tai to keep Courtyard by Marriott Melaka as RM160 mil sale lapses",
+          "url": "https://theedgemalaysia.com/node/831137",
+          "date": "2026-12-28"
+        },
+        {
+          "name": "The Star",
+          "title": "Proposed RM160mil sale of Courtyard by Marriott Melaka lapses",
+          "url": "https://www.thestar.com.my/business/business-news/2026/12/28/rm160mil-sale-of-courtyard-by-marriot-melaka-lapses",
+          "date": "2026-12-28"
+        }
+      ],
+      "seoTitle": "ヨンタイ、マラッカのホテル売却が不成立",
+      "seoDescription": "マレーシアのヨンタイが、マラッカのコートヤード・バイ・マリオットを1億6,000万リンギで売る契約の失効を発表した。財務への影響と、ホテル投資の契約条件の注意点を解説する。",
+      "tags": [
+        "マレーシア",
+        "ヨンタイ",
+        "マラッカ",
+        "ホテル",
+        "コートヤード・バイ・マリオット",
+        "不動産投資"
+      ],
+      "articleType": "news",
+      "language": "ja",
+      "publishAt": "2026-12-29T17:40:00+09:00",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/malaysia-yong-tai-courtyard-marriott-melaka-160-million-ringgit-sale-lapses.png"
+    },
+    {
+      "slug": "philippines-pork-import-safeguard-february-25-2027-9100-tons-exemption",
+      "country": "フィリピン",
+      "category": "貿易・物流",
+      "title": "フィリピン、豚肉の輸入制限を2月25日まで延長 食品加工会社に9,100トンの例外枠",
+      "lead": "フィリピン農業省は12月28日、一部の豚肉の輸入を一時的に止める措置を30日延ばし、2027年2月25日までとしたと発表した。原料の不足を避けるため、条件を満たす加工会社には計9,100トンの輸入を認める。養豚業の保護と食品の供給の両立を図る内容で、食肉を使う企業は調達の見直しを迫られる。",
+      "dataFigure": "9,100トン",
+      "dataLabel": "加工会社に認める豚肉輸入の上限（2月25日まで）",
+      "dataSource": "フィリピン農業省、2026年12月28日",
+      "summaryHtml": "<ul><li>根拠は農業相が12月23日に出した省令35号で、もとの期限は2027年1月25日だった。</li><li>例外の対象は、食肉検査の免許を持ち、2026年1〜10月に豚肉を輸入した実績のある加工会社だ。</li><li>輸入した肉は加工用に限り、市場や小売店に回すことを禁じる。</li><li>豚の脂肪は例外に含まれない。</li></ul>",
+      "bodyHtml": "<h3>方針から正式な命令に</h3><p>農業省は12月中旬に延長の方針を示していた。今回は省令として決まり、加工会社向けの例外が加わった。現地紙デーリー・トリビューンによると、制限の期間は当初の60日から計90日となる。</p><p>延長は、輸入豚肉の関税を引き上げるよう養豚業界が求めた請願について、関税委員会が判断する時間を確保する狙いもある。豚のほほ肉を税率の高い区分に移す請願も審査の対象だ。発表によれば、この種の措置は最長200日まで延ばせる。</p><h3>会社ごとに月の上限</h3><p>9,100トンの枠は、2026年12月26日から2027年2月25日までの合計だ。農業省は会社ごとに月間のコンテナ数も決めた。ピュアフーズ・ホーメル（Purefoods Hormel）、ゼニス・フーズ（Zenith Foods）、フードスフィア（Foodsphere）は各30本まで、バージニア（Virginia）は24本まで、サンプライド（Sunpride）とレノ（Reno）は各11本となる。ほかに25社が、1〜8本の枠を割り当てられた。</p><p>フランシスコ・ティウ・ラウレル（Francisco P. Tiu Laurel Jr.）農業相は、国内の養豚農家を守る一方で、雇用を支える食品加工会社の需要にも応える必要があると説明した。</p><h3>日系の食品・外食企業は国内調達を確認</h3><p>例外は実績のある加工会社に限られる。レストランや小売り、新しく輸入を始める企業は使えない。現地で豚肉を使う日系の外食や食品会社は、仕入れ先が例外の対象かどうか、国産品に切り替えられるかを確かめたい。</p><p>輸入が絞られると、部位によっては国内の価格が上がる可能性がある。加工会社の枠も月ごとに上限があるため、一時的な需要の増加には応じにくい。鶏肉など、ほかの食材に需要が移ることも考えられる。</p><h3>次の焦点は関税の判断</h3><p>2月25日の期限までに、関税委員会が請願への結論を出すかが焦点となる。措置を再び延ばすのか、関税の引き上げに切り替えるのかで、輸入の費用は大きく変わる。輸出側の企業や商社も、通関の時期に注意が必要だ。</p>",
+      "sources": [
+        {
+          "name": "Department of Agriculture",
+          "title": "DA extends pork import safeguard, grants processors limited exemption",
+          "url": "https://www.da.gov.ph/da-extends-pork-import-safeguard-grants-processors-limited-exemption/",
+          "date": "2026-12-28"
+        },
+        {
+          "name": "Daily Tribune",
+          "title": "Gov't extends pork import safeguard, grants processors limited exemption",
+          "url": "https://tribune.net.ph/2026/12/28/govt-extends-pork-import-safeguard-grants-processors-limited-exemption",
+          "date": "2026-12-28"
+        }
+      ],
+      "seoTitle": "比の豚肉輸入制限、2月25日まで延長",
+      "seoDescription": "フィリピン農業省は豚肉の輸入を止める措置を2027年2月25日まで延ばし、加工会社に計9,100トンの例外を認めた。条件と会社別の枠、日系の食品・外食企業への影響を解説する。",
+      "tags": [
+        "フィリピン",
+        "農業省",
+        "豚肉",
+        "輸入制限",
+        "関税委員会",
+        "食品加工"
+      ],
+      "articleType": "news",
+      "language": "ja",
+      "publishAt": "2026-12-29T17:30:00+09:00",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/philippines-pork-import-safeguard-february-25-2027-9100-tons-exemption.png"
+    },
+    {
+      "slug": "vietnam-lao-cai-bat-xat-ba-sai-border-bridge-joined-december-28-2026",
+      "country": "ベトナム",
+      "category": "貿易・物流",
+      "title": "ベトナム・ラオカイ省の中越国境橋がつながる 全長330m、開通に向け仕上げ工事へ",
+      "lead": "ベトナム北部ラオカイ省と中国雲南省を結ぶ道路橋で12月28日、両岸から延びた橋桁をつなぐ式典が開かれた。全長330メートルで、総投資額は1.49兆ドン（約91億円）。仕上げと検査を経て使い始める。昆明とハノイ、ハイフォンを結ぶ物流の経路で、国境を越える貨物の能力が増す見通しだ。",
+      "dataFigure": "330m",
+      "dataLabel": "中越国境のバットサット―バーサイ道路橋の全長",
+      "dataSource": "ベトナム建設新聞、2026年12月28日",
+      "summaryHtml": "<ul><li>橋は紅河に架かり、ベトナムのバットサットと中国のバーサイを結ぶ。</li><li>両国が165メートルずつ建設を受け持ち、2025年3月31日に着工した。</li><li>幅は35.3メートルで、塔の低い斜張橋の形をとる。</li><li>ベトナム側の取り付け道路は232.5メートルで、路盤の工事まで終えた。</li></ul>",
+      "bodyHtml": "<h3>着工から約1年9か月で接続</h3><p>全長330メートル、総投資額1.49兆ドンの橋は、両国の共同事業だ。両国の政府は2023年12月に建設の協定に署名し、2024年4月に発効した。現地紙ティエンフォンによると、ベトナム側では川の中の橋脚の地盤が複雑で、雨や洪水の影響も受けた。難所の工事を越え、残るのは仕上げと品質の検査となる。</p><p>開通の日は、28日の報道では示されていない。橋がつながっても、税関や検疫の施設、接続する道路が整わなければ貨物は流れない。物流への効果が出る時期は、これらの準備にも左右される。</p><h3>国境貿易は3割増の見込み</h3><p>ラオカイ省の国境口を通る貿易は伸びている。地元紙によると、2026年の輸出入などの総額は約41億9,400万ドル（約6,790億円）となる見込みで、前年より31.46%増える。</p><p>既存のキムタイン第2国際道路国境口では、貨物を運ぶ車両が1日平均で約460台通る。鉄道の国境口の列車は1日2〜3本にとどまり、道路輸送の比重が大きいとみられる。新しい橋は、増える貨物を分散させる受け皿になりうる。</p><h3>日系企業は中国からの調達経路に注目</h3><p>ベトナム北部に工場を持つ企業には、中国の内陸から部品や原料を運ぶ経路の選択肢が増える可能性がある。昆明からラオカイを経てハノイ、ハイフォンに至る経路は、海上輸送や、ランソン省など東側の国境を使う輸送を補う役割が考えられる。</p><p>ただし、費用や所要時間がどれだけ減るかを示す数字は公表されていない。中国産の部材を多く使う企業は、輸出先が求める原産地の基準を満たすかどうかも、経路の選択とは別に確かめる必要がある。</p><h3>通関の態勢が次の焦点</h3><p>今後は、橋の検査が終わる時期と、通関できる貨物の種類や受け付け時間が示されるかが注目される。ハノイ方面への道路や、鉄道、国境口との接続も、回廊全体の使い勝手を左右する。</p>",
+      "sources": [
+        {
+          "name": "Báo Xây dựng",
+          "title": "Cầu đường bộ qua sông Hồng nối Việt Nam - Trung Quốc chính thức hợp long",
+          "url": "https://baoxaydung.vn/cau-duong-bo-qua-song-hong-noi-viet-nam-trung-quoc-chinh-thuc-hop-long-192261228111408315.htm",
+          "date": "2026-12-28"
+        },
+        {
+          "name": "Tiền Phong",
+          "title": "Hợp long cầu đường bộ 1.500 tỷ đồng kết nối Lào Cai với Trung Quốc",
+          "url": "https://tienphong.vn/hop-long-cau-duong-bo-1500-ty-dong-ket-noi-lao-cai-voi-trung-quoc-post1906998.tpo",
+          "date": "2026-12-28"
+        },
+        {
+          "name": "VietnamPlus",
+          "title": "Lào Cai hợp long cây cầu thứ tư nối Việt Nam-Trung Quốc",
+          "url": "https://www.vietnamplus.vn/lao-cai-hop-long-cay-cau-thu-tu-noi-viet-nam-trung-quoc-post1157122.vnp",
+          "date": "2026-12-28"
+        },
+        {
+          "name": "Báo Lào Cai",
+          "title": "Năm 2026, giá trị kim ngạch hàng hóa xuất nhập khẩu qua các cửa khẩu Lào Cai đạt hơn 4,19 tỷ USD",
+          "url": "https://baolaocai.vn/nam-2026-gia-tri-kim-ngach-hang-hoa-xuat-nhap-khau-qua-cac-cua-khau-lao-cai-dat-hon-419-ty-usd-post917692.html",
+          "date": "2026-12-18"
+        }
+      ],
+      "seoTitle": "ベトナム・ラオカイの中越国境橋が接続",
+      "seoDescription": "ベトナム・ラオカイ省と中国雲南省を結ぶ全長330メートルの道路橋が12月28日につながった。残る工程、伸びる国境貿易、日系企業の調達経路への影響を解説する。",
+      "tags": [
+        "ベトナム",
+        "ラオカイ省",
+        "中越国境",
+        "紅河",
+        "物流",
+        "国境貿易"
+      ],
+      "articleType": "news",
+      "language": "ja",
+      "publishAt": "2026-12-29T17:20:00+09:00",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/vietnam-lao-cai-bat-xat-ba-sai-border-bridge-joined-december-28-2026.png"
+    },
+    {
+      "slug": "thailand-state-enterprises-investment-41-47-billion-baht-october-november-2026",
+      "country": "タイ",
+      "category": "不動産・インフラ",
+      "title": "タイ国営企業の投資、2か月で414億7,400万バーツを執行 年間枠の16%、国鉄が最多",
+      "lead": "タイの国営企業44社と子会社6社の投資執行額が、2027年度の最初の2か月（2026年10〜11月）で414億7,400万バーツ（約1,980億円）となった。年間の枠の16%にあたる。執行額は国鉄が最も多く、鉄道や送配電、水道が中心だ。建設や設備の受注に関わる日系企業には、公共投資の進み具合を測る目安となる。",
+      "dataFigure": "16%",
+      "dataLabel": "国営企業の年間投資枠に対する執行率（10〜11月）",
+      "dataSource": "タイ国営企業政策委員会事務局（タイポスト報道）、2026年12月28日",
+      "summaryHtml": "<ul><li>年間の投資枠は2,657億3,100万バーツ（約1.27兆円）で、国営企業44社と子会社6社が対象だ。</li><li>執行額は国鉄が88億2,600万バーツ（約421億円）、地方配電公社が83億3,100万バーツ（約397億円）と続く。</li><li>首都圏配電公社、発電公社、地方水道公社も40億バーツ台を執行した。</li><li>財務省の当局は、各社に予算執行の加速を求めている。</li></ul>",
+      "bodyHtml": "<h3>ほぼ日割りのペース</h3><p>財務省傘下の国営企業政策委員会事務局（SEPO）のポンラジャック・ニムワッタナー（พลจักร นิ่มวัฒนา）局長が明らかにした。タイの2027年度は2026年10月に始まった。執行額の414億7,400万バーツは年間枠の16%で、12か月のうち2か月が過ぎた時点としては、均等に使った場合の約17%に近い水準だ。</p><p>執行額は国鉄が88.26億バーツ、地方配電公社が83.31億バーツ、首都圏配電公社が47.36億バーツ、発電公社が44.27億バーツ、地方水道公社が42.66億バーツだった。公表値から計算すると、枠に対する執行率は地方配電公社が約22%、国鉄が約18%、首都圏配電公社が約17%となる。公共事業は年度の後半に支払いが集まることもあり、出だしの数字だけで年間の達成を見通すのは難しい。</p><h3>大型案件は鉄道に集中</h3><p>年間の枠を事業別にみると、北部のデンチャイ―チェンライ―チェンコン鉄道が151億1,400万バーツ（約721億円）で最も大きい。首都圏の都市鉄道パープルラインの延伸が119億500万バーツ、タイ・中国高速鉄道の第1期が116億7,000万バーツで続く。</p><p>上位5件のうち4件が鉄道で、残る1件は地方の水道管の拡張だ。これらは2027年度に使う枠であり、総事業費ではない。</p><h3>日系企業には設備と周辺需要</h3><p>工事が予定どおり進めば、鉄鋼、建設機械、電気設備、信号などの需要を支える。配電網への投資は、工業団地の電力の安定にもつながる。タイに拠点を持つ日系の設備会社は、発注元ごとの執行の速さを営業計画の参考にできる。</p><p>一方、支払いが遅れれば下請けの資金繰りに響く。受注を検討する企業は、予算の枠だけでなく、検収から支払いまでの条件も確かめておきたい。民間の建設需要が弱い時期には、公共投資への依存が高まりやすい点にも注意がいる。</p><h3>年度後半の加速が課題</h3><p>SEPOは、各社の取締役会に入る財務省の代表を通じて執行を促す方針だ。今後の月次の実績で、大型の鉄道事業の支払いが計画に沿って増えるかが焦点となる。</p>",
+      "chart": {
+        "bars": [
+          {
+            "label": "国鉄",
+            "value": 88.26,
+            "display": "88.26億"
+          },
+          {
+            "label": "地方配電",
+            "value": 83.31,
+            "display": "83.31億"
+          },
+          {
+            "label": "首都配電",
+            "value": 47.36,
+            "display": "47.36億"
+          },
+          {
+            "label": "発電",
+            "value": 44.27,
+            "display": "44.27億"
+          },
+          {
+            "label": "地方水道",
+            "value": 42.66,
+            "display": "42.66億"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "name": "Thai Post",
+          "title": "2เดือนแรกปีงบ70‘รสก.’ลงทุนแตะ4.1หมื่นล้าน เมกะโปรเจ็กต์เบิกจ่ายคักคัก!",
+          "url": "https://www.thaipost.net/economy-news/1136972/",
+          "date": "2026-12-28"
+        },
+        {
+          "name": "Mitihoon",
+          "title": "รัฐวิสาหกิจอัดลงทุน 4.1 หมื่นล. รฟท. เบิกจ่ายแชมป์ 8.8 พันล.",
+          "url": "https://www.mitihoon.com/2026/12/28/708320/",
+          "date": "2026-12-28"
+        }
+      ],
+      "seoTitle": "タイ国営企業の投資、2か月で枠の16%",
+      "seoDescription": "タイの国営企業と子会社の計50社が2027年度の最初の2か月に414億7,400万バーツを投資に執行した。国鉄や配電公社の進み具合と、鉄道の大型案件、日系企業の受注への影響を解説する。",
+      "tags": [
+        "タイ",
+        "国営企業",
+        "SEPO",
+        "タイ国鉄",
+        "公共投資",
+        "高速鉄道"
+      ],
+      "articleType": "news",
+      "language": "ja",
+      "publishAt": "2026-12-29T17:10:00+09:00",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/thailand-state-enterprises-investment-41-47-billion-baht-october-november-2026.png"
+    },
+    {
+      "slug": "indonesia-idx-ipo-2026-nine-listings-2-57-trillion-rupiah-down-86-percent",
+      "country": "インドネシア",
+      "category": "金融・市場",
+      "title": "インドネシアの新規上場、2026年は9社に減少 調達額は86%減の2.57兆ルピア",
+      "lead": "インドネシア証券取引所（BEI）の新規株式公開（IPO）は、2026年に12月23日時点で9社となり、前年の26社から大きく減った。調達額は2.57兆ルピア（約229億円）と86%減で、引き下げ後の目標の15社にも届いていない。新規上場を通じた資金調達と、投資家が資金を回収する道が狭まっている。",
+      "dataFigure": "9社",
+      "dataLabel": "2026年の新規上場（12月23日時点）",
+      "dataSource": "インドネシア証券取引所（periskop.id 報道）、2026年12月28日",
+      "summaryHtml": "<ul><li>前年の調達額は18.11兆ルピア（約1,610億円）で、減少率は社数の65.38%より大きかった。</li><li>年間の目標は50社から15社に引き下げられており、取引所の社長が10月28日に認めていた。</li><li>上場の準備を進める企業は5社あり、素材が3社、エネルギーとヘルスケアが各1社だ。</li><li>取引所は2027年の目標を25社としている。</li></ul>",
+      "bodyHtml": "<h3>1社あたりの規模も縮小</h3><p>9社の調達額は計2.57兆ルピアで、18.11兆ルピアを集めた前年の26社から86%減った。1社あたりの平均も約2,856億ルピア（約25億円）と、単純計算で約7,000億ルピアだった前年を下回る。社数だけでなく案件の規模も小さくなった。大型の上場が乏しかったことがうかがえる。</p><p>目標の修正は、取引所のジェフリー・ヘンドリック（Jeffrey Hendrik）社長が確認した。当初は規模の大きい「灯台型」のIPOを6社見込んでいた。確認した報道は、減少の理由について取引所の説明を示していない。</p><h3>債券は174兆ルピアを調達</h3><p>企業の資金調達が止まったわけではない。債券とイスラム債（スクーク）の発行は、12月23日までに71の発行体で計174.25兆ルピア（約1.55兆円）に達した。既存の株主に新株を割り当てる増資も49.48兆ルピア（約4,400億円）あった。</p><p>新しく上場する企業の資金調達は細ったが、信用力のある企業は債券市場を使えている。上場前の中堅企業ほど、選べる手段が限られる構図とみられる。</p><h3>合弁先や投資先の出口に影響</h3><p>現地企業に出資する日系企業や投資会社にとって、IPOは持ち分を売却する主な手段の一つだ。上場が難しい状態が続けば、事業会社への売却や既存株主による買い取りも含めて、回収の計画を見直す必要が出てくる。</p><p>合弁先が上場を前提に成長資金を集める計画を持つ場合は、延期に備えて銀行借り入れや増資の余地を確かめておきたい。上場を待つ企業との提携では、資金を確保できる時期も交渉の論点になる。</p><h3>2027年は25社を目指す</h3><p>準備中の5社は2027年に上場する可能性があるが、日程は決まっていない。企業評価を担当するサイドゥ・ソリヒン（Saidu Solihin）取締役は、各社がまだ手続きを進めている段階だと説明した。目標の25社には、これから準備を始める企業も多く必要となる。</p>",
+      "chart": {
+        "bars": [
+          {
+            "label": "25年",
+            "value": 26,
+            "display": "26社"
+          },
+          {
+            "label": "26年",
+            "value": 9,
+            "display": "9社"
+          },
+          {
+            "label": "27年目標",
+            "value": 25,
+            "display": "25社"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "name": "periskop.id",
+          "title": "Jumlah IPO BEI Merosot 65% pada 2026, Dana yang Dihimpun Anjlok 86%",
+          "url": "https://periskop.id/pasar-modal/20261228/jumlah-ipo-bei-merosot-65-pada-2026-dana-yang-dihimpun-anjlok-86",
+          "date": "2026-12-28"
+        },
+        {
+          "name": "periskop.id",
+          "title": "Target IPO BEI Dipangkas 70%, Realisasi 2026 Tetap Tak Capai Sasaran",
+          "url": "https://periskop.id/pasar-modal/20261229/target-ipo-bei-dipangkas-70-realisasi-2026-tetap-tak-capai-sasaran",
+          "date": "2026-12-29"
+        },
+        {
+          "name": "Kontan",
+          "title": "5 Perusahaan Antre IPO Saham di BEI Jelang 2027, Ini Bocoran Resmi BEI!",
+          "url": "https://investasi.kontan.co.id/news/5-perusahaan-antre-ipo-saham-di-bei-jelang-2027-ini-bocoran-resmi-bei",
+          "date": "2026-12-29"
+        }
+      ],
+      "seoTitle": "インドネシアのIPO、2026年は9社",
+      "seoDescription": "インドネシア証券取引所の2026年の新規上場は12月23日時点で9社、調達額は86%減の2.57兆ルピア。債券市場との違いと、日系企業の出資先の回収計画への影響を解説する。",
+      "tags": [
+        "インドネシア",
+        "インドネシア証券取引所",
+        "BEI",
+        "IPO",
+        "資金調達",
+        "社債"
+      ],
+      "articleType": "news",
+      "language": "ja",
+      "publishAt": "2026-12-29T17:00:00+09:00",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/indonesia-idx-ipo-2026-nine-listings-2-57-trillion-rupiah-down-86-percent.png"
+    },
+    {
+      "slug": "singapore-motorshow-2027-47-brands-january-7-10-baic-arcfox-voyah-li-auto-debut",
+      "country": "シンガポール",
+      "category": "企業・産業",
+      "title": "シンガポール・モーターショー、1月7日開幕で47ブランド BAICやLi Autoが初参加",
+      "lead": "シンガポール・モーターショー2027が1月7〜10日に開かれ、47の自動車ブランドが出展する。20回目の今回は、BAIC（北京汽車）やLi Auto（理想汽車）など4ブランドが同国で正式に初披露となる。新車の6割超が電気自動車（EV）になった市場で、日系を含む既存勢との競争が一段と激しくなる。",
+      "dataFigure": "47ブランド",
+      "dataLabel": "シンガポール・モーターショー2027の出展数",
+      "dataSource": "CNA、2026年12月28日",
+      "summaryHtml": "<ul><li>会場はサンテック・シンガポール国際会議展示場で、4フロアの計2万1,000平方メートルを使う。</li><li>初披露の4ブランドはBAIC、ARCFOX、VOYAH、Li Autoだ。</li><li>日系ではトヨタ、レクサス、ホンダ、日産、マツダ、スバル、スズキが出展者の一覧に載る。</li><li>一般の入場券は10シンガポールドル（約1,250円）で、7日には先行入場の券も売る。</li></ul>",
+      "bodyHtml": "<h3>10月の発表から9ブランド増</h3><p>主催はシンガポール自動車販売業者協会（MTA）で、メディア大手のメディアコープが協力する。10月に伝えられた段階では38ブランドの予定だったが、開幕を前に47に増えた。日本自動車工業会（JAMA）も催しを支援する。</p><p>比亜迪（BYD）は「ATTO 5」と「RACCO」を先行公開し、メルセデス・ベンツは電動の「Cクラス」と「GLA」を市場に投入する。リープモーター、Xpeng、Zeekrも新型車を並べる予定で、展示の話題はEVが中心となりそうだ。</p><h3>新車の62.8%がEVに</h3><p>市場の変化は速い。陸上交通庁（LTA）のデータを集計したサイト、EVoltによると、2026年1〜10月の新車登録に占めるEVの割合は62.8%で、前年同期の43.8%から大きく上がった。</p><p>同サイトの分類では、中国本土のブランドの割合は2020年の0.8%から、2026年1〜10月に48.3%へ伸びた。ブランド別の首位はBYDの1万1,247台だ。2005年にはトヨタが首位だった。なお、ブランドの国別の分類はLTAの公式なものではなく、サイト独自の集計である。</p><h3>日系メーカーと部品会社への影響</h3><p>シンガポールは車両購入権（COE）の制度で新車の台数が抑えられている。新しいブランドの参入は市場を広げるより、限られた台数の奪い合いを強める面が大きい。日系メーカーは、ハイブリッド車の強みをどう伝え、EVの品ぞろえをどこまで増やすかが問われる。</p><p>販売店や整備、保険、充電に関わる日系企業には、扱うブランドの幅を見直す契機となりうる。法人の車両を入れ替える企業にとっても、比べる相手が増える。</p><h3>初参加組の販売体制に注目</h3><p>展示会での注目が、そのまま販売につながるとは限らない。価格、保証、部品の供給、中古車としての価値が見えてくるかが、新しいブランドが定着する条件になるとみられる。</p>",
+      "chart": {
+        "bars": [
+          {
+            "label": "前年同期",
+            "value": 43.8,
+            "display": "43.8%"
+          },
+          {
+            "label": "1-10月",
+            "value": 62.8,
+            "display": "62.8%"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "name": "CNA",
+          "title": "Singapore Motorshow 2027 to feature new brands, model debuts and Mediacorp celebs",
+          "url": "https://www.channelnewsasia.com/lifestyle/living/singapore-motorshow-2027-6737011",
+          "date": "2026-12-28"
+        },
+        {
+          "name": "OneShift",
+          "title": "Singapore Motorshow 2027 Returns With 47 Brands And Some Pretty Interesting Attractions",
+          "url": "https://www.oneshift.com/articles/news/singapore-motorshow-2027-returns-with-47-brands-and-some-pretty-interesting-attractions/",
+          "date": "2026-12-28"
+        },
+        {
+          "name": "Alvinology",
+          "title": "Singapore Motorshow 2027 Returns for 20th Edition with 47 Automotive Brands, New Model Launches and Luxury Car Showcases",
+          "url": "https://alvinology.com/2026/12/29/singapore-motorshow-2027-returns-for-20th-edition-with-47-automotive-brands-new-model-launches-and-luxury-car-showcases/",
+          "date": "2026-12-29"
+        },
+        {
+          "name": "Alvinology",
+          "title": "Singapore Motorshow 2027 Returns for 20th Edition with 38 Automotive Brands and Electric Car Lucky Draw",
+          "url": "https://alvinology.com/2026/10/17/singapore-motorshow-2027-returns-for-20th-edition-with-38-automotive-brands-and-electric-car-lucky-draw/",
+          "date": "2026-10-17"
+        },
+        {
+          "name": "EVolt",
+          "title": "Singapore car registrations by brand",
+          "url": "https://evolt.sg/car-registrations/",
+          "date": "2026-12-01"
+        }
+      ],
+      "seoTitle": "星モーターショー、47ブランド出展",
+      "seoDescription": "シンガポール・モーターショー2027は1月7日に開幕し、47ブランドが出展する。BAICやLi Autoなど4ブランドの初披露と、EVが6割を超えた市場での日系勢への影響を解説する。",
+      "tags": [
+        "シンガポール",
+        "モーターショー",
+        "BAIC",
+        "Li Auto",
+        "BYD",
+        "EV",
+        "JAMA"
+      ],
+      "articleType": "news",
+      "language": "ja",
+      "publishAt": "2026-12-29T16:50:00+09:00",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/singapore-motorshow-2027-47-brands-january-7-10-baic-arcfox-voyah-li-auto-debut.png"
+    },
+    {
+      "slug": "malaysia-sd-guthrie-kuala-selangor-land-sale-767-77-million-ringgit",
+      "country": "マレーシア",
+      "category": "不動産・インフラ",
+      "title": "SDガスリー、クアラ・セランゴールの用地売却額を7億6,777万リンギに変更 契約条件が整う",
+      "lead": "マレーシアのパーム油大手SDガスリー（SD Guthrie）は12月28日、クアラ・セランゴールの農園用地の売却額を7億6,777万リンギ（約298億円）に改めた。測量で面積が減ったためだ。契約の条件もすべて満たした。用地は不動産大手との折半出資会社に渡り、産業・物流拠点の開発が前に進む。",
+      "dataFigure": "983エーカー",
+      "dataLabel": "測量で確定した売却用地の面積（概数）",
+      "dataSource": "SDガスリーの開示（The Star 報道）、2026年12月28日",
+      "summaryHtml": "<ul><li>売却額は当初の7億9,831万リンギから3,054万リンギ（約12億円）下がった。</li><li>対象の面積は約1,021.93エーカーから約982.83エーカー（約398ヘクタール）になった。</li><li>税引き後の売却益の見込みは、約4億800万リンギから3億9,200万リンギ（約152億円）に改めた。</li><li>手取り額は約6億9,100万リンギ（約268億円）で、運転資金と合弁会社への投資に使う。</li></ul>",
+      "bodyHtml": "<h3>値引きではなく面積の確定</h3><p>売却するのはブキット・ケラヨン農園の一部で、7億9,831万リンギだった代金が7億6,777万リンギになる。2026年7月15日に結んだ2件の契約が、28日までに無条件となった。金額の変更は測量で確定した面積に合わせたもので、確定した約983エーカーで割ると1エーカーあたり約78万リンギで、当初の計算とほぼ変わらない。土地の評価が下がったと受け取るのは適切でない。</p><p>買い手はケラヨン・ディベロップメントの名が付く2社だ。英字経済紙エッジは、サイム・ダービー・プロパティ（Sime Darby Property）との折半出資の合弁会社への売却だと伝えている。</p><h3>農園から産業・物流の拠点へ</h3><p>両社は2025年11月、クアラ・セランゴールで3,000エーカーの全体計画を発表した。そのうち1,000エーカーを合弁で開発する。クラン港から約40分の場所で、西海岸高速道路（WCE）に直結し、将来開業する東海岸鉄道（ECRL）にもつながる計画だ。</p><p>SDガスリーにとっては、農園として持っていた土地の価値を引き出す取り組みとなる。帳簿上の価額は1,200万リンギで、売却額との差が大きい。パーム油の市況に左右されにくい収益源を育てる狙いもあるとみられる。</p><h3>日系企業には立地の選択肢</h3><p>クラン港に近い工業用地は、輸出入の多い製造業や物流会社に向く。セランゴール州で工場の拡張や倉庫の集約を考える日系企業には、中長期の候補となりうる。</p><p>ただし、今回決まったのは用地の移転に関わる条件で、区画の販売時期や価格、電力と水の供給能力は示されていない。検討する企業は、港までの所要時間だけでなく、道路の接続や造成の日程も確かめる必要がある。</p><h3>開発計画の具体化が次の段階</h3><p>売却益は2026年12月期に計上される見込みだ。今後は合弁会社が造成の着手や最初の入居企業をいつ示すかが焦点となる。</p>",
+      "sources": [
+        {
+          "name": "The Star",
+          "title": "SD Guthrie revises Kuala Selangor land disposal value to RM767.77mil",
+          "url": "https://www.thestar.com.my/business/business-news/2026/12/28/sd-guthrie-revises-kuala-selangor-land-disposal-value-to-rm76777mil",
+          "date": "2026-12-28"
+        },
+        {
+          "name": "The Edge Malaysia",
+          "title": "Maybank, Hektar REIT, SD Guthrie, SkyGate, Datasonic, Dialog, Yong Tai, Nexgram, Techna-X, PLB Engineering, OGX, MN Holdings & LAC Med",
+          "url": "https://theedgemalaysia.com/node/831213",
+          "date": "2026-12-28"
+        },
+        {
+          "name": "The Star",
+          "title": "Sime Darby Property, SD Guthrie form JV to develop 3,000-acre industrial corridor in Selangor",
+          "url": "https://www.thestar.com.my/business/business-news/2025/11/07/sime-darby-property-sd-guthrie-form-jv-to-develop-3000-acre-industrial-corridor-in-selangor",
+          "date": "2025-11-07"
+        }
+      ],
+      "seoTitle": "SDガスリー、用地売却額を改定",
+      "seoDescription": "マレーシアのSDガスリーがクアラ・セランゴールの用地売却額を7億6,777万リンギに改め、契約の条件も整った。産業・物流拠点の開発計画と日系企業の立地への影響を解説する。",
+      "tags": [
+        "マレーシア",
+        "SDガスリー",
+        "サイム・ダービー・プロパティ",
+        "クアラ・セランゴール",
+        "工業用地",
+        "クラン港"
+      ],
+      "articleType": "news",
+      "language": "ja",
+      "publishAt": "2026-12-29T16:40:00+09:00",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/malaysia-sd-guthrie-kuala-selangor-land-sale-767-77-million-ringgit.png"
+    },
+    {
+      "slug": "philippines-vingroup-vinmec-manila-bay-hospital-450-beds-decision-mid-2027",
+      "country": "フィリピン",
+      "category": "企業・産業",
+      "title": "越ビングループ、マニラ湾岸に約450床の病院を検討 2027年半ばに結論の見通し",
+      "lead": "フィリピン貿易産業省は、ベトナムの複合企業ビングループ（Vingroup）がマニラ湾の地区に約450床の病院を計画していると明らかにした。2027年半ばまでに結論を出す見通しだ。実現すれば傘下の医療会社ビンメック（Vinmec）の初進出となり、EV工場に続く投資が医療に広がる。",
+      "dataFigure": "約450床",
+      "dataLabel": "マニラ湾の地区で検討中の病院の規模",
+      "dataSource": "フィリピン貿易産業省（BusinessWorld 報道）、2026年12月28日",
+      "summaryHtml": "<ul><li>病院には、療養しながら過ごせる個室のヴィラも設ける構想だ。</li><li>現地メディアのContext.phは、マニラ湾沿いの400ヘクタールの用地を検討していると報じた。</li><li>テーマパークの開発も検討するが、詳しい内容は公表されていない。</li><li>投資額、工期、現地の提携先はいずれも公表されていない。</li></ul>",
+      "bodyHtml": "<h3>用地の取得方法も未定</h3><p>マリア・クリスティーナ・ロケ（Maria Cristina A. Roque）貿易産業相が12月に記者団に語った。Context.phによると、同社は用地を買うか借りるかを含めて2027年5月までに計画を固めたい考えで、フィリピン企業との提携にも前向きだという。</p><p>ビンメックはベトナムで12の病院と7つの診療所、1つの研究センターを運営する。ロケ氏は、フィリピンの看護師や医師を雇うことになると述べた。約450床の病院が動き出せば、海外で働く医療人材が多い同国にとって、国内の働き口が増える効果が考えられる。</p><h3>EV工場に続く2つ目の柱</h3><p>ビングループは自動車子会社のビンファスト（VinFast）を通じ、ルソン島中部のニュークラークシティで500ヘクタールの生産拠点を計画している。11月26日に基地転換開発公社（BCDA）と土地の賃借に向けた条件書に署名し、2027年1〜3月の着工を目指す。</p><p>ビンファストはEV産業向けの優遇制度「EVIS」も申請する予定だ。制度の総額は600億ペソ（約1,524億円）で、4社の枠に各150億ペソ（約381億円）を用意する。病院の構想はこの工場とは別の事業となる。</p><h3>日系企業には競争と商機の両面</h3><p>マニラ首都圏の私立病院には、患者と医療人材の両方で新たな競争相手が現れる可能性がある。駐在員の受診先を手配する企業にとっては、選択肢が増えることにもなる。</p><p>建設、医療機器、病院運営の支援を手がける日系企業には受注の機会となりうる。もっとも、発注の時期や調達の方針は示されておらず、現段階で需要を見込むのは早い。EV、医療、娯楽を並行して進める場合に、資金と人材をどう配分するかも見極めたい。</p><h3>5月に向けた用地の選定が焦点</h3><p>今回の内容は、フィリピン政府側の説明に基づく。確認した報道には、ビングループ自身の発表は含まれていない。まずは用地と現地の提携先が決まるか、投資額が示されるかが、構想の確度を測る目安となる。</p>",
+      "sources": [
+        {
+          "name": "BusinessWorld",
+          "title": "Vingroup considering PHL hospital investment",
+          "url": "https://bworldonline.com/economy/2026/12/28/803596/vingroup-considering-phl-hospital-investment/",
+          "date": "2026-12-28"
+        },
+        {
+          "name": "Context.ph",
+          "title": "Vingroup eyes 400-hectare Manila Bay site for hospital, theme park",
+          "url": "https://context.ph/2026/12/29/vingroup-eyes-400-hectare-manila-bay-site-for-hospital-theme-park/",
+          "date": "2026-12-29"
+        }
+      ],
+      "seoTitle": "ビングループ、比マニラ湾岸で病院を検討",
+      "seoDescription": "ベトナムのビングループがマニラ湾の地区で約450床の病院を検討している。用地や提携先は未定で、結論は2027年半ばの見通し。EV工場との関係と日系企業への影響を解説する。",
+      "tags": [
+        "フィリピン",
+        "ビングループ",
+        "ビンメック",
+        "ビンファスト",
+        "貿易産業省",
+        "病院"
+      ],
+      "articleType": "news",
+      "language": "ja",
+      "publishAt": "2026-12-29T16:30:00+09:00",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/philippines-vingroup-vinmec-manila-bay-hospital-450-beds-decision-mid-2027.png"
+    },
+    {
+      "slug": "vietnam-cai-mep-ha-port-complex-eia-consultation-906-hectare-logistics-center",
+      "country": "ベトナム",
+      "category": "不動産・インフラ",
+      "title": "ベトナム・カイメップハ港湾複合体、906haの物流拠点計画を公表 環境影響の意見聴取",
+      "lead": "ベトナム農業環境省が、ホーチミン市のカイメップハ港湾複合体について、物流センターと工業・都市区の環境影響評価への意見を募っている。総投資額204.66兆ドン（約1.25兆円）の事業で、906ヘクタールの物流拠点の詳細が明らかになった。南部の輸出入の経路と工場の立地を左右する可能性がある。",
+      "dataFigure": "906ha",
+      "dataLabel": "カイメップハ物流センターの計画面積",
+      "dataSource": "環境影響評価報告書（The Investor、2026年12月28日報道）",
+      "summaryHtml": "<ul><li>物流センターは倉庫の床面積が245万平方メートル超で、稼働後は約1万8,900人が働く計画だ。</li><li>物流センターの建設は2027年1月から2032年12月まで。2030年から段階的に使い始め、2033年に全体を動かす。</li><li>隣接する計画のコンテナ港は33バースで、年2,340万TEU（20フィートコンテナ換算）の能力を見込む。</li><li>事業者はビングループ系のカンゾー都市観光が率いる5社連合で、同社の比率は30%だ。</li></ul>",
+      "bodyHtml": "<h3>港・物流・工業を一体で開発</h3><p>複合体は約2,537ヘクタール、総投資額204.66兆ドンで、3つの区域に分かれる。投資額が最も大きいのは153.55兆ドン（約9,370億円）を投じるコンテナ港で、岸壁の長さは約12キロに及ぶ。今回の意見聴取は港そのものではなく、背後の物流センターと工業・都市区が対象だ。</p><p>物流センターの面積は約906ヘクタールで、承認済みの投資額は28.6兆ドン（約1,740億円）。現地メディアのZnewsによると、はしけ用の25バースも設け、最大5,000載貨重量トンの船を受け入れる。内陸水運の港に90ヘクタールを充て、倉庫と同じ区域に置く構想だ。</p><h3>工業区はハイテクと電子組み立てを想定</h3><p>工業・都市区は851ヘクタールに22.51兆ドン（約1,370億円）を投じ、うち488ヘクタールを工業用地に充てる。ハイテク産業や電子機器の組み立てを誘致し、約4万人の雇用を見込む。約5万7,000人が住む街区も隣に造る。</p><p>3つの区域は、2026年7月に設けられた4,174ヘクタールの自由貿易区の中にある。港の近くで保管、加工、輸出までを済ませられれば、工業団地から港まで運ぶ費用と時間を減らせる可能性がある。</p><h3>日系企業は段階的な稼働を前提に</h3><p>南部に工場を持つ日系の製造業や物流会社には、将来の倉庫や輸出拠点の選択肢となりうる。ただし、物流センターの一部稼働でも早くて2030年で、当面の輸送計画に織り込める段階ではない。</p><p>示された数字は計画段階の見込みである点にも注意がいる。賃料や入居条件、自由貿易区での優遇の細部は、今回の報道では示されていない。</p><h3>資金調達と環境への対応が課題</h3><p>投資家の自己資金は約30.7兆ドン（約1,870億円）と全体の15%で、残りは別の資金源から集める。資金調達の進み方が工期を左右するとみられる。物流センターの区域には約125ヘクタールのマングローブの生態用地も含まれ、意見聴取の結果が計画にどう反映されるかが注目される。</p>",
+      "chart": {
+        "bars": [
+          {
+            "label": "港",
+            "value": 153.55,
+            "display": "153.55兆"
+          },
+          {
+            "label": "物流",
+            "value": 28.6,
+            "display": "28.6兆"
+          },
+          {
+            "label": "工業都市",
+            "value": 22.51,
+            "display": "22.51兆"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "name": "The Investor",
+          "title": "HCMC seeks public feedback on environmental impact assessment for $7.9 bln port complex",
+          "url": "https://theinvestor.vn/hcmc-seeks-public-feedback-on-environmental-impact-assessment-for-79-bln-port-complex-d20795.html",
+          "date": "2026-12-28"
+        },
+        {
+          "name": "Znews",
+          "title": "Vingroup công bố hai phân khu tại 'siêu' cảng biển 204.000 tỷ ở TP.HCM",
+          "url": "https://znews.vn/vingroup-cong-bo-hai-phan-khu-tai-sieu-cang-bien-204000-ty-o-tphcm-post1706281.html",
+          "date": "2026-12-28"
+        }
+      ],
+      "seoTitle": "カイメップハ港、906haの物流拠点計画",
+      "seoDescription": "ホーチミン市のカイメップハ港湾複合体で、906ヘクタールの物流センターなどの環境影響評価の意見聴取が進む。計画の規模と工期、日系企業の立地への影響を解説する。",
+      "tags": [
+        "ベトナム",
+        "カイメップハ",
+        "ホーチミン市",
+        "ビングループ",
+        "自由貿易区",
+        "物流センター"
+      ],
+      "articleType": "news",
+      "language": "ja",
+      "publishAt": "2026-12-29T16:20:00+09:00",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/vietnam-cai-mep-ha-port-complex-eia-consultation-906-hectare-logistics-center.png"
+    },
+    {
+      "slug": "thailand-thisa-cabinet-postponed-after-new-year-tax-limit-1-million-baht-plan",
+      "country": "タイ",
+      "category": "政治・政策",
+      "title": "タイの新貯蓄口座THISA、閣議提出を年明けに延期 優遇枠は計100万バーツへ拡大案",
+      "lead": "タイ財務省は12月28日、個人向けの貯蓄・投資口座「THISA」を29日の閣議に提出しないと明らかにした。税優遇の枠を合計80万バーツから100万バーツ（約477万円）に広げる案などを詰めるためで、提出は早くても年明けになる。1月1日の買い付け開始は変えない方針だが、細部は決まっていない。",
+      "dataFigure": "100万バーツ",
+      "dataLabel": "THISAの税優遇枠の合計（検討中の案）",
+      "dataSource": "タイ財務省報道官（インフォクエスト報道）、2026年12月28日",
+      "summaryHtml": "<ul><li>所得から控除できる枠は60万バーツ（約286万円）のまま変えない。</li><li>控除はできないが配当などが非課税になる枠は、20万バーツから40万バーツ（約191万円）に増やす方向だ。</li><li>既存の退職投資信託（RMF）から移る人が優遇を失わないよう、移行の条件を調整している。</li><li>対象は個別株、債券、投資信託で、デジタル資産は含まない。</li></ul>",
+      "bodyHtml": "<h3>「今週提出」から一転</h3><p>財務省報道官を務める財政政策局のビニット・ウィセートスワンナプーム（Vinit Visessuvanapoom）局長が説明した。THISAはこれまで今週の閣議にかけるとみられていたが、関係機関との調整に時間をかけることにした。</p><p>最大の論点は、すでにRMFで積み立てている人の扱いだ。RMFからTHISAへ移る過程で条件が途切れると、過去の積み立てに対する優遇に影響が出かねない。局長は制度の骨格は固まったとしつつ、最終的な金額は閣議の決定を待つよう求めた。</p><h3>増えるのは非課税の枠</h3><p>今回の案で枠の合計は80万バーツから100万バーツに増えるが、広がるのは所得控除ではなく運用益の非課税枠の方だ。経済メディアのミティフンは、配当、利子、有価証券の売却益を非課税の対象に挙げた。所得控除の枠は据え置くため、毎年の所得税がすぐに減る額が増えるわけではない。</p><p>会社の積立基金（プロビデントファンド）や公務員向けの年金基金に積み立てた分も、枠の計算に含める。すでに会社の基金で多く積み立てている人ほど、THISAで新たに使える控除は小さくなる可能性がある。</p><h3>日系企業は社員への案内を急がない</h3><p>タイ法人の人事部門にとっては、1月の説明内容が固まらない状態が続く。閣議の承認より先に1月1日の開始日を迎える見通しで、開始直後の手続きには不確かさが残る。社員には、100万バーツは検討中の案であり、確定した上限ではないと伝えるのが安全だろう。</p><p>積立基金の拠出率を見直す企業は、控除枠との重なりも確かめておきたい。タイで所得税を申告する駐在員が使えるかどうかは、今回確認した報道には書かれていない。</p><h3>年明けの閣議で何が決まるか</h3><p>次の焦点は、新年の休暇明けの閣議に案が出るかどうかだ。優遇枠の金額に加え、RMFからの移行の方法、1月1日以降の買い付けをどう扱うかが示されるかを確認する必要がある。</p>",
+      "chart": {
+        "bars": [
+          {
+            "label": "従来案",
+            "value": 80,
+            "display": "80万"
+          },
+          {
+            "label": "検討案",
+            "value": 100,
+            "display": "100万"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "name": "InfoQuest",
+          "title": "รอเก้อ!! THISA ยังไม่เข้า ครม.พรุ่งนี้ โฆษกคลังชี้อยู่ระหว่างปรับเพิ่มวงเงินสิทธิประโยชน์ทางภาษี",
+          "url": "https://www.infoquest.co.th/2026/699571",
+          "date": "2026-12-28"
+        },
+        {
+          "name": "Post Today",
+          "title": "คลังเลื่อนเสนอ ครม. มาตรการ THISA เล็งเพิ่มสิทธิภาษี 1 ล้านบาท",
+          "url": "https://www.posttoday.com/business/753968",
+          "date": "2026-12-28"
+        },
+        {
+          "name": "Mitihoon",
+          "title": "คลัง ขยับเพิ่มวงเงินลดหย่อนภาษี TISA จาก 8 แสนเป็น 1 ล้านบาท",
+          "url": "https://www.mitihoon.com/2026/12/28/708303/",
+          "date": "2026-12-28"
+        }
+      ],
+      "seoTitle": "タイTHISA、閣議提出を年明けに延期",
+      "seoDescription": "タイ財務省は新貯蓄口座THISAの閣議提出を年明けに延ばし、税優遇枠を計100万バーツに広げる案を詰める。変更点と、日系企業の人事部門が注意すべき点を解説する。",
+      "tags": [
+        "タイ",
+        "THISA",
+        "財務省",
+        "RMF",
+        "所得控除",
+        "ビニット"
+      ],
+      "articleType": "news",
+      "language": "ja",
+      "publishAt": "2026-12-29T16:10:00+09:00",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/thailand-thisa-cabinet-postponed-after-new-year-tax-limit-1-million-baht-plan.png"
+    },
+    {
+      "slug": "indonesia-subsidized-fuel-2027-price-undecided-cash-transfer-option-december-28",
+      "country": "インドネシア",
+      "category": "エネルギー・環境",
+      "title": "インドネシアの補助金燃料、27年初めの価格は未定 現金給付への振り替えも検討対象に",
+      "lead": "インドネシアのアイルランガ経済担当調整相は12月28日、補助金付き燃料の2027年の価格について、まだ何も決まっていないと述べた。補助金を現金給付に振り替える案も検討する。価格の据え置きは12月31日が期限で、輸送費や家計に響く判断が年明けに持ち越される可能性がある。",
+      "dataFigure": "475.3兆ルピア",
+      "dataLabel": "11月末までの補助金・補償支出（エネルギー以外を含むとの報道もある）",
+      "dataSource": "インドネシア財務省のデータ（investor.id 報道）、2026年12月28日",
+      "summaryHtml": "<ul><li>補助金付きガソリン「プルタライト」は1リットル1万ルピア（約89円）、補助金付き軽油は同6,800ルピア（約61円）で、28日時点の価格は変わっていない。</li><li>スアハシル財務相は、2027年に必要な補助金と補償の額を計算し直していると説明した。</li><li>2026年のインドネシア産原油価格（ICP）は平均で1バレル約95ドルとなる見込みで、予算の前提の70ドルを大きく上回る。</li><li>1〜11月の補助金付き燃料の消費は1,710万キロリットルと、前年同期より9.5%増えた。</li></ul>",
+      "bodyHtml": "<h3>期限の直前でも結論は出ず</h3><p>アイルランガ・ハルタルト（Airlangga Hartarto）調整相は、燃料価格は政府内で議論したうえで、しかるべき時期に扱うと説明した。値上げを断食明け大祭（レバラン）の後まで待つのかとの質問にも、決まっていないと答えた。</p><p>現金給付については、まず検討するとの回答にとどまる。対象となる世帯、金額、始める時期はいずれも示されておらず、制度の導入が決まったわけではない。</p><h3>原油高で膨らむ財政負担</h3><p>政府が価格を抑える費用は重くなっている。investor.idによると、補助金と補償の支出は11月末までに475.3兆ルピア（約4.23兆円）となり、予算の106.3%に達した。同メディアは背景に原油高とルピア相場を挙げる。ベリタサトゥ（Beritasatu）は、この額にはエネルギー以外の分も含まれると伝えている。</p><p>2027年予算はエネルギー補助金を261.5兆ルピア（約2.33兆円）としている。このうち燃料と3キロ入りLPGが131.39兆ルピア、電力が130.11兆ルピアだ。ICPの前提は75ドルで、2026年の平均見込みより20ドル低い。原油が高止まりすれば、予算の積み増しか、価格や配り方の見直しを迫られる。</p><h3>日系企業は輸送費と需要の両面に注意</h3><p>価格を引き上げれば、まず通勤や小口配送の費用に影響する。補助金付き燃料を直接使わない企業でも、運送会社の運賃交渉や従業員の交通手当を通じて負担が及びうる。</p><p>現金給付への振り替えは、燃料を多く使う層から所得の低い層へ支援の重心を移す効果が考えられる。一方、燃料の値上がりが先に進めば、二輪車や日用品の需要を冷やすおそれもある。販売計画では、値上げの幅だけでなく給付の時期も合わせて見ておきたい。</p><h3>年明けの発表が焦点</h3><p>当面の焦点は、1月1日以降の価格を政府がいつ、どのような形で示すかだ。スアハシル・ナザラ（Suahasil Nazara）財務相による補助金の再計算の結果は、値上げの有無を占う材料となる。</p>",
+      "chart": {
+        "bars": [
+          {
+            "label": "26年前提",
+            "value": 70,
+            "display": "70ドル"
+          },
+          {
+            "label": "26年見込",
+            "value": 95,
+            "display": "95ドル"
+          },
+          {
+            "label": "27年前提",
+            "value": 75,
+            "display": "75ドル"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "name": "CNN Indonesia",
+          "title": "Pemerintah Kaji Opsi Alihkan Subsidi BBM ke Bantuan Langsung Tunai",
+          "url": "https://www.cnnindonesia.com/ekonomi/20261228174654-532-1443789/pemerintah-kaji-opsi-alihkan-subsidi-bbm-ke-bantuan-langsung-tunai",
+          "date": "2026-12-28"
+        },
+        {
+          "name": "Beritasatu",
+          "title": "Airlangga Sebut Belum Ada Rencana Naikkan Harga BBM Subsidi Awal 2027",
+          "url": "https://beritasatu.com/ekonomi/3052164/airlangga-sebut-belum-ada-rencana-naikkan-harga-bbm-subsidi-awal-2027",
+          "date": "2026-12-29"
+        },
+        {
+          "name": "investor.id",
+          "title": "Suahasil Hitung Ulang Subsidi Energi 2027 Seiring Kenaikan ICP",
+          "url": "https://investor.id/macroeconomy/467464/suahasil-hitung-ulang-subsidi-energi-2027-seiring-kenaikan-icp",
+          "date": "2026-12-28"
+        },
+        {
+          "name": "detikFinance",
+          "title": "Harga Minyak US$ 95, Suahasil Hitung Ulang Duit Subsidi BBM",
+          "url": "https://finance.detik.com/energi/d-8817524/harga-minyak-us-95-suahasil-hitung-ulang-duit-subsidi-bbm",
+          "date": "2026-12-28"
+        }
+      ],
+      "seoTitle": "インドネシア補助金燃料、27年価格は未定",
+      "seoDescription": "インドネシア政府は補助金付き燃料の2027年の価格を決めておらず、現金給付への振り替えも検討する。財政負担の現状と、日系企業の輸送費や需要への影響を解説する。",
+      "tags": [
+        "インドネシア",
+        "補助金付き燃料",
+        "プルタライト",
+        "アイルランガ",
+        "スアハシル",
+        "現金給付"
+      ],
+      "articleType": "news",
+      "language": "ja",
+      "publishAt": "2026-12-29T16:00:00+09:00",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/canva/indonesia-subsidized-fuel-2027-price-undecided-cash-transfer-option-december-28.jpg"
+    },
     {
       "slug": "indonesia-hotel-occupancy-december-2026-up-20-30-percent-phri-uneven-growth",
       "country": "インドネシア",
@@ -48931,113 +49546,6 @@
       ],
       "publishAt": "2026-11-29T15:00:00+09:00",
       "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/indonesia-dsi-palm-oil-export-fee-0-5-percent-jan-2027-nov-2026.png"
-    },
-    {
-      "slug": "philippines-dole-task-force-airasia-90-pilots-strike-notice-nov-2026",
-      "language": "ja",
-      "title": "フィリピン労働省、エアアジア操縦士90人のスト通告で作業部会 運航は予定どおりと同社",
-      "country": "フィリピン",
-      "category": "観光・航空",
-      "articleType": "news",
-      "lead": "フィリピン労働雇用省は11月26日、エアアジア・フィリピンの操縦士約90人をめぐるストライキ通告を受け、作業部会を設けたと明らかにした。同社は27日、全便を予定どおり運航すると発表した。年末の航空需要期を前に、労使協議の行方が注目される。",
-      "summaryHtml": "<ul><li>エアアジア・フィリピン操縦士組合（AirAsia Philippines Pilots Union、APPU）は11月26日、労働省にストライキの通告を出した。対象は約90人の機長と副操縦士である。</li><li>フランシス・トレンティーノ（Francis Tolentino）労働長官は同日、作業部会を設けたと述べ、労使が27日に会うよう促すとした。</li><li>組合のオスカー・ジョセフ・ラモス・ジュニア（Oscar Joseph Ramos Jr.）委員長は、対象が同社の操縦士200人超のほぼ半数にあたると述べた。解雇は12月31日付と主張している。</li><li>同社は27日、国内線・国際線とも予定どおり運航し、予約や搭乗手続きにも影響はないと発表した。人員調整の理由は費用の増加と説明している。</li></ul>",
-      "bodyHtml": "<h3>ストライキ通告と政府の対応</h3><p>フィリピン通信社（PNA）とベルナマ（Bernama）によると、APPUは11月26日にマニラの労働雇用省本部でストライキの通告を出した。トレンティーノ長官は同日、「作業部会を設けた」と述べ、この問題を最優先で扱うと説明した。国家調停・仲裁委員会（NCMB）を招集して担当者を割り当て、27日に労使が会うよう働きかけるという。長官は経営側が操縦士を「解雇した」と表現した。会社側の発表は「人員の調整」で、呼び方が異なる。27日の協議の結果は、確認した出典には出ていない。</p><p>デイリー・トリビューン（Daily Tribune）によると、ラモス委員長は、会社が影響を受ける操縦士に24日に通知し、雇用は12月31日に終わると主張している。対象は約90人で、200人超の操縦士のほぼ半数にあたり、多くが組合員だという。委員長は手続きが性急で、協議や時間が足りなかったと述べた。この日付と人数は主に組合側の説明であり、会社は確認していない。通告の提出が、直ちに作業の停止を意味するわけではない。</p><h3>会社の説明と労働団体の主張</h3><p>GMAニュースによると、エアアジア・フィリピンは27日の告知で、国内線・国際線のすべての便を予定どおり運航し、予約、搭乗手続き、顧客対応への影響はないと説明した。アンナ・ビクトリア・ル（Anna Victoria Lu）社長兼ゼネラルマネジャーは、人員調整を「難しい判断」としたうえで、燃料費の高止まり、運営費の上昇、為替の不利な動きを理由に挙げた。路線と運航頻度も見直す必要があるという。本稿の出典に、削減の金額や機材数を示す数字はない。</p><p>フィリピン労働組合会議（TUCP）のカルロ・オナテ（Carlo Onate）報道官は、解雇の時期が、組合が独占的な交渉代表になれるかを決める選挙の認可と重なったと指摘し、組合つぶしになってはならないと訴えた。解雇された従業員の復職と選挙の実施も求めている。これは労働団体の主張であり、トリビューンは、労組側の指摘に対する会社の回答は得られなかったと書いている。</p><h3>日系企業への影響と今後</h3><p>エアアジア・フィリピンを出張や貨物で使う日系企業にとって、当面の焦点は予定どおり飛ぶかどうかである。会社は通常運航を明言しており、確認した出典には欠航の報告はない。一方で、同社は路線と頻度を見直す考えを示しており、スト通告の法的な手続きが進めば、年末の需要期に向けた座席供給に影響が出る可能性は否定できない。出典には、ストライキを実行できる最も早い日や、冷却期間の長さは書かれていない。</p><p>同じ週には、エアアジア・グループがマレーシア従業員の給与を月末払いにすると明らかにした。今回の人員調整がグループの現金温存策とどう結び付くかは、確認した出典では示されていない。労働省の作業部会が労使の対話をどこまで進められるか、27日以降の協議の結果が注目される。</p>",
-      "dataFigure": "約90人",
-      "dataLabel": "ストライキ通告の対象となった操縦士（組合発表）",
-      "dataSource": "フィリピン通信社、2026年11月27日",
-      "sources": [
-        {
-          "name": "Philippine News Agency",
-          "title": "DOLE creates task force for planned AirAsia strike",
-          "url": "https://www.pna.gov.ph/article/dole-creates-task-force-for-planned-airasia-strike",
-          "date": "2026-11-27"
-        },
-        {
-          "name": "GMA News Online",
-          "title": "AirAsia PH says it is 'fully operational' amid union strike",
-          "url": "https://www.gmanetwork.com/news/money/economy/1010960/airasia-ph-says-it-is-fully-operational-amid-union-strike/story/",
-          "date": "2026-11-27"
-        },
-        {
-          "name": "Daily Tribune",
-          "title": "AirAsia pilots union files strike notice over retrenchment of 90 pilots",
-          "url": "https://tribune.net.ph/2026/11/26/airasia-pilots-union-files-strike-notice-over-retrenchment-of-90-pilots",
-          "date": "2026-11-26"
-        },
-        {
-          "name": "Bernama",
-          "title": "Philippines Forms Task Force To Address Airasia Pilots' Impending Strike",
-          "url": "https://www.bernama.com/en/world/news.php?id=2640240",
-          "date": "2026-11-27"
-        }
-      ],
-      "seoTitle": "労働省、エアアジア操縦士スト通告で作業部会",
-      "seoDescription": "フィリピン労働雇用省は、エアアジア・フィリピンの操縦士約90人をめぐるストライキ通告を受けて作業部会を設けた。会社は全便を予定どおり運航すると発表。出張や貨物への影響を整理する。",
-      "tags": [
-        "エアアジア・フィリピン",
-        "AirAsia Philippines",
-        "APPU",
-        "フランシス・トレンティーノ",
-        "労働雇用省",
-        "操縦士",
-        "ストライキ"
-      ],
-      "publishAt": "2026-11-29T13:30:00+09:00",
-      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/philippines-dole-task-force-airasia-90-pilots-strike-notice-nov-2026.png"
-    },
-    {
-      "slug": "malaysia-js-sez-master-plan-launch-deferred-early-2027-leaders-retreat-nov-2026",
-      "language": "ja",
-      "title": "マレーシア、JS-SEZ基本計画の発表を2027年初めに延期 12月の首脳会議で詰める",
-      "country": "マレーシア",
-      "category": "不動産・インフラ",
-      "articleType": "news",
-      "lead": "マレーシアのアクマル経済相は11月27日、ジョホール・シンガポール経済特区（JS-SEZ）の基本計画の発表を2027年初めにずらすと述べた。シンガポールの意見を反映するためで、12月の首脳会議で内容を詰める。ジョホール州政府は投資家心理への影響を懸念している。",
-      "summaryHtml": "<ul><li>アクマル・ナスルッラー・モハメド・ナシル（Akmal Nasrullah Mohd Nasir）経済相は11月27日、JS-SEZの基本計画の発表が2027年初めになるとの見通しを示した。両国は最終段階の調整中という。</li><li>計画と投資ブループリントは完成し、閣議の承認も済んでいる。マレーシアは草案をシンガポールに共有し、同国の意見を反映する。</li><li>マレーシア・シンガポール年次首脳会議は12月4〜5日にペラ州イポーで開かれる。計画はここで詰める予定である。</li><li>2025年1月〜2026年6月の承認投資は888.3億リンギット（約3.4兆円）、雇用創出の見込みは2万8,755人。うち45％の403億リンギット（約1.6兆円）は実現済みである。</li><li>ジョホール州首相は延期が投資家の信頼を損なうと警告した。経済省は遅れではなく、すでに実施中と説明している。</li></ul>",
-      "bodyHtml": "<h3>延期の中身：シンガポールの意見を取り込む</h3><p>ザ・エッジ・マレーシア（The Edge Malaysia）とストレーツ・タイムズ（The Straits Times）によると、アクマル経済相は11月27日、JS-SEZの基本計画と投資ブループリントの発表が2027年初めになるとの見通しを示した。ストレーツ・タイムズの取材には、計画は「準備ができている」としたうえで、草案をシンガポールに共有し、同国の意見を踏まえて最終化すると語った。両国首相がそろって発表する形で、2国の日程を合わせるため来年の初めごろになる見込みだという。</p><p>発表時期は何度か動いている。ストレーツ・タイムズは、当初は3月に予定され、その後12月の首脳会議に合わせる案に変わったと伝える。ザ・エッジは、政府が2026年10〜12月期を目標にしていたと書く。今回の発表で、12月4〜5日にイポーで開かれる年次首脳会議は、発表の場ではなく、内容を詰める場という位置づけになった。アクマル氏は、発表をジョホールバルかクアラルンプールで行うほうがよいとも述べたが、会場は決まっていない。</p><h3>投資実績と州政府の懸念</h3><p>2025年1月に枠組みが正式に決まったJS-SEZは、ジョホールバル、イスカンダル・プテリ、パシルグダン、スデナク、デサルを対象とする。アクマル氏が11月に示した数字では、2025年1月〜2026年6月の承認投資は888.3億リンギット（1リンギット＝約38.8円で換算、約3.4兆円）で、28,755人の雇用が見込まれる。このうち45％の403億リンギットが実現した。ストレーツ・タイムズは、同期間の投資の61.7％がシンガポール由来だと伝えている。</p><p>一方、ジョホール州のオン・ハフィズ・ガジ（Onn Hafiz Ghazi）州首相は、発表の繰り返しの延期を批判してきた。投資家には優遇策や投資機会、開発計画の明確さが必要で、遅れは信頼を損なうと訴えている。経済省は、投資の誘致、インフラ整備、人材育成、越境連結の各事業はすでに動いており、遅れてはいないと反論する。ザ・エッジの記事には、この延期が不動産価格や取引に与えた影響を示す数字はない。</p><h3>日系企業への影響と今後</h3><p>ジョホールに拠点を置く、または進出を検討する日系企業にとって、気になるのは優遇策や人の往来の細目である。アクマル氏は、国境をまたいで働く人向けの特別パスがブループリントの一部として最終化される可能性に触れ、特区内の初任給の目標を月3,500〜4,000リンギット（約13.6万〜15.5万円）としつつ、これは固定の最低額ではないと説明した。これらが正式に示されるのは2027年になるため、用地取得や人員計画の判断材料は、しばらく既存の制度と公表済みの投資実績が中心になるとみられる。</p><p>12月の首脳会議でシンガポール側がどの点を求め、どこまで計画に反映されるかが、今後の焦点である。現時点でシンガポール側の見解は報じられておらず、発表日も確定していない。</p>",
-      "dataFigure": "888.3億RM",
-      "dataLabel": "JS-SEZの承認投資（2025年1月〜2026年6月、約3.4兆円）",
-      "dataSource": "ザ・エッジ・マレーシア、2026年11月27日",
-      "chart": {
-        "bars": [
-          {
-            "label": "承認投資",
-            "value": 88.83,
-            "display": "888億RM"
-          },
-          {
-            "label": "実現済み",
-            "value": 40.3,
-            "display": "403億RM"
-          }
-        ]
-      },
-      "sources": [
-        {
-          "name": "The Edge Malaysia（EdgeProp掲載）",
-          "title": "JS-SEZ master plan launch pushed to early 2027 as Malaysia, Singapore finalise details",
-          "url": "https://www.edgeprop.my/content/1918539/js-sez-master-plan-launch-pushed-early-2027-malaysia-singapore-finalise-details",
-          "date": "2026-11-27"
-        },
-        {
-          "name": "The Straits Times（Yahoo News Singapore掲載）",
-          "title": "Johor-Singapore SEZ blueprint launch deferred to early 2027 for feedback integration",
-          "url": "https://sg.news.yahoo.com/johor-singapore-sez-blueprint-launch-033500977.html",
-          "date": "2026-11-27"
-        }
-      ],
-      "seoTitle": "JS-SEZ基本計画の発表、2027年初めに延期",
-      "seoDescription": "マレーシア経済相は、ジョホール・シンガポール経済特区の基本計画の発表を2027年初めにずらすと表明。シンガポールの意見を反映し、12月の首脳会議で詰める。承認投資は約3.4兆円。",
-      "tags": [
-        "JS-SEZ",
-        "ジョホール・シンガポール経済特区",
-        "アクマル・ナスルッラー",
-        "オン・ハフィズ・ガジ",
-        "ジョホール",
-        "マレーシア・シンガポール首脳会議"
-      ],
-      "publishAt": "2026-11-29T13:00:00+09:00",
-      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/malaysia-js-sez-master-plan-launch-deferred-early-2027-leaders-retreat-nov-2026.png"
     }
   ]
 }
