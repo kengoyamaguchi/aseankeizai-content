@@ -2,6 +2,7 @@ import { createHmac, timingSafeEqual } from "node:crypto";
 import { isEmail, resend, segmentId, topicId } from "@/lib/mail";
 import { loadPrefs, normalizePrefs, prefsStoreReady, savePrefs } from "@/lib/newsletter";
 import { CONSENT_VERSION, type Newsletter } from "@/lib/novel-profile";
+import { notifySignup } from "@/lib/slack";
 
 // 小説の読者の登録。データベースは持たない。
 //  - ログインは署名つきの Cookie（novel_reader）。中身はメールアドレス・済んだステップ・期限
@@ -187,6 +188,14 @@ export async function registerReader(l: LoginLink): Promise<{ ok: boolean; step:
     const v = had?.properties?.[k]?.value;
     return v === undefined || v === null || v === "" ? undefined : String(v);
   };
+
+  // 小説に初めて登録した人だけを Slack に知らせる（ログイン用リンクの押し直しでは知らせない）。
+  // 連絡先を読めなかったとき（見つからない以外の失敗）は、新しい人か分からないので知らせない
+  const lookupFailed = Boolean(existing.error) && existing.error?.name !== "not_found";
+  if (!lookupFailed && !prop("novel_consent_at")) {
+    const nl = { none: "ニュースレターは受け取らない", daily: "ニュースレターも登録（毎朝）", weekly: "ニュースレターも登録（週1回）" }[l.newsletter];
+    notifySignup({ kind: "小説『海峡商人』の読者登録", email: l.email, detail: nl });
+  }
 
   if (!had) {
     const base = { email: l.email, unsubscribed: false, ...(segment ? { segments: [{ id: segment }] } : {}), ...(topics.length ? { topics } : {}) };

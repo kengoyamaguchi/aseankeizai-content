@@ -1,7 +1,8 @@
 import { NextResponse } from "next/server";
 import { readToken, resend, segmentId, topicId } from "@/lib/mail";
-import { savePrefs } from "@/lib/newsletter";
+import { countPrefs, describePrefs, loadPrefs, savePrefs } from "@/lib/newsletter";
 import { SITE_URL } from "@/lib/site";
+import { notifySignup } from "@/lib/slack";
 
 /**
  * 確認メールのリンク。署名と期限を確かめてから Resend に登録し（購読者の Segment に入れる）、
@@ -35,7 +36,10 @@ export async function GET(request: Request) {
     }
   }
   try {
+    // 設定の変更や、リンクの押し直しでは通知しない（まだ設定の無い人だけが新しい登録）
+    const isNew = !(await loadPrefs([email])).has(email.toLowerCase());
     await savePrefs(email, prefs);
+    if (isNew) notifySignup({ kind: "ニュースレターの登録", email, detail: describePrefs(prefs), total: countPrefs });
   } catch (e) {
     console.error("confirm: save prefs failed", (e as Error).message);
     return NextResponse.redirect(`${SITE_URL}/newsletter/?status=error`, 303);
