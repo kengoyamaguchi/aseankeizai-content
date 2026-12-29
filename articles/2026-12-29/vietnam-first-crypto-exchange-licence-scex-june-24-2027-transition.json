@@ -1,0 +1,46 @@
+{
+  "slug": "vietnam-first-crypto-exchange-licence-scex-june-24-2027-transition",
+  "country": "ベトナム",
+  "category": "金融・市場",
+  "title": "ベトナム初の暗号資産取引所免許をSCEXに 無認可取引は2027年6月24日が期限",
+  "lead": "ベトナム財務省は、暗号資産（仮想通貨）取引所の運営会社SCEXに国内初の免許を与えた。同社が12月28日に発表した。免許日の12月24日から6カ月の移行期間が始まり、期限後に無認可の業者で取引する国内の投資家は処罰の対象となる。事実上の空白だった市場が、制度の下に移り始める。",
+  "dataFigure": "6カ月",
+  "dataLabel": "国内投資家が無認可業者での取引をやめるまでの移行期間（2027年6月24日まで）",
+  "dataSource": "ベトナム政府決議第5号（VNエクスプレス報道）、2026年12月29日",
+  "sources": [
+    {
+      "name": "VnExpress",
+      "title": "Nhà đầu tư còn 6 tháng để dừng giao dịch trên sàn crypto không phép",
+      "url": "https://vnexpress.net/nha-dau-tu-con-6-thang-de-dung-giao-dich-tren-san-crypto-khong-phep-5161198.html",
+      "date": "2026-12-29"
+    },
+    {
+      "name": "Tuổi Trẻ",
+      "title": "Việt Nam có sàn giao dịch tài sản mã hóa đầu tiên được cấp phép",
+      "url": "https://tuoitre.vn/viet-nam-co-san-giao-dich-tai-san-ma-hoa-dau-tien-duoc-cap-phep-100261228165932994.htm",
+      "date": "2026-12-28"
+    },
+    {
+      "name": "Vietnam Investment Review",
+      "title": "SBI Holdings, FPT, GELEX, and VIXEX collaborate to advance blockchain economy",
+      "url": "https://vir.com.vn/sbi-holdings-fpt-gelex-and-vixex-collaborate-to-advance-blockchain-economy-167976.html",
+      "date": "2026-12-26"
+    }
+  ],
+  "seoTitle": "ベトナム、暗号資産取引所に初の免許 SCEXが取得",
+  "seoDescription": "ベトナム財務省が暗号資産取引所SCEXに国内初の免許を与えた。無認可業者での取引は2027年6月24日が期限となる。罰金の水準、残る4社の動き、日系金融機関への影響を解説する。",
+  "tags": [
+    "ベトナム",
+    "暗号資産",
+    "SCEX",
+    "財務省",
+    "国家証券委員会",
+    "SBI"
+  ],
+  "articleType": "news",
+  "language": "ja",
+  "summaryHtml": "<ul><li>免許を得たのはサコム暗号資産取引所（Sàn Giao dịch Tài sản Mã hóa Sacom、SCEX）で、資本金は10兆ドン（約610億円）。</li><li>移行期間は2027年6月24日に終わる。その後の無認可業者での取引には、個人で1,500万〜2,500万ドン（約9万〜15万円）の罰金が定められている。</li><li>売買の開始日と、取り扱う暗号資産の種類はまだ公表されていない。</li><li>試験制度は2025年9月から5年間で、参加できるのは最大5社。</li></ul>",
+  "bodyHtml": "<h3>起点は営業開始日ではなく免許日</h3><p>根拠は、暗号資産市場の試験運用を定めた2025年の政府決議第5号である。決議は、最初の免許が出てから6カ月後に、国内投資家の取引を認可業者に限ると定める。VNエクスプレスによると、起点は取引所が開く日ではなく免許の日だ。SCEXの準備が遅れても、期限は動かない。</p><p>SCEXは免許から30日以内に営業を始める必要がある。不可抗力を除き、守れなければ免許を取り消される。取引と決済はドン建てに限り、顧客の資金と資産は会社の財産と分けて管理しなければならない。</p><h3>自分のウォレットでの保有は処罰されず</h3><p>規制が対象とするのは売買である。国家証券委員会の担当者は6月の会議で、個人のウォレットで持ち続けることは処罰されないと説明していた。売買するときに、認可を受けた国内業者を通す必要がある。</p><p>国内企業が決議に基づいて発行する暗号資産は、外国投資家だけが買える。SCEXも、外国投資家向けには不動産などの実物資産に裏付けられた商品を重視する方針だ。国内向けと海外向けで、商品の性格が分かれる見通しである。</p><h3>残る4社の免許と日系の参入</h3><p>ほかにTCEX、CAEX、VIXEX、ムーンベース（Moonbase）の4社が免許の条件を整えている。SBIホールディングスは12月下旬、このうちVIXEXへの出資を協議・検討すると明らかにしており、日系の金融機関にとっても競争環境を測る節目となる。</p><p>10兆ドンという資本金は参入の壁が高いことを示す。規模の小さな業者が単独で加わるのは難しく、銀行や証券、IT大手との提携が軸になるとみられる。現地で決済や資金管理に携わる日系企業は、取引先が無認可の業者を使っていないかも確かめておきたい。</p><h3>SCEXの営業開始日が次の焦点</h3><p>SCEXは、2025年の民間調査を引いて、暗号資産を持つか関心を持つ人が国内に約1,700万人いるとする。海外の取引所を使ってきた人が期限までに移るかは、扱う銘柄の数や手数料、使い勝手に左右されそうだ。規定では、同社は免許から7営業日以内に営業開始日を公表する必要がある。</p>",
+  "publishAt": "2026-12-29T11:40:00+09:00",
+  "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/vietnam-first-crypto-exchange-licence-scex-june-24-2027-transition.png"
+}

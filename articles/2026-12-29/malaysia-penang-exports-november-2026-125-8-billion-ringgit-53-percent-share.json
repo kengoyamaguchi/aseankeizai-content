@@ -1,0 +1,70 @@
+{
+  "slug": "malaysia-penang-exports-november-2026-125-8-billion-ringgit-53-percent-share",
+  "country": "マレーシア",
+  "category": "貿易・物流",
+  "title": "マレーシア・ペナン州の11月輸出、2.4倍の1,258億リンギ 全国の53.1%を占める",
+  "lead": "マレーシア統計局が12月28日に公表した11月の州別貿易統計で、ペナン州の輸出額が前年同月比138.6%増の1,258億リンギ（約4.9兆円）となった。全国の53.1%を1州で占める。輸出全体の増加分も約7割がペナンによるもので、好調さと集中のリスクが同時に浮かぶ。",
+  "dataFigure": "53.1%",
+  "dataLabel": "マレーシアの輸出に占めるペナン州の割合（2026年11月）",
+  "dataSource": "マレーシア統計局、2026年12月28日",
+  "sources": [
+    {
+      "name": "マレーシア統計局（DOSM）",
+      "title": "Export Import Statistics by State, November 2026",
+      "url": "https://www.dosm.gov.my/portal-main/release-content/export-import-statistics-by-state-nov2026",
+      "date": "2026-12-28"
+    },
+    {
+      "name": "The Star",
+      "title": "Penang, Johor, Selangor account for 81.1% of Malaysia's Nov trade - DOSM",
+      "url": "https://www.thestar.com.my/business/business-news/2026/12/28/penang-johor-selangor-account-for-811-of-malaysia039s-nov-trade---dosm",
+      "date": "2026-12-28"
+    },
+    {
+      "name": "The Star",
+      "title": "Malaysia records 75% surge in exports in November",
+      "url": "https://www.thestar.com.my/business/business-news/2026/12/18/malaysia-records-75-surge-in-exports-in-november",
+      "date": "2026-12-18"
+    }
+  ],
+  "seoTitle": "ペナン州の11月輸出、2.4倍で全国の53.1%",
+  "seoDescription": "マレーシアの11月の州別貿易統計で、ペナン州の輸出が138.6%増の1,258億リンギとなり全国の53.1%を占めた。増加分の7割を1州が稼ぐ構造と、日系企業への影響を解説する。",
+  "tags": [
+    "マレーシア",
+    "ペナン州",
+    "輸出",
+    "統計局",
+    "DOSM",
+    "ジョホール州"
+  ],
+  "articleType": "news",
+  "language": "ja",
+  "summaryHtml": "<ul><li>11月の全国の輸出は2,369億リンギ（約9.2兆円）で、前年同月より1,018億リンギ増えた。</li><li>増加分のうちペナンが731億リンギ（約2.8兆円）、ジョホールが150億リンギを占める。</li><li>輸入もペナンが最大で、全国の34.0%を占めた。ジョホールが25.2%で続く。</li><li>クダ、ラブアン、ペラ、ペルリスの4州・地域は輸出が減った。</li></ul>",
+  "bodyHtml": "<h3>増加分の7割を1州が稼ぐ</h3><p>ペナンの輸出額1,258億リンギは、前年同月より138.6%多く、約2.4倍に当たる。全国に占める割合は53.1%で、2位のジョホール（18.4%）の3倍近い。3位はセランゴール（11.6%）、4位はサラワク（5.2%）である。輸出入を合わせた貿易額では、ペナン、ジョホール、セランゴールの3州で全国の81.1%になる。</p><p>全国の輸出は75.4%増えたが、ペナンを除いて計算すると増加分は287億リンギにとどまる。11月の全国の好調を伝える数字は、ペナンの勢いを強く映したものといえる。</p><h3>輸入も拡大、部材を運び込んで加工</h3><p>輸入の増加額もペナンが293億リンギ（約1.1兆円）で最も大きく、ジョホールが255億リンギで続いた。州別の発表には品目の内訳がないため、増加の理由は断定できない。ただ、全国の11月の輸出では電気・電子製品が前年同月の588億リンギから1,227億リンギへ倍増しており、電子産業の集まるペナンの伸びと方向が重なる。</p><p>部材を輸入し、加工や検査をして輸出する産業では、輸出入がともに膨らみやすい。輸出額の伸びほどには、現地に残る付加価値が増えていない可能性もある。</p><h3>日系企業には追い風と費用増の両面</h3><p>ペナンとその周辺には、日系の電子部品や製造装置の会社も拠点を置く。受注の拡大が見込める一方で、人手や工場用地、航空貨物の枠の取り合いは激しくなるとみられる。輸送の予約を早めに押さえ、港を使う経路も用意しておくことが現実的な備えになる。</p><p>隣のクダ州は輸出が4億9,230万リンギ減った。1つの産業圏の中でも、好不調は一様ではない。取引先の業績を州全体の数字だけで判断しないほうがよい。</p><h3>集中の裏側にある変動の大きさ</h3><p>輸出の過半を1州に頼る構造は、需要が反転したときの影響も大きくする。半導体を巡る米国の輸出規制や関税の動きは、全国の統計をこれまで以上に揺らす要因となりうる。高い伸びの反動が2027年の後半に表れるか、ジョホールなど他州の伸びが広がるかが注目される。</p>",
+  "chart": {
+    "bars": [
+      {
+        "label": "ペナン",
+        "value": 53.1,
+        "display": "53.1%"
+      },
+      {
+        "label": "ジョホール",
+        "value": 18.4,
+        "display": "18.4%"
+      },
+      {
+        "label": "セランゴール",
+        "value": 11.6,
+        "display": "11.6%"
+      },
+      {
+        "label": "サラワク",
+        "value": 5.2,
+        "display": "5.2%"
+      }
+    ]
+  },
+  "publishAt": "2026-12-29T12:30:00+09:00",
+  "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/malaysia-penang-exports-november-2026-125-8-billion-ringgit-53-percent-share.png"
+}

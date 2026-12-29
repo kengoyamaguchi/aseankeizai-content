@@ -1,0 +1,60 @@
+{
+  "slug": "singapore-fairprice-chas-6-percent-discount-extended-february-26-2027",
+  "country": "シンガポール",
+  "category": "消費・小売",
+  "title": "シンガポールのフェアプライス、CHAS保有者の6%割引を2027年2月26日まで延長",
+  "lead": "シンガポールのスーパー大手フェアプライス・グループ（FairPrice Group）が、医療補助制度CHASのカード保有者に向けた6%割引を2027年2月26日まで延ばす。1月1日に終える予定だった。旧正月の買い物で出費が増える時期に合わせ、家計の負担を抑える狙いがある。",
+  "summaryHtml": "<ul><li>CHASの青カードは木曜、オレンジカードは金曜に6%割引となる。2月27日からは通常の3%に戻る。</li><li>対象の買い物は1人1日200シンガポールドル（約2万5,000円）まで。割引額は最大12シンガポールドル（約1,500円）である。</li><li>60歳以上の火曜2%割引など、高齢者向けの曜日割引は2027年を通じて続ける。</li><li>スーパー各業態と薬局ユニティに加え、CHASの割引はネット通販でも使える。</li></ul>",
+  "bodyHtml": "<h3>9月に3%から倍増、終了を約2カ月先送り</h3><p>CHAS（Community Health Assist Scheme）は医療費の補助制度で、フェアプライスはそのカードを買い物の割引にも使っている。同社は2026年4月9日〜5月31日に割引率を3%から6%へ上げ、9月3日から再び6%とした。今回の延長で、9月からの倍増は半年近く続くことになる。</p><p>労働組合の全国組織NTUCの12月28日の記事で、グループ最高経営責任者（CEO）のヴィプル・チャウラ（Vipul Chawla）氏は、旧正月の準備を始める家庭の支えになると説明した。同社の9月の発表によると、CHASカード保有者への割引は、その時点で2026年に1,000万シンガポールドル（約12億円）を超えていた。</p><h3>対象と曜日を絞った値引き</h3><p>今回の割引は、全商品の値下げとは仕組みが違う。対象者をカードで絞り、使える曜日と1日の金額にも上限を置く。上限まで買った場合の割引額は、3%なら6シンガポールドル、6%なら12シンガポールドルとなる。支援を必要な世帯に集めながら、店側の負担も見通しやすい形といえる。</p><p>高齢者向けでは、パイオニア世代（Pioneer Generation）のカード保有者が月曜と水曜に3%、ムルデカ世代（Merdeka Generation）が水曜に3%の割引を受けられる。60歳以上は火曜に2%となる。</p><h3>日系の食品・小売りは売れる曜日に注意</h3><p>フェアプライスに商品を納める日系の食品会社にとっては、木曜と金曜に来店が増える可能性がある。販促や補充の日程を合わせる余地がありそうだ。競合する小売りには、旧正月の商戦で価格への目が厳しくなる要因となる。いずれも本紙の見方で、同社は割引による売上高の変化を示していない。</p><h3>2月末以降の扱いが焦点</h3><p>6%の割引は、これまで期限を区切って実施してきた。3月以降に再び延ばすかどうかは示されていない。高齢者向けが通年で決まったのに対し、CHAS向けは短い延長にとどまっており、物価や家計の状況をみて判断するとみられる。</p>",
+  "dataFigure": "6%",
+  "dataLabel": "CHASカード保有者の割引率（2027年2月26日まで）",
+  "dataSource": "NTUC、2026年12月28日",
+  "chart": {
+    "bars": [
+      {
+        "label": "通常",
+        "value": 3,
+        "display": "3%"
+      },
+      {
+        "label": "延長分",
+        "value": 6,
+        "display": "6%"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "name": "NTUC",
+      "title": "FairPrice extends 6 per cent CHAS and senior discounts to help Singaporeans manage everyday costs in 2027",
+      "url": "https://www.ntuc.org.sg/uportal/news/FairPrice-extends-CHAS-senior-discounts-to-help-Singaporeans-manage-everyday-costs-in-2027",
+      "date": "2026-12-28"
+    },
+    {
+      "name": "The Straits Times",
+      "title": "FairPrice extends 6% CHAS card discounts till Feb 26",
+      "url": "https://www.straitstimes.com/singapore/fairprice-extends-6-chas-card-discounts-till-feb-26",
+      "date": "2026-12-28"
+    },
+    {
+      "name": "FairPrice Group",
+      "title": "FairPrice Group doubles CHAS savings to 6% through year-end, building on over $10 million in community support",
+      "url": "https://www.fairpricegroup.com.sg/fairprice-group-doubles-chas-savings-to-6-through-year-end-building-on-over-10-million-in-community-support/",
+      "date": "2026-09-02"
+    }
+  ],
+  "seoTitle": "フェアプライス、CHASの6%割引を2月末まで延長",
+  "seoDescription": "シンガポールのスーパー大手フェアプライスが、CHASカード保有者向けの6%割引を2027年2月26日まで延長する。対象の曜日と上限額、高齢者向け割引、日系の食品・小売りへの影響を解説する。",
+  "tags": [
+    "シンガポール",
+    "フェアプライス",
+    "CHAS",
+    "NTUC",
+    "スーパー",
+    "旧正月"
+  ],
+  "publishAt": "2026-12-29T13:20:00+09:00",
+  "articleType": "news",
+  "language": "ja",
+  "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/singapore-fairprice-chas-6-percent-discount-extended-february-26-2027.png"
+}

@@ -1,0 +1,8 @@
+module.exports = (L, a) => {
+  const {C, floor, g, person, coins} = L;
+  const f = (x, y, c, r = 15) => `<circle cx="${x}" cy="${y}" r="${r}" fill="${c}"/><path d="M${x} ${y - r} q4 -9 11 -9" stroke="#4F7F45" stroke-width="4" fill="none"/>`;
+  const shelf = (x, cs) => `<rect x="${x}" y="400" width="250" height="140" rx="6" fill="#A67C4C"/><path d="M${x - 8} 400 L${x + 14} 350 H${x + 236} L${x + 258} 400 Z" fill="#C89B66"/>` + [0, 1, 2, 3, 4, 5].map(i => f(x + 32 + i * 37, 378, cs[i % cs.length])).join('') + [0, 1, 2, 3, 4].map(i => f(x + 50 + i * 37, 355, cs[(i + 1) % cs.length])).join('') + `<rect x="${x + 14}" y="425" width="222" height="12" fill="#8A6238"/><rect x="${x + 14}" y="465" width="222" height="12" fill="#8A6238"/>`;
+  const awn = `<rect x="88" y="210" width="10" height="330" fill="#8C9BB3"/><rect x="1102" y="210" width="10" height="330" fill="#8C9BB3"/><rect x="80" y="200" width="1040" height="16" fill="${C.navy}"/>` + Array.from({length: 13}, (_, i) => `<path d="M${80 + i * 80} 216 h80 v34 a40 22 0 0 1 -80 0 Z" fill="${i % 2 ? '#F7F4EE' : C.gold}"/>`).join('');
+  const cart = g(1010, 540, 1, `<path d="M-90 -150 H-66 L-44 -50 H52 L72 -120 H-60" fill="none" stroke="${C.navy}" stroke-width="8" stroke-linejoin="round"/><path d="M-56 -112 H66 L50 -58 H-44 Z" fill="#C9D1DC"/><circle cx="-34" cy="-14" r="13" fill="${C.navy}"/><circle cx="42" cy="-14" r="13" fill="${C.navy}"/>`) + f(1000, 418, C.red, 17) + f(1036, 416, '#6FA35B', 17);
+  return { body: floor(540) + awn + shelf(100, [C.red, '#E9A23B', '#6FA35B']) + shelf(400, ['#6FA35B', '#8DAE74']) + person(740, 540, 1.1, C.teal) + person(850, 540, 1.1, C.navy) + cart };
+};

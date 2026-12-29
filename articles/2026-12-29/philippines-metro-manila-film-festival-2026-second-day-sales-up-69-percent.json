@@ -1,0 +1,66 @@
+{
+  "slug": "philippines-metro-manila-film-festival-2026-second-day-sales-up-69-percent",
+  "country": "フィリピン",
+  "category": "消費・小売",
+  "title": "マニラ首都圏映画祭、2日目の売上高が69%増 入場料を299ペソまでに抑え客足回復",
+  "lead": "フィリピンの年末の恒例行事、マニラ首都圏映画祭（MMFF）の2日目（12月26日）の興行収入が、前年より69%増えた。主催するマニラ首都圏開発庁（MMDA）が明らかにした。今年は首都圏の通常席の料金を299ペソ（約760円）までに抑えており、同庁はこの上限が好調の要因だとしている。",
+  "summaryHtml": "<ul><li>MMDAによると、2日目の興行収入は2025年より69%多い。12月25日の初日も25%増だった。</li><li>首都圏の通常席は299ペソが上限。特別仕様の劇場などは対象から外れる。</li><li>第52回の今年は8作品が参加し、2027年1月7日まで上映する。</li><li>主催者は興行収入の金額を公表していない。民間の非公式な推計では、初日は8作品で約1億ペソ（約2.5億円）だった。</li></ul>",
+  "bodyHtml": "<h3>値下げ策と客足の増加が重なる</h3><p>映画祭はクリスマスから年始にかけて、フィリピン映画を集中して上映する。MMDAのドン・アルテス（Don Artes）長官は映画祭の委員長を兼ね、手ごろな料金と多様な作品で映画館に戻る人を増やしたいとの考えを示した。初日の結果については、国産映画を支える観客が増えた証しだと述べている。</p><p>料金に上限を置けば、1人当たりの収入は下がりやすい。それでも全体の興行収入が増えたのであれば、客数の伸びが単価の低下を補ったとみられる。映画祭側も、前年より多くの人が映画館を訪れたと説明した。</p><h3>金額は未公表、非公式推計は約1億ペソ</h3><p>数字の読み方には注意がいる。MMDAが示したのは増加率だけで、金額と入場者数は明らかになっていない。前年の水準が低ければ、伸び率は大きく出る。</p><p>マニラ・タイムズ紙は、映画情報サイトのタキリャPH（Takilya PH）による初日の推計を伝えた。上映3,341回を集計したもので、座席の稼働率は全体で47%だった。首位の作品は4,400万ペソ（約1.1億円）を稼ぎ、合計の4割強を占めた。主催者と製作会社はこの数字を確認していない。</p><h3>日系の小売り・外食にも参考</h3><p>フィリピンでは映画館の多くが商業施設に入る。来場者が増えれば、同じ施設の飲食店や小売店にも客が流れる可能性がある。日系の外食や小売りには、年末年始の集客を見る材料の一つとなる。</p><p>価格を抑えると客足が動くという結果は、消費者が値段に敏感になっていることの表れとも読める。ただし、作品の人気や曜日の並びも影響するため、料金の上限だけの効果とは言い切れない。</p><h3>1月7日までの累計が焦点</h3><p>好調が最終日まで続くかは、口コミや授賞式後の動きに左右される。主催者が最終的な興行収入を公表すれば、299ペソの上限が収入全体を押し上げたかを確かめられる。来年も上限を続けるかの判断材料にもなりそうだ。</p>",
+  "dataFigure": "69%増",
+  "dataLabel": "マニラ首都圏映画祭、2日目の興行収入（前年比）",
+  "dataSource": "マニラ首都圏開発庁（GMAニュース報道）、2026年12月27日",
+  "chart": {
+    "bars": [
+      {
+        "label": "初日",
+        "value": 25,
+        "display": "25%増"
+      },
+      {
+        "label": "2日目",
+        "value": 69,
+        "display": "69%増"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "name": "GMA News Online",
+      "title": "MMFF's second-day sales increase by 69% compared to 2025, MMDA says",
+      "url": "https://www.gmanetwork.com/news/lifestyle/content/1013848/mmff-s-second-day-sales-increase-by-69-compared-to-2025-mmda-says/story/",
+      "date": "2026-12-27"
+    },
+    {
+      "name": "The Manila Times",
+      "title": "MMFF opening-day earnings jump 25% from last year",
+      "url": "https://www.manilatimes.net/2026/12/27/entertainment-lifestyle/show-times/mmff-opening-day-earnings-jump-25-from-last-year/2497818",
+      "date": "2026-12-27"
+    },
+    {
+      "name": "Daily Tribune",
+      "title": "52nd MMFF earnings up; NCRPO cracks whip vs fake passes",
+      "url": "https://tribune.net.ph/2026/12/28/52nd-mmff-earnings-up-ncrpo-cracks-whip-vs-fake-passes",
+      "date": "2026-12-28"
+    },
+    {
+      "name": "The Manila Times",
+      "title": "'The Greatest Showdown' tops unofficial MMFF 2026 box-office rankings",
+      "url": "https://www.manilatimes.net/2026/12/26/entertainment-lifestyle/show-times/the-greatest-showdown-tops-unofficial-mmff-2026-box-office-rankings/2497750",
+      "date": "2026-12-26"
+    }
+  ],
+  "seoTitle": "マニラ首都圏映画祭、2日目の売上高69%増",
+  "seoDescription": "マニラ首都圏映画祭の2日目の興行収入が前年比69%増となった。入場料を299ペソまでに抑えた効果と、金額が未公表であることの注意点、日系の小売り・外食への影響を解説する。",
+  "tags": [
+    "フィリピン",
+    "マニラ首都圏映画祭",
+    "MMFF",
+    "MMDA",
+    "映画館",
+    "個人消費"
+  ],
+  "publishAt": "2026-12-29T13:30:00+09:00",
+  "articleType": "news",
+  "language": "ja",
+  "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/philippines-metro-manila-film-festival-2026-second-day-sales-up-69-percent.png"
+}

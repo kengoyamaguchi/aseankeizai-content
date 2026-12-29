@@ -1,0 +1,60 @@
+{
+  "slug": "indonesia-cinema-xxi-2027-selective-expansion-food-beverage-34-7-percent",
+  "country": "インドネシア",
+  "category": "消費・小売",
+  "title": "インドネシア映画館シネマXXI、2027年の出店は「非常に選択的」 飲食が売上高の34.7%",
+  "lead": "インドネシアの映画館大手シネマXXI（Cinema XXI）は、2027年の出店先を有望な地域に絞る方針だ。経済紙コンタンの取材に答えた。2026年1〜9月期はチケット収入が7.87%減り、飲食や広告など上映以外の収益を伸ばす。経済環境が家計の購買力に響きかねないなかでの、消費企業の守り方を映す。",
+  "summaryHtml": "<ul><li>シネマXXIは12月17日時点で274カ所、1,410スクリーンを運営する。</li><li>2026年1〜9月期の売上高は4.14兆ルピア（約370億円）で、前年同期より3.28%少ない。</li><li>7〜9月期の売上高は7.5%増の1.5兆ルピア（約130億円）。飲食が13.9%増えた。</li><li>2027年の出店数と投資額は、今回の報道では示されていない。</li></ul>",
+  "bodyHtml": "<h3>数を追わず、採算の合う地域へ</h3><p>運営会社はヌサンタラ・スジャハトラ・ラヤ（PT Nusantara Sejahtera Raya）である。コーポレートセクレタリーのインダ・トリ・ワユニ（Indah Tri Wahyuni）氏は、2027年の映画館業界の見通しを前向きとしながら、経済環境が購買力と来館者数に影響しうるとみている。出店は、事業の採算、市場の可能性、運営の効率を見て決めるという。</p><p>出店の速さはすでに緩やかだ。インフォバンクの報道では、10月29日時点で271カ所、1,402スクリーンだった。この時点で年初からの新設は4カ所、14スクリーンだった。12月17日には274カ所、1,410スクリーンとなっている。</p><h3>チケットの減少を飲食と広告で補う</h3><p>1〜9月期のチケット収入は2.45兆ルピア（約220億円）で、売上高の59.1%を占める。前年同期の2.66兆ルピアから7.87%減った。飲食は1.44兆ルピア（約130億円）で約1%の減少にとどまり、構成比は34.7%となった。</p><p>7〜9月期には改善がみられる。観客1人当たりの飲食の支出は15.8%増え、広告やデジタルなど「その他」の収入も59.1%伸びた。平均のチケット価格は約2%上がったが、同社は値上げをできるだけ抑える考えだ。値上げに頼らず、来館した人の支出を増やす方向がうかがえる。</p><h3>商業施設の日系テナントにも関わる</h3><p>映画館は商業施設に人を呼ぶ核の一つである。新設が絞られれば、地方の新しい施設では集客の計画に影響する可能性がある。出店を考える日系の外食や小売りは、映画館が入るか、いつ開くかを早めに確かめたい。</p><p>一方、飲食の支出が伸びていることは、菓子や飲料を供給する企業には追い風となりうる。来館者数が減っても1人当たりの支出が増えるなら、館内の商品や売り方を工夫する余地がある。</p><h3>年末年始の客足が試金石</h3><p>同社は年末年始の休みに来館者が増えることを期待するが、目標の人数や売上高は示していない。10〜12月期に7〜9月期の回復が続くかが、2027年の出店の速さを占う材料になりそうだ。国産映画と海外の大作がそろうかどうかも、客足を左右するとみられる。</p>",
+  "dataFigure": "34.7%",
+  "dataLabel": "シネマXXIの売上高に占める飲食の割合（2026年1〜9月期）",
+  "dataSource": "コンタン、2026年12月27日",
+  "chart": {
+    "bars": [
+      {
+        "label": "チケット",
+        "value": 59.1,
+        "display": "59.1%"
+      },
+      {
+        "label": "飲食",
+        "value": 34.7,
+        "display": "34.7%"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "name": "Kontan",
+      "title": "Cinema XXI (CNMA) Bidik Ekspansi Selektif, Intip Strategi Bisnisnya pada 2027",
+      "url": "https://industri.kontan.co.id/news/cinema-xxi-cnma-bidik-ekspansi-selektif-intip-strategi-bisnisnya-pada-2027",
+      "date": "2026-12-27"
+    },
+    {
+      "name": "Kontan",
+      "title": "Cinema XXI (CNMA) Berharap Libur Nataru Bisa Menopang Kinerja Kuartal IV-2026",
+      "url": "https://industri.kontan.co.id/news/cinema-xxi-cnma-berharap-libur-nataru-bisa-menopang-kinerja-kuartal-iv-2026",
+      "date": "2026-12-27"
+    },
+    {
+      "name": "Infobanknews",
+      "title": "Cinema XXI Kantongi Laba Rp416,3 Miliar di Kuartal III 2026",
+      "url": "https://infobanknews.com/cinema-xxi-kantongi-laba-rp4163-miliar-di-kuartal-iii-2026",
+      "date": "2026-10-29"
+    }
+  ],
+  "seoTitle": "シネマXXI、2027年の出店は選択的に",
+  "seoDescription": "インドネシアの映画館大手シネマXXIは2027年の出店先を有望地域に絞る。1〜9月期はチケット収入が7.87%減り、飲食が売上高の34.7%を占めた。日系の外食・小売りへの影響を解説する。",
+  "tags": [
+    "インドネシア",
+    "シネマXXI",
+    "Cinema XXI",
+    "映画館",
+    "商業施設",
+    "個人消費"
+  ],
+  "publishAt": "2026-12-29T13:10:00+09:00",
+  "articleType": "news",
+  "language": "ja",
+  "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/indonesia-cinema-xxi-2027-selective-expansion-food-beverage-34-7-percent.png"
+}

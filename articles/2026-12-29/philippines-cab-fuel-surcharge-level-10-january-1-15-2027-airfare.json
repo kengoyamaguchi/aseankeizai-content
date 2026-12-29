@@ -1,0 +1,76 @@
+{
+  "slug": "philippines-cab-fuel-surcharge-level-10-january-1-15-2027-airfare",
+  "country": "フィリピン",
+  "category": "観光・航空",
+  "title": "フィリピンの航空燃油サーチャージ、1月前半は1段階下げ 国際線は最大7,879.56ペソ",
+  "lead": "フィリピン民間航空委員会（Civil Aeronautics Board、CAB）は12月28日、燃油サーチャージの上限を2027年1月1〜15日はレベル10に下げると通知した。現在のレベル11から1段階の引き下げとなる。適用は搭乗日ではなく発券日で決まるため、出張の航空券は買う時期で負担が変わる。",
+  "summaryHtml": "<ul><li>国内線は片道1人321〜938ペソ（約820〜2,380円）。いまの355〜1,038ペソから下がる。</li><li>フィリピン発の国際線は片道1,059.73〜7,879.56ペソ（約2,700〜2万円）。いまは1,172.07〜8,714.84ペソである。</li><li>貨物は国内線が1キロ1.65〜4.82ペソ、国際線が5.45〜40.51ペソとなる。</li><li>燃料価格の変動が大きいため、15日ごとに水準を見直す暫定措置が続いている。</li></ul>",
+  "bodyHtml": "<h3>上限は1カ月半で6段階低下</h3><p>燃油サーチャージは、航空会社が燃料費を回収するために基本運賃へ上乗せできる任意の料金である。CABが距離に応じた上限を決め、徴収したい会社は適用期間に合わせて申請する。会社ごとの実際の額は、認可された料率による。</p><p>フィルスター紙によると、上限は11月後半のレベル16から12月前半にレベル13へ下がり、12月後半はレベル11となっている。1月前半のレベル10は、ここから続く引き下げとなる。国際線の最大額は、12月前半の1万385.42ペソと比べて約24％低い。いまの水準からの下げ幅は、国内線、国際線とも最大額で約1割である。</p><h3>基準は搭乗日ではなく発券日</h3><p>実務で注意したいのは適用の基準である。フィルスター紙は、乗客が払うのは発券日に有効な水準のサーチャージだと説明している。年内に1月の便を買うとレベル11の額がかかる場合がある。1月1〜15日に発券すれば、搭乗がそれより後でもレベル10が適用される。</p><p>日系企業の駐在員や出張者は、日程が固まっていて座席に余裕があれば、発券を年明けまで待つ選択肢もある。ただし、下がるのはサーチャージの上限で、基本運賃は別に動く。差額だけでなく総額で比べる必要がある。</p><h3>航空貨物の費用も小幅に低下</h3><p>貨物の上限も下がるため、部品や生鮮品を空輸する企業には費用を抑える要因となる。外貨で徴収する場合の換算には、1ドル＝64.13ペソのレートを使う。12月前半の63.61ペソよりペソ安の設定である。</p><h3>次は1月後半の水準が焦点</h3><p>見直しは15日ごとのため、今回の水準が続く保証はない。1月後半の水準は、燃料価格の動きに左右されるとみられる。航空券や貨物の予算を組む企業は、月2回の改定を前提に見積もりの有効期限を確かめておきたい。</p>",
+  "dataFigure": "レベル10",
+  "dataLabel": "1月1〜15日の燃油サーチャージの上限水準（いまはレベル11）",
+  "dataSource": "フィリピン民間航空委員会の通知（各紙報道）、2026年12月28日",
+  "chart": {
+    "bars": [
+      {
+        "label": "11月後半",
+        "value": 16,
+        "display": "16"
+      },
+      {
+        "label": "12月前半",
+        "value": 13,
+        "display": "13"
+      },
+      {
+        "label": "12月後半",
+        "value": 11,
+        "display": "11"
+      },
+      {
+        "label": "1月前半",
+        "value": 10,
+        "display": "10"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "name": "Philstar.com",
+      "title": "Lower fuel surcharge may bring down airfares in January 2027",
+      "url": "https://www.philstar.com/business/2026/12/28/2579632/lower-fuel-surcharge-may-bring-down-airfares-january-2027",
+      "date": "2026-12-28"
+    },
+    {
+      "name": "GMA News Online",
+      "title": "Airline fuel surcharge down in January 2027",
+      "url": "https://www.gmanetwork.com/news/money/economy/1013935/airline-fuel-surcharge-down-in-january-2027/story/",
+      "date": "2026-12-28"
+    },
+    {
+      "name": "Daily Tribune",
+      "title": "Flying into 2027 gets cheaper as fuel surcharge drops",
+      "url": "https://tribune.net.ph/2026/12/28/flying-into-2027-gets-cheaper-as-fuel-surcharge-drops",
+      "date": "2026-12-28"
+    },
+    {
+      "name": "The Philippine Star",
+      "title": "Airline fuel surcharge further cut",
+      "url": "https://www.philstar.com/business/2026/11/28/2573078/airline-fuel-surcharge-further-cut",
+      "date": "2026-11-28"
+    }
+  ],
+  "seoTitle": "フィリピンの燃油サーチャージ、1月前半はレベル10",
+  "seoDescription": "フィリピン民間航空委員会は2027年1月1〜15日の燃油サーチャージの上限をレベル10に下げる。国内線と国際線の額、発券日で決まる適用の基準、出張や航空貨物への影響を解説する。",
+  "tags": [
+    "フィリピン",
+    "燃油サーチャージ",
+    "CAB",
+    "航空運賃",
+    "航空貨物",
+    "出張"
+  ],
+  "publishAt": "2026-12-29T13:00:00+09:00",
+  "articleType": "news",
+  "language": "ja",
+  "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/philippines-cab-fuel-surcharge-level-10-january-1-15-2027-airfare.png"
+}

@@ -1,0 +1,51 @@
+{
+  "slug": "malaysia-cybercrimes-act-2026-effective-january-1-2027-service-providers",
+  "country": "マレーシア",
+  "category": "IT・スタートアップ",
+  "title": "マレーシア、サイバー犯罪法2026を1月1日に施行 29年ぶり刷新で国外の行為も処罰対象",
+  "lead": "マレーシア首相府は12月28日、サイバー犯罪法2026（Cybercrimes Act 2026、法律第889号）を2027年1月1日に施行すると発表した。1997年のコンピューター犯罪法に代わる。詐欺やなりすましに対象を広げ、国外の行為にも及ぶため、同国でシステムを動かす日系企業も備えが要る。",
+  "dataFigure": "1月1日",
+  "dataLabel": "サイバー犯罪法2026（法律第889号）の施行日",
+  "dataSource": "マレーシア首相府、2026年12月28日",
+  "sources": [
+    {
+      "name": "Free Malaysia Today",
+      "title": "Cybercrimes Act 2026 to take effect on Jan 1",
+      "url": "https://www.freemalaysiatoday.com/category/nation/2026/12/29/cybercrimes-act-2026-to-take-effect-on-jan-1",
+      "date": "2026-12-29"
+    },
+    {
+      "name": "Malay Mail",
+      "title": "PMO: New cybercrime law with cross-border powers kicks in Jan 1",
+      "url": "https://www.malaymail.com/news/malaysia/2026/12/29/pmo-new-cybercrime-law-with-cross-border-powers-kicks-in-jan-1/248793",
+      "date": "2026-12-29"
+    },
+    {
+      "name": "Rahmat Lim & Partners",
+      "title": "Cybercrimes Bill 2026: Closing the gaps in Malaysia's cybercrime legal framework",
+      "url": "https://www.rahmatlim.com/publication/articles/33327/cybercrimes-bill-2026-closing-the-gaps-in-malaysia-s-cybercrime-legal-framework",
+      "date": "2026-08-06"
+    },
+    {
+      "name": "Malay Mail",
+      "title": "Malaysia's new Cybercrimes Bill: What it means for your privacy, digital identity and online security",
+      "url": "https://www.malaymail.com/news/malaysia/2026/12/04/malaysias-new-cybercrimes-bill-what-it-means-for-your-privacy-digital-identity-and-online-security/245258",
+      "date": "2026-12-04"
+    }
+  ],
+  "seoTitle": "マレーシアのサイバー犯罪法、1月1日に施行",
+  "seoDescription": "マレーシアは2027年1月1日にサイバー犯罪法2026を施行する。なりすましや詐欺に対象を広げ、国外の行為にも適用する。罰則の水準、捜査への協力、日系企業が備えたい点を解説する。",
+  "tags": [
+    "マレーシア",
+    "サイバー犯罪法2026",
+    "首相府",
+    "アンワル首相",
+    "情報セキュリティー"
+  ],
+  "articleType": "news",
+  "language": "ja",
+  "summaryHtml": "<ul><li>施行日の指定は12月28日付の官報に載った。担当相を兼ねるアンワル（Anwar Ibrahim）首相が定めた。</li><li>新法に加え、ほかの法律に触れる行為でコンピューターを使ったものも対象になる。</li><li>法案の解説によると、コンピューターを使った詐欺は最高100万リンギ（約3,900万円）の罰金か10年以下の禁錮、またはその両方。</li><li>下院は7月1日、上院は7月20日に可決し、12月1日に国王の裁可を得た。</li></ul>",
+  "bodyHtml": "<h3>ハッキング中心の旧法から範囲を拡大</h3><p>サイバー犯罪法2026（法律第889号）の狙いは、現代の犯罪に合わせることにある。旧法が扱う犯罪は、不正アクセスやデータの改変などに限られていた。現地の法律事務所ラーマット・リム（Rahmat Lim & Partners）は、なりすましやAIの悪用に対応できず、「コンピューター」の定義も古いと指摘する。新法は「コンピューターシステム」に言葉を改め、相互につながる機器まで含める。</p><p>同事務所による法案の解説では、不正アクセスの基本の罰則は10万リンギ（約390万円）以下の罰金か3年以下の禁錮、またはその両方である。詐欺や加害を狙った場合は、上限が50万リンギ（約1,900万円）と7年に上がる。身代金要求型ウイルスや、大量の通信で機能を止める攻撃も処罰の対象だ。これらは法案段階の内容で、本紙は官報の条文を確認していない。</p><h3>国外にいても適用される場合</h3><p>日系企業にとって重要なのは適用範囲である。解説によると、国籍は問わない。国外の行為でも、使われたシステムやデータがマレーシアにあるか同国とつながっていた場合や、被害者がマレーシア国民の場合は、国内の犯罪として扱える。</p><p>域内の統括拠点からマレーシアの子会社のシステムを管理する企業は多い。管理者の権限が曖昧なまま他拠点のデータに触れれば、余計な疑いを招きかねない。誰がどの権限で接続できるかを、文書で決めておくことが安全策になるとみられる。</p><h3>捜査への協力と証拠の保全が実務に</h3><p>マレー・メールが12月に伝えた法案の内容では、捜査官は書面でデータの保存や開示を求めることができる。捜索を受けた側は、パスワードや暗号を解く手段を含め、システムを使えるようにしなければならない。遅れれば証拠が失われるおそれがある場合は、令状なしの捜索も認める。</p><p>通信やクラウド、メール、ウェブの保管などを提供する事業者には、サービスが犯罪に使われないよう必要な措置をとる義務も課す。法律事務所の解説では、違反は最高100万リンギの罰金などの対象になるが、求められる措置の中身は法案に書かれていないという。</p><p>企業は、通知を受ける窓口、記録の保存期間、日本の本社への連絡の順序を決めておきたい。クラウドや保守を外部に任せている場合は、委託先が当局の求めにどう応じるかも契約で確かめる必要がある。</p><h3>施行後の運用指針が焦点</h3><p>新法は取り締まりの根拠を厚くするが、攻撃そのものを防ぐわけではない。施行後にどのような指針や運用の基準が示されるかが、企業の負担を左右しそうだ。</p>",
+  "publishAt": "2026-12-29T12:00:00+09:00",
+  "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/malaysia-cybercrimes-act-2026-effective-january-1-2027-service-providers.png"
+}
