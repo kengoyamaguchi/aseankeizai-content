@@ -1,0 +1,6 @@
+module.exports = (L, a) => {
+  const {C, g} = L;
+  const {sea, ground, hills, floor, clouds, skyline, bank, arrow, coins, note, doc, gavel, stamp, rack, phone, person, factory, parcel, magnifier, warn, env, tag, lng, crane, plane, gasPlant, pylon, turbine, solar, candles, palm, stall, shop, flag} = L;
+  const goose = (x, y) => g(x, y, 1.1, `<path d="M-12 0 V-26 M14 0 V-26 M-12 0 H-26 M14 0 H0" stroke="${C.gold}" stroke-width="6" fill="none" stroke-linecap="round"/><ellipse cx="0" cy="-56" rx="62" ry="36" fill="#FFFFFF" stroke="#C3C9D6" stroke-width="3"/><path d="M-40 -66 C-66 -110 -34 -120 -42 -152" stroke="#C3C9D6" stroke-width="26" fill="none" stroke-linecap="round"/><path d="M-40 -66 C-66 -110 -34 -120 -42 -152" stroke="#FFFFFF" stroke-width="20" fill="none" stroke-linecap="round"/><circle cx="-46" cy="-156" r="17" fill="#FFFFFF" stroke="#C3C9D6" stroke-width="3"/><path d="M-60 -160 L-86 -150 L-60 -146 Z" fill="${C.gold}"/><circle cx="-50" cy="-159" r="3" fill="${C.navy}"/><path d="M-14 -66 C8 -80 40 -74 52 -58 C34 -40 4 -40 -14 -66 Z" fill="#DDE3EC"/>`);
+  return { body: skyline('sg', 180, 530, 0.95, '#CBD5E1') + floor(530) + clouds([[560, 130, 0.9]]) + plane(780, 200, 1.4) + goose(470, 520) + parcel(660, 520, 1.1) + magnifier(790, 400, 1.1) + shop(890, 520, 1.1, C.teal) + flag('sg', 1080, 330, 1, 200) };
+};

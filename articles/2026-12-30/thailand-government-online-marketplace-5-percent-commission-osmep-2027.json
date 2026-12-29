@@ -1,0 +1,52 @@
+{
+  "slug": "thailand-government-online-marketplace-5-percent-commission-osmep-2027",
+  "country": "タイ",
+  "category": "IT・スタートアップ",
+  "title": "タイ政府、出店手数料5%の通販サイトを新設へ 12月30日に登録開始、5月に本格販売",
+  "lead": "タイ政府は12月29日、中小企業向けの通販サイトを新設すると発表した。出店者から取る販売手数料を5%とし、15〜16%とされる外資系サイトより大幅に低くする。12月30日に出店の登録を始め、2027年5月に本格的な販売に入る計画である。集客の力をつけられるかが課題となる。",
+  "dataFigure": "5%",
+  "dataLabel": "政府の通販サイトが出店者から取る販売手数料",
+  "dataSource": "タイ首相府担当相の説明（The Nation報道）、2026年12月29日",
+  "summaryHtml": "<ul><li>中小企業振興事務所（OSMEP）が開発と運営を担う。</li><li>出店事業者10万、商品50万点以上を目標に掲げる。</li><li>2027年3月に試験運用を行い、5月に本格的に販売を始める。</li><li>ライブ販売などの研修を事業者5万人に行う目標もある。</li></ul>",
+  "bodyHtml": "<h3>外資系は諸費用込みで3割超と説明</h3><p>首相府担当相のナピントン・シーサンパーン（Napintorn Srisunpang）氏が政府庁舎で発表した。同氏の説明では、外資系サイトの販売手数料は15〜16%で、決済の手数料やサービス料、販促費などを加えると、出店者の負担は売り上げの30〜37%に達する。</p><p>この比率は同氏が示した説明で、すべての出店者の負担がこの水準になるわけではない。新しいサイトの5%も販売手数料だけの数字であり、決済や配送の費用を含めた負担の比較は、条件が公表されてからになる。サイトの名称と細かい出店条件はまだ示されていない。</p><h3>大手3社の引き下げ期限と重なる</h3><p>タイガーによると、ショッピー、ラザダ、ティックトック・ショップの3社は、商務省の求めに応じ、12月1日から6カ月、手数料を2026年初めの水準に戻している。期限は5月末で、政府のサイトが本格的に販売を始める月に当たる。</p><p>政府のサイトは、期限が切れた後に大手が手数料を戻す場合の受け皿になりうる。大手にとっては、引き下げを続けるかどうかを決めるときの圧力にもなるとみられる。</p><h3>買い手をどう集めるか</h3><p>課題は集客である。現地メディアのスペースバーは、誰が買いに来るのかという問いを挙げた。手数料が安くても、買い物客が集まらなければ出店の利点は小さい。同メディアは、競争は手数料だけで決まるものではなく、使いやすさや決済、配送の速さ、返品への対応、信頼にも左右されると指摘した。国の予算の支援なしに運営を続けられるかという問いも示している。</p><p>タイで消費財を売る日系企業にとっては、取引先の中小の販売店にとって、新しい販路の選択肢になる可能性がある。輸入品や、現地生産の日系ブランドが出品できるかどうかは、条件の公表を待つ必要がある。3月の試験運用で、対象の商品と決済、配送の仕組みが明らかになるかが注目される。</p>",
+  "sources": [
+    {
+      "name": "The Nation",
+      "title": "New Thai online marketplace to charge sellers 5% commission",
+      "url": "https://www.nationthailand.com/business/economy/40075211",
+      "date": "2026-12-29"
+    },
+    {
+      "name": "Komchadluek",
+      "title": "ถูกใจแม่ค้าออนไลน์! รัฐเปิดแพลตฟอร์มขายของไทย เก็บ GP แค่ 5% ลงทะเบียน 30 ธ.ค. นี้",
+      "url": "https://www.komchadluek.net/news/economic/627453",
+      "date": "2026-12-29"
+    },
+    {
+      "name": "The Thaiger",
+      "title": "Thailand opens its own online marketplace to sellers at a 5% fee",
+      "url": "https://thethaiger.com/news/business/thailand-state-online-marketplace-sellers-5-percent-fee",
+      "date": "2026-12-29"
+    },
+    {
+      "name": "SPACEBAR",
+      "title": "รัฐบาลเปิดแพลตฟอร์ม ช่วย SME ลดต้นทุน",
+      "url": "https://spacebar.th/business/ernment-launched-platform-aim-helping-smes",
+      "date": "2026-12-29"
+    }
+  ],
+  "seoTitle": "タイ政府、手数料5%の通販サイトを新設へ",
+  "seoDescription": "タイ政府は中小企業向けに、販売手数料5%の通販サイトを新設する。12月30日に登録を始め、2027年5月に本格販売。大手3社との関係と集客の課題を解説する。",
+  "tags": [
+    "タイ",
+    "電子商取引",
+    "OSMEP",
+    "中小企業",
+    "ショッピー",
+    "ラザダ"
+  ],
+  "articleType": "news",
+  "language": "ja",
+  "publishAt": "2026-12-30T09:20:00+09:00",
+  "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/thailand-government-online-marketplace-5-percent-commission-osmep-2027.png"
+}

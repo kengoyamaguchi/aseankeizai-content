@@ -1,0 +1,46 @@
+{
+  "slug": "vietnam-khanh-hoa-ca-na-lng-power-1500mw-groundbreaking-january-6-2027",
+  "country": "ベトナム",
+  "category": "エネルギー・環境",
+  "title": "ベトナム・カインホア省のLNG火力、1月6日に着工へ 150万kWに57兆3,850億ドン",
+  "lead": "ベトナム中南部のカインホア省は、カーナーのLNG（液化天然ガス）火力発電所の着工式を2027年1月6日に開く。出力は150万キロワット、投資額は約57兆3,850億ドン（約3,500億円）で、2030年末までの稼働をめざす。国が重要な電源と位置づけるLNG火力の計画が、一つ前に進む。",
+  "dataFigure": "150万kW",
+  "dataLabel": "カーナーLNG火力発電所の出力",
+  "dataSource": "ベトナム政府公報、2026年12月29日",
+  "summaryHtml": "<ul><li>同じ日に、カーナー工業団地の第1期（約378ヘクタール）も着工する予定である。</li><li>工業団地の投資額は約3兆8,750億ドンで、2028年12月の完成をめざす。</li><li>発電所は環境影響評価などの承認を終え、総合請負業者との契約も済ませた。</li><li>用地の明け渡しと埋め立て用の砂の確保が課題として残っている。</li></ul>",
+  "bodyHtml": "<h3>発電所と工業団地を一体で開発</h3><p>発電所の出力は150万キロワットで、投資額は約57兆3,850億ドン（約3,500億円）である。政府公報によると、工業団地と合わせた投資額は61兆2,000億ドン（約3,730億円）を超える。CafeFは、発電所の年間の発電量を約90億キロワット時と伝えた。整地と、東側の防波堤に石を沈める工事はすでに始まっている。</p><p>事業者には2026年1月、地場のチュンナム（Trung Nam）と、サイデロス・リバー（Sideros River）の企業連合が選ばれた。このときの報道では、LNGの受け入れ基地は年100万〜120万トンの規模とされていた。12月の公報はチュンナムを投資家として挙げている。</p><h3>着工しても残る課題</h3><p>工事を妨げかねない要因は二つある。一つは用地で、発電所では明け渡しが遅れて工事の進み方に影響しており、工業団地でも約212ヘクタールで土地と補償の手続きが残る。もう一つは埋め立てに使う砂で、確保のための特別な仕組みを求めているが、まだ認められていない。</p><p>LNG火力は、燃料の輸入価格を電気料金にどう反映するかが採算を左右するとみられる。今回の案件も、着工式の後に工事が予定どおり進むかを見る必要がある。</p><h3>日系企業は電力と用地の両面で注目</h3><p>南部や中南部で工場を動かす日系企業にとって、2030年前後に大型の電源が加わるかどうかは、停電のリスクや増産の判断に関わる。VnExpressによると、政府は輸入LNGによる火力を、安定した供給を支え、再生可能エネルギーの拡大を助ける重要な電源と位置づけている。</p><p>工業団地は2028年12月に第1期が完成する計画で、発電所と一体の複合事業として開発される点が特徴である。ただし用地の手続きが残っており、進出先として検討するなら、引き渡しの時期を契約の前に確かめておきたい。</p>",
+  "sources": [
+    {
+      "name": "ベトナム政府公報（Báo Chính phủ）",
+      "title": "Khánh Hòa chuẩn bị khởi công tổ hợp năng lượng - công nghiệp Cà Ná hơn 61.200 tỷ đồng",
+      "url": "https://baochinhphu.vn/khanh-hoa-chuan-bi-khoi-cong-to-hop-nang-luong-cong-nghiep-ca-na-hon-61200-ty-dong-102261229145705772.htm",
+      "date": "2026-12-29"
+    },
+    {
+      "name": "CafeF",
+      "title": "Đúng ngày 6/1/2027, siêu dự án năng lượng 57.000 tỷ đồng tại miền Trung Việt Nam sẽ chính thức khởi công",
+      "url": "https://cafef.vn/dung-ngay-6-1-2027-sieu-du-an-nang-luong-57000-ty-dong-tai-mien-trung-viet-nam-se-chinh-thuc-khoi-cong-188261229171941513.chn",
+      "date": "2026-12-29"
+    },
+    {
+      "name": "VnExpress",
+      "title": "Liên danh Trung Nam trúng thầu dự án LNG Cà Ná hơn 57.000 tỷ đồng",
+      "url": "https://vnexpress.net/lien-danh-trung-nam-trung-thau-du-an-lng-ca-na-hon-57-000-ty-dong-5011010.html",
+      "date": "2026-01-28"
+    }
+  ],
+  "seoTitle": "ベトナム・カーナーのLNG火力、1月6日着工へ",
+  "seoDescription": "ベトナムのカインホア省で150万キロワットのLNG火力が1月6日に着工する。投資額は約57兆3,850億ドン。残る用地と砂の課題、日系企業への影響を解説する。",
+  "tags": [
+    "ベトナム",
+    "カインホア省",
+    "LNG火力",
+    "チュンナム",
+    "工業団地",
+    "電力"
+  ],
+  "articleType": "news",
+  "language": "ja",
+  "publishAt": "2026-12-30T09:50:00+09:00",
+  "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/vietnam-khanh-hoa-ca-na-lng-power-1500mw-groundbreaking-january-6-2027.png"
+}

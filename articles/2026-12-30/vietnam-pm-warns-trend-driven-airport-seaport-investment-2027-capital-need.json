@@ -1,0 +1,60 @@
+{
+  "slug": "vietnam-pm-warns-trend-driven-airport-seaport-investment-2027-capital-need",
+  "country": "ベトナム",
+  "category": "不動産・インフラ",
+  "title": "ベトナム首相、空港や港の「流行に乗った」投資を戒め 27年は約6,200兆ドンの資金が必要",
+  "lead": "ベトナムのレ・ミン・フン首相は12月29日、空港や港湾などを地方が流行に乗って建設しないよう指示した。財政省に案件の評価と選別を任せる。2027年に国全体で必要な投資は約6,200兆ドン（約38兆円）と、前年より28.4%多い。政府は限られた資金の使い道を絞る。",
+  "dataFigure": "28.4%",
+  "dataLabel": "2027年に必要な社会全体の投資の増加率",
+  "dataSource": "ベトナム政府公報、2026年12月29日",
+  "summaryHtml": "<ul><li>首相がハノイで開かれた財政部門の総括会議で述べた。</li><li>戒めの対象は空港、港湾、データセンター、自由貿易区などである。</li><li>2026年の社会全体の投資は推計で約4,800兆ドンと、約16%増える。</li><li>政府は2027年に10%以上の成長を目標とし、物価上昇率は約4.5%を見込む。</li></ul>",
+  "bodyHtml": "<h3>必要で資金を動かせる案件に絞る</h3><p>フン（Lê Minh Hưng）首相は、本当に必要で資金を動かせる案件に投資を限るよう求めた。VnExpressによると、経済特区や、インフラが整わない中での新しい行政センターの建設も例に挙げた。財政省は、必要な案件を評価して選ぶ取りまとめ役を担う。</p><p>背景には空港の新設を求める地方の動きがある。VnExpressによると、稼働中の空港は22カ所で、年間の能力は約1億2,700万人である。建設省が7月に承認した改定計画は、2030年までに36カ所、2億4,900万人超に増やすとしている。クアンガイ省のマンデン、カインホア省のバンフォン、ニンビン省などでも新設の提案が出ている。</p><h3>資金の6割弱は企業</h3><p>2026年の投資の推計を内訳でみると、約4,800兆ドン（約29兆円）のうち、国の開発投資が1,200兆ドン（約7.3兆円）超、外資が約800兆ドン（約4.9兆円）、企業の資金が2,800兆ドン（約17兆円）弱である。国の資金は全体の4分の1ほどにとどまる。</p><p>2027年に必要な投資は28.4%増の約6,200兆ドン（約38兆円）で、2026年との差は約1,400兆ドン（約8.5兆円）に上る。国の資金の比重が4分の1ほどであることを踏まえると、民間と外資の資金をどう呼び込むかが課題になるとみられる。採算の見えない案件が並べば、その資金が分散しかねない。首相の指示には、呼び込む前に案件の質をそろえる狙いがあるとみられる。</p><h3>日系企業は案件の優先順位を確認</h3><p>建設、設備、物流に関わる日系企業にとっては、地方政府が掲げる計画がそのまま動くとは限らなくなる。計画に載っているかどうかに加え、財政省の選別を通るか、資金の手当てがあるかを確かめる重みが増す。</p><p>一方、選ばれた案件に資金が集まれば、用地や許認可の手続きが早まる可能性もある。選別の具体的な基準や時期は報じられていない。2027年の公共投資の配分が、次の手がかりとなる。</p>",
+  "chart": {
+    "bars": [
+      {
+        "label": "2026年",
+        "value": 4800,
+        "display": "4,800兆ドン"
+      },
+      {
+        "label": "2027年",
+        "value": 6200,
+        "display": "6,200兆ドン"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "name": "ベトナム政府公報（Báo Chính phủ）",
+      "title": "Thủ tướng: Mỗi đồng vốn phải được sử dụng tiết kiệm, hiệu quả; mỗi dự án bị chậm là có lỗi với sự phát triển",
+      "url": "https://baochinhphu.vn/thu-tuong-moi-dong-von-phai-duoc-su-dung-tiet-kiem-hieu-qua-moi-du-an-bi-cham-la-co-loi-voi-su-phat-trien-102261229193641094.htm",
+      "date": "2026-12-29"
+    },
+    {
+      "name": "VnExpress",
+      "title": "Thủ tướng: Không đầu tư sân bay, cảng biển theo phong trào",
+      "url": "https://vnexpress.net/thu-tuong-khong-dau-tu-san-bay-cang-bien-theo-phong-trao-5161593.html",
+      "date": "2026-12-29"
+    },
+    {
+      "name": "VietnamPlus",
+      "title": "Every financial policy must help boost production and business: Prime Minister",
+      "url": "https://en.vietnamplus.vn/every-financial-policy-must-help-boost-production-and-business-prime-minister-post358053.vnp",
+      "date": "2026-12-29"
+    }
+  ],
+  "seoTitle": "ベトナム首相、流行に乗った空港投資を戒め",
+  "seoDescription": "ベトナムのフン首相は、空港や港湾を流行に乗って建設しないよう指示した。2027年に必要な投資は約6,200兆ドンで28.4%増。資金の内訳と日系企業が確かめる点を解説する。",
+  "tags": [
+    "ベトナム",
+    "レ・ミン・フン",
+    "財政省",
+    "空港",
+    "港湾",
+    "公共投資"
+  ],
+  "articleType": "news",
+  "language": "ja",
+  "publishAt": "2026-12-30T08:50:00+09:00",
+  "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/vietnam-pm-warns-trend-driven-airport-seaport-investment-2027-capital-need.png"
+}

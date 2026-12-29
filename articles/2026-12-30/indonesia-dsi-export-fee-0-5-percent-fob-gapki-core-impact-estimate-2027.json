@@ -1,0 +1,46 @@
+{
+  "slug": "indonesia-dsi-export-fee-0-5-percent-fob-gapki-core-impact-estimate-2027",
+  "country": "インドネシア",
+  "category": "貿易・物流",
+  "title": "インドネシアの輸出手数料0.5%、1月1日開始 パーム農家の売値を1kg18ルピア下げる試算",
+  "lead": "インドネシアで石炭、パーム油、合金鉄を輸出する企業に、1月1日から輸出額の0.5%の手数料がかかる。政府系のDSIが輸出の一元管理の費用として集める。業界団体は農家の売値が下がると試算し、民間の研究機関は薄利の企業ほど重荷になると指摘した。調達する日系企業も、契約上の負担の扱いを確かめる必要がある。",
+  "dataFigure": "0.5%",
+  "dataLabel": "輸出額（FOB価額）にかかる手数料の率",
+  "dataSource": "DSIの発表（Kompas掲載）、2026年12月23日",
+  "summaryHtml": "<ul><li>手数料のほか、販売契約1件につき250万ルピア（約2万2,000円）の契約料がかかる。</li><li>12月15日から31日までは試行期間で、料金は無料とされた。</li><li>パーム油業者協会は、農家が売る果房の価格が1kgあたり約18ルピア下がると試算した。</li><li>研究機関の試算では、徴収額は年6.3兆〜7.7兆ルピアになる。</li></ul>",
+  "bodyHtml": "<h3>輸出の一元管理に使用料</h3><p>DSI（Danantara Sumberdaya Indonesia）は、政府系投資会社ダナンタラの傘下で、資源の輸出を一元的に管理する国営企業である。手数料は輸出申告書に書いた本船渡し（FOB）の価額に0.5%をかけて計算し、申告1件あたりの最低額は1万ルピア（約89円）となる。</p><p>輸出の申告をDSIが確認する仕組みは、貿易相令の改正で定められた。今回は、その費用を輸出企業がどれだけ負うかという段階に話が移っている。</p><h3>利益率2%の企業では利益の4分の1</h3><p>ビスニス紙によると、パーム油業者協会（Gapki）のエディ・マルトノ（Eddy Martono）会長は、果房の価格への影響を1kgあたり約18ルピア（約0.16円）と見積もった。いまの価格は3,000〜3,500ルピア（約27〜31円）で、率にすると0.5〜0.6%にあたる。会長は、まだ過度な負担ではないはずだとも述べ、始まった後の影響を見る構えである。</p><p>経済改革センター（CORE Indonesia）のユスフ・レンディ・マニレット（Yusuf Rendy Manilet）氏は、徴収額を年6.3兆〜7.7兆ルピア（約561億〜685億円）と試算した。売り上げにかかる手数料のため、利益の薄い企業ほど響く。同氏の例では、利益率5%の企業で利益の10%、2%の企業では25%に相当する。同氏は、報告の義務は1月から始め、0.5%の徴収には1四半期ほどの移行期間を置くよう提案した。</p><h3>日系の買い手は契約の条項を確認</h3><p>インドネシアから石炭やパーム油、フェロニッケルなどを買う日系企業にとっては、手数料を売り手と買い手のどちらが負うかが焦点になる。もっともマニレット氏は、国際価格は市場で決まるため輸出企業が買い手に転嫁できる余地は限られ、負担の一部はパーム農家など国内の仕入れ先に回る可能性があるとみる。長期契約では、税や公的な料金の変更を価格に反映できる条項があるかを確かめておきたい。</p><p>手続きの遅れも気がかりである。DSIのルーク・マホニー（Luke Mahony）社長は、輸出を滞らせないことを優先し、試行に参加した企業の意見をもとに手順を直していると説明した。1月の船積みで申告の確認に何日かかるかが、最初の試金石となる。</p>",
+  "sources": [
+    {
+      "name": "Bisnis.com",
+      "title": "Penerapan Biaya Ekspor NADI, Harga Sawit Bisa Tertekan Rp18 per Kilogram",
+      "url": "https://ekonomi.bisnis.com/read/20261228/12/2032322/penerapan-biaya-ekspor-nadi-harga-sawit-bisa-tertekan-rp18-per-kilogram",
+      "date": "2026-12-28"
+    },
+    {
+      "name": "Katadata",
+      "title": "Tarif DSI Berlaku 2027, Ini Dampaknya ke Emiten Batu Bara hingga Sawit",
+      "url": "https://katadata.co.id/finansial/bursa/6b3334f9e7da1/tarif-dsi-berlaku-2027-ini-dampaknya-ke-emiten-batu-bara-hingga-sawit",
+      "date": "2026-12-29"
+    },
+    {
+      "name": "Kompas",
+      "title": "DSI Bersama Pemerintah Terapkan Platform NADI dan Tarif, Ini Rinciannya",
+      "url": "https://biz.kompas.com/read/2026/12/23/102319328/dsi-bersama-pemerintah-terapkan-platform-nadi-dan-tarif-ini-rinciannya",
+      "date": "2026-12-23"
+    }
+  ],
+  "seoTitle": "インドネシア、資源輸出に0.5%の手数料",
+  "seoDescription": "インドネシアは1月1日から石炭、パーム油、合金鉄の輸出に0.5%の手数料を課す。農家の売値や企業の利益への影響の試算と、日系の買い手が確かめる契約の点を解説する。",
+  "tags": [
+    "インドネシア",
+    "DSI",
+    "パーム油",
+    "石炭",
+    "GAPKI",
+    "ダナンタラ"
+  ],
+  "articleType": "news",
+  "language": "ja",
+  "publishAt": "2026-12-30T09:30:00+09:00",
+  "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/indonesia-dsi-export-fee-0-5-percent-fob-gapki-core-impact-estimate-2027.png"
+}

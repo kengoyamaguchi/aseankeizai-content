@@ -1,7 +1,601 @@
 {
-  "generatedAt": "2026-12-30T02:20:56+09:00",
+  "generatedAt": "2026-12-30T07:34:35+09:00",
   "site": "東南アジア経済新聞",
   "articles": [
+    {
+      "slug": "malaysia-lianson-fleet-tnb-fuel-coal-shipping-15-year-panamax-contract",
+      "country": "マレーシア",
+      "category": "貿易・物流",
+      "title": "マレーシアのリアンソン、電力TNB向け石炭輸送を15年受注 新造船で計1,500万トン",
+      "lead": "マレーシアの海運会社リアンソン・フリート・グループは12月29日、電力大手テナガ・ナショナル（TNB）の燃料子会社から石炭の海上輸送を受注したと発表した。期間は2027年1月から15年で、計1,500万トンを運ぶ。TNBが発電用の燃料を運ぶ船を長期で押さえる動きである。",
+      "dataFigure": "15年",
+      "dataLabel": "石炭輸送の契約期間（2027年1月〜2041年12月）",
+      "dataSource": "リアンソン・フリート・グループの開示（The Star報道）、2026年12月29日",
+      "summaryHtml": "<ul><li>受注したのは子会社のレグラス・オフショアである。</li><li>新造のパナマックス型ばら積み船1隻を投入する。</li><li>船の積載能力は約8万トンで、運ぶ量は年に約100万トンとなる。</li><li>契約額は公表しておらず、運賃は1トンあたりの料率で決まる。</li></ul>",
+      "bodyHtml": "<h3>海洋支援船に加え石炭輸送も</h3><p>リアンソン・フリート・グループ（Lianson Fleet Group）は、海底油田・ガス田の作業を支える船を主力とする。70%出資する子会社のレグラス・オフショア（Regulus Offshore）が12月18日、TNB燃料サービス（TNB Fuel Services）からの落札通知を受け入れた。会社は安定した収入が続く事業になると説明している。</p><p>会社は、海洋支援船以外に事業を広げる方針に沿うものだと説明する。一方で、The Edgeによると運賃には燃料費や港での待ち時間などに応じた調整があり、収入がまったく動かないわけではない。</p><h3>年100万トンを1隻で運ぶ</h3><p>15年間で運ぶ量は計1,500万トンを見込む。年100万トンを約8万トンの船で運ぶと、満載と仮定した単純計算で年に12〜13回の航海になる。月に1回ほど荷を届ける計算になる。</p><p>契約は2041年12月まで続く。TNB側の制度は、長期で信頼でき、費用の面でも競争力のある石炭輸送を確保することを目的とする。一方、1,500万トンは目安の量で、運賃は1トンあたりの料率で決まる。</p><h3>日系企業は電力の燃料構成に注目</h3><p>今回の契約に日系企業の名前は出ていない。関わりがあるのは電力の使い手としての面である。TNBの燃料子会社が2041年までの輸送契約を結んだことから、石炭は当面、発電の燃料として使われるとみられる。ただし今回は1隻分で、TNB全体の燃料構成を示すものではない。</p><p>現地の工場で温室効果ガスの削減を求められる日系企業にとっては、買う電気に占める石炭の割合がすぐには下がらない可能性を織り込む必要がある。再エネの電力を別に買う契約や、屋根の太陽光発電の重みが増すとみられる。</p>",
+      "sources": [
+        {
+          "name": "The Star",
+          "title": "Lianson Fleet unit wins bid for 15-year Panamax bulk carrier services contract",
+          "url": "https://www.thestar.com.my/business/business-news/2026/12/29/lianson-fleet-unit-wins-bid-for-15-year-panamax-bulk-carrier-services-contract",
+          "date": "2026-12-29"
+        },
+        {
+          "name": "The Edge Malaysia",
+          "title": "Lianson Fleet gets 15-year coal shipping contract from TNB",
+          "url": "https://theedgemalaysia.com/node/831352",
+          "date": "2026-12-29"
+        }
+      ],
+      "seoTitle": "マレーシアのリアンソン、石炭輸送を15年受注",
+      "seoDescription": "マレーシアの海運会社リアンソンが、電力大手TNB向けの石炭輸送を15年契約で受注した。新造船で計1,500万トンを運ぶ。契約の仕組みと電力を使う企業への意味を解説する。",
+      "tags": [
+        "マレーシア",
+        "リアンソン・フリート",
+        "テナガ・ナショナル",
+        "石炭",
+        "海運",
+        "ばら積み船"
+      ],
+      "articleType": "news",
+      "language": "ja",
+      "publishAt": "2026-12-30T10:10:00+09:00",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/malaysia-lianson-fleet-tnb-fuel-coal-shipping-15-year-panamax-contract.png"
+    },
+    {
+      "slug": "philippines-pcc-green-energy-auction-secret-price-ceiling-grid-geap-2026",
+      "country": "フィリピン",
+      "category": "エネルギー・環境",
+      "title": "フィリピン競争委、再エネ入札の上限価格を非公開にと提言 第2回の落札は目標の29.66%",
+      "lead": "フィリピン競争委員会（PCC）は、政府の再生可能エネルギー入札について、上限価格を事前に公表しないことや、送電系統ごとに分けて決めることを提言した。第2回の入札では落札が目標の29.66%にとどまった。入札の条件が変われば、参入を考える企業の採算の見方にも影響する。",
+      "dataFigure": "29.66%",
+      "dataLabel": "第2回入札で落札された容量の目標に対する割合",
+      "dataSource": "フィリピン競争委員会の報告書（BusinessWorld報道）、2026年12月29日",
+      "summaryHtml": "<ul><li>提言は、入札制度が競争に与える影響を調べた報告書に盛り込まれた。</li><li>上限価格は全国一律で、地域による建設条件や費用の違いを映していないと指摘した。</li><li>上限の公表や事前の説明会が、応札者どうしの協調を招くおそれも挙げた。</li><li>上限の全廃には慎重で、電気料金の上昇などを招きうるとしている。</li></ul>",
+      "bodyHtml": "<h3>第1回は93%、第2回は3割弱</h3><p>入札は、エネルギー省が競争で再エネの事業者を選び、発電容量を増やす制度（Green Energy Auction Program）である。報告書によると、第1回は目標の200万キロワットに対して93.26%が埋まった。一方、第2回は1,160万キロワットの目標に対し、落札は約344万キロワットで、29.66%にとどまった。バイオマスと廃棄物発電の落札はなかった。</p><p>競争委（Philippine Competition Commission）は理由の一つに上限価格の決め方を挙げた。計算のもとになる代表的な発電所の選び方に一貫性がなく、収益性を高く見積もって上限が低くなりすぎるおそれがあるという。上限が低すぎれば、応札を控える事業者が出るという指摘である。</p><h3>ペルーでは落札価格が下がった例</h3><p>コンテクストは、報告書が挙げたペルーの例を伝えた。上限を伏せ、入札の枠を絞ったことに技術の費用低下が重なり、落札価格は太陽光で46%、風力で14%下がった。競争委は、上限を公表すると応札額がその近くに集まり、協調を招くおそれがあるとみる。</p><p>ただし、報告書が主に調べたのは最初の2回である。その後の回では、一部の技術で上限価格をなくすなど、すでに制度が変わっている。提言を今後の入札に生かすには、こうした変更も踏まえる必要があるとみられる。</p><h3>日系企業は次の入札条件を注視</h3><p>再エネ事業への参入を検討する日系企業にとって、上限価格の決め方は採算を左右する。ルソン、ビサヤ、ミンダナオで上限が分かれれば、資源や送電費用、運転条件の違いが価格に反映されやすくなる。一方、上限が非公開になれば価格の手がかりが減り、応札額を決める難しさは増すとみられる。</p><p>政府は電源に占める再エネの割合を2030年に35%、2040年に50%へ高める目標を掲げる。提言を採用するかどうかは、今後の当局の判断となる。次の入札の要項で、上限の扱いが変わるかが見どころとなる。</p>",
+      "chart": {
+        "bars": [
+          {
+            "label": "第1回",
+            "value": 93.26,
+            "display": "93.26%"
+          },
+          {
+            "label": "第2回",
+            "value": 29.66,
+            "display": "29.66%"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "name": "BusinessWorld",
+          "title": "PCC proposes pricing adjustments to boost green energy auction bids",
+          "url": "https://bworldonline.com/economy/2026/12/29/803865/pcc-proposes-pricing-adjustments-to-boost-green-energy-auction-bids/",
+          "date": "2026-12-29"
+        },
+        {
+          "name": "Context.ph",
+          "title": "PCC backs secret price ceilings to revive renewable energy auctions",
+          "url": "https://context.ph/2026/12/29/pcc-backs-secret-price-ceilings-to-revive-renewable-energy-auctions/",
+          "date": "2026-12-29"
+        }
+      ],
+      "seoTitle": "比競争委、再エネ入札の上限非公開を提言",
+      "seoDescription": "フィリピン競争委員会は、再エネ入札の上限価格を非公開にし、送電系統別に決めるよう提言した。第2回の落札は目標の29.66%。提言の中身と日系企業への影響を解説する。",
+      "tags": [
+        "フィリピン",
+        "フィリピン競争委員会",
+        "再生可能エネルギー",
+        "入札",
+        "エネルギー省",
+        "GEAP"
+      ],
+      "articleType": "news",
+      "language": "ja",
+      "publishAt": "2026-12-30T10:00:00+09:00",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/philippines-pcc-green-energy-auction-secret-price-ceiling-grid-geap-2026.png"
+    },
+    {
+      "slug": "vietnam-khanh-hoa-ca-na-lng-power-1500mw-groundbreaking-january-6-2027",
+      "country": "ベトナム",
+      "category": "エネルギー・環境",
+      "title": "ベトナム・カインホア省のLNG火力、1月6日に着工へ 150万kWに57兆3,850億ドン",
+      "lead": "ベトナム中南部のカインホア省は、カーナーのLNG（液化天然ガス）火力発電所の着工式を2027年1月6日に開く。出力は150万キロワット、投資額は約57兆3,850億ドン（約3,500億円）で、2030年末までの稼働をめざす。国が重要な電源と位置づけるLNG火力の計画が、一つ前に進む。",
+      "dataFigure": "150万kW",
+      "dataLabel": "カーナーLNG火力発電所の出力",
+      "dataSource": "ベトナム政府公報、2026年12月29日",
+      "summaryHtml": "<ul><li>同じ日に、カーナー工業団地の第1期（約378ヘクタール）も着工する予定である。</li><li>工業団地の投資額は約3兆8,750億ドンで、2028年12月の完成をめざす。</li><li>発電所は環境影響評価などの承認を終え、総合請負業者との契約も済ませた。</li><li>用地の明け渡しと埋め立て用の砂の確保が課題として残っている。</li></ul>",
+      "bodyHtml": "<h3>発電所と工業団地を一体で開発</h3><p>発電所の出力は150万キロワットで、投資額は約57兆3,850億ドン（約3,500億円）である。政府公報によると、工業団地と合わせた投資額は61兆2,000億ドン（約3,730億円）を超える。CafeFは、発電所の年間の発電量を約90億キロワット時と伝えた。整地と、東側の防波堤に石を沈める工事はすでに始まっている。</p><p>事業者には2026年1月、地場のチュンナム（Trung Nam）と、サイデロス・リバー（Sideros River）の企業連合が選ばれた。このときの報道では、LNGの受け入れ基地は年100万〜120万トンの規模とされていた。12月の公報はチュンナムを投資家として挙げている。</p><h3>着工しても残る課題</h3><p>工事を妨げかねない要因は二つある。一つは用地で、発電所では明け渡しが遅れて工事の進み方に影響しており、工業団地でも約212ヘクタールで土地と補償の手続きが残る。もう一つは埋め立てに使う砂で、確保のための特別な仕組みを求めているが、まだ認められていない。</p><p>LNG火力は、燃料の輸入価格を電気料金にどう反映するかが採算を左右するとみられる。今回の案件も、着工式の後に工事が予定どおり進むかを見る必要がある。</p><h3>日系企業は電力と用地の両面で注目</h3><p>南部や中南部で工場を動かす日系企業にとって、2030年前後に大型の電源が加わるかどうかは、停電のリスクや増産の判断に関わる。VnExpressによると、政府は輸入LNGによる火力を、安定した供給を支え、再生可能エネルギーの拡大を助ける重要な電源と位置づけている。</p><p>工業団地は2028年12月に第1期が完成する計画で、発電所と一体の複合事業として開発される点が特徴である。ただし用地の手続きが残っており、進出先として検討するなら、引き渡しの時期を契約の前に確かめておきたい。</p>",
+      "sources": [
+        {
+          "name": "ベトナム政府公報（Báo Chính phủ）",
+          "title": "Khánh Hòa chuẩn bị khởi công tổ hợp năng lượng - công nghiệp Cà Ná hơn 61.200 tỷ đồng",
+          "url": "https://baochinhphu.vn/khanh-hoa-chuan-bi-khoi-cong-to-hop-nang-luong-cong-nghiep-ca-na-hon-61200-ty-dong-102261229145705772.htm",
+          "date": "2026-12-29"
+        },
+        {
+          "name": "CafeF",
+          "title": "Đúng ngày 6/1/2027, siêu dự án năng lượng 57.000 tỷ đồng tại miền Trung Việt Nam sẽ chính thức khởi công",
+          "url": "https://cafef.vn/dung-ngay-6-1-2027-sieu-du-an-nang-luong-57000-ty-dong-tai-mien-trung-viet-nam-se-chinh-thuc-khoi-cong-188261229171941513.chn",
+          "date": "2026-12-29"
+        },
+        {
+          "name": "VnExpress",
+          "title": "Liên danh Trung Nam trúng thầu dự án LNG Cà Ná hơn 57.000 tỷ đồng",
+          "url": "https://vnexpress.net/lien-danh-trung-nam-trung-thau-du-an-lng-ca-na-hon-57-000-ty-dong-5011010.html",
+          "date": "2026-01-28"
+        }
+      ],
+      "seoTitle": "ベトナム・カーナーのLNG火力、1月6日着工へ",
+      "seoDescription": "ベトナムのカインホア省で150万キロワットのLNG火力が1月6日に着工する。投資額は約57兆3,850億ドン。残る用地と砂の課題、日系企業への影響を解説する。",
+      "tags": [
+        "ベトナム",
+        "カインホア省",
+        "LNG火力",
+        "チュンナム",
+        "工業団地",
+        "電力"
+      ],
+      "articleType": "news",
+      "language": "ja",
+      "publishAt": "2026-12-30T09:50:00+09:00",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/vietnam-khanh-hoa-ca-na-lng-power-1500mw-groundbreaking-january-6-2027.png"
+    },
+    {
+      "slug": "singapore-hainan-goose-meat-first-shipment-22-years-sfa-inspection",
+      "country": "シンガポール",
+      "category": "貿易・物流",
+      "title": "シンガポールに22年ぶり中国産ガチョウ肉 海南省から到着、検査に約1カ月",
+      "lead": "中国・海南省のガチョウ肉が12月28日、空路でシンガポールに着いた。同国が鳥インフルエンザへの懸念から2004年に中国産の輸入を止めて以来、22年ぶりとなる。食品庁の検査を通れば店頭に並ぶ。食料の大半を輸入に頼る同国にとって、調達先を広げる動きの一つである。",
+      "dataFigure": "22年ぶり",
+      "dataLabel": "中国産ガチョウ肉がシンガポールに届くまでの期間",
+      "dataSource": "CNA、2026年12月29日",
+      "summaryHtml": "<ul><li>食品庁は11月、海南省を家禽、豚肉、卵の新しい調達先に認可した。</li><li>冷凍のガチョウ肉と、約10頭分のチルド豚肉が同じ便で届いた。</li><li>新しい調達先の品は、最初の3回の出荷が検査を終えるまで販売できない。</li><li>輸入会社は、初回の検査に約1カ月かかるとみている。</li></ul>",
+      "bodyHtml": "<h3>検査を通れば春節前に発売</h3><p>輸入したのは地場のシノフレッシュ（Sinofresh）である。CNAによると、検査を通ることを条件に、春節の前に売り出される見込みである。検査を通れば毎週輸入し、コンテナ1本で約1,500〜1,700羽を運ぶ計画だ。スーパーのシェンシオン（Sheng Siong）が店で扱う予定である。</p><p>価格はアヒルより高くなる可能性がある。同社の創業者は、およそ3倍になるかもしれないと述べた。一方、シェンシオンの幹部は手ごろな価格になるとみている。シンガポールではポーランド、ハンガリー、フランスなど欧州産のガチョウの輸入が認められており、中国産が最初から価格で優位に立つとは限らない。</p><h3>近い産地、毎週の輸入を計画</h3><p>中国新聞網によると、荷は海口美蘭国際空港からチャンギ空港に直行便で運ばれた。海南省は中国の南端にあり、欧州に比べて距離が近い。輸送が短ければ、豚肉のように冷凍せずに運ぶ品でも扱いやすくなる。</p><p>シンガポールは食料の輸入先を分散させる方針を続けてきた。感染症や輸出の制限で一つの国からの供給が止まっても、ほかで補えるようにするためである。今回の認可がガチョウだけでなく豚肉と卵にも及ぶ点は、日々の食卓への影響という面で重みがある。</p><h3>日系の外食・小売には仕入れの選択肢</h3><p>シンガポールで店を構える日系の外食や小売にとっては、豚肉と卵の仕入れ先が増えることに意味がある。輸入会社は、豚肉について半頭分の枝肉で週約800本を見込むが、需要によって変わるとしている。</p><p>当面は、3回の検査を終えて販売が認められるかどうかが関門となる。認可された産地でも、家畜の病気が出れば輸入が止まることがある。新しい産地に切り替えるより、いまの仕入れ先に加える形で試すのが現実的とみられる。</p>",
+      "sources": [
+        {
+          "name": "CNA",
+          "title": "First batch of goose meat from Hainan arrives in Singapore for food safety checks",
+          "url": "https://www.channelnewsasia.com/singapore/first-batch-goose-meat-hainan-food-safety-checks-6740936",
+          "date": "2026-12-29"
+        },
+        {
+          "name": "中国新聞網",
+          "title": "冰鲜猪肉、冷冻鹅肉直飞新加坡 \"琼\"味出海更丰富",
+          "url": "https://www.chinanews.com.cn/cj/2026/12-28/10756238.shtml",
+          "date": "2026-12-28"
+        }
+      ],
+      "seoTitle": "シンガポールに22年ぶり中国産ガチョウ肉",
+      "seoDescription": "中国・海南省のガチョウ肉が22年ぶりにシンガポールに到着した。食品庁の検査に約1カ月かかる見込み。価格の見通しと、豚肉や卵を含む調達先の広がりを解説する。",
+      "tags": [
+        "シンガポール",
+        "シンガポール食品庁",
+        "海南省",
+        "ガチョウ肉",
+        "シノフレッシュ",
+        "食料調達"
+      ],
+      "articleType": "news",
+      "language": "ja",
+      "publishAt": "2026-12-30T09:40:00+09:00",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/singapore-hainan-goose-meat-first-shipment-22-years-sfa-inspection.png"
+    },
+    {
+      "slug": "indonesia-dsi-export-fee-0-5-percent-fob-gapki-core-impact-estimate-2027",
+      "country": "インドネシア",
+      "category": "貿易・物流",
+      "title": "インドネシアの輸出手数料0.5%、1月1日開始 パーム農家の売値を1kg18ルピア下げる試算",
+      "lead": "インドネシアで石炭、パーム油、合金鉄を輸出する企業に、1月1日から輸出額の0.5%の手数料がかかる。政府系のDSIが輸出の一元管理の費用として集める。業界団体は農家の売値が下がると試算し、民間の研究機関は薄利の企業ほど重荷になると指摘した。調達する日系企業も、契約上の負担の扱いを確かめる必要がある。",
+      "dataFigure": "0.5%",
+      "dataLabel": "輸出額（FOB価額）にかかる手数料の率",
+      "dataSource": "DSIの発表（Kompas掲載）、2026年12月23日",
+      "summaryHtml": "<ul><li>手数料のほか、販売契約1件につき250万ルピア（約2万2,000円）の契約料がかかる。</li><li>12月15日から31日までは試行期間で、料金は無料とされた。</li><li>パーム油業者協会は、農家が売る果房の価格が1kgあたり約18ルピア下がると試算した。</li><li>研究機関の試算では、徴収額は年6.3兆〜7.7兆ルピアになる。</li></ul>",
+      "bodyHtml": "<h3>輸出の一元管理に使用料</h3><p>DSI（Danantara Sumberdaya Indonesia）は、政府系投資会社ダナンタラの傘下で、資源の輸出を一元的に管理する国営企業である。手数料は輸出申告書に書いた本船渡し（FOB）の価額に0.5%をかけて計算し、申告1件あたりの最低額は1万ルピア（約89円）となる。</p><p>輸出の申告をDSIが確認する仕組みは、貿易相令の改正で定められた。今回は、その費用を輸出企業がどれだけ負うかという段階に話が移っている。</p><h3>利益率2%の企業では利益の4分の1</h3><p>ビスニス紙によると、パーム油業者協会（Gapki）のエディ・マルトノ（Eddy Martono）会長は、果房の価格への影響を1kgあたり約18ルピア（約0.16円）と見積もった。いまの価格は3,000〜3,500ルピア（約27〜31円）で、率にすると0.5〜0.6%にあたる。会長は、まだ過度な負担ではないはずだとも述べ、始まった後の影響を見る構えである。</p><p>経済改革センター（CORE Indonesia）のユスフ・レンディ・マニレット（Yusuf Rendy Manilet）氏は、徴収額を年6.3兆〜7.7兆ルピア（約561億〜685億円）と試算した。売り上げにかかる手数料のため、利益の薄い企業ほど響く。同氏の例では、利益率5%の企業で利益の10%、2%の企業では25%に相当する。同氏は、報告の義務は1月から始め、0.5%の徴収には1四半期ほどの移行期間を置くよう提案した。</p><h3>日系の買い手は契約の条項を確認</h3><p>インドネシアから石炭やパーム油、フェロニッケルなどを買う日系企業にとっては、手数料を売り手と買い手のどちらが負うかが焦点になる。もっともマニレット氏は、国際価格は市場で決まるため輸出企業が買い手に転嫁できる余地は限られ、負担の一部はパーム農家など国内の仕入れ先に回る可能性があるとみる。長期契約では、税や公的な料金の変更を価格に反映できる条項があるかを確かめておきたい。</p><p>手続きの遅れも気がかりである。DSIのルーク・マホニー（Luke Mahony）社長は、輸出を滞らせないことを優先し、試行に参加した企業の意見をもとに手順を直していると説明した。1月の船積みで申告の確認に何日かかるかが、最初の試金石となる。</p>",
+      "sources": [
+        {
+          "name": "Bisnis.com",
+          "title": "Penerapan Biaya Ekspor NADI, Harga Sawit Bisa Tertekan Rp18 per Kilogram",
+          "url": "https://ekonomi.bisnis.com/read/20261228/12/2032322/penerapan-biaya-ekspor-nadi-harga-sawit-bisa-tertekan-rp18-per-kilogram",
+          "date": "2026-12-28"
+        },
+        {
+          "name": "Katadata",
+          "title": "Tarif DSI Berlaku 2027, Ini Dampaknya ke Emiten Batu Bara hingga Sawit",
+          "url": "https://katadata.co.id/finansial/bursa/6b3334f9e7da1/tarif-dsi-berlaku-2027-ini-dampaknya-ke-emiten-batu-bara-hingga-sawit",
+          "date": "2026-12-29"
+        },
+        {
+          "name": "Kompas",
+          "title": "DSI Bersama Pemerintah Terapkan Platform NADI dan Tarif, Ini Rinciannya",
+          "url": "https://biz.kompas.com/read/2026/12/23/102319328/dsi-bersama-pemerintah-terapkan-platform-nadi-dan-tarif-ini-rinciannya",
+          "date": "2026-12-23"
+        }
+      ],
+      "seoTitle": "インドネシア、資源輸出に0.5%の手数料",
+      "seoDescription": "インドネシアは1月1日から石炭、パーム油、合金鉄の輸出に0.5%の手数料を課す。農家の売値や企業の利益への影響の試算と、日系の買い手が確かめる契約の点を解説する。",
+      "tags": [
+        "インドネシア",
+        "DSI",
+        "パーム油",
+        "石炭",
+        "GAPKI",
+        "ダナンタラ"
+      ],
+      "articleType": "news",
+      "language": "ja",
+      "publishAt": "2026-12-30T09:30:00+09:00",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/indonesia-dsi-export-fee-0-5-percent-fob-gapki-core-impact-estimate-2027.png"
+    },
+    {
+      "slug": "thailand-government-online-marketplace-5-percent-commission-osmep-2027",
+      "country": "タイ",
+      "category": "IT・スタートアップ",
+      "title": "タイ政府、出店手数料5%の通販サイトを新設へ 12月30日に登録開始、5月に本格販売",
+      "lead": "タイ政府は12月29日、中小企業向けの通販サイトを新設すると発表した。出店者から取る販売手数料を5%とし、15〜16%とされる外資系サイトより大幅に低くする。12月30日に出店の登録を始め、2027年5月に本格的な販売に入る計画である。集客の力をつけられるかが課題となる。",
+      "dataFigure": "5%",
+      "dataLabel": "政府の通販サイトが出店者から取る販売手数料",
+      "dataSource": "タイ首相府担当相の説明（The Nation報道）、2026年12月29日",
+      "summaryHtml": "<ul><li>中小企業振興事務所（OSMEP）が開発と運営を担う。</li><li>出店事業者10万、商品50万点以上を目標に掲げる。</li><li>2027年3月に試験運用を行い、5月に本格的に販売を始める。</li><li>ライブ販売などの研修を事業者5万人に行う目標もある。</li></ul>",
+      "bodyHtml": "<h3>外資系は諸費用込みで3割超と説明</h3><p>首相府担当相のナピントン・シーサンパーン（Napintorn Srisunpang）氏が政府庁舎で発表した。同氏の説明では、外資系サイトの販売手数料は15〜16%で、決済の手数料やサービス料、販促費などを加えると、出店者の負担は売り上げの30〜37%に達する。</p><p>この比率は同氏が示した説明で、すべての出店者の負担がこの水準になるわけではない。新しいサイトの5%も販売手数料だけの数字であり、決済や配送の費用を含めた負担の比較は、条件が公表されてからになる。サイトの名称と細かい出店条件はまだ示されていない。</p><h3>大手3社の引き下げ期限と重なる</h3><p>タイガーによると、ショッピー、ラザダ、ティックトック・ショップの3社は、商務省の求めに応じ、12月1日から6カ月、手数料を2026年初めの水準に戻している。期限は5月末で、政府のサイトが本格的に販売を始める月に当たる。</p><p>政府のサイトは、期限が切れた後に大手が手数料を戻す場合の受け皿になりうる。大手にとっては、引き下げを続けるかどうかを決めるときの圧力にもなるとみられる。</p><h3>買い手をどう集めるか</h3><p>課題は集客である。現地メディアのスペースバーは、誰が買いに来るのかという問いを挙げた。手数料が安くても、買い物客が集まらなければ出店の利点は小さい。同メディアは、競争は手数料だけで決まるものではなく、使いやすさや決済、配送の速さ、返品への対応、信頼にも左右されると指摘した。国の予算の支援なしに運営を続けられるかという問いも示している。</p><p>タイで消費財を売る日系企業にとっては、取引先の中小の販売店にとって、新しい販路の選択肢になる可能性がある。輸入品や、現地生産の日系ブランドが出品できるかどうかは、条件の公表を待つ必要がある。3月の試験運用で、対象の商品と決済、配送の仕組みが明らかになるかが注目される。</p>",
+      "sources": [
+        {
+          "name": "The Nation",
+          "title": "New Thai online marketplace to charge sellers 5% commission",
+          "url": "https://www.nationthailand.com/business/economy/40075211",
+          "date": "2026-12-29"
+        },
+        {
+          "name": "Komchadluek",
+          "title": "ถูกใจแม่ค้าออนไลน์! รัฐเปิดแพลตฟอร์มขายของไทย เก็บ GP แค่ 5% ลงทะเบียน 30 ธ.ค. นี้",
+          "url": "https://www.komchadluek.net/news/economic/627453",
+          "date": "2026-12-29"
+        },
+        {
+          "name": "The Thaiger",
+          "title": "Thailand opens its own online marketplace to sellers at a 5% fee",
+          "url": "https://thethaiger.com/news/business/thailand-state-online-marketplace-sellers-5-percent-fee",
+          "date": "2026-12-29"
+        },
+        {
+          "name": "SPACEBAR",
+          "title": "รัฐบาลเปิดแพลตฟอร์ม ช่วย SME ลดต้นทุน",
+          "url": "https://spacebar.th/business/ernment-launched-platform-aim-helping-smes",
+          "date": "2026-12-29"
+        }
+      ],
+      "seoTitle": "タイ政府、手数料5%の通販サイトを新設へ",
+      "seoDescription": "タイ政府は中小企業向けに、販売手数料5%の通販サイトを新設する。12月30日に登録を始め、2027年5月に本格販売。大手3社との関係と集客の課題を解説する。",
+      "tags": [
+        "タイ",
+        "電子商取引",
+        "OSMEP",
+        "中小企業",
+        "ショッピー",
+        "ラザダ"
+      ],
+      "articleType": "news",
+      "language": "ja",
+      "publishAt": "2026-12-30T09:20:00+09:00",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/thailand-government-online-marketplace-5-percent-commission-osmep-2027.png"
+    },
+    {
+      "slug": "malaysia-instant-transfer-rm10000-limit-per-transaction-banks-clarify",
+      "country": "マレーシア",
+      "category": "金融・市場",
+      "title": "マレーシアの即時送金1万リンギ上限は「1回ごと」 銀行団体が説明、分割送金も可能",
+      "lead": "マレーシアの銀行3団体は12月29日、即時送金にかけている1万リンギ（約39万円）の上限は1回の取引ごとのもので、1日の合計額ではないと説明した。1日の限度の範囲なら、大きな金額も分けて送れる。解除の時期は示しておらず、年末年始の支払いを控えた企業は送金の方法を選ぶ必要がある。",
+      "dataFigure": "1万リンギ",
+      "dataLabel": "即時送金1回あたりの一時的な上限",
+      "dataSource": "マレーシアの銀行3団体の共同声明（Bernama報道）、2026年12月29日",
+      "summaryHtml": "<ul><li>対象は、デュイットナウの送金とQR決済、銀行共通のATM網による即時送金である。</li><li>上限は国のサイバー脅威の警戒レベル引き上げを受けた予防措置とされる。</li><li>大口の支払いには銀行間の口座振替（IBG）があり、条件しだいでRENTASも使える。</li><li>財務省も29日、給与や送金、請求の支払いへの影響を最小限に抑える代わりの経路を用意していると表明した。</li></ul>",
+      "bodyHtml": "<h3>限度額の範囲なら分けて送れる</h3><p>声明を出したのは、マレーシア銀行協会（ABM）、イスラム銀行の団体（AIBIM）、開発金融機関の団体（ADFIM）である。1万リンギの上限を1日の合計と受け取る利用者がいたとみられ、読み方をはっきりさせた。各銀行が決める1日の限度の範囲なら、1回1万リンギ以下の複数回に分けて送れる。</p><p>たとえば5万リンギ（約194万円）を即時に送るには、5回に分ければよい。ただし1日の限度は銀行や契約によって違うため、先に確かめる必要がある。団体は預金と資金は安全だと説明し、必要以上に現金を引き出さないよう呼びかけた。</p><h3>代わりの手段は締め時刻に注意</h3><p>IBGは即時に着金する仕組みではなく、営業日ごとの締め時刻がある。RENTASは利用できる場合があるが、銀行の取り決め、手数料、締め時刻の条件がある。どちらも、即時送金と同じ感覚で使うと着金が翌営業日にずれるおそれがある。</p><p>政府も動いている。12月28日にはジョハン・マフムード・メリカン（Johan Mahmood Merican）財務相が、国家サイバーセキュリティー庁や中央銀行、証券委員会などを集めて会合を開いた。解除の時期や条件は声明で示されておらず、各団体は見直しを続けるとしている。</p><h3>日系企業は支払日の前倒しを</h3><p>日系の現地法人が気をつけたいのは、給与、仕入れ、家賃などが重なる月末と月初である。送金を分割すると件数が増え、社内の承認や会計の記録にも手間がかかる。取引先への支払いは、IBGの締め時刻から逆算して早めに手続きするのが無難である。</p><p>受け取る側にも影響がある。1件の請求に対して入金が何回かに分かれれば、消し込みの作業が増える。取引先に分割の有無と参照番号の書き方を伝えておくと混乱を減らせる。上限が長引けば、大口の支払いをIBGやRENTASに移す企業が増えるとみられる。</p>",
+      "sources": [
+        {
+          "name": "Bernama",
+          "title": "RM10,000 Limit Applies Per Transaction, Not Daily Limit – Banking Associations",
+          "url": "https://www.bernama.com/en/business/news.php?id=2653083",
+          "date": "2026-12-29"
+        },
+        {
+          "name": "The Star",
+          "title": "Alternative payment channels prepared amid cyber threats, says Finance Ministry",
+          "url": "https://www.thestar.com.my/news/nation/2026/12/29/alternative-payment-channels-prepared-amid-cyber-threats-says-finance-ministry",
+          "date": "2026-12-29"
+        }
+      ],
+      "seoTitle": "マレーシアの即時送金、1万リンギ上限は1回ごと",
+      "seoDescription": "マレーシアの銀行3団体は、即時送金の1万リンギの上限は1回ごとで、1日の合計ではないと説明した。代わりの送金手段と、日系企業が支払いで気をつける点を解説する。",
+      "tags": [
+        "マレーシア",
+        "デュイットナウ",
+        "即時送金",
+        "マレーシア銀行協会",
+        "RENTAS",
+        "サイバーセキュリティ"
+      ],
+      "articleType": "news",
+      "language": "ja",
+      "publishAt": "2026-12-30T09:10:00+09:00",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/malaysia-instant-transfer-rm10000-limit-per-transaction-banks-clarify.png"
+    },
+    {
+      "slug": "indonesia-ojk-pojk-27-2026-structured-product-commodity-equity-underlying",
+      "country": "インドネシア",
+      "category": "金融・市場",
+      "title": "インドネシアOJK、銀行の仕組み商品を株式と商品に拡大 原資産は金利・為替と合わせ4種類に",
+      "lead": "インドネシア金融庁（OJK）は12月29日、商業銀行が扱う仕組み商品の新しい規則を発表した。値動きのもとになる資産を、これまでの金利と為替に加え、商品（コモディティ）と株式にも広げる。顧客の投資や価格変動への備えの選択肢を増やす狙いで、OJKは販売時の説明の徹底を求める。",
+      "dataFigure": "4種類",
+      "dataLabel": "仕組み商品の原資産（金利・為替・商品・株式）",
+      "dataSource": "インドネシア金融庁（OJK）、2026年12月29日",
+      "summaryHtml": "<ul><li>規則はOJK規則2026年第27号で、対象は商業銀行である。</li><li>2016年に定めた規則の内容を改めた。</li><li>顧客の分類、認可の申請、消費者保護、販売と勧誘の方法も定めている。</li><li>OJKは商品が複雑なため、不適切な販売を防ぐよう銀行に求めている。</li></ul>",
+      "bodyHtml": "<h3>派生商品を組み合わせた商品</h3><p>仕組み商品（structured product）は、派生商品（デリバティブ）とそれ以外の金融商品を組み合わせたもの、または派生商品どうしを組み合わせたものを指す。インドネシア大学のブディ・フレンシディ（Budi Frensidy）氏はコンタン紙に、預金とは違い、元本の保護が無い商品では利回りだけでなく元本の一部または全部を失う可能性があると指摘した。</p><p>これまで銀行は、金利と為替をもとにした商品しか作れなかった。OJKで銀行監督を担うディアン・エディアナ・ラエ（Dian Ediana Rae）氏は、金融商品の種類を増やし、価格変動に備える手段を広げる狙いを説明した。規則の番号と概要は12月8日のOJKの発表でも触れており、今回は内容を詳しく示した。</p><h3>銀行の収入への寄与は当面限定的</h3><p>コンタン紙は、銀行の収入についてのブディ氏の見方も伝えた。金利収入に頼らない稼ぎ口になりうるが、短期の寄与は限られるという。仕組みを理解する顧客がまだ少ないためだ。開発やリスクを抑える取引の費用もかかり、利ざやの縮小を大きく補えるとは限らないとみている。</p><p>ブディ氏は、定着するかどうかは市場の基盤、人材の能力、顧客の関心しだいだとみている。体制の整った銀行から順に始めるとみられる。</p><h3>日系企業には備えの選択肢</h3><p>日系企業に関わるのは、原材料の価格変動への備えである。OJKは今回の拡大で、顧客の需要に合った備えの手段が増えることを期待している。パーム油や石炭、金属などの価格に連動する商品が国内の銀行から出れば、選択肢の一つになる可能性がある。ただし、どの商品が対象になるか、いつ売り出されるかはまだ分からない。</p><p>現地に子会社を持つ邦銀にとっても、取引先への提案の幅が広がる可能性がある。施行の時期や既存の商品の扱いは、OJKの発表文では触れられていない。導入を考える企業は、銀行に取り扱いの予定と、満期前に解約したときの損失の範囲を確かめたい。</p>",
+      "sources": [
+        {
+          "name": "インドネシア金融庁（OJK）",
+          "title": "Siaran Pers: OJK Terbitkan Aturan Structured Product untuk Perluas Instrumen dan Perdalam Pasar Keuangan Indonesia",
+          "url": "https://ojk.go.id/id/berita-dan-kegiatan/siaran-pers/Pages/OJK-Terbitkan-Aturan-Structured-Product-untuk-Perluas-Instrumen-dan-Perdalam-Pasar-Keuangan-Indonesia.aspx",
+          "date": "2026-12-29"
+        },
+        {
+          "name": "Kontan",
+          "title": "OJK Perluas Underlying Structured Product Bank, Kini Bisa Pakai Komoditas dan Saham",
+          "url": "https://keuangan.kontan.co.id/news/ojk-perluas-underlying-structured-product-bank-kini-bisa-pakai-komoditas-dan-saham",
+          "date": "2026-12-29"
+        },
+        {
+          "name": "Kontan",
+          "title": "Perluasan Produk Terstruktur Buka Peluang Pendapatan Baru bagi Bank",
+          "url": "https://keuangan.kontan.co.id/news/perluasan-produk-terstruktur-buka-peluang-pendapatan-baru-bagi-bank",
+          "date": "2026-12-29"
+        },
+        {
+          "name": "インドネシア金融庁（OJK）",
+          "title": "RDKB November 2026",
+          "url": "https://ojk.go.id/id/berita-dan-kegiatan/siaran-pers/Pages/RDKB-November-2026.aspx",
+          "date": "2026-12-08"
+        }
+      ],
+      "seoTitle": "インドネシア、仕組み商品を商品・株式に拡大",
+      "seoDescription": "インドネシア金融庁は、銀行の仕組み商品の原資産を商品と株式に広げる規則を発表した。仕組みと銀行の収入への影響、日系企業の価格変動への備えを解説する。",
+      "tags": [
+        "インドネシア",
+        "OJK",
+        "仕組み商品",
+        "デリバティブ",
+        "ディアン・エディアナ・ラエ",
+        "銀行"
+      ],
+      "articleType": "news",
+      "language": "ja",
+      "publishAt": "2026-12-30T09:00:00+09:00",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/indonesia-ojk-pojk-27-2026-structured-product-commodity-equity-underlying.png"
+    },
+    {
+      "slug": "vietnam-pm-warns-trend-driven-airport-seaport-investment-2027-capital-need",
+      "country": "ベトナム",
+      "category": "不動産・インフラ",
+      "title": "ベトナム首相、空港や港の「流行に乗った」投資を戒め 27年は約6,200兆ドンの資金が必要",
+      "lead": "ベトナムのレ・ミン・フン首相は12月29日、空港や港湾などを地方が流行に乗って建設しないよう指示した。財政省に案件の評価と選別を任せる。2027年に国全体で必要な投資は約6,200兆ドン（約38兆円）と、前年より28.4%多い。政府は限られた資金の使い道を絞る。",
+      "dataFigure": "28.4%",
+      "dataLabel": "2027年に必要な社会全体の投資の増加率",
+      "dataSource": "ベトナム政府公報、2026年12月29日",
+      "summaryHtml": "<ul><li>首相がハノイで開かれた財政部門の総括会議で述べた。</li><li>戒めの対象は空港、港湾、データセンター、自由貿易区などである。</li><li>2026年の社会全体の投資は推計で約4,800兆ドンと、約16%増える。</li><li>政府は2027年に10%以上の成長を目標とし、物価上昇率は約4.5%を見込む。</li></ul>",
+      "bodyHtml": "<h3>必要で資金を動かせる案件に絞る</h3><p>フン（Lê Minh Hưng）首相は、本当に必要で資金を動かせる案件に投資を限るよう求めた。VnExpressによると、経済特区や、インフラが整わない中での新しい行政センターの建設も例に挙げた。財政省は、必要な案件を評価して選ぶ取りまとめ役を担う。</p><p>背景には空港の新設を求める地方の動きがある。VnExpressによると、稼働中の空港は22カ所で、年間の能力は約1億2,700万人である。建設省が7月に承認した改定計画は、2030年までに36カ所、2億4,900万人超に増やすとしている。クアンガイ省のマンデン、カインホア省のバンフォン、ニンビン省などでも新設の提案が出ている。</p><h3>資金の6割弱は企業</h3><p>2026年の投資の推計を内訳でみると、約4,800兆ドン（約29兆円）のうち、国の開発投資が1,200兆ドン（約7.3兆円）超、外資が約800兆ドン（約4.9兆円）、企業の資金が2,800兆ドン（約17兆円）弱である。国の資金は全体の4分の1ほどにとどまる。</p><p>2027年に必要な投資は28.4%増の約6,200兆ドン（約38兆円）で、2026年との差は約1,400兆ドン（約8.5兆円）に上る。国の資金の比重が4分の1ほどであることを踏まえると、民間と外資の資金をどう呼び込むかが課題になるとみられる。採算の見えない案件が並べば、その資金が分散しかねない。首相の指示には、呼び込む前に案件の質をそろえる狙いがあるとみられる。</p><h3>日系企業は案件の優先順位を確認</h3><p>建設、設備、物流に関わる日系企業にとっては、地方政府が掲げる計画がそのまま動くとは限らなくなる。計画に載っているかどうかに加え、財政省の選別を通るか、資金の手当てがあるかを確かめる重みが増す。</p><p>一方、選ばれた案件に資金が集まれば、用地や許認可の手続きが早まる可能性もある。選別の具体的な基準や時期は報じられていない。2027年の公共投資の配分が、次の手がかりとなる。</p>",
+      "chart": {
+        "bars": [
+          {
+            "label": "2026年",
+            "value": 4800,
+            "display": "4,800兆ドン"
+          },
+          {
+            "label": "2027年",
+            "value": 6200,
+            "display": "6,200兆ドン"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "name": "ベトナム政府公報（Báo Chính phủ）",
+          "title": "Thủ tướng: Mỗi đồng vốn phải được sử dụng tiết kiệm, hiệu quả; mỗi dự án bị chậm là có lỗi với sự phát triển",
+          "url": "https://baochinhphu.vn/thu-tuong-moi-dong-von-phai-duoc-su-dung-tiet-kiem-hieu-qua-moi-du-an-bi-cham-la-co-loi-voi-su-phat-trien-102261229193641094.htm",
+          "date": "2026-12-29"
+        },
+        {
+          "name": "VnExpress",
+          "title": "Thủ tướng: Không đầu tư sân bay, cảng biển theo phong trào",
+          "url": "https://vnexpress.net/thu-tuong-khong-dau-tu-san-bay-cang-bien-theo-phong-trao-5161593.html",
+          "date": "2026-12-29"
+        },
+        {
+          "name": "VietnamPlus",
+          "title": "Every financial policy must help boost production and business: Prime Minister",
+          "url": "https://en.vietnamplus.vn/every-financial-policy-must-help-boost-production-and-business-prime-minister-post358053.vnp",
+          "date": "2026-12-29"
+        }
+      ],
+      "seoTitle": "ベトナム首相、流行に乗った空港投資を戒め",
+      "seoDescription": "ベトナムのフン首相は、空港や港湾を流行に乗って建設しないよう指示した。2027年に必要な投資は約6,200兆ドンで28.4%増。資金の内訳と日系企業が確かめる点を解説する。",
+      "tags": [
+        "ベトナム",
+        "レ・ミン・フン",
+        "財政省",
+        "空港",
+        "港湾",
+        "公共投資"
+      ],
+      "articleType": "news",
+      "language": "ja",
+      "publishAt": "2026-12-30T08:50:00+09:00",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/vietnam-pm-warns-trend-driven-airport-seaport-investment-2027-capital-need.png"
+    },
+    {
+      "slug": "philippines-dole-airasia-assumption-of-jurisdiction-235-layoffs-strike-halted",
+      "country": "フィリピン",
+      "category": "観光・航空",
+      "title": "フィリピン労働長官、エアアジアの235人削減とストを差し止め 1月7日に労使協議",
+      "lead": "フィリピン労働雇用省は12月29日、エアアジア・フィリピンの労使紛争に長官が介入する命令を出したと公表した。1月1日に予定していた従業員235人の削減と、操縦士組合のストライキを止める。会社は運航に影響はないとしているが、人員をめぐる対立は1月に持ち越された。",
+      "dataFigure": "235人",
+      "dataLabel": "差し止めの対象となった削減計画の人数",
+      "dataSource": "フィリピン労働雇用省の発表（PNA報道）、2026年12月29日",
+      "summaryHtml": "<ul><li>命令はフランシス・トレンティノ労働長官が労働法278条に基づいて出した。</li><li>削減計画は従業員1,370人のうち235人で、操縦士96人を含む。</li><li>組合のスト投票では、投じた94人のうち92人が賛成した。</li><li>労使は1月7日、長官のもとで初回の協議に臨む。</li></ul>",
+      "bodyHtml": "<h3>6回の調停でまとまらず</h3><p>労働長官の介入は、国の利益に重要とされる産業の争議を長官が直接扱う仕組みである。発令されるとストライキもロックアウト（会社側による職場閉鎖）もできなくなり、労使は争議の前の状態を保つ。11月下旬に組合がスト通告を出してから、労働雇用省は計6回の調停を開いたが、合意に至らなかった。</p><p>フィリピン通信（PNA）とフィルスターによると、解雇の停止は、操縦士96人と、会社の退職条件を受け入れていないほかの対象者に及ぶ。同省は、解雇が有効かどうか、組合側が訴える不当労働行為があったかどうかは、今回の命令では判断していないと説明している。</p><h3>会社は燃料高と為替を理由に</h3><p>会社側は、燃料の高騰と為替を削減の理由に挙げる。ビジネスワールド紙が伝えた12月の下院での説明によると、同社の運航は2026年の初めに1日平均118便だったが、9月には約67便に減った。就航地も24から14に縮んでいる。</p><p>アナ・ビクトリア・ルー（Anna Victoria M. Lu）社長は、命令を尊重し、運航に支障はないとしている。一方、組合（AirAsia Philippines Pilots Union）は削減を組合つぶしだと主張し、会社はこれを否定してきた。組合の顧問弁護士は命令を歓迎し、従う考えを示した。</p><h3>日系企業は1月7日の協議に注目</h3><p>会社は、ストが実施されても予定便に影響はないと説明していた。争議に加わる操縦士はいまの乗務表に入っておらず、現在の人員で足りるという。ただし命令は争いを棚上げしたもので、会社が削減の必要性を取り下げたわけではない。</p><p>フィリピンで人員を減らす日系企業にとっても、参考になる事例である。経営上の理由があっても、組合との交渉がこじれ、国の利益に重要な産業とみなされれば、政府の命令で実施の直前に止まることがある。命令は会社に乗務員と操縦士の復職を求めている。1月7日の協議では、復職の進め方と削減の扱い、退職の条件が焦点となる。</p>",
+      "sources": [
+        {
+          "name": "Philippine News Agency",
+          "title": "DOLE assumes jurisdiction over AirAsia dispute, halts termination of workers",
+          "url": "https://www.pna.gov.ph/article/dole-assumes-jurisdiction-over-airasia-dispute-halts-termination-of-workers",
+          "date": "2026-12-29"
+        },
+        {
+          "name": "Philstar",
+          "title": "DOLE halts AirAsia Philippines job cuts, bars pilots' strike",
+          "url": "https://www.philstar.com/business/2026/12/29/2579839/dole-halts-airasia-philippines-job-cuts-bars-pilots-strike",
+          "date": "2026-12-29"
+        },
+        {
+          "name": "BusinessWorld",
+          "title": "DoLE assumes jurisdiction over AirAsia dispute to avert disruptions",
+          "url": "https://bworldonline.com/the-nation/2026/12/29/803834/dole-assumes-jurisdiction-over-airasia-dispute-to-avert-disruptions/",
+          "date": "2026-12-29"
+        },
+        {
+          "name": "BusinessWorld",
+          "title": "AirAsia denies union busting over planned retrenchment",
+          "url": "https://bworldonline.com/the-nation/2026/12/16/801721/airasia-denies-union-busting-over-planned-retrenchment/",
+          "date": "2026-12-16"
+        }
+      ],
+      "seoTitle": "比労働長官、エアアジア235人削減を差し止め",
+      "seoDescription": "フィリピンの労働長官がエアアジア・フィリピンの労使紛争に介入し、235人の削減とストライキを差し止めた。労使は1月7日に協議する。経緯と日系企業への示唆を解説する。",
+      "tags": [
+        "フィリピン",
+        "エアアジア・フィリピン",
+        "労働雇用省",
+        "フランシス・トレンティノ",
+        "ストライキ",
+        "人員削減"
+      ],
+      "articleType": "news",
+      "language": "ja",
+      "publishAt": "2026-12-30T08:40:00+09:00",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/philippines-dole-airasia-assumption-of-jurisdiction-235-layoffs-strike-halted.png"
+    },
+    {
+      "slug": "singapore-pools-customer-onboarding-module-data-breach-494000-individuals",
+      "country": "シンガポール",
+      "category": "IT・スタートアップ",
+      "title": "シンガポール・プールズ、49万4,000人の個人情報に不正アクセス 本人確認システムが被害",
+      "lead": "公営くじ・賭け事業のシンガポール・プールズは12月29日、本人確認に使うシステムが不正アクセスを受け、約49万4,000人の個人情報が見られたと発表した。身分証番号や住所を含む。賭けのシステムや口座の残高に被害の証拠はないという。同国では年末に情報流出の公表が続いている。",
+      "dataFigure": "49万4,000人",
+      "dataLabel": "不正アクセスの影響を受けた人数",
+      "dataSource": "シンガポール・プールズ、2026年12月29日",
+      "summaryHtml": "<ul><li>会社は12月26日に事案を把握し、同日午後11時45分に封じ込めたと説明している。</li><li>見られた情報は氏名、身分証番号、住所、生年月日、国籍である。</li><li>申請時に出された補足書類も約500件含まれる。</li><li>公的なデジタル認証のシングパスで本人確認した人は対象に入らない。</li></ul>",
+      "bodyHtml": "<h3>対象は支店か映像で本人確認した顧客</h3><p>被害を受けたのは、口座を開くときや再開するときに本人を確かめるシステム（Customer Onboarding Module）である。シンガポール・プールズ（Singapore Pools）によると、賭けのシステムとはつながっていない。影響を受けたのは約49万4,000人で、支店かオンラインの映像を通じて本人確認をした顧客に限られる。</p><p>パスワードや残高が侵された証拠、不正な賭けや金融取引の証拠はないとしている。システムは止め、関係当局に報告した。賭けの業務は通常どおり続けている。侵入の方法は公表しておらず、調査が続いている。</p><h3>認証の方法が明暗を分けた</h3><p>シングパス（Singpass）で本人確認をした人は影響を受けず、この方法による登録は今後も使える。自社で本人確認の情報を集めていたシステムが不正アクセスを受け、シングパスを使った分は影響を免れた形である。</p><p>身分証番号と住所、生年月日がそろって漏れると、本人になりすました問い合わせや詐欺に悪用されるおそれがある。会社は12月30日に電子メールで対象者に知らせる予定で、電話やSMSは使わず、個人情報を尋ねることもないとしている。通知を装った電話やSMSには注意が必要である。</p><h3>日系企業は保存する情報の点検を</h3><p>顧客や従業員の身分証の情報を保存している日系企業にとっては、管理を点検する機会となる。今回の件は、主な業務から切り離したシステムでも、個人情報がたまっていれば標的になることを示している。</p><p>点検の要点は、確認が済んだ後も情報を残す必要があるか、外部の認証で代えられるかの2点とみられる。侵入の経路が明らかになれば、同じ種類の仕組みを使う企業にとって具体的な手がかりとなる。</p>",
+      "sources": [
+        {
+          "name": "Singapore Pools",
+          "title": "Statement Regarding Cybersecurity Incident Involving Singapore Pools' Customer Onboarding Module",
+          "url": "https://www.singaporepools.com.sg/en/pr/Pages/Cybersecurity2026.aspx",
+          "date": "2026-12-29"
+        },
+        {
+          "name": "CNA",
+          "title": "About 494,000 Singapore Pools users' data compromised in cybersecurity incident",
+          "url": "https://www.channelnewsasia.com/singapore/singapore-pools-cybersecurity-data-leak-6741356",
+          "date": "2026-12-29"
+        },
+        {
+          "name": "The Star",
+          "title": "Singapore Pools becomes latest victim of data breach; almost 500,000 customers' data compromised",
+          "url": "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/12/29/singapore-pools-becomes-latest-victim-of-data-breach-almost-500000-customers-data-compromised",
+          "date": "2026-12-29"
+        }
+      ],
+      "seoTitle": "シンガポール・プールズ、49万4,000人の情報被害",
+      "seoDescription": "シンガポール・プールズは、本人確認システムへの不正アクセスで約49万4,000人の個人情報が見られたと発表した。対象者の範囲と、日系企業が点検すべき点を解説する。",
+      "tags": [
+        "シンガポール",
+        "シンガポール・プールズ",
+        "情報流出",
+        "サイバーセキュリティ",
+        "シングパス",
+        "本人確認"
+      ],
+      "articleType": "news",
+      "language": "ja",
+      "publishAt": "2026-12-30T08:30:00+09:00",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/singapore-pools-customer-onboarding-module-data-breach-494000-individuals.png"
+    },
+    {
+      "slug": "thailand-thai-airways-japan-route-fuel-surcharge-165-dollars-january-2027",
+      "country": "タイ",
+      "category": "観光・航空",
+      "title": "タイ国際航空、日本路線の燃油サーチャージを10ドル引き上げ 1月1日の発券分から",
+      "lead": "タイ国際航空は、日本とバンコクを結ぶ路線の燃油サーチャージを2027年1月1日の発券分から10ドル（約1,600円）引き上げる。エコノミークラスは165ドルになる。12月31日までに発券すれば、2027年に搭乗する便でもいまの料金が適用される。出張や一時帰国の費用に響く。",
+      "dataFigure": "165ドル",
+      "dataLabel": "日本路線エコノミークラスの新しい燃油サーチャージ",
+      "dataSource": "タイ国際航空、2026年12月28日",
+      "summaryHtml": "<ul><li>対象は東京、名古屋、大阪、福岡、札幌とバンコクを結ぶ路線で、大人と子供は同額である。</li><li>エコノミークラスは155ドルから165ドルに上がる。</li><li>ビジネスクラスとファーストクラスは200ドルから210ドルに上がる。</li><li>適用は搭乗日ではなく発券日で決まる。</li></ul>",
+      "bodyHtml": "<h3>上げ幅は全クラス一律で10ドル</h3><p>タイ国際航空（Thai Airways International）が12月28日、公式サイトで告知した。エコノミークラスは155ドル（約2万5,100円）から165ドル（約2万6,700円）に、ビジネスクラスとファーストクラスは200ドル（約3万2,400円）から210ドル（約3万4,000円）になる。会社は理由として、航空燃油の価格変動への対応を挙げた。</p><p>ニュースクリップによると、金額は片道1区間あたりである。往復では上げ幅も2倍の20ドル（約3,200円）になる計算だ。上昇率でみると、エコノミーは約6.5%、上位クラスは5%で、運賃の安い席ほど負担の増え方が大きい。</p><h3>日系2社も1月に値上げ</h3><p>日本発のタイ路線では、日系の2社も1月1日の発券分から引き上げる。ニュースクリップによると、2月28日までの発券分で、日本航空は片道3万3,200円から3万5,000円に、全日本空輸は3万2,000円から3万3,500円になる。</p><p>円建ての日系2社と、ドル建てのタイ国際航空では比べ方に注意がいる。上の円換算は1ドル=161.93円で計算したもので、為替が動けば差も変わる。航空券の総額は運賃と合わせて決まるため、サーチャージだけで割安かどうかは判断できない。</p><h3>企業は発券の時期を確認</h3><p>適用の基準は発券日である。1月以降の出張や一時帰国の日程が決まっている場合は、年内に発券を済ませればいまの料金で済む。予約だけでは足りず、発券まで終えているかどうかが分かれ目になる。</p><p>駐在員の一時帰国の費用を会社が負担する企業では、家族の分を含めて予算への影響が出る。子供も大人と同額のため、家族4人の往復なら増える額は80ドル（約1万3,000円）となる。次の改定の時期は告知に示されておらず、燃料価格の動きが焦点となる。</p>",
+      "chart": {
+        "bars": [
+          {
+            "label": "12月まで",
+            "value": 155,
+            "display": "155ドル"
+          },
+          {
+            "label": "1月から",
+            "value": 165,
+            "display": "165ドル"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "name": "タイ国際航空",
+          "title": "2027年1月1日以降発券分の燃油特別付加運賃のご案内",
+          "url": "https://www.thaiairways.com/ja-jp/content/news-and-announcements/2027jan-fuel/",
+          "date": "2026-12-28"
+        },
+        {
+          "name": "The Nation",
+          "title": "Thai Airways to raise fuel surcharge by US$10 on Japan flights",
+          "url": "https://www.nationthailand.com/news/tourism/40075205",
+          "date": "2026-12-29"
+        },
+        {
+          "name": "newsclip.be",
+          "title": "タイ国際航空、日本路線の燃油サーチャージ引き上げ 2027年1月1日発券分から",
+          "url": "https://newsclip.be/thai-news/thai-economy/45903",
+          "date": "2026-12-29"
+        },
+        {
+          "name": "newsclip.be",
+          "title": "JALとANA、日本～タイ路線の燃油サーチャージ引き上げ 2027年1月1日発券分から",
+          "url": "https://newsclip.be/thai-news/thai-economy/45906",
+          "date": "2026-12-29"
+        }
+      ],
+      "seoTitle": "タイ国際航空、日本路線の燃油代を165ドルに",
+      "seoDescription": "タイ国際航空は日本路線の燃油サーチャージを2027年1月1日の発券分から10ドル引き上げる。エコノミーは165ドル。年内の発券なら旧料金が適用される。日系2社の改定額も併せて伝える。",
+      "tags": [
+        "タイ",
+        "タイ国際航空",
+        "燃油サーチャージ",
+        "日本航空",
+        "全日本空輸",
+        "出張"
+      ],
+      "articleType": "news",
+      "language": "ja",
+      "publishAt": "2026-12-30T08:20:00+09:00",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/canva/thailand-thai-airways-japan-route-fuel-surcharge-165-dollars-january-2027.jpg"
+    },
     {
       "slug": "indonesia-danantara-20-percent-2026-profit-capital-reserve-rkat-2027",
       "country": "インドネシア",
@@ -50851,62 +51445,6 @@
       ],
       "publishAt": "2026-11-30T08:00:00+09:00",
       "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/philippines-bsp-business-expectations-oct-2026-current-index-minus-22-6.png"
-    },
-    {
-      "slug": "thailand-boi-2027-incentives-minimum-investment-20-million-baht-fastpass",
-      "language": "ja",
-      "title": "タイ投資委、2027年の恩典を改定 大型製造業の最低投資を100万から2,000万バーツへ",
-      "country": "タイ",
-      "category": "政治・政策",
-      "articleType": "news",
-      "lead": "タイ投資委員会（BOI）は11月27日の理事会で、2027年の投資奨励策の見直しを承認した。大型製造業の最低投資額を100万バーツから2,000万バーツ（約9,400万円）に引き上げ、EV・家電メーカーには現地調達と雇用を条件に税の免除期間を延ばす。申請は2027年1月分から対象となる。",
-      "summaryHtml": "<ul><li>BOIは理事会で、2027年1月以降の申請に適用する3つの緊急措置を承認した。ザ・ネーション（11月27日付）が伝えた。</li><li>大型企業の製造業プロジェクトの最低投資額は、1993年から変わらない100万バーツ（約470万円）から2,000万バーツ（約9,400万円）に上がる。タイの中小企業は50万バーツ（約235万円）から申請できる。</li><li>EV・電気機器とその部品のメーカーは、原材料の現地調達率40〜45%（主要部品は15%）などを満たすと、法人所得税の免除期間が延びる。タイ産業連盟のMade in Thailand認証も条件となる。</li><li>2027年向けのアクセラレーターは、承認額の40%以上かつ20億バーツ（約94億円）以上を1年以内に投資した案件の法人所得税を、3年間50%減らす。</li><li>手続き窓口のタイランド・ファストパスに4機関を加える。承認した42案件の投資額は約3,448億〜3,449億バーツ（報道で数字が異なる）で、実際の投資は510億バーツ超である。</li></ul>",
-      "bodyHtml": "<h3>何が変わるのか：量から質へ</h3><p>BOIが11月27日の理事会で承認した今回の措置は、投資の質を重くみる内容である。ザ・ネーションによると、BOIのナリット事務局長（Narit Therdsteerasukdi）は理事会後に概要を説明した。最初の段階の緊急措置は3つで、いずれも2027年1月から出す申請に適用される。配信サイトのタイランド・ビジネス・ニュースは、理事会の議長を務めたのはエクニティ副首相兼財務相（Ekniti Nitithanprapas）だったと伝えている。</p><p>最も影響が大きいのは最低投資額の引き上げである。大型企業が製造業でBOIの奨励を受ける場合の下限は、1993年から続いた100万バーツから2,000万バーツに上がる。土地代と運転資金は含まないとされる。ザ・ネーションによれば、過去10年に2,000万バーツ未満だった案件は申請件数の約13%を占めた一方、投資額の合計では0.38%にとどまった。小さな案件が審査の手間を増やしていた実態が、見直しの背景にあるとみられる。中小企業とサービス業には、この引き上げは適用されない。</p><h3>EV・家電は現地調達と雇用が条件に</h3><p>EV、電気機器、その部品のメーカーには、基本の恩典を減らす代わりに、条件を満たせば法人所得税の免除期間を延ばす仕組みが入る。ザ・ネーションによると、免除を1年延ばすには、原材料の価額に占める現地調達の割合が、EVと電気機器で40〜45%、主要部品で15%に達し、かつタイ産業連盟のMade in Thailand認証を得る必要がある。さらにタイ人従業員への賃金が賃金総額の70%以上なら、もう1年延びる。これらの条件は、売上が出始めてから3年以内に満たさなければならない。</p><p>タイ進出済みの日系の自動車・家電メーカーや部品会社にとっては、新規の申請や増設で、現地調達率と雇用構成の設計が恩典の大きさを左右することになる。ただし、条件の細目や既存の奨励案件への影響は、今回の報道では示されていない。申請を予定する企業は、BOIが公表する正式な告示を確かめる必要がある。</p><h3>中小企業の底上げと手続きの簡素化</h3><p>タイの中小企業向けにはスマートSMEの枠が設けられる。ザ・ネーションによると、最低投資額は50万バーツで、農業・食品、医療、自動車・部品、電気・電子、機械など9分野が対象となる。標準より法人所得税の免除が2年長くなる。条件は、タイ国籍の個人が登録資本の51%以上を持つこと、中小企業振興庁（OSMEP）のSME One IDを登録することである。BOIは、7つの重点産業のサプライチェーンに中小企業を組み込むため、関係機関を調整する小委員会も設けるよう指示した。日系企業にとっては、現地の部品・素材の調達先が増える可能性がある。</p><p>2027年向けのアクセラレーターは、承認額の40%以上、かつ20億バーツ以上を、奨励証書の発行から1年以内に投資した案件に、通常の恩典に上乗せして法人所得税を3年間50%減らす。タイランド・ビジネス・ニュースによると、データセンター、発電、国境の特別経済区の案件は対象外である。ファストパスにはビザ・就労許可、製品規格の認証、食品・医薬品の製造許可を扱う入国管理局、雇用局、タイ工業規格協会、食品医薬品局の4機関が加わる。ザ・ネーションによれば、ファストパスで承認した42案件のうち、必要な許認可を全て得たのは13案件である。今後は、新しい条件が実際の投資判断にどう響くかが注目される。</p>",
-      "dataFigure": "2,000万バーツ",
-      "dataLabel": "2027年からの大型製造業の最低投資額（従来は100万バーツ）",
-      "dataSource": "タイ投資委員会（BOI）理事会、ザ・ネーション、2026年11月27日",
-      "chart": {
-        "bars": [
-          {
-            "label": "従来",
-            "value": 1,
-            "display": "100万"
-          },
-          {
-            "label": "2027年",
-            "value": 20,
-            "display": "2,000万"
-          }
-        ]
-      },
-      "sources": [
-        {
-          "name": "The Nation",
-          "title": "BOI approves changes to Thailand's investment incentives for 2027",
-          "url": "https://www.nationthailand.com/business/investment/40074010",
-          "date": "2026-11-27"
-        },
-        {
-          "name": "Thailand Business News",
-          "title": "Thailand BOI Raises Investment Thresholds and Expands FastPass for 2027",
-          "url": "https://www.thailand-business-news.com/investment/342657-thailand-boi-raises-investment-thresholds-and-expands-fastpass-for-2027",
-          "date": "2026-11-27"
-        }
-      ],
-      "seoTitle": "タイ投資委、2027年の奨励策を改定 最低投資2,000万バーツ",
-      "seoDescription": "タイ投資委員会が2027年の奨励策を改定。大型製造業の最低投資を2,000万バーツに引き上げ、EV・家電は現地調達と雇用で税免除を延長。中小企業は50万バーツから申請可能。",
-      "tags": [
-        "タイ",
-        "BOI",
-        "投資奨励",
-        "EV",
-        "Made in Thailand",
-        "ファストパス",
-        "スマートSME",
-        "Ekniti Nitithanprapas"
-      ],
-      "publishAt": "2026-11-30T07:30:00+09:00",
-      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/thailand-boi-2027-incentives-minimum-investment-20-million-baht-fastpass.png"
     }
   ]
 }

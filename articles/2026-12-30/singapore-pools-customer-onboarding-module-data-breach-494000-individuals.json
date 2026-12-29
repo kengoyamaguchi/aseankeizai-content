@@ -1,0 +1,46 @@
+{
+  "slug": "singapore-pools-customer-onboarding-module-data-breach-494000-individuals",
+  "country": "シンガポール",
+  "category": "IT・スタートアップ",
+  "title": "シンガポール・プールズ、49万4,000人の個人情報に不正アクセス 本人確認システムが被害",
+  "lead": "公営くじ・賭け事業のシンガポール・プールズは12月29日、本人確認に使うシステムが不正アクセスを受け、約49万4,000人の個人情報が見られたと発表した。身分証番号や住所を含む。賭けのシステムや口座の残高に被害の証拠はないという。同国では年末に情報流出の公表が続いている。",
+  "dataFigure": "49万4,000人",
+  "dataLabel": "不正アクセスの影響を受けた人数",
+  "dataSource": "シンガポール・プールズ、2026年12月29日",
+  "summaryHtml": "<ul><li>会社は12月26日に事案を把握し、同日午後11時45分に封じ込めたと説明している。</li><li>見られた情報は氏名、身分証番号、住所、生年月日、国籍である。</li><li>申請時に出された補足書類も約500件含まれる。</li><li>公的なデジタル認証のシングパスで本人確認した人は対象に入らない。</li></ul>",
+  "bodyHtml": "<h3>対象は支店か映像で本人確認した顧客</h3><p>被害を受けたのは、口座を開くときや再開するときに本人を確かめるシステム（Customer Onboarding Module）である。シンガポール・プールズ（Singapore Pools）によると、賭けのシステムとはつながっていない。影響を受けたのは約49万4,000人で、支店かオンラインの映像を通じて本人確認をした顧客に限られる。</p><p>パスワードや残高が侵された証拠、不正な賭けや金融取引の証拠はないとしている。システムは止め、関係当局に報告した。賭けの業務は通常どおり続けている。侵入の方法は公表しておらず、調査が続いている。</p><h3>認証の方法が明暗を分けた</h3><p>シングパス（Singpass）で本人確認をした人は影響を受けず、この方法による登録は今後も使える。自社で本人確認の情報を集めていたシステムが不正アクセスを受け、シングパスを使った分は影響を免れた形である。</p><p>身分証番号と住所、生年月日がそろって漏れると、本人になりすました問い合わせや詐欺に悪用されるおそれがある。会社は12月30日に電子メールで対象者に知らせる予定で、電話やSMSは使わず、個人情報を尋ねることもないとしている。通知を装った電話やSMSには注意が必要である。</p><h3>日系企業は保存する情報の点検を</h3><p>顧客や従業員の身分証の情報を保存している日系企業にとっては、管理を点検する機会となる。今回の件は、主な業務から切り離したシステムでも、個人情報がたまっていれば標的になることを示している。</p><p>点検の要点は、確認が済んだ後も情報を残す必要があるか、外部の認証で代えられるかの2点とみられる。侵入の経路が明らかになれば、同じ種類の仕組みを使う企業にとって具体的な手がかりとなる。</p>",
+  "sources": [
+    {
+      "name": "Singapore Pools",
+      "title": "Statement Regarding Cybersecurity Incident Involving Singapore Pools' Customer Onboarding Module",
+      "url": "https://www.singaporepools.com.sg/en/pr/Pages/Cybersecurity2026.aspx",
+      "date": "2026-12-29"
+    },
+    {
+      "name": "CNA",
+      "title": "About 494,000 Singapore Pools users' data compromised in cybersecurity incident",
+      "url": "https://www.channelnewsasia.com/singapore/singapore-pools-cybersecurity-data-leak-6741356",
+      "date": "2026-12-29"
+    },
+    {
+      "name": "The Star",
+      "title": "Singapore Pools becomes latest victim of data breach; almost 500,000 customers' data compromised",
+      "url": "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/12/29/singapore-pools-becomes-latest-victim-of-data-breach-almost-500000-customers-data-compromised",
+      "date": "2026-12-29"
+    }
+  ],
+  "seoTitle": "シンガポール・プールズ、49万4,000人の情報被害",
+  "seoDescription": "シンガポール・プールズは、本人確認システムへの不正アクセスで約49万4,000人の個人情報が見られたと発表した。対象者の範囲と、日系企業が点検すべき点を解説する。",
+  "tags": [
+    "シンガポール",
+    "シンガポール・プールズ",
+    "情報流出",
+    "サイバーセキュリティ",
+    "シングパス",
+    "本人確認"
+  ],
+  "articleType": "news",
+  "language": "ja",
+  "publishAt": "2026-12-30T08:30:00+09:00",
+  "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/singapore-pools-customer-onboarding-module-data-breach-494000-individuals.png"
+}

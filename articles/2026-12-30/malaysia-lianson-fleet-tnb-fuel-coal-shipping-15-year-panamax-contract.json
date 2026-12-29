@@ -1,0 +1,40 @@
+{
+  "slug": "malaysia-lianson-fleet-tnb-fuel-coal-shipping-15-year-panamax-contract",
+  "country": "マレーシア",
+  "category": "貿易・物流",
+  "title": "マレーシアのリアンソン、電力TNB向け石炭輸送を15年受注 新造船で計1,500万トン",
+  "lead": "マレーシアの海運会社リアンソン・フリート・グループは12月29日、電力大手テナガ・ナショナル（TNB）の燃料子会社から石炭の海上輸送を受注したと発表した。期間は2027年1月から15年で、計1,500万トンを運ぶ。TNBが発電用の燃料を運ぶ船を長期で押さえる動きである。",
+  "dataFigure": "15年",
+  "dataLabel": "石炭輸送の契約期間（2027年1月〜2041年12月）",
+  "dataSource": "リアンソン・フリート・グループの開示（The Star報道）、2026年12月29日",
+  "summaryHtml": "<ul><li>受注したのは子会社のレグラス・オフショアである。</li><li>新造のパナマックス型ばら積み船1隻を投入する。</li><li>船の積載能力は約8万トンで、運ぶ量は年に約100万トンとなる。</li><li>契約額は公表しておらず、運賃は1トンあたりの料率で決まる。</li></ul>",
+  "bodyHtml": "<h3>海洋支援船に加え石炭輸送も</h3><p>リアンソン・フリート・グループ（Lianson Fleet Group）は、海底油田・ガス田の作業を支える船を主力とする。70%出資する子会社のレグラス・オフショア（Regulus Offshore）が12月18日、TNB燃料サービス（TNB Fuel Services）からの落札通知を受け入れた。会社は安定した収入が続く事業になると説明している。</p><p>会社は、海洋支援船以外に事業を広げる方針に沿うものだと説明する。一方で、The Edgeによると運賃には燃料費や港での待ち時間などに応じた調整があり、収入がまったく動かないわけではない。</p><h3>年100万トンを1隻で運ぶ</h3><p>15年間で運ぶ量は計1,500万トンを見込む。年100万トンを約8万トンの船で運ぶと、満載と仮定した単純計算で年に12〜13回の航海になる。月に1回ほど荷を届ける計算になる。</p><p>契約は2041年12月まで続く。TNB側の制度は、長期で信頼でき、費用の面でも競争力のある石炭輸送を確保することを目的とする。一方、1,500万トンは目安の量で、運賃は1トンあたりの料率で決まる。</p><h3>日系企業は電力の燃料構成に注目</h3><p>今回の契約に日系企業の名前は出ていない。関わりがあるのは電力の使い手としての面である。TNBの燃料子会社が2041年までの輸送契約を結んだことから、石炭は当面、発電の燃料として使われるとみられる。ただし今回は1隻分で、TNB全体の燃料構成を示すものではない。</p><p>現地の工場で温室効果ガスの削減を求められる日系企業にとっては、買う電気に占める石炭の割合がすぐには下がらない可能性を織り込む必要がある。再エネの電力を別に買う契約や、屋根の太陽光発電の重みが増すとみられる。</p>",
+  "sources": [
+    {
+      "name": "The Star",
+      "title": "Lianson Fleet unit wins bid for 15-year Panamax bulk carrier services contract",
+      "url": "https://www.thestar.com.my/business/business-news/2026/12/29/lianson-fleet-unit-wins-bid-for-15-year-panamax-bulk-carrier-services-contract",
+      "date": "2026-12-29"
+    },
+    {
+      "name": "The Edge Malaysia",
+      "title": "Lianson Fleet gets 15-year coal shipping contract from TNB",
+      "url": "https://theedgemalaysia.com/node/831352",
+      "date": "2026-12-29"
+    }
+  ],
+  "seoTitle": "マレーシアのリアンソン、石炭輸送を15年受注",
+  "seoDescription": "マレーシアの海運会社リアンソンが、電力大手TNB向けの石炭輸送を15年契約で受注した。新造船で計1,500万トンを運ぶ。契約の仕組みと電力を使う企業への意味を解説する。",
+  "tags": [
+    "マレーシア",
+    "リアンソン・フリート",
+    "テナガ・ナショナル",
+    "石炭",
+    "海運",
+    "ばら積み船"
+  ],
+  "articleType": "news",
+  "language": "ja",
+  "publishAt": "2026-12-30T10:10:00+09:00",
+  "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/malaysia-lianson-fleet-tnb-fuel-coal-shipping-15-year-panamax-contract.png"
+}

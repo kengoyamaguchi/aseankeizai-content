@@ -1,0 +1,52 @@
+{
+  "slug": "indonesia-ojk-pojk-27-2026-structured-product-commodity-equity-underlying",
+  "country": "インドネシア",
+  "category": "金融・市場",
+  "title": "インドネシアOJK、銀行の仕組み商品を株式と商品に拡大 原資産は金利・為替と合わせ4種類に",
+  "lead": "インドネシア金融庁（OJK）は12月29日、商業銀行が扱う仕組み商品の新しい規則を発表した。値動きのもとになる資産を、これまでの金利と為替に加え、商品（コモディティ）と株式にも広げる。顧客の投資や価格変動への備えの選択肢を増やす狙いで、OJKは販売時の説明の徹底を求める。",
+  "dataFigure": "4種類",
+  "dataLabel": "仕組み商品の原資産（金利・為替・商品・株式）",
+  "dataSource": "インドネシア金融庁（OJK）、2026年12月29日",
+  "summaryHtml": "<ul><li>規則はOJK規則2026年第27号で、対象は商業銀行である。</li><li>2016年に定めた規則の内容を改めた。</li><li>顧客の分類、認可の申請、消費者保護、販売と勧誘の方法も定めている。</li><li>OJKは商品が複雑なため、不適切な販売を防ぐよう銀行に求めている。</li></ul>",
+  "bodyHtml": "<h3>派生商品を組み合わせた商品</h3><p>仕組み商品（structured product）は、派生商品（デリバティブ）とそれ以外の金融商品を組み合わせたもの、または派生商品どうしを組み合わせたものを指す。インドネシア大学のブディ・フレンシディ（Budi Frensidy）氏はコンタン紙に、預金とは違い、元本の保護が無い商品では利回りだけでなく元本の一部または全部を失う可能性があると指摘した。</p><p>これまで銀行は、金利と為替をもとにした商品しか作れなかった。OJKで銀行監督を担うディアン・エディアナ・ラエ（Dian Ediana Rae）氏は、金融商品の種類を増やし、価格変動に備える手段を広げる狙いを説明した。規則の番号と概要は12月8日のOJKの発表でも触れており、今回は内容を詳しく示した。</p><h3>銀行の収入への寄与は当面限定的</h3><p>コンタン紙は、銀行の収入についてのブディ氏の見方も伝えた。金利収入に頼らない稼ぎ口になりうるが、短期の寄与は限られるという。仕組みを理解する顧客がまだ少ないためだ。開発やリスクを抑える取引の費用もかかり、利ざやの縮小を大きく補えるとは限らないとみている。</p><p>ブディ氏は、定着するかどうかは市場の基盤、人材の能力、顧客の関心しだいだとみている。体制の整った銀行から順に始めるとみられる。</p><h3>日系企業には備えの選択肢</h3><p>日系企業に関わるのは、原材料の価格変動への備えである。OJKは今回の拡大で、顧客の需要に合った備えの手段が増えることを期待している。パーム油や石炭、金属などの価格に連動する商品が国内の銀行から出れば、選択肢の一つになる可能性がある。ただし、どの商品が対象になるか、いつ売り出されるかはまだ分からない。</p><p>現地に子会社を持つ邦銀にとっても、取引先への提案の幅が広がる可能性がある。施行の時期や既存の商品の扱いは、OJKの発表文では触れられていない。導入を考える企業は、銀行に取り扱いの予定と、満期前に解約したときの損失の範囲を確かめたい。</p>",
+  "sources": [
+    {
+      "name": "インドネシア金融庁（OJK）",
+      "title": "Siaran Pers: OJK Terbitkan Aturan Structured Product untuk Perluas Instrumen dan Perdalam Pasar Keuangan Indonesia",
+      "url": "https://ojk.go.id/id/berita-dan-kegiatan/siaran-pers/Pages/OJK-Terbitkan-Aturan-Structured-Product-untuk-Perluas-Instrumen-dan-Perdalam-Pasar-Keuangan-Indonesia.aspx",
+      "date": "2026-12-29"
+    },
+    {
+      "name": "Kontan",
+      "title": "OJK Perluas Underlying Structured Product Bank, Kini Bisa Pakai Komoditas dan Saham",
+      "url": "https://keuangan.kontan.co.id/news/ojk-perluas-underlying-structured-product-bank-kini-bisa-pakai-komoditas-dan-saham",
+      "date": "2026-12-29"
+    },
+    {
+      "name": "Kontan",
+      "title": "Perluasan Produk Terstruktur Buka Peluang Pendapatan Baru bagi Bank",
+      "url": "https://keuangan.kontan.co.id/news/perluasan-produk-terstruktur-buka-peluang-pendapatan-baru-bagi-bank",
+      "date": "2026-12-29"
+    },
+    {
+      "name": "インドネシア金融庁（OJK）",
+      "title": "RDKB November 2026",
+      "url": "https://ojk.go.id/id/berita-dan-kegiatan/siaran-pers/Pages/RDKB-November-2026.aspx",
+      "date": "2026-12-08"
+    }
+  ],
+  "seoTitle": "インドネシア、仕組み商品を商品・株式に拡大",
+  "seoDescription": "インドネシア金融庁は、銀行の仕組み商品の原資産を商品と株式に広げる規則を発表した。仕組みと銀行の収入への影響、日系企業の価格変動への備えを解説する。",
+  "tags": [
+    "インドネシア",
+    "OJK",
+    "仕組み商品",
+    "デリバティブ",
+    "ディアン・エディアナ・ラエ",
+    "銀行"
+  ],
+  "articleType": "news",
+  "language": "ja",
+  "publishAt": "2026-12-30T09:00:00+09:00",
+  "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/indonesia-ojk-pojk-27-2026-structured-product-commodity-equity-underlying.png"
+}

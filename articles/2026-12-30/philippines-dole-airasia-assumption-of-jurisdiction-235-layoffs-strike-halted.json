@@ -1,0 +1,52 @@
+{
+  "slug": "philippines-dole-airasia-assumption-of-jurisdiction-235-layoffs-strike-halted",
+  "country": "フィリピン",
+  "category": "観光・航空",
+  "title": "フィリピン労働長官、エアアジアの235人削減とストを差し止め 1月7日に労使協議",
+  "lead": "フィリピン労働雇用省は12月29日、エアアジア・フィリピンの労使紛争に長官が介入する命令を出したと公表した。1月1日に予定していた従業員235人の削減と、操縦士組合のストライキを止める。会社は運航に影響はないとしているが、人員をめぐる対立は1月に持ち越された。",
+  "dataFigure": "235人",
+  "dataLabel": "差し止めの対象となった削減計画の人数",
+  "dataSource": "フィリピン労働雇用省の発表（PNA報道）、2026年12月29日",
+  "summaryHtml": "<ul><li>命令はフランシス・トレンティノ労働長官が労働法278条に基づいて出した。</li><li>削減計画は従業員1,370人のうち235人で、操縦士96人を含む。</li><li>組合のスト投票では、投じた94人のうち92人が賛成した。</li><li>労使は1月7日、長官のもとで初回の協議に臨む。</li></ul>",
+  "bodyHtml": "<h3>6回の調停でまとまらず</h3><p>労働長官の介入は、国の利益に重要とされる産業の争議を長官が直接扱う仕組みである。発令されるとストライキもロックアウト（会社側による職場閉鎖）もできなくなり、労使は争議の前の状態を保つ。11月下旬に組合がスト通告を出してから、労働雇用省は計6回の調停を開いたが、合意に至らなかった。</p><p>フィリピン通信（PNA）とフィルスターによると、解雇の停止は、操縦士96人と、会社の退職条件を受け入れていないほかの対象者に及ぶ。同省は、解雇が有効かどうか、組合側が訴える不当労働行為があったかどうかは、今回の命令では判断していないと説明している。</p><h3>会社は燃料高と為替を理由に</h3><p>会社側は、燃料の高騰と為替を削減の理由に挙げる。ビジネスワールド紙が伝えた12月の下院での説明によると、同社の運航は2026年の初めに1日平均118便だったが、9月には約67便に減った。就航地も24から14に縮んでいる。</p><p>アナ・ビクトリア・ルー（Anna Victoria M. Lu）社長は、命令を尊重し、運航に支障はないとしている。一方、組合（AirAsia Philippines Pilots Union）は削減を組合つぶしだと主張し、会社はこれを否定してきた。組合の顧問弁護士は命令を歓迎し、従う考えを示した。</p><h3>日系企業は1月7日の協議に注目</h3><p>会社は、ストが実施されても予定便に影響はないと説明していた。争議に加わる操縦士はいまの乗務表に入っておらず、現在の人員で足りるという。ただし命令は争いを棚上げしたもので、会社が削減の必要性を取り下げたわけではない。</p><p>フィリピンで人員を減らす日系企業にとっても、参考になる事例である。経営上の理由があっても、組合との交渉がこじれ、国の利益に重要な産業とみなされれば、政府の命令で実施の直前に止まることがある。命令は会社に乗務員と操縦士の復職を求めている。1月7日の協議では、復職の進め方と削減の扱い、退職の条件が焦点となる。</p>",
+  "sources": [
+    {
+      "name": "Philippine News Agency",
+      "title": "DOLE assumes jurisdiction over AirAsia dispute, halts termination of workers",
+      "url": "https://www.pna.gov.ph/article/dole-assumes-jurisdiction-over-airasia-dispute-halts-termination-of-workers",
+      "date": "2026-12-29"
+    },
+    {
+      "name": "Philstar",
+      "title": "DOLE halts AirAsia Philippines job cuts, bars pilots' strike",
+      "url": "https://www.philstar.com/business/2026/12/29/2579839/dole-halts-airasia-philippines-job-cuts-bars-pilots-strike",
+      "date": "2026-12-29"
+    },
+    {
+      "name": "BusinessWorld",
+      "title": "DoLE assumes jurisdiction over AirAsia dispute to avert disruptions",
+      "url": "https://bworldonline.com/the-nation/2026/12/29/803834/dole-assumes-jurisdiction-over-airasia-dispute-to-avert-disruptions/",
+      "date": "2026-12-29"
+    },
+    {
+      "name": "BusinessWorld",
+      "title": "AirAsia denies union busting over planned retrenchment",
+      "url": "https://bworldonline.com/the-nation/2026/12/16/801721/airasia-denies-union-busting-over-planned-retrenchment/",
+      "date": "2026-12-16"
+    }
+  ],
+  "seoTitle": "比労働長官、エアアジア235人削減を差し止め",
+  "seoDescription": "フィリピンの労働長官がエアアジア・フィリピンの労使紛争に介入し、235人の削減とストライキを差し止めた。労使は1月7日に協議する。経緯と日系企業への示唆を解説する。",
+  "tags": [
+    "フィリピン",
+    "エアアジア・フィリピン",
+    "労働雇用省",
+    "フランシス・トレンティノ",
+    "ストライキ",
+    "人員削減"
+  ],
+  "articleType": "news",
+  "language": "ja",
+  "publishAt": "2026-12-30T08:40:00+09:00",
+  "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/philippines-dole-airasia-assumption-of-jurisdiction-235-layoffs-strike-halted.png"
+}
