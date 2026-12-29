@@ -11,8 +11,8 @@
     "読む"
   ],
   "sub": "高い目標とAI特需の2年目、試される実行力",
-  "lead": "27年の東南アジアは、高い成長目標と、AI特需の2年目という追い風で始まる。一方で、通貨安と物価高、米国の規制、電力不足という不安も抱える。景気、政治、通貨と金利、AI投資、インフラの5つのテーマで1年を展望し、1月から変わる決まりを国別にまとめた。",
-  "note": "5つのテーマを1本ずつ読み応えのある記事にまとめ、6カ国の比較表と日本企業への影響を添えました。「1月から変わること」は国別の早見です。",
+  "lead": "27年の東南アジアは、高い成長目標と、AI特需の2年目という追い風で始まる。一方で、通貨安と物価高、米国の規制、電力不足という不安も抱える。景気、政治、通貨と金利、AI投資、インフラの5つのテーマで1年を展望し、1月から変わる決まりをまとめた。記事は全部で18本ある。",
+  "note": "6つのテーマを3本ずつ、計18本の記事にまとめ、比較表と日本企業への影響を添えました。「1月から変わること」は、年明けの早見、人件費、税と手続きの3本です。",
   "kicker": "全6テーマ",
   "pagesLabel": "テーマ別の記事",
   "pageUnit": "テーマ",
@@ -28,10 +28,10 @@
       "hero": "growth.jpg",
       "heroAlt": "工場と港、伸びていく街並みのイラスト",
       "related": [
+        "vietnam-tet-2027-retail-stockpile-winmart-30-50-percent-price-stabilisation",
+        "singapore-2027-hiring-wage-growth-moderate-dbs-unemployment-2-1-percent",
         "philippines-mufg-2027-gdp-forecast-5-percent-inflation-outlier-policy-rate-hold",
-        "thailand-ekniti-2027-growth-target-above-3-percent-private-investment-16-2",
-        "thailand-bot-holds-policy-rate-1-percent-gdp-2027-2-4-percent-forecast",
-        "philippines-bsp-remolona-2027-recovery-rate-hike-pause-inflation-condition"
+        "thailand-average-wage-15964-baht-jan-sept-2026-down-0-6-percent-nesdc"
       ]
     },
     {
@@ -42,10 +42,10 @@
       "hero": "politics.jpg",
       "heroAlt": "議事堂と投票所のある街のイラスト",
       "related": [
+        "indonesia-subsidized-fuel-2027-price-undecided-cash-transfer-option-december-28",
         "singapore-budget-2027-february-12-second-finance-minister-jeffrey-siow",
         "malaysia-king-federal-government-status-quo-minor-cabinet-reshuffle-dec-28",
-        "vietnam-politburo-conclusion-150-cut-state-payroll-10-percent-by-2031",
-        "philippines-2027-budget-signing-january-reenacted-budget-marcos-veto-review"
+        "vietnam-politburo-conclusion-150-cut-state-payroll-10-percent-by-2031"
       ]
     },
     {
@@ -56,10 +56,10 @@
       "hero": "money.jpg",
       "heroAlt": "両替所の並ぶ市場と銀行の建物のイラスト",
       "related": [
-        "indonesia-el-nino-2027-economic-burden-136-8-trillion-rupiah-celios-estimate",
-        "philippines-mufg-2027-gdp-forecast-5-percent-inflation-outlier-policy-rate-hold",
-        "vietnam-central-bank-1-billion-usd-fx-swap-7-day-year-end-dong-liquidity",
-        "vietnam-vat-cut-ends-december-31-2026-rate-back-to-10-percent-eurocham"
+        "indonesia-idx-ipo-2026-nine-listings-2-57-trillion-rupiah-down-86-percent",
+        "philippines-bsp-2026-balance-of-payments-deficit-forecast-10-6-billion-usd",
+        "indonesia-msig-life-free-float-7-5-percent-12-5-percent-deadline-march-2027",
+        "indonesia-el-nino-2027-economic-burden-136-8-trillion-rupiah-celios-estimate"
       ]
     },
     {
@@ -70,10 +70,10 @@
       "hero": "ai.jpg",
       "heroAlt": "データセンターと送電線のイラスト",
       "related": [
+        "vietnam-power-plan-viii-5-percent-operational-18-lng-projects-delayed-north",
+        "malaysia-penang-exports-november-2026-125-8-billion-ringgit-53-percent-share",
         "thailand-boi-delta-electronics-13-6-billion-baht-ai-server-power-bangpoo",
-        "malaysia-data-centre-investment-construction-orders-2027-phillip-capital-5gw",
-        "singapore-2027-asean-chair-supply-chain-pacts-new-zealand-qatar-lng-power-grid",
-        "philippines-erc-battery-storage-2027-power-shortage-visayas-red-alerts"
+        "malaysia-penang-airport-air-cargo-2026-over-20-percent-ai-chip-demand-pffla"
       ]
     },
     {
@@ -85,9 +85,9 @@
       "heroAlt": "橋を渡る列車と新しい空港のイラスト",
       "related": [
         "thailand-bangkok-rail-17-45-baht-common-fare-602538-registrations-january-1",
-        "thailand-m6-motorway-53100-outbound-cars-overtakes-mittraphap-toll-april-2027",
-        "vietnam-air-passengers-93-million-2026-estimate-11-3-percent-airport-capacity",
-        "vietnam-hcmc-ring-road-3-elevated-17km-opens-december-28-2026"
+        "indonesia-public-works-five-toll-road-ppp-projects-market-sounding-puncak-getaci",
+        "malaysia-airports-17-new-airlines-2026-85-carriers-penang-expansion",
+        "thailand-m6-motorway-53100-outbound-cars-overtakes-mittraphap-toll-april-2027"
       ]
     },
     {
