@@ -11,97 +11,97 @@
     "読む"
   ],
   "sub": "高い目標とAI特需の2年目、試される実行力",
-  "lead": "27年の東南アジアは、高い成長目標と、AI特需の2年目という追い風で始まる。一方で、通貨安と物価高、米国の規制、電力不足という不安も抱える。景気、政治、通貨と金利、AI投資、インフラの5つのテーマで1年を展望し、1月から変わる決まりをまとめた。記事は全部で18本ある。",
-  "note": "6つのテーマを3本ずつ、計18本の記事にまとめ、比較表と日本企業への影響を添えました。「1月から変わること」は、年明けの早見、人件費、税と手続きの3本です。",
-  "kicker": "全6テーマ",
-  "pagesLabel": "テーマ別の記事",
-  "pageUnit": "テーマ",
+  "lead": "27年の東南アジアは、高い成長の目標と、AI特需の2年目という追い風で始まる。一方で、通貨安と物価高、米国の規制、電力不足という不安も抱える。インドネシア、ベトナム、タイ、フィリピン、マレーシア、シンガポールの6カ国について、27年の論点を3本ずつの記事にまとめ、1月から変わる決まりを添えた。",
+  "note": "6カ国の27年の論点を3本ずつ、計18本の記事にまとめ、1月から変わる決まりと日本企業への影響、27年の予定を添えました。",
+  "kicker": "全6カ国",
+  "pagesLabel": "国別の記事",
+  "pageUnit": "国",
   "publishAt": "2027-01-01T06:00:00+09:00",
   "cover": "cover.jpg",
   "og": "og.jpg",
   "pages": [
     {
-      "slug": "growth",
-      "label": "景気",
-      "title": "成長率の予測、政府の目標と国際機関の差を読む",
-      "summary": "ベトナムは10%以上、インドネシアは6%を掲げる。国際機関の予測はどちらも下回る。AI特需の翌年、輸出国は減速する。",
-      "hero": "growth.jpg",
-      "heroAlt": "工場と港、伸びていく街並みのイラスト",
-      "related": [
-        "vietnam-tet-2027-retail-stockpile-winmart-30-50-percent-price-stabilisation",
-        "singapore-2027-hiring-wage-growth-moderate-dbs-unemployment-2-1-percent",
-        "philippines-mufg-2027-gdp-forecast-5-percent-inflation-outlier-policy-rate-hold",
-        "thailand-average-wage-15964-baht-jan-sept-2026-down-0-6-percent-nesdc"
-      ]
-    },
-    {
-      "slug": "politics",
-      "label": "政治",
-      "title": "総選挙がありうるのはマレーシア、火種は各国に",
-      "summary": "27年に国政選挙の可能性があるのはマレーシアだけである。ただ、連立の揺らぎや予算の遅れなど、政策の進み方を左右する材料は各国に残る。",
-      "hero": "politics.jpg",
-      "heroAlt": "議事堂と投票所のある街のイラスト",
-      "related": [
-        "indonesia-subsidized-fuel-2027-price-undecided-cash-transfer-option-december-28",
-        "singapore-budget-2027-february-12-second-finance-minister-jeffrey-siow",
-        "malaysia-king-federal-government-status-quo-minor-cabinet-reshuffle-dec-28",
-        "vietnam-politburo-conclusion-150-cut-state-payroll-10-percent-by-2031"
-      ]
-    },
-    {
-      "slug": "money",
-      "label": "通貨と金利",
-      "title": "通貨安と物価高、利上げの国と据え置きの国",
-      "summary": "インドネシアとフィリピンは通貨安と物価高で利上げを重ねた。タイは1%の低金利を保つ。27年は米国の金利と原油、天候が左右する。",
-      "hero": "money.jpg",
-      "heroAlt": "両替所の並ぶ市場と銀行の建物のイラスト",
+      "slug": "indonesia",
+      "label": "インドネシア",
+      "title": "6%成長の目標、試されるのは財源とルピア",
+      "summary": "政府は27年に6%の成長を目指す。足元では燃料の補助金が予算を超え、ルピアは最安値の水準にある。3月と4月に市場の節目が来る。",
+      "hero": "indonesia.jpg",
+      "heroAlt": "インドネシアの記事のイラスト",
       "related": [
         "indonesia-idx-ipo-2026-nine-listings-2-57-trillion-rupiah-down-86-percent",
-        "philippines-bsp-2026-balance-of-payments-deficit-forecast-10-6-billion-usd",
+        "indonesia-subsidized-fuel-2027-price-undecided-cash-transfer-option-december-28",
         "indonesia-msig-life-free-float-7-5-percent-12-5-percent-deadline-march-2027",
         "indonesia-el-nino-2027-economic-burden-136-8-trillion-rupiah-celios-estimate"
       ]
     },
     {
-      "slug": "ai",
-      "label": "AI投資",
-      "title": "AI投資は続くのか、試されるのは電力と米国の規制",
-      "summary": "データセンターと半導体への投資は27年も続く。ただ、電力は足りず、米国は先端半導体の販売に許可を求め始めた。失速すれば打撃は大きい。",
-      "hero": "ai.jpg",
-      "heroAlt": "データセンターと送電線のイラスト",
+      "slug": "vietnam",
+      "label": "ベトナム",
+      "title": "10%成長へ「加速の年」、足かせは電力と資金",
+      "summary": "国会は27年の成長率を10%以上と決めた。電力計画の電源は5%しか動いておらず、新空港の開業は10月に延びる。11月にはAPECの首脳会議が控える。",
+      "hero": "vietnam.jpg",
+      "heroAlt": "ベトナムの記事のイラスト",
       "related": [
         "vietnam-power-plan-viii-5-percent-operational-18-lng-projects-delayed-north",
-        "malaysia-penang-exports-november-2026-125-8-billion-ringgit-53-percent-share",
+        "vietnam-tet-2027-retail-stockpile-winmart-30-50-percent-price-stabilisation",
+        "vietnam-politburo-conclusion-150-cut-state-payroll-10-percent-by-2031",
+        "vietnam-construction-ministry-housing-prices-fall-apartments-5-15-percent-2026"
+      ]
+    },
+    {
+      "slug": "thailand",
+      "label": "タイ",
+      "title": "3%成長への挑戦、家計と中小企業に届くか",
+      "summary": "政府は3%を超える成長を目指すが、予測は2%台にとどまる。投資とAI関連の輸出は強い一方、賃金は減り、中小企業への融資は細っている。",
+      "hero": "thailand.jpg",
+      "heroAlt": "タイの記事のイラスト",
+      "related": [
         "thailand-boi-delta-electronics-13-6-billion-baht-ai-server-power-bangpoo",
-        "malaysia-penang-airport-air-cargo-2026-over-20-percent-ai-chip-demand-pffla"
+        "thailand-manufacturing-production-index-november-2026-7-66-percent-ai",
+        "thailand-average-wage-15964-baht-jan-sept-2026-down-0-6-percent-nesdc",
+        "thailand-fiscal-2028-budget-requests-10-percent-cap-hiring-freeze-it-projects"
       ]
     },
     {
-      "slug": "infrastructure",
-      "label": "インフラ",
-      "title": "国境の鉄道が2月に開業、空港と都市鉄道は遅れとの競争",
-      "summary": "マレーシアとシンガポールを結ぶ鉄道が2月に開業する見通しだ。ベトナムの新空港は10月に延びる案が出た。フィリピンは鉄道に過去最高の予算をつけた。",
-      "hero": "infrastructure.jpg",
-      "heroAlt": "橋を渡る列車と新しい空港のイラスト",
+      "slug": "philippines",
+      "label": "フィリピン",
+      "title": "底打ちからの回復、予算と物価が分かれ目",
+      "summary": "26年に大きく落ち込んだ景気は、公共事業の再開で戻る見通しだ。ただ、予算の署名は1月にずれ込み、物価は高く、利上げが続いている。",
+      "hero": "philippines.jpg",
+      "heroAlt": "フィリピンの記事のイラスト",
       "related": [
-        "thailand-bangkok-rail-17-45-baht-common-fare-602538-registrations-january-1",
-        "indonesia-public-works-five-toll-road-ppp-projects-market-sounding-puncak-getaci",
-        "malaysia-airports-17-new-airlines-2026-85-carriers-penang-expansion",
-        "thailand-m6-motorway-53100-outbound-cars-overtakes-mittraphap-toll-april-2027"
+        "philippines-bsp-2026-balance-of-payments-deficit-forecast-10-6-billion-usd",
+        "philippines-listed-firms-2027-capex-sm-investments-flat-robinsons-land-higher",
+        "philippines-mufg-2027-gdp-forecast-5-percent-inflation-outlier-policy-rate-hold",
+        "philippines-2027-budget-signing-january-reenacted-budget-marcos-veto-review"
       ]
     },
     {
-      "slug": "january",
-      "label": "1月から変わること",
-      "title": "1月から変わること、6カ国の税・賃金・料金・規制",
-      "summary": "ベトナムは最低賃金が上がり、付加価値税が10%に戻る。シンガポールは就労ビザの最低月給が上がる。年明けに変わる決まりを国別にまとめた。",
-      "hero": "january.jpg",
-      "heroAlt": "年明けの街を走るトラックと商店のイラスト",
+      "slug": "malaysia",
+      "label": "マレーシア",
+      "title": "総選挙の影とAI特需の2年目、国境の鉄道が走り出す",
+      "summary": "年末に連立が揺れ、総選挙の時期が最大の変数になった。輸出はAI関連で記録的に伸びたが、ペナン州に偏る。2月にはシンガポールと結ぶ鉄道が開業する見通しだ。",
+      "hero": "malaysia.jpg",
+      "heroAlt": "マレーシアの記事のイラスト",
       "related": [
-        "indonesia-subsidized-fuel-2027-price-undecided-cash-transfer-option-december-28",
+        "malaysia-penang-exports-november-2026-125-8-billion-ringgit-53-percent-share",
+        "malaysia-penang-airport-air-cargo-2026-over-20-percent-ai-chip-demand-pffla",
+        "malaysia-king-federal-government-status-quo-minor-cabinet-reshuffle-dec-28",
+        "malaysia-data-centre-investment-construction-orders-2027-phillip-capital-5gw"
+      ]
+    },
+    {
+      "slug": "singapore",
+      "label": "シンガポール",
+      "title": "6%成長の翌年、減速と費用高に備える",
+      "summary": "政府は27年の成長率を2.5〜4.5%と見込む。輸出はAI関連の電子製品に偏り、雇用にも変化が出ている。人を雇う費用は1月からさらに上がる。",
+      "hero": "singapore.jpg",
+      "heroAlt": "シンガポールの記事のイラスト",
+      "related": [
+        "singapore-budget-2027-february-12-second-finance-minister-jeffrey-siow",
         "singapore-one-pass-ai-tech-track-january-28-2027-replaces-tech-pass",
-        "malaysia-cybercrimes-act-2026-effective-january-1-2027-service-providers",
-        "indonesia-zero-odol-overloaded-trucks-january-1-2027-logistics-cost-4-58-percent"
+        "singapore-megaspeed-charged-576-servers-161-8-million-aperia-superphi",
+        "singapore-2027-hiring-wage-growth-moderate-dbs-unemployment-2-1-percent"
       ]
     }
   ]
