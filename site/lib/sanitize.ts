@@ -52,3 +52,36 @@ export function cleanLegacyHtml(html: string): string {
     },
   });
 }
+
+// 特集（/features/）の本文用。原稿はリポジトリの features/ にあり、段組み・表・目次などの class を使う。
+// class・id・読み上げ用の属性は通し、style は棒グラフと表の列に要る幅と高さだけを通す。スクリプトやイベント属性は消す
+export function cleanFeatureHtml(html: string): string {
+  return sanitizeHtml(html, {
+    allowedTags: [
+      "p", "ul", "ol", "li", "h1", "h2", "h3", "h4", "strong", "em", "b", "i", "a", "br", "span", "div", "small",
+      "section", "article", "nav", "figure", "figcaption", "img", "dl", "dt", "dd", "time",
+      "table", "thead", "tbody", "tr", "th", "td", "caption",
+    ],
+    allowedAttributes: {
+      "*": ["class", "id", "aria-label", "aria-hidden", "aria-current"],
+      a: ["href", "rel", "target", "tabindex"],
+      img: ["src", "alt", "width", "height", "loading"],
+      time: ["datetime"],
+      th: ["colspan", "rowspan", "scope", "style"],
+      td: ["colspan", "rowspan", "style"],
+      i: ["style"],
+    },
+    allowedStyles: { "*": { width: [/^\d+(\.\d+)?%$/], height: [/^\d+px$/] } },
+    allowedSchemes: ["https", "http"],
+    allowedSchemesAppliedToAttributes: ["href", "src"],
+    transformTags: {
+      a: (tagName, attribs) => {
+        const href = (attribs.href ?? "").replace(/^https:\/\/aseankeizai\.jp(?=\/)/, "");
+        const external = /^https?:\/\//.test(href);
+        const out: Record<string, string> = external ? { href, rel: "nofollow noopener", target: "_blank" } : { href };
+        for (const k of ["class", "id", "tabindex", "aria-label", "aria-hidden", "aria-current"]) if (attribs[k]) out[k] = attribs[k];
+        return { tagName, attribs: out };
+      },
+    },
+  });
+}

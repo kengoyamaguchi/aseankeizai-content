@@ -1,6 +1,7 @@
 import Link from "next/link";
-import { countries, topicCategories, termLabel } from "@/lib/content";
-import { NavLink, Today } from "./SiteHeaderClient";
+import { countries, cutoff, topicCategories, termLabel } from "@/lib/content";
+import { FEATURES_PATH, firstFeatureAt } from "@/lib/features";
+import { NavLink, TimedNavLink, Today } from "./SiteHeaderClient";
 import { Promo } from "./Promo";
 
 // 旧サイト（sea-biz-daily テーマ）と同じヘッダー：日付の帯、ロゴと検索窓、国のタブ、分野のタブ、大相撲のバナー
@@ -66,6 +67,12 @@ export function SiteHeader() {
           {countries.map((c) => (
             <NavLink key={c.slug} href={`/category/${c.slug}/`}>{c.name}</NavLink>
           ))}
+          {/* 特集は、最初の特集の公開時刻から出す。公開を止めているあいだ（PUBLISH_PAUSE）は時計では出さない */}
+          {firstFeatureAt !== null && (
+            <TimedNavLink href={FEATURES_PATH} live={cutoff() >= firstFeatureAt} from={process.env.PUBLISH_PAUSE ? null : firstFeatureAt}>
+              特集
+            </TimedNavLink>
+          )}
           <NavLink href="/japan-companies/">日本企業ニュース</NavLink>
           <NavLink href="/trade-shows/">展示会</NavLink>
           <NavLink href="/tag/company-interview/" className="tab-partner">提携先を探す</NavLink>

@@ -29,6 +29,12 @@
 - しおり（読んだ位置）はブラウザに残す。GA4 に `novel_page_view`・`novel_page_complete`・`gate_view`・`sign_up`・`profile_complete` などを送る。
 - 登録が要るページは noindex。サイトマップには登録なしで読めるページだけを載せる。
 
+## 特集（/features/）
+- 特集はリポジトリ直下の `features/<特集>/`（`features/README.md`）。ビルドの前に `prepare-content.mjs` が `generated/features.json` と `public/features/` を作る。
+- 一覧 `/features/`、特集のトップ `/features/<特集>/`、中の記事 `/features/<特集>/<ページ>/`。
+- `feature.json` の `publishAt` より前は、ヘッダーの「特集」タブも、ページも、サイトマップも出ない（404）。時刻を過ぎると5分以内に出る。作り置きのページのタブは、読者のブラウザーの時計で出す（`TimedNavLink`）。
+- 本文の HTML は `lib/sanitize.ts` の `cleanFeatureHtml` を通す。見た目は `app/globals.css` の「特集」の節。
+
 ## 問い合わせフォーム
 - `/contact/` と `/request/`（ご要望）。送信内容は保存せず、Resend で `CONTACT_TO` 宛てにメールで届く。返信すると送信者に届く（reply-to）。
 

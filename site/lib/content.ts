@@ -64,7 +64,7 @@ export function termBySlug(slug: string): (Term & { kind: "country" | "category"
 }
 
 // 公開の線。PUBLISH_PAUSE（ISO の時刻）を入れると、その時刻より後の記事を出さない（第5.3節）
-function cutoff(): number {
+export function cutoff(): number {
   const now = Date.now();
   const pause = process.env.PUBLISH_PAUSE ? Date.parse(process.env.PUBLISH_PAUSE) : NaN;
   return Number.isNaN(pause) ? now : Math.min(now, pause);

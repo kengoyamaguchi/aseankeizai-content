@@ -30,3 +30,15 @@ export function NavLink({
     </Link>
   );
 }
+
+/**
+ * 決まった時刻（from、ミリ秒）から出すタブ。「特集」の公開に使う。
+ * ページは作り置きなので、作った時点で公開前だったページでも、読者のブラウザーの時計で時刻を過ぎていれば出す。
+ * live はページを作った時点の判定。from が null なら時計では出さない（公開を止めているとき）
+ */
+export function TimedNavLink({
+  from, live, ...props
+}: { from: number | null; live: boolean; href: string; className?: string; children: React.ReactNode }) {
+  const show = useSyncExternalStore(noSubscribe, () => live || (from !== null && Date.now() >= from), () => live);
+  return show ? <NavLink {...props} /> : null;
+}

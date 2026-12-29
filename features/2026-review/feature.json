@@ -1,0 +1,102 @@
+{
+  "slug": "2026-review",
+  "title": "2026年の東南アジアを振り返る",
+  "titleParts": [
+    "2026年の",
+    "東南アジアを振り返る"
+  ],
+  "coverTitle": [
+    "2026年の",
+    "東南アジアを",
+    "振り返る"
+  ],
+  "sub": "AI特需と燃料高、明暗分けた1年",
+  "lead": "2026年の東南アジアは、AI関連の輸出拡大と、中東の戦争による燃料高に揺れた。半導体や電子機器を輸出するシンガポール、マレーシア、タイは輸出を大きく伸ばした。一方、フィリピンは燃料高と物価高が景気を冷やした。",
+  "note": "6カ国の3大ニュースを1本ずつ読み応えのある記事にまとめ、27年の注目点と日本企業への影響を添えました。",
+  "kicker": "全6カ国",
+  "pagesLabel": "国別の記事",
+  "pageUnit": "国",
+  "publishAt": "2026-12-31T06:00:00+09:00",
+  "cover": "cover.jpg",
+  "og": "og.jpg",
+  "pages": [
+    {
+      "slug": "indonesia",
+      "label": "インドネシア",
+      "title": "5%成長の陰で、通貨と政権が揺れた",
+      "summary": "景気は5%台の成長を保ったが、ルピアは最安値を更新し、副大統領が任期途中で辞任した。",
+      "hero": "id.jpg",
+      "heroAlt": "インドネシアの記事のイラスト",
+      "related": [
+        "indonesia-bank-indonesia-raises-bi-rate-to-6-25-percent-december-2026",
+        "indonesia-mpr-elects-amran-sulaiman-vice-president-dec-11-2026",
+        "indonesia-coal-cpo-ferroalloy-export-rules-36-37-38-dsi-2027"
+      ]
+    },
+    {
+      "slug": "vietnam",
+      "label": "ベトナム",
+      "title": "9%成長の独走、外資頼みの危うさも",
+      "summary": "外資と公共投資に支えられ、6カ国で最も高い成長を記録。権力はラム書記長に集まった。",
+      "hero": "vn.jpg",
+      "heroAlt": "ベトナムの記事のイラスト",
+      "related": [
+        "vietnam-world-bank-gdp-forecast-2026-9-2-percent-fastest-in-three-decades",
+        "vietnam-na-resolution-2027-plan-gdp-growth-10-percent-or-more",
+        "vietnam-pm-vbf-2026-three-investment-shifts-quality-fdi-dec-9"
+      ]
+    },
+    {
+      "slug": "thailand",
+      "label": "タイ",
+      "title": "輸出と投資は好調、家計には届かず",
+      "summary": "AI関連の輸出と投資は大きく伸びた。一方で燃料高が家計を圧迫し、成長率は2%台にとどまる。",
+      "hero": "th.jpg",
+      "heroAlt": "タイの記事のイラスト",
+      "related": [
+        "thailand-exports-november-2026-up-29-7-percent-imports-record-trade-deficit",
+        "thailand-ekniti-2027-growth-target-above-3-percent-private-investment-16-2",
+        "thailand-diesel-b20-cut-0-70-baht-dec-12-2026-oil-fuel-fund-deficit"
+      ]
+    },
+    {
+      "slug": "philippines",
+      "label": "フィリピン",
+      "title": "燃料高と汚職で、景気が失速",
+      "summary": "中東の原油に頼る弱みが表れ、非常事態を宣言。汚職の発覚で公共投資も止まり、景気が失速した。",
+      "hero": "ph.jpg",
+      "heroAlt": "フィリピンの記事のイラスト",
+      "related": [
+        "philippines-bsp-remolona-2027-recovery-rate-hike-pause-inflation-condition",
+        "philippines-imf-cuts-2026-growth-forecast-to-2-7-percent-q3-2-1-percent",
+        "philippines-bsp-revisit-inflation-target-nov-7-4-percent-dec-17-meeting"
+      ]
+    },
+    {
+      "slug": "malaysia",
+      "label": "マレーシア",
+      "title": "輸出は絶好調、年末に政局が急変",
+      "summary": "半導体の追い風で輸出は過去最高の水準に。ところが12月、連立与党の一角が政権への支持を撤回した。",
+      "hero": "my.jpg",
+      "heroAlt": "マレーシアの記事のイラスト",
+      "related": [
+        "malaysia-gps-backs-anwar-until-parliament-dissolved-zahid-deputy-pm-resignation",
+        "malaysia-november-2026-exports-75-4-percent-rm236-9-billion-ee-doubled",
+        "malaysia-data-centre-approved-investment-rm95-8-billion-h1-2026-reply"
+      ]
+    },
+    {
+      "slug": "singapore",
+      "label": "シンガポール",
+      "title": "AIで6%成長、街の商売は冷えた",
+      "summary": "AI向けの電子機器が成長率を約6%へ押し上げた。小売りや飲食には、その恩恵が届いていない。",
+      "hero": "sg.jpg",
+      "heroAlt": "シンガポールの記事のイラスト",
+      "related": [
+        "singapore-nodx-november-2026-28-3-percent-electronics-149-percent",
+        "singapore-gdp-q3-2026-6-1-percent-2026-forecast-raised-around-6-percent",
+        "singapore-sti-falls-2-5-percent-dec-11-2026-banks-regional-selloff"
+      ]
+    }
+  ]
+}

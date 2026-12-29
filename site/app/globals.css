@@ -868,3 +868,164 @@ html { -webkit-text-size-adjust: 100%; }
 .novel-recap summary { padding: 10px 14px; font-size: 13px; font-weight: 700; cursor: pointer; color: var(--ink-2); }
 .novel-recap p { margin: 0; padding: 0 14px 14px; font-size: 14px; line-height: 1.85; color: var(--ink-2); }
 .novel-vol-lead { margin: 0 0 26px; font-size: 13.5px; line-height: 1.85; color: var(--ink-3); border-left: 3px solid var(--rule); padding-left: 12px; }
+
+/* ==========================================================================
+   特集（/features/）。原稿は features/、ページは app/features/。
+   特集の一覧は小説のトップ（.novel-feature、.novel-cards）と同じ並びを使う。
+   ========================================================================== */
+.ft-in{color:var(--ink)}
+.ft-in *{word-break:normal;overflow-wrap:anywhere}
+.ft-in h1,.ft-in h2,.ft-in h3{text-wrap:balance;word-break:auto-phrase}
+.ft-hero{display:grid;grid-template-columns:minmax(0,1fr) 400px;gap:56px;align-items:end;padding:34px 0 36px;border-bottom:3px solid var(--ink)}
+.ft-kicker{margin:0 0 14px;font-size:13px;font-weight:700;color:#fff;line-height:1}
+.ft-kicker span{display:inline-block;background:var(--red);padding:7px 12px}
+.ft-hero h1{font-family:var(--serif);font-weight:700;font-size:50px;line-height:1.3;margin:0 0 14px}
+.ft-sub{font-family:var(--serif);font-weight:600;font-size:21px;line-height:1.6;margin:0 0 20px;color:var(--ink-2)}
+.ft-hero .ft-lead{font-size:15px;line-height:2;margin:0;color:var(--ink-2)}
+.ft-index{border-top:1px solid var(--ink);margin:0}
+.ft-index-h{display:flex;justify-content:space-between;font-size:12px;color:var(--ink-4);padding:0 0 8px;line-height:1.5}
+.ft-index a{display:grid;grid-template-columns:8em 1fr 4.6em;gap:12px;align-items:center;min-height:50px;border-bottom:1px solid var(--rule);color:var(--ink)}
+.ft-index a:hover{background:var(--tint)}
+.ft-index b{font-size:15px}
+.ft-index i{display:block;height:10px;background:var(--navy)}
+.ft-index i.is-low{background:var(--red)}
+.ft-index strong{font-family:var(--serif);font-size:24px;line-height:1;text-align:right;font-variant-numeric:tabular-nums}
+.ft-index strong small{font-size:13px}
+.ft-country{display:grid;grid-template-columns:400px minmax(0,1fr);gap:40px;padding:36px 0;border-bottom:1px solid var(--rule);align-items:start}
+.ft-country:last-child{border-bottom:0}
+.ft-country img{display:block;width:100%;aspect-ratio:1200/630;object-fit:cover;border:1px solid var(--rule)}
+.ft-name{display:inline-block;margin:14px 0 6px;font-size:12px;font-weight:700;line-height:1.4;color:#fff;background:var(--navy);padding:3px 9px}
+.ft-country h3{font-family:var(--serif);font-size:25px;font-weight:700;line-height:1.45;margin:0 0 8px}
+.ft-country h3 a{color:var(--ink)}
+.ft-country h3 a:hover{text-decoration:underline}
+.ft-country .ft-sum{margin:0;font-size:14px;line-height:1.85;color:var(--ink-3)}
+.ft-go{display:inline-flex;align-items:center;min-height:44px;font-size:14px;font-weight:700}
+.ft-go::after{content:"›";margin-left:6px;font-size:18px;line-height:1}
+.ft-rank{list-style:none;margin:0;padding:0;border-top:2px solid var(--ink)}
+.ft-rank li{display:grid;grid-template-columns:44px minmax(0,1fr);gap:14px;padding:14px 0;border-bottom:1px solid var(--rule)}
+.ft-rank li:last-child{border-bottom:0;background:var(--tint-blue);padding:14px 14px 14px 0;margin-top:0}
+.ft-no{font-family:var(--serif);font-size:30px;font-weight:700;line-height:1.1;text-align:center;color:var(--navy)}
+.ft-rank li:last-child .ft-no{font-family:var(--sans);font-size:12px;line-height:1.5;padding-top:3px}
+.ft-rank h4{margin:0 0 2px;font-size:16px;font-weight:700;line-height:1.55}
+.ft-rank p{margin:0;font-size:13.5px;line-height:1.8;color:var(--ink-3)}
+.ft-sec{margin:44px 0 0}
+.ft-h{margin:0;padding:0 0 8px;border-bottom:2px solid var(--ink);font-size:18px;font-weight:700;line-height:1.5}
+.ft-h span{display:inline-block;padding-left:10px;border-left:4px solid var(--red)}
+.ft-waves{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:36px;padding-top:20px}
+.ft-waves h3{font-family:var(--serif);font-size:20px;line-height:1.5;margin:0 0 10px}
+.ft-waves p{margin:0 0 1em;font-size:14px;line-height:1.95;color:var(--ink-2)}
+.ft-chart{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:24px;padding:22px 0 8px}
+.ft-chart h3{font-size:14px;margin:0 0 6px;line-height:1.5;text-align:center}
+.ft-bars{display:grid;grid-template-columns:repeat(3,1fr);gap:4px;height:190px;align-items:end;border-bottom:1px solid var(--ink)}
+.ft-bars div{display:flex;flex-direction:column;justify-content:flex-end;text-align:center;font-size:12.5px;line-height:1.5;color:var(--ink-3);font-variant-numeric:tabular-nums}
+.ft-bars div:nth-child(2){font-weight:700;font-size:15px;color:var(--ink)}
+.ft-bars i{display:block;background:#B4BBC4}
+.ft-bars div:nth-child(2) i{background:var(--navy)}
+.ft-bars div:nth-child(3) i{background:#fff;border:1.5px dashed var(--navy);border-bottom:0}
+.ft-legend{display:flex;gap:20px;flex-wrap:wrap;font-size:12.5px;color:var(--ink-3);margin:14px 0 0}
+.ft-legend i{display:inline-block;width:12px;height:12px;margin-right:6px;vertical-align:-1px}
+.ft-note{font-size:12px;line-height:1.8;color:var(--ink-4);margin:10px 0 0}
+.ft-scroll{overflow-x:auto}
+.ft-t{width:100%;border-collapse:separate;border-spacing:0;overflow:clip;font-size:14px;line-height:1.7;margin-top:14px}
+.ft-t th,.ft-t td{text-align:left;vertical-align:top;padding:11px 14px 11px 0;border-bottom:1px solid var(--rule);font-weight:400;word-break:auto-phrase}
+.ft-t thead th{font-size:12.5px;font-weight:700;color:var(--ink-3);border-bottom:1px solid var(--ink)}
+.ft-t tbody th{font-weight:700;white-space:nowrap}
+.ft-two{display:grid;grid-template-columns:1.25fr 1fr;gap:48px;align-items:start}
+.ft-art .article{padding-top:14px}
+.ft-art .article h1{font-size:33px;margin:10px 0 12px}
+.ft-art .article .hero{margin-top:18px}
+.ft-art .article .body h3{font-size:19px}
+.ft-art .article .body .ft-rank h4{font-size:16px}
+.ft-art .article .body .ft-rank p{margin:0;font-size:14px}
+.ft-src{font-size:12px;color:var(--ink-4)}
+.ft-key{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));border-top:1px solid var(--ink);border-bottom:1px solid var(--ink);margin:22px 0 28px;padding:0}
+.ft-key div{padding:12px 14px;border-left:1px solid var(--rule)}
+.ft-key div:first-child{border-left:0;padding-left:0}
+.ft-key dt{font-size:12px;line-height:1.6;color:var(--ink-3)}
+.ft-key dd{margin:4px 0 0;font-family:var(--serif);font-size:27px;font-weight:700;line-height:1.25}
+.ft-side h2{font-family:var(--serif);font-size:17px;line-height:1.5;margin:0;padding:12px 0 8px;border-top:3px solid var(--ink)}
+.ft-side a{display:block;padding:11px 0;border-bottom:1px solid var(--rule);color:var(--ink);font-size:14px;font-weight:700;line-height:1.6}
+.ft-side a small{display:block;font-size:12px;color:var(--navy)}
+.ft-side a:hover{color:var(--navy)}
+.ft-side a[aria-current]{background:var(--tint-blue);padding-left:10px;padding-right:10px}
+.ft-side .subscribe{margin-top:28px}
+.ft-in .related{max-width:720px}
+.ft-in .related .stream h3{font-size:16px}
+.ft-pn{display:grid;grid-template-columns:1fr 1fr;gap:20px;max-width:720px;margin:24px 0 40px}
+.ft-pn a{border:1px solid var(--rule);padding:12px 16px;font-size:14px;font-weight:700;line-height:1.6;color:var(--ink)}
+.ft-pn a:hover{border-color:var(--navy);color:var(--navy)}
+.ft-pn a:last-child{text-align:right}
+.ft-pn small{display:block;font-size:12px;font-weight:400;color:var(--ink-4)}
+.ft-art .sidebar{position:static}
+@media(max-width:980px){
+ .ft-hero{grid-template-columns:1fr;gap:28px;padding-top:24px}
+ .ft-country{grid-template-columns:1fr;gap:18px;padding:28px 0}
+ .ft-waves,.ft-two{grid-template-columns:1fr;gap:20px}
+ .ft-two .ft-sec{margin-top:24px}
+ .ft-chart{grid-template-columns:repeat(3,minmax(0,1fr))}
+ .ft-bars{height:140px}
+ .ft-num{min-width:720px}
+}
+@media(max-width:640px){
+ .ft-hero h1{font-size:33px}.ft-sub{font-size:18px}
+ .ft-country h3{font-size:22px}
+ .ft-art .article h1{font-size:25px}
+ .ft-key dd{font-size:21px}.ft-key div{padding:10px 8px}
+ .ft-chart{gap:18px 14px}
+}
+.ft-in h1 span,.ft-in h3 a span{display:inline-block}
+.ft-src{display:block}
+.ft-cap{margin:22px 0 -6px;font-size:15px;font-weight:700;line-height:1.6}
+.ft-art .article{padding-bottom:0}
+@media(max-width:980px){.ft-bars{height:176px}}
+@media(max-width:640px){
+.ft-t{font-size:13.5px}.ft-t th,.ft-t td{padding-right:10px}
+.ft-t:not(.ft-num) tbody th{white-space:normal}
+.ft-key{grid-template-columns:1fr}.ft-key div,.ft-key div:first-child{display:flex;justify-content:space-between;align-items:baseline;gap:12px;padding:9px 0;border-left:0;border-top:1px solid var(--rule)}.ft-key div:first-child{border-top:0}.ft-key dd{margin:0;white-space:nowrap}.ft-key dt{font-size:13px}
+}
+.fl-ctry{display:flex;flex-wrap:wrap;gap:0 18px;border-top:1px solid var(--rule);margin-top:6px;padding-top:4px}
+.fl-ctry a{font-size:14px;font-weight:700;min-height:44px;display:inline-flex;align-items:center}
+/* 特集一覧:小説のトップと同じ並び */
+.fc{display:flex;flex-direction:column;justify-content:space-between;background:var(--navy);color:#fff}
+.fc-cover{aspect-ratio:2/3;padding:18px 0 0}
+.fc-cover p{margin:0;padding:0 16px;font-size:12px;font-weight:700;line-height:1.5}
+.fc-cover strong{display:block;padding:8px 16px 0;font-family:var(--serif);font-size:25px;line-height:1.42}
+.fc-cover strong span{display:block}
+.ft-in .novel-feature{margin-top:24px}
+.ft-in .novel-feature-body h2{font-size:32px}
+.ft-in .novel-feature-body h2 span{display:inline-block}
+.ft-in .novel-cards{grid-template-columns:repeat(5,minmax(0,1fr));padding-top:20px}
+.ft-in .novel-cards a{display:flex;flex-direction:column;gap:4px;color:var(--ink)}
+.ft-in .novel-card-title{line-height:1.5;margin-top:6px}
+@media(max-width:980px){.ft-in .novel-cards{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:700px){.fc-cover strong{font-size:18px}.ft-in .novel-feature-body h2{font-size:26px}}
+/* Canvaで作ったイラスト */
+.ft-fig{margin:30px 0 -6px}.ft-fig img{display:block;width:100%;aspect-ratio:16/9;object-fit:cover;border:1px solid var(--rule)}
+.fc-cover{background:rgb(6,37,82) 0 58px/100% auto no-repeat;padding:20px 0 0;justify-content:flex-start}
+.fc-img{display:block;width:100%;aspect-ratio:1;object-fit:cover}
+.fc-img{object-position:50% 78%}
+/* 3大ニュースの長い記事 */
+.ft-long{margin:46px 0 0;padding-top:20px;border-top:3px solid var(--ink)}
+.ft-long-no{margin:0 0 8px!important;font-size:13px;font-weight:700;line-height:1.5!important;color:var(--red)}
+.ft-art .article .body .ft-long h2{font-family:var(--serif);font-size:26px;font-weight:700;line-height:1.5;margin:0 0 12px;padding:0;border:0}
+.ft-long h2 span{display:inline-block;word-break:auto-phrase}
+.ft-art .article .body .ft-long-sub{font-size:15.5px;font-weight:500;line-height:1.9;color:var(--ink-3);margin:0 0 1.5em;padding-bottom:1.2em;border-bottom:1px solid var(--rule)}
+.ft-art .article .body .ft-long h3{font-family:var(--sans);font-size:17px;line-height:1.55;margin:32px 0 12px;padding:0 0 0 11px;border-bottom:0;border-left:4px solid var(--red)}
+.ft-art .article .body .ft-long-src{font-size:12px;line-height:1.8;color:var(--ink-4);margin:1.8em 0 0}
+.ft-art .article .body .ft-rank h4 a{color:var(--ink);text-decoration:underline;text-decoration-color:var(--rule);text-underline-offset:4px}
+.ft-art .article .body .ft-rank h4 a:hover{color:var(--navy)}
+.ft-more .ft-fig{margin-top:26px}
+@media(max-width:640px){.ft-art .article .body .ft-long h2{font-size:21.5px}.ft-art .article .body .ft-long h3{font-size:16px}}
+.ft-hero .ft-index{border-top:0}
+.ft-hero .ft-index-h{border-bottom:1px solid var(--ink)}
+.ft-art .article .body h3.ft-rank-h{border-bottom:0;margin-bottom:0}
+.ft-legend i.ft-lg-25{background:#B4BBC4}
+.ft-legend i.ft-lg-26{background:var(--navy)}
+.ft-legend i.ft-lg-27{border:1.5px dashed var(--navy)}
+.ft-credit{margin:8px 0 0;text-align:right;font-size:11px;line-height:1.6;color:var(--ink-4)}
+.ft-in .novel-feature{margin-bottom:0}
+.ft-in .novel-more{margin-top:36px}
+.ft-art .ft-side{padding-top:44px}
+.ft-in .novel-share{margin:30px 0 0}
+.ft-in > .novel-share{margin:44px 0 40px}
+@media(max-width:980px){.ft-art .ft-side{padding-top:0}}

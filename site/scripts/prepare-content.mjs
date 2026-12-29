@@ -156,8 +156,44 @@ if (existsSync(NOVELS)) {
 }
 writeFileSync(join(OUT, "novels.json"), JSON.stringify({ works }));
 
+// 7. 特集（../features/<特集>/）。feature.json に、特集のトップと各ページの本文（HTML）を足す
+//   generated/features.json … 特集・ページ・本文（公開時刻より前のものも入る。出す・出さないは lib/features.ts が決める）
+//   public/features/<特集>/images/ … イラスト
+const FEATURES = join(ROOT, "features");
+const featuresOut = join(SITE, "public", "features");
+rmSync(featuresOut, { recursive: true, force: true });
+const features = [];
+if (existsSync(FEATURES)) {
+  for (const slug of readdirSync(FEATURES).sort()) {
+    const dir = join(FEATURES, slug);
+    if (!existsSync(join(dir, "feature.json"))) continue;
+    const feature = JSON.parse(readFileSync(join(dir, "feature.json"), "utf8"));
+    if (feature.slug !== slug) throw new Error(`features/${slug}/feature.json の slug がフォルダー名と違います`);
+    if (Number.isNaN(Date.parse(feature.publishAt))) throw new Error(`features/${slug}: publishAt が読めません`);
+    const imgBase = `/features/${slug}/images/`;
+    for (const k of ["cover", "og"]) {
+      if (!feature[k]) continue;
+      if (!existsSync(join(dir, "images", feature[k]))) throw new Error(`features/${slug}: images/${feature[k]} がありません`);
+      feature[k] = imgBase + feature[k];
+    }
+    feature.hubHtml = readFileSync(join(dir, "hub.html"), "utf8");
+    for (const p of feature.pages) {
+      p.html = readFileSync(join(dir, "pages", `${p.slug}.html`), "utf8");
+      if (p.hero) {
+        if (!existsSync(join(dir, "images", p.hero))) throw new Error(`features/${slug}: images/${p.hero} がありません`);
+        p.hero = imgBase + p.hero;
+      }
+    }
+    if (existsSync(join(dir, "images"))) cpSync(join(dir, "images"), join(featuresOut, slug, "images"), { recursive: true });
+    features.push(feature);
+  }
+}
+// 新しい順
+features.sort((a, b) => Date.parse(b.publishAt) - Date.parse(a.publishAt));
+writeFileSync(join(OUT, "features.json"), JSON.stringify({ features }));
+
 console.log(
   `prepare-content: 記事 ${articles.length} 本（うち旧サイトから ${legacyCount} 本）、` +
     `日本企業ニュース ${japanNews.length} 件、固定ページ ${pages.pages.length}、企業 ${pages.companies.length}、用語 ${pages.glossary.length}、` +
-    `小説 ${works.length} 作品（${works.reduce((n, w) => n + w.episodes.length, 0)} 話）`,
+    `小説 ${works.length} 作品（${works.reduce((n, w) => n + w.episodes.length, 0)} 話）、特集 ${features.length} 本`,
 );
