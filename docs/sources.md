@@ -31,6 +31,7 @@
 
 ## タイ
 
+- [読める・日付あり] hoonsmart.com、thairath.co.th、thaich.net の個別記事（WebFetch）。kaohoon.com は今回も Chrome で読めた（2026-12-29 昼）
 - [読める・日付あり] thansettakij.com、thestandard.co、efin.finance、businesstoday.co、mitihoon.com、infoquest.co.th の個別記事（WebFetch）。kaohoon.com は WebFetch 403・Chrome で読めた。thaipost.net は Chrome でもエラー（2026-12-29 午前）
 - [読める・日付あり] mgronline.com、naewna.com、infoquest.co.th、thansettakij.com、nationthailand.com、posttoday.com の個別記事（WebFetch）。infoquest.co.th は本文に掲載日が無い記事がある。bangkokbiznews.com は403。mgronline.com/cyberbiz の一覧は Chrome でも本文が取れない（2026-12-28 夕方）
 - [読める・日付あり] thaipbs.or.th、thaipbsworld.com、nationthailand.com、infoquest.co.th、thansettakij.com の個別記事（WebFetch）。dailynews.co.th、kaohoon.com は403で、Chrome は未接続のため未試行（2026-12-28 午後）
@@ -69,6 +70,7 @@
 
 ## インドネシア
 
+- [読める・日付あり] industri.kontan.co.id、akurat.co、kumparan.com、cnnindonesia.com、bcasekuritas.co.id の個別記事（WebFetch）（2026-12-29 昼）
 - [読める・日付あり] rri.co.id、finance.detik.com、nasional.kompas.com、news.ddtc.co.id、nasional.kontan.co.id、cnbcindonesia.com の個別記事と jdih.kemenkeu.go.id の規則ページ（WebFetch）。kemenkoinfra.go.id は WebFetch 403・Chrome で読めた。investortrust.id は503、korlantas.polri.go.id は証明書エラー（2026-12-29 午前）
 - [読める・日付あり] finance.detik.com、periskop.id、suara.com、kontan.co.id の個別記事（WebFetch）（2026-12-28 夕方）
 - [読める・日付あり] kontan.co.id、investortrust.id、theiconomics.com、katadata.co.id の個別記事（WebFetch）。mediakompeten.co.id は520（2026-12-28 午後）
@@ -111,6 +113,7 @@
 
 ## ベトナム
 
+- [読める・日付あり] baochinhphu.vn（政府公報）、vir.com.vn、tienphong.vn、voh.com.vn、vn.investing.com の個別記事、impacts.savills.com の調査の原典（WebFetch）。不動産会社の調査は、報道が全市場の数字を自国の数字のように書くことがあるので原典を見る（2026-12-29 昼）
 - [読める・日付あり] bbw.vn（ブルームバーグ・ビジネスウィークのベトナム版）、bnews.vn、thoibaotaichinhvietnam.vn、vnexpress.net、tuoitre.vn、en.vneconomy.vn の個別記事（WebFetch）（2026-12-29 午前）
 - [読める・日付あり] tuoitre.vn、baodanang.vn、cafef.vn、en.vietnamplus.vn、thoibaotaichinhvietnam.vn、congthuong.vn の個別記事（WebFetch）。english.vov.vn は記事に日付が無い（2026-12-28 夕方）
 - [読める・日付あり] vnexpress.net、baogialai.com.vn、cand.vn、daibieunhandan.vn、cafef.vn の個別記事（WebFetch）（2026-12-28 午後）
@@ -142,6 +145,7 @@
 
 ## フィリピン
 
+- [読める・日付あり] bsp.gov.ph の発表の一覧（?TabId=1）と個別ページ、bworldonline.com の個別記事（Chrome）。context.ph、manilatimes.net、philstar.com、businessmirror.com.ph、tribune.net.ph の個別記事（WebFetch）。bnc.bilyonaryo.com は403（2026-12-29 昼）
 - [読める・日付あり] tribune.net.ph、insiderph.com、philstar.com、context.ph の個別記事（WebFetch）。bworldonline.com は WebFetch 403・Chrome で読めた。amro-asia.org の PDF は本文を文字にできない（2026-12-28 夕方）
 - [読める・日付あり] context.ph、tribune.net.ph、insiderph.com、sunstar.com.ph の個別記事（WebFetch）。rappler.com は403で、robots.txt も ClaudeBot を禁じているため開かない。inquirer.net は403（2026-12-28 午後）
 - [読めない] businessmirror.com.ph — robots.txt が、許可一覧に無いクローラーを全ページ禁止にしている。CLAUDE.md の「robots で禁止」にあたるので使わない。下の行の「読める」より、この行を優先する（2026-12-28 昼）
@@ -179,6 +183,7 @@
 
 ## マレーシア
 
+- [読める・日付あり] theedgemalaysia.com の一覧と個別記事（Chrome）、malaysiakini.com（冒頭のみ）、mediaselangor.com の個別記事（WebFetch）。businesstoday.com.my と malaysiagazette.com は403（2026-12-29 昼）
 - [読める・日付あり] dosm.gov.my の州別貿易のページ（Chrome）、freemalaysiatoday.com、malaymail.com、thestar.com.my、rahmatlim.com の個別ページ（WebFetch）。businesstoday.com.my は403で、Chrome でもボット検証。lowyat.net の一覧は古いコピー（2026-12-29 午前）
 - [読める・日付あり] thestar.com.my、malaymail.com、dayakdaily.com、sarawaktribune.com の個別記事（WebFetch）。theedgemalaysia.com と nst.com.my の個別記事は Chrome で読めた。malaysianow.com は403（Chrome 未試行）（2026-12-28 夕方）
 - [読める・日付あり] dosm.gov.my の発表ページと PDF、bernamabiz.com と thestar.com.my の個別記事（WebFetch）。malaymail.com は403、theedgemalaysia.com の一覧は空（2026-12-28 午後）
@@ -213,6 +218,7 @@
 
 ## シンガポール
 
+- [読める・日付あり] straitstimes.com、businesstimes.com.sg、channelnewsasia.com の個別記事（Chrome）。asiaone.com、sg.news.yahoo.com、technode.global、mof.gov.sg の発表（WebFetch）（2026-12-29 昼）
 - [読める・日付あり] samudera.listedcompany.com の適時開示（PDF は保存されたファイルを Read）、mom.gov.sg の制度ページ（WebFetch）。straitstimes.com と businesstimes.com.sg の個別記事は Chrome で読めた。edb.gov.sg の制度ページは日付なし。seatrade-maritime.com は403（2026-12-29 午前）
 - [読める・日付あり] asiaone.com、mothership.sg の個別記事（WebFetch）。straitstimes.com と businesstimes.com.sg の個別記事は Chrome で読めた。edb.gov.sg の月次ページは末尾に「.html」を付けた URL だとエラー。singaporeair.com は JavaScript で本文が取れない（2026-12-28 夕方）
 - [読める] edb.gov.sg/en/corporate-news/monthly-manufacturing-performance — 製造業生産の月次。発表は14:00 JST（現地13:00）。asiaone.com の個別記事も読める。businesstimes.com.sg は拒否（2026-12-28 午後）

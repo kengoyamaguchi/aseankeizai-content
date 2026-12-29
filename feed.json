@@ -1,7 +1,781 @@
 {
-  "generatedAt": "2026-12-29T10:51:08+09:00",
+  "generatedAt": "2026-12-29T11:45:08+09:00",
   "site": "東南アジア経済新聞",
   "articles": [
+    {
+      "slug": "indonesia-hotel-occupancy-december-2026-up-20-30-percent-phri-uneven-growth",
+      "country": "インドネシア",
+      "category": "観光・航空",
+      "title": "インドネシアの観光地でホテル稼働20〜30%増 12月25日まで、業界団体が説明",
+      "lead": "インドネシアのホテル・レストラン協会（PHRI）は、12月1〜25日のホテルの稼働が、いくつかの観光地で前年の同じ時期を約20〜30%上回ったと明らかにした。学校の休暇と重なったことが追い風となった。直前まで業界は予約の鈍さを心配していたが、需要は持ち直した。ただ、伸びには地域差がある。",
+      "dataFigure": "20〜30%",
+      "dataLabel": "一部観光地のホテル稼働の伸び（12月1〜25日、前年同期比）",
+      "dataSource": "インドネシアホテル・レストラン協会（kumparan 報道）、2026年12月27日",
+      "summaryHtml": "<ul><li>経済紙Kontanによると、年末年始の全国の稼働率は70〜80%と推計され、70%に届かなかった前年同時期を上回る。</li><li>一部のホテルでは、12月25日の稼働率が80〜100%に達した。</li><li>Kontanは、クリスマス休暇のホテル収入が平日より約20%多くなる見込みだと伝えた。</li><li>外国人客はバリ、バタム、ジャカルタ、国内客はジャワ島の各地に集まっている。</li></ul>",
+      "bodyHtml": "<h3>数日前は「予約は最大40%」</h3><p>年末商戦の出足は鈍かった。協会のマウラナ・ユスラン（Maulana Yusran）事務局長は12月22日の取材で、予約は最も多いところでも40%程度だと述べ、稼働率の予測を示していなかった。購買力の低下に加え、地政学上の緊張や、燃料高による旅費の上昇も心配の種に挙げていた。</p><p>それが、クリスマスまでの実績では、いくつかの観光地で前年を20〜30%上回った。直前の予約が多かったためとみられ、旅行を控えるというより、支出を決める時期が遅くなっている可能性がある。</p><h3>交通の便が明暗を分ける</h3><p>恩恵は一様ではない。国内客の行き先はバンドン、ジョクジャカルタ、中・東ジャワなど、高速道路など陸路で動きやすいジャワ島が中心だ。ユスラン氏は、行きやすさが最も重要な条件の一つだとみている。ジャカルタで26、27、29日に開くBTSの公演についても、ユスラン氏は観光やホテルへの影響が大きいとみている。</p><p>公演のような催しの効果は、開催地と日程に限られる。年末の数字だけで、ホテル業全体が回復したと判断するのは早い。</p><h3>出張の手配と投資判断への影響</h3><p>日系企業にとっては、まず出張費の問題となる。ジャカルタやバリでは、休暇や大型の催しと重なる時期に部屋の確保が難しくなり、料金も上がりやすい。会議や視察の日程は、催しの予定と合わせて早めに決めるのが無難だろう。</p><p>ホテルや飲食、旅行関連で進出を考える企業は、全国平均より都市ごとの差に目を向ける必要がある。需要が休暇に偏れば、平日の法人利用をどう取り込むかが収益を左右する。</p><h3>1月以降の持続力が焦点</h3><p>今回の数字は業界団体の説明に基づくもので、政府の統計ではない。「20〜30%増」が比率の伸びか、稼働率のポイント差かも示されていない。同氏はその後のKontanの取材には「少なくとも約20%」の改善と述べた。休暇明けの稼働率と、中央統計局が後日公表する客室稼働率で、回復の実態を確かめたい。</p>",
+      "sources": [
+        {
+          "name": "Kontan",
+          "title": "Okupansi Hotel Nataru Tembus 80%, tetapi Pertumbuhan Belum Merata",
+          "url": "https://industri.kontan.co.id/news/okupansi-hotel-nataru-tembus-80-tetapi-pertumbuhan-belum-merata",
+          "date": "2026-12-29"
+        },
+        {
+          "name": "kumparan",
+          "title": "Okupansi Hotel Meningkat hingga 30% pada Desember 2026, Salah Satunya Didorong Konser BTS",
+          "url": "https://kumparan.com/moh-fajri/okupansi-hotel-meningkat-hingga-30-pada-desember-2026-salah-satunya-didorong-konser-bts-28qAeRXtZ43",
+          "date": "2026-12-27"
+        },
+        {
+          "name": "CNN Indonesia",
+          "title": "Nataru di Depan Mata, Pengusaha Hotel Waswas Reservasi Baru 40 Persen",
+          "url": "https://www.cnnindonesia.com/ekonomi/20261222170650-92-1441951/nataru-di-depan-mata-pengusaha-hotel-waswas-reservasi-baru-40-persen",
+          "date": "2026-12-24"
+        }
+      ],
+      "seoTitle": "インドネシア観光地のホテル稼働20〜30%増",
+      "seoDescription": "インドネシアのホテル・レストラン協会は、一部観光地の12月1〜25日の稼働が前年を約20〜30%上回ったと説明した。地域差の背景と、日系企業の出張や投資への影響を解説する。",
+      "tags": [
+        "インドネシア",
+        "PHRI",
+        "ホテル",
+        "年末年始",
+        "客室稼働率"
+      ],
+      "articleType": "news",
+      "language": "ja",
+      "publishAt": "2026-12-29T15:50:00+09:00",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/indonesia-hotel-occupancy-december-2026-up-20-30-percent-phri-uneven-growth.png"
+    },
+    {
+      "slug": "philippines-edc-archeda-japan-forest-carbon-credits-jcm-mou",
+      "country": "フィリピン",
+      "category": "エネルギー・環境",
+      "title": "日本の新興Archeda、フィリピン地熱大手EDCと森林クレジットで提携 日本企業への供給狙う",
+      "lead": "衛星データで森林を解析する日本の新興企業アルケダ（Archeda、東京・千代田）が、フィリピンの再生可能エネルギー大手エナジー・デベロップメント（EDC）と、森林由来の炭素クレジットの開発に向けた基本合意を結んだ。両国の二国間クレジット制度を優先し、日本企業への供給を目指す。",
+      "dataFigure": "1万ha以上",
+      "dataLabel": "EDCの植林事業「BINHI」が取り組む森林再生の面積",
+      "dataSource": "Archeda の発表、2026年12月23日",
+      "summaryHtml": "<ul><li>アルケダは衛星データとAIを使い、適した土地の評価や、吸収量を測って検証する仕組みの設計を担う。</li><li>EDCは森林の管理や再生の経験と、政府機関、自治体、地域社会との関係を提供する。</li><li>まずデータの整備と、詳しい事業化の調査から始める。</li><li>投資額や対象面積、クレジットの発行量と時期は公表していない。</li></ul>",
+      "bodyHtml": "<h3>二国間の制度を優先する理由</h3><p>軸に据えるのは、二国間クレジット制度（JCM）である。日本が相手国の温暖化対策に技術や資金で協力し、削減したり吸収したりした量を、両国の貢献に応じて分け合う仕組みだ。民間の国際的な認証基準を使うことも検討する。</p><p>森林のクレジットは、吸収量を実際より多く見積もっていないか、森林が長く保たれるかをめぐり、買い手の目が厳しい。両社が衛星による測定を前面に出すのは、こうした不安に応えるためとみられる。</p><h3>植林の実績と解析技術を組み合わせる</h3><p>EDCはロペス・グループの傘下にある。アルケダの発表によると、設備容量は約1,480メガワットで、フィリピンの再生可能エネルギーの設備容量の約2割を占める。2008年からは「BINHI」と呼ぶ植林事業を続け、1万ヘクタール以上の森林再生に取り組んでいる。</p><p>2022年設立のアルケダにとっては、現地で土地や住民との調整を担える相手を得た意味が大きい。森林の事業では、技術だけでなく、地域の合意を保てるかが成否を分けるためだ。</p><h3>日本企業の調達先になるか</h3><p>日本では、削減しきれない排出量を埋め合わせる手段として、質の高いクレジットへの関心が高まっている。フィリピンに工場や取引先を持つ日系企業なら、調達だけでなく、地域の環境活動と結びつける使い方も考えられる。</p><p>ただし、今回の合意は出発点にすぎない。採算や土地の権利、地域への利益の配分は、これからの調査で詰めることになる。購入を検討する企業は、吸収量の計算方法と、火災や台風で森林が失われた場合の扱いを確かめる必要がある。</p><h3>調査結果と制度への登録が焦点</h3><p>アルケダは12月23日に合意を発表し、現地でも28日に報じられた。次の節目は、事業化の調査で対象地と規模が固まるか、そしてJCMの事業として認められるかである。実際のクレジットが市場に出るまでには、なお時間がかかるとみられる。</p>",
+      "sources": [
+        {
+          "name": "Daily Tribune",
+          "title": "EDC taps Japanese firm for forest carbon credits development",
+          "url": "https://tribune.net.ph/2026/12/28/edc-taps-japanese-firm-for-forest-carbon-credits-development",
+          "date": "2026-12-28"
+        },
+        {
+          "name": "Archeda（PR TIMES）",
+          "title": "Archeda、First GenのEDCとMoUを締結し、フィリピンの森林カーボンプロジェクトで連携開始",
+          "url": "https://prtimes.com/main/html/rd/p/000000033.000110822.html",
+          "date": "2026-12-23"
+        },
+        {
+          "name": "環境省",
+          "title": "JCM（二国間クレジット制度）について",
+          "url": "https://www.env.go.jp/earth/jcm/index.html",
+          "date": "日付なし"
+        }
+      ],
+      "seoTitle": "Archeda、比EDCと森林クレジットで提携",
+      "seoDescription": "日本の新興企業Archedaがフィリピンの再エネ大手EDCと森林由来の炭素クレジット開発で基本合意した。二国間クレジット制度を優先する狙いと今後の課題を解説する。",
+      "tags": [
+        "フィリピン",
+        "Archeda",
+        "EDC",
+        "二国間クレジット制度",
+        "JCM",
+        "炭素クレジット"
+      ],
+      "articleType": "news",
+      "language": "ja",
+      "publishAt": "2026-12-29T15:40:00+09:00",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/philippines-edc-archeda-japan-forest-carbon-credits-jcm-mou.png"
+    },
+    {
+      "slug": "philippines-sec-bond-disclosure-rules-memorandum-circular-36-mid-sized-issuers",
+      "country": "フィリピン",
+      "category": "金融・市場",
+      "title": "フィリピンSEC、社債の開示規則を株式から分離 中堅企業向けの簡素な枠組みも新設",
+      "lead": "フィリピン証券取引委員会（SEC）は、社債などの債券を発行する際の登録と情報開示の規則を、株式から切り離した。株式を登録・上場していない中堅企業には、書類を減らした枠組みを設ける。幅広い企業が社債で資金を調達しやすくする狙いで、新しい様式は2027年1月から順次使われる。",
+      "dataFigure": "最長5年",
+      "dataLabel": "基本目論見書の承認後、最終条件書だけで債券を発行できる期間",
+      "dataSource": "フィリピン証券取引委員会（BusinessMirror ほか報道）、2026年12月",
+      "summaryHtml": "<ul><li>発行体を、株式と債券の両方を出す企業、債券だけの企業、条件を満たす中堅企業の3つに分ける。</li><li>中堅向けは、株式を登録・上場していない企業のうち、総資産50億ペソ（約127億円）以下、または総収入15億ペソ（約38億円）以下が目安となる。</li><li>一部の短期証券を除き、債券にはSECが認めた機関の格付けが必要となる。</li><li>登録申請の公告はオンライン掲載を必須とし、新聞への掲載は任意に改める。</li></ul>",
+      "bodyHtml": "<h3>株主向けと債権者向けの情報を分ける</h3><p>根拠となるのは、2026年の覚書回状第36号である。従来は、債券だけを出す企業も株式の発行企業に近い規則に従っていた。しかし、株主が成長性を重んじるのに対し、債券の買い手がまず知りたいのは返済の確かさだ。求められる情報が違う以上、規則を分けるのは自然な流れといえる。</p><p>SECのフランシス・リム（Francis E. Lim）委員長は、規模の異なる企業が資金を集めやすくなると説明している。</p><h3>一度の承認で繰り返し発行</h3><p>企業にとって使い勝手がよくなるのは、発行枠をあらかじめ登録する方式だろう。基本となる目論見書の承認を受ければ、最長5年間は、金利や期間を記した最終条件書を出すだけで債券を発行できる。そのつど審査を待つ必要がなくなり、金利が下がった時期を選びやすい。</p><p>中堅企業向けには、ひな型の書式を用意し、提出する財務諸表の年数も減らす。書類の作成を外部に頼む費用が下がれば、少額の発行も採算に乗りやすくなる。</p><h3>格付けの費用が壁になる可能性</h3><p>一方で、債券には原則として格付けが必要だ。手続きが軽くなっても、格付けを取る費用や、知名度の低い企業に投資家がつくかという問題は消えない。中堅企業の利用が広がるかは、発行の費用が銀行の融資と比べて見合うかにかかっている。</p><h3>日系企業は取引先の情報源にも</h3><p>現地で資金を調達する日系企業にとっても、ペソ建ての選択肢が増えることは為替の危険を抑えるうえで意味がある。ただ、外資の現地法人が中堅向けの枠組みを使えるかは、規則の原文で確かめる必要がある。</p><p>取引先が債券を出せば、開示された資料から財務の状態を確認できる利点もある。臨時報告の新しい様式は2027年1月1日、四半期報告は1〜3月期から適用される。年次報告は、27年12月31日以降に終わる年度が対象だ。まずは最初に枠組みを使う企業の顔ぶれと発行条件が、制度の実用性を測る材料になる。</p>",
+      "sources": [
+        {
+          "name": "context.ph",
+          "title": "SEC separates bond and stock rules to boost corporate debt market",
+          "url": "https://context.ph/2026/12/28/sec-separates-bond-and-stock-rules-to-boost-corporate-debt-market/",
+          "date": "2026-12-28"
+        },
+        {
+          "name": "BusinessMirror",
+          "title": "SEC issues bond market rules to widen access to financing",
+          "url": "https://businessmirror.com.ph/2026/12/29/sec-issues-bond-market-rules-to-widen-access-to-financing/",
+          "date": "2026-12-29"
+        }
+      ],
+      "seoTitle": "フィリピンSEC、社債の開示規則を株式と分離",
+      "seoDescription": "フィリピン証券取引委員会は債券の登録と開示の規則を株式から分け、中堅企業向けの簡素な枠組みを設けた。最長5年の発行枠や適用時期、日系企業への影響を解説する。",
+      "tags": [
+        "フィリピン",
+        "SEC",
+        "社債",
+        "フランシス・リム",
+        "情報開示",
+        "資金調達"
+      ],
+      "articleType": "news",
+      "language": "ja",
+      "publishAt": "2026-12-29T15:30:00+09:00",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/philippines-sec-bond-disclosure-rules-memorandum-circular-36-mid-sized-issuers.png"
+    },
+    {
+      "slug": "vietnam-savills-retail-leasing-outlook-2027-top-of-41-markets-rents-rise",
+      "country": "ベトナム",
+      "category": "消費・小売",
+      "title": "ベトナムの小売り賃貸、2027年の見通しは41市場で首位 市場心理の指数は+0.83",
+      "lead": "不動産サービスのサヴィルズ（Savills）がまとめた2027年の店舗賃貸の見通しで、ベトナムが41の国・地域の首位に立った。市場心理を−1から+1で表す指数は+0.83だった。都市部の商業施設は空きが少なく、賃料には上昇の圧力がかかる。出店を考える日系の小売りや外食には費用増の要因となる。",
+      "dataFigure": "+0.83",
+      "dataLabel": "2027年の小売り賃貸の市場心理指数（−1〜+1、41の国・地域で首位）",
+      "dataSource": "サヴィルズ（VnEconomy 報道）、2026年12月27日",
+      "summaryHtml": "<ul><li>調査全体では、回答者の79%が2027年の小売り賃料の上昇を見込む。前年は66%だった。</li><li>ホーチミン市とハノイの既存の商業施設は、稼働率が90%を超える。</li><li>賃料の上昇は、集客が安定した好立地の施設に集中する見通し。</li><li>都市部の商業施設では、来店客の約60〜70%をZ世代とミレニアル世代が占める。</li></ul>",
+      "bodyHtml": "<h3>強気の背景に消費と観光</h3><p>41の国・地域の中での順位は専門家の予想に基づくもので、賃料の実績ではない。+0.83という指数も見方の強さを示すにすぎない。調査全体では79%が賃料の上昇を見込むが、好立地に限られるとされ、最も多い回答は2%以内の小幅な上昇だった。それでも、強気になる材料はある。2026年1〜11月の小売売上高と消費サービス収入は7,340兆ドン（約44.8兆円）で、前年同期を13.9%上回った。物価の影響を除いても8.4%の伸びである。なかでも宿泊・飲食は17.3%増と、商品の小売りの13.2%増より勢いがある。</p><p>観光も店舗の売り上げを支える。ホーチミン市は2026年に外国人客1,023万人超、国内客約4,758万人を迎えたと推計している。</p><h3>モールは買い物から体験の場へ</h3><p>ホーチミン市では、店舗を借りる需要の中心は飲食で、娯楽が続く。子どもや家族向けの施設、ジムも広がっている。若い世代の来店が多く、商品を並べるだけの店より、時間を過ごせる店が好まれるようになった。</p><p>施設の側も、客を呼べるテナントを選びやすい立場にある。稼働率が90%を超える状況では、賃料だけでなく、集客力や店づくりの提案が入居の条件になっていくとみられる。</p><h3>供給は郊外で増える</h3><p>新しい売り場は中心部の外で増える。ベトナム通信社によると、ホーチミン市では2029年までに21万平方メートル超の商業面積が加わる見込みで、その80%超は中心部以外にある。</p><h3>日系は立地の選び方が問われる</h3><p>日系の外食や小売りにとって、需要の強さは追い風である。ただ、中心部の好立地にこだわれば、賃料の負担が利益を圧迫しやすい。郊外の新しい施設に早めに入り、条件を交渉する選択肢も現実味を帯びる。</p><p>契約の更新を控える企業は、値上げを前提に収支を見直す必要があろう。賃料の上がり方は施設ごとに違うとみられ、条件を比べることが欠かせない。強気の予想どおりに賃料が動くかは、2027年の消費の伸びにかかる。</p>",
+      "sources": [
+        {
+          "name": "VietnamPlus",
+          "title": "Vietnam potentially leads retail leasing expectations for 2027: Savills",
+          "url": "https://en.vietnamplus.vn/vietnam-potentially-leads-retail-leasing-expectations-for-2027-savills-post357993.vnp",
+          "date": "2026-12-29"
+        },
+        {
+          "name": "VnEconomy",
+          "title": "Vietnam retail rents forecast to rise in 2027",
+          "url": "https://en.vneconomy.vn/vietnam-retail-rents-forecast-to-rise-in-2027.htm",
+          "date": "2026-12-27"
+        },
+        {
+          "name": "Savills Impacts",
+          "title": "2027 global occupier outlook: rents set to rise across sectors",
+          "url": "https://impacts.savills.com/market-trends/2027-global-occupier-outlook-rents-set-to-rise-across-sectors.html",
+          "date": "2026-12-04"
+        }
+      ],
+      "seoTitle": "ベトナムの小売り賃貸見通し、41市場で首位",
+      "seoDescription": "サヴィルズの2027年の見通しで、ベトナムの小売り賃貸が41の国・地域の首位となった。市場心理の指数は+0.83。背景と日系の小売り・外食への影響を解説する。",
+      "tags": [
+        "ベトナム",
+        "サヴィルズ",
+        "商業施設",
+        "ホーチミン市",
+        "ハノイ",
+        "店舗賃料"
+      ],
+      "articleType": "news",
+      "language": "ja",
+      "publishAt": "2026-12-29T15:20:00+09:00",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/vietnam-savills-retail-leasing-outlook-2027-top-of-41-markets-rents-rise.png"
+    },
+    {
+      "slug": "malaysia-mpob-palm-oil-blending-no-origin-misdeclaration-150000-tonnes-dec-28",
+      "country": "マレーシア",
+      "category": "企業・産業",
+      "title": "マレーシアパーム油庁、産地の虚偽申告は「証拠なし」 インドネシア産との混合15万トンの指摘で",
+      "lead": "マレーシアパーム油庁（MPOB）は12月28日、パーム油の混合と輸出の申告について、製品の偽装や原産地の虚偽表示の証拠は見つからなかったと発表した。海運関連会社の代表が、約15万トンの申告に問題があると主張していた。原料の産地を証明する仕組みへの関心が改めて高まっている。",
+      "dataFigure": "約15万トン",
+      "dataLabel": "申告に問題があると指摘されていたパーム油の量（MPOBは「証拠なし」と結論）",
+      "dataSource": "The Edge Malaysia 報道、2026年12月28日",
+      "summaryHtml": "<ul><li>指摘は、インドネシア産の精製油をクラン港の水域でマレーシア産の粗油と混ぜ、誤った分類で輸出したという内容だった。</li><li>MPOBは船荷証券などを調べ、マレーシア産と申告されたのは同国産の分だけだったと説明した。</li><li>混合は、2005年の品質規則が定める例外の条件を満たすと判断した。</li><li>税関も12月25日、予備的な確認で輸出申告に食い違いは見つからなかったと発表している。</li></ul>",
+      "bodyHtml": "<h3>混合そのものは条件付きで認められる</h3><p>論点は、産地の違う油を混ぜたことではなく、その内容を正しく申告したかどうかにある。規則では、買い手が書面で求めていること、MPOBに登録した販売契約に混合の内容を記すこと、販売や船積み、税関の書類に成分を正確に書くことなどを条件に、混合が認められる。</p><p>MPOBは10月20日にスランゴール州プラウ・インダにある輸出業者の施設を検査し、12月8日にも違反はなかったとの結果を公表していた。28日の声明は、この判断を改めて示したものだ。</p><h3>当局の結論と指摘は分けて見る</h3><p>約15万トンの貨物に不適切な申告があったとの見方は、海運関連会社マリタイム・ネットワーク（Maritime Network）の代表による主張である。これに対し、MPOBと税関はいずれも、確認した書類の範囲で問題を認めていない。ただし、税関の発表は予備的な確認の段階とされる。</p><p>MPOBは今後も船積みの監視と書類の確認を続ける方針で、業界には適正な取引の管理を求めた。規則に沿っているという判断に加え、確認の過程を外部に説明することが、輸出先の信頼を保つうえで欠かせない。</p><h3>調達企業は書類のつながりを点検</h3><p>パーム油は、食用油や菓子、洗剤、化粧品など幅広い製品に使われる。日系の食品や日用品のメーカーにとって、産地は価格だけでなく、環境や人権に配慮した調達を示すうえでも重要な情報となる。</p><p>複数の国の油が混ざる取引では、最終製品の供給元が「マレーシア企業」であっても、原料がすべて同国産とは限らない。契約書、船荷証券、税関の申告の内容が一致しているか、認証の対象がどこまでかを、商社や精製業者に確かめておきたい。</p><h3>産地証明の電子化が課題に</h3><p>書類による確認は、取引が複雑になるほど手間がかかる。農園から港までの情報を電子的につなぎ、第三者が検証しやすくする取り組みの重要性は増すとみられる。今後は、税関の確認が最終的にどうまとまるか、当局が混合の条件や情報公開を見直すかが注目される。</p>",
+      "sources": [
+        {
+          "name": "The Edge Malaysia",
+          "title": "MPOB says blended Malaysian-Indonesian palm oil followed rules, finds no misrepresentation",
+          "url": "https://theedgemalaysia.com/node/831209",
+          "date": "2026-12-28"
+        },
+        {
+          "name": "Media Selangor（Bernama 配信）",
+          "title": "MPOB finds no evidence of product falsification, misdeclaration of palm oil origin",
+          "url": "https://mediaselangor.com/en/2026/12/415203",
+          "date": "2026-12-28"
+        }
+      ],
+      "seoTitle": "マレーシアのパーム油庁、産地虚偽の証拠なし",
+      "seoDescription": "マレーシアパーム油庁は、インドネシア産との混合をめぐる約15万トンの指摘について、原産地の虚偽表示の証拠はないと発表した。規則の条件と調達企業への影響を解説する。",
+      "tags": [
+        "マレーシア",
+        "MPOB",
+        "パーム油",
+        "原産地",
+        "税関",
+        "トレーサビリティー"
+      ],
+      "articleType": "news",
+      "language": "ja",
+      "publishAt": "2026-12-29T15:10:00+09:00",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/malaysia-mpob-palm-oil-blending-no-origin-misdeclaration-150000-tonnes-dec-28.png"
+    },
+    {
+      "slug": "singapore-standard-chartered-online-banking-outage-december-28-2026-mas-review",
+      "country": "シンガポール",
+      "category": "金融・市場",
+      "title": "スタンダードチャータードのネット銀行、28日に約7時間の障害 MASが原因を確認中",
+      "lead": "英系銀行スタンダードチャータード（Standard Chartered）のシンガポールのネット・モバイルバンキングで、12月28日の午後、一部の利用者がログインできない不具合が起き、同行は夜に復旧を発表した。サイバー攻撃とは関係がないと説明している。12月上旬の停止に続く今月2度目の支障で、金融管理局（MAS）が原因を調べている。",
+      "dataFigure": "約7時間",
+      "dataLabel": "障害の報告が出始めた午後2時10分ごろから、復旧の発表（午後9時20分）まで",
+      "dataSource": "The Straits Times 報道（Downdetector の集計を含む）、2026年12月28日",
+      "summaryHtml": "<ul><li>午後2時10分ごろから、アプリやウェブサイトにログインできないとの報告が、障害監視サイトのダウンディテクターに相次いだ。</li><li>同行は午後9時20分に、すべての窓口が復旧したと発表した。</li><li>29日朝の時点でも、口座の申し込みなど一部の機能が使えないとの表示が残っていた。</li><li>香港、マレーシア、ケニアでも、同行のネット銀行に技術的な支障が出た。</li></ul>",
+      "bodyHtml": "<h3>上旬の停止とは別の問題と説明</h3><p>同行は12月上旬にも、アジアとアフリカの複数の市場で個人向けのネットサービスを止めた。サイバー攻撃の試みを受けたもので、一部の市場では停止が24時間を超えた。シンガポールでは、追加の対策を入れるために停止したとされる。</p><p>今回は性質が異なる。上旬は同行が自ら止めたのに対し、28日はログインできない不具合が起きた。同行の広報は、上旬の事案とも関係がないとしている。ただ、具体的な原因は明らかにしていない。</p><h3>当局は対応の経緯も確認</h3><p>MASは28日の午後に同行から報告を受け、根本の原因と事実関係、同行の対応を確かめている。現時点で、処分や規則違反の有無には触れていない。</p><p>シンガポールの銀行では、年末にかけて利用者の不安を招く出来事が続いた。12月27日には、メイバンク・シンガポール（Maybank Singapore）がサイバー攻撃による22.7万シンガポールドル（約2,830万円）の不正送金を公表したばかりだ。原因は違っても、ネット取引の安定性に対する目は厳しくなっている。</p><h3>企業は決済の経路を分ける備えを</h3><p>年末は、給与や仕入れ代金の支払いが重なる時期である。日系企業や駐在員が一つの銀行だけに頼っていると、数時間の停止でも支払いの遅れにつながりかねない。急ぎの支払いに使える別の銀行の口座を用意し、振り込みの承認者や限度額を前もって確認しておくことが、現実的な対策になる。</p><p>障害の最中は、銀行を装う連絡にも注意したい。利用者が復旧の情報を探す時期は、偽のサイトに誘導する詐欺が紛れ込みやすい。確認には、銀行の公式サイトやアプリを使うのが基本となる。</p><h3>再発防止策の説明が信頼を左右</h3><p>今後の焦点は、同行が原因と再発防止策をどこまで説明するかである。複数の市場で同じ日に支障が出ており、共通の仕組みに問題があったかどうかも確認が待たれる。MASの調べの結果によっては、ほかの銀行にも設備の点検を求める動きが広がる可能性がある。</p>",
+      "sources": [
+        {
+          "name": "The Business Times",
+          "title": "StanChart restores online, mobile banking services in Singapore",
+          "url": "https://www.businesstimes.com.sg/companies-markets/stanchart-restores-online-mobile-banking-services-singapore",
+          "date": "2026-12-29"
+        },
+        {
+          "name": "The Straits Times（Yahoo News Singapore 配信）",
+          "title": "StanChart mobile app, website back online following outage",
+          "url": "https://sg.news.yahoo.com/stanchart-mobile-app-website-down-090500234.html",
+          "date": "2026-12-28"
+        }
+      ],
+      "seoTitle": "スタンチャートのネット銀行、28日に障害",
+      "seoDescription": "スタンダードチャータードのシンガポールのネット銀行で12月28日、約7時間にわたりログイン障害が起きた。同行の説明とMASの対応、日系企業が取るべき決済の備えを解説する。",
+      "tags": [
+        "シンガポール",
+        "スタンダードチャータード",
+        "MAS",
+        "ネット銀行",
+        "システム障害"
+      ],
+      "articleType": "news",
+      "language": "ja",
+      "publishAt": "2026-12-29T15:00:00+09:00",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/singapore-standard-chartered-online-banking-outage-december-28-2026-mas-review.png"
+    },
+    {
+      "slug": "ho-chi-minh-city-fdi-2026-over-22-billion-usd-free-trade-zone-data-centers",
+      "country": "ベトナム",
+      "category": "経済",
+      "title": "ホーチミン市の外国投資、2026年は220億ドル超の見込み 市の目標の2倍に",
+      "lead": "ベトナムのホーチミン市が2026年に受け入れる外国直接投資は220億ドル（約3.6兆円）を超え、市の目標の2倍に達する見込みとなった。別の集計では、自由貿易区と輸出加工区・工業団地への投資総額が、外資以外も含めて166.5億ドル（約2.7兆円）を超える。港湾やデータセンターの大型事業が並ぶ。",
+      "dataFigure": "220億ドル超",
+      "dataLabel": "ホーチミン市の2026年の外国直接投資（見込み）",
+      "dataSource": "VIR 報道、2026年12月28日",
+      "summaryHtml": "<ul><li>自由貿易区と輸出加工区・工業団地への投資総額のうち、自由貿易区が98億ドル超、輸出加工区・工業団地が約68億ドルを占める。</li><li>約68億ドルは年間計画の158.93%に当たり、うち外国直接投資は50億ドル超である。</li><li>カンゾーの国際中継港は約49.23億ドル（約8,000億円）の大型事業である。</li><li>データセンターでは、STARMASONが4.8億ドル超の施設を12月3日に着工した。</li></ul>",
+      "bodyHtml": "<h3>物流・データの大型事業が並ぶ</h3><p>220億ドルという推計は、12月上旬にも市の幹部が市議会に報告していた。12月26日には、輸出加工区・工業団地と自由貿易区の投資総額が166.5億ドルを超えることが明らかになった。こちらは外資以外も含む数字で、220億ドルの内訳ではない。</p><p>港湾・物流では、カンゾーの国際中継港の計画のほか、9.874億ドル超（約1,600億円）のスウィフト・ロジスティクス（Swift Logistics）の事業がある。データセンターでは、エボリューションDC（Evolution DC）の5億ドル超（約810億円）の事業が準備段階にある。製造業では、ガラスの信義（Xinyi Glass）が2.3億ドル（約370億円）の投資を登録した。</p><h3>着工・準備・提案が混在</h3><p>挙がった事業の段階はそろっていない。STARMASONの施設は着工したものの、第1期の稼働は2029年前半の予定だ。G42による約20億ドル（約3,200億円）のデータセンターは、提案の段階にとどまる。雇用や取引が実際に増えるまでには時間差がある。</p><h3>日系企業には商機と費用増の両面</h3><p>港湾と物流の整備が進めば、市の周辺に工場を持つ日系企業は輸送の選択肢が広がる。データセンターの建設では、空調や電気設備、建材で日本企業が参入できる余地もある。</p><p>小さな案件にも目を引くものがある。ITOオートメーション・テクノロジーズ・ベトナム（ITO Automation Technologies Vietnam）は約800万ドル（約13億円）を投じ、2027年1月に稼働する予定だ。</p><p>一方で、投資が集中すれば、工業用地や技術者の確保は難しくなる。とりわけデータセンターは電力を大量に使うため、近隣の工場にとっても電力供給の安定が課題となる。</p><h3>確定値と実行額が次の焦点</h3><p>今回の数字は年末の見込みであり、確定した統計ではない。今後は、自由貿易区の優遇策がどこまで具体化するか、登録された投資がどれだけ実際の支出につながるかが注目される。</p>",
+      "sources": [
+        {
+          "name": "VIR",
+          "title": "Ho Chi Minh City lures $22 billion in FDI in 2026",
+          "url": "https://vir.com.vn/ho-chi-minh-city-lures-22-billion-in-fdi-in-2026-168017.html",
+          "date": "2026-12-28"
+        },
+        {
+          "name": "Tiền Phong",
+          "title": "Hơn 22 tỷ USD vốn FDI 'rót' vào TPHCM, vượt mọi kịch bản",
+          "url": "https://tienphong.vn/hon-22-ty-usd-von-fdi-rot-vao-tphcm-vuot-moi-kich-ban-post1906541.tpo",
+          "date": "2026-12-26"
+        },
+        {
+          "name": "VOH",
+          "title": "TPHCM ước thu hút 22 tỉ USD vốn FDI trong năm 2026",
+          "url": "https://voh.com.vn/kinh-te/tphcm-uoc-thu-hut-22-ti-usd-von-fdi-trong-nam-2026-685225.html",
+          "date": "2026-12-09"
+        }
+      ],
+      "seoTitle": "ホーチミン市の外国投資、220億ドル超の見込み",
+      "seoDescription": "ホーチミン市の2026年の外国直接投資は220億ドル超と、市の目標の2倍になる見込み。港湾やデータセンターなど主な事業の段階と、日系企業への影響を解説する。",
+      "tags": [
+        "ベトナム",
+        "ホーチミン市",
+        "外国直接投資",
+        "自由貿易区",
+        "カンゾー港",
+        "データセンター"
+      ],
+      "articleType": "news",
+      "language": "ja",
+      "publishAt": "2026-12-29T14:50:00+09:00",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/ho-chi-minh-city-fdi-2026-over-22-billion-usd-free-trade-zone-data-centers.png"
+    },
+    {
+      "slug": "thailand-foreign-arrivals-2026-31-08-million-december-26-japan-tops-1-million",
+      "country": "タイ",
+      "category": "観光・航空",
+      "title": "タイの外国人客、26日までに3,108万人で3.99%減 日本人は年100万人を突破",
+      "lead": "タイの2026年の外国人客は、12月26日までに約3,108万人となり、前年の同じ時期を3.99%下回った。タイ国政府観光庁（TAT）は通年で3,150万人前後とみており、当初目標の3,670万人に届かない見通しである。一方、TATによると日本人客は100万人を超え、年末にかけて欧米など遠距離の市場も伸びている。",
+      "dataFigure": "3,108万人",
+      "dataLabel": "2026年1月1日〜12月26日の外国人客数（速報値）",
+      "dataSource": "タイ観光・スポーツ省（The Nation ほか報道）、2026年12月28日",
+      "summaryHtml": "<ul><li>外国人客による消費は約1.52兆バーツ（約7.2兆円）だった。</li><li>国・地域別では中国が475万人で最も多く、マレーシアの389万人、インドの236万人が続く。</li><li>12月20〜26日は82万8,299人で、前の週より8.87%増えた。</li><li>タイ国政府観光庁（TAT）は12月28日、2026年の日本人客が100万人を超えたと公式Xで公表したと報じられている。</li></ul>",
+      "bodyHtml": "<h3>減少幅は縮んだが、目標には届かず</h3><p>26日までの累計は約3,108万人で、前年の同じ時期より3.99%少ない。12日時点は4.15%減だった。年末の繁忙期に入り、前年との差は少しずつ縮まっている。それでもTATの通年見通しは3,150万人と前年より約4%少なく、当初の目標の3,670万人とは約520万人の開きがある。</p><p>上位5カ国は中国、マレーシア、インドに、ロシアの186万人、韓国の114万人が続き、合わせて全体の45.06%を占める。客数を左右するのは、いまも中国と近隣国の動きである。</p><h3>年末は遠距離の市場がけん引</h3><p>直近の週は、客層の違いがはっきり出た。遠距離の市場は前の週より12.02%増え、近距離の6.18%増を上回った。ロシアは14.86%増、米国は17.24%増だったのに対し、中国は9.55%減っている。</p><p>クリスマス休暇に長く滞在する客が増えたとみられる。滞在が長ければ1人当たりの支出も増えやすく、宿泊や飲食には客数以上の効果が期待できる。</p><h3>日本人は3年連続の100万人台</h3><p>日本人客は2024年が105万904人、2025年が109万1,227人だった。26年も大台には乗せたが、約181万人だった2019年の水準には遠い。26年の正確な累計は、まだ確認できていない。</p><p>日本人向けの飲食店や旅行会社、ホテルにとって、客数の回復だけに頼る計画は立てにくい状況が続く。タイに住む日本人や、日本に関心のあるほかの国の客を取り込む工夫が求められよう。</p><h3>客数から支出重視へ</h3><p>TATは、国内旅行を延べ2億570万人、2%増と見込む。外国人の減少を国内の需要が補う構図である。日系の小売りや外食も、外国人客の多い地区とタイ人の旅行先とで、出店や品ぞろえを分けて考える必要がある。</p><p>観光・スポーツ省は、年越しを挟む次の週の客数がいったん減るとみている。2027年に持ち直せるかは、中国からの客足と、好調な欧米の需要をどこまで保てるかにかかっている。</p>",
+      "sources": [
+        {
+          "name": "The Nation",
+          "title": "Thailand's international tourist arrivals exceed 31 million",
+          "url": "https://www.nationthailand.com/news/tourism/40075168",
+          "date": "2026-12-28"
+        },
+        {
+          "name": "Thansettakij",
+          "title": "ต่างชาติเที่ยวไทยทะลุ 31 ล้านคนแล้ว เปิด 5 ชาติเข้าไทยสูงสุด",
+          "url": "https://www.thansettakij.com/business/tourism/676766",
+          "date": "2026-12-28"
+        },
+        {
+          "name": "Business Today",
+          "title": "ต่างชาติเที่ยวไทยทะลุ 31 ล้านคน รายได้จ่อหด 3% พลาดเป้า 1.9 แสนล้าน",
+          "url": "https://www.businesstoday.co/business/28/12/2026/134084/",
+          "date": "2026-12-28"
+        },
+        {
+          "name": "タイランドハイパーリンクス",
+          "title": "2026年の訪タイ日本人旅行者が100万人突破、3年連続の大台",
+          "url": "https://www.thaich.net/news/20261228hj.htm",
+          "date": "2026-12-28"
+        },
+        {
+          "name": "The Nation",
+          "title": "Thailand records 29.49m foreign tourist arrivals by Dec 12",
+          "url": "https://www.nationthailand.com/news/tourism/40074691",
+          "date": "2026-12-16"
+        }
+      ],
+      "seoTitle": "タイの外国人客3,108万人、日本人は100万人超",
+      "seoDescription": "タイの2026年の外国人客は12月26日までに約3,108万人で3.99%減。日本人は100万人を超えた。国別の内訳と年末の動き、日系の観光・小売りへの影響を解説する。",
+      "tags": [
+        "タイ",
+        "外国人客",
+        "観光・スポーツ省",
+        "TAT",
+        "日本人旅行者",
+        "中国人客"
+      ],
+      "chart": {
+        "bars": [
+          {
+            "label": "中国",
+            "value": 475.2,
+            "display": "475万人"
+          },
+          {
+            "label": "マレーシア",
+            "value": 389.3,
+            "display": "389万人"
+          },
+          {
+            "label": "インド",
+            "value": 235.6,
+            "display": "236万人"
+          },
+          {
+            "label": "ロシア",
+            "value": 186.4,
+            "display": "186万人"
+          },
+          {
+            "label": "韓国",
+            "value": 113.9,
+            "display": "114万人"
+          }
+        ]
+      },
+      "articleType": "news",
+      "language": "ja",
+      "publishAt": "2026-12-29T14:40:00+09:00",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/thailand-foreign-arrivals-2026-31-08-million-december-26-japan-tops-1-million.png"
+    },
+    {
+      "slug": "indonesia-flpp-subsidised-housing-257464-units-73-56-percent-december-28-2026",
+      "country": "インドネシア",
+      "category": "不動産・インフラ",
+      "title": "インドネシアの補助住宅ローン、25万7,464戸で目標の73.56% 31日夜まで実行を継続",
+      "lead": "インドネシアの低所得者向け補助住宅ローン（FLPP）の実行が、12月28日時点で25万7,464戸となった。2026年の目標35万戸の73.56%にとどまる。担当機関は31日夜まで実行を続けるが、年末の見込みは最大でも28万戸台で、目標には届かない公算が大きい。",
+      "dataFigure": "73.56%",
+      "dataLabel": "2026年の目標35万戸に対する実行の割合（12月28日時点）",
+      "dataSource": "BP Tapera（Kontan 報道）、2026年12月28日時点",
+      "summaryHtml": "<ul><li>実行額は32.09兆ルピア（約2,860億円）。12月28日10時の時点で、ほかに8,595戸が契約・実行の手続き中、1万7,891戸が銀行で処理中だった。</li><li>契約の受け付けと実行は12月31日までで、実行は同日22時（西部時間）に締め切る。</li><li>担当機関の年末見込みは、悲観的な場合で26万3,600戸、手続きがすべて整えば最大28万1,491戸。</li><li>銀行別では国営の住宅金融銀行BTNが10万9,301戸で最も多い。</li></ul>",
+      "bodyHtml": "<h3>最大見込みでも目標に約6万8,500戸足りず</h3><p>FLPPは、低所得層が住宅を買う際のローンに政府が資金を供給する制度で、公的機関のBP Taperaが運営する。12月28日時点の25万7,464戸は、年間目標の35万戸の73.56%に当たる。7日時点の約23万戸からは積み増したものの、目標まで9万2,536戸を残している。なお、同じ28日に、実行は25万5,005戸だと伝えた報道もある。最大の見込みである28万1,491戸に達しても、目標とは約6万8,500戸の開きがある。</p><p>2025年の実績は27万8,868戸、34.64兆ルピア（約3,080億円）だった。前年並みに届くかどうかは、最後の数日で手続き中の案件をどこまで実行に移せるかにかかる。</p><h3>課題は需要より現場の住戸</h3><p>BP Taperaのヘル（Heru Pudyo Nugroho）コミッショナーは、主な課題として現場での住戸の供給を挙げ、低所得層の需要は増えていると説明した。買い手の不足より、契約や融資の実行に進める住戸が足りないことが重荷になっているとみられる。</p><p>実行先には偏りもある。銀行別では、BTNが全体の約42%を占め、バンク・シャリア・ナショナルの6万3,489戸、BRIの3万5,656戸、BNIの1万9,244戸が続く。州別では西ジャワ州の5万6,802戸が最も多く、中ジャワ州、南スラウェシ州を加えた上位3州で約4割に達する。集合住宅は54戸にすぎず、制度の利用はほぼ戸建てに限られている。</p><h3>27年は中間層向けの新制度も</h3><p>政府は2027年に向け、低所得層より収入が高い層を対象とする資金供給の仕組みも準備している。マルアラル（Maruarar Sirait）住宅・居住区域相は、近く調整相とともに内容を示したいとの考えを述べた。</p><p>FLPPの利用者は民間企業の従業員が58.21%を占める。工業団地の周辺で働く従業員の持ち家支援という面もあり、現地に工場を置く日系企業にとっては、人材の定着や福利厚生を考えるうえで無関係ではない。建材や住宅設備を扱う企業には、中間層向けの対象所得や物件価格の上限が、需要を見極める手がかりになる。新制度の公表時期と条件が次の焦点となる。</p>",
+      "sources": [
+        {
+          "name": "Kontan",
+          "title": "BP Tapera Baru Salurkan 257.464 Rumah Subsidi, Jauh dari Target 2026",
+          "url": "https://industri.kontan.co.id/news/bp-tapera-baru-salurkan-257464-rumah-subsidi-jauh-dari-target-2026",
+          "date": "2026-12-29"
+        },
+        {
+          "name": "RRI",
+          "title": "BP Tapera Perpanjang Pencairan FLPP hingga Malam 31 Desember 2026",
+          "url": "https://rri.co.id/nasional/3015705/bp-tapera-perpanjang-pencairan-flpp-hingga-malam-31-desember-2026",
+          "date": "2026-12-29"
+        },
+        {
+          "name": "Akurat.co",
+          "title": "Sudah Tembus 255 Ribu Unit, BP Tapera Taksir Realisasi KPR FLPP Tembus 281,5 Ribu Unit di Akhir 2026",
+          "url": "https://www.akurat.co/infrastruktur/918485/sudah-tembus-255-ribu-unit-bp-tapera-taksir-realisasi-kpr-flpp-tembus-281-5-ribu-unit-di-akhir-2026",
+          "date": "2026-12-28"
+        },
+        {
+          "name": "BCA Sekuritas",
+          "title": "BP Tapera: Penyaluran Dana FLPP Capai 278.868 Rumah pada 2025",
+          "url": "https://bcasekuritas.co.id/en/latest-news/news/bp-tapera-penyaluran-dana-flpp-capai-278868-rumah-pada-2025",
+          "date": "2026-01-02"
+        },
+        {
+          "name": "Kontan",
+          "title": "Penyaluran Rumah Subsidi 230.000 Unit per 7 Desember 2026",
+          "url": "https://industri.kontan.co.id/news/penyaluran-rumah-subsidi-230000-unit-per-7-desember-2026",
+          "date": "2026-12-08"
+        }
+      ],
+      "seoTitle": "インドネシアの補助住宅ローン、目標の73.56%",
+      "seoDescription": "インドネシアの補助住宅ローンFLPPの実行は12月28日時点で25万7,464戸、目標35万戸の73.56%。年末の見込みと、2027年の中間層向け新制度を解説する。",
+      "tags": [
+        "インドネシア",
+        "FLPP",
+        "BP Tapera",
+        "住宅ローン",
+        "BTN"
+      ],
+      "chart": {
+        "bars": [
+          {
+            "label": "BTN",
+            "value": 109301,
+            "display": "10.9万戸"
+          },
+          {
+            "label": "BSN",
+            "value": 63489,
+            "display": "6.3万戸"
+          },
+          {
+            "label": "BRI",
+            "value": 35656,
+            "display": "3.6万戸"
+          },
+          {
+            "label": "BNI",
+            "value": 19244,
+            "display": "1.9万戸"
+          }
+        ]
+      },
+      "articleType": "news",
+      "language": "ja",
+      "publishAt": "2026-12-29T14:30:00+09:00",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/indonesia-flpp-subsidised-housing-257464-units-73-56-percent-december-28-2026.png"
+    },
+    {
+      "slug": "philippines-bsp-2026-balance-of-payments-deficit-forecast-10-6-billion-usd",
+      "country": "フィリピン",
+      "category": "経済",
+      "title": "フィリピン中銀、2026年の国際収支の赤字予測を106億ドルに拡大 原油高と輸入増が重荷",
+      "lead": "フィリピン中央銀行（BSP）は12月28日、2026年の国際収支の赤字予測を、従来の92億ドル（約1.5兆円）から106億ドル（約1.7兆円）に広げた。国内総生産（GDP）の2.1%に当たる。輸入の増加と原油の調達費の上昇が響く。外貨準備の見通しも下げており、ペソ安への備えが問われる。",
+      "dataFigure": "106億ドル",
+      "dataLabel": "2026年の国際収支の赤字予測（従来予測は92億ドル）",
+      "dataSource": "フィリピン中央銀行（BusinessWorld 報道）、2026年12月28日",
+      "summaryHtml": "<ul><li>2027年の赤字は95億ドル（約1.5兆円）と予測し、従来の85億ドルから拡大した。</li><li>2026年の経常収支の赤字は222億ドル（約3.6兆円）で、GDPの4.5%に相当する。</li><li>海外就労者からの現金送金は365億ドルで、伸び率の予測を2.7%から2.5%に下げた。</li><li>2026年末の外貨準備は1,000億ドル（約16兆円）と、従来より40億ドル少なく見込む。</li></ul>",
+      "bodyHtml": "<h3>輸出の上振れを輸入が打ち消す</h3><p>国際収支は、貿易や投資、送金を通じた海外とのお金の出入りをまとめたものだ。2025年の赤字は57億ドル（約9,200億円）だった。26年は106億ドルと、従来の予測の92億ドルを上回り、前年の2倍近くに膨らむ。GDPに対する比率も1.2%から2.1%に上がる。26年1〜11月の赤字は63億4,300万ドル（約1兆円）に達している。</p><p>輸出が弱いわけではない。26年の財の輸出は10%増の698億ドル（約11兆円）と、従来の6%増から引き上げた。ところが輸入も11%増の1,450億ドル（約23兆円）に膨らみ、貿易赤字は620億ドル（約10兆円）に達する。中銀は、貿易赤字が続くことと原油の輸入費用の上昇を要因に挙げた。</p><h3>送金と外部委託だけでは埋まらない</h3><p>これまで赤字を補ってきたのは、海外就労者の送金と、コールセンターなどの業務受託だった。送金は365億ドル（約5.9兆円）と従来予測の366億ドルをわずかに下回る。業務受託の収入も343億ドル（約5.6兆円）と、従来の345億ドルに届かない見通しだ。</p><p>海外からの直接投資の純流入は、26年に65億ドル（約1.1兆円）、27年に70億ドル（約1.1兆円）との予測を据え置いた。中銀は、事業の実施の遅れが投資の回復を抑える可能性にも触れている。稼ぐ力の伸びより支払いの増加が速いことが、赤字の根にあるといえる。</p><h3>日系企業は為替と調達費に注意</h3><p>足元ではペソ安が進む。12月28日は1ドル＝64.30ペソと、最安値を更新した。部品や燃料をドルで仕入れ、国内で売る企業は、採算の悪化に備える必要がある。輸出が中心の製造業にはペソ安が有利に働く面もあるが、輸入部品の割合が高ければ効果は薄れる。</p><p>外貨準備は見通しを下げたとはいえ、1,000億ドルの規模を保つ。中銀は外部の衝撃への備えになると位置づけており、直ちに支払いに困る状況を示すものではない。</p><h3>2027年は原油安が頼り</h3><p>中銀は、27年には原油価格が下がって輸入の伸びが鈍り、赤字はやや縮むとみている。フィリピン国債が新興国の代表的な債券指数に組み入れられることも、証券投資の支えになると見込む。原油が想定どおりに下がらなければ、赤字の縮小も遅れかねない。来年の予算を組む企業は、為替の前提に幅を持たせておくのが現実的だろう。</p>",
+      "sources": [
+        {
+          "name": "フィリピン中央銀行（BSP）",
+          "title": "BSP projects wider BOP deficit in 2026, followed by moderation in 2027",
+          "url": "https://www.bsp.gov.ph/SitePages/MediaAndResearch/MediaDisp.aspx?ItemId=8210&MType=MediaReleases",
+          "date": "2026-12-28"
+        },
+        {
+          "name": "BusinessWorld",
+          "title": "Philippines’ twin deficits to widen in 2026 before narrowing in 2027",
+          "url": "https://bworldonline.com/top-stories/2026/12/28/803576/philippines-twin-deficits-to-widen-in-2026-before-narrowing-in-2027/",
+          "date": "2026-12-28"
+        },
+        {
+          "name": "The Manila Times",
+          "title": "PH payments deficit seen widening to 2027",
+          "url": "https://www.manilatimes.net/2026/12/29/business/top-business/ph-payments-deficit-seen-widening-to-2027/2498207",
+          "date": "2026-12-29"
+        },
+        {
+          "name": "Philstar",
+          "title": "Stocks edge up, peso sinks to new low",
+          "url": "https://www.philstar.com/business/2026/12/29/2579643/stocks-edge-up-peso-sinks-new-low",
+          "date": "2026-12-29"
+        }
+      ],
+      "seoTitle": "フィリピン中銀、国際収支の赤字予測を拡大",
+      "seoDescription": "フィリピン中央銀行は2026年の国際収支の赤字予測を106億ドルに広げた。輸入増と原油高の影響、外貨準備の見通し、日系企業が注意すべき点を解説する。",
+      "tags": [
+        "フィリピン",
+        "BSP",
+        "国際収支",
+        "経常収支",
+        "外貨準備",
+        "ペソ"
+      ],
+      "chart": {
+        "bars": [
+          {
+            "label": "25年",
+            "value": 57,
+            "display": "57億ドル"
+          },
+          {
+            "label": "26年",
+            "value": 106,
+            "display": "106億ドル"
+          },
+          {
+            "label": "27年",
+            "value": 95,
+            "display": "95億ドル"
+          }
+        ]
+      },
+      "articleType": "news",
+      "language": "ja",
+      "publishAt": "2026-12-29T14:20:00+09:00",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/philippines-bsp-2026-balance-of-payments-deficit-forecast-10-6-billion-usd.png"
+    },
+    {
+      "slug": "singapore-budget-2027-february-12-second-finance-minister-jeffrey-siow",
+      "country": "シンガポール",
+      "category": "政治・政策",
+      "title": "シンガポールの2027年度予算案、2月12日に発表 シオウ第2財務相が初の演説",
+      "lead": "シンガポール財務省は12月29日、2027年度の予算演説を27年2月12日に国会で行うと発表した。ジェフリー・シオウ（Jeffrey Siow）第2財務相が初めて演説を担う。財務相はウォン首相が兼ねており、第2財務相による演説は2007年以来となる。企業支援や雇用策の行方が注目される。",
+      "dataFigure": "2月12日",
+      "dataLabel": "2027年度の予算演説の日",
+      "dataSource": "シンガポール財務省（The Straits Times ほか報道）、2026年12月29日",
+      "summaryHtml": "<ul><li>対象となる年度は2027年4月1日から28年3月31日まで。</li><li>シオウ氏は運輸相を兼ね、2026年7月に第2財務相に就いた。</li><li>2007年は、当時の第2財務相で現大統領のターマン・シャンムガラトナム（Tharman Shanmugaratnam）氏が演説した。</li><li>予算への意見は2027年1月6日まで受け付けている。</li></ul>",
+      "bodyHtml": "<h3>首相に代わり第2財務相が演説</h3><p>ローレンス・ウォン（Lawrence Wong）首相は2021年5月に財務相となり、近年の予算を担当してきた。首相と財務相を兼ねたまま、演説を第2財務相に任せる形となる。2007年も、当時のリー・シェンロン首相が財務相を兼ねており、構図は同じである。</p><p>シオウ氏は48歳で、2025年5月の総選挙で初めて議席を得た。閣僚としての経験はまだ短いが、財政という要の政策を国会で説明する役割を担う。今回の分担の理由は、報道では明らかになっていない。</p><h3>意見募集に表れた3つの柱</h3><p>予算の中身はまだ公表されていない。手がかりになるのは、財務省が11月から続ける意見募集のテーマである。経済の強さと競争力を高めること、働く人に投資すること、国民の安心を広げることの3つが並ぶ。</p><p>産業界の要望は、費用の負担に集まる。シンガポール製造業連盟（SMF）は、対象を絞った負担の軽減や、AIと自動化への補助の拡充を求めた。連盟の調査では、製造業の84%が2026年に営業費用が増えたと答えている。</p><h3>日系企業が見るべきは雇用の費用</h3><p>シンガポールに拠点を置く日系企業にとって、影響が大きいのは外国人の雇用に関する規則だ。連盟は、外国人労働者にかかる課徴金と、雇用できる人数の枠の見直しも要望している。予算演説で就労ビザの条件や課徴金の変更が示されれば、人員の計画と費用に直結する。</p><p>法人税の負担軽減策や、自動化への補助の扱いも確認したい。補助の対象や申請の期限は年度ごとに変わりうるため、投資の時期を決める前に内容を見極める価値がある。</p><h3>1月6日までが意見を届ける機会</h3><p>予算には、今年度の歳入と歳出の見通しの改定も盛り込まれる。税収が想定を上回っていれば、企業や家計への支援に回す余地も広がるとみられる。演説はテレビや予算の専用サイトで中継され、全文も公開される。日系企業は、業界団体を通じた要望と並行して、2月12日の発表後すぐに影響を点検できるよう準備しておきたい。</p>",
+      "sources": [
+        {
+          "name": "The Straits Times",
+          "title": "Second Finance Minister Jeffrey Siow to deliver Budget 2027 speech on Feb 12",
+          "url": "https://www.straitstimes.com/singapore/second-finance-minister-jeffrey-siow-to-deliver-budget-2027-speech-on-feb-12",
+          "date": "2026-12-29"
+        },
+        {
+          "name": "The Business Times",
+          "title": "Second Finance Minister Jeffrey Siow to deliver Singapore's Budget 2027 statement on Feb 12",
+          "url": "https://www.businesstimes.com.sg/singapore/second-finance-minister-jeffrey-siow-deliver-singapores-budget-2027-statement-feb-12",
+          "date": "2026-12-29"
+        },
+        {
+          "name": "CNA",
+          "title": "Second Minister for Finance Jeffrey Siow to deliver Budget 2027 on Feb 12",
+          "url": "https://www.channelnewsasia.com/singapore/budget-2027-feb-12-mof-jeffrey-siow-6740496",
+          "date": "2026-12-29"
+        },
+        {
+          "name": "AsiaOne",
+          "title": "Budget 2027: Second Minister for Finance Jeffrey Siow to deliver statement on Feb 12",
+          "url": "https://www.asiaone.com/singapore/budget-2027-jeffrey-siow",
+          "date": "2026-12-29"
+        },
+        {
+          "name": "シンガポール財務省",
+          "title": "MOF Invites Singaporeans to Provide Views and Suggestions for Budget 2027",
+          "url": "https://www.mof.gov.sg/news-resources/newsroom/mof-invites-singaporeans-to-provide-views-and-suggestions-for-budget-2027/",
+          "date": "2026-11-12"
+        }
+      ],
+      "seoTitle": "シンガポール2027年度予算、2月12日に発表",
+      "seoDescription": "シンガポールの2027年度予算演説は2月12日。シオウ第2財務相が初めて担う。意見募集のテーマと産業界の要望から、日系企業が注目すべき点を解説する。",
+      "tags": [
+        "シンガポール",
+        "2027年度予算",
+        "ジェフリー・シオウ",
+        "財務省",
+        "ローレンス・ウォン",
+        "製造業連盟"
+      ],
+      "articleType": "news",
+      "language": "ja",
+      "publishAt": "2026-12-29T14:10:00+09:00",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/singapore-budget-2027-february-12-second-finance-minister-jeffrey-siow.png"
+    },
+    {
+      "slug": "vietnam-power-plan-viii-5-percent-operational-18-lng-projects-delayed-north",
+      "country": "ベトナム",
+      "category": "エネルギー・環境",
+      "title": "ベトナムの電力計画、稼働した電源は5%どまり LNG火力18件が遅延、北部に不足の恐れ",
+      "lead": "ベトナム政府は12月28日、国の電力開発計画に沿って運転を始めた電源が、総容量の5%にとどまるとの報告を公表した。液化天然ガス（LNG）火力は18件が遅れている。2030年より前に、特に北部で電力が不足する恐れがあるとし、関係省庁と地方政府に工程の順守を指示した。",
+      "dataFigure": "5%",
+      "dataLabel": "改定第8次電力開発計画のうち、運転を始めた電源の割合（総容量ベース）",
+      "dataSource": "ベトナム商工省の報告（政府公報サイト）、2026年12月28日",
+      "summaryHtml": "<ul><li>政府官房が、ファム・ザー・トゥック（Phạm Gia Túc）筆頭副首相の結論をまとめた通知を12月28日付で出した。</li><li>送電網の整備は計画の約28.6%にとどまる。</li><li>遅れているLNG火力18件のうち、建設中は3件だけである。</li><li>蓄電池の普及策を2027年1月15日より前に首相へ報告するよう商工省に求めた。</li><li>計画にある事業が動かない場合、省・市の人民委員会委員長が責任を負う。</li></ul>",
+      "bodyHtml": "<h3>契約と資金がLNG火力の壁に</h3><p>対象は、改定第8次電力開発計画（Quy hoạch điện VIII）である。商工省の報告によると、計画の実施から3年がたっても、運転を始めた電源は総容量の5%にすぎず、電力需要の伸びに追いついていない。</p><p>LNG火力の多くは準備段階にとどまる。電力の売買契約の交渉がまとまらない、設計から建設までを担う業者が決まらない、資金を手当てできないといった理由が並ぶ。投資家が決まっていない事業もある。送電網では、用地の確保や森林の用途変更、経路の調整が遅れの原因になっている。</p><h3>計画の再修正と電力輸入で補う</h3><p>政府は、計画をもう一度見直す方針だ。商工省に対し、修正の基本的な考え方と方向性を、12月31日より前に上層部へ急ぎ報告するよう求めた。2027年1月中には、国の重要エネルギー事業の一覧も見直す。</p><p>当面の対策は電力の輸入と蓄電池になる。ラオスと中国から北部への送電を2027年中に増やすため、送電線の事業を直ちに検討する。LNG火力の完成には時間がかかるため、短期で効果が出る手段を優先したとみられる。</p><h3>北部の日系工場は停電への備えを</h3><p>影響が大きいのは、電子機器や機械の工場が集まる北部である。日系企業も多く、電力が足りなくなれば、操業時間の調整や自家発電の費用が重くなりかねない。屋根置きの太陽光や蓄電池の導入は、費用の削減だけでなく操業を守る手段として検討する価値が増す。</p><p>一方、LNG火力や送電網に関わる日本企業には、停滞していた契約交渉が進むきっかけになる可能性がある。ただ、通知は作業の期限を示したもので、電力の買い取り価格や政府保証といった採算に関わる条件には踏み込んでいない。</p><h3>年明けの具体策が試金石</h3><p>地方政府のトップに責任を負わせたことで、許認可が早まる期待はある。焦点は、1月15日より前に首相へ報告される蓄電池の普及策と、1月中に行う重要事業の一覧の見直しの中身だ。北部で工場の新設や増設を計画する企業は、進出先の工業団地に送電網の整備時期を確かめておきたい。</p>",
+      "sources": [
+        {
+          "name": "Báo Chính phủ（ベトナム政府公報サイト）",
+          "title": "Tập trung tháo gỡ vướng mắc, bảo đảm tiến độ các dự án nguồn điện và lưới điện theo cam kết",
+          "url": "https://baochinhphu.vn/tap-trung-thao-go-vuong-mac-bao-dam-tien-do-cac-du-an-nguon-dien-va-luoi-dien-theo-cam-ket-102261228133057863.htm",
+          "date": "2026-12-28"
+        },
+        {
+          "name": "Bnews（ベトナム通信社）",
+          "title": "Tập trung tháo gỡ vướng mắc, bảo đảm tiến độ các dự án nguồn điện và lưới điện theo cam kết",
+          "url": "https://bnews.vn/tap-trung-thao-go-vuong-mac-bao-dam-tien-do-cac-du-an-nguon-dien-va-luoi-dien-theo-cam-ket/469032.html",
+          "date": "2026-12-28"
+        },
+        {
+          "name": "Investing.com Vietnam",
+          "title": "Nguồn điện vận hành mới chiếm 5% Quy hoạch điện VIII điều chỉnh, yêu cầu siết tiến độ loạt dự án trọng điểm",
+          "url": "https://vn.investing.com/news/economy-news/nguon-dien-van-hanh-moi-chiem-5-quy-hoach-dien-viii-dieu-chinh-yeu-cau-siet-tien-do-loat-du-an-trong-diem-2793155",
+          "date": "2026-12-29"
+        }
+      ],
+      "seoTitle": "ベトナムの電力計画、稼働した電源は5%どまり",
+      "seoDescription": "ベトナム政府は改定第8次電力開発計画の遅れを公表した。稼働した電源は5%、LNG火力は18件が遅延。北部の電力不足の恐れと、日系企業への影響を解説する。",
+      "tags": [
+        "ベトナム",
+        "第8次電力開発計画",
+        "LNG火力",
+        "商工省",
+        "ファム・ザー・トゥック",
+        "蓄電池"
+      ],
+      "articleType": "news",
+      "language": "ja",
+      "publishAt": "2026-12-29T14:00:00+09:00",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/vietnam-power-plan-viii-5-percent-operational-18-lng-projects-delayed-north.png"
+    },
+    {
+      "slug": "itochu-thaivivat-insurance-stake-20-to-30-percent-631-million-baht",
+      "country": "タイ",
+      "category": "金融・市場",
+      "title": "伊藤忠、タイの損保タイウィワットへの出資を20%から30%に 子会社が6.3億バーツで取得",
+      "lead": "伊藤忠商事の子会社が、タイの損害保険会社タイウィワット保険（Thaivivat Insurance、TVI）の株式10%をTVIの親会社から買い、出資比率を20%から30%に高める。取得額は約6億3,062万バーツ（約30億円）。2025年の初めての出資に続く積み増しで、タイの個人向け保険への関与を深める。",
+      "dataFigure": "30%",
+      "dataLabel": "タイウィワット保険への出資比率（従来は20%）",
+      "dataSource": "タイウィワット・ホールディングスの発表（各紙報道）、2026年12月28日",
+      "summaryHtml": "<ul><li>株を手放すのは親会社のタイウィワット・ホールディングス（TVH）で、比率は79.15%から約69.15%に下がるが大株主にとどまる。</li><li>買い手は伊藤忠の子会社GRマネジメント（タイランド）である。</li><li>対象は3,787万5,000株で、1株16.65バーツ（約79円）。</li><li>TVHは12月25日にタイ証券取引所へ通知した。</li></ul>",
+      "bodyHtml": "<h3>最初の出資から2年足らずで上積み</h3><p>伊藤忠は2025年1月、TVIへの出資を発表した。当時の報道によると、約10.3億バーツ（約49億円）の新株を引き受けて20%を持つ内容で、資金はTVIに入る形だった。今回は親会社が持つ株の買い取りであり、約6.3億バーツ（6億3,062万バーツ）の代金を受け取るのはTVHとなる。TVIの資本を増やすというより、株主どうしの関係を固める取引といえる。</p><p>TVHのチラパン（Jiraphant Asvatanakul）最高経営責任者は、長期の成長目標を共有できる提携先を重視すると説明し、新しい事業機会への期待を示した。今回の追加取得について、伊藤忠側の発表は確認できていない。</p><h3>自動車保険に強い中堅</h3><p>TVIは1952年に設立された。エンジンをかけた時間に応じて保険料が決まる自動車保険を、タイで初めて売り出したことで知られる。伊藤忠の2025年の発表資料では、2019〜23年の保険料の伸びは年平均11.4%で、業界平均の4.2%を大きく上回った。一方、保険専門メディアのInsurance Businessによると、22年時点の市場シェアは3%で、順位は11位だった。</p><p>伊藤忠はタイで30年を超える保険仲介の経験を持つ。最初の出資では、自動車ローンや消費者金融との連携を狙いに挙げていた。保険の販売だけでなく、引き受けまで手がける体制を築く戦略の延長線上に、今回の積み増しがあるとみられる。</p><h3>日系企業の保険選びにも影響か</h3><p>出資比率が3割に達しても、経営の主導権はTVHに残る。変化が出るとすれば、伊藤忠グループの販売網や金融事業との連携だろう。タイに拠点を置く日系企業にとっては、社用車や従業員向けの保険で選択肢が広がる可能性がある。</p><p>もっとも、具体的な新商品や協業の計画は示されていない。タイの損害保険は40社を超える企業が競う市場である。追加出資を保険料の伸びと収益の改善につなげられるかが、今後の注目点となる。</p>",
+      "sources": [
+        {
+          "name": "Kaohoon",
+          "title": "ITOCHU ทุ่มเงิน 631 ล้านบาท ซื้อหุ้น TVI เพิ่มแตะ 30% ต่อยอดพันธมิตร TVH",
+          "url": "https://www.kaohoon.com/finance/892465",
+          "date": "2026-12-28"
+        },
+        {
+          "name": "Mitihoon",
+          "title": "TVH เดินหน้ายกระดับพันธมิตรเชิงกลยุทธ์กับ ITOCHU",
+          "url": "https://www.mitihoon.com/2026/12/28/708199/",
+          "date": "2026-12-28"
+        },
+        {
+          "name": "HoonSmart",
+          "title": "\"TVH\" ปิดดีลส่งท้ายปี 69 เฉือนหุ้นให้ญี่ปุ่น 30%",
+          "url": "https://hoonsmart.com/archives/455303",
+          "date": "2026-12-29"
+        },
+        {
+          "name": "伊藤忠商事",
+          "title": "ITOCHU Announces Investment in Thaivivat Insurance PCL, a Non-life Insurance Business Operating in Thailand and Laos",
+          "url": "https://www.itochu.co.jp/en/news/press/2025/250116.html",
+          "date": "2025-01-16"
+        },
+        {
+          "name": "Insurance Business",
+          "title": "Japan's ITOCHU to acquire stake in Thailand's Thaivivat Insurance",
+          "url": "https://www.insurancebusinessmag.com/asia/news/breaking-news/japans-itochu-to-acquire-stake-in-thailands-thaivivat-insurance-521517.aspx",
+          "date": "2025-01-22"
+        }
+      ],
+      "seoTitle": "伊藤忠、タイの損保への出資を30%に引き上げ",
+      "seoDescription": "伊藤忠商事の子会社がタイウィワット保険の株式10%を約6億3,062万バーツで取得し、出資比率を30%に高める。取引の仕組みと、タイの日系企業への影響を解説する。",
+      "tags": [
+        "タイ",
+        "伊藤忠商事",
+        "タイウィワット保険",
+        "TVH",
+        "損害保険"
+      ],
+      "chart": {
+        "bars": [
+          {
+            "label": "従来",
+            "value": 20,
+            "display": "20%"
+          },
+          {
+            "label": "取得後",
+            "value": 30,
+            "display": "30%"
+          }
+        ]
+      },
+      "articleType": "news",
+      "language": "ja",
+      "publishAt": "2026-12-29T13:50:00+09:00",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/itochu-thaivivat-insurance-stake-20-to-30-percent-631-million-baht.png"
+    },
+    {
+      "slug": "malaysia-cabinet-reshuffle-december-29-2026-fadillah-sole-deputy-prime-minister",
+      "country": "マレーシア",
+      "category": "政治・政策",
+      "title": "マレーシア首相が小幅な内閣改造 副首相はファディラ氏1人に、ザヒド氏には別の閣僚職を打診",
+      "lead": "マレーシアのアンワル・イブラヒム（Anwar Ibrahim）首相は12月29日、小幅な内閣改造を発表した。副首相はファディラ・ユソフ（Fadillah Yusof）氏の1人とする。与党連合、国民戦線（BN）の議長で副首相を辞したザヒド氏には、首相府付き大臣の職を打診した。高等教育相も交代する。",
+      "dataFigure": "1人",
+      "dataLabel": "改造後の副首相の人数（ファディラ氏のみ）",
+      "dataSource": "アンワル首相の発表（The Edge Malaysia ほか報道）、2026年12月29日",
+      "summaryHtml": "<ul><li>ザヒド（Ahmad Zahid Hamidi）氏の辞任は受理済みで、新しい職に就くには改めて宣誓が必要になる。</li><li>高等教育相は、BN幹事長のザンブリ（Zambry Abdul Kadir）氏から、サラワク政党連合（GPS）のルカニスマン（Lukanisman Awang Sauni）氏に代わる。</li><li>首相府副大臣（連邦直轄領担当）には、無所属のスハイリ（Suhaili Abdul Rahman）下院議員が就く。</li><li>首相は、改造についてイブラヒム国王の同意を得たと説明した。</li></ul>",
+      "bodyHtml": "<h3>現職を残しつつ、副首相の体制を変更</h3><p>今回の改造は、BNが12月に政権への支持を撤回し、閣僚らが辞表を出したことを受けたものだ。国王は28日、連邦政府の現状を保つ意向を示し、小幅な改造に同意していた。首相も29日、既存の閣僚は原則として残ると述べている。</p><p>変わったのは副首相の体制である。ザヒド氏は27日、副首相を含む職務に戻ると話したと報じられていたが、首相は辞任がすでに受理されたと説明した。後任を打診された統一マレー国民組織（UMNO）の幹部は就任を断り、首相は新しい副首相を置かない判断をした。</p><h3>東マレーシアの存在感が増す</h3><p>ただ1人の副首相となるファディラ氏は、ボルネオ島のサラワク州を地盤とするGPSに属し、エネルギー移行・水変革相を兼ねる。高等教育相にもGPSの議員が昇格した。連立を支えるサラワク州の勢力が、政権の中で重みを増した形である。</p><p>サラワク州で事業を営む企業には、州と連邦の調整がどう進むかが重要になる。</p><h3>日系企業は経済政策の継続性を確認</h3><p>29日午前までの報道では、投資や通商を担当する経済閣僚の交代は伝えられていない。財務相は21日に交代が発表されたばかりだ。税制や投資の優遇策がすぐに変わる兆しはなく、進出企業の日々の業務への影響は当面限られるとみられる。</p><p>高等教育相の交代は、技術系の人材育成や大学との連携に関わる。半導体などで現地の技術者を採る企業は、産学連携の方針が引き継がれるかを見ておきたい。</p><h3>ザヒド氏の返答が次の焦点</h3><p>ザヒド氏が打診を受けるかどうかは、29日午前の時点で明らかになっていない。返答は、BNが政権とどのような関係を保つかを測る材料になる。発表は速報の段階で、追加の人事が出る可能性もある。</p><p>議会の解散と総選挙の時期も定まっていない。許認可や大型の投資を予定する企業は、担当閣僚の顔ぶれだけでなく、政権の枠組みがいつまで続くかを日程に織り込んでおく必要があろう。</p>",
+      "sources": [
+        {
+          "name": "The Edge Malaysia",
+          "title": "Fadillah to be sole DPM as Zahid offered post in PM's Department",
+          "url": "https://theedgemalaysia.com/node/831235",
+          "date": "2026-12-29"
+        },
+        {
+          "name": "Free Malaysia Today",
+          "title": "Zahid offered ministerial post in PM’s dept",
+          "url": "https://www.freemalaysiatoday.com/category/nation/2026/12/29/zahid-offered-ministerial-post-in-pm-s-dept",
+          "date": "2026-12-29"
+        },
+        {
+          "name": "Malaysiakini",
+          "title": "Cabinet reshuffle: Zahid no longer DPM, offered job as minister in PM's Dept",
+          "url": "https://www.malaysiakini.com/news/917354-cabinet-reshuffle-zahid-no-longer-dpm-invited-to-be-minister-in-pms-dept",
+          "date": "2026-12-29"
+        },
+        {
+          "name": "The Star",
+          "title": "Anwar unveils latest Cabinet line-up, Lukanisman Awang appointed Higher Education Minister",
+          "url": "https://www.thestar.com.my/news/nation/2026/12/29/anwar-unveils-latest-cabinet-line-up-lukanisman-awang-appointed-higher-education-minister",
+          "date": "2026-12-29"
+        },
+        {
+          "name": "Free Malaysia Today",
+          "title": "After meeting Agong, Zahid says he'll return as DPM",
+          "url": "https://www.freemalaysiatoday.com/category/nation/2026/12/27/after-meeting-king-zahid-says-he-ll-return-as-dpm",
+          "date": "2026-12-27"
+        }
+      ],
+      "seoTitle": "マレーシア内閣改造、副首相はファディラ氏1人",
+      "seoDescription": "アンワル首相が12月29日に小幅な内閣改造を発表した。副首相はファディラ氏1人となり、ザヒド氏には首相府付き大臣を打診。日系企業が見るべき点を解説する。",
+      "tags": [
+        "マレーシア",
+        "アンワル首相",
+        "ファディラ・ユソフ",
+        "ザヒド",
+        "内閣改造",
+        "GPS"
+      ],
+      "articleType": "news",
+      "language": "ja",
+      "publishAt": "2026-12-29T13:40:00+09:00",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/malaysia-cabinet-reshuffle-december-29-2026-fadillah-sole-deputy-prime-minister.png"
+    },
     {
       "slug": "philippines-metro-manila-film-festival-2026-second-day-sales-up-69-percent",
       "country": "フィリピン",
@@ -48264,116 +49038,6 @@
       ],
       "publishAt": "2026-11-29T13:00:00+09:00",
       "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/malaysia-js-sez-master-plan-launch-deferred-early-2027-leaders-retreat-nov-2026.png"
-    },
-    {
-      "slug": "philippines-sm-nuvali-mall-opens-p7-7-billion-91st-mall-nov-27-2026",
-      "language": "ja",
-      "title": "SMプライム、ラグナ州に77億ペソの「SMヌヴァリ」開業 91店目、屋内庭園と太陽光を備える",
-      "country": "フィリピン",
-      "category": "消費・小売",
-      "articleType": "news",
-      "lead": "フィリピン最大手のモール運営SMスーパーモールズが11月27日、ラグナ州ヌヴァリに77億ペソ（約193億円）を投じた「SMヌヴァリ」を開業した。国内で91店目となる。社長は2027年の消費の回復が物価次第だと述べ、インフレが7%台後半で続く中での出店となった。",
-      "summaryHtml": "<ul><li>SMプライム・ホールディングスは11月27日、投資額77億ペソのモール「SMヌヴァリ」を開業した。国内91店目で、開発面積は22万9,000平方メートル。</li><li>1ヘクタールの屋内庭園が目玉で、屋上の太陽光パネル、雨水の再利用、中水処理、EV充電器24基を備える。</li><li>SMスーパーモールズのスティーブン・タン社長は、テナントの引き合いが「圧倒的」だと述べた。</li><li>タン氏は2027年の成長は改善するとみる一方、消費の戻りは食品とエネルギーの物価次第だと語った。</li><li>9月の報道では、1〜6月の売上高は418億ペソ、長期の稼働率は過去最高の96%だった。</li></ul>",
-      "bodyHtml": "<h3>77億ペソの新モール、屋内庭園と環境設備</h3><p>フィリピン・スター紙（11月27日付）によると、SMプライム・ホールディングス（SM Prime Holdings）傘下のSMスーパーモールズは11月27日、ラグナ州ヌヴァリのモールを開業した。投資額は77億ペソ（約193億円、1ペソ＝約2.5円で換算）で、同社の国内91店目となる。マスターデザインと基本構想は、米マイアミの設計事務所アーキテクトニカ（Architectonica）が手がけた。開発面積は22万9,000平方メートルで、中心に1ヘクタールの屋内庭園を置く。</p><p>環境面では、屋上の太陽光パネル、雨水の貯留と再利用、中水の処理設備、EV充電器24基を備える。GMAニュース（9月1日付）は、屋根に日光を通しながら熱を反射する技術を使い、シンガポールのガーデンズ・バイ・ザ・ベイに似た仕組みだと伝えていた。SMスーパーモールズのスティーブン・タン（Steven Tan）社長は、テナントの引き合いが「圧倒的」だと述べた。同紙の記事には、具体的な出店テナントの名前は載っていない。</p><h3>物価高の中での出店と、SMの拡大計画</h3><p>タン社長は、2027年は経済成長が改善するとの見方を示した。ただし、消費支出がどこまで戻るかは、食品とエネルギーの価格を中心にインフレ次第だと述べている。フィリピン中央銀行（BSP）は11月27日、11月のインフレ率を7.2〜8.2%と予測した。10月の実績は7.8%で、電気料金とLPG（液化石油ガス）の上昇が押し上げ要因に挙げられている（フィリピン・スター紙、11月29日付）。物価の高い局面でも、SMが大型店の開業と出店計画を続けている点が目を引く。</p><p>GMAニュースによると、SMスーパーモールズの1〜6月の売上高は418億ペソ、長期の稼働率は96%で過去最高だった。同社は2026年末までに91店、2028年までに100店を目標に掲げ、タグム、ゼネラル・トリアス、ハリソン・プラザ、ボホール、マロロスなどを計画に挙げている。10〜12月期には、SMストー・トマス、SMナガ、SMイロイロの3店で延べ床面積を計7万平方メートル増やす。同紙によると、タン社長は既存店の強化を続け、長期の成長が見込める地域に出店を広げる考えを示した。</p><h3>日系企業への示唆</h3><p>SMのモールは、国内の小売、外食、サービスの店舗網の中核であり、日系の小売・外食チェーンにとって出店先の候補になる。ヌヴァリはラグナ州にあり、同州で働く駐在員とその家族を含む消費者を取り込む拠点になる可能性があるが、出店テナントが公表されていないため、日系の入居は現時点では確認できない。物価高が続く間は、客単価や来店頻度が伸びにくい懸念もあり、年末商戦の客足と2027年の家計消費の回復が、新モールの稼働を左右するとみられる。</p>",
-      "dataFigure": "77億ペソ",
-      "dataLabel": "SMヌヴァリの投資額（約193億円、国内91店目）",
-      "dataSource": "フィリピン・スター紙、2026年11月27日",
-      "sources": [
-        {
-          "name": "Philstar.com",
-          "title": "SM unveils P7.7 billion Nuvali mall in Laguna",
-          "url": "https://www.philstar.com/business/2026/11/27/2572845/sm-unveils-p77-billion-nuvali-mall-laguna",
-          "date": "2026-11-27"
-        },
-        {
-          "name": "GMA News",
-          "title": "SM to open flagship Nuvali mall on November 27",
-          "url": "https://www.gmanetwork.com/news/money/companies/1000681/sm-to-open-flagship-nuvali-mall-on-november-27/story/",
-          "date": "2026-09-01"
-        },
-        {
-          "name": "Philstar.com",
-          "title": "November inflation may breach 8% – BSP",
-          "url": "https://www.philstar.com/business/2026/11/29/2573307/november-inflation-may-breach-8-bsp",
-          "date": "2026-11-29"
-        }
-      ],
-      "seoTitle": "SMヌヴァリ開業、77億ペソで国内91店目",
-      "seoDescription": "SMスーパーモールズが11月27日、ラグナ州に77億ペソ（約193億円）のSMヌヴァリを開業。国内91店目で屋内庭園とEV充電器を備える。物価高の中、社長は2027年の消費回復はインフレ次第と語った。",
-      "tags": [
-        "フィリピン",
-        "SMプライム",
-        "SMスーパーモールズ",
-        "SMヌヴァリ",
-        "スティーブン・タン",
-        "ショッピングモール",
-        "ラグナ州",
-        "インフレ"
-      ],
-      "publishAt": "2026-11-29T11:30:00+09:00",
-      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/philippines-sm-nuvali-mall-opens-p7-7-billion-91st-mall-nov-27-2026.png"
-    },
-    {
-      "slug": "philippines-semirara-coal-auction-smpc-stake-paper-loss-p7-billion-nov-2026",
-      "language": "ja",
-      "title": "フィリピン政府、セミララ炭鉱の運営会社株で70億ペソ超の評価損 12月11日に入札期限",
-      "country": "フィリピン",
-      "category": "エネルギー・環境",
-      "articleType": "news",
-      "lead": "フィリピン国内最大の石炭鉱山を運営するセミララ・マイニング・アンド・パワー（SMPC）の株価が、2月13日から約73%下落した。同社株を持つ政府系機関の評価損は70億ペソ（約175億円）を超える。鉱区の入札は12月11日が応札期限で、資産の引き渡し規則に外国商工会議所が異議を唱えている。",
-      "summaryHtml": "<ul><li>SMPC（Semirara Mining and Power Corp.）の株価は11月26日に8.92ペソで終え、2月13日の33.20ペソから73.13%下がった。</li><li>政府機関は9月30日時点で合計7.7%を保有し、フィリピン・スター紙によると評価損は70億ペソ超。内訳は社会保障制度（SSS）が約38億ペソ、民営化管理局（PMO）が約35億ペソ。</li><li>エネルギー省は延長の要請を退け、石炭鉱区の入札を実施している。応札期限は12月11日、落札者の通知は2027年1月11日の予定。</li><li>入札規則は、既存の事業者に使用資産の目録づくりと、新契約での引き渡しを求める。日本を含む外国商工会議所は、この規定の法的根拠を疑問視している。</li></ul>",
-      "bodyHtml": "<h3>株価は約73%下落、政府の評価損は70億ペソ超</h3><p>フィリピン・スター紙（11月28日付）によると、SMPCの株価は11月26日に8.92ペソで取引を終えた。エネルギー省（DOE）が同社の運営するセミララ炭鉱の契約を入札にかける方針を示す数日前の2月13日は33.20ペソで、下落率は73.13%に当たる。SMPCはコンスンジ（Consunji）家が率いる企業で、国内最大の石炭鉱山を運営している。</p><p>政府関係の保有分は、9月30日時点で合計7.7%である。同紙によると、財務省傘下の民営化管理局（PMO）は3.4%を持ち、評価額は48.3億ペソから約13億ペソに減って約35.3億ペソ（約88億円）の損失となった。社会保障制度（SSS）は実質4.3%を持ち、評価額は54億ペソから約15.8億ペソになって約38.2億ペソ（約95億円）の損失である。公務員保険（GSIS）は0.1%を持ち、損失は約3,179万ペソだった。いずれも売却で確定した損失ではなく、株価に基づく評価上の損失である。円換算は1ペソ＝約2.5円による。</p><h3>入札の経緯と、示されている条件</h3><p>SMPCは契約の延長を求めたが、DOEは認めなかった。フィリピン・スター紙（11月13日付）とGMAニュース（2月27日付）によると、SMPCのセミララ鉱区は50年契約の石炭事業契約（COC）第5号で、2027年7月14日に期限が切れる。DOEは2月に、セミララ島（アンティーク州）の10鉱区など計18鉱区の入札を開いた。その後、入札はいったん延期され、規則改定のために終了し、11月11日に正式な入札公告が出された。</p><p>11月13日付の記事によれば、応札者は返還されない署名ボーナス10億ペソ（約25億円）を払い、5年の作業計画で6,000万トン以上の生産を約束する。うち35%以上は国内の需要家向けとする。日程は、12月11日が応札期限、12月28日が最高評価の応札者の決定、2027年1月11日が落札通知で、契約の署名は1月13日を目標にしている。サン・ミゲル（SMC）のラモン・アン会長兼CEOは11月12日、同社が応札を検討していると述べた。ただし、入札の条件はまだ精査していないという。</p><h3>外国商工会議所の異議と、日系企業への示唆</h3><p>争点になっているのは、DOEと環境天然資源省の共同行政命令にある第6.10条である。既存の事業者に対し、費用回収済みや償却済みの資産も含めて目録に載せるよう求め、契約の終了時に政府へ引き渡す枠組みを定めている。在フィリピン外国商工会議所連合（JFC）は意見書で、償却や減価だけでは資産の所有権を国に移す理由にならないと主張し、大統領令972号第11条(c)を挙げた。同条では、契約終了後1年以内に撤去されない設備が政府の財産になるとされる。意見書にはアメリカ、カナダ、欧州、日本、韓国の各商工会議所と、多国籍企業の地域統括本社の協会が名を連ねている。</p><p>入札の経済的な意味は、国内の石炭供給にある。SMPCは国内生産の大半を担い、11月10日までに通年の目標である1,200万〜1,300万トンを達成した。あるアナリストは、再入札を前向きに評価しつつ、資産の引き渡し規則がSMPCの応札意欲を弱める可能性を指摘した。日本の商工会議所が意見書に加わっていることから、石炭を使う製造業や電力に関わる日系企業にとっても、入札規則の明確さは調達の安定性に関わる論点になるとみられる。DOEが規則を修正するか、12月11日の期限までに応札者が出そろうか、注目される。</p>",
-      "dataFigure": "73.13%",
-      "dataLabel": "SMPC株の下落率（2月13日の33.20ペソから11月26日の8.92ペソ）",
-      "dataSource": "フィリピン・スター紙、2026年11月28日",
-      "chart": {
-        "bars": [
-          {
-            "label": "2月13日",
-            "value": 33.2,
-            "display": "33.20ペソ"
-          },
-          {
-            "label": "11月26日",
-            "value": 8.92,
-            "display": "8.92ペソ"
-          }
-        ]
-      },
-      "sources": [
-        {
-          "name": "Philstar.com",
-          "title": "Government suffers P7 billion paper loss on Semirara stake",
-          "url": "https://www.philstar.com/business/2026/11/28/2573093/government-suffers-p7-billion-paper-loss-semirara-stake",
-          "date": "2026-11-28"
-        },
-        {
-          "name": "Philstar.com",
-          "title": "SMC to make bid for Semirara coal",
-          "url": "https://www.philstar.com/business/2026/11/13/2569712/smc-make-bid-semirara-coal",
-          "date": "2026-11-13"
-        },
-        {
-          "name": "GMA News",
-          "title": "DOE opens auction for coal sites, including Semirara Island",
-          "url": "https://www.gmanetwork.com/news/money/companies/978100/doe-opens-auction-for-coal-sites-including-semirara-island/story",
-          "date": "2026-02-27"
-        }
-      ],
-      "seoTitle": "セミララ炭鉱の運営会社株、政府の評価損70億ペソ超",
-      "seoDescription": "フィリピン最大の石炭鉱山を運営するSMPCの株価が2月比73%安。政府機関の評価損は70億ペソ超で、石炭鉱区の入札は12月11日が応札期限。外国商工会議所が資産引き渡し規則に異議。",
-      "tags": [
-        "フィリピン",
-        "セミララ・マイニング・アンド・パワー",
-        "SMPC",
-        "石炭",
-        "エネルギー省",
-        "サン・ミゲル",
-        "在フィリピン外国商工会議所連合",
-        "社会保障制度"
-      ],
-      "publishAt": "2026-11-29T11:00:00+09:00",
-      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/philippines-semirara-coal-auction-smpc-stake-paper-loss-p7-billion-nov-2026.png"
     }
   ]
 }

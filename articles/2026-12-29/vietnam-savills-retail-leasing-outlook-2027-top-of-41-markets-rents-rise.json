@@ -1,0 +1,46 @@
+{
+  "slug": "vietnam-savills-retail-leasing-outlook-2027-top-of-41-markets-rents-rise",
+  "country": "ベトナム",
+  "category": "消費・小売",
+  "title": "ベトナムの小売り賃貸、2027年の見通しは41市場で首位 市場心理の指数は+0.83",
+  "lead": "不動産サービスのサヴィルズ（Savills）がまとめた2027年の店舗賃貸の見通しで、ベトナムが41の国・地域の首位に立った。市場心理を−1から+1で表す指数は+0.83だった。都市部の商業施設は空きが少なく、賃料には上昇の圧力がかかる。出店を考える日系の小売りや外食には費用増の要因となる。",
+  "dataFigure": "+0.83",
+  "dataLabel": "2027年の小売り賃貸の市場心理指数（−1〜+1、41の国・地域で首位）",
+  "dataSource": "サヴィルズ（VnEconomy 報道）、2026年12月27日",
+  "summaryHtml": "<ul><li>調査全体では、回答者の79%が2027年の小売り賃料の上昇を見込む。前年は66%だった。</li><li>ホーチミン市とハノイの既存の商業施設は、稼働率が90%を超える。</li><li>賃料の上昇は、集客が安定した好立地の施設に集中する見通し。</li><li>都市部の商業施設では、来店客の約60〜70%をZ世代とミレニアル世代が占める。</li></ul>",
+  "bodyHtml": "<h3>強気の背景に消費と観光</h3><p>41の国・地域の中での順位は専門家の予想に基づくもので、賃料の実績ではない。+0.83という指数も見方の強さを示すにすぎない。調査全体では79%が賃料の上昇を見込むが、好立地に限られるとされ、最も多い回答は2%以内の小幅な上昇だった。それでも、強気になる材料はある。2026年1〜11月の小売売上高と消費サービス収入は7,340兆ドン（約44.8兆円）で、前年同期を13.9%上回った。物価の影響を除いても8.4%の伸びである。なかでも宿泊・飲食は17.3%増と、商品の小売りの13.2%増より勢いがある。</p><p>観光も店舗の売り上げを支える。ホーチミン市は2026年に外国人客1,023万人超、国内客約4,758万人を迎えたと推計している。</p><h3>モールは買い物から体験の場へ</h3><p>ホーチミン市では、店舗を借りる需要の中心は飲食で、娯楽が続く。子どもや家族向けの施設、ジムも広がっている。若い世代の来店が多く、商品を並べるだけの店より、時間を過ごせる店が好まれるようになった。</p><p>施設の側も、客を呼べるテナントを選びやすい立場にある。稼働率が90%を超える状況では、賃料だけでなく、集客力や店づくりの提案が入居の条件になっていくとみられる。</p><h3>供給は郊外で増える</h3><p>新しい売り場は中心部の外で増える。ベトナム通信社によると、ホーチミン市では2029年までに21万平方メートル超の商業面積が加わる見込みで、その80%超は中心部以外にある。</p><h3>日系は立地の選び方が問われる</h3><p>日系の外食や小売りにとって、需要の強さは追い風である。ただ、中心部の好立地にこだわれば、賃料の負担が利益を圧迫しやすい。郊外の新しい施設に早めに入り、条件を交渉する選択肢も現実味を帯びる。</p><p>契約の更新を控える企業は、値上げを前提に収支を見直す必要があろう。賃料の上がり方は施設ごとに違うとみられ、条件を比べることが欠かせない。強気の予想どおりに賃料が動くかは、2027年の消費の伸びにかかる。</p>",
+  "sources": [
+    {
+      "name": "VietnamPlus",
+      "title": "Vietnam potentially leads retail leasing expectations for 2027: Savills",
+      "url": "https://en.vietnamplus.vn/vietnam-potentially-leads-retail-leasing-expectations-for-2027-savills-post357993.vnp",
+      "date": "2026-12-29"
+    },
+    {
+      "name": "VnEconomy",
+      "title": "Vietnam retail rents forecast to rise in 2027",
+      "url": "https://en.vneconomy.vn/vietnam-retail-rents-forecast-to-rise-in-2027.htm",
+      "date": "2026-12-27"
+    },
+    {
+      "name": "Savills Impacts",
+      "title": "2027 global occupier outlook: rents set to rise across sectors",
+      "url": "https://impacts.savills.com/market-trends/2027-global-occupier-outlook-rents-set-to-rise-across-sectors.html",
+      "date": "2026-12-04"
+    }
+  ],
+  "seoTitle": "ベトナムの小売り賃貸見通し、41市場で首位",
+  "seoDescription": "サヴィルズの2027年の見通しで、ベトナムの小売り賃貸が41の国・地域の首位となった。市場心理の指数は+0.83。背景と日系の小売り・外食への影響を解説する。",
+  "tags": [
+    "ベトナム",
+    "サヴィルズ",
+    "商業施設",
+    "ホーチミン市",
+    "ハノイ",
+    "店舗賃料"
+  ],
+  "articleType": "news",
+  "language": "ja",
+  "publishAt": "2026-12-29T15:20:00+09:00",
+  "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/vietnam-savills-retail-leasing-outlook-2027-top-of-41-markets-rents-rise.png"
+}

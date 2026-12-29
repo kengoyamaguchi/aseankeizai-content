@@ -1,0 +1,46 @@
+{
+  "slug": "vietnam-power-plan-viii-5-percent-operational-18-lng-projects-delayed-north",
+  "country": "ベトナム",
+  "category": "エネルギー・環境",
+  "title": "ベトナムの電力計画、稼働した電源は5%どまり LNG火力18件が遅延、北部に不足の恐れ",
+  "lead": "ベトナム政府は12月28日、国の電力開発計画に沿って運転を始めた電源が、総容量の5%にとどまるとの報告を公表した。液化天然ガス（LNG）火力は18件が遅れている。2030年より前に、特に北部で電力が不足する恐れがあるとし、関係省庁と地方政府に工程の順守を指示した。",
+  "dataFigure": "5%",
+  "dataLabel": "改定第8次電力開発計画のうち、運転を始めた電源の割合（総容量ベース）",
+  "dataSource": "ベトナム商工省の報告（政府公報サイト）、2026年12月28日",
+  "summaryHtml": "<ul><li>政府官房が、ファム・ザー・トゥック（Phạm Gia Túc）筆頭副首相の結論をまとめた通知を12月28日付で出した。</li><li>送電網の整備は計画の約28.6%にとどまる。</li><li>遅れているLNG火力18件のうち、建設中は3件だけである。</li><li>蓄電池の普及策を2027年1月15日より前に首相へ報告するよう商工省に求めた。</li><li>計画にある事業が動かない場合、省・市の人民委員会委員長が責任を負う。</li></ul>",
+  "bodyHtml": "<h3>契約と資金がLNG火力の壁に</h3><p>対象は、改定第8次電力開発計画（Quy hoạch điện VIII）である。商工省の報告によると、計画の実施から3年がたっても、運転を始めた電源は総容量の5%にすぎず、電力需要の伸びに追いついていない。</p><p>LNG火力の多くは準備段階にとどまる。電力の売買契約の交渉がまとまらない、設計から建設までを担う業者が決まらない、資金を手当てできないといった理由が並ぶ。投資家が決まっていない事業もある。送電網では、用地の確保や森林の用途変更、経路の調整が遅れの原因になっている。</p><h3>計画の再修正と電力輸入で補う</h3><p>政府は、計画をもう一度見直す方針だ。商工省に対し、修正の基本的な考え方と方向性を、12月31日より前に上層部へ急ぎ報告するよう求めた。2027年1月中には、国の重要エネルギー事業の一覧も見直す。</p><p>当面の対策は電力の輸入と蓄電池になる。ラオスと中国から北部への送電を2027年中に増やすため、送電線の事業を直ちに検討する。LNG火力の完成には時間がかかるため、短期で効果が出る手段を優先したとみられる。</p><h3>北部の日系工場は停電への備えを</h3><p>影響が大きいのは、電子機器や機械の工場が集まる北部である。日系企業も多く、電力が足りなくなれば、操業時間の調整や自家発電の費用が重くなりかねない。屋根置きの太陽光や蓄電池の導入は、費用の削減だけでなく操業を守る手段として検討する価値が増す。</p><p>一方、LNG火力や送電網に関わる日本企業には、停滞していた契約交渉が進むきっかけになる可能性がある。ただ、通知は作業の期限を示したもので、電力の買い取り価格や政府保証といった採算に関わる条件には踏み込んでいない。</p><h3>年明けの具体策が試金石</h3><p>地方政府のトップに責任を負わせたことで、許認可が早まる期待はある。焦点は、1月15日より前に首相へ報告される蓄電池の普及策と、1月中に行う重要事業の一覧の見直しの中身だ。北部で工場の新設や増設を計画する企業は、進出先の工業団地に送電網の整備時期を確かめておきたい。</p>",
+  "sources": [
+    {
+      "name": "Báo Chính phủ（ベトナム政府公報サイト）",
+      "title": "Tập trung tháo gỡ vướng mắc, bảo đảm tiến độ các dự án nguồn điện và lưới điện theo cam kết",
+      "url": "https://baochinhphu.vn/tap-trung-thao-go-vuong-mac-bao-dam-tien-do-cac-du-an-nguon-dien-va-luoi-dien-theo-cam-ket-102261228133057863.htm",
+      "date": "2026-12-28"
+    },
+    {
+      "name": "Bnews（ベトナム通信社）",
+      "title": "Tập trung tháo gỡ vướng mắc, bảo đảm tiến độ các dự án nguồn điện và lưới điện theo cam kết",
+      "url": "https://bnews.vn/tap-trung-thao-go-vuong-mac-bao-dam-tien-do-cac-du-an-nguon-dien-va-luoi-dien-theo-cam-ket/469032.html",
+      "date": "2026-12-28"
+    },
+    {
+      "name": "Investing.com Vietnam",
+      "title": "Nguồn điện vận hành mới chiếm 5% Quy hoạch điện VIII điều chỉnh, yêu cầu siết tiến độ loạt dự án trọng điểm",
+      "url": "https://vn.investing.com/news/economy-news/nguon-dien-van-hanh-moi-chiem-5-quy-hoach-dien-viii-dieu-chinh-yeu-cau-siet-tien-do-loat-du-an-trong-diem-2793155",
+      "date": "2026-12-29"
+    }
+  ],
+  "seoTitle": "ベトナムの電力計画、稼働した電源は5%どまり",
+  "seoDescription": "ベトナム政府は改定第8次電力開発計画の遅れを公表した。稼働した電源は5%、LNG火力は18件が遅延。北部の電力不足の恐れと、日系企業への影響を解説する。",
+  "tags": [
+    "ベトナム",
+    "第8次電力開発計画",
+    "LNG火力",
+    "商工省",
+    "ファム・ザー・トゥック",
+    "蓄電池"
+  ],
+  "articleType": "news",
+  "language": "ja",
+  "publishAt": "2026-12-29T14:00:00+09:00",
+  "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/vietnam-power-plan-viii-5-percent-operational-18-lng-projects-delayed-north.png"
+}

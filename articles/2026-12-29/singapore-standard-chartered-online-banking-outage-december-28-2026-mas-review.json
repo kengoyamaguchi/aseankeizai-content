@@ -1,0 +1,39 @@
+{
+  "slug": "singapore-standard-chartered-online-banking-outage-december-28-2026-mas-review",
+  "country": "シンガポール",
+  "category": "金融・市場",
+  "title": "スタンダードチャータードのネット銀行、28日に約7時間の障害 MASが原因を確認中",
+  "lead": "英系銀行スタンダードチャータード（Standard Chartered）のシンガポールのネット・モバイルバンキングで、12月28日の午後、一部の利用者がログインできない不具合が起き、同行は夜に復旧を発表した。サイバー攻撃とは関係がないと説明している。12月上旬の停止に続く今月2度目の支障で、金融管理局（MAS）が原因を調べている。",
+  "dataFigure": "約7時間",
+  "dataLabel": "障害の報告が出始めた午後2時10分ごろから、復旧の発表（午後9時20分）まで",
+  "dataSource": "The Straits Times 報道（Downdetector の集計を含む）、2026年12月28日",
+  "summaryHtml": "<ul><li>午後2時10分ごろから、アプリやウェブサイトにログインできないとの報告が、障害監視サイトのダウンディテクターに相次いだ。</li><li>同行は午後9時20分に、すべての窓口が復旧したと発表した。</li><li>29日朝の時点でも、口座の申し込みなど一部の機能が使えないとの表示が残っていた。</li><li>香港、マレーシア、ケニアでも、同行のネット銀行に技術的な支障が出た。</li></ul>",
+  "bodyHtml": "<h3>上旬の停止とは別の問題と説明</h3><p>同行は12月上旬にも、アジアとアフリカの複数の市場で個人向けのネットサービスを止めた。サイバー攻撃の試みを受けたもので、一部の市場では停止が24時間を超えた。シンガポールでは、追加の対策を入れるために停止したとされる。</p><p>今回は性質が異なる。上旬は同行が自ら止めたのに対し、28日はログインできない不具合が起きた。同行の広報は、上旬の事案とも関係がないとしている。ただ、具体的な原因は明らかにしていない。</p><h3>当局は対応の経緯も確認</h3><p>MASは28日の午後に同行から報告を受け、根本の原因と事実関係、同行の対応を確かめている。現時点で、処分や規則違反の有無には触れていない。</p><p>シンガポールの銀行では、年末にかけて利用者の不安を招く出来事が続いた。12月27日には、メイバンク・シンガポール（Maybank Singapore）がサイバー攻撃による22.7万シンガポールドル（約2,830万円）の不正送金を公表したばかりだ。原因は違っても、ネット取引の安定性に対する目は厳しくなっている。</p><h3>企業は決済の経路を分ける備えを</h3><p>年末は、給与や仕入れ代金の支払いが重なる時期である。日系企業や駐在員が一つの銀行だけに頼っていると、数時間の停止でも支払いの遅れにつながりかねない。急ぎの支払いに使える別の銀行の口座を用意し、振り込みの承認者や限度額を前もって確認しておくことが、現実的な対策になる。</p><p>障害の最中は、銀行を装う連絡にも注意したい。利用者が復旧の情報を探す時期は、偽のサイトに誘導する詐欺が紛れ込みやすい。確認には、銀行の公式サイトやアプリを使うのが基本となる。</p><h3>再発防止策の説明が信頼を左右</h3><p>今後の焦点は、同行が原因と再発防止策をどこまで説明するかである。複数の市場で同じ日に支障が出ており、共通の仕組みに問題があったかどうかも確認が待たれる。MASの調べの結果によっては、ほかの銀行にも設備の点検を求める動きが広がる可能性がある。</p>",
+  "sources": [
+    {
+      "name": "The Business Times",
+      "title": "StanChart restores online, mobile banking services in Singapore",
+      "url": "https://www.businesstimes.com.sg/companies-markets/stanchart-restores-online-mobile-banking-services-singapore",
+      "date": "2026-12-29"
+    },
+    {
+      "name": "The Straits Times（Yahoo News Singapore 配信）",
+      "title": "StanChart mobile app, website back online following outage",
+      "url": "https://sg.news.yahoo.com/stanchart-mobile-app-website-down-090500234.html",
+      "date": "2026-12-28"
+    }
+  ],
+  "seoTitle": "スタンチャートのネット銀行、28日に障害",
+  "seoDescription": "スタンダードチャータードのシンガポールのネット銀行で12月28日、約7時間にわたりログイン障害が起きた。同行の説明とMASの対応、日系企業が取るべき決済の備えを解説する。",
+  "tags": [
+    "シンガポール",
+    "スタンダードチャータード",
+    "MAS",
+    "ネット銀行",
+    "システム障害"
+  ],
+  "articleType": "news",
+  "language": "ja",
+  "publishAt": "2026-12-29T15:00:00+09:00",
+  "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/singapore-standard-chartered-online-banking-outage-december-28-2026-mas-review.png"
+}

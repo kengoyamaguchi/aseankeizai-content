@@ -1,0 +1,71 @@
+{
+  "slug": "philippines-bsp-2026-balance-of-payments-deficit-forecast-10-6-billion-usd",
+  "country": "フィリピン",
+  "category": "経済",
+  "title": "フィリピン中銀、2026年の国際収支の赤字予測を106億ドルに拡大 原油高と輸入増が重荷",
+  "lead": "フィリピン中央銀行（BSP）は12月28日、2026年の国際収支の赤字予測を、従来の92億ドル（約1.5兆円）から106億ドル（約1.7兆円）に広げた。国内総生産（GDP）の2.1%に当たる。輸入の増加と原油の調達費の上昇が響く。外貨準備の見通しも下げており、ペソ安への備えが問われる。",
+  "dataFigure": "106億ドル",
+  "dataLabel": "2026年の国際収支の赤字予測（従来予測は92億ドル）",
+  "dataSource": "フィリピン中央銀行（BusinessWorld 報道）、2026年12月28日",
+  "summaryHtml": "<ul><li>2027年の赤字は95億ドル（約1.5兆円）と予測し、従来の85億ドルから拡大した。</li><li>2026年の経常収支の赤字は222億ドル（約3.6兆円）で、GDPの4.5%に相当する。</li><li>海外就労者からの現金送金は365億ドルで、伸び率の予測を2.7%から2.5%に下げた。</li><li>2026年末の外貨準備は1,000億ドル（約16兆円）と、従来より40億ドル少なく見込む。</li></ul>",
+  "bodyHtml": "<h3>輸出の上振れを輸入が打ち消す</h3><p>国際収支は、貿易や投資、送金を通じた海外とのお金の出入りをまとめたものだ。2025年の赤字は57億ドル（約9,200億円）だった。26年は106億ドルと、従来の予測の92億ドルを上回り、前年の2倍近くに膨らむ。GDPに対する比率も1.2%から2.1%に上がる。26年1〜11月の赤字は63億4,300万ドル（約1兆円）に達している。</p><p>輸出が弱いわけではない。26年の財の輸出は10%増の698億ドル（約11兆円）と、従来の6%増から引き上げた。ところが輸入も11%増の1,450億ドル（約23兆円）に膨らみ、貿易赤字は620億ドル（約10兆円）に達する。中銀は、貿易赤字が続くことと原油の輸入費用の上昇を要因に挙げた。</p><h3>送金と外部委託だけでは埋まらない</h3><p>これまで赤字を補ってきたのは、海外就労者の送金と、コールセンターなどの業務受託だった。送金は365億ドル（約5.9兆円）と従来予測の366億ドルをわずかに下回る。業務受託の収入も343億ドル（約5.6兆円）と、従来の345億ドルに届かない見通しだ。</p><p>海外からの直接投資の純流入は、26年に65億ドル（約1.1兆円）、27年に70億ドル（約1.1兆円）との予測を据え置いた。中銀は、事業の実施の遅れが投資の回復を抑える可能性にも触れている。稼ぐ力の伸びより支払いの増加が速いことが、赤字の根にあるといえる。</p><h3>日系企業は為替と調達費に注意</h3><p>足元ではペソ安が進む。12月28日は1ドル＝64.30ペソと、最安値を更新した。部品や燃料をドルで仕入れ、国内で売る企業は、採算の悪化に備える必要がある。輸出が中心の製造業にはペソ安が有利に働く面もあるが、輸入部品の割合が高ければ効果は薄れる。</p><p>外貨準備は見通しを下げたとはいえ、1,000億ドルの規模を保つ。中銀は外部の衝撃への備えになると位置づけており、直ちに支払いに困る状況を示すものではない。</p><h3>2027年は原油安が頼り</h3><p>中銀は、27年には原油価格が下がって輸入の伸びが鈍り、赤字はやや縮むとみている。フィリピン国債が新興国の代表的な債券指数に組み入れられることも、証券投資の支えになると見込む。原油が想定どおりに下がらなければ、赤字の縮小も遅れかねない。来年の予算を組む企業は、為替の前提に幅を持たせておくのが現実的だろう。</p>",
+  "sources": [
+    {
+      "name": "フィリピン中央銀行（BSP）",
+      "title": "BSP projects wider BOP deficit in 2026, followed by moderation in 2027",
+      "url": "https://www.bsp.gov.ph/SitePages/MediaAndResearch/MediaDisp.aspx?ItemId=8210&MType=MediaReleases",
+      "date": "2026-12-28"
+    },
+    {
+      "name": "BusinessWorld",
+      "title": "Philippines’ twin deficits to widen in 2026 before narrowing in 2027",
+      "url": "https://bworldonline.com/top-stories/2026/12/28/803576/philippines-twin-deficits-to-widen-in-2026-before-narrowing-in-2027/",
+      "date": "2026-12-28"
+    },
+    {
+      "name": "The Manila Times",
+      "title": "PH payments deficit seen widening to 2027",
+      "url": "https://www.manilatimes.net/2026/12/29/business/top-business/ph-payments-deficit-seen-widening-to-2027/2498207",
+      "date": "2026-12-29"
+    },
+    {
+      "name": "Philstar",
+      "title": "Stocks edge up, peso sinks to new low",
+      "url": "https://www.philstar.com/business/2026/12/29/2579643/stocks-edge-up-peso-sinks-new-low",
+      "date": "2026-12-29"
+    }
+  ],
+  "seoTitle": "フィリピン中銀、国際収支の赤字予測を拡大",
+  "seoDescription": "フィリピン中央銀行は2026年の国際収支の赤字予測を106億ドルに広げた。輸入増と原油高の影響、外貨準備の見通し、日系企業が注意すべき点を解説する。",
+  "tags": [
+    "フィリピン",
+    "BSP",
+    "国際収支",
+    "経常収支",
+    "外貨準備",
+    "ペソ"
+  ],
+  "chart": {
+    "bars": [
+      {
+        "label": "25年",
+        "value": 57,
+        "display": "57億ドル"
+      },
+      {
+        "label": "26年",
+        "value": 106,
+        "display": "106億ドル"
+      },
+      {
+        "label": "27年",
+        "value": 95,
+        "display": "95億ドル"
+      }
+    ]
+  },
+  "articleType": "news",
+  "language": "ja",
+  "publishAt": "2026-12-29T14:20:00+09:00",
+  "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/philippines-bsp-2026-balance-of-payments-deficit-forecast-10-6-billion-usd.png"
+}

@@ -1,0 +1,6 @@
+module.exports = (L, a) => {
+  const {C, skyline, ground, palm, person, flag, g} = L;
+  const hotel = (x, w, rows, cols, lit) => { let s = `<rect x="${x}" y="${540 - rows * 52 - 60}" width="${w}" height="${rows * 52 + 60}" fill="#EFE6D3" stroke="${C.navy}" stroke-width="4"/>`; let n = 0; for (let r = 0; r < rows; r++) for (let c = 0; c < cols; c++) { s += `<rect x="${x + 18 + c * 50}" y="${540 - rows * 52 - 42 + r * 52}" width="34" height="34" rx="3" fill="${n % 10 < lit ? C.gold : '#8C9BB3'}"/>`; n += 3; } return s + `<rect x="${x + w / 2 - 24}" y="494" width="48" height="46" fill="${C.red}"/>`; };
+  const bag = (x, c) => g(x, 540, 1, `<rect x="-20" y="-52" width="40" height="46" rx="6" fill="${c}"/><path d="M-9 -52 V-72 H9 V-52" fill="none" stroke="#5B6B85" stroke-width="5"/><circle cx="-12" cy="-3" r="4" fill="${C.navy}"/><circle cx="12" cy="-3" r="4" fill="${C.navy}"/>`);
+  return { sun: [1080, 110, 44], body: skyline('id', 1000, 460, 0.75, '#CBD5E1') + ground(460, C.green) + ground(540, '#B9A47A') + hotel(90, 270, 5, 5, 8) + hotel(400, 220, 3, 4, 5) + palm(680, 540, 1.1) + person(800, 540, 1.05, C.teal) + bag(852, C.red) + person(930, 540, 1.05, C.navy) + bag(982, C.gold) + flag('id', 1090, 330, 0.95, 221) };
+};
