@@ -1,0 +1,66 @@
+{
+  "slug": "vietnam-acv-long-thanh-airport-1-8-billion-dollar-loan-2027-profit-depreciation",
+  "country": "ベトナム",
+  "category": "観光・航空",
+  "title": "ベトナム空港公社、ロンタイン空港へ18億ドル融資を準備 27年末の稼働後は償却が重荷",
+  "lead": "ベトナム空港公社（ACV）は12月28日の臨時株主総会で、建設中のロンタイン国際空港に向け、国内銀行から18億ドル（約2,910億円）の融資を受ける準備を進めていると説明した。2027年末に稼働させる計画で、その後は減価償却費が短期の利益を圧迫する見通しである。",
+  "dataFigure": "18億ドル",
+  "dataLabel": "ロンタイン空港などに向けた国内銀行からの中長期融資",
+  "dataSource": "ベトナム空港公社の臨時株主総会、2026年12月28日",
+  "summaryHtml": "<ul><li>ACVは18億ドルの中長期融資を国内銀行と調整しており、2027年初めから引き出す予定。</li><li>2027年末に、年2,500万人の旅客ターミナル、滑走路2本、年55万トンの貨物ターミナルを稼働させる計画。</li><li>移転は国内の航空会社を優先し、海外の会社は各社が登録する計画に沿って進める。</li><li>2026年の親会社単体の税引き前利益は10兆8,940億ドン（約665億円）の見込みで、計画の7兆110億ドン（約428億円）を55%上回る。</li><li>バンブー航空（Bamboo Airways）の債務を免除する案には、ACVに判断の根拠も権限もないと答えた。</li></ul>",
+  "bodyHtml": "<h3>利益は計画を55%上回る</h3><p>ACVのグエン・ドゥック・フン（Nguyễn Đức Hùng）代行総裁が総会で示した2026年の親会社単体の見込みは、売上高が21兆9,590億ドン（約1,340億円）、税引き前利益が10兆8,940億ドンである。売上高は計画を約4%上回る程度だが、費用が計画より2割ほど少なく、利益が膨らんだ。旅客数は延べ1億2,400万人、貨物は194万トンだった。</p><p>ただ、2025年の15兆2,030億ドン（約927億円）は下回る。計画を上回る利益も、2027年以降の負担増を控えた数字である。タンソンニャット空港の第3ターミナルと、ノイバイ空港の第2ターミナルの拡張では、すでに償却が始まった。ロンタイン空港が動けば償却費はさらに増え、利用が設備の能力に届くまでの間は利益を押し下げる可能性がある。ACVは、全国21空港の収入が支えになると説明している。</p><h3>国際線の移転は各社の計画しだい</h3><p>ACVは、国際線の冬ダイヤが始まる時期に合わせて2027年末に運航を始める案を政府に出した。航空会社が安全や路線網を検討するには6カ月〜1年かかるとされ、国際航空運送協会（IATA）や国内の航空会社と協議している。</p><p>航空専門誌によると、当初の事業化調査ではタンソンニャット空港の国際線をすべて移す想定だったが、いまは各社の条件に応じて柔軟に決める計画になった。建設省が12月に政府へ報告した案は開業を2027年10月としており、正式な日程は政府の判断を待つ段階にある。</p><h3>日系企業は2空港の併用を想定</h3><p>ホーチミン市に拠点を置く日系企業にとっては、日本との便がいつ、どちらの空港に発着するかが出張や貨物の計画に響く。国内の航空会社が先に移れば、当面は2つの空港に便が分かれるとみられる。貨物の経路や、空港に近い工業団地への通勤・送迎も見直しが必要になる可能性がある。</p><p>一方、ACVはバンブー航空に約2兆9,360億ドン（約179億円）の支払いを求めて提訴しており、裁判は続く。資金の回収と、融資の実行、航空会社との移転日程の合意が、2027年の焦点となる。</p>",
+  "chart": {
+    "bars": [
+      {
+        "label": "利益計画",
+        "value": 7.011,
+        "display": "7.0兆ドン"
+      },
+      {
+        "label": "利益見込",
+        "value": 10.894,
+        "display": "10.9兆ドン"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "name": "Tạp chí Hàng không",
+      "title": "ACV lãi gần 10.900 tỷ đồng, chuẩn bị 1,8 tỷ USD để đưa Long Thành vào khai thác",
+      "url": "https://tapchihangkhong.vn/acv-lai-gan-10900-ty-dong-chuan-bi-18-ty-usd-de-dua-long-thanh-vao-khai-thac-d16149.html",
+      "date": "2026-12-29"
+    },
+    {
+      "name": "Tuổi Trẻ",
+      "title": "ACV từ chối xóa nợ cho Bamboo Airways, vẫn 'sẵn sàng ủng hộ' hãng phục hồi",
+      "url": "https://tuoitre.vn/acv-tu-choi-xoa-no-cho-bamboo-airways-van-san-sang-ung-ho-hang-phuc-hoi-100261228163815269.htm",
+      "date": "2026-12-28"
+    },
+    {
+      "name": "Znews",
+      "title": "Sếp ACV nói về thời điểm có thể khai thác sân bay Long Thành",
+      "url": "https://znews.vn/sep-acv-noi-ve-thoi-diem-co-the-khai-thac-san-bay-long-thanh-post1706588.html",
+      "date": "2026-12-28"
+    },
+    {
+      "name": "VietTimes",
+      "title": "ACV nói về lý do khởi kiện Bamboo Airways, mong hãng bay nhanh chóng trả nợ",
+      "url": "https://viettimes.vn/acv-noi-ve-ly-do-khoi-kien-bamboo-airways-mong-hang-bay-nhanh-chong-tra-no-post210160.html",
+      "date": "2026-12-28"
+    }
+  ],
+  "seoTitle": "ベトナム空港公社、18億ドル融資を準備",
+  "seoDescription": "ベトナム空港公社ACVは、2027年末の稼働を目指すロンタイン空港に向け18億ドルの融資を準備する。2026年の利益見込み、償却の負担、国際線の移転の進め方を解説する。",
+  "tags": [
+    "ベトナム",
+    "ACV",
+    "ロンタイン空港",
+    "バンブー航空",
+    "タンソンニャット空港",
+    "空港"
+  ],
+  "articleType": "news",
+  "language": "ja",
+  "publishAt": "2026-12-30T18:00:00+09:00",
+  "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/vietnam-acv-long-thanh-airport-1-8-billion-dollar-loan-2027-profit-depreciation.png"
+}

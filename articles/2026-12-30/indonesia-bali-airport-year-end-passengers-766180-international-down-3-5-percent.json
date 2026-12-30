@@ -1,0 +1,60 @@
+{
+  "slug": "indonesia-bali-airport-year-end-passengers-766180-international-down-3-5-percent",
+  "country": "インドネシア",
+  "category": "観光・航空",
+  "title": "バリ空港の年末旅客、国際線が3.5%減の43.9万人 国内線は0.9%増、全体は76.6万人",
+  "lead": "インドネシア・バリ島のングラライ国際空港は12月29日、年末年始の特別態勢に入った18日から28日までの11日間に、76万6,180人が利用したと発表した。前年の同じ時期より1.6%少ない。国際線の旅客が3.5%減り、国内線の増加で補えなかった。空港は年始にかけての回復を見込む。",
+  "dataFigure": "-3.5%",
+  "dataLabel": "バリ空港の国際線旅客数（12月18〜28日、前年同期比）",
+  "dataSource": "ングラライ国際空港（Berita Nasional、2026年12月30日）",
+  "summaryHtml": "<ul><li>11日間の旅客は76万6,180人で、前年同期の77万8,966人から1.6%減った。</li><li>国際線は43万9,253人で3.5%減、国内線は32万6,927人で0.9%増だった。</li><li>国際線の便数は2,471便で、0.4%増えた。</li><li>これまでの最多は27日の8万645人。年末は31日に約7万9,000人、帰りは1月3日に約7万8,000人の山を見込む。</li></ul>",
+  "bodyHtml": "<h3>便は増えたのに客は減る</h3><p>目を引くのは、国際線の便数がわずかに増えたのに、旅客が前年の約45.5万人から約43.9万人に減った点である。単純に割ると、1便当たりの旅客は前年の約185人から約178人に減った計算になる。機材の大きさが変わった影響も考えられるため、空席が増えたとは言い切れない。空港は国際線が減った理由を説明していない。</p><p>国内線は便数が5%増えたのに対し、旅客の伸びは0.9%だった。こちらも1便当たりでは減っている。年末の需要に備えた臨時便は、航空会社が申請した分の90%が実際に飛び、バリとジャカルタを結ぶ路線が最も多かった。</p><h3>出足は前年を上回っていた</h3><p>期間の初めは好調だった。18〜20日の3日間の旅客は20万2,740人と、前年を0.9%上回っていた。その後に伸びが鈍り、28日までの累計ではマイナスに転じたことになる。</p><p>空港は21日の時点で、期間全体の旅客が前年を約1%上回ると予測していた。いまも、年始の連休と、場所を選ばない働き方の推奨が後押しになり、旅客が増える余地はあるとみる。予測どおりになるには、残る期間に前年を上回る勢いが要る。</p><h3>ガルーダは旅客10%増、集計の範囲は異なる</h3><p>ガルーダ・インドネシア航空（Garuda Indonesia）は、傘下のシティリンクと合わせて12月18日〜1月10日に約220万席を用意した。座席の利用率は85%で、旅客は前年の年末年始より約10%増えたと説明する。同社の路線全体の数字とみられ、バリ空港の実績とは範囲が異なる。</p><p>バリでホテルや飲食、旅行の事業を営む日系企業にとっては、国際線の客足が当面の焦点になる。全体の人数だけでなく、国際線と国内線の内訳を分けて需要を読む必要がある。国内客の比率が高まれば、客単価や滞在日数、好まれる商品も変わる可能性がある。1月初めにまとまる期間全体の実績で、国際線の減少が一時的だったかどうかが見えてくる。</p>",
+  "chart": {
+    "bars": [
+      {
+        "label": "前年",
+        "value": 45.5072,
+        "display": "45.5万人"
+      },
+      {
+        "label": "今年",
+        "value": 43.9253,
+        "display": "43.9万人"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "name": "Berita Nasional",
+      "title": "Nataru, Bandara I Gusti Ngurah Rai Sudah Layani 766.180 Penumpang",
+      "url": "https://beritanasional.com/detail/163220/nataru-bandara-i-gusti-ngurah-rai-sudah-layani-766180-penumpang",
+      "date": "2026-12-30"
+    },
+    {
+      "name": "kumparan",
+      "title": "Bali Diserbu Wisatawan saat Libur Nataru, Penumpang Bandara Ngurah Rai Tembus 766 Ribu",
+      "url": "https://kumparan.com/sandra-tandiono/bali-diserbu-wisatawan-saat-libur-nataru-penumpang-bandara-ngurah-rai-tembus-766-ribu-28rLYzlcPeA",
+      "date": "2026-12-29"
+    },
+    {
+      "name": "detikBali",
+      "title": "64 Ribu Penumpang Internasional Tiba di Bandara Ngurah Rai Awal Nataru 2026",
+      "url": "https://www.detik.com/bali/berita/d-8808130/64-ribu-penumpang-internasional-tiba-di-bandara-ngurah-rai-awal-nataru-2026",
+      "date": "2026-12-21"
+    }
+  ],
+  "seoTitle": "バリ空港、年末の国際線旅客3.5%減",
+  "seoDescription": "バリ島のングラライ国際空港は、12月18〜28日の旅客が76万6,180人で前年より1.6%減った。国際線は3.5%減、国内線は0.9%増。便数との関係と年始の見通しを解説する。",
+  "tags": [
+    "インドネシア",
+    "バリ",
+    "ングラライ国際空港",
+    "ガルーダ・インドネシア航空",
+    "訪問客",
+    "航空"
+  ],
+  "articleType": "news",
+  "language": "ja",
+  "publishAt": "2026-12-30T18:50:00+09:00",
+  "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/indonesia-bali-airport-year-end-passengers-766180-international-down-3-5-percent.png"
+}

@@ -1,0 +1,52 @@
+{
+  "slug": "indonesia-eudr-applies-december-30-2026-palm-oil-coffee-smallholder-traceability",
+  "country": "インドネシア",
+  "category": "エネルギー・環境",
+  "title": "EUの森林破壊防止規則が適用開始 インドネシアは対EU輸出65.2億ドルが対象、小規模農家に課題",
+  "lead": "欧州連合（EU）の森林破壊防止規則（EUDR）が12月30日、大企業と中堅企業を対象に適用された。インドネシアではパーム油やコーヒーなど、2025年に65.2億ドル（約1兆560億円）あったEU向け輸出が対象の品目に当たる。生産地の位置情報が要るため、小規模農家の対応が課題になる。",
+  "dataFigure": "65.2億ドル",
+  "dataLabel": "EUDR対象品目のEU向け輸出額（2025年、インドネシア）",
+  "dataSource": "インドネシア商業省（Kontan、2026年10月27日）",
+  "summaryHtml": "<ul><li>EUDRは12月30日に大企業・中堅企業へ適用された。零細・小規模の事業者は原則として2027年6月30日からとなる。</li><li>対象は牛、カカオ、コーヒー、アブラヤシ、ゴム、大豆、木材の7品目と、一部の加工品。</li><li>インドネシアの対象品目のEU向け輸出は2025年に65.2億ドルで、前の年より22.8%増えた。うちパーム油と派生品が39.7億ドル（約6,430億円）を占める。</li><li>インドネシア商業省は、大企業は比較的準備が進む一方、独立した小規模農家の対応が最大の課題だとしている。</li></ul>",
+  "bodyHtml": "<h3>2度の延期を経て適用</h3><p>EUDRは、森林を切り開いた土地で作られた産品がEU市場に出回るのを防ぐ制度である。EU域内で売る企業やEUから輸出する企業は、産品が森林破壊と関わりがなく、生産国の法令に沿って作られたことを確かめる義務を負う。生産した土地の位置情報を含む申告も、EUの情報システムに出す必要がある。</p><p>当初は2024年に適用する予定だったが、企業や生産国の反発などで2度延期された。欧州委員会は12月15日、30日から段階的に適用すると改めて示していた。</p><h3>パーム油が6割、コーヒーやゴムも対象</h3><p>インドネシア商業省によると、対象品目の輸出は2025年のEU向け輸出全体の33.6%に当たる。パーム油と派生品がその約6割を占め、コーヒーが7.47億ドル（約1,210億円）で続く。ただし、この額の輸出がすべて自動的に影響を受けるわけではなく、影響は製品と供給網ごとの対応で変わる。</p><p>難しいのは小規模農家の産品である。パーム油の農園は約41%を小規模農家が管理し、収穫した実は仲買人を経て工場に入ることが多い。ゴム、コーヒー、カカオも多くの小規模農家と仲買人が関わり、同じ課題を抱える。農園の座標や土地の権利書がそろわなければ、産地をたどれない。</p><h3>関税がゼロでも義務は残る</h3><p>2027年1月1日には、インドネシアとEUの包括的経済連携協定（IEU-CEPA）に基づき、パーム油製品のEU側の関税がゼロになる予定である。ただし、関税の優遇を受けてもEUDRの義務は免除されない。アイルランガ・ハルタルト（Airlangga Hartarto）経済担当調整相は30日、持続可能なパーム油の国内認証（ISPO）を川下の産業にも広げ、市場の要求に応える考えを示した。</p><h3>日系企業は産地データの確認を</h3><p>インドネシア産のパーム油、天然ゴム、木材を使った製品をEUに売る日系企業は、自社の品目が対象の一覧に入るかを確かめておきたい。直接輸出していなくても、EU向けの取引先から農園の位置情報を求められる可能性がある。商業省は、対応が遅れた場合の危険として、出荷の遅れや、ほかの市場への振り向けに伴う値下がり、小規模農家が供給網から外れることを挙げた。零細・小規模の事業者に適用が広がる2027年6月末までに、産地の記録をどこまで整えられるかが注目される。</p>",
+  "sources": [
+    {
+      "name": "Sawit Indonesia",
+      "title": "Setelah Dua Kali Tertunda, Peraturan Deforestasi Uni Eropa (EUDR) Resmi Berlaku Hari Ini",
+      "url": "https://sawitindonesia.com/setelah-dua-kali-tertunda-peraturan-deforestasi-uni-eropa-eudr-resmi-berlaku-hari-ini",
+      "date": "2026-12-30"
+    },
+    {
+      "name": "Warta Ekonomi",
+      "title": "IEU-CEPA Berlaku 2027, RI Bebaskan Pungutan Ekspor Sawit hingga Kuota 2,04 Juta Ton",
+      "url": "https://wartaekonomi.co.id/read657966/ieu-cepa-berlaku-2027-ri-bebaskan-pungutan-ekspor-sawit-hingga-kuota-204-juta-ton",
+      "date": "2026-12-30"
+    },
+    {
+      "name": "欧州委員会",
+      "title": "Groundbreaking EU deforestation law to apply from end of year",
+      "url": "https://environment.ec.europa.eu/news/groundbreaking-eu-deforestation-law-apply-end-year-2026-12-15_en",
+      "date": "2026-12-15"
+    },
+    {
+      "name": "Kontan",
+      "title": "Jelang Penerapan EUDR, Traaceability Sawit Pekebun Swadaya Jadi Kendala",
+      "url": "https://industri.kontan.co.id/news/jelang-penerapan-eudr-traaceability-sawit-pekebun-swadaya-jadi-kendala",
+      "date": "2026-10-27"
+    }
+  ],
+  "seoTitle": "EU森林規則が適用、インドネシアに影響",
+  "seoDescription": "EUの森林破壊防止規則が12月30日に大企業・中堅企業へ適用された。インドネシアは2025年のEU向け輸出65.2億ドルが対象品目に当たる。小規模農家の課題と日系企業の確認点を解説する。",
+  "tags": [
+    "インドネシア",
+    "EUDR",
+    "パーム油",
+    "IEU-CEPA",
+    "コーヒー",
+    "小規模農家"
+  ],
+  "articleType": "news",
+  "language": "ja",
+  "publishAt": "2026-12-30T17:40:00+09:00",
+  "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/canva/indonesia-eudr-applies-december-30-2026-palm-oil-coffee-smallholder-traceability.jpg"
+}

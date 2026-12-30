@@ -1,0 +1,75 @@
+{
+  "slug": "singapore-hdb-households-double-u-save-rebate-january-2027-mof-1-million",
+  "country": "シンガポール",
+  "category": "経済",
+  "title": "シンガポール、公営住宅の100万超世帯に光熱費補助 1月は通常の2倍、最大190Sドル",
+  "lead": "シンガポール財務省（MOF）は12月30日、公営住宅（HDB）に住む100万を超える自国民世帯に、2027年1月、光熱費の補助を通常の2倍支給すると発表した。1回の額は最大190Sドル（約2万3,700円）。1〜3月の電気料金の値上げと重なり、家計の負担を和らげる。",
+  "dataFigure": "190Sドル",
+  "dataLabel": "2027年1月に支給する光熱費補助の最大額（1〜2室タイプ）",
+  "dataSource": "シンガポール財務省、2026年12月30日",
+  "summaryHtml": "<ul><li>1月の光熱費補助「Uセーブ（U-Save）」は、住戸の広さに応じて110〜190Sドル（約1万3,700〜2万3,700円）。狭い住戸ほど手厚い。</li><li>通常分と同じ額の追加分を上乗せする。追加分は、中東情勢を受けた政府の第2次支援策の一部である。</li><li>2026年度の合計は1〜2室タイプで760Sドル（約9万4,700円）、最も広いタイプで440Sドル（約5万4,800円）。</li><li>共用部の管理費（S&amp;CC）も、1〜5室タイプは1月に0.5カ月分を補助する。</li><li>申請は要らず、光熱費と管理費の口座に直接入る。</li></ul>",
+  "bodyHtml": "<h3>追加分は中東情勢への対応</h3><p>Uセーブは、消費税（GST）の負担を和らげる恒久制度「GSTバウチャー」の一部で、4月、7月、10月、1月の年4回、低・中所得のHDB世帯に支給される。1月の対象は100万世帯を超える。今回は2026年度の4回目で、年度の最後の支給となる。</p><p>2026年度は4回とも、通常分と同じ額が上乗せされた。4月と7月は2026年度予算に基づく措置、10月と1月は中東情勢を受けた追加の支援である。この結果、年度の合計は通常の2倍になる。</p><h3>4室タイプなら値上げの19カ月分に相当</h3><p>同じ30日、送配電大手SPグループ（SP Group）は、1〜3月の家庭向け電気料金を前の四半期より7.3%引き上げると発表した。燃料の天然ガスが中東の緊張で高くなったためである。平均的な4室タイプの電気代は、消費税抜きで月7.86Sドル（約980円）増える。</p><p>1月の補助は3室タイプが170Sドル、4室タイプが150Sドル（約1万8,700円）、5室タイプが130Sドルである。4室タイプでは、単純に割ると、この増加分の約19カ月分に当たる。電気料金の値上げ分だけを税抜きで比べた計算だが、1〜3月の値上げ分だけなら補助で十分に賄える。一方、補助の上乗せが決まっているのは1月分までで、4月以降に同じ規模の支援が続くかは示されていない。</p><h3>外国人だけの世帯は対象外</h3><p>補助を受けるには条件がある。Uセーブの場合、住戸の全体を貸し出しているときは、借り手の世帯に少なくとも1人のシンガポール人がいなければならない。世帯の誰かが2つ以上の不動産を持つ場合も対象から外れる。HDBを借りて住む日本人だけの駐在員世帯は、補助を受けられないとみられる。</p><p>日系企業にとっては、現地で雇う従業員の生活費の動きを知る手がかりになる。補助は電気代などの上昇を抑える効果があるが、支給は四半期ごとで、住戸の種類によって額も違う。賃上げや手当を考える際は、料金の値上げ幅だけでなく、補助を差し引いた負担で見る必要がある。2027年度予算で支援がどう引き継がれるかが次の焦点となる。</p>",
+  "chart": {
+    "bars": [
+      {
+        "label": "1-2室",
+        "value": 190,
+        "display": "190Sドル"
+      },
+      {
+        "label": "3室",
+        "value": 170,
+        "display": "170Sドル"
+      },
+      {
+        "label": "4室",
+        "value": 150,
+        "display": "150Sドル"
+      },
+      {
+        "label": "5室",
+        "value": 130,
+        "display": "130Sドル"
+      },
+      {
+        "label": "最大型",
+        "value": 110,
+        "display": "110Sドル"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "name": "シンガポール財務省",
+      "title": "More than 1 million Singaporean HDB households to receive S&CC and double U-Save rebates in January 2027",
+      "url": "https://www.mof.gov.sg/news-resources/newsroom/more-than-1-million-singaporean-hdb-households-to-receive--s-cc-and-double-u-save-rebates-in-january-2027/",
+      "date": "2026-12-30"
+    },
+    {
+      "name": "AsiaOne",
+      "title": "Over 1 million HDB households to get S&CC, double U-Save rebates in January",
+      "url": "https://www.asiaone.com/singapore/hdb-scc-sncc-rebates-jan-2027",
+      "date": "2026-12-30"
+    },
+    {
+      "name": "SP Group",
+      "title": "Electricity Tariff Revision for the Period 1 January to 31 March 2027",
+      "url": "https://www.spgroup.com.sg/about-us/media-resources/news-and-media-releases/Electricity-Tariff-Revision-for-the-Period-1-January-to-31-March-2027",
+      "date": "2026-12-30"
+    }
+  ],
+  "seoTitle": "シンガポール、光熱費補助を2倍支給",
+  "seoDescription": "シンガポール財務省は2027年1月、公営住宅の100万超の世帯に光熱費補助を通常の2倍、最大190Sドル支給する。電気料金の値上げとの関係と、対象の条件を解説する。",
+  "tags": [
+    "シンガポール",
+    "財務省",
+    "Uセーブ",
+    "HDB",
+    "GSTバウチャー",
+    "生活費"
+  ],
+  "articleType": "news",
+  "language": "ja",
+  "publishAt": "2026-12-30T17:50:00+09:00",
+  "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/singapore-hdb-households-double-u-save-rebate-january-2027-mof-1-million.png"
+}

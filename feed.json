@@ -1,7 +1,538 @@
 {
-  "generatedAt": "2026-12-30T14:58:52+09:00",
+  "generatedAt": "2026-12-30T15:34:53+09:00",
   "site": "東南アジア経済新聞",
   "articles": [
+    {
+      "slug": "thailand-snack-market-2026-120-3-billion-baht-tpso-euromonitor-2031-forecast",
+      "country": "タイ",
+      "category": "消費・小売",
+      "title": "タイの菓子・スナック市場、2026年は2%増の1,203億バーツ 31年に1,519億バーツの予測",
+      "lead": "タイ商務省の通商政策戦略事務局（TPSO）は12月30日、国内の菓子・スナック市場が2026年に前年比2%増の約1,203億バーツ（約5,740億円）になるとの分析を示した。31年には1,519億バーツ（約7,250億円）に広がる見通しで、節約と健康志向への対応が鍵になる。",
+      "dataFigure": "1,203億バーツ",
+      "dataLabel": "タイの菓子・スナックの小売販売額（2026年）",
+      "dataSource": "ユーロモニター推計、タイ商務省TPSO、2026年12月30日",
+      "summaryHtml": "<ul><li>2026年の小売販売額は約1,203億バーツで、前年より2%増える。数字は調査会社ユーロモニター・インターナショナルの推計による。</li><li>その後は年平均5%で伸び、2031年に約1,519億バーツになると予測する。</li><li>TPSOは、節約、健康、娯楽文化との連動、タイらしい味、買いやすさの5つを消費の傾向に挙げた。</li><li>事業者には、複数の価格帯と容量をそろえ、販路を広げるよう促した。</li></ul>",
+      "bodyHtml": "<h3>伸びは鈍いが、先行きは加速を予測</h3><p>2026年の伸びは2%にとどまる。TPSOも、競争が激しく、消費者の購買力に限りがあると認める。それでも今後5年の平均では5%の成長を見込んでおり、足元より速い伸びを前提にした予測である。景気や家計の状況しだいで下振れする可能性には注意が要る。</p><h3>節約しながら楽しみは削らない</h3><p>TPSOが挙げた傾向の1つ目は、支出を抑えつつも、食べる楽しみは手放さない姿勢である。1回の支払いが小さい小袋や、まとめ買いで割安になる複数個入りが選ばれやすい。</p><p>健康への関心も高い。糖分や脂肪、ナトリウムの量、たんぱく質の有無、加工の度合いを気にする人が増えた。ただし、味が落ちる商品は選ばれにくい。唐辛子の辛さや酸味、ハーブ、熱帯の果物といったタイらしい味は、国内だけでなく、海外に向けた商品の持ち味にもなる。</p><p>音楽グループなどの人気と組み合わせた商品が、ファンの購買を引き出す例も増えている。売り場は大型店やコンビニエンスストア、地域の商店が中心で、通販の比率は実店舗ほど高くない。</p><h3>日系の菓子・食品企業への示唆</h3><p>タイには日本の菓子や食品の企業も多く進出している。今回の分析からは、値上げだけに頼る戦略が通りにくい市場であることが読み取れる。小容量で支払額を抑えた商品と、健康や品質を訴える高めの商品を並べ、価格帯を分ける方法が考えられる。</p><p>日本の味をそのまま持ち込むだけでなく、タイの原料や味付けを取り入れた商品も検討に値する。輸出の拠点としてタイを使う企業には、タイらしさそのものが海外での売りになる可能性がある。</p><p>今回の数字は民間の調査会社の推計を商務省が紹介したもので、公式の統計ではない。市場の範囲の取り方は調査によって異なるため、ほかの調査の金額とそのまま比べることはできない。</p>",
+      "chart": {
+        "bars": [
+          {
+            "label": "2026年",
+            "value": 1203.42,
+            "display": "1,203億"
+          },
+          {
+            "label": "2031年",
+            "value": 1518.89,
+            "display": "1,519億"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "name": "MGR Online",
+          "title": "สนค.เผยตลาดขนมขบเคี้ยว ยังโตได้อีก คนต้องการสินค้าให้ความสุข ราคาเหมาะสม",
+          "url": "https://mgronline.com/business/detail/9690000122248",
+          "date": "2026-12-30"
+        },
+        {
+          "name": "Matichon",
+          "title": "กาง 5 เทรนด์ขนมขบเคี้ยวไทย สนค. แนะธุรกิจเร่งปรับตัว ชูโภชนาการ ควบเอกลักษณ์ไทย",
+          "url": "https://www.matichon.co.th/economy/news_6031257",
+          "date": "2026-12-30"
+        },
+        {
+          "name": "Thai Post",
+          "title": "สนค.มองตลาดขนมขบเคี้ยวของไทยปี 2569 ยังคงเติบโต 2%",
+          "url": "https://www.thaipost.net/economy-news/1137849/",
+          "date": "2026-12-30"
+        }
+      ],
+      "seoTitle": "タイの菓子市場、1,203億バーツに",
+      "seoDescription": "タイ商務省は、菓子・スナック市場が2026年に2%増の約1,203億バーツになり、31年には約1,519億バーツに広がるとの分析を示した。5つの消費の傾向と日系企業への示唆を解説する。",
+      "tags": [
+        "タイ",
+        "菓子",
+        "スナック",
+        "商務省",
+        "ユーロモニター",
+        "消費"
+      ],
+      "articleType": "news",
+      "language": "ja",
+      "publishAt": "2026-12-30T19:00:00+09:00",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/thailand-snack-market-2026-120-3-billion-baht-tpso-euromonitor-2031-forecast.png"
+    },
+    {
+      "slug": "indonesia-bali-airport-year-end-passengers-766180-international-down-3-5-percent",
+      "country": "インドネシア",
+      "category": "観光・航空",
+      "title": "バリ空港の年末旅客、国際線が3.5%減の43.9万人 国内線は0.9%増、全体は76.6万人",
+      "lead": "インドネシア・バリ島のングラライ国際空港は12月29日、年末年始の特別態勢に入った18日から28日までの11日間に、76万6,180人が利用したと発表した。前年の同じ時期より1.6%少ない。国際線の旅客が3.5%減り、国内線の増加で補えなかった。空港は年始にかけての回復を見込む。",
+      "dataFigure": "-3.5%",
+      "dataLabel": "バリ空港の国際線旅客数（12月18〜28日、前年同期比）",
+      "dataSource": "ングラライ国際空港（Berita Nasional、2026年12月30日）",
+      "summaryHtml": "<ul><li>11日間の旅客は76万6,180人で、前年同期の77万8,966人から1.6%減った。</li><li>国際線は43万9,253人で3.5%減、国内線は32万6,927人で0.9%増だった。</li><li>国際線の便数は2,471便で、0.4%増えた。</li><li>これまでの最多は27日の8万645人。年末は31日に約7万9,000人、帰りは1月3日に約7万8,000人の山を見込む。</li></ul>",
+      "bodyHtml": "<h3>便は増えたのに客は減る</h3><p>目を引くのは、国際線の便数がわずかに増えたのに、旅客が前年の約45.5万人から約43.9万人に減った点である。単純に割ると、1便当たりの旅客は前年の約185人から約178人に減った計算になる。機材の大きさが変わった影響も考えられるため、空席が増えたとは言い切れない。空港は国際線が減った理由を説明していない。</p><p>国内線は便数が5%増えたのに対し、旅客の伸びは0.9%だった。こちらも1便当たりでは減っている。年末の需要に備えた臨時便は、航空会社が申請した分の90%が実際に飛び、バリとジャカルタを結ぶ路線が最も多かった。</p><h3>出足は前年を上回っていた</h3><p>期間の初めは好調だった。18〜20日の3日間の旅客は20万2,740人と、前年を0.9%上回っていた。その後に伸びが鈍り、28日までの累計ではマイナスに転じたことになる。</p><p>空港は21日の時点で、期間全体の旅客が前年を約1%上回ると予測していた。いまも、年始の連休と、場所を選ばない働き方の推奨が後押しになり、旅客が増える余地はあるとみる。予測どおりになるには、残る期間に前年を上回る勢いが要る。</p><h3>ガルーダは旅客10%増、集計の範囲は異なる</h3><p>ガルーダ・インドネシア航空（Garuda Indonesia）は、傘下のシティリンクと合わせて12月18日〜1月10日に約220万席を用意した。座席の利用率は85%で、旅客は前年の年末年始より約10%増えたと説明する。同社の路線全体の数字とみられ、バリ空港の実績とは範囲が異なる。</p><p>バリでホテルや飲食、旅行の事業を営む日系企業にとっては、国際線の客足が当面の焦点になる。全体の人数だけでなく、国際線と国内線の内訳を分けて需要を読む必要がある。国内客の比率が高まれば、客単価や滞在日数、好まれる商品も変わる可能性がある。1月初めにまとまる期間全体の実績で、国際線の減少が一時的だったかどうかが見えてくる。</p>",
+      "chart": {
+        "bars": [
+          {
+            "label": "前年",
+            "value": 45.5072,
+            "display": "45.5万人"
+          },
+          {
+            "label": "今年",
+            "value": 43.9253,
+            "display": "43.9万人"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "name": "Berita Nasional",
+          "title": "Nataru, Bandara I Gusti Ngurah Rai Sudah Layani 766.180 Penumpang",
+          "url": "https://beritanasional.com/detail/163220/nataru-bandara-i-gusti-ngurah-rai-sudah-layani-766180-penumpang",
+          "date": "2026-12-30"
+        },
+        {
+          "name": "kumparan",
+          "title": "Bali Diserbu Wisatawan saat Libur Nataru, Penumpang Bandara Ngurah Rai Tembus 766 Ribu",
+          "url": "https://kumparan.com/sandra-tandiono/bali-diserbu-wisatawan-saat-libur-nataru-penumpang-bandara-ngurah-rai-tembus-766-ribu-28rLYzlcPeA",
+          "date": "2026-12-29"
+        },
+        {
+          "name": "detikBali",
+          "title": "64 Ribu Penumpang Internasional Tiba di Bandara Ngurah Rai Awal Nataru 2026",
+          "url": "https://www.detik.com/bali/berita/d-8808130/64-ribu-penumpang-internasional-tiba-di-bandara-ngurah-rai-awal-nataru-2026",
+          "date": "2026-12-21"
+        }
+      ],
+      "seoTitle": "バリ空港、年末の国際線旅客3.5%減",
+      "seoDescription": "バリ島のングラライ国際空港は、12月18〜28日の旅客が76万6,180人で前年より1.6%減った。国際線は3.5%減、国内線は0.9%増。便数との関係と年始の見通しを解説する。",
+      "tags": [
+        "インドネシア",
+        "バリ",
+        "ングラライ国際空港",
+        "ガルーダ・インドネシア航空",
+        "訪問客",
+        "航空"
+      ],
+      "articleType": "news",
+      "language": "ja",
+      "publishAt": "2026-12-30T18:50:00+09:00",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/indonesia-bali-airport-year-end-passengers-766180-international-down-3-5-percent.png"
+    },
+    {
+      "slug": "malaysia-tesla-fsd-supervised-v14-coming-soon-subscription-only-december-2026",
+      "country": "マレーシア",
+      "category": "IT・スタートアップ",
+      "title": "テスラの運転支援「FSD」、マレーシアで近く提供へ 月額制のみ、料金と開始日は未公表",
+      "lead": "米テスラ（Tesla）のマレーシア法人は12月30日、運転支援ソフト「FSD（監督付き）」の第14版を近くマレーシアで提供するとX（旧ツイッター）で告知した。高速道路と市街地の両方に対応するが、運転者の監視が必要で、自動運転ではない。料金と開始日は明らかにしていない。",
+      "dataFigure": "32,000RM",
+      "dataLabel": "6月末で販売を終えたFSDの買い切り価格",
+      "dataSource": "paultan.org、2026年12月30日",
+      "summaryHtml": "<ul><li>テスラのマレーシア法人が30日、FSD第14版を近く提供すると告知した。タイ法人も同じ日に同様の告知を出した。</li><li>新たに使うには月額契約が必要になる。3万2,000リンギ（約124万円）の買い切り版は6月30日で販売を終えた。</li><li>買い切り版を購入済みの所有者は、機能が有効になれば追加の契約は要らない。</li><li>国際的な区分では運転支援の「レベル2」で、運転者は常に前を見て、すぐに運転を代わる必要がある。</li></ul>",
+      "bodyHtml": "<h3>告知はマレーシアとタイの2カ国</h3><p>現地の自動車メディアpaultan.orgによると、東南アジアでこの告知が出たのはマレーシアとタイだけである。同じ左側通行のオーストラリアとニュージーランドでは、第14版が6月に配信された。テスラの説明では、駐車枠からの発進、車線変更、交差点での右左折、目的地での停車までを支援する。</p><p>当局の認可については、現地メディアのSoyaCincauが許可が下りた可能性を指摘するものの、政府の発表は確認できていない。提供の時期や条件が変わる可能性は残る。</p><h3>買い切りから月額へ</h3><p>テスラは2026年に入り、FSDの売り方を世界で月額制に切り替えてきた。月額は米国で99ドル（約1万6,000円）、オーストラリアで149豪ドル（約1万5,700円）である。マレーシアの公式サイトは月額契約を近日開始と示すだけで、料金を載せていない。</p><p>使えるかどうかは車載コンピューターの世代にも左右される。オーストラリアとニュージーランドでは新しい世代の車が先に対象となり、古い世代には機能を絞った版が12月18日に配信され始めた。マレーシアで売られたモデルYは、2024年3月の納車開始から新しい世代を積む。</p><h3>責任は運転者、社用車は規則づくりを</h3><p>名称から完全な自動運転と受け取られやすいが、運転の責任は常に運転者にある。車内のカメラが運転者の注意の状態を見て、よそ見が続けば段階的に警告を出す。マレーシアの警察は2022年、手を離した運転を禁じたとpaultan.orgは伝えている。</p><p>テスラ車を社用車や通勤に使う日系企業は、機能を使ってよい場面や、事故の際の保険の扱いを社内で先に決めておきたい。自動車や部品の企業にとっては、車を売ったあとにソフトで継続して稼ぐ事業が東南アジアで受け入れられるかを測る試金石になる。中国の小鵬汽車（Xpeng）も、2027年10〜12月期に同じ種類の機能をマレーシアに入れる計画とされ、運転支援をめぐる競争は強まるとみられる。</p>",
+      "sources": [
+        {
+          "name": "paultan.org",
+          "title": "Tesla FSD (Supervised) V14 coming soon to Malaysia – city and highway driving, by subscription",
+          "url": "https://paultan.org/2026/12/30/tesla-fsd-supervised-v14-coming-soon-malaysia/",
+          "date": "2026-12-30"
+        },
+        {
+          "name": "SoyaCincau",
+          "title": "Tesla Full Self-Driving (Supervised) V14 is coming soon to Malaysia",
+          "url": "https://soyacincau.com/2026/12/30/tesla-fsd-full-self-driving-supervised-v14-is-coming-soon-to-malaysia/",
+          "date": "2026-12-30"
+        },
+        {
+          "name": "paultan.org",
+          "title": "Tesla Malaysia to discontinue FSD one-time purchase – buy outright before June 30, 2026, or it’s sub only",
+          "url": "https://paultan.org/2026/06/19/tesla-malaysia-to-discontinue-fsd-one-time-purchase-buy-outright-before-june-30-2026-or-its-sub-only/",
+          "date": "2026-06-19"
+        }
+      ],
+      "seoTitle": "テスラFSD、マレーシアで近く提供",
+      "seoDescription": "テスラのマレーシア法人は、運転支援ソフトFSD（監督付き）の第14版を近く提供すると告知した。月額制のみで料金と開始日は未公表。レベル2の注意点と社用車での備えを解説する。",
+      "tags": [
+        "マレーシア",
+        "テスラ",
+        "FSD",
+        "運転支援",
+        "電気自動車",
+        "サブスクリプション"
+      ],
+      "articleType": "news",
+      "language": "ja",
+      "publishAt": "2026-12-30T18:40:00+09:00",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/malaysia-tesla-fsd-supervised-v14-coming-soon-subscription-only-december-2026.png"
+    },
+    {
+      "slug": "vietnam-hose-299-hnx-stocks-transferred-prime-standard-board-december-28-2026",
+      "country": "ベトナム",
+      "category": "金融・市場",
+      "title": "ベトナム、上場株をホーチミン証取に一本化 299銘柄が移管、初日の指数は17カ月ぶり安値",
+      "lead": "ベトナムの上場株の取引が12月28日、ホーチミン証券取引所（HOSE）に一本化された。ハノイ証券取引所（HNX）の299銘柄が移り、上場銘柄は712に増えた。同時に2つの市場区分も始まった。初日はVN指数が約17カ月ぶりの安値を付け、翌29日は反発した。",
+      "dataFigure": "712銘柄",
+      "dataLabel": "移管後のホーチミン証券取引所の上場銘柄数",
+      "dataSource": "ベトナム通信社（VietnamPlus）、2026年12月28日",
+      "summaryHtml": "<ul><li>HNXの299銘柄が移り、HOSEの銘柄数は413から712に増えた。時価総額は約8,110兆ドン（約49兆5,000億円）で、国内総生産（GDP）の63%に当たる。</li><li>市場区分は、基準の厳しいプライムが153銘柄、スタンダードが559銘柄。HNXから移った銘柄でプライムに入ったのは22にとどまる。</li><li>移管した銘柄の1日の値幅の制限は、上下10%から7%に狭まった。</li><li>VN指数は28日に1.03%安の1,556.94と、2025年8月以来の安値圏に沈んだ。29日は0.95%高の1,571.66に戻した。</li></ul>",
+      "bodyHtml": "<h3>取引所の役割を分ける</h3><p>移管は、2つの取引所の役割を分ける市場再編の柱である。上場株はHOSEが担い、HNXは債券とデリバティブ、未上場の公開会社の株を扱うUPCoM市場に力を入れる。投資家にとっては、上場株の売買の規則がそろう利点がある。</p><p>新しい区分のうちプライムに入るには、払込資本金が1兆ドン（約61億円）以上あることや、浮動株の比率、外国人の出資枠などの基準をすべて満たす必要がある。取引所は区分ごとに質の違いを示し、企業に情報開示や統治の改善を促す狙いを持つ。2027年1月4日からは、区分ごとの新しい指数の算出も始まる予定である。</p><h3>移管だけで資金は増えず</h3><p>初日は70銘柄が値幅の下限まで売られ、不動産や証券の下げが目立った。売買代金は約13兆8,000億ドン（約842億円）だった。現地の証券会社によると、移った299銘柄が両取引所の売買代金に占める割合はもともと約4%で、市場全体への影響は中立的とされる。安値は、移管の前の週から続いていた売りの流れの中で付いた。</p><p>29日は銀行株が買われて反発し、外国人投資家は約5,570億ドン（約34億円）を買い越した。ただ、売買代金は3%ほどの増加にとどまり、証券各社は底入れと判断するには早いとみている。</p><h3>日系企業は区分と開示の基準を確認</h3><p>ベトナムの上場企業に出資する日系企業や、現地の子会社の上場を考える企業には、区分の基準が新しい物差しになる。出資先がスタンダードに入った場合、理由が資本金の規模なのか、外国人の出資枠なのか、管理銘柄の指定なのかで意味合いは大きく違う。区分だけで企業の質を判断しないことが大切である。</p><p>今後は、新しい指数に連動する投資商品が生まれるか、プライム入りを目指して外国人の出資枠を広げる企業が出てくるかが注目される。</p>",
+      "chart": {
+        "bars": [
+          {
+            "label": "移管前",
+            "value": 413,
+            "display": "413銘柄"
+          },
+          {
+            "label": "移管後",
+            "value": 712,
+            "display": "712銘柄"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "name": "VietnamPlus",
+          "title": "HOSE chính thức tiếp nhận 299 cổ phiếu HNX, vốn hóa đạt 8,11 triệu tỷ đồng",
+          "url": "https://www.vietnamplus.vn/hose-chinh-thuc-tiep-nhan-299-co-phieu-hnx-von-hoa-dat-811-trieu-ty-dong-post1157090.vnp",
+          "date": "2026-12-28"
+        },
+        {
+          "name": "Báo Tin tức",
+          "title": "Sau chuyển sàn, dòng tiền vẫn chọn lọc 299 cổ phiếu về HOSE",
+          "url": "https://baotintuc.vn/sau-chuyen-san-dong-tien-van-chon-loc-299-co-phieu-ve-hose-post1415018.html",
+          "date": "2026-12-30"
+        },
+        {
+          "name": "VnExpress",
+          "title": "Hơn 70 cổ phiếu chạm sàn phiên đầu tuần",
+          "url": "https://vnexpress.net/hon-70-co-phieu-cham-san-phien-dau-tuan-5161109.html",
+          "date": "2026-12-28"
+        },
+        {
+          "name": "VnExpress",
+          "title": "Chứng khoán tăng mạnh từ đáy một năm rưỡi",
+          "url": "https://vnexpress.net/chung-khoan-tang-manh-tu-day-mot-nam-ruoi-5161492.html",
+          "date": "2026-12-29"
+        },
+        {
+          "name": "VIETJO",
+          "title": "ハノイ証取銘柄をホーチミン証取に移管、新市場区分も適用開始",
+          "url": "https://www.viet-jo.com/news/stock/261228195403.html",
+          "date": "2026-12-28"
+        }
+      ],
+      "seoTitle": "ベトナム上場株、ホーチミンに一本化",
+      "seoDescription": "ベトナムの上場株は12月28日、299銘柄の移管でホーチミン証券取引所に一本化された。プライムとスタンダードの2区分も開始。初日の安値と制度の狙い、日系企業の見方を解説する。",
+      "tags": [
+        "ベトナム",
+        "HOSE",
+        "HNX",
+        "VN指数",
+        "プライム",
+        "証券市場"
+      ],
+      "articleType": "news",
+      "language": "ja",
+      "publishAt": "2026-12-30T18:30:00+09:00",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/vietnam-hose-299-hnx-stocks-transferred-prime-standard-board-december-28-2026.png"
+    },
+    {
+      "slug": "singapore-home-loan-sora-above-1-54-percent-december-2026-refinancing-dbs",
+      "country": "シンガポール",
+      "category": "金融・市場",
+      "title": "シンガポールの住宅ローン基準金利、1.54%超に上昇 4月の底から0.5ポイント、DBSで借り換え増",
+      "lead": "シンガポールの変動型住宅ローンの基準となる3カ月物の金利が、12月28日に1.54%を超えた。4月に付けた1.03%前後の底から約0.5ポイント高い。DBSグループ・リサーチは2027年初めも上昇圧力がかかるとみる。DBSでは、公営住宅向けの優遇ローンからの借り換えに関心を持つ人が急増している。",
+      "dataFigure": "1.54%超",
+      "dataLabel": "3カ月複利SORA（2026年12月28日）",
+      "dataSource": "ストレーツ・タイムズ、2026年12月30日",
+      "summaryHtml": "<ul><li>基準となる3カ月複利SORAは、4月の約1.03%を底に、12月28日には1.54%を超えた。</li><li>DBSグループ・リサーチは、Sドルの短期金利に2027年初めも上昇圧力がかかると予想する。</li><li>DBS傘下のPOSBの公営住宅向けローンは、11月の借り換え需要が、前の3年固定型商品を2024年11月に発売した時の23倍だった。</li><li>住宅開発庁（HDB）の優遇ローンの金利は、年2.6%のまま変わらない。</li></ul>",
+      "bodyHtml": "<h3>米国の利上げ観測が上昇圧力に</h3><p>SORA（Singapore Overnight Rate Average）は、銀行どうしが翌日物で貸し借りするSドルの金利をもとにした指標で、変動型の住宅ローンはこれに一定の幅を足して決まることが多い。2023〜24年の高い水準から大きく下がったあと、4月を境に上昇に転じた。</p><p>DBSグループ・リサーチの金利ストラテジスト、ユージン・レオウ（Eugene Leow）氏は、米連邦準備理事会（FRB）が2027年に合計0.5ポイント以上の追加利上げを示唆している点を、上昇圧力の理由に挙げた。</p><h3>固定型に需要が集まる</h3><p>DBSでは、民間住宅向けの固定型の予約のうち、期間2〜3年の商品が11月に約90%を占め、7〜9月期の約80%から増えた。金利が上がる前に、数年分の返済額を確定させたい人が多いとみられる。</p><p>ただし、固定型には注意点もある。金利を固定する期間の途中で繰り上げ返済や借り換え、売却をすると、融資額の最大1.5%の違約金がかかる場合がある。HDBの優遇ローンから銀行のローンに移ると、同じ住戸では原則として元に戻せない。</p><h3>水準はなお審査の想定を下回る</h3><p>シンガポール金融管理局（MAS）が10月の国会答弁で示した3カ月物の水準は約1.2%で、過去10年の平均の1.5%を下回っていた。12月の値はその平均をわずかに上回ったことになる。</p><p>一方で、銀行は実際の金利が低くても、4%の金利を想定して借り手の返済能力を審査している。すべての借入の返済額は、原則として月収の55%までに抑えられる。また、住宅ローンの残るHDB世帯の約60%は優遇ローンを使っており、市場金利の上昇の影響を直ちには受けない。MASは10月の答弁で、ストレステストの結果、家計は借入費用の上昇におおむね対応できる状態にあるとしていた。</p><h3>日系企業への影響</h3><p>現地で住宅を買った駐在員や永住者は、契約が変動型か固定型か、固定の期間がいつ終わるかを確かめておきたい。短期金利の上昇は、住宅だけでなく、SORAに連動する企業向けの借入にも及ぶ。運転資金や設備資金をSドルの変動金利で借りる日系企業は、2027年の利払いの見積もりを見直す必要が出てくる可能性がある。どの商品が有利かは、借入の期間や売却の予定によって変わる。</p>",
+      "chart": {
+        "bars": [
+          {
+            "label": "4月",
+            "value": 1.03,
+            "display": "約1.03%"
+          },
+          {
+            "label": "12/28",
+            "value": 1.54,
+            "display": "1.54%超"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "name": "The Straits Times",
+          "title": "Higher mortgage repayments loom in 2027. Should you switch your home loan?",
+          "url": "https://www.straitstimes.com/business/banking/higher-mortgage-repayments-loom-in-2027-should-you-switch-your-home-loan",
+          "date": "2026-12-30"
+        },
+        {
+          "name": "シンガポール金融管理局（MAS）",
+          "title": "Oral reply to Parliamentary Question on the impact of sustained increases in US Treasury yields",
+          "url": "https://www.mas.gov.sg/news/parliamentary-replies/2026/oral-reply-to-parliamentary-question-on-the-impact-of-sustained-increases-in-us-treasury-yields",
+          "date": "2026-10-07"
+        }
+      ],
+      "seoTitle": "シンガポール住宅ローン基準金利が上昇",
+      "seoDescription": "シンガポールの変動型住宅ローンの基準となる3カ月物SORAが1.54%を超え、4月の底から約0.5ポイント上がった。DBSでの借り換え需要の増加と、銀行の審査の仕組みを解説する。",
+      "tags": [
+        "シンガポール",
+        "SORA",
+        "住宅ローン",
+        "DBS",
+        "HDB",
+        "MAS"
+      ],
+      "articleType": "news",
+      "language": "ja",
+      "publishAt": "2026-12-30T18:20:00+09:00",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/singapore-home-loan-sora-above-1-54-percent-december-2026-refinancing-dbs.png"
+    },
+    {
+      "slug": "philippines-rent-increase-cap-1-percent-extended-2027-nhsb-resolution-2026-02",
+      "country": "フィリピン",
+      "category": "不動産・インフラ",
+      "title": "フィリピン、家賃の値上げ上限1%を2027年末まで延長 月1万ペソ以下の住宅が対象",
+      "lead": "フィリピンの国家住宅委員会（NHSB）は、月1万ペソ（約2万5,400円）以下の賃貸住宅について、家賃の値上げを1%までとする規制を2027年末まで延長した。12月30日に現地メディアが伝えた。物価高に苦しむ借り手を守る狙いで、空室になった住戸や新築には及ばない。",
+      "dataFigure": "1%",
+      "dataLabel": "2027年の家賃の値上げ上限（月1万ペソ以下の住宅）",
+      "dataSource": "国家住宅委員会の決議2026-02号、2026年12月30日報道",
+      "summaryHtml": "<ul><li>期間は2027年1月1日〜12月31日で、同じ借り手が住み続ける住戸に適用する。</li><li>2026年12月31日時点の家賃が月1万ペソ以下の住宅が対象となる。</li><li>月1万ペソの部屋なら、値上げは最大で100ペソ（約250円）に限られる。</li><li>借り手が退去して空いた住戸は、次の入居者向けの家賃を家主が自由に決められる。</li><li>新しく建てて貸し出す住宅は、1%の上限の対象に含まれない。</li></ul>",
+      "bodyHtml": "<h3>物価高が延長の背景</h3><p>延長は国家住宅委員会の決議2026-02号による。経済企画開発省（DEPDev）の勧告を受けた措置で、中東の緊張が長引くなか、食料や光熱費、交通費の上昇が家計を圧迫していることを理由に挙げた。</p><p>委員会の議長を務めるホセ・ラモン・アリリン（Jose Ramon Aliling）住宅都市開発相は、住宅を手の届くものに保ちながら、賃貸業が成り立つ状態を維持したいと説明した。委員会は、この上限なら借り手を守りつつ、家主が正当な維持費の一部を回収し、賃貸住宅の供給を保てるとしている。</p><h3>足元の物価上昇率を大きく下回る</h3><p>フィリピン中央銀行は、12月の物価上昇率を6.1〜7.1%と予測している。1%という上限はこれを大きく下回る。この勢いの物価上昇が2027年も続けば、対象の住戸では実質の家賃が下がる計算になる。</p><p>そのぶん、家主の採算は厳しくなる。修繕を先送りしたり、借り手の入れ替わりを待って家賃を引き上げたりする動きが出る可能性もある。退去後の家賃に上限が無いため、長く住む人と新しく入る人の間で、家賃の差が広がることも考えられる。学生向けの下宿や寮、部屋、ベッド単位の賃貸には別の決まりがあり、値上げは年1回までとされた。</p><h3>日系企業は従業員の住居費を点検</h3><p>対象は月1万ペソ以下の住宅に限られるため、それを超える家賃の物件は今回の上限に守られない。駐在員が借りる物件の多くは、契約書で定めた値上げの条件が基準になるとみられる。</p><p>影響が及びやすいのは、工場や店舗、コールセンターで働く現地従業員の住まいである。同じ部屋に住み続ける従業員の家賃は2027年も大きく上がりにくいが、転勤や転職で部屋を移る人は新しい家賃を求められる。住宅手当を決める際は、住み続ける場合と転居する場合を分けて考えたい。賃貸住宅の開発では、新築が対象外とされた点が投資の判断材料になる。</p>",
+      "sources": [
+        {
+          "name": "Daily Tribune",
+          "title": "Government extends 1% rent hike cap through 2027",
+          "url": "https://tribune.net.ph/2026/12/30/government-extends-1-rent-hike-cap-through-2027",
+          "date": "2026-12-30"
+        },
+        {
+          "name": "Context.ph",
+          "title": "Rent control extended through 2027, limiting hikes to 1%",
+          "url": "https://context.ph/2026/12/30/rent-control-extended-through-2027-limiting-hikes-to-1/",
+          "date": "2026-12-30"
+        },
+        {
+          "name": "Context.ph",
+          "title": "BSP sees inflation cooling to as low as 6.1%",
+          "url": "https://context.ph/2026/12/29/bsp-sees-inflation-cooling-to-as-low-as-6-1/",
+          "date": "2026-12-29"
+        }
+      ],
+      "seoTitle": "フィリピン、家賃上げ上限1%を延長",
+      "seoDescription": "フィリピンの国家住宅委員会は、月1万ペソ以下の住宅の家賃値上げを1%までとする規制を2027年末まで延長した。空室や新築は対象外。家主と従業員の住居費への影響を解説する。",
+      "tags": [
+        "フィリピン",
+        "家賃",
+        "国家住宅委員会",
+        "住宅",
+        "アリリン住宅都市開発相",
+        "物価"
+      ],
+      "articleType": "news",
+      "language": "ja",
+      "publishAt": "2026-12-30T18:10:00+09:00",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/philippines-rent-increase-cap-1-percent-extended-2027-nhsb-resolution-2026-02.png"
+    },
+    {
+      "slug": "vietnam-acv-long-thanh-airport-1-8-billion-dollar-loan-2027-profit-depreciation",
+      "country": "ベトナム",
+      "category": "観光・航空",
+      "title": "ベトナム空港公社、ロンタイン空港へ18億ドル融資を準備 27年末の稼働後は償却が重荷",
+      "lead": "ベトナム空港公社（ACV）は12月28日の臨時株主総会で、建設中のロンタイン国際空港に向け、国内銀行から18億ドル（約2,910億円）の融資を受ける準備を進めていると説明した。2027年末に稼働させる計画で、その後は減価償却費が短期の利益を圧迫する見通しである。",
+      "dataFigure": "18億ドル",
+      "dataLabel": "ロンタイン空港などに向けた国内銀行からの中長期融資",
+      "dataSource": "ベトナム空港公社の臨時株主総会、2026年12月28日",
+      "summaryHtml": "<ul><li>ACVは18億ドルの中長期融資を国内銀行と調整しており、2027年初めから引き出す予定。</li><li>2027年末に、年2,500万人の旅客ターミナル、滑走路2本、年55万トンの貨物ターミナルを稼働させる計画。</li><li>移転は国内の航空会社を優先し、海外の会社は各社が登録する計画に沿って進める。</li><li>2026年の親会社単体の税引き前利益は10兆8,940億ドン（約665億円）の見込みで、計画の7兆110億ドン（約428億円）を55%上回る。</li><li>バンブー航空（Bamboo Airways）の債務を免除する案には、ACVに判断の根拠も権限もないと答えた。</li></ul>",
+      "bodyHtml": "<h3>利益は計画を55%上回る</h3><p>ACVのグエン・ドゥック・フン（Nguyễn Đức Hùng）代行総裁が総会で示した2026年の親会社単体の見込みは、売上高が21兆9,590億ドン（約1,340億円）、税引き前利益が10兆8,940億ドンである。売上高は計画を約4%上回る程度だが、費用が計画より2割ほど少なく、利益が膨らんだ。旅客数は延べ1億2,400万人、貨物は194万トンだった。</p><p>ただ、2025年の15兆2,030億ドン（約927億円）は下回る。計画を上回る利益も、2027年以降の負担増を控えた数字である。タンソンニャット空港の第3ターミナルと、ノイバイ空港の第2ターミナルの拡張では、すでに償却が始まった。ロンタイン空港が動けば償却費はさらに増え、利用が設備の能力に届くまでの間は利益を押し下げる可能性がある。ACVは、全国21空港の収入が支えになると説明している。</p><h3>国際線の移転は各社の計画しだい</h3><p>ACVは、国際線の冬ダイヤが始まる時期に合わせて2027年末に運航を始める案を政府に出した。航空会社が安全や路線網を検討するには6カ月〜1年かかるとされ、国際航空運送協会（IATA）や国内の航空会社と協議している。</p><p>航空専門誌によると、当初の事業化調査ではタンソンニャット空港の国際線をすべて移す想定だったが、いまは各社の条件に応じて柔軟に決める計画になった。建設省が12月に政府へ報告した案は開業を2027年10月としており、正式な日程は政府の判断を待つ段階にある。</p><h3>日系企業は2空港の併用を想定</h3><p>ホーチミン市に拠点を置く日系企業にとっては、日本との便がいつ、どちらの空港に発着するかが出張や貨物の計画に響く。国内の航空会社が先に移れば、当面は2つの空港に便が分かれるとみられる。貨物の経路や、空港に近い工業団地への通勤・送迎も見直しが必要になる可能性がある。</p><p>一方、ACVはバンブー航空に約2兆9,360億ドン（約179億円）の支払いを求めて提訴しており、裁判は続く。資金の回収と、融資の実行、航空会社との移転日程の合意が、2027年の焦点となる。</p>",
+      "chart": {
+        "bars": [
+          {
+            "label": "利益計画",
+            "value": 7.011,
+            "display": "7.0兆ドン"
+          },
+          {
+            "label": "利益見込",
+            "value": 10.894,
+            "display": "10.9兆ドン"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "name": "Tạp chí Hàng không",
+          "title": "ACV lãi gần 10.900 tỷ đồng, chuẩn bị 1,8 tỷ USD để đưa Long Thành vào khai thác",
+          "url": "https://tapchihangkhong.vn/acv-lai-gan-10900-ty-dong-chuan-bi-18-ty-usd-de-dua-long-thanh-vao-khai-thac-d16149.html",
+          "date": "2026-12-29"
+        },
+        {
+          "name": "Tuổi Trẻ",
+          "title": "ACV từ chối xóa nợ cho Bamboo Airways, vẫn 'sẵn sàng ủng hộ' hãng phục hồi",
+          "url": "https://tuoitre.vn/acv-tu-choi-xoa-no-cho-bamboo-airways-van-san-sang-ung-ho-hang-phuc-hoi-100261228163815269.htm",
+          "date": "2026-12-28"
+        },
+        {
+          "name": "Znews",
+          "title": "Sếp ACV nói về thời điểm có thể khai thác sân bay Long Thành",
+          "url": "https://znews.vn/sep-acv-noi-ve-thoi-diem-co-the-khai-thac-san-bay-long-thanh-post1706588.html",
+          "date": "2026-12-28"
+        },
+        {
+          "name": "VietTimes",
+          "title": "ACV nói về lý do khởi kiện Bamboo Airways, mong hãng bay nhanh chóng trả nợ",
+          "url": "https://viettimes.vn/acv-noi-ve-ly-do-khoi-kien-bamboo-airways-mong-hang-bay-nhanh-chong-tra-no-post210160.html",
+          "date": "2026-12-28"
+        }
+      ],
+      "seoTitle": "ベトナム空港公社、18億ドル融資を準備",
+      "seoDescription": "ベトナム空港公社ACVは、2027年末の稼働を目指すロンタイン空港に向け18億ドルの融資を準備する。2026年の利益見込み、償却の負担、国際線の移転の進め方を解説する。",
+      "tags": [
+        "ベトナム",
+        "ACV",
+        "ロンタイン空港",
+        "バンブー航空",
+        "タンソンニャット空港",
+        "空港"
+      ],
+      "articleType": "news",
+      "language": "ja",
+      "publishAt": "2026-12-30T18:00:00+09:00",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/vietnam-acv-long-thanh-airport-1-8-billion-dollar-loan-2027-profit-depreciation.png"
+    },
+    {
+      "slug": "singapore-hdb-households-double-u-save-rebate-january-2027-mof-1-million",
+      "country": "シンガポール",
+      "category": "経済",
+      "title": "シンガポール、公営住宅の100万超世帯に光熱費補助 1月は通常の2倍、最大190Sドル",
+      "lead": "シンガポール財務省（MOF）は12月30日、公営住宅（HDB）に住む100万を超える自国民世帯に、2027年1月、光熱費の補助を通常の2倍支給すると発表した。1回の額は最大190Sドル（約2万3,700円）。1〜3月の電気料金の値上げと重なり、家計の負担を和らげる。",
+      "dataFigure": "190Sドル",
+      "dataLabel": "2027年1月に支給する光熱費補助の最大額（1〜2室タイプ）",
+      "dataSource": "シンガポール財務省、2026年12月30日",
+      "summaryHtml": "<ul><li>1月の光熱費補助「Uセーブ（U-Save）」は、住戸の広さに応じて110〜190Sドル（約1万3,700〜2万3,700円）。狭い住戸ほど手厚い。</li><li>通常分と同じ額の追加分を上乗せする。追加分は、中東情勢を受けた政府の第2次支援策の一部である。</li><li>2026年度の合計は1〜2室タイプで760Sドル（約9万4,700円）、最も広いタイプで440Sドル（約5万4,800円）。</li><li>共用部の管理費（S&amp;CC）も、1〜5室タイプは1月に0.5カ月分を補助する。</li><li>申請は要らず、光熱費と管理費の口座に直接入る。</li></ul>",
+      "bodyHtml": "<h3>追加分は中東情勢への対応</h3><p>Uセーブは、消費税（GST）の負担を和らげる恒久制度「GSTバウチャー」の一部で、4月、7月、10月、1月の年4回、低・中所得のHDB世帯に支給される。1月の対象は100万世帯を超える。今回は2026年度の4回目で、年度の最後の支給となる。</p><p>2026年度は4回とも、通常分と同じ額が上乗せされた。4月と7月は2026年度予算に基づく措置、10月と1月は中東情勢を受けた追加の支援である。この結果、年度の合計は通常の2倍になる。</p><h3>4室タイプなら値上げの19カ月分に相当</h3><p>同じ30日、送配電大手SPグループ（SP Group）は、1〜3月の家庭向け電気料金を前の四半期より7.3%引き上げると発表した。燃料の天然ガスが中東の緊張で高くなったためである。平均的な4室タイプの電気代は、消費税抜きで月7.86Sドル（約980円）増える。</p><p>1月の補助は3室タイプが170Sドル、4室タイプが150Sドル（約1万8,700円）、5室タイプが130Sドルである。4室タイプでは、単純に割ると、この増加分の約19カ月分に当たる。電気料金の値上げ分だけを税抜きで比べた計算だが、1〜3月の値上げ分だけなら補助で十分に賄える。一方、補助の上乗せが決まっているのは1月分までで、4月以降に同じ規模の支援が続くかは示されていない。</p><h3>外国人だけの世帯は対象外</h3><p>補助を受けるには条件がある。Uセーブの場合、住戸の全体を貸し出しているときは、借り手の世帯に少なくとも1人のシンガポール人がいなければならない。世帯の誰かが2つ以上の不動産を持つ場合も対象から外れる。HDBを借りて住む日本人だけの駐在員世帯は、補助を受けられないとみられる。</p><p>日系企業にとっては、現地で雇う従業員の生活費の動きを知る手がかりになる。補助は電気代などの上昇を抑える効果があるが、支給は四半期ごとで、住戸の種類によって額も違う。賃上げや手当を考える際は、料金の値上げ幅だけでなく、補助を差し引いた負担で見る必要がある。2027年度予算で支援がどう引き継がれるかが次の焦点となる。</p>",
+      "chart": {
+        "bars": [
+          {
+            "label": "1-2室",
+            "value": 190,
+            "display": "190Sドル"
+          },
+          {
+            "label": "3室",
+            "value": 170,
+            "display": "170Sドル"
+          },
+          {
+            "label": "4室",
+            "value": 150,
+            "display": "150Sドル"
+          },
+          {
+            "label": "5室",
+            "value": 130,
+            "display": "130Sドル"
+          },
+          {
+            "label": "最大型",
+            "value": 110,
+            "display": "110Sドル"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "name": "シンガポール財務省",
+          "title": "More than 1 million Singaporean HDB households to receive S&CC and double U-Save rebates in January 2027",
+          "url": "https://www.mof.gov.sg/news-resources/newsroom/more-than-1-million-singaporean-hdb-households-to-receive--s-cc-and-double-u-save-rebates-in-january-2027/",
+          "date": "2026-12-30"
+        },
+        {
+          "name": "AsiaOne",
+          "title": "Over 1 million HDB households to get S&CC, double U-Save rebates in January",
+          "url": "https://www.asiaone.com/singapore/hdb-scc-sncc-rebates-jan-2027",
+          "date": "2026-12-30"
+        },
+        {
+          "name": "SP Group",
+          "title": "Electricity Tariff Revision for the Period 1 January to 31 March 2027",
+          "url": "https://www.spgroup.com.sg/about-us/media-resources/news-and-media-releases/Electricity-Tariff-Revision-for-the-Period-1-January-to-31-March-2027",
+          "date": "2026-12-30"
+        }
+      ],
+      "seoTitle": "シンガポール、光熱費補助を2倍支給",
+      "seoDescription": "シンガポール財務省は2027年1月、公営住宅の100万超の世帯に光熱費補助を通常の2倍、最大190Sドル支給する。電気料金の値上げとの関係と、対象の条件を解説する。",
+      "tags": [
+        "シンガポール",
+        "財務省",
+        "Uセーブ",
+        "HDB",
+        "GSTバウチャー",
+        "生活費"
+      ],
+      "articleType": "news",
+      "language": "ja",
+      "publishAt": "2026-12-30T17:50:00+09:00",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/singapore-hdb-households-double-u-save-rebate-january-2027-mof-1-million.png"
+    },
+    {
+      "slug": "indonesia-eudr-applies-december-30-2026-palm-oil-coffee-smallholder-traceability",
+      "country": "インドネシア",
+      "category": "エネルギー・環境",
+      "title": "EUの森林破壊防止規則が適用開始 インドネシアは対EU輸出65.2億ドルが対象、小規模農家に課題",
+      "lead": "欧州連合（EU）の森林破壊防止規則（EUDR）が12月30日、大企業と中堅企業を対象に適用された。インドネシアではパーム油やコーヒーなど、2025年に65.2億ドル（約1兆560億円）あったEU向け輸出が対象の品目に当たる。生産地の位置情報が要るため、小規模農家の対応が課題になる。",
+      "dataFigure": "65.2億ドル",
+      "dataLabel": "EUDR対象品目のEU向け輸出額（2025年、インドネシア）",
+      "dataSource": "インドネシア商業省（Kontan、2026年10月27日）",
+      "summaryHtml": "<ul><li>EUDRは12月30日に大企業・中堅企業へ適用された。零細・小規模の事業者は原則として2027年6月30日からとなる。</li><li>対象は牛、カカオ、コーヒー、アブラヤシ、ゴム、大豆、木材の7品目と、一部の加工品。</li><li>インドネシアの対象品目のEU向け輸出は2025年に65.2億ドルで、前の年より22.8%増えた。うちパーム油と派生品が39.7億ドル（約6,430億円）を占める。</li><li>インドネシア商業省は、大企業は比較的準備が進む一方、独立した小規模農家の対応が最大の課題だとしている。</li></ul>",
+      "bodyHtml": "<h3>2度の延期を経て適用</h3><p>EUDRは、森林を切り開いた土地で作られた産品がEU市場に出回るのを防ぐ制度である。EU域内で売る企業やEUから輸出する企業は、産品が森林破壊と関わりがなく、生産国の法令に沿って作られたことを確かめる義務を負う。生産した土地の位置情報を含む申告も、EUの情報システムに出す必要がある。</p><p>当初は2024年に適用する予定だったが、企業や生産国の反発などで2度延期された。欧州委員会は12月15日、30日から段階的に適用すると改めて示していた。</p><h3>パーム油が6割、コーヒーやゴムも対象</h3><p>インドネシア商業省によると、対象品目の輸出は2025年のEU向け輸出全体の33.6%に当たる。パーム油と派生品がその約6割を占め、コーヒーが7.47億ドル（約1,210億円）で続く。ただし、この額の輸出がすべて自動的に影響を受けるわけではなく、影響は製品と供給網ごとの対応で変わる。</p><p>難しいのは小規模農家の産品である。パーム油の農園は約41%を小規模農家が管理し、収穫した実は仲買人を経て工場に入ることが多い。ゴム、コーヒー、カカオも多くの小規模農家と仲買人が関わり、同じ課題を抱える。農園の座標や土地の権利書がそろわなければ、産地をたどれない。</p><h3>関税がゼロでも義務は残る</h3><p>2027年1月1日には、インドネシアとEUの包括的経済連携協定（IEU-CEPA）に基づき、パーム油製品のEU側の関税がゼロになる予定である。ただし、関税の優遇を受けてもEUDRの義務は免除されない。アイルランガ・ハルタルト（Airlangga Hartarto）経済担当調整相は30日、持続可能なパーム油の国内認証（ISPO）を川下の産業にも広げ、市場の要求に応える考えを示した。</p><h3>日系企業は産地データの確認を</h3><p>インドネシア産のパーム油、天然ゴム、木材を使った製品をEUに売る日系企業は、自社の品目が対象の一覧に入るかを確かめておきたい。直接輸出していなくても、EU向けの取引先から農園の位置情報を求められる可能性がある。商業省は、対応が遅れた場合の危険として、出荷の遅れや、ほかの市場への振り向けに伴う値下がり、小規模農家が供給網から外れることを挙げた。零細・小規模の事業者に適用が広がる2027年6月末までに、産地の記録をどこまで整えられるかが注目される。</p>",
+      "sources": [
+        {
+          "name": "Sawit Indonesia",
+          "title": "Setelah Dua Kali Tertunda, Peraturan Deforestasi Uni Eropa (EUDR) Resmi Berlaku Hari Ini",
+          "url": "https://sawitindonesia.com/setelah-dua-kali-tertunda-peraturan-deforestasi-uni-eropa-eudr-resmi-berlaku-hari-ini",
+          "date": "2026-12-30"
+        },
+        {
+          "name": "Warta Ekonomi",
+          "title": "IEU-CEPA Berlaku 2027, RI Bebaskan Pungutan Ekspor Sawit hingga Kuota 2,04 Juta Ton",
+          "url": "https://wartaekonomi.co.id/read657966/ieu-cepa-berlaku-2027-ri-bebaskan-pungutan-ekspor-sawit-hingga-kuota-204-juta-ton",
+          "date": "2026-12-30"
+        },
+        {
+          "name": "欧州委員会",
+          "title": "Groundbreaking EU deforestation law to apply from end of year",
+          "url": "https://environment.ec.europa.eu/news/groundbreaking-eu-deforestation-law-apply-end-year-2026-12-15_en",
+          "date": "2026-12-15"
+        },
+        {
+          "name": "Kontan",
+          "title": "Jelang Penerapan EUDR, Traaceability Sawit Pekebun Swadaya Jadi Kendala",
+          "url": "https://industri.kontan.co.id/news/jelang-penerapan-eudr-traaceability-sawit-pekebun-swadaya-jadi-kendala",
+          "date": "2026-10-27"
+        }
+      ],
+      "seoTitle": "EU森林規則が適用、インドネシアに影響",
+      "seoDescription": "EUの森林破壊防止規則が12月30日に大企業・中堅企業へ適用された。インドネシアは2025年のEU向け輸出65.2億ドルが対象品目に当たる。小規模農家の課題と日系企業の確認点を解説する。",
+      "tags": [
+        "インドネシア",
+        "EUDR",
+        "パーム油",
+        "IEU-CEPA",
+        "コーヒー",
+        "小規模農家"
+      ],
+      "articleType": "news",
+      "language": "ja",
+      "publishAt": "2026-12-30T17:40:00+09:00",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/canva/indonesia-eudr-applies-december-30-2026-palm-oil-coffee-smallholder-traceability.jpg"
+    },
     {
       "slug": "philippines-pcso-i-lotto-platform-pacific-online-consortium-2-29-billion-pesos",
       "country": "フィリピン",

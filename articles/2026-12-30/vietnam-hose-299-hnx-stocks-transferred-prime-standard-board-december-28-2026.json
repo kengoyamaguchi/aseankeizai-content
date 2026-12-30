@@ -1,0 +1,72 @@
+{
+  "slug": "vietnam-hose-299-hnx-stocks-transferred-prime-standard-board-december-28-2026",
+  "country": "ベトナム",
+  "category": "金融・市場",
+  "title": "ベトナム、上場株をホーチミン証取に一本化 299銘柄が移管、初日の指数は17カ月ぶり安値",
+  "lead": "ベトナムの上場株の取引が12月28日、ホーチミン証券取引所（HOSE）に一本化された。ハノイ証券取引所（HNX）の299銘柄が移り、上場銘柄は712に増えた。同時に2つの市場区分も始まった。初日はVN指数が約17カ月ぶりの安値を付け、翌29日は反発した。",
+  "dataFigure": "712銘柄",
+  "dataLabel": "移管後のホーチミン証券取引所の上場銘柄数",
+  "dataSource": "ベトナム通信社（VietnamPlus）、2026年12月28日",
+  "summaryHtml": "<ul><li>HNXの299銘柄が移り、HOSEの銘柄数は413から712に増えた。時価総額は約8,110兆ドン（約49兆5,000億円）で、国内総生産（GDP）の63%に当たる。</li><li>市場区分は、基準の厳しいプライムが153銘柄、スタンダードが559銘柄。HNXから移った銘柄でプライムに入ったのは22にとどまる。</li><li>移管した銘柄の1日の値幅の制限は、上下10%から7%に狭まった。</li><li>VN指数は28日に1.03%安の1,556.94と、2025年8月以来の安値圏に沈んだ。29日は0.95%高の1,571.66に戻した。</li></ul>",
+  "bodyHtml": "<h3>取引所の役割を分ける</h3><p>移管は、2つの取引所の役割を分ける市場再編の柱である。上場株はHOSEが担い、HNXは債券とデリバティブ、未上場の公開会社の株を扱うUPCoM市場に力を入れる。投資家にとっては、上場株の売買の規則がそろう利点がある。</p><p>新しい区分のうちプライムに入るには、払込資本金が1兆ドン（約61億円）以上あることや、浮動株の比率、外国人の出資枠などの基準をすべて満たす必要がある。取引所は区分ごとに質の違いを示し、企業に情報開示や統治の改善を促す狙いを持つ。2027年1月4日からは、区分ごとの新しい指数の算出も始まる予定である。</p><h3>移管だけで資金は増えず</h3><p>初日は70銘柄が値幅の下限まで売られ、不動産や証券の下げが目立った。売買代金は約13兆8,000億ドン（約842億円）だった。現地の証券会社によると、移った299銘柄が両取引所の売買代金に占める割合はもともと約4%で、市場全体への影響は中立的とされる。安値は、移管の前の週から続いていた売りの流れの中で付いた。</p><p>29日は銀行株が買われて反発し、外国人投資家は約5,570億ドン（約34億円）を買い越した。ただ、売買代金は3%ほどの増加にとどまり、証券各社は底入れと判断するには早いとみている。</p><h3>日系企業は区分と開示の基準を確認</h3><p>ベトナムの上場企業に出資する日系企業や、現地の子会社の上場を考える企業には、区分の基準が新しい物差しになる。出資先がスタンダードに入った場合、理由が資本金の規模なのか、外国人の出資枠なのか、管理銘柄の指定なのかで意味合いは大きく違う。区分だけで企業の質を判断しないことが大切である。</p><p>今後は、新しい指数に連動する投資商品が生まれるか、プライム入りを目指して外国人の出資枠を広げる企業が出てくるかが注目される。</p>",
+  "chart": {
+    "bars": [
+      {
+        "label": "移管前",
+        "value": 413,
+        "display": "413銘柄"
+      },
+      {
+        "label": "移管後",
+        "value": 712,
+        "display": "712銘柄"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "name": "VietnamPlus",
+      "title": "HOSE chính thức tiếp nhận 299 cổ phiếu HNX, vốn hóa đạt 8,11 triệu tỷ đồng",
+      "url": "https://www.vietnamplus.vn/hose-chinh-thuc-tiep-nhan-299-co-phieu-hnx-von-hoa-dat-811-trieu-ty-dong-post1157090.vnp",
+      "date": "2026-12-28"
+    },
+    {
+      "name": "Báo Tin tức",
+      "title": "Sau chuyển sàn, dòng tiền vẫn chọn lọc 299 cổ phiếu về HOSE",
+      "url": "https://baotintuc.vn/sau-chuyen-san-dong-tien-van-chon-loc-299-co-phieu-ve-hose-post1415018.html",
+      "date": "2026-12-30"
+    },
+    {
+      "name": "VnExpress",
+      "title": "Hơn 70 cổ phiếu chạm sàn phiên đầu tuần",
+      "url": "https://vnexpress.net/hon-70-co-phieu-cham-san-phien-dau-tuan-5161109.html",
+      "date": "2026-12-28"
+    },
+    {
+      "name": "VnExpress",
+      "title": "Chứng khoán tăng mạnh từ đáy một năm rưỡi",
+      "url": "https://vnexpress.net/chung-khoan-tang-manh-tu-day-mot-nam-ruoi-5161492.html",
+      "date": "2026-12-29"
+    },
+    {
+      "name": "VIETJO",
+      "title": "ハノイ証取銘柄をホーチミン証取に移管、新市場区分も適用開始",
+      "url": "https://www.viet-jo.com/news/stock/261228195403.html",
+      "date": "2026-12-28"
+    }
+  ],
+  "seoTitle": "ベトナム上場株、ホーチミンに一本化",
+  "seoDescription": "ベトナムの上場株は12月28日、299銘柄の移管でホーチミン証券取引所に一本化された。プライムとスタンダードの2区分も開始。初日の安値と制度の狙い、日系企業の見方を解説する。",
+  "tags": [
+    "ベトナム",
+    "HOSE",
+    "HNX",
+    "VN指数",
+    "プライム",
+    "証券市場"
+  ],
+  "articleType": "news",
+  "language": "ja",
+  "publishAt": "2026-12-30T18:30:00+09:00",
+  "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/vietnam-hose-299-hnx-stocks-transferred-prime-standard-board-december-28-2026.png"
+}

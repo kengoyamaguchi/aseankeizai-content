@@ -1,0 +1,54 @@
+{
+  "slug": "singapore-home-loan-sora-above-1-54-percent-december-2026-refinancing-dbs",
+  "country": "シンガポール",
+  "category": "金融・市場",
+  "title": "シンガポールの住宅ローン基準金利、1.54%超に上昇 4月の底から0.5ポイント、DBSで借り換え増",
+  "lead": "シンガポールの変動型住宅ローンの基準となる3カ月物の金利が、12月28日に1.54%を超えた。4月に付けた1.03%前後の底から約0.5ポイント高い。DBSグループ・リサーチは2027年初めも上昇圧力がかかるとみる。DBSでは、公営住宅向けの優遇ローンからの借り換えに関心を持つ人が急増している。",
+  "dataFigure": "1.54%超",
+  "dataLabel": "3カ月複利SORA（2026年12月28日）",
+  "dataSource": "ストレーツ・タイムズ、2026年12月30日",
+  "summaryHtml": "<ul><li>基準となる3カ月複利SORAは、4月の約1.03%を底に、12月28日には1.54%を超えた。</li><li>DBSグループ・リサーチは、Sドルの短期金利に2027年初めも上昇圧力がかかると予想する。</li><li>DBS傘下のPOSBの公営住宅向けローンは、11月の借り換え需要が、前の3年固定型商品を2024年11月に発売した時の23倍だった。</li><li>住宅開発庁（HDB）の優遇ローンの金利は、年2.6%のまま変わらない。</li></ul>",
+  "bodyHtml": "<h3>米国の利上げ観測が上昇圧力に</h3><p>SORA（Singapore Overnight Rate Average）は、銀行どうしが翌日物で貸し借りするSドルの金利をもとにした指標で、変動型の住宅ローンはこれに一定の幅を足して決まることが多い。2023〜24年の高い水準から大きく下がったあと、4月を境に上昇に転じた。</p><p>DBSグループ・リサーチの金利ストラテジスト、ユージン・レオウ（Eugene Leow）氏は、米連邦準備理事会（FRB）が2027年に合計0.5ポイント以上の追加利上げを示唆している点を、上昇圧力の理由に挙げた。</p><h3>固定型に需要が集まる</h3><p>DBSでは、民間住宅向けの固定型の予約のうち、期間2〜3年の商品が11月に約90%を占め、7〜9月期の約80%から増えた。金利が上がる前に、数年分の返済額を確定させたい人が多いとみられる。</p><p>ただし、固定型には注意点もある。金利を固定する期間の途中で繰り上げ返済や借り換え、売却をすると、融資額の最大1.5%の違約金がかかる場合がある。HDBの優遇ローンから銀行のローンに移ると、同じ住戸では原則として元に戻せない。</p><h3>水準はなお審査の想定を下回る</h3><p>シンガポール金融管理局（MAS）が10月の国会答弁で示した3カ月物の水準は約1.2%で、過去10年の平均の1.5%を下回っていた。12月の値はその平均をわずかに上回ったことになる。</p><p>一方で、銀行は実際の金利が低くても、4%の金利を想定して借り手の返済能力を審査している。すべての借入の返済額は、原則として月収の55%までに抑えられる。また、住宅ローンの残るHDB世帯の約60%は優遇ローンを使っており、市場金利の上昇の影響を直ちには受けない。MASは10月の答弁で、ストレステストの結果、家計は借入費用の上昇におおむね対応できる状態にあるとしていた。</p><h3>日系企業への影響</h3><p>現地で住宅を買った駐在員や永住者は、契約が変動型か固定型か、固定の期間がいつ終わるかを確かめておきたい。短期金利の上昇は、住宅だけでなく、SORAに連動する企業向けの借入にも及ぶ。運転資金や設備資金をSドルの変動金利で借りる日系企業は、2027年の利払いの見積もりを見直す必要が出てくる可能性がある。どの商品が有利かは、借入の期間や売却の予定によって変わる。</p>",
+  "chart": {
+    "bars": [
+      {
+        "label": "4月",
+        "value": 1.03,
+        "display": "約1.03%"
+      },
+      {
+        "label": "12/28",
+        "value": 1.54,
+        "display": "1.54%超"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "name": "The Straits Times",
+      "title": "Higher mortgage repayments loom in 2027. Should you switch your home loan?",
+      "url": "https://www.straitstimes.com/business/banking/higher-mortgage-repayments-loom-in-2027-should-you-switch-your-home-loan",
+      "date": "2026-12-30"
+    },
+    {
+      "name": "シンガポール金融管理局（MAS）",
+      "title": "Oral reply to Parliamentary Question on the impact of sustained increases in US Treasury yields",
+      "url": "https://www.mas.gov.sg/news/parliamentary-replies/2026/oral-reply-to-parliamentary-question-on-the-impact-of-sustained-increases-in-us-treasury-yields",
+      "date": "2026-10-07"
+    }
+  ],
+  "seoTitle": "シンガポール住宅ローン基準金利が上昇",
+  "seoDescription": "シンガポールの変動型住宅ローンの基準となる3カ月物SORAが1.54%を超え、4月の底から約0.5ポイント上がった。DBSでの借り換え需要の増加と、銀行の審査の仕組みを解説する。",
+  "tags": [
+    "シンガポール",
+    "SORA",
+    "住宅ローン",
+    "DBS",
+    "HDB",
+    "MAS"
+  ],
+  "articleType": "news",
+  "language": "ja",
+  "publishAt": "2026-12-30T18:20:00+09:00",
+  "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/singapore-home-loan-sora-above-1-54-percent-december-2026-refinancing-dbs.png"
+}

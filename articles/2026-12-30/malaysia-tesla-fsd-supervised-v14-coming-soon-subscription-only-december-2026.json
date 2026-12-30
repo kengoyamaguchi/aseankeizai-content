@@ -1,0 +1,46 @@
+{
+  "slug": "malaysia-tesla-fsd-supervised-v14-coming-soon-subscription-only-december-2026",
+  "country": "マレーシア",
+  "category": "IT・スタートアップ",
+  "title": "テスラの運転支援「FSD」、マレーシアで近く提供へ 月額制のみ、料金と開始日は未公表",
+  "lead": "米テスラ（Tesla）のマレーシア法人は12月30日、運転支援ソフト「FSD（監督付き）」の第14版を近くマレーシアで提供するとX（旧ツイッター）で告知した。高速道路と市街地の両方に対応するが、運転者の監視が必要で、自動運転ではない。料金と開始日は明らかにしていない。",
+  "dataFigure": "32,000RM",
+  "dataLabel": "6月末で販売を終えたFSDの買い切り価格",
+  "dataSource": "paultan.org、2026年12月30日",
+  "summaryHtml": "<ul><li>テスラのマレーシア法人が30日、FSD第14版を近く提供すると告知した。タイ法人も同じ日に同様の告知を出した。</li><li>新たに使うには月額契約が必要になる。3万2,000リンギ（約124万円）の買い切り版は6月30日で販売を終えた。</li><li>買い切り版を購入済みの所有者は、機能が有効になれば追加の契約は要らない。</li><li>国際的な区分では運転支援の「レベル2」で、運転者は常に前を見て、すぐに運転を代わる必要がある。</li></ul>",
+  "bodyHtml": "<h3>告知はマレーシアとタイの2カ国</h3><p>現地の自動車メディアpaultan.orgによると、東南アジアでこの告知が出たのはマレーシアとタイだけである。同じ左側通行のオーストラリアとニュージーランドでは、第14版が6月に配信された。テスラの説明では、駐車枠からの発進、車線変更、交差点での右左折、目的地での停車までを支援する。</p><p>当局の認可については、現地メディアのSoyaCincauが許可が下りた可能性を指摘するものの、政府の発表は確認できていない。提供の時期や条件が変わる可能性は残る。</p><h3>買い切りから月額へ</h3><p>テスラは2026年に入り、FSDの売り方を世界で月額制に切り替えてきた。月額は米国で99ドル（約1万6,000円）、オーストラリアで149豪ドル（約1万5,700円）である。マレーシアの公式サイトは月額契約を近日開始と示すだけで、料金を載せていない。</p><p>使えるかどうかは車載コンピューターの世代にも左右される。オーストラリアとニュージーランドでは新しい世代の車が先に対象となり、古い世代には機能を絞った版が12月18日に配信され始めた。マレーシアで売られたモデルYは、2024年3月の納車開始から新しい世代を積む。</p><h3>責任は運転者、社用車は規則づくりを</h3><p>名称から完全な自動運転と受け取られやすいが、運転の責任は常に運転者にある。車内のカメラが運転者の注意の状態を見て、よそ見が続けば段階的に警告を出す。マレーシアの警察は2022年、手を離した運転を禁じたとpaultan.orgは伝えている。</p><p>テスラ車を社用車や通勤に使う日系企業は、機能を使ってよい場面や、事故の際の保険の扱いを社内で先に決めておきたい。自動車や部品の企業にとっては、車を売ったあとにソフトで継続して稼ぐ事業が東南アジアで受け入れられるかを測る試金石になる。中国の小鵬汽車（Xpeng）も、2027年10〜12月期に同じ種類の機能をマレーシアに入れる計画とされ、運転支援をめぐる競争は強まるとみられる。</p>",
+  "sources": [
+    {
+      "name": "paultan.org",
+      "title": "Tesla FSD (Supervised) V14 coming soon to Malaysia – city and highway driving, by subscription",
+      "url": "https://paultan.org/2026/12/30/tesla-fsd-supervised-v14-coming-soon-malaysia/",
+      "date": "2026-12-30"
+    },
+    {
+      "name": "SoyaCincau",
+      "title": "Tesla Full Self-Driving (Supervised) V14 is coming soon to Malaysia",
+      "url": "https://soyacincau.com/2026/12/30/tesla-fsd-full-self-driving-supervised-v14-is-coming-soon-to-malaysia/",
+      "date": "2026-12-30"
+    },
+    {
+      "name": "paultan.org",
+      "title": "Tesla Malaysia to discontinue FSD one-time purchase – buy outright before June 30, 2026, or it’s sub only",
+      "url": "https://paultan.org/2026/06/19/tesla-malaysia-to-discontinue-fsd-one-time-purchase-buy-outright-before-june-30-2026-or-its-sub-only/",
+      "date": "2026-06-19"
+    }
+  ],
+  "seoTitle": "テスラFSD、マレーシアで近く提供",
+  "seoDescription": "テスラのマレーシア法人は、運転支援ソフトFSD（監督付き）の第14版を近く提供すると告知した。月額制のみで料金と開始日は未公表。レベル2の注意点と社用車での備えを解説する。",
+  "tags": [
+    "マレーシア",
+    "テスラ",
+    "FSD",
+    "運転支援",
+    "電気自動車",
+    "サブスクリプション"
+  ],
+  "articleType": "news",
+  "language": "ja",
+  "publishAt": "2026-12-30T18:40:00+09:00",
+  "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/malaysia-tesla-fsd-supervised-v14-coming-soon-subscription-only-december-2026.png"
+}
