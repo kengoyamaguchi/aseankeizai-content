@@ -1,0 +1,60 @@
+{
+  "slug": "indonesia-pp-tunas-child-protection-self-assessment-308-services-year-end",
+  "country": "インドネシア",
+  "category": "IT・スタートアップ",
+  "title": "インドネシアの子ども保護規則、118社の308サービスが順守 自己評価の猶予は年末まで",
+  "lead": "インドネシアの通信デジタル省は12月29日、子どもをネット上の危険から守る政府規則「PPトゥナス」を地方でも徹底する方針を示した。順守したのは118社の308サービスという。アプリやゲームの事業者に求める自己評価は年末が一つの区切りで、日系の事業者にも関わる。",
+  "dataFigure": "308サービス",
+  "dataLabel": "規則を順守したとされるサービスなどの数",
+  "dataSource": "通信デジタル省の説明、2026年12月29日",
+  "summaryHtml": "<ul><li>通信デジタル省と内務省は、地方の開発計画に子どもの保護を組み込ませるなど、自治体の関与を強める。</li><li>12月末の時点で118の事業者の308の製品・サービス・機能が順守したと説明している。</li><li>自己評価を済ませない事業者には、政府がリスクの区分を決められる。</li><li>違反への制裁は、書面での警告、行政罰金、アクセスの遮断など。</li></ul>",
+  "bodyHtml": "<h3>サービスごとに「高リスク」「低リスク」を判定</h3><p>PPトゥナス（PP TUNAS）は2025年の政府規則17号の通称で、電子システムの運営者に子どもの保護を義務付ける。事業者は自社のサービスが子どもに及ぼす危険を自ら評価し、当局が確かめて区分を決める。危険が高いほど、求められる対策も重くなる。</p><p>最初の対象はYouTube、TikTok、Instagram、X、Robloxなど8つの大手サービスだった。9月6日までに60のサービスの区分が確定し、22が高リスク、38が低リスクとなった。高リスクにはTelegramやDiscord、通販のLazadaが入り、低リスクにはPlayStationやGoogle Mapsが含まれる。</p><h3>年末を過ぎれば、政府が区分を決める余地</h3><p>メウティア・ハフィド（Meutya Hafid）通信デジタル相は9月の会見で、自己評価を終えていない事業者に時間の猶予を与えるとしたうえで、それでも済ませなければ政府が区分を決められると述べた。猶予は2026年末までと報じられている。年明けの具体的な運用は、12月29日の発表では触れられていない。</p><p>罰金の案は、世界で展開する大手には全世界の売上高の6%、国内の中規模の事業者には最大100億ルピア（約8,900万円）とされた。9月の時点では財務省などとの協議に入る段階で、最終的に決まったかは確認できていない。</p><h3>ゲームや通販など日系の事業者も点検を</h3><p>罰金の案には世界で展開する大手向けの基準もあり、国外の事業者も無関係とはいえない。インドネシアの利用者にゲームやアプリ、SNS、動画を届ける日系の事業者も、対象になる可能性がある。特に、知らない相手とのチャットや課金、年齢を確かめる仕組みの有無が評価を左右するとみられる。</p><p>現地の代理店や配信会社を通じて提供している場合は、どちらが自己評価を出すのかを契約で確かめておきたい。区分を政府に決められてからでは、機能の変更や利用者への説明に使える時間が短くなる。まずは対象となるサービスを洗い出し、提出の状況を確かめることが先決である。</p>",
+  "chart": {
+    "bars": [
+      {
+        "label": "高リスク",
+        "value": 22,
+        "display": "22件"
+      },
+      {
+        "label": "低リスク",
+        "value": 38,
+        "display": "38件"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "name": "Warta Ekonomi",
+      "title": "Komdigi Libatkan Pemda Perluas Pelindungan Anak di Ruang Digital",
+      "url": "https://wartaekonomi.co.id/read657827/komdigi-libatkan-pemda-perluas-pelindungan-anak-di-ruang-digital",
+      "date": "2026-12-29"
+    },
+    {
+      "name": "Telset",
+      "title": "Kemkomdigi-Kemendagri Perkuat Implementasi PP Tunas ke Daerah",
+      "url": "https://telset.id/news/telko/kemkomdigi-dan-kemendagri-perkuat-implementasi-pp-tunas-ke-daerah",
+      "date": "2026-12-30"
+    },
+    {
+      "name": "Katadata",
+      "title": "PP Tunas Sudah Berlaku Enam Bulan, Komdigi Menilai X hingga TikTok Belum Patuh",
+      "url": "https://katadata.co.id/digital/teknologi/6aa7b1554885e/pp-tunas-sudah-berlaku-enam-bulan-komdigi-menilai-x-hingga-tiktok-belum-patuh",
+      "date": "2026-09-14"
+    }
+  ],
+  "seoTitle": "インドネシア、子ども保護規則を徹底",
+  "seoDescription": "インドネシアの子ども保護規則PPトゥナスで、118社の308サービスが順守したと当局が説明。自己評価の猶予は年末まで。区分の仕組みと日系事業者の注意点を解説する。",
+  "tags": [
+    "インドネシア",
+    "PP TUNAS",
+    "通信デジタル省",
+    "子どもの保護",
+    "アプリ",
+    "ゲーム"
+  ],
+  "articleType": "news",
+  "language": "ja",
+  "publishAt": "2026-12-30T16:40:00+09:00",
+  "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/indonesia-pp-tunas-child-protection-self-assessment-308-services-year-end.png"
+}

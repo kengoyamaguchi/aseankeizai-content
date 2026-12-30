@@ -1,0 +1,58 @@
+{
+  "slug": "vietnam-vneid-account-linking-deadline-end-2026-decree-320-securities-telecom",
+  "country": "ベトナム",
+  "category": "IT・スタートアップ",
+  "title": "ベトナム、証券や通信の口座を国民IDアプリと連携 期限は年内、銀行は2027年6月末",
+  "lead": "ベトナムで、証券や通信、電子商取引などの口座を国民IDアプリ「VNeID」と連携させる期限が年末に迫っている。政令320号により、9月28日より前に作った口座は年内の手続きを求められる。銀行口座の期限は2027年6月30日で、企業の実務にも関わる。",
+  "dataFigure": "11分野",
+  "dataLabel": "年内に連携を求められる口座の分野（銀行を除く）",
+  "dataSource": "24h.com.vn、2026年12月29日",
+  "summaryHtml": "<ul><li>根拠は8月13日公布、9月28日施行の政令320号（320/2026/NĐ-CP）。</li><li>現地報道によると、銀行を除く11分野の口座が2026年12月31日を期限とする対象になる。</li><li>銀行口座の期限は2027年6月30日とされる。</li><li>現地の法律情報サイトによると、期限超過そのものへの罰金や口座の自動凍結の定めは政令に無いが、分野別の法令には本人確認違反の罰則がある。</li></ul>",
+  "bodyHtml": "<h3>証券、通信、通販の出店者まで幅広く</h3><p>対象として挙げられているのは、証券、通信、電子商取引、電子インボイス、教育、運送、旅行、医薬品、診療、国内のSNSなどである。電子商取引では、販売者やライブ配信者、商品を紹介して報酬を得る人の口座が含まれる。</p><p>現地の法律情報サイトは期限を「遅くとも2026年12月31日より前」と記しており、30日中に済ませるのが無難といえる。証券口座の場合は、証券会社のアプリなどで申請し、VNeIDの側で同意する。VNeIDで本人確認を終えていることと、口座が連携されていることは別である点に注意が要る。</p><h3>直ちに凍結の定めは無いが、分野別の罰則に注意</h3><p>法律情報サイトのLuatVietnamは、未連携だけを理由にVNeIDが自動でロックされることは無いとしている。一方で、サービスを提供する側が認証を求め、一部の機能が使えなくなる可能性はあるという。同サイトは分野別の罰則にも触れている。電子商取引では2027年2月1日から、販売者などが本人確認の情報を示さなかったり、不正確な情報を出したりした場合、500万〜1,000万ドン（約6万1,000円）の罰金となる可能性がある。</p><p>期限前の混乱に乗じた詐欺にも警戒が要る。国家証券委員会は、VNeIDの手続きを装う手口に注意を呼びかけた。電話やメッセージで届いたリンクからは手続きをせず、公式のアプリを使うのが基本になる。</p><h3>外国人への適用は個別に確認を</h3><p>同じ政令により、適法に入国または滞在する外国人も、9月28日から電子識別アカウントを申請できるようになった。省レベルの公安の出入国管理部門に出向き、旅券を示して顔と指紋の登録を受ける。処理は最長で5営業日とされる。</p><p>Vietnam Briefingは、指定分野の口座は電子識別との連携が必要だとして、外資企業に対象の従業員と口座の洗い出しを勧めている。ただし、外国人の既存の口座の具体的な扱いは、確認できた解説では詳しく示されていない。駐在員は、証券会社や通信会社からの案内を個別に確かめるのが確実である。日系企業では、現地社員の個人名義で開いた業務用の口座が残っていないかも点検したい。</p>",
+  "sources": [
+    {
+      "name": "24h.com.vn",
+      "title": "2 ngày nữa đến hạn 11 tài khoản phải liên kết VNeID",
+      "url": "https://www.24h.com.vn/tin-tuc-trong-ngay/2-ngay-nua-den-han-11-tai-khoan-phai-lien-ket-vneid-c46a1823128.html",
+      "date": "2026-12-29"
+    },
+    {
+      "name": "LuatVietnam",
+      "title": "11 loại tài khoản phải liên kết VNeID trước 31/12/2026: Chậm thực hiện có sao không?",
+      "url": "https://luatvietnam.vn/hanh-chinh/11-loai-tai-khoan-phai-lien-ket-vneid-truoc-31-12-2026-cham-thuc-hien-co-sao-khong-570-117887-article.html",
+      "date": "2026-12-28"
+    },
+    {
+      "name": "ベトナム政府 政策サイト",
+      "title": "Nghị định số 320/2026/NĐ-CP về định danh và xác thực điện tử",
+      "url": "https://xaydungchinhsach.chinhphu.vn/nghi-dinh-so-320-2026-nd-cp-ve-dinh-danh-va-xac-thuc-dien-tu-119260815180442475.htm",
+      "date": "2026-08-15"
+    },
+    {
+      "name": "Tuổi Trẻ",
+      "title": "Sắp đến hạn liên kết tài khoản chứng khoán với VNeID, nhà đầu tư cần làm gì?",
+      "url": "https://tuoitre.vn/sap-den-han-lien-ket-tai-khoan-chung-khoan-voi-vneid-nha-dau-tu-can-lam-gi-1002612231049341.htm",
+      "date": "2026-12-23"
+    },
+    {
+      "name": "Vietnam Briefing",
+      "title": "Vietnam VNeID Rules for Foreigners Under Decree 320",
+      "url": "https://www.vietnam-briefing.com/news/vietnam-vneid-rules-foreigners-decree-320.html/",
+      "date": "2026-09-14"
+    }
+  ],
+  "seoTitle": "ベトナムVNeID連携、期限は年内",
+  "seoDescription": "ベトナムの国民IDアプリVNeIDと証券・通信などの口座を連携させる期限が年末に迫る。対象の11分野、遅れた場合の扱い、外国人と日系企業の注意点を解説する。",
+  "tags": [
+    "ベトナム",
+    "VNeID",
+    "政令320号",
+    "電子識別",
+    "証券口座",
+    "本人確認"
+  ],
+  "articleType": "news",
+  "language": "ja",
+  "publishAt": "2026-12-30T15:50:00+09:00",
+  "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/vietnam-vneid-account-linking-deadline-end-2026-decree-320-securities-telecom.png"
+}

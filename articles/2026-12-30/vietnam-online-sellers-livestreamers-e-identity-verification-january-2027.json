@@ -1,0 +1,58 @@
+{
+  "slug": "vietnam-online-sellers-livestreamers-e-identity-verification-january-2027",
+  "country": "ベトナム",
+  "category": "消費・小売",
+  "title": "ベトナム、ネット通販の販売者に電子本人確認を義務化 1月1日からライブ配信者も",
+  "lead": "ベトナムで2027年1月1日から、ネット通販の販売者やライブ配信で商品を売る人に電子的な本人確認が義務付けられる。電子商取引法と政令248号に基づく措置で、出店者の身元を国の番号と結び付ける。2026年の市場は約375億ドル（約6.1兆円）とされ、取引の透明化を急ぐ。",
+  "dataFigure": "375億ドル",
+  "dataLabel": "2026年のベトナムの電子商取引市場の規模（推定）",
+  "dataSource": "ベトナム通信（VietnamPlus）、2026年12月28日",
+  "summaryHtml": "<ul><li>電子商取引法と政令248号は7月1日に施行済みで、販売者などの電子的な本人確認は2027年1月1日に始まる。</li><li>1月からの電子確認では、個人は国民IDアプリのVNeID、企業は納税者番号を使う。</li><li>外国の売り手には7月から、有効期間が6カ月以上残る旅券などでの確認が求められている。</li><li>2026年の市場は前年より21.1%伸び、約375億ドルになったと推定される。</li></ul>",
+  "bodyHtml": "<h3>「誰が売っているか」を必ず確かめる</h3><p>対象は、通販サイトに出店する販売者のほか、ライブ配信で商品を紹介する人や、紹介の報酬を受け取る人に及ぶ。匿名に近い形で商品を売ることは難しくなる。別の政令320号では、9月28日より前に作った口座について、年内にVNeIDと連携させることも求められている。</p><p>背景には、偽物や違反品の広がりがある。2026年には11万8,000件を超える違反商品が削除され、3万1,000を超えるオンライン店舗が閉じられた。政府は偽造品対策の計画でも、2027〜28年に販売者らの本人確認を100%にする目標を掲げている。</p><h3>税の把握にもつながる</h3><p>本人確認は、税務の面でも意味を持つ。販売者の身元が番号で結び付けば、売上高と申告の内容を照らし合わせやすくなる。10月末までの電子商取引とデジタル事業からの税収は、前年より42%多い約241兆ドン（約1.5兆円）に達していた。</p><p>市場の拡大は続いている。ただし、取引の60%超はハノイとホーチミン市に集まる。本人確認の徹底で小規模な売り手が離れるのか、信頼が高まって地方にも利用が広がるのかは、今後の数字で確かめる必要がある。</p><h3>日系の売り手は書類と名義の準備を</h3><p>日本からベトナムの通販サイトに出店する場合は、どの書類と方法で確認を受けるのかを通販サイトに確かめたい。外国の組織が1月以降にどう電子確認を受けるかは、確認できた報道では明らかでない。現地の代理店や個人の名義で出店している場合は、実際の売り手と登録の内容が合っているかを見直したい。配信者に販売を頼む際も、相手が確認を済ませているかを契約の前に確かめるのが望ましい。</p><p>確認が終わっていない販売者の出品が1月1日に直ちに止まるかどうかは、確認できた報道では明らかでない。運用は通販サイトごとに差が出る可能性があり、各社からの通知を早めに確かめておきたい。偽物に悩んできた日本のブランドにとっては、売り手を特定しやすくなる利点も期待される。</p>",
+  "sources": [
+    {
+      "name": "Vietstock",
+      "title": "VNeID sắp có thay đổi lớn từ ngày 1/1/2027",
+      "url": "https://vietstock.vn/2026/12/vneid-sap-co-thay-doi-lon-tu-ngay-112027-4264-1528756.htm",
+      "date": "2026-12-29"
+    },
+    {
+      "name": "VietnamPlus",
+      "title": "Vietnam's e-commerce market surpasses 37 billion USD as transparency improves",
+      "url": "https://en.vietnamplus.vn/vietnams-e-commerce-market-surpasses-37-billion-usd-as-transparency-improves-post357937.vnp",
+      "date": "2026-12-28"
+    },
+    {
+      "name": "VietnamNet",
+      "title": "Vietnam's e-commerce market hits 37.5 billion as regulations tighten",
+      "url": "https://vietnamnet.vn/en/vietnam-s-e-commerce-market-hits-37-5-billion-as-regulations-tighten-2589192.html",
+      "date": "2026-12-28"
+    },
+    {
+      "name": "VnEconomy",
+      "title": "Vietnam tightens online seller verification as e-commerce tops $37 billion",
+      "url": "https://en.vneconomy.vn/vietnam-tightens-online-seller-verification-as-e-commerce-tops-37-billion.htm",
+      "date": "2026-12-07"
+    },
+    {
+      "name": "VnEconomy",
+      "title": "Vietnam to require electronic ID verification for all online sellers",
+      "url": "https://en.vneconomy.vn/vietnam-to-require-electronic-id-verification-for-all-online-sellers.htm",
+      "date": "2026-12-04"
+    }
+  ],
+  "seoTitle": "ベトナム通販、売り手の本人確認義務化",
+  "seoDescription": "ベトナムで2027年1月1日から、ネット通販の販売者やライブ配信者に電子本人確認が義務付けられる。対象者と確認の方法、日系企業の備えを解説する。",
+  "tags": [
+    "ベトナム",
+    "電子商取引",
+    "本人確認",
+    "政令248号",
+    "VNeID",
+    "ライブ配信"
+  ],
+  "articleType": "news",
+  "language": "ja",
+  "publishAt": "2026-12-30T17:20:00+09:00",
+  "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/vietnam-online-sellers-livestreamers-e-identity-verification-january-2027.png"
+}

@@ -1,0 +1,64 @@
+{
+  "slug": "malaysia-epf-excess-savings-withdrawal-threshold-rm1-2-million-2027",
+  "country": "マレーシア",
+  "category": "経済",
+  "title": "マレーシアの積立基金EPF、引き出し基準を120万リンギに上げ 2028年は130万リンギ",
+  "lead": "マレーシアの従業員積立基金（EPF）は、積立額が一定の水準を超えた55歳未満の会員が超過分を引き出せる制度で、基準額を2027年に120万リンギ（約4,660万円）へ上げる。いまの基準は110万リンギで、2028年には130万リンギにする。老後の資金を手厚く残す狙いで、現地社員の資産づくりにも関わる。",
+  "dataFigure": "120万リンギ",
+  "dataLabel": "2027年の超過分の引き出しの基準額",
+  "dataSource": "従業員積立基金（EPF）、2026年12月30日報道",
+  "summaryHtml": "<ul><li>基準額は、110万リンギ（約4,270万円）から2027年に120万リンギ、2028年に130万リンギ（約5,040万円）へ上がる。</li><li>基準を超える会員は、超過分を引き出すか、残して配当を受けるかを選べる。</li><li>この引き出しの制度は2007年に始まった。</li><li>EPFは、引き出しは選択肢の一つで、勧めるものではないとしている。</li></ul>",
+  "bodyHtml": "<h3>3年かけて10万リンギずつ</h3><p>EPFは2025年末に、55歳未満で積立額が多い会員向けの基準を見直すと発表していた。それまでの100万リンギを2026年に110万リンギとし、毎年10万リンギ（約388万円）ずつ上げる計画で、2027年はその2年目に当たる。</p><p>到達点の130万リンギは、EPFが示す老後資金の3段階の目安のうち、最も高い水準と同じ額である。目安は、基礎が39万リンギ（約1,510万円）、十分な水準が65万リンギ（約2,520万円）とされる。引き出しの基準を、老後に必要な額の考え方にそろえる改定といえる。</p><h3>長くなる老後に備える</h3><p>背景には寿命の延びがある。EPFによると、60歳のマレーシア人の平均余命は20.1年で、女性は21.6年と男性の18.8年より長い。60歳で仕事をやめれば、20年を超える生活費を備える必要がある。</p><p>EPFは、働き続けて引き出しを遅らせた会員は、年5%の配当を前提に老後の資金を最大で40%増やせる可能性があるとの内部の試算も示した。前提を置いた計算であり、将来の配当を約束するものではない。</p><h3>日系企業は社員への説明に備えたい</h3><p>基準の対象になるのは積立額の多い会員で、日系企業でいえば勤続の長い管理職や専門職が中心になるとみられる。住宅の購入や教育費に超過分を充てようと考えていた社員は、2027年に引き出せる額が以前の想定より少なくなる場合がある。</p><p>今回の発表は引き出しの基準の話で、会社の拠出の割合の変更は伝えられていない。ただ、人事の窓口に質問が寄せられる可能性はあり、基準額と開始の時期を社内で共有しておくとよい。退職金や企業独自の積立を設けている会社では、公的な積立と合わせて老後の備えをどう説明するかが、人材をつなぎとめるうえでも意味を持つ。個々の引き出しの判断は、EPFの案内で確かめる必要がある。</p>",
+  "chart": {
+    "bars": [
+      {
+        "label": "2026年",
+        "value": 110,
+        "display": "110万"
+      },
+      {
+        "label": "2027年",
+        "value": 120,
+        "display": "120万"
+      },
+      {
+        "label": "2028年",
+        "value": 130,
+        "display": "130万"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "name": "The Sun（Bernama配信）",
+      "title": "EPF raises withdrawal threshold to RM1.2 million in 2027, RM1.3 million in 2028",
+      "url": "https://thesun.my/news/epf-raises-withdrawal-threshold-to-rm1-2-million-in-2027-rm1-3-million-in-2028/",
+      "date": "2026-12-30"
+    },
+    {
+      "name": "The Star（Bernama配信）",
+      "title": "EPF withdrawal facility threshold to rise to RM1.2mil in 2027",
+      "url": "https://www.thestar.com.my/news/nation/2026/12/30/epf-withdrawal-facility-threshold-to-rise-to-rm12mil-in-2027",
+      "date": "2026-12-30"
+    },
+    {
+      "name": "Bernama",
+      "title": "EPF Announces Policy And Product Enhancements Effective January 2026",
+      "url": "https://www.bernama.com/en/general/news.php?id=2507725",
+      "date": "2025-12-31"
+    }
+  ],
+  "seoTitle": "EPF、引き出し基準120万リンギに",
+  "seoDescription": "マレーシアの従業員積立基金（EPF）が、超過分を引き出せる基準額を2027年に120万リンギ、2028年に130万リンギへ上げる。背景と日系企業の対応を解説する。",
+  "tags": [
+    "マレーシア",
+    "EPF",
+    "従業員積立基金",
+    "退職積立",
+    "老後資金"
+  ],
+  "articleType": "news",
+  "language": "ja",
+  "publishAt": "2026-12-30T17:10:00+09:00",
+  "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/malaysia-epf-excess-savings-withdrawal-threshold-rm1-2-million-2027.png"
+}

@@ -1,0 +1,7 @@
+module.exports = (L, a) => {
+  const {C, g} = L;
+  const {sea, ground, hills, floor, clouds, skyline, blocks, bank, board, arrow, coins, bars, note, doc, gavel, stamp, phone, person, factory, parcel, magnifier, warn, env, tag, crane, plane, cship, train, track, palm, stall, shop, house, safe, tower, signal, flag, pylon, wire, bulb, chip, rack, gasPlant, barrier, route, car} = L;
+  const badge = g(610, 330, 1, `<rect x="-95" y="-70" width="190" height="130" rx="14" fill="#F7F4EE" stroke="${C.navy}" stroke-width="4"/><rect x="-95" y="-70" width="190" height="30" rx="12" fill="${C.teal}"/><circle cx="-48" cy="-6" r="17" fill="${C.gold}"/><path d="M-78 44 C-78 14 -18 14 -18 44 Z" fill="${C.navy}"/><rect x="6" y="-16" width="70" height="9" fill="#C3C9D6"/><rect x="6" y="6" width="54" height="9" fill="#C3C9D6"/>`);
+  const desk = `<rect x="740" y="446" width="230" height="14" fill="#9E8562"/><rect x="756" y="460" width="12" height="70" fill="#9E8562"/><rect x="942" y="460" width="12" height="70" fill="#9E8562"/><rect x="830" y="384" width="90" height="56" rx="5" fill="${C.navy}"/><rect x="838" y="391" width="74" height="42" fill="#CFE0EA"/><rect x="820" y="440" width="110" height="7" fill="#6B7686"/>`;
+  return { body: skyline('my', 160, 530, 0.95, '#C5D0C0') + floor(530) + person(340, 530, 1.3, C.navy) + person(425, 530, 1.3, C.red) + badge + stamp(700, 390, 0.8) + desk + flag('my', 1070, 330, 1, 200) };
+};

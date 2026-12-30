@@ -1,0 +1,66 @@
+{
+  "slug": "philippines-pcso-i-lotto-platform-pacific-online-consortium-2-29-billion-pesos",
+  "country": "フィリピン",
+  "category": "IT・スタートアップ",
+  "title": "フィリピンのネット宝くじ基盤、パシフィック・オンライン連合が22.9億ペソで落札",
+  "lead": "フィリピンの上場企業パシフィック・オンライン・システムズ（POSC）は12月29日、同社が率いる企業連合が宝くじのネット販売基盤を落札したと開示した。政府系の慈善宝くじ事務局（PCSO）との5年契約で、総額は約22.9億ペソ（約58億円）。2024年に止まったネット販売が再び動く可能性がある。",
+  "dataFigure": "22.9億ペソ",
+  "dataLabel": "ネット宝くじ基盤の落札額（5年間）",
+  "dataSource": "ビジネスワールド、2026年12月29日",
+  "summaryHtml": "<ul><li>落札額は22億8,888万8,888ペソで、約22.9億ペソ。予算の上限は23.13億ペソ（約59億円）だった。</li><li>企業連合の持ち分は、POSCが80%、2社が10%ずつ。</li><li>対象は「Iロト」の中核システムと、独占権の無い電子販売の代理契約。</li><li>契約の締結はこれからで、署名日と稼働の時期は示されていない。</li></ul>",
+  "bodyHtml": "<h3>外部の事業者をつなぐ「中央の拠点」</h3><p>報道によると、新しい基盤は中央の取りまとめ役として、PCSOが認めた複数のネット事業者をつなぎ、抽せんの結果や当せんのデータを配信する。企業連合も自社の電子的な窓口で販売できるが、販売の権利を独り占めする契約ではない。</p><p>賞金の構成や締め切りの時刻、抽せんの日程はPCSOが管理する。システムが原因で遅れが出た場合には、1件当たり100万ペソ（約254万円）の違約金が定められ、その後も1時間ごとに25万ペソ（約64万円）が加算される。公的なくじの信頼を、契約の条件で守る設計といえる。</p><h3>試験は2024年に停止、慎重な再出発</h3><p>POSCとPCSOは2023年に覚書を結び、同年12月にネット販売の試験を始めたが、2024年7月に止まった。今回は新しい政府調達法に基づく入札で、12月7日に開札された。条件を満たした応札者はこの企業連合だけだった。</p><p>ネット上の賭け事には、政府の姿勢が厳しくなっている。POSC自身も2026年2月、こうした姿勢を理由に、PCSOのウェブ版宝くじ「Eロト」の事業から退くと公表していた。この撤退の表明と今回の受注との関係は、確認できた報道では説明されていない。規制の方向が変われば、事業の前提が揺らぐ可能性もある。</p><h3>決済や本人確認の需要につながるか</h3><p>POSCは1995年から、ビサヤとミンダナオでPCSOに宝くじのシステムを貸し出してきた。小売店での販売を支えてきた会社が、ネットの中核も担う構図になる。</p><p>基盤が動き始めれば、電子マネーなどの決済や、年齢と本人の確認、不正な取引の監視といった周辺の需要が生まれる可能性がある。この件で日系企業の関与は確認できていない。フィリピンで決済や情報セキュリティーを手がける日系企業にとっては、接続できる事業者の条件がどう定まるかが、参入の余地を測る材料になりそうだ。まずは正式な契約の締結と、PCSOが示す稼働の日程が焦点になる。</p>",
+  "chart": {
+    "bars": [
+      {
+        "label": "予算上限",
+        "value": 23.13,
+        "display": "23.13億"
+      },
+      {
+        "label": "落札額",
+        "value": 22.9,
+        "display": "22.9億"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "name": "BusinessWorld",
+      "title": "Pacific Online joint venture wins P2.29-billion PCSO I-Lotto contract",
+      "url": "https://bworldonline.com/corporate/2026/12/29/803789/pacific-online-joint-venture-wins-p2-29-billion-pcso-i-lotto-contract/",
+      "date": "2026-12-29"
+    },
+    {
+      "name": "The Manila Times",
+      "title": "Pacific Online consortium wins five-year PCSO I-Lotto contract",
+      "url": "https://www.manilatimes.net/2026/12/29/business/pacific-online-consortium-wins-five-year-pcso-i-lotto-contract/2498593",
+      "date": "2026-12-29"
+    },
+    {
+      "name": "NewsBytes.PH",
+      "title": "PCSO moves to revive online lotto betting with P2.313-B contract",
+      "url": "https://newsbytes.ph/2026/12/29/pcso-moves-to-revive-online-lotto-betting-with-p2-313-b-contract/",
+      "date": "2026-12-29"
+    },
+    {
+      "name": "Focus Gaming News",
+      "title": "Pacific Online exits E-Lotto and online betting projects",
+      "url": "https://focusgn.com/asia-pacific/pacific-online-exits-e-lotto-and-online-betting-projects",
+      "date": "2026-02-16"
+    }
+  ],
+  "seoTitle": "比ネット宝くじ基盤、22.9億ペソ",
+  "seoDescription": "フィリピンのPOSCが率いる企業連合が、PCSOのネット宝くじ基盤を約22.9億ペソで落札した。仕組みと2024年に止まった試験の経緯、今後の焦点を解説する。",
+  "tags": [
+    "フィリピン",
+    "PCSO",
+    "宝くじ",
+    "パシフィック・オンライン",
+    "政府調達",
+    "電子決済"
+  ],
+  "articleType": "news",
+  "language": "ja",
+  "publishAt": "2026-12-30T17:30:00+09:00",
+  "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/philippines-pcso-i-lotto-platform-pacific-online-consortium-2-29-billion-pesos.png"
+}

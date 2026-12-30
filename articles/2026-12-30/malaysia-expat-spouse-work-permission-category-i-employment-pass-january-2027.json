@@ -1,0 +1,46 @@
+{
+  "slug": "malaysia-expat-spouse-work-permission-category-i-employment-pass-january-2027",
+  "country": "マレーシア",
+  "category": "政治・政策",
+  "title": "マレーシア、駐在員の配偶者に就労を認可へ 1月1日から、就労パスのカテゴリーIが対象",
+  "lead": "マレーシアは2027年1月1日から、一定の駐在員の配偶者に国内での就労を認める。就労パス（EP）のカテゴリーIを持つ人の配偶者が対象で、国営ベルナマ通信が12月30日に伝えた制度変更の一覧に盛り込まれた。共働き世帯の赴任を後押しする一方、条件の詳細は確かめる必要がある。",
+  "dataFigure": "1月1日",
+  "dataLabel": "駐在員の配偶者の就労を認める開始日（2027年）",
+  "dataSource": "ベルナマ通信、2026年12月30日",
+  "summaryHtml": "<ul><li>対象は、カテゴリーIの就労パス保持者の配偶者で、帯同者向けのディペンダント・パスを持つ人。</li><li>就労には所定の条件が付く。</li><li>カテゴリーIは、2026年6月から月給2万リンギ（約78万円）以上が基準とされる。</li><li>ほかの区分の就労パスを持つ人の配偶者に自動で適用されるわけではないと、駐在員向けメディアは説明する。</li></ul>",
+  "bodyHtml": "<h3>「帯同」のままで働ける道を開く</h3><p>駐在員の配偶者の就労は、10月に示された2027年度予算案に含まれていた。帯同者としての滞在資格を持つ配偶者が、条件の下で働けるようにする内容である。</p><p>転勤に合わせて配偶者が仕事を中断することは、海外赴任をためらう理由の一つになりやすい。高い技能を持つ人材を呼び込みたい政府にとって、家族ごと受け入れやすくする狙いがあるとみられる。</p><h3>給与の基準が分かれ目に</h3><p>カテゴリーIは就労パスの中で最も給与が高い区分である。駐在員向けメディアのExpatGoによれば、2026年6月1日から月給2万リンギ以上が基準になった。若手や中堅の駐在員は、給与の設定によってはほかの区分に入り、配偶者が対象から外れることがあり得る。</p><p>ExpatGoの10月の記事の時点では、認められる働き方や申請の手順といった条件の詳細は公表されていなかった。1月1日を過ぎてもすぐ働けるとは限らず、入国管理局などの案内を確かめてから動くのが安全である。</p><h3>統括拠点の優遇など、企業向けの変更も同日に</h3><p>同じ1月1日には、地域の統括などを担う「グローバル・サービス・ハブ」の優遇も見直される予定である。新しく認められる企業は対象の所得に5%の税率が適用され、期間は5年ずつ延長できる。これとは別に、国内の銀行から受ける外貨建て融資では、1月1日以降に結ぶ契約の印紙税に上限が設けられる。1億リンギ（約39億円）以下は2,000リンギ（約7万8,000円）、超える場合は5,000リンギ（約19万4,000円）である。</p><p>日系企業にとっては、人の派遣と拠点の置き方を合わせて見直す機会になる。まずは駐在員ごとに就労パスの区分を確かめ、配偶者が対象に入るかを整理しておきたい。勤務先が決まった後の社会保険や所得税の扱いも、専門家への確認が欠かせない。</p>",
+  "sources": [
+    {
+      "name": "Bernama",
+      "title": "Budget 2027: Initiatives, Regulation, Policies That Are Coming Into Force On Jan 1",
+      "url": "https://www.bernama.com/en/news.php?id=2653178",
+      "date": "2026-12-30"
+    },
+    {
+      "name": "ExpatGo",
+      "title": "Malaysia Budget 2027: Better Prospects for Expat Spouses and Digital Nomads",
+      "url": "https://www.expatgo.com/2026/10/12/malaysia-budget-2027-better-prospects-for-expat-spouses-and-digital-nomads/",
+      "date": "2026-10-12"
+    },
+    {
+      "name": "Media Selangor",
+      "title": "Global Services Hub to enjoy five pct preferential tax rate starting in January",
+      "url": "https://mediaselangor.com/en/2026/10/400260",
+      "date": "2026-10-09"
+    }
+  ],
+  "seoTitle": "マレーシア、駐在員の配偶者に就労認可",
+  "seoDescription": "マレーシアが2027年1月1日から、就労パスのカテゴリーIを持つ駐在員の配偶者に就労を認める。対象の範囲と就労の条件、日系企業が確かめたい点を解説する。",
+  "tags": [
+    "マレーシア",
+    "駐在員",
+    "就労パス",
+    "配偶者の就労",
+    "2027年度予算",
+    "グローバル・サービス・ハブ"
+  ],
+  "articleType": "news",
+  "language": "ja",
+  "publishAt": "2026-12-30T16:20:00+09:00",
+  "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/malaysia-expat-spouse-work-permission-category-i-employment-pass-january-2027.png"
+}

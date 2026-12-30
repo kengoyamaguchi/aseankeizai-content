@@ -1,0 +1,5 @@
+module.exports = (L, a) => {
+  const {C, g} = L;
+  const {sea, ground, hills, floor, clouds, skyline, blocks, bank, board, arrow, coins, bars, note, doc, gavel, stamp, phone, person, factory, parcel, magnifier, warn, env, tag, crane, plane, cship, train, track, palm, stall, shop, house, safe, tower, signal, flag, pylon, wire, bulb, chip, rack, gasPlant, barrier, route, car} = L;
+  return { sun: [1070, 130, 50], body: skyline('th', 130, 400, 0.7, '#D8CBB0') + blocks(560, 400, [[0, 50, 130], [58, 60, 180], [126, 46, 110], [180, 60, 150]], '#C9C3D0') + ground(400, '#B9A98A', 486) + sea(486, [[150, 560, 70], [900, 590, 90], [1040, 540, 60]]) + crane(330, 474, 1.3) + crane(490, 474, 1.3, C.navy) + [0, 1, 2].map(i => `<rect x="${640 + i * 62}" y="446" width="58" height="28" fill="${[C.red, C.teal, C.gold][i]}"/>`).join('') + [0, 1].map(i => `<rect x="${670 + i * 62}" y="418" width="58" height="28" fill="${[C.blue, C.red][i]}"/>`).join('') + cship(400, 565, 0.85, 1) + magnifier(900, 330, 1.2) + flag('th', 1080, 260, 1, 190) };
+};

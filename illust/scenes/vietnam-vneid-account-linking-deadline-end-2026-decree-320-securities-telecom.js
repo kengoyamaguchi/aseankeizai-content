@@ -1,0 +1,6 @@
+module.exports = (L, a) => {
+  const {C, g} = L;
+  const {sea, ground, hills, floor, clouds, skyline, blocks, bank, board, arrow, coins, bars, note, doc, gavel, stamp, phone, person, factory, parcel, magnifier, warn, env, tag, crane, plane, cship, train, track, palm, stall, shop, house, safe, tower, signal, flag, pylon, wire, bulb, chip, rack, gasPlant, barrier, route, car} = L;
+  const ui = `<rect x="-40" y="-84" width="80" height="54" rx="8" fill="${C.red}"/><circle cx="-20" cy="-62" r="10" fill="#F7F4EE"/><path d="M-36 -36 C-36 -50 -4 -50 -4 -36 Z" fill="#F7F4EE"/><rect x="4" y="-68" width="28" height="6" fill="#F7F4EE"/><rect x="4" y="-54" width="20" height="6" fill="#F7F4EE"/>` + [0, 1, 2].map(i => `<rect x="-40" y="${-16 + i * 30}" width="80" height="22" rx="5" fill="#E1E8F0"/><circle cx="-26" cy="${-5 + i * 30}" r="6" fill="${[C.teal, C.gold, C.blue][i]}"/>`).join('');
+  return { body: skyline('vn', 170, 530, 0.95, '#CBD5E1') + floor(530) + route([[520, 330], [610, 210], [700, 230]], C.navy, false) + route([[520, 360], [620, 350], [700, 360]], C.navy, false) + phone(440, 360, 1.4, ui) + board(710, 150, 200, 130, [0.2, 0.4, 0.35, 0.7, 0.9], C.teal) + tower(760, 530, 0.75) + parcel(880, 502, 1, C.gold) + person(600, 530, 1.1, C.navy) + flag('vn', 1070, 330, 1, 200) };
+};

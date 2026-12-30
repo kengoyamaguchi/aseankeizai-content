@@ -1,0 +1,66 @@
+{
+  "slug": "singapore-household-electricity-tariff-q1-2027-up-7-3-percent-town-gas-4-1",
+  "country": "シンガポール",
+  "category": "エネルギー・環境",
+  "title": "シンガポールの家庭向け電気料金、1〜3月は7.3%上げ 都市ガスも4.1%上昇",
+  "lead": "シンガポールの送配電大手SPグループ（SP Group）は12月30日、2027年1〜3月の家庭向け電気料金を前の四半期より7.3%引き上げると発表した。都市ガスも4.1%上がる。燃料高が理由で、10〜12月の値下げから一転して上昇となり、家計と企業の負担が増す。",
+  "dataFigure": "+7.3%",
+  "dataLabel": "2027年1〜3月の家庭向け電気料金（前四半期比、税抜き）",
+  "dataSource": "SPグループ、2026年12月30日",
+  "summaryHtml": "<ul><li>家庭向けの電気料金は7.3%上がり、消費税（GST）抜きで1kWh当たり28.59セントから30.68セントになる。</li><li>平均的な公営住宅（HDB）の4室タイプでは、月の電気代が7.86Sドル（約980円）増える。</li><li>シティ・エナジー（City Energy）の都市ガス料金は、1kWh当たり21.45セントから22.32セントへ4.1%上がる。</li><li>両社とも、燃料費が前の四半期より高くなったことを理由に挙げた。</li></ul>",
+  "bodyHtml": "<h3>値下げの効果は1四半期で薄れる</h3><p>SPグループの電気料金は、10〜12月に家庭向けで10.4%下がっていた。このときHDBの4室タイプの負担は月12.99Sドル（約1,620円）軽くなったが、今回の値上げでその6割ほどが打ち消される計算になる。SPグループは9月末の発表の際に、次の四半期は料金が上がる可能性を示していた。</p><p>GST込みの家庭向け料金は1kWh当たり33.44セントとなる。家庭以外を含む全体の料金も、平均で1kWh当たり2.09セント上がる。</p><h3>料金は直前の燃料価格で決まる</h3><p>シンガポールの規制料金は四半期ごとに見直される。電気料金のうち燃料に当たる部分は、直前の四半期の最初の2カ月半の天然ガス価格の平均で決まる。1〜3月分には10月1日から12月15日までの価格が反映された。</p><p>このため、中東情勢などで燃料価格が動くと、およそ1四半期遅れて料金に表れる。発電の燃料に輸入天然ガスを使うため、国際価格の影響を受ける。都市ガスの料金も同じ考え方で見直されている。</p><h3>日系企業は契約の形を確かめたい</h3><p>影響の出方は契約によって異なる。規制料金で電気を買っている小規模な店舗や事務所には、1月の使用分から値上げが及ぶ。小売事業者と固定料金で契約していれば、すぐには変わらないとみられるが、更新の時期には市場の水準が反映される可能性がある。</p><p>電気を多く使う飲食店や冷蔵倉庫、データセンター関連の事業では、固定料金の期間と更新月を点検しておきたい。エネルギー市場監督庁（EMA）も、燃料価格は今後も変動し得るとして、小売事業者の料金プランとの比較や節電を呼びかけている。</p>",
+  "chart": {
+    "bars": [
+      {
+        "label": "10-12月",
+        "value": 28.59,
+        "display": "28.59¢"
+      },
+      {
+        "label": "1-3月",
+        "value": 30.68,
+        "display": "30.68¢"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "name": "SP Group",
+      "title": "Electricity Tariff Revision for the Period 1 January to 31 March 2027",
+      "url": "https://www.spgroup.com.sg/about-us/media-resources/news-and-media-releases/Electricity-Tariff-Revision-for-the-Period-1-January-to-31-March-2027",
+      "date": "2026-12-30"
+    },
+    {
+      "name": "AsiaOne",
+      "title": "Electricity, gas to cost more for Singapore households as tariffs rise for first quarter of 2027",
+      "url": "https://www.asiaone.com/singapore/electricity-gas-cost-more-singapore-households-tariffs-rise-first-quarter-2027",
+      "date": "2026-12-30"
+    },
+    {
+      "name": "Stomp（The Straits Times）",
+      "title": "Singapore electricity tariff to increase in Q1 2027",
+      "url": "https://www.stomp.sg/trending-now/electricity-tariff-singapore-households-increase-7-3-first-quarter-2027",
+      "date": "2026-12-30"
+    },
+    {
+      "name": "SP Group",
+      "title": "Electricity Tariff Revision for the Period 1 October to 31 December 2026",
+      "url": "https://www.spgroup.com.sg/about-us/media-resources/news-and-media-releases/Electricity-Tariff-Revision-for-the-Period-1-October-to-31-December-2026",
+      "date": "2026-09-30"
+    }
+  ],
+  "seoTitle": "シンガポール電気料金、7.3%上げ",
+  "seoDescription": "シンガポールの2027年1〜3月の電気料金は家庭向けで7.3%、都市ガスは4.1%上がる。燃料高が理由。料金の決まり方と、日系企業が確かめたい契約の点を解説する。",
+  "tags": [
+    "シンガポール",
+    "電気料金",
+    "SPグループ",
+    "シティ・エナジー",
+    "EMA",
+    "都市ガス"
+  ],
+  "articleType": "news",
+  "language": "ja",
+  "publishAt": "2026-12-30T15:40:00+09:00",
+  "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/canva/singapore-household-electricity-tariff-q1-2027-up-7-3-percent-town-gas-4-1.jpg"
+}

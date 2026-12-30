@@ -1,0 +1,66 @@
+{
+  "slug": "philippine-peso-ends-2026-at-64-28-per-dollar-after-record-low-64-485",
+  "country": "フィリピン",
+  "category": "金融・市場",
+  "title": "フィリピンペソ、2026年は1ドル64.28ペソで終了 29日に一時64.485ペソの最安値",
+  "lead": "フィリピンペソは2026年最後の取引日となった12月29日、1ドル＝64.28ペソで取引を終えた。取引時間中には64.485ペソまで下げ、過去最安値を更新した。2025年末の58.79ペソから5.49ペソの下落で、輸入に頼る企業や、ペソで収益を上げる日系企業の採算に響くとみられる。",
+  "dataFigure": "64.28ペソ",
+  "dataLabel": "2026年最後の取引日の終値（1ドル当たり）",
+  "dataSource": "ビジネスワールド、2026年12月29日",
+  "summaryHtml": "<ul><li>29日の終値は1ドル（約162円）＝64.28ペソ、取引時間中の最安値は64.485ペソ。28日に付けた終値の最安値64.30ペソからは、わずかに戻した。</li><li>2025年末の58.79ペソと比べ、5.49ペソのペソ安となった。</li><li>中央銀行のレモロナ総裁は、ペソ安の大部分はドル高によるものだと説明している。</li><li>株価指数PSEiの年末の終値は5,725.05で、前年末を5.42%下回った。</li></ul>",
+  "bodyHtml": "<h3>10月に初の64ペソ台、年末に再び安値</h3><p>ペソは1月7日に終値で59.355ペソを付けて最安値を更新し、その後も下落が続いた。10月に初めて64ペソ台に入り、12月28日には終値の最安値を64.30ペソまで切り下げている。</p><p>年間の下落率は、計算の方法によって約8.5%とする報道と、約9.3%とする報道がある。どちらの数え方でも、1年でこれほど動けば、年初に立てた予算の為替の前提は大きく崩れる。</p><h3>ドル高に原油高が重なる</h3><p>中央銀行（BSP）のイーライ・レモロナ（Eli M. Remolona, Jr.）総裁は12月17日の会見で、年初来のペソの下落を約8%、ドルの上昇を約7.6%と説明した。総裁はまた、原油高と為替の二重の打撃を受けていると述べ、輸入に比べて輸出が少ない構造もペソの弱さの理由に挙げている。</p><p>総裁は、市場への介入や政策はペソの特定の水準を守るためではなく、通貨安による物価の上昇を抑えるためのものだとしている。中央銀行が水準そのものを防衛する姿勢を示していない以上、企業は一段の変動もあり得ると考えておく必要がある。</p><h3>2027年も弱含みの予想が並ぶ</h3><p>現地の専門家の間では、2027年もペソ安が続くとの見方が目立つ。チャイナバンキングのドミニ・ベラスケス（Domini S. Velasquez）氏は、下落の基調が続くとみる一方、原油価格が下がれば速度は緩むと予想する。アテネオ大学の研究者からは、2027年10〜12月期に65〜66ペソとの予測も出ている。いずれも予測であり、実現を約束するものではない。</p><p>日系企業への影響は、事業の型によって分かれる。部品や商品を輸入して国内で売る企業は仕入れの費用が膨らみやすい。反対に、輸出向けの製造業や、海外から業務を請け負うサービス業では、ペソ建ての人件費がドルで見て軽くなる。年明けの予算づくりでは、為替の前提を複数置き、値上げや調達先の見直しの条件を決めておくことが現実的とみられる。</p>",
+  "chart": {
+    "bars": [
+      {
+        "label": "25年末",
+        "value": 58.79,
+        "display": "58.79"
+      },
+      {
+        "label": "26年末",
+        "value": 64.28,
+        "display": "64.28"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "name": "BusinessWorld",
+      "title": "Peso's record lows, stock slump mark turbulent 2026",
+      "url": "https://bworldonline.com/top-stories/2026/12/29/803851/pesos-record-lows-stock-slump-mark-turbulent-2026/",
+      "date": "2026-12-29"
+    },
+    {
+      "name": "Daily Tribune",
+      "title": "Stocks, peso end 2026 in the red",
+      "url": "https://tribune.net.ph/2026/12/29/stocks-peso-end-2026-in-the-red-2",
+      "date": "2026-12-30"
+    },
+    {
+      "name": "GMA News",
+      "title": "Philippine peso hits 36 record lows in 2026",
+      "url": "https://www.gmanetwork.com/news/money/economy/1014064/philippine-peso-hits-36-record-lows-in-2026/story/",
+      "date": "2026-12-29"
+    },
+    {
+      "name": "The Manila Times",
+      "title": "Peso recovers; PSEi extends winning streak",
+      "url": "https://www.manilatimes.net/2026/12/30/business/top-business/peso-recovers-psei-extends-winning-streak/2498759",
+      "date": "2026-12-30"
+    }
+  ],
+  "seoTitle": "比ペソ、64.28ペソで26年終了",
+  "seoDescription": "フィリピンペソは2026年を1ドル64.28ペソで終えた。29日には一時64.485ペソの最安値を付けた。下落の背景、中央銀行の姿勢、日系企業への影響を解説する。",
+  "tags": [
+    "フィリピン",
+    "ペソ",
+    "為替",
+    "BSP",
+    "レモロナ総裁",
+    "PSEi"
+  ],
+  "articleType": "news",
+  "language": "ja",
+  "publishAt": "2026-12-30T16:30:00+09:00",
+  "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/philippine-peso-ends-2026-at-64-28-per-dollar-after-record-low-64-485.png"
+}
