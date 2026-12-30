@@ -1,0 +1,71 @@
+{
+  "slug": "malaysia-rts-link-monthly-pass-cabinet-paper-johor-singapore-commuters",
+  "country": "マレーシア",
+  "category": "不動産・インフラ",
+  "title": "マレーシア、越境鉄道RTSに月間定期を検討 運賃9リンギと9Sドル、2月開業へ",
+  "lead": "マレーシアのアンソニー・ローク（Anthony Loke）運輸相は12月28日、ジョホールバルとシンガポールを結ぶ鉄道RTSリンクについて、毎日通勤する自国民向けの月間定期を提案する閣議文書を準備していると発表した。22日に示された運賃に、負担が重いとの声が上がっていた。2027年2月の開業を控え、通勤客の足として定着するかを左右する。",
+  "dataFigure": "9リンギ",
+  "dataLabel": "ジョホールバル発の片道運賃（復路は9Sドル）",
+  "dataSource": "RTSオペレーションズ、2026年12月22日",
+  "summaryHtml": "<ul><li>標準の片道運賃は、ジョホールバル発が9リンギ（約350円）、シンガポール発が9シンガポールドル（約1,120円）。</li><li>月に20日往復すると、費用は757.80リンギ（約2万9,400円）になるとの試算がある。</li><li>定期の価格や対象の詳しい条件は決まっておらず、閣議の審議と承認のあとに公表する。</li><li>旅客の営業は2027年2月に始まる見通しで、安全の認証と両国の当局の承認が条件となる。</li></ul>",
+  "bodyHtml": "<h3>同じ「9」でも、帰りは3倍</h3><p>運賃は出発する国の通貨で払う。数字は同じ9でも、1シンガポールドルは約3.21リンギのため、シンガポールからの帰りはリンギに直すと約29リンギになる。通勤客の負担は、この帰りの運賃に集中する。</p><p>国営通信ベルナマによると、勤務先の多いシンガポールへ月20日通う場合の費用は757.80リンギとなる。同通信が紹介した交流サイト上の比較では、公共バスなら約404リンギ（約1万5,700円）で、行きだけ鉄道、帰りはバスという組み合わせなら約488リンギ（約1万8,900円）に収まる。通勤客からは、定期を使えば帰りが1回5〜6シンガポールドルほどになる水準を望む声が出ている。</p><h3>採算と使いやすさの板挟み</h3><p>運賃を決めたのは、マレーシアのプラサラナ（Prasarana Malaysia）とシンガポールのSMRTの合弁会社、RTSオペレーションズである。ローク氏は、運賃が両国の協定に沿って決められ、長く運行を続けるための採算も考えたものだと説明した。そのうえで、国民が使いやすい水準を保つことも大切だとし、定期という形で負担を和らげる考えを示した。</p><p>割引の費用を誰が負担するのかは明らかになっていない。政府が補助するのか、運営会社が収入の減少を受け入れるのかで、制度の続けやすさは変わる。</p><h3>ジョホールの拠点は通勤手段の再点検を</h3><p>RTSリンクは全長約4キロで、所要時間は約5分。混雑時は4分おき、それ以外は6分おきに走る。シンガポールは1月1日から、外国の乗用車の乗り入れ料金を1日35シンガポールドルから50シンガポールドル（約6,230円）に上げる。車から鉄道に移る人が増える可能性がある。</p><p>ジョホール州に工場や事務所を置く日系企業には、二つの面で影響する。シンガポールへ通いやすくなれば、賃金の高い側へ人材が流れる動きが強まるおそれがある。一方で、シンガポールの拠点と一体で人を動かしやすくもなる。始発は午前6時で、早番の勤務には間に合わない場合もある。通勤手当や勤務時間の見直しは、定期の中身が決まってから進めるのが現実的だろう。</p>",
+  "chart": {
+    "bars": [
+      {
+        "label": "鉄道往復",
+        "value": 757.8,
+        "display": "月758リンギ"
+      },
+      {
+        "label": "鉄道+バス",
+        "value": 488.16,
+        "display": "月488リンギ"
+      },
+      {
+        "label": "バス往復",
+        "value": 404.16,
+        "display": "月404リンギ"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "name": "The Star",
+      "title": "Cabinet paper on monthly RTS pass being prepared, says Loke",
+      "url": "https://www.thestar.com.my/news/nation/2026/12/28/cabinet-paper-on-monthly-rts-pass-being-prepared-says-loke",
+      "date": "2026-12-28"
+    },
+    {
+      "name": "Free Malaysia Today",
+      "title": "Govt mulls monthly pass for Malaysians using RTS Link",
+      "url": "https://www.freemalaysiatoday.com/category/nation/2026/12/28/govt-mulls-monthly-pass-for-malaysians-using-rts-link",
+      "date": "2026-12-28"
+    },
+    {
+      "name": "paultan.org",
+      "title": "Cabinet paper on mechanism to introduce a monthly RTS Link pass for Malaysians being prepared – Loke",
+      "url": "https://paultan.org/2026/12/29/proposed-mechanism-to-introduce-a-monthly-rts-link-pass-for-malaysians-being-prepared-loke/",
+      "date": "2026-12-29"
+    },
+    {
+      "name": "Bernama",
+      "title": "RTS Link: JB-Singapore Commuters Seek Monthly Passes, Discounted Fares",
+      "url": "https://bernama.com/en/general/news.php?id=2651198",
+      "date": "2026-12-23"
+    }
+  ],
+  "seoTitle": "越境鉄道RTS、月間定期を検討",
+  "seoDescription": "マレーシア運輸相が、ジョホールとシンガポールを結ぶRTSリンクの月間定期を閣議に諮る方針。運賃と通勤費の試算、2月の開業見通し、日系企業への影響を解説する。",
+  "tags": [
+    "マレーシア",
+    "RTSリンク",
+    "ジョホールバル",
+    "アンソニー・ローク",
+    "通勤",
+    "シンガポール"
+  ],
+  "articleType": "news",
+  "language": "ja",
+  "publishAt": "2026-12-30T11:20:00+09:00",
+  "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/malaysia-rts-link-monthly-pass-cabinet-paper-johor-singapore-commuters.png"
+}

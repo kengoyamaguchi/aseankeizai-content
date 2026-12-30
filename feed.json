@@ -1,7 +1,687 @@
 {
-  "generatedAt": "2026-12-30T07:34:35+09:00",
+  "generatedAt": "2026-12-30T09:35:01+09:00",
   "site": "東南アジア経済新聞",
   "articles": [
+    {
+      "slug": "singapore-stoneweg-europe-stapled-trust-sgx-approval-internalisation-94m-euro",
+      "country": "シンガポール",
+      "category": "不動産・インフラ",
+      "title": "シンガポール上場の欧州物流REIT、自社運用へ前進 SGXが新証券の上場を原則承認",
+      "lead": "欧州の物流施設などに投資するストーンウェグ・ヨーロッパ・ステープルド・トラスト（Stoneweg Europe Stapled Trust、SERT）は12月28日、新しい証券の上場についてシンガポール取引所（SGX）の原則承認を得たと発表した。親会社側から運用会社を買い取り、自社で運用する体制に移るための手続きの一つとなる。",
+      "dataFigure": "9,400万€",
+      "dataLabel": "運用会社などの買い取りの実質的な対価",
+      "dataSource": "SERTの発表、2026年9月28日",
+      "summaryHtml": "<ul><li>買い取りの実質的な対価は9,400万ユーロ（約163億円）。名目の対価は1億1,400万ユーロ（約197億円）で、差は割増価格での証券の引き受けによる。</li><li>スポンサーのSWIグループが新しい証券4,000万口を引き受け、約8,000万ユーロ（約139億円）を払い込む。</li><li>引き受けの価格は1口2ユーロで、9月24日時点の平均的な取引価格を33%上回る。</li><li>移行後の運用資産は約32億ユーロ（約5,540億円）に広がる見込み。</li></ul>",
+      "bodyHtml": "<h3>外部に払う運用報酬を内側に取り込む</h3><p>シンガポールの不動産投資信託（REIT）は、スポンサーの傘下にある運用会社に報酬を払って資産の運用を任せる形が一般的とされる。SERTはこの運用会社と、欧州の物流・軽工業施設を管理する組織をまとめて買い取る。欧州の10の国・地域とシンガポールにいる約100人の従業員が、SERTの96の物件を管理している。</p><p>会社側は、内製化によって1口当たりの分配金が2025年度の実績をもとにした試算で5.9%増えると説明する。運用報酬の支払いが無くなるうえ、ほかの投資家から預かる約8億2,000万ユーロ（約1,420億円）の資産の運用手数料も入るためである。ただし、これは会社側の試算で、実現を約束するものではない。</p><h3>原則承認は「お墨付き」ではない</h3><p>SGXの原則承認には条件が付く。上場規則を守ること、必要な場合に証券の保有者の承認を個別に得ること、集めた資金の使い道を開示することなどである。取引所は、承認が取引の良しあしを示すものではないとしている。</p><p>9月の発表では、取引の成立には当局の承認と、臨時総会での保有者の承認などが要るとしていた。SWIグループはSERTの28%を保有しており、売り手であると同時に大口の投資家でもある。スポンサーとの取引では、ほかの保有者にとって条件が公平かどうかが問われる。スポンサーが市場の取引価格を上回る価格で証券を引き受ける仕組みは、この点で注目される。</p><h3>日系の不動産会社にも通じる論点</h3><p>シンガポールの市場には、日系企業がスポンサーを務めるREITも上場している。スポンサーと投資家の利害をどうそろえるかは、共通の課題である。内製化が広がれば、運用報酬を収益の柱としてきたスポンサーは、事業の形を見直すことになる可能性がある。</p><p>一方で、自社で運用する体制には、人材の確保や経費の管理を自ら担う負担も伴う。規模が小さいREITでは、費用が見合わないこともあり得る。SERTが手続きを終え、試算どおりの効果を示せるかが、後に続く例が出るかどうかの試金石になるとみられる。</p>",
+      "sources": [
+        {
+          "name": "The Business Times",
+          "title": "Stoneweg Europe Stapled Trust gets in-principle nod to issue stapled securities for internalisation",
+          "url": "https://www.businesstimes.com.sg/companies-markets/stoneweg-europe-stapled-trust-gets-principle-nod-issue-stapled-securities-internalisation",
+          "date": "2026-12-28"
+        },
+        {
+          "name": "The Edge Singapore（Yahoo Finance）",
+          "title": "Stoneweg Europe Stapled Trust proposes to internalise manager and operating platform",
+          "url": "https://sg.finance.yahoo.com/news/stoneweg-europe-stapled-trust-proposes-154550673.html",
+          "date": "2026-09-28"
+        }
+      ],
+      "seoTitle": "欧州物流REIT、自社運用へ前進",
+      "seoDescription": "シンガポール上場の欧州物流REIT、SERTが運用会社の買い取りに向け、新証券の上場でSGXの原則承認を得た。内製化の仕組みと条件、日系の不動産会社への示唆を解説する。",
+      "tags": [
+        "シンガポール",
+        "REIT",
+        "Stoneweg",
+        "SWIグループ",
+        "SGX",
+        "物流施設"
+      ],
+      "articleType": "news",
+      "language": "ja",
+      "publishAt": "2026-12-30T12:10:00+09:00",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/singapore-stoneweg-europe-stapled-trust-sgx-approval-internalisation-94m-euro.png"
+    },
+    {
+      "slug": "vietnam-decree-453-2026-aviation-fines-inflight-smoking-10-million-dong",
+      "country": "ベトナム",
+      "category": "政治・政策",
+      "title": "ベトナム、機内喫煙の罰金上限を2倍の1,000万ドンに 政令453号、2月15日施行",
+      "lead": "ベトナム政府は、民間航空の違反に対する行政罰を定めた政令453号を12月25日付で公布した。2027年2月15日に施行する。機内での喫煙や電子たばこの使用には500万〜1,000万ドン（約3万〜6万円）の罰金を科し、上限を従来の2倍に引き上げる。出張者や駐在員も対象になる。",
+      "dataFigure": "1,000万ドン",
+      "dataLabel": "機内での喫煙に対する罰金の上限",
+      "dataSource": "ベトナム政府、政令453/2026/NĐ-CP",
+      "summaryHtml": "<ul><li>機内の喫煙の罰金は、従来の300万〜500万ドンから500万〜1,000万ドンに上がる。</li><li>安全に関する乗務員の指示に従わない行為も、500万〜1,000万ドンの対象となる。</li><li>許可なく航空機のドアを開ける行為には、3,000万〜4,000万ドン（約18万3,000〜24万4,000円）を定めた。</li><li>有効な耐空証明のない機体を運航した組織には、1億6,000万〜2億ドン（約98万〜122万円）を科す。</li></ul>",
+      "bodyHtml": "<h3>乗務員の指示違反は大幅な厳罰化</h3><p>新しい政令453号は、2018年に定めて2度改正した政令162号に代わる。日本語メディアのVIETJOによると、乗務員の指示に従わない行為の罰金は、従来の100万〜300万ドン（約6,100〜1万8,300円）から500万〜1,000万ドンに上がる。</p><p>空港での行為も細かく定めた。職員や乗客を脅したり侮辱したりすれば100万〜300万ドン、暴力をふるったり、制限区域に無断で入ったりすれば700万〜1,000万ドン（約4万2,700〜6万1,000円）となる。飛行中の機内で爆発物があるといった偽の情報を流す行為には、2,000万〜3,000万ドン（約12万2,000〜18万3,000円）を科す。</p><h3>金額の読み方には注意がいる</h3><p>共産党機関紙ニャンザンによると、政令の罰金は原則として組織に対する額で、個人は同じ違反でその半額になる。ただし、個人への額を別に定めた違反は除く。喫煙と乗務員の指示違反の500万〜1,000万ドン（約3万〜6万円）は、VIETJOが個人への罰金として伝えている。ほかの行為の金額が個人にそのまま当てはまるかは、条文で確かめる必要がある。</p><p>罰金のほかに、免許の1〜3カ月の停止や、違反に使った物の没収もある。違反を罰することができる期間は1年である。ベトナム人だけでなく、国内で違反した外国人や外国の組織にも適用される。</p><h3>出張者への周知と、ドローンの扱いに目を</h3><p>日系企業がまず取り組みたいのは、出張者と帯同する家族への周知である。施行日の2月15日は、2027年の旧正月（2月6日）から間もない時期にあたる。電子たばこを含めて機内で使えないことや、乗務員の指示の重みを、渡航の案内に加えておくとよい。</p><p>事業の面では、ドローンの規定が見落とされやすい。空港とその周辺で無許可で飛ばせば、6,000万〜8,000万ドン（約36万6,000〜48万8,000円）の罰金となる。工場の点検や測量、撮影に使う企業は、空港との距離と飛行の許可を改めて確かめたい。航空会社や空港で働く事業者にとっても、整備の記録や免許の管理の甘さが重い負担につながることになる。</p>",
+      "chart": {
+        "bars": [
+          {
+            "label": "旧規定",
+            "value": 500,
+            "display": "500万ドン"
+          },
+          {
+            "label": "新規定",
+            "value": 1000,
+            "display": "1,000万"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "name": "ニャンザン（Nhân Dân）",
+          "title": "Từ 15/2/2027, nhiều vi phạm trong lĩnh vực hàng không bị phạt tới 200 triệu đồng",
+          "url": "https://nhandan.vn/tu-1522027-nhieu-vi-pham-trong-linh-vuc-hang-khong-bi-phat-toi-200-trieu-dong-post1013911.html",
+          "date": "2026-12-28"
+        },
+        {
+          "name": "VIETJO",
+          "title": "機内での喫煙、罰金上限を旧規定の2倍に引き上げ　27年2月から",
+          "url": "https://www.viet-jo.com/news/law/261228124809.html",
+          "date": "2026-12-29"
+        }
+      ],
+      "seoTitle": "ベトナム、機内喫煙の罰金上限を2倍に",
+      "seoDescription": "ベトナムが航空の行政罰を強化。機内喫煙の罰金上限は2倍の1,000万ドンに。2027年2月15日施行の政令453号の要点と、出張者やドローンを使う企業の注意点を解説する。",
+      "tags": [
+        "ベトナム",
+        "政令453号",
+        "航空",
+        "罰金",
+        "電子たばこ",
+        "ドローン"
+      ],
+      "articleType": "news",
+      "language": "ja",
+      "publishAt": "2026-12-30T12:00:00+09:00",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/vietnam-decree-453-2026-aviation-fines-inflight-smoking-10-million-dong.png"
+    },
+    {
+      "slug": "indonesia-excise-stamp-2027-design-per-14-bc-2026-tobacco-alcohol-colors",
+      "country": "インドネシア",
+      "category": "政治・政策",
+      "title": "インドネシア、2027年の酒・たばこ納税帯紙を規定 輸入酒は度数別に3色",
+      "lead": "インドネシアの関税・消費税総局が、2027年に使う酒とたばこの納税帯紙の形やデザインを定めた規則「PER-14/BC/2026」が12月下旬に伝わった。区分ごとに色を分け、製造者や輸入者を示す文字も入れる。帯紙は物品税を納めた証しで、酒類やたばこを造る企業、輸入する企業は表示の確認が欠かせない。",
+      "dataFigure": "3色",
+      "dataLabel": "輸入酒の帯紙の色（青・橙・紫）",
+      "dataSource": "関税・消費税総局の規則 PER-14/BC/2026",
+      "summaryHtml": "<ul><li>規則は11月25日に定められ、同じ日に施行された。</li><li>輸入酒の帯紙は、度数5%までが青、5%超〜20%が橙、20%超〜55%が紫となる。</li><li>国内産の酒は、度数5%超〜20%が緑、20%超〜55%が赤。</li><li>外国から入るたばこ製品は赤、国内産は工場の規模や製品の種類で緑、灰、橙、青に分ける。</li></ul>",
+      "bodyHtml": "<h3>帯紙は「納税の証明書」</h3><p>納税帯紙は、物品税を払ったことを示すために商品に貼る紙である。偽造を防ぐため、専用の用紙と印刷を使う。規則（PER-14/BC/2026）によると、国の紋章、総局の紋章、税率、会計年度、小売価格や内容量を必ず載せる。</p><p>酒の帯紙には、輸入か国内産かの区別、区分、アルコール度数、QRコードなども入る。1枚の大きさは縦横1.9センチと7.4センチで、1シートに60枚が並ぶ。帯紙には製造者や輸入者の名前に由来する8文字と2桁の番号も付き、誰の商品かをたどれる。たばこでは、一部の工場の製品がこの表示の対象になる。</p><h3>デザインは毎年変わる</h3><p>税務専門メディアのDDTCNewsによると、帯紙のデザインは安全性を高めるため毎年変わり、主に色と図柄が改められる。同メディアは、規則の狙いとして法的な確実さと、物品税の監督やサービスの強化を挙げた。</p><p>取り締まりの必要は大きい。財務省によると、2026年11月までに違法なたばこの摘発は1万9,293件と前年同期から7.7%増え、押収は19億本に上った。同じ期間の物品税の収入は203.2兆ルピア（約1.8兆円）で、2.5%増えている。違法品が広がれば、税収だけでなく、税を納める企業の売り上げも損なわれる。</p><h3>輸入酒を扱う日系企業は表示の点検を</h3><p>日本酒や焼酎、ウイスキーをインドネシアに輸入する企業や、それを仕入れる飲食店にも関わる。日本酒の多くは度数が5%超〜20%の区分に入るとみられ、輸入品なら橙の帯紙となる。20%を超える焼酎やウイスキーは紫が目印になる。</p><p>飲食店や小売店では、2027年の帯紙が貼られた商品なら、区分に合った色かどうかが正規品を見分ける手がかりの一つになる。ただし、2026年の帯紙を貼った在庫をいつまで売れるかなど、切り替えの細かな扱いは報道では触れられていない。輸入代理店や通関業者を通じて、当局の案内を確かめておきたい。</p>",
+      "sources": [
+        {
+          "name": "CNBC Indonesia",
+          "title": "Bea Cukai Rilis Aturan Baru Pita Cukai Rokok dan Miras, Berlaku 2027",
+          "url": "https://www.cnbcindonesia.com/news/20261229071622-4-797921/bea-cukai-rilis-aturan-baru-pita-cukai-rokok-dan-miras-berlaku-2027",
+          "date": "2026-12-29"
+        },
+        {
+          "name": "DDTCNews",
+          "title": "Jelang 2027, DJBC Rilis Aturan Baru Soal Desain Pita Cukai",
+          "url": "https://news.ddtc.co.id/berita/nasional/1825233/jelang-2027-djbc-rilis-aturan-baru-soal-desain-pita-cukai",
+          "date": "2026-12-28"
+        },
+        {
+          "name": "BCA Sekuritas（IQPlus）",
+          "title": "Kemenkeu: Penerimaan Bea Cukai Capai Rp294,6 Triliun per November 2026",
+          "url": "https://bcasekuritas.co.id/latest-news/news/kemenkeu-penerimaan-bea-cukai-capai-rp2946-triliun-per-november-2026",
+          "date": "2026-12-14"
+        }
+      ],
+      "seoTitle": "インドネシア、27年の酒類納税帯紙を規定",
+      "seoDescription": "インドネシアが2027年の酒・たばこの納税帯紙のデザインを定めた。輸入酒は度数別に青・橙・紫の3色。規則の中身と、日本酒などを扱う日系企業の確認点を解説する。",
+      "tags": [
+        "インドネシア",
+        "納税帯紙",
+        "物品税",
+        "酒類",
+        "たばこ",
+        "関税・消費税総局"
+      ],
+      "articleType": "news",
+      "language": "ja",
+      "publishAt": "2026-12-30T11:50:00+09:00",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/indonesia-excise-stamp-2027-design-per-14-bc-2026-tobacco-alcohol-colors.png"
+    },
+    {
+      "slug": "philippines-japan-500-million-yen-grant-barmm-public-hospitals-equipment",
+      "country": "フィリピン",
+      "category": "政治・政策",
+      "title": "日本、フィリピンに5億円の無償資金協力 バンサモロの公立病院に医療機材",
+      "lead": "フィリピン財務省は、日本から5億円（約1億9,820万ペソ）の無償資金協力を受けると発表した。ミンダナオ島のバンサモロ・ムスリム・ミンダナオ自治地域（BARMM）の公立病院が使う医療機材の購入に充てる。返済の要らない資金で、財政の負担を増やさずに、自治地域の医療設備を整える。",
+      "dataFigure": "5億円",
+      "dataLabel": "BARMMの公立病院向けの無償資金協力",
+      "dataSource": "フィリピン財務省の発表、2026年12月29日報道",
+      "summaryHtml": "<ul><li>日本政府の「経済社会開発計画」の枠組みによる無償資金で、フィリピン側に返済の義務はない。</li><li>財務省の国際金融グループが、日本政府との調整にあたる。</li><li>公立病院の設備を良くすることで、国民皆保険の取り組みを後押しする。</li><li>日本は2022年6月にも、同じ地域の病院の医療機材に5億円の無償資金協力を決めている。</li></ul>",
+      "bodyHtml": "<h3>和平が進む地域の医療を支える</h3><p>BARMMは、長年の紛争を経て自治が認められたイスラム教徒の多い地域である。財務省は、機材がそろえば公立病院がより安定した診療を行え、住民が医療を受けやすくなると説明する。フレデリック・ゴー（Frederick Go）財務長官は声明で、医療への投資は国の未来への投資だと述べた。</p><p>今回の支援（約1億9,820万ペソ）は融資ではないため、元本も利息も生じない。どの病院に何を入れるのか、機材がいつ届くのかは、報道の時点では示されていない。</p><h3>2022年にも同額の協力</h3><p>在フィリピン日本大使館によると、両国は2022年6月9日にも、BARMMの病院に医療機材を贈る5億円の無償資金協力の文書を交わした。このときは地域の主要な10の病院を対象に、透析装置や酸素の配管、集中治療室のベッドなどを挙げていた。</p><p>金額も地域も同じだが、今回の協力との関係は、財務省の発表を伝えた報道からは分からない。日本大使館は2022年の署名の際、経済から海上の安全、ミンダナオの和平まで幅広い分野で支援を続けると表明していた。</p><h3>機材の維持と調達先が焦点に</h3><p>日本の無償資金協力は、現地の医療機器の市場にも関わる。どの国の製品を対象とするかなど、調達の条件が決まれば、日本の医療機器メーカーや現地の代理店に参入の機会が生まれる可能性がある。</p><p>一方で、機材は届いてからの維持が難しい。電力や部品の供給、扱える技師の数がそろわなければ、使われないまま傷むおそれがある。保守の契約や研修を含めた提案ができるかが、企業にとっても現地の病院にとっても重要になるとみられる。日本政府側の発表と、対象の病院、機材の一覧が次の確認点となる。</p>",
+      "sources": [
+        {
+          "name": "The Manila Times",
+          "title": "Japan extends P198M grant for BARMM hospitals",
+          "url": "https://www.manilatimes.net/2026/12/30/business/top-business/japan-extends-p198m-grant-for-barmm-hospitals/2498754",
+          "date": "2026-12-30"
+        },
+        {
+          "name": "BusinessWorld",
+          "title": "Japan provides ¥500M for healthcare in BARMM",
+          "url": "https://bworldonline.com/economy/2026/12/29/803869/japan-provides-%C2%A5500m-for-healthcare-in-barmm/",
+          "date": "2026-12-29"
+        },
+        {
+          "name": "在フィリピン日本国大使館",
+          "title": "Japan, Philippines sign ODA Grant Agreements Providing Medical Equipment to BARMM and Generators to PCG",
+          "url": "https://www.ph.emb-japan.go.jp/itpr_en/11_000001_00872.html",
+          "date": "2022-06-10"
+        }
+      ],
+      "seoTitle": "日本、比バンサモロの病院に5億円",
+      "seoDescription": "日本がフィリピンのバンサモロ自治地域の公立病院に、医療機材を購入する5億円の無償資金協力。2022年の同額の協力との比較と、医療機器の関連企業への意味を解説する。",
+      "tags": [
+        "フィリピン",
+        "無償資金協力",
+        "BARMM",
+        "ミンダナオ",
+        "医療機器",
+        "ODA"
+      ],
+      "articleType": "news",
+      "language": "ja",
+      "publishAt": "2026-12-30T11:40:00+09:00",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/philippines-japan-500-million-yen-grant-barmm-public-hospitals-equipment.png"
+    },
+    {
+      "slug": "thailand-cabinet-6-5-billion-baht-watershed-forest-flood-landslide-17-provinces",
+      "country": "タイ",
+      "category": "エネルギー・環境",
+      "title": "タイ閣議、北部17県の防災に65.3億バーツ 森の再生と洪水・土砂崩れの警報網",
+      "lead": "タイ政府は12月29日の閣議で、北部17県の水源の森を再生し、洪水や土砂崩れを防ぐ計画を承認した。総額は65億2,830万バーツ（約311億円）で、警報の仕組みづくりも含む。2024年に北部を襲った大規模な水害を受けた対策で、被災後の救済にとどまらず、事前の予防にも力を入れる。",
+      "dataFigure": "65.3億バーツ",
+      "dataLabel": "北部17県の森林再生・防災計画の総額",
+      "dataSource": "タイ首相府、2026年12月29日",
+      "summaryHtml": "<ul><li>計画は3つの事業、34の活動からなり、天然資源・環境省が提案した。</li><li>最も大きいのは森を防災の区域として整える事業で、54億303万バーツ（約258億円）を充てる。</li><li>洪水と土砂崩れの警報システムには11億1,140万バーツ（約53億円）を使い、北部に自動の気象観測装置を50カ所置く。</li><li>チェンマイ県とチェンライ県で先に始め、5年で持続的な効果を出すことを目指す。</li></ul>",
+      "bodyHtml": "<h3>予算の8割超を森の再生に</h3><p>計画の中心は、水源となる森の再生である。総額65億2,830万バーツの8割超を、保全林や国有の保護林の回復、土地の使い方の区分け、森への侵入の防止などに充てる。森が雨水を受け止める力を高め、下流に一気に流れ込む水と土砂を減らす狙いだ。</p><p>残りの大半は警報の整備に回す。ピン川、ヨム川、ナーン川の30の支流域を対象に、チェンマイ、ランプーン、プレー、ナーン、ウッタラディットの各県で住民の備えも強める。2024年に崩れた斜面の再発防止には1,387万バーツ（約6,620万円）を使い、1年以内に最初の成果を出すとしている。</p><h3>効果が出るまでの時間をどう埋めるか</h3><p>ラリダー（ลลิดา เพริศวิวัฒนา）副報道官は、被災したあとの救済だけでなく、危険を源から減らすことを重んじるのがアヌティン（Anutin Charnvirakul）首相の政権の方針だと説明した。</p><p>もっとも、木が育ち、土をつかむまでには年月がかかる。政府が5年という期間を示したのもそのためとみられる。それまでの間は、警報を早く正確に届けられるかが被害を左右する。国家水資源庁は、観測した雨量などを国の水データの仕組みに即時につなぎ、避難の訓練も行うよう求めた。</p><p>予算は2027年度に配分済みの分から使い、足りなければ計画を組み替えたうえで追加を求める。65.3億バーツの全額を新たに確保したわけではなく、実際の進み具合は各年度の予算に左右される。</p><h3>北部の拠点は警報の情報源を確かめたい</h3><p>対象の17県は、上流のチェンライ、チェンマイから、下流のナコンサワン、ウタイタニーまで広がる。北部に工場や農産物の調達先を持つ日系企業にとって、2024年のような水害は操業や物流を止める危険となる。</p><p>新しい警報網が動き出せば、出荷の前倒しや従業員の避難を早めに判断しやすくなる。まずは拠点や仕入れ先が対象の流域に入るかを調べ、県や防災当局から警報を受け取る方法を確かめておくことが、事業を続けるための備えになりそうだ。</p>",
+      "chart": {
+        "bars": [
+          {
+            "label": "森の整備",
+            "value": 54.03,
+            "display": "54.0億"
+          },
+          {
+            "label": "警報網",
+            "value": 11.11,
+            "display": "11.1億"
+          },
+          {
+            "label": "再発防止",
+            "value": 0.14,
+            "display": "0.14億"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "name": "MGR Online",
+          "title": "ครม.เคาะแผนฟื้นฟูป่าต้นน้ำกันท่วม-ดินถล่มยั่งยืน วงเงิน 6.5 พันล.ครอบคลุม 17 จว.เหนือ เป้าเห็นผลใน 5 ปี",
+          "url": "https://mgronline.com/politics/detail/9690000122054",
+          "date": "2026-12-29"
+        },
+        {
+          "name": "Naewna",
+          "title": "ครม. เห็นชอบแผนฟื้นฟูป่าต้นน้ำ ป้องกันน้ำท่วม–ดินถล่มอย่างยั่งยืน กรอบวงเงิน 6,528.30 ล้าน ครอบคลุม 17 จังหวัดภาคเหนือ",
+          "url": "https://www.naewna.com/n/top-stories/303481/",
+          "date": "2026-12-29"
+        }
+      ],
+      "seoTitle": "タイ、北部の森林防災に65.3億バーツ",
+      "seoDescription": "タイ閣議が北部17県の森林再生と警報網の整備に65.3億バーツを承認。2024年の水害を受けた予防策の中身と、北部に拠点を持つ日系企業の備えを解説する。",
+      "tags": [
+        "タイ",
+        "森林再生",
+        "洪水",
+        "土砂崩れ",
+        "チェンマイ",
+        "防災"
+      ],
+      "articleType": "news",
+      "language": "ja",
+      "publishAt": "2026-12-30T11:30:00+09:00",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/thailand-cabinet-6-5-billion-baht-watershed-forest-flood-landslide-17-provinces.png"
+    },
+    {
+      "slug": "malaysia-rts-link-monthly-pass-cabinet-paper-johor-singapore-commuters",
+      "country": "マレーシア",
+      "category": "不動産・インフラ",
+      "title": "マレーシア、越境鉄道RTSに月間定期を検討 運賃9リンギと9Sドル、2月開業へ",
+      "lead": "マレーシアのアンソニー・ローク（Anthony Loke）運輸相は12月28日、ジョホールバルとシンガポールを結ぶ鉄道RTSリンクについて、毎日通勤する自国民向けの月間定期を提案する閣議文書を準備していると発表した。22日に示された運賃に、負担が重いとの声が上がっていた。2027年2月の開業を控え、通勤客の足として定着するかを左右する。",
+      "dataFigure": "9リンギ",
+      "dataLabel": "ジョホールバル発の片道運賃（復路は9Sドル）",
+      "dataSource": "RTSオペレーションズ、2026年12月22日",
+      "summaryHtml": "<ul><li>標準の片道運賃は、ジョホールバル発が9リンギ（約350円）、シンガポール発が9シンガポールドル（約1,120円）。</li><li>月に20日往復すると、費用は757.80リンギ（約2万9,400円）になるとの試算がある。</li><li>定期の価格や対象の詳しい条件は決まっておらず、閣議の審議と承認のあとに公表する。</li><li>旅客の営業は2027年2月に始まる見通しで、安全の認証と両国の当局の承認が条件となる。</li></ul>",
+      "bodyHtml": "<h3>同じ「9」でも、帰りは3倍</h3><p>運賃は出発する国の通貨で払う。数字は同じ9でも、1シンガポールドルは約3.21リンギのため、シンガポールからの帰りはリンギに直すと約29リンギになる。通勤客の負担は、この帰りの運賃に集中する。</p><p>国営通信ベルナマによると、勤務先の多いシンガポールへ月20日通う場合の費用は757.80リンギとなる。同通信が紹介した交流サイト上の比較では、公共バスなら約404リンギ（約1万5,700円）で、行きだけ鉄道、帰りはバスという組み合わせなら約488リンギ（約1万8,900円）に収まる。通勤客からは、定期を使えば帰りが1回5〜6シンガポールドルほどになる水準を望む声が出ている。</p><h3>採算と使いやすさの板挟み</h3><p>運賃を決めたのは、マレーシアのプラサラナ（Prasarana Malaysia）とシンガポールのSMRTの合弁会社、RTSオペレーションズである。ローク氏は、運賃が両国の協定に沿って決められ、長く運行を続けるための採算も考えたものだと説明した。そのうえで、国民が使いやすい水準を保つことも大切だとし、定期という形で負担を和らげる考えを示した。</p><p>割引の費用を誰が負担するのかは明らかになっていない。政府が補助するのか、運営会社が収入の減少を受け入れるのかで、制度の続けやすさは変わる。</p><h3>ジョホールの拠点は通勤手段の再点検を</h3><p>RTSリンクは全長約4キロで、所要時間は約5分。混雑時は4分おき、それ以外は6分おきに走る。シンガポールは1月1日から、外国の乗用車の乗り入れ料金を1日35シンガポールドルから50シンガポールドル（約6,230円）に上げる。車から鉄道に移る人が増える可能性がある。</p><p>ジョホール州に工場や事務所を置く日系企業には、二つの面で影響する。シンガポールへ通いやすくなれば、賃金の高い側へ人材が流れる動きが強まるおそれがある。一方で、シンガポールの拠点と一体で人を動かしやすくもなる。始発は午前6時で、早番の勤務には間に合わない場合もある。通勤手当や勤務時間の見直しは、定期の中身が決まってから進めるのが現実的だろう。</p>",
+      "chart": {
+        "bars": [
+          {
+            "label": "鉄道往復",
+            "value": 757.8,
+            "display": "月758リンギ"
+          },
+          {
+            "label": "鉄道+バス",
+            "value": 488.16,
+            "display": "月488リンギ"
+          },
+          {
+            "label": "バス往復",
+            "value": 404.16,
+            "display": "月404リンギ"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "name": "The Star",
+          "title": "Cabinet paper on monthly RTS pass being prepared, says Loke",
+          "url": "https://www.thestar.com.my/news/nation/2026/12/28/cabinet-paper-on-monthly-rts-pass-being-prepared-says-loke",
+          "date": "2026-12-28"
+        },
+        {
+          "name": "Free Malaysia Today",
+          "title": "Govt mulls monthly pass for Malaysians using RTS Link",
+          "url": "https://www.freemalaysiatoday.com/category/nation/2026/12/28/govt-mulls-monthly-pass-for-malaysians-using-rts-link",
+          "date": "2026-12-28"
+        },
+        {
+          "name": "paultan.org",
+          "title": "Cabinet paper on mechanism to introduce a monthly RTS Link pass for Malaysians being prepared – Loke",
+          "url": "https://paultan.org/2026/12/29/proposed-mechanism-to-introduce-a-monthly-rts-link-pass-for-malaysians-being-prepared-loke/",
+          "date": "2026-12-29"
+        },
+        {
+          "name": "Bernama",
+          "title": "RTS Link: JB-Singapore Commuters Seek Monthly Passes, Discounted Fares",
+          "url": "https://bernama.com/en/general/news.php?id=2651198",
+          "date": "2026-12-23"
+        }
+      ],
+      "seoTitle": "越境鉄道RTS、月間定期を検討",
+      "seoDescription": "マレーシア運輸相が、ジョホールとシンガポールを結ぶRTSリンクの月間定期を閣議に諮る方針。運賃と通勤費の試算、2月の開業見通し、日系企業への影響を解説する。",
+      "tags": [
+        "マレーシア",
+        "RTSリンク",
+        "ジョホールバル",
+        "アンソニー・ローク",
+        "通勤",
+        "シンガポール"
+      ],
+      "articleType": "news",
+      "language": "ja",
+      "publishAt": "2026-12-30T11:20:00+09:00",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/malaysia-rts-link-monthly-pass-cabinet-paper-johor-singapore-commuters.png"
+    },
+    {
+      "slug": "singapore-f-and-b-closures-2916-january-october-2026-rent-manpower",
+      "country": "シンガポール",
+      "category": "消費・小売",
+      "title": "シンガポールの飲食店、10カ月で2,916件が廃業 老舗の閉店相次ぎ、前年通年に迫る",
+      "lead": "シンガポールで2026年、老舗や著名な飲食店の閉店が相次いだ。CNAが12月30日、年内に姿を消した店や施設を振り返った。会計企業規制庁（ACRA）のデータでは、飲食業の廃業は1〜10月に2,916件に達し、2025年通年の3,074件に迫る。費用の増加と高い家賃が重く、出店を考える日系の外食企業にも参考になる。",
+      "dataFigure": "2,916件",
+      "dataLabel": "飲食業の廃業（2026年1〜10月）",
+      "dataSource": "ACRAのデータ、VnExpressが2026年11月29日に報道",
+      "summaryHtml": "<ul><li>月別では3月の603件が最も多い。9月は278件、10月は284件だった。</li><li>1〜7月の飲食業の廃業は2,101件で、前年同期から25.1%増えた。同じ期間に2,594件が新たに登録した。</li><li>海鮮料理のジャンボ・シーフード（Jumbo Seafood）は、1987年に開いた1号店を9月30日に閉じた。</li><li>米国発のフーターズ（Hooters）は1月31日に最後の店を閉じ、シンガポールから撤退した。</li></ul>",
+      "bodyHtml": "<h3>家賃、人手、後継ぎ　理由はさまざま</h3><p>CNAがまとめた2026年の閉店には、長く親しまれた店が並ぶ。広東料理のウィンセン・ファッティーズ（Wing Seong Fatty’s）は、後継者がいないことを理由に、100年続いた家族経営に6月に幕を下ろした。ジェラートのトムズ・パレット（Tom’s Palette）も10月に21年の歴史を終えた。</p><p>事情は店によって違う。フーターズの責任者は、長引く人手不足と売り上げの不振を理由に挙げた。ジャンボ・シーフードの1号店は、賃貸契約の満了と一帯の再開発が重なったもので、ほかの店の営業は続ける。閉店のすべてを不況の表れとみるのは早計だろう。</p><h3>廃業も多いが、参入はそれを上回る</h3><p>数字を見ると、入れ替わりの速さが際立つ。1〜7月の廃業は前年同期から25.1%増えたが、新しい登録は約500件多かった。1〜10月でも新規の登録は3,747件と、廃業を831件上回る。3月の廃業が多いのは、当局が活動実態のない事業者の登録の抹消を強めたことも影響した可能性がある。参入しやすく、客の好みも変わりやすいため、飲食業はもともと入れ替わりが激しい。</p><p>全業種でも、1〜7月の廃業は3万8,146件と12.8%増えた。最も増え方が大きかったのは建設業で、約47%増の2,127件だった。飲食はそれに次ぐ。なお、この統計は登録を取り消した事業者の数で、営業をやめても登録を残す店は含まない。店舗の数とは一致しない点に注意がいる。</p><h3>家賃の固定費が分かれ目に</h3><p>2025年12月に店を閉じたある料理人は、地元紙ストレーツ・タイムズに、家賃は固定で容赦なくかかるが客はそうではないと語った。予約が好調でも、客単価が少し下がるだけで赤字が一気に膨らんだという。</p><p>日系の外食企業にとって、シンガポールは東南アジア展開の足がかりとなる市場である。閉店の増加は、良い立地に空きが出る機会にもなり得る。その場合も、売り上げが数カ月落ち込んでも耐えられる家賃かどうか、少ない人数で回せる店づくりかどうかを、出店の前に確かめておきたい。年末年始の商戦を越えたあとの廃業の動きが、2027年の環境を測る目安になりそうだ。</p>",
+      "sources": [
+        {
+          "name": "CNA",
+          "title": "Snow City, Wing Seong Fatty’s, Pangdemonium and other familiar names we said goodbye to in 2026",
+          "url": "https://www.channelnewsasia.com/lifestyle/living/singapore-places-closed-2026-snow-city-harbourfront-centre-6731261",
+          "date": "2026-12-30"
+        },
+        {
+          "name": "VnExpress International",
+          "title": "Singapore sees over 2,900 food and beverage closures in 10 months",
+          "url": "https://e.vnexpress.net/news/travel/food-recipes/singapore-sees-over-2-900-food-and-beverage-closures-in-10-months-5150551.html",
+          "date": "2026-11-29"
+        },
+        {
+          "name": "Asia News Network（The Straits Times）",
+          "title": "Business closures in Singapore jump almost 13 percent, but openings still outpace shutdowns",
+          "url": "https://asianews.network/business-closures-in-singapore-jump-almost-13-percent-but-openings-still-outpace-shutdowns/",
+          "date": "2026-08-28"
+        }
+      ],
+      "seoTitle": "シンガポール飲食店、廃業2,916件",
+      "seoDescription": "シンガポールの飲食業の廃業は2026年1〜10月に2,916件。老舗の閉店も相次いだ。家賃や人手不足などの背景と、新規の参入が上回る実態、日系外食の留意点を解説する。",
+      "tags": [
+        "シンガポール",
+        "外食",
+        "ACRA",
+        "ジャンボ・シーフード",
+        "フーターズ",
+        "家賃"
+      ],
+      "articleType": "news",
+      "language": "ja",
+      "publishAt": "2026-12-30T11:10:00+09:00",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/singapore-f-and-b-closures-2916-january-october-2026-rent-manpower.png"
+    },
+    {
+      "slug": "vietnam-fruit-vegetable-exports-2026-10-06-billion-dollars-china-66-percent",
+      "country": "ベトナム",
+      "category": "貿易・物流",
+      "title": "ベトナムの青果輸出、2026年は初の100億ドル超え 17.5%増、中国向けが66%",
+      "lead": "ベトナムの2026年の青果輸出が100.6億ドル（約1.63兆円）を超え、初めて100億ドルの大台に乗った。ベトナム青果協会（Vinafruit）の速報値をVnExpressが12月30日に伝えた。前年比17.5%増で、上位10市場がそろって購入を増やした。ただ中国向けが約66%を占め、一つの市場への依存が課題となる。",
+      "dataFigure": "100.6億ドル",
+      "dataLabel": "2026年の青果の輸出額（速報）",
+      "dataSource": "ベトナム青果協会、2026年12月",
+      "summaryHtml": "<ul><li>12月の輸出額は8億7,040万ドル（約1,410億円）の見込みで、前年同月を9.7%上回る。</li><li>中国向けは60億ドル（約9,720億円）を超え、21%増えた。2位の米国の割合は7%に届かない。</li><li>1〜11月はオランダ向けが約40%、ドイツ向けが34%、マレーシア向けが27%伸びた。</li><li>加工品の割合は25〜30%で、協会は今後数年で40〜50%に高まるとみる。</li></ul>",
+      "bodyHtml": "<h3>3年でほぼ2倍、けん引役はドリアン</h3><p>輸出額は2023年の50.6億ドル（約8,190億円）から、2024年に71.2億ドル（約1.15兆円）、2025年に85.6億ドル（約1.39兆円）と増えてきた。2026年は前年を17.5%上回る100.6億ドルとなり、3年でほぼ2倍になった計算である。</p><p>主役はドリアンだ。協会の報告では2026年の輸出額が40億ドル（約6,480億円）を超えた。中国が生と冷凍のドリアンの輸入を認めたことが、伸びを支えた。長い目で見た生産基盤の拡大もあり、協会によると果樹の栽培面積は約60万ヘクタールから130万ヘクタール超に増えた。</p><h3>中国依存と「2割の損失」</h3><p>協会のダン・フック・グエン（Đặng Phúc Nguyên）事務局長は、中国の消費者に選ばれる理由として、輸送距離の短さ、価格、鮮度を挙げた。その一方でVnExpressは、輸出の約66%が向かう中国が輸入の政策を変えたり品質の検査を厳しくしたりすれば、業界がリスクにさらされると指摘する。</p><p>もう一つの弱点は、収穫したあとの扱いにある。収穫後の損失は約20%に上り、冷蔵の物流網は足りず、物流費は競合国より高い。深い加工を施せば、品目によっては生鮮のまま売る場合の2〜3倍に輸出の価値を高められるとされるが、設備には大きな資金がいる。</p><h3>日本向けも2桁増、冷蔵物流に商機</h3><p>日本は主要な輸出先の一つで、1〜10月の輸出額は12%増の2.94億ドル（約476億円）を超えた。日本の食品商社や小売業にとって、ベトナムは果物や冷凍野菜の調達先として存在感を増している。残留農薬の管理や産地の番号による追跡など、輸入国の基準を満たせる産地と組めるかが調達の安定を左右しそうだ。</p><p>冷蔵倉庫や低温の輸送、急速冷凍、包装といった分野では、日系企業の技術が生きる余地がある。協会は中国以外の市場の開拓と加工の強化を掲げており、設備の需要は続くとみられる。通関に基づく確定値で大台が確かめられるかも見ておきたい。</p>",
+      "chart": {
+        "bars": [
+          {
+            "label": "2023年",
+            "value": 50.6,
+            "display": "50.6億"
+          },
+          {
+            "label": "2024年",
+            "value": 71.2,
+            "display": "71.2億"
+          },
+          {
+            "label": "2025年",
+            "value": 85.6,
+            "display": "85.6億"
+          },
+          {
+            "label": "2026年",
+            "value": 100.6,
+            "display": "100.6億"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "name": "VnExpress",
+          "title": "Các thị trường tăng mua, xuất khẩu rau quả lần đầu vượt 10 tỷ USD",
+          "url": "https://vnexpress.net/cac-thi-truong-tang-mua-xuat-khau-rau-qua-lan-dau-vuot-10-ty-usd-5161472.html",
+          "date": "2026-12-30"
+        },
+        {
+          "name": "Mekong ASEAN",
+          "title": "Ngành rau quả Việt Nam và thách thức sau mốc xuất khẩu 10 tỷ USD",
+          "url": "https://mekongasean.vn/nganh-rau-qua-viet-nam-va-thach-thuc-sau-moc-xuat-khau-10-ty-usd-63158.html",
+          "date": "2026-12-22"
+        },
+        {
+          "name": "VietnamPlus",
+          "title": "Vietnam’s fruit, vegetable exports approach 10 bln USD in 11 months",
+          "url": "https://en.vietnamplus.vn/vietnams-fruit-vegetable-exports-approach-10-bln-usd-in-11-months-post356132.vnp",
+          "date": "2026-11-27"
+        }
+      ],
+      "seoTitle": "ベトナムの青果輸出、初の100億ドル超え",
+      "seoDescription": "ベトナムの2026年の青果輸出は速報で100.6億ドルと初の大台。中国向けが66%を占める。ドリアンの伸び、収穫後の損失、日本向けの動きと日系企業の商機を解説する。",
+      "tags": [
+        "ベトナム",
+        "青果",
+        "ドリアン",
+        "ベトナム青果協会",
+        "輸出",
+        "コールドチェーン"
+      ],
+      "articleType": "news",
+      "language": "ja",
+      "publishAt": "2026-12-30T11:00:00+09:00",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/vietnam-fruit-vegetable-exports-2026-10-06-billion-dollars-china-66-percent.png"
+    },
+    {
+      "slug": "philippines-dominion-holdings-tampakan-copper-gold-merger-sec-application",
+      "country": "フィリピン",
+      "category": "企業・産業",
+      "title": "比ドミニオン、タンパカン銅・金鉱の傘下入りへ合併申請 純資産263億ペソを取り込む",
+      "lead": "フィリピンの上場持ち株会社ドミニオン・ホールディングス（Dominion Holdings）は12月28日、2社を吸収する合併の承認を証券取引委員会（SEC）に申請した。実現すれば、国内最大の未開発の銅・金鉱とされるタンパカン鉱山の事業会社を傘下に収め、263億ペソ（約668億円）の純資産を取り込む。",
+      "dataFigure": "263億ペソ",
+      "dataLabel": "合併で取り込む純資産（帳簿価格）",
+      "dataSource": "ドミニオンの開示、2026年12月29日",
+      "summaryHtml": "<ul><li>吸収するのはインドフィル・リソーシズ・フィリピンズ（Indophil Resources Phils.）とソナー・ホールディングス（Sonar Holdings）の2社。</li><li>2社は、鉱山の権利を持つサギタリウス・マインズ（Sagittarius Mines）の議決権を合わせて100%握る。</li><li>新株を約160.9億株発行し、発行済み株式は21.6億株から約182.5億株に増える。</li><li>SECの承認と新株の発行は、2027年2〜3月の完了を目指す。</li></ul>",
+      "bodyHtml": "<h3>二つの創業家が組む鉱業の持ち株会社</h3><p>ドミニオンは、シー（Sy）家が過半を握り、コンスンヒ（Consunji）家はDFCホールディングスを通じて少数の持ち分を持ち、事業面の提携相手となる。会長はイシドロ・コンスンヒ（Isidro A. Consunji）氏が務める。8月には銅山を持つアトラス・コンソリデーテッド・マイニングの株式20.43%を取得しており、鉱業への投資を軸とする会社に姿を変えつつある。</p><p>申請では、発行できる株式の総額を34.2億ペソ（約87億円）から300億ペソ（約762億円）に増やすことも求めた。合併の比率は、インドフィル株1株にドミニオン株13.1212株、ソナー株1株に同1,490.0693株とした。取り込む純資産の263億ペソは帳簿上の価格で、鉱山の将来の価値を評価した額ではない。</p><h3>世界有数の資源量、生産開始は早くて2028年</h3><p>タンパカンは南部ミンダナオ島の南コタバト州にある。推定の資源量は銅が1,500万トン、金が1,790万オンスとされる。規模の大きさは早くから知られていたが、開発には至っていない。</p><p>ドミニオンのフレデリック・ディブンシオ（Frederic DyBuncio）社長は以前、生産の開始を2028年か2029年と見込むと述べた。鉱山の開発には多額の資金がいる。上場会社の傘下に入れば株式市場から資金を集めやすくなる、というのが会社の説明だ。SECの承認後に、株式の追加公募も行うとしている。</p><h3>銅の調達先として注目、手続きはなお途上</h3><p>銅は送電線や電気自動車、データセンターに欠かせず、日本の商社や製錬会社も調達先の分散を進めているとみられる。日本に近いフィリピンで大型の鉱山が動き出せば、選択肢の一つになり得る。鉱山の機械や発電、港湾の設備にも商機が生まれる可能性がある。</p><p>ただし、合併はSECの承認が前提で、証券取引所の要件も残る。ドミニオン株の売買は8月20日に止まり、11月下旬の時点で再開日は決まっていなかった。資金の調達、環境対策、地元の理解と、鉱山の開発そのものに必要な段階はその先にある。まずは2〜3月に承認が下りるかが焦点となる。</p>",
+      "chart": {
+        "bars": [
+          {
+            "label": "合併前",
+            "value": 21.6,
+            "display": "21.6億株"
+          },
+          {
+            "label": "合併後",
+            "value": 182.5,
+            "display": "182.5億株"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "name": "Daily Tribune",
+          "title": "Dominion files SEC application for Tampakan merger",
+          "url": "https://tribune.net.ph/2026/12/29/dominion-files-sec-application-for-tampakan-merger",
+          "date": "2026-12-29"
+        },
+        {
+          "name": "The Philippine Star",
+          "title": "Dominion Holdings moves closer to Tampakan project takeover",
+          "url": "https://www.philstar.com/business/2026/12/29/2579635/dominion-holdings-moves-closer-tampakan-project-takeover",
+          "date": "2026-12-29"
+        },
+        {
+          "name": "InsiderPH",
+          "title": "Sy, Consunji families clear another hurdle to Tampakan backdoor listing",
+          "url": "https://insiderph.com/sy-consunji-families-clear-another-hurdle-to-tampakan-backdoor-listing",
+          "date": "2026-11-25"
+        }
+      ],
+      "seoTitle": "比ドミニオン、銅・金鉱の合併を申請",
+      "seoDescription": "フィリピンのドミニオンが、未開発の大型銅・金鉱タンパカンを傘下に収める合併をSECに申請。純資産263億ペソを取り込む。手続きの見通しと日系企業への意味を解説。",
+      "tags": [
+        "フィリピン",
+        "ドミニオン・ホールディングス",
+        "タンパカン",
+        "銅",
+        "鉱業",
+        "SEC"
+      ],
+      "articleType": "news",
+      "language": "ja",
+      "publishAt": "2026-12-30T10:50:00+09:00",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/philippines-dominion-holdings-tampakan-copper-gold-merger-sec-application.png"
+    },
+    {
+      "slug": "indonesia-premium-rice-shortage-modern-retail-11-percent-supply-aprindo",
+      "country": "インドネシア",
+      "category": "消費・小売",
+      "title": "インドネシアの量販店で高級米が品薄 納入は必要量の11%どまり、上限価格が壁に",
+      "lead": "インドネシア小売業者協会（Aprindo）は12月29日、スーパーなど近代的な小売店で高級米が手に入りにくくなっていると明らかにした。必要な量に対する納入の割合は2024年の47%から2026年は11%に下がった。仕入れ値が政府の決めた上限の小売価格に迫り、納入が細っている。",
+      "dataFigure": "11%",
+      "dataLabel": "量販店への高級米の納入の割合（2026年）",
+      "dataSource": "インドネシア小売業者協会、2026年12月29日",
+      "summaryHtml": "<ul><li>高級米の小売価格の上限は、第1地域で1キロ1万4,900ルピア（約133円）。</li><li>5キロ袋の仕入れ値は7万4,200〜7万4,400ルピアで、上限の7万4,500ルピア（約663円）との差は100〜300ルピアしかない。</li><li>もみの価格は一部の地域で1キロ8,800ルピア（約78円）まで上がった。</li><li>専門家は、主な収穫期が2027年4月にずれ込み、それまで米価が高止まりするとみる。</li></ul>",
+      "bodyHtml": "<h3>売っても1袋100〜300ルピア</h3><p>Aprindoのソリヒン（Solihin）会長は、店に並べても数分で売り切れる状態だと説明した。協会によると、必要量に対する納入の割合は2024年が47%、2025年が34%で、2026年は11%まで落ちた。</p><p>背景にあるのは、上限価格と仕入れ値の逆転に近い関係である。5キロ袋を1つ売って得られる差額は最大でも300ルピア（約2.7円）にすぎない。会長は、利益が出ないどころか赤字の小売業者も多いと述べた。上限を守らなければならない量販店には納めにくいとする仕入れ先もあり、ほかの商品と合わせて買うよう求める例もあるという。いずれも小売業者側の説明である。</p><h3>在庫はあるのに店頭に無い</h3><p>全国の米の在庫は潤沢とされるが、量販店の棚には届いていない。精米業者と米の事業者でつくる団体PERPADIのストアルト・アリムソ（Sutarto Alimoeso）会長は、もみの値上がりを主な原因に挙げた。1キロ6,500〜7,000ルピア（約58〜62円）でも農家には十分な利益が出るとみており、今の上限価格は妥当だという立場だ。対策として、食糧公社ブログ（Bulog）が3月までに200万〜300万トンの備蓄米を市場に出すよう求めた。</p><p>値上がりは高級米に限らない。中央銀行の食料価格の統計では、12月29日にすべての等級の米が前の調査より上がった。中級の米は1キロ1万6,800〜1万6,950ルピア（約150円）、最も高い等級は1万8,300ルピア（約163円）である。</p><h3>4月まで続く見通し、外食や給食にも影響</h3><p>ランプン大学のブスタヌル・アリフィン（Bustanul Arifin）教授は、作付けの遅れで主な収穫期が4月にずれ、値上がりは2月に始まる断食月ラマダンのころまで続くと予測する。食品の需要が増える時期と、供給の少ない時期が重なる形になる。</p><p>日系の小売業や外食、社員食堂を持つ工場にとっては、価格よりも量の確保が先の課題になりそうだ。量販店の棚に頼らず、複数の仕入れ先や等級の違う米を組み合わせる備えが要る。上限価格の見直しか、備蓄米の放出か。政府の判断が、ラマダン前の物価を左右するとみられる。</p>",
+      "chart": {
+        "bars": [
+          {
+            "label": "2024年",
+            "value": 47,
+            "display": "47%"
+          },
+          {
+            "label": "2025年",
+            "value": 34,
+            "display": "34%"
+          },
+          {
+            "label": "2026年",
+            "value": 11,
+            "display": "11%"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "name": "detikFinance",
+          "title": "Beras Premium Langka di Ritel Modern, Pengusaha: Kita Anggap Barang Gaib",
+          "url": "https://finance.detik.com/berita-ekonomi-bisnis/d-8818948/beras-premium-langka-di-ritel-modern-pengusaha-kita-anggap-barang-gaib",
+          "date": "2026-12-29"
+        },
+        {
+          "name": "IDX Channel",
+          "title": "Beras Premium Langka di Ritel Modern, Aprindo Beberkan Penyebabnya",
+          "url": "https://www.idxchannel.com/economics/beras-premium-langka-di-ritel-modern-aprindo-beberkan-penyebabnya",
+          "date": "2026-12-29"
+        },
+        {
+          "name": "Kontan",
+          "title": "Panen Raya Mundur, Harga Beras Berpotensi Terus Naik pada Awal 2027",
+          "url": "https://nasional.kontan.co.id/news/panen-raya-mundur-harga-beras-berpotensi-terus-naik-pada-awal-2027",
+          "date": "2026-12-29"
+        }
+      ],
+      "seoTitle": "インドネシアの量販店で高級米が品薄",
+      "seoDescription": "インドネシアの量販店で高級米の納入が必要量の11%に低下。仕入れ値が政府の上限価格に迫るためで、米価は4月まで高止まりの見方。小売・外食への影響を解説する。",
+      "tags": [
+        "インドネシア",
+        "米",
+        "Aprindo",
+        "PERPADI",
+        "ブログ",
+        "上限小売価格"
+      ],
+      "articleType": "news",
+      "language": "ja",
+      "publishAt": "2026-12-30T10:40:00+09:00",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/indonesia-premium-rice-shortage-modern-retail-11-percent-supply-aprindo.png"
+    },
+    {
+      "slug": "thailand-corporate-bonds-1-06-trillion-baht-maturing-2027-january-12-issuers",
+      "country": "タイ",
+      "category": "金融・市場",
+      "title": "タイの社債、2027年に1.06兆バーツが満期 1月は12社が起債を計画、多くが借り換え",
+      "lead": "タイで2027年に満期を迎える社債は797銘柄、約1.06兆バーツ（約5兆円）に上る。経済紙ターンセータキットが12月29日、タイ債券市場協会（ThaiBMA）の集計をもとに伝えた。約61%が上半期に集中し、1月に起債を計画する12社の8割超が返済資金に充てる。取引先の資金繰りを見るうえで、年前半が節目となる。",
+      "dataFigure": "1.06兆バーツ",
+      "dataLabel": "2027年に満期を迎える社債の残高",
+      "dataSource": "タイ債券市場協会の集計、2026年12月",
+      "summaryHtml": "<ul><li>満期を迎える社債は長期が498銘柄、短期が299銘柄で、金額の79.3%を長期が占める。</li><li>四半期別では4〜6月期が約3,428億バーツ（約1.6兆円）と最も多く、1〜3月期の約3,011億バーツ（約1.4兆円）が続く。</li><li>1月に購入の申し込みを始める社債は12社の25本。金利は年2.25〜7.45%と幅が広い。</li><li>2026年の社債の発行額は約8,200億バーツ（約3.9兆円）の見込みで、目標を約600億バーツ（約2,860億円）下回る。</li></ul>",
+      "bodyHtml": "<h3>上半期に6割、返済の山は4〜6月期</h3><p>ThaiBMAの集計では、2027年に満期を迎える社債は797銘柄、約1.06兆バーツある。このうち1〜6月の分が535銘柄、約6,439億バーツ（約3.1兆円）で、全体の約61%を占める。下半期は減り、7〜9月期が約2,154億バーツ（約1兆円）、10〜12月期が約1,966億バーツ（約9,400億円）と、いずれも山となる4〜6月期の6割前後にとどまる。</p><p>企業は手元の現金や銀行の融資で返すこともできるが、多くは新しい社債を出して古い社債を返す。1月の起債は、その動きを映す。12社のうち約83%が、集めた資金の全部か一部を満期の返済に使うとしている。</p><h3>金利は低いが、恩恵には差</h3><p>環境は追い風だ。タイの10年物国債の利回りは約1.98〜1.99%で、米国の5.08%を大きく下回る。信用力の高い大手には、5年物の社債を年2%未満で出せるところもある。ThaiBMAのアリヤー・ティラナプラキット（อริยา ติรณะประกิจ）専務理事は、2027年の社債市場が前年より広がるとの見方を示した。</p><p>ただし、中身は前向きな投資より借り換えが中心になるという。景気の伸びが高くなく、大手でも事業の拡大に慎重な企業が多いためである。1月の起債の金利に2.25%から7.45%までの開きがあることは、信用力などによって資金の調達費用に大きな差があることを示す。格付けが低い、または格付けの無い企業は、高い金利を示さなければ資金を集めにくい。</p><h3>日系企業は取引先の返済時期に目配りを</h3><p>日系企業にとっては、現地の取引先や合弁相手の信用を見直すきっかけになる。社債で資金を集めている企業であれば、満期の時期と借り換えの見通しを確かめておきたい。不動産の開発会社には高い金利で起債する例があり、建設や住宅設備など関連業種では、支払いの条件に影響が出ないか注意がいる。</p><p>一方、信用力の高い企業には、低い金利で長めの資金を確保する機会でもある。大型の満期が集まる4〜6月期を市場がこなせるかが、2027年の企業金融を占う材料になるとみられる。</p>",
+      "chart": {
+        "bars": [
+          {
+            "label": "1-3月",
+            "value": 3011,
+            "display": "3,011億"
+          },
+          {
+            "label": "4-6月",
+            "value": 3428,
+            "display": "3,428億"
+          },
+          {
+            "label": "7-9月",
+            "value": 2154,
+            "display": "2,154億"
+          },
+          {
+            "label": "10-12月",
+            "value": 1966,
+            "display": "1,966億"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "name": "ターンセータキット（Thansettakij）",
+          "title": "หุ้นกู้ปี 70 ครบกำหนด 1.06 ล้านล้าน เปิดโผ 25 รุ่นใหม่ ม.ค. ดอกเบี้ยสูงสุด 7.45%",
+          "url": "https://www.thansettakij.com/finance/stockmarket/676629",
+          "date": "2026-12-29"
+        },
+        {
+          "name": "ターンセータキット（Thansettakij）",
+          "title": "หุ้นกู้ปี 70 ครบดีล 1.06 ล้านล้านเร่งโรลโอเวอร์รับดอกเบี้ยต่ำ",
+          "url": "https://www.thansettakij.com/finance/stockmarket/675722",
+          "date": "2026-12-12"
+        }
+      ],
+      "seoTitle": "タイの社債、27年に1.06兆バーツ満期",
+      "seoDescription": "タイで2027年に満期を迎える社債は約1.06兆バーツ。約61%が上半期に集中し、1月に起債する12社の多くが借り換え目的。金利の差と日系企業の留意点を解説する。",
+      "tags": [
+        "タイ",
+        "社債",
+        "ThaiBMA",
+        "借り換え",
+        "企業金融"
+      ],
+      "articleType": "news",
+      "language": "ja",
+      "publishAt": "2026-12-30T10:30:00+09:00",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/thailand-corporate-bonds-1-06-trillion-baht-maturing-2027-january-12-issuers.png"
+    },
+    {
+      "slug": "malaysia-erl-klia-ekspres-fare-hike-rm65-january-2027-book-ahead-discount",
+      "country": "マレーシア",
+      "category": "観光・航空",
+      "title": "KLIA空港鉄道、1月から大人片道65リンギに値上げ 現行運賃での購入は31日まで",
+      "lead": "マレーシアの空港鉄道を運営するエクスプレス・レール・リンク（Express Rail Link、ERL）は12月29日、1月1日の運賃改定に合わせた割引策を公表した。クアラルンプール中心部と国際空港（KLIA）を結ぶ列車の大人片道は55リンギから65リンギ（約2,520円）に上がる。12月31日までに買えば、6カ月先までの乗車に現行運賃を使える。",
+      "dataFigure": "65リンギ",
+      "dataLabel": "KLセントラル〜KLIAの大人片道（1月1日から）",
+      "dataSource": "ERL発表、2026年9月30日",
+      "summaryHtml": "<ul><li>KLセントラル駅とKLIAの第1・第2ターミナルの間は、大人の片道が55リンギ（約2,130円）から65リンギに上がる。往復は118リンギ（約4,580円）。</li><li>直通のKLIAエクスプレスは、12月31日までにウェブかアプリで買えば、6カ月先までの分を現行運賃で確保できる。</li><li>1月中は、ウェブとアプリで買う標準の切符を15%割り引く。</li><li>KLIAエクスプレスは1月1日から、午前9時〜午後9時の運行間隔を15分にする。</li></ul>",
+      "bodyHtml": "<h3>2016年以来の改定、費用の増加を転嫁</h3><p>今回の改定は2016年以来となる。ERLのノーマ・モハマド・ノール（Noormah Mohd Noor）最高経営責任者は、エネルギー、保守、交換部品の費用が膨らみ、新型コロナウイルス禍の影響も重なったと説明した。運賃を11年間据え置いてきたが、長く運行を続けるには見直しが避けられないという立場である。</p><p>値上げそのものは9月30日に発表済みで、政府との事業権契約に基づく。大人片道の上げ幅は10リンギで、率にすると約18%になる。対象は直通列車だけではない。途中駅に止まるKLIAトランジットも上がり、KLセントラルからプトラジャヤ・サイバージャヤ駅までは16.60リンギ（約640円）、プトラジャヤ・サイバージャヤ駅から空港までは11.50リンギ（約450円）となる。</p><h3>割引は「いつ、どこで買うか」で変わる</h3><p>29日に示した割引策は、買う時期と方法で使い分ける形だ。年内に買えるなら、現行運賃での先行購入が分かりやすい。自動車情報サイトのpaultan.orgによると、この先行購入はKLIAエクスプレスだけが対象で、窓口では扱わない。</p><p>年明けは、1月末までの15%引きが使える。これとは別に、銀行のCIMBのVisaデビットカードで25%、バンク・イスラムのカードで20%の割引がある。併用の条件は報道からは読み取れず、購入前に規約を確かめたい。KLIAトランジットの週間・月間の定期券は、1月31日まで現行の料金で買える。新しい料金は2月1日からとなる。</p><h3>出張の多い企業は経費の見直しを</h3><p>マレーシアに拠点を置く日系企業では、日本や周辺国からの出張者が空港鉄道を使う場面が多いとみられる。1往復で118リンギとなり、複数人で移動する場合は配車サービスのほうが割安になることもあるとみられる。旅費規程で交通手段や上限額を決めている企業は、1月の精算から金額が変わる点に注意がいる。</p><p>利用者にとっては、値上げと同時に本数が増える利点もある。ERLは、KLセントラルで搭乗手続きができる航空会社を増やし、将来は新型の車両も入れる計画を示した。費用の増加に見合う使いやすさを示せるかが、利用をつなぎ留める鍵になりそうだ。</p>",
+      "chart": {
+        "bars": [
+          {
+            "label": "現行",
+            "value": 55,
+            "display": "55リンギ"
+          },
+          {
+            "label": "1月から",
+            "value": 65,
+            "display": "65リンギ"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "name": "RTM（マレーシア国営放送）",
+          "title": "ERL tawar pelbagai promosi, diskaun ringankan kesan pelarasan tambang",
+          "url": "https://berita.rtm.gov.my/nasional/senarai-berita-nasional/senarai-artikel/erl-tawar-pelbagai-promosi-diskaun-ringankan-kesan-pelarasan-tambang/",
+          "date": "2026-12-29"
+        },
+        {
+          "name": "paultan.org",
+          "title": "KLIA Ekspres, Transit fare hike from Jan 1, 2027 – save via advance booking, limited-time 15% discount, promos",
+          "url": "https://paultan.org/2026/12/29/klia-ekspres-transit-more-ways-to-save/",
+          "date": "2026-12-29"
+        },
+        {
+          "name": "The Star",
+          "title": "KLIA Ekspres, KLIA Transit fares to get price hike on Jan 1",
+          "url": "https://www.thestar.com.my/news/nation/2026/09/30/klia-ekspres-klia-transit-fares-to-get-price-hike-on-jan-1",
+          "date": "2026-09-30"
+        }
+      ],
+      "seoTitle": "KLIA空港鉄道、1月から片道65リンギに",
+      "seoDescription": "クアラルンプール国際空港の鉄道が1月1日に値上げ。大人片道は55リンギから65リンギへ。年内の先行購入や1月の15%引きなど、出張者が使える割引を整理する。",
+      "tags": [
+        "マレーシア",
+        "KLIAエクスプレス",
+        "ERL",
+        "クアラルンプール国際空港",
+        "運賃改定",
+        "出張"
+      ],
+      "articleType": "news",
+      "language": "ja",
+      "publishAt": "2026-12-30T10:20:00+09:00",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/canva/malaysia-erl-klia-ekspres-fare-hike-rm65-january-2027-book-ahead-discount.jpg"
+    },
     {
       "slug": "malaysia-lianson-fleet-tnb-fuel-coal-shipping-15-year-panamax-contract",
       "country": "マレーシア",
@@ -51255,196 +51935,6 @@
       ],
       "publishAt": "2026-11-30T13:00:00+09:00",
       "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/malaysia-mier-2026-gdp-forecast-5-0-5-5-percent-q4-slowdown.png"
-    },
-    {
-      "slug": "thailand-waste-recycling-plant-inspections-538-of-1014-breaches-nov-27-2026",
-      "language": "ja",
-      "title": "タイ工業省、廃棄物・リサイクル工場の査察は1,014件 53%で工場法違反 全3,049件の3分の1",
-      "country": "タイ",
-      "category": "企業・産業",
-      "articleType": "news",
-      "lead": "タイ工業省は11月27日、全国3,049の廃棄物処理・リサイクル工場への査察が3分の1に達し、1,014件のうち538件（53%）で工場法違反が見つかったと明らかにした。電池関連の施設では押収などの手続きが進み、別の工場には閉鎖が命じられた。輸入規制の議論も12月に向けて動く。",
-      "summaryHtml": "<ul><li>工業省のパッサコン次官によると、査察は対象3,049工場の33%に当たる1,014カ所に進み、538カ所（53%）で違反があった。ザ・ネーションが11月27日に伝えた。</li><li>同紙の要約では、行政命令は599件、刑事上の違反の可能性があるのは293工場である。</li><li>査察を終えた県は工場のある66県のうち38県で、11月末までに50県となる見通しである。</li><li>11月2日には、区分105・106の工場の新規許可を止めた。許可停止の期限は示されていない。</li><li>工業省は、環境法違反を資金洗浄の前提犯罪にする法案を進めている。電子ごみや金属くずの輸入規制は、12月の閣議で扱う予定とされる。</li></ul>",
-      "bodyHtml": "<h3>査察の進み具合と違反の中身</h3><p>タイ工業省のパッサコン次官（Passakorn Chairat）は11月27日、廃棄物の選別・埋め立てを担う区分105と、リサイクルを担う区分106の工場に対する全国査察の状況を説明した。ザ・ネーションによると、対象は3,049工場で、これまでに1,014カ所を調べ、538カ所で工場法に反する点が見つかった。違反のなかった工場は476カ所である。同紙の要約では、行政命令は599件、刑事上の違反の可能性があるのは293工場にのぼる。査察の対象を絞った優先10県（チョンブリ、ラヨーンなど）では、11月22日時点で574工場を調べ、415工場で違反があったと、同紙は11月24日に伝えていた。</p><p>査察が進むにつれ、数字は膨らんでいる。同紙の報道では、11月12日時点で752工場を調べて375工場に違反があり、11月22日時点では947工場を調べて512工場に違反があった。調べた数は752、947、1,014件と増えたが、違反の割合は5割前後で推移している。なお、各時点の集計は範囲や締め日が異なるため、単純には比べられない。</p><h3>押収・閉鎖から法改正の議論へ</h3><p>個別の対応も進んでいる。工業省によると、東部チャチェンサオ県の自由貿易区内の工業団地で、11月5日に査察チームが建物を調べ、約1万トンのバッテリーセルやモジュール、黒鉛、銅、アルミニウムが積み上がっているのを確認した。同省は活動の停止と機械の封印、材料の押収を命じ、許可を得ずに工場を設置・運営した疑いで法的手続きに入った。事業者は材料の入手経路などの説明を求められている。同月25日には、県の工業事務所と税関が建物内に隠された約168トンのリチウム電池部品を見つけ、押収した。試料は分析に回されている。同県では別の工場に対し、是正の期限を守らなかったとして、閉鎖と許可の即時取り消しも命じられた。なお、疑いが法的に確定したわけではない。</p><p>パッサコン氏は、押収した電池が有害物質法の第3類にあたり、市民への危険があると検査で確認されれば、裁判所の判断を待たずに処分に動けるとの見方を示した。長期的には、産業廃棄物の違反に対する罰則を重くし、資金洗浄防止法の前提犯罪とする法案を進める。そうすれば、違反者の資産を差し押さえて環境の回復に充てられるという。11月12日の報道では、鉄・アルミニウム・銅くずの輸入について、汚染基準や原産国での証明、輸入業者の資格要件、税関・工業省・汚染管理局の合同検査を設ける案が出ており、閣議での検討は12月が目標とされた。一部のくずの輸出を禁じる案も、範囲を詰める段階にある。</p><h3>日系企業への影響と今後の焦点</h3><p>製造業が出す電子機器の廃棄物や金属くずは、地場や外資のリサイクル業者に処理が委ねられることが多いとみられる。進出済みの日系メーカーは、委託先の許可の有無や処理の記録を点検し、廃棄物の排出事業者としての責任を確かめる必要が出てくるとみられる。新規の許可停止が長引けば、処理の受け皿が不足し、委託費が上がる可能性もある。ただし、現時点で日系企業への影響を示す報道はない。</p><p>工業省は、全工場の査察を2026年末か2027年初めまでに終える考えを示している（11月2日の報道では1年以内とされた）。11月12日の報道では、是正の期限の延長を正当な理由なく繰り返し認めない方針で、改善しない工場には操業停止、さらに許可取り消しを検討するとされた。残る工場の査察の結果と、12月に予定される輸入規制の閣議が、次の注目点である。</p>",
-      "dataFigure": "53%",
-      "dataLabel": "査察した廃棄物・リサイクル工場1,014カ所のうち工場法違反が見つかった割合",
-      "dataSource": "タイ工業省、ザ・ネーション、2026年11月27日",
-      "chart": {
-        "bars": [
-          {
-            "label": "11/12",
-            "value": 752,
-            "display": "752"
-          },
-          {
-            "label": "11/22",
-            "value": 947,
-            "display": "947"
-          },
-          {
-            "label": "11/27",
-            "value": 1014,
-            "display": "1,014"
-          }
-        ]
-      },
-      "sources": [
-        {
-          "name": "The Nation",
-          "title": "Breaches found at 53% of Thai waste and recycling plants inspected",
-          "url": "https://www.nationthailand.com/news/general/40074012",
-          "date": "2026-11-27"
-        },
-        {
-          "name": "The Nation",
-          "title": "Industry Ministry finds breaches at 512 factories in November",
-          "url": "https://www.nationthailand.com/news/general/40073856",
-          "date": "2026-11-24"
-        },
-        {
-          "name": "The Nation",
-          "title": "Thailand targets December Cabinet review of e-waste controls after breaches at 375 factories",
-          "url": "https://www.nationthailand.com/news/general/40073408",
-          "date": "2026-11-12"
-        },
-        {
-          "name": "The Nation",
-          "title": "Thailand halts new waste plant licences, orders 3,049 inspections",
-          "url": "https://www.nationthailand.com/news/40073031",
-          "date": "2026-11-02"
-        }
-      ],
-      "seoTitle": "タイ工業省、廃棄物工場の査察1,014件 53%で違反",
-      "seoDescription": "タイ工業省が全国3,049の廃棄物・リサイクル工場の査察を3分の1まで進め、1,014件のうち538件で工場法違反を確認。許可停止や資金洗浄法の改正案、12月の輸入規制の閣議も焦点。",
-      "tags": [
-        "タイ",
-        "工業省",
-        "廃棄物処理",
-        "リサイクル工場",
-        "工場法",
-        "電子ごみ",
-        "有害物質法",
-        "バッテリー"
-      ],
-      "publishAt": "2026-11-30T09:30:00+09:00",
-      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/thailand-waste-recycling-plant-inspections-538-of-1014-breaches-nov-27-2026.png"
-    },
-    {
-      "slug": "indonesia-subsidized-fuel-price-2027-den-simulation-rp415-8-trillion",
-      "language": "ja",
-      "title": "インドネシア、補助金付き燃料の2027年値上げを検討 エネルギー評議会が削減額を試算",
-      "country": "インドネシア",
-      "category": "エネルギー・環境",
-      "articleType": "news",
-      "lead": "インドネシアの国家エネルギー評議会（DEN）は、補助金付き燃料の2027年の価格調整を財政改革の選択肢に挙げた。ペルタライト1リットル当たり500ルピア上げれば年14.5兆ルピア（約1,260億円）の補償が減る。今年の補助金・補償は415.8兆ルピア（約3.6兆円）に膨らんでいる。",
-      "summaryHtml": "<ul><li>DEN委員のムハンマド・コリド・シェイラジ氏は、2027年の補助金付き燃料の価格調整を、予算の圧力を和らげる選択肢の一つとして挙げた。Kontanが11月29日に伝えた。</li><li>同氏の試算では、ガソリン（ペルタライト）の年間消費を約2,900万キロリットルと置くと、1リットル500ルピアの値上げで補償が最大14.5兆ルピア、1,000ルピアで最大29兆ルピア減る。</li><li>ジャカルタ・ポスト（11月13日付）によると、政府は今年、国営エネルギー企業に補助金と補償として415.8兆ルピア（約229億ドル）を支払った。</li><li>Kontanによれば、ロイターは11月27日、政府が2027年初めの値上げを検討していると報じた。決定はなく、大統領の指示もまだないという。</li><li>10月下旬には、政府が年末まで価格を据え置く方針を示していた。</li></ul>",
-      "bodyHtml": "<h3>価格調整は「選択肢の一つ」</h3><p>DEN委員のムハンマド・コリド・シェイラジ氏（Muhammad Kholid Syeirazi）は、財政の持続性、エネルギーの手頃さ、供給の安定という三つを同時に満たす難しさを指摘した。Kontanによると、同氏は世界の原油高とルピア安で補助金・補償の必要額が膨らむ恐れがあるとし、購買力を守りながら段階的に価格を調整する案を挙げた。主張の中心は、国際価格をそのまま小売価格に反映させるのではなく、たとえば3カ月ごとに見直し、1回の上げ幅に上限を設ける方式である。補助金の対象を品目全体から受益者へ絞る方向も示した。ペルタライトは自家用車の利用を、軽油（ソラール）は物流や農漁業などの生産活動を踏まえて、別々に扱うべきだとしている。</p><h3>膨らむ補助金と財政の制約</h3><p>ジャカルタ・ポストによると、スアハシル・ナザラ財務相は11月13日の記者会見で、国営エネルギー企業への補助金と補償の支払いが415.8兆ルピアに達したと述べた。当初の2026年予算の配分額は、同紙が338兆ルピア、Kontanが381.3兆ルピアと書いており、出典で数字が分かれる。政府は7月に上限を500兆ルピア（約4.4兆円）へ引き上げており、年末までの残りは約84兆ルピアとされる。予算が前提とするインドネシア原油価格は当初の1バレル70ドルから7月に83ドルへ改められたが、同紙によれば10月までの平均は94.40ドルだった。同紙はイランを巡る戦争による供給制約を背景に挙げている。</p><p>Kontanが引いたロイターの報道では、今年のエネルギー補助金支出は約500兆ルピアと、当初の配分を約3割上回る見通しである。政府は財政赤字を国内総生産（GDP）比3%未満に保つ必要があり、国営石油ペルタミナ（Pertamina）には補助対象燃料の配送費が全額は払われていないという。経済協力開発機構（OECD）は11月26日の対インドネシア経済審査で、税収の増加と補助金の段階的な削減、現金給付への置き換えを勧めたとKontanは伝えている。</p><h3>これまでの方針と日系企業への見方</h3><p>10月26日にバリル・ラハダリア氏（Bahlil Lahadalia）は、エネルギー・鉱物資源省での会見で、大統領が年末まで補助金付き燃料の値上げを認めないよう指示したと述べた。同氏は、補助金・補償予算の積み増しは確実だとも話した。今回のDENの試算は、その後の財政の制約を踏まえた議論と位置づけられる。ただし政府の決定ではなく、値上げの有無も幅も示されていない。</p><p>値上げが実現した場合、自家用車向けのペルタライトの小売価格は家計の支出に直結するため、二輪・四輪の販売や小売の需要に影響するとみられる。物流や製造の現場では軽油の扱いが焦点となり、進出済みの日系メーカーや物流会社は、燃料費の改定時期と幅を注視することになる。政府が段階的な見直しと対象の絞り込みのどちらを選ぶかが、今後の注目点である。</p>",
-      "dataFigure": "415.8兆Rp",
-      "dataLabel": "2026年に支払った補助金・補償（約3.6兆円、予算上限は500兆Rp）",
-      "dataSource": "ジャカルタ・ポスト、2026年11月13日",
-      "chart": {
-        "bars": [
-          {
-            "label": "支払額",
-            "value": 415.8,
-            "display": "415.8兆"
-          },
-          {
-            "label": "上限",
-            "value": 500,
-            "display": "500兆"
-          }
-        ]
-      },
-      "sources": [
-        {
-          "name": "Kontan",
-          "title": "Harga BBM Subsidi 2027 Berpotensi Disesuaikan, DEN Ungkap Simulasi Penghematannya",
-          "url": "https://nasional.kontan.co.id/news/harga-bbm-subsidi-2027-berpotensi-disesuaikan-den-ungkap-simulasi-penghematannya",
-          "date": "2026-11-29"
-        },
-        {
-          "name": "The Jakarta Post",
-          "title": "Government to maintain fuel subsidies despite rising expenditure",
-          "url": "https://thejakartapost.com/business/2026/11/13/government-to-maintain-fuel-subsidies-despite-rising-expenditure",
-          "date": "2026-11-13"
-        },
-        {
-          "name": "InvestorTrust",
-          "title": "Indonesia Freezes Subsidized Fuel Prices Through Year-End as Surging Oil Tests State Budget",
-          "url": "https://investortrust.id/market/120640/indonesia-freezes-subsidized-fuel-prices-through-year-end-as-surging-oil-tests-state-budget?page=english-edition",
-          "date": "2026-10-27"
-        }
-      ],
-      "seoTitle": "インドネシア、補助金付き燃料の2027年値上げを検討",
-      "seoDescription": "インドネシアの国家エネルギー評議会が補助金付き燃料の2027年の価格調整を選択肢に。500ルピアの値上げで年14.5兆ルピアの補償が減る試算。今年の補助金・補償は415.8兆ルピア。",
-      "tags": [
-        "インドネシア",
-        "補助金付き燃料",
-        "ペルタライト",
-        "国家エネルギー評議会",
-        "ペルタミナ",
-        "Pertamina",
-        "スアハシル・ナザラ",
-        "OECD"
-      ],
-      "publishAt": "2026-11-30T09:00:00+09:00",
-      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/indonesia-subsidized-fuel-price-2027-den-simulation-rp415-8-trillion.png"
-    },
-    {
-      "slug": "philippines-bsp-business-expectations-oct-2026-current-index-minus-22-6",
-      "language": "ja",
-      "title": "フィリピン企業の景況感、10月は大幅悪化 足元の指数はマイナス22.6% 中銀調査",
-      "country": "フィリピン",
-      "category": "経済",
-      "articleType": "news",
-      "lead": "フィリピン中央銀行（BSP）の10月の企業景況感調査で、足元の景況感指数がマイナス22.6%に落ち込んだ。9月はマイナス8.4%だった。物価の上昇、燃料・エネルギー価格の高騰、ペソ安、中東情勢が重荷で、ほとんどの企業が今後12か月の物価上昇率がBSPの上限4%を超えるとみている。",
-      "summaryHtml": "<ul><li>デイリー・トリビューン（11月29日付）によると、BSPの10月調査で、足元の景況感指数は9月のマイナス8.4%からマイナス22.6%に悪化した。</li><li>今後3か月の景況感指数は9月の20.9%からマイナス3.3%に低下した。今後12か月は26.5%から20.1%に下がったが、プラスは保っている。</li><li>企業は悲観の理由に、物価上昇、燃料・エネルギーコスト、ペソ安、中東の緊張、エルニーニョの影響を挙げた。</li><li>回答企業は今後12か月の物価上昇率が、BSPの目標の上限である4%を超えるとみている。</li><li>雇用の見通しは改善した。一方、工業部門では拡大を計画する企業が減った。調査は10月6〜31日に全国505社を対象に実施した。</li></ul>",
-      "bodyHtml": "<h3>足元と3か月先の指数が急落</h3><p>BSPの企業景況感調査（Business Expectations Survey）は、楽観的な企業の割合から悲観的な企業の割合を引いた指数で景況感を示す。デイリー・トリビューンが11月29日に伝えた10月の結果では、足元の景況感指数がマイナス22.6%となり、9月のマイナス8.4%から14.2ポイント悪化した。フィリピン・スターが11月2日に報じた9月調査では、足元の指数はマイナス8.4%で、8月のマイナス10.9%からむしろ改善していた。10月に一気に悪化したことになる。</p><p>今後3か月の指数は、9月の20.9%からマイナス3.3%へと、プラスからマイナスに転じた。12月の年末商戦を控えた時期に、企業が短期の見通しを悲観に傾けた点は、消費関連の企業にとって重い。自社の事業活動量を示す指数も、トリビューンによると4.4%と、9月の12.1%から下がっている。</p><h3>悲観の理由は物価、燃料、ペソ安</h3><p>BSPによれば、企業は悲観の理由として、物価上昇の圧力、燃料・エネルギーコストの上昇、ペソの下落、中東の地政学的な緊張、エルニーニョの悪影響を挙げた。9月調査でも、燃料・エネルギー費や物価高、中東情勢、ペソ安が理由に挙がっていた。つまり、同じ要因が10月にかけて一段と重くなったとみられる。今後12か月の物価上昇率については、回答企業の見方は4%の上限を上回るというもので、9月調査でも同様の見方が示されていた。</p><p>一方で、先行きに明るい材料も残る。今後12か月の指数は20.1%と9月の26.5%から下がったものの、プラスを保った。企業は、経済状況の改善や物価の落ち着き、投資家心理の改善、政府支出とインフラ整備、中東の緊張が和らぐ可能性を理由に挙げた。需要の伸びが見込まれる分野として、教育、金融仲介、物流、製造業、不動産、宿泊・飲食が名指しされている。</p><h3>日系企業と金融政策への含み</h3><p>フィリピンで事業を営む日系企業にとっては、調達・物流のコストとペソ安による輸入価格の上昇が収益の圧迫要因になりうる。今回の調査は企業の見方を示すもので、実際の売上や投資の動きはまだ見えていない。雇用の見通しが改善し、より多くの企業が今後1年の採用を計画している点は、内需を下支えする材料である。ただし、拡大を計画する工業部門の企業は減った。費用の上昇や経済・地政学の不透明感が理由とされる。</p><p>BSPは、これらの指標を金融政策の判断で考慮する要素の一つとしているとフィリピン・スターは伝えている（9月調査に関する記述）。物価が高止まりするとの見方が企業の間で広がる中、年末にかけて中銀がどう対応するかが注目される。次回の調査で足元の指数が持ち直すかどうかも、景気の底入れを測る材料になる。なお、今回の調査は505社を対象とし、9月調査（515社）より回答企業数がやや少ない点に留意が要る。</p>",
-      "dataFigure": "-22.6%",
-      "dataLabel": "10月の足元の景況感指数（9月は-8.4%）",
-      "dataSource": "BSP企業景況感調査、デイリー・トリビューン、2026年11月29日",
-      "chart": {
-        "bars": [
-          {
-            "label": "9月",
-            "value": 26.5,
-            "display": "26.5%"
-          },
-          {
-            "label": "10月",
-            "value": 20.1,
-            "display": "20.1%"
-          }
-        ]
-      },
-      "sources": [
-        {
-          "name": "Daily Tribune",
-          "title": "BSP: Firms more pessimistic on Philippine economy in October",
-          "url": "https://tribune.net.ph/2026/11/29/bsp-firms-more-pessimistic-on-philippine-economy-in-october",
-          "date": "2026-11-29"
-        },
-        {
-          "name": "The Philippine Star",
-          "title": "Business optimism dips for year ahead",
-          "url": "https://www.philstar.com/bansa/2026/11/02/2567169/business-optimism-dips-year-ahead",
-          "date": "2026-11-02"
-        }
-      ],
-      "seoTitle": "フィリピン企業景況感、10月は-22.6%に悪化 BSP調査",
-      "seoDescription": "フィリピン中銀の10月企業景況感調査で、足元の指数がマイナス22.6%に悪化。物価高、燃料高、ペソ安、中東情勢が重荷。企業は12か月先の物価上昇率が上限4%超とみる。",
-      "tags": [
-        "フィリピン",
-        "BSP",
-        "企業景況感調査",
-        "ペソ安",
-        "インフレ",
-        "エルニーニョ",
-        "中東情勢"
-      ],
-      "publishAt": "2026-11-30T08:00:00+09:00",
-      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/philippines-bsp-business-expectations-oct-2026-current-index-minus-22-6.png"
     }
   ]
 }

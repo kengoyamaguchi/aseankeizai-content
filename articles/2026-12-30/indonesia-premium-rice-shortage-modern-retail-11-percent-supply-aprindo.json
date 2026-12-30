@@ -1,0 +1,65 @@
+{
+  "slug": "indonesia-premium-rice-shortage-modern-retail-11-percent-supply-aprindo",
+  "country": "インドネシア",
+  "category": "消費・小売",
+  "title": "インドネシアの量販店で高級米が品薄 納入は必要量の11%どまり、上限価格が壁に",
+  "lead": "インドネシア小売業者協会（Aprindo）は12月29日、スーパーなど近代的な小売店で高級米が手に入りにくくなっていると明らかにした。必要な量に対する納入の割合は2024年の47%から2026年は11%に下がった。仕入れ値が政府の決めた上限の小売価格に迫り、納入が細っている。",
+  "dataFigure": "11%",
+  "dataLabel": "量販店への高級米の納入の割合（2026年）",
+  "dataSource": "インドネシア小売業者協会、2026年12月29日",
+  "summaryHtml": "<ul><li>高級米の小売価格の上限は、第1地域で1キロ1万4,900ルピア（約133円）。</li><li>5キロ袋の仕入れ値は7万4,200〜7万4,400ルピアで、上限の7万4,500ルピア（約663円）との差は100〜300ルピアしかない。</li><li>もみの価格は一部の地域で1キロ8,800ルピア（約78円）まで上がった。</li><li>専門家は、主な収穫期が2027年4月にずれ込み、それまで米価が高止まりするとみる。</li></ul>",
+  "bodyHtml": "<h3>売っても1袋100〜300ルピア</h3><p>Aprindoのソリヒン（Solihin）会長は、店に並べても数分で売り切れる状態だと説明した。協会によると、必要量に対する納入の割合は2024年が47%、2025年が34%で、2026年は11%まで落ちた。</p><p>背景にあるのは、上限価格と仕入れ値の逆転に近い関係である。5キロ袋を1つ売って得られる差額は最大でも300ルピア（約2.7円）にすぎない。会長は、利益が出ないどころか赤字の小売業者も多いと述べた。上限を守らなければならない量販店には納めにくいとする仕入れ先もあり、ほかの商品と合わせて買うよう求める例もあるという。いずれも小売業者側の説明である。</p><h3>在庫はあるのに店頭に無い</h3><p>全国の米の在庫は潤沢とされるが、量販店の棚には届いていない。精米業者と米の事業者でつくる団体PERPADIのストアルト・アリムソ（Sutarto Alimoeso）会長は、もみの値上がりを主な原因に挙げた。1キロ6,500〜7,000ルピア（約58〜62円）でも農家には十分な利益が出るとみており、今の上限価格は妥当だという立場だ。対策として、食糧公社ブログ（Bulog）が3月までに200万〜300万トンの備蓄米を市場に出すよう求めた。</p><p>値上がりは高級米に限らない。中央銀行の食料価格の統計では、12月29日にすべての等級の米が前の調査より上がった。中級の米は1キロ1万6,800〜1万6,950ルピア（約150円）、最も高い等級は1万8,300ルピア（約163円）である。</p><h3>4月まで続く見通し、外食や給食にも影響</h3><p>ランプン大学のブスタヌル・アリフィン（Bustanul Arifin）教授は、作付けの遅れで主な収穫期が4月にずれ、値上がりは2月に始まる断食月ラマダンのころまで続くと予測する。食品の需要が増える時期と、供給の少ない時期が重なる形になる。</p><p>日系の小売業や外食、社員食堂を持つ工場にとっては、価格よりも量の確保が先の課題になりそうだ。量販店の棚に頼らず、複数の仕入れ先や等級の違う米を組み合わせる備えが要る。上限価格の見直しか、備蓄米の放出か。政府の判断が、ラマダン前の物価を左右するとみられる。</p>",
+  "chart": {
+    "bars": [
+      {
+        "label": "2024年",
+        "value": 47,
+        "display": "47%"
+      },
+      {
+        "label": "2025年",
+        "value": 34,
+        "display": "34%"
+      },
+      {
+        "label": "2026年",
+        "value": 11,
+        "display": "11%"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "name": "detikFinance",
+      "title": "Beras Premium Langka di Ritel Modern, Pengusaha: Kita Anggap Barang Gaib",
+      "url": "https://finance.detik.com/berita-ekonomi-bisnis/d-8818948/beras-premium-langka-di-ritel-modern-pengusaha-kita-anggap-barang-gaib",
+      "date": "2026-12-29"
+    },
+    {
+      "name": "IDX Channel",
+      "title": "Beras Premium Langka di Ritel Modern, Aprindo Beberkan Penyebabnya",
+      "url": "https://www.idxchannel.com/economics/beras-premium-langka-di-ritel-modern-aprindo-beberkan-penyebabnya",
+      "date": "2026-12-29"
+    },
+    {
+      "name": "Kontan",
+      "title": "Panen Raya Mundur, Harga Beras Berpotensi Terus Naik pada Awal 2027",
+      "url": "https://nasional.kontan.co.id/news/panen-raya-mundur-harga-beras-berpotensi-terus-naik-pada-awal-2027",
+      "date": "2026-12-29"
+    }
+  ],
+  "seoTitle": "インドネシアの量販店で高級米が品薄",
+  "seoDescription": "インドネシアの量販店で高級米の納入が必要量の11%に低下。仕入れ値が政府の上限価格に迫るためで、米価は4月まで高止まりの見方。小売・外食への影響を解説する。",
+  "tags": [
+    "インドネシア",
+    "米",
+    "Aprindo",
+    "PERPADI",
+    "ブログ",
+    "上限小売価格"
+  ],
+  "articleType": "news",
+  "language": "ja",
+  "publishAt": "2026-12-30T10:40:00+09:00",
+  "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/indonesia-premium-rice-shortage-modern-retail-11-percent-supply-aprindo.png"
+}

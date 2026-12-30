@@ -1,0 +1,40 @@
+{
+  "slug": "singapore-stoneweg-europe-stapled-trust-sgx-approval-internalisation-94m-euro",
+  "country": "シンガポール",
+  "category": "不動産・インフラ",
+  "title": "シンガポール上場の欧州物流REIT、自社運用へ前進 SGXが新証券の上場を原則承認",
+  "lead": "欧州の物流施設などに投資するストーンウェグ・ヨーロッパ・ステープルド・トラスト（Stoneweg Europe Stapled Trust、SERT）は12月28日、新しい証券の上場についてシンガポール取引所（SGX）の原則承認を得たと発表した。親会社側から運用会社を買い取り、自社で運用する体制に移るための手続きの一つとなる。",
+  "dataFigure": "9,400万€",
+  "dataLabel": "運用会社などの買い取りの実質的な対価",
+  "dataSource": "SERTの発表、2026年9月28日",
+  "summaryHtml": "<ul><li>買い取りの実質的な対価は9,400万ユーロ（約163億円）。名目の対価は1億1,400万ユーロ（約197億円）で、差は割増価格での証券の引き受けによる。</li><li>スポンサーのSWIグループが新しい証券4,000万口を引き受け、約8,000万ユーロ（約139億円）を払い込む。</li><li>引き受けの価格は1口2ユーロで、9月24日時点の平均的な取引価格を33%上回る。</li><li>移行後の運用資産は約32億ユーロ（約5,540億円）に広がる見込み。</li></ul>",
+  "bodyHtml": "<h3>外部に払う運用報酬を内側に取り込む</h3><p>シンガポールの不動産投資信託（REIT）は、スポンサーの傘下にある運用会社に報酬を払って資産の運用を任せる形が一般的とされる。SERTはこの運用会社と、欧州の物流・軽工業施設を管理する組織をまとめて買い取る。欧州の10の国・地域とシンガポールにいる約100人の従業員が、SERTの96の物件を管理している。</p><p>会社側は、内製化によって1口当たりの分配金が2025年度の実績をもとにした試算で5.9%増えると説明する。運用報酬の支払いが無くなるうえ、ほかの投資家から預かる約8億2,000万ユーロ（約1,420億円）の資産の運用手数料も入るためである。ただし、これは会社側の試算で、実現を約束するものではない。</p><h3>原則承認は「お墨付き」ではない</h3><p>SGXの原則承認には条件が付く。上場規則を守ること、必要な場合に証券の保有者の承認を個別に得ること、集めた資金の使い道を開示することなどである。取引所は、承認が取引の良しあしを示すものではないとしている。</p><p>9月の発表では、取引の成立には当局の承認と、臨時総会での保有者の承認などが要るとしていた。SWIグループはSERTの28%を保有しており、売り手であると同時に大口の投資家でもある。スポンサーとの取引では、ほかの保有者にとって条件が公平かどうかが問われる。スポンサーが市場の取引価格を上回る価格で証券を引き受ける仕組みは、この点で注目される。</p><h3>日系の不動産会社にも通じる論点</h3><p>シンガポールの市場には、日系企業がスポンサーを務めるREITも上場している。スポンサーと投資家の利害をどうそろえるかは、共通の課題である。内製化が広がれば、運用報酬を収益の柱としてきたスポンサーは、事業の形を見直すことになる可能性がある。</p><p>一方で、自社で運用する体制には、人材の確保や経費の管理を自ら担う負担も伴う。規模が小さいREITでは、費用が見合わないこともあり得る。SERTが手続きを終え、試算どおりの効果を示せるかが、後に続く例が出るかどうかの試金石になるとみられる。</p>",
+  "sources": [
+    {
+      "name": "The Business Times",
+      "title": "Stoneweg Europe Stapled Trust gets in-principle nod to issue stapled securities for internalisation",
+      "url": "https://www.businesstimes.com.sg/companies-markets/stoneweg-europe-stapled-trust-gets-principle-nod-issue-stapled-securities-internalisation",
+      "date": "2026-12-28"
+    },
+    {
+      "name": "The Edge Singapore（Yahoo Finance）",
+      "title": "Stoneweg Europe Stapled Trust proposes to internalise manager and operating platform",
+      "url": "https://sg.finance.yahoo.com/news/stoneweg-europe-stapled-trust-proposes-154550673.html",
+      "date": "2026-09-28"
+    }
+  ],
+  "seoTitle": "欧州物流REIT、自社運用へ前進",
+  "seoDescription": "シンガポール上場の欧州物流REIT、SERTが運用会社の買い取りに向け、新証券の上場でSGXの原則承認を得た。内製化の仕組みと条件、日系の不動産会社への示唆を解説する。",
+  "tags": [
+    "シンガポール",
+    "REIT",
+    "Stoneweg",
+    "SWIグループ",
+    "SGX",
+    "物流施設"
+  ],
+  "articleType": "news",
+  "language": "ja",
+  "publishAt": "2026-12-30T12:10:00+09:00",
+  "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/singapore-stoneweg-europe-stapled-trust-sgx-approval-internalisation-94m-euro.png"
+}

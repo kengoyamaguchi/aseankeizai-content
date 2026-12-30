@@ -1,0 +1,7 @@
+module.exports = (L, a) => {
+  const {C, g} = L;
+  const {sea, ground, hills, floor, clouds, skyline, blocks, bank, board, arrow, coins, bars, note, doc, gavel, stamp, phone, person, factory, parcel, magnifier, warn, env, tag, crane, plane, cship, train, track, palm, stall, shop, house, safe, tower, signal, flag} = L;
+  const tree = (x, y, s, c) => g(x, y, s, `<rect x="-6" y="-34" width="12" height="34" fill="#8A6B45"/><path d="M-40 -30 L0 -92 L40 -30 Z" fill="${c}"/><path d="M-32 -62 L0 -122 L32 -62 Z" fill="${c}"/>`);
+  const st = `<g><rect x="776" y="350" width="8" height="150" fill="${C.navy}"/><rect x="740" y="376" width="80" height="8" fill="${C.navy}"/><circle cx="742" cy="368" r="12" fill="${C.red}"/><rect x="800" y="352" width="24" height="26" fill="#F7F4EE" stroke="${C.navy}" stroke-width="3"/><rect x="752" y="430" width="56" height="40" rx="4" fill="${C.gold}"/></g>`;
+  return { sun: [1080, 120, 46], body: clouds([[620, 130, 1], [800, 170, 0.8]]) + `<path d="M0 470 L0 330 L160 210 L300 330 L430 230 L620 400 L760 470 Z" fill="#8FA58B"/><path d="M430 470 L700 340 L880 420 L1200 360 L1200 470 Z" fill="#A9BBA9"/>` + ground(470, '#8DAE74') + `<path d="M560 470 C520 510 640 540 560 630 L760 630 C780 550 660 520 620 470 Z" fill="#8FB4D4"/>` + [[90, 480, 1], [180, 500, 1.15], [280, 485, 1], [370, 510, 1.15], [460, 490, 0.9]].map(([x, y, s], i) => tree(x, y, s, i % 2 ? '#4F7A4A' : '#5F8C57')).join('') + st + house(930, 520, 0.9) + flag('th', 1070, 320, 0.9, 167) };
+};

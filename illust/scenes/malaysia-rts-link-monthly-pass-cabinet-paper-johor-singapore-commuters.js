@@ -1,0 +1,7 @@
+module.exports = (L, a) => {
+  const {C, g} = L;
+  const {sea, ground, hills, floor, clouds, skyline, blocks, bank, board, arrow, coins, bars, note, doc, gavel, stamp, phone, person, factory, parcel, magnifier, warn, env, tag, crane, plane, cship, train, track, palm, stall, shop, house, safe, tower, signal, flag} = L;
+  const tr = `<g><path d="M330 372 L330 318 C330 308 338 300 350 300 L780 300 C830 300 856 330 868 372 Z" fill="#F7F4EE"/><path d="M330 352 H860 L868 372 H330 Z" fill="${C.red}"/>` + [0,1,2,3,4,5].map(i => `<rect x="${352+i*70}" y="314" width="52" height="28" rx="5" fill="${C.navy}"/>`).join('') + `</g>`;
+  const bridge = `<g fill="#A3ADC4"><rect x="0" y="372" width="1200" height="20"/>` + [380, 520, 660, 800].map(x => `<rect x="${x}" y="392" width="26" height="110"/>`).join('') + `</g>`;
+  return { sun: [600, 130, 46], body: sea(440, [[400, 540, 70], [600, 580, 90], [760, 530, 60]]) + `<path d="M0 392 L320 392 C330 460 300 540 330 630 L0 630 Z" fill="#B9C79A"/><path d="M880 392 L1200 392 L1200 630 L870 630 C900 540 870 460 880 392 Z" fill="#C9D0BC"/>` + blocks(60, 372, [[0, 56, 120], [66, 46, 170], [122, 60, 100]], '#A9BBA9') + blocks(930, 372, [[0, 50, 170], [60, 60, 210], [130, 46, 140]], '#A3ADC4') + bridge + tr + person(120, 560, 1, C.navy) + person(180, 560, 1, C.red) + person(240, 560, 1, C.blue) + g(1010, 530, 1, `<rect x="-80" y="-50" width="160" height="100" rx="12" fill="${C.gold}"/><rect x="-80" y="-28" width="160" height="18" fill="${C.navy}"/><circle cx="46" cy="22" r="14" fill="#F7F4EE"/>`) };
+};

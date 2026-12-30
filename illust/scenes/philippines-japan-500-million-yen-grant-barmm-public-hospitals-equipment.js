@@ -1,0 +1,8 @@
+module.exports = (L, a) => {
+  const {C, g} = L;
+  const {sea, ground, hills, floor, clouds, skyline, blocks, bank, board, arrow, coins, bars, note, doc, gavel, stamp, phone, person, factory, parcel, magnifier, warn, env, tag, crane, plane, cship, train, track, palm, stall, shop, house, safe, tower, signal, flag} = L;
+  const hosp = `<g><rect x="250" y="270" width="340" height="260" fill="#F7F4EE"/><rect x="250" y="258" width="340" height="16" fill="${C.navy}"/><g fill="${C.blue}"><rect x="402" y="296" width="36" height="84"/><rect x="378" y="320" width="84" height="36"/></g>` + [276, 330, 482, 536].map(x => [310, 400, 460].map(y => `<rect x="${x}" y="${y}" width="32" height="34" fill="#CFE0EE"/>`).join('')).join('') + `<rect x="386" y="440" width="68" height="90" fill="${C.blue}"/></g>`;
+  const mon = g(760, 530, 1, `<rect x="-6" y="-120" width="12" height="114" fill="#6B7686"/><rect x="-46" y="-8" width="92" height="8" rx="4" fill="${C.navy}"/><rect x="-66" y="-210" width="132" height="92" rx="8" fill="${C.navy}"/><path d="M-54 -162 H-24 L-12 -188 L6 -138 L18 -162 H54" fill="none" stroke="${C.gold}" stroke-width="6" stroke-linejoin="round"/>`);
+  const bed = g(940, 530, 1, `<rect x="-80" y="-54" width="160" height="22" rx="6" fill="#F7F4EE" stroke="${C.navy}" stroke-width="3"/><rect x="-80" y="-72" width="44" height="18" rx="6" fill="#CFE0EE"/><path d="M-80 -86 V-4 M80 -66 V-4" stroke="${C.navy}" stroke-width="6"/><circle cx="-80" cy="-4" r="7" fill="#3A4656"/><circle cx="80" cy="-4" r="7" fill="#3A4656"/>`);
+  return { body: hills(480) + floor(530) + palm(140, 530, 1.1) + hosp + mon + bed + parcel(660, 510, 0.8) + flag('ph', 1080, 330, 1, 200) };
+};

@@ -1,0 +1,60 @@
+{
+  "slug": "philippines-dominion-holdings-tampakan-copper-gold-merger-sec-application",
+  "country": "フィリピン",
+  "category": "企業・産業",
+  "title": "比ドミニオン、タンパカン銅・金鉱の傘下入りへ合併申請 純資産263億ペソを取り込む",
+  "lead": "フィリピンの上場持ち株会社ドミニオン・ホールディングス（Dominion Holdings）は12月28日、2社を吸収する合併の承認を証券取引委員会（SEC）に申請した。実現すれば、国内最大の未開発の銅・金鉱とされるタンパカン鉱山の事業会社を傘下に収め、263億ペソ（約668億円）の純資産を取り込む。",
+  "dataFigure": "263億ペソ",
+  "dataLabel": "合併で取り込む純資産（帳簿価格）",
+  "dataSource": "ドミニオンの開示、2026年12月29日",
+  "summaryHtml": "<ul><li>吸収するのはインドフィル・リソーシズ・フィリピンズ（Indophil Resources Phils.）とソナー・ホールディングス（Sonar Holdings）の2社。</li><li>2社は、鉱山の権利を持つサギタリウス・マインズ（Sagittarius Mines）の議決権を合わせて100%握る。</li><li>新株を約160.9億株発行し、発行済み株式は21.6億株から約182.5億株に増える。</li><li>SECの承認と新株の発行は、2027年2〜3月の完了を目指す。</li></ul>",
+  "bodyHtml": "<h3>二つの創業家が組む鉱業の持ち株会社</h3><p>ドミニオンは、シー（Sy）家が過半を握り、コンスンヒ（Consunji）家はDFCホールディングスを通じて少数の持ち分を持ち、事業面の提携相手となる。会長はイシドロ・コンスンヒ（Isidro A. Consunji）氏が務める。8月には銅山を持つアトラス・コンソリデーテッド・マイニングの株式20.43%を取得しており、鉱業への投資を軸とする会社に姿を変えつつある。</p><p>申請では、発行できる株式の総額を34.2億ペソ（約87億円）から300億ペソ（約762億円）に増やすことも求めた。合併の比率は、インドフィル株1株にドミニオン株13.1212株、ソナー株1株に同1,490.0693株とした。取り込む純資産の263億ペソは帳簿上の価格で、鉱山の将来の価値を評価した額ではない。</p><h3>世界有数の資源量、生産開始は早くて2028年</h3><p>タンパカンは南部ミンダナオ島の南コタバト州にある。推定の資源量は銅が1,500万トン、金が1,790万オンスとされる。規模の大きさは早くから知られていたが、開発には至っていない。</p><p>ドミニオンのフレデリック・ディブンシオ（Frederic DyBuncio）社長は以前、生産の開始を2028年か2029年と見込むと述べた。鉱山の開発には多額の資金がいる。上場会社の傘下に入れば株式市場から資金を集めやすくなる、というのが会社の説明だ。SECの承認後に、株式の追加公募も行うとしている。</p><h3>銅の調達先として注目、手続きはなお途上</h3><p>銅は送電線や電気自動車、データセンターに欠かせず、日本の商社や製錬会社も調達先の分散を進めているとみられる。日本に近いフィリピンで大型の鉱山が動き出せば、選択肢の一つになり得る。鉱山の機械や発電、港湾の設備にも商機が生まれる可能性がある。</p><p>ただし、合併はSECの承認が前提で、証券取引所の要件も残る。ドミニオン株の売買は8月20日に止まり、11月下旬の時点で再開日は決まっていなかった。資金の調達、環境対策、地元の理解と、鉱山の開発そのものに必要な段階はその先にある。まずは2〜3月に承認が下りるかが焦点となる。</p>",
+  "chart": {
+    "bars": [
+      {
+        "label": "合併前",
+        "value": 21.6,
+        "display": "21.6億株"
+      },
+      {
+        "label": "合併後",
+        "value": 182.5,
+        "display": "182.5億株"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "name": "Daily Tribune",
+      "title": "Dominion files SEC application for Tampakan merger",
+      "url": "https://tribune.net.ph/2026/12/29/dominion-files-sec-application-for-tampakan-merger",
+      "date": "2026-12-29"
+    },
+    {
+      "name": "The Philippine Star",
+      "title": "Dominion Holdings moves closer to Tampakan project takeover",
+      "url": "https://www.philstar.com/business/2026/12/29/2579635/dominion-holdings-moves-closer-tampakan-project-takeover",
+      "date": "2026-12-29"
+    },
+    {
+      "name": "InsiderPH",
+      "title": "Sy, Consunji families clear another hurdle to Tampakan backdoor listing",
+      "url": "https://insiderph.com/sy-consunji-families-clear-another-hurdle-to-tampakan-backdoor-listing",
+      "date": "2026-11-25"
+    }
+  ],
+  "seoTitle": "比ドミニオン、銅・金鉱の合併を申請",
+  "seoDescription": "フィリピンのドミニオンが、未開発の大型銅・金鉱タンパカンを傘下に収める合併をSECに申請。純資産263億ペソを取り込む。手続きの見通しと日系企業への意味を解説。",
+  "tags": [
+    "フィリピン",
+    "ドミニオン・ホールディングス",
+    "タンパカン",
+    "銅",
+    "鉱業",
+    "SEC"
+  ],
+  "articleType": "news",
+  "language": "ja",
+  "publishAt": "2026-12-30T10:50:00+09:00",
+  "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/philippines-dominion-holdings-tampakan-copper-gold-merger-sec-application.png"
+}

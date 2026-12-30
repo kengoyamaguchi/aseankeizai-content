@@ -1,0 +1,46 @@
+{
+  "slug": "philippines-japan-500-million-yen-grant-barmm-public-hospitals-equipment",
+  "country": "フィリピン",
+  "category": "政治・政策",
+  "title": "日本、フィリピンに5億円の無償資金協力 バンサモロの公立病院に医療機材",
+  "lead": "フィリピン財務省は、日本から5億円（約1億9,820万ペソ）の無償資金協力を受けると発表した。ミンダナオ島のバンサモロ・ムスリム・ミンダナオ自治地域（BARMM）の公立病院が使う医療機材の購入に充てる。返済の要らない資金で、財政の負担を増やさずに、自治地域の医療設備を整える。",
+  "dataFigure": "5億円",
+  "dataLabel": "BARMMの公立病院向けの無償資金協力",
+  "dataSource": "フィリピン財務省の発表、2026年12月29日報道",
+  "summaryHtml": "<ul><li>日本政府の「経済社会開発計画」の枠組みによる無償資金で、フィリピン側に返済の義務はない。</li><li>財務省の国際金融グループが、日本政府との調整にあたる。</li><li>公立病院の設備を良くすることで、国民皆保険の取り組みを後押しする。</li><li>日本は2022年6月にも、同じ地域の病院の医療機材に5億円の無償資金協力を決めている。</li></ul>",
+  "bodyHtml": "<h3>和平が進む地域の医療を支える</h3><p>BARMMは、長年の紛争を経て自治が認められたイスラム教徒の多い地域である。財務省は、機材がそろえば公立病院がより安定した診療を行え、住民が医療を受けやすくなると説明する。フレデリック・ゴー（Frederick Go）財務長官は声明で、医療への投資は国の未来への投資だと述べた。</p><p>今回の支援（約1億9,820万ペソ）は融資ではないため、元本も利息も生じない。どの病院に何を入れるのか、機材がいつ届くのかは、報道の時点では示されていない。</p><h3>2022年にも同額の協力</h3><p>在フィリピン日本大使館によると、両国は2022年6月9日にも、BARMMの病院に医療機材を贈る5億円の無償資金協力の文書を交わした。このときは地域の主要な10の病院を対象に、透析装置や酸素の配管、集中治療室のベッドなどを挙げていた。</p><p>金額も地域も同じだが、今回の協力との関係は、財務省の発表を伝えた報道からは分からない。日本大使館は2022年の署名の際、経済から海上の安全、ミンダナオの和平まで幅広い分野で支援を続けると表明していた。</p><h3>機材の維持と調達先が焦点に</h3><p>日本の無償資金協力は、現地の医療機器の市場にも関わる。どの国の製品を対象とするかなど、調達の条件が決まれば、日本の医療機器メーカーや現地の代理店に参入の機会が生まれる可能性がある。</p><p>一方で、機材は届いてからの維持が難しい。電力や部品の供給、扱える技師の数がそろわなければ、使われないまま傷むおそれがある。保守の契約や研修を含めた提案ができるかが、企業にとっても現地の病院にとっても重要になるとみられる。日本政府側の発表と、対象の病院、機材の一覧が次の確認点となる。</p>",
+  "sources": [
+    {
+      "name": "The Manila Times",
+      "title": "Japan extends P198M grant for BARMM hospitals",
+      "url": "https://www.manilatimes.net/2026/12/30/business/top-business/japan-extends-p198m-grant-for-barmm-hospitals/2498754",
+      "date": "2026-12-30"
+    },
+    {
+      "name": "BusinessWorld",
+      "title": "Japan provides ¥500M for healthcare in BARMM",
+      "url": "https://bworldonline.com/economy/2026/12/29/803869/japan-provides-%C2%A5500m-for-healthcare-in-barmm/",
+      "date": "2026-12-29"
+    },
+    {
+      "name": "在フィリピン日本国大使館",
+      "title": "Japan, Philippines sign ODA Grant Agreements Providing Medical Equipment to BARMM and Generators to PCG",
+      "url": "https://www.ph.emb-japan.go.jp/itpr_en/11_000001_00872.html",
+      "date": "2022-06-10"
+    }
+  ],
+  "seoTitle": "日本、比バンサモロの病院に5億円",
+  "seoDescription": "日本がフィリピンのバンサモロ自治地域の公立病院に、医療機材を購入する5億円の無償資金協力。2022年の同額の協力との比較と、医療機器の関連企業への意味を解説する。",
+  "tags": [
+    "フィリピン",
+    "無償資金協力",
+    "BARMM",
+    "ミンダナオ",
+    "医療機器",
+    "ODA"
+  ],
+  "articleType": "news",
+  "language": "ja",
+  "publishAt": "2026-12-30T11:40:00+09:00",
+  "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/philippines-japan-500-million-yen-grant-barmm-public-hospitals-equipment.png"
+}

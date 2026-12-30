@@ -1,0 +1,46 @@
+{
+  "slug": "indonesia-excise-stamp-2027-design-per-14-bc-2026-tobacco-alcohol-colors",
+  "country": "インドネシア",
+  "category": "政治・政策",
+  "title": "インドネシア、2027年の酒・たばこ納税帯紙を規定 輸入酒は度数別に3色",
+  "lead": "インドネシアの関税・消費税総局が、2027年に使う酒とたばこの納税帯紙の形やデザインを定めた規則「PER-14/BC/2026」が12月下旬に伝わった。区分ごとに色を分け、製造者や輸入者を示す文字も入れる。帯紙は物品税を納めた証しで、酒類やたばこを造る企業、輸入する企業は表示の確認が欠かせない。",
+  "dataFigure": "3色",
+  "dataLabel": "輸入酒の帯紙の色（青・橙・紫）",
+  "dataSource": "関税・消費税総局の規則 PER-14/BC/2026",
+  "summaryHtml": "<ul><li>規則は11月25日に定められ、同じ日に施行された。</li><li>輸入酒の帯紙は、度数5%までが青、5%超〜20%が橙、20%超〜55%が紫となる。</li><li>国内産の酒は、度数5%超〜20%が緑、20%超〜55%が赤。</li><li>外国から入るたばこ製品は赤、国内産は工場の規模や製品の種類で緑、灰、橙、青に分ける。</li></ul>",
+  "bodyHtml": "<h3>帯紙は「納税の証明書」</h3><p>納税帯紙は、物品税を払ったことを示すために商品に貼る紙である。偽造を防ぐため、専用の用紙と印刷を使う。規則（PER-14/BC/2026）によると、国の紋章、総局の紋章、税率、会計年度、小売価格や内容量を必ず載せる。</p><p>酒の帯紙には、輸入か国内産かの区別、区分、アルコール度数、QRコードなども入る。1枚の大きさは縦横1.9センチと7.4センチで、1シートに60枚が並ぶ。帯紙には製造者や輸入者の名前に由来する8文字と2桁の番号も付き、誰の商品かをたどれる。たばこでは、一部の工場の製品がこの表示の対象になる。</p><h3>デザインは毎年変わる</h3><p>税務専門メディアのDDTCNewsによると、帯紙のデザインは安全性を高めるため毎年変わり、主に色と図柄が改められる。同メディアは、規則の狙いとして法的な確実さと、物品税の監督やサービスの強化を挙げた。</p><p>取り締まりの必要は大きい。財務省によると、2026年11月までに違法なたばこの摘発は1万9,293件と前年同期から7.7%増え、押収は19億本に上った。同じ期間の物品税の収入は203.2兆ルピア（約1.8兆円）で、2.5%増えている。違法品が広がれば、税収だけでなく、税を納める企業の売り上げも損なわれる。</p><h3>輸入酒を扱う日系企業は表示の点検を</h3><p>日本酒や焼酎、ウイスキーをインドネシアに輸入する企業や、それを仕入れる飲食店にも関わる。日本酒の多くは度数が5%超〜20%の区分に入るとみられ、輸入品なら橙の帯紙となる。20%を超える焼酎やウイスキーは紫が目印になる。</p><p>飲食店や小売店では、2027年の帯紙が貼られた商品なら、区分に合った色かどうかが正規品を見分ける手がかりの一つになる。ただし、2026年の帯紙を貼った在庫をいつまで売れるかなど、切り替えの細かな扱いは報道では触れられていない。輸入代理店や通関業者を通じて、当局の案内を確かめておきたい。</p>",
+  "sources": [
+    {
+      "name": "CNBC Indonesia",
+      "title": "Bea Cukai Rilis Aturan Baru Pita Cukai Rokok dan Miras, Berlaku 2027",
+      "url": "https://www.cnbcindonesia.com/news/20261229071622-4-797921/bea-cukai-rilis-aturan-baru-pita-cukai-rokok-dan-miras-berlaku-2027",
+      "date": "2026-12-29"
+    },
+    {
+      "name": "DDTCNews",
+      "title": "Jelang 2027, DJBC Rilis Aturan Baru Soal Desain Pita Cukai",
+      "url": "https://news.ddtc.co.id/berita/nasional/1825233/jelang-2027-djbc-rilis-aturan-baru-soal-desain-pita-cukai",
+      "date": "2026-12-28"
+    },
+    {
+      "name": "BCA Sekuritas（IQPlus）",
+      "title": "Kemenkeu: Penerimaan Bea Cukai Capai Rp294,6 Triliun per November 2026",
+      "url": "https://bcasekuritas.co.id/latest-news/news/kemenkeu-penerimaan-bea-cukai-capai-rp2946-triliun-per-november-2026",
+      "date": "2026-12-14"
+    }
+  ],
+  "seoTitle": "インドネシア、27年の酒類納税帯紙を規定",
+  "seoDescription": "インドネシアが2027年の酒・たばこの納税帯紙のデザインを定めた。輸入酒は度数別に青・橙・紫の3色。規則の中身と、日本酒などを扱う日系企業の確認点を解説する。",
+  "tags": [
+    "インドネシア",
+    "納税帯紙",
+    "物品税",
+    "酒類",
+    "たばこ",
+    "関税・消費税総局"
+  ],
+  "articleType": "news",
+  "language": "ja",
+  "publishAt": "2026-12-30T11:50:00+09:00",
+  "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/indonesia-excise-stamp-2027-design-per-14-bc-2026-tobacco-alcohol-colors.png"
+}

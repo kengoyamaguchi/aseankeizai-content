@@ -1,0 +1,70 @@
+{
+  "slug": "vietnam-fruit-vegetable-exports-2026-10-06-billion-dollars-china-66-percent",
+  "country": "ベトナム",
+  "category": "貿易・物流",
+  "title": "ベトナムの青果輸出、2026年は初の100億ドル超え 17.5%増、中国向けが66%",
+  "lead": "ベトナムの2026年の青果輸出が100.6億ドル（約1.63兆円）を超え、初めて100億ドルの大台に乗った。ベトナム青果協会（Vinafruit）の速報値をVnExpressが12月30日に伝えた。前年比17.5%増で、上位10市場がそろって購入を増やした。ただ中国向けが約66%を占め、一つの市場への依存が課題となる。",
+  "dataFigure": "100.6億ドル",
+  "dataLabel": "2026年の青果の輸出額（速報）",
+  "dataSource": "ベトナム青果協会、2026年12月",
+  "summaryHtml": "<ul><li>12月の輸出額は8億7,040万ドル（約1,410億円）の見込みで、前年同月を9.7%上回る。</li><li>中国向けは60億ドル（約9,720億円）を超え、21%増えた。2位の米国の割合は7%に届かない。</li><li>1〜11月はオランダ向けが約40%、ドイツ向けが34%、マレーシア向けが27%伸びた。</li><li>加工品の割合は25〜30%で、協会は今後数年で40〜50%に高まるとみる。</li></ul>",
+  "bodyHtml": "<h3>3年でほぼ2倍、けん引役はドリアン</h3><p>輸出額は2023年の50.6億ドル（約8,190億円）から、2024年に71.2億ドル（約1.15兆円）、2025年に85.6億ドル（約1.39兆円）と増えてきた。2026年は前年を17.5%上回る100.6億ドルとなり、3年でほぼ2倍になった計算である。</p><p>主役はドリアンだ。協会の報告では2026年の輸出額が40億ドル（約6,480億円）を超えた。中国が生と冷凍のドリアンの輸入を認めたことが、伸びを支えた。長い目で見た生産基盤の拡大もあり、協会によると果樹の栽培面積は約60万ヘクタールから130万ヘクタール超に増えた。</p><h3>中国依存と「2割の損失」</h3><p>協会のダン・フック・グエン（Đặng Phúc Nguyên）事務局長は、中国の消費者に選ばれる理由として、輸送距離の短さ、価格、鮮度を挙げた。その一方でVnExpressは、輸出の約66%が向かう中国が輸入の政策を変えたり品質の検査を厳しくしたりすれば、業界がリスクにさらされると指摘する。</p><p>もう一つの弱点は、収穫したあとの扱いにある。収穫後の損失は約20%に上り、冷蔵の物流網は足りず、物流費は競合国より高い。深い加工を施せば、品目によっては生鮮のまま売る場合の2〜3倍に輸出の価値を高められるとされるが、設備には大きな資金がいる。</p><h3>日本向けも2桁増、冷蔵物流に商機</h3><p>日本は主要な輸出先の一つで、1〜10月の輸出額は12%増の2.94億ドル（約476億円）を超えた。日本の食品商社や小売業にとって、ベトナムは果物や冷凍野菜の調達先として存在感を増している。残留農薬の管理や産地の番号による追跡など、輸入国の基準を満たせる産地と組めるかが調達の安定を左右しそうだ。</p><p>冷蔵倉庫や低温の輸送、急速冷凍、包装といった分野では、日系企業の技術が生きる余地がある。協会は中国以外の市場の開拓と加工の強化を掲げており、設備の需要は続くとみられる。通関に基づく確定値で大台が確かめられるかも見ておきたい。</p>",
+  "chart": {
+    "bars": [
+      {
+        "label": "2023年",
+        "value": 50.6,
+        "display": "50.6億"
+      },
+      {
+        "label": "2024年",
+        "value": 71.2,
+        "display": "71.2億"
+      },
+      {
+        "label": "2025年",
+        "value": 85.6,
+        "display": "85.6億"
+      },
+      {
+        "label": "2026年",
+        "value": 100.6,
+        "display": "100.6億"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "name": "VnExpress",
+      "title": "Các thị trường tăng mua, xuất khẩu rau quả lần đầu vượt 10 tỷ USD",
+      "url": "https://vnexpress.net/cac-thi-truong-tang-mua-xuat-khau-rau-qua-lan-dau-vuot-10-ty-usd-5161472.html",
+      "date": "2026-12-30"
+    },
+    {
+      "name": "Mekong ASEAN",
+      "title": "Ngành rau quả Việt Nam và thách thức sau mốc xuất khẩu 10 tỷ USD",
+      "url": "https://mekongasean.vn/nganh-rau-qua-viet-nam-va-thach-thuc-sau-moc-xuat-khau-10-ty-usd-63158.html",
+      "date": "2026-12-22"
+    },
+    {
+      "name": "VietnamPlus",
+      "title": "Vietnam’s fruit, vegetable exports approach 10 bln USD in 11 months",
+      "url": "https://en.vietnamplus.vn/vietnams-fruit-vegetable-exports-approach-10-bln-usd-in-11-months-post356132.vnp",
+      "date": "2026-11-27"
+    }
+  ],
+  "seoTitle": "ベトナムの青果輸出、初の100億ドル超え",
+  "seoDescription": "ベトナムの2026年の青果輸出は速報で100.6億ドルと初の大台。中国向けが66%を占める。ドリアンの伸び、収穫後の損失、日本向けの動きと日系企業の商機を解説する。",
+  "tags": [
+    "ベトナム",
+    "青果",
+    "ドリアン",
+    "ベトナム青果協会",
+    "輸出",
+    "コールドチェーン"
+  ],
+  "articleType": "news",
+  "language": "ja",
+  "publishAt": "2026-12-30T11:00:00+09:00",
+  "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/vietnam-fruit-vegetable-exports-2026-10-06-billion-dollars-china-66-percent.png"
+}

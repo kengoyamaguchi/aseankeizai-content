@@ -1,0 +1,60 @@
+{
+  "slug": "malaysia-erl-klia-ekspres-fare-hike-rm65-january-2027-book-ahead-discount",
+  "country": "マレーシア",
+  "category": "観光・航空",
+  "title": "KLIA空港鉄道、1月から大人片道65リンギに値上げ 現行運賃での購入は31日まで",
+  "lead": "マレーシアの空港鉄道を運営するエクスプレス・レール・リンク（Express Rail Link、ERL）は12月29日、1月1日の運賃改定に合わせた割引策を公表した。クアラルンプール中心部と国際空港（KLIA）を結ぶ列車の大人片道は55リンギから65リンギ（約2,520円）に上がる。12月31日までに買えば、6カ月先までの乗車に現行運賃を使える。",
+  "dataFigure": "65リンギ",
+  "dataLabel": "KLセントラル〜KLIAの大人片道（1月1日から）",
+  "dataSource": "ERL発表、2026年9月30日",
+  "summaryHtml": "<ul><li>KLセントラル駅とKLIAの第1・第2ターミナルの間は、大人の片道が55リンギ（約2,130円）から65リンギに上がる。往復は118リンギ（約4,580円）。</li><li>直通のKLIAエクスプレスは、12月31日までにウェブかアプリで買えば、6カ月先までの分を現行運賃で確保できる。</li><li>1月中は、ウェブとアプリで買う標準の切符を15%割り引く。</li><li>KLIAエクスプレスは1月1日から、午前9時〜午後9時の運行間隔を15分にする。</li></ul>",
+  "bodyHtml": "<h3>2016年以来の改定、費用の増加を転嫁</h3><p>今回の改定は2016年以来となる。ERLのノーマ・モハマド・ノール（Noormah Mohd Noor）最高経営責任者は、エネルギー、保守、交換部品の費用が膨らみ、新型コロナウイルス禍の影響も重なったと説明した。運賃を11年間据え置いてきたが、長く運行を続けるには見直しが避けられないという立場である。</p><p>値上げそのものは9月30日に発表済みで、政府との事業権契約に基づく。大人片道の上げ幅は10リンギで、率にすると約18%になる。対象は直通列車だけではない。途中駅に止まるKLIAトランジットも上がり、KLセントラルからプトラジャヤ・サイバージャヤ駅までは16.60リンギ（約640円）、プトラジャヤ・サイバージャヤ駅から空港までは11.50リンギ（約450円）となる。</p><h3>割引は「いつ、どこで買うか」で変わる</h3><p>29日に示した割引策は、買う時期と方法で使い分ける形だ。年内に買えるなら、現行運賃での先行購入が分かりやすい。自動車情報サイトのpaultan.orgによると、この先行購入はKLIAエクスプレスだけが対象で、窓口では扱わない。</p><p>年明けは、1月末までの15%引きが使える。これとは別に、銀行のCIMBのVisaデビットカードで25%、バンク・イスラムのカードで20%の割引がある。併用の条件は報道からは読み取れず、購入前に規約を確かめたい。KLIAトランジットの週間・月間の定期券は、1月31日まで現行の料金で買える。新しい料金は2月1日からとなる。</p><h3>出張の多い企業は経費の見直しを</h3><p>マレーシアに拠点を置く日系企業では、日本や周辺国からの出張者が空港鉄道を使う場面が多いとみられる。1往復で118リンギとなり、複数人で移動する場合は配車サービスのほうが割安になることもあるとみられる。旅費規程で交通手段や上限額を決めている企業は、1月の精算から金額が変わる点に注意がいる。</p><p>利用者にとっては、値上げと同時に本数が増える利点もある。ERLは、KLセントラルで搭乗手続きができる航空会社を増やし、将来は新型の車両も入れる計画を示した。費用の増加に見合う使いやすさを示せるかが、利用をつなぎ留める鍵になりそうだ。</p>",
+  "chart": {
+    "bars": [
+      {
+        "label": "現行",
+        "value": 55,
+        "display": "55リンギ"
+      },
+      {
+        "label": "1月から",
+        "value": 65,
+        "display": "65リンギ"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "name": "RTM（マレーシア国営放送）",
+      "title": "ERL tawar pelbagai promosi, diskaun ringankan kesan pelarasan tambang",
+      "url": "https://berita.rtm.gov.my/nasional/senarai-berita-nasional/senarai-artikel/erl-tawar-pelbagai-promosi-diskaun-ringankan-kesan-pelarasan-tambang/",
+      "date": "2026-12-29"
+    },
+    {
+      "name": "paultan.org",
+      "title": "KLIA Ekspres, Transit fare hike from Jan 1, 2027 – save via advance booking, limited-time 15% discount, promos",
+      "url": "https://paultan.org/2026/12/29/klia-ekspres-transit-more-ways-to-save/",
+      "date": "2026-12-29"
+    },
+    {
+      "name": "The Star",
+      "title": "KLIA Ekspres, KLIA Transit fares to get price hike on Jan 1",
+      "url": "https://www.thestar.com.my/news/nation/2026/09/30/klia-ekspres-klia-transit-fares-to-get-price-hike-on-jan-1",
+      "date": "2026-09-30"
+    }
+  ],
+  "seoTitle": "KLIA空港鉄道、1月から片道65リンギに",
+  "seoDescription": "クアラルンプール国際空港の鉄道が1月1日に値上げ。大人片道は55リンギから65リンギへ。年内の先行購入や1月の15%引きなど、出張者が使える割引を整理する。",
+  "tags": [
+    "マレーシア",
+    "KLIAエクスプレス",
+    "ERL",
+    "クアラルンプール国際空港",
+    "運賃改定",
+    "出張"
+  ],
+  "articleType": "news",
+  "language": "ja",
+  "publishAt": "2026-12-30T10:20:00+09:00",
+  "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/canva/malaysia-erl-klia-ekspres-fare-hike-rm65-january-2027-book-ahead-discount.jpg"
+}
