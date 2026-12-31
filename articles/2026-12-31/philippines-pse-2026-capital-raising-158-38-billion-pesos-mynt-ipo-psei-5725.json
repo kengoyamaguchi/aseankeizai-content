@@ -1,0 +1,60 @@
+{
+  "slug": "philippines-pse-2026-capital-raising-158-38-billion-pesos-mynt-ipo-psei-5725",
+  "country": "フィリピン",
+  "category": "金融・市場",
+  "title": "フィリピン証取の株式調達、2026年は9.9%増の1,583.8億ペソ ミントの最大IPOが押し上げ",
+  "lead": "フィリピン証券取引所（PSE）は、2026年の株式による資金調達が前年比9.9%増の1,583.8億ペソ（約4,020億円）だったと発表した。電子マネー「GCash」を手がけるミント（Mynt）の国内最大の新規株式公開が全体を押し上げた。一方、主要指数の年末値は2011年以来の低さで、市場の厚みを増す改革が2027年の課題となる。",
+  "dataFigure": "9.9%増",
+  "dataLabel": "PSEでの2026年の株式調達額（前年比）",
+  "dataSource": "フィリピン証券取引所の発表（デイリー・トリビューン、2026年12月30日）",
+  "sources": [
+    {
+      "name": "Daily Tribune",
+      "title": "Monzon says capital market resilient despite PSEi slump",
+      "url": "https://tribune.net.ph/2026/12/30/monzon-says-capital-market-resilient-despite-psei-slump",
+      "date": "2026-12-30"
+    },
+    {
+      "name": "Philstar",
+      "title": "PSE rolls out reforms to deepen market liquidity",
+      "url": "https://www.philstar.com/business/2026/12/31/2580027/pse-rolls-out-reforms-deepen-market-liquidity",
+      "date": "2026-12-31"
+    },
+    {
+      "name": "InsiderPH",
+      "title": "PSE builds on fundraising gains despite missing 2026 target",
+      "url": "https://insiderph.com/pse-builds-on-fundraising-gains-despite-missing-2026-target",
+      "date": "2026-12-30"
+    }
+  ],
+  "seoTitle": "フィリピン証取、2026年の調達は9.9%増",
+  "seoDescription": "フィリピン証券取引所の2026年の株式調達額は9.9%増の1,583.8億ペソ。ミントの国内最大のIPOが支えた。指数は年末値で2011年以来の低さとなり、2027年の市場改革が焦点となる。",
+  "tags": [
+    "フィリピン",
+    "フィリピン証券取引所",
+    "ミント",
+    "GCash",
+    "IPO",
+    "ラモン・モンゾン"
+  ],
+  "articleType": "news",
+  "language": "ja",
+  "summaryHtml": "<ul><li>2026年の株式による調達額は1,583.8億ペソで、2025年の1,441.3億ペソを9.9%上回った。</li><li>10月20日に上場したミントは609.3億ペソ（約1,550億円）を集め、国内で過去最大の新規公開となった。</li><li>PSE指数の年末の終値は5,725.05で、年間では5.4%下げた。</li><li>外国人投資家の売り越しは488.2億ペソ（約1,240億円）と、前年の512.0億ペソから縮んだ。</li><li>1日平均の売買代金は11.0%増の81.4億ペソ（約207億円）だった。</li></ul>",
+  "bodyHtml": "<h3>1件で全体の4割近く</h3><p>ミントの新規公開は、年間の調達額の約38%を占めた計算になる。ほかには公募増資が4件、株主割当増資が1件、第三者割当増資が7件あった。大型の1件に支えられた面が大きく、裾野が広がったとまではいえない。</p><p>インサイダーPHによると、年間の調達額は10月時点の見通しである1,800億ペソには届かなかった。通信大手PLDT系の不動産投資信託ヴィトロ（VITRO REIT）などの上場が先送りされ、2027年に持ち越されたとみられる。</p><p>PSEのラモン・モンゾン（Ramon S. Monzon）社長は、厳しい市場でも質の高い企業は大きな資金を集められるとの見方を示した。</p><h3>指数は年末値で2011年以来の低さ</h3><p>株価は振るわなかった。PSE指数は11月20日に5,306.98と、2020年3月以来の安値を付けた。年末にかけて持ち直したものの、年末の値としては2011年の4,371.96以来の低さである。国内企業の時価総額は5.5%減の12.90兆ペソ（約32.8兆円）となった。</p><p>業種による差も目立つ。サービス業の指数は16.8%上がり、業種別で首位となった。</p><h3>2027年は売買の活性化に重点</h3><p>PSEは2027年に、売買をしやすくする改革を進める。新しい取引システムには2億4,103万ペソ（約6億1,200万円）を投じており、売買の単位を標準化する仕組みも提案している。</p><p>一方で、自主的に上場をやめる動きもある。インサイダーPHは、飲食のフィガロ・カリナリー・グループ（Figaro Culinary Group）や小売りのメリーマート・コンシューマー（MerryMart Consumer）などが手続きを進めていると伝えた。</p><h3>日系企業への影響</h3><p>現地企業と合弁を組む日系企業にとって、相手先が株式市場で資金を集められるかは、事業の拡大の速さに関わる。大型の案件には資金が集まる一方、中堅企業の調達環境は厳しいままとみられる。</p><p>株価の低迷は、上場企業への出資や買収を考える企業にとって、評価額が下がることも意味する。ただし、投資の採算は為替の動きと合わせて見る必要がある。2027年は、先送りされた上場が実現するかが市場の回復を測る目安になる。</p>",
+  "chart": {
+    "bars": [
+      {
+        "label": "2025年",
+        "value": 1441.3,
+        "display": "1,441億"
+      },
+      {
+        "label": "2026年",
+        "value": 1583.8,
+        "display": "1,584億"
+      }
+    ]
+  },
+  "publishAt": "2026-12-31T13:50:00+09:00",
+  "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/philippines-pse-2026-capital-raising-158-38-billion-pesos-mynt-ipo-psei-5725.png"
+}

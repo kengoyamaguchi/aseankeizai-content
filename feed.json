@@ -1,7 +1,766 @@
 {
-  "generatedAt": "2026-12-30T15:34:53+09:00",
+  "generatedAt": "2026-12-31T11:46:52+09:00",
   "site": "東南アジア経済新聞",
   "articles": [
+    {
+      "slug": "philippines-pfda-nine-fish-port-projects-contracts-approved-cold-storage-2026",
+      "country": "フィリピン",
+      "category": "不動産・インフラ",
+      "title": "フィリピン、漁港9カ所の整備契約を承認 パラワンやセブに深水港、製氷・冷蔵も",
+      "lead": "フィリピン農業省は12月29日、傘下の漁業開発庁（PFDA）の理事会が漁港など9カ所の整備契約を承認したと発表した。パラワン州やセブ州の深水港のほか、製氷や冷蔵の施設も含む。水揚げしたあとに傷んで失われる魚を減らす狙いで、低温物流の設備を手がける企業にも関わる話題となる。",
+      "dataFigure": "9カ所",
+      "dataLabel": "整備契約が承認された漁港などの数",
+      "dataSource": "フィリピン農業省、2026年12月29日",
+      "sources": [
+        {
+          "name": "フィリピン農業省",
+          "title": "PFDA advances nine fish port projects to strengthen fisheries infrastructure nationwide",
+          "url": "https://www.da.gov.ph/pfda-advances-nine-fish-port-projects-to-strengthen-fisheries-infrastructure-nationwide/",
+          "date": "2026-12-29"
+        },
+        {
+          "name": "BusinessWorld",
+          "title": "Nine fishport development projects under contract",
+          "url": "https://bworldonline.com/economy/2026/12/29/803870/nine-fishport-development-projects-under-contract/",
+          "date": "2026-12-29"
+        },
+        {
+          "name": "GMA News",
+          "title": "Nine fish port projects secure PFDA board approval - DA",
+          "url": "https://www.gmanetwork.com/news/topstories/nation/1014043/nine-fish-port-projects-secure-pfda-board-approval-da/story/",
+          "date": "2026-12-29"
+        },
+        {
+          "name": "フィリピン農業省",
+          "title": "PFDA approves P1.6B fish port expansion program",
+          "url": "https://www.da.gov.ph/pfda-approves-p1-6b-fish-port-expansion-program/",
+          "date": "2026-06-22"
+        },
+        {
+          "name": "The Manila Times",
+          "title": "Fish unloading at state-run regional ports falls",
+          "url": "https://www.manilatimes.net/2026/08/29/business/top-business/fish-unloading-at-state-run-regional-ports-falls/2414305",
+          "date": "2026-08-29"
+        }
+      ],
+      "seoTitle": "フィリピン、漁港9カ所の整備契約を承認",
+      "seoDescription": "フィリピンの漁業開発庁が漁港など9カ所の整備契約を承認した。深水港3カ所と製氷・冷蔵施設を含む。水揚げの減少という背景、未公表の事業費と工期、日系企業への影響を解説する。",
+      "tags": [
+        "フィリピン",
+        "漁港",
+        "PFDA",
+        "コールドチェーン",
+        "農業省",
+        "水産業"
+      ],
+      "articleType": "news",
+      "language": "ja",
+      "summaryHtml": "<ul><li>PFDAの理事会は12月15日にナボタス漁港で開いた会合で、9件の契約を承認した。</li><li>深水港はパラワン州プエルトプリンセサ、セブ州コルドバ、スリガオの3カ所に整備する。</li><li>施設には取引場や埠頭のほか、製氷工場や冷蔵の設備が含まれる。</li><li>農業相は、漁港の施設を魚以外の農産物にも使えないか検討するよう求めた。</li></ul>",
+      "bodyHtml": "<h3>深水港3カ所と地方の漁港</h3><p>深水港3カ所を除く6件は、シアルガオ島、南レイテ州ヒヌンダヤン、カピス州パナイ、南ダバオ州サンタクルス（第2期）、パンパンガ州サスムアンの漁港の整備と、西ネグロス州カラトラバの拡張である。カラトラバには製氷施設を設ける。場所はルソン、ビサヤ、ミンダナオの各地方に広がる。</p><p>観光地として知られるシアルガオ島では、海鮮の飲食施設などに民間の参加を求めることも検討する。漁港を水揚げの場にとどめず、観光の収入にもつなげる考えとみられる。</p><h3>7月の水揚げは前年を2割下回る</h3><p>整備の背景としては、漁獲や流通の弱さも挙げられる。マニラ・タイムズによると、PFDAの地域漁港の水揚げは2026年7月に4万3,676トンと、前年同月の5万6,009トンから22.02%減った。最大のジェネラルサントス漁港は35.78%減、首都圏のナボタス漁港は7.6%減だった。</p><p>島の多いフィリピンでは、産地から消費地までの距離が長い。氷や冷蔵の設備が足りなければ、運ぶ間に鮮度が落ち、漁業者の手取りも減る。フランシスコ・ティウ・ラウレル（Francisco P. Tiu Laurel Jr.）農業相は、水揚げ施設をさらに増やすよう指示した。</p><h3>事業費と工期は未公表</h3><p>今回の発表には、9件の事業費、受注した企業の名前、完成の時期が示されていない。PFDAは2026年6月にも、ナボタス漁港の改修などに16億ペソ（約41億円）を充てる計画を承認しているが、今回の9件とは別の事業である。</p><p>理事会は同じ会合で、ナボタス漁港の市場の区画の割り当てと、埋め立て地の貸し出しに関する指針の案も承認した。市場の建物は86%まで完成し、区画の62%に借り手が付いている。</p><h3>日系企業への影響</h3><p>製氷機や冷凍・冷蔵設備、保冷車などを扱う企業にとって、地方の漁港の整備は需要の広がりにつながる可能性がある。水産物を仕入れる食品会社や外食企業にとっても、産地で低温の保管ができれば、仕入れ先を選ぶ幅が広がる。</p><p>もっとも、設備は建てたあとの運営が成否を分ける。電力の安定や保守の人材、利用料の水準が整わなければ、施設が十分に使われないおそれもある。受注企業や工期などの詳しい内容がいつ示されるかが、次の注目点となる。</p>",
+      "chart": {
+        "bars": [
+          {
+            "label": "25年7月",
+            "value": 56008.82,
+            "display": "5.6万トン"
+          },
+          {
+            "label": "26年7月",
+            "value": 43676.43,
+            "display": "4.4万トン"
+          }
+        ]
+      },
+      "publishAt": "2026-12-31T14:50:00+09:00",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/philippines-pfda-nine-fish-port-projects-contracts-approved-cold-storage-2026.png"
+    },
+    {
+      "slug": "indonesia-tarpaulin-safeguard-duty-january-5-2027-rp13400-per-kg-pmk-97-2026",
+      "country": "インドネシア",
+      "category": "貿易・物流",
+      "title": "インドネシア、樹脂製防水シートに緊急輸入関税 1月5日から3年、1kg最大1万3,400ルピア",
+      "lead": "インドネシア政府は2027年1月5日から3年間、ポリエチレン製の防水シート（ターポリン）の輸入に緊急輸入制限（セーフガード）の関税を課す。初年度は1kgあたり1万3,400ルピア（約119円）で、通常の関税に上乗せする。輸入品を荷物の覆いや建設の現場で使う企業は、調達費の増加に備える必要がある。",
+      "dataFigure": "13,400ルピア",
+      "dataLabel": "初年度の追加関税（1kgあたり）",
+      "dataSource": "財務相令2026年第97号、CNBCインドネシア2026年12月29日",
+      "sources": [
+        {
+          "name": "CNBC Indonesia",
+          "title": "Impor Produk Terpal Plastik Kena Bea Masuk Tambahan Mulai 2027",
+          "url": "https://www.cnbcindonesia.com/news/20261229164511-4-798174/impor-produk-terpal-plastik-kena-bea-masuk-tambahan-mulai-2027",
+          "date": "2026-12-29"
+        },
+        {
+          "name": "Kontan",
+          "title": "Mulai 5 Januari 2027, Impor Terpal Plastik Kena Bea Masuk hingga Rp13.400 per Kg",
+          "url": "https://industri.kontan.co.id/news/mulai-5-januari-2027-impor-terpal-plastik-kena-bea-masuk-hingga-rp13400-per-kg",
+          "date": "2026-12-30"
+        },
+        {
+          "name": "Liputan6",
+          "title": "KPPI Selidiki Tindakan Pengamanan Perdagangan Impor Terpal Plastik Serat Sintetis",
+          "url": "https://www.liputan6.com/bisnis/read/5705801/kppi-selidiki-tindakan-pengamanan-perdagangan-impor-terpal-plastik-serat-sintetis",
+          "date": "2024-09-19"
+        }
+      ],
+      "seoTitle": "インドネシア、防水シートに緊急輸入関税",
+      "seoDescription": "インドネシアは2027年1月5日から3年間、ポリエチレン製の防水シートの輸入に緊急関税を課す。初年度は1kgあたり1万3,400ルピア。除外国の条件と日系企業への影響を解説する。",
+      "tags": [
+        "インドネシア",
+        "セーフガード",
+        "ターポリン",
+        "KPPI",
+        "輸入関税",
+        "財務相令"
+      ],
+      "articleType": "news",
+      "language": "ja",
+      "summaryHtml": "<ul><li>根拠は12月29日に公布された財務相令2026年第97号で、期間は2027年1月5日から2030年1月4日まで。</li><li>税額は1kgあたり初年度1万3,400ルピア、2年目1万2,391ルピア、3年目1万1,458ルピアと段階的に下がる。</li><li>通常の関税や、貿易協定に基づく優遇関税に上乗せされる。</li><li>世界貿易機関（WTO）に加盟する途上国など123カ国は、原産地などの要件を満たせば対象から外れる。</li></ul>",
+      "bodyHtml": "<h3>輸入の急増で国内産業に損害と認定</h3><p>セーフガードは、輸入の急増で国内の産業が深刻な損害を受けた場合に、一時的に輸入を抑える措置で、WTOの協定が認めている。特定の国の不当な安売りに対抗する反ダンピング関税とは異なり、原則として輸入元を問わずに適用する。</p><p>貿易保護委員会（KPPI）のジュリア・グスタリア・シララヒ（Julia Gustaria Silalahi）委員長は、同種の製品の輸入が急に増え、国内の産業に深刻な損害が出たと説明した。</p><p>調査は、国内の石油化学の業界団体INAPLASの申請を受けて2024年9月に始まった。適用まで2年余りかかったことになる。</p><h3>調査開始時の輸入元は中国と韓国で9割超</h3><p>2024年の調査開始時の資料によると、対象製品の輸入量は2021年の4,655トンから2022年に4,757トン、2023年には5,504トンへ増えた。2023年の伸びは15.70%だった。輸入元は中国が61.89%、韓国が30.61%、ベトナムが7.49%を占めた。</p><p>ただし、当時の調査対象は今回の課税対象と品目の番号が一部異なる。輸入量は規模をつかむための目安とみるのがよい。</p><h3>除外国でも証明書が要る</h3><p>除外の対象にはマレーシア、シンガポール、ブルネイなどが含まれる。適用を受けるには原産地証明書を提出し、原産地の基準に加えて、輸送の経路に関する基準や手続きの規定を満たす必要がある。第三国を経由する取引では、特に注意したい。</p><h3>日系企業への影響</h3><p>防水シートは、トラックの荷台や屋外の資材の覆い、農業用の資材などに広く使われる。輸入品を直接買う企業だけでなく、国内の商社や販売店から仕入れる企業にも、値上げの形で影響が及ぶ可能性がある。</p><p>対象となる品目番号は3921.90.70と3926.90.99の一部である。後者は樹脂製品の幅広い分類で、番号が同じでもすべてが課税されるわけではない。樹脂シートや加工品を輸入する企業は、自社の品目が対象に当たるかを、通関業者に早めに確かめておきたい。</p>",
+      "chart": {
+        "bars": [
+          {
+            "label": "1年目",
+            "value": 13400,
+            "display": "13,400"
+          },
+          {
+            "label": "2年目",
+            "value": 12391,
+            "display": "12,391"
+          },
+          {
+            "label": "3年目",
+            "value": 11458,
+            "display": "11,458"
+          }
+        ]
+      },
+      "publishAt": "2026-12-31T14:40:00+09:00",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/indonesia-tarpaulin-safeguard-duty-january-5-2027-rp13400-per-kg-pmk-97-2026.png"
+    },
+    {
+      "slug": "malaysia-prefchem-refinery-three-month-shutdown-march-2027-petronas-sources",
+      "country": "マレーシア",
+      "category": "エネルギー・環境",
+      "title": "ペトロナス、ジョホールの製油所を27年3月から約3カ月停止へ 日量30万バレル、ロイター報道",
+      "lead": "マレーシア国営石油会社ペトロナスが、ジョホール州の製油・石油化学拠点「PRefChem」を2027年3月から約3カ月止める見通しとなった。ロイター通信が12月30日、関係者3人の話として伝えた。原油の処理能力は日量30万バレルに上る。燃料や樹脂原料の調達に影響しうるため、現地の製造業は供給の動きを見ておく必要がある。",
+      "dataFigure": "約3カ月",
+      "dataLabel": "PRefChemの定期修理による停止期間（関係者の話）",
+      "dataSource": "ロイター通信（ザ・スター掲載）、2026年12月30日",
+      "sources": [
+        {
+          "name": "The Star（ロイター配信）",
+          "title": "PETRONAS to shut PRefChem refinery for three-month maintenance, sources say",
+          "url": "https://www.thestar.com.my/business/business-news/2026/12/30/petronas-to-shut-prefchem-refinery-for-three-month-maintenance-sources-say",
+          "date": "2026-12-30"
+        },
+        {
+          "name": "Petronas",
+          "title": "PETRONAS to assume full ownership of PRefChem",
+          "url": "https://www.petronas.com/media/media-releases/petronas-assume-full-ownership-prefchem",
+          "date": "2026-05-25"
+        },
+        {
+          "name": "The Edge Malaysia",
+          "title": "GFM builds second earnings engine in energy, widens recurring income base",
+          "url": "https://theedgemalaysia.com/node/813504",
+          "date": "2026-08-03"
+        },
+        {
+          "name": "The Edge Malaysia（KLSE Screener掲載）",
+          "title": "GFM bags additional RM37m contract for turnaround works at Pengerang Integrated Complex",
+          "url": "https://www.klsescreener.com/v2/news/view/1791817/gfm-bags-additional-rm37m-contract-for-turnaround-works-at-pengerang-integrated-complex",
+          "date": "2026-09-14"
+        }
+      ],
+      "seoTitle": "ペトロナス、製油所を約3カ月停止へ",
+      "seoDescription": "ペトロナスがジョホール州の製油・石化拠点PRefChemを2027年3月から約3カ月止めるとロイターが報じた。対象設備、2026年の稼働の乱れ、日系企業の原料調達への影響を解説する。",
+      "tags": [
+        "マレーシア",
+        "ペトロナス",
+        "PRefChem",
+        "製油所",
+        "石油化学",
+        "ジョホール州"
+      ],
+      "articleType": "news",
+      "language": "ja",
+      "summaryHtml": "<ul><li>停止は2027年3月の中旬から下旬に始まり、約3カ月続くと関係者が話した。</li><li>対象には、日量30万バレルの原油蒸留装置と、年産120万トンのスチームクラッカー（石化原料の分解設備）が含まれる。</li><li>PRefChemは2026年に、技術的な問題と原料不足で少なくとも3回、稼働を落とした。</li><li>ペトロナスは、ロイターの問い合わせにすぐには回答しなかった。</li></ul>",
+      "bodyHtml": "<h3>2020年の操業開始から初の大型修理</h3><p>製油所は通常、4〜5年ごとに設備を止めて大がかりな点検と修理をする。PRefChemは2020年に操業を始めており、今回は節目の修理に当たる。重い油を分解してガソリンなどを作る日量7万バレルの装置も、あわせて止める見通しだ。</p><p>ロイターによると、2基あるガソリン製造装置のうち1基は、12月29日にも予定外に止まった。大型の修理で安定した運転を取り戻せるかが問われる。</p><h3>保守会社の受注が修理を裏づけ</h3><p>停止の時期と期間は、いまのところ関係者の話にとどまり、ペトロナスは公表していない。ただし、修理の計画そのものは、関連する企業の開示からもうかがえる。</p><p>経済紙ザ・エッジによると、設備保守のGFMサービシズ（GFM Services）は2026年7月以降、PRefChemのあるペンゲラン統合コンプレックスの大型保守を相次いで受注した。9月14日の公表では、4件の推定総額が2億6,873万リンギ（約104億円）に上る。このうち1,635万リンギ（約6億3,000万円）は、同じ拠点にある別会社からの受注である。作業は2027年3月に始まる見込みとされる。</p><h3>ペトロナスの完全子会社に移行</h3><p>PRefChemは、ペトロナスとサウジアラビア国営石油会社サウジアラムコの合弁として運営されてきた。ペトロナスは2026年5月、アラムコの持ち分を取得して完全子会社にすると発表した。取得額は明らかにしていない。</p><p>原油の調達先も広がっている。調査会社ケプラー（Kpler）によると、PRefChemの11月の原油の輸入は日量30万バレルを超え、2025年8月以来の高い水準となった。アルゼンチン産とガボン産の原油を初めて受け入れたほか、1月には米国産の初荷が届く見込みだ。中東からの供給の減少を補う動きとみられる。</p><h3>日系企業への影響</h3><p>スチームクラッカーは、樹脂や化学品の原料となるエチレンなどを作る設備である。停止の間は、在庫の積み増しや輸入で補うことになるとみられる。マレーシアで樹脂を仕入れる日系の部品・包装材メーカーは、3月から6月ごろの納期と価格の条件を、早めに取引先と確かめておきたい。</p><p>ペトロナスが正式な日程をいつ示すかが、次の焦点となる。</p>",
+      "publishAt": "2026-12-31T14:30:00+09:00",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/malaysia-prefchem-refinery-three-month-shutdown-march-2027-petronas-sources.png"
+    },
+    {
+      "slug": "vietnam-ho-chi-minh-city-grdp-2026-up-10-12-percent-revenue-1000-trillion-dong",
+      "country": "ベトナム",
+      "category": "経済",
+      "title": "ホーチミン市、2026年の成長率10.12%の見込み 歳入は1,000兆ドン超、輸出12.2%増",
+      "lead": "ベトナム最大の経済都市ホーチミン市の2026年の域内総生産（GRDP）は、前年比10.12%増となる見込みだ。市が12月30日の会議で示した。2025年の7.53%から伸びが高まり、歳入は1,000兆ドン（約6.1兆円）を超える見込みである。日系企業が多く集まる都市で、2027年は公共投資をさらに増やす計画だ。",
+      "dataFigure": "10.12%",
+      "dataLabel": "ホーチミン市の2026年のGRDP成長率（見込み）",
+      "dataSource": "VnEconomy、2026年12月30日",
+      "sources": [
+        {
+          "name": "VnEconomy",
+          "title": "TP. Hồ Chí Minh: Tăng trưởng GRDP năm 2026 ước đạt 10,12%",
+          "url": "https://vneconomy.vn/tp-ho-chi-minh-tang-truong-grdp-nam-2026-uoc-dat-1012.htm",
+          "date": "2026-12-30"
+        },
+        {
+          "name": "Thanh Niên",
+          "title": "TP.HCM phấn đấu tăng trưởng kinh tế 11%",
+          "url": "https://thanhnien.vn/tphcm-phan-dau-tang-truong-kinh-te-11-185261230214803132.htm",
+          "date": "2026-12-31"
+        },
+        {
+          "name": "Báo Xây dựng",
+          "title": "TP.HCM tăng trưởng GRDP 10,12%, giải ngân đầu tư công vượt kế hoạch",
+          "url": "https://baoxaydung.vn/tphcm-tang-truong-grdp-1012-giai-ngan-dau-tu-cong-vuot-ke-hoach-192261230110210241.htm",
+          "date": "2026-12-30"
+        },
+        {
+          "name": "Báo Đầu tư",
+          "title": "TP.HCM tăng trưởng GRDP 7,53%, quy mô kinh tế vượt 2,9 triệu tỷ đồng",
+          "url": "https://baodautu.vn/tphcm-tang-truong-grdp-753-quy-mo-kinh-te-vuot-29-trieu-ty-dong-d484566.html",
+          "date": "2026-01-06"
+        }
+      ],
+      "seoTitle": "ホーチミン市、2026年は10.12%成長の見込み",
+      "seoDescription": "ホーチミン市の2026年のGRDP成長率は10.12%の見込み。歳入は1,000兆ドンを超える見通しで、2027年は公共投資を1.66倍に増やす。都市鉄道の着工予定と日系企業への影響をまとめる。",
+      "tags": [
+        "ベトナム",
+        "ホーチミン市",
+        "GRDP",
+        "公共投資",
+        "都市鉄道",
+        "チャン・ルー・クアン"
+      ],
+      "articleType": "news",
+      "language": "ja",
+      "summaryHtml": "<ul><li>2026年のGRDPは10.12%増の見込みで、伸び率は全国34の省・市のうち16位だった。</li><li>部門別の伸びはサービス業が10.9%、工業・建設業が9.8%、農林水産業が3.23%となった。</li><li>歳入は約1,000兆ドン（約6.1兆円）と前年から24.9%増え、中央の予算を24.5%上回る見込みである。</li><li>輸出は12.2%増の1,039.4億ドル（約16.8兆円）、輸入は15.1%増の1,148.9億ドル（約18.6兆円）となる見込みだ。</li><li>公共投資の執行額は12月25日時点で約148兆ドン（約9,040億円）に達した。</li></ul>",
+      "bodyHtml": "<h3>サービスと製造業がそろって伸びる</h3><p>2025年の成長率は7.53%だった。2026年は2.6ポイントほど高くなる計算である。石油・ガスを除いた成長率は10.2%だった。鉱工業の生産指数は11.7%上がり、2025年の8.9%を上回った。</p><p>もっとも、伸び率の順位は34の省・市の中で16位にとどまる。規模の大きい都市で2桁成長を実現した一方、より速く伸びた地方も多い。</p><h3>止まっていた案件の処理が進む</h3><p>市は、滞っていた1,338件の事業や用地のうち、1,015件（75.86%）を処理した。登録投資額で約515兆ドン（約3.1兆円）の事業と約1万6,900ヘクタールの土地が動き出したとしている。</p><p>公共投資の執行額は、首相が割り当てた計画の100.36%に当たる。市が独自に定めた計画に対しては99.45%だった。</p><h3>2027年は公共投資を1.66倍に</h3><p>2027年の公共投資は244兆ドン（約1.5兆円）超と、2026年の1.66倍を計画する。執行の目標は1〜3月期に20%以上、4〜6月期までに45%、7〜9月期までに75%以上で、年末に100%とする。都市鉄道は2路線を1月4日に着工し、残る3路線も1〜3月期に着工する予定だ。</p><p>2027年の成長率の目標は、報道によって示し方が異なる。建設新聞は10.4%超、VnEconomyは10.5〜11%と伝えた。タインニエン紙によると、市トップのチャン・ルー・クアン（Trần Lưu Quang）党委書記は11%を超える成長を目指す考えを示しつつ、何が何でも成長を追う姿勢はとらないとも述べた。</p><h3>日系企業への影響</h3><p>鉄道や道路の工事が一斉に始まれば、建設や資材、設備の需要が増えるとみられる。その一方で、工事による渋滞や、人手と資材の取り合いが、市内で工場や店舗を営む企業の費用を押し上げる可能性もある。</p><p>輸入の伸びが輸出を上回った点も見ておきたい。部品や原材料を輸入に頼る構造が続いていることの表れとみられ、現地での調達先を広げる動きが引き続き課題になりそうだ。なお、今回の数字はいずれも年末時点の見込みで、確定値とは異なる場合がある。</p>",
+      "chart": {
+        "bars": [
+          {
+            "label": "2025年",
+            "value": 7.53,
+            "display": "7.53%"
+          },
+          {
+            "label": "2026年",
+            "value": 10.12,
+            "display": "10.12%"
+          }
+        ]
+      },
+      "publishAt": "2026-12-31T14:20:00+09:00",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/vietnam-ho-chi-minh-city-grdp-2026-up-10-12-percent-revenue-1000-trillion-dong.png"
+    },
+    {
+      "slug": "singapore-mas-penalties-5-5-million-cimb-cgs-raffles-family-office-aml-breaches",
+      "country": "シンガポール",
+      "category": "金融・市場",
+      "title": "シンガポールMAS、銀行・証券など3業態を一斉処分 CIMBなどに計550万Sドル",
+      "lead": "シンガポール金融管理局（MAS）は12月30日、資金洗浄やテロ資金供与を防ぐ規則に違反したとして、銀行、証券、資産運用の3社に計550万Sドル（約6.9億円）の制裁金を科したと発表した。業態の異なる3社の同時処分は、資産管理の拠点として資金の出どころの確認を厳しく求める姿勢を示している。",
+      "dataFigure": "550万Sドル",
+      "dataLabel": "3社に科した制裁金の合計",
+      "dataSource": "シンガポール金融管理局、2026年12月30日",
+      "sources": [
+        {
+          "name": "シンガポール金融管理局（MAS）",
+          "title": "MAS Imposes Composition Penalty on 3 Financial Institutions for AML/CFT Breaches",
+          "url": "https://www.mas.gov.sg/regulation/enforcement/enforcement-actions/2026/mas-imposes-composition-penalty-on-3-financial-institutions-for-amlcft-breaches",
+          "date": "2026-12-30"
+        },
+        {
+          "name": "The Business Times",
+          "title": "MAS fines CIMB, CGSI, Raffles Family Office for regulatory breaches; penalties total S$5.5 million",
+          "url": "https://www.businesstimes.com.sg/companies-markets/mas-fines-cimb-cgsi-raffles-family-office-regulatory-breaches-penalties-total-s5-5-million",
+          "date": "2026-12-30"
+        },
+        {
+          "name": "シンガポール金融管理局（MAS）",
+          "title": "MAS Imposes Composition Penalties against Six Major Payment Institutions",
+          "url": "https://www.mas.gov.sg/regulation/enforcement/enforcement-actions/2026/mas-imposes-composition-penalties-against-six-major-payment-institutions",
+          "date": "2026-12-23"
+        }
+      ],
+      "seoTitle": "MAS、CIMBなど3社に制裁金550万Sドル",
+      "seoDescription": "シンガポール金融管理局がCIMBなど3社に計550万Sドルの制裁金を科した。資金洗浄対策の体制の不備が理由。指摘の内容と、日系企業の口座確認への影響を解説する。",
+      "tags": [
+        "シンガポール",
+        "MAS",
+        "CIMB",
+        "資金洗浄対策",
+        "ファミリーオフィス",
+        "CGSインターナショナル"
+      ],
+      "articleType": "news",
+      "language": "ja",
+      "summaryHtml": "<ul><li>マレーシア系銀行CIMBのシンガポール支店の制裁金が220万Sドル（約2.7億円）と、最も多い。</li><li>証券会社CGSインターナショナルは190万Sドル、資産運用のラッフルズ・ファミリー・オフィスは140万Sドルだった。</li><li>MASはラッフルズ・ファミリー・オフィスの最高経営責任者を戒告した。</li><li>3社は制裁金を払い終え、是正策の効き目を確かめる独立した検証者を任命した。</li></ul>",
+      "bodyHtml": "<h3>共通するのは顧客確認の遅れ</h3><p>3社への制裁金は合わせて550万Sドルとなった。MASが指摘したのは、顧客を確認し、取引を見張る体制の不備である。発表は、資金洗浄そのものへの関与を認定していない。3社とも、取引を始めたあとに顧客の情報を見直す作業が遅れていた。</p><p>CIMBのシンガポール支店では、自社のシステムが疑わしいと検知した大口の取引を、十分に調べていなかった。危険度が高い顧客の資産の出どころを確かめる社内の手続きも足りなかった。対象の期間は2019年11月から2023年3月までである。</p><p>CGSインターナショナル（CGS International Securities Singapore）は、疑わしい取引の届け出が遅れたことなども指摘された。対象は2016年3月から2026年4月までと長い。ラッフルズ・ファミリー・オフィス（Raffles Family Office）では、本人の確認が終わる前に取引を始めていた例があった。</p><h3>1週間で2度目の制裁金</h3><p>MASは12月23日にも、決済事業者6社に計132万Sドル（約1.6億円）の制裁金を科したと発表したばかりである。今回の合計額はその約4倍になる。銀行だけでなく、決済、証券、富裕層の資産管理へと、監督の目が広く及んでいることが分かる。</p><p>今回の制裁金は「コンポジション・ペナルティー」と呼ばれ、裁判によらずに違反を処理する仕組みに基づく。</p><h3>日系企業への影響</h3><p>シンガポールに地域統括会社や資産管理会社を置く日系企業にとっては、銀行や証券会社による確認がさらに細かくなる可能性がある。口座を開く時だけでなく、開いたあとも、実質的な株主や資金の出どころ、取引の目的を定期的に尋ねられる場面が増えるとみられる。</p><p>株主の構成図や決算書、大口の送金の契約書などを、すぐに出せる形にしておくことが望ましい。回答が遅れれば、送金や口座の利用が滞るおそれがある。現地で金融業を営む日系企業も、検知した取引を期限内に調べ、判断の記録を残しているかを点検する機会となる。</p>",
+      "chart": {
+        "bars": [
+          {
+            "label": "CIMB",
+            "value": 220,
+            "display": "220万"
+          },
+          {
+            "label": "CGS",
+            "value": 190,
+            "display": "190万"
+          },
+          {
+            "label": "ラッフルズ",
+            "value": 140,
+            "display": "140万"
+          }
+        ]
+      },
+      "publishAt": "2026-12-31T14:10:00+09:00",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/singapore-mas-penalties-5-5-million-cimb-cgs-raffles-family-office-aml-breaches.png"
+    },
+    {
+      "slug": "thailand-egat-2027-plan-36-4-billion-baht-unrecovered-fuel-cost-lng-contract",
+      "country": "タイ",
+      "category": "エネルギー・環境",
+      "title": "タイ発電公社、燃料費の未回収が364億バーツ 27年はLNG長期契約と安い電源の延命で抑制",
+      "lead": "タイ発電公社（EGAT）は12月30日、電気料金の上昇を抑えるための2027年の計画を示した。年80万トンの液化天然ガス（LNG）を10年間買う契約を結ぶ方針で、低コストの発電所も延命する。料金に上乗せできていない燃料費は約364億バーツ（約1,740億円）に上り、企業の将来の電力費を左右する。",
+      "dataFigure": "364億バーツ",
+      "dataLabel": "料金に反映されていない燃料費の累計（2026年8月末）",
+      "dataSource": "タイ発電公社、MGRオンライン2026年12月30日",
+      "sources": [
+        {
+          "name": "MGR Online",
+          "title": "กฟผ.ขับเคลื่อนแผนลงทุนปี 70 ลุยโครงข่ายไฟฟ้าอัจฉริยะ- จัดหา LNG ระยะยาว-เดินตามแผน PDP",
+          "url": "https://mgronline.com/business/detail/9690000122368",
+          "date": "2026-12-30"
+        },
+        {
+          "name": "Matichon",
+          "title": "กฟผ.แบกหนี้ค่าไฟ 3.6 หมื่นล. เร่งหา LNG ถูกลดต้นทุน รอ PDP2026 ลงทุนเพิ่ม รับดาต้าเซ็นเตอร์",
+          "url": "https://www.matichon.co.th/economy/news_6031890",
+          "date": "2026-12-30"
+        },
+        {
+          "name": "Thansettakij",
+          "title": "เปิดแผน กฟผ.รับมือค่าไฟแพง ล็อก LNG 10 ปี ยืดอายุโรงไฟฟ้าต้นทุนต่ำเคลียร์หนี้ Ft 3.6 หมื่นล้าน",
+          "url": "https://www.thansettakij.com/economy/energy/676918",
+          "date": "2026-12-30"
+        },
+        {
+          "name": "The Nation",
+          "title": "Thai household power rates frozen, business tariffs rise in 2027",
+          "url": "https://www.nationthailand.com/business/economy/40074088",
+          "date": "2026-11-30"
+        },
+        {
+          "name": "The Nation",
+          "title": "PTT to provide THB4 billion to offset industrial electricity costs",
+          "url": "https://www.nationthailand.com/business/economy/40074994",
+          "date": "2026-12-23"
+        }
+      ],
+      "seoTitle": "タイ発電公社、燃料費の未回収364億バーツ",
+      "seoDescription": "タイ発電公社が2027年の計画を公表した。LNGの長期契約と低コスト発電所の延命で料金を抑える。約364億バーツの未回収の燃料費と、日系工場の電力費への影響を解説する。",
+      "tags": [
+        "タイ",
+        "EGAT",
+        "電気料金",
+        "LNG",
+        "蓄電池",
+        "データセンター"
+      ],
+      "articleType": "news",
+      "language": "ja",
+      "summaryHtml": "<ul><li>EGATが肩代わりしている燃料費は、2026年8月末の時点で364.33億バーツに達した。</li><li>LNGは、年80万トンを10年間買う長期契約に署名する予定である。</li><li>北部メーモと東北部ナムポンの発電所の利用を延ばし、安い電源を確保する。</li><li>東北部の2カ所の変電所に、合計225メガワットの蓄電池を置く計画も進める。</li></ul>",
+      "bodyHtml": "<h3>未回収分は1〜4月の料金に入らず</h3><p>タイの電気料金は、燃料費の変動を4カ月ごとに反映する仕組みをとる。燃料が高くなった時に料金の上げ幅を抑えると、その差額はEGATがいったん負担する。今回示された約364億バーツは、その積み重ねである。</p><p>2027年1〜4月の料金は、付加価値税を除いて家庭や小規模な事業者が1キロワット時あたり3.86バーツ（約18円）、中規模以上の事業者と工業が4.73バーツ（約23円）となる。この料金には、未回収分の返済が含まれていない。将来の料金で回収するなら、その分だけ値下げの余地が小さくなる。</p><h3>スポット調達への依存を下げる</h3><p>LNGの長期契約は、燃料費の振れを小さくするねらいがある。その時々の市況で買うスポット調達は、国際価格が急に上がった時の影響を受けやすい。</p><p>国内では、発電の費用が低いメーモとナムポンの発電所などの運転期間を延ばす。これとは別に、メーモの12号機と13号機（合計540メガワット）も改修する。安い電源を長く使い、燃料価格の影響を受けにくくする考えとみられる。</p><h3>蓄電池と送電網に投資</h3><p>蓄電池はチャイヤプーム県とコンケン県の変電所に置き、約900メガワット時の電気をためる。閣議の承認に向けた手続きを進めている。電力を大量に使うデータセンターなどの増加に備え、送電網も強くする。</p><p>発電事業者から企業が電気を直接買う取引や、送電網を第三者に開放する制度の準備も進める。小型モジュール炉については、予備的な調査の段階にある。</p><h3>日系企業への影響</h3><p>タイに工場を持つ日系企業は、1〜4月の料金だけでなく、その後の見通しにも注意が要る。政府は12月23日に、産業向けの料金を抑えるためPTTの40億バーツ（約191億円）を充てると決めたが、未回収分の規模はその約9倍に当たる。</p><p>一方、再生可能エネルギーの電気を直接買える制度が整えば、費用と脱炭素の両面で選択肢が広がる。LNG契約の署名と蓄電池事業の閣議承認の時期は、まだ示されていない。5月以降の料金改定で未回収分がどう扱われるかが、次の焦点となる。</p>",
+      "chart": {
+        "bars": [
+          {
+            "label": "家庭など",
+            "value": 3.86,
+            "display": "3.86バーツ"
+          },
+          {
+            "label": "工業など",
+            "value": 4.73,
+            "display": "4.73バーツ"
+          }
+        ]
+      },
+      "publishAt": "2026-12-31T14:00:00+09:00",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/thailand-egat-2027-plan-36-4-billion-baht-unrecovered-fuel-cost-lng-contract.png"
+    },
+    {
+      "slug": "philippines-pse-2026-capital-raising-158-38-billion-pesos-mynt-ipo-psei-5725",
+      "country": "フィリピン",
+      "category": "金融・市場",
+      "title": "フィリピン証取の株式調達、2026年は9.9%増の1,583.8億ペソ ミントの最大IPOが押し上げ",
+      "lead": "フィリピン証券取引所（PSE）は、2026年の株式による資金調達が前年比9.9%増の1,583.8億ペソ（約4,020億円）だったと発表した。電子マネー「GCash」を手がけるミント（Mynt）の国内最大の新規株式公開が全体を押し上げた。一方、主要指数の年末値は2011年以来の低さで、市場の厚みを増す改革が2027年の課題となる。",
+      "dataFigure": "9.9%増",
+      "dataLabel": "PSEでの2026年の株式調達額（前年比）",
+      "dataSource": "フィリピン証券取引所の発表（デイリー・トリビューン、2026年12月30日）",
+      "sources": [
+        {
+          "name": "Daily Tribune",
+          "title": "Monzon says capital market resilient despite PSEi slump",
+          "url": "https://tribune.net.ph/2026/12/30/monzon-says-capital-market-resilient-despite-psei-slump",
+          "date": "2026-12-30"
+        },
+        {
+          "name": "Philstar",
+          "title": "PSE rolls out reforms to deepen market liquidity",
+          "url": "https://www.philstar.com/business/2026/12/31/2580027/pse-rolls-out-reforms-deepen-market-liquidity",
+          "date": "2026-12-31"
+        },
+        {
+          "name": "InsiderPH",
+          "title": "PSE builds on fundraising gains despite missing 2026 target",
+          "url": "https://insiderph.com/pse-builds-on-fundraising-gains-despite-missing-2026-target",
+          "date": "2026-12-30"
+        }
+      ],
+      "seoTitle": "フィリピン証取、2026年の調達は9.9%増",
+      "seoDescription": "フィリピン証券取引所の2026年の株式調達額は9.9%増の1,583.8億ペソ。ミントの国内最大のIPOが支えた。指数は年末値で2011年以来の低さとなり、2027年の市場改革が焦点となる。",
+      "tags": [
+        "フィリピン",
+        "フィリピン証券取引所",
+        "ミント",
+        "GCash",
+        "IPO",
+        "ラモン・モンゾン"
+      ],
+      "articleType": "news",
+      "language": "ja",
+      "summaryHtml": "<ul><li>2026年の株式による調達額は1,583.8億ペソで、2025年の1,441.3億ペソを9.9%上回った。</li><li>10月20日に上場したミントは609.3億ペソ（約1,550億円）を集め、国内で過去最大の新規公開となった。</li><li>PSE指数の年末の終値は5,725.05で、年間では5.4%下げた。</li><li>外国人投資家の売り越しは488.2億ペソ（約1,240億円）と、前年の512.0億ペソから縮んだ。</li><li>1日平均の売買代金は11.0%増の81.4億ペソ（約207億円）だった。</li></ul>",
+      "bodyHtml": "<h3>1件で全体の4割近く</h3><p>ミントの新規公開は、年間の調達額の約38%を占めた計算になる。ほかには公募増資が4件、株主割当増資が1件、第三者割当増資が7件あった。大型の1件に支えられた面が大きく、裾野が広がったとまではいえない。</p><p>インサイダーPHによると、年間の調達額は10月時点の見通しである1,800億ペソには届かなかった。通信大手PLDT系の不動産投資信託ヴィトロ（VITRO REIT）などの上場が先送りされ、2027年に持ち越されたとみられる。</p><p>PSEのラモン・モンゾン（Ramon S. Monzon）社長は、厳しい市場でも質の高い企業は大きな資金を集められるとの見方を示した。</p><h3>指数は年末値で2011年以来の低さ</h3><p>株価は振るわなかった。PSE指数は11月20日に5,306.98と、2020年3月以来の安値を付けた。年末にかけて持ち直したものの、年末の値としては2011年の4,371.96以来の低さである。国内企業の時価総額は5.5%減の12.90兆ペソ（約32.8兆円）となった。</p><p>業種による差も目立つ。サービス業の指数は16.8%上がり、業種別で首位となった。</p><h3>2027年は売買の活性化に重点</h3><p>PSEは2027年に、売買をしやすくする改革を進める。新しい取引システムには2億4,103万ペソ（約6億1,200万円）を投じており、売買の単位を標準化する仕組みも提案している。</p><p>一方で、自主的に上場をやめる動きもある。インサイダーPHは、飲食のフィガロ・カリナリー・グループ（Figaro Culinary Group）や小売りのメリーマート・コンシューマー（MerryMart Consumer）などが手続きを進めていると伝えた。</p><h3>日系企業への影響</h3><p>現地企業と合弁を組む日系企業にとって、相手先が株式市場で資金を集められるかは、事業の拡大の速さに関わる。大型の案件には資金が集まる一方、中堅企業の調達環境は厳しいままとみられる。</p><p>株価の低迷は、上場企業への出資や買収を考える企業にとって、評価額が下がることも意味する。ただし、投資の採算は為替の動きと合わせて見る必要がある。2027年は、先送りされた上場が実現するかが市場の回復を測る目安になる。</p>",
+      "chart": {
+        "bars": [
+          {
+            "label": "2025年",
+            "value": 1441.3,
+            "display": "1,441億"
+          },
+          {
+            "label": "2026年",
+            "value": 1583.8,
+            "display": "1,584億"
+          }
+        ]
+      },
+      "publishAt": "2026-12-31T13:50:00+09:00",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/philippines-pse-2026-capital-raising-158-38-billion-pesos-mynt-ipo-psei-5725.png"
+    },
+    {
+      "slug": "malaysia-global-minimum-tax-top-up-return-filing-2027-lhdn-june-30-deadline",
+      "country": "マレーシア",
+      "category": "経済",
+      "title": "マレーシア、多国籍企業の上乗せ税の申告が2027年開始 最初の期限は6月30日、日系も対象に",
+      "lead": "マレーシア内国歳入庁（LHDN）は12月30日、大企業の税負担に最低限の水準を設ける「グローバル・ミニマム課税」について、2027年の申告の案内を公開したと発表した。連結売上高が7億5,000万ユーロ（約1,300億円）以上のグループが対象で、早い企業は6月30日が期限となる。現地に拠点を持つ日本の大企業にも関わる。",
+      "dataFigure": "6月30日",
+      "dataLabel": "2025年12月期が最初の対象年度となる企業の申告期限（2027年）",
+      "dataSource": "マレーシア内国歳入庁",
+      "sources": [
+        {
+          "name": "Malay Mail",
+          "title": "Malaysia's global minimum tax filing begins in 2027 — who needs to comply and when?",
+          "url": "https://www.malaymail.com/news/money/2026/12/30/malaysias-global-minimum-tax-filing-begins-in-2027-who-needs-to-comply-and-when/248982",
+          "date": "2026-12-30"
+        },
+        {
+          "name": "マレーシア内国歳入庁（LHDN）",
+          "title": "GMT Filing Obligations",
+          "url": "https://www.hasil.gov.my/en/antarabangsa/global-minimum-tax-gmt/gmt-filing-obligations/",
+          "date": "2026-12-30"
+        }
+      ],
+      "seoTitle": "マレーシア、上乗せ税の申告が27年開始",
+      "seoDescription": "マレーシアでグローバル・ミニマム課税の申告が2027年に始まる。連結売上高7億5,000万ユーロ以上のグループが対象で、最初の期限は6月30日。申告の種類と日系企業の準備を解説する。",
+      "tags": [
+        "マレーシア",
+        "グローバル・ミニマム課税",
+        "内国歳入庁",
+        "LHDN",
+        "法人税",
+        "多国籍企業"
+      ],
+      "articleType": "news",
+      "language": "ja",
+      "summaryHtml": "<ul><li>対象は、直前の4会計年度のうち2年度以上で、連結売上高が7億5,000万ユーロ以上のグループに属する企業である。</li><li>2025年1月1日以後に始まる会計年度から適用される。</li><li>最初の年度の申告期限は年度末から18カ月以内、その後は15カ月以内となる。</li><li>上乗せ税の申告は、税務サイトのMyTaxから電子的に行う。</li></ul>",
+      "bodyHtml": "<h3>国内分と多国籍分の2種類</h3><p>グローバル・ミニマム課税は、多国籍企業が税率の低い国に利益を移すのを抑えるための国際的な仕組みである。ある国での税負担が共通の最低水準を下回ると、その差額を上乗せして納める。</p><p>マレーシアの申告には、国内上乗せ税（DTT）と多国籍上乗せ税（MTT）の2種類がある。どちらを出すかは、グループの中でのマレーシアの企業の立場によって決まる。対象となる企業は、年度ごとに申告しなければならない。</p><h3>情報申告は別の経路で提出</h3><p>税額の申告に加え、グループ全体の情報をまとめたGloBE情報申告も求められる。こちらは定められたデータ形式で、別の電子窓口HiDEFから提出する。利用には専用の番号の登録が要る。ただし、マレーシアと情報を交換する関係が有効な国でまとめて提出した場合は、その国での一括提出が認められる。日本の親会社が一括して出せるかどうかも、確かめておきたい点である。</p><p>内国歳入庁によると、提出のためのシステムは開発中で、2027年の初めに整う見込みだ。今回公開されたのは申告の案内であり、受け付けがすぐに始まるわけではない。</p><h3>決算期で変わる期限</h3><p>2025年12月期が最初の対象年度となるグループは、2027年6月30日が期限となる。3月期決算の企業で、2025年4月から2026年3月までが最初の対象年度に当たる場合は、18カ月の規定を当てはめると2027年9月末が期限という計算になる。実際の期限は、グループの決算期や適用の状況によって異なるため、税務の専門家に確かめたい。</p><h3>日系企業への影響</h3><p>マレーシアには製造業を中心に多くの日系企業が進出し、投資の優遇で法人税の減免を受ける拠点もある。税の優遇で現地の負担が下がっていると、上乗せ税が生じ、優遇の効果が薄れる可能性がある。上乗せが生じるかどうかは、グループの国ごとの税負担をもとに計算するため、現地法人だけでは判断しにくい。</p><p>まず必要なのは、親会社と現地法人のどちらが情報を集め、どこまで申告を担うかの分担である。対象に当たるかの確認と会計データの準備に加え、情報申告をマレーシアで出す場合に要る番号の登録についても、早めに確かめておきたい。</p>",
+      "publishAt": "2026-12-31T13:40:00+09:00",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/malaysia-global-minimum-tax-top-up-return-filing-2027-lhdn-june-30-deadline.png"
+    },
+    {
+      "slug": "vietnam-vatgia-ecommerce-site-closes-shopee-tiktok-shop-98-percent-share",
+      "country": "ベトナム",
+      "category": "IT・スタートアップ",
+      "title": "ベトナム老舗通販サイト「ヴァットザー」が閉鎖 市場はショッピーなど2強で約98%",
+      "lead": "ベトナムの老舗通販サイト「ヴァットザー（Vatgia.com）」が12月28日、運営の停止を告知した。2007年の開設から約19年で幕を閉じる。かつては三井物産なども株主に名を連ねた。通販市場は2026年に21%超伸びたとされるが、主要4サイトの取引額の約98%を外資系の2社が占めている。",
+      "dataFigure": "約98%",
+      "dataLabel": "主要4サイトの取引額に占める上位2社の割合（2026年上半期）",
+      "dataSource": "YouNet ECI、ザンチー2026年12月29日",
+      "sources": [
+        {
+          "name": "Dân trí",
+          "title": "Một loạt sàn thương mại điện tử Việt dần biến mất, hai sàn ngoại chiếm 98%",
+          "url": "https://dantri.com.vn/kinh-doanh/mot-loat-san-thuong-mai-dien-tu-viet-dan-bien-mat-hai-san-ngoai-chiem-98-20261229104142813.htm",
+          "date": "2026-12-29"
+        },
+        {
+          "name": "Znews",
+          "title": "Sàn thương mại điện tử Việt Nam đóng cửa sau 20 năm",
+          "url": "https://znews.vn/san-thuong-mai-dien-tu-viet-nam-dong-cua-sau-20-nam-post1706614.html",
+          "date": "2026-12-28"
+        },
+        {
+          "name": "CafeF",
+          "title": "Vatgia.com thông báo ngừng hoạt động",
+          "url": "https://cafef.vn/vatgiacom-thong-bao-ngung-hoat-dong-188261228153611574.chn",
+          "date": "2026-12-28"
+        },
+        {
+          "name": "リクルートホールディングス",
+          "title": "Recruit Holdings partners with Vietnam's No. 1 e-comm website operator to establish hotel booking website company",
+          "url": "https://oldrelease.recruit-holdings.com/news_data/release/2012/1119_6901.html",
+          "date": "2012-11-19"
+        },
+        {
+          "name": "Vietstock",
+          "title": "VNeID sắp có thay đổi lớn từ ngày 1/1/2027",
+          "url": "https://vietstock.vn/2026/12/vneid-sap-co-thay-doi-lon-tu-ngay-112027-4264-1528756.htm",
+          "date": "2026-12-29"
+        }
+      ],
+      "seoTitle": "ベトナム老舗通販ヴァットザーが閉鎖",
+      "seoDescription": "ベトナムの老舗通販サイト、ヴァットザーが12月28日に閉鎖を告知した。市場は拡大するが、ショッピーとティックトック・ショップの2社が主要4サイトの取引額の約98%を占める。",
+      "tags": [
+        "ベトナム",
+        "ヴァットザー",
+        "電子商取引",
+        "ショッピー",
+        "ティックトック・ショップ",
+        "三井物産"
+      ],
+      "articleType": "news",
+      "language": "ja",
+      "summaryHtml": "<ul><li>ヴァットザーは12月28日に運営の停止を告知し、出店ページを含むサービスが使えなくなった。</li><li>2011年末の時点で会員は約70万人、出店は2万店を超え、国内最大級の通販サイトだった。</li><li>2026年上半期の主要4サイトの取引額の割合は、ショッピーが54.5%、ティックトック・ショップが43.4%だった。</li><li>ベトナムの通販市場は、2026年に375億ドル（約6.1兆円）と前年から21%超増えたとされる。</li></ul>",
+      "bodyHtml": "<h3>段階を踏んで撤退</h3><p>運営会社のVNPグループ（VNP Group）は、出店サービスを2026年3月末で終えると事前に知らせていた。新規の登録は3月7日、取引の精算は3月10日に締め切り、苦情の受け付けは3月20日で終えた。今回の告知で、残っていたサイトも閉じたことになる。</p><p>同社は2014年に国内の上位5サイトから外れ、2018年に通販事業からの撤退を決めていた。2019年には決済や配送の機能を止めている。</p><h3>日本企業も出資した草分け</h3><p>リクルートホールディングスの2012年11月の発表資料は、同サイトを国内首位の通販サイトと紹介し、運営会社の株主に三井物産やサイバーエージェント・ベンチャーズを挙げていた。ベトナムのネット市場の成長に、日本企業が早くから期待を寄せていたことが分かる。ただし、これは当時の情報であり、両社がいまも株式を持っているかは確認できない。</p><h3>通販サイトの撤退が続く</h3><p>ベトナムで展開していた通販サイトは、この10年で相次いで姿を消した。2016年にリンゴ（Lingo）、2018年末にブイブイ（Vuivui.com）、2019年12月にビングループ系のアダイロイ（Adayroi）が閉じた。2020年1月には韓国系のロッテ（Lotte.vn）が撤退し、2025年にはセンドー（Sendo）が総合通販をやめている。</p><p>残った市場では集中が進む。調査会社YouNet ECIによると、2026年上半期の主要4サイトの取引額のうち、上位2社が約98%を占め、ほかの2サイトは合わせて2.1%にとどまる。送料の補助や値引きを続けるには多額の資金が要る。動画の配信から直接買わせる売り方が広がったことも、資金力と利用者の多い大手に有利に働いたとみられる。</p><h3>日系企業への影響</h3><p>ベトナムで通販を通じて商品を売る日系の消費財メーカーにとって、売り場の選択肢は事実上2社に絞られつつある。販路が集中すれば、手数料や表示順位の規則が変わった時の影響も大きくなる。自社サイトや実店舗、対話アプリでの販売を組み合わせ、特定の売り場への依存を抑えることが課題となる。</p><p>2027年1月1日からは、通販の販売者やライブ配信の販売者に、電子的な本人確認が義務づけられる。大手への集中と規制の強化が同時に進むなか、運営会社の対応に加え、出店する側の準備も注目される。</p>",
+      "chart": {
+        "bars": [
+          {
+            "label": "ショッピー",
+            "value": 54.5,
+            "display": "54.5%"
+          },
+          {
+            "label": "TikTok",
+            "value": 43.4,
+            "display": "43.4%"
+          },
+          {
+            "label": "その他",
+            "value": 2.1,
+            "display": "2.1%"
+          }
+        ]
+      },
+      "publishAt": "2026-12-31T13:30:00+09:00",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/vietnam-vatgia-ecommerce-site-closes-shopee-tiktok-shop-98-percent-share.png"
+    },
+    {
+      "slug": "singapore-maybank-cyberattack-authentication-weakness-csa-mas-abs-compensation",
+      "country": "シンガポール",
+      "category": "IT・スタートアップ",
+      "title": "メイバンクの不正送金、原因は認証の弱点 シンガポール当局が公表、銀行協会は補償方針",
+      "lead": "シンガポールのサイバーセキュリティ庁（CSA）と金融管理局（MAS）は12月30日、メイバンク・シンガポールの不正送金について、個人向けネットバンキングの認証の弱点が突かれたと公表した。銀行協会は、銀行側の防御が破られて生じた口座の損失を補償する方針を示した。取引の上限を下げる可能性にも触れている。",
+      "dataFigure": "約1,160人",
+      "dataLabel": "影響を受けたメイバンク・シンガポールの顧客",
+      "dataSource": "メイバンク・シンガポール（CNA、2026年12月30日）",
+      "sources": [
+        {
+          "name": "CNA",
+          "title": "Weaknesses in Maybank Singapore's authentication process allowed cyberattacker to make unauthorised transactions: Authorities",
+          "url": "https://www.channelnewsasia.com/singapore/maybank-cyberattack-weaknesses-authentication-process-csa-mas-6743336",
+          "date": "2026-12-30"
+        },
+        {
+          "name": "CNA",
+          "title": "Singapore banks may lower transaction limits, suspend some online services amid rising cyber threats: ABS",
+          "url": "https://www.channelnewsasia.com/singapore/banks-cybersecurity-maybank-abs-6739296",
+          "date": "2026-12-30"
+        },
+        {
+          "name": "The Star（ロイター配信）",
+          "title": "Singapore banks pledge compensation for losses from cyberattacks",
+          "url": "https://www.thestar.com.my/tech/tech-news/2026/12/30/singapore-banks-pledge-compensation-for-losses-from-cyberattacks",
+          "date": "2026-12-30"
+        }
+      ],
+      "seoTitle": "メイバンク不正送金、原因は認証の弱点",
+      "seoDescription": "シンガポール当局が、メイバンクの不正送金の原因を認証の弱点と公表した。影響は約1,160人。銀行協会の補償の方針と、取引上限の引き下げの可能性、日系企業の備えを解説する。",
+      "tags": [
+        "シンガポール",
+        "メイバンク",
+        "サイバーセキュリティ",
+        "MAS",
+        "CSA",
+        "シンガポール銀行協会"
+      ],
+      "articleType": "news",
+      "language": "ja",
+      "summaryHtml": "<ul><li>影響を受けた顧客は約1,160人で、このうち138人の口座から計22.7万Sドル（約2,830万円）が不正に送金された。</li><li>攻撃者は認証の手順の弱点を突き、別の弱点を使って二要素認証も回避した。</li><li>ほかの主要銀行の点検では、同じような弱点は見つからなかったと当局は説明した。</li><li>銀行協会は、予防のため一部のネットサービスを止めたり、取引の上限を下げたりする場合があると説明した。</li></ul>",
+      "bodyHtml": "<h3>二要素認証も回避された</h3><p>二要素認証は、暗証番号に加えて、スマートフォンでの承認などを求める仕組みである。当局の説明では、銀行側の認証の弱点が使われた点が重い。</p><p>同行は12月24日に異常を見つけ、25日からウェブ版の取引を制限した。弱点にはすでに対処し、被害に遭った顧客への返金も済ませている。同行によると、外部の専門家が対策の有効性を検証した。再開に向けて追加の試験を進めており、再開の日は示していない。</p><h3>補償は「銀行側の防御」が破られた場合</h3><p>シンガポール銀行協会（ABS）の声明によると、補償の対象は、銀行やその外部委託先のサイバー防御が破られて生じた損失である。それ以外の場合は、事情を個別に見て、見舞金のような支払いを検討する。利用者が偽サイトに情報を入力した場合などの扱いは、一律には決まらないことになる。</p><p>銀行側は、AIを使った試験や、安全上の修正をより頻繁に行うことも対策に挙げた。利便性よりも安全を優先し、サービスを一時的に制限することへの理解を求める内容とみられる。</p><h3>金融業界で警戒が続く</h3><p>MASは12月3日にも、証券会社などの情報流出を受けて、金融業界を警戒態勢に置いたと表明していた。犯罪者がAIを使い、攻撃を速く、大規模に仕掛けるようになったことが背景にある。CSAによると、9月から11月中旬までの事案の報告は、月平均で1〜8月の3倍に増えた。</p><h3>日系企業への影響</h3><p>今回の弱点は個人向けのサービスで見つかったもので、法人向けの被害は公表されていない。それでも、取引の上限が短い予告で下がれば、給与の振り込みや仕入れ代金の支払いが滞るおそれがある。</p><p>当局は、決済の手段が一時的に使えなくなる場合に備え、別の支払い方法を用意しておくよう呼びかけている。企業にとっては、複数の銀行に口座を持つ、支払日に余裕を持たせる、送金の承認者を分けるといった備えが現実的な対応となる。駐在員も、口座の通知を有効にし、身に覚えのない取引をすぐに銀行へ伝えられるようにしておきたい。</p>",
+      "publishAt": "2026-12-31T13:20:00+09:00",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/singapore-maybank-cyberattack-authentication-weakness-csa-mas-abs-compensation.png"
+    },
+    {
+      "slug": "indonesia-jakarta-composite-index-ends-2026-down-40-percent-msci-5151",
+      "country": "インドネシア",
+      "category": "金融・市場",
+      "title": "ジャカルタ総合指数、2026年は40.42%安で終了 時価総額は8,604兆ルピアに減少",
+      "lead": "インドネシア証券取引所の2026年の取引が12月30日に終わり、ジャカルタ総合指数は5,151.49で引けた。年間の下落率は40.42%に達した。指数算出会社MSCIによる市場区分の見直しが重荷になった。一方で投資家の数は76.4%増えており、市場の信認の回復が2027年の課題となる。",
+      "dataFigure": "40.42%安",
+      "dataLabel": "ジャカルタ総合指数の2026年の年間騰落率",
+      "dataSource": "Katadata、2026年12月30日",
+      "sources": [
+        {
+          "name": "Katadata",
+          "title": "IHSG Parkir di 5.151 pada Akhir 2026, Turun 40.42% Ytd dan Terendah dalam 5 Tahun",
+          "url": "https://katadata.co.id/finansial/bursa/6b34e9adf0841/ihsg-parkir-di-5151-pada-akhir-2026-turun-4042-ytd-danterendah-dalam-5-tahun",
+          "date": "2026-12-30"
+        },
+        {
+          "name": "Bareksa",
+          "title": "IHSG Tutup 2026 di 5.151, Ini Rapor Lengkap Pasar Modal",
+          "url": "https://www.bareksa.com/berita/saham/2026-12-30/ihsg-tutup-2026-di-5151-ini-rapor-lengkap-pasar-modal",
+          "date": "2026-12-30"
+        },
+        {
+          "name": "detikFinance",
+          "title": "IHSG Ambles 40% dalam Setahun!",
+          "url": "https://finance.detik.com/bursa-dan-valas/d-8820777/ihsg-ambles-40-dalam-setahun",
+          "date": "2026-12-31"
+        },
+        {
+          "name": "IDN Times",
+          "title": "Investor Pasar Modal Indonesia Tumbuh 76,4 Persen pada 2026",
+          "url": "https://www.idntimes.com/business/economy/jumlah-investor-pasar-modal-tembus-35-92-juta-bertambah-15-56-juta-00-gshdq-mw9nb1",
+          "date": "2026-12-30"
+        }
+      ],
+      "seoTitle": "ジャカルタ総合指数、2026年は40.42%安",
+      "seoDescription": "ジャカルタ総合指数は2026年を5,151.49で終え、年間で40.42%下げた。MSCIの市場区分の見直し、外国人の売り越し、投資家数の増加と、2027年の日程を整理する。",
+      "tags": [
+        "インドネシア",
+        "ジャカルタ総合指数",
+        "MSCI",
+        "OJK",
+        "インドネシア証券取引所",
+        "株式市場"
+      ],
+      "articleType": "news",
+      "language": "ja",
+      "summaryHtml": "<ul><li>12月30日の終値は前日比0.60%高の5,151.49。2025年末の8,646.94から40.42%下げた。</li><li>1月20日に付けた最高値9,134.70と比べると、下落率は43.61%になる。</li><li>Katadataによると、上場企業の時価総額は1年で45.58%減の8,604兆ルピア（約76.6兆円）となった。</li><li>外国人投資家は、2026年の通年で103.94兆ルピア（約9,300億円）を売り越した。</li><li>投資家の数は12月28日時点で3,592万人と、2025年末から1,556万人増えた。</li></ul>",
+      "bodyHtml": "<h3>最高値から一転、MSCIの見直しが重荷に</h3><p>指数は2025年に22.13%上げ、2026年1月20日には最高値を付けた。流れが変わったのは1月27日である。MSCIがインドネシア市場の健全性に懸念を示し、同国株の組み入れ比率の引き上げや新規の採用などを凍結した。</p><p>MSCIは6月に、新興国より下の「フロンティア市場」に格下げする可能性を示した。10月15日には、どの区分にも属さない「スタンドアローン市場」への変更を提案し、株式の売買が一時停止される事態となった。指数に連動する運用資金は区分に沿って組み入れ銘柄を決めるため、格下げは外国人の資金流出につながりやすい。</p><h3>資源株の下げが大きく、高配当株は小幅</h3><p>下げ幅は銘柄の性格で大きく分かれた。資源関連の20銘柄で構成する指数は65.84%下げたが、高配当の20銘柄の指数は17.43%の下げにとどまった。</p><p>指数は2021年に10.08%、2022年に4.09%、2023年に6.16%と3年続けて上昇したあと、2024年に2.65%下げ、2025年に大きく戻していた。2026年末の水準は、2021年以降の年末として最も低い。時価総額は媒体によって差があり、Bareksaは8,586兆ルピア（約76.4兆円）と伝えている。</p><h3>売買と資金調達は細らず</h3><p>市場の活動そのものは縮んでいない。投資家の数は76.4%増えて3,592万人となった。1日平均の売買代金は18.87兆ルピア（約1,680億円）で、前年から4.42%増えた。株式や債券などの公募による調達は12月29日時点で205件、274.76兆ルピア（約2.45兆円）となり、年間目標の250兆ルピアを上回った。</p><p>金融サービス庁（OJK）で資本市場を担当するエディ・マニンド・ハラハップ（Eddy Manindo Harahap）氏は、30日の記者会見で市場の土台は比較的強いとの見方を示した。</p><h3>日系企業への影響と今後の日程</h3><p>上場子会社や出資先を持つ日系企業は、決算で保有株の評価を見直す必要が出てくる可能性がある。現地での株式公開や増資を考える企業にとっては、想定する株価の水準が1年前と大きく変わった。</p><p>次の節目はMSCIの判断である。意見の募集は2027年4月30日まで続き、結果は6月30日までに公表される。当局の市場改革がどこまで評価されるかが注目される。</p>",
+      "chart": {
+        "bars": [
+          {
+            "label": "2021年",
+            "value": 10.08,
+            "display": "+10.08%"
+          },
+          {
+            "label": "2022年",
+            "value": 4.09,
+            "display": "+4.09%"
+          },
+          {
+            "label": "2023年",
+            "value": 6.16,
+            "display": "+6.16%"
+          },
+          {
+            "label": "2024年",
+            "value": -2.65,
+            "display": "-2.65%"
+          },
+          {
+            "label": "2025年",
+            "value": 22.13,
+            "display": "+22.13%"
+          },
+          {
+            "label": "2026年",
+            "value": -40.42,
+            "display": "-40.42%"
+          }
+        ]
+      },
+      "publishAt": "2026-12-31T13:10:00+09:00",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/indonesia-jakarta-composite-index-ends-2026-down-40-percent-msci-5151.png"
+    },
+    {
+      "slug": "thailand-thai-oil-sells-15-percent-chandra-asri-stake-900-million-dollars",
+      "country": "タイ",
+      "category": "企業・産業",
+      "title": "タイ・オイル、インドネシア石化大手の株15%を全売却 約9億ドル、21年の大型投資から撤退",
+      "lead": "タイ石油公社（PTT）系の製油大手タイ・オイル（Thai Oil）は12月30日、インドネシアの石油化学大手チャンドラ・アスリの株式15%をすべて売却したと発表した。売却額は約9億ドル（約1,460億円）で、買い手はチャンドラ・アスリの親会社の創業者である。2021年に決めた大型の海外投資から手を引き、財務の余力を高める。",
+      "dataFigure": "約9億ドル",
+      "dataLabel": "チャンドラ・アスリ株15%の売却額",
+      "dataSource": "タイ・オイルのタイ証券取引所への開示、2026年12月30日",
+      "sources": [
+        {
+          "name": "InfoQuest",
+          "title": "TOP ขายหุ้น PT Chandra Asri Pacific ทั้ง 15% มูลค่ากว่า 3 หมื่นล้านบาท เดินหน้าปรับพอร์ตเสริมความยืดหยุ่นทางการเงิน",
+          "url": "https://www.infoquest.co.th/2026/700858",
+          "date": "2026-12-30"
+        },
+        {
+          "name": "MGR Online",
+          "title": "ไทยออยล์ขายเกลี้ยงหุ้น CAP 15% รับเงินกว่า 3หมื่นล. ตามแผนการปรับโครงสร้างพอร์ตการลงทุน",
+          "url": "https://mgronline.com/business/detail/9690000122383",
+          "date": "2026-12-30"
+        },
+        {
+          "name": "InfoQuest",
+          "title": "TOP เตรียมทุ่มกว่า 3.9 หมื่นลบ.เข้าถือหุ้น 15.38% ปิโตรคอมเพล็กซ์ในอินโดฯ",
+          "url": "https://www.infoquest.co.th/?p=111318",
+          "date": "2021-07-29"
+        },
+        {
+          "name": "Kaohoon International",
+          "title": "SCC Books THB25 Billion From Strategic Divestment in Indonesian ‘PT Chandra Asri’",
+          "url": "https://www.kaohooninternational.com/markets/584177",
+          "date": "2026-06-05"
+        },
+        {
+          "name": "MGR Online",
+          "title": "“ไทยออยล์”เร่งเครื่องลุยโครงการCFP ยันผ่านพ้นวิกฤติ ขอเวลา4-5ปีพร้อมรุกธุรกิจใหม่",
+          "url": "https://mgronline.com/business/detail/9690000009889",
+          "date": "2026-01-30"
+        }
+      ],
+      "seoTitle": "タイ・オイル、石化大手の株15%を全売却",
+      "seoDescription": "タイ・オイルがインドネシアの石化大手チャンドラ・アスリの株式15%を約9億ドルで全て売却した。2021年の大型投資からの撤退の理由と、SCG系の売却、日系企業への影響を解説する。",
+      "tags": [
+        "タイ",
+        "タイ・オイル",
+        "チャンドラ・アスリ",
+        "PTT",
+        "石油化学",
+        "SCGC"
+      ],
+      "articleType": "news",
+      "language": "ja",
+      "summaryHtml": "<ul><li>タイ・オイルは子会社を通じて持つチャンドラ・アスリ（PT Chandra Asri Pacific）の株式15.0%を、すべて手放した。</li><li>売却額は約9億ドルで、バーツでは約307.8億バーツに当たる。</li><li>買い手は、チャンドラ・アスリの支配株主バリト・パシフィック（PT Barito Pacific）の創業者で大株主の、プラヨゴ・パンゲストゥ（Prajogo Pangestu）氏である。</li><li>会社側は、保有資産の見直しと資本配分の効率化を理由に挙げた。</li></ul>",
+      "bodyHtml": "<h3>5年で方針を転換</h3><p>タイ・オイルは2021年7月、最大11.83億ドル（約1,920億円）を投じてチャンドラ・アスリ株を最大15.38%取得する計画を発表した。このうち15%分の投資額は、最大9.14億ドルとしていた。今回は、この15%をすべて手放したことになる。</p><h3>少数株主の立場を見直し</h3><p>会社側の説明では、チャンドラ・アスリの経営には関わらない少数株主の立場だった。売却で財務の自由度を高め、将来の戦略や成長の機会に備えるとしている。</p><p>同社は、総額71.51億ドル（約1.16兆円）の製油所の改修・増強事業「クリーン燃料プロジェクト」も抱える。1月時点の報道では、完成は2028年4〜6月期までの見込みとされた。大型の支出が続くなか、手元の資金を厚くする意味は大きいとみられる。</p><h3>タイ勢の出資縮小が続く</h3><p>チャンドラ・アスリの株を手放すタイ企業は、これが初めてではない。素材大手サイアム・セメント・グループ（SCG）傘下の化学会社SCGCも、2026年6月に約14.86%を約249億バーツ（約1,190億円）で売った。6月の発表では、売却後も約15.71%が手元に残るとしていた。SCG側は、債務を減らし、資金をほかの事業に振り向けることを理由に挙げた。</p><p>タイの大手2社が同じ年に持ち分を減らしたことは、海外の石化への投資を選別する動きとみられる。</p><h3>日系企業への影響</h3><p>チャンドラ・アスリは、インドネシアの石油化学大手である。現地で樹脂や部品を加工する日系企業にとって、創業者側の持ち分が増えることで、増産や値付けの判断がどう変わるかが関心事となる。</p><p>タイ側では、タイ・オイルが得た資金を何に振り向けるかが焦点となる。売却による損益の額は、確認できた報道には示されていない。2026年10〜12月期の決算で、会計上の影響と資金の使い道が明らかになるかが注目される。</p>",
+      "publishAt": "2026-12-31T13:00:00+09:00",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/canva/thailand-thai-oil-sells-15-percent-chandra-asri-stake-900-million-dollars.jpg"
+    },
     {
       "slug": "thailand-snack-market-2026-120-3-billion-baht-tpso-euromonitor-2031-forecast",
       "country": "タイ",
@@ -52647,427 +53406,6 @@
       ],
       "publishAt": "2026-12-01T13:30:00+09:00",
       "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/malaysia-manufacturing-pmi-november-2026-50-0-stagnation-confidence-15-month-low.png"
-    },
-    {
-      "slug": "indonesia-manufacturing-pmi-november-2026-54-8-five-year-high",
-      "language": "ja",
-      "title": "インドネシアの製造業PMI、11月は54.8に上昇 5年ぶり高水準 輸出受注も大幅増",
-      "country": "インドネシア",
-      "category": "企業・産業",
-      "articleType": "news",
-      "lead": "米調査会社が12月1日に発表したインドネシアの11月の製造業購買担当者景気指数（PMI）は54.8となり、10月の54.0から上昇した。2021年10月以来の高水準である。新規受注が堅調で、輸出向け受注の伸びは2011年4月以降で最大と伝えられた。",
-      "summaryHtml": "<ul><li>S&P Globalが12月1日に公表したインドネシアの11月の製造業PMIは54.8で、10月の54.0から0.8ポイント上昇した。</li><li>Bloomberg Technozは、この水準を2021年10月以来、約5年ぶりの高さと伝えた。</li><li>S&P Globalは、新規受注の強さが拡大の持続を支えていると説明したと報じられている。</li><li>輸出向け受注も増え、増加幅は2011年4月以降で最大とされる。</li><li>10月は新規受注が3か月連続で増え、投入コストと販売価格の上昇ペースも速まっていた。</li></ul>",
-      "bodyHtml": "<h3>11月は54.8、拡大の勢いが一段と強まる</h3><p>購買担当者景気指数（PMI）は、企業の購買担当者への調査から景況を測る指標で、50を上回れば拡大、下回れば縮小を示す。インドネシアの製造業PMIは10月に54.0へ上昇しており、11月はさらに0.8ポイント上がって54.8となった。インドネシア語の経済メディアBloomberg Technozは、2021年10月以来の高水準で、見出しで5年ぶりの高さと伝えている。同紙によると、S&P Globalは年末に向けて製造業の状況が改善し、新規受注の強さが持続的な拡大を支えているとの趣旨の説明をしている。ただし、同紙の記事には、出力や雇用、投入コストなどの個別の指数は載っておらず、詳細はS&P Globalの原文で確認する必要がある。</p><h3>10月の内訳が示す背景</h3><p>Trading Economicsが掲載したS&P Globalの10月分の説明によれば、9月は52.4で、10月の54.0は2024年3月以来の高さだった。新規受注は3か月連続で増え、増加ペースは2021年10月以来の速さとなった。輸出向け受注は、2011年4月に調査が始まって以降で最も大きく増えたという。生産は2か月連続で増加し、雇用の伸びは「わずか」にとどまった。一方、原材料や燃料の価格の上昇、為替の不利な動きを背景に、投入コストの上昇は加速し、企業は販売価格の引き上げ幅も広げた。11月分でも、Bloomberg Technozは輸出向け受注の増加幅が2011年4月以降で最大と伝えており、外需の強さが続いている可能性がある。</p><h3>日系企業への影響と注目点</h3><p>インドネシアで生産や調達を手がける日系企業にとっては、受注の増加が稼働率の改善につながる一方、投入コストの上昇が収益を圧迫する可能性がある。10月の調査では、コストの上昇と販売価格の引き上げが同時に速まっており、11月に価格転嫁がどこまで進んだかは、個別の指数の公表を待って判断する必要がある。また、PMIは調査に基づく景況感の指標であり、実際の生産額や輸出額とは別に確認すべきものである。今後は、12月の指標で拡大が年末まで続くか、雇用の伸びが受注の強さに追いつくかが注目される。部品や原材料を輸入に頼る企業は、為替の動きとコスト上昇の影響を見極める局面が続くとみられる。</p>",
-      "dataFigure": "54.8",
-      "dataLabel": "インドネシアの11月の製造業PMI（50超は拡大、10月は54.0）",
-      "dataSource": "S&P Global、2026年12月1日（Bloomberg Technoz報道）",
-      "chart": {
-        "bars": [
-          {
-            "label": "9月",
-            "value": 52.4,
-            "display": "52.4"
-          },
-          {
-            "label": "10月",
-            "value": 54,
-            "display": "54.0"
-          },
-          {
-            "label": "11月",
-            "value": 54.8,
-            "display": "54.8"
-          }
-        ]
-      },
-      "sources": [
-        {
-          "name": "Bloomberg Technoz",
-          "title": "Aktivitas Manufaktur RI Meroket, Tertinggi dalam 5 Tahun",
-          "url": "https://www.bloombergtechnoz.com/detail-news/129347/aktivitas-manufaktur-ri-meroket-tertinggi-dalam-5-tahun",
-          "date": "2026-12-01"
-        },
-        {
-          "name": "FX.co",
-          "title": "Indonesia's Manufacturing Momentum Strengthens as PMI Rises to 54.8 in November",
-          "url": "https://www.fx.co/en/forex-news/3315540",
-          "date": "2026-12-01"
-        },
-        {
-          "name": "Trading Economics",
-          "title": "Indonesia Manufacturing PMI",
-          "url": "https://tradingeconomics.com/indonesia/manufacturing-pmi",
-          "date": "2026-11-02"
-        }
-      ],
-      "seoTitle": "インドネシア製造業PMI、11月は54.8 5年ぶり高水準",
-      "seoDescription": "S&P Globalが12月1日に発表したインドネシアの11月の製造業PMIは54.8で、10月の54.0から上昇。2021年10月以来の高水準で、輸出受注の伸びも大きい。日系企業への影響を整理する。",
-      "tags": [
-        "インドネシア",
-        "製造業PMI",
-        "S&P Global",
-        "新規受注",
-        "輸出受注",
-        "Bloomberg Technoz"
-      ],
-      "publishAt": "2026-12-01T11:30:00+09:00",
-      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/indonesia-manufacturing-pmi-november-2026-54-8-five-year-high.png"
-    },
-    {
-      "slug": "thailand-finance-ministry-2027-investment-first-thais-help-thais-plus-ends",
-      "language": "ja",
-      "title": "タイ財務省、2027年は投資を最優先に 共同負担の消費支援は11月末で終了",
-      "country": "タイ",
-      "category": "政治・政策",
-      "articleType": "news",
-      "lead": "タイ財務省は2027年の経済運営で、消費の短期刺激より民間投資を優先する方針を示した。政府が購入額の6割を負担する消費支援タイ人助けタイ人プラスは11月30日に終了した。米国の追加関税案や、AI投資の持続性が当面の不確実要因になる。",
-      "summaryHtml": "<ul><li>タイ財務省は2027年、短期の消費刺激より長期の改革と民間投資を重視する方針を示した。ネーンニティ副首相兼財務相が方針を説明した。</li><li>政府が対象購入額の60%を負担するタイ人助けタイ人プラスは11月30日に終了した。9月の閣議は、10〜11月分に430億バーツ（約2,000億円）を充てる措置を承認していた。</li><li>サンティタン財務副大臣は、2027年にインフレとエネルギー価格の圧力が和らぎ、広範な補助の必要性は下がると見込む。リスクは貿易政策、関税、AI投資の先行きとした。</li><li>財務省はガソリンのE20とディーゼルのB20の普及を促進する。中小企業向けには、取引履歴を使う無担保融資ノック・クラシップの拡大を進める。</li></ul>",
-      "bodyHtml": "<h3>消費支援から投資へ</h3><p>The Nation（11月30日付、Bangkokbiznews の報道を基にしたもの）によると、タイ財務省は2027年の成長を投資が支える姿を描いている。ネーンニティ・ニティタンプラパート（Ekniti Nitithanprapas）副首相兼財務相は、今後の支出はインフラの改善、タイ企業の強化、家計の持続的な収入につながるものにすべきだとの考えを示した。短期の措置は、効果より後に残る費用を生みかねないと述べたと伝えられている。国際貿易では、各国と均衡した関係を保つ信頼できる結び役を目指すという。</p><p>その転換点が、6月に始まった共同負担の消費支援タイ人助けタイ人プラス（Thais Help Thais Plus）の終了である。政府が対象購入額の60%を負担する仕組みで、11月30日に終わった。The Nationによると、サンティタン・サティラタイ（Santitarn Sathirathai）財務副大臣は、この制度が2026年のエネルギー価格危機、高インフレ、購買力低下という三つの衝撃を家計が吸収する助けになったと評価した。同時に、2027年はインフレとエネルギー価格の圧力が和らぎ、観光の回復で家計支出も正常化するため、再び広範な補助を設ける必要性は低いと見込んでいる。</p><h3>制度の規模と費用</h3><p>The Nationの9月23日付の記事によると、閣議は9月22日、同制度を10〜11月分に延長する措置を承認した。必要額は430億バーツ（約2,000億円）で、既存の借入令の残り約440億バーツを使い、新規の借入は行わない。9月21日時点の累計支出は1,644.7億バーツ（約7,700億円）で、政府負担が945.5億バーツ、参加者負担が699.2億バーツだった。参加者は2,604万人に上る。ネーンニティ氏は当時、この制度が2026年の成長に約0.4ポイント寄与すると述べ、2026年の成長率見通しを2.5%としていた。</p><h3>2027年の施策と外部リスク</h3><p>2027年の施策としてまず挙がるのは、燃料費の低減と農産物価格の下支えを狙ったE20ガソリンとB20ディーゼルの普及である。中小企業向けには、デジタルの取引履歴や売上高で返済能力を測り、不動産などの担保なしに小規模事業者が正規の融資を受けられるノック・クラシップを広げる。国家福祉カードは、受給者の状況別に債務支援、職業訓練、就職支援、社会的ケアを組み合わせる形に改める案が出ている。PM2.5を出す古い車の買い替え制度も提案されているが、確定はしていない。</p><p>外部環境には不確実性が残る。米国との相互貿易協定の交渉は11月17日に実質的に完了と発表されたが、双方とも署名と発効の前に国内手続きが残る。米国が通商法301条に基づきタイ製品に最大18%の関税を課す案を示しており、検討が続いている。サンティタン氏は、対米輸出額の半分超が品目の除外対象になると説明した。リスクとしては、世界の貿易政策、関税、AI投資の循環の不透明さを挙げ、操業を始めた電子・コンピューター工場には相当な受注残があると述べたという。</p><p>タイで事業を営む日系企業にとっては、国内消費が補助に支えられる局面が終わり、投資と輸出が景気をけん引する局面に移ることを意味する。恩典を求める外国企業の申請は続いており、財務省は大企業には法規制の障害の除去、中小企業には中央銀行と連携した融資で対応する考えだ。個別の予算額や投資目標は示されておらず、実際の施策の規模と時期が今後の焦点となる。</p>",
-      "dataFigure": "11月30日",
-      "dataLabel": "タイ人助けタイ人プラスの終了日（政府が購入額の60%を負担）",
-      "dataSource": "The Nation、2026年11月30日",
-      "sources": [
-        {
-          "name": "The Nation",
-          "title": "Thailand puts investment first in 2027 as 60/40 subsidy ends",
-          "url": "https://www.nationthailand.com/business/economy/40074081",
-          "date": "2026-11-30"
-        },
-        {
-          "name": "The Nation",
-          "title": "Cabinet extends 1,000-baht co-pay aid to November, funds 43-billion-baht relief without new borrowing",
-          "url": "https://www.nationthailand.com/business/economy/40071358",
-          "date": "2026-09-23"
-        }
-      ],
-      "seoTitle": "タイ財務省、2027年は投資優先 消費支援は11月末終了",
-      "seoDescription": "タイ財務省は2027年、消費の短期刺激より民間投資を優先する。政府が購入額の6割を負担したタイ人助けタイ人プラスは11月30日に終了。E20・B20促進や中小融資拡大も。",
-      "tags": [
-        "タイ",
-        "タイ財務省",
-        "ネーンニティ",
-        "サンティタン",
-        "タイ人助けタイ人プラス",
-        "E20",
-        "B20",
-        "2027年"
-      ],
-      "publishAt": "2026-12-01T09:30:00+09:00",
-      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/thailand-finance-ministry-2027-investment-first-thais-help-thais-plus-ends.png"
-    },
-    {
-      "slug": "thailand-bot-october-2026-economy-stable-private-investment-up-2-1-percent",
-      "language": "ja",
-      "title": "タイ中銀、10月の景気は前月並み AI関連の投資が下支え 民間消費は0.7%減",
-      "country": "タイ",
-      "category": "経済",
-      "articleType": "news",
-      "lead": "タイ中央銀行は11月30日、10月の景気が前月並みだったと発表した。民間投資が前月比2.1%増、輸出が1.2%増と伸びた一方、洪水と燃料高で民間消費は0.7%減った。AI関連の投資と輸出が景気を支える構図が続いている。",
-      "summaryHtml": "<ul><li>タイ中央銀行（Bank of Thailand）は11月30日、10月の景気は9月から広く横ばいだったと発表した。新華社が伝えた。</li><li>民間投資指数は前月比2.1%上昇した。通信機器や専用機械の輸入増が主因である。金を除く輸出は1.2%増、輸入は10.4%増だった。</li><li>民間消費は0.7%減った。自動車や二輪車など耐久財の支出が減った一方、ホテルや飲食などサービスは改善した。</li><li>外国人旅行者数は前月比7.3%増、観光収入は7.8%増だった。製造業生産は0.2%増にとどまり、洪水で自動車生産が落ち込んだ。</li></ul>",
-      "bodyHtml": "<h3>投資と輸出が牽引、消費は減少</h3><p>新華社（11月30日付）によると、タイ中央銀行（Bank of Thailand）は11月30日、10月の景気は前月から広く横ばいだったと説明した。世界的な技術・AIの循環が民間投資と輸出を押し上げる一方、洪水への懸念と国内の燃料価格の上昇で消費者心理が悪化し、民間消費は前月比0.7%減った。民間投資指数は2.1%上昇し、通信機器や専用機械の輸入増が主因とされる。金を除く輸出は1.2%増で、金属と機械が伸びた。海外の技術サプライチェーン向けの需要が背景にあるという。輸入は10.4%増と大きく伸び、原油やデータセンター向けのデータ処理機器など、主要品目すべてで増えた。</p><p>消費の中身は二極化している。支出が減ったのは自動車や二輪車など耐久財で、ホテルや飲食を含むサービスへの支出は改善した。製造業生産は0.2%の小幅な増加にとどまった。食品・飲料、石油製品、電子部品は増えたが、洪水で一部の工場が一時的に操業を止め、自動車生産が大きく落ち込んだことが相殺したと報じられている。政府支出は前年同月比4.2%減となった。中央政府の資本支出が減ったためで、前年の景気刺激策による高い比較水準も一因だという。</p><h3>9月からの流れと観光の回復</h3><p>中央銀行が10月30日に公表した9月の報告によると、9月は金を除く輸出が電子機器を中心に大きく伸び、データセンター向け設備の輸入を伴う民間投資も加速した。一方で民間消費はホテル・飲食などサービスを中心に鈍化し、外国人客は短距離市場を中心に減っていた。10月は投資と輸出の勢いが続いた形で、消費の内訳が耐久財の減少に入れ替わった点が異なる。</p><p>観光は持ち直した。外国人旅行者数は前月比7.3%増、観光収入は7.8%増となった。中央銀行のチャヤワディー・チャイアナン（Chayawadee Chai-anant）総裁補は、欧州など長距離市場が繁忙期に入ったことと、マレーシアからの客の回復を挙げたと伝えられている。ただ、観光省が11月30日に発表した暫定値では、1月1日〜11月28日の外国人客は2,810万人超で、前年同期を4.48%下回る。観光収入は約1.37兆バーツ（約6.4兆円）である。月次では持ち直しても、年累計の遅れは残る。</p><h3>日系企業への影響と注視点</h3><p>タイに生産拠点を持つ日系企業にとって、10月の数字には二つの含意がある。一つは、電子部品やデータセンター関連の投資と輸出が景気を支えており、半導体・電子機器やその関連設備に関わる企業には追い風になりやすい点である。もう一つは、自動車や二輪車など耐久財の消費が落ち込み、洪水で自動車生産も減ったことである。日系メーカーが多いこの分野では、国内販売と生産の両面で逆風が続くとみられる。</p><p>中央銀行は今後の注視点として、世界の技術・AI循環の持続性、地政学的な対立と保護主義、観光の回復、エルニーニョ現象の影響を挙げた。投資と輸出に偏った回復が続くのか、消費が持ち直すのかが焦点である。次回の月次報告で、洪水の影響がどこまで残るかが注目される。</p>",
-      "dataFigure": "2.1%",
-      "dataLabel": "10月の民間投資指数（前月比）",
-      "dataSource": "タイ中央銀行、2026年11月30日（新華社報道）",
-      "sources": [
-        {
-          "name": "新華社（Xinhua）",
-          "title": "Thailand's economy holds steady in October as AI-driven investment offsets weaker consumption",
-          "url": "https://english.news.cn/asiapacific/20261130/542ec7bec47047bcaff965b90b8bf05b/c.html",
-          "date": "2026-11-30"
-        },
-        {
-          "name": "タイ中央銀行（Bank of Thailand）",
-          "title": "Press Release on the Economic and Monetary Conditions for September and Q3/2026",
-          "url": "https://www.bot.or.th/en/news-and-media/news/news-20261030.html",
-          "date": "2026-10-30"
-        },
-        {
-          "name": "The Nation",
-          "title": "Thailand records 28.1 million foreign tourists, down 4.48%, but November arrivals set to exceed forecast",
-          "url": "https://www.nationthailand.com/news/tourism/40074097",
-          "date": "2026-11-30"
-        }
-      ],
-      "seoTitle": "タイ10月の景気は横ばい 民間投資2.1%増、消費0.7%減",
-      "seoDescription": "タイ中央銀行は10月の景気が前月並みだったと発表。民間投資は前月比2.1%増、輸出は1.2%増、民間消費は0.7%減。AI関連が下支えし、洪水で自動車生産が落ち込んだ。",
-      "tags": [
-        "タイ",
-        "タイ中央銀行",
-        "Bank of Thailand",
-        "民間投資",
-        "民間消費",
-        "AI関連投資",
-        "洪水",
-        "チャヤワディー・チャイアナン"
-      ],
-      "publishAt": "2026-12-01T09:00:00+09:00",
-      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/thailand-bot-october-2026-economy-stable-private-investment-up-2-1-percent.png"
-    },
-    {
-      "slug": "singapore-tracxn-sea-tech-funding-2026-94-percent-singapore-share",
-      "language": "ja",
-      "title": "域内テック資金の94%をシンガポール企業が獲得 域外は2021年比で約9割減 Tracxn",
-      "country": "シンガポール",
-      "category": "IT・スタートアップ",
-      "articleType": "analysis",
-      "lead": "インドの調査会社Tracxnによると、2026年の東南アジアのテック企業向け資金は135億ドル（約2.2兆円）に達し、94%をシンガポール本社の企業が占めた。域外の資金は2021年のピークを約9割下回り、地域内の偏りが鮮明になっている。",
-      "summaryHtml": "<ul><li>Tracxn（トラクシン）の報告（SEA Beyond Singapore）によると、2026年のこれまでの東南アジアのテック資金は135億ドルで、2025年の56億ドルの約2.4倍である。</li><li>シンガポール本社の企業が域内の94%を獲得した。上位6社（DayOne、Kling AI、Ant Internationalなど）でシンガポール分の81%を占める。</li><li>シンガポール以外の市場は60ラウンドで8.38億ドル（約1,340億円）。前年同期の3.82億ドルの2倍超だが、2021年のピークは約9割下回る。</li><li>域外のシリーズC以降の資金は、2021年の41億ドルから2025年に9,500万ドルまで細った。</li><li>マレーシアは2025年と2026年の両年で資金が増えた唯一の市場で、2026年は1.6億ドルである。</li></ul>",
-      "bodyHtml": "<h3>資金は戻ったが、行き先は一国に集中</h3><p>インドの調査会社Tracxn（トラクシン）が11月30日に公表した報告（SEA Beyond Singapore）を、東南アジアのテック専門メディアTechNode（TNGlobal）が同日伝えた。報告によれば、2026年のこれまで（期間の締め日は記事に明記がない）に東南アジアのテック企業が調達した資金は135億ドル（1ドル＝160円換算で約2.2兆円）で、2025年の56億ドル（約9,000億円）の約2.4倍である。このうち94%はシンガポールに本社を置く企業に流れた。TechNodeは、地域の成長はAI分野を含めて大半がシンガポールで計上されていると、報告の見立てを紹介している。</p><p>シンガポール分の偏りも大きい。報告によると、DayOne（45億ドル、約7,200億円）、Kling AI（30億ドル、約4,800億円）、Ant International（12億ドル、約1,920億円）、Sharpa（6.7億ドル、約1,070億円）、Manus（5億ドル、約800億円）、Crypto.com（4億ドル、約640億円）の6社で、シンガポール企業の2026年の調達額の81%を占める。別の調査報道を伝えたThe Independent Singaporeは、同じTracxnの上期（1〜6月）データで、域内の資金が74億ドル（約1.2兆円）、うちシンガポール企業が69億ドル（約1.1兆円）だったと報じている。上期から通年に近い期間にかけて、データセンターやAIインフラの大型案件が資金を押し上げたとみられる。</p><h3>シンガポール以外は低迷が続く</h3><p>シンガポール以外の市場では、2026年に60ラウンドで8.38億ドル（約1,340億円）を調達した。前年同期の3.82億ドル（約610億円）の2倍超だが、2021年のピークと比べると約9割低い。差が大きいのは後期の資金である。域外のシリーズC以降の調達額は、2021年の41億ドル（約6,560億円）、2023年の12億ドル（約1,920億円）、2025年の9,500万ドル（約152億円）と細った。報告は、シンガポールが選ばれる理由として、投資家が同国に集まっていること、近隣市場で事業をする企業の登記地が同国に多いこと、域内で最も出口（IPOや売却）の道が確かなことを挙げる。</p><p>国別では、インドネシアの停滞が目立つ。報告によると、同国の19件のIPOのうち15件は2021〜2023年に集中し、2026年はIPOがまだない。TechNodeは、MSCIが2026年1月にインドネシア株の指数入れ替えを凍結し、10月に別枠の分類を提案したことや、インドネシア証券取引所が最低浮動株比率を7.5%から15%に引き上げたことを背景として挙げている。一方、マレーシアは2025年と2026年の両年で資金が増えた唯一の市場で、2026年は1.6億ドル（約260億円）に達した。2024年以降のテック企業の上場は8件で、インドネシアの2倍とされる。フィリピンでは10月、GCashを運営するMynt（ミント）が9.6億ドル（約1,540億円）のIPOを実施した。ペソ建てで同国最大の上場と報告は位置づけている。</p><h3>日系企業・投資家にとっての意味</h3><p>日本企業にとっては、東南アジアのスタートアップ連携や出資の拠点としてシンガポールの存在感が一段と高まっていることを示す数字である。ただし、これは資金の登記地に基づく集計であり、事業の実態や雇用がシンガポールに集まっているとは限らない。域外で事業をする新興企業の側では、収益化への道筋と出口の見通しが資金調達の前提になっているとみられる。報告は、域外でシード（創業初期）ラウンドが増えることが、新規企業への資金回復の最初の兆しになると指摘する。日本の事業会社やベンチャーキャピタルが域外の有望企業と組む場合、成長資金の乏しい局面で選別がより厳しくなる点が、今後の注目点である。なお、TechNodeの記事には一部の副次的な数字の整合が確認できない箇所があり、本稿では他の数字と矛盾しない主要な数値のみを用いた。</p>",
-      "dataFigure": "94%",
-      "dataLabel": "域内テック資金に占めるシンガポール本社企業の比率（2026年これまで）",
-      "dataSource": "Tracxn（TechNode報道）、2026年11月30日",
-      "chart": {
-        "bars": [
-          {
-            "label": "2021年",
-            "value": 41,
-            "display": "41億ドル"
-          },
-          {
-            "label": "2023年",
-            "value": 12,
-            "display": "12億ドル"
-          },
-          {
-            "label": "2025年",
-            "value": 0.95,
-            "display": "0.95億ドル"
-          }
-        ]
-      },
-      "sources": [
-        {
-          "name": "TechNode（TNGlobal）",
-          "title": "Southeast Asia tech funding outside Singapore more than doubles to $838 million: Tracxn",
-          "url": "https://technode.global/2026/11/30/southeast-asia-tech-funding-outside-singapore-more-than-doubles-to-838-million-tracxn/",
-          "date": "2026-11-30"
-        },
-        {
-          "name": "The Independent Singapore",
-          "title": "Singapore captures whopping 94% share of tech funding across Southeast Asia",
-          "url": "https://theindependent.sg/singapore-captures-whopping-94-share-of-tech-funding-across-southeast-asia/",
-          "date": "2026-07"
-        }
-      ],
-      "seoTitle": "シンガポール企業が域内テック資金の94%獲得",
-      "seoDescription": "Tracxnによると2026年の東南アジアのテック資金は135億ドルで、94%がシンガポール企業向け。域外は2021年比で約9割減。インドネシアのIPO停滞も背景にある。",
-      "tags": [
-        "シンガポール",
-        "Tracxn",
-        "テック資金",
-        "DayOne",
-        "Mynt",
-        "GCash",
-        "MSCI",
-        "スタートアップ"
-      ],
-      "publishAt": "2026-11-30T21:30:00+09:00",
-      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/singapore-tracxn-sea-tech-funding-2026-94-percent-singapore-share.png"
-    },
-    {
-      "slug": "vietnam-na-resolution-2027-plan-gdp-growth-10-percent-or-more",
-      "language": "ja",
-      "title": "ベトナム、2027年は成長率10%以上を目標 国会決議に1人当たりGDP約6,100ドルも",
-      "country": "ベトナム",
-      "category": "政治・政策",
-      "articleType": "news",
-      "lead": "ベトナム国会は11月7日、2027年の社会経済開発計画に関する決議を可決し、国会議長が11月30日までに署名した。成長率10%以上を掲げ、輸出15%増や1人当たりGDP約6,100ドル（約98万円）などの指標を定めた。",
-      "summaryHtml": "<ul><li>国会は11月7日、2027年の社会経済開発計画決議（第47/2026/QH16号）を、出席議員469人のうち467人の賛成で可決した。11月30日にチャン・タイン・マン国会議長が署名したと報じられた。</li><li>2027年のGDP成長率は「10%以上」で、あわせてマクロ経済の安定とインフレ抑制を掲げる。</li><li>主な指標は、1人当たりGDPが約6,100ドル、平均消費者物価（CPI）上昇率が約4.5%、商品輸出が15%増、社会投資がGDPの36〜38%、デジタル経済がGDPの約23.5%である。</li><li>省・市別の目標では30の省・市が成長率10%以上で、最高はハイフォン市の13%。ソンラなど4省は10%を下回る。</li><li>外資の出資比率の上限の緩和や、効果の乏しい空港・港湾・データセンター計画の抑制も盛り込んだ。</li></ul>",
-      "bodyHtml": "<h3>決議の骨子：成長率10%以上と45の主要指標</h3><p>ベトナム国会（第16期）は11月7日の本会議で、2027年の社会経済開発計画に関する決議を可決した。国会の機関紙「ダイビエウニャンザン（Đại biểu Nhân dân）」によれば、賛成は出席議員469人のうち467人である。財務相のゴ・ヴァン・トゥアン（Ngô Văn Tuấn）氏が首相の委任を受けて説明し、決議は45の主要指標と11の重点課題群で構成される。ベトナム通信社（VNA）系のVietnamPlusは11月30日、国会議長が決議（第47/2026/QH16号）に署名したと伝えた。2027年は「加速と突破の年」と位置づけられ、GDP成長率は10%以上、あわせてマクロ経済の安定、インフレ抑制、主要な需給バランスの維持を図る。</p><p>VietnamPlusによると、主な数値目標は、1人当たりGDPが約6,100ドル（1ドル＝160円換算で約98万円）、平均CPI上昇率が約4.5%、商品輸出額が15%増、社会投資総額がGDPの36〜38%、デジタル経済がGDPの約23.5%、医療保険の加入率が96.7%である。ベトナムの主要紙VietNamNetによると、決議は目標を産業別・地域別に細分化し、定期的に更新するよう求めている。</p><h3>省・市別の目標と、インフラ・投資の方針</h3><p>VietNamNetの報道では、30の省・市が2027年に域内総生産（GRDP）で10%以上の成長を目標とする。最高はハイフォン市の13%で、クアンニン省が12%、ハノイ市が11.1%、ホーチミン市が10.4%と続く。一方、ソンラ、クアンチ、クアンガイ、ドンタップの4省は10%を下回る目標である。決議は、南北高速道路や東西の回廊、ラオカイ―ハノイ―ハイフォン間の鉄道、南北高速鉄道への投資を進めるほか、ロンタイン空港とザービン空港を加速するとしている。同時に、実効性が十分でないまま空港、港湾、データセンター、自由貿易区を進める地方の動きは改めるとの方針も示した。</p><p>ダイビエウニャンザンは、資金面では債券、政府開発援助（ODA）、与信、国有企業の投資などを組み合わせ、民間と外資の投資環境を改善し、国家安全保障に関わらない分野で外資の出資比率の上限を緩めるとしている。金利と為替は柔軟に運営し、貸出金利の低下を促す。VOVによると、燃料税や手数料の柔軟な調整、課税ベースの拡大、与信の伸びの管理、リスクの高い分野の管理強化も盛り込まれた。</p><h3>日系企業への影響と見通し</h3><p>日系企業にとって、決議が示す輸出15%増とデジタル経済の拡大は、製造業や情報通信分野の需要を示す材料である。外資の出資規制を緩める方針は、出資比率の上限がある分野での合弁や増資の選択肢に関わる可能性があるが、対象分野や時期は今後の政令などで明らかになる。成長目標の達成には曲折もありうる。VietnamPlusの関連記事によると、2026年1〜9月のGDP成長率は推計9.01%で、UOB（シンガポールの銀行）は2027年の成長率を8.8%と予測しており、民間の見通しは政府目標を下回る。政府は決議の実行に向けて、2027年の重点課題と解決策に関する政府決議を急いで作成するよう求められている。この政府決議の内容が、次の注目点である。</p>",
-      "dataFigure": "10%以上",
-      "dataLabel": "2027年のGDP成長率の政府目標（国会決議）",
-      "dataSource": "ベトナム国会決議、VietnamPlus、2026年11月30日",
-      "chart": {
-        "bars": [
-          {
-            "label": "27年目標",
-            "value": 10,
-            "display": "10%以上"
-          },
-          {
-            "label": "26年9カ月",
-            "value": 9.01,
-            "display": "9.01%"
-          },
-          {
-            "label": "UOB予測",
-            "value": 8.8,
-            "display": "8.8%"
-          }
-        ]
-      },
-      "sources": [
-        {
-          "name": "VietnamPlus",
-          "title": "NA resolution sets target of at least 10% GDP growth for 2027",
-          "url": "https://en.vietnamplus.vn/na-resolution-sets-target-of-at-least-10-gdp-growth-for-2027-post356269.vnp",
-          "date": "2026-11-30"
-        },
-        {
-          "name": "Đại biểu Nhân dân",
-          "title": "Quốc hội thông qua Nghị quyết về Kế hoạch phát triển kinh tế - xã hội năm 2027",
-          "url": "https://daibieunhandan.vn/quoc-hoi-thong-qua-nghi-quyet-ve-ke-hoach-phat-trien-kinh-te-xa-hoi-nam-2027-10442293.html",
-          "date": "2026-11-07"
-        },
-        {
-          "name": "VOV",
-          "title": "NA targets 10% growth for 2027 amid push for macroeconomic stability",
-          "url": "https://english.vov.vn/en/politics/na-targets-10-growth-for-2027-amid-push-for-macroeconomic-stability-post1348099.vov",
-          "date": "2026-11-07"
-        },
-        {
-          "name": "VietNamNet",
-          "title": "Vietnam sets double-digit growth targets for 30 localities in 2027",
-          "url": "https://vietnamnet.vn/en/vietnam-sets-double-digit-growth-targets-for-30-localities-in-2027-2572726.html",
-          "date": "2026-11-08"
-        }
-      ],
-      "seoTitle": "ベトナム、2027年の成長率は10%以上を目標",
-      "seoDescription": "ベトナム国会が2027年計画決議を可決。成長率10%以上、輸出15%増、1人当たりGDP約6,100ドルを掲げ、省・市別の目標も定めた。日系企業への影響を整理する。",
-      "tags": [
-        "ベトナム",
-        "国会",
-        "2027年計画",
-        "GDP成長率",
-        "ゴ・ヴァン・トゥアン",
-        "ハイフォン",
-        "外資規制",
-        "VietnamPlus"
-      ],
-      "publishAt": "2026-11-30T21:00:00+09:00",
-      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/vietnam-na-resolution-2027-plan-gdp-growth-10-percent-or-more.png"
-    },
-    {
-      "slug": "indonesia-danantara-investment-management-2026-profit-forecast-rp800-billion",
-      "language": "ja",
-      "title": "ダナンタラ傘下の運用会社、2026年の純利益見通しを8,000億ルピアに下方修正",
-      "country": "インドネシア",
-      "category": "金融・市場",
-      "articleType": "news",
-      "lead": "インドネシアの政府系ファンド、ダナンタラ傘下の運用会社は11月24日、国会の委員会で2026年の純利益見通しを8,000億ルピア（約70億円）と説明した。計画の3.4兆ルピアを大きく下回る。株式市場の下落で、公開市場への投資が目減りしたためである。",
-      "summaryHtml": "<ul><li>ダナンタラ・インベストメント・マネジメント（DIM）は11月24日、下院第11委員会との作業会合で、2026年の純利益見通しを8,000億ルピア（約70億円）とした。</li><li>当初の事業計画は3.4兆ルピア（約300億円）だった。ロスアン・ロースラニCEOは、資本市場の圧力で公開投資が大きく減ったことを理由に挙げた。</li><li>ANTARAが示した感応度表では、2026年末のジャカルタ総合指数（JCI）が4,000なら純利益は約4,000億ルピア、6,000なら2兆ルピア、9,000なら5.6兆ルピアとなる。</li><li>ジャカルタ・ポストによると、2027年の利益目標は5兆〜6兆ルピアで、平均株主資本利益率（ROAE）は2026年の0.8%から3.8〜4.1%に上昇する見込みである。</li></ul>",
-      "bodyHtml": "<h3>8,000億ルピアにとどまる理由</h3><p>ANTARA通信（11月24日付）とジャカルタ・ポスト（11月25日付）によると、ダナンタラの投資子会社ダナンタラ・インベストメント・マネジメント（Danantara Investment Management、DIM）は11月24日、下院第11委員会との作業会合で2026年の純利益見通しを説明した。数字は8,000億ルピアで、ジャカルタ・ポストは約4,400万ドルと伝えている。1ドル＝約160円で換算すると約70億円で、当初の事業計画にあった3.4兆ルピア（約300億円）の4分の1に満たない。ダナンタラのロスアン・ロースラニ（Rosan Roeslani）CEOは、主因を資本市場の圧力で公開投資が大きく減ったことだと述べた。ジャカルタ・ポストは、DIMの親会社であるダナンタラが発足して以来、この種の見通しが公の場で示されたのは初めてだとしている。</p><h3>株価次第で振れ幅が大きい収益</h3><p>ANTARAが紹介した感応度表は、収益が株価に左右されやすいことを示す。2026年末のJCIが4,000なら純利益は約4,000億ルピア、現在のシナリオに近い5,200で8,000億ルピア、6,000で2兆ルピア、7,000で3.2兆ルピア、8,000で4.4兆ルピア、9,000なら5.6兆ルピアとなる。DIMのアリ・スティアワン（Ali Setiawan）トレジャリー・公開投資担当のマネージングディレクターは、ポートフォリオの分散効果にも触れた。ANTARAによると、国内株だけで構成した場合の下落は最大30%、インドネシア株が100%なら最大40%と試算している。</p><p>ジャカルタ・ポストによると、DIMの運用資産は2026年末に約248兆ルピア（約2.2兆円）となる見通しで、4分の3超を公開市場に投じている。2027年は非公開投資の比率を45%に引き上げる計画で、年末の運用資産は390兆〜421兆ルピア（約3.4兆〜3.7兆円）を見込む。内訳として資本注入50兆ルピアと、約122兆ルピアの資金調達を挙げた。同紙は、JCIが年初来で約40%下落し、ルピアも年初来で8%超下げて直近は過去最安値を更新していると背景を伝えている。</p><h3>2027年の目標と議員の指摘</h3><p>ジャカルタ・ポストによると、DIMのパンドゥ・シャヒル（Pandu Sjahrir）CEOは、2027年の純利益を5兆〜6兆ルピア、ROAEを3.8〜4.1%とする目標を示し、2030年に8%を目指すと説明した。2026年のROAEは0.8%で、2027年は利益が約6倍になる計算である。ただし同CEOは、為替と金利の動きに左右されるとも述べた。同紙によれば、議員のハリス・トゥリノ（Harris Turino）氏は、0.8%という水準は期待を大きく下回り、定期預金の方が利回りがよいと指摘した。</p><p>ダナンタラは2025年2月にプラボウォ大統領の下で発足し、成長率を2029年に8%へ引き上げる役割を担うと、ジャカルタ・ポストは伝えている。インドネシアで事業を営む、あるいは進出を検討する日系企業にとって、同ファンドの運用成績は国営企業への投資や資金供給の余力を測る材料になる。公開市場の評価損が続けば、2027年に目標とする非公開投資の拡大にも影響しかねないとみられる。株式市場とルピアの動向、そして2027年に資本注入と資金調達が計画どおり進むかが、今後の焦点である。</p>",
-      "dataFigure": "8,000億Rp",
-      "dataLabel": "DIMの2026年純利益見通し（約70億円、当初計画は3.4兆Rp）",
-      "dataSource": "ANTARA通信、2026年11月24日",
-      "chart": {
-        "bars": [
-          {
-            "label": "JCI4千",
-            "value": 0.4,
-            "display": "0.4兆"
-          },
-          {
-            "label": "5,200",
-            "value": 0.8,
-            "display": "0.8兆"
-          },
-          {
-            "label": "6,000",
-            "value": 2,
-            "display": "2.0兆"
-          },
-          {
-            "label": "7,000",
-            "value": 3.2,
-            "display": "3.2兆"
-          },
-          {
-            "label": "8,000",
-            "value": 4.4,
-            "display": "4.4兆"
-          },
-          {
-            "label": "9,000",
-            "value": 5.6,
-            "display": "5.6兆"
-          }
-        ]
-      },
-      "sources": [
-        {
-          "name": "ANTARA",
-          "title": "Danantara investment arm cuts 2026 profit forecast to Rp800 bln",
-          "url": "https://en.antaranews.com/news/444911/danantara-investment-arm-cuts-2026-profit-forecast-to-rp800-bln",
-          "date": "2026-11-24"
-        },
-        {
-          "name": "The Jakarta Post",
-          "title": "Danantara's investment arm to miss 2026 profit target",
-          "url": "http://www.thejakartapost.com/business/2026/11/25/danantaras-investment-arm-to-miss-2026-profit-target",
-          "date": "2026-11-25"
-        }
-      ],
-      "seoTitle": "ダナンタラ傘下、2026年純利益見通しを8,000億Rpに",
-      "seoDescription": "ダナンタラ傘下のDIMが2026年の純利益見通しを8,000億ルピアに下方修正。計画は3.4兆ルピアだった。株価別の感応度や2027年の目標も整理する。",
-      "tags": [
-        "インドネシア",
-        "ダナンタラ",
-        "Danantara",
-        "DIM",
-        "ロスアン・ロースラニ",
-        "パンドゥ・シャヒル",
-        "ジャカルタ総合指数",
-        "ROAE"
-      ],
-      "publishAt": "2026-11-30T17:30:00+09:00",
-      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/indonesia-danantara-investment-management-2026-profit-forecast-rp800-billion.png"
-    },
-    {
-      "slug": "vietnam-chery-geleximco-hung-yen-omoda-jaecoo-plant-opens-nov-2026",
-      "language": "ja",
-      "title": "ベトナム北部でチェリー系の完成車工場が開所 投資額約510億円、年産12万台",
-      "country": "ベトナム",
-      "category": "企業・産業",
-      "articleType": "news",
-      "lead": "中国の奇瑞汽車（Chery）とベトナムのゲレキシムコ（Geleximco）の合弁による自動車工場が11月29日、北部フンイエン省で開所した。投資額は約510億円で、設計能力は年12万台である。同じ工業団地では半導体とロボットの工場も動き出し、投資の裾野が広がる。",
-      "summaryHtml": "<ul><li>VietnamPlus（VNA配信）によると、Omoda & Jaecoo の自動車工場がフンイエン省のフンフー工業団地で11月29日に開所した。</li><li>投資額は第1・第2期の合計で3億1,900万ドル（約510億円）、面積は38ヘクタール超。設計能力は年12万台で、国内販売と輸出の双方を担う。</li><li>第3期が完了すると、総投資額は8億7,500万ドル（約1,400億円）、年産能力は20万台に増える見込みである。</li><li>同じ日に、半導体チップ工場（第1期の投資額約7,500万ドル）とロボット工場（同約1,600万ドル）の着工・開始式も行われた。</li><li>ファム・ザー・トゥック常任副首相は、品質と消費者の権利の保護、投資スケジュールの順守を求めた。</li></ul>",
-      "bodyHtml": "<h3>工場の概要：年12万台、国内向けと輸出向け</h3><p>VietnamPlus（ベトナム通信社VNA配信）の11月29日付の報道によると、開所したのは中国の奇瑞汽車（Chery Automobile）とベトナムの複合企業ゲレキシムコ（Geleximco）が合弁で運営する「Omoda & Jaecoo」の完成車工場である。場所は北部フンイエン省（Hung Yen）のフンフー工業団地（Hung Phu Industrial Park）で、工場の面積は38ヘクタールを超える。生産するブランドはOMODA、JAECOO、iCAURで、国内販売に加えて輸出も想定している。投資額は第1・第2期の合計で3億1,900万ドル、1ドル＝約160円で換算すると約510億円にあたる。第3期が完了すると総投資額は8億7,500万ドル（約1,400億円）に増え、年産能力も12万台から20万台に引き上げられる計画である。</p><p>着工は2025年10月30日で、ベトナムの英字経済メディア The Investor は、溶接、塗装、組立、樹脂部品の各工場と物流センター、欧州基準の試験コースを備える計画だと伝えていた。整備は2025〜2029年の2期に分けて進める予定で、着工から開所まで1年余りで、第1・第2期の工事を終えた計算になる。</p><h3>工業団地全体では半導体とロボットも</h3><p>VietnamPlusによれば、同じ日にフンフー工業団地の第1期（面積209ヘクタール、投資額2.3兆ドン、約141億円）が開業した。団地の開発主体はゲレキシムコ系のフンフー工業団地会社で、研究開発（R&D）センターの開所に加え、半導体チップ工場とロボット工場の第1期の着工・開始式も行われた。半導体工場は面積10.3ヘクタール、第1期の投資額は約7,500万ドル（約120億円）で、設計能力は年約2億個、対象はチップの組立・封止・検査である。正式な生産開始は2028年2月の予定とされる。ロボット工場は面積約5ヘクタール、第1期の投資額約1,600万ドル（約26億円）、設計能力は年1.2万個で、稼働は2027年11月の見込みである。同報道は、ゲレキシムコとパートナーがフンイエン省など各地で16件、総額120億〜170億ドル（約1.9兆〜2.7兆円）の事業を検討・推進していると伝えている。</p><h3>政府の要請と日系企業への見方</h3><p>式典で演説したファム・ザー・トゥック（Pham Gia Tuc）常任副首相は、工場を安全・安定・効率的に運営し、品質と消費者の権利を守り、投資の期限を守るよう求めた。半導体とロボットの事業には、技術の先進性や省エネ、域内需要との連動、設計・試験能力の育成を挙げた。VietnamPlusによると、同日に副首相と会談した奇瑞集団の尹同躍（Yin Tongyue）会長は、ベトナムの投資環境を評価し、グリーン化・知能化・国際化を軸にした長期の協力を表明した。</p><p>ベトナムで乗用車を生産・販売する日系メーカーにとって、中国系ブランドの現地生産の本格化は、価格や車種をめぐる競争環境を変える要因になるとみられる。一方、同じ団地で半導体の後工程やロボットの生産が立ち上がれば、部品や設備を供給する日系企業にとっては、新たな取引先の候補が北部に増えることになる。年12万台の能力がどこまで稼働するか、第3期の時期が明らかになるかが、今後の注目点である。VietnamPlusの記事は雇用の人数に触れておらず、本稿でも確認できていない。</p>",
-      "dataFigure": "年12万台",
-      "dataLabel": "フンイエン省の新工場の設計生産能力（第3期の完了後は年20万台）",
-      "dataSource": "VietnamPlus（VNA配信）、2026年11月29日",
-      "chart": {
-        "bars": [
-          {
-            "label": "設計能力",
-            "value": 12,
-            "display": "12万台"
-          },
-          {
-            "label": "第3期後",
-            "value": 20,
-            "display": "20万台"
-          }
-        ]
-      },
-      "sources": [
-        {
-          "name": "VietnamPlus",
-          "title": "Chery, Geleximco add Vietnam's auto manufacturing capacity with plant in Hung Yen",
-          "url": "https://en.vietnamplus.vn/chery-geleximco-add-vietnams-auto-manufacturing-capacity-with-plant-in-hung-yen-post356246.vnp",
-          "date": "2026-11-29"
-        },
-        {
-          "name": "The Investor",
-          "title": "Vietnam-China joint venture breaks ground on $319 mln auto plant in northern Vietnam",
-          "url": "https://theinvestor.vn/vietnam-china-joint-venture-breaks-ground-on-319-mln-auto-plant-in-northern-vietnam-d17490.html",
-          "date": "2025-10-31"
-        }
-      ],
-      "seoTitle": "ベトナムでチェリー系の車工場が開所 年産12万台",
-      "seoDescription": "奇瑞とゲレキシムコの合弁工場がフンイエン省で開所。投資額は約510億円、設計能力は年12万台。同じ団地で半導体・ロボット工場も始動した。",
-      "tags": [
-        "ベトナム",
-        "奇瑞汽車",
-        "Chery",
-        "ゲレキシムコ",
-        "Geleximco",
-        "Omoda & Jaecoo",
-        "フンイエン省",
-        "自動車"
-      ],
-      "publishAt": "2026-11-30T17:00:00+09:00",
-      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/vietnam-chery-geleximco-hung-yen-omoda-jaecoo-plant-opens-nov-2026.png"
     }
   ]
 }

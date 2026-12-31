@@ -1,0 +1,65 @@
+{
+  "slug": "singapore-mas-penalties-5-5-million-cimb-cgs-raffles-family-office-aml-breaches",
+  "country": "シンガポール",
+  "category": "金融・市場",
+  "title": "シンガポールMAS、銀行・証券など3業態を一斉処分 CIMBなどに計550万Sドル",
+  "lead": "シンガポール金融管理局（MAS）は12月30日、資金洗浄やテロ資金供与を防ぐ規則に違反したとして、銀行、証券、資産運用の3社に計550万Sドル（約6.9億円）の制裁金を科したと発表した。業態の異なる3社の同時処分は、資産管理の拠点として資金の出どころの確認を厳しく求める姿勢を示している。",
+  "dataFigure": "550万Sドル",
+  "dataLabel": "3社に科した制裁金の合計",
+  "dataSource": "シンガポール金融管理局、2026年12月30日",
+  "sources": [
+    {
+      "name": "シンガポール金融管理局（MAS）",
+      "title": "MAS Imposes Composition Penalty on 3 Financial Institutions for AML/CFT Breaches",
+      "url": "https://www.mas.gov.sg/regulation/enforcement/enforcement-actions/2026/mas-imposes-composition-penalty-on-3-financial-institutions-for-amlcft-breaches",
+      "date": "2026-12-30"
+    },
+    {
+      "name": "The Business Times",
+      "title": "MAS fines CIMB, CGSI, Raffles Family Office for regulatory breaches; penalties total S$5.5 million",
+      "url": "https://www.businesstimes.com.sg/companies-markets/mas-fines-cimb-cgsi-raffles-family-office-regulatory-breaches-penalties-total-s5-5-million",
+      "date": "2026-12-30"
+    },
+    {
+      "name": "シンガポール金融管理局（MAS）",
+      "title": "MAS Imposes Composition Penalties against Six Major Payment Institutions",
+      "url": "https://www.mas.gov.sg/regulation/enforcement/enforcement-actions/2026/mas-imposes-composition-penalties-against-six-major-payment-institutions",
+      "date": "2026-12-23"
+    }
+  ],
+  "seoTitle": "MAS、CIMBなど3社に制裁金550万Sドル",
+  "seoDescription": "シンガポール金融管理局がCIMBなど3社に計550万Sドルの制裁金を科した。資金洗浄対策の体制の不備が理由。指摘の内容と、日系企業の口座確認への影響を解説する。",
+  "tags": [
+    "シンガポール",
+    "MAS",
+    "CIMB",
+    "資金洗浄対策",
+    "ファミリーオフィス",
+    "CGSインターナショナル"
+  ],
+  "articleType": "news",
+  "language": "ja",
+  "summaryHtml": "<ul><li>マレーシア系銀行CIMBのシンガポール支店の制裁金が220万Sドル（約2.7億円）と、最も多い。</li><li>証券会社CGSインターナショナルは190万Sドル、資産運用のラッフルズ・ファミリー・オフィスは140万Sドルだった。</li><li>MASはラッフルズ・ファミリー・オフィスの最高経営責任者を戒告した。</li><li>3社は制裁金を払い終え、是正策の効き目を確かめる独立した検証者を任命した。</li></ul>",
+  "bodyHtml": "<h3>共通するのは顧客確認の遅れ</h3><p>3社への制裁金は合わせて550万Sドルとなった。MASが指摘したのは、顧客を確認し、取引を見張る体制の不備である。発表は、資金洗浄そのものへの関与を認定していない。3社とも、取引を始めたあとに顧客の情報を見直す作業が遅れていた。</p><p>CIMBのシンガポール支店では、自社のシステムが疑わしいと検知した大口の取引を、十分に調べていなかった。危険度が高い顧客の資産の出どころを確かめる社内の手続きも足りなかった。対象の期間は2019年11月から2023年3月までである。</p><p>CGSインターナショナル（CGS International Securities Singapore）は、疑わしい取引の届け出が遅れたことなども指摘された。対象は2016年3月から2026年4月までと長い。ラッフルズ・ファミリー・オフィス（Raffles Family Office）では、本人の確認が終わる前に取引を始めていた例があった。</p><h3>1週間で2度目の制裁金</h3><p>MASは12月23日にも、決済事業者6社に計132万Sドル（約1.6億円）の制裁金を科したと発表したばかりである。今回の合計額はその約4倍になる。銀行だけでなく、決済、証券、富裕層の資産管理へと、監督の目が広く及んでいることが分かる。</p><p>今回の制裁金は「コンポジション・ペナルティー」と呼ばれ、裁判によらずに違反を処理する仕組みに基づく。</p><h3>日系企業への影響</h3><p>シンガポールに地域統括会社や資産管理会社を置く日系企業にとっては、銀行や証券会社による確認がさらに細かくなる可能性がある。口座を開く時だけでなく、開いたあとも、実質的な株主や資金の出どころ、取引の目的を定期的に尋ねられる場面が増えるとみられる。</p><p>株主の構成図や決算書、大口の送金の契約書などを、すぐに出せる形にしておくことが望ましい。回答が遅れれば、送金や口座の利用が滞るおそれがある。現地で金融業を営む日系企業も、検知した取引を期限内に調べ、判断の記録を残しているかを点検する機会となる。</p>",
+  "chart": {
+    "bars": [
+      {
+        "label": "CIMB",
+        "value": 220,
+        "display": "220万"
+      },
+      {
+        "label": "CGS",
+        "value": 190,
+        "display": "190万"
+      },
+      {
+        "label": "ラッフルズ",
+        "value": 140,
+        "display": "140万"
+      }
+    ]
+  },
+  "publishAt": "2026-12-31T14:10:00+09:00",
+  "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/singapore-mas-penalties-5-5-million-cimb-cgs-raffles-family-office-aml-breaches.png"
+}

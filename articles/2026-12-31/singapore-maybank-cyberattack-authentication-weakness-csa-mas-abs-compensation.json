@@ -1,0 +1,46 @@
+{
+  "slug": "singapore-maybank-cyberattack-authentication-weakness-csa-mas-abs-compensation",
+  "country": "シンガポール",
+  "category": "IT・スタートアップ",
+  "title": "メイバンクの不正送金、原因は認証の弱点 シンガポール当局が公表、銀行協会は補償方針",
+  "lead": "シンガポールのサイバーセキュリティ庁（CSA）と金融管理局（MAS）は12月30日、メイバンク・シンガポールの不正送金について、個人向けネットバンキングの認証の弱点が突かれたと公表した。銀行協会は、銀行側の防御が破られて生じた口座の損失を補償する方針を示した。取引の上限を下げる可能性にも触れている。",
+  "dataFigure": "約1,160人",
+  "dataLabel": "影響を受けたメイバンク・シンガポールの顧客",
+  "dataSource": "メイバンク・シンガポール（CNA、2026年12月30日）",
+  "sources": [
+    {
+      "name": "CNA",
+      "title": "Weaknesses in Maybank Singapore's authentication process allowed cyberattacker to make unauthorised transactions: Authorities",
+      "url": "https://www.channelnewsasia.com/singapore/maybank-cyberattack-weaknesses-authentication-process-csa-mas-6743336",
+      "date": "2026-12-30"
+    },
+    {
+      "name": "CNA",
+      "title": "Singapore banks may lower transaction limits, suspend some online services amid rising cyber threats: ABS",
+      "url": "https://www.channelnewsasia.com/singapore/banks-cybersecurity-maybank-abs-6739296",
+      "date": "2026-12-30"
+    },
+    {
+      "name": "The Star（ロイター配信）",
+      "title": "Singapore banks pledge compensation for losses from cyberattacks",
+      "url": "https://www.thestar.com.my/tech/tech-news/2026/12/30/singapore-banks-pledge-compensation-for-losses-from-cyberattacks",
+      "date": "2026-12-30"
+    }
+  ],
+  "seoTitle": "メイバンク不正送金、原因は認証の弱点",
+  "seoDescription": "シンガポール当局が、メイバンクの不正送金の原因を認証の弱点と公表した。影響は約1,160人。銀行協会の補償の方針と、取引上限の引き下げの可能性、日系企業の備えを解説する。",
+  "tags": [
+    "シンガポール",
+    "メイバンク",
+    "サイバーセキュリティ",
+    "MAS",
+    "CSA",
+    "シンガポール銀行協会"
+  ],
+  "articleType": "news",
+  "language": "ja",
+  "summaryHtml": "<ul><li>影響を受けた顧客は約1,160人で、このうち138人の口座から計22.7万Sドル（約2,830万円）が不正に送金された。</li><li>攻撃者は認証の手順の弱点を突き、別の弱点を使って二要素認証も回避した。</li><li>ほかの主要銀行の点検では、同じような弱点は見つからなかったと当局は説明した。</li><li>銀行協会は、予防のため一部のネットサービスを止めたり、取引の上限を下げたりする場合があると説明した。</li></ul>",
+  "bodyHtml": "<h3>二要素認証も回避された</h3><p>二要素認証は、暗証番号に加えて、スマートフォンでの承認などを求める仕組みである。当局の説明では、銀行側の認証の弱点が使われた点が重い。</p><p>同行は12月24日に異常を見つけ、25日からウェブ版の取引を制限した。弱点にはすでに対処し、被害に遭った顧客への返金も済ませている。同行によると、外部の専門家が対策の有効性を検証した。再開に向けて追加の試験を進めており、再開の日は示していない。</p><h3>補償は「銀行側の防御」が破られた場合</h3><p>シンガポール銀行協会（ABS）の声明によると、補償の対象は、銀行やその外部委託先のサイバー防御が破られて生じた損失である。それ以外の場合は、事情を個別に見て、見舞金のような支払いを検討する。利用者が偽サイトに情報を入力した場合などの扱いは、一律には決まらないことになる。</p><p>銀行側は、AIを使った試験や、安全上の修正をより頻繁に行うことも対策に挙げた。利便性よりも安全を優先し、サービスを一時的に制限することへの理解を求める内容とみられる。</p><h3>金融業界で警戒が続く</h3><p>MASは12月3日にも、証券会社などの情報流出を受けて、金融業界を警戒態勢に置いたと表明していた。犯罪者がAIを使い、攻撃を速く、大規模に仕掛けるようになったことが背景にある。CSAによると、9月から11月中旬までの事案の報告は、月平均で1〜8月の3倍に増えた。</p><h3>日系企業への影響</h3><p>今回の弱点は個人向けのサービスで見つかったもので、法人向けの被害は公表されていない。それでも、取引の上限が短い予告で下がれば、給与の振り込みや仕入れ代金の支払いが滞るおそれがある。</p><p>当局は、決済の手段が一時的に使えなくなる場合に備え、別の支払い方法を用意しておくよう呼びかけている。企業にとっては、複数の銀行に口座を持つ、支払日に余裕を持たせる、送金の承認者を分けるといった備えが現実的な対応となる。駐在員も、口座の通知を有効にし、身に覚えのない取引をすぐに銀行へ伝えられるようにしておきたい。</p>",
+  "publishAt": "2026-12-31T13:20:00+09:00",
+  "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/singapore-maybank-cyberattack-authentication-weakness-csa-mas-abs-compensation.png"
+}
