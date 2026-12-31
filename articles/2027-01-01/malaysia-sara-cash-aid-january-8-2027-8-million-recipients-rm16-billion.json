@@ -1,0 +1,60 @@
+{
+  "slug": "malaysia-sara-cash-aid-january-8-2027-8-million-recipients-rm16-billion",
+  "country": "マレーシア",
+  "category": "消費・小売",
+  "title": "マレーシア、生活必需品の給付を1月8日開始 約800万人に月最大250リンギ",
+  "lead": "マレーシア財務省は、身分証で生活必需品を買える給付「SARA」の2027年分を1月8日から支給する。約800万人が月50〜250リンギ（最大で約9,700円）を受け取る。現金給付と合わせた予算は160億リンギに増え、食品や日用品の売り場を下支えしそうだ。",
+  "dataFigure": "約800万人",
+  "dataLabel": "2027年のSARA月次給付の対象者",
+  "dataSource": "マレーシア財務省、Malay Mail 2026年12月31日",
+  "chart": {
+    "bars": [
+      {
+        "label": "26年",
+        "value": 150,
+        "display": "150億RM"
+      },
+      {
+        "label": "27年",
+        "value": 160,
+        "display": "160億RM"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "name": "Malay Mail（Bernama）",
+      "title": "Eight million Malaysians set for monthly SARA payments from Jan 8, says Finance Ministry",
+      "url": "https://www.malaymail.com/news/malaysia/2026/12/31/eight-million-malaysians-set-for-monthly-sara-payments-from-jan-8-says-finance-ministry/249131",
+      "date": "2026-12-31"
+    },
+    {
+      "name": "Berita RTM",
+      "title": "8 juta rakyat terima SARA mulai 8 Januari",
+      "url": "https://berita.rtm.gov.my/niaga/senarai-berita-niaga/senarai-artikel/8-juta-rakyat-terima-sara-mulai-8-januari/",
+      "date": "2026-12-31"
+    },
+    {
+      "name": "SoyaCincau（Newswav）",
+      "title": "SARA 2027: Nearly 8 million Malaysians to receive up to RM250 monthly via MyKad starting 8 January",
+      "url": "https://newswav.com/article/sara-2027-nearly-8-million-malaysians-to-receive-up-to-rm250-monthly-via-my-A2612_VqYc40",
+      "date": "2026-12-31"
+    }
+  ],
+  "seoTitle": "マレーシアの給付SARA、8日開始",
+  "seoDescription": "マレーシアが生活必需品向けの給付SARAを2027年1月8日から支給する。対象は約800万人、予算は現金給付と合わせ160億リンギ。支給日と、小売への影響を整理する。",
+  "tags": [
+    "マレーシア",
+    "SARA",
+    "STR",
+    "財務省",
+    "MyKad",
+    "小売"
+  ],
+  "summaryHtml": "<ul><li>8日に世帯区分の約360万人、12日に高齢者と単身者の約440万人へ支給を始める。</li><li>通常分は月50〜150リンギ。政府の台帳eKasihに登録された貧困・極貧世帯には50リンギか100リンギを上乗せし、最大で月250リンギ（約9,700円）となる。</li><li>現金給付のSTRと合わせた2027年の予算は160億リンギ（約6,200億円）で、2026年の150億リンギから増える。</li><li>2026年のSARAは12月30日までに、予算100億リンギの99%に当たる約99億リンギが使われた。</li></ul>",
+  "bodyHtml": "<h3>使い道を必需品に絞った給付</h3><p>SARA（Sumbangan Asas Rahmah）は、マレーシアの身分証「MyKad」を使い、登録された店で決められた品目を買う仕組みである。現金で受け取るSTR（Sumbangan Tunai Rahmah）と違い、使い道が限られるため、支給した額が食品や日用品の売り上げに結びつきやすい。</p><p>支給日は区分で分かれる。8日の世帯に続き、12日には配偶者のいない高齢者の約140万人と、単身者の約300万人が受け取る。財務相のジョハン・マフムード・メリカン（Johan Mahmood Merican）氏は、日々の支出に苦労する家庭への配慮を強調した。</p><h3>予算はほぼ使い切り</h3><p>2026年の実績をみると、月ごとの給付は838万人が計78.2億リンギを使った。これとは別に、国民に広く配った分は2,147万人が計20.8億リンギを利用した。合わせて約99億リンギ（約3,840億円）で、SARAの予算100億リンギの99%に当たる。</p><p>利用率の高さから、給付は対象の家庭の日常の買い物に使われているとみられる。</p><h3>小売と食品メーカーは月初の需要に備え</h3><p>企業の側から見ると、1月は8日と12日に買い物が集まりやすい。対象の品目を扱う量販店や地場の小売店では、支給の直後に主食や調味料、日用品の動きが強まる可能性がある。在庫と人員の配置を支給日に合わせることが課題になる。</p><p>日系の食品や日用品のメーカー、小売業にとっても、自社の商品が給付の対象に入るか、取引先の店が登録されているかで影響は変わる。取引先の店を通じて、対象の範囲を確かめておきたい。</p><p>給付の総額は増えるものの、伸びは10億リンギにとどまる。消費全体を押し上げるというより、低所得層の購買力を支える効果が中心になりそうだ。</p>",
+  "articleType": "news",
+  "language": "ja",
+  "publishAt": "2027-01-01T02:00:00+09:00",
+  "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/malaysia-sara-cash-aid-january-8-2027-8-million-recipients-rm16-billion.png"
+}

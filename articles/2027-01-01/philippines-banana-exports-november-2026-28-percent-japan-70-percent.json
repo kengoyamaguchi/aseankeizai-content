@@ -1,0 +1,81 @@
+{
+  "slug": "philippines-banana-exports-november-2026-28-percent-japan-70-percent",
+  "country": "フィリピン",
+  "category": "貿易・物流",
+  "title": "フィリピンのバナナ輸出、11月は28%増の1億9,865万ドル 日本向けが7割",
+  "lead": "フィリピンの2026年11月のバナナ輸出額が、前年同月比28%増の1億9,865万ドル（約322億円）となった。日本向けが70.3%を占め、ほかの仕向け先の合計の2倍を超えた。日比経済連携協定の見直しではバナナの関税が焦点で、協議は2027年に持ち越されている。",
+  "dataFigure": "70.3%",
+  "dataLabel": "11月のバナナ輸出額に占める日本向けの割合",
+  "dataSource": "フィリピン統計庁の速報値、Context.ph 2026年12月31日",
+  "chart": {
+    "bars": [
+      {
+        "label": "日本",
+        "value": 70.3,
+        "display": "70.3%"
+      },
+      {
+        "label": "中国",
+        "value": 15.6,
+        "display": "15.6%"
+      },
+      {
+        "label": "韓国",
+        "value": 6.5,
+        "display": "6.5%"
+      },
+      {
+        "label": "NZ",
+        "value": 4.1,
+        "display": "4.1%"
+      },
+      {
+        "label": "UAE",
+        "value": 2.3,
+        "display": "2.3%"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "name": "Context.ph",
+      "title": "Japan takes bulk of Philippine banana exports; earnings up 28%",
+      "url": "https://context.ph/2026/12/31/japan-takes-bulk-of-philippine-banana-exports-earnings-up-28/",
+      "date": "2026-12-31"
+    },
+    {
+      "name": "Panay News",
+      "title": "PH banana exports drop 19.2% in October 2026 – PSA",
+      "url": "https://www.panaynews.net/ph-banana-exports-drop-19-2-in-october-2026-psa/",
+      "date": "2026-12-01"
+    },
+    {
+      "name": "Manila Bulletin（Jiji Press）",
+      "title": "Philippine exports hit record $94.2 billion at end-November as DTI eyes historic $100-billion milestone",
+      "url": "https://jen.jiji.com/partners/manilabulletin/20261230MNLB-art_101127/",
+      "date": "2026-12-29"
+    },
+    {
+      "name": "The Philippine Star",
+      "title": "Government moves JPEPA review to Q1 2027, misses target",
+      "url": "https://www.philstar.com/business/2026/12/25/2578932/government-moves-jpepa-review-q1-2027-misses-target",
+      "date": "2026-12-25"
+    }
+  ],
+  "seoTitle": "比バナナ輸出、11月は28%増",
+  "seoDescription": "フィリピンの2026年11月のバナナ輸出は28%増の1億9,865万ドル。日本向けが70.3%を占めた。10月との落差と、日比経済連携協定の関税協議の行方を整理する。",
+  "tags": [
+    "フィリピン",
+    "バナナ",
+    "輸出",
+    "日比経済連携協定",
+    "関税",
+    "フィリピン統計庁"
+  ],
+  "summaryHtml": "<ul><li>輸出額は1億9,865万ドル、輸出量は28%増の34万1,780トン。1トン当たりの金額は約581ドルでほぼ横ばいだった。</li><li>日本向けは1億3,968万ドル（約226億円）で全体の70.3%。中国向けが15.6%、韓国向けが6.5%、ニュージーランド向けが4.1%、アラブ首長国連邦（UAE）向けが2.3%で続く。</li><li>10月は数量が19.2%減、金額が20.3%減で、11月に増加へ転じた。</li><li>日本側の関税は季節により8%か18%で、比側は引き下げを求めている。</li></ul>",
+  "bodyHtml": "<h3>単価は横ばい、数量が押し上げ</h3><p>経済メディアのContext.phが、フィリピン統計庁（PSA）の速報値として伝えた。前年同月の輸出額は1億5,483万ドルだった。1トン当たりの金額はほとんど変わっておらず、増収は値上がりでなく、出荷量の増加によるものだ。</p><p>集計の対象は生鮮のバナナで、日本の店頭でなじみのあるキャベンディッシュ種のほか、サバ種なども含む。11月は商品輸出全体も36.2%増の94.4億ドル（約1兆5,290億円）と伸び、生鮮バナナは金や銅精鉱とともに、増加への寄与が大きい品目に挙がった。</p><h3>月ごとの振れは大きい</h3><p>もっとも、1カ月の数字で回復と決めるのは早い。10月の輸出は19万3,290トン、1億214万ドルで、前年同月を2割前後下回っていた。日本向けの割合も10月は50.2%、中国向けは29.8%で、11月とは構成がかなり違う。</p><p>日本の輸入業者や小売業にとっては、調達の安定を測るうえで、単月の増減よりも数カ月をならした動きを見るほうが実態に近いとみられる。12月以降も数量の回復が続くかが注目される。</p><h3>関税の協議は2027年1〜3月に再開へ</h3><p>日本向けの比率が高いだけに、関税の行方は双方に響く。日本はフィリピン産バナナに季節によって8%か18%の関税をかけており、比政府はゼロか8%未満への引き下げを求めている。一方、日本側は自動車の市場アクセスの改善を求めている。</p><p>ロケ（Cristina Roque）貿易産業相は、協定の見直しが2026年中に終わらず、2027年1〜3月に協議を再開すると説明した。関税が下がれば輸入の費用は軽くなるが、引き下げの幅も時期も決まっていない。</p><p>日系の商社や食品会社は、当面は現行の税率を前提に2027年の調達を組むことになりそうだ。日本側は自動車を巡る要望を出しており、バナナだけが先に動くかどうかは見通しにくい。</p>",
+  "articleType": "news",
+  "language": "ja",
+  "publishAt": "2027-01-01T01:40:00+09:00",
+  "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/philippines-banana-exports-november-2026-28-percent-japan-70-percent.png"
+}

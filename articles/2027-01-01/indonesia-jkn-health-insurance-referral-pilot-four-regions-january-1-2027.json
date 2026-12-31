@@ -1,0 +1,71 @@
+{
+  "slug": "indonesia-jkn-health-insurance-referral-pilot-four-regions-january-1-2027",
+  "country": "インドネシア",
+  "category": "政治・政策",
+  "title": "インドネシアの公的医療保険、病院紹介の新方式を4地域で試行 1日から最長12カ月",
+  "lead": "インドネシア政府は2027年1月1日、公的医療保険（JKN）で病院を紹介する仕組みを改める試行を4地域で始める。病院の格付けを順にたどる方式をやめ、治療に必要な能力を持つ病院へ直接つなぐ。加入者は約2億8,500万人に上り、全国に広げるかを判断する材料となる。",
+  "dataFigure": "653施設",
+  "dataLabel": "4地域の試行に参加する医療機関の数",
+  "dataSource": "Beritasatu、2026年12月30日",
+  "chart": {
+    "bars": [
+      {
+        "label": "一次医療",
+        "value": 533,
+        "display": "533施設"
+      },
+      {
+        "label": "病院",
+        "value": 97,
+        "display": "97施設"
+      },
+      {
+        "label": "専門診療所",
+        "value": 23,
+        "display": "23施設"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "name": "Beritasatu",
+      "title": "Sistem Rujukan BPJS Kesehatan Dirombak 2027! Cek Alur Berobat Terbaru",
+      "url": "https://www.beritasatu.com/nasional/3052497/sistem-rujukan-bpjs-kesehatan-dirombak-2027-cek-alur-berobat-terbaru",
+      "date": "2026-12-30"
+    },
+    {
+      "name": "Suara.com",
+      "title": "BPJS Kesehatan Tanpa Rujukan Berjenjang Mulai Uji Coba 1 Januari 2027",
+      "url": "https://www.suara.com/health/2026/12/28/212110/bpjs-kesehatan-tanpa-rujukan-berjenjang-mulai-uji-coba-1-januari-2027",
+      "date": "2026-12-28"
+    },
+    {
+      "name": "Jabar Ekspres",
+      "title": "BPJS Kesehatan Siap Kawal Uji Coba RBKP, KRIS, dan iDRG di Empat Daerah",
+      "url": "https://jabarekspres.com/berita/2026/12/29/bpjs-kesehatan-siap-kawal-uji-coba-rbkp-kris-dan-idrg-di-empat-daerah-2/",
+      "date": "2026-12-29"
+    },
+    {
+      "name": "RRI",
+      "title": "BPJS Kesehatan Hadapi Tantangan 54 Juta Peserta JKN Tidak Aktif",
+      "url": "https://rri.co.id/kesehatan/2964567/bpjs-kesehatan-hadapi-tantangan-54-juta-peserta-jkn-tidak-aktif",
+      "date": "2026-12-08"
+    }
+  ],
+  "seoTitle": "インドネシア医療保険、紹介を見直し",
+  "seoDescription": "インドネシアの公的医療保険JKNが2027年1月1日から4地域で病院紹介の新方式を試行する。対象の施設、待ち時間の目標、病室と支払い方式の変更を整理する。",
+  "tags": [
+    "インドネシア",
+    "JKN",
+    "BPJS Kesehatan",
+    "保健省",
+    "医療保険",
+    "病院"
+  ],
+  "summaryHtml": "<ul><li>対象はバンドン市、マカッサル市、トゥルンガグン県、ムアラ・エニム県。</li><li>653の医療機関が参加する。内訳は一次医療機関533、専門の診療所23、病院97。</li><li>試行は最長12カ月で、その後に全国の制度にするかを決める。</li><li>手術の待ち時間を最大2カ月から約2週間に縮める目標を掲げる。</li></ul>",
+  "bodyHtml": "<h3>格付けの順番から、治療の能力へ</h3><p>これまでの制度では、一次医療機関で受診した患者は、規模や機能で格付けされた病院をD、C、B、Aの順にたどるのが原則だった。重い病気でも段階を踏むため、専門の治療に着くまで時間がかかる。新しい方式では病院を4つの能力の区分に分け、必要な治療ができる病院へ初めから紹介する。</p><p>患者が好きな病院を選べるようになるわけではない。改まるのは、紹介先の病院の決め方である。待ち時間の短縮も目標であり、政府が保証したものではない。</p><h3>病室の基準と支払い方式も同時に試す</h3><p>試行では、1室のベッドを最大4床とするなどの標準病室の基準（KRIS）と、病院への新しい支払い方式（iDRG）も合わせて確かめる。根拠は12月1日付の大統領規則2026年第117号で、KRISの適用は2027年12月に予定される。</p><p>保健省のクンタ・ウィバワ・ダサ・ヌグラハ（Kunta Wibawa Dasa Nugraha）事務次官は、支払い方式の変更は医療機関からの請求の扱いに関するもので、加入者に直接負担を求めるものではないと説明した。三つの変更が重なるため、病院の側では事務や設備の負担が一時的に増えることも考えられる。</p><h3>課題は約5,400万人の非活動の加入者</h3><p>約2億8,500万人の加入者のうち、約5,400万人は12月上旬時点で資格が有効でない状態にある。紹介の流れが良くなっても、保険を使えない人が多ければ効果は限られる。制度の財政と加入の維持は、試行とは別に残る課題だ。</p><p>日系企業にとっては、現地社員の受診の流れに関わる。対象の4地域に工場や事業所があれば、社員が紹介される病院が変わる可能性があるため、人事の担当者は提携先の診療所に扱いを確かめておきたい。</p><p>医療機器や病院向けの設備を扱う企業には、能力の区分や病室の基準に合わせた投資の需要が出る可能性がある。試行の結果が全国への展開を左右するため、待ち時間や病院の収支がどう変わるかが注目される。</p>",
+  "articleType": "news",
+  "language": "ja",
+  "publishAt": "2027-01-01T02:20:00+09:00",
+  "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/indonesia-jkn-health-insurance-referral-pilot-four-regions-january-1-2027.png"
+}

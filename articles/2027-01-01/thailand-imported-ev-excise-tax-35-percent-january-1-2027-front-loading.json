@@ -1,0 +1,66 @@
+{
+  "slug": "thailand-imported-ev-excise-tax-35-percent-january-1-2027-front-loading",
+  "country": "タイ",
+  "category": "政治・政策",
+  "title": "タイ、条件を満たさない輸入EVの物品税を35%に 1日から、現地生産への誘導強める",
+  "lead": "タイで2027年1月1日、条件を満たさない輸入電気自動車（EV）にかかる物品税が10%から35%に上がる。国内での生産や部品の調達を促す狙いだ。民間調査機関は約5万1,000台の需要の前倒しを見込み、年初の市場は駆け込みの反動と在庫の動きに左右されそうだ。",
+  "dataFigure": "35%",
+  "dataLabel": "条件を満たさない輸入EVの物品税率（従来は10%）",
+  "dataSource": "The Nation、2026年11月3日",
+  "chart": {
+    "bars": [
+      {
+        "label": "従来",
+        "value": 10,
+        "display": "10%"
+      },
+      {
+        "label": "新税率",
+        "value": 35,
+        "display": "35%"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "name": "Thailand Business News",
+      "title": "Thailand EV Sales Nearly Double as 2027 Tax Wall Tests Local Assembly",
+      "url": "https://www.thailand-business-news.com/news/348559-thailand-ev-sales-surge-96-ahead-of-2027-output-test-looming",
+      "date": "2026-12-31"
+    },
+    {
+      "name": "The Nation",
+      "title": "Thai Cabinet raises excise tax on certain EV imports to 35% from 2027",
+      "url": "https://www.nationthailand.com/business/automobile/40073054",
+      "date": "2026-11-03"
+    },
+    {
+      "name": "Thansettakij",
+      "title": "ภาษี EV นำเข้าพุ่ง 35% ปี 70 SCB EIC คาดเร่งซื้อ 5.1 หมื่นคัน จับตาสงครามราคา",
+      "url": "https://www.thansettakij.com/finance/675208",
+      "date": "2026-12-03"
+    },
+    {
+      "name": "The Nation",
+      "title": "Six Japanese carmakers plan to invest over THB134 billion",
+      "url": "https://www.nationthailand.com/business/automobile/40073733",
+      "date": "2026-11-20"
+    }
+  ],
+  "seoTitle": "タイ、輸入EVの物品税を35%に",
+  "seoDescription": "タイが2027年1月1日、条件を満たさない輸入EVの物品税を10%から35%に上げる。販売の現状、駆け込み需要の予測、日本車6社の投資計画との関係を整理する。",
+  "tags": [
+    "タイ",
+    "EV",
+    "物品税",
+    "SCB EIC",
+    "自動車",
+    "エクニティ・ニティタンプラパート"
+  ],
+  "summaryHtml": "<ul><li>閣議が2026年11月3日に決めた措置で、1日に施行された。航続距離延長型のEVも15%から35%になる。</li><li>条件を満たす車の税率は2%で据え置かれる。</li><li>2026年1〜11月のEV乗用車・SUVの販売は95.74%増の19万6,821台。</li><li>SCB EICは約5万1,000台の需要が前倒しされ、値上がりは4〜6月期から鮮明になると予測する。</li></ul>",
+  "bodyHtml": "<h3>輸入に頼るEV市場、国産は半分未満</h3><p>タイのEV市場は急速に広がった。Thailand Business Newsによると、1〜11月の乗用車・SUVの販売に占めるEVの割合は31.14%に達した。一方、国内で組み立てたEV乗用車は9万5,918台で、販売台数の半分に届かない。</p><p>今回の税率は、この差を縮めるための仕掛けである。タイで造る会社には低い税率を残し、輸入だけで売る会社の負担を重くする。生産拠点を持つ会社の輸入車については、投資の額や雇用、現地の部品の使用に応じた扱いになると報じられている。</p><h3>駆け込みの在庫が値下げ競争を招く恐れ</h3><p>サイアム商業銀行系の調査機関SCB EICは、前倒し需要について、2026年10〜12月の販売の上積みが約8,000台、2027年上期に順次納車される分が約4万3,000台と試算した。メーカーや販売店は税の負担を徐々に価格に転嫁し、値上がりがはっきりするのは4〜6月期からという見立てだ。</p><p>値上がりの幅は、高級車で最大約17%、量販車で約10%と予測する。その一方で、駆け込みの輸入が膨らみ、2027年半ばに供給が過剰になって値下げ競争が起きる可能性も挙げた。税率が上がっても、価格が一方向に動くとは限らない。</p><h3>日本車6社は1,340億バーツ超を投資へ</h3><p>日本の自動車大手6社は2026年11月、エクニティ（Ekniti Nitithanprapas）財務相との協議で、2026〜30年に1,340億バーツ超（約6,400億円）を投じる計画を示した。対象はEVに限らず、ハイブリッド車などの電動車やバイオ燃料車、基幹部品を含む。すでにタイに工場を持つ各社にとって、輸入車への重い税は競争条件の面で追い風になりうる。</p><p>ただし、中国勢も8社が現地での組み立てや投資の計画を表明している。タイのEV生産能力は2026年の約60万台から、2030年には72万5,000台超に増える見通しだ。</p><p>部品会社には、現地調達の比率を高めたい完成車メーカーからの引き合いが増える可能性がある。社用車の更新を考える企業は、どの車種が低い税率の条件を満たすかで価格の動きが分かれるため、4月以降の値付けを見て判断するのも一案である。</p>",
+  "articleType": "news",
+  "language": "ja",
+  "publishAt": "2027-01-01T01:10:00+09:00",
+  "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/thailand-imported-ev-excise-tax-35-percent-january-1-2027-front-loading.png"
+}

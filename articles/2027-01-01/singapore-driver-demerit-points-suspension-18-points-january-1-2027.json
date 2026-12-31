@@ -1,0 +1,60 @@
+{
+  "slug": "singapore-driver-demerit-points-suspension-18-points-january-1-2027",
+  "country": "シンガポール",
+  "category": "政治・政策",
+  "title": "シンガポール、免停の基準を24点から18点に厳格化 1日から、停止期間も4カ月に",
+  "lead": "シンガポール警察は2027年1月1日、交通違反の点数制度を厳しくする。免許停止となる累積点数を24カ月で24点から18点に下げ、1回目の停止期間は12週間から4カ月に延ばす。営業や送迎で車を使う企業は、運転者の持ち点の確認が必要になる。",
+  "dataFigure": "18点",
+  "dataLabel": "免許停止となる24カ月間の累積点数（従来は24点）",
+  "dataSource": "シンガポール警察、2026年7月31日",
+  "chart": {
+    "bars": [
+      {
+        "label": "従来",
+        "value": 24,
+        "display": "24点"
+      },
+      {
+        "label": "新基準",
+        "value": 18,
+        "display": "18点"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "name": "Singapore Police Force",
+      "title": "Tightening Of The Driver Improvement Points System (DIPS)",
+      "url": "https://www.police.gov.sg/media-hub/news/2026/07/20260731_tightening_of_the_driver_improvement_points",
+      "date": "2026-07-31"
+    },
+    {
+      "name": "Stomp（The Straits Times）",
+      "title": "New traffic laws will crack down on errant road users in 2027 amid increase in accidents",
+      "url": "https://www.stomp.sg/trending-now/new-traffic-laws-will-crack-down-errant-road-users-2027-amid-increase-accidents",
+      "date": "2026-12-31"
+    },
+    {
+      "name": "danamic.org",
+      "title": "Singapore 1 January 2027 Changes: Fees, CPF and Vouchers",
+      "url": "https://danamic.org/2026/12/30/what-changes-in-singapore-on-1-january-2027-fees-cpf-nric-and-vouchers/",
+      "date": "2026-12-30"
+    }
+  ],
+  "seoTitle": "シンガポール、免停基準を18点に",
+  "seoDescription": "シンガポールが2027年1月1日から免停の基準を24点から18点に下げる。停止期間の延長、講習の扱い、3月からの飲酒運転の新基準を整理する。",
+  "tags": [
+    "シンガポール",
+    "シンガポール警察",
+    "交通違反",
+    "免許停止",
+    "飲酒運転",
+    "社用車"
+  ],
+  "summaryHtml": "<ul><li>免許取得後1年間の試用期間（probation）中は、取り消しの基準が13点から12点に下がる。</li><li>2回目以降の停止期間も延びる。</li><li>安全運転の講習を受けて4点を減らす仕組みは、1日に廃止される。</li><li>移行の措置として、12月31日時点の点数から1回に限り最大6点（試用期間中は最大1点）を差し引く。</li></ul>",
+  "bodyHtml": "<h3>信号無視と速度違反で停止に届く</h3><p>変更は警察が2026年7月に発表していたもので、1日に施行を迎える。The Straits Timesの記事によると、信号無視（12点）と速度違反（6点）が重なると18点に達し、停止の対象になる。これまでなら残りがあった違反の組み合わせでも、免許を失うことになる。</p><p>また、制限速度を時速50kmを超えて上回る違反と、無謀・危険な運転の点数は、24点から18点に改められる。新しい基準でも、1回の違反で停止に届く重さである点は変わらない。</p><h3>減点の講習は廃止、停止の短縮は初回だけに</h3><p>講習の位置づけも変わる。点数がたまった運転者に受講を案内し、修了すれば4点を減らす安全運転講習は廃止される。警察によると、2025年に案内を受けた人の受講率は15%にとどまっていた。</p><p>停止となった運転者が1日半の再教育講習を受けて期間を縮める仕組みは残るが、1回目に限られる。修了すると停止期間は4カ月から6週間になる。2回目以降は使えない。違反をためないことが、これまで以上に重くなる設計だ。</p><h3>交通事故の死者は10年ぶりの高水準</h3><p>背景には事故の増加がある。2025年の死者は149人で、前年の142人から増えて10年ぶりの高い水準となった。負傷者も9,342人から9,955人へ6.6%増えた。</p><p>規制の強化は続く。3月1日には飲酒運転の基準が、呼気100ミリリットル当たり35マイクログラムから15マイクログラムへ下がる。事故やけがなどの加重事情がない初犯でも、2,000〜10,000Sドル（約25万〜125万円）の罰金か1年以下の禁錮、またはその両方が科される可能性があり、2年以上の運転禁止もあり得る。</p><h3>社用車の運用にも影響</h3><p>日系企業では、営業車や社用車を運転する社員と、現地の免許で運転する駐在員が対象になりうる。停止期間が4カ月に延びれば、担当者の交代や配車の見直しが要る場面も出てくるとみられる。</p><p>社内の規程が従来の基準を引用している場合は、書き換えが必要だ。3月の飲酒運転の新基準は従来の半分以下の水準で、会食の翌朝の運転も含めて、周知の範囲を広げておくことが望ましい。</p>",
+  "articleType": "news",
+  "language": "ja",
+  "publishAt": "2027-01-01T01:30:00+09:00",
+  "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/singapore-driver-demerit-points-suspension-18-points-january-1-2027.png"
+}

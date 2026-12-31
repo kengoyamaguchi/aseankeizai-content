@@ -1,7 +1,641 @@
 {
-  "generatedAt": "2026-12-31T21:30:31+09:00",
+  "generatedAt": "2026-12-31T23:51:11+09:00",
   "site": "東南アジア経済新聞",
   "articles": [
+    {
+      "slug": "indonesia-jkn-health-insurance-referral-pilot-four-regions-january-1-2027",
+      "country": "インドネシア",
+      "category": "政治・政策",
+      "title": "インドネシアの公的医療保険、病院紹介の新方式を4地域で試行 1日から最長12カ月",
+      "lead": "インドネシア政府は2027年1月1日、公的医療保険（JKN）で病院を紹介する仕組みを改める試行を4地域で始める。病院の格付けを順にたどる方式をやめ、治療に必要な能力を持つ病院へ直接つなぐ。加入者は約2億8,500万人に上り、全国に広げるかを判断する材料となる。",
+      "dataFigure": "653施設",
+      "dataLabel": "4地域の試行に参加する医療機関の数",
+      "dataSource": "Beritasatu、2026年12月30日",
+      "chart": {
+        "bars": [
+          {
+            "label": "一次医療",
+            "value": 533,
+            "display": "533施設"
+          },
+          {
+            "label": "病院",
+            "value": 97,
+            "display": "97施設"
+          },
+          {
+            "label": "専門診療所",
+            "value": 23,
+            "display": "23施設"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "name": "Beritasatu",
+          "title": "Sistem Rujukan BPJS Kesehatan Dirombak 2027! Cek Alur Berobat Terbaru",
+          "url": "https://www.beritasatu.com/nasional/3052497/sistem-rujukan-bpjs-kesehatan-dirombak-2027-cek-alur-berobat-terbaru",
+          "date": "2026-12-30"
+        },
+        {
+          "name": "Suara.com",
+          "title": "BPJS Kesehatan Tanpa Rujukan Berjenjang Mulai Uji Coba 1 Januari 2027",
+          "url": "https://www.suara.com/health/2026/12/28/212110/bpjs-kesehatan-tanpa-rujukan-berjenjang-mulai-uji-coba-1-januari-2027",
+          "date": "2026-12-28"
+        },
+        {
+          "name": "Jabar Ekspres",
+          "title": "BPJS Kesehatan Siap Kawal Uji Coba RBKP, KRIS, dan iDRG di Empat Daerah",
+          "url": "https://jabarekspres.com/berita/2026/12/29/bpjs-kesehatan-siap-kawal-uji-coba-rbkp-kris-dan-idrg-di-empat-daerah-2/",
+          "date": "2026-12-29"
+        },
+        {
+          "name": "RRI",
+          "title": "BPJS Kesehatan Hadapi Tantangan 54 Juta Peserta JKN Tidak Aktif",
+          "url": "https://rri.co.id/kesehatan/2964567/bpjs-kesehatan-hadapi-tantangan-54-juta-peserta-jkn-tidak-aktif",
+          "date": "2026-12-08"
+        }
+      ],
+      "seoTitle": "インドネシア医療保険、紹介を見直し",
+      "seoDescription": "インドネシアの公的医療保険JKNが2027年1月1日から4地域で病院紹介の新方式を試行する。対象の施設、待ち時間の目標、病室と支払い方式の変更を整理する。",
+      "tags": [
+        "インドネシア",
+        "JKN",
+        "BPJS Kesehatan",
+        "保健省",
+        "医療保険",
+        "病院"
+      ],
+      "summaryHtml": "<ul><li>対象はバンドン市、マカッサル市、トゥルンガグン県、ムアラ・エニム県。</li><li>653の医療機関が参加する。内訳は一次医療機関533、専門の診療所23、病院97。</li><li>試行は最長12カ月で、その後に全国の制度にするかを決める。</li><li>手術の待ち時間を最大2カ月から約2週間に縮める目標を掲げる。</li></ul>",
+      "bodyHtml": "<h3>格付けの順番から、治療の能力へ</h3><p>これまでの制度では、一次医療機関で受診した患者は、規模や機能で格付けされた病院をD、C、B、Aの順にたどるのが原則だった。重い病気でも段階を踏むため、専門の治療に着くまで時間がかかる。新しい方式では病院を4つの能力の区分に分け、必要な治療ができる病院へ初めから紹介する。</p><p>患者が好きな病院を選べるようになるわけではない。改まるのは、紹介先の病院の決め方である。待ち時間の短縮も目標であり、政府が保証したものではない。</p><h3>病室の基準と支払い方式も同時に試す</h3><p>試行では、1室のベッドを最大4床とするなどの標準病室の基準（KRIS）と、病院への新しい支払い方式（iDRG）も合わせて確かめる。根拠は12月1日付の大統領規則2026年第117号で、KRISの適用は2027年12月に予定される。</p><p>保健省のクンタ・ウィバワ・ダサ・ヌグラハ（Kunta Wibawa Dasa Nugraha）事務次官は、支払い方式の変更は医療機関からの請求の扱いに関するもので、加入者に直接負担を求めるものではないと説明した。三つの変更が重なるため、病院の側では事務や設備の負担が一時的に増えることも考えられる。</p><h3>課題は約5,400万人の非活動の加入者</h3><p>約2億8,500万人の加入者のうち、約5,400万人は12月上旬時点で資格が有効でない状態にある。紹介の流れが良くなっても、保険を使えない人が多ければ効果は限られる。制度の財政と加入の維持は、試行とは別に残る課題だ。</p><p>日系企業にとっては、現地社員の受診の流れに関わる。対象の4地域に工場や事業所があれば、社員が紹介される病院が変わる可能性があるため、人事の担当者は提携先の診療所に扱いを確かめておきたい。</p><p>医療機器や病院向けの設備を扱う企業には、能力の区分や病室の基準に合わせた投資の需要が出る可能性がある。試行の結果が全国への展開を左右するため、待ち時間や病院の収支がどう変わるかが注目される。</p>",
+      "articleType": "news",
+      "language": "ja",
+      "publishAt": "2027-01-01T02:20:00+09:00",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/indonesia-jkn-health-insurance-referral-pilot-four-regions-january-1-2027.png"
+    },
+    {
+      "slug": "singapore-bukit-sembawang-kallang-distripark-land-1-billion-egm-january-8",
+      "country": "シンガポール",
+      "category": "不動産・インフラ",
+      "title": "シンガポールのブキ・センバワン、カランの住宅用地を総額10.1億Sドルで取得へ",
+      "lead": "シンガポールの不動産会社ブキ・センバワン・エステーツは、カラン地区の倉庫跡地を総額約10.1億Sドル（約1,259億円）で取得する計画について、2027年1月8日の株主総会に諮る。近くでは三菱地所などの合弁も用地を落札しており、川沿いの再開発が動き出す。",
+      "dataFigure": "10.1億Sドル",
+      "dataLabel": "カランの用地の総土地費用（購入代金と政府への支払いの合計）",
+      "dataSource": "ブキ・センバワン・エステーツの開示、2026年10月16日",
+      "sources": [
+        {
+          "name": "The Business Times",
+          "title": "Bukit Sembawang buys Lee Rubber Kallang site at S$1 billion total land cost",
+          "url": "https://www.businesstimes.com.sg/property/bukit-sembawang-buys-lee-rubber-kallang-site-s1-billion-total-land-cost",
+          "date": "2026-12-30"
+        },
+        {
+          "name": "Bukit Sembawang Estates",
+          "title": "Proposed Acquisition of Land at Kallang Distripark",
+          "url": "https://www.bukitsembawang.sg/pdf/others/2026/261016Acquisition_Kallang.pdf",
+          "date": "2026-10-16"
+        }
+      ],
+      "seoTitle": "カランの住宅用地、10.1億Sドルで取得へ",
+      "seoDescription": "ブキ・センバワンがシンガポール・カランの倉庫跡地を総額約10.1億Sドルで取得する計画を1月8日の株主総会に諮る。費用の内訳と、三菱地所の合弁の用地との比較を整理する。",
+      "tags": [
+        "シンガポール",
+        "ブキ・センバワン・エステーツ",
+        "カラン",
+        "住宅用地",
+        "三菱地所",
+        "再開発"
+      ],
+      "summaryHtml": "<ul><li>購入代金は1億9,604万Sドル（約244億円）で、残りの多くは政府に払う賦課金と借地権の更新料。</li><li>敷地は約5万1,000平方メートル。このうち約2万4,902平方メートルに、1階が商業施設の住宅を建てる。</li><li>売り手は同社の取締役の関係者にあたり、大株主のリー・グループ各社とこの取締役は採決を棄権する。</li><li>取引には株主の承認のほか、土地庁の原則承認などの条件が付く。</li></ul>",
+      "bodyHtml": "<h3>土地費用の約8割は政府への支払い</h3><p>ブキ・センバワン（Bukit Sembawang Estates）は2026年10月、子会社を通じて「カラン・ディストリパーク」の一部を取得する条件付きのオプション契約を結んだと発表していた。今回は総会の日程が決まり、株主の判断を待つ段階に入った。まだ取得が決まったわけではない。</p><p>費用の内訳をみると、売り手に払う代金は全体の2割ほどにとどまる。The Business Timesによると、用途の変更などに伴う土地改良の賦課金が約5.15億Sドル、99年の新しい借地権への更新料が約2.99億Sドルを占める。この案件では、倉庫用地を住宅に転換するための政府への支払いが、土地費用の大半を占める。</p><h3>三菱地所の合弁より低い単価</h3><p>延べ床面積1平方フィート当たりの土地費用は約1,256Sドルとなる。三菱地所（Mitsubishi Estate）とフレイザーズ・プロパティ（Frasers Property）の合弁は4月、近くのカラン・クローズの用地を6.108億Sドル（約761億円）、同1,415Sドルで落札した。こちらは約470戸を建てられる規模だ。</p><p>単価だけを比べればブキ・センバワンの案件が下回る。ただ、国の土地入札とは取引の条件や時期が違い、割安とは言い切れない。敷地の残りに公園や水辺の遊歩道、道路を整備する工事は、買い手が売り手の費用負担で代行する。鑑定会社サヴィルズ（Savills）は、更地の市場価値を10億700万Sドルと評価している。</p><h3>関係者との取引、総会が関門に</h3><p>売り手は、同社の非執行・非独立取締役リー・チェンシー（Lee Chien Shih）氏の関係者にあたる。利害関係者との取引となるため株主の承認が要り、リー・グループの各社とリー氏は採決に加わらない。そのほかの株主が条件をどう見るかで結果が決まる。</p><p>都市再開発庁（URA）は8月、一帯を民間住宅の3区画と公園、道路に組み替える計画案を出した。カランは都心に近く、倉庫街から住宅地への転換が進めば、住宅の供給だけでなく、周辺の商業や物流の立地にも影響するとみられる。</p><p>日系の不動産会社や建設会社にとっては、政府の入札のほかに、民間が持つ古い工業用地の転用も事業の機会になりうる。1月8日の総会の結果と、当局の承認の進み方が注目される。</p>",
+      "articleType": "news",
+      "language": "ja",
+      "publishAt": "2027-01-01T02:10:00+09:00",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/singapore-bukit-sembawang-kallang-distripark-land-1-billion-egm-january-8.png"
+    },
+    {
+      "slug": "malaysia-sara-cash-aid-january-8-2027-8-million-recipients-rm16-billion",
+      "country": "マレーシア",
+      "category": "消費・小売",
+      "title": "マレーシア、生活必需品の給付を1月8日開始 約800万人に月最大250リンギ",
+      "lead": "マレーシア財務省は、身分証で生活必需品を買える給付「SARA」の2027年分を1月8日から支給する。約800万人が月50〜250リンギ（最大で約9,700円）を受け取る。現金給付と合わせた予算は160億リンギに増え、食品や日用品の売り場を下支えしそうだ。",
+      "dataFigure": "約800万人",
+      "dataLabel": "2027年のSARA月次給付の対象者",
+      "dataSource": "マレーシア財務省、Malay Mail 2026年12月31日",
+      "chart": {
+        "bars": [
+          {
+            "label": "26年",
+            "value": 150,
+            "display": "150億RM"
+          },
+          {
+            "label": "27年",
+            "value": 160,
+            "display": "160億RM"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "name": "Malay Mail（Bernama）",
+          "title": "Eight million Malaysians set for monthly SARA payments from Jan 8, says Finance Ministry",
+          "url": "https://www.malaymail.com/news/malaysia/2026/12/31/eight-million-malaysians-set-for-monthly-sara-payments-from-jan-8-says-finance-ministry/249131",
+          "date": "2026-12-31"
+        },
+        {
+          "name": "Berita RTM",
+          "title": "8 juta rakyat terima SARA mulai 8 Januari",
+          "url": "https://berita.rtm.gov.my/niaga/senarai-berita-niaga/senarai-artikel/8-juta-rakyat-terima-sara-mulai-8-januari/",
+          "date": "2026-12-31"
+        },
+        {
+          "name": "SoyaCincau（Newswav）",
+          "title": "SARA 2027: Nearly 8 million Malaysians to receive up to RM250 monthly via MyKad starting 8 January",
+          "url": "https://newswav.com/article/sara-2027-nearly-8-million-malaysians-to-receive-up-to-rm250-monthly-via-my-A2612_VqYc40",
+          "date": "2026-12-31"
+        }
+      ],
+      "seoTitle": "マレーシアの給付SARA、8日開始",
+      "seoDescription": "マレーシアが生活必需品向けの給付SARAを2027年1月8日から支給する。対象は約800万人、予算は現金給付と合わせ160億リンギ。支給日と、小売への影響を整理する。",
+      "tags": [
+        "マレーシア",
+        "SARA",
+        "STR",
+        "財務省",
+        "MyKad",
+        "小売"
+      ],
+      "summaryHtml": "<ul><li>8日に世帯区分の約360万人、12日に高齢者と単身者の約440万人へ支給を始める。</li><li>通常分は月50〜150リンギ。政府の台帳eKasihに登録された貧困・極貧世帯には50リンギか100リンギを上乗せし、最大で月250リンギ（約9,700円）となる。</li><li>現金給付のSTRと合わせた2027年の予算は160億リンギ（約6,200億円）で、2026年の150億リンギから増える。</li><li>2026年のSARAは12月30日までに、予算100億リンギの99%に当たる約99億リンギが使われた。</li></ul>",
+      "bodyHtml": "<h3>使い道を必需品に絞った給付</h3><p>SARA（Sumbangan Asas Rahmah）は、マレーシアの身分証「MyKad」を使い、登録された店で決められた品目を買う仕組みである。現金で受け取るSTR（Sumbangan Tunai Rahmah）と違い、使い道が限られるため、支給した額が食品や日用品の売り上げに結びつきやすい。</p><p>支給日は区分で分かれる。8日の世帯に続き、12日には配偶者のいない高齢者の約140万人と、単身者の約300万人が受け取る。財務相のジョハン・マフムード・メリカン（Johan Mahmood Merican）氏は、日々の支出に苦労する家庭への配慮を強調した。</p><h3>予算はほぼ使い切り</h3><p>2026年の実績をみると、月ごとの給付は838万人が計78.2億リンギを使った。これとは別に、国民に広く配った分は2,147万人が計20.8億リンギを利用した。合わせて約99億リンギ（約3,840億円）で、SARAの予算100億リンギの99%に当たる。</p><p>利用率の高さから、給付は対象の家庭の日常の買い物に使われているとみられる。</p><h3>小売と食品メーカーは月初の需要に備え</h3><p>企業の側から見ると、1月は8日と12日に買い物が集まりやすい。対象の品目を扱う量販店や地場の小売店では、支給の直後に主食や調味料、日用品の動きが強まる可能性がある。在庫と人員の配置を支給日に合わせることが課題になる。</p><p>日系の食品や日用品のメーカー、小売業にとっても、自社の商品が給付の対象に入るか、取引先の店が登録されているかで影響は変わる。取引先の店を通じて、対象の範囲を確かめておきたい。</p><p>給付の総額は増えるものの、伸びは10億リンギにとどまる。消費全体を押し上げるというより、低所得層の購買力を支える効果が中心になりそうだ。</p>",
+      "articleType": "news",
+      "language": "ja",
+      "publishAt": "2027-01-01T02:00:00+09:00",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/malaysia-sara-cash-aid-january-8-2027-8-million-recipients-rm16-billion.png"
+    },
+    {
+      "slug": "vietnam-sugary-drinks-special-consumption-tax-8-percent-beer-70-january-2027",
+      "country": "ベトナム",
+      "category": "消費・小売",
+      "title": "ベトナム、加糖飲料に初の特別消費税8% 1日施行、ビールは70%に引き上げ",
+      "lead": "ベトナムで2027年1月1日、砂糖を多く含む清涼飲料への特別消費税が始まる。税率は8%で、2028年に10%へ上がる。ビールと20度以上の酒の税率も65%から70%になる。日系も参入する飲料市場で、価格の設定と商品の見直しが課題になる。",
+      "dataFigure": "8%",
+      "dataLabel": "加糖飲料にかかる特別消費税の税率（2028年に10%）",
+      "dataSource": "VnExpress、2026年12月30日",
+      "chart": {
+        "bars": [
+          {
+            "label": "加糖27年",
+            "value": 8,
+            "display": "8%"
+          },
+          {
+            "label": "加糖28年",
+            "value": 10,
+            "display": "10%"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "name": "VnExpress",
+          "title": "Những thay đổi về thuế, phí từ năm 2027",
+          "url": "https://vnexpress.net/nhung-thay-doi-ve-thue-phi-tu-nam-2027-5160976.html",
+          "date": "2026-12-30"
+        },
+        {
+          "name": "Báo Lào Cai",
+          "title": "Từ 1/1/2027, nước ngọt có tăng giá vì chịu thuế 8%?",
+          "url": "https://baolaocai.vn/tu-112027-nuoc-ngot-co-tang-gia-vi-chiu-thue-8-post918946.html",
+          "date": "2026-12-30"
+        },
+        {
+          "name": "Znews",
+          "title": "Tiêu thụ bia góp hơn một nửa doanh thu ngành đồ uống Việt Nam",
+          "url": "https://znews.vn/tieu-thu-bia-gop-hon-mot-nua-doanh-thu-nganh-do-uong-viet-nam-post1704037.html",
+          "date": "2026-12-17"
+        },
+        {
+          "name": "CafeF",
+          "title": "Sabeco tăng giá bia 3 lần trong năm 2026, thừa nhận chậm hơn đối thủ và gặp khó trong cuộc đua giành thị phần",
+          "url": "https://cafef.vn/sabeco-tang-gia-bia-3-lan-trong-nam-2026-thua-nhan-cham-hon-doi-thu-va-gap-kho-trong-cuoc-dua-gianh-thi-phan-188261123081038238.chn",
+          "date": "2026-11-23"
+        }
+      ],
+      "seoTitle": "ベトナム、加糖飲料に8%の新税",
+      "seoDescription": "ベトナムが2027年1月1日、加糖飲料に8%の特別消費税を導入し、ビールの税率を70%に上げる。課税の範囲、店頭価格への影響、飲料各社の対応を整理する。",
+      "tags": [
+        "ベトナム",
+        "特別消費税",
+        "清涼飲料",
+        "ビール",
+        "サントリーペプシコ",
+        "サベコ"
+      ],
+      "summaryHtml": "<ul><li>対象は糖分が100ミリリットル当たり5グラムを超える清涼飲料。</li><li>牛乳、ミネラルウオーター、天然の果汁などは課税されない。</li><li>ビールと20度以上の酒の税率は65%から70%に上がる。その後も毎年5ポイントずつ引き上げ、2031年に90%となる。</li><li>たばこには75%の税率に加え、紙巻き1箱当たり2,000ドン（約12円）の定額の税がかかる。</li></ul>",
+      "bodyHtml": "<h3>店頭価格が8%上がるとは限らない</h3><p>特別消費税は、小売価格でなく課税の基準となる価格にかかる。ラオカイ新聞（Báo Lào Cai）の例では、課税価格が1万ドンの商品なら税額は800ドン（約5円）である。同紙は、店頭価格がそのまま8%上がるとは限らず、最終的な値段はメーカーの価格方針や流通費、販売店の利益などで決まると指摘している。</p><p>付加価値税については、糖分が基準を超える清涼飲料は2%の軽減の対象外で、2026年1月から10%が適用されている。2027年に新たに増えるのは8%の特別消費税である。メーカーは価格への転嫁、利益の一部の圧縮、配合の変更などの対応を選ぶことになる。</p><h3>「5グラム」の線が商品設計を動かす</h3><p>課税の線引きが糖分の量にあるため、各社は商品の中身を変えて対応している。サントリーペプシコ・ベトナム（Suntory PepsiCo Việt Nam）は既存の商品の糖分を減らし、無糖の品ぞろえを増やしている。スワイヤ・コカ・コーラ（Swire Coca-Cola Việt Nam）も無糖の商品に力を入れる。</p><p>基準を下回れば税はかからない。値上げを避けたい会社にとっては、減糖が税への対策にもなる。原料の甘味料や香料を扱う企業には、処方の変更に伴う需要が見込めそうだ。</p><h3>ビールは段階的な増税の入り口</h3><p>ビールの増税は一度で終わらない。毎年の引き上げが法律で決まっており、各社は複数年の価格計画を求められる。最大手の一角サベコ（Sabeco）は、証券会社DSCの分析によると2026年に3回値上げした。経営陣は増税の分を価格に反映させる方針を示している。</p><p>ビールの生産は2025年に約45.3億リットルと、2019年の45.9億リットルを下回った。2026年は1〜11月で14.9%増と回復したが、7〜9月期の調査では飲料企業の66%が国内需要の弱さを課題に挙げた。</p><p>2月の旧正月（テト）は飲料の需要が集まる時期にあたる。日系の飲料会社や小売業、飲食店にとっては、増税後の最初の商戦で消費者が値上げをどこまで受け入れるかが、2027年の価格戦略を占う材料になる。</p>",
+      "articleType": "news",
+      "language": "ja",
+      "publishAt": "2027-01-01T01:50:00+09:00",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/vietnam-sugary-drinks-special-consumption-tax-8-percent-beer-70-january-2027.png"
+    },
+    {
+      "slug": "philippines-banana-exports-november-2026-28-percent-japan-70-percent",
+      "country": "フィリピン",
+      "category": "貿易・物流",
+      "title": "フィリピンのバナナ輸出、11月は28%増の1億9,865万ドル 日本向けが7割",
+      "lead": "フィリピンの2026年11月のバナナ輸出額が、前年同月比28%増の1億9,865万ドル（約322億円）となった。日本向けが70.3%を占め、ほかの仕向け先の合計の2倍を超えた。日比経済連携協定の見直しではバナナの関税が焦点で、協議は2027年に持ち越されている。",
+      "dataFigure": "70.3%",
+      "dataLabel": "11月のバナナ輸出額に占める日本向けの割合",
+      "dataSource": "フィリピン統計庁の速報値、Context.ph 2026年12月31日",
+      "chart": {
+        "bars": [
+          {
+            "label": "日本",
+            "value": 70.3,
+            "display": "70.3%"
+          },
+          {
+            "label": "中国",
+            "value": 15.6,
+            "display": "15.6%"
+          },
+          {
+            "label": "韓国",
+            "value": 6.5,
+            "display": "6.5%"
+          },
+          {
+            "label": "NZ",
+            "value": 4.1,
+            "display": "4.1%"
+          },
+          {
+            "label": "UAE",
+            "value": 2.3,
+            "display": "2.3%"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "name": "Context.ph",
+          "title": "Japan takes bulk of Philippine banana exports; earnings up 28%",
+          "url": "https://context.ph/2026/12/31/japan-takes-bulk-of-philippine-banana-exports-earnings-up-28/",
+          "date": "2026-12-31"
+        },
+        {
+          "name": "Panay News",
+          "title": "PH banana exports drop 19.2% in October 2026 – PSA",
+          "url": "https://www.panaynews.net/ph-banana-exports-drop-19-2-in-october-2026-psa/",
+          "date": "2026-12-01"
+        },
+        {
+          "name": "Manila Bulletin（Jiji Press）",
+          "title": "Philippine exports hit record $94.2 billion at end-November as DTI eyes historic $100-billion milestone",
+          "url": "https://jen.jiji.com/partners/manilabulletin/20261230MNLB-art_101127/",
+          "date": "2026-12-29"
+        },
+        {
+          "name": "The Philippine Star",
+          "title": "Government moves JPEPA review to Q1 2027, misses target",
+          "url": "https://www.philstar.com/business/2026/12/25/2578932/government-moves-jpepa-review-q1-2027-misses-target",
+          "date": "2026-12-25"
+        }
+      ],
+      "seoTitle": "比バナナ輸出、11月は28%増",
+      "seoDescription": "フィリピンの2026年11月のバナナ輸出は28%増の1億9,865万ドル。日本向けが70.3%を占めた。10月との落差と、日比経済連携協定の関税協議の行方を整理する。",
+      "tags": [
+        "フィリピン",
+        "バナナ",
+        "輸出",
+        "日比経済連携協定",
+        "関税",
+        "フィリピン統計庁"
+      ],
+      "summaryHtml": "<ul><li>輸出額は1億9,865万ドル、輸出量は28%増の34万1,780トン。1トン当たりの金額は約581ドルでほぼ横ばいだった。</li><li>日本向けは1億3,968万ドル（約226億円）で全体の70.3%。中国向けが15.6%、韓国向けが6.5%、ニュージーランド向けが4.1%、アラブ首長国連邦（UAE）向けが2.3%で続く。</li><li>10月は数量が19.2%減、金額が20.3%減で、11月に増加へ転じた。</li><li>日本側の関税は季節により8%か18%で、比側は引き下げを求めている。</li></ul>",
+      "bodyHtml": "<h3>単価は横ばい、数量が押し上げ</h3><p>経済メディアのContext.phが、フィリピン統計庁（PSA）の速報値として伝えた。前年同月の輸出額は1億5,483万ドルだった。1トン当たりの金額はほとんど変わっておらず、増収は値上がりでなく、出荷量の増加によるものだ。</p><p>集計の対象は生鮮のバナナで、日本の店頭でなじみのあるキャベンディッシュ種のほか、サバ種なども含む。11月は商品輸出全体も36.2%増の94.4億ドル（約1兆5,290億円）と伸び、生鮮バナナは金や銅精鉱とともに、増加への寄与が大きい品目に挙がった。</p><h3>月ごとの振れは大きい</h3><p>もっとも、1カ月の数字で回復と決めるのは早い。10月の輸出は19万3,290トン、1億214万ドルで、前年同月を2割前後下回っていた。日本向けの割合も10月は50.2%、中国向けは29.8%で、11月とは構成がかなり違う。</p><p>日本の輸入業者や小売業にとっては、調達の安定を測るうえで、単月の増減よりも数カ月をならした動きを見るほうが実態に近いとみられる。12月以降も数量の回復が続くかが注目される。</p><h3>関税の協議は2027年1〜3月に再開へ</h3><p>日本向けの比率が高いだけに、関税の行方は双方に響く。日本はフィリピン産バナナに季節によって8%か18%の関税をかけており、比政府はゼロか8%未満への引き下げを求めている。一方、日本側は自動車の市場アクセスの改善を求めている。</p><p>ロケ（Cristina Roque）貿易産業相は、協定の見直しが2026年中に終わらず、2027年1〜3月に協議を再開すると説明した。関税が下がれば輸入の費用は軽くなるが、引き下げの幅も時期も決まっていない。</p><p>日系の商社や食品会社は、当面は現行の税率を前提に2027年の調達を組むことになりそうだ。日本側は自動車を巡る要望を出しており、バナナだけが先に動くかどうかは見通しにくい。</p>",
+      "articleType": "news",
+      "language": "ja",
+      "publishAt": "2027-01-01T01:40:00+09:00",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/philippines-banana-exports-november-2026-28-percent-japan-70-percent.png"
+    },
+    {
+      "slug": "singapore-driver-demerit-points-suspension-18-points-january-1-2027",
+      "country": "シンガポール",
+      "category": "政治・政策",
+      "title": "シンガポール、免停の基準を24点から18点に厳格化 1日から、停止期間も4カ月に",
+      "lead": "シンガポール警察は2027年1月1日、交通違反の点数制度を厳しくする。免許停止となる累積点数を24カ月で24点から18点に下げ、1回目の停止期間は12週間から4カ月に延ばす。営業や送迎で車を使う企業は、運転者の持ち点の確認が必要になる。",
+      "dataFigure": "18点",
+      "dataLabel": "免許停止となる24カ月間の累積点数（従来は24点）",
+      "dataSource": "シンガポール警察、2026年7月31日",
+      "chart": {
+        "bars": [
+          {
+            "label": "従来",
+            "value": 24,
+            "display": "24点"
+          },
+          {
+            "label": "新基準",
+            "value": 18,
+            "display": "18点"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "name": "Singapore Police Force",
+          "title": "Tightening Of The Driver Improvement Points System (DIPS)",
+          "url": "https://www.police.gov.sg/media-hub/news/2026/07/20260731_tightening_of_the_driver_improvement_points",
+          "date": "2026-07-31"
+        },
+        {
+          "name": "Stomp（The Straits Times）",
+          "title": "New traffic laws will crack down on errant road users in 2027 amid increase in accidents",
+          "url": "https://www.stomp.sg/trending-now/new-traffic-laws-will-crack-down-errant-road-users-2027-amid-increase-accidents",
+          "date": "2026-12-31"
+        },
+        {
+          "name": "danamic.org",
+          "title": "Singapore 1 January 2027 Changes: Fees, CPF and Vouchers",
+          "url": "https://danamic.org/2026/12/30/what-changes-in-singapore-on-1-january-2027-fees-cpf-nric-and-vouchers/",
+          "date": "2026-12-30"
+        }
+      ],
+      "seoTitle": "シンガポール、免停基準を18点に",
+      "seoDescription": "シンガポールが2027年1月1日から免停の基準を24点から18点に下げる。停止期間の延長、講習の扱い、3月からの飲酒運転の新基準を整理する。",
+      "tags": [
+        "シンガポール",
+        "シンガポール警察",
+        "交通違反",
+        "免許停止",
+        "飲酒運転",
+        "社用車"
+      ],
+      "summaryHtml": "<ul><li>免許取得後1年間の試用期間（probation）中は、取り消しの基準が13点から12点に下がる。</li><li>2回目以降の停止期間も延びる。</li><li>安全運転の講習を受けて4点を減らす仕組みは、1日に廃止される。</li><li>移行の措置として、12月31日時点の点数から1回に限り最大6点（試用期間中は最大1点）を差し引く。</li></ul>",
+      "bodyHtml": "<h3>信号無視と速度違反で停止に届く</h3><p>変更は警察が2026年7月に発表していたもので、1日に施行を迎える。The Straits Timesの記事によると、信号無視（12点）と速度違反（6点）が重なると18点に達し、停止の対象になる。これまでなら残りがあった違反の組み合わせでも、免許を失うことになる。</p><p>また、制限速度を時速50kmを超えて上回る違反と、無謀・危険な運転の点数は、24点から18点に改められる。新しい基準でも、1回の違反で停止に届く重さである点は変わらない。</p><h3>減点の講習は廃止、停止の短縮は初回だけに</h3><p>講習の位置づけも変わる。点数がたまった運転者に受講を案内し、修了すれば4点を減らす安全運転講習は廃止される。警察によると、2025年に案内を受けた人の受講率は15%にとどまっていた。</p><p>停止となった運転者が1日半の再教育講習を受けて期間を縮める仕組みは残るが、1回目に限られる。修了すると停止期間は4カ月から6週間になる。2回目以降は使えない。違反をためないことが、これまで以上に重くなる設計だ。</p><h3>交通事故の死者は10年ぶりの高水準</h3><p>背景には事故の増加がある。2025年の死者は149人で、前年の142人から増えて10年ぶりの高い水準となった。負傷者も9,342人から9,955人へ6.6%増えた。</p><p>規制の強化は続く。3月1日には飲酒運転の基準が、呼気100ミリリットル当たり35マイクログラムから15マイクログラムへ下がる。事故やけがなどの加重事情がない初犯でも、2,000〜10,000Sドル（約25万〜125万円）の罰金か1年以下の禁錮、またはその両方が科される可能性があり、2年以上の運転禁止もあり得る。</p><h3>社用車の運用にも影響</h3><p>日系企業では、営業車や社用車を運転する社員と、現地の免許で運転する駐在員が対象になりうる。停止期間が4カ月に延びれば、担当者の交代や配車の見直しが要る場面も出てくるとみられる。</p><p>社内の規程が従来の基準を引用している場合は、書き換えが必要だ。3月の飲酒運転の新基準は従来の半分以下の水準で、会食の翌朝の運転も含めて、周知の範囲を広げておくことが望ましい。</p>",
+      "articleType": "news",
+      "language": "ja",
+      "publishAt": "2027-01-01T01:30:00+09:00",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/singapore-driver-demerit-points-suspension-18-points-january-1-2027.png"
+    },
+    {
+      "slug": "malaysia-ya2027-income-tax-sme-corporate-tax-cut-14-percent-finance-bill",
+      "country": "マレーシア",
+      "category": "経済",
+      "title": "マレーシア、中小企業の法人税率を14%と16%に 2027賦課年度から、所得税も見直し",
+      "lead": "マレーシアで2027賦課年度から、中小企業の法人税と個人所得税の一部が下がる。中小の税率は15%が14%に、17%が16%になる。一方で最高税率30%がかかる所得は100万リンギ（約3,880万円）超に広がる。駐在員や現地社員の手取りにも関わる改正である。",
+      "dataFigure": "14%",
+      "dataLabel": "中小企業の課税所得15万リンギまでの法人税率（従来は15%）",
+      "dataSource": "Sinar Harian、2026年12月30日",
+      "sources": [
+        {
+          "name": "Sinar Harian",
+          "title": "Apa yang akan berlaku mulai 1 Januari 2027, ini yang perlu anda tahu",
+          "url": "https://www.sinarharian.com.my/ampArticle/810501",
+          "date": "2026-12-30"
+        },
+        {
+          "name": "Malay Mail（Bernama）",
+          "title": "AI subscriptions, pet vaccinations and sports shoes: The new tax reliefs awaiting Malaysians in 2027",
+          "url": "https://www.malaymail.com/news/malaysia/2026/12/31/ai-subscriptions-pet-vaccinations-and-sports-shoes-the-new-tax-reliefs-awaiting-malaysians-in-2027/248927",
+          "date": "2026-12-31"
+        },
+        {
+          "name": "Malay Mail",
+          "title": "Dewan Rakyat passes Finance Bill 2026 with tax relief for MSMEs",
+          "url": "https://www.malaymail.com/news/malaysia/2026/12/01/dewan-rakyat-passes-finance-bill-2026-with-tax-relief-for-msmes/245447",
+          "date": "2026-12-01"
+        },
+        {
+          "name": "Berita RTM",
+          "title": "Dewan Negara lulus 12 RUU sepanjang persidangan 14 hari",
+          "url": "https://berita.rtm.gov.my/nasional/senarai-berita-nasional/senarai-artikel/dewan-negara-lulus-12-ruu-sepanjang-persidangan-14-hari/",
+          "date": "2026-12-22"
+        },
+        {
+          "name": "PwC Tax Summaries",
+          "title": "Malaysia: Corporate - Taxes on corporate income",
+          "url": "https://taxsummaries.pwc.com/malaysia/corporate/taxes-on-corporate-income",
+          "date": "日付の記載なし"
+        }
+      ],
+      "seoTitle": "マレーシア、中小の法人税率を下げ",
+      "seoDescription": "マレーシアは2027賦課年度から中小企業の法人税率を14%と16%に下げ、個人所得税も見直す。最高税率の対象拡大と、外資の出資比率による線引きを整理する。",
+      "tags": [
+        "マレーシア",
+        "法人税",
+        "所得税",
+        "中小企業",
+        "2027年度予算",
+        "内国歳入庁"
+      ],
+      "summaryHtml": "<ul><li>2027賦課年度から、中小企業は課税所得15万リンギまでが15%から14%に、15万リンギ超60万リンギまでが17%から16%に下がる。超えた分は24%のまま。</li><li>居住者の個人は7万リンギ超10万リンギまでの税率が19%から18%に、10万リンギ超15万リンギまでが25%から24%に下がる。</li><li>個人と扶養親族の控除は9,000リンギから1万2,000リンギ（約46.6万円）に増える。</li><li>最高税率30%の対象は、課税所得200万リンギ超から100万リンギ超に広がる。</li></ul>",
+      "bodyHtml": "<h3>中間層と中小に厚く、高所得層は負担増</h3><p>改正の柱は、中間の所得層と中小企業の負担を軽くすることだ。リュー・チントン（Liew Chin Tong）副財務相は下院で、節税額は1社当たり年間最大6,000リンギ（約23.3万円）で、33万超の中小事業者が恩恵を受ける見通しだと説明した。1社ごとの額は大きくないが、対象は広い。</p><p>居住者の個人では、控除の増額と税率の引き下げが重なる。反対に、課税所得が100万リンギを超え200万リンギ以下の層は、超えた部分に新たに30%がかかる。給与の高い駐在員や経営者では、増税になる人が出る計算だ。</p><p>中小企業の税率引き下げを盛り込んだ2026年財政法案は、11月30日に下院を通過し、12月22日までの会期で上院も可決した。</p><h3>外資20%超の会社は軽減税率の対象外</h3><p>日系企業が注意したいのは、中小向けの税率を使える会社の条件である。払込資本が250万リンギ（約9,700万円）以下、総収入が5,000万リンギ（約19.4億円）以下という規模の要件に加え、PwCの解説によると、外国の法人や個人の出資が20%を超える会社は対象から外れる。</p><p>このため、日本の親会社が過半を出資する現地法人の多くは、規模が小さくても24%の税率のままとみられる。恩恵が及びやすいのは、地場の資本が中心の仕入れ先や販売先だ。取引先の資金繰りに多少の余裕が生まれるという、間接の効果が中心になりそうだ。</p><h3>少額資産の償却枠も拡大</h3><p>中小以外の会社にも関係するのが、少額資産の資本控除（税務上の償却）である。対象となる資産の上限は1件当たり2,000リンギから3,000リンギに、中小以外の会社の年間の請求上限は2万リンギから3万リンギに上がる。</p><p>会社の「2027賦課年度」は決算期を基準に決まるため、新しい税率が適用される期間は会社ごとに異なる。自社の決算期と、給与から源泉徴収する税額の計算方法が変わる時期を、税務の担当者に確かめておきたい。</p>",
+      "articleType": "news",
+      "language": "ja",
+      "publishAt": "2027-01-01T01:20:00+09:00",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/malaysia-ya2027-income-tax-sme-corporate-tax-cut-14-percent-finance-bill.png"
+    },
+    {
+      "slug": "thailand-imported-ev-excise-tax-35-percent-january-1-2027-front-loading",
+      "country": "タイ",
+      "category": "政治・政策",
+      "title": "タイ、条件を満たさない輸入EVの物品税を35%に 1日から、現地生産への誘導強める",
+      "lead": "タイで2027年1月1日、条件を満たさない輸入電気自動車（EV）にかかる物品税が10%から35%に上がる。国内での生産や部品の調達を促す狙いだ。民間調査機関は約5万1,000台の需要の前倒しを見込み、年初の市場は駆け込みの反動と在庫の動きに左右されそうだ。",
+      "dataFigure": "35%",
+      "dataLabel": "条件を満たさない輸入EVの物品税率（従来は10%）",
+      "dataSource": "The Nation、2026年11月3日",
+      "chart": {
+        "bars": [
+          {
+            "label": "従来",
+            "value": 10,
+            "display": "10%"
+          },
+          {
+            "label": "新税率",
+            "value": 35,
+            "display": "35%"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "name": "Thailand Business News",
+          "title": "Thailand EV Sales Nearly Double as 2027 Tax Wall Tests Local Assembly",
+          "url": "https://www.thailand-business-news.com/news/348559-thailand-ev-sales-surge-96-ahead-of-2027-output-test-looming",
+          "date": "2026-12-31"
+        },
+        {
+          "name": "The Nation",
+          "title": "Thai Cabinet raises excise tax on certain EV imports to 35% from 2027",
+          "url": "https://www.nationthailand.com/business/automobile/40073054",
+          "date": "2026-11-03"
+        },
+        {
+          "name": "Thansettakij",
+          "title": "ภาษี EV นำเข้าพุ่ง 35% ปี 70 SCB EIC คาดเร่งซื้อ 5.1 หมื่นคัน จับตาสงครามราคา",
+          "url": "https://www.thansettakij.com/finance/675208",
+          "date": "2026-12-03"
+        },
+        {
+          "name": "The Nation",
+          "title": "Six Japanese carmakers plan to invest over THB134 billion",
+          "url": "https://www.nationthailand.com/business/automobile/40073733",
+          "date": "2026-11-20"
+        }
+      ],
+      "seoTitle": "タイ、輸入EVの物品税を35%に",
+      "seoDescription": "タイが2027年1月1日、条件を満たさない輸入EVの物品税を10%から35%に上げる。販売の現状、駆け込み需要の予測、日本車6社の投資計画との関係を整理する。",
+      "tags": [
+        "タイ",
+        "EV",
+        "物品税",
+        "SCB EIC",
+        "自動車",
+        "エクニティ・ニティタンプラパート"
+      ],
+      "summaryHtml": "<ul><li>閣議が2026年11月3日に決めた措置で、1日に施行された。航続距離延長型のEVも15%から35%になる。</li><li>条件を満たす車の税率は2%で据え置かれる。</li><li>2026年1〜11月のEV乗用車・SUVの販売は95.74%増の19万6,821台。</li><li>SCB EICは約5万1,000台の需要が前倒しされ、値上がりは4〜6月期から鮮明になると予測する。</li></ul>",
+      "bodyHtml": "<h3>輸入に頼るEV市場、国産は半分未満</h3><p>タイのEV市場は急速に広がった。Thailand Business Newsによると、1〜11月の乗用車・SUVの販売に占めるEVの割合は31.14%に達した。一方、国内で組み立てたEV乗用車は9万5,918台で、販売台数の半分に届かない。</p><p>今回の税率は、この差を縮めるための仕掛けである。タイで造る会社には低い税率を残し、輸入だけで売る会社の負担を重くする。生産拠点を持つ会社の輸入車については、投資の額や雇用、現地の部品の使用に応じた扱いになると報じられている。</p><h3>駆け込みの在庫が値下げ競争を招く恐れ</h3><p>サイアム商業銀行系の調査機関SCB EICは、前倒し需要について、2026年10〜12月の販売の上積みが約8,000台、2027年上期に順次納車される分が約4万3,000台と試算した。メーカーや販売店は税の負担を徐々に価格に転嫁し、値上がりがはっきりするのは4〜6月期からという見立てだ。</p><p>値上がりの幅は、高級車で最大約17%、量販車で約10%と予測する。その一方で、駆け込みの輸入が膨らみ、2027年半ばに供給が過剰になって値下げ競争が起きる可能性も挙げた。税率が上がっても、価格が一方向に動くとは限らない。</p><h3>日本車6社は1,340億バーツ超を投資へ</h3><p>日本の自動車大手6社は2026年11月、エクニティ（Ekniti Nitithanprapas）財務相との協議で、2026〜30年に1,340億バーツ超（約6,400億円）を投じる計画を示した。対象はEVに限らず、ハイブリッド車などの電動車やバイオ燃料車、基幹部品を含む。すでにタイに工場を持つ各社にとって、輸入車への重い税は競争条件の面で追い風になりうる。</p><p>ただし、中国勢も8社が現地での組み立てや投資の計画を表明している。タイのEV生産能力は2026年の約60万台から、2030年には72万5,000台超に増える見通しだ。</p><p>部品会社には、現地調達の比率を高めたい完成車メーカーからの引き合いが増える可能性がある。社用車の更新を考える企業は、どの車種が低い税率の条件を満たすかで価格の動きが分かれるため、4月以降の値付けを見て判断するのも一案である。</p>",
+      "articleType": "news",
+      "language": "ja",
+      "publishAt": "2027-01-01T01:10:00+09:00",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/thailand-imported-ev-excise-tax-35-percent-january-1-2027-front-loading.png"
+    },
+    {
+      "slug": "indonesia-eu-cepa-takes-effect-january-1-2027-tariff-zero-gsp-switch",
+      "country": "インドネシア",
+      "category": "貿易・物流",
+      "title": "インドネシア・EU経済連携協定が1日暫定発効 EU側は9割の品目が即時無税",
+      "lead": "インドネシアと欧州連合（EU）の包括的経済連携協定（CEPA）が2027年1月1日、暫定適用の形で発効する。EU側の品目の90.42%が即時に無税となり、これまでの一般特恵関税に代わる。履物や繊維の工場を置く企業には、対EU輸出の条件が変わる節目になる。",
+      "dataFigure": "90.42%",
+      "dataLabel": "EU側の関税が即時に0%となる品目の割合",
+      "dataSource": "Jakarta Globe、2026年11月24日",
+      "chart": {
+        "bars": [
+          {
+            "label": "即時0%",
+            "value": 90.42,
+            "display": "90.42%"
+          },
+          {
+            "label": "段階撤廃",
+            "value": 7.92,
+            "display": "7.92%"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "name": "detikFinance",
+          "title": "Ekspor Sawit RI ke Eropa Bebas Tarif, Segini Kuota CPO & PKO",
+          "url": "https://finance.detik.com/berita-ekonomi-bisnis/d-8821646/ekspor-sawit-ri-ke-eropa-bebas-tarif-segini-kuota-cpo-pko",
+          "date": "2026-12-31"
+        },
+        {
+          "name": "Jakarta Globe",
+          "title": "Indonesia Targets Full Use of EU Trade Deal by Cutting Export Paperwork",
+          "url": "https://jakartaglobe.id/business/indonesia-targets-full-use-of-eu-trade-deal-by-cutting-export-paperwork",
+          "date": "2026-11-24"
+        },
+        {
+          "name": "Kontan",
+          "title": "IEU-CEPA Berlaku Mulai 1 Januari 2027, Indonesia Targetkan Perdagangan Meningkat 30%",
+          "url": "https://industri.kontan.co.id/news/ieu-cepa-berlaku-mulai-1-januari-2027-indonesia-targetkan-perdagangan-meningkat-30",
+          "date": "2026-12-20"
+        },
+        {
+          "name": "Kontan",
+          "title": "Airlangga Pastikan Aturan IEU-CEPA Rampung Akhir 2026, Tarif Bea Masuk Jadi 0%",
+          "url": "https://nasional.kontan.co.id/news/airlangga-pastikan-aturan-ieu-cepa-rampung-akhir-2026-tarif-bea-masuk-jadi-0",
+          "date": "2026-12-24"
+        }
+      ],
+      "seoTitle": "インドネシア・EU協定が1日発効",
+      "seoDescription": "インドネシアとEUのCEPAが2027年1月1日に発効する。EU側の90.42%の品目が即時無税に。輸出業者の登録の仕組みと、未確認のインドネシア側の手続きを整理する。",
+      "tags": [
+        "インドネシア",
+        "EU",
+        "CEPA",
+        "関税",
+        "一般特恵関税",
+        "ブディ・サントソ"
+      ],
+      "summaryHtml": "<ul><li>EU側の9,754品目のうち98.35%が関税の撤廃か削減の対象で、90.42%は即時に0%となる。</li><li>7.92%の品目は3〜15年かけて段階的に撤廃する。</li><li>優遇を受ける輸出業者のオンライン登録は12月15日に始まった。</li><li>パーム原油には190万トンまでの無税枠がある（貿易相は1年間の数量と説明）。</li></ul>",
+      "bodyHtml": "<h3>一般特恵からの切り替え</h3><p>インドネシアの輸出業者はこれまで、途上国向けの優遇である一般特恵関税（GSP）を使ってEUに輸出してきた。この適用は12月31日で終わり、1月1日からは協定に基づく税率に移る。片側の判断で見直される優遇から、双方が約束した税率に変わる意味は小さくない。</p><p>ブディ・サントソ（Budi Santoso）貿易相によると、登録を済ませた業者は、輸出申告書か原産地証明書を出せば自動で優遇を受けられる。GSPで使っていた輸出者の登録番号はそのまま引き継ぐ。</p><h3>履物は11%の関税が無税の対象に</h3><p>恩恵が大きいのは労働集約型の製品とみられる。EUの履物の通常の関税は11%で、協定の下では0%になりうる。2026年1〜9月の対EU輸出は95.61%を製造業の品目が占めており、対象は幅広い。</p><p>もっとも、税率が下がっても使われなければ効果は出ない。ブディ貿易相によると、過去の自由貿易協定の利用率は60〜70%にとどまっていた。政府は今回、利用率100%を目標に掲げ、書類の手続きを簡単にする方針を示している。</p><h3>EUからの輸入は国内規則を確認</h3><p>注意したいのは、インドネシア側の輸入関税である。12月下旬の時点で、財務相令と政府規則が1本ずつ仕上げの段階にあり、政府は年内に終えるとしていた。公布は確認できておらず、EU製の機械や原料の税率がいつから下がるかは、規則の内容を見て判断する必要がある。</p><p>日系企業では、インドネシアの工場から欧州へ出荷する会社が直接の対象となる。無税を使うには原産地の規則を満たすことが前提で、日本や中国から部材を仕入れて加工する場合は、品目ごとに条件を確かめたい。</p><p>反対に、欧州の企業もインドネシア市場で条件が良くなる。自動車や機械では、欧州製品と日本製品の競争条件が変わる可能性がある。まずは1〜3月の対EU輸出と、協定の利用率がどこまで上がるかが注目される。</p>",
+      "articleType": "news",
+      "language": "ja",
+      "publishAt": "2027-01-01T01:00:00+09:00",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/indonesia-eu-cepa-takes-effect-january-1-2027-tariff-zero-gsp-switch.png"
+    },
+    {
+      "slug": "vietnam-fdi-2026-disbursement-32-5-billion-dollars-registered-59-billion",
+      "country": "ベトナム",
+      "category": "経済",
+      "title": "ベトナム、2026年のFDI実行額は325億ドルの見込み 登録額は590億ドル超で17年ぶり高水準",
+      "lead": "ベトナム財務省は、2026年の外国直接投資（FDI）の実行額が325億ドル（約5.3兆円）になるとの見込みを示した。前年比で約17.7%増え、過去5年で最高となる。登録額は590億ドルを超え、17年ぶりの高さだ。製造業の集積が続く一方、政府は資本の質を問い始めている。",
+      "dataFigure": "325億ドル",
+      "dataLabel": "2026年のFDI実行額（見込み）",
+      "dataSource": "ベトナム財務省、VietnamPlus 2026年12月30日",
+      "chart": {
+        "bars": [
+          {
+            "label": "登録",
+            "value": 590,
+            "display": "590億ドル超"
+          },
+          {
+            "label": "実行",
+            "value": 325,
+            "display": "325億ドル"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "name": "VietnamPlus",
+          "title": "10 sự kiện nổi bật của ngành Tài chính: Hoàn thiện thể chế, khơi thông nguồn lực",
+          "url": "https://www.vietnamplus.vn/10-su-kien-noi-bat-cua-nganh-tai-chinh-hoan-thien-the-che-khoi-thong-nguon-luc-post1157607.vnp",
+          "date": "2026-12-30"
+        },
+        {
+          "name": "Thời báo Ngân hàng",
+          "title": "Vốn FDI năm 2026 lập đỉnh 17 năm, ước đạt trên 58 tỷ USD",
+          "url": "https://thoibaonganhang.vn/von-fdi-nam-2026-lap-dinh-17-nam-uoc-dat-tren-58-ty-usd-192913.html",
+          "date": "2026-12-31"
+        },
+        {
+          "name": "CafeF（VTC News）",
+          "title": "Kỷ lục 2026: Vốn FDI cao nhất 17 năm, thu ngân sách lần đầu vượt 3 triệu tỷ đồng",
+          "url": "https://cafef.vn/ky-luc-2026-von-fdi-cao-nhat-17-nam-thu-ngan-sach-lan-dau-vuot-3-trieu-ty-dong-188261231111540208.chn",
+          "date": "2026-12-31"
+        },
+        {
+          "name": "Thời báo Tài chính Việt Nam",
+          "title": "Giải ngân vốn FDI 11 tháng đạt 26,8 tỷ USD, cao nhất trong 5 năm qua",
+          "url": "https://thoibaotaichinhvietnam.vn/giai-ngan-von-fdi-11-thang-dat-26-8-ty-usd-cao-nhat-trong-5-nam-qua-207906.html",
+          "date": "2026-12-03"
+        }
+      ],
+      "seoTitle": "ベトナムFDI、26年は325億ドル",
+      "seoDescription": "ベトナムの2026年のFDIは実行額が325億ドル、登録額が590億ドル超の見込み。国別・業種別の内訳と日本の順位、2030年までの政府目標を整理する。",
+      "tags": [
+        "ベトナム",
+        "FDI",
+        "財務省",
+        "外国直接投資",
+        "製造業",
+        "シンガポール"
+      ],
+      "summaryHtml": "<ul><li>実行額は約17.7%増の325億ドル、登録額は約53.6%増の590億ドル超の見込み。財務省が2026年の財政部門の10大出来事の一つに挙げた。</li><li>1〜11月の新規の登録額は315.9億ドルで、前年同期から98%増えた。</li><li>1〜11月の新規の国別はシンガポールが96.9億ドルで首位。韓国58.6億ドル、ルクセンブルク49.9億ドル、香港36.2億ドル、中国28.9億ドルと続き、日本は17.4億ドルで6位だった。</li><li>共産党政治局の決議第10号は、2026〜30年に登録額2,000億〜3,000億ドル、実行額1,500億〜2,000億ドルの目標を掲げる。</li></ul>",
+      "bodyHtml": "<h3>実行額の伸びは登録額より緩やか</h3><p>登録額は投資家が届け出た計画の規模、実行額は実際に投じた資金を指す。2026年は登録が5割を超えて伸びたのに対し、実行の伸びは2割弱だった。大型の計画が資金の投入に移るには時間がかかるため、工場の建設や設備の発注は2027年以降に続くとみられる。</p><p>通年の数字はいずれも確定値でなく、年末時点の見込みである。1〜11月の登録額は581.1億ドルと、すでに2009年以来の高水準に達していた。</p><h3>新規の約半分が製造業</h3><p>1〜11月の新規の登録額を業種別にみると、加工・製造業が150.7億ドルで47.8%を占めた。倉庫・運輸も51.6億ドルと16.3%に達し、工場だけでなく物流への投資も厚い。実行額では加工・製造業が82.9%を占めている。</p><p>外資企業の輸出は1〜11月に4,610.2億ドルと37.3%増え、国全体の81.6%にあたる。輸出の8割超を外資が担っており、地場企業の存在感をどう高めるかが課題になるとみられる。</p><h3>日本は6位、政府は投資の質を重視へ</h3><p>1〜11月の日本の新規の登録額は全体の5.5%で、韓国や中国を下回った。シンガポールやルクセンブルク、香港の数字には、他国の企業が現地の法人を通じて投じた分も含まれうるため、順位がそのまま企業の国籍を表すとは限らない。</p><p>共産党政治局の決議は、金額に加えて中身の目標も掲げた。2026〜30年に先進国からの資本の比率を75%とし、国内企業約1万社を外資の供給網に加え、主要産業の国産化の比率を40〜50%にする。</p><p>日系の製造業にとっては、部品の現地調達や地場企業の育成が、投資の優遇を考えるうえで重みを増す可能性がある。同時に、外資の進出が続けば、人材や工業用地の獲得競争も厳しくなる可能性がある。2027年は、積み上がった計画がどこまで実行に移るかが注目される。</p>",
+      "articleType": "news",
+      "language": "ja",
+      "publishAt": "2027-01-01T00:50:00+09:00",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/canva/vietnam-fdi-2026-disbursement-32-5-billion-dollars-registered-59-billion.jpg"
+    },
     {
       "slug": "singapore-school-bus-diesel-surcharge-january-2027-19-percent-cap-50-schools",
       "country": "シンガポール",

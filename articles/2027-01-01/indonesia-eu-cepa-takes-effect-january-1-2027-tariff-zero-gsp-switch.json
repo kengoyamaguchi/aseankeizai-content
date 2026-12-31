@@ -1,0 +1,66 @@
+{
+  "slug": "indonesia-eu-cepa-takes-effect-january-1-2027-tariff-zero-gsp-switch",
+  "country": "インドネシア",
+  "category": "貿易・物流",
+  "title": "インドネシア・EU経済連携協定が1日暫定発効 EU側は9割の品目が即時無税",
+  "lead": "インドネシアと欧州連合（EU）の包括的経済連携協定（CEPA）が2027年1月1日、暫定適用の形で発効する。EU側の品目の90.42%が即時に無税となり、これまでの一般特恵関税に代わる。履物や繊維の工場を置く企業には、対EU輸出の条件が変わる節目になる。",
+  "dataFigure": "90.42%",
+  "dataLabel": "EU側の関税が即時に0%となる品目の割合",
+  "dataSource": "Jakarta Globe、2026年11月24日",
+  "chart": {
+    "bars": [
+      {
+        "label": "即時0%",
+        "value": 90.42,
+        "display": "90.42%"
+      },
+      {
+        "label": "段階撤廃",
+        "value": 7.92,
+        "display": "7.92%"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "name": "detikFinance",
+      "title": "Ekspor Sawit RI ke Eropa Bebas Tarif, Segini Kuota CPO & PKO",
+      "url": "https://finance.detik.com/berita-ekonomi-bisnis/d-8821646/ekspor-sawit-ri-ke-eropa-bebas-tarif-segini-kuota-cpo-pko",
+      "date": "2026-12-31"
+    },
+    {
+      "name": "Jakarta Globe",
+      "title": "Indonesia Targets Full Use of EU Trade Deal by Cutting Export Paperwork",
+      "url": "https://jakartaglobe.id/business/indonesia-targets-full-use-of-eu-trade-deal-by-cutting-export-paperwork",
+      "date": "2026-11-24"
+    },
+    {
+      "name": "Kontan",
+      "title": "IEU-CEPA Berlaku Mulai 1 Januari 2027, Indonesia Targetkan Perdagangan Meningkat 30%",
+      "url": "https://industri.kontan.co.id/news/ieu-cepa-berlaku-mulai-1-januari-2027-indonesia-targetkan-perdagangan-meningkat-30",
+      "date": "2026-12-20"
+    },
+    {
+      "name": "Kontan",
+      "title": "Airlangga Pastikan Aturan IEU-CEPA Rampung Akhir 2026, Tarif Bea Masuk Jadi 0%",
+      "url": "https://nasional.kontan.co.id/news/airlangga-pastikan-aturan-ieu-cepa-rampung-akhir-2026-tarif-bea-masuk-jadi-0",
+      "date": "2026-12-24"
+    }
+  ],
+  "seoTitle": "インドネシア・EU協定が1日発効",
+  "seoDescription": "インドネシアとEUのCEPAが2027年1月1日に発効する。EU側の90.42%の品目が即時無税に。輸出業者の登録の仕組みと、未確認のインドネシア側の手続きを整理する。",
+  "tags": [
+    "インドネシア",
+    "EU",
+    "CEPA",
+    "関税",
+    "一般特恵関税",
+    "ブディ・サントソ"
+  ],
+  "summaryHtml": "<ul><li>EU側の9,754品目のうち98.35%が関税の撤廃か削減の対象で、90.42%は即時に0%となる。</li><li>7.92%の品目は3〜15年かけて段階的に撤廃する。</li><li>優遇を受ける輸出業者のオンライン登録は12月15日に始まった。</li><li>パーム原油には190万トンまでの無税枠がある（貿易相は1年間の数量と説明）。</li></ul>",
+  "bodyHtml": "<h3>一般特恵からの切り替え</h3><p>インドネシアの輸出業者はこれまで、途上国向けの優遇である一般特恵関税（GSP）を使ってEUに輸出してきた。この適用は12月31日で終わり、1月1日からは協定に基づく税率に移る。片側の判断で見直される優遇から、双方が約束した税率に変わる意味は小さくない。</p><p>ブディ・サントソ（Budi Santoso）貿易相によると、登録を済ませた業者は、輸出申告書か原産地証明書を出せば自動で優遇を受けられる。GSPで使っていた輸出者の登録番号はそのまま引き継ぐ。</p><h3>履物は11%の関税が無税の対象に</h3><p>恩恵が大きいのは労働集約型の製品とみられる。EUの履物の通常の関税は11%で、協定の下では0%になりうる。2026年1〜9月の対EU輸出は95.61%を製造業の品目が占めており、対象は幅広い。</p><p>もっとも、税率が下がっても使われなければ効果は出ない。ブディ貿易相によると、過去の自由貿易協定の利用率は60〜70%にとどまっていた。政府は今回、利用率100%を目標に掲げ、書類の手続きを簡単にする方針を示している。</p><h3>EUからの輸入は国内規則を確認</h3><p>注意したいのは、インドネシア側の輸入関税である。12月下旬の時点で、財務相令と政府規則が1本ずつ仕上げの段階にあり、政府は年内に終えるとしていた。公布は確認できておらず、EU製の機械や原料の税率がいつから下がるかは、規則の内容を見て判断する必要がある。</p><p>日系企業では、インドネシアの工場から欧州へ出荷する会社が直接の対象となる。無税を使うには原産地の規則を満たすことが前提で、日本や中国から部材を仕入れて加工する場合は、品目ごとに条件を確かめたい。</p><p>反対に、欧州の企業もインドネシア市場で条件が良くなる。自動車や機械では、欧州製品と日本製品の競争条件が変わる可能性がある。まずは1〜3月の対EU輸出と、協定の利用率がどこまで上がるかが注目される。</p>",
+  "articleType": "news",
+  "language": "ja",
+  "publishAt": "2027-01-01T01:00:00+09:00",
+  "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/indonesia-eu-cepa-takes-effect-january-1-2027-tariff-zero-gsp-switch.png"
+}

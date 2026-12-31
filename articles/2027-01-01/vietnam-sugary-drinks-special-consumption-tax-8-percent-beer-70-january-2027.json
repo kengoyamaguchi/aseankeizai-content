@@ -1,0 +1,66 @@
+{
+  "slug": "vietnam-sugary-drinks-special-consumption-tax-8-percent-beer-70-january-2027",
+  "country": "ベトナム",
+  "category": "消費・小売",
+  "title": "ベトナム、加糖飲料に初の特別消費税8% 1日施行、ビールは70%に引き上げ",
+  "lead": "ベトナムで2027年1月1日、砂糖を多く含む清涼飲料への特別消費税が始まる。税率は8%で、2028年に10%へ上がる。ビールと20度以上の酒の税率も65%から70%になる。日系も参入する飲料市場で、価格の設定と商品の見直しが課題になる。",
+  "dataFigure": "8%",
+  "dataLabel": "加糖飲料にかかる特別消費税の税率（2028年に10%）",
+  "dataSource": "VnExpress、2026年12月30日",
+  "chart": {
+    "bars": [
+      {
+        "label": "加糖27年",
+        "value": 8,
+        "display": "8%"
+      },
+      {
+        "label": "加糖28年",
+        "value": 10,
+        "display": "10%"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "name": "VnExpress",
+      "title": "Những thay đổi về thuế, phí từ năm 2027",
+      "url": "https://vnexpress.net/nhung-thay-doi-ve-thue-phi-tu-nam-2027-5160976.html",
+      "date": "2026-12-30"
+    },
+    {
+      "name": "Báo Lào Cai",
+      "title": "Từ 1/1/2027, nước ngọt có tăng giá vì chịu thuế 8%?",
+      "url": "https://baolaocai.vn/tu-112027-nuoc-ngot-co-tang-gia-vi-chiu-thue-8-post918946.html",
+      "date": "2026-12-30"
+    },
+    {
+      "name": "Znews",
+      "title": "Tiêu thụ bia góp hơn một nửa doanh thu ngành đồ uống Việt Nam",
+      "url": "https://znews.vn/tieu-thu-bia-gop-hon-mot-nua-doanh-thu-nganh-do-uong-viet-nam-post1704037.html",
+      "date": "2026-12-17"
+    },
+    {
+      "name": "CafeF",
+      "title": "Sabeco tăng giá bia 3 lần trong năm 2026, thừa nhận chậm hơn đối thủ và gặp khó trong cuộc đua giành thị phần",
+      "url": "https://cafef.vn/sabeco-tang-gia-bia-3-lan-trong-nam-2026-thua-nhan-cham-hon-doi-thu-va-gap-kho-trong-cuoc-dua-gianh-thi-phan-188261123081038238.chn",
+      "date": "2026-11-23"
+    }
+  ],
+  "seoTitle": "ベトナム、加糖飲料に8%の新税",
+  "seoDescription": "ベトナムが2027年1月1日、加糖飲料に8%の特別消費税を導入し、ビールの税率を70%に上げる。課税の範囲、店頭価格への影響、飲料各社の対応を整理する。",
+  "tags": [
+    "ベトナム",
+    "特別消費税",
+    "清涼飲料",
+    "ビール",
+    "サントリーペプシコ",
+    "サベコ"
+  ],
+  "summaryHtml": "<ul><li>対象は糖分が100ミリリットル当たり5グラムを超える清涼飲料。</li><li>牛乳、ミネラルウオーター、天然の果汁などは課税されない。</li><li>ビールと20度以上の酒の税率は65%から70%に上がる。その後も毎年5ポイントずつ引き上げ、2031年に90%となる。</li><li>たばこには75%の税率に加え、紙巻き1箱当たり2,000ドン（約12円）の定額の税がかかる。</li></ul>",
+  "bodyHtml": "<h3>店頭価格が8%上がるとは限らない</h3><p>特別消費税は、小売価格でなく課税の基準となる価格にかかる。ラオカイ新聞（Báo Lào Cai）の例では、課税価格が1万ドンの商品なら税額は800ドン（約5円）である。同紙は、店頭価格がそのまま8%上がるとは限らず、最終的な値段はメーカーの価格方針や流通費、販売店の利益などで決まると指摘している。</p><p>付加価値税については、糖分が基準を超える清涼飲料は2%の軽減の対象外で、2026年1月から10%が適用されている。2027年に新たに増えるのは8%の特別消費税である。メーカーは価格への転嫁、利益の一部の圧縮、配合の変更などの対応を選ぶことになる。</p><h3>「5グラム」の線が商品設計を動かす</h3><p>課税の線引きが糖分の量にあるため、各社は商品の中身を変えて対応している。サントリーペプシコ・ベトナム（Suntory PepsiCo Việt Nam）は既存の商品の糖分を減らし、無糖の品ぞろえを増やしている。スワイヤ・コカ・コーラ（Swire Coca-Cola Việt Nam）も無糖の商品に力を入れる。</p><p>基準を下回れば税はかからない。値上げを避けたい会社にとっては、減糖が税への対策にもなる。原料の甘味料や香料を扱う企業には、処方の変更に伴う需要が見込めそうだ。</p><h3>ビールは段階的な増税の入り口</h3><p>ビールの増税は一度で終わらない。毎年の引き上げが法律で決まっており、各社は複数年の価格計画を求められる。最大手の一角サベコ（Sabeco）は、証券会社DSCの分析によると2026年に3回値上げした。経営陣は増税の分を価格に反映させる方針を示している。</p><p>ビールの生産は2025年に約45.3億リットルと、2019年の45.9億リットルを下回った。2026年は1〜11月で14.9%増と回復したが、7〜9月期の調査では飲料企業の66%が国内需要の弱さを課題に挙げた。</p><p>2月の旧正月（テト）は飲料の需要が集まる時期にあたる。日系の飲料会社や小売業、飲食店にとっては、増税後の最初の商戦で消費者が値上げをどこまで受け入れるかが、2027年の価格戦略を占う材料になる。</p>",
+  "articleType": "news",
+  "language": "ja",
+  "publishAt": "2027-01-01T01:50:00+09:00",
+  "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/vietnam-sugary-drinks-special-consumption-tax-8-percent-beer-70-january-2027.png"
+}

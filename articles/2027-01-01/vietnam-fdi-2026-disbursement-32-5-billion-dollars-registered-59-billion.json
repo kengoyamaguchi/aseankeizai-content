@@ -1,0 +1,66 @@
+{
+  "slug": "vietnam-fdi-2026-disbursement-32-5-billion-dollars-registered-59-billion",
+  "country": "ベトナム",
+  "category": "経済",
+  "title": "ベトナム、2026年のFDI実行額は325億ドルの見込み 登録額は590億ドル超で17年ぶり高水準",
+  "lead": "ベトナム財務省は、2026年の外国直接投資（FDI）の実行額が325億ドル（約5.3兆円）になるとの見込みを示した。前年比で約17.7%増え、過去5年で最高となる。登録額は590億ドルを超え、17年ぶりの高さだ。製造業の集積が続く一方、政府は資本の質を問い始めている。",
+  "dataFigure": "325億ドル",
+  "dataLabel": "2026年のFDI実行額（見込み）",
+  "dataSource": "ベトナム財務省、VietnamPlus 2026年12月30日",
+  "chart": {
+    "bars": [
+      {
+        "label": "登録",
+        "value": 590,
+        "display": "590億ドル超"
+      },
+      {
+        "label": "実行",
+        "value": 325,
+        "display": "325億ドル"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "name": "VietnamPlus",
+      "title": "10 sự kiện nổi bật của ngành Tài chính: Hoàn thiện thể chế, khơi thông nguồn lực",
+      "url": "https://www.vietnamplus.vn/10-su-kien-noi-bat-cua-nganh-tai-chinh-hoan-thien-the-che-khoi-thong-nguon-luc-post1157607.vnp",
+      "date": "2026-12-30"
+    },
+    {
+      "name": "Thời báo Ngân hàng",
+      "title": "Vốn FDI năm 2026 lập đỉnh 17 năm, ước đạt trên 58 tỷ USD",
+      "url": "https://thoibaonganhang.vn/von-fdi-nam-2026-lap-dinh-17-nam-uoc-dat-tren-58-ty-usd-192913.html",
+      "date": "2026-12-31"
+    },
+    {
+      "name": "CafeF（VTC News）",
+      "title": "Kỷ lục 2026: Vốn FDI cao nhất 17 năm, thu ngân sách lần đầu vượt 3 triệu tỷ đồng",
+      "url": "https://cafef.vn/ky-luc-2026-von-fdi-cao-nhat-17-nam-thu-ngan-sach-lan-dau-vuot-3-trieu-ty-dong-188261231111540208.chn",
+      "date": "2026-12-31"
+    },
+    {
+      "name": "Thời báo Tài chính Việt Nam",
+      "title": "Giải ngân vốn FDI 11 tháng đạt 26,8 tỷ USD, cao nhất trong 5 năm qua",
+      "url": "https://thoibaotaichinhvietnam.vn/giai-ngan-von-fdi-11-thang-dat-26-8-ty-usd-cao-nhat-trong-5-nam-qua-207906.html",
+      "date": "2026-12-03"
+    }
+  ],
+  "seoTitle": "ベトナムFDI、26年は325億ドル",
+  "seoDescription": "ベトナムの2026年のFDIは実行額が325億ドル、登録額が590億ドル超の見込み。国別・業種別の内訳と日本の順位、2030年までの政府目標を整理する。",
+  "tags": [
+    "ベトナム",
+    "FDI",
+    "財務省",
+    "外国直接投資",
+    "製造業",
+    "シンガポール"
+  ],
+  "summaryHtml": "<ul><li>実行額は約17.7%増の325億ドル、登録額は約53.6%増の590億ドル超の見込み。財務省が2026年の財政部門の10大出来事の一つに挙げた。</li><li>1〜11月の新規の登録額は315.9億ドルで、前年同期から98%増えた。</li><li>1〜11月の新規の国別はシンガポールが96.9億ドルで首位。韓国58.6億ドル、ルクセンブルク49.9億ドル、香港36.2億ドル、中国28.9億ドルと続き、日本は17.4億ドルで6位だった。</li><li>共産党政治局の決議第10号は、2026〜30年に登録額2,000億〜3,000億ドル、実行額1,500億〜2,000億ドルの目標を掲げる。</li></ul>",
+  "bodyHtml": "<h3>実行額の伸びは登録額より緩やか</h3><p>登録額は投資家が届け出た計画の規模、実行額は実際に投じた資金を指す。2026年は登録が5割を超えて伸びたのに対し、実行の伸びは2割弱だった。大型の計画が資金の投入に移るには時間がかかるため、工場の建設や設備の発注は2027年以降に続くとみられる。</p><p>通年の数字はいずれも確定値でなく、年末時点の見込みである。1〜11月の登録額は581.1億ドルと、すでに2009年以来の高水準に達していた。</p><h3>新規の約半分が製造業</h3><p>1〜11月の新規の登録額を業種別にみると、加工・製造業が150.7億ドルで47.8%を占めた。倉庫・運輸も51.6億ドルと16.3%に達し、工場だけでなく物流への投資も厚い。実行額では加工・製造業が82.9%を占めている。</p><p>外資企業の輸出は1〜11月に4,610.2億ドルと37.3%増え、国全体の81.6%にあたる。輸出の8割超を外資が担っており、地場企業の存在感をどう高めるかが課題になるとみられる。</p><h3>日本は6位、政府は投資の質を重視へ</h3><p>1〜11月の日本の新規の登録額は全体の5.5%で、韓国や中国を下回った。シンガポールやルクセンブルク、香港の数字には、他国の企業が現地の法人を通じて投じた分も含まれうるため、順位がそのまま企業の国籍を表すとは限らない。</p><p>共産党政治局の決議は、金額に加えて中身の目標も掲げた。2026〜30年に先進国からの資本の比率を75%とし、国内企業約1万社を外資の供給網に加え、主要産業の国産化の比率を40〜50%にする。</p><p>日系の製造業にとっては、部品の現地調達や地場企業の育成が、投資の優遇を考えるうえで重みを増す可能性がある。同時に、外資の進出が続けば、人材や工業用地の獲得競争も厳しくなる可能性がある。2027年は、積み上がった計画がどこまで実行に移るかが注目される。</p>",
+  "articleType": "news",
+  "language": "ja",
+  "publishAt": "2027-01-01T00:50:00+09:00",
+  "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/canva/vietnam-fdi-2026-disbursement-32-5-billion-dollars-registered-59-billion.jpg"
+}
