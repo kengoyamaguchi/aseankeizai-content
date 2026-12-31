@@ -1,0 +1,46 @@
+{
+  "slug": "singapore-ytl-powerseraya-new-ceo-electricity-imports-biomethane-hydrogen-ready",
+  "country": "シンガポール",
+  "category": "エネルギー・環境",
+  "title": "シンガポール発電大手YTLパワーセラヤ、1日に新CEO 電力輸入の参入に含み",
+  "lead": "シンガポールの発電大手YTLパワーセラヤ（YTL PowerSeraya）で1月1日、リム・ハンクワン（Lim Han Kwang）氏が最高経営責任者（CEO）に就く。就任を前に現地紙の取材に応じ、低炭素電力の輸入とバイオメタンに関心を示した。同社はいずれでも主要な案件や実証の担い手に入っておらず、次の一手が注目される。",
+  "dataFigure": "5億Sドル",
+  "dataLabel": "水素混焼に対応する新発電設備への融資額",
+  "dataSource": "ビジネス・タイムズ、2026年12月31日",
+  "sources": [
+    {
+      "name": "The Business Times",
+      "title": "YTL PowerSeraya's new CEO eyes electricity imports, biomethane opportunities",
+      "url": "https://www.businesstimes.com.sg/companies-markets/energy-commodities/ytl-powerserayas-new-ceo-eyes-electricity-imports-biomethane-opportunities",
+      "date": "2026-12-31"
+    },
+    {
+      "name": "HR Online",
+      "title": "At the helm: YTL PowerSeraya names Lim Han Kwang as CEO from January 2027",
+      "url": "https://www.humanresourcesonline.net/at-the-helm-ytl-powerseraya-names-lim-han-kwang-as-ceo-from-january-2027",
+      "date": "2026-11-06"
+    },
+    {
+      "name": "EDB",
+      "title": "Singapore appoints Keppel Energy, Sembcorp Utilities and Tuas Power Generation for Southeast Asia's first biomethane import pilot",
+      "url": "https://www.edb.gov.sg/en/news-and-insights/singapore-appoints-keppel-energy-sembcorp-utilities-and-tuas-power-generation-for-southeast-asias-first-biomethane-import-pilot",
+      "date": "2026-10-23"
+    }
+  ],
+  "seoTitle": "YTLパワーセラヤ新CEO、電力輸入に関心",
+  "seoDescription": "シンガポールの発電大手YTLパワーセラヤの新CEOが1月1日に就任する。電力輸入とバイオメタンへの関心、水素混焼に対応する新設備、需要家への意味を整理する。",
+  "tags": [
+    "シンガポール",
+    "YTLパワーセラヤ",
+    "リム・ハンクワン",
+    "電力輸入",
+    "バイオメタン",
+    "Geneco"
+  ],
+  "summaryHtml": "<ul><li>前任のジョン・ン（John Ng）氏はCEOを退くが、取締役にとどまる。</li><li>リム氏は電力・ガス業界で23年超の経験を持ち、2022年に小売り子会社ジェネコ（Geneco）のCEO、2024年に副CEOとなった。</li><li>同社は、当局が条件付きで承認したマレーシアからの低炭素電力の輸入案件に加わっていない。</li><li>水素を混ぜて燃やせる新しいガス火力設備を建設しており、2027年末までの稼働を目指す。</li></ul>",
+  "bodyHtml": "<h3>電力輸入は採算しだい</h3><p>同社は2021年に始まった試験事業で、マレーシアから10万kWを2年間輸入する枠を得た。だが計画どおりには実現しなかった。現地紙ビジネス・タイムズは、マレーシアが再生可能エネルギーの輸出を禁じたことを一因に挙げる。</p><p>その後、マレーシアからの低炭素電力では合計300万kWを超える案件が条件付きで承認されたが、同社の名前はない。リム氏は採算が合えば直接加わる考えを示し、ジェネコを通じて輸入事業者と組む可能性にも触れた。具体的な案件や投資額が決まったわけではない。</p><h3>バイオメタンは実証枠の外から</h3><p>生ごみや農業の残さなどから作るバイオメタンは、既存のガス火力でそのまま使えるのが利点とされる。政府は10月、最大30万kW分を輸入する15年間の実証で、ケッペル、セムコープ、トゥアス・パワーの各グループの3社を担い手に選んだ。最初の供給は2028年末までの見込みだ。</p><p>YTLパワーセラヤは選ばれなかったが、参加の機会がほかの企業にも開かれれば、参入する用意があるという。先行する3社の調達費用や供給の安定ぶりを見極めてから動ける、という見方もできる。</p><h3>当面の柱は新しいガス火力</h3><p>足元で最も具体的なのは、水素の混焼に対応する発電設備の建設である。資金はDBS銀行、OCBC銀行、メイバンクによる5億Sドル（約623億円）の移行融資でまかなう。期限どおりの稼働は、新しいCEOの優先課題の一つとなる。</p><p>シンガポールに拠点を置く日系企業にとって、電力会社の低炭素化は、自社の間接的な排出量に関わる。輸入電力やバイオメタンの供給が増えれば、選べる電力契約の幅も広がるとみられる。ただし供給が本格化するまでには時間がかかる。契約を更新する際は、価格に加えて電源の内訳をどう示すかも確かめておきたい。</p>",
+  "articleType": "news",
+  "language": "ja",
+  "publishAt": "2026-12-31T23:50:00+09:00",
+  "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/singapore-ytl-powerseraya-new-ceo-electricity-imports-biomethane-hydrogen-ready.png"
+}

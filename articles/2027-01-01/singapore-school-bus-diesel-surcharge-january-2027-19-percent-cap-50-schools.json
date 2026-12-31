@@ -1,0 +1,40 @@
+{
+  "slug": "singapore-school-bus-diesel-surcharge-january-2027-19-percent-cap-50-schools",
+  "country": "シンガポール",
+  "category": "消費・小売",
+  "title": "シンガポールの通学バス、運賃を軽油価格に連動へ 1月から約50小学校で導入",
+  "lead": "シンガポール教育省は、小学校の通学バスの運賃に軽油価格と連動する上乗せ制度を設ける。2027年1月から、契約が年末に切れる約50校で始める。既存の契約でも1〜3月は最大19%の上乗せを認める。燃料高が子育て世帯の固定費に及ぶ形で、家計の負担が増す。",
+  "dataFigure": "19%",
+  "dataLabel": "既存契約の燃料上乗せの上限（2027年1〜3月）",
+  "dataSource": "CNA、2026年12月31日",
+  "sources": [
+    {
+      "name": "CNA",
+      "title": "New school bus fuel surcharge mechanism to kick in from January, starting with about 50 primary schools",
+      "url": "https://www.channelnewsasia.com/singapore/school-bus-fares-fuel-surcharge-primary-schools-6744356",
+      "date": "2026-12-31"
+    },
+    {
+      "name": "Goody Feed",
+      "title": "School Bus Operators Can Impose Up to 19% Fuel Surcharge From January 2027 as MOE Introduces New Fare Framework",
+      "url": "https://goodyfeed.com/school-bus-operators-can-impose-up-to-19-fuel-surcharge-from-january-2027-as-moe-introduces-new-fare-framework/",
+      "date": "2026-12-31"
+    }
+  ],
+  "seoTitle": "シンガポール通学バス、軽油連動の運賃に",
+  "seoDescription": "シンガポール教育省が小学校の通学バスに軽油価格と連動する上乗せ制度を導入する。新制度の計算方法、既存契約の上限19%、家計と事業者への影響を整理する。",
+  "tags": [
+    "シンガポール",
+    "教育省",
+    "通学バス",
+    "軽油価格",
+    "燃料サーチャージ",
+    "家計"
+  ],
+  "summaryHtml": "<ul><li>新制度は約50校で始め、政府立と政府補助の小学校すべてに、契約を更新する際に順次広げる。</li><li>事業者は入札で、運賃の上限と、軽油が1リットル当たり0.5Sドル（約62円）上がるごとの上乗せ率の上限を示す。</li><li>上乗せの可否は、教育省が統計局の軽油価格をもとに四半期ごとに学校を通じて知らせる。</li><li>教育省の経済支援制度の対象となる児童は、値上げ分の全額が補助される。</li></ul>",
+  "bodyHtml": "<h3>一時的な措置から常設の仕組みへ</h3><p>教育省は2026年7月から、既存の契約に一時的な燃料の上乗せを認めてきた。上限は7〜8月が20%、9〜10月が17%で、2027年1〜3月は19%となる。新制度は、こうした臨時の対応を契約の中に組み込むものだ。</p><p>教育省の例では、月200Sドル（約2万5,000円）、基準の軽油価格が1リットル4Sドル、軽油が0.5Sドル上がるごとの上乗せ率の上限が5%の契約の場合、軽油が4.5Sドルになれば運賃は210Sドル、5Sドルなら220Sドルとなる。値上げの幅を保護者があらかじめ見通せる利点がある。</p><h3>事業者の採算と家計の間で</h3><p>現地報道では、ある事業者が片道の月額を113Sドルから133Sドル（約1万6,600円）に、往復を151Sドルから178Sドルに上げる見通しを示した。上限いっぱいまで上乗せするかどうかは事業者によって異なる。</p><p>通学バスは長期の契約で運賃が決まるため、燃料の急な値上がりを事業者が抱え込みやすい。採算が悪化して撤退が出れば、通学の足そのものが失われる。連動制は、負担を保護者と分け合いながら供給を保つ狙いがあるとみられる。</p><h3>燃料高が企業の費用にも</h3><p>制度の対象は政府立と政府補助の小学校に限られる。ただ、軽油の値上がりは、送迎バスや配送を外部に委ねる企業にも同じように響く。燃料の変動を契約でどう分け合うかという課題は共通しており、公的な契約で採られた計算方法は、民間の交渉でも参考にされうる。</p><p>日系企業では、現地で採用した社員の生活費の上昇が、賃金改定の話し合いに表れることもある。軽油価格が下の価格帯に下がれば、認められる上乗せも縮む。事業者から保護者への運賃改定の知らせが、燃料高の広がりを測る目安の一つになりそうだ。</p>",
+  "articleType": "news",
+  "language": "ja",
+  "publishAt": "2027-01-01T00:30:00+09:00",
+  "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/singapore-school-bus-diesel-surcharge-january-2027-19-percent-cap-50-schools.png"
+}

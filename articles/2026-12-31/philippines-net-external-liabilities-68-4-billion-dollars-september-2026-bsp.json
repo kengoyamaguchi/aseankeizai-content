@@ -1,0 +1,64 @@
+{
+  "slug": "philippines-net-external-liabilities-68-4-billion-dollars-september-2026-bsp",
+  "country": "フィリピン",
+  "category": "経済",
+  "title": "フィリピンの対外純債務、9月末は684億ドルに拡大 外貨準備の減少が主因",
+  "lead": "フィリピン中央銀行（BSP）の暫定値によると、2026年9月末の対外純債務は684億ドル（約11兆1,000億円）となった。6月末から25億ドル増え、国内総生産（GDP）比は14%に上がった。外貨準備の減少が主因で、ペソ安の下での対外的な体力を映す数字として注目される。",
+  "dataFigure": "684億ドル",
+  "dataLabel": "2026年9月末の対外純債務（暫定値）",
+  "dataSource": "フィリピン中央銀行、2026年12月29日",
+  "chart": {
+    "bars": [
+      {
+        "label": "25年9月",
+        "value": 533,
+        "display": "533億ドル"
+      },
+      {
+        "label": "26年6月",
+        "value": 659,
+        "display": "659億ドル"
+      },
+      {
+        "label": "26年9月",
+        "value": 684,
+        "display": "684億ドル"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "name": "Daily Tribune",
+      "title": "Lower reserves push Phl external liabilities higher",
+      "url": "https://tribune.net.ph/2026/12/30/lower-reserves-push-phl-external-liabilities-higher",
+      "date": "2026-12-30"
+    },
+    {
+      "name": "BusinessWorld",
+      "title": "PHL net external liabilities climb to $68.4 billion as of September",
+      "url": "https://bworldonline.com/banking-finance/2026/12/29/803862/phl-net-external-liabilities-climb-to-68-4-billion-as-of-september/",
+      "date": "2026-12-29"
+    },
+    {
+      "name": "Context.ph",
+      "title": "PH external liabilities hold steady at $324.5B; net debt position widens to $68.4B in Q3 2026",
+      "url": "https://context.ph/2026/12/29/ph-external-liabilities-hold-steady-at-324-5b-net-debt-position-widens-to-68-4b-in-q3-2026/",
+      "date": "2026-12-29"
+    }
+  ],
+  "seoTitle": "フィリピン対外純債務、684億ドルに拡大",
+  "seoDescription": "フィリピンの2026年9月末の対外純債務は684億ドル、GDP比14%に拡大した。外貨準備が減った理由、債務の内訳、進出企業が見ておきたい点を整理する。",
+  "tags": [
+    "フィリピン",
+    "フィリピン中央銀行",
+    "対外純債務",
+    "外貨準備",
+    "ペソ"
+  ],
+  "summaryHtml": "<ul><li>9月末の純債務は684億ドルでGDP比14%。6月末の659億ドルから25億ドル増え、前年同月末の533億ドル（同11%）と比べると約28%増えた。</li><li>外貨準備は995億ドルで、6月末の1,047億ドルから5%減った。</li><li>対外資産は2,561億ドル、対外債務は3,245億ドル。債務は前の期からほぼ横ばい。</li><li>中銀は、準備は輸入と短期対外債務への備えとして十分だと説明している。</li></ul>",
+  "bodyHtml": "<h3>前の期からの拡大は、資産の減少が主因</h3><p>対外純債務は、国全体が外国に負う債務から、外国に持つ資産を差し引いた額である。今回は債務の総額が前の期からほぼ動かず、資産の側が1.1%減ったことで差が開いた。</p><p>資産の減少を主導したのが外貨準備である。中銀は理由として、自らの外国為替の操作、政府が対外債務の返済のために外貨預金を引き出したこと、保有資産の評価額の低下を挙げた。資産全体に占める準備の比率は、40.5%から38.9%に下がった。</p><p>中銀はこのほか、国内銀行が持つ短期の外国債券の減少と、現地企業による海外の関連会社からの借り入れの増加も、拡大の要因に挙げている。</p><h3>債務の6割弱は企業などのその他部門</h3><p>債務3,245億ドル（約52兆5,000億円）の内訳では、企業などを含む「その他部門」が1,876億ドルで57.8%を占める。一般政府は944億ドルで29.1%、中銀を除く預金取扱機関は386億ドルで11.9%だった。</p><p>この統計は株式や直接投資も含み、返済の義務がある債務だけを数えた「対外債務残高」とは範囲が異なる。額が大きいことが、そのまま返済の負担の重さを示すわけではない。海外からの直接投資が増えても、純債務は膨らむためだ。</p><h3>進出企業は為替の備えを確認</h3><p>前年からの変化でみると、準備の減少に加え、政府、企業などのその他部門、国内銀行による外国からの借り入れの増加も響いた。準備は為替の急変を和らげる原資でもあり、減少が続けば市場がペソの先行きを慎重にみる材料になりうる。</p><p>日系企業では、親会社からの外貨建ての貸し付けで現地の事業をまかなう例がある。ペソ安が進むと、返済額はペソ建てで膨らむ。資金の通貨と収入の通貨が合っているか、点検しておく意味は大きい。次の四半期の統計で準備が持ち直すかどうかが注目される。</p>",
+  "articleType": "news",
+  "language": "ja",
+  "publishAt": "2026-12-31T23:40:00+09:00",
+  "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/philippines-net-external-liabilities-68-4-billion-dollars-september-2026-bsp.png"
+}

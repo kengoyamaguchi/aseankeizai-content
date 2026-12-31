@@ -1,0 +1,71 @@
+{
+  "slug": "indonesia-industrial-confidence-index-iki-december-2026-52-13-orders-slow",
+  "country": "インドネシア",
+  "category": "経済",
+  "title": "インドネシアの産業信頼感、12月は52.13に低下 受注が鈍り自動車は縮小圏",
+  "lead": "インドネシア工業省が発表した12月の産業信頼感指数（IKI）は52.13で、2カ月続けて下がった。拡大と縮小の分かれ目となる50は上回るが、新規受注の伸びが鈍った。日系メーカーの多い自動車は縮小の業種に含まれ、年明けの需要の戻り方が焦点となる。",
+  "dataFigure": "52.13",
+  "dataLabel": "12月の産業信頼感指数（IKI、50超が拡大）",
+  "dataSource": "インドネシア工業省、2026年12月31日報道",
+  "chart": {
+    "bars": [
+      {
+        "label": "10月",
+        "value": 53.77,
+        "display": "53.77"
+      },
+      {
+        "label": "11月",
+        "value": 52.8,
+        "display": "52.80"
+      },
+      {
+        "label": "12月",
+        "value": 52.13,
+        "display": "52.13"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "name": "detikFinance",
+      "title": "Tutup Tahun 2026, Indeks Kepercayaan Industri Melambat",
+      "url": "https://finance.detik.com/industri/d-8821745/tutup-tahun-2026-indeks-kepercayaan-industri-melambat",
+      "date": "2026-12-31"
+    },
+    {
+      "name": "Katadata",
+      "title": "Indeks Kepercayaan Industri Melambat 2 Bulan Beruntuk, Apa Penyebabnya?",
+      "url": "https://katadata.co.id/berita/industri/6b3638b79b7a9/indeks-kepercayaan-industri-melambat-2-bulan-beruntuk-apa-penyebabnya",
+      "date": "2026-12-31"
+    },
+    {
+      "name": "Warta Ekonomi",
+      "title": "Indeks Kepercayaan Industri Desember 2026 Melambat, 18 Subsektor Industri Masih Ekspansi",
+      "url": "https://wartaekonomi.co.id/read658345/indeks-kepercayaan-industri-desember-2026-melambat-18-subsektor-industri-masih-ekspansi",
+      "date": "2026-12-31"
+    },
+    {
+      "name": "Industry.co.id",
+      "title": "IKI November 2026 Melambat, Manufaktur RI Tetap Ekspansif",
+      "url": "https://www.industry.co.id/read/160134/iki-november-2026-melambat-manufaktur-ri-tetap-ekspansif",
+      "date": "2026-11-30"
+    }
+  ],
+  "seoTitle": "インドネシア産業信頼感、12月は52.13",
+  "seoDescription": "インドネシアの12月の産業信頼感指数（IKI）は52.13と2カ月連続で低下した。受注・生産・在庫の内訳、縮小した5業種、日系メーカーへの意味を整理する。",
+  "tags": [
+    "インドネシア",
+    "工業省",
+    "IKI",
+    "製造業",
+    "自動車",
+    "景況感"
+  ],
+  "summaryHtml": "<ul><li>12月の指数は52.13で、11月の52.80から0.67ポイント低下した。2025年12月の51.90は上回る。</li><li>新規受注は1.83ポイント低い52.67、生産は0.89ポイント低い52.77。</li><li>製造業23業種のうち18業種が拡大し、5業種が縮小した。</li><li>今後6カ月を楽観する企業は65.3%で、前月の66.1%から減った。</li></ul>",
+  "bodyHtml": "<h3>受注の減速が指数を押し下げ</h3><p>産業信頼感指数は、工業省が製造業の景況感を毎月まとめるもので、50を超えると拡大を示す。10月の53.77を起点にみると、2カ月で1.64ポイント下がった計算になる。</p><p>内訳では、受注が54.50から52.67へ、生産が53.66から52.77へと下がった。一方、製品在庫の指数は47.26から49.82へ改善したが、なお50に届かない。輸出向けの企業の指数は53.50から52.21に下がり、内需向けは51.76から52.01へわずかに上がった。外需の勢いが弱まり、内需が下支えした形とみられる。</p><h3>自動車など5業種が縮小</h3><p>縮小したのは、木材製品、化学、非金属鉱物製品、自動車・トレーラー、その他輸送機器の5業種である。現地メディアのカタデータ（Katadata）によると、自動車では需要の減少と稼働日の少なさに加え、購入時の金融費用の上昇が響いた。ガラスや陶磁器を含む非金属鉱物では、天然ガスの供給の制約が重荷となった。</p><p>反対に、機械・設備は62.52と高く、飲料とともに指数の高い2業種に挙がった。拡大した18業種は、7〜9月期の石油・ガスを除く製造業の国内総生産（GDP）の81.7%を占めており、減速が製造業全体に広がったとまではいえない。</p><h3>季節要因か、需要の弱さか</h3><p>12月は年末の休みで稼働日が減り、年末年始の輸送規制もかかる。工業省のエコ・チャヒヤント（Eko S.A. Cahyanto）事務次官は、全体としてはなお良好だとの見方を示した。景況が改善した、または変わらないと答えた企業は合わせて76.5%に上る。</p><p>日系企業にとっては、完成車と部品の受注が年明けに戻るかどうかが最大の関心事となる。稼働日の影響だけなら1月以降に持ち直すはずだが、金融費用の上昇が続けば、販売の回復は遅れるおそれがある。素材を現地で調達する企業は、化学やガラスの業種の動きも併せて見ておきたい。</p>",
+  "articleType": "news",
+  "language": "ja",
+  "publishAt": "2026-12-31T23:00:00+09:00",
+  "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/canva/indonesia-industrial-confidence-index-iki-december-2026-52-13-orders-slow.jpg"
+}
