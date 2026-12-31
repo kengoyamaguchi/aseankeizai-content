@@ -1,0 +1,72 @@
+{
+  "slug": "indonesia-182-data-centers-800-mw-batam-nvidia-4-5-billion-project-construction",
+  "country": "インドネシア",
+  "category": "IT・スタートアップ",
+  "title": "インドネシア、データセンター182カ所で約800MW バタムの45億ドル案件は建設段階に",
+  "lead": "インドネシアのアイルランガ・ハルタルト経済担当調整相は年末、国内のデータセンターが182カ所、稼働容量が約800メガワットに達したと説明した。バタム島では、米エヌビディアの技術を使う45億ドル（約7,290億円）の案件が建設段階に入ったとしている。政府は高性能計算の管理規則も準備する。",
+  "dataFigure": "182カ所",
+  "dataLabel": "インドネシア国内のデータセンターの数",
+  "dataSource": "CNBCインドネシア、2026年12月30日",
+  "sources": [
+    {
+      "name": "CNBC Indonesia",
+      "title": "Airlangga: RI Punya 182 Pusat Data, Kapasitas Tembus 800 MW",
+      "url": "https://www.cnbcindonesia.com/tech/20261230145855-37-798473/airlangga-ri-punya-182-pusat-data-kapasitas-tembus-800-mw",
+      "date": "2026-12-30"
+    },
+    {
+      "name": "Katadata",
+      "title": "Ratusan Data Center di Jakarta hingga Batam Jadi Andalan Kejar Pertumbuhan 8%",
+      "url": "https://katadata.co.id/digital/teknologi/6b34e76bd0131/ratusan-data-center-di-jakarta-hingga-batam-jadi-andalan-kejar-pertumbuhan-8",
+      "date": "2026-12-30"
+    },
+    {
+      "name": "detikNews",
+      "title": "Airlangga Dorong Penguatan Data Center dan AI untuk Pacu Ekonomi 8%",
+      "url": "https://news.detik.com/berita/d-8821578/airlangga-dorong-penguatan-data-center-dan-ai-untuk-pacu-ekonomi-8",
+      "date": "2026-12-31"
+    },
+    {
+      "name": "Industry.co.id",
+      "title": "182 Data Center Indonesia Siap Pacu AI",
+      "url": "https://www.industry.co.id/read/161481/182-data-center-indonesia-siap-pacu-ai-kapasitas-800-mw-pipeline-1-3-gw-proyek-nvidia-us-4-5-miliar-jalan",
+      "date": "2026-12-31"
+    },
+    {
+      "name": "Katadata",
+      "title": "RI Berambisi Jadi Pusat Data Regional, Kapasitas Dibidik 4,2 GW",
+      "url": "https://katadata.co.id/finansial/makro/6b117b494d55d/ri-berambisi-jadi-pusat-data-regional-kapasitas-dibidik-4-2-gw",
+      "date": "2026-12-03"
+    }
+  ],
+  "seoTitle": "インドネシアのデータセンター182カ所に",
+  "seoDescription": "インドネシア政府は国内のデータセンターが182カ所、約800MWになったと説明した。バタム島の45億ドルの案件は建設段階。米国の半導体輸出規制への対応と、日系企業への影響を解説する。",
+  "tags": [
+    "インドネシア",
+    "データセンター",
+    "バタム島",
+    "エヌビディア",
+    "アイルランガ・ハルタルト",
+    "AI半導体"
+  ],
+  "articleType": "news",
+  "language": "ja",
+  "summaryHtml": "<ul><li>データセンターはジャカルタに94カ所、バタム島に16カ所ある。</li><li>投資の計画がある追加の容量は、最大1.3ギガワットに上る。</li><li>バタム島カビルの45億ドルの案件に向け、政府は経済特区を用意した。</li><li>高性能計算を管理する規則も準備している。</li></ul>",
+  "bodyHtml": "<h3>首都に集中、バタムが次の拠点に</h3><p>カ所数で見ると、全体の半分強がジャカルタにある。バタム島は1割に満たないが、シンガポールの対岸という立地から、大型の投資の受け皿になりつつある。カビル（Kabil）の案件は、その代表例である。</p><p>45億ドルの案件は、エヌビディア（NVIDIA）の技術を使う計画と説明されている。同社が出資するかどうかや、事業者の名前は、今回確認した報道には出ていない。</p><h3>米国の規制を意識した説明</h3><p>アイルランガ・ハルタルト（Airlangga Hartarto）氏は、エヌビディア製の半導体は国内のデータセンターで使うもので、国外に売るためではないと述べた。米国がAI向け半導体の輸出の管理を強めるなか、転売への懸念を打ち消すねらいがあるとみられる。</p><p>米国との貿易協定にはデジタル分野の条項があり、同氏は自国の立場を比較的安全だと説明した。政府は戦略的な物資の貿易管理も強める方針である。米アマゾン・ウェブ・サービス（AWS）が再生品の画像処理半導体を持ち込む計画については、技術と安全、規制の面から検討を続けている。</p><h3>電力と規則が計画を左右</h3><p>追加の計画がすべて実現すれば、容量はいまの約800メガワットから2倍を超える規模になる。ただし、計画の段階の数字であり、電力の確保や資金の調達によって変わり得る。一方、通信デジタル省は12月3日、2026年の容量の見通しを580〜650メガワットと説明しており、今回の数字とは開きがある。集計の基準の違いは、確認した報道からは分からない。政府は年8%を超える経済成長を目標に掲げ、データセンターをその支えの一つと位置づける。</p><p>日系企業には、設備の納入や建設、電源の供給で参入の余地がある。クラウドを使う側の企業にとっても、国内に処理の拠点が増えれば、データの保管先の選択肢が広がる。</p><p>一方、高性能計算の管理規則の中身はまだ示されていない。利用者の確認や用途の報告が求められる可能性もあり、AI向けの設備を使う企業は、規則の案が出た段階で影響を点検する必要がある。</p>",
+  "chart": {
+    "bars": [
+      {
+        "label": "ジャカルタ",
+        "value": 94,
+        "display": "94カ所"
+      },
+      {
+        "label": "バタム",
+        "value": 16,
+        "display": "16カ所"
+      }
+    ]
+  },
+  "publishAt": "2026-12-31T19:40:00+09:00",
+  "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/indonesia-182-data-centers-800-mw-batam-nvidia-4-5-billion-project-construction.png"
+}

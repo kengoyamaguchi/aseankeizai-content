@@ -1,0 +1,60 @@
+{
+  "slug": "indonesia-kipk-labor-intensive-credit-eased-25-workers-11-sectors-dec-2026",
+  "country": "インドネシア",
+  "category": "企業・産業",
+  "title": "インドネシア、労働集約型産業向け融資の条件を緩和 従業員25人から、対象は11業種に",
+  "lead": "インドネシア政府は12月29日、労働集約型産業向けの優遇融資「KIPK」の新しい条件を周知した。最低の従業員数を50人から25人に下げ、対象を6業種から11業種に広げる。2026年の実行額は直近の追加分を含めても目標の4割強にとどまり、中小の工場の設備投資を促せるかが問われる。",
+  "dataFigure": "25人",
+  "dataLabel": "KIPKの対象となる最低の従業員数",
+  "dataSource": "コンパス、2026年12月29日",
+  "sources": [
+    {
+      "name": "Kompas.com",
+      "title": "Pemerintah Permudah Kredit Industri Padat Karya, Minimal Punya 25 Pekerja",
+      "url": "https://money.kompas.com/read/2026/12/29/204856126/pemerintah-permudah-kredit-industri-padat-karya-minimal-punya-25-pekerja",
+      "date": "2026-12-29"
+    },
+    {
+      "name": "Kontan",
+      "title": "Syarat kredit industri padat karya dipermudah, cek & segera manfaatkan",
+      "url": "https://nasional.kontan.co.id/news/syarat-kredit-industri-padat-karya-dipermudah-cek-segera-manfaatkan",
+      "date": "2026-12-30"
+    },
+    {
+      "name": "detikFinance",
+      "title": "Industri Padat Karya Dapat Kemudahan Kredit, Ini Rinciannya",
+      "url": "https://finance.detik.com/industri/d-8819005/industri-padat-karya-dapat-kemudahan-kredit-ini-rinciannya",
+      "date": "2026-12-29"
+    }
+  ],
+  "seoTitle": "インドネシアの優遇融資、従業員25人から",
+  "seoDescription": "インドネシア政府が労働集約型産業向けの優遇融資KIPKの条件を緩めた。従業員は25人から、対象は11業種に広がる。融資の枠と実績、日系の製造業の取引先への影響を解説する。",
+  "tags": [
+    "インドネシア",
+    "KIPK",
+    "労働集約型産業",
+    "中小企業",
+    "設備投資",
+    "経済担当調整省"
+  ],
+  "articleType": "news",
+  "language": "ja",
+  "summaryHtml": "<ul><li>新しく化学、電気・電子、運輸・倉庫など5業種が対象に加わった。</li><li>投資向けの融資の上限は100億ルピア（約8,900万円）である。</li><li>政府は利子の年5%分を引き続き補給する。</li><li>2026年の実行額は、12月17日の時点で2,013.8億ルピア（約18億円）、その後の追加分を含めて約2,298億ルピア（約20億円）である。</li></ul>",
+  "bodyHtml": "<h3>10月の規則を年末に周知</h3><p>根拠となるのは、経済担当調整相の2026年第10号の規則である。10月5日付で出され、2025年の規則を改めた。今回は新たな決定ではなく、内容を事業者に広く知らせるための説明に当たる。</p><p>対象は6業種から11業種に増えた。従業員は、25人以上の雇用を12カ月続けていることが条件となる。加わった5業種は、雑貨・手工芸、化学、電気・電子、クリエイティブ・デジタル、運輸・倉庫である。運転資金は5億ルピア超から20億ルピア（約445万〜1,780万円）までを借りられる。</p><p>機械を買う時の頭金は、小企業は10%に下げ、中企業は25%に据え置いた。使用年数が2年以内の機械については、新しい機械を買わなくても再融資を受けられる。</p><h3>低い利用率が見直しの背景に</h3><p>2026年の融資の目標は5,495.1億ルピア（約49億円）で、12月17日までの実行額はその36.65%、借り手は81先だった。その後の追加の実行分を加えても、91先、約2,298億ルピア（約20億円）で、目標の41.82%にとどまる。従業員の条件を満たす企業が限られ、対象の業種も狭かったことが、利用が伸びない一因とみられる。</p><p>地域と貸し手の偏りも大きい。融資の91.90%がジャワ島に集まり、95.53%を国営銀行の3行が占めた。条件を緩めても、地方の銀行が扱いを増やさなければ、効果は限られる可能性がある。</p><h3>日系企業は仕入れ先の資金繰りに注目</h3><p>借りるには、これまでの返済に問題がないことが必要で、銀行の審査も残る。受け手の基準を定める工業相の規則の改正は、調整を終えたものの、まだ公布・施行されていない。申請の前に適用の状況を確かめる必要がある。</p><p>日系の製造業にとっては、自社よりも現地の仕入れ先が使う制度として意味を持つ。電気・電子や化学が加わったため、部品や材料を納める中小の工場が古い機械を入れ替えやすくなる。品質や納期の改善を求める際に、制度の利用を勧めることも選択肢となる。</p><p>外資が入る企業が対象になるかどうかは、確認した報道には書かれていない。利用を考える場合は、取引のある国営銀行などに条件を直接確かめる必要がある。</p>",
+  "chart": {
+    "bars": [
+      {
+        "label": "改正前",
+        "value": 50,
+        "display": "50人"
+      },
+      {
+        "label": "改正後",
+        "value": 25,
+        "display": "25人"
+      }
+    ]
+  },
+  "publishAt": "2026-12-31T20:10:00+09:00",
+  "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/indonesia-kipk-labor-intensive-credit-eased-25-workers-11-sectors-dec-2026.png"
+}

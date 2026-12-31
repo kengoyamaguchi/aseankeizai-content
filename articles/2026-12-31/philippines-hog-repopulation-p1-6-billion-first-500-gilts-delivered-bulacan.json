@@ -1,0 +1,66 @@
+{
+  "slug": "philippines-hog-repopulation-p1-6-billion-first-500-gilts-delivered-bulacan",
+  "country": "フィリピン",
+  "category": "企業・産業",
+  "title": "フィリピン、16億ペソの養豚再建事業が始動 繁殖用の雌豚500頭をブラカン州に初納入",
+  "lead": "フィリピン農業省は、アフリカ豚熱（ASF）で減った豚の頭数を戻す16億ペソ（約41億円）の事業で、最初の繁殖用の雌豚500頭を納入した。全体では約3万2,000頭を農場に配る。輸入に頼る豚肉の供給を国内で立て直す試みで、食品や飼料を扱う企業の調達にも関わる。",
+  "dataFigure": "16億ペソ",
+  "dataLabel": "養豚再建事業の規模",
+  "dataSource": "GMAニュース、2026年12月30日",
+  "sources": [
+    {
+      "name": "GMA News Online",
+      "title": "DA completes delivery of 500 breeding pigs under P1.6B hog recovery program",
+      "url": "https://www.gmanetwork.com/news/money/economy/1014102/da-completes-delivery-of-500-breeding-pigs-under-p1-6b-hog-recovery-program/story/",
+      "date": "2026-12-30"
+    },
+    {
+      "name": "Daily Tribune",
+      "title": "DA starts P1.6-billion push in rebuilding hog industry",
+      "url": "https://tribune.net.ph/2026/12/30/da-starts-p16-billion-push-in-rebuilding-hog-industry",
+      "date": "2026-12-30"
+    },
+    {
+      "name": "The Manila Times",
+      "title": "DA's P1.6-B swine repopulation program begins",
+      "url": "https://www.manilatimes.net/2026/12/31/business/das-p16-b-swine-repopulation-program-begins/2499411",
+      "date": "2026-12-31"
+    },
+    {
+      "name": "フィリピン農業省",
+      "title": "DA extends pork import safeguard, grants processors limited exemption",
+      "url": "https://www.da.gov.ph/da-extends-pork-import-safeguard-grants-processors-limited-exemption/",
+      "date": "2026-12-28"
+    }
+  ],
+  "seoTitle": "フィリピンの養豚再建、雌豚500頭を初納入",
+  "seoDescription": "フィリピン農業省が16億ペソの養豚再建事業で、最初の雌豚500頭を納入した。頭数を1,300万頭に戻す目標と、感染の再発という課題、食品・飼料を扱う日系企業への影響を解説する。",
+  "tags": [
+    "フィリピン",
+    "農業省",
+    "アフリカ豚熱",
+    "養豚",
+    "豚肉",
+    "ブラカン州"
+  ],
+  "articleType": "news",
+  "language": "ja",
+  "summaryHtml": "<ul><li>500頭は12月21〜23日に、ブラカン州サンイルデフォンソの農場に届いた。</li><li>飼育頭数はASFの流行で、約1,300万頭から約800万頭に減った。</li><li>農業省は2028年までに600万頭を増やす計画である。</li><li>参加する農場には、登録と一定の水準の防疫が求められる。</li></ul>",
+  "bodyHtml": "<h3>増やす農場を通じて広げる</h3><p>最初の納入先は、ベターデイズ・ライブストック・ファーム（Betterdays Livestock Farm）である。ヌエバエシハ州のJGアグロベンチャーズ（JG Agroventures Inc.）が、畜産局の契約先であるGEMCOを通じて豚を供給した。</p><p>配るのは食肉用ではなく、子豚を産ませるための若い雌豚である。条件を満たした繁殖農場などに置き、そこから増えた豚を広げていく。店頭の豚肉が増えるまでには、妊娠と肥育の期間を挟むことになる。</p><h3>防疫を参加の条件に</h3><p>国内でASFが初めて確認されたのは2019年9月である。豚を増やしても、感染が再び広がれば投じた資金は失われる。このため参加する農場には、畜産局への登録や、認められた区域での操業、一定以上の防疫の水準を求めた。</p><p>フランシスコ・ティウ・ローレル（Francisco P. Tiu Laurel Jr.）農業長官は、頭数の回復には時間がかかるが、繁殖の基盤の立て直しから始まると説明している。16億ペソを投じる約3万2,000頭の配布は、頭数だけを見れば600万頭を増やす目標より大幅に少なく、繁殖でどこまで広がるかが鍵となる。民間の農場が自ら投資を再開するかどうかが、成否を分けるとみられる。</p><h3>食品・飼料の企業は供給の変化を注視</h3><p>政府は、一部の豚肉の輸入制限を2027年2月25日まで延ばした。食品加工会社には例外の枠がある。国内の供給が戻る前に輸入を絞れば、価格が上がりやすい。ハムやソーセージなどを作る食品会社や、日本食の外食店は、当面は仕入れの費用に注意が要る。</p><p>一方、頭数の回復が進めば、飼料や動物用の医薬品、消毒の設備、豚舎の機器の需要が増える。防疫の水準が参加の条件となったことで、衛生管理の製品や技術を持つ日系企業には商機が生まれる可能性がある。</p><p>今後は、残りの雌豚の配布の速さと、配布先での感染の有無が焦点となる。</p>",
+  "chart": {
+    "bars": [
+      {
+        "label": "流行前",
+        "value": 1300,
+        "display": "1,300万"
+      },
+      {
+        "label": "流行後",
+        "value": 800,
+        "display": "800万"
+      }
+    ]
+  },
+  "publishAt": "2026-12-31T20:40:00+09:00",
+  "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/philippines-hog-repopulation-p1-6-billion-first-500-gilts-delivered-bulacan.png"
+}

@@ -1,0 +1,59 @@
+{
+  "slug": "thailand-minor-sells-amsterdam-madrid-hotels-debt-repayment-23-4-billion-baht",
+  "country": "タイ",
+  "category": "観光・航空",
+  "title": "タイのミノー、欧州2ホテルをスペイン投資家に売却 債務返済は最大234億バーツに",
+  "lead": "タイのホテル大手ミノー・インターナショナルは、アムステルダムとマドリードのホテル2軒をスペインの投資家グループに売却した。調達会社の売却の手取りや余剰資金も合わせ、債務を最大234億バーツ（約1,116億円）返済する。ホテルの運営は続け、資産を軽くして財務を立て直す動きが鮮明になった。",
+  "dataFigure": "234億バーツ",
+  "dataLabel": "資産売却の手取りと余剰資金による債務返済の最大額",
+  "dataSource": "ザ・ネーション、2026年12月31日",
+  "sources": [
+    {
+      "name": "The Nation",
+      "title": "Minor sells Amsterdam and Madrid hotels to Spanish investors",
+      "url": "https://www.nationthailand.com/business/corporate/40075260",
+      "date": "2026-12-31"
+    },
+    {
+      "name": "Kaohoon International",
+      "title": "Minor International Sells Two European Hotels to Broaden Balance Sheet Deleveraging Plan",
+      "url": "https://www.kaohooninternational.com/markets/597451",
+      "date": "2026-12-30"
+    },
+    {
+      "name": "Thansettakij",
+      "title": "MINT ขาย Coperama ให้ Aramark",
+      "url": "https://www.thansettakij.com/business/tourism/676101",
+      "date": "2026-12-18"
+    }
+  ],
+  "seoTitle": "タイのミノー、欧州の2ホテルを売却",
+  "seoDescription": "タイのミノーがアムステルダムとマドリードの2ホテルを売却した。債務返済は最大234億バーツとなる。運営を残して資産を手放す経営の意味と、ホテル業界や日系企業への示唆を解説する。",
+  "tags": [
+    "タイ",
+    "ミノー・インターナショナル",
+    "NHコレクション",
+    "ホテル",
+    "資産売却"
+  ],
+  "articleType": "news",
+  "language": "ja",
+  "summaryHtml": "<ul><li>売却したのは「NHコレクション」の2軒で、アムステルダムとマドリードにある。</li><li>10〜12月期の資産売却による手取りは、合わせて約162億バーツ（約773億円）を見込む。</li><li>調達会社を含む一連の取引の一時的な売却益は、約54億バーツ（約258億円）となる。</li><li>返済のうち約196億バーツ（約935億円）は、2026年末までに済ませる計画である。</li></ul>",
+  "bodyHtml": "<h3>所有をやめ、運営は続ける</h3><p>売り手は、ミノー（Minor International、MINT）が99.5%を持つ欧州の子会社である。買い手のグループは、スペインのバンキンター・インベストメント（Bankinter Investment SGIIC）が主導する。会社は12月30日に証券取引所へ開示した。</p><p>2軒は売却のあともブランドを変えず、ミノーの子会社が長期の契約で運営する。建物に資金を寝かせず、運営の手数料で稼ぐ形に移ることになる。ホテル業界では「アセットライト」と呼ばれる考え方である。</p><h3>返済の規模が当初から拡大</h3><p>ミノーは12月、欧州の調達会社コペラマを米アラマークに売却し、手取りと余剰資金で約120億バーツを返済するとしていた。今回示した最大234億バーツは、その分にホテルの売却の手取りと各地域の余剰資金を合わせた総額とみられ、別々に積み上がるものではない。</p><p>残りの約38億バーツ（約181億円）は、2027年の初めに返す。借り入れが減れば利息の負担も軽くなり、新しい契約の獲得や改装に回せる資金が増えるとみられる。</p><h3>一時的な利益は分けて見る</h3><p>売却益は、本業のもうけを示す中核の利益には含めない。最終的な額も、会計の処理と監査人の確認が終わるまで変わる可能性がある。10〜12月期の決算では、一時的な利益と、宿泊や飲食の実力を分けて読む必要がある。</p><p>ホテルごとの売却額は、確認できた報道では分からない。会社は、事業や財政の状態に重大な悪影響はないとしている。</p><p>日系の不動産会社や投資家にとっては、運営会社を残したまま建物を買う取引が増えるかどうかが注目点となる。ミノーと取引のある食品や設備の会社は、所有者が変わったあとの発注の窓口も確かめておきたい。</p>",
+  "chart": {
+    "bars": [
+      {
+        "label": "26年末",
+        "value": 196,
+        "display": "196億"
+      },
+      {
+        "label": "27年初め",
+        "value": 38,
+        "display": "38億"
+      }
+    ]
+  },
+  "publishAt": "2026-12-31T19:50:00+09:00",
+  "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/thailand-minor-sells-amsterdam-madrid-hotels-debt-repayment-23-4-billion-baht.png"
+}

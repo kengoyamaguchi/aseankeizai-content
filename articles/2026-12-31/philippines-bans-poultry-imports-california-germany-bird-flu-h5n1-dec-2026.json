@@ -1,0 +1,46 @@
+{
+  "slug": "philippines-bans-poultry-imports-california-germany-bird-flu-h5n1-dec-2026",
+  "country": "フィリピン",
+  "category": "貿易・物流",
+  "title": "フィリピン、米カリフォルニア州産の家きん輸入を停止 鳥インフルでドイツ産に続く措置",
+  "lead": "フィリピン農業省は、鳥インフルエンザの発生を理由に、米カリフォルニア州産の鶏などの家きんと肉、卵、ひなの輸入を一時的に止めた。12月15日付で止めたドイツ産に続く措置となる。新しい輸入許可の発行も止めるため、食品会社や外食の仕入れ先の見直しにつながる可能性がある。",
+  "dataFigure": "3郡",
+  "dataLabel": "鳥インフルが確認されたカリフォルニア州の郡の数",
+  "dataSource": "フィリピン・スター、2026年12月31日",
+  "sources": [
+    {
+      "name": "The Philippine Star",
+      "title": "Philippine bans poultry imports from Germany, California",
+      "url": "https://www.philstar.com/business/2026/12/31/2580026/philippine-bans-poultry-imports-germany-california",
+      "date": "2026-12-31"
+    },
+    {
+      "name": "GMA News Online",
+      "title": "PH suspends imports of poultry products from Germany and California, USA",
+      "url": "https://www.gmanetwork.com/news/money/economy/1014201/ph-suspends-imports-of-poultry-products-from-germany-and-california-usa/story/",
+      "date": "2026-12-31"
+    },
+    {
+      "name": "Daily Tribune",
+      "title": "Philippines shuts out German poultry over bird flu",
+      "url": "https://tribune.net.ph/2026/12/16/philippines-shuts-out-german-poultry-over-bird-flu",
+      "date": "2026-12-16"
+    }
+  ],
+  "seoTitle": "フィリピン、米加州産の家きん輸入を停止",
+  "seoDescription": "フィリピン農業省が鳥インフルエンザを理由に、米カリフォルニア州産の家きんの輸入を止めた。ドイツ産に続く措置である。対象の品目と例外、食品・外食の企業への影響を解説する。",
+  "tags": [
+    "フィリピン",
+    "農業省",
+    "鳥インフルエンザ",
+    "家きん",
+    "輸入停止",
+    "食品"
+  ],
+  "articleType": "news",
+  "language": "ja",
+  "summaryHtml": "<ul><li>カリフォルニア州では、ロサンゼルス、フレズノ、スタニスラウスの3郡で発生した。</li><li>止める対象は、生きた家きんと野鳥、肉、初生ひな、卵、精液である。</li><li>対象品の検疫の輸入許可は、審査と発行を止める。</li><li>通達の発効前に船積みされた貨物や、港で受理された貨物は、認められる場合がある。</li></ul>",
+  "bodyHtml": "<h3>州を単位に止める仕組み</h3><p>米国全体ではなくカリフォルニア州だけを止めるのは、発生した地域を区切って扱う両国の2016年の合意があるためである。3郡での発生を受け、州の全体が対象になった。ほかの州からの輸入は、今回の措置の対象に含まれない。</p><p>ドイツでは、北東部のメクレンブルク・フォアポンメルン州で11月4日に発生が確認され、12月1日に国際獣疫事務局（WOAH）へ報告された。こちらは国の全体が対象で、農業省の通達は12月15日付である。</p><h3>加熱した製品は扱いが異なる</h3><p>すでに承認された許可も、生きた家きんと野鳥については取り消す。一方、加熱処理をした製品は没収の対象としない。ウイルスは加熱で感染力を失うため、生の肉やひなと分けて扱っているとみられる。</p><p>ドイツ産では、11月20日以前に処理や生産をした輸送中の貨物の受け入れを認めた。カリフォルニア州産の通達の番号や発効日は、確認できた報道には書かれていない。貨物を抱える企業は、通関業者に扱いを確かめる必要がある。</p><h3>仕入れ先を分ける備えを</h3><p>影響の大きさは、対象の産地からどれだけ仕入れているかで変わる。確認した報道には、カリフォルニア州とドイツからの輸入量は示されていない。このため、国内の鶏肉の価格がすぐに上がるとまでは言えない。</p><p>日系の食品会社や外食店では、冷凍の鶏肉や卵の加工品の産地を点検しておきたい。輸入業者に任せている場合も、契約書に代わりの産地の定めがあるかを確かめると、急な停止に備えやすい。ひなを輸入する養鶏の会社では、生産の計画に影響が出る可能性がある。</p><p>再開の時期は示されていない。発生地の清浄化が確認され、農業省が解除を決めるかどうかが、次の焦点となる。</p>",
+  "publishAt": "2026-12-31T20:50:00+09:00",
+  "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/philippines-bans-poultry-imports-california-germany-bird-flu-h5n1-dec-2026.png"
+}

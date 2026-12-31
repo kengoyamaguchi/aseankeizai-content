@@ -1,7 +1,727 @@
 {
-  "generatedAt": "2026-12-31T11:46:52+09:00",
+  "generatedAt": "2026-12-31T18:05:36+09:00",
   "site": "東南アジア経済新聞",
   "articles": [
+    {
+      "slug": "philippines-bans-poultry-imports-california-germany-bird-flu-h5n1-dec-2026",
+      "country": "フィリピン",
+      "category": "貿易・物流",
+      "title": "フィリピン、米カリフォルニア州産の家きん輸入を停止 鳥インフルでドイツ産に続く措置",
+      "lead": "フィリピン農業省は、鳥インフルエンザの発生を理由に、米カリフォルニア州産の鶏などの家きんと肉、卵、ひなの輸入を一時的に止めた。12月15日付で止めたドイツ産に続く措置となる。新しい輸入許可の発行も止めるため、食品会社や外食の仕入れ先の見直しにつながる可能性がある。",
+      "dataFigure": "3郡",
+      "dataLabel": "鳥インフルが確認されたカリフォルニア州の郡の数",
+      "dataSource": "フィリピン・スター、2026年12月31日",
+      "sources": [
+        {
+          "name": "The Philippine Star",
+          "title": "Philippine bans poultry imports from Germany, California",
+          "url": "https://www.philstar.com/business/2026/12/31/2580026/philippine-bans-poultry-imports-germany-california",
+          "date": "2026-12-31"
+        },
+        {
+          "name": "GMA News Online",
+          "title": "PH suspends imports of poultry products from Germany and California, USA",
+          "url": "https://www.gmanetwork.com/news/money/economy/1014201/ph-suspends-imports-of-poultry-products-from-germany-and-california-usa/story/",
+          "date": "2026-12-31"
+        },
+        {
+          "name": "Daily Tribune",
+          "title": "Philippines shuts out German poultry over bird flu",
+          "url": "https://tribune.net.ph/2026/12/16/philippines-shuts-out-german-poultry-over-bird-flu",
+          "date": "2026-12-16"
+        }
+      ],
+      "seoTitle": "フィリピン、米加州産の家きん輸入を停止",
+      "seoDescription": "フィリピン農業省が鳥インフルエンザを理由に、米カリフォルニア州産の家きんの輸入を止めた。ドイツ産に続く措置である。対象の品目と例外、食品・外食の企業への影響を解説する。",
+      "tags": [
+        "フィリピン",
+        "農業省",
+        "鳥インフルエンザ",
+        "家きん",
+        "輸入停止",
+        "食品"
+      ],
+      "articleType": "news",
+      "language": "ja",
+      "summaryHtml": "<ul><li>カリフォルニア州では、ロサンゼルス、フレズノ、スタニスラウスの3郡で発生した。</li><li>止める対象は、生きた家きんと野鳥、肉、初生ひな、卵、精液である。</li><li>対象品の検疫の輸入許可は、審査と発行を止める。</li><li>通達の発効前に船積みされた貨物や、港で受理された貨物は、認められる場合がある。</li></ul>",
+      "bodyHtml": "<h3>州を単位に止める仕組み</h3><p>米国全体ではなくカリフォルニア州だけを止めるのは、発生した地域を区切って扱う両国の2016年の合意があるためである。3郡での発生を受け、州の全体が対象になった。ほかの州からの輸入は、今回の措置の対象に含まれない。</p><p>ドイツでは、北東部のメクレンブルク・フォアポンメルン州で11月4日に発生が確認され、12月1日に国際獣疫事務局（WOAH）へ報告された。こちらは国の全体が対象で、農業省の通達は12月15日付である。</p><h3>加熱した製品は扱いが異なる</h3><p>すでに承認された許可も、生きた家きんと野鳥については取り消す。一方、加熱処理をした製品は没収の対象としない。ウイルスは加熱で感染力を失うため、生の肉やひなと分けて扱っているとみられる。</p><p>ドイツ産では、11月20日以前に処理や生産をした輸送中の貨物の受け入れを認めた。カリフォルニア州産の通達の番号や発効日は、確認できた報道には書かれていない。貨物を抱える企業は、通関業者に扱いを確かめる必要がある。</p><h3>仕入れ先を分ける備えを</h3><p>影響の大きさは、対象の産地からどれだけ仕入れているかで変わる。確認した報道には、カリフォルニア州とドイツからの輸入量は示されていない。このため、国内の鶏肉の価格がすぐに上がるとまでは言えない。</p><p>日系の食品会社や外食店では、冷凍の鶏肉や卵の加工品の産地を点検しておきたい。輸入業者に任せている場合も、契約書に代わりの産地の定めがあるかを確かめると、急な停止に備えやすい。ひなを輸入する養鶏の会社では、生産の計画に影響が出る可能性がある。</p><p>再開の時期は示されていない。発生地の清浄化が確認され、農業省が解除を決めるかどうかが、次の焦点となる。</p>",
+      "publishAt": "2026-12-31T20:50:00+09:00",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/philippines-bans-poultry-imports-california-germany-bird-flu-h5n1-dec-2026.png"
+    },
+    {
+      "slug": "philippines-hog-repopulation-p1-6-billion-first-500-gilts-delivered-bulacan",
+      "country": "フィリピン",
+      "category": "企業・産業",
+      "title": "フィリピン、16億ペソの養豚再建事業が始動 繁殖用の雌豚500頭をブラカン州に初納入",
+      "lead": "フィリピン農業省は、アフリカ豚熱（ASF）で減った豚の頭数を戻す16億ペソ（約41億円）の事業で、最初の繁殖用の雌豚500頭を納入した。全体では約3万2,000頭を農場に配る。輸入に頼る豚肉の供給を国内で立て直す試みで、食品や飼料を扱う企業の調達にも関わる。",
+      "dataFigure": "16億ペソ",
+      "dataLabel": "養豚再建事業の規模",
+      "dataSource": "GMAニュース、2026年12月30日",
+      "sources": [
+        {
+          "name": "GMA News Online",
+          "title": "DA completes delivery of 500 breeding pigs under P1.6B hog recovery program",
+          "url": "https://www.gmanetwork.com/news/money/economy/1014102/da-completes-delivery-of-500-breeding-pigs-under-p1-6b-hog-recovery-program/story/",
+          "date": "2026-12-30"
+        },
+        {
+          "name": "Daily Tribune",
+          "title": "DA starts P1.6-billion push in rebuilding hog industry",
+          "url": "https://tribune.net.ph/2026/12/30/da-starts-p16-billion-push-in-rebuilding-hog-industry",
+          "date": "2026-12-30"
+        },
+        {
+          "name": "The Manila Times",
+          "title": "DA's P1.6-B swine repopulation program begins",
+          "url": "https://www.manilatimes.net/2026/12/31/business/das-p16-b-swine-repopulation-program-begins/2499411",
+          "date": "2026-12-31"
+        },
+        {
+          "name": "フィリピン農業省",
+          "title": "DA extends pork import safeguard, grants processors limited exemption",
+          "url": "https://www.da.gov.ph/da-extends-pork-import-safeguard-grants-processors-limited-exemption/",
+          "date": "2026-12-28"
+        }
+      ],
+      "seoTitle": "フィリピンの養豚再建、雌豚500頭を初納入",
+      "seoDescription": "フィリピン農業省が16億ペソの養豚再建事業で、最初の雌豚500頭を納入した。頭数を1,300万頭に戻す目標と、感染の再発という課題、食品・飼料を扱う日系企業への影響を解説する。",
+      "tags": [
+        "フィリピン",
+        "農業省",
+        "アフリカ豚熱",
+        "養豚",
+        "豚肉",
+        "ブラカン州"
+      ],
+      "articleType": "news",
+      "language": "ja",
+      "summaryHtml": "<ul><li>500頭は12月21〜23日に、ブラカン州サンイルデフォンソの農場に届いた。</li><li>飼育頭数はASFの流行で、約1,300万頭から約800万頭に減った。</li><li>農業省は2028年までに600万頭を増やす計画である。</li><li>参加する農場には、登録と一定の水準の防疫が求められる。</li></ul>",
+      "bodyHtml": "<h3>増やす農場を通じて広げる</h3><p>最初の納入先は、ベターデイズ・ライブストック・ファーム（Betterdays Livestock Farm）である。ヌエバエシハ州のJGアグロベンチャーズ（JG Agroventures Inc.）が、畜産局の契約先であるGEMCOを通じて豚を供給した。</p><p>配るのは食肉用ではなく、子豚を産ませるための若い雌豚である。条件を満たした繁殖農場などに置き、そこから増えた豚を広げていく。店頭の豚肉が増えるまでには、妊娠と肥育の期間を挟むことになる。</p><h3>防疫を参加の条件に</h3><p>国内でASFが初めて確認されたのは2019年9月である。豚を増やしても、感染が再び広がれば投じた資金は失われる。このため参加する農場には、畜産局への登録や、認められた区域での操業、一定以上の防疫の水準を求めた。</p><p>フランシスコ・ティウ・ローレル（Francisco P. Tiu Laurel Jr.）農業長官は、頭数の回復には時間がかかるが、繁殖の基盤の立て直しから始まると説明している。16億ペソを投じる約3万2,000頭の配布は、頭数だけを見れば600万頭を増やす目標より大幅に少なく、繁殖でどこまで広がるかが鍵となる。民間の農場が自ら投資を再開するかどうかが、成否を分けるとみられる。</p><h3>食品・飼料の企業は供給の変化を注視</h3><p>政府は、一部の豚肉の輸入制限を2027年2月25日まで延ばした。食品加工会社には例外の枠がある。国内の供給が戻る前に輸入を絞れば、価格が上がりやすい。ハムやソーセージなどを作る食品会社や、日本食の外食店は、当面は仕入れの費用に注意が要る。</p><p>一方、頭数の回復が進めば、飼料や動物用の医薬品、消毒の設備、豚舎の機器の需要が増える。防疫の水準が参加の条件となったことで、衛生管理の製品や技術を持つ日系企業には商機が生まれる可能性がある。</p><p>今後は、残りの雌豚の配布の速さと、配布先での感染の有無が焦点となる。</p>",
+      "chart": {
+        "bars": [
+          {
+            "label": "流行前",
+            "value": 1300,
+            "display": "1,300万"
+          },
+          {
+            "label": "流行後",
+            "value": 800,
+            "display": "800万"
+          }
+        ]
+      },
+      "publishAt": "2026-12-31T20:40:00+09:00",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/philippines-hog-repopulation-p1-6-billion-first-500-gilts-delivered-bulacan.png"
+    },
+    {
+      "slug": "malaysia-mitsubishi-materials-jag-appliance-recycling-mou-not-extended-dec-2026",
+      "country": "マレーシア",
+      "category": "企業・産業",
+      "title": "三菱マテリアル、マレーシアの家電リサイクル合弁の検討を終了 地場JAGと覚書延長せず",
+      "lead": "三菱マテリアルと、マレーシアのリサイクル会社JAGの子会社は、使用済み家電の再資源化をめぐる覚書を12月31日の期限で終え、延長しないことで合意した。JAGが証券取引所に開示した。採算性と規制の状況が理由で、日系企業の環境事業が制度の整備に左右される例となった。",
+      "dataFigure": "12月31日",
+      "dataLabel": "家電リサイクルの覚書の期限",
+      "dataSource": "ダガン・ニュース、2026年12月31日",
+      "sources": [
+        {
+          "name": "DagangNews",
+          "title": "JAG, Mitsubishi Materials batalkan rancangan usaha sama kitar semula perkakas rumah di Malaysia",
+          "url": "https://www.dagangnews.com/article/terkini/jag-mitsubishi-materials-batalkan-rancangan-usaha-sama-kitar-semula-perkakas-rumah-di-malaysia-80065",
+          "date": "2026-12-31"
+        },
+        {
+          "name": "KLSE Screener（The Edgeの配信）",
+          "title": "Nexgram, Duopharma, Inta Bina, Teladan, Pekat, Bina Darulaman, JAG & Samchem",
+          "url": "https://www.klsescreener.com/v2/news/view/1846780/nexgram-duopharma-inta-bina-teladan-pekat-bina-darulaman-jag-samchem",
+          "date": "2026-12-30"
+        },
+        {
+          "name": "TipRanks",
+          "title": "JAG Berhad, Mitsubishi Materials Agree Not to Extend MOU Beyond Dec. 31, 2026",
+          "url": "https://www.tipranks.com/news/company-announcements/jag-berhad-mitsubishi-materials-agree-not-to-extend-mou-beyond-dec-31-2026",
+          "date": "2026-12-30"
+        }
+      ],
+      "seoTitle": "三菱マテリアル、マレーシア合弁の検討終了",
+      "seoDescription": "三菱マテリアルとマレーシアのJAGが、家電リサイクルの合弁に向けた覚書を延長しないと決めた。採算性と規制の状況が理由。2024年からの経緯と、日系の環境事業への示唆を解説する。",
+      "tags": [
+        "マレーシア",
+        "三菱マテリアル",
+        "JAG",
+        "家電リサイクル",
+        "電子廃棄物"
+      ],
+      "articleType": "news",
+      "language": "ja",
+      "summaryHtml": "<ul><li>覚書は、三菱マテリアルとJAGの完全子会社ジャリン・メタル・インダストリーズが2024年7月10日に結んだ。</li><li>当初の期限は2025年12月31日で、1年延ばしていた。</li><li>終了の理由は、計画の現時点での事業としての成立性と、規制の状況である。</li><li>JAGは、見通しがはっきりすれば将来の協力を検討する余地があるとしている。</li></ul>",
+      "bodyHtml": "<h3>合弁の設立には至らず</h3><p>両社は、マレーシアで使用済みの家電を再資源化し、得られた素材を販売する合弁事業を検討していた。実現には、事業化の調査で採算が取れると確かめることと、リサイクルに関する新しい法律が整うことが条件となっていた。</p><p>今回終わるのは合弁に向けた検討であり、稼働中の事業をやめるわけではない。JAG（JAG Bhd）は、どの規制や費用が問題になったのかを具体的に示していない。三菱マテリアル（Mitsubishi Materials Corp）側の発表も、今回は確認できていない。</p><h3>家電リサイクルは制度が土台になる</h3><p>家電のリサイクルは、安定した量の使用済み製品を集められるかどうかで採算が決まりやすい。日本では法律に基づき、消費者が費用を負担し、小売店やメーカーが回収と再資源化を担う仕組みがある。</p><p>回収の責任や費用の分担が決まっていない国では、集まる量も処理の単価も読みにくい。マレーシアは電子廃棄物の輸入を禁じており、国内で出る分を集めることが前提になる。制度の見通しが立たない段階で大きな設備に投資する難しさが、今回の判断の背景にあるとみられる。</p><h3>日系企業は法律の動きを確認</h3><p>環境の規制が強まることを見込んで進出を検討する日系企業にとって、今回の例は参考になる。需要の見込みだけでなく、法律の成立の時期も計画に織り込む必要がある。</p><p>覚書の段階で期限を区切り、条件が整わなければ終える形は、損失を抑える方法でもある。合弁を検討する企業は、延長や中止を判断する基準を最初に決めておくことが有効とみられる。</p><p>今後の焦点は、マレーシアで家電の回収とリサイクルを定める法律がいつ整うかである。制度が固まれば、両社の協力が再び話し合われる可能性も残る。</p>",
+      "publishAt": "2026-12-31T20:30:00+09:00",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/malaysia-mitsubishi-materials-jag-appliance-recycling-mou-not-extended-dec-2026.png"
+    },
+    {
+      "slug": "thailand-household-debt-84-1-percent-gdp-q3-2026-seven-year-low-kresearch",
+      "country": "タイ",
+      "category": "経済",
+      "title": "タイの家計債務、7〜9月はGDP比84.1%で7年ぶり低さ 調査で52.9%が返済に苦慮",
+      "lead": "タイの家計債務は2026年7〜9月期に国内総生産（GDP）比84.1%となり、7年ぶりの低い水準に下がった。カシコン研究所が分析をまとめた。一方、同研究所の調査では借り手の52.9%が支出を削って返済したか、延滞を経験した。比率の改善が家計の余裕につながっていない。",
+      "dataFigure": "84.1%",
+      "dataLabel": "2026年7〜9月期の家計債務のGDP比",
+      "dataSource": "カシコン研究所、ザ・ネーション2026年12月31日",
+      "sources": [
+        {
+          "name": "The Nation",
+          "title": "Thai household debt ratio hits 7-year low but many struggle to repay",
+          "url": "https://www.nationthailand.com/business/economy/40075274",
+          "date": "2026-12-31"
+        },
+        {
+          "name": "HeadTopics（Prachachatの転載）",
+          "title": "ศูนย์วิจัยกสิกรไทย ชี้หนี้ครัวเรือนยังน่าห่วง เกินครึ่งตึงตัวในการชำระหนี้",
+          "url": "https://th.headtopics.com/news/362436413609361159477-91144390",
+          "date": "2026-12-30"
+        }
+      ],
+      "seoTitle": "タイの家計債務、GDP比84.1%に低下",
+      "seoDescription": "タイの家計債務はGDP比84.1%と7年ぶりの低さになった。それでも借り手の52.9%が返済に苦しむ。自動車ローンの減少と生活費の借り入れの増加から、日系企業への影響を読み解く。",
+      "tags": [
+        "タイ",
+        "家計債務",
+        "カシコン研究所",
+        "自動車ローン",
+        "個人消費"
+      ],
+      "articleType": "news",
+      "language": "ja",
+      "summaryHtml": "<ul><li>比率は前の四半期の85.0%から下がり、ピークだった2021年1〜3月期の95.5%を大きく下回る。</li><li>可処分所得に対する債務は1.48倍で、コロナ禍前の約1.4倍をなお上回る。</li><li>自動車・二輪車向けの債務は、前年同期から6.1%減った。</li><li>2027年の比率は81.0〜83.0%に下がると予測する。</li></ul>",
+      "bodyHtml": "<h3>比率は下がっても負担は重い</h3><p>カシコン研究所（KResearch）は、カシコン銀行系の調査機関である。7〜9月期の84.1%という比率は、債務の伸びが経済の伸びより小さければ下がる。家計が借金を大きく減らしたことを、必ずしも意味しない。</p><p>11〜12月の調査では、過去1年に支出を削って返済したか、延滞した人が52.9%を占めた。収入が途絶えた時の備えが3カ月分以下しかない人が83.1%に上った。調査の対象は403人と多くはないが、収入が少し減るだけで返済が滞りかねない家計の姿がうかがえる。</p><h3>自動車が減り、生活費の借り入れが増える</h3><p>使い道で見ると、クレジットカードと個人ローンは2.7%増え、そのほかの消費者向けローンは4.3%増えた。住宅などの不動産向けは1.3%の増加だった。研究所は、一部の家計がなお日々の支出を借り入れに頼っているとみる。</p><p>貸し手では、商業銀行の残高が2.1%減る一方、貯蓄協同組合は3.9%、政府系の金融機関は1.7%増えた。研究所は、債務の伸びが1%を下回る背景に、借り入れへの慎重さや一部の家計の借りにくさがある可能性を指摘する。借り手が銀行からほかの窓口に移っていることも考えられる。</p><h3>日系の自動車・金融に影響</h3><p>自動車や二輪車向けの債務の減少は、新しい購入が弱いことや、ローンの審査が通りにくいことを映しているとみられる。タイで高いシェアを持つ日系の自動車メーカーと販売金融会社にとっては、需要の戻りの鈍さを示す材料となる。</p><p>小売りや外食でも、返済を優先する家計が支出を抑える状況が続けば、値上げは通りにくい。価格を抑えた商品や、分割払いの条件が売れ行きを左右しそうだ。</p><p>研究所の予測どおりなら、比率は2027年も下がる。ただし、貸し出しを絞った結果の低下であれば、消費には逆風となる。比率だけでなく、延滞の割合と所得の伸びを合わせて見る必要がある。</p>",
+      "chart": {
+        "bars": [
+          {
+            "label": "21年1-3",
+            "value": 95.5,
+            "display": "95.5%"
+          },
+          {
+            "label": "26年4-6",
+            "value": 85,
+            "display": "85.0%"
+          },
+          {
+            "label": "26年7-9",
+            "value": 84.1,
+            "display": "84.1%"
+          }
+        ]
+      },
+      "publishAt": "2026-12-31T20:20:00+09:00",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/thailand-household-debt-84-1-percent-gdp-q3-2026-seven-year-low-kresearch.png"
+    },
+    {
+      "slug": "indonesia-kipk-labor-intensive-credit-eased-25-workers-11-sectors-dec-2026",
+      "country": "インドネシア",
+      "category": "企業・産業",
+      "title": "インドネシア、労働集約型産業向け融資の条件を緩和 従業員25人から、対象は11業種に",
+      "lead": "インドネシア政府は12月29日、労働集約型産業向けの優遇融資「KIPK」の新しい条件を周知した。最低の従業員数を50人から25人に下げ、対象を6業種から11業種に広げる。2026年の実行額は直近の追加分を含めても目標の4割強にとどまり、中小の工場の設備投資を促せるかが問われる。",
+      "dataFigure": "25人",
+      "dataLabel": "KIPKの対象となる最低の従業員数",
+      "dataSource": "コンパス、2026年12月29日",
+      "sources": [
+        {
+          "name": "Kompas.com",
+          "title": "Pemerintah Permudah Kredit Industri Padat Karya, Minimal Punya 25 Pekerja",
+          "url": "https://money.kompas.com/read/2026/12/29/204856126/pemerintah-permudah-kredit-industri-padat-karya-minimal-punya-25-pekerja",
+          "date": "2026-12-29"
+        },
+        {
+          "name": "Kontan",
+          "title": "Syarat kredit industri padat karya dipermudah, cek & segera manfaatkan",
+          "url": "https://nasional.kontan.co.id/news/syarat-kredit-industri-padat-karya-dipermudah-cek-segera-manfaatkan",
+          "date": "2026-12-30"
+        },
+        {
+          "name": "detikFinance",
+          "title": "Industri Padat Karya Dapat Kemudahan Kredit, Ini Rinciannya",
+          "url": "https://finance.detik.com/industri/d-8819005/industri-padat-karya-dapat-kemudahan-kredit-ini-rinciannya",
+          "date": "2026-12-29"
+        }
+      ],
+      "seoTitle": "インドネシアの優遇融資、従業員25人から",
+      "seoDescription": "インドネシア政府が労働集約型産業向けの優遇融資KIPKの条件を緩めた。従業員は25人から、対象は11業種に広がる。融資の枠と実績、日系の製造業の取引先への影響を解説する。",
+      "tags": [
+        "インドネシア",
+        "KIPK",
+        "労働集約型産業",
+        "中小企業",
+        "設備投資",
+        "経済担当調整省"
+      ],
+      "articleType": "news",
+      "language": "ja",
+      "summaryHtml": "<ul><li>新しく化学、電気・電子、運輸・倉庫など5業種が対象に加わった。</li><li>投資向けの融資の上限は100億ルピア（約8,900万円）である。</li><li>政府は利子の年5%分を引き続き補給する。</li><li>2026年の実行額は、12月17日の時点で2,013.8億ルピア（約18億円）、その後の追加分を含めて約2,298億ルピア（約20億円）である。</li></ul>",
+      "bodyHtml": "<h3>10月の規則を年末に周知</h3><p>根拠となるのは、経済担当調整相の2026年第10号の規則である。10月5日付で出され、2025年の規則を改めた。今回は新たな決定ではなく、内容を事業者に広く知らせるための説明に当たる。</p><p>対象は6業種から11業種に増えた。従業員は、25人以上の雇用を12カ月続けていることが条件となる。加わった5業種は、雑貨・手工芸、化学、電気・電子、クリエイティブ・デジタル、運輸・倉庫である。運転資金は5億ルピア超から20億ルピア（約445万〜1,780万円）までを借りられる。</p><p>機械を買う時の頭金は、小企業は10%に下げ、中企業は25%に据え置いた。使用年数が2年以内の機械については、新しい機械を買わなくても再融資を受けられる。</p><h3>低い利用率が見直しの背景に</h3><p>2026年の融資の目標は5,495.1億ルピア（約49億円）で、12月17日までの実行額はその36.65%、借り手は81先だった。その後の追加の実行分を加えても、91先、約2,298億ルピア（約20億円）で、目標の41.82%にとどまる。従業員の条件を満たす企業が限られ、対象の業種も狭かったことが、利用が伸びない一因とみられる。</p><p>地域と貸し手の偏りも大きい。融資の91.90%がジャワ島に集まり、95.53%を国営銀行の3行が占めた。条件を緩めても、地方の銀行が扱いを増やさなければ、効果は限られる可能性がある。</p><h3>日系企業は仕入れ先の資金繰りに注目</h3><p>借りるには、これまでの返済に問題がないことが必要で、銀行の審査も残る。受け手の基準を定める工業相の規則の改正は、調整を終えたものの、まだ公布・施行されていない。申請の前に適用の状況を確かめる必要がある。</p><p>日系の製造業にとっては、自社よりも現地の仕入れ先が使う制度として意味を持つ。電気・電子や化学が加わったため、部品や材料を納める中小の工場が古い機械を入れ替えやすくなる。品質や納期の改善を求める際に、制度の利用を勧めることも選択肢となる。</p><p>外資が入る企業が対象になるかどうかは、確認した報道には書かれていない。利用を考える場合は、取引のある国営銀行などに条件を直接確かめる必要がある。</p>",
+      "chart": {
+        "bars": [
+          {
+            "label": "改正前",
+            "value": 50,
+            "display": "50人"
+          },
+          {
+            "label": "改正後",
+            "value": 25,
+            "display": "25人"
+          }
+        ]
+      },
+      "publishAt": "2026-12-31T20:10:00+09:00",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/indonesia-kipk-labor-intensive-credit-eased-25-workers-11-sectors-dec-2026.png"
+    },
+    {
+      "slug": "singapore-mom-jobs-in-demand-2026-civil-engineers-top-pmet-vacancies",
+      "country": "シンガポール",
+      "category": "経済",
+      "title": "シンガポールの専門職求人、2026年は土木技術者が首位 建設業の求人は1万300件に増加",
+      "lead": "シンガポール人材開発省（MOM）は12月30日、2026年に求人の多い職種を公表した。専門職や管理職では土木技術者が首位となり、営業職とソフトウエア開発者を上回った。求人全体は前年から減るなかで建設業は増えており、技術者を採る日系企業にも競争の激化が及びそうだ。",
+      "dataFigure": "1万300件",
+      "dataLabel": "建設業の求人数（2026年9月）",
+      "dataSource": "CNA、2026年12月31日",
+      "sources": [
+        {
+          "name": "シンガポール人材開発省",
+          "title": "Jobs in Demand 2026",
+          "url": "https://stats.mom.gov.sg/publications/infographic-jobs-in-demand-2026/",
+          "date": "2026-12-30"
+        },
+        {
+          "name": "シンガポール人材開発省",
+          "title": "Top Job Vacancies in 2026",
+          "url": "https://isomer-user-content.by.gov.sg/411/07e78e3a-0310-4e29-9512-10bc27ebfe77/mrsd-Jobs-in-Demand-2026.pdf",
+          "date": "2026-12-30"
+        },
+        {
+          "name": "CNA",
+          "title": "Civil engineers top list of in-demand professional jobs in Singapore in 2026",
+          "url": "https://www.channelnewsasia.com/singapore/civil-engineers-sales-software-development-pmet-jobs-6744296",
+          "date": "2026-12-31"
+        }
+      ],
+      "seoTitle": "シンガポールの専門職求人、土木技術者が首位",
+      "seoDescription": "シンガポールの2026年の求人で、専門職は土木技術者が首位となった。求人全体が減るなか建設業は1万300件に増えた。職種別の内訳と、日系企業の採用への影響を解説する。",
+      "tags": [
+        "シンガポール",
+        "人材開発省",
+        "求人",
+        "土木技術者",
+        "建設業",
+        "採用"
+      ],
+      "articleType": "news",
+      "language": "ja",
+      "summaryHtml": "<ul><li>専門職の2位は営業・マーケティング・事業開発の幹部、3位はソフトウエアなどの開発者だった。</li><li>専門職以外では、建設作業員、ウエーター、清掃員の順に多かった。</li><li>建設業の求人は、前年の8,800件から1万300件に増えた。</li><li>全業種の求人は、6万7,800件から6万6,200件に減った。</li></ul>",
+      "bodyHtml": "<h3>全体が減るなかで建設が伸びる</h3><p>調査は2026年9月の時点の求人をまとめたもので、従業員25人以上の民間の事業所と公的部門が対象である。専門職や管理職などの求人は全体で3万8,200件から3万7,100件に減ったが、建設業では3,000件から3,500件に増えた。</p><p>背景には、建設活動の増加がある。建設建築庁（BCA）は1月、2027〜30年の建設需要を年平均390億〜460億シンガポールドル（約4兆8,600億〜5兆7,300億円）と見込んでいた。技術者の不足は一時的なものにとどまらない可能性がある。</p><h3>職種ごとの差が大きい</h3><p>建設業では、建設作業員の求人が2,210件、数量積算士が520件、現場の監督や職長が440件あった。設計だけでなく、費用の見積もりや現場の管理まで幅広い職種で人が足りない。</p><p>情報通信ではソフトウエア開発者が420件、データ科学者が220件だった。製造業では半導体の技術者が210件、専門サービスでは監査人が370件となった。いずれも暫定の値で、土木技術者については、今回の図解の資料に件数が示されていない。</p><h3>日系企業は採用と工期に注意</h3><p>シンガポールで工事を請け負う日系の建設会社や設備会社は、技術者の採用で現地の大手や公的機関と競うことになる。給与の水準だけでなく、資格の取得の支援や担当できる工事の内容が、人を引き付ける条件になりそうだ。</p><p>工場やオフィスの新設を考える企業にも影響は及ぶ。施工会社の人手が足りなければ、見積もりの額が上がり、工期も延びやすい。発注の時期を早め、技術者の配置を契約の前に確かめることが有効とみられる。</p><p>外国人を雇う場合は、就労ビザの条件も関わる。求人の多さがそのままビザの取りやすさを意味するわけではなく、採用の計画は制度の変更と合わせて見直す必要がある。</p>",
+      "chart": {
+        "bars": [
+          {
+            "label": "25年9月",
+            "value": 8800,
+            "display": "8,800件"
+          },
+          {
+            "label": "26年9月",
+            "value": 10300,
+            "display": "10,300件"
+          }
+        ]
+      },
+      "publishAt": "2026-12-31T20:00:00+09:00",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/singapore-mom-jobs-in-demand-2026-civil-engineers-top-pmet-vacancies.png"
+    },
+    {
+      "slug": "thailand-minor-sells-amsterdam-madrid-hotels-debt-repayment-23-4-billion-baht",
+      "country": "タイ",
+      "category": "観光・航空",
+      "title": "タイのミノー、欧州2ホテルをスペイン投資家に売却 債務返済は最大234億バーツに",
+      "lead": "タイのホテル大手ミノー・インターナショナルは、アムステルダムとマドリードのホテル2軒をスペインの投資家グループに売却した。調達会社の売却の手取りや余剰資金も合わせ、債務を最大234億バーツ（約1,116億円）返済する。ホテルの運営は続け、資産を軽くして財務を立て直す動きが鮮明になった。",
+      "dataFigure": "234億バーツ",
+      "dataLabel": "資産売却の手取りと余剰資金による債務返済の最大額",
+      "dataSource": "ザ・ネーション、2026年12月31日",
+      "sources": [
+        {
+          "name": "The Nation",
+          "title": "Minor sells Amsterdam and Madrid hotels to Spanish investors",
+          "url": "https://www.nationthailand.com/business/corporate/40075260",
+          "date": "2026-12-31"
+        },
+        {
+          "name": "Kaohoon International",
+          "title": "Minor International Sells Two European Hotels to Broaden Balance Sheet Deleveraging Plan",
+          "url": "https://www.kaohooninternational.com/markets/597451",
+          "date": "2026-12-30"
+        },
+        {
+          "name": "Thansettakij",
+          "title": "MINT ขาย Coperama ให้ Aramark",
+          "url": "https://www.thansettakij.com/business/tourism/676101",
+          "date": "2026-12-18"
+        }
+      ],
+      "seoTitle": "タイのミノー、欧州の2ホテルを売却",
+      "seoDescription": "タイのミノーがアムステルダムとマドリードの2ホテルを売却した。債務返済は最大234億バーツとなる。運営を残して資産を手放す経営の意味と、ホテル業界や日系企業への示唆を解説する。",
+      "tags": [
+        "タイ",
+        "ミノー・インターナショナル",
+        "NHコレクション",
+        "ホテル",
+        "資産売却"
+      ],
+      "articleType": "news",
+      "language": "ja",
+      "summaryHtml": "<ul><li>売却したのは「NHコレクション」の2軒で、アムステルダムとマドリードにある。</li><li>10〜12月期の資産売却による手取りは、合わせて約162億バーツ（約773億円）を見込む。</li><li>調達会社を含む一連の取引の一時的な売却益は、約54億バーツ（約258億円）となる。</li><li>返済のうち約196億バーツ（約935億円）は、2026年末までに済ませる計画である。</li></ul>",
+      "bodyHtml": "<h3>所有をやめ、運営は続ける</h3><p>売り手は、ミノー（Minor International、MINT）が99.5%を持つ欧州の子会社である。買い手のグループは、スペインのバンキンター・インベストメント（Bankinter Investment SGIIC）が主導する。会社は12月30日に証券取引所へ開示した。</p><p>2軒は売却のあともブランドを変えず、ミノーの子会社が長期の契約で運営する。建物に資金を寝かせず、運営の手数料で稼ぐ形に移ることになる。ホテル業界では「アセットライト」と呼ばれる考え方である。</p><h3>返済の規模が当初から拡大</h3><p>ミノーは12月、欧州の調達会社コペラマを米アラマークに売却し、手取りと余剰資金で約120億バーツを返済するとしていた。今回示した最大234億バーツは、その分にホテルの売却の手取りと各地域の余剰資金を合わせた総額とみられ、別々に積み上がるものではない。</p><p>残りの約38億バーツ（約181億円）は、2027年の初めに返す。借り入れが減れば利息の負担も軽くなり、新しい契約の獲得や改装に回せる資金が増えるとみられる。</p><h3>一時的な利益は分けて見る</h3><p>売却益は、本業のもうけを示す中核の利益には含めない。最終的な額も、会計の処理と監査人の確認が終わるまで変わる可能性がある。10〜12月期の決算では、一時的な利益と、宿泊や飲食の実力を分けて読む必要がある。</p><p>ホテルごとの売却額は、確認できた報道では分からない。会社は、事業や財政の状態に重大な悪影響はないとしている。</p><p>日系の不動産会社や投資家にとっては、運営会社を残したまま建物を買う取引が増えるかどうかが注目点となる。ミノーと取引のある食品や設備の会社は、所有者が変わったあとの発注の窓口も確かめておきたい。</p>",
+      "chart": {
+        "bars": [
+          {
+            "label": "26年末",
+            "value": 196,
+            "display": "196億"
+          },
+          {
+            "label": "27年初め",
+            "value": 38,
+            "display": "38億"
+          }
+        ]
+      },
+      "publishAt": "2026-12-31T19:50:00+09:00",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/thailand-minor-sells-amsterdam-madrid-hotels-debt-repayment-23-4-billion-baht.png"
+    },
+    {
+      "slug": "indonesia-182-data-centers-800-mw-batam-nvidia-4-5-billion-project-construction",
+      "country": "インドネシア",
+      "category": "IT・スタートアップ",
+      "title": "インドネシア、データセンター182カ所で約800MW バタムの45億ドル案件は建設段階に",
+      "lead": "インドネシアのアイルランガ・ハルタルト経済担当調整相は年末、国内のデータセンターが182カ所、稼働容量が約800メガワットに達したと説明した。バタム島では、米エヌビディアの技術を使う45億ドル（約7,290億円）の案件が建設段階に入ったとしている。政府は高性能計算の管理規則も準備する。",
+      "dataFigure": "182カ所",
+      "dataLabel": "インドネシア国内のデータセンターの数",
+      "dataSource": "CNBCインドネシア、2026年12月30日",
+      "sources": [
+        {
+          "name": "CNBC Indonesia",
+          "title": "Airlangga: RI Punya 182 Pusat Data, Kapasitas Tembus 800 MW",
+          "url": "https://www.cnbcindonesia.com/tech/20261230145855-37-798473/airlangga-ri-punya-182-pusat-data-kapasitas-tembus-800-mw",
+          "date": "2026-12-30"
+        },
+        {
+          "name": "Katadata",
+          "title": "Ratusan Data Center di Jakarta hingga Batam Jadi Andalan Kejar Pertumbuhan 8%",
+          "url": "https://katadata.co.id/digital/teknologi/6b34e76bd0131/ratusan-data-center-di-jakarta-hingga-batam-jadi-andalan-kejar-pertumbuhan-8",
+          "date": "2026-12-30"
+        },
+        {
+          "name": "detikNews",
+          "title": "Airlangga Dorong Penguatan Data Center dan AI untuk Pacu Ekonomi 8%",
+          "url": "https://news.detik.com/berita/d-8821578/airlangga-dorong-penguatan-data-center-dan-ai-untuk-pacu-ekonomi-8",
+          "date": "2026-12-31"
+        },
+        {
+          "name": "Industry.co.id",
+          "title": "182 Data Center Indonesia Siap Pacu AI",
+          "url": "https://www.industry.co.id/read/161481/182-data-center-indonesia-siap-pacu-ai-kapasitas-800-mw-pipeline-1-3-gw-proyek-nvidia-us-4-5-miliar-jalan",
+          "date": "2026-12-31"
+        },
+        {
+          "name": "Katadata",
+          "title": "RI Berambisi Jadi Pusat Data Regional, Kapasitas Dibidik 4,2 GW",
+          "url": "https://katadata.co.id/finansial/makro/6b117b494d55d/ri-berambisi-jadi-pusat-data-regional-kapasitas-dibidik-4-2-gw",
+          "date": "2026-12-03"
+        }
+      ],
+      "seoTitle": "インドネシアのデータセンター182カ所に",
+      "seoDescription": "インドネシア政府は国内のデータセンターが182カ所、約800MWになったと説明した。バタム島の45億ドルの案件は建設段階。米国の半導体輸出規制への対応と、日系企業への影響を解説する。",
+      "tags": [
+        "インドネシア",
+        "データセンター",
+        "バタム島",
+        "エヌビディア",
+        "アイルランガ・ハルタルト",
+        "AI半導体"
+      ],
+      "articleType": "news",
+      "language": "ja",
+      "summaryHtml": "<ul><li>データセンターはジャカルタに94カ所、バタム島に16カ所ある。</li><li>投資の計画がある追加の容量は、最大1.3ギガワットに上る。</li><li>バタム島カビルの45億ドルの案件に向け、政府は経済特区を用意した。</li><li>高性能計算を管理する規則も準備している。</li></ul>",
+      "bodyHtml": "<h3>首都に集中、バタムが次の拠点に</h3><p>カ所数で見ると、全体の半分強がジャカルタにある。バタム島は1割に満たないが、シンガポールの対岸という立地から、大型の投資の受け皿になりつつある。カビル（Kabil）の案件は、その代表例である。</p><p>45億ドルの案件は、エヌビディア（NVIDIA）の技術を使う計画と説明されている。同社が出資するかどうかや、事業者の名前は、今回確認した報道には出ていない。</p><h3>米国の規制を意識した説明</h3><p>アイルランガ・ハルタルト（Airlangga Hartarto）氏は、エヌビディア製の半導体は国内のデータセンターで使うもので、国外に売るためではないと述べた。米国がAI向け半導体の輸出の管理を強めるなか、転売への懸念を打ち消すねらいがあるとみられる。</p><p>米国との貿易協定にはデジタル分野の条項があり、同氏は自国の立場を比較的安全だと説明した。政府は戦略的な物資の貿易管理も強める方針である。米アマゾン・ウェブ・サービス（AWS）が再生品の画像処理半導体を持ち込む計画については、技術と安全、規制の面から検討を続けている。</p><h3>電力と規則が計画を左右</h3><p>追加の計画がすべて実現すれば、容量はいまの約800メガワットから2倍を超える規模になる。ただし、計画の段階の数字であり、電力の確保や資金の調達によって変わり得る。一方、通信デジタル省は12月3日、2026年の容量の見通しを580〜650メガワットと説明しており、今回の数字とは開きがある。集計の基準の違いは、確認した報道からは分からない。政府は年8%を超える経済成長を目標に掲げ、データセンターをその支えの一つと位置づける。</p><p>日系企業には、設備の納入や建設、電源の供給で参入の余地がある。クラウドを使う側の企業にとっても、国内に処理の拠点が増えれば、データの保管先の選択肢が広がる。</p><p>一方、高性能計算の管理規則の中身はまだ示されていない。利用者の確認や用途の報告が求められる可能性もあり、AI向けの設備を使う企業は、規則の案が出た段階で影響を点検する必要がある。</p>",
+      "chart": {
+        "bars": [
+          {
+            "label": "ジャカルタ",
+            "value": 94,
+            "display": "94カ所"
+          },
+          {
+            "label": "バタム",
+            "value": 16,
+            "display": "16カ所"
+          }
+        ]
+      },
+      "publishAt": "2026-12-31T19:40:00+09:00",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/indonesia-182-data-centers-800-mw-batam-nvidia-4-5-billion-project-construction.png"
+    },
+    {
+      "slug": "vietnam-foxconn-370-million-dollars-ev-component-unit-quang-ninh-dec-2026",
+      "country": "ベトナム",
+      "category": "企業・産業",
+      "title": "鴻海、ベトナムのEV部品子会社に3.7億ドル追加出資 累計6.3億ドル、クアンニン省で増強",
+      "lead": "電子機器の受託製造で世界的な大手の台湾・鴻海精密工業（Hon Hai、フォックスコン）が、ベトナム北部クアンニン省の電気自動車（EV）部品子会社に3億7,000万ドル（約599億円）を追加で出資する。取締役会が12月29日に承認した。北部で進むEV関連の部品供給網づくりを後押しするとみられる。",
+      "dataFigure": "3.7億ドル",
+      "dataLabel": "EV部品子会社への追加の出資額",
+      "dataSource": "VnEconomy、2026年12月31日",
+      "sources": [
+        {
+          "name": "VnEconomy",
+          "title": "Foxconn đầu tư thêm 370 triệu USD vào đơn vị EV tại Việt Nam",
+          "url": "https://vneconomy.vn/foxconn-dau-tu-them-370-trieu-usd-vao-don-vi-ev-tai-viet-nam.htm",
+          "date": "2026-12-31"
+        },
+        {
+          "name": "Vietstock",
+          "title": "Hon Hai (Foxconn) góp thêm 370 triệu USD vào công ty linh kiện xe điện tại Quảng Ninh",
+          "url": "https://vietstock.vn/2026/12/hon-hai-foxconn-gop-them-370-trieu-usd-vao-cong-ty-linh-kien-xe-dien-tai-quang-ninh-768-1529195.htm",
+          "date": "2026-12-30"
+        },
+        {
+          "name": "CafeF",
+          "title": "Ông lớn \"đứng sau\" iPhone duyệt chi hơn 9.600 tỷ đồng để xây nhà máy mới",
+          "url": "https://cafef.vn/ong-lon-dung-sau-iphone-duyet-chi-hon-9600-ty-dong-de-xay-nha-may-moi-san-xuat-linh-kien-xe-dien-tai-viet-nam-188261230110556358.chn",
+          "date": "2026-12-30"
+        },
+        {
+          "name": "Znews",
+          "title": "Foxconn rót 370 triệu USD vào doanh nghiệp linh kiện xe điện Việt Nam",
+          "url": "https://znews.vn/foxconn-rot-370-trieu-usd-vao-doanh-nghiep-linh-kien-xe-dien-viet-nam-post1707010.html",
+          "date": "2026-12-30"
+        }
+      ],
+      "seoTitle": "鴻海、ベトナムEV部品に3.7億ドル出資",
+      "seoDescription": "鴻海がベトナム北部クアンニン省のEV部品子会社に3億7,000万ドルを追加出資する。累計は約6.3億ドルで、新工場の建設に充てると伝えられる。北部の供給網と日系の部品メーカーへの影響を解説する。",
+      "tags": [
+        "ベトナム",
+        "鴻海精密工業",
+        "フォックスコン",
+        "クアンニン省",
+        "電気自動車",
+        "ソンコアイ工業団地"
+      ],
+      "articleType": "news",
+      "language": "ja",
+      "summaryHtml": "<ul><li>出資先は、鴻海が全額を持つフォックスコンEVエナジー＆コンポーネント（FEVC）である。</li><li>今回を含む出資の累計は、約6.3億ドル（約1,020億円）になる。</li><li>シンガポールの子会社を通じ、自己資金で払い込む。</li><li>資金は新しい工場の建設に充てると報じられている。</li></ul>",
+      "bodyHtml": "<h3>8月に続く大型の出資</h3><p>FEVC（Foxconn EV Energy & Component (Vietnam)）は2023年7月に設立され、クアンニン省のソンコアイ工業団地に拠点を置く。電子部品のほか、EVの充電設備や充電の制御装置などを手がける。</p><p>鴻海は2026年8月にも、この会社に1億1,400万ドル（約185億円）を出資していた。今回の3億7,000万ドル（3.7億ドル）は、その3倍を超える。設立から3年余りで、累計の出資額の半分以上を今回の1回で積む計算になり、生産を本格的に広げる段階に入ったとみられる。</p><h3>資金の出どころと手続き</h3><p>出資はシンガポールの子会社フォックスコン・シンガポール（Foxconn Singapore Pte Ltd）を通じて行う。鴻海は長期の投資が目的だと説明し、台湾証券取引所で開示した。現地の報道によると、台湾の当局は10月28日にこの増資の計画を承認していた。</p><p>新工場の完成時期や生産能力、納入先は、確認できた報道では示されていない。追加の出資がそのまま受注の増加を意味するわけではない点には注意が要る。</p><h3>日系の部品メーカーには商機と競争</h3><p>クアンニン省は中国と国境を接し、部品を陸路で運び込みやすい位置にある。大手の受託製造会社が工場を増やせば、金型、樹脂部品、検査装置などの調達が現地で増える可能性がある。北部に拠点を持つ日系の部品メーカーにとっては、新しい納入先となり得る。</p><p>一方、同じ地域で技術者や工員の採用が重なれば、人手の確保は難しくなる。賃金の上昇や転職の増加につながることも考えられ、周辺の工業団地に入る企業は採用の条件を見直す必要が出てきそうだ。</p><p>今後は、新工場の着工と建設許可の手続き、そして充電設備など製品ごとの生産の計画が焦点となる。</p>",
+      "chart": {
+        "bars": [
+          {
+            "label": "8月",
+            "value": 1.14,
+            "display": "1.14億ドル"
+          },
+          {
+            "label": "今回",
+            "value": 3.7,
+            "display": "3.7億ドル"
+          }
+        ]
+      },
+      "publishAt": "2026-12-31T19:30:00+09:00",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/vietnam-foxconn-370-million-dollars-ev-component-unit-quang-ninh-dec-2026.png"
+    },
+    {
+      "slug": "singapore-siic-environment-privatisation-offer-hk2-shanghai-industrial-sgx",
+      "country": "シンガポール",
+      "category": "企業・産業",
+      "title": "上海実業の連合、シンガポール上場の水処理SIICを非公開化へ 1株2香港ドルで提案",
+      "lead": "シンガポールと香港に上場する水処理会社SIICエンバイロメントに、支配株主の上海実業グループ主導の連合が非公開化を提案した。買い取り額は最大約21.7億香港ドル（約448億円）。低い流動性と上場の費用が理由で、両市場から姿を消す可能性がある。",
+      "dataFigure": "2香港ドル",
+      "dataLabel": "1株当たりの買い取り価格",
+      "dataSource": "ビジネス・タイムズ、2026年12月31日",
+      "sources": [
+        {
+          "name": "The Business Times",
+          "title": "SIIC Environment up 15.1% after controlling shareholder launches privatisation offer at HK$2 a share",
+          "url": "https://www.businesstimes.com.sg/companies-markets/siic-environment-15-1-after-controlling-shareholder-launches-privatisation-offer-hk2-share",
+          "date": "2026-12-31"
+        },
+        {
+          "name": "TipRanks",
+          "title": "SIIC Environment Enters Agreement for Proposed Privatisation at HK$2.000 Per Share",
+          "url": "https://www.tipranks.com/news/company-announcements/siic-environment-enters-agreement-for-proposed-privatisation-at-hk2-000-per-share",
+          "date": "2026-12-30"
+        },
+        {
+          "name": "TipRanks",
+          "title": "SIIC Green Environmental Investment Proposes SIIC Environment Privatization at HK$2.000 a Share",
+          "url": "https://www.tipranks.com/news/company-announcements/siic-green-environmental-investment-proposes-siic-environment-privatization-at-hk2-000-a-share",
+          "date": "2026-12-30"
+        }
+      ],
+      "seoTitle": "上海実業の連合、水処理SIICを非公開化へ",
+      "seoDescription": "シンガポールと香港に上場する水処理会社SIICエンバイロメントに、上海実業の連合が1株2香港ドルで非公開化を提案した。上場をやめる理由と、成立の条件、今後の日程を解説する。",
+      "tags": [
+        "シンガポール",
+        "SIICエンバイロメント",
+        "上海実業",
+        "非公開化",
+        "シンガポール取引所",
+        "水処理"
+      ],
+      "articleType": "news",
+      "language": "ja",
+      "summaryHtml": "<ul><li>連合は、発行済み株式の約42.1%に当たる約10.8億株を現金で買い取る。</li><li>シンガポールの株主が受け取る額は、1株0.3318シンガポールドル（約41円）となる。</li><li>会社全体の評価額は約51.5億香港ドル（約1,064億円）である。</li><li>成立の期限は2027年6月30日で、連合は価格を引き上げないとしている。</li></ul>",
+      "bodyHtml": "<h3>国有系の環境企業と組む</h3><p>買い手となるのは、香港の法人SIICグリーン・エンバイロメンタル・インベストメント（SIIC Green Environmental Investment Company Limited）である。上海実業（Shanghai Industrial Holdings）が間接的に85.01%を持ち、残りの14.99%を中国国有の中国節能環保集団（China Energy Conservation and Environmental Protection Group）の子会社が持つ。</p><p>両社は12月30日に提案を発表した。対象となる株式の買い取り総額は、最大で約21.7億香港ドルである。シンガポールの会社法に基づく「スキーム・オブ・アレンジメント」という方法を使う。株主や裁判所などの承認を得て、残りの株式をまとめて取得する仕組みである。</p><h3>上場を続ける利点が薄れた</h3><p>連合は理由として、株式の売買が少ないことを挙げた。会社は2017年に株式を割り当てて以来、市場で資金を集めていない。一方、2つの市場で上場を保つには、規制への対応などの費用がかかる。</p><p>提示した価格は、シンガポール市場の12月30日の終値0.265シンガポールドルを25.2%上回る。11月27日の終値0.173シンガポールドルと比べると、上乗せ幅は91.8%になる。12月31日の株価は一時18.9%高となったが、提示額を下回って取引を終えた。提案がまだ成立していないことも映しているとみられる。</p><h3>取引先は手続きの進み方を注視</h3><p>成立すれば、会社はシンガポール取引所から上場廃止となり、香港の上場も取り下げる。上場企業としての情報開示は減る見込みで、取引先にとっては財務の状況をつかむ手段が限られる可能性がある。</p><p>水処理や環境設備を手がける日系企業にとっては、資本の構成が変わる点も見逃せない。非公開化のあとは、上海実業側と中国節能環保集団の子会社が出資する法人が親会社となる。設備投資や調達の方針に影響する可能性もあるが、連合の事業計画の詳細は、確認できた報道では分からない。</p><p>今後は、株主総会と裁判所の手続きの日程が焦点となる。期限までに条件がそろわなければ、提案は効力を失う可能性がある。</p>",
+      "chart": {
+        "bars": [
+          {
+            "label": "11月27日",
+            "value": 0.173,
+            "display": "S$0.173"
+          },
+          {
+            "label": "12月30日",
+            "value": 0.265,
+            "display": "S$0.265"
+          },
+          {
+            "label": "提示額",
+            "value": 0.3318,
+            "display": "S$0.3318"
+          }
+        ]
+      },
+      "publishAt": "2026-12-31T19:20:00+09:00",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/singapore-siic-environment-privatisation-offer-hk2-shanghai-industrial-sgx.png"
+    },
+    {
+      "slug": "malaysia-bnm-medical-insurance-rules-july-2027-premium-cap-rm500000-minimum",
+      "country": "マレーシア",
+      "category": "金融・市場",
+      "title": "マレーシア中銀、医療保険の値上げに上限 27年7月から、補償額は50万〜300万リンギに",
+      "lead": "マレーシア中央銀行（BNM）は12月30日、医療保険の新しい規則を公表した。個人向けの値上げは原則、業界の医療保険金の伸びの3年平均が上限となる。2027年7月1日に発効し、既存の商品の値上げ上限は2029年から適用する。医療保険に入る駐在員や社員の負担に関わる。",
+      "dataFigure": "50万リンギ",
+      "dataLabel": "個人向け医療保険（MediAsasを除く）の年間限度額の下限",
+      "dataSource": "The Edge Malaysia、2026年12月31日",
+      "sources": [
+        {
+          "name": "マレーシア中央銀行",
+          "title": "Policy Document on Medical and Health Insurance/Takaful Business",
+          "url": "https://www.bnm.gov.my/news/policy-document-on-medical-and-health-insurancetakaful-business/",
+          "date": "2026-12-30"
+        },
+        {
+          "name": "The Star",
+          "title": "Bank Negara sets limit on medical insurance premium increases",
+          "url": "https://www.thestar.com.my/business/business-news/2026/12/31/bank-negara-sets-limit-on-medical-insurance-premium-increases",
+          "date": "2026-12-31"
+        },
+        {
+          "name": "The Edge Malaysia",
+          "title": "BNM sets medical premium hikes against three-year average claims inflation under revised MHIT rules",
+          "url": "https://theedgemalaysia.com/node/831568",
+          "date": "2026-12-31"
+        },
+        {
+          "name": "The Edge Malaysia",
+          "title": "BNM sets RM500,000 minimum, RM3 mil default cap to curb excessive medical coverage",
+          "url": "https://theedgemalaysia.com/node/831591",
+          "date": "2026-12-31"
+        }
+      ],
+      "seoTitle": "マレーシア中銀、医療保険の値上げに上限",
+      "seoDescription": "マレーシア中銀が医療保険の新規則を公表した。個人向けの値上げは医療保険金の伸びの3年平均が上限で、年間限度額はMediAsasを除き50万〜300万リンギ。駐在員や企業への影響を解説する。",
+      "tags": [
+        "マレーシア",
+        "マレーシア中央銀行",
+        "医療保険",
+        "タカフル",
+        "MediAsas"
+      ],
+      "articleType": "news",
+      "language": "ja",
+      "summaryHtml": "<ul><li>新規則は、一部の条項を除いて2027年7月1日に発効する。</li><li>個人向けの保険料の改定は、業界の医療保険金の伸びの3年平均が原則の上限となる。</li><li>標準型の「MediAsas」を除く個人向けの年間限度額は、原則として50万リンギ（約1,940万円）から300万リンギ（約1億1,640万円）とする。</li><li>個人向けの契約者は、対象となる医療費の5%以上か、最初の500リンギ（約1万9,400円）以上などを負担する。</li></ul>",
+      "bodyHtml": "<h3>暫定の措置から恒久の規則へ</h3><p>中銀は2024年12月に保険料の急な上昇を抑える暫定の措置を始めた。今回の規則は、それを恒久的な仕組みに置き換えるものである。イスラム式の保険であるタカフルにも適用される。</p><p>値上げの基準は固定の率ではない。ISM（Insurance Services Malaysia）が公表する、医療保険金の伸びの3年平均に連動する。支払いの実績から見て正当な場合、中銀は基準を最大5ポイント上回る改定を認めることがある。</p><p>2027年1月1日より前に発売された商品には、2029年1月1日以降の改定からこの基準を使う。すでに契約している人の保険料が、すぐに抑えられるとは限らない。</p><h3>補償の上限と自己負担を設ける</h3><p>限度額の幅は、標準型の「MediAsas」を除く個人向けの商品に当てはまる。補償額に上限を設けるのは、過大な補償が保険金の費用を押し上げかねないという考えからとみられる。自己負担が5%の契約なら、1万リンギの医療費に対して本人が500リンギを払い、残りの9,500リンギを保険会社が出す。</p><p>救急の治療、公立の医療施設、腎不全などの定期的な外来治療は、原則として自己負担を免除する。年齢による値上げも、単独型の医療保険などで60歳以降は10%を上限とする。</p><h3>日系企業は契約の種類を確認</h3><p>2027年には、手ごろな標準型の医療保険「MediAsas」も導入される。これに参加しない保険会社は、1月1日から個人向けの新しい実費補償型の商品を売れなくなる。一方、企業が社員のために入る団体保険は引き続き販売できる。</p><p>日系企業では、会社が団体保険を用意し、社員や家族が個人で上乗せの契約を結ぶ例も考えられる。今回の限度額と自己負担は個人向けの規定が中心なので、どちらの契約に当たるかで影響は異なる。</p><p>2027年7月からは、販売中の個人向け商品も限度額と自己負担の規則を満たす必要がある。更新の時期に合わせ、補償の内容と本人の支払額がどう変わるかを、保険会社や代理店に確かめておきたい。</p>",
+      "publishAt": "2026-12-31T19:10:00+09:00",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/malaysia-bnm-medical-insurance-rules-july-2027-premium-cap-rm500000-minimum.png"
+    },
+    {
+      "slug": "vietnam-fuel-vat-10-percent-returns-january-1-2027-e10-ron95-up-1891-dong",
+      "country": "ベトナム",
+      "category": "エネルギー・環境",
+      "title": "ベトナム、ガソリンを元日0時に1,891ドン値上げ VAT10%が復活、輸入税ゼロは3月末まで",
+      "lead": "ベトナムで2027年1月1日0時、ガソリン（E10 RON95-III）が1リットル1,891ドン（約12円）値上がりする。石油製品にかかる付加価値税（VAT）が10%に戻るためである。政府は12月31日の決議で、輸入税と環境保護税をゼロとする措置は3月末まで延ばした。輸送費や工場の燃料費に直接響く。",
+      "dataFigure": "1,891ドン",
+      "dataLabel": "ガソリン（E10 RON95-III）1リットルの値上げ幅",
+      "dataSource": "ベトナム建設紙（Báo Xây dựng）、2026年12月31日",
+      "sources": [
+        {
+          "name": "ベトナム政府電子新聞",
+          "title": "Tiếp tục kéo dài thời hạn áp dụng ưu đãi thuế với mặt hàng xăng, dầu đến 31/3/2027",
+          "url": "https://baochinhphu.vn/tiep-tuc-keo-dai-thoi-han-ap-dung-uu-dai-thue-voi-mat-hang-xang-dau-den-31-3-2027-102261231150709321.htm",
+          "date": "2026-12-31"
+        },
+        {
+          "name": "Báo Xây dựng",
+          "title": "Giá xăng tăng từ 15h hôm nay, 0h ngày mai tăng thêm gần 1.900 đồng/lít",
+          "url": "https://baoxaydung.vn/gia-xang-tang-tu-15h-hom-nay-0h-ngay-mai-tang-them-gan-1900-dong-lit-192261231143753528.htm",
+          "date": "2026-12-31"
+        },
+        {
+          "name": "VnExpress",
+          "title": "Xăng dầu chịu thuế VAT 10% từ ngày 1/1/2027",
+          "url": "https://vnexpress.net/xang-dau-chiu-thue-vat-10-tu-ngay-1-1-2027-5162303.html",
+          "date": "2026-12-31"
+        },
+        {
+          "name": "VTV",
+          "title": "Xăng dầu chịu thuế VAT 10% từ ngày 1/1/2027",
+          "url": "https://vtv.vn/xang-dau-chiu-thue-vat-10-tu-ngay-1-1-2027-100261231152239161.htm",
+          "date": "2026-12-31"
+        },
+        {
+          "name": "Dân trí",
+          "title": "Giá xăng tăng, dầu diesel giảm hơn 800 đồng/lít",
+          "url": "https://dantri.com.vn/kinh-doanh/gia-xang-tang-dau-diesel-giam-hon-800-donglit-20261231142641105.htm",
+          "date": "2026-12-31"
+        }
+      ],
+      "seoTitle": "ベトナム、元日にガソリン1,891ドン値上げ",
+      "seoDescription": "ベトナムの石油製品のVATが2027年1月1日に10%へ戻り、ガソリンは1リットル1,891ドン、軽油は2,152ドン上がる。輸入税などのゼロは3月末まで延長。日系企業への影響を解説する。",
+      "tags": [
+        "ベトナム",
+        "付加価値税",
+        "ガソリン",
+        "軽油",
+        "環境保護税",
+        "物流費"
+      ],
+      "articleType": "news",
+      "language": "ja",
+      "summaryHtml": "<ul><li>ガソリン（E10 RON95-III）の小売価格は、1月1日0時から1リットル20,795ドン（約127円）となる。</li><li>軽油は2,152ドン上がり、23,664ドン（約144円）になる。</li><li>輸入税0%と環境保護税0ドンの措置は、2027年3月31日まで続く。</li><li>延長による税収の減少は約12兆ドン（約730億円）と見込まれる。</li></ul>",
+      "bodyHtml": "<h3>値上げの主因は税の復活</h3><p>今回の値上げは、原油の市況ではなく税の扱いが変わることで起きる。石油製品のVATは3月27日から12月31日まで課税の対象から外れていたが、元日からは10%に戻る。直前の12月31日15時の改定では、軽油は逆に845ドン下がっていた。</p><p>同じ日の改定で、ガソリン（E10 RON95-III）は18,904ドンになった。元日0時の価格は、これに1,891ドンを上乗せした水準である。別の油種のE5 RON92は1,814ドン上がり、19,958ドンとなる。</p><h3>ほかの税の優遇は3カ月延長</h3><p>政府の決議54号（54/2026/NQ-CP）は、グエン・バン・タン（Nguyễn Văn Thắng）副首相が署名した。優遇がなければ、輸入税は無鉛ガソリンで10%、軽油や重油、航空燃料などで7%がかかる。</p><p>ガソリンの特別消費税も3月末までは優遇が続き、4月1日からは法律の定めに従う。優遇をすべて同時に終わらせず、負担の増え方をならすねらいがあるとみられる。</p><h3>日系企業は4月の価格にも注意</h3><p>軽油の上げ幅はガソリンより大きい。トラック輸送を使う製造業や小売業では、運送会社から燃料費の転嫁を求められる可能性がある。燃料の価格に連動する条項が契約にあるか、早めに確かめておきたい。</p><p>財務省は事前の試算で、VATの復活が消費者物価を約0.25%押し上げるとみていた。一般の商品でもVATの2%減税が年末で終わるため、年初は値上げの要因が重なる。</p><p>次の節目は、優遇の期限が切れる3月末である。延長されなければ、輸入税、環境保護税、特別消費税が同時に戻り、燃料の価格がもう一段上がるおそれがある。予算を組む際は、4月以降の上昇も見込んでおく必要がある。</p>",
+      "chart": {
+        "bars": [
+          {
+            "label": "ガソリン",
+            "value": 20795,
+            "display": "20,795ドン"
+          },
+          {
+            "label": "軽油",
+            "value": 23664,
+            "display": "23,664ドン"
+          }
+        ]
+      },
+      "publishAt": "2026-12-31T19:00:00+09:00",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/vietnam-fuel-vat-10-percent-returns-january-1-2027-e10-ron95-up-1891-dong.png"
+    },
     {
       "slug": "philippines-pfda-nine-fish-port-projects-contracts-approved-cold-storage-2026",
       "country": "フィリピン",
@@ -53161,251 +53881,6 @@
       "publishAt": "2026-12-01T18:30:00+09:00",
       "language": "ja",
       "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/thailand-foreign-arrivals-28-10-million-nov-28-2026-down-4-48-percent.png"
-    },
-    {
-      "slug": "indonesia-cpi-november-2026-3-01-percent-monthly-deflation-0-04",
-      "title": "インドネシアの11月物価、前年比3.01%に鈍化 前月比は0.04%下落 食品と運輸が押し上げ",
-      "country": "インドネシア",
-      "category": "経済",
-      "articleType": "news",
-      "lead": "インドネシア中央統計局（BPS）は12月1日、11月の消費者物価指数（CPI）が前年同月比3.01%上昇したと発表した。10月の3.23%から鈍化し、前月比は0.04%の下落（デフレ）となった。食品・飲料・たばこと運輸が前年比を押し上げた。",
-      "summaryHtml": "<ul><li>11月のCPIは前年同月比3.01%で、10月の3.23%から鈍化した。指数は前年同月の109.22から112.51に上がった。</li><li>前月比は0.04%の下落で、指数は10月の112.56から112.51へ下がった。</li><li>食品・飲料・たばこは前年比4.52%上昇し、寄与度は1.32ポイントと最大だった。</li><li>運輸は4.74%上昇し、寄与度は0.57ポイント。ガソリンと航空運賃が主な要因である。</li><li>コア物価は2.41%、変動の大きい食品は5.23%、政府管理価格は3.14%の上昇だった。</li></ul>",
-      "bodyHtml": "<h3>前年比は鈍化、前月比は小幅な下落</h3><p>BPSのアテン・ハルトノ（Ateng Hartono）流通・サービス統計担当副長官は、12月1日の記者会見で、11月の前年同月比インフレ率が3.01%だったと説明した。アンタラ（Antara）によれば、10月は3.23%で、伸びは0.22ポイント縮んだ。CPIは前年11月の109.22から112.51に上昇した。一方、オケゾーン（Okezone）の報道では、10月の指数は112.56で、11月は112.51に下がり、前月比は0.04%の下落となった。同紙によると、この月間の下落には食品・飲料・たばこ分野の寄与が最も大きかった。運輸は前月比0.21%上昇し、航空運賃も小幅に押し上げた。</p><h3>食品と運輸が上昇の7割を占める</h3><p>分野別（前年比）では、食品・飲料・たばこが4.52%上昇し、寄与度は1.32ポイントだった。主な品目は、唐辛子（ラウィット）、コメ、鮮魚、食用油、トマト、赤唐辛子、牛肉、たばこである。運輸は4.74%上昇し、寄与度は0.57ポイント、飲食店などの提供サービスは2.89%上昇し、寄与度は0.29ポイントだった。筆者の計算では、この3分野の寄与度の合計は2.18ポイントで、全体の3.01%の約7割にあたる。価格の動きが比較的大きい食品が、全体の水準を左右している構図である。</p><p>構成要素別では、コア物価が2.41%上昇し、寄与度は1.54ポイントだった。食用油、金の装飾品、ご飯とおかずの定食、携帯電話、ノートパソコンなどが押し上げた。政府管理価格は3.14%上昇し（寄与度0.61ポイント）、ガソリン、航空運賃、家庭用燃料などが主な品目である。変動の大きい食品は5.23%上昇し（寄与度0.86ポイント）、唐辛子、コメ、トマト、牛肉が目立った。すべての構成要素が前年比で上昇した。</p><h3>地域差と日系企業への含み</h3><p>州別では、すべての州でインフレとなった。最も高かったのは北スラウェシ州の7.47%で、最も低かったのは首都ジャカルタ特別州の2.26%だった。ジャカルタと地方で物価の上がり方に大きな差があり、消費財や小売を地方に展開する日系企業にとっては、地域ごとの購買力の見方が重要になるとみられる。ガソリンや航空運賃といった管理価格が押し上げ要因に入っている点も、年末年始の移動需要や物流コストを考えるうえで注目される。12月以降は、食品価格の動きと、補助金付き燃料をめぐる政策判断が焦点になりそうだ。</p>",
-      "dataFigure": "3.01%",
-      "dataLabel": "インドネシアの11月の消費者物価（前年同月比、10月は3.23%）",
-      "dataSource": "インドネシア中央統計局（BPS）発表、2026年12月1日（Antara報道）",
-      "chart": {
-        "bars": [
-          {
-            "label": "全体",
-            "value": 3.01,
-            "display": "3.01%"
-          },
-          {
-            "label": "コア",
-            "value": 2.41,
-            "display": "2.41%"
-          },
-          {
-            "label": "管理価格",
-            "value": 3.14,
-            "display": "3.14%"
-          },
-          {
-            "label": "変動食品",
-            "value": 5.23,
-            "display": "5.23%"
-          }
-        ]
-      },
-      "sources": [
-        {
-          "name": "アンタラ（Antara）",
-          "title": "BPS catat inflasi tahunan melandai jadi 3,01 persen pada November 2026",
-          "url": "https://www.antaranews.com/berita/5890055/bps-catat-inflasi-tahunan-melandai-jadi-301-persen-pada-november-2026",
-          "date": "2026-12-01"
-        },
-        {
-          "name": "リプタン6（Liputan6）",
-          "title": "Inflasi Tahunan November 2026 Sentuh 3,01%, Intip Pemicunya",
-          "url": "https://www.liputan6.com/bisnis/read/8345904/inflasi-tahunan-november-2026-sentuh-301-intip-pemicunya",
-          "date": "2026-12-01"
-        },
-        {
-          "name": "オケゾーン（Okezone）",
-          "title": "Inflasi 2026 Capai 3,01 Persen, Beras hingga BBM Jadi Penyumbang",
-          "url": "https://economy.okezone.com/read/2026/12/01/320/3257256/inflasi-2026-capai-3-01-persen-beras-hingga-bbm-jadi-penyumbang",
-          "date": "2026-12-01"
-        }
-      ],
-      "seoTitle": "インドネシア11月物価、前年比3.01%に鈍化",
-      "seoDescription": "インドネシア中央統計局は12月1日、11月のCPIが前年比3.01%、前月比0.04%の下落と発表。食品と運輸が上昇を押し上げ、コア物価は2.41%だった。",
-      "tags": [
-        "インドネシア",
-        "消費者物価",
-        "インフレ",
-        "BPS",
-        "中央統計局",
-        "コア物価"
-      ],
-      "publishAt": "2026-12-01T18:00:00+09:00",
-      "language": "ja",
-      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/indonesia-cpi-november-2026-3-01-percent-monthly-deflation-0-04.png"
-    },
-    {
-      "slug": "philippines-manufacturing-pmi-november-2026-48-4-third-month-contraction",
-      "title": "フィリピンの製造業PMI、11月は48.4に低下 3か月連続の縮小で7か月ぶり低水準",
-      "country": "フィリピン",
-      "category": "企業・産業",
-      "articleType": "news",
-      "lead": "米調査会社が12月1日に発表したフィリピンの11月の製造業購買担当者景気指数（PMI）は48.4となり、10月の49.1から低下した。50を下回るのは3か月連続で、4月以来の低さである。新規受注の減少が速まり、生産と雇用も減った。",
-      "summaryHtml": "<ul><li>11月の製造業PMIは48.4で、10月の49.1から0.7ポイント低下した。50を下回る縮小は3か月連続で、7か月ぶりの低水準である。</li><li>新規受注は3か月連続で減り、減少ペースは4月以来で最も速かった。企業は「顧客の不足」を理由に挙げた。</li><li>輸出向け受注も3か月連続で減り、10月より減少幅が広がった。生産と購買活動も減少した。</li><li>雇用は3か月連続で減り、減少ペースは7月以来で最も速かった。ただし、多くは自発的な退職によるものだと説明されている。</li><li>投入価格の上昇は4か月で最も速く、企業の景況感は10月の約2年ぶりの高さから大きく低下した。</li></ul>",
-      "bodyHtml": "<h3>11月は48.4、縮小が3か月続く</h3><p>PMIは企業の購買担当者への調査をもとにした景況指数で、50を上回れば拡大、下回れば縮小を示す。S&Pグローバル（S&P Global）が12月1日に公表したフィリピンの11月の製造業PMIは48.4で、10月の49.1を下回った。デイリー・トリビューン（Daily Tribune）によると、これは4月の48.3以来の低さで、営業環境の悪化が最も大きかった月にあたる。調査は11月12〜23日に、約400社の製造業者を対象に行われた。同紙は、S&Pグローバル・マーケット・インテリジェンスのエコノミスト、マリアム・バルーチ（Maryam Baluch）氏が、製造業は11月にさらに縮小へ傾いたと述べたと伝えている。</p><h3>需要の弱さが生産・雇用に波及</h3><p>内訳をみると、需要の弱さが目立つ。新規受注は3か月連続で減り、減少ペースは4月以来で最も速かった。企業は理由として顧客の不足を挙げた。輸出向けの新規受注も3か月連続で減少し、10月より落ち込みが大きくなった。受注の減少を受け、生産は「しっかりした」ペースで減り、購買活動も3か月連続で絞られた。原材料と完成品の在庫もわずかに減っている。雇用は3か月連続で減り、7月以来の速いペースだったが、S&Pグローバルによると、人員を減らした企業の多くは、解雇ではなく自発的な退職を理由に挙げた。一方、未処理の受注残は3か月ぶりにわずかに増え、背景には熟練労働者の不足があるとされる。供給業者の納期は引き続き延びたものの、延び幅は5か月で最も小さかった。</p><h3>コスト上昇と先行き、日系企業への含み</h3><p>コスト面では、投入価格の上昇が4か月で最も速くなった。原材料費の上昇と、ペソの対ドル相場の変動が理由とされる。企業は販売価格を9か月連続で引き上げており、コストの一部を顧客に転嫁している。景況感は、10月の約2年ぶりの高水準から大きく後退した。年明けも需要の弱さが続くと見る企業があるためだが、今後12か月に生産が増えると見る企業は多数を占めた。</p><p>RCBCのチーフエコノミスト、マイケル・リカフォート（Michael Ricafort）氏は、低成長と高インフレ、すなわちスタグフレーションの懸念が消費を鈍らせていると指摘した。同氏は中東情勢が国内外の金利を高止まりさせていることと、2025年後半からの政府のインフラ支出の遅れにも触れている。他方で、輸出は今年に入って過去最高を記録しており、人工知能（AI）、電気自動車（EV）、ハイテク分野の投資や、クリスマス商戦が支えになりうるとも述べた。フィリピンで生産や調達を手がける日系企業にとっては、受注の減少が稼働率を押し下げる一方、原材料費とペソ相場の変動が収益を圧迫する二重の負担になるとみられる。12月の指標で、受注と雇用の悪化に歯止めがかかるかが注目される。</p>",
-      "dataFigure": "48.4",
-      "dataLabel": "フィリピンの11月の製造業PMI（50未満は縮小、10月は49.1）",
-      "dataSource": "S&Pグローバル、2026年12月1日（Daily Tribune報道）",
-      "chart": {
-        "bars": [
-          {
-            "label": "4月",
-            "value": 48.3,
-            "display": "48.3"
-          },
-          {
-            "label": "10月",
-            "value": 49.1,
-            "display": "49.1"
-          },
-          {
-            "label": "11月",
-            "value": 48.4,
-            "display": "48.4"
-          }
-        ]
-      },
-      "sources": [
-        {
-          "name": "デイリー・トリビューン（Daily Tribune）",
-          "title": "Factory output, orders fall as Philippine PMI hits 7-month low",
-          "url": "https://tribune.net.ph/2026/12/01/factory-output-orders-fall-as-philippine-pmi-hits-7-month-low",
-          "date": "2026-12-01"
-        },
-        {
-          "name": "RTTNews",
-          "title": "Philippines Manufacturing PMI Falls To 48.4 In November - S&P Global",
-          "url": "https://www.rttnews.com/3719237/philippines-manufacturing-pmi-falls-to-48-4-in-november-s-p-global.aspx",
-          "date": "2026-11-30"
-        }
-      ],
-      "seoTitle": "フィリピン製造業PMI、11月は48.4に低下",
-      "seoDescription": "S&Pグローバルが12月1日に発表したフィリピンの11月の製造業PMIは48.4で、3か月連続の縮小。新規受注と雇用が減り、投入価格は上昇した。日系企業への影響を整理する。",
-      "tags": [
-        "フィリピン",
-        "製造業PMI",
-        "S&P Global",
-        "新規受注",
-        "輸出受注",
-        "RCBC",
-        "ペソ"
-      ],
-      "publishAt": "2026-12-01T17:30:00+09:00",
-      "language": "ja",
-      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/philippines-manufacturing-pmi-november-2026-48-4-third-month-contraction.png"
-    },
-    {
-      "slug": "vietnam-manufacturing-pmi-november-2026-52-1-new-orders-export-orders-fall",
-      "language": "ja",
-      "title": "ベトナムの製造業PMI、11月は52.1に小幅低下 新規受注は3か月で最速、輸出受注は4か月連続減",
-      "country": "ベトナム",
-      "category": "企業・産業",
-      "articleType": "news",
-      "lead": "米調査会社が12月1日に発表したベトナムの11月の製造業購買担当者景気指数（PMI）は52.1で、10月の52.3から小幅に低下した。50超は17か月連続で、生産は19か月連続で増えた。新規受注は3か月で最も速く伸びた一方、輸出向け受注と雇用は4か月連続で減った。",
-      "summaryHtml": "<ul><li>S&P Globalが12月1日に公表したベトナムの11月の製造業PMIは52.1で、10月の52.3から0.2ポイント低下した。50を上回るのは17か月連続である。</li><li>生産は19か月連続で増えたが、伸びは4月以来で最も小さかった。</li><li>新規受注は生産と同程度のペースで増え、3か月で最も速い伸びとなった。輸出向け新規受注は小幅に減り、4か月連続の減少である。</li><li>雇用は4か月連続で減り、減少幅は4月以来で最大となった。</li><li>企業の景況感は2月以来の高さで、今後12か月の生産増加を見込む企業が多かった。</li></ul>",
-      "bodyHtml": "<h3>小幅低下でも拡大は17か月続く</h3><p>購買担当者景気指数（PMI）は、企業の購買担当者への調査から景況を測る指標で、50を上回れば改善、下回れば悪化を示す。ベトナムの11月の製造業PMIは52.1と、10月の52.3から0.2ポイント下がったが、50超は17か月連続となった。ベトナムの経済紙CafeF（カフェエフ）によると、生産は19か月連続で増えた。ただし、伸びの勢いは4月以来で最も緩やかだった。米通信社RTTNewsも、生産の伸びが4月以降で最も小さかったと伝えている。</p><h3>内需は堅調、外需と雇用は弱い</h3><p>新規受注は生産とほぼ同じペースで増え、伸びは3か月で最も速かった。CafeFは、顧客需要の改善が背景にあると伝えている。一方、海外からの新規受注は小幅に減り、これで4か月連続の減少となった。雇用も4か月連続で減っており、減少幅は小さいものの4月以来で最大である。S&P Global Market Intelligenceのエコノミスト、アンドルー・ハーカー氏は、製造業者は人員を増やさずに効率を高めて生産を伸ばしており、今後の調査で、この方法で拡大を続けられるか、人手を増やす必要が出るかが分かるとの趣旨で述べたと、CafeFは紹介している。</p><h3>コストと供給、日系企業への影響</h3><p>投入コストは原油と燃料の価格を主因に大きく上がったが、上昇ペースは10月より緩んだ。月内の原油価格の下落を挙げた企業もあったという。販売価格は10月より速いペースで上がり、前月比の上昇は約1年半続いている。原材料の購入は4か月で最も速く増え、在庫を積み増す企業もあった。一方で、納期は大きく延び、企業は原材料需要の高まりに供給が追いつかず、輸送にも支障が出たと回答している。企業の景況感は、中東での紛争が始まる前の2月以来の高さとなり、需要の回復と来年の地政学的な安定への期待が理由に挙げられた。</p><p>ベトナムで生産や調達を行う日系企業にとっては、国内の受注の増加は稼働率の改善につながる材料である。ただし、輸出向け受注の減少が続く点や、納期の長期化、販売価格の上昇が続く点は、輸出型の工場や部材調達の計画に影響しうる。PMIは調査に基づく景況感の指標であり、実際の生産額や輸出額は別の統計で確認する必要がある。今後は、輸出受注が持ち直すか、人員を増やさない生産拡大がどこまで続くかが注目される。</p>",
-      "dataFigure": "52.1",
-      "dataLabel": "ベトナムの11月の製造業PMI（50超は拡大、10月は52.3）",
-      "dataSource": "S&P Global、2026年12月1日（CafeF報道）",
-      "chart": {
-        "bars": [
-          {
-            "label": "10月",
-            "value": 52.3,
-            "display": "52.3"
-          },
-          {
-            "label": "11月",
-            "value": 52.1,
-            "display": "52.1"
-          }
-        ]
-      },
-      "sources": [
-        {
-          "name": "CafeF",
-          "title": "PMI ngành sản xuất của Việt Nam điều chỉnh nhẹ trong tháng 11",
-          "url": "https://cafef.vn/pmi-nganh-san-xuat-cua-viet-nam-dieu-chinh-nhe-trong-thang-11-chuyen-gia-quoc-te-noi-gi-ve-nghich-ly-don-hang-moi-tang-nhung-viec-lam-van-giam-4-thang-lien-tiep-188261201080313451.chn",
-          "date": "2026-12-01"
-        },
-        {
-          "name": "RTTNews",
-          "title": "Vietnam Manufacturing Sector Ebbs In November - S&P Global",
-          "url": "https://www.rttnews.com/3719238/vietnam-manufacturing-sector-ebbs-in-november-s-p-global.aspx",
-          "date": "2026-11-30"
-        }
-      ],
-      "seoTitle": "ベトナム製造業PMI、11月は52.1 17か月連続で50超",
-      "seoDescription": "S&P Globalが12月1日に発表したベトナムの11月の製造業PMIは52.1で小幅低下。新規受注は3か月で最速、輸出受注と雇用は4か月連続で減少。日系企業への影響を整理する。",
-      "tags": [
-        "ベトナム",
-        "製造業PMI",
-        "S&P Global",
-        "新規受注",
-        "輸出受注",
-        "CafeF",
-        "アンドルー・ハーカー"
-      ],
-      "publishAt": "2026-12-01T15:00:00+09:00",
-      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/vietnam-manufacturing-pmi-november-2026-52-1-new-orders-export-orders-fall.png"
-    },
-    {
-      "slug": "malaysia-manufacturing-pmi-november-2026-50-0-stagnation-confidence-15-month-low",
-      "language": "ja",
-      "title": "マレーシアの製造業PMI、11月は50.0に低下 受注と生産は小幅減 景況感は15か月ぶり低水準",
-      "country": "マレーシア",
-      "category": "企業・産業",
-      "articleType": "news",
-      "lead": "米調査会社が12月1日に発表したマレーシアの11月の製造業PMIは50.0となり、10月の51.0から1.0ポイント下がった。拡大と縮小の境目で、生産と新規受注は小幅に減った。先行きの景況感は15か月ぶりの低さとなった。",
-      "summaryHtml": "<ul><li>マレーシアの11月の製造業PMIは50.0で、10月の51.0から低下し、拡大と縮小の分かれ目である50にとどまった。</li><li>生産と新規受注は、10月の増加から一転して小幅に減った。販売の軟化や新規顧客の減少が理由に挙がった。</li><li>輸出向け新規受注は3か月ぶりに減った。海外の顧客が購入を先送りしたという。</li><li>雇用は4か月連続で増えたが、伸びは4か月で最も小さかった。</li><li>先行きの景況感は3か月連続で悪化し、15か月ぶりの低水準となった。中東情勢が見通しの重荷とされる。</li></ul>",
-      "bodyHtml": "<h3>10月の拡大から一転、50.0で足踏み</h3><p>購買担当者景気指数（PMI）は、製造業の購買担当者への調査をもとに景況を測る指標で、50を上回れば拡大、下回れば縮小を示す。S&Pグローバル・マーケット・インテリジェンス（S&P Global Market Intelligence）が12月1日に公表したマレーシアの11月分は50.0で、10月の51.0から1.0ポイント下がった。現地紙Malay Mailは、拡大から停滞に移ったと伝えた。調査期間は11月12〜24日である。内訳をみると、生産は10月の小幅な増加から一転してわずかに減り、新規受注もわずかに減った。販売の軟化と新規顧客の減少が背景にあるとされる。The Starは、調査結果が示す事業環境を、第4四半期の半ばにあたる11月に「安定していた」と表現した。</p><h3>輸出受注は3か月ぶりに減少、景況感は15か月ぶりの低さ</h3><p>輸出向けの新規受注は3か月ぶりに減った。海外の顧客が購入を先送りしたためと報じられている。企業の購買活動は、受注の減少に合わせて縮小した。雇用は4か月連続で増えたものの、増加幅は4か月間で最も小さく、自発的な退職が伸びを抑えた。仕入れ価格の上昇は10月から和らぎ、歴史的にみて低い水準にとどまった。企業が付ける販売価格の引き上げ幅も小さくなった。供給業者の納期は12か月連続で長くなったが、遅れの度合いは8月以来で最も軽かった。港湾の混雑や通関の遅れが、地政学的な不安定さとともに要因に挙がった。一方、1年先の生産見通しを示す景況感は3か月連続で悪化し、15か月ぶりの低水準となった。それでも、生産者は引き続き今後12か月の生産増を見込んでいる。</p><h3>中東情勢と関税、日系企業が見ておく点</h3><p>S&Pグローバルのエコノミスト、マリアム・バルーチ（Maryam Baluch）氏は、戦争が先行きに影を落とし、中期の拡大目標の重荷になっていると述べた。一方で、投入コストの圧力が弱いため、今後数か月は企業の利益率を支えるとの見方も示した。Malay Mailによると、中東での敵対行為の激化が11月の企業心理を冷やし、景況感は戦闘が始まる前の水準を大きく下回ったままである。同紙は、調査期間の後に米国が過剰な生産能力を理由にマレーシアを含む14の国・地域への最大20%の関税を提案したとも伝えており、調査にはこの動きは反映されていない。マレーシアで電気電子や部品の生産、調達を手がける日系企業にとっては、輸出向けの受注の動きと、納期や通関の遅れが当面の確認点になるとみられる。次回の12月分で、50を回復するか、景況感の悪化に歯止めがかかるかが注目される。なお、PMIは調査に基づく景況感の指標で、生産額や輸出額などの公式統計とは別に確認する必要がある。</p>",
-      "dataFigure": "50.0",
-      "dataLabel": "マレーシアの11月の製造業PMI（50超は拡大、10月は51.0）",
-      "dataSource": "S&P Global、2026年12月1日（Malay Mail報道）",
-      "chart": {
-        "bars": [
-          {
-            "label": "10月",
-            "value": 51,
-            "display": "51.0"
-          },
-          {
-            "label": "11月",
-            "value": 50,
-            "display": "50.0"
-          }
-        ]
-      },
-      "sources": [
-        {
-          "name": "Malay Mail",
-          "title": "Middle East conflict weighs on factory orders as Malaysian manufacturing growth grinds to a halt",
-          "url": "https://www.malaymail.com/news/money/2026/12/01/middle-east-conflict-weighs-on-factory-orders-as-malaysian-manufacturing-growth-grinds-to-a-halt/245450",
-          "date": "2026-12-01"
-        },
-        {
-          "name": "The Star",
-          "title": "Malaysia's manufacturing PMI slips to 50.0 in November",
-          "url": "https://www.thestar.com.my/business/business-news/2026/12/01/malaysias-manufacturing-pmi-slips-to-500-in-november",
-          "date": "2026-12-01"
-        },
-        {
-          "name": "FX.co",
-          "title": "Malaysia Manufacturing Sector Stagnates in November",
-          "url": "https://www.fx.co/en/forex-news/3315589",
-          "date": "2026-12-01"
-        }
-      ],
-      "seoTitle": "マレーシア製造業PMI、11月は50.0 景況感は15か月低水準",
-      "seoDescription": "S&Pグローバルが12月1日に発表したマレーシアの11月の製造業PMIは50.0で、10月の51.0から低下。生産と受注は小幅減、輸出受注は3か月ぶりに減少した。日系企業への影響を整理する。",
-      "tags": [
-        "マレーシア",
-        "製造業PMI",
-        "S&P Global",
-        "輸出受注",
-        "中東情勢",
-        "マリアム・バルーチ"
-      ],
-      "publishAt": "2026-12-01T13:30:00+09:00",
-      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/malaysia-manufacturing-pmi-november-2026-50-0-stagnation-confidence-15-month-low.png"
     }
   ]
 }

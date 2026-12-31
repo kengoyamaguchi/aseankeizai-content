@@ -1,0 +1,51 @@
+{
+  "slug": "malaysia-bnm-medical-insurance-rules-july-2027-premium-cap-rm500000-minimum",
+  "country": "マレーシア",
+  "category": "金融・市場",
+  "title": "マレーシア中銀、医療保険の値上げに上限 27年7月から、補償額は50万〜300万リンギに",
+  "lead": "マレーシア中央銀行（BNM）は12月30日、医療保険の新しい規則を公表した。個人向けの値上げは原則、業界の医療保険金の伸びの3年平均が上限となる。2027年7月1日に発効し、既存の商品の値上げ上限は2029年から適用する。医療保険に入る駐在員や社員の負担に関わる。",
+  "dataFigure": "50万リンギ",
+  "dataLabel": "個人向け医療保険（MediAsasを除く）の年間限度額の下限",
+  "dataSource": "The Edge Malaysia、2026年12月31日",
+  "sources": [
+    {
+      "name": "マレーシア中央銀行",
+      "title": "Policy Document on Medical and Health Insurance/Takaful Business",
+      "url": "https://www.bnm.gov.my/news/policy-document-on-medical-and-health-insurancetakaful-business/",
+      "date": "2026-12-30"
+    },
+    {
+      "name": "The Star",
+      "title": "Bank Negara sets limit on medical insurance premium increases",
+      "url": "https://www.thestar.com.my/business/business-news/2026/12/31/bank-negara-sets-limit-on-medical-insurance-premium-increases",
+      "date": "2026-12-31"
+    },
+    {
+      "name": "The Edge Malaysia",
+      "title": "BNM sets medical premium hikes against three-year average claims inflation under revised MHIT rules",
+      "url": "https://theedgemalaysia.com/node/831568",
+      "date": "2026-12-31"
+    },
+    {
+      "name": "The Edge Malaysia",
+      "title": "BNM sets RM500,000 minimum, RM3 mil default cap to curb excessive medical coverage",
+      "url": "https://theedgemalaysia.com/node/831591",
+      "date": "2026-12-31"
+    }
+  ],
+  "seoTitle": "マレーシア中銀、医療保険の値上げに上限",
+  "seoDescription": "マレーシア中銀が医療保険の新規則を公表した。個人向けの値上げは医療保険金の伸びの3年平均が上限で、年間限度額はMediAsasを除き50万〜300万リンギ。駐在員や企業への影響を解説する。",
+  "tags": [
+    "マレーシア",
+    "マレーシア中央銀行",
+    "医療保険",
+    "タカフル",
+    "MediAsas"
+  ],
+  "articleType": "news",
+  "language": "ja",
+  "summaryHtml": "<ul><li>新規則は、一部の条項を除いて2027年7月1日に発効する。</li><li>個人向けの保険料の改定は、業界の医療保険金の伸びの3年平均が原則の上限となる。</li><li>標準型の「MediAsas」を除く個人向けの年間限度額は、原則として50万リンギ（約1,940万円）から300万リンギ（約1億1,640万円）とする。</li><li>個人向けの契約者は、対象となる医療費の5%以上か、最初の500リンギ（約1万9,400円）以上などを負担する。</li></ul>",
+  "bodyHtml": "<h3>暫定の措置から恒久の規則へ</h3><p>中銀は2024年12月に保険料の急な上昇を抑える暫定の措置を始めた。今回の規則は、それを恒久的な仕組みに置き換えるものである。イスラム式の保険であるタカフルにも適用される。</p><p>値上げの基準は固定の率ではない。ISM（Insurance Services Malaysia）が公表する、医療保険金の伸びの3年平均に連動する。支払いの実績から見て正当な場合、中銀は基準を最大5ポイント上回る改定を認めることがある。</p><p>2027年1月1日より前に発売された商品には、2029年1月1日以降の改定からこの基準を使う。すでに契約している人の保険料が、すぐに抑えられるとは限らない。</p><h3>補償の上限と自己負担を設ける</h3><p>限度額の幅は、標準型の「MediAsas」を除く個人向けの商品に当てはまる。補償額に上限を設けるのは、過大な補償が保険金の費用を押し上げかねないという考えからとみられる。自己負担が5%の契約なら、1万リンギの医療費に対して本人が500リンギを払い、残りの9,500リンギを保険会社が出す。</p><p>救急の治療、公立の医療施設、腎不全などの定期的な外来治療は、原則として自己負担を免除する。年齢による値上げも、単独型の医療保険などで60歳以降は10%を上限とする。</p><h3>日系企業は契約の種類を確認</h3><p>2027年には、手ごろな標準型の医療保険「MediAsas」も導入される。これに参加しない保険会社は、1月1日から個人向けの新しい実費補償型の商品を売れなくなる。一方、企業が社員のために入る団体保険は引き続き販売できる。</p><p>日系企業では、会社が団体保険を用意し、社員や家族が個人で上乗せの契約を結ぶ例も考えられる。今回の限度額と自己負担は個人向けの規定が中心なので、どちらの契約に当たるかで影響は異なる。</p><p>2027年7月からは、販売中の個人向け商品も限度額と自己負担の規則を満たす必要がある。更新の時期に合わせ、補償の内容と本人の支払額がどう変わるかを、保険会社や代理店に確かめておきたい。</p>",
+  "publishAt": "2026-12-31T19:10:00+09:00",
+  "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/malaysia-bnm-medical-insurance-rules-july-2027-premium-cap-rm500000-minimum.png"
+}

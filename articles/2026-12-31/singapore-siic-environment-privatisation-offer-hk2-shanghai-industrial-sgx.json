@@ -1,0 +1,65 @@
+{
+  "slug": "singapore-siic-environment-privatisation-offer-hk2-shanghai-industrial-sgx",
+  "country": "シンガポール",
+  "category": "企業・産業",
+  "title": "上海実業の連合、シンガポール上場の水処理SIICを非公開化へ 1株2香港ドルで提案",
+  "lead": "シンガポールと香港に上場する水処理会社SIICエンバイロメントに、支配株主の上海実業グループ主導の連合が非公開化を提案した。買い取り額は最大約21.7億香港ドル（約448億円）。低い流動性と上場の費用が理由で、両市場から姿を消す可能性がある。",
+  "dataFigure": "2香港ドル",
+  "dataLabel": "1株当たりの買い取り価格",
+  "dataSource": "ビジネス・タイムズ、2026年12月31日",
+  "sources": [
+    {
+      "name": "The Business Times",
+      "title": "SIIC Environment up 15.1% after controlling shareholder launches privatisation offer at HK$2 a share",
+      "url": "https://www.businesstimes.com.sg/companies-markets/siic-environment-15-1-after-controlling-shareholder-launches-privatisation-offer-hk2-share",
+      "date": "2026-12-31"
+    },
+    {
+      "name": "TipRanks",
+      "title": "SIIC Environment Enters Agreement for Proposed Privatisation at HK$2.000 Per Share",
+      "url": "https://www.tipranks.com/news/company-announcements/siic-environment-enters-agreement-for-proposed-privatisation-at-hk2-000-per-share",
+      "date": "2026-12-30"
+    },
+    {
+      "name": "TipRanks",
+      "title": "SIIC Green Environmental Investment Proposes SIIC Environment Privatization at HK$2.000 a Share",
+      "url": "https://www.tipranks.com/news/company-announcements/siic-green-environmental-investment-proposes-siic-environment-privatization-at-hk2-000-a-share",
+      "date": "2026-12-30"
+    }
+  ],
+  "seoTitle": "上海実業の連合、水処理SIICを非公開化へ",
+  "seoDescription": "シンガポールと香港に上場する水処理会社SIICエンバイロメントに、上海実業の連合が1株2香港ドルで非公開化を提案した。上場をやめる理由と、成立の条件、今後の日程を解説する。",
+  "tags": [
+    "シンガポール",
+    "SIICエンバイロメント",
+    "上海実業",
+    "非公開化",
+    "シンガポール取引所",
+    "水処理"
+  ],
+  "articleType": "news",
+  "language": "ja",
+  "summaryHtml": "<ul><li>連合は、発行済み株式の約42.1%に当たる約10.8億株を現金で買い取る。</li><li>シンガポールの株主が受け取る額は、1株0.3318シンガポールドル（約41円）となる。</li><li>会社全体の評価額は約51.5億香港ドル（約1,064億円）である。</li><li>成立の期限は2027年6月30日で、連合は価格を引き上げないとしている。</li></ul>",
+  "bodyHtml": "<h3>国有系の環境企業と組む</h3><p>買い手となるのは、香港の法人SIICグリーン・エンバイロメンタル・インベストメント（SIIC Green Environmental Investment Company Limited）である。上海実業（Shanghai Industrial Holdings）が間接的に85.01%を持ち、残りの14.99%を中国国有の中国節能環保集団（China Energy Conservation and Environmental Protection Group）の子会社が持つ。</p><p>両社は12月30日に提案を発表した。対象となる株式の買い取り総額は、最大で約21.7億香港ドルである。シンガポールの会社法に基づく「スキーム・オブ・アレンジメント」という方法を使う。株主や裁判所などの承認を得て、残りの株式をまとめて取得する仕組みである。</p><h3>上場を続ける利点が薄れた</h3><p>連合は理由として、株式の売買が少ないことを挙げた。会社は2017年に株式を割り当てて以来、市場で資金を集めていない。一方、2つの市場で上場を保つには、規制への対応などの費用がかかる。</p><p>提示した価格は、シンガポール市場の12月30日の終値0.265シンガポールドルを25.2%上回る。11月27日の終値0.173シンガポールドルと比べると、上乗せ幅は91.8%になる。12月31日の株価は一時18.9%高となったが、提示額を下回って取引を終えた。提案がまだ成立していないことも映しているとみられる。</p><h3>取引先は手続きの進み方を注視</h3><p>成立すれば、会社はシンガポール取引所から上場廃止となり、香港の上場も取り下げる。上場企業としての情報開示は減る見込みで、取引先にとっては財務の状況をつかむ手段が限られる可能性がある。</p><p>水処理や環境設備を手がける日系企業にとっては、資本の構成が変わる点も見逃せない。非公開化のあとは、上海実業側と中国節能環保集団の子会社が出資する法人が親会社となる。設備投資や調達の方針に影響する可能性もあるが、連合の事業計画の詳細は、確認できた報道では分からない。</p><p>今後は、株主総会と裁判所の手続きの日程が焦点となる。期限までに条件がそろわなければ、提案は効力を失う可能性がある。</p>",
+  "chart": {
+    "bars": [
+      {
+        "label": "11月27日",
+        "value": 0.173,
+        "display": "S$0.173"
+      },
+      {
+        "label": "12月30日",
+        "value": 0.265,
+        "display": "S$0.265"
+      },
+      {
+        "label": "提示額",
+        "value": 0.3318,
+        "display": "S$0.3318"
+      }
+    ]
+  },
+  "publishAt": "2026-12-31T19:20:00+09:00",
+  "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/singapore-siic-environment-privatisation-offer-hk2-shanghai-industrial-sgx.png"
+}
