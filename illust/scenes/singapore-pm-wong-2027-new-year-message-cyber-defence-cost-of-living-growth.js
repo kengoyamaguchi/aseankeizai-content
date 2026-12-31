@@ -1,0 +1,4 @@
+module.exports = (L, a) => {
+  const {C, g, floor, ground, hills, sea, skyline, blocks, house, person, coins, plane, palm, flag, doc, stamp, bank, board, arrow, car, phone, signal, factory, cship, shop, stall, magnifier, bulb, bars, safe, parcel, tag, route, crane, track, train, solar, pump, gavel, warn, rack, sprout, clouds, barrier, env} = L;
+  return { sun: [1080, 130, 50], body: skyline('sg', 860, 500, 1, '#C5D0D8') + floor(530) + rack(120, 580, 1.1) + rack(235, 580, 1.1) + g(450, 450, 1.25, '<path d="M0 -110 L84 -80 V-10 Q84 66 0 104 Q-84 66 -84 -10 V-80 Z" fill="#1F3350"/><path d="M0 -90 L66 -66 V-10 Q66 52 0 82 Z" fill="#33507A"/><path d="M-34 -8 L-8 22 L40 -38" stroke="#D9A441" stroke-width="15" fill="none"/>') + person(630, 580, 1.2, C.teal) + person(700, 580, 1.2, C.red) + coins(800, 580, 3, 1.15) + flag('sg', 1095, 330, 1, 200) };
+};

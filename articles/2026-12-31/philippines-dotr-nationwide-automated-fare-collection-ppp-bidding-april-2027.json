@@ -1,0 +1,46 @@
+{
+  "slug": "philippines-dotr-nationwide-automated-fare-collection-ppp-bidding-april-2027",
+  "country": "フィリピン",
+  "category": "IT・スタートアップ",
+  "title": "フィリピン、全国共通の運賃決済システムを入札へ 提案の締め切りは27年4月30日",
+  "lead": "現地報道によると、フィリピン運輸省は鉄道やバスの運賃を全国共通の仕組みで払えるようにする自動収受システムの入札手続きを始めた。官民連携（PPP）方式で、国内外の企業が参加できる。提案の締め切りは暫定で2027年4月30日とした。当初は2026年内に落札者を決める目標で、日程は後ろにずれている。",
+  "dataFigure": "4月30日",
+  "dataLabel": "提案の締め切り（2027年、暫定）",
+  "dataSource": "Context.ph、2026年12月30日",
+  "sources": [
+    {
+      "name": "Context.ph",
+      "title": "DOtr seeks private partner for PH-wide AFCS",
+      "url": "https://context.ph/2026/12/30/dotr-seeks-private-partner-for-ph-wide-afcs/",
+      "date": "2026-12-30"
+    },
+    {
+      "name": "Fintech News Philippines",
+      "title": "DOTr Pushes PHP 9.4 Billion Plan for Cashless Public Transport Across the Philippines",
+      "url": "https://fintechnews.ph/74226/digital-payments/philippine-cashless-public-transport-dotr-fare-system/",
+      "date": "2026-11-03"
+    },
+    {
+      "name": "The Manila Times",
+      "title": "Bidding for automated fare system expected to begin by Q3",
+      "url": "https://www.manilatimes.net/2026/05/13/business/top-business/bidding-for-automated-fare-system-expected-to-begin-by-q3/2342073",
+      "date": "2026-05-13"
+    }
+  ],
+  "seoTitle": "フィリピン、共通運賃決済の入札を開始",
+  "seoDescription": "フィリピン運輸省が全国共通の自動運賃収受システムのPPP入札を始めた。締め切りは2027年4月30日の暫定。事業の中身と遅れの経緯、日系企業の商機と課題を整理する。",
+  "tags": [
+    "フィリピン",
+    "運輸省",
+    "自動運賃収受",
+    "PPP",
+    "Beep",
+    "キャッシュレス決済"
+  ],
+  "articleType": "news",
+  "language": "ja",
+  "summaryHtml": "<ul><li>選ばれた事業者は、全国統一の自動運賃収受システムを築き、運営と更新を担う。</li><li>参加料は116万ペソ（約295万円）で、返金しない。払うと電子資料室を使える。</li><li>入札説明書は2027年1月15日から、運輸省とPPPセンターのサイトで公開する。</li><li>運輸省は、すべての入札を拒む権利や、契約を結ばない権利を留保している。</li></ul>",
+  "bodyHtml": "<h3>カードも電子財布も1つの基盤で</h3><p>11月の現地報道によると、新しい仕組みは電子財布、QRコード、デビットカードとクレジットカード、近距離無線通信（NFC）に対応する。首都圏の鉄道などでは今、AFペイメンツ（AF Payments）の交通カード「Beep」が使われている。</p><p>利用者にとっては、路線や事業者ごとに払い方を変える手間が減る。運輸省にとっては、乗車のデータがそろうことで、路線の見直しや割引の設計に生かせる利点があるとみられる。</p><h3>外国勢の関心は高い</h3><p>アジア開発銀行（ADB）と開いた市場調査には54社が加わり、外国からの参加は日本を含む18の国・地域に及んだ。11月の報道では、GCash、ビザ、マスターカードが関心を示したと伝えられた。</p><p>5月の時点では、7〜9月期に公示し、10〜12月期に落札者を決める予定だった。今回の締め切りはそれより遅く、契約と導入はさらに先となる。事業費は5月の報道で約95億ペソ（約241億円）、11月の報道で93.7億ペソ（約238億円）とされ、今回の公示に関する報道では金額が示されていない。Beepを運営するAFペイメンツの事業権は2027年12月に切れるため、後継の準備に残る時間は短くなっている。</p><h3>日系企業には機器と運用の商機</h3><p>日本は交通系ICカードと改札機の運用で長い実績を持つ。機器の供給、決済の処理、保守などで、現地企業や海外の決済会社と組む形の参加が考えられる。</p><p>難しいのは、鉄道に加え、小規模な事業者が多いバスやジプニーまで広げる点だ。端末の費用を誰が負担し、手数料をどう分けるかで、事業の採算は大きく変わる。日本と同じ速さの改札を求めるより、安い端末で多くの車両に広げる設計が重んじられる可能性もある。</p><p>まずは1月15日に公開される入札説明書で、事業の期間、収入の仕組み、需要が見込みを下回った時の分担が示されるかが焦点となる。</p>",
+  "publishAt": "2026-12-31T22:40:00+09:00",
+  "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/philippines-dotr-nationwide-automated-fare-collection-ppp-bidding-april-2027.png"
+}

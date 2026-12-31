@@ -1,0 +1,52 @@
+{
+  "slug": "singapore-pm-wong-2027-new-year-message-cyber-defence-cost-of-living-growth",
+  "country": "シンガポール",
+  "category": "政治・政策",
+  "title": "ウォン首相が新年メッセージ、サイバー防衛に総力 5%以上の成長持続には慎重",
+  "lead": "シンガポールのローレンス・ウォン（Lawrence Wong）首相は12月31日、2027年の新年メッセージを発表した。増えるサイバー攻撃から重要インフラを守るため、資源を総動員する。経済は3年続けて5%以上伸びたとしつつ、この速さがいつまでも続くと考えるべきではないと述べた。",
+  "dataFigure": "5%以上",
+  "dataLabel": "3年連続となった経済成長率",
+  "dataSource": "シンガポール首相府、2026年12月31日",
+  "sources": [
+    {
+      "name": "Prime Minister's Office Singapore",
+      "title": "2027 New Year Message by PM Lawrence Wong",
+      "url": "https://www.pmo.gov.sg/newsroom/2027-new-year-message-by-pm-lawrence-wong/",
+      "date": "2026-12-31"
+    },
+    {
+      "name": "The Business Times",
+      "title": "Singapore’s economy has performed better than expected, but pace may not continue indefinitely: PM Wong",
+      "url": "https://www.businesstimes.com.sg/singapore/singapores-economy-has-performed-better-expected-pace-may-not-continue-indefinitely-pm-wong",
+      "date": "2026-12-31"
+    },
+    {
+      "name": "CNA",
+      "title": "Singapore mobilising all available resources to counter surge in cyberattacks: PM Wong",
+      "url": "https://www.channelnewsasia.com/singapore/pm-wong-new-year-message-resources-surge-cyberattacks-6744421",
+      "date": "2026-12-31"
+    },
+    {
+      "name": "The Business Times",
+      "title": "Budget 2027 to offer more help for households and businesses, buffer for unexpected shocks: PM Wong",
+      "url": "https://www.businesstimes.com.sg/singapore/budget-2027-offer-more-help-households-and-businesses-buffer-unexpected-shocks-pm-wong",
+      "date": "2026-12-30"
+    }
+  ],
+  "seoTitle": "ウォン首相の新年メッセージ、成長鈍化に備え",
+  "seoDescription": "シンガポールのウォン首相が2027年の新年メッセージを発表した。サイバー防衛、雇用、生活費への対応が柱。成長鈍化の見通しと2月12日の予算、日系企業の注目点を整理する。",
+  "tags": [
+    "シンガポール",
+    "ローレンス・ウォン",
+    "サイバー防衛",
+    "2027年度予算",
+    "中央積立基金",
+    "ASEAN議長国"
+  ],
+  "articleType": "news",
+  "language": "ja",
+  "summaryHtml": "<ul><li>12月に起きたサイバー事案の数は、直前の4カ月の合計を上回った。</li><li>雇用には軟化の兆しがあり、新卒者の就職支援や技能の習得、配置転換の後押しを強める。</li><li>物価高の負担に追加で対応し、年金に当たる中央積立基金（CPF）も強化する。</li><li>2027年は東南アジア諸国連合（ASEAN）の議長国を務める。</li></ul>",
+  "bodyHtml": "<h3>攻撃の狙いは情報から機能停止へ</h3><p>首相は、人工知能（AI）によって、システムの弱点を探して攻める動きが速く、大がかりになったと指摘した。個人情報を盗むだけでなく、重要なサービスを止める攻撃も起こりうるとみる。それでもデジタル化とAIの活用は進める方針だ。</p><p>シンガポールに地域の統括会社やデータの拠点を置く日系企業にとって、政府の警戒は人ごとではない。重要インフラの事業者と取引する企業には、点検や報告の要求が強まる可能性がある。</p><h3>成長の鈍化に備える</h3><p>エネルギー・貿易産業省（METI、旧貿易産業省）は11月、2026年の成長率を約6%、2027年を2.5〜4.5%と見込んだ。予測どおりなら、2027年の伸びは前の年を1.5ポイント以上下回る。2026年通年の速報値は1月4日に発表される。</p><p>首相は2026年の逆風として、中東の紛争によるエネルギー供給の混乱、米国の新しい関税、先端半導体の輸出規制などを挙げた。貿易への依存が大きい経済だけに、外の変化が成長を左右する構図は変わらない。</p><h3>2月12日の予算が具体策の場に</h3><p>新年メッセージは方針を示すもので、支援の額や対象は示していない。具体策は2月12日の2027年度予算の演説に持ち越される。演説はジェフリー・シオウ（Jeffrey Siow）第2財務相が行う。首相は30日の別の動画で、予算に家計と企業への当面の支援、高齢化などへの長期の投資、不測の事態への備えを盛り込むと説明した。</p><p>日系企業の関心は、費用の上昇を和らげる支援がどこまで続くかと、雇用の施策が外国人の採用にどう響くかにある。国内の人材の配置転換を促す政策が厚くなれば、企業にも訓練や採用の計画の見直しが求められそうだ。</p><p>議長国としては「より深い統合、より広い連携」をテーマに掲げる。域内の貿易や供給網の協議をどこまで前へ進めるかも、地域で事業を営む企業には注目点となる。</p>",
+  "publishAt": "2026-12-31T22:30:00+09:00",
+  "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/singapore-pm-wong-2027-new-year-message-cyber-defence-cost-of-living-growth.png"
+}
