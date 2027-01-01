@@ -1,0 +1,66 @@
+{
+  "slug": "indonesia-fuel-prices-unchanged-january-1-2027-energy-subsidy-900-trillion",
+  "country": "インドネシア",
+  "category": "エネルギー・環境",
+  "title": "インドネシアの燃料価格、元日は据え置き 補助金は最大900兆ルピアに膨張、値上げは協議へ",
+  "lead": "インドネシアの燃料小売り各社は1月1日、ガソリンと軽油の価格を据え置いた。政府が補助金付き燃料を値上げしないと約束した期限は2026年末で切れたが、1日時点の価格は変わっていない。一方、2026年のエネルギー補助金と補償は最大900兆ルピア（約8兆円）に膨らむ見込みで、値上げの是非が年明けの焦点になる。",
+  "dataFigure": "900兆ルピア",
+  "dataLabel": "2026年のエネルギー補助金・補償の見込み（850兆〜900兆ルピアの上限）",
+  "dataSource": "インドネシアのエネルギー・鉱物資源相、Liputan6 2026年12月30日",
+  "chart": {
+    "bars": [
+      {
+        "label": "当初予算",
+        "value": 470,
+        "display": "470兆"
+      },
+      {
+        "label": "見込み",
+        "value": 900,
+        "display": "900兆"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "name": "Katadata",
+      "title": "Harga BBM Pertamina, Shell, BP, Vivo Tidak Naik pada 1 Januari 2027",
+      "url": "https://katadata.co.id/berita/energi/6b370ba651784/harga-bbm-pertamina-shell-bp-vivo-tidak-naik-pada-1-januari-2027",
+      "date": "2027-01-01"
+    },
+    {
+      "name": "IDN Times",
+      "title": "Harga BBM Pertamina 1 Januari 2027 Tetap Tidak Berubah",
+      "url": "https://www.idntimes.com/business/economy/daftar-harga-bbm-pertamina-per-1-januari-2027-tak-ada-kenaikan-00-3m8tp-83hvlv",
+      "date": "2027-01-01"
+    },
+    {
+      "name": "Liputan6",
+      "title": "Subsidi Energi 2026 Bengkak ke Rp 900 Triliun",
+      "url": "https://www.liputan6.com/bisnis/read/8362316/subsidi-energi-2026-bengkak-ke-rp-900-triliun",
+      "date": "2026-12-30"
+    },
+    {
+      "name": "CNBC Indonesia",
+      "title": "Subsidi Energi Bisa Jebol Rp900 Triliun, Bahlil Kaji Harga BBM 2027",
+      "url": "https://www.cnbcindonesia.com/news/20261230145135-4-798467/subsidi-energi-bisa-jebol-rp900-triliun-bahlil-kaji-harga-bbm-2027",
+      "date": "2026-12-30"
+    }
+  ],
+  "seoTitle": "インドネシア燃料、元日は価格据え置き",
+  "seoDescription": "インドネシアの燃料価格は2027年1月1日に据え置かれた。2026年の補助金は最大900兆ルピアの見込み。値上げを巡る政府の説明と、日系企業の物流費への影響を整理する。",
+  "tags": [
+    "インドネシア",
+    "燃料価格",
+    "補助金",
+    "プルタミナ",
+    "バフリル・ラハダリア",
+    "プルタライト"
+  ],
+  "summaryHtml": "<ul><li>補助の対象となるガソリン「プルタライト」は1リットル1万ルピア（約89円）、補助軽油は6,800ルピア（約61円）のまま。</li><li>国営プルタミナ（Pertamina）の補助なしの燃料も、2026年9月2日から変わっていない。</li><li>エネルギー補助金と補償の当初予算は460兆〜470兆ルピアで、見込みはその2倍近くに達する。</li><li>11月30日時点の支払いは475.3兆ルピア（約4.2兆円）。国営電力とプルタミナへの未払いが残る。</li></ul>",
+  "bodyHtml": "<h3>市価との差が大きい補助燃料</h3><p>据え置きはプルタミナに限らない。シェル（Shell）やbp、ビボ（Vivo）といった民間の給油所も価格を変えなかった。ジャカルタの民間2社の売値は、オクタン価92のガソリンで1リットル1万6,130ルピア（約144円）である。</p><p>品質が違うため単純には比べられないが、プルタライトはその6割ほどの水準にとどまる。軽油では差がさらに開き、補助のない民間の商品は2万5,420ルピアと、補助軽油の3倍を超える。この差を国が埋めるほど、財政の負担は重くなる。2026年の補助金と補償は850兆〜900兆ルピアに達する見込みで、当初予算の460兆〜470兆ルピアを大きく上回る。</p><h3>政府は「検討中」、うわさは否定</h3><p>バフリル（Bahlil Lahadalia）エネルギー・鉱物資源相は12月30日、2027年の価格は検討中だと説明した。プルタライトを1万2,000ルピアに上げるといううわさについては、数字の出どころを知らないと述べた。国民の購買力と国の財政の両方を考えて決めるという。</p><p>価格を見直す観測が出る背景には、原油高とルピア安がある。輸入に頼る燃料は、どちらが進んでも調達の費用が上がる。売値を動かさなければ、増えた分は補助金と、プルタミナなどへの補償に回る。支払いが遅れれば、立て替える国営企業の資金繰りにも影響が及ぶとみられる。</p><h3>日系企業は軽油の価格と対象範囲に注意</h3><p>進出企業にとって影響が大きいのは物流費だ。委託先の運送会社が補助軽油を使っている場合、値上げは運賃の改定要請につながりうる。自社の発電機や車両に補助のない燃料を使う企業では、市況に応じた価格の変動をすでに受けている。</p><p>値上げの幅だけでなく、補助燃料を買える車両や利用者を絞る方法がとられる可能性もある。燃料の値上げは食品や交通費を通じて物価全体に広がりやすく、消費財を売る企業には需要の面でも逆風となる。協議は年明け早々に行われる見通しで、政府の判断の時期と、運送契約の燃料費の条項を確かめておきたい。</p>",
+  "articleType": "news",
+  "language": "ja",
+  "publishAt": "2027-01-01T23:20:00+09:00",
+  "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/indonesia-fuel-prices-unchanged-january-1-2027-energy-subsidy-900-trillion.png"
+}

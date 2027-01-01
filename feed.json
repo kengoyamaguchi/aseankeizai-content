@@ -1,7 +1,805 @@
 {
-  "generatedAt": "2026-12-31T23:51:11+09:00",
+  "generatedAt": "2027-01-01T21:52:13+09:00",
   "site": "東南アジア経済新聞",
   "articles": [
+    {
+      "slug": "thailand-transport-ministry-2027-infrastructure-rail-ppp-tenders-262-projects",
+      "country": "タイ",
+      "category": "不動産・インフラ",
+      "articleType": "analysis",
+      "title": "タイ運輸省の2027年計画、262事業に2,298億バーツ 南部複線鉄道は4〜6月に入札",
+      "lead": "タイ運輸省の2027年の投資計画は262事業、約2,298億バーツ（約1兆1,000億円）に上る。鉄道を軸に据え、高速道路では民間の資金を取り込む。南部の複線鉄道や高速鉄道の第2期、プーケットの高速道路など大型の入札と着工が続き、建設や鉄道に関わる日系企業にも節目の年となる。",
+      "dataFigure": "約2,298億バーツ",
+      "dataLabel": "タイ運輸省の2027年の投資計画（262事業）",
+      "dataSource": "The Nation、2027年1月1日",
+      "chart": {
+        "bars": [
+          {
+            "label": "高速鉄道",
+            "value": 3413.5,
+            "display": "3,414億"
+          },
+          {
+            "label": "南部複線",
+            "value": 1068,
+            "display": "1,068億"
+          },
+          {
+            "label": "プーケット",
+            "value": 167.6,
+            "display": "168億"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "name": "The Nation",
+          "title": "Transport Ministry Unveils 229.8bn Baht 2027 Infrastructure Push Led by Rail",
+          "url": "https://www.nationthailand.com/business/economy/40075316",
+          "date": "2027-01-01"
+        },
+        {
+          "name": "InfoQuest",
+          "title": "“พิพัฒน์” กางแผนคมนาคม ลุยดันลงทุน 262 โครงการใหญ่ปี 70 เชื่อม บก-ราง-น้ำ-อากาศ ยกระดับไทยสู่ศูนย์กลางภูมิภาค",
+          "url": "https://www.infoquest.co.th/2026/632124",
+          "date": "2026-08-15"
+        }
+      ],
+      "seoTitle": "タイ運輸省、27年は262事業を計画",
+      "seoDescription": "タイ運輸省の2027年の投資計画は262事業、約2,298億バーツ。南部複線鉄道、高速鉄道第2期、プーケット高速道路の入札と着工の時期、資金調達の課題を整理する。",
+      "tags": [
+        "タイ",
+        "運輸省",
+        "鉄道",
+        "高速道路",
+        "PPP",
+        "タイ国鉄",
+        "プーケット"
+      ],
+      "summaryHtml": "<ul><li>南部の複線鉄道の第2期は504km、1,068億バーツ（約5,100億円）。2026年9月に閣議が承認し、2027年6月の契約を目指す。</li><li>タイと中国を結ぶ高速鉄道の第2期（ナコンラチャシマ〜ノンカイ、約357km）は3,413.5億バーツで、2027年の着工を見込む。</li><li>プーケットの高速道路第1期は3.98km、167.6億バーツ。2027年後半に入札し、31年の完成を目標とする。</li><li>道路局は大型の新規107事業に740.2億バーツを充てる。</li></ul>",
+      "bodyHtml": "<h3>年間の計画額より大きい個別事業</h3><p>2027年の計画は262事業、約2,298億バーツである。数字を読むうえで注意したいのは、個別の事業費が年間の計画額を上回る例がある点だ。高速鉄道の第2期だけで約3,414億バーツ（約1兆6,300億円）と、2027年の計画の全体より大きい。事業費は完成までの総額であり、年ごとの計画とは性格が異なるとみられる。</p><p>2028〜30年には、このほかに51事業、約5,934億バーツ（約2兆8,000億円）が予定されている。</p><h3>鉄道は入札、高速道路は民間資金が軸</h3><p>鉄道で先に動くのは南部の複線化である。入札は4〜6月期の予定で、全区間の完成は2033年までを見込む。単線の区間が複線になれば、すれ違いの待ち時間が減り、貨物を道路から鉄道へ移しやすくなる。マレーシアとの国境に向かう貨物の輸送力が増し、輸出企業の物流費の低下も期待される。</p><p>道路では、2027年に都市間高速道路の3路線で民間の参加を募る。バンコク北郊のM5、西側の外環を高架にするM9、ナコンパトムから南へ延びるM8である。運輸省は財務省と、100億バーツ超（約480億円）のインフラファンドの第2弾も協議している。外環の高速道路の収入を活用し、プーケットのトンネルの資金に充てる構想だ。</p><h3>日系企業は時期のずれを織り込む必要</h3><p>日系の建設や鉄道設備、建機の企業にとっては、入札の時期が見えてきたことで、現地の建設会社との連携や見積もりの準備を進めやすくなる。工業団地や物流拠点を持つ企業には、輸送経路の選択肢が将来広がる意味がある。</p><p>ただし、いずれも計画の段階である。プーケットの高速道路は閣議への提出がこれからで、承認が遅れれば入札も後ろにずれる。大型の工事が同じ時期に重なれば、資材や人手の不足で費用が膨らむ可能性もある。参加を検討する企業は、閣議の承認と入札の公告という2つの節目を目安に、計画の確度を見極めることになりそうだ。</p>",
+      "language": "ja",
+      "publishAt": "2027-01-02T00:50:00+09:00",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/thailand-transport-ministry-2027-infrastructure-rail-ppp-tenders-262-projects.png"
+    },
+    {
+      "slug": "vietnam-phu-quoc-2026-visitors-11-million-foreign-2-6-million-apec-2027",
+      "country": "ベトナム",
+      "category": "観光・航空",
+      "title": "ベトナムのフーコック島、2026年は約1,100万人が来訪 外国人は5割増、APEC開催年へ",
+      "lead": "ベトナム南部のフーコック島を2026年に訪れた人は約1,100万人と、前年から約30%増えた。外国人は260万人超で約50%伸びた。2027年の元日未明には上海からの便が最初の国際線として到着した。アジア太平洋経済協力会議（APEC）の開催年を迎え、受け入れの力が問われる。",
+      "dataFigure": "約1,100万人",
+      "dataLabel": "フーコック島の2026年の来訪者数（前年比約30%増）",
+      "dataSource": "Tuoi Tre、2027年1月1日",
+      "sources": [
+        {
+          "name": "VnExpress",
+          "title": "Sân bay Phú Quốc đón chuyến bay quốc tế đầu tiên của năm 2027",
+          "url": "https://vnexpress.net/san-bay-phu-quoc-don-chuyen-bay-quoc-te-dau-tien-cua-nam-2027-5162576.html",
+          "date": "2027-01-01"
+        },
+        {
+          "name": "Tuoi Tre",
+          "title": "Phú Quốc đón những vị khách quốc tế đầu tiên của năm APEC 2027",
+          "url": "https://tuoitre.vn/phu-quoc-don-nhung-vi-khach-quoc-te-dau-tien-cua-nam-apec-2027-100270101110013852.htm",
+          "date": "2027-01-01"
+        }
+      ],
+      "seoTitle": "フーコック島、26年の来訪1,100万人",
+      "seoDescription": "ベトナムのフーコック島の2026年の来訪者は約1,100万人、外国人は260万人超に増えた。空港の国際線の広がりと、APECを控えた2027年の課題を整理する。",
+      "tags": [
+        "ベトナム",
+        "フーコック",
+        "観光",
+        "APEC",
+        "Sun Group",
+        "中国東方航空"
+      ],
+      "summaryHtml": "<ul><li>元日の0時5分ごろ、中国東方航空の上海発の便がフーコック国際空港に着いた。</li><li>2026年1〜11月の観光収入は41.8%増の55兆420億ドン（約3,360億円）。</li><li>空港の2026年の旅客は809万人で、2024年の約2倍になった。</li><li>就航する航空会社は41社で、うち36社が国際線の会社。58路線を運航し、約30の国・地域と結ぶ。</li></ul>",
+      "bodyHtml": "<h3>客単価も上昇、収入の伸びが人数を上回る</h3><p>目を引くのは、人数だけでなく収入も伸びている点だ。VnExpressによると、1〜11月の1人当たりの観光収入は約550万ドン（約3万4,000円）と8.4%増えた。来訪者の伸びに単価の上昇が重なり、収入全体の伸びは4割を超えた。</p><p>来訪者約1,100万人に対して外国人は260万人超で、割合は4人に1人に満たない計算だ。国内客が土台を支え、そこに外国人の増加が上乗せされた形である。</p><h3>年始は国際線の客が過半に</h3><p>空港では国際線の存在感が増している。年始の休暇期間の旅客は13.61%増の12万人超となる見通しで、うち国際線は22.8%増の6万4,400人超と、半数を上回る。同じ期間の発着は714回で5.3%増にとどまり、旅客の伸びの方が大きい。</p><p>空港を運営するのはサングループ（Sun Group）で、2026年は同社が運営を引き継いで最初の1年だった。</p><h3>APECが受け入れ能力の試金石に</h3><p>フーコックは2027年、21の国・地域が参加するAPECの首脳会議に関連する行事を受け入れる予定だ。会議に向けて、空港では新しい旅客ターミナルなどの整備が進む。短期間に客が増えた島で、交通や宿泊、人材の確保が追いつくかが課題になるとみられる。</p><p>日系企業にとっては、ホテルの運営や設備、食品の供給、空港関連のサービスなどで商機が広がる可能性がある。反面、需要が会議の前後に集中すれば、建設費や人件費の上昇、会議後の客足の反動も考えられる。進出や投資を検討する企業は、開催年の一時的な増加と、路線網の拡大に支えられた基調的な伸びを分けて見極める必要がある。</p>",
+      "articleType": "news",
+      "language": "ja",
+      "publishAt": "2027-01-02T00:40:00+09:00",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/vietnam-phu-quoc-2026-visitors-11-million-foreign-2-6-million-apec-2027.png"
+    },
+    {
+      "slug": "philippines-imf-corporate-debt-conglomerates-bsp-five-banks-resolution-2028",
+      "country": "フィリピン",
+      "category": "金融・市場",
+      "title": "IMF、フィリピン大企業の債務集中をリスクと指摘 中銀は大手銀の破綻処理規則を28年6月までに",
+      "lead": "国際通貨基金（IMF）は、フィリピンの大企業に債務が集中していることを金融の安定へのリスクに挙げた。企業向け融資は銀行の貸し出しの約75%を占める。中央銀行（BSP）は金融システム上重要な5行の危機対応の点検を終え、破綻処理に関する規則を2028年6月までに整える方針だ。",
+      "dataFigure": "約116%",
+      "dataLabel": "非金融の大企業上位20社の負債資本倍率（資産加重平均）",
+      "dataSource": "IMF、Philstar 2027年1月1日",
+      "sources": [
+        {
+          "name": "The Manila Times",
+          "title": "IMF flags corporate debt as stability risk",
+          "url": "https://www.manilatimes.net/2027/01/01/business/imf-flags-corporate-debt-as-stability-risk/2499614",
+          "date": "2027-01-01"
+        },
+        {
+          "name": "Philstar",
+          "title": "BSP puts 5 major banks on watch for crisis readiness",
+          "url": "https://www.philstar.com/business/2027/01/01/2580234/bsp-puts-5-major-banks-watch-crisis-readiness",
+          "date": "2027-01-01"
+        }
+      ],
+      "seoTitle": "IMF、比大企業の債務集中を警戒",
+      "seoDescription": "IMFがフィリピンの大企業への債務集中を金融安定のリスクと指摘した。不動産の空室率や不良債権の状況、中央銀行が進める大手銀行の破綻処理規則を整理する。",
+      "tags": [
+        "フィリピン",
+        "IMF",
+        "フィリピン中央銀行",
+        "企業債務",
+        "不動産",
+        "銀行規制"
+      ],
+      "summaryHtml": "<ul><li>非金融の大企業上位20社の負債資本倍率は、資産で加重した平均で約116%だった。</li><li>商業用と住宅用の不動産の空室率は19〜25%と、過去最高の水準にある。</li><li>不良債権比率は約3.5%で安定しているが、建設と消費者向けの融資で質が悪化している。</li><li>BSPは、景気の変動に備える資本の上乗せをリスク加重資産の1.5%とする枠組みを導入した。</li></ul>",
+      "bodyHtml": "<h3>少数の大企業に借り入れが集中</h3><p>フィリピン経済は、不動産や小売り、電力、銀行などを幅広く手がける財閥の存在感が大きい。IMFは、コロナ禍の後に膨らんだ企業の債務と、それが少数の大企業と業種に集まっていることを指摘した。</p><p>銀行の貸し出しの約75%は企業向けが占める。借り手が限られていれば、一つのグループの不振が取引銀行の経営に響き、さらに他の企業への融資にも及びうる。借り換えの負担が増し、景況感の低下が続いていることも、警戒の背景にある。</p><h3>不動産の空室が重荷に</h3><p>足元の不良債権比率は落ち着いており、銀行の危機が迫っているという指摘ではない。ただ、全体の平均が安定していても、業種ごとの差は広がっている。空室率が高止まりすれば賃料収入が伸びず、開発会社の返済力や担保の価値に影響が及ぶとみられる。</p><p>IMFはBSPに対し、複数の筋書きを想定して金融システム全体の耐久力を測るストレステストの導入を勧めた。個々の銀行の健全性だけでなく、つながりから生じる危険をつかむ狙いがあるとみられる。</p><h3>大手5行は危機への備えを制度化</h3><p>BSPが点検したのは、国内の金融システムで重要とされる5行の備えである。特定の銀行に問題が見つかったという趣旨ではなく、行名も報じられていない。BSPは今後、円滑に破綻処理を進められるかの評価と、処理計画に関する通達をつくる。経営の苦しい銀行の合併を早める策も、競争委員会と連携して進める。</p><p>現地で財閥系の企業と合弁や取引を持つ日系企業は、親会社だけでなくグループ全体の借り入れと返済の時期に目を配る必要がある。銀行が融資の集中を抑えれば、財閥の投資計画の延期や資産の売却につながる可能性もある。売却は、日系企業にとって参入の機会になることも考えられる。</p>",
+      "articleType": "news",
+      "language": "ja",
+      "publishAt": "2027-01-02T00:30:00+09:00",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/philippines-imf-corporate-debt-conglomerates-bsp-five-banks-resolution-2028.png"
+    },
+    {
+      "slug": "singapore-income-msig-mhc-medical-network-unauthorised-access-december-2026",
+      "country": "シンガポール",
+      "category": "IT・スタートアップ",
+      "title": "シンガポールの保険会社、医療給付の委託先に不正アクセス インカムやMSIGが注意喚起",
+      "lead": "シンガポールの保険会社インカム（Income Insurance）とMSIGシンガポールは12月31日、医療給付の管理を委託するMHCメディカルネットワークが不正アクセスを受け、会員の個人情報が影響を受けた可能性があると公表した。従業員の医療給付を外部に任せる企業にも、委託先の管理を問う事案となる。",
+      "dataFigure": "12月24日",
+      "dataLabel": "委託先のMHCが不正アクセスを検知した日（公表は12月31日）",
+      "dataSource": "The Business Times、2026年12月31日",
+      "sources": [
+        {
+          "name": "The Business Times",
+          "title": "External vendor of Income Insurance, MSIG Singapore hit by cyberbreach",
+          "url": "https://www.businesstimes.com.sg/companies-markets/external-vendor-income-insurance-msig-singapore-hit-cyberbreach",
+          "date": "2026-12-31"
+        },
+        {
+          "name": "Goody Feed",
+          "title": "Income Insurance, MSIG & Prudential Issue Data Breach Alerts After Cyberattack on Healthcare Service Provider",
+          "url": "https://goodyfeed.com/income-insurance-msig-prudential-issue-data-breach-alerts-after-cyberattack-on-healthcare-service-provider/",
+          "date": "2027-01-01"
+        },
+        {
+          "name": "Mothership",
+          "title": "MAS places financial sector on heightened alert after data breaches hit S'pore investment firms",
+          "url": "https://mothership.sg/2026/12/mas-places-financial-sector-on-heightened-alert-after-data-breaches-hit-spore-investment-firms/",
+          "date": "2026-12-04"
+        }
+      ],
+      "seoTitle": "シンガポール保険、委託先に不正侵入",
+      "seoDescription": "シンガポールのインカムやMSIGが、医療給付の委託先MHCへの不正アクセスを公表した。影響を受けた可能性のある情報、各社の対応、企業の委託先管理の論点を整理する。",
+      "tags": [
+        "シンガポール",
+        "Income Insurance",
+        "MSIG",
+        "MHC Medical Network",
+        "個人情報保護",
+        "サイバーセキュリティー"
+      ],
+      "summaryHtml": "<ul><li>MHCは12月24日に不正アクセスを検知し、同日中に封じ込めた。</li><li>対象は、会員の医療給付を管理するための一部のアプリ。</li><li>インカムは、氏名や身分証番号、銀行口座番号、診断名などが影響を受けた可能性があるとした。</li><li>MHCは、情報がダークウェブなどで共有された形跡は今のところないと説明している。</li></ul>",
+      "bodyHtml": "<h3>各社の説明には差がある</h3><p>各社の発表は、同じ委託先の事案でも内容が異なる。インカムは、MHCから得た情報に基づき、影響を受けた可能性のある項目を具体的に挙げた。連絡先や保険契約、請求の明細、受診日やクリニック名も含む。自社のシステムが侵害された形跡はないとしている。</p><p>一方、MSIGシンガポールは、一部の会員の個人情報が影響を受けた可能性があるとしつつ、情報の種類は示していない。予備調査では、影響は対象のアプリにとどまり、会員のアカウントへの不正アクセスはなかったという。地元メディアのGoody Feedは、プルデンシャル（Prudential）も法人契約の加入者のデータへの影響を確認し、自社のシステムは安全だと説明していると報じた。影響を受けた人数は、確認できた報道では明らかになっていない。</p><h3>委託先が攻撃の入り口に</h3><p>MHCは、保険会社に代わって医療給付の手続きを担う会社である。検知は12月24日、各社の公表は31日だった。MHCはアクセスの制限を強め、外部のセキュリティー会社を起用したうえで、個人情報保護委員会（PDPC）に通知した。給付のサービスは通常どおり使えるという。</p><p>シンガポールでは投資会社で情報の流出が相次ぎ、金融管理局（MAS）が12月初めに金融業界へ警戒の強化を求めたばかりだ。自社の守りを固めても、業務を任せる会社が攻撃を受ければ顧客の情報に影響が及ぶ。今回の事案はその難しさを示している。</p><h3>企業の人事部門も確認を</h3><p>医療給付の情報は、診断名のように変更できない内容を含む。口座番号と組み合わされば、本人をよく知るように装った詐欺に使われるおそれがある。インカムとMSIGはワンタイムパスワードなどを他人に教えないよう呼びかけ、インカムは銀行口座の動きにも注意を促している。</p><p>団体の医療保険で従業員の給付を外部に委ねる日系企業は、まず自社の契約がMHCを経由しているかを保険会社に確かめる必要がある。対象になりうる場合は、従業員への案内と問い合わせ先の整理が求められる。契約の更新時には、委託先や再委託先の範囲、事故が起きたときの通知の期限、保管する情報の量を点検することも有効とみられる。</p>",
+      "articleType": "news",
+      "language": "ja",
+      "publishAt": "2027-01-02T00:20:00+09:00",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/singapore-income-msig-mhc-medical-network-unauthorised-access-december-2026.png"
+    },
+    {
+      "slug": "indonesia-ojk-pojk-28-2026-sustainability-emissions-disclosure-january-2027",
+      "country": "インドネシア",
+      "category": "金融・市場",
+      "title": "インドネシアOJK、金融機関と上場企業に排出量の開示を義務化 1日施行、国際基準へ3段階",
+      "lead": "インドネシア金融サービス庁（OJK）の新しいサステナブル金融規則が1月1日に施行された。金融機関と上場企業などに温室効果ガスの排出量の開示を求め、国際基準に沿った報告へ2030年にかけて3段階で移す。日系の金融機関の現地法人や、現地で上場する子会社にもかかわる。",
+      "dataFigure": "3段階",
+      "dataLabel": "国際基準に沿った開示の適用（2027年、28年、30年の報告期間から）",
+      "dataSource": "OJK規則28/2026、Liputan6 2026年12月31日",
+      "sources": [
+        {
+          "name": "Liputan6",
+          "title": "Perusahaan Keuangan Wajib Buka Data Emisi Karbon Mulai 2027",
+          "url": "https://www.liputan6.com/bisnis/read/8362923/perusahaan-keuangan-wajib-buka-data-emisi-karbon-mulai-2027",
+          "date": "2026-12-31"
+        },
+        {
+          "name": "Katadata",
+          "title": "6 Kebijakan Berlaku Mulai 2027: Ekspor Wajib via Portal NADI, Tarif Transportasi",
+          "url": "https://katadata.co.id/berita/industri/6b37319eb6737/6-kebijakan-berlaku-mulai-2027-ekspor-wajib-via-portal-nadi-tarif-transportasi",
+          "date": "2027-01-01"
+        },
+        {
+          "name": "KabarBursa",
+          "title": "OJK Wajibkan Standar Laporan Keberlanjutan, Perusahaan Bersiap Hadapi Aturan Baru Mulai 2027",
+          "url": "https://www.kabarbursa.com/makro/ojk-wajibkan-standar-laporan-keberlanjutan-perusahaan-bersiap-hadapi-aturan-baru-mulai-2027",
+          "date": "2026-12-23"
+        }
+      ],
+      "seoTitle": "インドネシア、排出量開示を義務化",
+      "seoDescription": "インドネシアOJKの新規則が1月1日に施行。金融機関と上場企業に排出量の開示を義務付ける。国際基準への移行の時期、2つの報告方式、日系企業への影響を整理する。",
+      "tags": [
+        "インドネシア",
+        "OJK",
+        "サステナブル金融",
+        "温室効果ガス",
+        "IFRS S2",
+        "情報開示"
+      ],
+      "summaryHtml": "<ul><li>規則は「POJK 28/2026」。2017年に定めたサステナブル金融の規則を改める。</li><li>対象は金融サービス機関、証券の発行体、公開会社。</li><li>報告は、従来の規定に排出量などの指標を加える方式と、国内のサステナビリティ開示基準に沿う方式の2つ。</li><li>国内基準は、国際サステナビリティ基準審議会（ISSB）のIFRS S1とS2に対応する。</li></ul>",
+      "bodyHtml": "<h3>報告書に排出量の開示を追加</h3><p>インドネシアでは2017年の規則により、金融機関や上場企業にサステナビリティ報告書の作成が求められてきた。新規則は報告書と行動計画の作成を引き続き定めたうえで、自社の排出量の開示と、保有するサステナブル金融商品の報告を加えた。</p><p>報告を、投資家が他社と比べやすいものに近づける狙いがあるとみられる。虚偽や誤解を招く情報の提供は禁じられ、違反は行政制裁の対象になりうる。</p><h3>一部の商業銀行などが先行</h3><p>国際基準に沿う方式の適用は、3つのグループに分けて始まる。第1グループは2027年、第2は28年、第3は30年の報告期間からだ。先行するのは一部の商業銀行などで、中小規模の銀行や、証券取引所の開発ボードに上場する企業などが続く。</p><p>一方、これ以外のサステナビリティ関連の規定は、3グループとも2027年の報告期間から適用される。適用が遅いグループでも、排出量の把握は先に始める必要がある。独立した第三者による検証の制度も置かれるが、具体的な進め方は今後の技術規定を待つ段階だ。</p><h3>融資先や取引先にも波及の可能性</h3><p>直接の対象は金融機関と上場企業などだが、影響はその外にも及ぶとみられる。銀行が自らの排出にかかわるデータを集めるには、融資先の協力が欠かせないためだ。非上場の日系製造業でも、融資の審査や更新の際に、電力や燃料の使用量を尋ねられる場面が増える可能性がある。</p><p>日本の本社がすでに国際基準での開示を準備している企業グループでは、現地法人のデータをそろえておけば、両国の報告に使い回せる部分が出てくる。逆に、現地で集計の仕組みがない企業は、工場や拠点ごとの使用量の記録から整える必要がある。なお、2026年分の報告書は、従来の規則で義務を負う企業が引き続き提出する。</p>",
+      "articleType": "news",
+      "language": "ja",
+      "publishAt": "2027-01-02T00:10:00+09:00",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/indonesia-ojk-pojk-28-2026-sustainability-emissions-disclosure-january-2027.png"
+    },
+    {
+      "slug": "thailand-boi-2026-actual-investment-1-trillion-baht-fastpass-narit",
+      "country": "タイ",
+      "category": "企業・産業",
+      "title": "タイの2026年実行投資、1兆バーツ超えの可能性 投資委は27年に案件の実現を加速へ",
+      "lead": "タイ投資委員会（BOI）は、2026年に実際に投じられた投資額が通年で1兆バーツ（約4.8兆円）を超える可能性があるとみている。ナリット（Narit Therdsteerasukdi）事務局長は2027年、申請の獲得に加え、承認した案件を工場や設備として早く立ち上げることに力点を置く方針だ。",
+      "dataFigure": "1兆バーツ超",
+      "dataLabel": "2026年通年の実行投資額の見通し（超える可能性があるとする額）",
+      "dataSource": "タイ投資委員会、Thansettakij 2027年1月1日",
+      "sources": [
+        {
+          "name": "Thansettakij",
+          "title": "BOI ลุ้นลงทุนจริงพุ่ง 1 ล้านล้าน ดัน 6 อุตฯเรือธงปี 70 เร่งเชื่อมฐานผลิตไทยสู่ห่วงโซ่ AI โลก",
+          "url": "https://thansettakij.com/economy/trade-agriculture/677002",
+          "date": "2027-01-01"
+        },
+        {
+          "name": "The Nation",
+          "title": "BOI approves changes to Thailand's investment incentives for 2027",
+          "url": "https://www.nationthailand.com/business/investment/40074010",
+          "date": "2026-11-27"
+        },
+        {
+          "name": "The Star",
+          "title": "Thailand's investment pledges jump 28% in first nine months",
+          "url": "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/10/27/thailand039s-investment-pledges-jump-28-in-first-nine-months",
+          "date": "2026-10-27"
+        }
+      ],
+      "seoTitle": "タイBOI、26年の実行投資1兆バーツ超も",
+      "seoDescription": "タイ投資委員会は2026年の実行投資が1兆バーツを超える可能性があるとみる。2027年の許認可の迅速化、法人税の追加減免、日本企業への影響を整理する。",
+      "tags": [
+        "タイ",
+        "BOI",
+        "投資",
+        "ナリット・テートサティーラサック",
+        "Thailand FastPass",
+        "法人税"
+      ],
+      "summaryHtml": "<ul><li>2026年1〜9月の実行投資は27%増の7,965億4,000万バーツ（約3.8兆円）だった。2025年は通年で約8,650億バーツだった。</li><li>許認可を早める「Thailand FastPass」には42件、3,448億バーツ超の案件が入り、うち13件がすべての許認可を得た。</li><li>2027年はFastPassの参加機関を8から12に増やし、処理期間を20〜50%縮める目標を掲げる。</li><li>重点分野は次世代車、半導体・先端電子、デジタル・AIなど6つ。</li></ul>",
+      "bodyHtml": "<h3>申請と実行の差を縮める</h3><p>BOIは、2026年通年の実行投資が1兆バーツを超える可能性があるとみる。2025年の約8,650億バーツから一段と増える計算だ。ただ、投資の申請額は企業の計画を積み上げたもので、そのまま経済を押し上げるわけではない。2026年1〜9月の申請額は1兆7,100億バーツ（約8.2兆円）と、同じ期間の実行額の2倍を超えた。単純には比べられないが、計画が形になるまでに時間がかかることを示している。</p><p>しかも申請の多くはデジタル分野に偏る。1〜9月は139件で1兆1,700億バーツ超と、全体の約7割を占めた。データセンターのような大型案件は、電力や用地、許認可が整わなければ着工できない。BOIが手続きの迅速化を急ぐ理由はここにあるとみられる。</p><h3>早く投じた企業に税の恩典</h3><p>実行を促す仕掛けの一つが、法人税の追加の減免だ。大型案件について、奨励証の発行から1年以内に総投資額の40%以上、かつ20億バーツ（約95億円）以上を投じた場合、法人税を3年間半減する。</p><p>入り口の条件も変わる。2027年1月の申請分から、大企業の製造業案件に求める最低投資額は100万バーツから2,000万バーツに上がった。タイの中小企業とサービス業は対象から外れる。件数を集めるより、規模と中身のある投資を選ぶ姿勢が強まっている。</p><h3>日本からの投資は自動車が柱</h3><p>1〜9月の日本からの申請額は454.78億バーツ（約2,170億円）だった。日系の自動車6社は今後5年で1,340億バーツ超（約6,400億円）を投じる計画を示しており、次世代車を重点に置くBOIの方針と重なる。</p><p>BOIは2027年の不安材料として、世界経済の不透明感、誘致競争の激化、多国籍企業に最低限の税負担を求めるグローバル・ミニマム課税を挙げた。タイは新しい税額控除での対応を検討している。</p><p>EVや電機、その部品の製造では、基本の優遇を縮小する一方、国内の原材料や部品の使用比率とタイ人の賃金比率の条件を満たせば法人税の免除年数を上乗せする仕組みも始まる。追加の投資を計画する企業は、発注の時期と現地調達の比率が税負担を左右しうるため、早めに条件を確かめておきたい。</p>",
+      "articleType": "news",
+      "language": "ja",
+      "publishAt": "2027-01-02T00:00:00+09:00",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/thailand-boi-2026-actual-investment-1-trillion-baht-fastpass-narit.png"
+    },
+    {
+      "slug": "malaysia-foreign-currency-loan-stamp-duty-cap-rm2000-january-2027",
+      "country": "マレーシア",
+      "category": "金融・市場",
+      "title": "マレーシア、外貨建て融資の印紙税に上限へ 1億リンギ以下は2,000リンギ、1月の契約から",
+      "lead": "マレーシアが、国内の銀行から外貨建てで借りる際の契約にかかる印紙税に上限を設ける。2027年度予算案で示した措置で、融資額が1億リンギ（約38.8億円）相当以下なら2,000リンギ、それを超える場合は5,000リンギとする。1月1日以降に結ぶ契約から適用される予定で、大型の資金調達ほど負担が軽くなる見通しだ。",
+      "dataFigure": "2,000リンギ",
+      "dataLabel": "外貨建て融資の印紙税の上限（1億リンギ相当以下の場合）",
+      "dataSource": "マレーシア2027年度予算案、Malay Mail 2026年12月31日",
+      "sources": [
+        {
+          "name": "The Edge Malaysia",
+          "title": "New rules, new hurdles: What awaits Corporate Malaysia in 2027",
+          "url": "https://theedgemalaysia.com/node/831663",
+          "date": "2027-01-01"
+        },
+        {
+          "name": "Malay Mail",
+          "title": "AI subscriptions, pet vaccinations and sports shoes: The new tax reliefs awaiting Malaysians in 2027",
+          "url": "https://www.malaymail.com/news/malaysia/2026/12/31/ai-subscriptions-pet-vaccinations-and-sports-shoes-the-new-tax-reliefs-awaiting-malaysians-in-2027/248927",
+          "date": "2026-12-31"
+        },
+        {
+          "name": "Baker McKenzie",
+          "title": "Malaysia Budget 2027: Foreign Currency Loan Stamp Duty",
+          "url": "https://www.bakermckenzie.com/en/insights/malaysia-budget-2027-stamp-duty-for-foreign-financing-agreements",
+          "date": "2026-10-21"
+        }
+      ],
+      "seoTitle": "マレーシア、外貨融資の印紙税に上限へ",
+      "seoDescription": "マレーシアの外貨建て融資の印紙税に2027年1月から上限がつく予定だ。従来の0.5%との負担の差、対象となる銀行の範囲、日系企業の資金調達での注意点を整理する。",
+      "tags": [
+        "マレーシア",
+        "印紙税",
+        "外貨建て融資",
+        "2027年度予算",
+        "Baker McKenzie",
+        "資金調達"
+      ],
+      "summaryHtml": "<ul><li>これまでは融資額の0.5%で、上限がなかった。</li><li>5,000万リンギ相当の融資では、25万リンギ（約970万円）だった負担が2,000リンギ（約7万8,000円）になる予定。</li><li>2億リンギ相当では、100万リンギ（約3,880万円）が5,000リンギ（約19万4,000円）に下がる見通し。</li><li>2027年度予算案で示された措置で、国内での資金調達を促す狙いがある。</li></ul>",
+      "bodyHtml": "<h3>2024年になくなった上限を復活へ</h3><p>外貨建て融資の印紙税には、もともと上限があった。法律事務所のBaker McKenzieによると、2020年より前は500リンギ、2020〜23年は2,000リンギだった。これが2024年に撤廃され、融資額に比例して税が増える仕組みに変わった。</p><p>影響を受けたのは、ドルなどで大きな金額を借りる企業だ。税率は0.5%でも、契約の時点でまとめて払うため、金利とは別に初期の費用が膨らむ。今回の案では、1億リンギ相当以下の融資なら金額にかかわらず2,000リンギが上限となり、撤廃前の水準に戻る。</p><h3>対象は「国内の銀行」、範囲に注意</h3><p>注意したいのは貸し手の範囲である。対象はマレーシアの銀行による融資とされるが、Baker McKenzieは2026年10月の解説で、その定義が示されていないと指摘した。国内で免許を受けた銀行に限られる可能性が高く、オフショアの銀行や国外の貸し手による融資には、上限のない0.5%の税が続くとの見方を示している。</p><p>この見方に立てば、同じ金額と通貨の融資でも、どの拠点から借りるかで税の負担が大きく変わる。国外からの融資を国内の銀行に切り替える動きが出れば、国内での資金調達を促すという政策の狙いに沿うことになる。</p><h3>日系企業は借り入れの拠点を比較</h3><p>日系の現地法人には、邦銀のマレーシア拠点から借りる場合と、シンガポールや日本の拠点、親会社から借りる場合がある。印紙税の差だけで有利かどうかは決まらず、金利や保証料、為替の変動、源泉税も合わせて比べる必要がある。</p><p>契約の日付も重要になる。新しい上限は1月1日以降に結ぶ契約に適用される予定のため、2026年中に署名した契約は従来の扱いになるとみられる。借り換えや条件の変更が新しい契約とみなされるかは、個別の確認が要る。今回確認した報道や解説では、法令が成立したかまでは確かめられない。成立の状況と細部、銀行の範囲について、署名の前に税務の専門家や取引銀行に確かめておきたい。</p>",
+      "articleType": "news",
+      "language": "ja",
+      "publishAt": "2027-01-01T23:50:00+09:00",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/malaysia-foreign-currency-loan-stamp-duty-cap-rm2000-january-2027.png"
+    },
+    {
+      "slug": "philippines-erc-retail-electricity-competition-roadmap-2031-50kw-2027",
+      "country": "フィリピン",
+      "category": "エネルギー・環境",
+      "title": "フィリピン、2031年に全需要家が電力会社を選択可能に 規制委が5年の工程表を採択",
+      "lead": "フィリピンのエネルギー規制委員会（ERC）が、電力小売りの自由化を5年かけて広げる工程表を採択した。現在は100キロワット以上の需要家に限る供給会社の選択を段階的に広げ、2031年にはスマートメーターを備えたすべての需要家を対象とする。中小の工場や店舗にも調達の選択肢が広がる。",
+      "dataFigure": "2031年",
+      "dataLabel": "スマートメーターを備えた全需要家が電力の供給会社を選べるようになる目標の年",
+      "dataSource": "フィリピンERCの工程表、The Manila Times 2027年1月1日",
+      "chart": {
+        "bars": [
+          {
+            "label": "26年5月",
+            "value": 500,
+            "display": "500kW"
+          },
+          {
+            "label": "現行",
+            "value": 100,
+            "display": "100kW"
+          },
+          {
+            "label": "27年",
+            "value": 50,
+            "display": "50kW"
+          },
+          {
+            "label": "30年",
+            "value": 30,
+            "display": "30kW"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "name": "The Manila Times",
+          "title": "ERC sets 5-year path to power supplier access",
+          "url": "https://www.manilatimes.net/2027/01/01/business/top-business/erc-sets-5-year-path-to-power-supplier-access/2499657",
+          "date": "2027-01-01"
+        },
+        {
+          "name": "Daily Tribune",
+          "title": "Gov't eyes more power choices for consumers",
+          "url": "https://tribune.net.ph/2026/12/28/govt-eyes-more-power-choices-for-consumers",
+          "date": "2026-12-28"
+        },
+        {
+          "name": "Daily Tribune",
+          "title": "ERC eyes full power retail competition by 2031",
+          "url": "https://tribune.net.ph/2026/10/26/erc-eyes-full-power-retail-competition-by-2031",
+          "date": "2026-10-26"
+        },
+        {
+          "name": "Context.ph",
+          "title": "ERC lays out five-year roadmap to fully open electricity retail market",
+          "url": "https://context.ph/2026/10/26/erc-lays-out-five-year-roadmap-to-fully-open-electricity-retail-market/",
+          "date": "2026-10-26"
+        }
+      ],
+      "seoTitle": "フィリピン、31年に電力小売り全面自由化",
+      "seoDescription": "フィリピンのエネルギー規制委員会が電力小売り自由化の5年の工程表を採択。需要の下限の引き下げ時期、切り替えの現状、配電会社の費用の課題を整理する。",
+      "tags": [
+        "フィリピン",
+        "ERC",
+        "電力",
+        "小売自由化",
+        "スマートメーター",
+        "IEMOP"
+      ],
+      "summaryHtml": "<ul><li>対象となる需要の下限を、2027年に50キロワット、2030年に30キロワットへ下げる計画。</li><li>2028年に検針を担う第三者の事業者を認定し、スマートメーターの設置を始める。</li><li>2029年には家庭が共同で電力を購入する実証に入る。</li><li>供給会社を切り替えない需要家には、規制料金による供給を残す。</li></ul>",
+      "bodyHtml": "<h3>6月に対象が大きく広がった</h3><p>フィリピンでは、一定の規模を超える需要家が、地域の配電会社以外の小売会社から電力を買える制度がある。2026年6月には下限が500キロワットから100キロワットに下がり、約1万2,000の需要家が新たに対象となった。</p><p>Daily Tribuneによると、2026年8月時点でこの制度を使って供給会社を切り替えた需要家は2,692だった。工程表は対象をさらに小口へ広げると同時に、使用量を細かく測れるスマートメーターの普及や、検針データを集める仕組みづくりを並べて進める。制度と設備の両方がそろわなければ、選択の自由は実際の利用に結びつきにくいためとみられる。</p><h3>配電会社に残る契約費用が課題</h3><p>自由化には副作用もある。配電会社は、地域の需要を見込んで発電会社と長期の契約を結んでいる。顧客が離れると、使わない電力の費用が残る。</p><p>ERCが10月の案の段階で示した試算では、この費用は下限を50キロワットにした場合で年最大560.1億ペソ（約1,423億円）、全面自由化では770.6億ペソ（約1,957億円）に上る。対策をとらない場合の仮の総額で、確定した損失ではない。誰がどう負担するかは、残る利用者の料金にもかかわる。</p><h3>2027年の始め方は未定</h3><p>工程表は決まったものの、進め方には不透明さが残る。12月28日の報道によると、ERCのフアン（Saturnino Juan）委員長は、50キロワットへの引き下げを全国で一斉に行うか、一部の地域から始めるかは決まっておらず、実施は業界の準備次第だと説明していた。</p><p>日系企業では、50キロワット以上100キロワット未満の小規模な工場や店舗、事務所が新たに対象に入る可能性がある。複数の拠点を持つ企業は、拠点ごとの最大需要と、いまの契約の期限を整理しておくと動きやすい。小売会社の参入が増えれば、再生可能エネルギーを指定した調達も選びやすくなるとみられる。</p>",
+      "articleType": "news",
+      "language": "ja",
+      "publishAt": "2027-01-01T23:40:00+09:00",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/philippines-erc-retail-electricity-competition-roadmap-2031-50kw-2027.png"
+    },
+    {
+      "slug": "singapore-keppel-ceo-new-year-message-2027-m1-starhub-merger-200-billion-fum",
+      "country": "シンガポール",
+      "category": "企業・産業",
+      "title": "ケッペルCEO、M1とスターハブの統合は「良い取引」 30年に運用資産2,000億Sドル目標",
+      "lead": "シンガポールのケッペル（Keppel）のロー・チンフアCEOは1月1日の新年メッセージで、傘下の通信会社M1と同業スターハブ（StarHub）の統合を「良い取引」と位置づけた。通信事業を連結から外し、資産運用会社への転換を進める。2030年末に運用資産2,000億Sドル（約24.9兆円）を目指す。",
+      "dataFigure": "2,000億Sドル",
+      "dataLabel": "ケッペルの2030年末の運用資産の目標",
+      "dataSource": "ケッペルCEOの新年メッセージ、2027年1月1日",
+      "chart": {
+        "bars": [
+          {
+            "label": "26年7月",
+            "value": 1060,
+            "display": "1,060億"
+          },
+          {
+            "label": "30年目標",
+            "value": 2000,
+            "display": "2,000億"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "name": "Keppel",
+          "title": "2027 New Year Message from the CEO",
+          "url": "https://www.keppel.com/insights/feature-stories/2027-ceo-new-year-message",
+          "date": "2027-01-01"
+        },
+        {
+          "name": "The Business Times",
+          "title": "M1-StarHub merger a 'good trade' for Keppel, non-cash loss does not suggest weaker returns: CEO",
+          "url": "https://www.businesstimes.com.sg/companies-markets/m1-starhub-merger-good-trade-keppel-non-cash-loss-does-not-suggest-weaker-returns-ceo",
+          "date": "2027-01-01"
+        },
+        {
+          "name": "TechNode Global",
+          "title": "Singapore's StarHub, M1 to merge in $850M cost-synergy deal",
+          "url": "https://technode.global/2026/11/24/singapores-starhub-m1-to-merge-in-850m-cost-synergy-deal/",
+          "date": "2026-11-24"
+        }
+      ],
+      "seoTitle": "ケッペル、M1統合は「良い取引」",
+      "seoDescription": "ケッペルのCEOが新年メッセージでM1とスターハブの統合の狙いを説明した。会計上の損失、資産運用会社への転換、データセンター事業への輸出規制の影響を整理する。",
+      "tags": [
+        "シンガポール",
+        "ケッペル",
+        "M1",
+        "スターハブ",
+        "データセンター",
+        "ロー・チンフア"
+      ],
+      "summaryHtml": "<ul><li>統合は全株式交換で行い、ケッペルの持ち分は統合後の会社の23%になる。完了は2027年上期の見込み。</li><li>2026年6月末に完了したと仮定した場合、会計上の売却損は3億7,500万Sドル（約467億円）となる。</li><li>運用資産は2026年7月までに1,060億Sドル（約13.2兆円）に達し、1,000億Sドルの目標を前倒しで超えた。</li><li>米国の半導体輸出規制の影響は限られるとの見方を示した。</li></ul>",
+      "bodyHtml": "<h3>通信を手放し、身軽な会社へ</h3><p>ケッペルは、かつて海洋設備の建造などを柱とした複合企業から、他社の資金を集めて運用する会社へと姿を変えてきた。今回の統合もその延長線上にある。非上場のM1の株式を、より大きな通信会社の上場株に置き換えれば、売却や資金化の選択肢が広がる。</p><p>M1が連結から外れることで、通信網への設備投資を自ら賄う必要もなくなる。ロー（Loh Chin Hua）CEOは、会計上の損失が普通配当に影響しないとも説明した。最終的な損失の額は、統合が完了した時点のスターハブの株価で変わる。</p><h3>統合には当局と株主の承認が必要</h3><p>2026年11月の発表によると、統合後の顧客は約410万、年間の費用の削減は2030年までに1億1,000万Sドル（約137億円）を見込む。実現すれば、シンガポールの携帯通信は大手の数が減る。</p><p>もっとも、情報通信メディア開発庁（IMDA）などの承認と、株主総会の承認が条件となる。競争の低下や料金への影響をどう抑えるかが審査の論点になるとみられる。法人契約を持つ日系企業は、統合後の料金体系や窓口の変更に備え、契約の更新時期を確かめておきたい。</p><h3>運用資産を2030年末にほぼ倍へ</h3><p>2030年末の2,000億Sドルという目標は、2026年7月時点のほぼ2倍にあたる。達成には、非中核の資産を現金に換え、新しいファンドに振り向ける循環を保てるかがかぎになる。会社は、非中核の資産の大部分を2030年末までに収益化する方針だ。</p><p>成長の柱の一つがデータセンターである。シンガポールでは欧米の大手クラウド事業者向けに2カ所を開発しており、電力の制約がある日本や韓国、豪州にも重点を置く。日本の不動産や電力の企業にとっては、共同で投資する相手にも、用地と電力を競う相手にもなりうる。</p><p>米国の輸出規制を巡っては、影響を受ける市場のうち同社が事業を持つのはシンガポールだけで、影響は限られると説明した。規制の運用が変われば前提も動くため、今後の開発計画の進み具合が注目される。</p>",
+      "articleType": "news",
+      "language": "ja",
+      "publishAt": "2027-01-01T23:30:00+09:00",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/singapore-keppel-ceo-new-year-message-2027-m1-starhub-merger-200-billion-fum.png"
+    },
+    {
+      "slug": "indonesia-fuel-prices-unchanged-january-1-2027-energy-subsidy-900-trillion",
+      "country": "インドネシア",
+      "category": "エネルギー・環境",
+      "title": "インドネシアの燃料価格、元日は据え置き 補助金は最大900兆ルピアに膨張、値上げは協議へ",
+      "lead": "インドネシアの燃料小売り各社は1月1日、ガソリンと軽油の価格を据え置いた。政府が補助金付き燃料を値上げしないと約束した期限は2026年末で切れたが、1日時点の価格は変わっていない。一方、2026年のエネルギー補助金と補償は最大900兆ルピア（約8兆円）に膨らむ見込みで、値上げの是非が年明けの焦点になる。",
+      "dataFigure": "900兆ルピア",
+      "dataLabel": "2026年のエネルギー補助金・補償の見込み（850兆〜900兆ルピアの上限）",
+      "dataSource": "インドネシアのエネルギー・鉱物資源相、Liputan6 2026年12月30日",
+      "chart": {
+        "bars": [
+          {
+            "label": "当初予算",
+            "value": 470,
+            "display": "470兆"
+          },
+          {
+            "label": "見込み",
+            "value": 900,
+            "display": "900兆"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "name": "Katadata",
+          "title": "Harga BBM Pertamina, Shell, BP, Vivo Tidak Naik pada 1 Januari 2027",
+          "url": "https://katadata.co.id/berita/energi/6b370ba651784/harga-bbm-pertamina-shell-bp-vivo-tidak-naik-pada-1-januari-2027",
+          "date": "2027-01-01"
+        },
+        {
+          "name": "IDN Times",
+          "title": "Harga BBM Pertamina 1 Januari 2027 Tetap Tidak Berubah",
+          "url": "https://www.idntimes.com/business/economy/daftar-harga-bbm-pertamina-per-1-januari-2027-tak-ada-kenaikan-00-3m8tp-83hvlv",
+          "date": "2027-01-01"
+        },
+        {
+          "name": "Liputan6",
+          "title": "Subsidi Energi 2026 Bengkak ke Rp 900 Triliun",
+          "url": "https://www.liputan6.com/bisnis/read/8362316/subsidi-energi-2026-bengkak-ke-rp-900-triliun",
+          "date": "2026-12-30"
+        },
+        {
+          "name": "CNBC Indonesia",
+          "title": "Subsidi Energi Bisa Jebol Rp900 Triliun, Bahlil Kaji Harga BBM 2027",
+          "url": "https://www.cnbcindonesia.com/news/20261230145135-4-798467/subsidi-energi-bisa-jebol-rp900-triliun-bahlil-kaji-harga-bbm-2027",
+          "date": "2026-12-30"
+        }
+      ],
+      "seoTitle": "インドネシア燃料、元日は価格据え置き",
+      "seoDescription": "インドネシアの燃料価格は2027年1月1日に据え置かれた。2026年の補助金は最大900兆ルピアの見込み。値上げを巡る政府の説明と、日系企業の物流費への影響を整理する。",
+      "tags": [
+        "インドネシア",
+        "燃料価格",
+        "補助金",
+        "プルタミナ",
+        "バフリル・ラハダリア",
+        "プルタライト"
+      ],
+      "summaryHtml": "<ul><li>補助の対象となるガソリン「プルタライト」は1リットル1万ルピア（約89円）、補助軽油は6,800ルピア（約61円）のまま。</li><li>国営プルタミナ（Pertamina）の補助なしの燃料も、2026年9月2日から変わっていない。</li><li>エネルギー補助金と補償の当初予算は460兆〜470兆ルピアで、見込みはその2倍近くに達する。</li><li>11月30日時点の支払いは475.3兆ルピア（約4.2兆円）。国営電力とプルタミナへの未払いが残る。</li></ul>",
+      "bodyHtml": "<h3>市価との差が大きい補助燃料</h3><p>据え置きはプルタミナに限らない。シェル（Shell）やbp、ビボ（Vivo）といった民間の給油所も価格を変えなかった。ジャカルタの民間2社の売値は、オクタン価92のガソリンで1リットル1万6,130ルピア（約144円）である。</p><p>品質が違うため単純には比べられないが、プルタライトはその6割ほどの水準にとどまる。軽油では差がさらに開き、補助のない民間の商品は2万5,420ルピアと、補助軽油の3倍を超える。この差を国が埋めるほど、財政の負担は重くなる。2026年の補助金と補償は850兆〜900兆ルピアに達する見込みで、当初予算の460兆〜470兆ルピアを大きく上回る。</p><h3>政府は「検討中」、うわさは否定</h3><p>バフリル（Bahlil Lahadalia）エネルギー・鉱物資源相は12月30日、2027年の価格は検討中だと説明した。プルタライトを1万2,000ルピアに上げるといううわさについては、数字の出どころを知らないと述べた。国民の購買力と国の財政の両方を考えて決めるという。</p><p>価格を見直す観測が出る背景には、原油高とルピア安がある。輸入に頼る燃料は、どちらが進んでも調達の費用が上がる。売値を動かさなければ、増えた分は補助金と、プルタミナなどへの補償に回る。支払いが遅れれば、立て替える国営企業の資金繰りにも影響が及ぶとみられる。</p><h3>日系企業は軽油の価格と対象範囲に注意</h3><p>進出企業にとって影響が大きいのは物流費だ。委託先の運送会社が補助軽油を使っている場合、値上げは運賃の改定要請につながりうる。自社の発電機や車両に補助のない燃料を使う企業では、市況に応じた価格の変動をすでに受けている。</p><p>値上げの幅だけでなく、補助燃料を買える車両や利用者を絞る方法がとられる可能性もある。燃料の値上げは食品や交通費を通じて物価全体に広がりやすく、消費財を売る企業には需要の面でも逆風となる。協議は年明け早々に行われる見通しで、政府の判断の時期と、運送契約の燃料費の条項を確かめておきたい。</p>",
+      "articleType": "news",
+      "language": "ja",
+      "publishAt": "2027-01-01T23:20:00+09:00",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/indonesia-fuel-prices-unchanged-january-1-2027-energy-subsidy-900-trillion.png"
+    },
+    {
+      "slug": "vietnam-sbv-large-bank-threshold-500-trillion-dong-2027-rating-circular-64",
+      "country": "ベトナム",
+      "category": "金融・市場",
+      "title": "ベトナム中銀、大手銀行の基準を総資産500兆ドン超に 2027年の格付けから、融資集中も厳しく採点",
+      "lead": "ベトナム国家銀行（中央銀行）は、銀行の格付けで「大手」とみなす総資産の基準を300兆ドン超から500兆ドン（約3兆500億円）超に引き上げる。2027年の格付けから適用する。大口の借り手への融資の偏りや流動性の採点も見直し、銀行の健全性をより厳しく測る。",
+      "dataFigure": "500兆ドン",
+      "dataLabel": "大手銀行とみなす総資産の基準（これを超える銀行、従来は300兆ドン）",
+      "dataSource": "ベトナム国家銀行の通達64/2026、VietnamPlus 2027年1月1日",
+      "chart": {
+        "bars": [
+          {
+            "label": "従来",
+            "value": 300,
+            "display": "300兆ドン"
+          },
+          {
+            "label": "2027年",
+            "value": 500,
+            "display": "500兆ドン"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "name": "VietnamPlus",
+          "title": "Ngân hàng Nhà nước nâng ngưỡng phân nhóm ngân hàng lên 500.000 tỷ đồng",
+          "url": "https://www.vietnamplus.vn/ngan-hang-nha-nuoc-nang-nguong-phan-nhom-ngan-hang-len-500000-ty-dong-post1157898.vnp",
+          "date": "2027-01-01"
+        },
+        {
+          "name": "CafeF",
+          "title": "Từ năm 2027, thay đổi tiêu chí xác định ngân hàng quy mô lớn",
+          "url": "https://cafef.vn/tu-nam-2027-thay-doi-tieu-chi-xac-dinh-ngan-hang-quy-mo-lon-188270101163655425.chn",
+          "date": "2027-01-01"
+        },
+        {
+          "name": "Thời báo Tài chính Việt Nam",
+          "title": "Nâng ngưỡng tài sản ngân hàng quy mô lớn lên 500.000 tỷ đồng năm 2027, siết rủi ro từ 100 khách vay lớn nhất",
+          "url": "https://thoibaotaichinhvietnam.vn/nang-nguong-tai-san-ngan-hang-quy-mo-lon-len-500-000-ty-dong-nam-2027-siet-rui-ro-tu-100-khach-vay-lon-nhat-209369.html",
+          "date": "2026-12-31"
+        },
+        {
+          "name": "LuatVietnam",
+          "title": "Nâng ngưỡng tài sản xác định ngân hàng thương mại quy mô lớn lên trên 500.000 tỷ đồng từ năm xếp hạng 2027",
+          "url": "https://luatvietnam.vn/tin-van-ban-moi/nang-nguong-tai-san-xac-dinh-ngan-hang-thuong-mai-quy-mo-lon-len-tren-500000-ty-dong-tu-nam-xep-hang-2027-186-118080-article.html",
+          "date": "2026-12-30"
+        }
+      ],
+      "seoTitle": "ベトナム中銀、大手銀の基準500兆ドンに",
+      "seoDescription": "ベトナム国家銀行が銀行格付けの大手区分を総資産500兆ドン超に引き上げる。融資集中度や流動性の採点の変更点と、日系企業の取引銀行選びへの影響を整理する。",
+      "tags": [
+        "ベトナム",
+        "ベトナム国家銀行",
+        "銀行",
+        "格付け",
+        "流動性カバレッジ比率",
+        "バーゼル3"
+      ],
+      "summaryHtml": "<ul><li>根拠は2026年12月29日付の通達64/2026。現行の通達21/2025を改正し、2026年分の格付けは従来の基準のまま行う。</li><li>総資産は期末の残高でなく、格付けする年の四半期平均で測る。</li><li>商業銀行では、上位100の借り手への融資集中度の配点の比重を25%から30%に上げる。</li><li>流動性カバレッジ比率（LCR）と安定調達比率（NSFR）を、流動性を測る指標に加える。</li></ul>",
+      "bodyHtml": "<h3>経済紙の試算では大手が18行から14行に</h3><p>国家銀行は格付けにあたり、商業銀行を規模で大手と小型に分け、それぞれに採点の物差しを当てている。従来の線は300兆ドン（約1兆8,300億円）だった。2027年の格付けから500兆ドンへと約1.7倍に上げるのは、銀行の総資産の膨張に合わせたものだ。</p><p>財政時報（Thời báo Tài chính Việt Nam）が29行を対象に試算したところ、大手は18行から14行に減る。ナムアー銀行（Nam A Bank）、MSB、シーアバンク（SeABank）、OCBの4行が小型の区分に移る計算だ。あくまで規模による分類の変更で、4行の経営が悪化したことを意味するものではない。実際の区分は2027年の平均残高で決まる。</p><h3>大口の借り手への偏りを重くみる</h3><p>実務への影響がより大きいとみられるのは、採点方法の変更である。上位100の借り手が融資全体に占める割合については、点数を分ける線をそれぞれ5ポイント下げた。大手の場合、従来の20・30・40・50%が15・25・35・45%になる。同じ融資の構成でも、これまでより低い点がつきうる。</p><p>流動性では、預金に対する融資の割合（預貸率）に頼る見方から、国際的な規制に近い指標へ段階的に移す。LCRとNSFRの両方で最低100%が義務となった段階では預貸率を使わず、2つの指標で流動性の配点の80%を占める。中央銀行が示す融資の伸びの目標を超えた銀行には、不可抗力の場合を除き、定性評価で減点する仕組みも入る。</p><h3>日系企業は取引銀行の融資姿勢に注意</h3><p>地場銀行から借り入れる日系企業や、地場の大手企業を取引先に持つ企業には、間接的な影響がありうる。銀行が大口融資の比率を抑えようとすれば、特定の企業グループへの新規融資に慎重になり、顧客を中堅・中小企業へ広げる動きが出る可能性がある。</p><p>一方、安定した預金を集める必要が増すため、法人預金の獲得競争が強まることも考えられる。なお、通達の施行日は報道によって2027年1月1日と4月1日に分かれている。2027年の格付けから使う点は一致しており、各行が年内にどう資産の構成を見直すかが注目される。</p>",
+      "articleType": "news",
+      "language": "ja",
+      "publishAt": "2027-01-01T23:10:00+09:00",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/vietnam-sbv-large-bank-threshold-500-trillion-dong-2027-rating-circular-64.png"
+    },
+    {
+      "slug": "thailand-employee-welfare-fund-contributions-0-25-percent-january-1-2027",
+      "country": "タイ",
+      "category": "経済",
+      "title": "タイ、従業員福祉基金の徴収を1日開始 労使が賃金の0.25%ずつ、初回納付は2月15日まで",
+      "lead": "タイで1月1日、従業員福祉基金の拠出金の徴収が始まった。従業員10人以上の使用者が対象で、労使がそれぞれ賃金の0.25%を拠出する。1月分の納付期限は2月15日。退職積立基金に加入していない従業員を抱える日系の現地法人は、名簿の提出と給与計算の見直しが必要になる。",
+      "dataFigure": "0.25%",
+      "dataLabel": "従業員福祉基金の拠出率（労使それぞれ、2031年末まで）",
+      "dataSource": "The Bangkok Insight、2027年1月1日",
+      "chart": {
+        "bars": [
+          {
+            "label": "〜31年末",
+            "value": 0.25,
+            "display": "0.25%"
+          },
+          {
+            "label": "32年以降",
+            "value": 0.5,
+            "display": "0.5%"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "name": "The Bangkok Insight",
+          "title": "เริ่มวันนี้ 1 ม.ค.! หักเงินเดือนเข้ากองทุนสงเคราะห์ลูกจ้าง 0.25% นายจ้างจ่ายสมทบเท่าตัว",
+          "url": "https://www.thebangkokinsight.com/news/business/1737779/",
+          "date": "2027-01-01"
+        },
+        {
+          "name": "Louis & Partners",
+          "title": "Thailand's Ministry of Labour Ministerial Regulation of 13 November 2026: Employee Welfare Fund Contributions Start 1 January 2027 at 0.25% Each for Employers and Employees",
+          "url": "https://www.louisconsultants.com/en/insights/mol-employee-welfare-fund-contribution-rates-1-january-2027/",
+          "date": "2026-11-18"
+        },
+        {
+          "name": "DFDL",
+          "title": "Thailand Employee Welfare Fund Postponed to Jan 2027",
+          "url": "https://www.dfdl.com/insights/legal-and-tax-updates/thailand-employee-welfare-fund-2027-update/",
+          "date": "2026-11-04"
+        },
+        {
+          "name": "Thai PBS",
+          "title": "ครม.เลื่อนเก็บเงินกองทุนสงเคราะห์ลูกจ้าง 3 เดือน เริ่ม 1 ม.ค.2570",
+          "url": "https://www.thaipbs.or.th/news/content/571006",
+          "date": "2026-10-14"
+        }
+      ],
+      "seoTitle": "タイ従業員福祉基金、1日徴収開始",
+      "seoDescription": "タイの従業員福祉基金の徴収が2027年1月1日に始まった。労使0.25%ずつの拠出率、対象企業、納付期限、退職積立基金との関係と、日系企業の実務を整理する。",
+      "tags": [
+        "タイ",
+        "従業員福祉基金",
+        "労働者保護法",
+        "労務",
+        "プロビデントファンド",
+        "給与"
+      ],
+      "summaryHtml": "<ul><li>拠出率は2031年末まで労使各0.25%で、2032年1月1日から各0.5%に上がる。</li><li>月給2万バーツ（約9万5,000円）の場合、会社と本人の負担は月50バーツずつになる。</li><li>当初は2026年10月1日に始める予定だったが、経済の不透明感と洪水の被害を理由に3カ月延期されていた。</li><li>基金は、雇用の終了時や死亡時に労働者を支えることを目的とする。</li></ul>",
+      "bodyHtml": "<h3>退職積立基金の加入状況が分かれ目</h3><p>タイには、企業が任意で設けるプロビデントファンド（退職積立基金）がある。この基金は、退職積立基金に入っていない労働者の支えを補う位置づけとみられ、退職積立基金の加入者は拠出の対象から外れる。</p><p>注意が必要なのは、基金を設けている会社でも全員が除外されるとは限らない点だ。法律事務所のLouis &amp; Partnersは、除外は従業員ごとに判断するとし、試用期間中で未加入の社員などは登録が必要になると説明する。別の法律事務所DFDLは、基金を設けた使用者を免除の対象と記しており、解釈に幅がある。未加入の社員がいる企業は、当局や専門家への確認が欠かせない。</p><h3>負担は小さいが、遅れると追徴金</h3><p>拠出率そのものは低く、人件費への影響は限られる。一方、手続きの負担は小さくない。会社は従業員の名簿を労働省の電子窓口に提出し、賃金を支払った月の翌月15日までに納める必要がある。</p><p>Louis &amp; Partnersによると、納付の遅れや不足には月5%の追徴金がかかる。名簿を出さなかったり虚偽の内容を記したりした場合は、6カ月以下の禁錮か1万バーツ（約4万8,000円）以下の罰金、またはその両方が科されうる。10人の数え方には、日雇いや有期の従業員、外国人、他の拠点の従業員も含まれるという。</p><h3>日系企業は1月の給与から対応を</h3><p>日系の現地法人では、退職積立基金をすでに導入している会社と、そうでない会社とで対応が分かれる。まず未加入者を洗い出し、給与の計算方法と明細の表示を直すことが出発点になる。手取りがわずかに減るため、従業員への説明も要る。</p><p>拠出率は5年後に倍になる。福利厚生を見直し、退職積立基金への加入を広げる企業が増える可能性もある。小規模な販売会社や駐在員事務所でも、外国人や有期の社員を含めれば10人に達する場合があり、人数の確認を急ぎたい。</p>",
+      "articleType": "news",
+      "language": "ja",
+      "publishAt": "2027-01-01T23:00:00+09:00",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/thailand-employee-welfare-fund-contributions-0-25-percent-january-1-2027.png"
+    },
+    {
+      "slug": "philippines-rice-safeguard-tariff-20-percent-department-order-36-january-2027",
+      "country": "フィリピン",
+      "category": "政治・政策",
+      "title": "フィリピン、輸入米の関税を15%から20%に引き上げへ 農業省が元日に発表、最長4年",
+      "lead": "フィリピン農業省は1月1日、輸入精米の関税を15%から20%に引き上げると発表した。輸入の急増で国内の稲作農家が打撃を受けているとして、緊急輸入制限（セーフガード）の措置をとる。期間は最長4年。2024年に大きく下げた関税を一部戻す形で、食品や外食の企業の調達費に影響しそうだ。",
+      "dataFigure": "20%",
+      "dataLabel": "引き上げ後の輸入精米の関税率（現行は15%）",
+      "dataSource": "フィリピン農業省の省令36号、GMA News 2027年1月1日",
+      "chart": {
+        "bars": [
+          {
+            "label": "24年まで",
+            "value": 35,
+            "display": "35%"
+          },
+          {
+            "label": "現行",
+            "value": 15,
+            "display": "15%"
+          },
+          {
+            "label": "引き上げ後",
+            "value": 20,
+            "display": "20%"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "name": "Philstar",
+          "title": "Philippines raises rice tariffs to 20% amid weak farm incomes",
+          "url": "https://www.philstar.com/business/2027/01/01/2580364/philippines-raises-rice-tariffs-20-amid-weak-farm-incomes",
+          "date": "2027-01-01"
+        },
+        {
+          "name": "GMA News",
+          "title": "DA increases tariff for imported rice to 20%",
+          "url": "https://www.gmanetwork.com/news/topstories/nation/1014301/da-increases-tariff-for-imported-rice-to-20/story/",
+          "date": "2027-01-01"
+        },
+        {
+          "name": "Daily Tribune",
+          "title": "Tariff Commission seeks three-year curb on rice imports",
+          "url": "https://tribune.net.ph/2026/12/21/tariff-commission-seeks-three-year-curb-on-rice-imports",
+          "date": "2026-12-21"
+        }
+      ],
+      "seoTitle": "フィリピン、輸入米の関税を20%に",
+      "seoDescription": "フィリピン農業省が輸入精米の関税を15%から20%に上げる。発効の時期、除外される国、2024年の引き下げからの経緯と、食品・外食企業への影響を整理する。",
+      "tags": [
+        "フィリピン",
+        "コメ",
+        "関税",
+        "セーフガード",
+        "農業省",
+        "関税委員会"
+      ],
+      "summaryHtml": "<ul><li>ティウ・ラウレル（Francisco Tiu Laurel Jr.）農業相が省令36号として発表した。公布の15日後に発効する。</li><li>東南アジア諸国連合（ASEAN）加盟国への適用は、協定に基づく通報の60日後に始まる。</li><li>インドやカンボジア、インドネシア、マレーシアなど7カ国は、輸入量が基準内にとどまることを条件に当初は上乗せの対象から外れる。</li><li>税率は2027〜30年に毎年見直し、引き下げや段階的な廃止を判断する。</li></ul>",
+      "bodyHtml": "<h3>物価対策で下げた関税を一部戻す</h3><p>マルコス政権は2024年、コメの関税を35%から15%へ下げていた。今回は現行の15%に5ポイントのセーフガード税を上乗せし、引き下げの一部を巻き戻す。消費者の負担を軽くする政策から、生産者の収入を守る政策へ重心が動いたといえる。</p><p>根拠となったのは関税委員会（Tariff Commission）の調査である。輸入の増加で国産米の市場シェアや生産、販売が落ち、もみ米をつくる農家の採算も弱まったと指摘し、国内産業に重大な損害が及ぶ差し迫った脅威があると認めた。</p><h3>農家側の要求は40%だった</h3><p>調査のきっかけは、農家の団体などが2025年9月に出した請願だ。求めた税率は40%で、約300万の稲作農家が2020年以降、過剰な輸入によって年500億ペソ（約1,270億円）を失っていると訴えた。委員会は2026年12月の報告で、20%のセーフガード税を勧告していた。</p><p>一方、期間については委員会の勧告が3年だったのに対し、省令は最長4年と報じられている。輸入業者や農家にとっては、毎年の見直しで税率がどう動くかが焦点となる。</p><h3>輸入への依存は続く見通し</h3><p>関税を上げても、輸入がすぐに減るとは限らない。GMA Newsによると、2026年の輸入は過去最高の600万トンを超える見通しだった。コメの輸入を自由化した法律のもとでは、政府が数量を直接絞る手段は限られている。</p><p>現地で外食や食品加工、小売を営む日系企業には、仕入れ価格の上昇要因となる。ただ、ASEAN向けの適用が遅れて始まるため、その前に輸入を早める動きが出る可能性もある。一時的に在庫が増えれば、値上がりの時期は後ろにずれうる。公布日と通報の時期を確かめ、調達先ごとに適用の時期を整理しておく必要がある。</p>",
+      "articleType": "news",
+      "language": "ja",
+      "publishAt": "2027-01-01T22:50:00+09:00",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/philippines-rice-safeguard-tariff-20-percent-department-order-36-january-2027.png"
+    },
+    {
+      "slug": "malaysia-afa-january-2027-business-electricity-surcharge-6-60-to-13-44-sen",
+      "country": "マレーシア",
+      "category": "エネルギー・環境",
+      "title": "マレーシアの電気料金、1月の燃料費上乗せは企業で最大13.44セン 12月の3.5倍超に",
+      "lead": "マレーシア半島部の企業の電気料金にかかる燃料費の上乗せが、1月に大きく上がった。12月は全需要家に共通で1キロワット時3.79センだったが、1月は企業向けが電圧に応じて6.60〜13.44セン（約2.6〜5.2円）となる。負担は電圧の高い区分ほど重く、データセンター向けの超高圧が最も高い。",
+      "dataFigure": "13.44セン",
+      "dataLabel": "2027年1月の燃料費の上乗せ（超高圧＝データセンター向け、1キロワット時）",
+      "dataSource": "マレーシア・エネルギー委員会の公表、The Star 2026年12月31日",
+      "chart": {
+        "bars": [
+          {
+            "label": "12月共通",
+            "value": 3.79,
+            "display": "3.79"
+          },
+          {
+            "label": "家庭",
+            "value": 3.24,
+            "display": "3.24"
+          },
+          {
+            "label": "低圧",
+            "value": 6.6,
+            "display": "6.60"
+          },
+          {
+            "label": "中高圧",
+            "value": 8.29,
+            "display": "8.29"
+          },
+          {
+            "label": "超高圧",
+            "value": 13.44,
+            "display": "13.44"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "name": "The Star",
+          "title": "New year, new AFA structure",
+          "url": "https://www.thestar.com.my/business/business-news/2026/12/31/new-year-new-shock",
+          "date": "2026-12-31"
+        },
+        {
+          "name": "paultan.org",
+          "title": "Electricity bill AFA rate January 2027: +3.24 sen/kWh for homes, +6.60 to +13.44 sen for businesses",
+          "url": "https://paultan.org/2026/12/31/tnb-bill-afa-rate-january-2027-set-at-3-24-sen-kwh-for-homes/",
+          "date": "2026-12-31"
+        },
+        {
+          "name": "Tenaga Nasional Bhd",
+          "title": "Electricity Tariff Rates, AFA & Time of Use",
+          "url": "https://www.mytnb.com.my/tariff/index.html",
+          "date": "2026-12-31"
+        }
+      ],
+      "seoTitle": "マレーシア電気料金、企業の上乗せ増",
+      "seoDescription": "マレーシア半島部の1月の燃料費の上乗せは、企業向けで6.60〜13.44センに上がった。区分別の料率、負担の試算、グリーン電力料金を選ぶ場合の違いを整理する。",
+      "tags": [
+        "マレーシア",
+        "電気料金",
+        "AFA",
+        "テナガ・ナショナル",
+        "データセンター",
+        "エネルギー委員会"
+      ],
+      "summaryHtml": "<ul><li>企業向けは低圧6.60セン、中高圧8.29セン、超高圧13.44セン。家庭向けは3.24センに下がった。</li><li>上乗せの伸びは74〜255%だが、電気料金全体の上昇率ではない。</li><li>区分別の仕組みは2027年1月1日から12月31日まで続き、料率は毎月変わる。</li><li>月100万キロワット時を使う企業の上乗せ額は、12月の3万7,900リンギ（約147万円）から、中高圧では8万2,900リンギ（約322万円）、超高圧では13万4,400リンギ（約521万円）になる計算。</li></ul>",
+      "bodyHtml": "<h3>共通の料率から、費用に応じた料率へ</h3><p>この上乗せは「自動燃料調整（AFA）」と呼ばれ、発電用の石炭や天然ガスの値動きを毎月の料金に反映する仕組みだ。半年ごとに見直す従来の制度に代わり、2025年7月に始まった。燃料が安い時期には還付となり、2025年11月は8.91センの差し引きだった。</p><p>12月の料率は全需要家に共通の3.79センだった。1月からは家庭と、電圧別に分けた企業の区分ごとに決まる。区分ごとの料率はこの1月分が初めてで、最も低い6.60センは約2.6円、最も高い13.44センは約5.2円にあたる。後者は12月の3.5倍を超え、家庭を抑えて大口の企業に重い負担を求める形がはっきりした。</p><h3>12月は基金で上昇を抑えていた</h3><p>伸びが大きく見えるのは、12月の料率が抑えられていたためでもある。本来の費用は1キロワット時7.45センにあたる7億8,800万リンギ（約306億円）だったが、電力産業の基金などで一部を賄い、公表の料率を下げていた。</p><p>燃料の価格も高い。12月の計算では、石炭の価格を1トン143.93ドルとし、基準の97ドルを大きく上回った。燃料高が続けば、2月以降も上乗せが残る可能性がある。</p><h3>工場とデータセンターは契約の点検を</h3><p>自動車情報サイトのpaultan.orgによると、13.44センがかかる超高圧の区分は、50キロボルトを超える電圧で受電するデータセンター向けである。調査会社BIMBリサーチは、大口の産業やデータセンターの費用の増加が、競争力や投資に影響しうると指摘する。</p><p>日系の製造業は、まず自社がどの電圧の区分に当たるかを確かめる必要がある。グリーン電力料金を契約した企業は、契約した分の電力について、年数に応じて3〜5センの固定の上乗せを払う代わりにAFAが免除される。1月の水準では企業向けの最も低い料率も下回るため、切り替えを検討する企業が増えるとみられる。</p><p>ただし、AFAは燃料が下がれば還付にもなる。固定の契約には、将来の値下がりの恩恵を受けられない面もある。使用量と契約の期間を合わせて比べることが欠かせない。</p>",
+      "articleType": "news",
+      "language": "ja",
+      "publishAt": "2027-01-01T22:40:00+09:00",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/canva/malaysia-afa-january-2027-business-electricity-surcharge-6-60-to-13-44-sen.jpg"
+    },
     {
       "slug": "indonesia-jkn-health-insurance-referral-pilot-four-regions-january-1-2027",
       "country": "インドネシア",
@@ -54965,616 +55763,6 @@
         "ザファー・ムスタファオウル"
       ],
       "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/philippines-world-bank-pea-dec-2026-growth-2-5-percent-2026-4-6-percent-2027.png"
-    },
-    {
-      "slug": "malaysia-bursa-next30-roadmap-2027-2030-market-cap-rm2-8-trillion",
-      "language": "ja",
-      "title": "マレーシア取引所、時価総額2.8兆リンギ目標の中期計画NEXT30を発表 売買以外の収益を拡大",
-      "country": "マレーシア",
-      "category": "金融・市場",
-      "articleType": "analysis",
-      "lead": "マレーシア取引所運営のブルサ・マレーシアは11月30日、2027〜2030年の中期計画NEXT30を発表した。株式の時価総額を2.8兆〜2.9兆リンギ（約109兆〜113兆円）に増やす目標を掲げ、香港との上場連携や技術投資を進める。売買の落ち込みが続くなか、収益源の分散が焦点になる。",
-      "summaryHtml": "<ul><li>ブルサ・マレーシア（Bursa Malaysia Bhd）が11月30日、4年間の中期計画NEXT30（戦略ロードマップ2027〜2030）を発表した。</li><li>株式市場の時価総額を2.8兆〜2.9兆リンギに増やす目標で、4月に始めたMYバリューアップ計画と、香港との上場連携（リスティング・コリドー）などで上場企業の層を厚くする。</li><li>売買以外の収益を年率12〜13%で伸ばす（2023〜2025年は8%）。技術には3.5億〜4.5億リンギを投じる。</li><li>2027〜2030年の累計株主総利回りを60〜65%とし、自己資本利益率（ROE）は2025年の30%超を上回る目標を掲げた。</li><li>7月の決算説明では、トークン化やデジタル通貨ETFの検討を示していた。10月の報道では、2026年1〜9月の外国勢の売り越しは61億リンギだった。</li></ul>",
-      "bodyHtml": "<h3>NEXT30の骨格：時価総額2.8兆〜2.9兆リンギ</h3><p>マレーシアのザ・スター（The Star）によると、取引所運営会社ブルサ・マレーシアは11月30日、クアラルンプールでNEXT30と名付けた4年間の戦略ロードマップ2027〜2030を明らかにした。目標は、株式市場全体の時価総額を2.8兆〜2.9兆リンギ（約109兆〜113兆円、1リンギ＝約38.8円で換算）に引き上げることである。手段として、上場企業の数と業種の幅を広げることと、上場企業を投資家が評価しやすい状態にすることを挙げた。4月に始めたMYバリューアップ計画が土台になる。海外企業を呼び込むため、香港との上場連携を含む施策も進める。ファド・モハメド（Fad'l Mohamed）最高経営責任者（CEO）は、層の厚い市場、投資家の参加、地域との接続を狙いとして挙げた。記事には、現在の時価総額や年ごとの目標は書かれていない。</p><h3>収益の分散と技術投資</h3><p>同紙によると、売買手数料への依存を減らすため、取引インフラやデータ、デジタルサービスの商用化を進め、売買以外の収益を年平均12〜13%で伸ばす。2023〜2025年は8%だった。技術には3.5億〜4.5億リンギ（約136億〜175億円）を充てる。売買・清算・決済のシステムを増強して処理能力を高め、遅延を減らし、AIに対応した柔軟な基盤も整える。財務面では、2027〜2030年の累計株主総利回りを60〜65%とし、ROEは2025年の30%超を上回る目標である。7月30日付のマレー・メール（Malay Mail、ベルナマ配信）は、ファドCEOが半期決算の説明で、新計画を前年末から練ってきたと述べたと伝え、トークン化や取引後サービスの拡充、デジタル通貨ETFを含むETFの拡大を検討するとしていた。今回のザ・スターの記事には、これらの具体策は書かれていない。</p><h3>背景：売買の落ち込みと今後の見通し</h3><p>計画の背景には、売買の勢いの弱さがある。ザ・スターの10月30日付の記事によると、シーアイエムビー・リサーチ（CIMB Research）は、2026年10〜12月期の株式の1日平均売買代金を26億〜27億リンギと予想し、1〜9月の34億リンギを下回る見通しとした。ティーエー・リサーチ（TA Research）の数字では、1〜9月の外国勢の売り越しは61億リンギだった。同じ記事では、FBM KLCIの構成銘柄を30から50に広げることや、大型の新規上場、香港との重複上場などが、売買を活性化する材料として挙げられている。ブルサ側は、新規上場の厚みと収益の分散を同時に進めることで、売買の波に左右されにくい構造を目指しているとみられる。</p><h3>日系企業・投資家にとっての意味</h3><p>日系企業にとっては、マレーシアで資金を調達したり、現地子会社を上場させたりする選択肢の使いやすさに関わる。香港との連携が実際にどう運用されるかや、上場手続きがどの程度簡素になるかは、現時点の報道では分からない。計画の達成には、市場の売買の回復と、大型上場の実現が欠かせない。ブルサが今後公表する具体策と、2027年の売買動向が注目される。</p>",
-      "dataFigure": "2.8兆リンギ",
-      "dataLabel": "NEXT30が掲げる株式時価総額の目標の下限（上限は2.9兆リンギ、2027〜2030年）",
-      "dataSource": "ザ・スター紙（ブルサ・マレーシアの発表）、2026年11月30日",
-      "sources": [
-        {
-          "name": "The Star",
-          "title": "Bursa Malaysia rolls out four-year roadmap to grow market cap, diversify earnings",
-          "url": "https://www.thestar.com.my/business/business-news/2026/11/30/bursa-malaysia-rolls-out-four-year-roadmap-to-grow-market-cap-diversify-earnings",
-          "date": "2026-11-30"
-        },
-        {
-          "name": "Malay Mail（ベルナマ配信）",
-          "title": "Bursa Malaysia charts new roadmap with tokenisation, ETFs and stronger IPO pipeline",
-          "url": "https://www.malaymail.com/news/money/2026/07/30/bursa-malaysia-charts-new-roadmap-with-tokenisation-etfs-and-stronger-ipo-pipeline/229601",
-          "date": "2026-07-30"
-        },
-        {
-          "name": "The Star（ベルナマ配信）",
-          "title": "Increased trading vibrancy forecast for Bursa",
-          "url": "https://www.thestar.com.my/business/business-news/2026/10/30/increased-trading-vibrancy-forecast-for-bursa",
-          "date": "2026-10-30"
-        }
-      ],
-      "seoTitle": "ブルサ・マレーシア、中期計画NEXT30を発表",
-      "seoDescription": "ブルサ・マレーシアが11月30日、2027〜2030年の中期計画NEXT30を発表。時価総額2.8兆〜2.9兆リンギを目標に、香港との上場連携や技術投資3.5億〜4.5億リンギを進める。",
-      "tags": [
-        "マレーシア",
-        "ブルサ・マレーシア",
-        "Bursa Malaysia",
-        "NEXT30",
-        "ファド・モハメド",
-        "MYバリューアップ",
-        "香港",
-        "取引所"
-      ],
-      "publishAt": "2026-12-02T19:30:00+09:00",
-      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/malaysia-bursa-next30-roadmap-2027-2030-market-cap-rm2-8-trillion.png"
-    },
-    {
-      "slug": "indonesia-airlangga-asks-review-bali-west-java-ump-2027-42-percent-29-percent",
-      "language": "ja",
-      "title": "バリ42%・西ジャワ29%の最低賃金上げ、経済調整相が再検討を要請 製造業への影響を懸念",
-      "country": "インドネシア",
-      "category": "政治・政策",
-      "articleType": "news",
-      "lead": "インドネシアのアイルランガ経済担当調整相は12月1日、バリ州と西ジャワ州が決めた2027年の州最低賃金（UMP）の引き上げ幅について、労働省に評価を求めた。バリは42.15%増、西ジャワは29.44%増で、製造業や中小零細企業への影響を懸念した。現時点で引き下げは決まっていない。",
-      "summaryHtml": "<ul><li>アイルランガ・ハルタルト（Airlangga Hartarto）経済担当調整相が12月1日、ジャカルタでの中央・地方の調整会議で、バリ州と西ジャワ州の2027年UMPの引き上げ幅を労働省に評価するよう求めた。</li><li>バリ州は3,207,459ルピアから4,559,287ルピアへの42.15%増、西ジャワ州は2,317,601ルピアから300万ルピアへの29.44%増である。</li><li>同相は、製造業への影響が大きいことに加え、バリは観光の回復途上にあり、ホテルや中小零細企業が事業を続けにくくなる点を懸念した。</li><li>労働副大臣のアフリアンシャ・ヌール（Afriansyah Noor）氏はまず検討すると述べ、引き下げの決定はまだないと答えた。</li><li>ANTARA系の記事は、同相が変えるのではなく評価するのだと述べ、業種別・県市別に見る考えを示したと伝えている。</li></ul>",
-      "bodyHtml": "<h3>何が起きたか：調整会議で再検討を要請</h3><p>インドネシア紙のエコノミックス（Economix）、オーライト（OWRITE）、ANTARA系のインフォデンパサール（InfoDenpasar）によると、経済担当調整相のアイルランガ・ハルタルト氏は12月1日（火）、ジャカルタで開かれた中央と地方の調整会議の場で、バリ州と西ジャワ州の2027年UMPについて、労働省に引き上げ幅の見直しを検討するよう求めた。同相は製造業を中心に経済への影響が非常に大きいと発言した。エコノミックスは、同相がヤッシエルリ（Yassierli）労働相と協議したと書いている。</p><h3>数字：バリ42.15%増、西ジャワ29.44%増</h3><p>エコノミックスによると、バリ州の2027年UMPは4,559,287ルピア（約4.0万円）で、2026年の3,207,459ルピア（約2.8万円）から1,351,828ルピア（約1.2万円）、42.15%の増加である。西ジャワ州は300万ルピア（約2.6万円）で、2026年の2,317,601ルピア（約2.0万円）から682,399ルピア（約5,900円）、29.44%増える。円換算は1ルピア＝約0.0087円で計算した。本紙が11月22日に伝えたとおり、バリのUMPは11月21日前後に決まった水準である。同相はバリの上げ幅について、中部ジャワ州の工業地帯であるクンダル県やバタン県を大きく上回ると指摘した。金額の水準だけでなく、地域間の上げ幅の差が議論になっている。</p><h3>懸念の中身と今後の手続き</h3><p>同相が挙げた理由は主に3点である。第1に、製造業の人件費への影響。第2に、バリは観光がなお回復の途上にあること。第3に、ホテルや中小零細企業（UMKM）が生産や営業を続けられなくなるおそれである。一方、アフリアンシャ・ヌール労働副大臣は記者団に、まず検討するとしたうえで、すぐに引き下げるのかとの問いにはまだ決まっていないと答えた。ANTARA系のインフォデンパサールによると、副大臣は、いま決まったのは州のUMPだけで、すべての地域が高いわけではないとも述べた。同相は変えるのではなく評価するのだとし、業種別、県・市別に見る必要があると語ったという。記事には、検討の期限や、州知事、労働組合、経営者団体の反応は書かれていない。</p><h3>日系企業への見方</h3><p>最低賃金は、製造業の工場労働者や小売・サービスの現場の人件費に直結する。西ジャワ州やバリ州に工場や店舗、ホテルを持つ企業にとって、29.44%や42.15%という上げ幅が見直されるのか、そのまま適用されるのかは、2027年の人件費の見積もりを左右する。ただ、現時点では評価の段階にとどまり、実際に州知事の決定が変わるかどうかは分からない。州の決定が見直されない場合、県・市別の最低賃金や業種別の最低賃金の水準が次の論点になるとみられる。2027年の予算を組む企業は、拠点のある県・市の最終的な水準を、各自治体の発表で確かめる必要がある。</p>",
-      "dataFigure": "42.15%",
-      "dataLabel": "バリ州の2027年最低賃金の引き上げ率（西ジャワ州は29.44%）",
-      "dataSource": "Economix、2026年12月2日（アイルランガ経済担当調整相の12月1日の発言）",
-      "sources": [
-        {
-          "name": "Economix",
-          "title": "Airlangga Minta Kenaikan UMP Bali dan Jabar Dievaluasi",
-          "url": "https://www.economix.id/airlangga-minta-kenaikan-ump-bali-dan-jabar-dievaluasi/",
-          "date": "2026-12-02"
-        },
-        {
-          "name": "OWRITE",
-          "title": "Khawatir Bebani Industri dan UMKM, Airlangga Soroti Meroketnya UMP Bali dan Jawa Barat",
-          "url": "https://www.owrite.id/ekbis/2026/12/02/khawatir-bebani-industri-dan-umkm-airlangga-soroti-meroketnya-ump-bali-dan-jawa-barat/",
-          "date": "2026-12-02"
-        },
-        {
-          "name": "InfoDenpasar（ANTARA配信）",
-          "title": "Airlangga Minta Kenaikan UMP Bali dan Jabar Dikaji dengan Pertimbangan Kondisi Ekonomi",
-          "url": "https://www.infodenpasar.id/news/airlangga-minta-kemenaker-evaluasi-kenaikan-ump-bali-dan-jabar/",
-          "date": "2026-12-02"
-        }
-      ],
-      "seoTitle": "バリ・西ジャワの最低賃金上げ 調整相が再検討要請",
-      "seoDescription": "インドネシアのアイルランガ経済担当調整相が12月1日、バリ州42.15%増・西ジャワ州29.44%増の2027年最低賃金を労働省に評価するよう要請。引き下げは未決定。",
-      "tags": [
-        "インドネシア",
-        "最低賃金",
-        "UMP",
-        "アイルランガ・ハルタルト",
-        "バリ州",
-        "西ジャワ州",
-        "労働省",
-        "製造業"
-      ],
-      "publishAt": "2026-12-02T19:00:00+09:00",
-      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/indonesia-airlangga-asks-review-bali-west-java-ump-2027-42-percent-29-percent.png"
-    },
-    {
-      "slug": "vietnam-grand-sale-2026-second-edition-dec-1-jan-31-discount-up-to-100-percent",
-      "language": "ja",
-      "title": "ベトナム、12月1日から2か月の全国セール 割引は最大100%まで可能に",
-      "country": "ベトナム",
-      "category": "消費・小売",
-      "articleType": "news",
-      "lead": "ベトナム商工省の貿易促進庁は12月1日、2か月間の全国セールベトナム・グランドセール2026の第2弾を始めた。2027年1月31日までで、実店舗とオンラインの双方で実施し、割引は最大100%まで認められる。年末年始と旧正月（テト）の消費期を狙う。",
-      "summaryHtml": "<ul><li>商工省の貿易促進庁（Vietnam Trade Promotion Agency）が12月1日、ベトナム・グランドセール2026の第2弾を全国で始めた。期間は2027年1月31日まで。</li><li>実施の根拠は商工省の決定第2210号（2210/QD-BCT）で、クリスマス、新年、2027年の旧正月をまたぐ。</li><li>参加企業は、商品やサービスの価値の最大100%までの割引を設けられる。通常の上限は50%だと、貿易促進庁のレ・ホアン・タイ副長官が説明した。</li><li>国の機関による参加企業の選定は不要で、実店舗とオンラインの双方で実施する。</li><li>目的は、販売の拡大、在庫の処分、資金回転の加速、生産の拡大である。国産品を優先する運動とも結びつける。</li></ul>",
-      "bodyHtml": "<h3>第2弾の概要：12月1日から2027年1月31日まで</h3><p>ベトナム通信社（VNA）が運営するVietnamPlusによると、商工省（Ministry of Industry and Trade）傘下の貿易促進庁は12月1日、2026年の全国集中販売促進プログラムベトナム・グランドセール2026を始めた。商工省の決定第2210号に基づく年内2回目の開催で、期間は12月1日から2027年1月31日までの2か月間、クリスマスと新年、2027年の旧正月（テト）を含む。同国メディアのVOVは、第1弾が7月1日から31日まで開かれたと伝えており、今回はそれに続く年末年始の版となる。報道には、参加企業の数や店舗数、予算は書かれていない。</p><h3>最大100%の割引：通常の2倍の上限</h3><p>最大の特徴は割引幅である。貿易促進庁のレ・ホアン・タイ（Le Hoang Tai）副長官は、参加企業が商品とサービスの価値の最大100%まで割引できると説明した。通常の上限は50%だという。VOVの7月の報道は、割引の上限が最大100%となることについて、商工省の通達第39号（39/2025/TT-BCT）に基づくと伝えており、割引のほか、1つ買うと1つ無料になる販売、景品、商品券、ポイント制度、タイムセールなどの形式が認められる。国の機関による参加企業の選定は不要で、企業が自ら参加を決められる。販売は実店舗とオンラインの双方で行う。ハノイ市商工局のグエン・テ・ヒエップ（Nguyen The Hiep）副局長は、実店舗とオンラインを組み合わせ、ライブ配信による販売やデジタル体験も取り入れると述べた。</p><h3>狙いと日系企業への見方</h3><p>貿易促進庁のタイ副長官は、狙いを4点挙げた。企業の販売拡大、在庫の処分、資金回転の速さ、生産の拡大であり、消費者には手ごろな価格で質の高い商品を届けるという。国産ブランドの振興や、ベトナム人はベトナム製品を優先する運動との連動、文化・祭りの行事による外国人観光客の誘致も目的に挙げた。今回の報道に参加企業名や大手小売チェーンの名前は出ておらず、日系の小売・食品・日用品メーカーがどの程度参加するかは、現時点では分からない。ただ、割引の上限が高く、選定の手続きがないため、在庫の調整や年末商戦の販促に使いたい企業には、参加しやすい制度になっているとみられる。一方で、割引幅の広いセールは利益率を押し下げる可能性があり、日系企業は自社の価格戦略との兼ね合いを見て参加の可否を決めることになる。結果を見る材料として、期間中や終了後に商工省が公表する販売額や参加企業数などの実績が注目される。</p>",
-      "dataFigure": "最大100%",
-      "dataLabel": "セールで認められる割引の上限（通常の上限は50%）",
-      "dataSource": "ベトナム商工省貿易促進庁の説明（VietnamPlus報道）、2026年12月1日",
-      "sources": [
-        {
-          "name": "VietnamPlus（ベトナム通信社）",
-          "title": "Vietnam kicks off two-month nationwide shopping promotion campaign",
-          "url": "https://en.vietnamplus.vn/vietnam-launches-nationwide-two-month-shopping-promotion-campaign-post356374.vnp",
-          "date": "2026-12-01"
-        },
-        {
-          "name": "VOV（ベトナムの声放送）",
-          "title": "Nationwide grand sale launched to boost consumer spending",
-          "url": "https://english.vov.vn/en/economy/nationwide-grand-sale-launched-to-boost-consumer-spending-post1312779.vov",
-          "date": "2026-07-06"
-        }
-      ],
-      "seoTitle": "ベトナム、12月1日から2か月の全国セール 最大100%割引",
-      "seoDescription": "ベトナム商工省貿易促進庁が12月1日、全国セールグランドセール2026第2弾を開始。2027年1月31日まで、割引は最大100%まで認められる。",
-      "tags": [
-        "ベトナム",
-        "グランドセール",
-        "商工省",
-        "貿易促進庁",
-        "旧正月",
-        "年末商戦",
-        "消費刺激"
-      ],
-      "publishAt": "2026-12-02T17:30:00+09:00",
-      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/vietnam-grand-sale-2026-second-edition-dec-1-jan-31-discount-up-to-100-percent.png"
-    },
-    {
-      "slug": "vietnam-agro-forestry-fishery-exports-jan-nov-2026-70-1-billion-record",
-      "language": "ja",
-      "title": "ベトナムの農林水産物輸出、1〜11月は701億ドル 前年通期の記録を上回る",
-      "country": "ベトナム",
-      "category": "貿易・物流",
-      "articleType": "news",
-      "lead": "ベトナムの2026年1〜11月の農林水産物輸出額は701億ドル（約11兆2,000億円）で、前年同期比9.5%増となった。2025年通期の記録（700.9億ドル）を1か月早く超えた。コーヒーと米は価格の下落で金額が減っており、数量と金額の差が目立つ。",
-      "summaryHtml": "<ul><li>農業環境省の集計によると、2026年1〜11月の農林水産物輸出額は701億ドル（約11兆2,000億円）で前年同期比9.5%増。2025年通期の記録（700.9億ドル）を上回った。</li><li>11月単月の推計は71.3億ドル（約1兆1,400億円）で、10月より4.5%多い。</li><li>内訳は農産物が363.1億ドル（5.9%増）、林産物が180.7億ドル（8.7%増）、水産物が114.6億ドル（11%増）、畜産品が7.3億ドル（27.1%増）である。</li><li>コーヒーは数量が18.3%増えたが、平均単価が20.1%下がり、金額は5.4%減の75.4億ドルだった。</li><li>輸出先は中国が25.2%、米国が20%、日本が7.4%で、上位3市場はいずれも金額が増えた。</li></ul>",
-      "bodyHtml": "<h3>記録更新の中身：林産・水産が伸び、農産物は小幅</h3><p>ベトナム通信社（VNA）が運営するVietnamPlusは12月2日、農業環境省（Ministry of Agriculture and Environment）の集計として、1〜11月の農林水産物の輸出額が701億ドルに達し、前年同期を9.5%上回ったと報じた。2025年通期の記録は700.9億ドルで、今年は11月までに並んだ形になる。11月単月の推計は71.3億ドルで、10月から4.5%増えたが、この月次の数字には出典が明記されていない。分野別では、農産物が363.1億ドル（約5兆8,100億円）で5.9%増にとどまる一方、林産物は180.7億ドル（約2兆8,900億円）で8.7%増、水産物は114.6億ドル（約1兆8,300億円）で11%増、畜産品は27.1%増と伸びが大きい。金額を1ドル＝約160円で当編集部が換算した。</p><h3>数量と金額のずれ：コーヒー、米、ゴム</h3><p>品目別では、数量と金額の動きが分かれている。コーヒーは数量が約170万トンと18.3%増えたが、平均単価が1トン4,524ドルと20.1%下がり、金額は5.4%減の75.4億ドル（約1兆2,100億円）だった。米は約760万トンで数量が0.4%増えたものの、単価が4.9%下がって1トン486.1ドルとなり、金額は4.6%減の36.8億ドル（約5,900億円）である。最大の輸出先フィリピンは全体の38.6%を占めるが、向け先の出荷は11.4%減った。逆にゴムは数量が16.9%減ったが、単価が19.9%上がり、金額は0.4%減の29.1億ドルにとどまった。野菜・果物は93.2億ドル（約1兆4,900億円）で20%増え、このうち中国が65.4%を占める。つまり、2026年の伸びは数量の拡大だけでなく、品目ごとの国際価格の振れにも左右されている。</p><h3>市場の構成と、日本・日系企業にとっての意味</h3><p>地域別ではアジアが輸出額の49.8%、米州が22.4%、欧州が13.1%で、いずれも増えた。国別では中国が25.2%、米国が20%、日本が7.4%で、この3市場とも金額は前年を上回った。日本は3位に入っており、水産物や果物、コーヒーなどを扱う商社や食品メーカーにとって、ベトナムは調達先として存在感を保っているとみられる。背景として、ベトナムの有力紙VietNamNetは2026年1月、2025年の農林水産物輸出が700億ドルに達したと報じ、高付加価値の加工品の比率が2020年の20%から2025年には30%超に上がったと伝えている。同紙によれば、農業環境省は2026年に食品安全やトレーサビリティー（生産履歴の追跡）の基準を国際水準に合わせる方針を掲げている。ただし、今回の出典には12月の見通しや通年の目標値は書かれておらず、通年でどこまで積み上がるかは今後の月次統計で確かめる必要がある。コーヒーや米のように単価が下がる品目では、日系企業にとって調達コストが下がる余地がある一方、産地側の収益悪化が供給に響く可能性にも注意が要る。</p>",
-      "dataFigure": "701億ドル",
-      "dataLabel": "2026年1〜11月の農林水産物輸出額（前年同期比9.5%増、約11兆2,000億円）",
-      "dataSource": "ベトナム農業環境省の集計（VietnamPlus報道）、2026年12月2日",
-      "chart": {
-        "bars": [
-          {
-            "label": "農産物",
-            "value": 363.1,
-            "display": "363億ドル"
-          },
-          {
-            "label": "林産物",
-            "value": 180.7,
-            "display": "181億ドル"
-          },
-          {
-            "label": "水産物",
-            "value": 114.6,
-            "display": "115億ドル"
-          }
-        ]
-      },
-      "sources": [
-        {
-          "name": "VietnamPlus（ベトナム通信社）",
-          "title": "Vietnam's agro-forestry-fishery exports set new record after 11 months",
-          "url": "https://en.vietnamplus.vn/vietnams-agro-forestry-fishery-exports-set-new-record-after-11-months-post356401.vnp",
-          "date": "2026-12-02"
-        },
-        {
-          "name": "VietNamNet",
-          "title": "Vietnam's agricultural exports soar to record $70 billion in 2025",
-          "url": "https://vietnamnet.vn/en/vietnam-s-agricultural-exports-soar-to-record-70-billion-in-2026-2478261.html",
-          "date": "2026-01-02"
-        }
-      ],
-      "seoTitle": "ベトナム農林水産物輸出、1〜11月701億ドルで記録更新",
-      "seoDescription": "ベトナムの1〜11月の農林水産物輸出は701億ドルで前年同期比9.5%増。2025年通期の記録を超えた。コーヒーと米は単価下落で金額が減少した。",
-      "tags": [
-        "ベトナム",
-        "農林水産物輸出",
-        "農業環境省",
-        "コーヒー",
-        "米",
-        "ゴム",
-        "水産物",
-        "VietnamPlus"
-      ],
-      "publishAt": "2026-12-02T17:00:00+09:00",
-      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/vietnam-agro-forestry-fishery-exports-jan-nov-2026-70-1-billion-record.png"
-    },
-    {
-      "slug": "philippines-bsp-december-hike-25bp-nomura-terminal-6-percent",
-      "language": "ja",
-      "title": "フィリピン中銀の12月利上げ、野村は25bpと予想 政策金利は2027年2月に6%の見通し",
-      "country": "フィリピン",
-      "category": "金融・市場",
-      "articleType": "analysis",
-      "lead": "野村證券（Nomura）は、フィリピン中央銀行（BSP）が12月17日の会合で25ベーシスポイント（bp）の利上げに踏み切るとの見通しを示した。従来は50bpの大幅利上げを見込んでいたが、原油価格の低下で慎重に動く余地が生じたとして修正した。政策金利は現在5.50%で、野村は2027年2月に6%で打ち止めになるとみている。",
-      "summaryHtml": "<ul><li>野村は、BSPが12月17日の会合で25bp利上げすると予想した。従来予想は50bpで、原油価格の低下を理由に修正した（フィルスター紙が野村の「アジア・マクロ見通し2027」を紹介）。</li><li>政策金利は10月22日に50bp引き上げられ5.50%となった。4回連続の利上げで、ロイターが調べた経済学者27人は全員が25bpを予想していた。</li><li>野村は2027年2月に25bpを追加して6%で止まり、同年10〜12月期に利下げへ転じるとみる。</li><li>野村の2027年の予測は、物価上昇率が平均3.8%（1〜3月期は6.3%）、成長率が5.2%（従来5.6%）。</li><li>2026年の財政赤字はGDP比5.7%、経常赤字は同4.9%（2025年は3.5%）と野村は見込む。</li></ul>",
-      "bodyHtml": "<h3>25bpへの修正と利上げの見通し</h3><p>フィルスター（The Philippine Star）が12月2日付で伝えたところによると、野村は「アジア・マクロ見通し2027」の中で、BSPが12月17日の金融政策決定会合で25bpの利上げを行うと予想した。野村は以前、50bpの大幅利上げを見込んでいたが、原油価格が下がったことで中銀が慎重に動く余地が生まれたと説明している。さらに2027年2月にも25bpの追加利上げを行い、政策金利は6%で打ち止めになるとの見立てである。なお、これは野村の予想であり、BSP自身が方針を示したものではない。</p><p>BSPは10月22日の会合で政策金利を50bp引き上げ、5.50%とした。ロイターによると、4回連続の利上げで、同社が調べた経済学者27人は全員が25bpを予想しており、市場予想より大きな引き上げだった。中銀は声明で、今回の措置で金融政策は「適切に引き締め的」になったとし、必要なら追加の対応を取る用意があると述べた。9月の物価上昇率は前年同月比7.2%（8月は6.1%）で、米、電気、燃料、交通費が押し上げた。トレーディング・エコノミクスによると、今年の利上げは6月（4.75%）、8月（5.00%）、10月（5.50%）と進んでおり、10月の引き上げ幅は直前の2回の倍にあたる。</p><h3>野村が描く2027年の物価・成長・財政</h3><p>野村は、スタグフレーション（景気の停滞と物価高の併存）に近い状況が2027年上期まで続くとみる。2027年の総合物価上昇率は平均3.8%と予想し、食料価格の高騰を理由に1〜3月期は6.3%まで上がるとした。コア（変動の大きい品目を除く）物価も高止まりし、二次的な波及で追加の引き締めが必要になる可能性があるという。BSPの目標は2〜4%であり、野村は物価が目標に収まった後の2027年10〜12月期に利下げへ転じ、2028年にかけて計50bpを引き下げると予想している。為替では、双子の赤字（財政赤字と経常赤字）を抱えながらも、BSPが市場に委ねる姿勢を維持するとみる。</p><p>成長率は、2026年が3%、2027年が5.2%との予測である。2027年は従来の5.6%から引き下げたが、政府目標の5〜6%の範囲内にある。回復は2027年末にかけて勢いづくとみており、選挙を前にした政府支出の増加が背景にあるという。財政赤字は2026年にGDP比5.7%、2027年に5.4%と、政府の中期財政枠組みから大きく外れる見通しである。経常赤字は2026年にGDP比4.9%に拡大する（2025年は3.5%）とした。野村はその原因として、米国とイランの戦争による交易条件の悪化を挙げている。民間投資は、汚職問題で長く低迷した公共インフラ投資の回復に左右され、立ち直りに時間がかかるとの見方である。電子機器の輸出は、世界の半導体サイクルを踏まえると2027年後半に伸びが鈍る可能性があるとした。</p><h3>日系企業への影響と注目点</h3><p>金利の高止まりは、フィリピンで現地通貨建ての借り入れに頼る日系企業の資金コストに響く。物価上昇が続けば、消費財メーカーや小売りでは原材料費と人件費の上昇を価格に転嫁できるかが課題になる。一方で、利下げが2027年10〜12月期までずれ込めば、不動産や設備投資の計画も後ろにずれ込む可能性がある。これらは野村の予想に基づく見方であり、12月17日の会合でBSPがどの幅を選ぶか、また原油価格と物価の動きが注目される。</p>",
-      "dataFigure": "6%",
-      "dataLabel": "野村が見込む政策金利の終着点（2027年2月）",
-      "dataSource": "フィルスター紙（野村證券の見通し）、2026年12月2日",
-      "chart": {
-        "bars": [
-          {
-            "label": "6月",
-            "value": 4.75,
-            "display": "4.75%"
-          },
-          {
-            "label": "8月",
-            "value": 5,
-            "display": "5.00%"
-          },
-          {
-            "label": "10月",
-            "value": 5.5,
-            "display": "5.50%"
-          },
-          {
-            "label": "27年2月予",
-            "value": 6,
-            "display": "6.00%"
-          }
-        ]
-      },
-      "sources": [
-        {
-          "name": "The Philippine Star",
-          "title": "BSP seen tempering rate hike in December",
-          "url": "https://www.philstar.com/business/2026/12/02/2573934/bsp-seen-tempering-rate-hike-december",
-          "date": "2026-12-02"
-        },
-        {
-          "name": "Interaksyon（ロイター配信）",
-          "title": "BSP raises key interest rate by 50 basis points",
-          "url": "https://interaksyon.philstar.com/business/2026/10/22/320888/bsp-raises-key-interest-rate-by-50-basis-points/",
-          "date": "2026-10-22"
-        },
-        {
-          "name": "Trading Economics",
-          "title": "Philippine Central Bank Hikes Interest Rate to 5.5%",
-          "url": "https://tradingeconomics.com/philippines/interest-rate/news/594086",
-          "date": "2026-10-22"
-        }
-      ],
-      "seoTitle": "BSP12月利上げは25bpと野村予想",
-      "seoDescription": "野村はフィリピン中銀が12月17日に25bp利上げし、2027年2月に政策金利6%で打ち止めると予想。現在5.50%。物価と成長、財政の見通しと日系企業への影響を整理する。",
-      "publishAt": "2026-12-02T15:30:00+09:00",
-      "tags": [
-        "フィリピン",
-        "BSP",
-        "野村證券",
-        "政策金利",
-        "利上げ",
-        "インフレ",
-        "ロイター"
-      ],
-      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/philippines-bsp-december-hike-25bp-nomura-terminal-6-percent.png"
-    },
-    {
-      "slug": "malaysia-data-centre-stricter-approvals-energy-supply-two-years-dec-2026",
-      "language": "ja",
-      "title": "マレーシア、新設データセンターの審査を厳格化へ 首相は電力は今後2年足りると説明",
-      "country": "マレーシア",
-      "category": "エネルギー・環境",
-      "articleType": "news",
-      "lead": "マレーシアのアクマル・ナスルラ経済相は12月1日、新設データセンターへの審査を厳しくする方針を示した。アンワル首相は11月30日、国家エネルギー評議会の後に電力供給は今後2年間足りると説明している。データセンターの拡大で電力と水の需要が高まるなか、政府は供給の確保と投資の受け入れの両立を図る。",
-      "summaryHtml": "<ul><li>アクマル・ナスルラ・モハメド・ナシル（Akmal Nasrullah Mohd Nasir）経済相は12月1日、新設データセンターの審査を厳しくすると述べた（マレー・メール）。</li><li>審査では、電力と水の効率が高い案件を優先し、国の電力供給を損なわないことと、地元経済への波及効果を重く見る。</li><li>アンワル・イブラヒム（Anwar Ibrahim）首相は11月30日、国家エネルギー評議会の会合後に、今後2年間の電力は問題ないと述べた。</li><li>ベトナムからの電力輸入について初期合意があり、サラワク州の電力をシンガポールへ送る海底ケーブルも構想されている。</li><li>ガソリン（RON95）は1リットル1.99リンギ（約77円）に据え置かれ、政府の燃料補助は年約400億リンギ（約1.55兆円）に上る。</li></ul>",
-      "bodyHtml": "<h3>審査は電力・水の効率と供給の維持を重視</h3><p>マレー・メールによると、アクマル・ナスルラ経済相は12月1日、投資の誘致イベント（ENHANCE Investment Pitching 2026）の開会で、新設データセンターの審査を厳しくすると述べた。優先するのは、電力と水の効率が高い案件である。投資が国の電力供給を損なわないこと、地元経済への波及効果が実際に生まれることも条件として示した。審査の基準値や、電力容量（メガワット）の上限といった数字は、同紙の記事には出ていない。</p><p>運用の体制として、同紙は2つの組織を挙げた。1つは、ファディラ・ユソフ副首相が議長を務める発電に関する委員会である。もう1つは、デジタル相と投資・貿易・産業省（MITI）が共同議長を務めるデータセンター作業部会である。同紙は、国家エネルギー評議会が作業文書を検討し、供給は十分だと確認したとも伝えている。再生可能エネルギーでは、大規模太陽光、蓄電池、2050年のネットゼロ目標に触れた。</p><h3>首相は「2年分」と説明、域内の送電網も構想</h3><p>マレー・メールとザ・スター（The Star）によると、アンワル首相は11月30日、国家エネルギー評議会の会合を主催した後の対話イベントで、今後2年間の電力供給は問題ないと述べた。データセンターの急速な拡大で、電力と水の需要が高まっているとも認めた。供給の拡充策として、ASEAN電力網（ASEAN Power Grid）の構想を挙げ、ベトナムからの電力輸入について初期合意があること、サラワク州の電力をジョホール州のセディリからシンガポールへ送る海底ケーブルを提案していること、サラワク州とサバ州の連系を進め、将来はフィリピン南部やカリマンタンにも伸ばす計画があることを説明した。</p><p>首相はあわせて、ガソリンRON95の価格を1リットル1.99リンギ（約77円）に据え置いていると述べた。政府の負担は年約400億リンギ（約1.55兆円）で、原油は昨年の予算の想定の約70ドルから約100ドルに上がり、一時は120〜140ドルをつけたという。国営石油会社ペトロナス（Petronas）がカナダでガスの供給を広げ、中国、韓国、日本へ輸出していることにも触れた。</p><h3>日系企業への影響と今後の焦点</h3><p>今回確認できた記事には、新しい審査の施行時期や、すでに出ている申請への適用の有無は書かれていない。進出や増設を計画する日系の事業者や、データセンターへ機器や建設サービスを納める企業は、審査の基準が文書で公表されるのを待つ必要があるとみられる。</p><p>電力の安定供給と家計の負担軽減を掲げる政府が、投資の受け入れとどう折り合いをつけるのか。審査の具体的な基準と、データセンター作業部会の運用が当面の焦点になるとみられる。</p>",
-      "dataFigure": "2年",
-      "dataLabel": "首相が示した電力供給の見通し（今後2年は問題なし）",
-      "dataSource": "マレー・メール、ザ・スター、2026年11月30日・12月1日",
-      "sources": [
-        {
-          "name": "Malay Mail",
-          "title": "Malaysia to be more selective about new data centres to keep electricity affordable for households, says economy minister",
-          "url": "https://www.malaymail.com/news/malaysia/2026/12/01/malaysia-to-be-more-selective-about-new-data-centres-to-keep-electricity-affordable-for-households-says-economy-minister/245502",
-          "date": "2026-12-01"
-        },
-        {
-          "name": "Malay Mail",
-          "title": "Anwar assures Malaysia has sufficient energy supply for next two years despite data centre demand",
-          "url": "https://www.malaymail.com/news/malaysia/2026/11/30/anwar-assures-malaysia-has-sufficient-energy-supply-for-next-two-years-despite-data-centre-demand/245419",
-          "date": "2026-11-30"
-        },
-        {
-          "name": "The Star",
-          "title": "Malaysia's energy supply enough for next two years despite rising demand, says Anwar",
-          "url": "https://www.thestar.com.my/news/nation/2026/11/30/malaysia039s-energy-supply-enough-for-next-two-years-despite-rising-demand-says-anwar",
-          "date": "2026-11-30"
-        }
-      ],
-      "seoTitle": "マレーシア、データセンター審査を厳格化",
-      "seoDescription": "マレーシアのアクマル経済相は12月1日、新設データセンターの審査を厳しくすると表明。アンワル首相は電力供給は今後2年間足りると説明。審査の重点と日系企業への影響を整理する。",
-      "publishAt": "2026-12-02T12:30:00+09:00",
-      "tags": [
-        "マレーシア",
-        "データセンター",
-        "アンワル・イブラヒム",
-        "アクマル・ナスルラ",
-        "国家エネルギー評議会",
-        "ASEAN電力網",
-        "ペトロナス"
-      ],
-      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/malaysia-data-centre-stricter-approvals-energy-supply-two-years-dec-2026.png"
-    },
-    {
-      "slug": "vietnam-decree-393-2026-foreign-workers-work-permit-effective-dec-5",
-      "language": "ja",
-      "title": "ベトナム、外国人労働者の新政令393号が12月5日施行 就労許可の免除は18区分",
-      "country": "ベトナム",
-      "category": "政治・政策",
-      "articleType": "explainer",
-      "lead": "ベトナム政府は10月20日付の政令393/2026/ND-CPで、外国人労働者の就労ルールを改めた。2025年8月施行の政令219/2025を置き換え、12月5日に施行される。就労許可の免除対象は18区分で、駐在員を送り出す日系企業は手続きと在留中の許可の扱いを確かめる必要がある。",
-      "summaryHtml": "<ul><li>政令393/2026/ND-CPは2026年10月20日に署名され、12月5日に施行される。政令219/2025/ND-CPを置き換える。</li><li>就労許可を免除する外国人は18区分に整理された。企業内転勤者や特定分野の専門家などが含まれる。</li><li>就労許可の有効期間は最長2年で、1回に限り最長2年延長できる。申請は就労開始の60日前から10営業日前までに行い、審査は完全な書類の受理から最長10営業日である。</li><li>短期の就労は暦年で累計90日以内の場合に扱いが分かれる。企業内転勤は、外国企業に12か月以上連続して雇われていたことが条件になる。</li><li>旧政令の下で出された許可は、有効期限まで使える。</li></ul>",
-      "bodyHtml": "<h3>12月5日に旧政令から切り替わる</h3><p>ベトナムの法令情報サイト、ルアトベトナム（LuatVietnam）が掲載した政令の英語版と、ベトナム・ブリーフィング、ブイエヌ・エコノミーによると、政令393/2026/ND-CPは2026年10月20日に政府が発出し、12月5日に施行される。2025年8月に定められた政令219/2025/ND-CPを置き換える内容である。ブイエヌ・エコノミーは、内務省の統計として2025年末時点の外国人労働者を16万2,858人と伝え、中国、韓国、台湾、日本の出身者が多いとしている。ベトナムに拠点を置く日系企業にとって、駐在員や出張者の手続きに直接かかわる改正である。</p><p>ベトナム・ブリーフィングとルアトベトナムによると、旧政令の下で出された就労許可は有効期限まで使える。12月5日より前に提出された申請は、原則として旧政令で処理される。ただし、本紙は新旧の条文を並べて比べておらず、旧政令から何が変わったのかは出典から確認できていない。</p><h3>免除は18区分、許可は最長2年</h3><p>ブイエヌ・エコノミーは、就労許可の免除対象を18区分と伝えている。ブイエヌ・エコノミーとルアトベトナムに共通して挙がっているのは、政府開発援助（ODA）などの事業に携わる顧問や職員、外交当局が認めた記者、ボランティア、商業拠点を設立する者、教授や博士号を持つ大学の教員、特別査証免除カードの保持者、戦略技術分野の専門家、人工知能（AI）人材育成の計画に参加する者などである。理工系や金融、経済の分野で修士以上の学位を持つ者も対象に入る。出資者や取締役の免除には資本金の下限が付くが、金額の基準の表記が出典によって分かれているため、原文での確認が欠かせない。</p><p>免除されない場合の就労許可は、有効期間が最長2年で、1回に限り最長2年延長できる。ベトナム・ブリーフィングとルアトベトナムによると、申請は就労開始の60日前から10営業日前までに行い、審査は書類がそろってから最長10営業日である。短期の就労について、ルアトベトナムは、管理者、役員、専門家、技術者が暦年で累計90日以内の場合を別に扱っている。ベトナム・ブリーフィングは、役職が高いことや短期の派遣であることだけでは免除にならないと注意している。</p><h3>日系企業が確かめる点</h3><p>企業内転勤者は、世界貿易機関（WTO）の約束にある11のサービス分野で免除の対象になる。ルアトベトナムによると、外国企業に入国前12か月以上連続して雇われ、ベトナムの商業拠点へ転勤することが条件である。専門家の要件は、学士以上と2年以上の関連経験、または5年以上の関連経験などである。技術者は、1年以上の訓練と2年以上の経験、または3年以上の経験とされる。日本に固有の規定は、確認した範囲にはない。</p><p>駐在員の交代や出張の多い企業は、手持ちの許可の期限と、12月5日以降に提出する書類の様式を早めに確認するのが現実的である。延長申請の受付期間など、出典のあいだで日数の記述が異なる点もあり、実務では現地の弁護士や所管の労働当局への確認が必要になるとみられる。</p>",
-      "dataFigure": "18区分",
-      "dataLabel": "就労許可の免除対象（政令393号、12月5日施行）",
-      "dataSource": "ベトナム政府政令393/2026/ND-CP、2026年10月20日付",
-      "sources": [
-        {
-          "name": "VnEconomy",
-          "title": "Vietnam waives work permits for 18 foreign worker groups",
-          "url": "https://en.vneconomy.vn/vietnam-waives-work-permits-for-18-foreign-worker-groups.htm",
-          "date": "2026-10-23"
-        },
-        {
-          "name": "Vietnam Briefing",
-          "title": "Vietnam Work Permit: Decree 393/2026/ND-CP Rules and Exemptions",
-          "url": "https://www.vietnam-briefing.com/news/vietnam-work-permit-decree-no-393-2026-nd-cp-rules-exemptions.html/",
-          "date": "2026-10-26"
-        },
-        {
-          "name": "LuatVietnam",
-          "title": "Decree 393/2026/ND-CP providing for foreign workers working in Vietnam",
-          "url": "https://english.luatvietnam.vn/decree-no-393-2026-nd-cp-dated-october-20-2026-of-the-government-providing-for-foreign-workers-working-in-vietnam-452099-doc1.html",
-          "date": "2026-10-20"
-        }
-      ],
-      "seoTitle": "ベトナム外国人就労の新政令、12月5日施行",
-      "seoDescription": "ベトナムの政令393/2026/ND-CPが12月5日に施行。就労許可の免除は18区分、許可は最長2年、申請は60日前から。旧政令219/2025の許可は期限まで有効。日系企業の確認点を整理する。",
-      "publishAt": "2026-12-02T12:00:00+09:00",
-      "tags": [
-        "ベトナム",
-        "政令393号",
-        "就労許可",
-        "外国人労働者",
-        "企業内転勤",
-        "政令219号",
-        "駐在員"
-      ],
-      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/vietnam-decree-393-2026-foreign-workers-work-permit-effective-dec-5.png"
-    },
-    {
-      "slug": "indonesia-rupiah-record-low-18397-dec-1-2026-down-9-3-percent-ytd",
-      "language": "ja",
-      "title": "ルピア、12月1日に1ドル18,397ルピアの最安値 年初来の下落率は9.3%でアジア最大",
-      "country": "インドネシア",
-      "category": "金融・市場",
-      "articleType": "news",
-      "lead": "インドネシア・ルピアは12月1日、取引時間中に1米ドル＝18,397ルピアと過去最安値をつけた。ロイターによると、年初来の下落率は9.3%でアジア最大である。株式市場からの外国資金の流出も2011年以降で最大となっており、中央銀行は介入と為替ヘッジ支援を続ける方針を示した。",
-      "summaryHtml": "<ul><li>ルピアは12月1日に1ドル＝18,397ルピアの最安値をつけ、その後は18,370ルピア近辺に戻した（ロイター）。</li><li>年初来の下落率は9.3%で、アジアの通貨で最も大きい（ロイター）。</li><li>外国投資家は1〜11月に株式を98.35兆ルピア（約53.8億ドル）売り越した。LSEGのデータで、少なくとも2011年以降で最大の流出である。</li><li>インドネシア銀行（中央銀行）のデスティ・ダマヤンティ（Destry Damayanti）総裁は、為替スワップによる介入と、外国人投資家向けのヘッジ支援を続けると述べた（アンタラ通信）。</li><li>インドネシアのドル建て投資適格債は11月に平均0.96%下落し、アジアの同種債で下げ幅が最大だった（コンタン、Kontan）。</li></ul>",
-      "bodyHtml": "<h3>最安値の更新が続く</h3><p>ロイターの配信記事（ジ・エッジ・マレーシアとビジネス・レコーダーが転載）によると、ルピアは12月1日に1ドル＝18,397ルピアの最安値をつけ、取引の終盤には18,370ルピア近辺に戻した。ロイターは、前の週にも最安値の更新が相次いだと伝えている。本紙は11月26日に、25日の終値が1ドル＝18,332ルピアで終値ベースの最安値だったと報じており、その後もルピア安が続いたことになる。円換算では、1ドルは約160円、1万ルピアは約87円（1ルピア＝約0.0087円）にあたる。</p><p>ロイターによれば、年初来の下落率は9.3%で、アジアの通貨の中で最も大きい。外国投資家による株式の売り越しは、1〜11月の累計で98.35兆ルピア（約8,560億円、約53.8億ドル）に達し、LSEGのデータで少なくとも2011年以降で最大となった。債券でも、コンタンはドル建ての投資適格債が11月に平均0.96%下落し、アジアで下げ幅が最大だったと伝えた。年初来では約4%の下落で、インドネシアの上乗せ金利（リスクプレミアム）は近隣国と比べて4年ぶりの高水準に広がったという。記事の後半は有料のため、確認できたのはここまでである。</p><h3>市場が挙げる懸念材料</h3><p>ロイターは、ルピア安の背景として、財政政策の先行きの不透明感、主要な政策担当者の交代、中央銀行の独立性への懸念、MSCIが示した「スタンドアローン」への2段階格下げの警告を挙げた。国営の政府系ファンド、ダナンタラ（Danantara）では、2026年の純利益目標に届かないと発表した数日後に、投資の責任者が辞任したとも伝えている。これらは市場関係者が挙げた見方であり、個々の要因がどの程度効いているかは出典から読み取れない。</p><p>トリムガ・セクリタス・インドネシア（Trimegah Sekuritas Indonesia）のチーフエコノミスト、ファクルル・フルビアン（Fakhrul Fulvian）氏は、ルピアへの圧力が2027年前半まで続く可能性があると述べた。ミレー・アセット・セクリタス（Mirae Asset Sekuritas）のジェシカ・タシジャワ（Jessica Tasijawa）氏は、中央銀行が今月の会合で政策金利を据え置くと予想している。</p><h3>中央銀行の対応と日系企業への影響</h3><p>アンタラ通信によると、デスティ総裁は、為替スワップによる介入に加え、外国人投資家向けにスワップと国内のノンデリバラブル・フォワード（DNDF）によるヘッジの誘因を設けていると説明した。これらの措置で、6〜11月に約141億ドル（約2兆2,600億円）の資金流入があったという。総裁は、現地通貨での決済（LCT）とヘッジ支援を維持して改善する考えを示し、輸出の強化が重要だと述べた。ルピア安の要因として、ドル指数が104に戻ったことと、原油が1バレル96ドルを上回ったことを挙げ、いずれも中央銀行の統制の外にあると説明した。</p><p>ルピア建てで売る日系の消費財メーカーや小売りでは、円換算の売上が目減りするとみられる。部材や完成品を輸入に頼る製造業は、調達コストの上昇が課題になる。ルピアの水準を決める要因が国内外にまたがるため、為替予約や現地通貨建て取引の比率を見直す動きが広がるかどうかが注目される。</p>",
-      "dataFigure": "9.3%",
-      "dataLabel": "ルピアの対ドル年初来下落率（アジア最大）",
-      "dataSource": "ロイター（ジ・エッジ・マレーシア転載）、2026年12月1日",
-      "sources": [
-        {
-          "name": "The Edge Malaysia（ロイター）",
-          "title": "Rupiah tests 18,400 record low on fiscal woes, equity outflows",
-          "url": "https://theedgemalaysia.com/node/828054",
-          "date": "2026-12-01"
-        },
-        {
-          "name": "Business Recorder（ロイター）",
-          "title": "Rupiah hits record low on fiscal woes",
-          "url": "https://www.brecorder.com/news/40451632/rupiah-hits-record-low-on-fiscal-woes",
-          "date": "2026-12-02"
-        },
-        {
-          "name": "ANTARA News",
-          "title": "Bank Indonesia vows to intervene as rupiah nears 18,400 per US dollar",
-          "url": "https://en.antaranews.com/news/446667/bank-indonesia-vows-to-intervene-as-rupiah-nears-18400-per-us-dollar",
-          "date": "2026-12-01"
-        },
-        {
-          "name": "Kontan",
-          "title": "Risiko Indonesia Terus Naik, Investor Gelisah",
-          "url": "https://insight.kontan.co.id/news/risiko-indonesia-terus-naik-investor-gelisah",
-          "date": "2026-12-02"
-        }
-      ],
-      "seoTitle": "ルピア最安値18,397、年初来9.3%安",
-      "seoDescription": "インドネシア・ルピアは12月1日に1ドル18,397ルピアの最安値。年初来9.3%安でアジア最大。外国人の株売り越しは98.35兆ルピアで2011年以降最大。中銀の対応と日系企業への影響を整理する。",
-      "publishAt": "2026-12-02T11:30:00+09:00",
-      "tags": [
-        "インドネシア",
-        "ルピア",
-        "インドネシア銀行",
-        "デスティ・ダマヤンティ",
-        "ダナンタラ",
-        "MSCI",
-        "為替"
-      ],
-      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/indonesia-rupiah-record-low-18397-dec-1-2026-down-9-3-percent-ytd.png"
-    },
-    {
-      "slug": "indonesia-inpex-north-madura-ii-40-percent-petronas-hidayah-oil",
-      "language": "ja",
-      "title": "INPEX、インドネシア北マドゥラII鉱区の40%を取得 ペトロナスが操業を継続",
-      "country": "インドネシア",
-      "category": "エネルギー・環境",
-      "articleType": "news",
-      "lead": "国際石油開発帝石（INPEX）は12月1日、インドネシア東ジャワ沖の北マドゥラII鉱区の権益40%を、マレーシアのペトロナス（Petronas）傘下から取得したと発表した。開発が進む油田を抱える鉱区で、価格は公表されていない。",
-      "summaryHtml": "<ul><li>INPEXは子会社のINPEXノースマドゥラ社（INPEX North Madura Ltd.）を通じ、北マドゥラII鉱区の参加権益40%を取得した。</li><li>売り手はペトロナス傘下のPCノースマドゥラII社（PC North Madura II Ltd.）で、同社が引き続き権益60%を持ち、操業者を務める。</li><li>鉱区は東ジャワ沖の水深23〜25メートルの浅海にあり、面積は約254平方キロメートル。</li><li>鉱区内のヒダヤ（Hidayah）油田は2021年に発見され、2025年に最終投資決定を終えて開発が進んでいる。</li><li>取引条件は公表されていないと、石油専門誌のワールド・オイルは伝えた。</li></ul>",
-      "bodyHtml": "<h3>何が決まったか</h3><p>INPEXは12月1日付の発表で、北マドゥラII鉱区（North Madura II Block）の参加権益40%を取得したと明らかにした。買い手は子会社のINPEXノースマドゥラ社、売り手はペトロナス傘下のPCノースマドゥラII社である。取引後も同社が権益60%を保ち、操業者を続ける。アゼルバイジャンの通信社トレンドは、INPEXが日本最大の石油・天然ガス開発会社だと紹介している。取得価格や、当局の承認の有無は、本紙が確認した各報道では示されていない。</p><h3>ヒダヤ油田は開発段階に入っている</h3><p>鉱区は東ジャワ沖にあり、水深は約23〜25メートルと浅い。面積は約254平方キロメートルである。鉱区内のヒダヤ油田は2021年に発見され、2025年の最終投資決定（FID）を経て開発が進んでいる。石油・ガス専門誌のオイル・アンド・ガス・ジャーナルによると、開発の計画は生産井、無人の井戸元・処理プラットフォーム、浮体式の貯蔵・積み出し設備（FSO）で構成する。同誌は、インドネシアの企業PTチャクラ・ブアナ・リソーシズ・エネルギー（CBRE）の説明として、海底パイプライン敷設船が2026年6月29日にチレゴンのターミナルに着いたと伝えた。第1期のパイプライン工事に使う船である。生産開始の時期や生産能力、埋蔵量は、確認できた報道には出ていない。</p><h3>INPEXにとっての意味</h3><p>INPEXは東ジャワ沖で、すでに複数の探鉱鉱区に権益を持つ。オフショア・エンジニアは、今回の取得が同地域での事業の拡大につながるとのINPEXの見方を伝えている。INPEXは東南アジアを中核事業地域の一つと位置づけ、インドネシアでの事業拡大と域内のエネルギーの安定供給に貢献していく考えを示した。東ジャワ沖の既存の探鉱鉱区に加え、投資決定を終えて開発が進む油田に参画する形となり、事業の幅が広がるとみられる。</p><p>日本のエネルギー会社にとっては、東南アジアの上流権益の確保を意味する。ただし、産出量や日本への供給の有無は公表されておらず、収益への影響を見通せる材料はまだない。取引条件の開示や、開発の進み具合が今後の注目点である。</p>",
-      "dataFigure": "40%",
-      "dataLabel": "INPEXが取得した北マドゥラII鉱区の権益",
-      "dataSource": "INPEXの発表を伝えたトレンド、ワールド・オイル、2026年12月1日",
-      "chart": {
-        "bars": [
-          {
-            "label": "INPEX",
-            "value": 40,
-            "display": "40%"
-          },
-          {
-            "label": "ペトロナス系",
-            "value": 60,
-            "display": "60%"
-          }
-        ]
-      },
-      "sources": [
-        {
-          "name": "Trend.Az",
-          "title": "INPEX acquires 40% stake in Indonesia's North Madura II offshore block",
-          "url": "https://www.trend.az/world/other/4252476.html",
-          "date": "2026-12-01"
-        },
-        {
-          "name": "World Oil",
-          "title": "INPEX buys into Hidayah oil development offshore East Java",
-          "url": "https://www.worldoil.com/news/2026/12/1/inpex-buys-into-hidayah-oil-development-offshore-east-java/",
-          "date": "2026-12-01"
-        },
-        {
-          "name": "Offshore Engineer",
-          "title": "Inpex Buys Into Petronas-Operated Oil Project Offshore Indonesia",
-          "url": "https://www.oedigital.com/news/544625-inpex-buys-into-petronas-operated-oil-project-offshore-indonesia",
-          "date": "2026-12-01"
-        },
-        {
-          "name": "Oil & Gas Journal",
-          "title": "Petronas farms out partial interest in East Java block to INPEX",
-          "url": "https://www.ogj.com/general-interest/companies/news/55422103/petronas-farms-out-partial-interest-in-east-java-block-to-inpex",
-          "date": "2026-12-01"
-        }
-      ],
-      "seoTitle": "INPEX、北マドゥラII鉱区の40%取得",
-      "seoDescription": "INPEXは12月1日、インドネシア東ジャワ沖の北マドゥラII鉱区の権益40%をペトロナス傘下から取得。ヒダヤ油田は2025年に最終投資決定、開発が進む。",
-      "tags": [
-        "INPEX",
-        "国際石油開発帝石",
-        "ペトロナス",
-        "Petronas",
-        "北マドゥラII鉱区",
-        "ヒダヤ油田",
-        "東ジャワ",
-        "インドネシア"
-      ],
-      "publishAt": "2026-12-02T09:30:00+09:00",
-      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/indonesia-inpex-north-madura-ii-40-percent-petronas-hidayah-oil.png"
-    },
-    {
-      "slug": "thailand-bangchak-hydrocracker-relocation-si-racha-insurance-40-billion-baht",
-      "language": "ja",
-      "title": "バンチャク、水素化分解装置のシラチャ移設を前倒し 保険は400億バーツ",
-      "country": "タイ",
-      "category": "エネルギー・環境",
-      "articleType": "news",
-      "lead": "タイの石油会社バンチャク（Bangchak）は12月1日、11月26日に火災があったバンコクのプラカノン製油所の水素化分解装置を、シラチャ製油所へ移す計画を前倒しすると表明した。停止の期間は示していない。",
-      "summaryHtml": "<ul><li>チャイワット・コワウィサラック最高経営責任者（CEO）は12月1日、当初10年かけて移す計画だった水素化分解装置の移設を中期の課題に前倒しすると述べた。時期と費用は示していない。</li><li>火災は再稼働の約90〜100分後に熱交換器が破裂して起きた。原因は調査中である。</li><li>シラチャ製油所を稼働率100%に上げて補う。備蓄と在庫で7〜10日は供給を管理できるとし、長引けば製品の輸入も検討する。</li><li>保険の補償は総額400億バーツで、物的損害が230億バーツ、事業中断が170億バーツ。</li><li>11月29日に請負会社の従業員1人が死亡した。</li></ul>",
-      "bodyHtml": "<h3>水素化分解装置をシラチャへ、移設は中期に前倒し</h3><p>バンチャクのチャイワット・コワウィサラック（Chaiwat Kovavisarach）グループ最高経営責任者（CEO）は12月1日の記者説明で、11月26日の火災を受け、プラカノン製油所の水素化分解装置をシラチャ製油所へ移す計画を前倒しすると明らかにした。当初は10年かけて移す長期計画だったが、これを中期の優先課題に引き上げる。移設の時期と費用は示されていない。同社は設計と実行計画をまとめるため、エンジニアリングコンサルタントの選定を急ぐ。</p><p>移設後のプラカノン製油所は、より低温・低圧で動くバイオ精製所にする構想で、同社は都市部での運転リスクが下がると説明している。両製油所を合わせた処理能力は日量29万バレルを維持し、プラカノンの通常精製で出る燃料油はシラチャへ運んで分解する。</p><h3>事故の経過と再開の見通し</h3><p>同CEOの説明では、火災は再稼働の過程で起きた。説明の約2週間前に電気系統のトラブルで運転を止め、点検の後、説明の前の週から再稼働の作業に入っていた。装置が立ち上がって90〜100分ほどで、水素化分解装置の熱交換器が破裂して出火した。原因は調査中である。この装置は約120気圧、400〜500℃で運転される。米UOPの専門技術者3人が現地に入り、独立のコンサルタントや大学の研究者、工業事業局、エネルギー事業局、汚染管理局、鑑識警察も調べている。</p><p>ユニット2と3は予備検査で影響がなく、当局の調整と承認が得られれば再開できる状態という。水素化分解装置は他の装置から切り離されている。ただし、工業事業局が全精製ユニットの停止を命じており、検査と補修を終えるまで再開できない。停止の期間と再開の日は、本紙が確認した報道では示されていない。人的被害では、請負会社の従業員1人が11月29日に病院で死亡した。入院中は6人（同社社員1人、請負5人）で、うち3人が集中治療室にいる。大気の測定値は正常範囲という。周辺の15戸で軽微なひび割れや天井の漏水が出たが、同社は補修を終えたと説明した。</p><h3>供給の手当てと保険、日系企業への影響</h3><p>バンチャクはシラチャ製油所を稼働率100%に引き上げて停止分を補う。法定備蓄は原油が約6%（約25〜26日分）、石油製品が1%（約3.6日分）である。チャイワット氏は、備蓄と手持ち在庫で7〜10日は供給を管理できるとし、停止がそれを超える場合は製品の輸入や他からの調達を検討するとした。同氏は、停止で影響を受ける精製能力はタイ全体の10%超としている。</p><p>保険の補償は総額400億バーツ（約1,880億円）で、物的損害が230億バーツ（約1,080億円、免責額は1.7億バーツ＝約8億円）、事業中断が170億バーツ（約800億円）である。事業中断では、最初の90日間の損失は同社が負う。同氏は、財務への影響は限定的で管理可能との見方を示したが、損失額の見積もりは出ていない。円換算は1バーツ＝約4.7円で計算した。</p><p>バンコク首都圏で燃料を調達する日系の製造・物流企業にとっては、停止が7〜10日の目安を超えたときの輸入対応が、当面の確認点になるとみられる。移設計画は長期の供給体制に関わるが、時期と費用が決まるのはこれからである。再開の日程と、原因調査の結果が注目される。</p>",
-      "dataFigure": "400億バーツ",
-      "dataLabel": "バンチャクの保険補償の総額",
-      "dataSource": "バンチャク幹部の説明、ネーション・タイランド、2026年12月1日",
-      "chart": {
-        "bars": [
-          {
-            "label": "物的損害",
-            "value": 230,
-            "display": "230億バーツ"
-          },
-          {
-            "label": "事業中断",
-            "value": 170,
-            "display": "170億バーツ"
-          }
-        ]
-      },
-      "sources": [
-        {
-          "name": "The Nation Thailand",
-          "title": "Bangchak accelerates 10-year hydrocracker relocation plan after November 26 fire",
-          "url": "https://www.nationthailand.com/business/corporate/40074138",
-          "date": "2026-12-01"
-        },
-        {
-          "name": "The Nation Thailand",
-          "title": "All four Bangchak refinery units ordered shut after 26 Nov fire",
-          "url": "https://www.nationthailand.com/news/general/40073989",
-          "date": "2026-11-27"
-        }
-      ],
-      "seoTitle": "バンチャク、分解装置の移設を前倒し",
-      "seoDescription": "タイのバンチャクは12月1日、火災のあった水素化分解装置をシラチャへ移す計画を前倒しすると表明。保険補償は400億バーツ、備蓄と在庫で7〜10日は対応可能。",
-      "publishAt": "2026-12-02T07:30:00+09:00",
-      "tags": [
-        "タイ",
-        "バンチャク",
-        "Bangchak",
-        "プラカノン製油所",
-        "シラチャ製油所",
-        "水素化分解装置",
-        "チャイワット・コワウィサラック"
-      ],
-      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/thailand-bangchak-hydrocracker-relocation-si-racha-insurance-40-billion-baht.png"
-    },
-    {
-      "slug": "indonesia-october-2026-trade-surplus-1-65-billion-imports-up-20-percent",
-      "language": "ja",
-      "title": "インドネシアの10月貿易黒字は16.5億ドル 輸入が20%増、石油・ガスは87%増",
-      "country": "インドネシア",
-      "category": "貿易・物流",
-      "articleType": "news",
-      "lead": "インドネシア中央統計局（BPS）は12月1日、10月の貿易黒字が16.5億ドル（約2,640億円）だったと発表した。輸出は15.08%増だが、輸入は20.03%増と伸びが上回り、石油・ガスの輸入が全体を押し上げた。",
-      "summaryHtml": "<ul><li>10月の輸出は278.3億ドルで前年同月比15.08%増、輸入は261.8億ドルで20.03%増。差し引きの黒字は16.5億ドルだった。</li><li>1〜10月累計の輸出は2,490.7億ドルで6.56%増、輸入は2,368.1億ドルで19.71%増。累計の黒字は122.6億ドルである。</li><li>10月の輸入は、石油・ガスが52.4億ドルで86.55%増、非石油・ガスが209.4億ドルで10.19%増だった。</li><li>用途別では原材料・補助原料が26.84%増、消費財が10.56%増、資本財は1.73%増にとどまった。</li></ul>",
-      "bodyHtml": "<h3>輸入の伸びが輸出を約5ポイント上回る</h3><p>BPSは12月1日の記者会見で、10月の貿易統計を公表した。輸出は278.3億ドル（約4.45兆円）で前年同月比15.08%増、輸入は261.8億ドル（約4.19兆円）で20.03%増だった。輸入の伸び率が輸出を約5ポイント上回り、差し引きの黒字は16.5億ドル（約2,640億円）となった。円換算は1ドル＝約160円で計算した（以下同じ）。</p><p>1〜10月累計では、輸出が2,490.7億ドル（約39.9兆円）で6.56%増、輸入が2,368.1億ドル（約37.9兆円）で19.71%増である。累計の輸入の伸びは、輸出の約3倍に達する。累計の黒字は122.6億ドル（約1.96兆円）で、ここから10月分を除いた1〜9月は106.1億ドル、月平均で約11.8億ドルと計算できる。10月の黒字はこの平均を上回るが、輸出入の伸びの差は黒字を縮める方向に働いている。</p><h3>輸入増の中身は石油・ガスと原材料</h3><p>10月の輸入を分けると、石油・ガスは52.4億ドル（約8,380億円）で86.55%増、非石油・ガスは209.4億ドル（約3.35兆円）で10.19%増だった。BPSのアテン・ハルトノ（Ateng Hartono）流通・サービス統計担当副長は、前年同月比の輸入増は主に石油・ガスの輸入によると説明した。石油・ガスの寄与度は11.15ポイントで、輸入全体の伸び率の半分強を占める計算になる。</p><p>用途別では、原材料・補助原料が192.7億ドル（約3.08兆円）で26.84%増と最も伸び、輸入の主な押し上げ要因となった。消費財は22.1億ドル（約3,540億円）で10.56%増、資本財は47.0億ドル（約7,520億円）で1.73%増にとどまった。設備向けの輸入は勢いが乏しい一方、生産に使う原材料の輸入は大きく増えている。</p><h3>輸出の内訳と日系企業への見方</h3><p>1〜10月の輸出のうち、製造業品は2,057.4億ドル（約32.9兆円）で、全体の約83%を占める。なお、アンタラ通信が伝えた部門別の数字は、製造業、鉱業、農林水産業を足しても総額に約100億ドル届かない。本紙は製造業の数字だけを引用した。</p><p>インドネシアに生産拠点を持つ日系の製造企業にとって、原材料・補助原料の輸入が3割近く増えたことは、部材や素材の調達需要が強いことを示すとみられる。本紙が12月1日に伝えたとおり、11月の製造業PMIは54.8と約5年ぶりの高水準で、輸出受注も大きく増えた。輸出が伸び、生産が上向くなかで、原材料輸入も同時に増えている構図である。一方、石油・ガスの輸入が急増したままなら、黒字の縮小要因として残る。11月分の統計で、輸入の伸びが続くかどうかが注目される。</p>",
-      "dataFigure": "16.5億ドル",
-      "dataLabel": "2026年10月の貿易黒字",
-      "dataSource": "インドネシア中央統計局（BPS）、2026年12月1日",
-      "chart": {
-        "bars": [
-          {
-            "label": "輸出",
-            "value": 15.08,
-            "display": "15.08%"
-          },
-          {
-            "label": "輸入",
-            "value": 20.03,
-            "display": "20.03%"
-          },
-          {
-            "label": "原材料",
-            "value": 26.84,
-            "display": "26.84%"
-          },
-          {
-            "label": "消費財",
-            "value": 10.56,
-            "display": "10.56%"
-          },
-          {
-            "label": "資本財",
-            "value": 1.73,
-            "display": "1.73%"
-          }
-        ]
-      },
-      "sources": [
-        {
-          "name": "ANTARA News",
-          "title": "Indonesia cetak surplus neraca dagang 1,65 miliar dolar AS di Oktober",
-          "url": "https://www.antaranews.com/berita/5889987/indonesia-cetak-surplus-neraca-dagang-165-miliar-dolar-as-di-oktober",
-          "date": "2026-12-01"
-        },
-        {
-          "name": "Kontan",
-          "title": "Impor Indonesia Naik 20,03% Jadi US$ 26,18 Miliar pada Oktober 2026",
-          "url": "https://nasional.kontan.co.id/news/impor-indonesia-naik-2003-jadi-us-2618-miliar-pada-oktober-2026",
-          "date": "2026-12-01"
-        }
-      ],
-      "seoTitle": "インドネシア10月貿易黒字16.5億ドル",
-      "seoDescription": "インドネシアの10月の貿易黒字は16.5億ドル。輸出15.08%増に対し輸入は20.03%増で、石油・ガスの輸入が86.55%増。1〜10月の黒字は122.6億ドル。",
-      "publishAt": "2026-12-02T07:00:00+09:00",
-      "tags": [
-        "インドネシア",
-        "貿易統計",
-        "BPS",
-        "貿易黒字",
-        "輸入",
-        "石油・ガス",
-        "原材料",
-        "アテン・ハルトノ"
-      ],
-      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/indonesia-october-2026-trade-surplus-1-65-billion-imports-up-20-percent.png"
     }
   ]
 }

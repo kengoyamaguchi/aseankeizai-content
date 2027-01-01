@@ -1,0 +1,66 @@
+{
+  "slug": "thailand-employee-welfare-fund-contributions-0-25-percent-january-1-2027",
+  "country": "タイ",
+  "category": "経済",
+  "title": "タイ、従業員福祉基金の徴収を1日開始 労使が賃金の0.25%ずつ、初回納付は2月15日まで",
+  "lead": "タイで1月1日、従業員福祉基金の拠出金の徴収が始まった。従業員10人以上の使用者が対象で、労使がそれぞれ賃金の0.25%を拠出する。1月分の納付期限は2月15日。退職積立基金に加入していない従業員を抱える日系の現地法人は、名簿の提出と給与計算の見直しが必要になる。",
+  "dataFigure": "0.25%",
+  "dataLabel": "従業員福祉基金の拠出率（労使それぞれ、2031年末まで）",
+  "dataSource": "The Bangkok Insight、2027年1月1日",
+  "chart": {
+    "bars": [
+      {
+        "label": "〜31年末",
+        "value": 0.25,
+        "display": "0.25%"
+      },
+      {
+        "label": "32年以降",
+        "value": 0.5,
+        "display": "0.5%"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "name": "The Bangkok Insight",
+      "title": "เริ่มวันนี้ 1 ม.ค.! หักเงินเดือนเข้ากองทุนสงเคราะห์ลูกจ้าง 0.25% นายจ้างจ่ายสมทบเท่าตัว",
+      "url": "https://www.thebangkokinsight.com/news/business/1737779/",
+      "date": "2027-01-01"
+    },
+    {
+      "name": "Louis & Partners",
+      "title": "Thailand's Ministry of Labour Ministerial Regulation of 13 November 2026: Employee Welfare Fund Contributions Start 1 January 2027 at 0.25% Each for Employers and Employees",
+      "url": "https://www.louisconsultants.com/en/insights/mol-employee-welfare-fund-contribution-rates-1-january-2027/",
+      "date": "2026-11-18"
+    },
+    {
+      "name": "DFDL",
+      "title": "Thailand Employee Welfare Fund Postponed to Jan 2027",
+      "url": "https://www.dfdl.com/insights/legal-and-tax-updates/thailand-employee-welfare-fund-2027-update/",
+      "date": "2026-11-04"
+    },
+    {
+      "name": "Thai PBS",
+      "title": "ครม.เลื่อนเก็บเงินกองทุนสงเคราะห์ลูกจ้าง 3 เดือน เริ่ม 1 ม.ค.2570",
+      "url": "https://www.thaipbs.or.th/news/content/571006",
+      "date": "2026-10-14"
+    }
+  ],
+  "seoTitle": "タイ従業員福祉基金、1日徴収開始",
+  "seoDescription": "タイの従業員福祉基金の徴収が2027年1月1日に始まった。労使0.25%ずつの拠出率、対象企業、納付期限、退職積立基金との関係と、日系企業の実務を整理する。",
+  "tags": [
+    "タイ",
+    "従業員福祉基金",
+    "労働者保護法",
+    "労務",
+    "プロビデントファンド",
+    "給与"
+  ],
+  "summaryHtml": "<ul><li>拠出率は2031年末まで労使各0.25%で、2032年1月1日から各0.5%に上がる。</li><li>月給2万バーツ（約9万5,000円）の場合、会社と本人の負担は月50バーツずつになる。</li><li>当初は2026年10月1日に始める予定だったが、経済の不透明感と洪水の被害を理由に3カ月延期されていた。</li><li>基金は、雇用の終了時や死亡時に労働者を支えることを目的とする。</li></ul>",
+  "bodyHtml": "<h3>退職積立基金の加入状況が分かれ目</h3><p>タイには、企業が任意で設けるプロビデントファンド（退職積立基金）がある。この基金は、退職積立基金に入っていない労働者の支えを補う位置づけとみられ、退職積立基金の加入者は拠出の対象から外れる。</p><p>注意が必要なのは、基金を設けている会社でも全員が除外されるとは限らない点だ。法律事務所のLouis &amp; Partnersは、除外は従業員ごとに判断するとし、試用期間中で未加入の社員などは登録が必要になると説明する。別の法律事務所DFDLは、基金を設けた使用者を免除の対象と記しており、解釈に幅がある。未加入の社員がいる企業は、当局や専門家への確認が欠かせない。</p><h3>負担は小さいが、遅れると追徴金</h3><p>拠出率そのものは低く、人件費への影響は限られる。一方、手続きの負担は小さくない。会社は従業員の名簿を労働省の電子窓口に提出し、賃金を支払った月の翌月15日までに納める必要がある。</p><p>Louis &amp; Partnersによると、納付の遅れや不足には月5%の追徴金がかかる。名簿を出さなかったり虚偽の内容を記したりした場合は、6カ月以下の禁錮か1万バーツ（約4万8,000円）以下の罰金、またはその両方が科されうる。10人の数え方には、日雇いや有期の従業員、外国人、他の拠点の従業員も含まれるという。</p><h3>日系企業は1月の給与から対応を</h3><p>日系の現地法人では、退職積立基金をすでに導入している会社と、そうでない会社とで対応が分かれる。まず未加入者を洗い出し、給与の計算方法と明細の表示を直すことが出発点になる。手取りがわずかに減るため、従業員への説明も要る。</p><p>拠出率は5年後に倍になる。福利厚生を見直し、退職積立基金への加入を広げる企業が増える可能性もある。小規模な販売会社や駐在員事務所でも、外国人や有期の社員を含めれば10人に達する場合があり、人数の確認を急ぎたい。</p>",
+  "articleType": "news",
+  "language": "ja",
+  "publishAt": "2027-01-01T23:00:00+09:00",
+  "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/thailand-employee-welfare-fund-contributions-0-25-percent-january-1-2027.png"
+}

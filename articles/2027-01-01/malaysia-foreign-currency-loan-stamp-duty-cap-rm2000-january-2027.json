@@ -1,0 +1,46 @@
+{
+  "slug": "malaysia-foreign-currency-loan-stamp-duty-cap-rm2000-january-2027",
+  "country": "マレーシア",
+  "category": "金融・市場",
+  "title": "マレーシア、外貨建て融資の印紙税に上限へ 1億リンギ以下は2,000リンギ、1月の契約から",
+  "lead": "マレーシアが、国内の銀行から外貨建てで借りる際の契約にかかる印紙税に上限を設ける。2027年度予算案で示した措置で、融資額が1億リンギ（約38.8億円）相当以下なら2,000リンギ、それを超える場合は5,000リンギとする。1月1日以降に結ぶ契約から適用される予定で、大型の資金調達ほど負担が軽くなる見通しだ。",
+  "dataFigure": "2,000リンギ",
+  "dataLabel": "外貨建て融資の印紙税の上限（1億リンギ相当以下の場合）",
+  "dataSource": "マレーシア2027年度予算案、Malay Mail 2026年12月31日",
+  "sources": [
+    {
+      "name": "The Edge Malaysia",
+      "title": "New rules, new hurdles: What awaits Corporate Malaysia in 2027",
+      "url": "https://theedgemalaysia.com/node/831663",
+      "date": "2027-01-01"
+    },
+    {
+      "name": "Malay Mail",
+      "title": "AI subscriptions, pet vaccinations and sports shoes: The new tax reliefs awaiting Malaysians in 2027",
+      "url": "https://www.malaymail.com/news/malaysia/2026/12/31/ai-subscriptions-pet-vaccinations-and-sports-shoes-the-new-tax-reliefs-awaiting-malaysians-in-2027/248927",
+      "date": "2026-12-31"
+    },
+    {
+      "name": "Baker McKenzie",
+      "title": "Malaysia Budget 2027: Foreign Currency Loan Stamp Duty",
+      "url": "https://www.bakermckenzie.com/en/insights/malaysia-budget-2027-stamp-duty-for-foreign-financing-agreements",
+      "date": "2026-10-21"
+    }
+  ],
+  "seoTitle": "マレーシア、外貨融資の印紙税に上限へ",
+  "seoDescription": "マレーシアの外貨建て融資の印紙税に2027年1月から上限がつく予定だ。従来の0.5%との負担の差、対象となる銀行の範囲、日系企業の資金調達での注意点を整理する。",
+  "tags": [
+    "マレーシア",
+    "印紙税",
+    "外貨建て融資",
+    "2027年度予算",
+    "Baker McKenzie",
+    "資金調達"
+  ],
+  "summaryHtml": "<ul><li>これまでは融資額の0.5%で、上限がなかった。</li><li>5,000万リンギ相当の融資では、25万リンギ（約970万円）だった負担が2,000リンギ（約7万8,000円）になる予定。</li><li>2億リンギ相当では、100万リンギ（約3,880万円）が5,000リンギ（約19万4,000円）に下がる見通し。</li><li>2027年度予算案で示された措置で、国内での資金調達を促す狙いがある。</li></ul>",
+  "bodyHtml": "<h3>2024年になくなった上限を復活へ</h3><p>外貨建て融資の印紙税には、もともと上限があった。法律事務所のBaker McKenzieによると、2020年より前は500リンギ、2020〜23年は2,000リンギだった。これが2024年に撤廃され、融資額に比例して税が増える仕組みに変わった。</p><p>影響を受けたのは、ドルなどで大きな金額を借りる企業だ。税率は0.5%でも、契約の時点でまとめて払うため、金利とは別に初期の費用が膨らむ。今回の案では、1億リンギ相当以下の融資なら金額にかかわらず2,000リンギが上限となり、撤廃前の水準に戻る。</p><h3>対象は「国内の銀行」、範囲に注意</h3><p>注意したいのは貸し手の範囲である。対象はマレーシアの銀行による融資とされるが、Baker McKenzieは2026年10月の解説で、その定義が示されていないと指摘した。国内で免許を受けた銀行に限られる可能性が高く、オフショアの銀行や国外の貸し手による融資には、上限のない0.5%の税が続くとの見方を示している。</p><p>この見方に立てば、同じ金額と通貨の融資でも、どの拠点から借りるかで税の負担が大きく変わる。国外からの融資を国内の銀行に切り替える動きが出れば、国内での資金調達を促すという政策の狙いに沿うことになる。</p><h3>日系企業は借り入れの拠点を比較</h3><p>日系の現地法人には、邦銀のマレーシア拠点から借りる場合と、シンガポールや日本の拠点、親会社から借りる場合がある。印紙税の差だけで有利かどうかは決まらず、金利や保証料、為替の変動、源泉税も合わせて比べる必要がある。</p><p>契約の日付も重要になる。新しい上限は1月1日以降に結ぶ契約に適用される予定のため、2026年中に署名した契約は従来の扱いになるとみられる。借り換えや条件の変更が新しい契約とみなされるかは、個別の確認が要る。今回確認した報道や解説では、法令が成立したかまでは確かめられない。成立の状況と細部、銀行の範囲について、署名の前に税務の専門家や取引銀行に確かめておきたい。</p>",
+  "articleType": "news",
+  "language": "ja",
+  "publishAt": "2027-01-01T23:50:00+09:00",
+  "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/malaysia-foreign-currency-loan-stamp-duty-cap-rm2000-january-2027.png"
+}

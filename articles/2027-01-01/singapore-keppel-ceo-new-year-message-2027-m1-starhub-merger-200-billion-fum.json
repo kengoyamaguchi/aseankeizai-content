@@ -1,0 +1,60 @@
+{
+  "slug": "singapore-keppel-ceo-new-year-message-2027-m1-starhub-merger-200-billion-fum",
+  "country": "シンガポール",
+  "category": "企業・産業",
+  "title": "ケッペルCEO、M1とスターハブの統合は「良い取引」 30年に運用資産2,000億Sドル目標",
+  "lead": "シンガポールのケッペル（Keppel）のロー・チンフアCEOは1月1日の新年メッセージで、傘下の通信会社M1と同業スターハブ（StarHub）の統合を「良い取引」と位置づけた。通信事業を連結から外し、資産運用会社への転換を進める。2030年末に運用資産2,000億Sドル（約24.9兆円）を目指す。",
+  "dataFigure": "2,000億Sドル",
+  "dataLabel": "ケッペルの2030年末の運用資産の目標",
+  "dataSource": "ケッペルCEOの新年メッセージ、2027年1月1日",
+  "chart": {
+    "bars": [
+      {
+        "label": "26年7月",
+        "value": 1060,
+        "display": "1,060億"
+      },
+      {
+        "label": "30年目標",
+        "value": 2000,
+        "display": "2,000億"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "name": "Keppel",
+      "title": "2027 New Year Message from the CEO",
+      "url": "https://www.keppel.com/insights/feature-stories/2027-ceo-new-year-message",
+      "date": "2027-01-01"
+    },
+    {
+      "name": "The Business Times",
+      "title": "M1-StarHub merger a 'good trade' for Keppel, non-cash loss does not suggest weaker returns: CEO",
+      "url": "https://www.businesstimes.com.sg/companies-markets/m1-starhub-merger-good-trade-keppel-non-cash-loss-does-not-suggest-weaker-returns-ceo",
+      "date": "2027-01-01"
+    },
+    {
+      "name": "TechNode Global",
+      "title": "Singapore's StarHub, M1 to merge in $850M cost-synergy deal",
+      "url": "https://technode.global/2026/11/24/singapores-starhub-m1-to-merge-in-850m-cost-synergy-deal/",
+      "date": "2026-11-24"
+    }
+  ],
+  "seoTitle": "ケッペル、M1統合は「良い取引」",
+  "seoDescription": "ケッペルのCEOが新年メッセージでM1とスターハブの統合の狙いを説明した。会計上の損失、資産運用会社への転換、データセンター事業への輸出規制の影響を整理する。",
+  "tags": [
+    "シンガポール",
+    "ケッペル",
+    "M1",
+    "スターハブ",
+    "データセンター",
+    "ロー・チンフア"
+  ],
+  "summaryHtml": "<ul><li>統合は全株式交換で行い、ケッペルの持ち分は統合後の会社の23%になる。完了は2027年上期の見込み。</li><li>2026年6月末に完了したと仮定した場合、会計上の売却損は3億7,500万Sドル（約467億円）となる。</li><li>運用資産は2026年7月までに1,060億Sドル（約13.2兆円）に達し、1,000億Sドルの目標を前倒しで超えた。</li><li>米国の半導体輸出規制の影響は限られるとの見方を示した。</li></ul>",
+  "bodyHtml": "<h3>通信を手放し、身軽な会社へ</h3><p>ケッペルは、かつて海洋設備の建造などを柱とした複合企業から、他社の資金を集めて運用する会社へと姿を変えてきた。今回の統合もその延長線上にある。非上場のM1の株式を、より大きな通信会社の上場株に置き換えれば、売却や資金化の選択肢が広がる。</p><p>M1が連結から外れることで、通信網への設備投資を自ら賄う必要もなくなる。ロー（Loh Chin Hua）CEOは、会計上の損失が普通配当に影響しないとも説明した。最終的な損失の額は、統合が完了した時点のスターハブの株価で変わる。</p><h3>統合には当局と株主の承認が必要</h3><p>2026年11月の発表によると、統合後の顧客は約410万、年間の費用の削減は2030年までに1億1,000万Sドル（約137億円）を見込む。実現すれば、シンガポールの携帯通信は大手の数が減る。</p><p>もっとも、情報通信メディア開発庁（IMDA）などの承認と、株主総会の承認が条件となる。競争の低下や料金への影響をどう抑えるかが審査の論点になるとみられる。法人契約を持つ日系企業は、統合後の料金体系や窓口の変更に備え、契約の更新時期を確かめておきたい。</p><h3>運用資産を2030年末にほぼ倍へ</h3><p>2030年末の2,000億Sドルという目標は、2026年7月時点のほぼ2倍にあたる。達成には、非中核の資産を現金に換え、新しいファンドに振り向ける循環を保てるかがかぎになる。会社は、非中核の資産の大部分を2030年末までに収益化する方針だ。</p><p>成長の柱の一つがデータセンターである。シンガポールでは欧米の大手クラウド事業者向けに2カ所を開発しており、電力の制約がある日本や韓国、豪州にも重点を置く。日本の不動産や電力の企業にとっては、共同で投資する相手にも、用地と電力を競う相手にもなりうる。</p><p>米国の輸出規制を巡っては、影響を受ける市場のうち同社が事業を持つのはシンガポールだけで、影響は限られると説明した。規制の運用が変われば前提も動くため、今後の開発計画の進み具合が注目される。</p>",
+  "articleType": "news",
+  "language": "ja",
+  "publishAt": "2027-01-01T23:30:00+09:00",
+  "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/singapore-keppel-ceo-new-year-message-2027-m1-starhub-merger-200-billion-fum.png"
+}

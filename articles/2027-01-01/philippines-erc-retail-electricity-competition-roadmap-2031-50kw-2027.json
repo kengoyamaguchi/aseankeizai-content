@@ -1,0 +1,76 @@
+{
+  "slug": "philippines-erc-retail-electricity-competition-roadmap-2031-50kw-2027",
+  "country": "フィリピン",
+  "category": "エネルギー・環境",
+  "title": "フィリピン、2031年に全需要家が電力会社を選択可能に 規制委が5年の工程表を採択",
+  "lead": "フィリピンのエネルギー規制委員会（ERC）が、電力小売りの自由化を5年かけて広げる工程表を採択した。現在は100キロワット以上の需要家に限る供給会社の選択を段階的に広げ、2031年にはスマートメーターを備えたすべての需要家を対象とする。中小の工場や店舗にも調達の選択肢が広がる。",
+  "dataFigure": "2031年",
+  "dataLabel": "スマートメーターを備えた全需要家が電力の供給会社を選べるようになる目標の年",
+  "dataSource": "フィリピンERCの工程表、The Manila Times 2027年1月1日",
+  "chart": {
+    "bars": [
+      {
+        "label": "26年5月",
+        "value": 500,
+        "display": "500kW"
+      },
+      {
+        "label": "現行",
+        "value": 100,
+        "display": "100kW"
+      },
+      {
+        "label": "27年",
+        "value": 50,
+        "display": "50kW"
+      },
+      {
+        "label": "30年",
+        "value": 30,
+        "display": "30kW"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "name": "The Manila Times",
+      "title": "ERC sets 5-year path to power supplier access",
+      "url": "https://www.manilatimes.net/2027/01/01/business/top-business/erc-sets-5-year-path-to-power-supplier-access/2499657",
+      "date": "2027-01-01"
+    },
+    {
+      "name": "Daily Tribune",
+      "title": "Gov't eyes more power choices for consumers",
+      "url": "https://tribune.net.ph/2026/12/28/govt-eyes-more-power-choices-for-consumers",
+      "date": "2026-12-28"
+    },
+    {
+      "name": "Daily Tribune",
+      "title": "ERC eyes full power retail competition by 2031",
+      "url": "https://tribune.net.ph/2026/10/26/erc-eyes-full-power-retail-competition-by-2031",
+      "date": "2026-10-26"
+    },
+    {
+      "name": "Context.ph",
+      "title": "ERC lays out five-year roadmap to fully open electricity retail market",
+      "url": "https://context.ph/2026/10/26/erc-lays-out-five-year-roadmap-to-fully-open-electricity-retail-market/",
+      "date": "2026-10-26"
+    }
+  ],
+  "seoTitle": "フィリピン、31年に電力小売り全面自由化",
+  "seoDescription": "フィリピンのエネルギー規制委員会が電力小売り自由化の5年の工程表を採択。需要の下限の引き下げ時期、切り替えの現状、配電会社の費用の課題を整理する。",
+  "tags": [
+    "フィリピン",
+    "ERC",
+    "電力",
+    "小売自由化",
+    "スマートメーター",
+    "IEMOP"
+  ],
+  "summaryHtml": "<ul><li>対象となる需要の下限を、2027年に50キロワット、2030年に30キロワットへ下げる計画。</li><li>2028年に検針を担う第三者の事業者を認定し、スマートメーターの設置を始める。</li><li>2029年には家庭が共同で電力を購入する実証に入る。</li><li>供給会社を切り替えない需要家には、規制料金による供給を残す。</li></ul>",
+  "bodyHtml": "<h3>6月に対象が大きく広がった</h3><p>フィリピンでは、一定の規模を超える需要家が、地域の配電会社以外の小売会社から電力を買える制度がある。2026年6月には下限が500キロワットから100キロワットに下がり、約1万2,000の需要家が新たに対象となった。</p><p>Daily Tribuneによると、2026年8月時点でこの制度を使って供給会社を切り替えた需要家は2,692だった。工程表は対象をさらに小口へ広げると同時に、使用量を細かく測れるスマートメーターの普及や、検針データを集める仕組みづくりを並べて進める。制度と設備の両方がそろわなければ、選択の自由は実際の利用に結びつきにくいためとみられる。</p><h3>配電会社に残る契約費用が課題</h3><p>自由化には副作用もある。配電会社は、地域の需要を見込んで発電会社と長期の契約を結んでいる。顧客が離れると、使わない電力の費用が残る。</p><p>ERCが10月の案の段階で示した試算では、この費用は下限を50キロワットにした場合で年最大560.1億ペソ（約1,423億円）、全面自由化では770.6億ペソ（約1,957億円）に上る。対策をとらない場合の仮の総額で、確定した損失ではない。誰がどう負担するかは、残る利用者の料金にもかかわる。</p><h3>2027年の始め方は未定</h3><p>工程表は決まったものの、進め方には不透明さが残る。12月28日の報道によると、ERCのフアン（Saturnino Juan）委員長は、50キロワットへの引き下げを全国で一斉に行うか、一部の地域から始めるかは決まっておらず、実施は業界の準備次第だと説明していた。</p><p>日系企業では、50キロワット以上100キロワット未満の小規模な工場や店舗、事務所が新たに対象に入る可能性がある。複数の拠点を持つ企業は、拠点ごとの最大需要と、いまの契約の期限を整理しておくと動きやすい。小売会社の参入が増えれば、再生可能エネルギーを指定した調達も選びやすくなるとみられる。</p>",
+  "articleType": "news",
+  "language": "ja",
+  "publishAt": "2027-01-01T23:40:00+09:00",
+  "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/philippines-erc-retail-electricity-competition-roadmap-2031-50kw-2027.png"
+}

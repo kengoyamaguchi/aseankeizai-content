@@ -1,0 +1,65 @@
+{
+  "slug": "philippines-rice-safeguard-tariff-20-percent-department-order-36-january-2027",
+  "country": "フィリピン",
+  "category": "政治・政策",
+  "title": "フィリピン、輸入米の関税を15%から20%に引き上げへ 農業省が元日に発表、最長4年",
+  "lead": "フィリピン農業省は1月1日、輸入精米の関税を15%から20%に引き上げると発表した。輸入の急増で国内の稲作農家が打撃を受けているとして、緊急輸入制限（セーフガード）の措置をとる。期間は最長4年。2024年に大きく下げた関税を一部戻す形で、食品や外食の企業の調達費に影響しそうだ。",
+  "dataFigure": "20%",
+  "dataLabel": "引き上げ後の輸入精米の関税率（現行は15%）",
+  "dataSource": "フィリピン農業省の省令36号、GMA News 2027年1月1日",
+  "chart": {
+    "bars": [
+      {
+        "label": "24年まで",
+        "value": 35,
+        "display": "35%"
+      },
+      {
+        "label": "現行",
+        "value": 15,
+        "display": "15%"
+      },
+      {
+        "label": "引き上げ後",
+        "value": 20,
+        "display": "20%"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "name": "Philstar",
+      "title": "Philippines raises rice tariffs to 20% amid weak farm incomes",
+      "url": "https://www.philstar.com/business/2027/01/01/2580364/philippines-raises-rice-tariffs-20-amid-weak-farm-incomes",
+      "date": "2027-01-01"
+    },
+    {
+      "name": "GMA News",
+      "title": "DA increases tariff for imported rice to 20%",
+      "url": "https://www.gmanetwork.com/news/topstories/nation/1014301/da-increases-tariff-for-imported-rice-to-20/story/",
+      "date": "2027-01-01"
+    },
+    {
+      "name": "Daily Tribune",
+      "title": "Tariff Commission seeks three-year curb on rice imports",
+      "url": "https://tribune.net.ph/2026/12/21/tariff-commission-seeks-three-year-curb-on-rice-imports",
+      "date": "2026-12-21"
+    }
+  ],
+  "seoTitle": "フィリピン、輸入米の関税を20%に",
+  "seoDescription": "フィリピン農業省が輸入精米の関税を15%から20%に上げる。発効の時期、除外される国、2024年の引き下げからの経緯と、食品・外食企業への影響を整理する。",
+  "tags": [
+    "フィリピン",
+    "コメ",
+    "関税",
+    "セーフガード",
+    "農業省",
+    "関税委員会"
+  ],
+  "summaryHtml": "<ul><li>ティウ・ラウレル（Francisco Tiu Laurel Jr.）農業相が省令36号として発表した。公布の15日後に発効する。</li><li>東南アジア諸国連合（ASEAN）加盟国への適用は、協定に基づく通報の60日後に始まる。</li><li>インドやカンボジア、インドネシア、マレーシアなど7カ国は、輸入量が基準内にとどまることを条件に当初は上乗せの対象から外れる。</li><li>税率は2027〜30年に毎年見直し、引き下げや段階的な廃止を判断する。</li></ul>",
+  "bodyHtml": "<h3>物価対策で下げた関税を一部戻す</h3><p>マルコス政権は2024年、コメの関税を35%から15%へ下げていた。今回は現行の15%に5ポイントのセーフガード税を上乗せし、引き下げの一部を巻き戻す。消費者の負担を軽くする政策から、生産者の収入を守る政策へ重心が動いたといえる。</p><p>根拠となったのは関税委員会（Tariff Commission）の調査である。輸入の増加で国産米の市場シェアや生産、販売が落ち、もみ米をつくる農家の採算も弱まったと指摘し、国内産業に重大な損害が及ぶ差し迫った脅威があると認めた。</p><h3>農家側の要求は40%だった</h3><p>調査のきっかけは、農家の団体などが2025年9月に出した請願だ。求めた税率は40%で、約300万の稲作農家が2020年以降、過剰な輸入によって年500億ペソ（約1,270億円）を失っていると訴えた。委員会は2026年12月の報告で、20%のセーフガード税を勧告していた。</p><p>一方、期間については委員会の勧告が3年だったのに対し、省令は最長4年と報じられている。輸入業者や農家にとっては、毎年の見直しで税率がどう動くかが焦点となる。</p><h3>輸入への依存は続く見通し</h3><p>関税を上げても、輸入がすぐに減るとは限らない。GMA Newsによると、2026年の輸入は過去最高の600万トンを超える見通しだった。コメの輸入を自由化した法律のもとでは、政府が数量を直接絞る手段は限られている。</p><p>現地で外食や食品加工、小売を営む日系企業には、仕入れ価格の上昇要因となる。ただ、ASEAN向けの適用が遅れて始まるため、その前に輸入を早める動きが出る可能性もある。一時的に在庫が増えれば、値上がりの時期は後ろにずれうる。公布日と通報の時期を確かめ、調達先ごとに適用の時期を整理しておく必要がある。</p>",
+  "articleType": "news",
+  "language": "ja",
+  "publishAt": "2027-01-01T22:50:00+09:00",
+  "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/philippines-rice-safeguard-tariff-20-percent-department-order-36-january-2027.png"
+}

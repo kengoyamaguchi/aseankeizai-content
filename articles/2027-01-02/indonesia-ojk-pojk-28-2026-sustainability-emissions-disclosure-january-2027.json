@@ -1,0 +1,46 @@
+{
+  "slug": "indonesia-ojk-pojk-28-2026-sustainability-emissions-disclosure-january-2027",
+  "country": "インドネシア",
+  "category": "金融・市場",
+  "title": "インドネシアOJK、金融機関と上場企業に排出量の開示を義務化 1日施行、国際基準へ3段階",
+  "lead": "インドネシア金融サービス庁（OJK）の新しいサステナブル金融規則が1月1日に施行された。金融機関と上場企業などに温室効果ガスの排出量の開示を求め、国際基準に沿った報告へ2030年にかけて3段階で移す。日系の金融機関の現地法人や、現地で上場する子会社にもかかわる。",
+  "dataFigure": "3段階",
+  "dataLabel": "国際基準に沿った開示の適用（2027年、28年、30年の報告期間から）",
+  "dataSource": "OJK規則28/2026、Liputan6 2026年12月31日",
+  "sources": [
+    {
+      "name": "Liputan6",
+      "title": "Perusahaan Keuangan Wajib Buka Data Emisi Karbon Mulai 2027",
+      "url": "https://www.liputan6.com/bisnis/read/8362923/perusahaan-keuangan-wajib-buka-data-emisi-karbon-mulai-2027",
+      "date": "2026-12-31"
+    },
+    {
+      "name": "Katadata",
+      "title": "6 Kebijakan Berlaku Mulai 2027: Ekspor Wajib via Portal NADI, Tarif Transportasi",
+      "url": "https://katadata.co.id/berita/industri/6b37319eb6737/6-kebijakan-berlaku-mulai-2027-ekspor-wajib-via-portal-nadi-tarif-transportasi",
+      "date": "2027-01-01"
+    },
+    {
+      "name": "KabarBursa",
+      "title": "OJK Wajibkan Standar Laporan Keberlanjutan, Perusahaan Bersiap Hadapi Aturan Baru Mulai 2027",
+      "url": "https://www.kabarbursa.com/makro/ojk-wajibkan-standar-laporan-keberlanjutan-perusahaan-bersiap-hadapi-aturan-baru-mulai-2027",
+      "date": "2026-12-23"
+    }
+  ],
+  "seoTitle": "インドネシア、排出量開示を義務化",
+  "seoDescription": "インドネシアOJKの新規則が1月1日に施行。金融機関と上場企業に排出量の開示を義務付ける。国際基準への移行の時期、2つの報告方式、日系企業への影響を整理する。",
+  "tags": [
+    "インドネシア",
+    "OJK",
+    "サステナブル金融",
+    "温室効果ガス",
+    "IFRS S2",
+    "情報開示"
+  ],
+  "summaryHtml": "<ul><li>規則は「POJK 28/2026」。2017年に定めたサステナブル金融の規則を改める。</li><li>対象は金融サービス機関、証券の発行体、公開会社。</li><li>報告は、従来の規定に排出量などの指標を加える方式と、国内のサステナビリティ開示基準に沿う方式の2つ。</li><li>国内基準は、国際サステナビリティ基準審議会（ISSB）のIFRS S1とS2に対応する。</li></ul>",
+  "bodyHtml": "<h3>報告書に排出量の開示を追加</h3><p>インドネシアでは2017年の規則により、金融機関や上場企業にサステナビリティ報告書の作成が求められてきた。新規則は報告書と行動計画の作成を引き続き定めたうえで、自社の排出量の開示と、保有するサステナブル金融商品の報告を加えた。</p><p>報告を、投資家が他社と比べやすいものに近づける狙いがあるとみられる。虚偽や誤解を招く情報の提供は禁じられ、違反は行政制裁の対象になりうる。</p><h3>一部の商業銀行などが先行</h3><p>国際基準に沿う方式の適用は、3つのグループに分けて始まる。第1グループは2027年、第2は28年、第3は30年の報告期間からだ。先行するのは一部の商業銀行などで、中小規模の銀行や、証券取引所の開発ボードに上場する企業などが続く。</p><p>一方、これ以外のサステナビリティ関連の規定は、3グループとも2027年の報告期間から適用される。適用が遅いグループでも、排出量の把握は先に始める必要がある。独立した第三者による検証の制度も置かれるが、具体的な進め方は今後の技術規定を待つ段階だ。</p><h3>融資先や取引先にも波及の可能性</h3><p>直接の対象は金融機関と上場企業などだが、影響はその外にも及ぶとみられる。銀行が自らの排出にかかわるデータを集めるには、融資先の協力が欠かせないためだ。非上場の日系製造業でも、融資の審査や更新の際に、電力や燃料の使用量を尋ねられる場面が増える可能性がある。</p><p>日本の本社がすでに国際基準での開示を準備している企業グループでは、現地法人のデータをそろえておけば、両国の報告に使い回せる部分が出てくる。逆に、現地で集計の仕組みがない企業は、工場や拠点ごとの使用量の記録から整える必要がある。なお、2026年分の報告書は、従来の規則で義務を負う企業が引き続き提出する。</p>",
+  "articleType": "news",
+  "language": "ja",
+  "publishAt": "2027-01-02T00:10:00+09:00",
+  "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/indonesia-ojk-pojk-28-2026-sustainability-emissions-disclosure-january-2027.png"
+}

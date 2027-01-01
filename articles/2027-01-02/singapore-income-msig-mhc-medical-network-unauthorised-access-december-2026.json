@@ -1,0 +1,46 @@
+{
+  "slug": "singapore-income-msig-mhc-medical-network-unauthorised-access-december-2026",
+  "country": "シンガポール",
+  "category": "IT・スタートアップ",
+  "title": "シンガポールの保険会社、医療給付の委託先に不正アクセス インカムやMSIGが注意喚起",
+  "lead": "シンガポールの保険会社インカム（Income Insurance）とMSIGシンガポールは12月31日、医療給付の管理を委託するMHCメディカルネットワークが不正アクセスを受け、会員の個人情報が影響を受けた可能性があると公表した。従業員の医療給付を外部に任せる企業にも、委託先の管理を問う事案となる。",
+  "dataFigure": "12月24日",
+  "dataLabel": "委託先のMHCが不正アクセスを検知した日（公表は12月31日）",
+  "dataSource": "The Business Times、2026年12月31日",
+  "sources": [
+    {
+      "name": "The Business Times",
+      "title": "External vendor of Income Insurance, MSIG Singapore hit by cyberbreach",
+      "url": "https://www.businesstimes.com.sg/companies-markets/external-vendor-income-insurance-msig-singapore-hit-cyberbreach",
+      "date": "2026-12-31"
+    },
+    {
+      "name": "Goody Feed",
+      "title": "Income Insurance, MSIG & Prudential Issue Data Breach Alerts After Cyberattack on Healthcare Service Provider",
+      "url": "https://goodyfeed.com/income-insurance-msig-prudential-issue-data-breach-alerts-after-cyberattack-on-healthcare-service-provider/",
+      "date": "2027-01-01"
+    },
+    {
+      "name": "Mothership",
+      "title": "MAS places financial sector on heightened alert after data breaches hit S'pore investment firms",
+      "url": "https://mothership.sg/2026/12/mas-places-financial-sector-on-heightened-alert-after-data-breaches-hit-spore-investment-firms/",
+      "date": "2026-12-04"
+    }
+  ],
+  "seoTitle": "シンガポール保険、委託先に不正侵入",
+  "seoDescription": "シンガポールのインカムやMSIGが、医療給付の委託先MHCへの不正アクセスを公表した。影響を受けた可能性のある情報、各社の対応、企業の委託先管理の論点を整理する。",
+  "tags": [
+    "シンガポール",
+    "Income Insurance",
+    "MSIG",
+    "MHC Medical Network",
+    "個人情報保護",
+    "サイバーセキュリティー"
+  ],
+  "summaryHtml": "<ul><li>MHCは12月24日に不正アクセスを検知し、同日中に封じ込めた。</li><li>対象は、会員の医療給付を管理するための一部のアプリ。</li><li>インカムは、氏名や身分証番号、銀行口座番号、診断名などが影響を受けた可能性があるとした。</li><li>MHCは、情報がダークウェブなどで共有された形跡は今のところないと説明している。</li></ul>",
+  "bodyHtml": "<h3>各社の説明には差がある</h3><p>各社の発表は、同じ委託先の事案でも内容が異なる。インカムは、MHCから得た情報に基づき、影響を受けた可能性のある項目を具体的に挙げた。連絡先や保険契約、請求の明細、受診日やクリニック名も含む。自社のシステムが侵害された形跡はないとしている。</p><p>一方、MSIGシンガポールは、一部の会員の個人情報が影響を受けた可能性があるとしつつ、情報の種類は示していない。予備調査では、影響は対象のアプリにとどまり、会員のアカウントへの不正アクセスはなかったという。地元メディアのGoody Feedは、プルデンシャル（Prudential）も法人契約の加入者のデータへの影響を確認し、自社のシステムは安全だと説明していると報じた。影響を受けた人数は、確認できた報道では明らかになっていない。</p><h3>委託先が攻撃の入り口に</h3><p>MHCは、保険会社に代わって医療給付の手続きを担う会社である。検知は12月24日、各社の公表は31日だった。MHCはアクセスの制限を強め、外部のセキュリティー会社を起用したうえで、個人情報保護委員会（PDPC）に通知した。給付のサービスは通常どおり使えるという。</p><p>シンガポールでは投資会社で情報の流出が相次ぎ、金融管理局（MAS）が12月初めに金融業界へ警戒の強化を求めたばかりだ。自社の守りを固めても、業務を任せる会社が攻撃を受ければ顧客の情報に影響が及ぶ。今回の事案はその難しさを示している。</p><h3>企業の人事部門も確認を</h3><p>医療給付の情報は、診断名のように変更できない内容を含む。口座番号と組み合わされば、本人をよく知るように装った詐欺に使われるおそれがある。インカムとMSIGはワンタイムパスワードなどを他人に教えないよう呼びかけ、インカムは銀行口座の動きにも注意を促している。</p><p>団体の医療保険で従業員の給付を外部に委ねる日系企業は、まず自社の契約がMHCを経由しているかを保険会社に確かめる必要がある。対象になりうる場合は、従業員への案内と問い合わせ先の整理が求められる。契約の更新時には、委託先や再委託先の範囲、事故が起きたときの通知の期限、保管する情報の量を点検することも有効とみられる。</p>",
+  "articleType": "news",
+  "language": "ja",
+  "publishAt": "2027-01-02T00:20:00+09:00",
+  "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/singapore-income-msig-mhc-medical-network-unauthorised-access-december-2026.png"
+}

@@ -1,0 +1,66 @@
+{
+  "slug": "vietnam-sbv-large-bank-threshold-500-trillion-dong-2027-rating-circular-64",
+  "country": "ベトナム",
+  "category": "金融・市場",
+  "title": "ベトナム中銀、大手銀行の基準を総資産500兆ドン超に 2027年の格付けから、融資集中も厳しく採点",
+  "lead": "ベトナム国家銀行（中央銀行）は、銀行の格付けで「大手」とみなす総資産の基準を300兆ドン超から500兆ドン（約3兆500億円）超に引き上げる。2027年の格付けから適用する。大口の借り手への融資の偏りや流動性の採点も見直し、銀行の健全性をより厳しく測る。",
+  "dataFigure": "500兆ドン",
+  "dataLabel": "大手銀行とみなす総資産の基準（これを超える銀行、従来は300兆ドン）",
+  "dataSource": "ベトナム国家銀行の通達64/2026、VietnamPlus 2027年1月1日",
+  "chart": {
+    "bars": [
+      {
+        "label": "従来",
+        "value": 300,
+        "display": "300兆ドン"
+      },
+      {
+        "label": "2027年",
+        "value": 500,
+        "display": "500兆ドン"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "name": "VietnamPlus",
+      "title": "Ngân hàng Nhà nước nâng ngưỡng phân nhóm ngân hàng lên 500.000 tỷ đồng",
+      "url": "https://www.vietnamplus.vn/ngan-hang-nha-nuoc-nang-nguong-phan-nhom-ngan-hang-len-500000-ty-dong-post1157898.vnp",
+      "date": "2027-01-01"
+    },
+    {
+      "name": "CafeF",
+      "title": "Từ năm 2027, thay đổi tiêu chí xác định ngân hàng quy mô lớn",
+      "url": "https://cafef.vn/tu-nam-2027-thay-doi-tieu-chi-xac-dinh-ngan-hang-quy-mo-lon-188270101163655425.chn",
+      "date": "2027-01-01"
+    },
+    {
+      "name": "Thời báo Tài chính Việt Nam",
+      "title": "Nâng ngưỡng tài sản ngân hàng quy mô lớn lên 500.000 tỷ đồng năm 2027, siết rủi ro từ 100 khách vay lớn nhất",
+      "url": "https://thoibaotaichinhvietnam.vn/nang-nguong-tai-san-ngan-hang-quy-mo-lon-len-500-000-ty-dong-nam-2027-siet-rui-ro-tu-100-khach-vay-lon-nhat-209369.html",
+      "date": "2026-12-31"
+    },
+    {
+      "name": "LuatVietnam",
+      "title": "Nâng ngưỡng tài sản xác định ngân hàng thương mại quy mô lớn lên trên 500.000 tỷ đồng từ năm xếp hạng 2027",
+      "url": "https://luatvietnam.vn/tin-van-ban-moi/nang-nguong-tai-san-xac-dinh-ngan-hang-thuong-mai-quy-mo-lon-len-tren-500000-ty-dong-tu-nam-xep-hang-2027-186-118080-article.html",
+      "date": "2026-12-30"
+    }
+  ],
+  "seoTitle": "ベトナム中銀、大手銀の基準500兆ドンに",
+  "seoDescription": "ベトナム国家銀行が銀行格付けの大手区分を総資産500兆ドン超に引き上げる。融資集中度や流動性の採点の変更点と、日系企業の取引銀行選びへの影響を整理する。",
+  "tags": [
+    "ベトナム",
+    "ベトナム国家銀行",
+    "銀行",
+    "格付け",
+    "流動性カバレッジ比率",
+    "バーゼル3"
+  ],
+  "summaryHtml": "<ul><li>根拠は2026年12月29日付の通達64/2026。現行の通達21/2025を改正し、2026年分の格付けは従来の基準のまま行う。</li><li>総資産は期末の残高でなく、格付けする年の四半期平均で測る。</li><li>商業銀行では、上位100の借り手への融資集中度の配点の比重を25%から30%に上げる。</li><li>流動性カバレッジ比率（LCR）と安定調達比率（NSFR）を、流動性を測る指標に加える。</li></ul>",
+  "bodyHtml": "<h3>経済紙の試算では大手が18行から14行に</h3><p>国家銀行は格付けにあたり、商業銀行を規模で大手と小型に分け、それぞれに採点の物差しを当てている。従来の線は300兆ドン（約1兆8,300億円）だった。2027年の格付けから500兆ドンへと約1.7倍に上げるのは、銀行の総資産の膨張に合わせたものだ。</p><p>財政時報（Thời báo Tài chính Việt Nam）が29行を対象に試算したところ、大手は18行から14行に減る。ナムアー銀行（Nam A Bank）、MSB、シーアバンク（SeABank）、OCBの4行が小型の区分に移る計算だ。あくまで規模による分類の変更で、4行の経営が悪化したことを意味するものではない。実際の区分は2027年の平均残高で決まる。</p><h3>大口の借り手への偏りを重くみる</h3><p>実務への影響がより大きいとみられるのは、採点方法の変更である。上位100の借り手が融資全体に占める割合については、点数を分ける線をそれぞれ5ポイント下げた。大手の場合、従来の20・30・40・50%が15・25・35・45%になる。同じ融資の構成でも、これまでより低い点がつきうる。</p><p>流動性では、預金に対する融資の割合（預貸率）に頼る見方から、国際的な規制に近い指標へ段階的に移す。LCRとNSFRの両方で最低100%が義務となった段階では預貸率を使わず、2つの指標で流動性の配点の80%を占める。中央銀行が示す融資の伸びの目標を超えた銀行には、不可抗力の場合を除き、定性評価で減点する仕組みも入る。</p><h3>日系企業は取引銀行の融資姿勢に注意</h3><p>地場銀行から借り入れる日系企業や、地場の大手企業を取引先に持つ企業には、間接的な影響がありうる。銀行が大口融資の比率を抑えようとすれば、特定の企業グループへの新規融資に慎重になり、顧客を中堅・中小企業へ広げる動きが出る可能性がある。</p><p>一方、安定した預金を集める必要が増すため、法人預金の獲得競争が強まることも考えられる。なお、通達の施行日は報道によって2027年1月1日と4月1日に分かれている。2027年の格付けから使う点は一致しており、各行が年内にどう資産の構成を見直すかが注目される。</p>",
+  "articleType": "news",
+  "language": "ja",
+  "publishAt": "2027-01-01T23:10:00+09:00",
+  "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/vietnam-sbv-large-bank-threshold-500-trillion-dong-2027-rating-circular-64.png"
+}
