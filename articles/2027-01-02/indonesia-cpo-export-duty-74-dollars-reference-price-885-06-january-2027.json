@@ -1,0 +1,60 @@
+{
+  "slug": "indonesia-cpo-export-duty-74-dollars-reference-price-885-06-january-2027",
+  "country": "インドネシア",
+  "category": "貿易・物流",
+  "title": "インドネシア、1月のパーム原油輸出税を74ドルに下げ 参照価格は前月比約7%安の885.06ドル",
+  "lead": "インドネシア商務省は、2027年1月のパーム原油（CPO）の参照価格を1トン885.06ドル（約14万4,100円）に定めた。これに伴い、輸出税は12月の124ドルから74ドル（約1万2,000円）に下がる。価格に連動する税の軽減で、輸出企業の負担は月初から変わる。",
+  "dataFigure": "74ドル",
+  "dataLabel": "2027年1月のパーム原油の輸出税（1トン当たり）",
+  "dataSource": "Kontan、2026年12月31日",
+  "chart": {
+    "bars": [
+      {
+        "label": "12月",
+        "value": 124,
+        "display": "124ドル"
+      },
+      {
+        "label": "1月",
+        "value": 74,
+        "display": "74ドル"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "name": "Kontan",
+      "title": "Harga Referensi CPO Januari 2027 Ditetapkan US$ 885,06 per Ton",
+      "url": "https://industri.kontan.co.id/news/harga-referensi-cpo-januari-2027-ditetapkan-us-88506-per-ton",
+      "date": "2026-12-31"
+    },
+    {
+      "name": "PortalMadura",
+      "title": "Harga Referensi CPO Januari 2027 Resmi Berlaku di US$885,06 per Ton, Ekspor ke Eropa Dapat Tarif 0 Persen",
+      "url": "https://portalmadura.com/harga-referensi-cpo-januari-2027-resmi-berlaku-di-us88506-per-ton-ekspor-ke-eropa-dapat-tarif-0-persen-350130",
+      "date": "2027-01-01"
+    },
+    {
+      "name": "DDTCNews",
+      "title": "Harga Referensi Turun, Tarif Bea Keluar CPO Desember Tetap US$124/MT",
+      "url": "https://news.ddtc.co.id/data-alat/pungutan-komoditas/1824545/harga-referensi-turun-tarif-bea-keluar-cpo-desember-tetap-us124mt",
+      "date": "2026-12-01"
+    }
+  ],
+  "seoTitle": "インドネシア、CPO輸出税74ドルに下げ",
+  "seoDescription": "インドネシアの2027年1月のパーム原油の参照価格は1トン885.06ドル、輸出税は124ドルから74ドルに下がる。輸出課徴金12.5%と合わせた負担の変化と、日系企業への影響を整理する。",
+  "tags": [
+    "インドネシア",
+    "パーム油",
+    "CPO",
+    "輸出税",
+    "商務省",
+    "輸出課徴金"
+  ],
+  "summaryHtml": "<ul><li>1月の参照価格は1トン885.06ドルで、12月の951.18ドルから下がった。適用は1月1日から31日まで。</li><li>輸出税は1トン74ドル。12月の124ドルより50ドル低い。</li><li>輸出税とは別に、輸出課徴金が12.5%の率で課される。</li><li>欧州連合（EU）向けは、経済連携協定の枠内ならEU側の関税が1日からゼロになった。</li></ul>",
+  "bodyHtml": "<h3>税と課徴金の二段構え</h3><p>インドネシアのパーム原油の輸出には、輸出税と輸出課徴金の2つがかかる。どちらも政府が毎月定める参照価格が土台になる。参照価格が下がれば、1トン当たりの負担も軽くなる仕組みだ。</p><p>12月の課徴金は1トン118.897ドルだった。1月の参照価格に12.5%を掛けると約110.6ドルとなる。輸出税と合わせた負担は、12月の約243ドルから1月は約185ドル（約3万円）へ、2割以上減る計算だ。</p><h3>参照価格は2カ月続けて低下</h3><p>12月の参照価格も11月より2.83%低かった。1月の下げ幅は約7%と、前月より大きい。一方で輸出税の額は、12月は価格が下がっても124ドルのまま据え置かれていた。税額が価格に比例して細かく動くのではなく、価格帯ごとに段階的に決まるためとみられる。</p><p>負担の軽減は、そのまま輸出企業の利益になるとは限らない。参照価格の低下は、売値の下落を映している可能性があるためだ。農園や搾油会社にとっては、税の軽減と販売価格の動きを合わせて見る必要がある。</p><h3>契約の時期と仕向け地で変わる費用</h3><p>インドネシアから油脂を調達する日系の食品や化学の企業には、仕入れ先の輸出費用が下がることは追い風となり得る。ただ、契約の価格が輸出税の変動をどこまで反映するかは取引ごとに異なる。船積みが月をまたぐ場合に、どの月の税額が適用されるかも確かめておきたい。</p><p>仕向け地による差も広がる。EUとの包括的経済連携協定では、初年度にパーム原油190万トン、パーム核油14万トンの無税枠が設けられた。欧州向けの条件が良くなることで、輸出先の配分が変わるかが注目される。次の参照価格は2月分で、下げが続くかどうかが当面の焦点となる。</p>",
+  "articleType": "news",
+  "language": "ja",
+  "publishAt": "2027-01-02T02:00:00+09:00",
+  "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/indonesia-cpo-export-duty-74-dollars-reference-price-885-06-january-2027.png"
+}

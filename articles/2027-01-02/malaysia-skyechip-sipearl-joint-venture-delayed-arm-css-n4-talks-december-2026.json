@@ -1,0 +1,60 @@
+{
+  "slug": "malaysia-skyechip-sipearl-joint-venture-delayed-arm-css-n4-talks-december-2026",
+  "country": "マレーシア",
+  "category": "IT・スタートアップ",
+  "title": "マレーシア半導体設計のスカイチップ、仏サイパールとの合弁設立を先送り 協議は継続",
+  "lead": "マレーシアの半導体設計会社スカイチップ（SkyeChip）は、仏サイパール（SiPearl）との合弁会社の設立を、目標としていた2026年12月から先送りした。協力の条件や構造について協議を続ける。英アームの技術を使う計算基盤の共同開発で、同国が目指す設計分野の強化を占う案件となる。",
+  "dataFigure": "51%",
+  "dataLabel": "合弁会社へのスカイチップの出資比率（計画）",
+  "dataSource": "The Star、2026年11月17日",
+  "chart": {
+    "bars": [
+      {
+        "label": "スカイ側",
+        "value": 51,
+        "display": "51%"
+      },
+      {
+        "label": "仏側",
+        "value": 49,
+        "display": "49%"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "name": "The Star",
+      "title": "SkyeChip still in talks with SiPearl on JV",
+      "url": "https://www.thestar.com.my/business/business-news/2027/01/01/skyechip-still-in-talks-with-sipearl-on-jv",
+      "date": "2027-01-01"
+    },
+    {
+      "name": "The Edge Malaysia",
+      "title": "Lagenda, Zetrix AI, Mitrajaya, MTT Shipping, SkyeChip, Kim Loong, Crescendo, PRG & Taghill",
+      "url": "https://theedgemalaysia.com/node/831661",
+      "date": "2026-12-31"
+    },
+    {
+      "name": "The Star",
+      "title": "SkyeChip, France's SiPearl plan joint venture to develop Arm-based compute platform",
+      "url": "https://www.thestar.com.my/business/business-news/2026/11/17/skyechip-france039s-sipearl-plan-joint-venture-to-develop-arm-based-compute-platform",
+      "date": "2026-11-17"
+    }
+  ],
+  "seoTitle": "スカイチップ、仏社との合弁を先送り",
+  "seoDescription": "マレーシアの半導体設計会社スカイチップが、仏サイパールとの合弁設立を2026年12月から先送りした。51%出資の計画、アームの技術の扱い、協議の現状と、現地の半導体産業への意味を解説する。",
+  "tags": [
+    "マレーシア",
+    "SkyeChip",
+    "SiPearl",
+    "Arm",
+    "半導体",
+    "合弁"
+  ],
+  "summaryHtml": "<ul><li>両社は2026年11月に覚書を結んだ。合弁はマレーシアに置き、出資比率はスカイチップ51%、サイパール49%とする計画。</li><li>マレーシア当局への免許の申請は12月15日までを目指していたが、協議がまとまってから出すことに改めた。</li><li>スカイチップは、4月に得ていたアームの別の技術の条件付き承認を失効させた。</li><li>覚書の大部分に法的な拘束力は無い。期間は36カ月。</li></ul>",
+  "bodyHtml": "<h3>取りやめではなく条件の詰め</h3><p>スカイチップはマレーシア証券取引所への届け出で、協議が続いていると説明した。新しい設立の時期は示していない。11月の覚書は大部分が拘束力を持たず、どちらの側も30日前の書面の通知で解約できる。もともと変更の余地が大きい段階の合意だった。</p><p>計画では、合弁会社がアームの計算基盤「CSS N4」の利用権を持ち、製品の開発を担う。設計の部品とチップ開発の力を持つスカイチップと、サーバー用の半導体でシステム全体の設計に強いサイパールが、役割を分け合う形である。</p><h3>技術の選択は一本に絞る</h3><p>見逃せないのは、スカイチップが4月に得たアームの条件付き承認を、条件と採算を検討したうえで失効させたことだ。The Edge Malaysiaによると、今後はサイパールとの協業を通じたN4に力を注ぐ。アームの設計資産を広く使える別の契約には影響しないという。</p><p>自前の道を一つ閉じた分、合弁の成否が持つ重みは増したとみられる。協議が長引けば、製品を市場に出す時期にも響く可能性がある。</p><h3>設計分野の育成を占う</h3><p>マレーシアの半導体産業は、組み立てと検査に強みを持つ。付加価値の高い設計に広げられるかが課題で、海外企業と組んで先端の計算基盤を開発する今回の計画は、その試みの一つに当たる。</p><p>合弁には、仏側の関係当局や欧州連合との調整も関わる。サイパールがその窓口を受け持つ計画だ。複数の国の制度が絡むため、条件のすり合わせに時間がかかることは不自然ではない。</p><p>現地で半導体の装置や材料、設計の支援を手がける日系企業にとっては、開発の拠点がどこに、いつできるかが商機を左右する。両社がそれぞれの取締役会の承認を得て正式な契約に進むか、免許の申請がいつ出されるかが、計画の進み具合を測る目安となる。</p>",
+  "articleType": "news",
+  "language": "ja",
+  "publishAt": "2027-01-02T02:50:00+09:00",
+  "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/malaysia-skyechip-sipearl-joint-venture-delayed-arm-css-n4-talks-december-2026.png"
+}

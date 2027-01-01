@@ -1,0 +1,66 @@
+{
+  "slug": "vietnam-hanoi-hcmc-euro-4-emission-standard-2017-2021-cars-january-2027",
+  "country": "ベトナム",
+  "category": "エネルギー・環境",
+  "title": "ベトナム2大都市、2017〜21年製の車の排ガス基準を厳格化 1日から、CO上限は0.5%に",
+  "lead": "ベトナムのハノイ市とホーチミン市で1月1日、2017〜21年に製造された自動車の排ガス基準が「レベル4」に引き上げられた。ガソリン車の一酸化炭素（CO）の上限は3%から0.5%に下がる。次の車検から新基準で審査されるため、社用車を持つ企業は整備の前倒しが必要になりそうだ。",
+  "dataFigure": "0.5%",
+  "dataLabel": "新基準でのガソリン車のCOの上限（従来は3%）",
+  "dataSource": "Dân trí、2027年1月1日",
+  "chart": {
+    "bars": [
+      {
+        "label": "従来",
+        "value": 3,
+        "display": "3%"
+      },
+      {
+        "label": "新基準",
+        "value": 0.5,
+        "display": "0.5%"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "name": "Dân trí",
+      "title": "Hàng loạt chính sách đáng chú ý có hiệu lực từ tháng 1/2027",
+      "url": "https://dantri.com.vn/thoi-su/hang-loat-chinh-sach-dang-chu-y-co-hieu-luc-tu-thang-12027-20261231161131994.htm",
+      "date": "2027-01-01"
+    },
+    {
+      "name": "Tiền Phong",
+      "title": "Tăng độ khó sát hạch lái xe và những quy định mới cần lưu ý từ 2027",
+      "url": "https://tienphong.vn/tang-do-kho-sat-hach-lai-xe-va-nhung-quy-dinh-moi-can-luu-y-tu-2027-post1907963.tpo",
+      "date": "2027-01-01"
+    },
+    {
+      "name": "Dân trí",
+      "title": "Những thay đổi đáng chú ý với người sử dụng ô tô, xe máy trong năm 2026",
+      "url": "https://dantri.com.vn/o-to-xe-may/nhung-thay-doi-dang-chu-y-voi-nguoi-su-dung-o-to-xe-may-trong-nam-2026-20261231135633168.htm",
+      "date": "2026-12-31"
+    },
+    {
+      "name": "Tuổi Trẻ",
+      "title": "Từ 1-1-2027 siết khí thải: Ô tô đời 2017-2021 có phải đi đăng kiểm lại ngay?",
+      "url": "https://tuoitre.vn/tu-1-1-2027-siet-khi-thai-o-to-doi-2017-2021-co-phai-di-dang-kiem-lai-ngay-100261223131733062.htm",
+      "date": "2026-12-23"
+    }
+  ],
+  "seoTitle": "ハノイとホーチミン、車の排ガス基準強化",
+  "seoDescription": "ハノイ市とホーチミン市で2027年1月1日から、2017〜21年製の自動車に排ガス基準レベル4が適用された。COとHCの上限、車検での扱い、28年と29年の次の規制を整理する。",
+  "tags": [
+    "ベトナム",
+    "ハノイ",
+    "ホーチミン市",
+    "排ガス規制",
+    "車検",
+    "自動車"
+  ],
+  "summaryHtml": "<ul><li>対象は2017年から21年末までに製造された自動車。根拠は首相決定2025年43号。</li><li>ガソリン車の上限は、COが3%から0.5%へ、炭化水素（HC）が600ppmから300ppmへ下がった。</li><li>ほかの地域では、同じ年式の車は従来のレベル3のまま。</li><li>有効な検査証がある車は、すぐに再検査を受ける必要はない。次の車検から新基準で審査する。</li></ul>",
+  "bodyHtml": "<h3>年式と走る場所で基準が分かれる</h3><p>今回の特徴は、同じ年式の車でも走る都市によって基準が変わることだ。2大都市だけを先に厳しくし、ほかの地方には時間の余裕を持たせた。大気汚染への対応が急がれる都市部を優先した形とみられる。</p><p>数値の下げ幅は大きい。COの上限は従来の6分の1、HCは半分になる。製造から5〜10年がたつ車では、触媒や点火装置などの劣化が検査の結果に響く可能性がある。</p><h3>28年、29年に次の段階</h3><p>規制はこれで終わらない。22年以降に製造された車には、両市で28年1月1日からさらに厳しいレベル5が適用される。29年1月1日からは、両市を走る全ての自動車がレベル2以上を満たさなければならない。古い車ほど、都市部で使い続けることが難しくなる。</p><p>車検をめぐっては、フロントガラスに貼る検査ステッカーも1日に廃止された。検査証は電子化され、車両番号と車台番号の下6桁で照会できる。検査を受ける義務は変わらない。期限を目で確かめる手がかりが減るため、管理は所有者の側に委ねられる。</p><h3>社用車は年式と車検期限の洗い出しを</h3><p>両市に拠点を置く日系企業は、社用車や送迎車の年式と次の車検の時期を洗い出しておきたい。対象の車は、検査の前に排ガスを測り、必要な整備を済ませておけば、不合格で車が使えなくなる事態を避けやすい。</p><p>車を借りている場合も確認が要る。車検の費用や、不合格の際の代車を貸主と借り主のどちらが負担するかは、契約によって異なるためだ。整備や部品を扱う企業には需要の増加が見込まれる一方、基準を満たしにくい中古車は両市での価値が下がることも考えられる。地方への車の移動が進むかどうかも注目される。</p>",
+  "articleType": "news",
+  "language": "ja",
+  "publishAt": "2027-01-02T01:40:00+09:00",
+  "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/vietnam-hanoi-hcmc-euro-4-emission-standard-2017-2021-cars-january-2027.png"
+}

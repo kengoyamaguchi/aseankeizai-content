@@ -1,0 +1,60 @@
+{
+  "slug": "singapore-ves-2027-surcharge-45000-ev-rebate-cut-20000-eeai-ends-january",
+  "country": "シンガポール",
+  "category": "消費・小売",
+  "title": "シンガポール、EV購入の優遇を最大2万Sドルに縮小 排ガス多い車は課徴金最大4.5万Sドル",
+  "lead": "シンガポールで1月1日、自動車の登録にかかる優遇と課徴金が改まった。電気自動車（EV）の税の軽減は最大3万Sドルから2万Sドル（約250万円）に縮む。排ガスの多い車の課徴金は最大4万5,000Sドル（約563万円）に上がる。EVと排ガスの多い車は、購入時の負担が重くなる。",
+  "dataFigure": "2万Sドル",
+  "dataLabel": "2027年に登録するEVの軽減額の上限（26年は3万Sドル）",
+  "dataSource": "シンガポール陸上交通庁、2025年9月8日",
+  "chart": {
+    "bars": [
+      {
+        "label": "26年",
+        "value": 30000,
+        "display": "3万"
+      },
+      {
+        "label": "27年",
+        "value": 20000,
+        "display": "2万"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "name": "CNA",
+      "title": "From ERP 2 to higher CPF contributions: What's changing in Singapore in 2027",
+      "url": "https://www.channelnewsasia.com/singapore/new-rules-key-changes-jan-1-6740946",
+      "date": "2027-01-01"
+    },
+    {
+      "name": "LTA",
+      "title": "Extension of Vehicular Emissions Scheme (VES) and EV Early Adoption Incentive (EEAI) to Support Vehicle Electrification",
+      "url": "https://www.lta.gov.sg/content/ltagov/en/newsroom/2025/9/news-releases/extension_of_ves_and_eeai_to_support_vehicle_electrification.html",
+      "date": "2025-09-08"
+    },
+    {
+      "name": "LTA OneMotoring",
+      "title": "Vehicle Emission Schemes",
+      "url": "https://onemotoring.lta.gov.sg/content/onemotoring/home/buying/upfront-vehicle-costs/emissions-charges.html",
+      "date": "2027-01-02"
+    }
+  ],
+  "seoTitle": "シンガポール、EV優遇縮小と課徴金増",
+  "seoDescription": "シンガポールで2027年1月1日、EV購入の軽減額が最大3万Sドルから2万Sドルに縮小し、排ガスの多い車の課徴金は最大4万5,000Sドルに上がった。区分ごとの金額と社用車への影響を整理する。",
+  "tags": [
+    "シンガポール",
+    "EV",
+    "VES",
+    "陸上交通庁",
+    "ハイブリッド車",
+    "課徴金"
+  ],
+  "summaryHtml": "<ul><li>EVの早期導入への奨励金（EEAI）は2026年末で終わった。26年の上限は7,500Sドル（約94万円）だった。</li><li>排ガス区分に応じた制度（VES）による軽減も、2万2,500Sドルから2万Sドルに下がった。</li><li>課徴金は最も軽いC1区分で7,500Sドルから1万5,000Sドルに倍増した。</li><li>最も重いC3区分は3万5,000Sドルから4万5,000Sドルになった。</li></ul>",
+  "bodyHtml": "<h3>2つの優遇のうち1つが終了</h3><p>26年にEVを買う人は、2つの制度を合わせて登録時の税を最大3万Sドル減らせた。27年は片方が終わり、残る制度の額も小さくなった。政府は、EVとガソリン車の価格の差が縮んできたことを理由に、段階的に支援を減らす方針を示していた。</p><p>支援が全て無くなるわけではない。EVの登録時の税の下限をゼロとする措置は、27年末まで続く。26年より条件は悪いが、優遇はなおEVだけに残る。</p><h3>課徴金は広い範囲の車に影響</h3><p>課徴金の区分は、二酸化炭素（CO2）など5つの物質のうち、最も悪い値で決まる。CO2では、1km当たり120グラムを超えるとC1、159グラムを超えるとC2、182グラムを超えるとC3に当たる。C2は2万2,500Sドルから3万Sドル（約376万円）に上がった。</p><p>90グラムを超え120グラム以下の車は、軽減も課徴金も無い。ハイブリッド車への軽減は26年に廃止されている。燃費の良い車を選べば課徴金は避けられるが、EVとの差は優遇の分だけ残る計算だ。CO2が少なくても、ほかの物質の値が悪ければ重い区分に入る点にも注意が要る。</p><h3>社用車の更新は登録日と区分の確認を</h3><p>シンガポールで車を持つには、購入の権利を入札で得る必要があり、もともと費用が高い。登録の時期が年をまたぐと、同じ車でも負担が変わる。社用車の入れ替えを考える日系企業は、候補の車の区分を確かめたうえで、総費用を比べ直す必要がある。</p><p>販売する側にも影響が及ぶ。大型のガソリン車や多目的車は価格の面で不利になり、低燃費車やEVに需要が移る可能性がある。ハイブリッド車に強い日本のメーカーにとっては、車種ごとの区分が競争力を左右しそうだ。今の制度の期限は27年末で、その後の扱いが次の焦点となる。</p>",
+  "articleType": "news",
+  "language": "ja",
+  "publishAt": "2027-01-02T02:30:00+09:00",
+  "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/singapore-ves-2027-surcharge-45000-ev-rebate-cut-20000-eeai-ends-january.png"
+}

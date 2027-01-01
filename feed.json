@@ -1,7 +1,623 @@
 {
-  "generatedAt": "2027-01-01T21:52:13+09:00",
+  "generatedAt": "2027-01-02T00:23:12+09:00",
   "site": "東南アジア経済新聞",
   "articles": [
+    {
+      "slug": "philippines-sec-msme-registration-fee-20-percent-discount-extended-december-2027",
+      "country": "フィリピン",
+      "category": "政治・政策",
+      "title": "フィリピンSEC、中小企業の登記手数料2割引きを27年末まで延長 4万4,906社が利用",
+      "lead": "フィリピン証券取引委員会（SEC）は、零細・中小企業の会社登記の手数料を20%割り引く措置を2027年12月31日まで延長した。これまでに4万4,906社が利用し、計約1億1,500万ペソ（約2億9,000万円）の負担が減った。会社設立の費用を抑え、事業の正規化を促す。",
+      "dataFigure": "20%",
+      "dataLabel": "中小企業の会社登記手数料の割引率（2027年末まで）",
+      "dataSource": "フィリピンSEC、2026年12月23日付の通達",
+      "sources": [
+        {
+          "name": "The Manila Times",
+          "title": "SEC fee discounts save MSMEs P115M",
+          "url": "https://www.manilatimes.net/2027/01/01/business/top-business/sec-fee-discounts-save-msmes-p115m/2499658",
+          "date": "2027-01-01"
+        },
+        {
+          "name": "Daily Tribune",
+          "title": "SEC extends MSME registration fee discounts to 2027",
+          "url": "https://tribune.net.ph/2026/12/30/sec-extends-msme-registration-fee-discounts-to-2027",
+          "date": "2026-12-30"
+        }
+      ],
+      "seoTitle": "比SEC、登記手数料の2割引きを延長",
+      "seoDescription": "フィリピンSECは中小企業の会社登記手数料の20%割引を2027年末まで延長した。対象となる資産規模の区分、必要な証明書、これまでの利用実績と、現地で会社を設立する際の注意点を整理する。",
+      "tags": [
+        "フィリピン",
+        "SEC",
+        "中小企業",
+        "会社設立",
+        "フランシス・リム"
+      ],
+      "summaryHtml": "<ul><li>延長は2026年12月23日付の通達37号で決まった。割引は25年7月16日に始まった。</li><li>対象は中小企業の基本法に基づく資産の規模で決まる。中規模企業は1億ペソ（約2億5,500万円）まで。</li><li>申請には、社長か財務役が署名した中小企業の証明書が要る。</li><li>SECのフランシス・リム（Francis Lim）委員長は、正規の事業にする費用を和らげる狙いだと述べた。</li></ul>",
+      "bodyHtml": "<h3>1社当たりの効果は数千円</h3><p>これまでの割引の総額は約1億1,500万ペソで、利用は4万4,906社だった。割り算すると、1社当たりは約2,600ペソ（約6,500円）となる。会社設立にかかる費用の全体から見れば小さいとみられるが、資金の乏しい零細な事業者には、登記をためらう理由を一つ減らす効果はありそうだ。</p><p>政府が登記を促すのは、登記のない事業を制度の中に取り込みたいためとみられる。会社になれば、銀行からの借り入れや大企業との取引に道が開ける。一方で、報告や納税の義務も生じる。手数料の軽減だけで正規化がどこまで進むかは、なお見極めが要る。</p><h3>対象は資産規模で3区分</h3><p>区分の基準は資産の額である。零細は300万ペソ（約765万円）まで、小規模は1,500万ペソ（約3,800万円）まで、中規模は1億ペソまでとなる。売上高や従業員の数ではない点に注意したい。</p><p>割引は自動では付かない。申請する会社は、自社が区分に当たることを示す証明書を出す必要がある。社長や財務役が署名する書類だけに、資産の額を裏付ける資料をそろえておくことが望ましい。</p><h3>日系企業は適用条件の確認を</h3><p>現地で小規模な法人の設立を考える日系企業にとっても、関心を引く制度だ。ただし、外国資本の入った会社が割引の対象になるかどうかは、今回の報道からは確認できない。申請の前に、SECか現地の専門家に問い合わせる必要がある。</p><p>現地の仕入れ先や販売代理店に零細な事業者が多い企業には、別の意味もある。取引先が会社として登記すれば、契約や請求書の管理がしやすくなり、取引の透明性も高まる。期限は27年末で、登記を検討する取引先には時間の余裕ができた。その後も延長されるか、恒久的な制度になるかが今後の注目点となる。</p>",
+      "articleType": "news",
+      "language": "ja",
+      "publishAt": "2027-01-02T03:10:00+09:00",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/philippines-sec-msme-registration-fee-20-percent-discount-extended-december-2027.png"
+    },
+    {
+      "slug": "indonesia-final-income-tax-0-5-percent-ends-some-pt-cv-2027-pp-20-2026",
+      "country": "インドネシア",
+      "category": "政治・政策",
+      "title": "インドネシア、売上高0.5%の簡易課税が一部法人で終了 2027年から利益への課税に移行",
+      "lead": "インドネシアで、売上高に0.5%を課す小規模事業者向けの簡易な所得税が、一部の株式会社（PT）や合資会社（CV）で使えなくなった。2024年から使うPTなどは期限を迎え、2027年から利益を基準とする通常の法人税に移る。取引先に小規模な法人を抱える企業にも影響が及びそうだ。",
+      "dataFigure": "0.5%",
+      "dataLabel": "一部法人で適用が終わる簡易課税の税率（売上高に対して）",
+      "dataSource": "Akurat、2026年12月31日",
+      "sources": [
+        {
+          "name": "Akurat",
+          "title": "Resmi Berlaku 1 Januari 2027! Ini Daftar Aturan Baru Ekonomi dan Bisnis yang Langsung Mengubah Hitung-Hitungan Dompet dan Usaha",
+          "url": "https://www.akurat.co/makro/919471/resmi-berlaku-1-januari-2027-ini-daftar-aturan-baru-ekonomi-dan-bisnis-yang-langsung-mengubah-hitung-hitungan-dompet-dan-usaha",
+          "date": "2026-12-31"
+        },
+        {
+          "name": "DDTCNews",
+          "title": "Mulai 2027, Sejumlah WP Badan Tak Bisa Lagi Pakai PPh Final UMKM",
+          "url": "https://news.ddtc.co.id/berita/nasional/1824026/mulai-2027-sejumlah-wp-badan-tak-bisa-lagi-pakai-pph-final-umkm",
+          "date": "2026-11-11"
+        },
+        {
+          "name": "CNBC Indonesia",
+          "title": "Penjelasan Lengkap DJP Respons Heboh CV-PT Kini Kena Pajak 22%",
+          "url": "https://www.cnbcindonesia.com/news/20260604090901-4-739988/penjelasan-lengkap-djp-respons-heboh-cv-pt-kini-kena-pajak-22",
+          "date": "2026-06-04"
+        },
+        {
+          "name": "DDTCNews",
+          "title": "Bukan PPh Final UMKM, PT dan CV Masih Bisa Pakai Tarif PPh 11%",
+          "url": "https://news.ddtc.co.id/berita/nasional/1820052/bukan-pph-final-umkm-pt-dan-cv-masih-bisa-pakai-tarif-pph-11",
+          "date": "2026-06-13"
+        }
+      ],
+      "seoTitle": "インドネシア、0.5%簡易課税が一部終了",
+      "seoDescription": "インドネシアの売上高0.5%の簡易な所得税が、2027年から一部のPTとCVで使えなくなる。政令20号の経過措置、利益への課税に移った後の税率と軽減措置、取引先への影響を解説する。",
+      "tags": [
+        "インドネシア",
+        "所得税",
+        "中小企業",
+        "税務総局",
+        "政令2026年20号",
+        "法人税"
+      ],
+      "summaryHtml": "<ul><li>根拠は2026年の政令20号。0.5%の対象を個人、1人で設立する会社、協同組合に絞った。</li><li>経過措置により、PTは最長3課税年度、CVなどは最長4課税年度まで使える。</li><li>このため、2024年から使うPTと2023年から使うCVは、2026年で期限が切れた。</li><li>個人と1人会社は、年間の売上高が48億ルピア（約4,300万円）以下なら引き続き0.5%を使える。</li></ul>",
+      "bodyHtml": "<h3>一斉の廃止ではなく、期限が順に来る</h3><p>売上高への0.5%課税は、帳簿の負担を軽くするための制度で、赤字でも売上高に応じて税を納める。政令20号は2026年4月22日に施行され、会社形態の多くを対象から外した。</p><p>ただし、全てのPTとCVが同時に外れるわけではない。すでに使っていた法人は、以前の政令が定めた年数を使い切るまで適用を受けられる。使い始めた年が遅い法人は、2027年以降も0.5%で納める場合がある。取引先ごとに移行の年が異なる点に注意が要る。</p><h3>税務総局「22%への増税ではない」</h3><p>移行した法人の税率は原則22%となる。0.5%から22%への大幅な増税だと受け止める声が広がったが、税務総局は、課税の対象が売上高から利益に変わるため単純に比べられないと説明している。</p><p>軽減の仕組みもある。年間の売上高が500億ルピア（約4億4,500万円）以下の法人は、売上高48億ルピアまでに対応する利益について税率が半分の11%になる。単純に計算すると、全ての利益に11%がかかる法人では、利益率が約4.5%を下回れば0.5%課税より税額が小さくなる。利益率の高い法人ほど負担は増え、赤字の法人は軽くなるとみられる。</p><h3>取引先の経理体制に目配りを</h3><p>利益への課税に移ると、費用の証拠書類と帳簿が税額を左右する。小規模な仕入れ先や外注先は、請求書や領収書の扱いを厳しくする可能性がある。日系企業にも、書類の様式や発行の時期について確認の依頼が増えることが考えられる。</p><p>税の計算が変われば、見積もりの前提も変わる。利益率の高い業種では、負担の増加を価格に移す動きが出るかもしれない。移行後の最初の申告に向け、税務当局がどこまで手続きの支援を示すかが注目される。自社や関係会社への適用は、利用を始めた年と会社の形態を基に、税理士などに個別に確かめる必要がある。</p>",
+      "articleType": "news",
+      "language": "ja",
+      "publishAt": "2027-01-02T03:00:00+09:00",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/indonesia-final-income-tax-0-5-percent-ends-some-pt-cv-2027-pp-20-2026.png"
+    },
+    {
+      "slug": "malaysia-skyechip-sipearl-joint-venture-delayed-arm-css-n4-talks-december-2026",
+      "country": "マレーシア",
+      "category": "IT・スタートアップ",
+      "title": "マレーシア半導体設計のスカイチップ、仏サイパールとの合弁設立を先送り 協議は継続",
+      "lead": "マレーシアの半導体設計会社スカイチップ（SkyeChip）は、仏サイパール（SiPearl）との合弁会社の設立を、目標としていた2026年12月から先送りした。協力の条件や構造について協議を続ける。英アームの技術を使う計算基盤の共同開発で、同国が目指す設計分野の強化を占う案件となる。",
+      "dataFigure": "51%",
+      "dataLabel": "合弁会社へのスカイチップの出資比率（計画）",
+      "dataSource": "The Star、2026年11月17日",
+      "chart": {
+        "bars": [
+          {
+            "label": "スカイ側",
+            "value": 51,
+            "display": "51%"
+          },
+          {
+            "label": "仏側",
+            "value": 49,
+            "display": "49%"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "name": "The Star",
+          "title": "SkyeChip still in talks with SiPearl on JV",
+          "url": "https://www.thestar.com.my/business/business-news/2027/01/01/skyechip-still-in-talks-with-sipearl-on-jv",
+          "date": "2027-01-01"
+        },
+        {
+          "name": "The Edge Malaysia",
+          "title": "Lagenda, Zetrix AI, Mitrajaya, MTT Shipping, SkyeChip, Kim Loong, Crescendo, PRG & Taghill",
+          "url": "https://theedgemalaysia.com/node/831661",
+          "date": "2026-12-31"
+        },
+        {
+          "name": "The Star",
+          "title": "SkyeChip, France's SiPearl plan joint venture to develop Arm-based compute platform",
+          "url": "https://www.thestar.com.my/business/business-news/2026/11/17/skyechip-france039s-sipearl-plan-joint-venture-to-develop-arm-based-compute-platform",
+          "date": "2026-11-17"
+        }
+      ],
+      "seoTitle": "スカイチップ、仏社との合弁を先送り",
+      "seoDescription": "マレーシアの半導体設計会社スカイチップが、仏サイパールとの合弁設立を2026年12月から先送りした。51%出資の計画、アームの技術の扱い、協議の現状と、現地の半導体産業への意味を解説する。",
+      "tags": [
+        "マレーシア",
+        "SkyeChip",
+        "SiPearl",
+        "Arm",
+        "半導体",
+        "合弁"
+      ],
+      "summaryHtml": "<ul><li>両社は2026年11月に覚書を結んだ。合弁はマレーシアに置き、出資比率はスカイチップ51%、サイパール49%とする計画。</li><li>マレーシア当局への免許の申請は12月15日までを目指していたが、協議がまとまってから出すことに改めた。</li><li>スカイチップは、4月に得ていたアームの別の技術の条件付き承認を失効させた。</li><li>覚書の大部分に法的な拘束力は無い。期間は36カ月。</li></ul>",
+      "bodyHtml": "<h3>取りやめではなく条件の詰め</h3><p>スカイチップはマレーシア証券取引所への届け出で、協議が続いていると説明した。新しい設立の時期は示していない。11月の覚書は大部分が拘束力を持たず、どちらの側も30日前の書面の通知で解約できる。もともと変更の余地が大きい段階の合意だった。</p><p>計画では、合弁会社がアームの計算基盤「CSS N4」の利用権を持ち、製品の開発を担う。設計の部品とチップ開発の力を持つスカイチップと、サーバー用の半導体でシステム全体の設計に強いサイパールが、役割を分け合う形である。</p><h3>技術の選択は一本に絞る</h3><p>見逃せないのは、スカイチップが4月に得たアームの条件付き承認を、条件と採算を検討したうえで失効させたことだ。The Edge Malaysiaによると、今後はサイパールとの協業を通じたN4に力を注ぐ。アームの設計資産を広く使える別の契約には影響しないという。</p><p>自前の道を一つ閉じた分、合弁の成否が持つ重みは増したとみられる。協議が長引けば、製品を市場に出す時期にも響く可能性がある。</p><h3>設計分野の育成を占う</h3><p>マレーシアの半導体産業は、組み立てと検査に強みを持つ。付加価値の高い設計に広げられるかが課題で、海外企業と組んで先端の計算基盤を開発する今回の計画は、その試みの一つに当たる。</p><p>合弁には、仏側の関係当局や欧州連合との調整も関わる。サイパールがその窓口を受け持つ計画だ。複数の国の制度が絡むため、条件のすり合わせに時間がかかることは不自然ではない。</p><p>現地で半導体の装置や材料、設計の支援を手がける日系企業にとっては、開発の拠点がどこに、いつできるかが商機を左右する。両社がそれぞれの取締役会の承認を得て正式な契約に進むか、免許の申請がいつ出されるかが、計画の進み具合を測る目安となる。</p>",
+      "articleType": "news",
+      "language": "ja",
+      "publishAt": "2027-01-02T02:50:00+09:00",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/malaysia-skyechip-sipearl-joint-venture-delayed-arm-css-n4-talks-december-2026.png"
+    },
+    {
+      "slug": "vietnam-vifc-hcmc-2027-six-deals-600-million-usd-uob-techcombank-equest",
+      "country": "ベトナム",
+      "category": "金融・市場",
+      "title": "ホーチミン国際金融センター、27年に6億ドル超の取引目標 UOBの1億ドル融資など6件",
+      "lead": "ベトナムのホーチミン市の国際金融センター（VIFC-HCMC）は、2027年に融資や投資、買収など6件、計6億ドル超（約980億円）の取引を支援する目標を示した。シンガポールの銀行UOBによる1億ドルの融資も含む。制度づくりから、実際に資金を動かす段階に移る。",
+      "dataFigure": "6億ドル超",
+      "dataLabel": "2027年に支援を目指す取引の総額（6件）",
+      "dataSource": "VietnamNet、2027年1月1日",
+      "sources": [
+        {
+          "name": "VietnamNet",
+          "title": "Vietnam’s financial hub in HCMC targets over $600 million in deals in 2027",
+          "url": "https://vietnamnet.vn/en/vietnam-s-financial-hub-in-hcmc-targets-over-600-million-in-deals-in-2027-2590361.html",
+          "date": "2027-01-01"
+        },
+        {
+          "name": "VietnamPlus",
+          "title": "Trung tâm tài chính quốc tế Thành phố Hồ Chí Minh mở 5 kênh dẫn vốn chủ lực",
+          "url": "https://www.vietnamplus.vn/trung-tam-tai-chinh-quoc-te-thanh-pho-ho-chi-minh-mo-5-kenh-dan-von-chu-luc-post1157527.vnp",
+          "date": "2026-12-30"
+        }
+      ],
+      "seoTitle": "ホーチミン金融センター、6億ドル目標",
+      "seoDescription": "ホーチミン市の国際金融センターは2027年に6件、6億ドル超の取引を目標に掲げた。UOBからの融資、外国投資家からの資金調達、都市債券の試行発行など、5つの資金経路を整理する。",
+      "tags": [
+        "ベトナム",
+        "ホーチミン市",
+        "国際金融センター",
+        "UOB",
+        "Techcombank",
+        "EQuest Capital"
+      ],
+      "summaryHtml": "<ul><li>国際融資は3件で計2億2,050万ドル（約359億円）。うち2件は1〜3月期を予定する。</li><li>UOBは、地場銀行テクコムバンクの子会社に1億ドルを貸す計画。資金は国内のインフラ事業に回す。</li><li>投資ファンドとM&Aも3件。うち1件は外国の投資家から約2億7,500万ドル（約448億円）を集める。</li><li>市の債券の試行発行は約1兆9,460億ドン（約119億円）で、6億ドル超の目標には含まない。</li></ul>",
+      "bodyHtml": "<h3>開設1年、問われるのは実際の資金</h3><p>センターには最初の1年で24の会員が集まり、銀行を除く登録資本金は約2億197万ドル（約329億円）となった。昨年末には初の銀行2行に免許が下り、国境をまたぐ融資の受け皿ができた。今回の目標は、その器に資金を通す段階となる。</p><p>運営当局は30年までの資金調達と投資の規模を約92億ドル（約1兆5,000億円）と見込む。27年の目標はその1割にも満たない。まずは規模より実績づくりを優先する姿勢とみられる。</p><h3>融資3件のうち2件はEQuest向け</h3><p>融資3件のうち2件は、EQuest Capitalが借り手だ。1〜3月期に2,050万ドル、その後に1億ドルを借りる計画である。残る1件がUOBの融資で、テクコムバンク・インターナショナル（Techcombank International）が資金を受け、国内に貸し出す。</p><p>借り手が重なるため、同社の計画が遅れれば目標の達成に響く可能性がある。6件はいずれも計画の段階で、成約したものではない点にも注意が要る。</p><h3>債券、商品取引所、決済も準備</h3><p>取引のほかにも経路を増やす。市の債券は1〜3月期に試行し、排水路の整備に充てる予定だが、市の人民評議会の承認が前提となる。農産物などの商品取引所は、会員3社が免許の要件を整えている。フィンテックでは、外国人旅行者向けの決済を中心に、管理の下で試す最初の免許を1〜3月期に出すことを目指す。</p><p>日系企業にとっては、インフラ事業の資金の出し手が広がる可能性がある。商品取引所が動けば、コーヒーなどの農産物を仕入れる企業に価格変動への備えの手段が増えることも考えられる。まずは1〜3月期に予定された融資と債券が、期日どおり実行されるかが試金石となる。</p>",
+      "articleType": "news",
+      "language": "ja",
+      "publishAt": "2027-01-02T02:40:00+09:00",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/vietnam-vifc-hcmc-2027-six-deals-600-million-usd-uob-techcombank-equest.png"
+    },
+    {
+      "slug": "singapore-ves-2027-surcharge-45000-ev-rebate-cut-20000-eeai-ends-january",
+      "country": "シンガポール",
+      "category": "消費・小売",
+      "title": "シンガポール、EV購入の優遇を最大2万Sドルに縮小 排ガス多い車は課徴金最大4.5万Sドル",
+      "lead": "シンガポールで1月1日、自動車の登録にかかる優遇と課徴金が改まった。電気自動車（EV）の税の軽減は最大3万Sドルから2万Sドル（約250万円）に縮む。排ガスの多い車の課徴金は最大4万5,000Sドル（約563万円）に上がる。EVと排ガスの多い車は、購入時の負担が重くなる。",
+      "dataFigure": "2万Sドル",
+      "dataLabel": "2027年に登録するEVの軽減額の上限（26年は3万Sドル）",
+      "dataSource": "シンガポール陸上交通庁、2025年9月8日",
+      "chart": {
+        "bars": [
+          {
+            "label": "26年",
+            "value": 30000,
+            "display": "3万"
+          },
+          {
+            "label": "27年",
+            "value": 20000,
+            "display": "2万"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "name": "CNA",
+          "title": "From ERP 2 to higher CPF contributions: What's changing in Singapore in 2027",
+          "url": "https://www.channelnewsasia.com/singapore/new-rules-key-changes-jan-1-6740946",
+          "date": "2027-01-01"
+        },
+        {
+          "name": "LTA",
+          "title": "Extension of Vehicular Emissions Scheme (VES) and EV Early Adoption Incentive (EEAI) to Support Vehicle Electrification",
+          "url": "https://www.lta.gov.sg/content/ltagov/en/newsroom/2025/9/news-releases/extension_of_ves_and_eeai_to_support_vehicle_electrification.html",
+          "date": "2025-09-08"
+        },
+        {
+          "name": "LTA OneMotoring",
+          "title": "Vehicle Emission Schemes",
+          "url": "https://onemotoring.lta.gov.sg/content/onemotoring/home/buying/upfront-vehicle-costs/emissions-charges.html",
+          "date": "2027-01-02"
+        }
+      ],
+      "seoTitle": "シンガポール、EV優遇縮小と課徴金増",
+      "seoDescription": "シンガポールで2027年1月1日、EV購入の軽減額が最大3万Sドルから2万Sドルに縮小し、排ガスの多い車の課徴金は最大4万5,000Sドルに上がった。区分ごとの金額と社用車への影響を整理する。",
+      "tags": [
+        "シンガポール",
+        "EV",
+        "VES",
+        "陸上交通庁",
+        "ハイブリッド車",
+        "課徴金"
+      ],
+      "summaryHtml": "<ul><li>EVの早期導入への奨励金（EEAI）は2026年末で終わった。26年の上限は7,500Sドル（約94万円）だった。</li><li>排ガス区分に応じた制度（VES）による軽減も、2万2,500Sドルから2万Sドルに下がった。</li><li>課徴金は最も軽いC1区分で7,500Sドルから1万5,000Sドルに倍増した。</li><li>最も重いC3区分は3万5,000Sドルから4万5,000Sドルになった。</li></ul>",
+      "bodyHtml": "<h3>2つの優遇のうち1つが終了</h3><p>26年にEVを買う人は、2つの制度を合わせて登録時の税を最大3万Sドル減らせた。27年は片方が終わり、残る制度の額も小さくなった。政府は、EVとガソリン車の価格の差が縮んできたことを理由に、段階的に支援を減らす方針を示していた。</p><p>支援が全て無くなるわけではない。EVの登録時の税の下限をゼロとする措置は、27年末まで続く。26年より条件は悪いが、優遇はなおEVだけに残る。</p><h3>課徴金は広い範囲の車に影響</h3><p>課徴金の区分は、二酸化炭素（CO2）など5つの物質のうち、最も悪い値で決まる。CO2では、1km当たり120グラムを超えるとC1、159グラムを超えるとC2、182グラムを超えるとC3に当たる。C2は2万2,500Sドルから3万Sドル（約376万円）に上がった。</p><p>90グラムを超え120グラム以下の車は、軽減も課徴金も無い。ハイブリッド車への軽減は26年に廃止されている。燃費の良い車を選べば課徴金は避けられるが、EVとの差は優遇の分だけ残る計算だ。CO2が少なくても、ほかの物質の値が悪ければ重い区分に入る点にも注意が要る。</p><h3>社用車の更新は登録日と区分の確認を</h3><p>シンガポールで車を持つには、購入の権利を入札で得る必要があり、もともと費用が高い。登録の時期が年をまたぐと、同じ車でも負担が変わる。社用車の入れ替えを考える日系企業は、候補の車の区分を確かめたうえで、総費用を比べ直す必要がある。</p><p>販売する側にも影響が及ぶ。大型のガソリン車や多目的車は価格の面で不利になり、低燃費車やEVに需要が移る可能性がある。ハイブリッド車に強い日本のメーカーにとっては、車種ごとの区分が競争力を左右しそうだ。今の制度の期限は27年末で、その後の扱いが次の焦点となる。</p>",
+      "articleType": "news",
+      "language": "ja",
+      "publishAt": "2027-01-02T02:30:00+09:00",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/singapore-ves-2027-surcharge-45000-ev-rebate-cut-20000-eeai-ends-january.png"
+    },
+    {
+      "slug": "thailand-motor-insurance-named-driver-mandatory-oic-five-drivers-january-2027",
+      "country": "タイ",
+      "category": "金融・市場",
+      "title": "タイの任意自動車保険、運転者の記名が必須に 1日以降の契約、最大5人まで指定",
+      "lead": "タイの保険監督当局（OIC）は、個人で使う車の任意保険について、1月1日以降の契約は運転者の名前を指定する方式に限ると改めて示した。指定できるのは最大5人。運転の記録が良い人は保険料が最大40%安くなる。自分の車を持つ駐在員も、更新の際に確認が必要になる。",
+      "dataFigure": "最大5人",
+      "dataLabel": "任意の自動車保険で指定できる運転者の数",
+      "dataSource": "タイ保険監督当局、2027年1月1日報道",
+      "sources": [
+        {
+          "name": "Thansettakij",
+          "title": "คปภ. ย้ำ 1 ม.ค. 70 ประกันรถยนต์ส่วนบุคคลต้องระบุชื่อผู้ขับขี่ สูงสุด 5 คน",
+          "url": "https://www.thansettakij.com/economy/677010",
+          "date": "2027-01-01"
+        },
+        {
+          "name": "MGR Online",
+          "title": "คปภ.ยันคนอื่นขับยังคุ้มครอง ประกันรถยนต์ระบุชื่อเริ่ม1ม.ค.นี้ ขับดีลดเบี้ยสูงสุด 40%",
+          "url": "https://mgronline.com/mutualfund/detail/9690000122283",
+          "date": "2026-12-30"
+        }
+      ],
+      "seoTitle": "タイ自動車保険、運転者の記名が必須に",
+      "seoDescription": "タイで2027年1月1日から、個人で使う車の任意保険は運転者の記名が必須になった。指定は最大5人、保険料の割引は最大40%。指定外の人が運転した場合の補償と自己負担、駐在員の注意点を整理する。",
+      "tags": [
+        "タイ",
+        "自動車保険",
+        "保険監督当局",
+        "OIC",
+        "EV",
+        "駐在員"
+      ],
+      "summaryHtml": "<ul><li>対象は、個人で使う自動車とEVの任意保険で、1月1日以降に結ぶ契約。</li><li>名前の無い人が運転して事故を起こしても補償は受けられる。</li><li>ただし、名前の無い運転者に過失があれば、契約者が損害の一部を自己負担する。</li><li>自己負担を免除する特約は、希望者が追加で買える。</li></ul>",
+      "bodyHtml": "<h3>保険料の割引に運転者の行動も反映</h3><p>これまでの割引の算定では、車ごとの保険金の請求履歴が材料の一つだった。新しい方式は、運転者の行動を評価に加える。割引は人に付くため、別の車に乗り換えても、ほかの契約でも引き継がれる。最大40%の割引は、安全な運転を続ける人に報いる仕組みといえる。</p><p>自分の評価は、当局のLINEの公式アカウントで確かめられる。評価の情報をどの保険会社に渡すかも、運転者が選べる。</p><h3>「記名なしも可能」との情報を当局が否定</h3><p>導入の直前には、記名なしの契約も引き続き選べるとの情報が広がっていた。OICは12月30日までにこれを打ち消し、個人で使う車は記名の方式だけになると説明した。1日の報道でも同じ方針が確認されている。</p><p>利用者の不安が強かったのは、家族や友人に車を貸せなくなるのではないかという点だ。OICは、名前の無い人が運転しても契約の補償は有効だと強調する。違いは、過失のある事故で契約者に自己負担が生じることにある。負担の条件は契約ごとに定められている。</p><h3>駐在員は更新の時期と運転者の範囲を確認</h3><p>駐在員の家庭では、本人のほか、家族や雇った運転手がハンドルを握ることが多い。日常的に運転する人は5人の枠に入れておくのが基本となる。たまに運転する人がいる場合は、特約の費用と自己負担の額を比べて選ぶことになる。</p><p>対象は個人での使用に限られる。会社の名義の車や業務用の車の扱いは、今回の説明からははっきりしない。社用車を貸与する企業は、契約の区分を保険会社に確かめておきたい。タイに来たばかりで運転の記録が少ない人の評価がどうなるかも、更新の前に尋ねておくとよい。</p><p>保険会社にとっては、運転者ごとのデータが価格競争の軸になる。割引の恩恵がどこまで広がるかは、今後の契約の更新が進むにつれて見えてくるとみられる。</p>",
+      "articleType": "news",
+      "language": "ja",
+      "publishAt": "2027-01-02T02:20:00+09:00",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/thailand-motor-insurance-named-driver-mandatory-oic-five-drivers-january-2027.png"
+    },
+    {
+      "slug": "philippines-naia-record-52-32-million-passengers-2026-december-5-08-million",
+      "country": "フィリピン",
+      "category": "観光・航空",
+      "title": "マニラ空港、2026年の旅客は過去最高の5,232万人 国際線3.73%増、国内線は減少",
+      "lead": "フィリピンのマニラ空港（NAIA）の2026年の旅客数は5,232万人となり、過去最高を更新した。運営会社が1日発表した。伸びは0.57%にとどまり、国内線の減少を国際線が補った。旅客は当初の設計容量を5割近く上回り、混雑への対応が引き続き課題となる。",
+      "dataFigure": "5,232万人",
+      "dataLabel": "マニラ空港の2026年の旅客数（前年比0.57%増）",
+      "dataSource": "運営会社NNICの発表、2027年1月1日",
+      "chart": {
+        "bars": [
+          {
+            "label": "国際線",
+            "value": 2539,
+            "display": "2,539万人"
+          },
+          {
+            "label": "国内線",
+            "value": 2693,
+            "display": "2,693万人"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "name": "The Philippine Star",
+          "title": "NAIA handled record 52.32 million passengers in 2026",
+          "url": "https://www.philstar.com/headlines/2027/01/01/2580367/naia-handled-record-5232-million-passengers-2026",
+          "date": "2027-01-01"
+        },
+        {
+          "name": "THEPHILBIZNEWS",
+          "title": "NAIA passenger traffic hits record 52.32 million in 2026",
+          "url": "https://thephilbiznews.com/2027/01/01/naia-passenger-traffic-hits-record-52-32-million-in-2026/",
+          "date": "2027-01-01"
+        }
+      ],
+      "seoTitle": "マニラ空港、26年旅客5,232万人で最高",
+      "seoDescription": "マニラ空港の2026年の旅客数は過去最高の5,232万人。国際線は3.73%増、国内線は2.23%減。12月は初めて月500万人を超えた。設計容量との差と改修の進み具合、出張への影響をまとめる。",
+      "tags": [
+        "フィリピン",
+        "マニラ空港",
+        "NAIA",
+        "NNIC",
+        "航空",
+        "サンミゲル"
+      ],
+      "summaryHtml": "<ul><li>国際線は2,539万人で3.73%増えた。国内線は2,693万人で2.23%減った。</li><li>12月は508万人で、月間で初めて500万人を超えた。従来の最高は26年1月の496万人。</li><li>当初の設計容量は年3,500万人で、実績はこれを5割近く上回る。</li><li>年末年始の混雑のピークは1月3日で、1日18万1,000人超を見込む。</li></ul>",
+      "bodyHtml": "<h3>国際線が国内線に迫る</h3><p>全体の伸びは小さいが、中身は変わりつつある。5,232万人に占める国際線の比率は48.5%と、前年の47%から上がった。国内線との差は約150万人まで縮まっている。今の増減の傾向が続けば、国際線が国内線を上回る日も遠くないとみられる。</p><p>12月だけを見ると、国際線は256万人で8.17%増え、国内線の252万人を上回った。国内線も0.92%増と、わずかながらプラスに転じている。</p><h3>容量の不足を改修で補う</h3><p>運営会社のNew NAIA Infra Corp.（NNIC）は、複合企業サンミゲル（San Miguel）が主導する企業連合である。24年9月に政府から運営を引き継いだ。これまでの改修への投資は93億ペソ（約237億円）に上る。</p><p>12月には、第3ターミナルと滑走路を結ぶ誘導路の延伸部分を使い始めた。費用は11億ペソ（約28億円）で、地上での航空機の渋滞を和らげる狙いがある。第1、第3ターミナルでは、生体認証を使う自動の出入国ゲート78基の設置も26年前半に終えた。</p><p>もっとも、こうした改修は今の施設の中で流れを良くする取り組みだ。旅客が設計容量を大きく超えた状態そのものは変わらない。旅客の伸びが0.57%と鈍いことには、受け入れの余力が乏しいことも影響している可能性がある。</p><h3>出張と路線の計画に影響</h3><p>マニラを行き来する日系企業の駐在員や出張者には、国際線の需要の強さが続く点が重要になる。繁忙期は航空券や手続きの時間に余裕を見ておく必要がある。3日の前後に移動を予定する場合は、早めの到着が無難だろう。</p><p>航空会社にとっては、発着の枠を国内線と国際線のどちらに振り向けるかが収益を左右する。自動ゲートと新しい誘導路が、混雑の時期にどこまで待ち時間を減らすかが、次の繁忙期に向けた注目点となる。</p>",
+      "articleType": "news",
+      "language": "ja",
+      "publishAt": "2027-01-02T02:10:00+09:00",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/philippines-naia-record-52-32-million-passengers-2026-december-5-08-million.png"
+    },
+    {
+      "slug": "indonesia-cpo-export-duty-74-dollars-reference-price-885-06-january-2027",
+      "country": "インドネシア",
+      "category": "貿易・物流",
+      "title": "インドネシア、1月のパーム原油輸出税を74ドルに下げ 参照価格は前月比約7%安の885.06ドル",
+      "lead": "インドネシア商務省は、2027年1月のパーム原油（CPO）の参照価格を1トン885.06ドル（約14万4,100円）に定めた。これに伴い、輸出税は12月の124ドルから74ドル（約1万2,000円）に下がる。価格に連動する税の軽減で、輸出企業の負担は月初から変わる。",
+      "dataFigure": "74ドル",
+      "dataLabel": "2027年1月のパーム原油の輸出税（1トン当たり）",
+      "dataSource": "Kontan、2026年12月31日",
+      "chart": {
+        "bars": [
+          {
+            "label": "12月",
+            "value": 124,
+            "display": "124ドル"
+          },
+          {
+            "label": "1月",
+            "value": 74,
+            "display": "74ドル"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "name": "Kontan",
+          "title": "Harga Referensi CPO Januari 2027 Ditetapkan US$ 885,06 per Ton",
+          "url": "https://industri.kontan.co.id/news/harga-referensi-cpo-januari-2027-ditetapkan-us-88506-per-ton",
+          "date": "2026-12-31"
+        },
+        {
+          "name": "PortalMadura",
+          "title": "Harga Referensi CPO Januari 2027 Resmi Berlaku di US$885,06 per Ton, Ekspor ke Eropa Dapat Tarif 0 Persen",
+          "url": "https://portalmadura.com/harga-referensi-cpo-januari-2027-resmi-berlaku-di-us88506-per-ton-ekspor-ke-eropa-dapat-tarif-0-persen-350130",
+          "date": "2027-01-01"
+        },
+        {
+          "name": "DDTCNews",
+          "title": "Harga Referensi Turun, Tarif Bea Keluar CPO Desember Tetap US$124/MT",
+          "url": "https://news.ddtc.co.id/data-alat/pungutan-komoditas/1824545/harga-referensi-turun-tarif-bea-keluar-cpo-desember-tetap-us124mt",
+          "date": "2026-12-01"
+        }
+      ],
+      "seoTitle": "インドネシア、CPO輸出税74ドルに下げ",
+      "seoDescription": "インドネシアの2027年1月のパーム原油の参照価格は1トン885.06ドル、輸出税は124ドルから74ドルに下がる。輸出課徴金12.5%と合わせた負担の変化と、日系企業への影響を整理する。",
+      "tags": [
+        "インドネシア",
+        "パーム油",
+        "CPO",
+        "輸出税",
+        "商務省",
+        "輸出課徴金"
+      ],
+      "summaryHtml": "<ul><li>1月の参照価格は1トン885.06ドルで、12月の951.18ドルから下がった。適用は1月1日から31日まで。</li><li>輸出税は1トン74ドル。12月の124ドルより50ドル低い。</li><li>輸出税とは別に、輸出課徴金が12.5%の率で課される。</li><li>欧州連合（EU）向けは、経済連携協定の枠内ならEU側の関税が1日からゼロになった。</li></ul>",
+      "bodyHtml": "<h3>税と課徴金の二段構え</h3><p>インドネシアのパーム原油の輸出には、輸出税と輸出課徴金の2つがかかる。どちらも政府が毎月定める参照価格が土台になる。参照価格が下がれば、1トン当たりの負担も軽くなる仕組みだ。</p><p>12月の課徴金は1トン118.897ドルだった。1月の参照価格に12.5%を掛けると約110.6ドルとなる。輸出税と合わせた負担は、12月の約243ドルから1月は約185ドル（約3万円）へ、2割以上減る計算だ。</p><h3>参照価格は2カ月続けて低下</h3><p>12月の参照価格も11月より2.83%低かった。1月の下げ幅は約7%と、前月より大きい。一方で輸出税の額は、12月は価格が下がっても124ドルのまま据え置かれていた。税額が価格に比例して細かく動くのではなく、価格帯ごとに段階的に決まるためとみられる。</p><p>負担の軽減は、そのまま輸出企業の利益になるとは限らない。参照価格の低下は、売値の下落を映している可能性があるためだ。農園や搾油会社にとっては、税の軽減と販売価格の動きを合わせて見る必要がある。</p><h3>契約の時期と仕向け地で変わる費用</h3><p>インドネシアから油脂を調達する日系の食品や化学の企業には、仕入れ先の輸出費用が下がることは追い風となり得る。ただ、契約の価格が輸出税の変動をどこまで反映するかは取引ごとに異なる。船積みが月をまたぐ場合に、どの月の税額が適用されるかも確かめておきたい。</p><p>仕向け地による差も広がる。EUとの包括的経済連携協定では、初年度にパーム原油190万トン、パーム核油14万トンの無税枠が設けられた。欧州向けの条件が良くなることで、輸出先の配分が変わるかが注目される。次の参照価格は2月分で、下げが続くかどうかが当面の焦点となる。</p>",
+      "articleType": "news",
+      "language": "ja",
+      "publishAt": "2027-01-02T02:00:00+09:00",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/indonesia-cpo-export-duty-74-dollars-reference-price-885-06-january-2027.png"
+    },
+    {
+      "slug": "malaysia-espa-electronic-housing-sale-agreement-mandatory-january-2027",
+      "country": "マレーシア",
+      "category": "不動産・インフラ",
+      "title": "マレーシア、新築住宅の売買契約を電子化に一本化 1日から、予約金は価格の5%が上限",
+      "lead": "マレーシアで1月1日、新築住宅の売買契約を電子契約（eSPA）で結ぶことが全面的に義務となった。住宅の予約金を最大5%に抑え、事業が中止になれば利息を付けて返す制度も始まった。契約をめぐる日付の操作を防ぎ、買い手の保護を強める狙いがある。",
+      "dataFigure": "最大5%",
+      "dataLabel": "新制度での新築住宅の予約金の上限",
+      "dataSource": "マレーシア住宅・地方政府省の発表（The Star、2026年12月3日）",
+      "sources": [
+        {
+          "name": "Media Selangor",
+          "title": "Januari 2027: Apa yang rakyat perlu tahu?",
+          "url": "https://mediaselangor.com/ms/2027/01/415726",
+          "date": "2027-01-01"
+        },
+        {
+          "name": "The Star",
+          "title": "New measures from Jan 1 will ease homebuyers' burden and boost protection, says Nga",
+          "url": "https://www.thestar.com.my/news/nation/2026/12/03/new-measures-from-jan-1-will-ease-homebuyers039-burden-and-boost-protection-says-nga",
+          "date": "2026-12-03"
+        }
+      ],
+      "seoTitle": "マレーシア、新築住宅の電子契約を義務化",
+      "seoDescription": "マレーシアで2027年1月1日、新築住宅の売買契約の電子化が全面義務化された。予約金5%の上限、中止時の返金と利息、鍵の引き渡しの前倒しなど、買い手と開発業者に関わる変更点を整理する。",
+      "tags": [
+        "マレーシア",
+        "住宅",
+        "eSPA",
+        "ンガー・コー・ミン",
+        "住宅開発法",
+        "不動産開発"
+      ],
+      "summaryHtml": "<ul><li>対象は1966年住宅開発法の下で取引される新築住宅。</li><li>電子契約は2026年9月までに9万7,647件、593億リンギ（約2兆3,000億円）の利用実績がある。</li><li>予約金は監査を受ける専用口座に入れ、予約の期間中は価格を固定する。事業が中止なら全額に年4%の利息を付けて返す。</li><li>区分所有の権利証が出る前でも、完成の証明があれば鍵を渡せるようになった。</li></ul>",
+      "bodyHtml": "<h3>手書きの契約を終わらせる理由</h3><p>電子化のねらいは、事務の効率だけではない。住宅の引き渡しが遅れた場合の損害金の請求では、日付が重みを持つ。住宅・地方政府省は、電子契約の義務化でこの日付の操作を防げるとしている。電子署名で日時が残れば、争いの余地は小さくなるとみられる。</p><p>当局にとっては、買い手の払った資金が開発業者の専用口座に入るまでを、最初から追える利点もある。同省はこの口座から許可なく資金が引き出された例を19件確認したとしており、監視の強化を急いでいる。</p><h3>予約金の制度は売れ残り対策にも</h3><p>予約金を価格の最大5%に抑える制度は、買い手を守るだけのものではない。ンガー・コー・ミン（Nga Kor Ming）住宅・地方政府相は、開発業者が着工の前に本当の需要を測れるようになると説明した。需要を確かめてから建てる方式に近づけば、売れ残りを減らす効果が見込まれる。</p><p>鍵の引き渡しの前倒しも、買い手の負担を軽くする。家賃を払いながら住宅ローンの利息も払う期間が短くなるためだ。その代わり、開発業者は鍵を渡してから24カ月以内に権利証の手続きを終える必要がある。終わるまでは、販売価格の2.5%が専用口座に留め置かれる。</p><h3>開発に加わる日系企業は資金繰りに注意</h3><p>マレーシアで住宅開発に出資する日系企業にとっては、合弁相手の契約と入金の管理が新制度に合っているかを確かめる機会となる。予約金を自由に使えず、代金の一部の受け取りも遅れるため、資金計画の見直しが必要になる場合がある。</p><p>政府は今後、専用口座の監視結果を四半期ごとに公表し、違反した業者には新しい免許を出さない方針だ。管理の甘い業者には厳しく、体制の整った業者には信用を示す材料になるとみられる。すでに販売中の案件の扱いは、今回の発表内容には示されていない。購入や出資の前に、個別の確認が求められる。</p>",
+      "articleType": "news",
+      "language": "ja",
+      "publishAt": "2027-01-02T01:50:00+09:00",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/malaysia-espa-electronic-housing-sale-agreement-mandatory-january-2027.png"
+    },
+    {
+      "slug": "vietnam-hanoi-hcmc-euro-4-emission-standard-2017-2021-cars-january-2027",
+      "country": "ベトナム",
+      "category": "エネルギー・環境",
+      "title": "ベトナム2大都市、2017〜21年製の車の排ガス基準を厳格化 1日から、CO上限は0.5%に",
+      "lead": "ベトナムのハノイ市とホーチミン市で1月1日、2017〜21年に製造された自動車の排ガス基準が「レベル4」に引き上げられた。ガソリン車の一酸化炭素（CO）の上限は3%から0.5%に下がる。次の車検から新基準で審査されるため、社用車を持つ企業は整備の前倒しが必要になりそうだ。",
+      "dataFigure": "0.5%",
+      "dataLabel": "新基準でのガソリン車のCOの上限（従来は3%）",
+      "dataSource": "Dân trí、2027年1月1日",
+      "chart": {
+        "bars": [
+          {
+            "label": "従来",
+            "value": 3,
+            "display": "3%"
+          },
+          {
+            "label": "新基準",
+            "value": 0.5,
+            "display": "0.5%"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "name": "Dân trí",
+          "title": "Hàng loạt chính sách đáng chú ý có hiệu lực từ tháng 1/2027",
+          "url": "https://dantri.com.vn/thoi-su/hang-loat-chinh-sach-dang-chu-y-co-hieu-luc-tu-thang-12027-20261231161131994.htm",
+          "date": "2027-01-01"
+        },
+        {
+          "name": "Tiền Phong",
+          "title": "Tăng độ khó sát hạch lái xe và những quy định mới cần lưu ý từ 2027",
+          "url": "https://tienphong.vn/tang-do-kho-sat-hach-lai-xe-va-nhung-quy-dinh-moi-can-luu-y-tu-2027-post1907963.tpo",
+          "date": "2027-01-01"
+        },
+        {
+          "name": "Dân trí",
+          "title": "Những thay đổi đáng chú ý với người sử dụng ô tô, xe máy trong năm 2026",
+          "url": "https://dantri.com.vn/o-to-xe-may/nhung-thay-doi-dang-chu-y-voi-nguoi-su-dung-o-to-xe-may-trong-nam-2026-20261231135633168.htm",
+          "date": "2026-12-31"
+        },
+        {
+          "name": "Tuổi Trẻ",
+          "title": "Từ 1-1-2027 siết khí thải: Ô tô đời 2017-2021 có phải đi đăng kiểm lại ngay?",
+          "url": "https://tuoitre.vn/tu-1-1-2027-siet-khi-thai-o-to-doi-2017-2021-co-phai-di-dang-kiem-lai-ngay-100261223131733062.htm",
+          "date": "2026-12-23"
+        }
+      ],
+      "seoTitle": "ハノイとホーチミン、車の排ガス基準強化",
+      "seoDescription": "ハノイ市とホーチミン市で2027年1月1日から、2017〜21年製の自動車に排ガス基準レベル4が適用された。COとHCの上限、車検での扱い、28年と29年の次の規制を整理する。",
+      "tags": [
+        "ベトナム",
+        "ハノイ",
+        "ホーチミン市",
+        "排ガス規制",
+        "車検",
+        "自動車"
+      ],
+      "summaryHtml": "<ul><li>対象は2017年から21年末までに製造された自動車。根拠は首相決定2025年43号。</li><li>ガソリン車の上限は、COが3%から0.5%へ、炭化水素（HC）が600ppmから300ppmへ下がった。</li><li>ほかの地域では、同じ年式の車は従来のレベル3のまま。</li><li>有効な検査証がある車は、すぐに再検査を受ける必要はない。次の車検から新基準で審査する。</li></ul>",
+      "bodyHtml": "<h3>年式と走る場所で基準が分かれる</h3><p>今回の特徴は、同じ年式の車でも走る都市によって基準が変わることだ。2大都市だけを先に厳しくし、ほかの地方には時間の余裕を持たせた。大気汚染への対応が急がれる都市部を優先した形とみられる。</p><p>数値の下げ幅は大きい。COの上限は従来の6分の1、HCは半分になる。製造から5〜10年がたつ車では、触媒や点火装置などの劣化が検査の結果に響く可能性がある。</p><h3>28年、29年に次の段階</h3><p>規制はこれで終わらない。22年以降に製造された車には、両市で28年1月1日からさらに厳しいレベル5が適用される。29年1月1日からは、両市を走る全ての自動車がレベル2以上を満たさなければならない。古い車ほど、都市部で使い続けることが難しくなる。</p><p>車検をめぐっては、フロントガラスに貼る検査ステッカーも1日に廃止された。検査証は電子化され、車両番号と車台番号の下6桁で照会できる。検査を受ける義務は変わらない。期限を目で確かめる手がかりが減るため、管理は所有者の側に委ねられる。</p><h3>社用車は年式と車検期限の洗い出しを</h3><p>両市に拠点を置く日系企業は、社用車や送迎車の年式と次の車検の時期を洗い出しておきたい。対象の車は、検査の前に排ガスを測り、必要な整備を済ませておけば、不合格で車が使えなくなる事態を避けやすい。</p><p>車を借りている場合も確認が要る。車検の費用や、不合格の際の代車を貸主と借り主のどちらが負担するかは、契約によって異なるためだ。整備や部品を扱う企業には需要の増加が見込まれる一方、基準を満たしにくい中古車は両市での価値が下がることも考えられる。地方への車の移動が進むかどうかも注目される。</p>",
+      "articleType": "news",
+      "language": "ja",
+      "publishAt": "2027-01-02T01:40:00+09:00",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/vietnam-hanoi-hcmc-euro-4-emission-standard-2017-2021-cars-january-2027.png"
+    },
+    {
+      "slug": "singapore-property-agents-35549-first-fall-decade-cea-three-transactions-2027",
+      "country": "シンガポール",
+      "category": "不動産・インフラ",
+      "title": "シンガポールの不動産仲介人、10年ぶり減の3万5,549人 更新に3年で取引3件か試験合格",
+      "lead": "シンガポールの不動産仲介人の登録者数が、1月1日時点で3万5,549人となり、10年ぶりに減った。2026年の3万6,835人から3.5%の減少だ。同じ日に、登録の更新に3年間で3件以上の取引か試験の合格を求める新しい規則も始まり、実績の乏しい仲介人の退出が進みそうだ。",
+      "dataFigure": "3.5%減",
+      "dataLabel": "不動産仲介人の登録者数（1月1日時点、2026年比）",
+      "dataSource": "シンガポール不動産仲介庁、2027年1月1日",
+      "chart": {
+        "bars": [
+          {
+            "label": "17年",
+            "value": 28397,
+            "display": "2.84万"
+          },
+          {
+            "label": "26年",
+            "value": 36835,
+            "display": "3.68万"
+          },
+          {
+            "label": "27年",
+            "value": 35549,
+            "display": "3.55万"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "name": "The Business Times",
+          "title": "Property agent numbers in Singapore fall for first time in a decade amid stricter rules",
+          "url": "https://www.businesstimes.com.sg/property/property-agent-numbers-singapore-fall-first-time-decade-amid-stricter-rules",
+          "date": "2027-01-01"
+        },
+        {
+          "name": "Goody Feed",
+          "title": "Number of Property Agents in Singapore Falls for First Time in 10 Years, Dropping to 35,549",
+          "url": "https://goodyfeed.com/number-of-property-agents-in-singapore-falls-for-first-time-in-10-years-dropping-to-35549/",
+          "date": "2027-01-01"
+        },
+        {
+          "name": "CEA",
+          "title": "CEA's New Three-Year Licensing & Registration Cycle and Currency Requirement – What It Means for You",
+          "url": "https://www.cea.gov.sg/about-cea/newsroom-publications/ceanergy-blog/cea-new-three-year-licensing-and-registration-cycle-and-currency-requirement-what-it-means-for-you/",
+          "date": "2026-07-30"
+        }
+      ],
+      "seoTitle": "シンガポール不動産仲介人、10年ぶり減少",
+      "seoDescription": "シンガポールの不動産仲介人は2027年1月1日時点で3万5,549人と、10年ぶりに減った。登録の更新に3年で3件の取引か試験合格を求める新規則、大手への集中、駐在員や日系企業の物件探しへの影響を解説する。",
+      "tags": [
+        "シンガポール",
+        "不動産仲介",
+        "CEA",
+        "PropNex",
+        "ERA",
+        "Huttons Asia"
+      ],
+      "summaryHtml": "<ul><li>仲介会社の数も89社減り、909社になった。</li><li>23〜25年に住宅の取引を3件以上まとめなかった仲介人は、約10人に4人いた。</li><li>最大手のプロップネックス（PropNex）は2%増の1万4,226人で、上位5社の中で唯一増えた。</li><li>年間の研修は、26年から6〜9時間が16時間に増えていた。</li></ul>",
+      "bodyHtml": "<h3>減ってもなお17年より25%多い</h3><p>仲介人の数は、17年初めの2万8,397人から26年には3万6,835人（約3.68万人）まで増えた。今回は3万5,549人（約3.55万人）と3.5%減ったが、それでも当時より約25%多い。26年初めの人数を3万6,816人（約3.4%減）とする報道もある。住宅の取引は、1人当たり年2件が中央値だった。</p><p>新しい規則は、この層の厚さに手を付けるものだ。3年で3件、平均すれば年1件という水準は、活動を続ける仲介人には高くない。本業として続けるか、退くかの判断を促す意味合いが強いとみられる。取引が足りない場合も、再教育の試験に受かれば更新できる。なお、2026年末の今回の更新には、この要件は適用されていない。仲介大手からは、新しい規則を見越して更新を見送った人がいたとの見方が出ている。</p><h3>小さな会社から人が減る</h3><p>動きには差がある。上位5社を除く904社の仲介人は計4,008人で、前年の4,564人から12%減った。</p><p>業界の大手からは前向きな声が出ている。Huttons Asiaのマーク・イップ（Mark Yip）最高経営責任者は、専業の仲介人が増えて専門性が高まると評価した。次の整理の波は、最初の3年の期間が終わる29年に来る可能性があるとも述べている。一方、2位のERAは、移籍の手続き中の人が数に入っておらず、今後の数週間で自社の人数は増えるとみている。</p><h3>手数料のデータも集める</h3><p>不動産仲介庁（CEA）は1月1日から、仲介人の手数料のデータを毎月集め始めた。集計した値を公表する可能性もある。業界に入ろうとする人に、収入の実態を示すねらいだ。公表されれば、物件を借りる側や買う側にとっても、手数料の相場を知る手がかりになり得る。</p><p>シンガポールで住居や事務所を探す駐在員や日系企業には、担当者を選ぶ際に取引の実績を確かめる意味が増す。長く付き合ってきた仲介人が更新の時期を迎える場合は、登録が続いているかも見ておきたい。人数の減少が手数料の上昇につながるのか、質の向上にとどまるのかが、これからの注目点となる。</p>",
+      "articleType": "news",
+      "language": "ja",
+      "publishAt": "2027-01-02T01:30:00+09:00",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/singapore-property-agents-35549-first-fall-decade-cea-three-transactions-2027.png"
+    },
+    {
+      "slug": "thailand-tesla-price-hike-45-percent-ev-excise-tax-35-percent-january-2027",
+      "country": "タイ",
+      "category": "消費・小売",
+      "title": "テスラ、タイで全車種を約45%値上げ 輸入EVの物品税35%が始まり最大94万バーツ高",
+      "lead": "米テスラ（Tesla）は1月1日以降の注文から、タイで売る電気自動車（EV）の全車種を値上げした。上げ幅は52万〜94万バーツ（約250万〜452万円）で、率にして約45%に達する。同じ日に輸入EVの物品税が10%から35%に上がっており、増税が店頭価格に表れた。",
+      "dataFigure": "約45%",
+      "dataLabel": "テスラのタイでの値上げ率（1月1日以降の注文）",
+      "dataSource": "Matichon、2027年1月1日",
+      "sources": [
+        {
+          "name": "Matichon",
+          "title": "สรรพสามิต เริ่มใช้ภาษีรถ EV นำเข้าอัตราใหม่ 35% Tesla ปรับราคาขึ้น 5-9 แสน",
+          "url": "https://www.matichon.co.th/economy/news_6033927",
+          "date": "2027-01-01"
+        },
+        {
+          "name": "The Thaiger",
+          "title": "Tesla ขึ้นราคาในไทยทุกรุ่น สูงสุด 9.4 แสนบาท รับภาษีรถไฟฟ้านำเข้า 35%",
+          "url": "https://thethaiger.com/th/news/1651955/",
+          "date": "2027-01-01"
+        }
+      ],
+      "seoTitle": "テスラ、タイで全車種を約45%値上げ",
+      "seoDescription": "テスラがタイでEV全車種を約45%、最大94万バーツ値上げした。1月1日に始まった輸入EVの物品税35%との関係、税率以上に価格が上がる理由、現地生産を促す政策と日系メーカーへの影響を解説する。",
+      "tags": [
+        "タイ",
+        "テスラ",
+        "EV",
+        "物品税",
+        "物品税局",
+        "自動車"
+      ],
+      "summaryHtml": "<ul><li>最も安い「モデル3」の後輪駆動車は114万9,000バーツから166万9,000バーツ（約803万円）になった。</li><li>上げ幅が最大なのは「モデル3パフォーマンス」で、94万バーツ高い303万9,000バーツ（約1,460万円）。</li><li>物品税局のポンチャイ局長は、増税で車の価格が40%を超えて上がる例もあり得ると説明した。</li><li>タイで生産するEVの物品税は2%にとどまる。</li></ul>",
+      "bodyHtml": "<h3>税率の上げ幅より価格が上がる理由</h3><p>物品税の上げ幅は25ポイントだが、価格は約45%上がった。金額では車種により52万〜94万バーツ（約250万〜452万円）の上げ幅となる。物品税局は、税が価格の一部に組み込まれる仕組みのため、税率以上に価格が動くと説明する。同局によれば、100万バーツ（約481万円）の車なら35万バーツを超え、40万バーツ程度まで値上がりすることがあり得る。</p><p>タイのEV業界団体の試算でも、輸入価格が100万バーツの車の費用は、約120万バーツから約170万バーツへと4割ほど増える。現地メディアのThe Thaigerは、テスラの上げ幅がこの試算に近いと指摘した。テスラ自身は値上げの理由を説明していない。</p><h3>駆け込みの反動が焦点に</h3><p>テスラはタイに組立工場を持たず、販売する車は全て中国から輸入している。このため増税の影響を全面的に受ける。2026年のタイでの納車は1万7,000台を超え、前年の3倍近くに増えた。12月中旬の時点では1万2,000台超だったとされ、年末に納車が集中したことになる。</p><p>税が上がる前に買う動きが強かった分、年明けの販売は落ち込む可能性がある。全車種のうち200万バーツを下回るのは、最も安い1車種だけになった。買い手の層が変わることも考えられる。</p><h3>現地生産の有無が価格差に</h3><p>政府の狙いは、完成車の輸入に頼る販売から現地生産への転換にある。物品税局は輸入枠を設ける方針はなく、国内に工場を持つ企業と、投資の意思がある輸入業者に分けて協議する。国内部品の使用比率の基準と、それに応じた税率は27年中に結論を出す見込みだ。</p><p>タイに生産拠点を持つ日系メーカーには、輸入EVとの価格差が縮む点で追い風になり得る。一方、タイで生産するEVの税は2%と低い。すでに現地で量産する中国勢との競争は続くとみられる。部品メーカーにとっては、国内部品の比率をどう計算するかが受注を左右する。ほかの輸入ブランドが値上げに続くか、現地生産に踏み切るかが次の注目点となる。</p>",
+      "articleType": "news",
+      "language": "ja",
+      "publishAt": "2027-01-02T01:20:00+09:00",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/canva/thailand-tesla-price-hike-45-percent-ev-excise-tax-35-percent-january-2027.jpg"
+    },
     {
       "slug": "thailand-transport-ministry-2027-infrastructure-rail-ppp-tenders-262-projects",
       "country": "タイ",
