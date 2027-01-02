@@ -1,0 +1,60 @@
+{
+  "slug": "malaysia-minimum-cigarette-price-rm13-50-january-2027-bat-illicit-56-percent",
+  "country": "マレーシア",
+  "category": "消費・小売",
+  "title": "マレーシア、たばこの最低価格を13.50リンギに上げ 違法品が56%、BATも2銘柄を改定",
+  "lead": "マレーシアで1日、紙巻きたばこの最低価格が1箱12リンギから13.50リンギ（約520円）に12.5%引き上げられた。英系大手BATの現地法人も、低価格の2銘柄を同じ額に改めた。調査会社の推計で違法品が消費の半分を超える市場だけに、正規品との価格差が広がる懸念がある。",
+  "dataFigure": "13.50リンギ",
+  "dataLabel": "紙巻きたばこ1箱の最低価格（2027年1月1日から）",
+  "dataSource": "マレーシアの改正規則P.U. (A) 415（DagangNews、2027年1月1日）",
+  "chart": {
+    "bars": [
+      {
+        "label": "昨年まで",
+        "value": 12,
+        "display": "12リンギ"
+      },
+      {
+        "label": "1日から",
+        "value": 13.5,
+        "display": "13.50"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "name": "The Edge Malaysia",
+      "title": "BAT Malaysia raises prices of two value-tier cigarette brands as minimum price is revised",
+      "url": "https://theedgemalaysia.com/node/831576",
+      "date": "2027-01-01"
+    },
+    {
+      "name": "DagangNews",
+      "title": "BAT Malaysia naikkan harga rokok kepada RM13.50 sekotak mulai 1 Januari",
+      "url": "https://www.dagangnews.com/article/terkini/bat-malaysia-naikkan-harga-rokok-kepada-rm1350-sekotak-mulai-1-januari-80070",
+      "date": "2027-01-01"
+    },
+    {
+      "name": "The Star",
+      "title": "New smoking product controls to start from Jan 1",
+      "url": "https://www.thestar.com.my/news/nation/2026/12/17/new-smoking-product-controls-to-start-from-jan-1",
+      "date": "2026-12-17"
+    }
+  ],
+  "seoTitle": "マレーシア、たばこ最低価格を12.5%上げ",
+  "seoDescription": "マレーシアは2027年1月1日、紙巻きたばこの最低価格を1箱12リンギから13.50リンギに引き上げた。BATの価格改定、消費の56%を占める違法品の問題、小売店の注意点を整理する。",
+  "tags": [
+    "マレーシア",
+    "たばこ",
+    "BAT",
+    "最低価格",
+    "違法たばこ",
+    "小売り"
+  ],
+  "summaryHtml": "<ul><li>根拠は12月16日に官報に載った改正規則。葉巻と加熱式たばこの最低価格は1箱12リンギと定めた。</li><li>BATマレーシアは「ロスマンズ」と「ラッキーズ」を1日から13.50リンギにした。</li><li>調査会社ニールセンIQの9月の調査では、違法たばこが消費の56.1%を占めた。</li><li>箱を開けた商品やばら売りの販売も認められない。</li></ul>",
+  "bodyHtml": "<h3>安さの下限を引き上げる</h3><p>最低価格は、税とは別に、これより安く売ってはならないと定める仕組みである。今回の上げ幅は12.5%で、値段の安い銘柄ほど影響を受ける。BATマレーシア（British American Tobacco (Malaysia)）が改めたのも、価格の低い2銘柄だった。</p><p>保健省が12月に示した規則は、たばこの包装と表示、販売の方法をまとめて厳しくする内容だ。子どもや若者を守る目的で、電子たばこの液体をボトルで売ることも禁じた。最低価格の引き上げもこの規則に盛り込まれた。</p><h3>違法品との差が広がる</h3><p>難しいのは、正規品の値上げが違法品の魅力を高めかねない点だ。違法たばこは税を納めずに安く売られる。BATは、最低価格より安い商品は法律に反している可能性が高く、違法な取引を見分ける目印になると説明した。そのうえで、最低価格の狙いを達するには、効果のある取り締まりが必要だと訴えている。</p><p>56.1%という比率は業界が引用する調査の数字で、政府の統計ではない。それでも、半分を超える消費が税の外にあるなら、値上げによる健康面の効果も税収も目減りすることになる。</p><h3>BATは減益、小売店は価格の確認を</h3><p>BATマレーシアの2026年7〜9月期の純利益は235万リンギ（約9,100万円）で、前年同期より66.5%減った。売上高は3億202万リンギ（約117億円）でほぼ横ばいだった。再編の費用が膨らんだことが減益の一因とされる。値上げは1箱当たりの収入を増やす一方で、販売数量を減らす可能性もある。</p><p>コンビニエンスストアやスーパーを営む日系企業は、棚の価格とレジの登録が新しい最低価格に合っているかを確かめる必要がある。開封品の扱いや、電子たばこの液体の在庫も点検の対象だ。27年は、当局が店頭と流通の監視をどこまで強めるかが、正規品の市場の行方を左右しそうだ。</p>",
+  "articleType": "news",
+  "language": "ja",
+  "publishAt": "2027-01-03T01:20:00+09:00",
+  "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/malaysia-minimum-cigarette-price-rm13-50-january-2027-bat-illicit-56-percent.png"
+}

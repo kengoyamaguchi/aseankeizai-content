@@ -1,0 +1,80 @@
+{
+  "slug": "indonesia-airport-psc-international-hike-jakarta-bali-january-12-2027",
+  "country": "インドネシア",
+  "category": "観光・航空",
+  "title": "ジャカルタとバリの空港、国際線の利用料を最大31.3%上げ 1月12日の発券分から",
+  "lead": "インドネシアの空港運営会社が、ジャカルタのスカルノ・ハッタ空港とバリのングラ・ライ空港で、国際線の旅客サービス料（PSC）を15.1〜31.3%引き上げる。1月12日以降に発券する航空券が対象だ。観光業界は通知が急だとして延期を求めており、出張や赴任の費用にも響く。",
+  "dataFigure": "31.3%",
+  "dataLabel": "スカルノ・ハッタ空港第3ターミナルの国際線PSCの引き上げ率",
+  "dataSource": "InJourney Airportsの書簡（Kontan、2026年12月30日）",
+  "chart": {
+    "bars": [
+      {
+        "label": "T2現行",
+        "value": 177600,
+        "display": "17万7,600"
+      },
+      {
+        "label": "T2改定",
+        "value": 221720,
+        "display": "22万1,720"
+      },
+      {
+        "label": "T3現行",
+        "value": 266400,
+        "display": "26万6,400"
+      },
+      {
+        "label": "T3改定",
+        "value": 349650,
+        "display": "34万9,650"
+      },
+      {
+        "label": "バリ現行",
+        "value": 240000,
+        "display": "24万"
+      },
+      {
+        "label": "バリ改定",
+        "value": 276358,
+        "display": "27万6,358"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "name": "Kompas.com",
+      "title": "Biaya PSC Bandara untuk Rute Internasional Naik, Pengamat Prediksi Domestik Menyusul",
+      "url": "https://travel.kompas.com/read/2027/01/01/145937627/biaya-psc-bandara-untuk-rute-internasional-naik-pengamat-prediksi-domestik",
+      "date": "2027-01-01"
+    },
+    {
+      "name": "Kontan",
+      "title": "Tarif PSC Internasional Naik hingga 31%, GIPI Khawatir Harga Tiket Pesawat Melonjak",
+      "url": "https://industri.kontan.co.id/news/tarif-psc-internasional-naik-hingga-31-gipi-khawatir-harga-tiket-pesawat-melonjak",
+      "date": "2026-12-30"
+    },
+    {
+      "name": "investortrust.id",
+      "title": "Tarif PSC Internasional Naik hingga 31,3%, Pelaku Industri Pariwisata Protes",
+      "url": "https://investortrust.id/business/126994/tarif-psc-internasional-naik-hingga-31-3-pelaku-industri-pariwisata-protes",
+      "date": "2026-12-30"
+    }
+  ],
+  "seoTitle": "ジャカルタとバリの空港、国際線利用料を上げ",
+  "seoDescription": "インドネシアのスカルノ・ハッタ空港とバリ空港で、国際線の旅客サービス料が2027年1月12日の発券分から15.1〜31.3%上がる。新料金、業界の反発、出張費への影響を整理する。",
+  "tags": [
+    "インドネシア",
+    "スカルノ・ハッタ空港",
+    "バリ",
+    "InJourney Airports",
+    "GIPI",
+    "航空"
+  ],
+  "summaryHtml": "<ul><li>スカルノ・ハッタ空港の第3ターミナルは26万6,400ルピア（約2,370円）から34万9,650ルピア（約3,110円）に上がる。</li><li>第2ターミナルは17万7,600ルピアから22万1,720ルピア（約1,970円）へ24.8%の引き上げとなる。</li><li>バリのングラ・ライ空港は24万ルピアから27万6,358ルピア（約2,460円）へ15.1%上がる。</li><li>料金はいずれも付加価値税込み。搭乗日ではなく発券日で新旧が分かれる。</li></ul>",
+  "bodyHtml": "<h3>通知から2週間、業界は延期を要請</h3><p>上げ幅は15.1〜31.3%で、第3ターミナルが最も大きい。引き上げは、空港を運営するアンカサ・プラ・インドネシア（PT Angkasa Pura Indonesia、通称InJourney Airports）が12月28日付の書簡で示した。観光業の団体GIPIのハリヤディ・スカムダニ（Hariyadi B.S. Sukamdani）会長は30日の記者会見で、実施の15日前の通知では準備の時間が足りないと批判した。経済や航空需要が持ち直すまで延期し、影響の調査と業界との対話を先に行うよう、同社と運輸省に求めている。</p><p>GIPIが心配するのは、費用の積み重なりだ。2027年は航空燃料の価格変動に加え、持続可能な航空燃料（SAF）の混合や、国際線の排出量を相殺する制度（CORSIA）の義務化も航空会社の負担になる。利用料の上昇分と合わせて運賃が上がれば、域内のほかの観光地に客が流れかねないという主張である。</p><h3>「妥当」との見方も、次は国内線か</h3><p>一方、航空アナリストのアルビン・リー（Alvin Lie）氏は、前回の改定が2022年末だったことを挙げ、今回の調整は妥当な範囲だとみる。国際線の運賃はドル建てのため、旅客が感じる負担はそれほど大きくないとも説明した。そのうえで、国内線の利用料もレバラン（断食明け大祭）の後に上がると予測している。これは個人の見方で、運営会社の発表ではない。</p><h3>出張は発券日で差が出る</h3><p>1人当たりの上げ幅は、最も大きい第3ターミナルで8万3,250ルピア（約740円）である。運賃全体に占める割合は小さいが、往来の多い企業や、家族を伴う赴任では積み上がる。発券日が基準なので、1月中旬以降の渡航が決まっている場合は、11日までに発券すれば現行の料金が適用されるとみられる。</p><p>延期の要請に運営会社や運輸省がどう応じるかは、確認できた範囲では明らかになっていない。実施までの日数は少なく、旅行の手配を担う部署は、航空会社や代理店の案内を確かめておく必要がある。</p>",
+  "articleType": "news",
+  "language": "ja",
+  "publishAt": "2027-01-03T00:20:00+09:00",
+  "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/canva/indonesia-airport-psc-international-hike-jakarta-bali-january-12-2027.jpg"
+}

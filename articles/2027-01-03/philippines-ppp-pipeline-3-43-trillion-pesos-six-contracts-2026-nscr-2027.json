@@ -1,0 +1,47 @@
+{
+  "slug": "philippines-ppp-pipeline-3-43-trillion-pesos-six-contracts-2026-nscr-2027",
+  "country": "フィリピン",
+  "category": "不動産・インフラ",
+  "title": "フィリピンの官民連携、未着手287件で3.4兆ペソ 26年の契約は6件、27年は鉄道が焦点",
+  "lead": "フィリピンの官民連携（PPP）事業は2026年末の時点で、実施前の案件が287件、総額3兆4,260億ペソ（約8兆7,000億円）に達した。一方、26年に新しく契約を結んだのは6件だった。27年は、日本が資金を出す南北通勤鉄道の運営委託など、大型の鉄道案件が動く見通しだ。",
+  "dataFigure": "3.4兆ペソ",
+  "dataLabel": "実施前のPPP案件287件の総額（2026年末）",
+  "dataSource": "フィリピンPPPセンター（Context.ph、2027年1月2日）",
+  "sources": [
+    {
+      "name": "Context.ph",
+      "title": "PH closes 2026 with P3.43T PPP pipeline, six contracts",
+      "url": "https://context.ph/2027/01/02/ph-closes-2026-with-p3-43t-ppp-pipeline-six-contracts/",
+      "date": "2027-01-02"
+    },
+    {
+      "name": "Daily Tribune",
+      "title": "The billion-peso question: When will PPP projects break ground?",
+      "url": "https://tribune.net.ph/2026/12/31/the-billion-peso-question-when-will-ppp-projects-break-ground",
+      "date": "2026-12-31"
+    },
+    {
+      "name": "The Philippine Star",
+      "title": "Japanese bidders line up for Philippines longest railway",
+      "url": "https://www.philstar.com/business/2026/11/23/2571918/japanese-bidders-line-philippines-longest-railway",
+      "date": "2026-11-23"
+    }
+  ],
+  "seoTitle": "比の官民連携、未着手案件は3.4兆ペソ",
+  "seoDescription": "フィリピンの官民連携事業は2026年末に実施前の案件が287件、3.4兆ペソ。26年の契約は6件だった。27年に動く南北通勤鉄道やMRT3号線の運営委託と、日本企業の関わりを整理する。",
+  "tags": [
+    "フィリピン",
+    "PPP",
+    "南北通勤鉄道",
+    "NSCR",
+    "東京メトロ",
+    "JR東日本",
+    "MRT3号線"
+  ],
+  "summaryHtml": "<ul><li>すでに実施中の案件は312件ある。</li><li>26年に契約したのは、ボラカイ橋、バギオ市の交通ターミナル、バターン自由港区の上下水道など6件。</li><li>事業の準備を助ける基金は、新たに8件を支援の対象に加えた。</li><li>26年は、カビテ・ラグナ高速道路の一部など高速道路4区間が開通した。</li></ul>",
+  "bodyHtml": "<h3>案件の多さと着工の間の隔たり</h3><p>未着手の案件が3兆4,260億ペソに上るのに比べ、26年に契約まで進んだのは6件と少ない。Context.phは、約3.4兆ペソの候補の価値は、どれだけが資金調達を終えて着工に至るかで決まると指摘した。候補の積み上げから、実際の工事へ移れるかが問われている。</p><p>制度の面では、2023年12月に成立したPPP法の下で、手続きの統一が進んだ。26年には、契約の紛争を扱う委員会や、情報の開示に関する指針も整えられた。民間が投資の判断をしやすくする狙いがある。案件の調査や入札書類づくりの費用を出す基金は、準備不足で入札が遅れるのを防ぐ役割を担う。</p><h3>日本企業が関心を寄せる通勤鉄道</h3><p>27年の目玉は、クラーク国際空港とラグナ州カランバを結ぶ南北通勤鉄道（NSCR）の運営・保守である。全長147km、35駅の路線で、建設費は8,736億ペソ（約2兆2,300億円）。日本政府も資金を出している。運営を担う企業は、15年間に部分運行の7年半を加えた期間で、最大2,293億ペソ（約5,850億円）を投じる見通しだ。</p><p>11月の報道によると、ディソン（Vince Dizon）運輸長官は、日本の2社の求めに応じて入札の締め切りを26年5月から27年1月に延ばしたと述べた。運輸省が関心を促してきた相手として、東京メトロ（Tokyo Metro）とJR東日本（East Japan Railway）の名前が挙がっている。同紙の報道は、2社が正式に応札したとは伝えていない。</p><h3>27年は鉄道と空港が続く</h3><p>首都圏のMRT3号線も、1,036億ペソ（約2,640億円）の運営契約の入札が27年に予定される。LRT2号線の改修や、ダバオなど3空港の一括事業も候補に入る。</p><p>鉄道の運営だけでなく、車両の保守、信号、駅の商業施設まで、日系企業が関われる範囲は広い。ただし、通勤鉄道の入札は締め切りが一度延びている。26年には運営契約の条件の変更も承認された。11月時点で1月とされた締め切りが守られるかが、27年の進み具合を占う最初の材料になりそうだ。</p>",
+  "articleType": "news",
+  "language": "ja",
+  "publishAt": "2027-01-03T01:50:00+09:00",
+  "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/philippines-ppp-pipeline-3-43-trillion-pesos-six-contracts-2026-nscr-2027.png"
+}

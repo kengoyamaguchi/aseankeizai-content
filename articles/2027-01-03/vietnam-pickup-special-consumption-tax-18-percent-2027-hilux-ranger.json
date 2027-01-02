@@ -1,0 +1,77 @@
+{
+  "slug": "vietnam-pickup-special-consumption-tax-18-percent-2027-hilux-ranger",
+  "country": "ベトナム",
+  "category": "企業・産業",
+  "title": "ベトナム、ピックアップ車の特別消費税を3ポイント上げ 29年まで毎年、ハイラックスも対象",
+  "lead": "ベトナムで1日、運転席の後ろにも座席があるダブルキャブ型ピックアップ車の特別消費税が3ポイント上がった。排気量2,500cc以下は15%から18%になり、2029年まで毎年同じ幅で上がる。フォードと日本勢が競う市場で、各社は価格と在庫の調整を迫られる。",
+  "dataFigure": "18%",
+  "dataLabel": "排気量2,500cc以下のダブルキャブ車の特別消費税率（2027年）",
+  "dataSource": "特別消費税法66/2025/QH15（BNEWS、2027年1月1日）",
+  "chart": {
+    "bars": [
+      {
+        "label": "2026年",
+        "value": 15,
+        "display": "15%"
+      },
+      {
+        "label": "2027年",
+        "value": 18,
+        "display": "18%"
+      },
+      {
+        "label": "2028年",
+        "value": 21,
+        "display": "21%"
+      },
+      {
+        "label": "2029年",
+        "value": 24,
+        "display": "24%"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "name": "BNEWS",
+      "title": "Nhiều chính sách mới tác động đến người sử dụng ô tô, xe máy từ năm 2027",
+      "url": "https://bnews.vn/nhieu-chinh-sach-moi-tac-dong-den-nguoi-su-dung-o-to-xe-may-tu-nam-2027/469571.html",
+      "date": "2027-01-01"
+    },
+    {
+      "name": "Thương Trường",
+      "title": "Xe bán tải sắp tăng thuế, người mua Ford Ranger, Toyota Hilux có phải chi thêm tiền?",
+      "url": "https://thuongtruong.com.vn/news/xe-ban-tai-sap-tang-thue-nguoi-mua-ford-ranger-toyota-hilux-co-phai-chi-them-tien-173881.html",
+      "date": "2026-12-28"
+    },
+    {
+      "name": "Tiền Phong",
+      "title": "Ford Ranger 'hụt hơi' trước đối thủ Nhật",
+      "url": "https://tienphong.vn/ford-ranger-hut-hoi-truoc-doi-thu-nhat-post1902859.tpo",
+      "date": "2026-12-14"
+    },
+    {
+      "name": "VnEconomy",
+      "title": "Bán tải bước vào chu kỳ thuế 2027: Kịch bản nào giữ nhịp thị trường?",
+      "url": "https://vneconomy.vn/automotive/ban-tai-buoc-vao-chu-ky-thue-2027-kich-ban-nao-giu-nhip-thi-truong.htm",
+      "date": "2026-12-08"
+    }
+  ],
+  "seoTitle": "ベトナム、ピックアップ車の税を18%に",
+  "seoDescription": "ベトナムで2027年1月1日、ダブルキャブ型ピックアップ車の特別消費税が3ポイント上がった。排気量別の税率、価格への影響の試算、トヨタとフォードの販売競争を整理する。",
+  "tags": [
+    "ベトナム",
+    "特別消費税",
+    "ピックアップ",
+    "トヨタ",
+    "ハイラックス",
+    "フォード",
+    "三菱自動車"
+  ],
+  "summaryHtml": "<ul><li>2,500cc超3,000cc以下は20%から23%、3,000cc超は25%から28%に上がった。</li><li>対象にはフォードのレンジャー、トヨタのハイラックス、三菱自動車のトライトン、いすゞのD-MAX、日産のナバラが含まれる。</li><li>課税価格7億ドン（約427万円）で2,500cc以下の輸入車なら、税額は2,100万ドン（約13万円）増える。</li><li>2026年1〜11月の販売は、レンジャーが33%減の1万1,027台、ハイラックスが113%増の7,304台だった。</li></ul>",
+  "bodyHtml": "<h3>値上げ幅の試算は10万〜22万円</h3><p>現地誌のThương Trườngは、増えた税をすべて買い手に転嫁した場合の値上がりを試算した。6億3,200万ドン（約386万円）のハイラックスの標準車で約1,580万ドン（約10万円）、上位のレンジャー・ラプターでは約3,620万ドン（約22万円）になる。</p><p>ただ、この金額がそのまま店頭の価格になるとは限らない。在庫の量や販売店の値引きで、実際の負担は変わるためだ。12月末までの販促では、レンジャーの一部の車種で登録料の全額を補助しており、税の上昇分を上回る例もあった。</p><h3>伸びるハイラックス、守るレンジャー</h3><p>市場の勢力図は動いている。長く首位を独占してきたレンジャーは、11月に591台にとどまり、676台のハイラックスに2カ月続けて抜かれた。25年には年間で1万3,000台を超えていた両車の差は、26年1〜11月に3,723台まで縮んだ。</p><p>税率の差も競争に影響する。ハイラックスは全車種が約2,800ccのエンジンで、23%の区分に入る。レンジャーは2,000ccの車種が多く、こちらは18%の区分にとどまる。もっとも、上げ幅はどちらも3ポイントで同じため、今回の増税だけで両車の競争条件が大きく変わるわけではないとみられる。</p><h3>市場の在庫と29年までの負担</h3><p>VnEconomyによると、ピックアップの販売は26年1〜10月に2万1,290台で、前年から0.4%しか増えていない。自動車全体では、輸入と国内生産を合わせた供給が販売を上回り、20万台を超える在庫が27年に持ち越されるという。増税分を価格に乗せにくい環境といえる。</p><p>2,500cc以下の税率は、26年の15%が27年に18%、28年に21%、29年に24%となる。最も高い区分は29年に34%に達する。日系メーカーと販売会社は、毎年1月の増税を前提に、輸入や生産の時期と在庫を管理する必要がある。現場の車両としてピックアップを使う建設業や製造業の企業も、買い替えの時期を早めに検討する価値がありそうだ。</p>",
+  "articleType": "news",
+  "language": "ja",
+  "publishAt": "2027-01-03T00:50:00+09:00",
+  "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/vietnam-pickup-special-consumption-tax-18-percent-2027-hilux-ranger.png"
+}

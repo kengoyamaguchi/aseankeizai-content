@@ -1,0 +1,60 @@
+{
+  "slug": "malaysia-visit-malaysia-2027-target-47-million-visitors-2026-43-million",
+  "country": "マレーシア",
+  "category": "観光・航空",
+  "title": "マレーシア、2027年の訪問客目標は4,700万人 26年は約4,300万人の見込み、宿泊客は減少",
+  "lead": "マレーシア政府は1日、観光の販促策「ビジット・マレーシア」の2年目を始め、2027年の外国人訪問者の目標を4,700万人とした。26年は約4,300万人に達する見込みだ。ただ1〜9月をみると、伸びたのは日帰り客で、泊まる客は減った。滞在を延ばせるかが課題となる。",
+  "dataFigure": "4,700万人",
+  "dataLabel": "2027年の外国人訪問者の目標",
+  "dataSource": "マレーシア観光芸術文化省、2027年1月1日",
+  "chart": {
+    "bars": [
+      {
+        "label": "26年見込",
+        "value": 4300,
+        "display": "4,300万人"
+      },
+      {
+        "label": "27年目標",
+        "value": 4700,
+        "display": "4,700万人"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "name": "Yahoo News Malaysia（Malay Mail）",
+      "title": "Malaysia kicks off VM2027 with record 47 million tourist target",
+      "url": "https://malaysia.news.yahoo.com/malaysia-kicks-off-vm2027-record-025100966.html",
+      "date": "2027-01-01"
+    },
+    {
+      "name": "Newswav（Daily Express）",
+      "title": "Malaysia expects 43 Million visitor arrivals in 2026, eyes 47 Million this year",
+      "url": "https://newswav.com/article/malaysia-expects-43-million-visitor-arrivals-in-2026-eyes-47-million-this-y-A2701_sI6xfr",
+      "date": "2027-01-01"
+    },
+    {
+      "name": "Asia Daily",
+      "title": "Malaysia Targets 47 Million International Visitors in 2027 as Arrivals Rise",
+      "url": "https://asiadaily.org/news/24558/",
+      "date": "2027-01-01"
+    }
+  ],
+  "seoTitle": "マレーシア、27年の訪問客目標4,700万人",
+  "seoDescription": "マレーシアは2027年の外国人訪問者の目標を4,700万人に設定した。26年は約4,300万人の見込み。日帰り客が増えて宿泊客が減った内訳と、ホテル・小売りへの影響を整理する。",
+  "tags": [
+    "マレーシア",
+    "観光",
+    "ビジット・マレーシア",
+    "観光芸術文化省",
+    "シンガポール",
+    "中国"
+  ],
+  "summaryHtml": "<ul><li>2026年1〜11月の訪問者は3,950万人で、前年同期の3,830万人を上回った。</li><li>1〜9月は3,226万4,989人で2.4%増。宿泊客は1.6%減の1,947万5,000人、日帰り客は9%増の1,278万9,989人だった。</li><li>1〜9月の国別では、シンガポールが1,649万人で半分強を占め、中国が409万人で続く。</li><li>元日は全国の12空港で到着客を迎える催しを開いた。</li></ul>",
+  "bodyHtml": "<h3>「訪問者」の4割は日帰り</h3><p>数字を読むときは、定義に注意が要る。政府の言う訪問者には、国境を越えてその日のうちに帰る人も入る。1〜9月の内訳では、日帰り客が約4割を占めた。シンガポールから陸路で入る人が多く、全体の66.8%が陸路の利用だった。</p><p>新型コロナの前の2019年1〜9月と比べると、訪問者の総数は19.4%多い。ところが、宿泊客に限ると3.2%少なく、まだ完全には戻っていない。総数の記録更新が、そのままホテルの客室の需要にはつながっていないことになる。</p><h3>中国客は2桁増、近隣は減少も</h3><p>明るい材料は中国からの客だ。1〜9月の訪問者は13.5%増え、このうち宿泊客は352万人で14.1%増えた。一方、インドネシア、タイ、インド、ブルネイからの訪問者は前年を下回った。シンガポール客も総数は5.5%増えたが、泊まる客は2.6%減っている。</p><p>政府は、中東情勢による航路や航空路の混乱を受けて、当初は26年までだった販促策を27年末まで延ばした。観光芸術文化省のシャハルディン（Shaharuddin Abu Sohot）事務次官は、26年の目標は上回るとの見方を示している。</p><h3>27年は滞在の長さと地方への誘客</h3><p>27年の重点は、州をまたぐ旅行をしやすくし、客を年間を通じて分散させ、滞在を延ばし、再訪を促すことに置く。目標の4,700万人は、26年の見込みの約4,300万人より約9%多い。これまでの増加率を大きく上回り、達成は容易ではないとみられる。</p><p>ホテルや飲食、小売りに関わる日系企業は、総数の目標よりも、宿泊客の数と国別の動きを見る必要がある。日帰り客の増加はジョホール州など国境に近い店に、中国の宿泊客の増加は都市部や観光地の施設に追い風となり得る。26年通年の正式な統計は、1月中旬までに公表される見通しだ。</p>",
+  "articleType": "news",
+  "language": "ja",
+  "publishAt": "2027-01-03T01:00:00+09:00",
+  "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/malaysia-visit-malaysia-2027-target-47-million-visitors-2026-43-million.png"
+}

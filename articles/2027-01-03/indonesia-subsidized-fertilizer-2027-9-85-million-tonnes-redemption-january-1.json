@@ -1,0 +1,65 @@
+{
+  "slug": "indonesia-subsidized-fertilizer-2027-9-85-million-tonnes-redemption-january-1",
+  "country": "インドネシア",
+  "category": "企業・産業",
+  "title": "インドネシア、2027年の補助肥料は985万トン 元日から引き換え、国営社は老朽工場を更新へ",
+  "lead": "インドネシア政府は2027年の補助金付き肥料の供給枠を985万トンと定め、1日午前0時に農家への引き換えを始めた。年初から切れ目なく届け、食料の自給を支える狙いだ。供給を担う国営ププック・インドネシアは、古い尿素工場の更新も進めており、設備需要の面でも注目される。",
+  "dataFigure": "985万トン",
+  "dataLabel": "2027年の補助金付き肥料の供給枠（グラフは農業向けの主な種類）",
+  "dataSource": "ププック・インドネシア（CNN Indonesia、2027年1月1日）",
+  "chart": {
+    "bars": [
+      {
+        "label": "NPK",
+        "value": 474,
+        "display": "474万トン"
+      },
+      {
+        "label": "尿素",
+        "value": 415,
+        "display": "415万トン"
+      },
+      {
+        "label": "有機",
+        "value": 56,
+        "display": "56万トン"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "name": "CNN Indonesia",
+      "title": "Pupuk Indonesia: Petani Bisa Tebus Pupuk Subsidi Mulai 1 Januari 2027",
+      "url": "https://www.cnnindonesia.com/ekonomi/20270101094454-78-1445128/pupuk-indonesia-petani-bisa-tebus-pupuk-subsidi-mulai-1-januari-2027",
+      "date": "2027-01-01"
+    },
+    {
+      "name": "Republika",
+      "title": "Alokasi Pupuk Subsidi 9,8 Juta Ton pada 2027, Pupuk Indonesia: Petani Bisa Tebus Mulai 1 Januari",
+      "url": "https://ekonomi.republika.co.id/berita/tqyeph416/alokasi-pupuk-subsidi-98-juta-ton-pada-2027-pupuk-indonesia-petani-bisa-tebus-mulai-1-januari",
+      "date": "2027-01-01"
+    },
+    {
+      "name": "KabarBursa",
+      "title": "Reformasi Pupuk Subsidi Jaga Pasokan, Stok Nasional Tembus 1,7 Juta Ton",
+      "url": "https://www.kabarbursa.com/makro/reformasi-pupuk-subsidi-jaga-pasokan-stok-nasional-tembus-17-juta-ton",
+      "date": "2026-12-23"
+    }
+  ],
+  "seoTitle": "インドネシアの補助肥料、27年は985万トン",
+  "seoDescription": "インドネシアの2027年の補助金付き肥料は985万トン。元日から農家への引き換えが始まった。種類別の内訳、補助制度の見直し、国営ププック・インドネシアの工場更新計画を整理する。",
+  "tags": [
+    "インドネシア",
+    "肥料",
+    "ププック・インドネシア",
+    "農業",
+    "補助金",
+    "尿素"
+  ],
+  "summaryHtml": "<ul><li>内訳は農業向けが955万トン、水産向けが29万5,639トン。</li><li>農業向けは複合肥料のNPKが約474万トン、尿素が約415万トン、有機肥料が約56万トンなど。</li><li>対象はコメ、トウモロコシ、大豆、サトウキビ、コーヒーなど10品目で、1作期に2haまでの農家に限る。</li><li>2026年の供給は12月18日までで864万トン、枠の88.17%だった。</li></ul>",
+  "bodyHtml": "<h3>年初の空白をなくす</h3><p>補助肥料は、年度の変わり目に契約や手続きが遅れると、作付けの時期に農家へ届きにくくなる。今回は年内に調達と配布の契約を結び、元日の午前0時から引き換えられるようにした。農家は農家グループに入り、必要量を電子システムに登録しておく必要がある。</p><p>国営のププック・インドネシア（PT Pupuk Indonesia）は、倉庫や輸送、引き換えの状況をデジタルで見張る仕組みを整えた。12月21日の在庫は補助肥料だけで約138万トンあり、同社は46日分の引き換えに足りると説明する。一方で、2つの郡を1カ所の引き渡し場所で受け持つ地域も残り、販売網の拡充が課題になっている。</p><h3>補助の仕組みは市場価格が基準に</h3><p>制度の中身も変わった。2025年の大統領規則で、国が会社に払う補助は、製造の原価に上乗せする方式から、市場の価格をもとにする方式へ移った。原料を買う費用を年の初めに受け取れるため、会社は運転資金の金利を抑えられ、生産を効率化する動機も強まる。</p><p>農家の負担も下がった。公定の上限価格は25年10月に20%引き下げられ、尿素は1kg1,800ルピア（約16円）になった。農民団体は生産を押し上げたと認めつつ、化学肥料だけに頼らず、土壌を守る農業へ少しずつ移る必要があると指摘している。</p><h3>工場の更新は商機にも</h3><p>日本企業にとって注目されるのは、設備の更新だ。同社の尿素の生産能力の約72%は、動き始めて20年を超える工場が占める。今後5年で7件の増強・更新投資を計画し、そのうちプスリ3B（Pusri III-B）は27年の完成を見込む。</p><p>更新が進めば、生産コストの低減につながるとみられる。プラントの設計や機器、触媒を手がける日系企業には、受注の機会になり得る。食品や農業資材の企業にとっても、肥料が安定して届くかどうかは、原料となる農産物の収量と価格を左右する要因である。26年の枠は、供給量と消化率から逆算すると約980万トンで、27年の985万トンはほぼ横ばいになる。27年は、枠の消化がどこまで進むかが焦点になる。</p>",
+  "articleType": "news",
+  "language": "ja",
+  "publishAt": "2027-01-03T01:10:00+09:00",
+  "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/indonesia-subsidized-fertilizer-2027-9-85-million-tonnes-redemption-january-1.png"
+}
