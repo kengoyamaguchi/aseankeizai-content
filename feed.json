@@ -1,7 +1,655 @@
 {
-  "generatedAt": "2027-01-02T23:43:32+09:00",
+  "generatedAt": "2027-01-03T00:10:12+09:00",
   "site": "東南アジア経済新聞",
   "articles": [
+    {
+      "slug": "philippines-erc-reserve-market-secondary-price-cap-regional-december-2026",
+      "country": "フィリピン",
+      "category": "エネルギー・環境",
+      "title": "フィリピン、電力の予備力市場に地域別の価格上限 規制委が決議、ビサヤの高騰受け",
+      "lead": "フィリピンのエネルギー規制委員会（ERC）は、電力の需給を調整する予備力の市場に、地域別の二次的な価格上限を設ける。平均価格が基準に達すると取引価格に上限をかける仕組みだ。価格の高騰で停止した市場の再開に向けた備えで、企業の電気料金にも関わる。",
+      "dataFigure": "14.115ペソ",
+      "dataLabel": "出力を上げる調整力に適用する二次的な価格上限（1kWh当たり）",
+      "dataSource": "The Philippine Star、2027年1月2日",
+      "sources": [
+        {
+          "name": "The Philippine Star",
+          "title": "ERC rolls out rules on reserve market price cap",
+          "url": "https://www.philstar.com/business/2027/01/02/2580377/erc-rolls-out-rules-reserve-market-price-cap",
+          "date": "2027-01-02"
+        },
+        {
+          "name": "BusinessWorld",
+          "title": "ERC considering power-reserve trading price cap",
+          "url": "https://bworldonline.com/economy/2026/11/08/792135/erc-considering-power-reserve-trading-price-cap/",
+          "date": "2026-11-08"
+        }
+      ],
+      "seoTitle": "比の電力予備力市場に地域別の価格上限",
+      "seoDescription": "フィリピンのERCが予備力市場に地域別の二次的な価格上限を設ける。ビサヤなどの価格高騰で停止した市場の再開への備えとなる。仕組みと、企業の電気料金への影響を整理する。",
+      "tags": [
+        "フィリピン",
+        "ERC",
+        "予備力市場",
+        "電気料金",
+        "ビサヤ",
+        "ミンダナオ"
+      ],
+      "summaryHtml": "<ul><li>決議は2026年12月29日付。予備力の4つの区分ごとに基準と上限を決めた。</li><li>出力を上げる調整力は、3日平均が1kWh15.816ペソ（約40円）に達すると14.115ペソ（約36円）に抑える。</li><li>上限の適用中、石油火力は4区分すべてで追加の補償の対象になり得る。</li><li>ERCは2026年10月に予備力市場を停止していた。</li></ul>",
+      "bodyHtml": "<h3>予備力とは何か</h3><p>電気は、使う量と発電する量を常に合わせる必要がある。発電所の急な停止や需要の変動に備えて確保しておく供給力が予備力で、フィリピンでは市場でも取引してきた。予備力の費用は電気料金の一部として利用者に回る。</p><p>BusinessWorldが11月に伝えたERCの検証では、市場で調達した予備力はビサヤの電気料金を1kWh当たり約1.29ペソ（約3.3円）押し上げていた。個別の契約で確保した分の影響は0.02ペソにとどまり、市場の価格の高さが際立った。</p><h3>上限は地域ごとに発動</h3><p>決定では、上限の監視、発動、解除を予備力の区分ごと、地域ごとに独立して行う。11月の案の報道では、地域はルソン、ビサヤ、ミンダナオの3つとされた。ERCは当時、一部の地域の価格急騰が他の地域に不利に働かないようにすると説明していた。案の段階の試算では、8〜9月の価格に当てはめた場合、平均の予備力価格はビサヤで12〜50%、ミンダナオで17〜33%下がるとされた。</p><p>価格を抑えすぎると、発電会社が予備力を出さなくなるおそれがある。石油火力などに追加の補償の道を残したのは、供給力を保つためとみられる。天然ガス火力の補償は、4区分のうち2区分に限られる。</p><h3>再開の時期と料金への影響が焦点</h3><p>確認できた報道では、市場をいつ再開するかは示されていない。上限が決まっても、電気料金がすぐに下がるとは限らない。停止中の予備力の調達方法と、再開後の実際の価格を見極める必要がある。</p><p>セブ島などビサヤに工場や事務所を持つ日系企業は、電力契約のうち予備力などの費用がどう転嫁されるかを確かめておきたい。市場の再開後に、上限がどの地域で何回発動するかが、制度の効き目を測る目安になる。</p>",
+      "articleType": "news",
+      "language": "ja",
+      "publishAt": "2027-01-03T04:20:00+09:00",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/philippines-erc-reserve-market-secondary-price-cap-regional-december-2026.png"
+    },
+    {
+      "slug": "malaysia-port-klang-2026-record-16-08-million-teu-up-6-2-percent",
+      "country": "マレーシア",
+      "category": "貿易・物流",
+      "title": "マレーシアのポート・クラン、2026年は過去最高の1,608万TEU 初の1,600万台、6.2%増",
+      "lead": "マレーシアのアンソニー・ローク（Anthony Loke）運輸相は2日、同国最大の港湾ポート・クランの2026年のコンテナ取扱量が過去最高の1,608万TEU（20フィートコンテナ換算）だったと発表した。前年より6.2%多く、初めて1,600万TEUを超えた。港の拡張計画を急ぐ根拠になる。",
+      "dataFigure": "1,608万TEU",
+      "dataLabel": "ポート・クランの2026年のコンテナ取扱量（前年比6.2%増）",
+      "dataSource": "マレーシア運輸相、2027年1月2日",
+      "chart": {
+        "bars": [
+          {
+            "label": "2025年",
+            "value": 1514,
+            "display": "1,514万"
+          },
+          {
+            "label": "2026年",
+            "value": 1608,
+            "display": "1,608万"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "name": "The Edge Malaysia",
+          "title": "Port Klang container throughput at record 16.08 mil TEUs in 2026 — Loke",
+          "url": "https://theedgemalaysia.com/node/831698",
+          "date": "2027-01-02"
+        },
+        {
+          "name": "新華社",
+          "title": "Malaysia's Port Klang handles record container volume in 2026",
+          "url": "https://english.news.cn/asiapacific/20270102/9fb0cf67ebfd4efdb5f4fddc51e16259/c.html",
+          "date": "2027-01-02"
+        },
+        {
+          "name": "Free Malaysia Today",
+          "title": "Port Klang surpasses 16mil TEU mark for first time",
+          "url": "https://www.freemalaysiatoday.com/category/highlight/2027/01/02/port-klang-surpasses-16mil-teu-mark-for-first-time",
+          "date": "2027-01-02"
+        }
+      ],
+      "seoTitle": "ポート・クラン、26年は1,608万TEU",
+      "seoDescription": "マレーシアのポート・クランの2026年のコンテナ取扱量は6.2%増の1,608万TEUで過去最高。ウェストポーツとノースポートの内訳、第3港湾の計画、日系荷主への影響を整理する。",
+      "tags": [
+        "マレーシア",
+        "ポート・クラン",
+        "ウェストポーツ",
+        "ノースポート",
+        "アンソニー・ローク",
+        "コンテナ"
+      ],
+      "summaryHtml": "<ul><li>ウェストポーツは2.8%増の1,165万TEUで、全体の約7割を扱った。</li><li>ノースポートは16.3%増の443万TEUと大きく伸びた。</li><li>貨物の内訳は積み替えが55.6%、輸入が22.4%、輸出が22%。</li><li>カリー島に計画する第3の港湾は、準備が最終段階に入った。</li></ul>",
+      "bodyHtml": "<h3>伸びをけん引したのはノースポート</h3><p>全体の取扱量1,608万TEUは、25年の1,514万TEUから約94万TEU、率にして6.2%の増加で、初めて1,600万TEU台に乗せた。規模ではウェストポーツ（Westports）が大きいが、増加分の約3分の2はノースポート（Northport）が占める計算になる。ウェストポーツは前年の1,133万TEUから着実に積み増し、ノースポートは380万TEUから一段と伸ばした。</p><p>貨物の半分以上は、別の船に積み替えて第三国へ運ぶ分である。取扱量の記録が、そのままマレーシアの輸出入の増加を示すわけではない。輸出入を合わせた割合は44.4%だった。</p><h3>拡張と自動化で能力を確保</h3><p>ローク氏は、ウェストポーツの拡張事業が中期の需要を満たすうえで重要だとした。第3の港湾については、政府が民間に運営を委ねる方式を詰めている。運輸省は、作業の効率化とデジタル化、自動化、鉄道との接続の強化にも力を入れる。</p><p>積み替えの貨物は、船会社の航路の組み方しだいで近隣の港に移る可能性もあるとみられる。能力を広げるだけでなく、船の待ち時間や料金で選ばれ続けるかが、投資の採算を左右するとみられる。</p><h3>日系の荷主には便数と混雑の両面</h3><p>首都圏やその周辺に工場を置く日系企業にとって、ポート・クランは部品の輸入と製品の輸出の要になる。積み替えが多い港は寄港する航路が増えやすく、行き先の選択肢が広がる利点があるとみられる。</p><p>その半面、貨物が増えればヤードや周辺の道路が混みやすい。拡張工事が終わるまでは、旧正月の前など出荷が集まる時期に、搬入の予約や在庫に余裕を持たせる対応が必要になりそうだ。</p><p>新しい港の事業の枠組みが決まれば、倉庫や内陸輸送への投資も動き出すとみられる。27年は、第3の港湾の民営化の方式がいつ固まるかが注目される。</p>",
+      "articleType": "news",
+      "language": "ja",
+      "publishAt": "2027-01-03T04:10:00+09:00",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/malaysia-port-klang-2026-record-16-08-million-teu-up-6-2-percent.png"
+    },
+    {
+      "slug": "indonesia-2027-provincial-minimum-wage-effective-jakarta-7-1-bali-42-percent",
+      "country": "インドネシア",
+      "category": "経済",
+      "title": "インドネシア、2027年の最低賃金を1日適用 ジャカルタ7.1%増、バリは42.15%増",
+      "lead": "インドネシアで1日、2027年の州別の最低賃金の適用が始まった。最も高いジャカルタは7.1%増の月613万6,941ルピア（約5万4,600円）、上昇率が最大のバリは42.15%増となった。州による差が大きく、拠点を複数持つ日系企業は勤務地ごとに給与を確かめる必要がある。",
+      "dataFigure": "42.15%",
+      "dataLabel": "2027年の州別最低賃金で最大だったバリの上昇率",
+      "dataSource": "Warta Ekonomi、2027年1月1日",
+      "chart": {
+        "bars": [
+          {
+            "label": "バリ",
+            "value": 42.15,
+            "display": "42.15%"
+          },
+          {
+            "label": "西ジャワ",
+            "value": 29.44,
+            "display": "29.44%"
+          },
+          {
+            "label": "中ジャワ",
+            "value": 14.1,
+            "display": "14.10%"
+          },
+          {
+            "label": "東ジャワ",
+            "value": 11.57,
+            "display": "11.57%"
+          },
+          {
+            "label": "バンテン",
+            "value": 8.77,
+            "display": "8.77%"
+          },
+          {
+            "label": "ジャカルタ",
+            "value": 7.1,
+            "display": "7.10%"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "name": "Warta Ekonomi",
+          "title": "Daftar Lengkap UMP 2027 di 38 Provinsi, Berlaku Mulai 1 Januari 2027",
+          "url": "https://wartaekonomi.co.id/read658452/daftar-lengkap-ump-2027-di-38-provinsi-berlaku-mulai-1-januari-2027",
+          "date": "2027-01-01"
+        },
+        {
+          "name": "Beritasatu",
+          "title": "Provinsi Mana yang Mencatat Kenaikan UMP 2027 Tertinggi? Cek Daftarnya",
+          "url": "https://www.beritasatu.com/ekonomi/3043487/provinsi-mana-yang-mencatat-kenaikan-ump-2027-tertinggi-cek-daftarnya",
+          "date": "2026-11-24"
+        },
+        {
+          "name": "Beritasatu",
+          "title": "UMP 2027 Berlaku 1 Januari, Perusahaan Pelanggar Kena Denda Rp 2 M!",
+          "url": "https://www.beritasatu.com/ekonomi/3052784/ump-2027-berlaku-1-januari-perusahaan-pelanggar-kena-denda-rp-2-m",
+          "date": "2026-12-31"
+        },
+        {
+          "name": "Katadata",
+          "title": "UMP Bali Melonjak 42,15%",
+          "url": "https://katadata.co.id/berita/industri/6b0125f81b6f7/ump-bali-melonjak-naik-42-15-jadi-rp-4559287-berlaku-1-januari-2027",
+          "date": "2026-11-21"
+        },
+        {
+          "name": "JournalArta",
+          "title": "Airlangga Minta UMP Bali dan Jawa Barat Dievaluasi",
+          "url": "https://journalarta.com/news/2026/12/02/airlangga-minta-ump-bali-dan-jawa-barat-dievaluasi-khawatirkan-umkm/",
+          "date": "2026-12-02"
+        }
+      ],
+      "seoTitle": "インドネシア、27年の最低賃金を適用開始",
+      "seoDescription": "インドネシアで2027年1月1日、新しい州別最低賃金が適用された。ジャカルタは7.1%増、バリは42.15%増。主な州の金額と罰則、日系企業が確かめたい点を整理する。",
+      "tags": [
+        "インドネシア",
+        "最低賃金",
+        "UMP",
+        "ジャカルタ",
+        "バリ",
+        "西ジャワ",
+        "労働者保護法"
+      ],
+      "summaryHtml": "<ul><li>バリは月455万9,287ルピア（約4万600円）で、26年から約135万ルピア上がった。</li><li>西ジャワは29.44%増の300万ルピア（約2万6,700円）。</li><li>北マルク州は4%増にとどまった。</li><li>県や市、業種ごとの最低賃金も同じ日に適用された。</li></ul>",
+      "bodyHtml": "<h3>地方の大幅増がそのまま実施に</h3><p>27年の改定では、42.15%増のバリと29.44%増の西ジャワの上げ幅が際立つ。7.1%増のジャカルタとは対照的だ。アイルランガ（Airlangga Hartarto）経済調整相は12月1日、製造業や中小零細企業への影響を心配し、両州の上げ幅を検証する必要があると述べた。一方、ティト（Tito Karnavian）内相は、地域の実情に応じて地方が決める引き上げを支持する考えを示していた。1月1日時点の一覧では、両州とも決定どおりの額が載っている。</p><p>バリ州のコステル（Wayan Koster）知事は11月、法令と州の賃金評議会の勧告、労働者の要望を踏まえたと説明した。州の説明では、新しい額は適正な生活に必要とされる費用の約81%に当たる。</p><h3>工業地帯は県・市の額も確認</h3><p>ジャワ島のほかの州では、中ジャワが14.10%増の265万5,454ルピア（約2万3,600円）、東ジャワが11.57%増の273万ルピア（約2万4,300円）となった。バンテンは8.77%増の337万2,829ルピア（約3万円）である。金額ではジャカルタの613万6,941ルピアとの間に、約1.8〜2.3倍の開きがある。</p><p>州の額は下限であり、県や市が別に定めた額がある地域では、そちらを確かめる必要がある。同じ州のなかでも、工場のある自治体によって人件費は変わる。業種別の最低賃金が設けられていれば、あわせて見ることになる。</p><h3>違反には刑事罰、契約の見直しも</h3><p>現地メディアのBeritasatuによると、新しい労働者保護法は、最低賃金を下回る支払いに最長4年の禁錮や最大2億ルピア（約178万円）の罰金を定める。法人の場合の罰金は2億〜20億ルピア（約178万〜1,780万円）となる。零細・小規模企業には、労使の合意で賃金を決められる例外がある。派遣や請負の会社に任せている仕事でも、契約の単価が新しい額に見合うかを点検しておきたい。</p><p>人件費の上昇は、ホテルや飲食が多いバリ、製造業の工場が集まる西ジャワで特に重くなるとみられる。最低賃金に近い層だけを上げると、経験のある従業員との差が縮む問題も出てくる。1月の給与計算に加え、賃金の体系全体をどう調整するかが企業の課題になる。</p>",
+      "articleType": "news",
+      "language": "ja",
+      "publishAt": "2027-01-03T04:00:00+09:00",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/indonesia-2027-provincial-minimum-wage-effective-jakarta-7-1-bali-42-percent.png"
+    },
+    {
+      "slug": "vietnam-ho-chi-minh-city-tourism-2027-target-13-million-foreign-visitors",
+      "country": "ベトナム",
+      "category": "観光・航空",
+      "title": "ホーチミン市、2027年の外国人客は1,300万人を目標 観光収入は21%増の440兆ドンへ",
+      "lead": "ベトナムのホーチミン市は、2027年に外国人客1,300万人、国内客5,500万人を迎える目標を掲げた。観光収入は26年から約21%多い440兆ドン（約2兆6,800億円）をめざす。客数より収入の伸びを大きく見込み、ホテルや小売りを営む日系企業の需要の見通しにも関わる。",
+      "dataFigure": "1,300万人",
+      "dataLabel": "2027年にホーチミン市が目標とする外国人客の数",
+      "dataSource": "VietnamPlus、2027年1月1日",
+      "chart": {
+        "bars": [
+          {
+            "label": "26年実績",
+            "value": 1130,
+            "display": "1,130万人"
+          },
+          {
+            "label": "27年目標",
+            "value": 1300,
+            "display": "1,300万人"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "name": "VietnamPlus",
+          "title": "Du lịch Thành phố Hồ Chí Minh khởi động năm 2027 với mục tiêu doanh thu 440.000 tỷ đồng",
+          "url": "https://www.vietnamplus.vn/du-lich-thanh-pho-ho-chi-minh-khoi-dong-nam-2027-voi-muc-tieu-doanh-thu-440000-ty-dong-post1157860.vnp",
+          "date": "2027-01-01"
+        },
+        {
+          "name": "Viet Nam News",
+          "title": "HCM City welcomes first visitors of New Year 2027",
+          "url": "https://vietnamnews.vn/life-style/1807665/hcm-city-welcomes-first-visitors-of-new-year-2027.html",
+          "date": "2027-01-01"
+        },
+        {
+          "name": "SGGP",
+          "title": "Tourists flock to Ho Chi Minh City to welcome 2027",
+          "url": "https://en.sggp.org.vn/tourists-flock-to-ho-chi-minh-city-to-welcome-2027-post132021.html",
+          "date": "2027-01-01"
+        }
+      ],
+      "seoTitle": "ホーチミン市、外国人客1,300万人目標",
+      "seoDescription": "ホーチミン市は2027年に外国人客1,300万人、観光収入440兆ドンをめざす。26年は1,130万人、365兆ドンだった。客数より収入を伸ばす計画と、日系のホテル・小売りへの影響を整理する。",
+      "tags": [
+        "ベトナム",
+        "ホーチミン市",
+        "観光",
+        "ベトナム航空",
+        "外国人客",
+        "タンソンニャット空港"
+      ],
+      "summaryHtml": "<ul><li>2026年の外国人客は約1,130万人、国内客は約5,250万人だった。</li><li>26年の観光収入は約365兆ドン（約2兆2,300億円）で、前年より31.3%増えた。</li><li>27年の目標は、外国人客で約15%、国内客で約5%の増加に当たる。</li><li>元日の早朝、ロンドン発のベトナム航空の便を迎える行事を空港で開いた。</li></ul>",
+      "bodyHtml": "<h3>収入の伸びが客数を上回る計画</h3><p>27年の計画で目を引くのは、収入の伸びの大きさだ。外国人客は約15%増の1,300万人、国内客は約5%増の5,500万人なのに対し、収入は約21%増の440兆ドンを見込む。市の観光部門は、支出の拡大と滞在の長期化に取り組むとしている。</p><p>26年の実績で割ると、客1人当たりの収入は約570万ドンになる。27年の目標では約650万ドンで、1割を超える上積みが必要な計算だ。外国人と国内客を合わせた単純な割り算のため、実際の支出額とは異なる。</p><h3>高い伸びを続けられるか</h3><p>26年は収入が3割増えた。27年の目標は伸び率では下回るものの、増える金額は約75兆ドン（約4,600億円）に上る。</p><p>市がめざす水準に届くには、空港の受け入れ能力や、宿泊と買い物の選択肢の広がりが欠かせない。航空運賃や海外の景気によって、客足が左右される点も変わらない。</p><h3>日系は客層ごとの見極めを</h3><p>同市でホテルや百貨店、飲食店を営む日系企業にとって、外国人客の増加は追い風になり得る。ただし、国や地域によって使い道は異なる。目標の総数だけで出店や増員を決めず、四半期ごとの国別の客数と自店の売り上げを照らし合わせることが大切になる。</p><p>客数の8割を国内客が占める点も見落とせない。国内客の伸びは約5%と緩やかな想定だが、人数では外国人客を大きく上回る。国内客向けの需要も合わせて見ておきたい。旧正月の休暇は、27年の計画が順調に滑り出すかを見る最初の機会になりそうだ。</p>",
+      "articleType": "news",
+      "language": "ja",
+      "publishAt": "2027-01-03T03:50:00+09:00",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/vietnam-ho-chi-minh-city-tourism-2027-target-13-million-foreign-visitors.png"
+    },
+    {
+      "slug": "thailand-hourly-minimum-wage-proposal-opdc-cabinet-students-elderly-2027",
+      "country": "タイ",
+      "category": "政治・政策",
+      "title": "タイ、学生や高齢者向けの時間給の最低賃金を閣議に提案へ 行政改革当局、日額制は維持",
+      "lead": "タイの公共部門開発委員会事務局（OPDC）は、学生、高齢者、障害者を対象に、時間単位の最低賃金を設ける案を閣議に出す方針だ。終日働けない人の就労を広げる狙いがある。小売りや外食など短時間の人手を必要とする企業にとって、雇い方の選択肢が増える可能性がある。",
+      "dataFigure": "44件",
+      "dataLabel": "時間給の案を含む官民の法令見直しの件数",
+      "dataSource": "Thansettakij、2027年1月1日",
+      "sources": [
+        {
+          "name": "Thansettakij",
+          "title": "ก.พ.ร. ชง ครม. ดัน ค่าจ้างขั้นต่ำรายชั่วโมง",
+          "url": "https://www.thansettakij.com/economy/677027",
+          "date": "2027-01-01"
+        },
+        {
+          "name": "Thailand Business News",
+          "title": "OPDC to Submit Hourly Minimum Wage Proposal to Cabinet",
+          "url": "https://www.thailand-business-news.com/news/348798-opdc-to-submit-hourly-minimum-wage-proposal-to-cabinet",
+          "date": "2027-01-01"
+        },
+        {
+          "name": "The Nation",
+          "title": "Julapun outlines four labour reforms with wage rise expected in 2027",
+          "url": "https://www.nationthailand.com/business/economy/40075094",
+          "date": "2026-12-26"
+        }
+      ],
+      "seoTitle": "タイ、時間給の最低賃金を閣議に提案へ",
+      "seoDescription": "タイの行政改革当局が、学生・高齢者・障害者向けに時間単位の最低賃金を設ける案を閣議に出す方針だ。金額と開始時期は未定。案の背景と、小売りや外食への影響を整理する。",
+      "tags": [
+        "タイ",
+        "最低賃金",
+        "時間給",
+        "OPDC",
+        "賃金委員会",
+        "JSCCIB"
+      ],
+      "summaryHtml": "<ul><li>時間給の金額と始める時期は決まっていない。</li><li>いまの日額の最低賃金を全労働者について置き換えるものではない。</li><li>経済3団体の合同委員会が求めた規制見直しの一つで、政労使の賃金委員会にも送られた。</li><li>法律の改正ではなく、賃金委員会の告示の見直しで対応できる可能性がある。</li></ul>",
+      "bodyHtml": "<h3>日額制では合わない働き方</h3><p>タイの最低賃金は1日の額で決まっている。授業の合間に働く学生や、長い立ち仕事が難しい高齢者には使いにくい。OPDCのオンファー・ウェチャチワ（อ้อนฟ้า เวชชาชีวะ）事務局長は、8時間は無理でも3〜4時間なら働ける高齢者がいることを例に挙げた。</p><p>案のもとになったのは、商業、工業、銀行の経済3団体でつくる合同委員会（JSCCIB）の提案である。官民の合同委員会で取り上げた44件の法令見直しに含まれる。</p><h3>労働時間を削られる懸念も</h3><p>OPDCは、日額で働く人の時間が企業の都合で削られるおそれも指摘している。対象を学生、高齢者、障害者に絞るのは、日払いで働く人への影響を抑える意味があるとみられる。制度にする際は、対象者の確認方法や、1日の最低時間を設けるかどうかが論点になりそうだ。</p><p>これとは別に、労働省は企業に時間給の引き上げを促す通知を準備している。The Nationによると、高齢者は時給45バーツから55バーツ（約265円）、学生は時給40バーツから55バーツへの引き上げが目安だ。これは企業への働きかけで、今回の最低賃金の案とは区別して見る必要がある。</p><h3>日系の小売り・外食は準備の材料に</h3><p>店舗を持つ日系企業は、混む時間帯だけ人を増やす勤務の組み方をしやすくなる可能性がある。短時間で働く高齢者の採用も選択肢になる。</p><p>ただし、現時点では提案の段階だ。OPDCは閣議に、関係機関に検討を任せることを諮る考えで、具体的な制度づくりには賃金委員会の判断が要る。金額が日額を時間で割った水準より高く決まれば、時間あたりの人件費は日額制より高くなる。勤怠管理の見直しが必要になる可能性もあるため、人件費の試算は正式な告示を待って行うのが現実的だ。次は、閣議に出される時期と、賃金委員会が示す金額が注目される。</p>",
+      "articleType": "news",
+      "language": "ja",
+      "publishAt": "2027-01-03T03:40:00+09:00",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/thailand-hourly-minimum-wage-proposal-opdc-cabinet-students-elderly-2027.png"
+    },
+    {
+      "slug": "vietnam-hai-phong-port-2027-target-65-million-tonnes-3-2-million-teu",
+      "country": "ベトナム",
+      "category": "貿易・物流",
+      "title": "ベトナムのハイフォン港会社、2027年は320万TEUを目標 26年の税引き前利益は55%増",
+      "lead": "ベトナム北部の港を運営するハイフォン港会社は1日、2027年の貨物の取扱目標を6,500万トン、コンテナで320万TEU（20フィートコンテナ換算）とした。26年は利益が5割超増える見込みだ。北部に工場を置く日系企業にとって、輸出入の玄関口の処理能力を測る材料になる。",
+      "dataFigure": "320万TEU",
+      "dataLabel": "2027年のコンテナ取扱目標",
+      "dataSource": "ハイフォン港会社、2027年1月1日",
+      "chart": {
+        "bars": [
+          {
+            "label": "26年見込",
+            "value": 270,
+            "display": "270万超"
+          },
+          {
+            "label": "27年目標",
+            "value": 320,
+            "display": "320万"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "name": "ハイフォン港会社",
+          "title": "CẢNG HẢI PHÒNG ĐÓN NHỮNG MÃ HÀNG ĐẦU TIÊN NĂM 2027",
+          "url": "https://haiphongport.com.vn/vi/tin-tuc/cang-hai-phong-don-nhung-ma-hang-dau-tien-nam-2027-khoi-dau-khi-the-vung-buoc-vuon-xa.html",
+          "date": "2027-01-01"
+        },
+        {
+          "name": "VietnamPlus",
+          "title": "Cảng Hải Phòng đón mã hàng đầu tiên trong năm 2027",
+          "url": "https://www.vietnamplus.vn/cang-hai-phong-don-ma-hang-dau-tien-trong-nam-2027-post1157797.vnp",
+          "date": "2027-01-01"
+        },
+        {
+          "name": "Báo Hải Phòng",
+          "title": "Cảng Hải Phòng đón mã hàng đầu năm 2027, khởi đầu khát vọng bứt phá",
+          "url": "https://baohaiphong.vn/cang-hai-phong-don-ma-hang-dau-nam-2027-khoi-dau-khat-vong-but-pha-562455.html",
+          "date": "2027-01-01"
+        },
+        {
+          "name": "Mekong ASEAN",
+          "title": "Cảng Hải Phòng tăng trưởng lợi nhuận năm thứ 9 liên tiếp",
+          "url": "https://mekongasean.vn/cang-hai-phong-tang-truong-loi-nhuan-nam-thu-9-lien-tiep-63476.html",
+          "date": "2026-12-31"
+        }
+      ],
+      "seoTitle": "ハイフォン港、27年は320万TEU目標",
+      "seoDescription": "ベトナム北部のハイフォン港会社は2027年に6,500万トン、320万TEUの取り扱いをめざす。26年の税引き前利益は55.3%増の見込み。港別の目標と荷主への影響を整理する。",
+      "tags": [
+        "ベトナム",
+        "ハイフォン",
+        "港湾",
+        "コンテナ",
+        "物流",
+        "タンブー港"
+      ],
+      "summaryHtml": "<ul><li>2026年の取扱量は約5,400万トン、270万TEU超の見込み。</li><li>26年の売上高は27.4%増の3兆7,437億ドン（約228億円）を見込む。</li><li>税引き前利益は55.3%増の1兆9,520億ドン（約119億円）の見通し。</li><li>年越しの時間帯には、タンブー港でコンテナ船4隻と自動車などを運ぶ船1隻を同時に荷役した。</li></ul>",
+      "bodyHtml": "<h3>主力のタンブー港で130万TEU</h3><p>ハイフォン港会社（Cảng Hải Phòng）によると、27年の目標のうちタンブー（Tân Vũ）港が130万TEUを担う。別のホアンジエウ・チュアベー（Hoàng Diệu Chùa Vẽ）港は、26年に計画を上回る990万トンを扱った。コンテナの全体目標は、26年の見込みに比べて2割近い増加に当たる。</p><p>レ・ホン・クアン（Lê Hồng Quân）社長が率いる同社は27年に売上高と取扱量の2桁増をめざしている。</p><h3>計画の数字は2通りある</h3><p>目標を読むときは範囲に注意がいる。経済メディアのMekong ASEANは12月31日、同社の27年の連結計画を6,370万トン、319万TEUと伝えた。式典で示された全港の6,500万トン、320万TEUとは少し違う。違いの理由について、確認した資料に説明はない。</p><p>同じ連結計画では、売上高が4兆3,590億ドン（約266億円）、税引き前利益が2兆2,540億ドン（約137億円）とされる。いずれも26年の見込みから15〜16%の伸びで、26年の利益の急増に比べれば落ち着いた目標といえる。</p><h3>荷主は港の使い分けが課題に</h3><p>ハイフォンでは港の増強が続く。同じ市内のラックフエン港でも26年12月に第7・8バースの建設が始まり、荷主にとっては港と航路の選択肢が増える方向にある。</p><p>部品を輸入し製品を輸出する日系企業には、取扱量の増加は便の充実につながる期待がある。その一方で、貨物の伸びに道路や通関が追いつかなければ、港の周辺で混雑が起きやすくなる。</p><p>テト（旧正月）を控える時期は、港の年間目標だけでなく、利用するターミナルの混み具合と、コンテナの搬出入の締め切りを早めに確かめることが実務では重要になる。</p>",
+      "articleType": "news",
+      "language": "ja",
+      "publishAt": "2027-01-03T03:30:00+09:00",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/vietnam-hai-phong-port-2027-target-65-million-tonnes-3-2-million-teu.png"
+    },
+    {
+      "slug": "singapore-caged-lorry-worker-transport-ban-january-2027-fine-20000",
+      "country": "シンガポール",
+      "category": "企業・産業",
+      "title": "シンガポール、かご付きトラックでの労働者輸送を禁止 1日から、初回の罰金は最大2万Sドル",
+      "lead": "シンガポールで1日、荷台にかごを取り付けたトラックで労働者を運ぶことが禁じられた。扉が外から閉められていると、緊急時に逃げられないおそれがあるためだ。違反には罰金や禁錮が科される。建設や設備工事で作業員を送り迎えする企業は、車両と手配の見直しを迫られる。",
+      "dataFigure": "2万Sドル",
+      "dataLabel": "初回の違反に科される罰金の上限",
+      "dataSource": "CNA、2027年1月1日",
+      "sources": [
+        {
+          "name": "CNA",
+          "title": "From ERP 2 to higher CPF contributions: What's changing in Singapore in 2027",
+          "url": "https://www.channelnewsasia.com/singapore/new-rules-key-changes-jan-1-6740946",
+          "date": "2027-01-01"
+        },
+        {
+          "name": "Malay Mail",
+          "title": "A safer ride in 2027? Singapore bans workers in caged lorries, tightens rules for drivers",
+          "url": "https://www.malaymail.com/news/singapore/2027/01/01/a-safer-ride-in-2027-singapore-bans-workers-in-caged-lorries-tightens-rules-for-drivers/249181",
+          "date": "2027-01-01"
+        },
+        {
+          "name": "シンガポール陸上交通庁（LTA）",
+          "title": "Additional Measure for Safer Worker Transportation",
+          "url": "https://www.lta.gov.sg/content/ltagov/en/newsroom/2026/3/news-releases/additional-measure-safer-worker-transportation.html",
+          "date": "2026-03-04"
+        },
+        {
+          "name": "Malay Mail",
+          "title": "Singapore to outlaw caged lorries for worker transport from 2027",
+          "url": "https://malaymail.com/news/singapore/2026/03/05/singapore-to-outlaw-caged-lorries-for-worker-transport-from-2027/211386",
+          "date": "2026-03-05"
+        }
+      ],
+      "seoTitle": "シンガポール、かご付き車の人員輸送禁止",
+      "seoDescription": "シンガポールは2027年1月1日、かご付きトラックでの労働者輸送を禁止した。初回の罰金は最大2万Sドル。対象になる車両、求められる改造、建設関連の日系企業の注意点を整理する。",
+      "tags": [
+        "シンガポール",
+        "陸上交通庁",
+        "LTA",
+        "建設",
+        "労働安全",
+        "外国人労働者"
+      ],
+      "summaryHtml": "<ul><li>初回の違反は最大2万Sドル（約250万円）の罰金か最長2年の禁錮、またはその両方。</li><li>再犯は最大4万Sドル（約500万円）の罰金か最長4年の禁錮、またはその両方。</li><li>資材や貨物を運ぶ用途では、かご付きトラックを引き続き使える。</li><li>人も運ぶ場合は、かごを外して幌や側面の手すりなどを付ける必要がある。</li></ul>",
+      "bodyHtml": "<h3>閉じ込めの危険をなくす</h3><p>規制は2026年3月の国会の予算審議で、スン・シュエリン（Sun Xueling）運輸担当上級国務相が明らかにしていた。陸上交通庁（LTA）は、かごの扉が外側の掛け金や錠で閉まっていると、事故や火災などの緊急時に中の人が取り残されるおそれがあると説明する。</p><p>禁止されるのは、かごの付いた荷台で人を運ぶことだ。トラックの荷台で労働者を運ぶこと全体が禁じられたわけではない。</p><h3>対象は全体の一部</h3><p>3月の報道では、かご付きのトラックは約500〜1,000台で、国内のトラック約5万台に占める割合は1〜2%とみられる。台数は限られるが、少ない車両を資材と人の両方に使う小さな工事会社ほど影響は大きいとみられる。</p><p>対応の方法は、荷台を改造する、人の移動をバスなどに切り替える、資材用と人員用の車を分ける、の3つが考えられる。いずれも費用や手配の手間が増えるため、工事の見積もりにも響き得る。</p><h3>元請けも下請けの車両を確認</h3><p>シンガポールで建設や設備工事、工場の保守を手がける日系企業では、作業員の移動を協力会社に任せる場合もある。自社の車が対象でなくても、現場に出入りする協力会社の車両が新しい規則に合っているかを確かめておきたい。違反で車や作業員が止まれば、工程の遅れにつながる。</p><p>点検では、かごの有無だけでなく、幌や手すり、雨よけの状態も見る必要がある。改造せず資材用として使い続ける場合は、人を乗せない運用を運転手と現場の責任者に徹底することが欠かせない。今後は、取り締まりの進め方と、荷台での輸送全般の安全策が次の論点になりそうだ。</p>",
+      "articleType": "news",
+      "language": "ja",
+      "publishAt": "2027-01-03T03:20:00+09:00",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/singapore-caged-lorry-worker-transport-ban-january-2027-fine-20000.png"
+    },
+    {
+      "slug": "indonesia-nadi-export-portal-dsi-launch-coal-palm-oil-500-exporters-january-2027",
+      "country": "インドネシア",
+      "category": "貿易・物流",
+      "title": "インドネシア、石炭やパーム油の輸出一元管理が始動 約500社登録、第1便は石炭5.8万トン",
+      "lead": "インドネシアで1日、石炭、パーム油、合金鉄の輸出を一つの電子システムで管理する制度が本格的に始まった。国営のダナンタラ・スンブルダヤ・インドネシア（DSI）が取引を検証する。登録は約500社に達し、資源を買う日本企業も売り手の手続きを確かめる必要がある。",
+      "dataFigure": "約500社",
+      "dataLabel": "試行期間中に輸出管理システムに登録した企業の数",
+      "dataSource": "Bisnis.com、2027年1月2日",
+      "sources": [
+        {
+          "name": "Bisnis.com",
+          "title": "Era DSI Dimulai, 500 Eksportir Terdaftar Sistem NADI",
+          "url": "https://ekonomi.bisnis.com/read/20270102/44/2033543/era-dsi-dimulai-500-eksportir-terdaftar-sistem-nadi",
+          "date": "2027-01-02"
+        },
+        {
+          "name": "Liputan6",
+          "title": "Sistem Ekspor Danantara Dimulai, 58 Ribu Ton Batu Bara Meluncur ke Bangladesh",
+          "url": "https://www.liputan6.com/bisnis/read/8363135/sistem-ekspor-danantara-dimulai-58-ribu-ton-batu-bara-meluncur-ke-bangladesh",
+          "date": "2027-01-01"
+        },
+        {
+          "name": "Warta Ekonomi",
+          "title": "Jadi Ekspor Perdana Lewat Portal NADI, PTBA Kapalkan 58.000 Ton Batu Bara ke Bangladesh",
+          "url": "https://wartaekonomi.co.id/read658459/jadi-ekspor-perdana-lewat-portal-nadi-ptba-kapalkan-58000-ton-batu-bara-ke-bangladesh",
+          "date": "2027-01-01"
+        },
+        {
+          "name": "CNN Indonesia",
+          "title": "Ekspor Batu Bara hingga Sawit Wajib Lewat NADI DSI Mulai Besok",
+          "url": "https://www.cnnindonesia.com/ekonomi/20261231121738-85-1444803/ekspor-batu-bara-hingga-sawit-wajib-lewat-nadi-dsi-mulai-besok",
+          "date": "2026-12-31"
+        }
+      ],
+      "seoTitle": "インドネシア、資源輸出の一元管理が始動",
+      "seoDescription": "インドネシアで2027年1月1日、石炭・パーム油・合金鉄の輸出を一元管理するNADIが始動した。約500社が登録し、手数料は0.5%。日本の買い手が確かめたい点を整理する。",
+      "tags": [
+        "インドネシア",
+        "NADI",
+        "DSI",
+        "石炭",
+        "パーム油",
+        "合金鉄",
+        "ブキット・アサム"
+      ],
+      "summaryHtml": "<ul><li>システムの名称はNADIで、税関や貿易省などの電子システムと連携する予定だ。</li><li>2週間余りの試行期間に、300万トンを超える貨物の手続きを受け付けた。</li><li>第1便は国営系の石炭会社ブキット・アサムの5万8,000トンで、バングラデシュに向かう。</li><li>手数料は契約1件250万ルピア（約2万2,000円）と、輸出申告書に記す本船渡し（FOB）価額の0.5%。</li></ul>",
+      "bodyHtml": "<h3>狙いは過少申告の防止</h3><p>政府は、輸出額の過少申告や、グループ会社間の価格操作、輸出代金が国内に戻らない問題を減らしたい考えだ。税関総局のイミク・エコ・プトロ（Imik Eko Putro）技術担当局長も改善に期待を示す一方、実施にはなお課題が残ると述べた。</p><p>DSIのルーク・トーマス・マホニー（Luke Thomas Mahony）社長は、同社は貨物の持ち主でも契約の当事者でもないと説明している。売買の契約はこれまでどおり輸出者と買い手が結び、DSIは金額の検証と記録を担うという位置づけになる。</p><h3>第1便はランプン州から</h3><p>初日の輸出は、ブキット・アサム（PT Bukit Asam）がスマトラ島南部のランプン州タラハン港から出した。航海は7〜8日を見込む。政府にとっては、制度が実際の船積みで動くことを示す場になったといえる。</p><p>登録の約500社と300万トン余りは、試行期間中の数字である。本格的に始まった後に、申請が集中しても処理が滞らないかは、これからの数週間で見えてくるとみられる。</p><h3>買い手にも及ぶ納期と費用</h3><p>輸出者は、NADIでの検証を終えないと税関の手続きに進めない。書類の不備や確認の遅れがあれば、船積みの日程がずれるおそれがある。石炭やパーム油、合金鉄を買う日系企業は、売り手の登録状況と、遅れた場合の滞船料などの負担を契約で確かめておきたい。</p><p>費用の面では、0.5%の手数料を売り手と買い手のどちらが負担するかが契約上の論点になる。制度は6カ月の移行期間を終え、本格実施に入った。パーム油では検査報告書の義務が3月1日から加わる。当面は手続きの変化が続くため、調達では余裕のある日程が求められそうだ。</p>",
+      "articleType": "news",
+      "language": "ja",
+      "publishAt": "2027-01-03T03:10:00+09:00",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/indonesia-nadi-export-portal-dsi-launch-coal-palm-oil-500-exporters-january-2027.png"
+    },
+    {
+      "slug": "thailand-boi-suspends-promotion-furniture-footwear-five-sectors-january-4-2027",
+      "country": "タイ",
+      "category": "企業・産業",
+      "title": "タイBOI、家具やかばんなど5業種の投資奨励を停止 4日から、製造業の最低投資額も上げ",
+      "lead": "タイ投資委員会（BOI）は、かばん・靴、家具、印刷物など5業種で、新規投資への恩典の受け付けを止める。2027年の最初の営業日となる4日の申請分から適用する。製造業の最低投資額も2,000万バーツ（約9,620万円）とし、恩典を見込む企業の進出計画に影響しそうだ。",
+      "dataFigure": "5業種",
+      "dataLabel": "4日から新規の投資奨励を停止する業種の数",
+      "dataSource": "タイ投資委員会の告示、2026年12月14日",
+      "sources": [
+        {
+          "name": "Thailand Business News",
+          "title": "Inside BOI Announcement No. Ngor. 2/2569: Why Thailand Is Suspending Tax Privileges for Five Labor-Intensive Industries on January 4",
+          "url": "https://www.thailand-business-news.com/investment/348830-inside-boi-announcement-no-ngor-2-2569-why-thailand-is-suspending-tax-privileges-for-five-labor-intensive-industries-on-january-4",
+          "date": "2027-01-02"
+        },
+        {
+          "name": "タイ投資委員会（BOI）",
+          "title": "投資奨励の停止に関する告示",
+          "url": "https://www.boi.go.th/upload/content/s2_2569_6b23551aafc6c.pdf",
+          "date": "2026-12-14"
+        },
+        {
+          "name": "タイ投資委員会（BOI）",
+          "title": "最低投資額に関する告示",
+          "url": "https://www.boi.go.th/upload/content/11_2569_6b2352c319a3e.pdf",
+          "date": "2026-12-14"
+        }
+      ],
+      "seoTitle": "タイBOI、家具など5業種の奨励を停止",
+      "seoDescription": "タイ投資委員会が2027年1月4日の申請分から、家具やかばん・靴など5業種の新規の投資奨励を停止する。製造業の最低投資額は2,000万バーツに。日系企業への影響を整理する。",
+      "tags": [
+        "タイ",
+        "BOI",
+        "投資奨励",
+        "家具",
+        "エクニティ",
+        "最低投資額"
+      ],
+      "summaryHtml": "<ul><li>停止するのは、かばん・靴と皮革製品、スポーツ用品、楽器、家具、印刷物の新規案件。</li><li>条件を満たす事業者は、中小企業向けの奨励措置を使える。</li><li>最低投資額は1案件あたりで、土地代と運転資金を除いて計算する。</li><li>製造業以外の最低投資額は原則100万バーツ（約481万円）。</li></ul>",
+      "bodyHtml": "<h3>告示は12月、適用は年明けから</h3><p>根拠は2026年12月14日付の2つの告示で、BOI委員長を務めるエクニティ（Ekniti Nitithanprapas）副首相が署名した。告示は停止の理由を、現在の生産と市場の状況に合わせるためと説明する。適用の時期は27年の最初の営業日以降の申請とされ、Thailand Business Newsは4日からと伝えた。</p><p>同メディアによると、すでに奨励を受けている企業は、いまの奨励証に基づく恩典を保つ。今回の見直しは、これから申請する案件が対象になる。</p><h3>最低投資額は20倍に</h3><p>同メディアによれば、製造業の最低投資額はこれまで100万バーツだった。新しい2,000万バーツの基準は20倍に当たる。業種の一覧に個別の定めがある場合は、その金額に従う。法人所得税の免除を使うには、その前に最低額の投資を終える必要がある。</p><p>小さく始めて段階的に広げる計画では、最初の申請に含める設備の範囲が重要になる。土地代と運転資金は数えられないため、機械や建物などへの投資で基準を満たせるかを確かめておきたい。</p><h3>日系は業種の区分を確認</h3><p>BOIの恩典は、法人税の免除のほか、外国企業の事業のしやすさにも関わる。家具や皮革製品、印刷などで新しい工場を考える日系企業は、恩典がない前提で採算を見直すか、別の業種の区分に当たるかを検討することになる。</p><p>中小企業向けの措置は残るが、Thailand Business Newsは、タイ側の出資が51%以上であることなどが条件だと伝えている。外資が過半を握る企業は使えないとみられ、合弁の比率も論点になる。</p><p>告示が止めるのは奨励の付与で、事業そのものを禁じる内容ではない。恩典を使わずに進出する場合は、外資規制など一般の法令に沿って可否を確かめる必要がある。電子や自動車などの部品を作る企業でも、少額の増設を別の案件として申請する場合は、新しい最低額の影響を受ける可能性がある。4日以降の審査で、区分や金額がどう運用されるかが焦点になる。</p>",
+      "articleType": "news",
+      "language": "ja",
+      "publishAt": "2027-01-03T03:00:00+09:00",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/thailand-boi-suspends-promotion-furniture-footwear-five-sectors-january-4-2027.png"
+    },
+    {
+      "slug": "malaysia-software-withholding-tax-exemption-internal-use-pua-457-january-2027",
+      "country": "マレーシア",
+      "category": "経済",
+      "title": "マレーシア、海外ソフト利用料の源泉税を社内業務向けは免除 1日施行、クラウドも対象",
+      "lead": "マレーシア政府は1日から、国外の事業者に払うソフトウエア利用料のうち、社内業務だけに使うものの所得税を免除した。支払う側の源泉徴収もいらなくなる。人事や会計などで外国製のソフトやクラウドを使う日系企業にとって、税の負担と事務の両方が軽くなる可能性がある。",
+      "dataFigure": "10%",
+      "dataLabel": "税務当局が対象とみてきた源泉税の税率（社内業務向けは免除に）",
+      "dataSource": "The Star（税務専門家の寄稿）、2027年1月1日",
+      "sources": [
+        {
+          "name": "マレーシア官報（AGC）",
+          "title": "Income Tax (Payment to Non-Resident Person for Use of Software) (Exemption) Order 2026, P.U. (A) 457",
+          "url": "https://lom.agc.gov.my/processFile.php?token=aHR0cHM6Ly9sb20uYWdjLmdvdi5teS9pbGltcy91cGxvYWQvcG9ydGFsL2FrdGEvb3V0cHV0cC8zOTAxNjA0L1BVQSA0NTcucGRmfDEyN2ZjMWQ0OGMyY2EwNTM3ZWZiYTY3Yjk1NGRlNzEzMjMxYjhhNTc3NmFjNjliNWY4MjU4NDkzOWU2YzJjNjg%3D",
+          "date": "2026-12-30"
+        },
+        {
+          "name": "The Star",
+          "title": "New Year surprise gifts from the taxman to Malaysian businesses",
+          "url": "https://www.thestar.com.my/business/insight/2027/01/01/new-year-surprise-gifts-from-the-taxman-to-malaysian-businesses",
+          "date": "2027-01-01"
+        }
+      ],
+      "seoTitle": "マレーシア、社内用ソフトの源泉税を免除",
+      "seoDescription": "マレーシアは2027年1月1日、国外の事業者に払うソフト利用料のうち社内業務向けの所得税を免除した。対象になる用途、対象外の例、日系企業が確かめたい契約の点を整理する。",
+      "tags": [
+        "マレーシア",
+        "源泉税",
+        "ソフトウエア",
+        "クラウド",
+        "所得税",
+        "財務省"
+      ],
+      "summaryHtml": "<ul><li>根拠は2026年12月30日に官報に載った所得税の免除令P.U. (A) 457。</li><li>対象は個人の私的な利用と、事業者が管理や支援などの社内機能だけに使う場合。</li><li>クラウド、ダウンロード、機器への組み込みなど、提供の形は問わない。</li><li>2019年の免除令は廃止し、新しい命令に置き換える。</li></ul>",
+      "bodyHtml": "<h3>使い道で線を引く</h3><p>新しい命令は、ソフトをどう届けるかではなく、何に使うかで扱いを分ける。人事、会計、社内の連絡、一般的な管理などの支援機能で、顧客に提供する製品やサービスに欠かせない部分でなければ、免除の対象になる。</p><p>一方、複製や配布、改変、賃貸、他者への利用許諾といった商業的な利用の対価は対象に入らない。1件の支払いに両方が混じる場合は、社内利用に当たる部分だけが免除される。</p><h3>10%の源泉税が論点だった</h3><p>税務コンサルタントのテネシュ・カンナ（Thenesh Kannaa）氏は英字紙The Starへの寄稿で、税務当局がこの種の支払いを長く10%の源泉税の対象とみてきたと説明する。契約で税を支払い側が負う場合、その分は利用企業の費用になり得る。</p><p>同氏は、社内会議にだけオンライン会議ソフトを使う製造業は対象になりやすく、有料の講座をそのソフトで開く研修会社は外れるとの見方を示した。個別の判断は当局の運用によるため、例示として受け止める必要がある。</p><h3>日系企業は契約の棚卸しを</h3><p>日系の現地法人では、本社や海外の事業者から業務ソフトの利用権を受け、費用を払う例が考えられる。まず、どの契約が社内向けで、どれが顧客向けのサービスに組み込まれているかを分けることが出発点になる。用途が混在する契約では、金額を分ける根拠も残しておきたい。</p><p>注意点もある。国外の事業者がマレーシアに事業の拠点を持ち、所得がその拠点に帰属する場合は免除されない。寄稿によると、8%のサービス税の扱いも変わらない。施行前に最終利用者が払った分には、2019年の命令が引き続き適用される。</p><p>免除の範囲を広く読みすぎると、後の税務調査で徴収漏れを指摘されるおそれがある。今後は、社内機能と商業的な利用の境目を、当局がどこまで具体的に示すかが注目される。</p>",
+      "articleType": "news",
+      "language": "ja",
+      "publishAt": "2027-01-03T02:50:00+09:00",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/canva/malaysia-software-withholding-tax-exemption-internal-use-pua-457-january-2027.jpg"
+    },
+    {
+      "slug": "singapore-mfa-defer-all-travel-middle-east-january-2-2027-sia-dubai",
+      "country": "シンガポール",
+      "category": "観光・航空",
+      "title": "シンガポール外務省、中東への全渡航の延期を勧告 SIAのドバイ便は4月30日まで欠航",
+      "lead": "シンガポール外務省（MFA）は2日、中東へのすべての渡航を延期するよう国民に勧告した。米国とイスラエルがイランへの攻撃を再開し、イランもミサイルや無人機で反撃して情勢が緊迫したことを受けた措置だ。現地にいる人には、民間の交通手段が使えるうちに出国を検討するよう促した。中東への出張や経由便を使う企業にも影響が及ぶ。",
+      "dataFigure": "4月30日",
+      "dataLabel": "シンガポール航空のドバイ便の欠航期限（2027年）",
+      "dataSource": "Danamic、2027年1月2日",
+      "sources": [
+        {
+          "name": "CNA",
+          "title": "Singapore advises citizens to defer all travel to Middle East, urges those in region to consider leaving",
+          "url": "https://www.channelnewsasia.com/singapore/us-iran-strikes-singaporeans-middle-east-uae-dubai-6746596",
+          "date": "2027-01-02"
+        },
+        {
+          "name": "The Star",
+          "title": "Foreign Ministry advises Singaporeans to defer all travel to Middle East; urges restraint by all parties",
+          "url": "https://www.thestar.com.my/aseanplus/aseanplus-news/2027/01/02/foreign-ministry-advises-singaporeans-to-defer-all-travel-to-middle-east-urges-restraint-by-all-parties",
+          "date": "2027-01-02"
+        },
+        {
+          "name": "Danamic",
+          "title": "MFA advises Singaporeans to defer all travel to the Middle East",
+          "url": "https://danamic.org/2027/01/02/mfa-advises-singaporeans-to-defer-all-travel-to-the-middle-east/",
+          "date": "2027-01-02"
+        },
+        {
+          "name": "Mainly Miles",
+          "title": "Singapore Airlines won't return to Dubai until May 2027",
+          "url": "https://mainlymiles.com/2026/12/15/singapore-airlines-wont-return-to-dubai-until-may-2027/",
+          "date": "2026-12-15"
+        }
+      ],
+      "seoTitle": "シンガポール、中東への全渡航延期を勧告",
+      "seoDescription": "シンガポール外務省が2027年1月2日、中東への全渡航の延期を勧告した。経由便も避けるよう促す。シンガポール航空のドバイ便の欠航と、出張者を抱える企業の確認点を整理する。",
+      "tags": [
+        "シンガポール",
+        "外務省",
+        "中東",
+        "シンガポール航空",
+        "スクート",
+        "海外出張"
+      ],
+      "summaryHtml": "<ul><li>空域の閉鎖や欠航のおそれがあるとして、中東を経由しない旅程を勧めた。</li><li>渡航者には、補償の範囲が広い旅行保険への加入も呼びかけた。</li><li>シンガポール航空のドバイ便は、勧告の前から4月30日まで欠航が決まっている。</li><li>傘下のスクートも、サウジアラビアのジッダ便を2月28日まで止めている。</li></ul>",
+      "bodyHtml": "<h3>勧告は中東の全域が対象</h3><p>今回の勧告は、特定の国ではなく中東への渡航全体の延期を求める内容である。外務省は敵対行為の再開に深い懸念を示し、すべての当事者に自制と交渉への復帰を求めた。ホルムズ海峡を含む国際的な海上輸送の安全と、航行の自由も重要だとした。</p><p>同国は貿易と海運、航空の拠点である。中東の航路と空路の不安定が続けば、人の移動だけでなく、燃料の価格や貨物の日程にも影響が及ぶ可能性がある。</p><h3>航空便は以前から縮小</h3><p>シンガポール航空（SIA）のドバイ行きSQ494便とドバイ発SQ495便の欠航は、12月の時点で決まっていた。今回の攻撃を受けて新しく決めたものではない。早期の再開を見込んでいた企業は、日程をさらに見直す必要が出てくる可能性がある。</p><p>直行便がなければ、他社の便や別の都市を経由する旅程になる。ただ、湾岸の都市で乗り継ぐ便は、今回の勧告で避けるよう勧められた経路に当たる。欧州やアフリカへの出張でも、経由地の確認が必要だ。</p><h3>企業は出張者と保険を確認</h3><p>シンガポールに地域本部を置く日系企業では、中東を担当する社員が同国から出張する場合がある。勧告はシンガポール国民に向けたものだが、外国籍の社員を含む出張の判断でも参考になる。日本人の社員については、日本の外務省が出す危険情報もあわせて見る必要がある。</p><p>まず確かめたいのは、いま中東にいる社員の所在と連絡の手段、帰国の便である。保険は戦争に関わる損害を対象から外している場合があり、補償の条件を読んでおきたい。</p><p>情勢は短い間に変わり得る。航空会社の運航の案内と外務省の発表を毎日確認し、延期した出張をいつ再開するかの基準を社内で決めておくことが求められる。</p>",
+      "articleType": "news",
+      "language": "ja",
+      "publishAt": "2027-01-03T02:40:00+09:00",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/singapore-mfa-defer-all-travel-middle-east-january-2-2027-sia-dubai.png"
+    },
+    {
+      "slug": "philippines-pal-cebu-pacific-cancel-dubai-doha-flights-january-2-3-2027",
+      "country": "フィリピン",
+      "category": "観光・航空",
+      "title": "フィリピン航空とセブ・パシフィック、中東便を欠航 2〜3日のドバイ・ドーハ線、変更は無料",
+      "lead": "フィリピン航空（PAL）とセブ・パシフィック航空は2日、ドバイやドーハと結ぶ便の欠航を発表した。米国・イスラエルとイランの攻撃の応酬で、中東の情勢が悪化したためだ。湾岸との行き来を予定する出張者や働き手の日程に影響が及ぶ。",
+      "dataFigure": "1月31日",
+      "dataLabel": "セブ・パシフィックが無料変更を認めるドバイ便の搭乗日の期限",
+      "dataSource": "Philstar.com、2027年1月2日",
+      "sources": [
+        {
+          "name": "Philstar.com",
+          "title": "PAL, Cebu Pacific cancel flights to Middle East amid Iran strikes",
+          "url": "https://www.philstar.com/business/2027/01/02/2580551/pal-cebu-pacific-cancel-flights-middle-east-amid-iran-strikes",
+          "date": "2027-01-02"
+        },
+        {
+          "name": "GMA News",
+          "title": "PAL cancels flights to Doha, Dubai amid renewed Middle East hostilities",
+          "url": "https://www.gmanetwork.com/news/money/companies/1014382/pal-cancels-flights-to-doha-dubai-amid-renewed-middle-east-hostilities/story/",
+          "date": "2027-01-02"
+        }
+      ],
+      "seoTitle": "比の航空2社、ドバイ・ドーハ便を欠航",
+      "seoDescription": "フィリピン航空とセブ・パシフィックが2027年1月2〜3日のドバイ・ドーハ便を欠航とした。対象の便、無料変更と払い戻しの条件、出張者を抱える企業の確認点を整理する。",
+      "tags": [
+        "フィリピン",
+        "フィリピン航空",
+        "セブ・パシフィック",
+        "ドバイ",
+        "ドーハ",
+        "欠航"
+      ],
+      "summaryHtml": "<ul><li>PALは2日のマニラ発ドーハ行きとマニラ〜ドバイの往復、3日のドーハ発マニラ行きを欠航とした。</li><li>セブ・パシフィックは2日と3日のドバイ発着の全便を取りやめた。</li><li>PALのマニラ〜リヤド線は、以前から決まっていた運休を2月28日まで続ける。</li><li>両社とも、対象の客は手数料なしの日程変更や払い戻しを選べる。</li></ul>",
+      "bodyHtml": "<h3>まず2日間の措置</h3><p>いま発表されている欠航は、2日と3日の便が中心だ。PAL（Philippine Airlines）は、今後の運航について数日のうちに知らせるとしている。セブ・パシフィック（Cebu Pacific）は、運航の調整が追加で必要になる可能性を示した。</p><p>対象の客への対応は、両社で少し違う。PALは予約の変更、経路の変更、払い戻しを無料で受け付ける。セブ・パシフィックは、元の出発日から30日以内の便への変更、後で使える残高への振り替え、全額の払い戻しから選べる。同社は1月31日までのドバイ便の予約についても、出発の2時間前まで無料での変更を認める。</p><h3>働き手の移動にも影響か</h3><p>湾岸の都市とマニラを結ぶ便が止まれば、出稼ぎ先と母国を行き来する人の日程にも響くとみられる。欠航が長引けば、影響を受ける人は増える可能性がある。</p><p>ドバイやドーハは、欧州などへ向かう乗り継ぎの拠点でもある。両社の便を使わない場合でも、湾岸を経由する旅程では、ほかの航空会社の変更や空域の制限に注意がいる。</p><h3>日系企業は旅程と人員計画を点検</h3><p>フィリピンに拠点を置く日系企業は、中東へ出張中の社員と、1月中に予定する渡航を洗い出す必要がある。無料で変更できる期限は航空会社によって異なるため、旅行会社任せにせず条件を確かめておきたい。</p><p>中東の工事やプラントにフィリピン人の技術者を送る企業では、交代の要員が着けない事態も考えられる。現地の滞在期間の延長や、別の経路での移動を早めに検討することになる。</p><p>状況は動いており、この記事の内容は1月2日夜までの発表に基づく。次の節目は、4日以降の便について両社がどう判断するかだ。予約のある人は、空港へ向かう前に航空会社の最新の案内を確認することが欠かせない。</p>",
+      "articleType": "news",
+      "language": "ja",
+      "publishAt": "2027-01-03T02:30:00+09:00",
+      "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/philippines-pal-cebu-pacific-cancel-dubai-doha-flights-january-2-3-2027.png"
+    },
     {
       "slug": "philippines-sec-mc-39-2026-foreign-corporation-merger-license-amendment-60-days",
       "country": "フィリピン",

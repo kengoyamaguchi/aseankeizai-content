@@ -1,0 +1,60 @@
+{
+  "slug": "malaysia-port-klang-2026-record-16-08-million-teu-up-6-2-percent",
+  "country": "マレーシア",
+  "category": "貿易・物流",
+  "title": "マレーシアのポート・クラン、2026年は過去最高の1,608万TEU 初の1,600万台、6.2%増",
+  "lead": "マレーシアのアンソニー・ローク（Anthony Loke）運輸相は2日、同国最大の港湾ポート・クランの2026年のコンテナ取扱量が過去最高の1,608万TEU（20フィートコンテナ換算）だったと発表した。前年より6.2%多く、初めて1,600万TEUを超えた。港の拡張計画を急ぐ根拠になる。",
+  "dataFigure": "1,608万TEU",
+  "dataLabel": "ポート・クランの2026年のコンテナ取扱量（前年比6.2%増）",
+  "dataSource": "マレーシア運輸相、2027年1月2日",
+  "chart": {
+    "bars": [
+      {
+        "label": "2025年",
+        "value": 1514,
+        "display": "1,514万"
+      },
+      {
+        "label": "2026年",
+        "value": 1608,
+        "display": "1,608万"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "name": "The Edge Malaysia",
+      "title": "Port Klang container throughput at record 16.08 mil TEUs in 2026 — Loke",
+      "url": "https://theedgemalaysia.com/node/831698",
+      "date": "2027-01-02"
+    },
+    {
+      "name": "新華社",
+      "title": "Malaysia's Port Klang handles record container volume in 2026",
+      "url": "https://english.news.cn/asiapacific/20270102/9fb0cf67ebfd4efdb5f4fddc51e16259/c.html",
+      "date": "2027-01-02"
+    },
+    {
+      "name": "Free Malaysia Today",
+      "title": "Port Klang surpasses 16mil TEU mark for first time",
+      "url": "https://www.freemalaysiatoday.com/category/highlight/2027/01/02/port-klang-surpasses-16mil-teu-mark-for-first-time",
+      "date": "2027-01-02"
+    }
+  ],
+  "seoTitle": "ポート・クラン、26年は1,608万TEU",
+  "seoDescription": "マレーシアのポート・クランの2026年のコンテナ取扱量は6.2%増の1,608万TEUで過去最高。ウェストポーツとノースポートの内訳、第3港湾の計画、日系荷主への影響を整理する。",
+  "tags": [
+    "マレーシア",
+    "ポート・クラン",
+    "ウェストポーツ",
+    "ノースポート",
+    "アンソニー・ローク",
+    "コンテナ"
+  ],
+  "summaryHtml": "<ul><li>ウェストポーツは2.8%増の1,165万TEUで、全体の約7割を扱った。</li><li>ノースポートは16.3%増の443万TEUと大きく伸びた。</li><li>貨物の内訳は積み替えが55.6%、輸入が22.4%、輸出が22%。</li><li>カリー島に計画する第3の港湾は、準備が最終段階に入った。</li></ul>",
+  "bodyHtml": "<h3>伸びをけん引したのはノースポート</h3><p>全体の取扱量1,608万TEUは、25年の1,514万TEUから約94万TEU、率にして6.2%の増加で、初めて1,600万TEU台に乗せた。規模ではウェストポーツ（Westports）が大きいが、増加分の約3分の2はノースポート（Northport）が占める計算になる。ウェストポーツは前年の1,133万TEUから着実に積み増し、ノースポートは380万TEUから一段と伸ばした。</p><p>貨物の半分以上は、別の船に積み替えて第三国へ運ぶ分である。取扱量の記録が、そのままマレーシアの輸出入の増加を示すわけではない。輸出入を合わせた割合は44.4%だった。</p><h3>拡張と自動化で能力を確保</h3><p>ローク氏は、ウェストポーツの拡張事業が中期の需要を満たすうえで重要だとした。第3の港湾については、政府が民間に運営を委ねる方式を詰めている。運輸省は、作業の効率化とデジタル化、自動化、鉄道との接続の強化にも力を入れる。</p><p>積み替えの貨物は、船会社の航路の組み方しだいで近隣の港に移る可能性もあるとみられる。能力を広げるだけでなく、船の待ち時間や料金で選ばれ続けるかが、投資の採算を左右するとみられる。</p><h3>日系の荷主には便数と混雑の両面</h3><p>首都圏やその周辺に工場を置く日系企業にとって、ポート・クランは部品の輸入と製品の輸出の要になる。積み替えが多い港は寄港する航路が増えやすく、行き先の選択肢が広がる利点があるとみられる。</p><p>その半面、貨物が増えればヤードや周辺の道路が混みやすい。拡張工事が終わるまでは、旧正月の前など出荷が集まる時期に、搬入の予約や在庫に余裕を持たせる対応が必要になりそうだ。</p><p>新しい港の事業の枠組みが決まれば、倉庫や内陸輸送への投資も動き出すとみられる。27年は、第3の港湾の民営化の方式がいつ固まるかが注目される。</p>",
+  "articleType": "news",
+  "language": "ja",
+  "publishAt": "2027-01-03T04:10:00+09:00",
+  "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/malaysia-port-klang-2026-record-16-08-million-teu-up-6-2-percent.png"
+}

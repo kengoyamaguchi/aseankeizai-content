@@ -1,0 +1,40 @@
+{
+  "slug": "malaysia-software-withholding-tax-exemption-internal-use-pua-457-january-2027",
+  "country": "マレーシア",
+  "category": "経済",
+  "title": "マレーシア、海外ソフト利用料の源泉税を社内業務向けは免除 1日施行、クラウドも対象",
+  "lead": "マレーシア政府は1日から、国外の事業者に払うソフトウエア利用料のうち、社内業務だけに使うものの所得税を免除した。支払う側の源泉徴収もいらなくなる。人事や会計などで外国製のソフトやクラウドを使う日系企業にとって、税の負担と事務の両方が軽くなる可能性がある。",
+  "dataFigure": "10%",
+  "dataLabel": "税務当局が対象とみてきた源泉税の税率（社内業務向けは免除に）",
+  "dataSource": "The Star（税務専門家の寄稿）、2027年1月1日",
+  "sources": [
+    {
+      "name": "マレーシア官報（AGC）",
+      "title": "Income Tax (Payment to Non-Resident Person for Use of Software) (Exemption) Order 2026, P.U. (A) 457",
+      "url": "https://lom.agc.gov.my/processFile.php?token=aHR0cHM6Ly9sb20uYWdjLmdvdi5teS9pbGltcy91cGxvYWQvcG9ydGFsL2FrdGEvb3V0cHV0cC8zOTAxNjA0L1BVQSA0NTcucGRmfDEyN2ZjMWQ0OGMyY2EwNTM3ZWZiYTY3Yjk1NGRlNzEzMjMxYjhhNTc3NmFjNjliNWY4MjU4NDkzOWU2YzJjNjg%3D",
+      "date": "2026-12-30"
+    },
+    {
+      "name": "The Star",
+      "title": "New Year surprise gifts from the taxman to Malaysian businesses",
+      "url": "https://www.thestar.com.my/business/insight/2027/01/01/new-year-surprise-gifts-from-the-taxman-to-malaysian-businesses",
+      "date": "2027-01-01"
+    }
+  ],
+  "seoTitle": "マレーシア、社内用ソフトの源泉税を免除",
+  "seoDescription": "マレーシアは2027年1月1日、国外の事業者に払うソフト利用料のうち社内業務向けの所得税を免除した。対象になる用途、対象外の例、日系企業が確かめたい契約の点を整理する。",
+  "tags": [
+    "マレーシア",
+    "源泉税",
+    "ソフトウエア",
+    "クラウド",
+    "所得税",
+    "財務省"
+  ],
+  "summaryHtml": "<ul><li>根拠は2026年12月30日に官報に載った所得税の免除令P.U. (A) 457。</li><li>対象は個人の私的な利用と、事業者が管理や支援などの社内機能だけに使う場合。</li><li>クラウド、ダウンロード、機器への組み込みなど、提供の形は問わない。</li><li>2019年の免除令は廃止し、新しい命令に置き換える。</li></ul>",
+  "bodyHtml": "<h3>使い道で線を引く</h3><p>新しい命令は、ソフトをどう届けるかではなく、何に使うかで扱いを分ける。人事、会計、社内の連絡、一般的な管理などの支援機能で、顧客に提供する製品やサービスに欠かせない部分でなければ、免除の対象になる。</p><p>一方、複製や配布、改変、賃貸、他者への利用許諾といった商業的な利用の対価は対象に入らない。1件の支払いに両方が混じる場合は、社内利用に当たる部分だけが免除される。</p><h3>10%の源泉税が論点だった</h3><p>税務コンサルタントのテネシュ・カンナ（Thenesh Kannaa）氏は英字紙The Starへの寄稿で、税務当局がこの種の支払いを長く10%の源泉税の対象とみてきたと説明する。契約で税を支払い側が負う場合、その分は利用企業の費用になり得る。</p><p>同氏は、社内会議にだけオンライン会議ソフトを使う製造業は対象になりやすく、有料の講座をそのソフトで開く研修会社は外れるとの見方を示した。個別の判断は当局の運用によるため、例示として受け止める必要がある。</p><h3>日系企業は契約の棚卸しを</h3><p>日系の現地法人では、本社や海外の事業者から業務ソフトの利用権を受け、費用を払う例が考えられる。まず、どの契約が社内向けで、どれが顧客向けのサービスに組み込まれているかを分けることが出発点になる。用途が混在する契約では、金額を分ける根拠も残しておきたい。</p><p>注意点もある。国外の事業者がマレーシアに事業の拠点を持ち、所得がその拠点に帰属する場合は免除されない。寄稿によると、8%のサービス税の扱いも変わらない。施行前に最終利用者が払った分には、2019年の命令が引き続き適用される。</p><p>免除の範囲を広く読みすぎると、後の税務調査で徴収漏れを指摘されるおそれがある。今後は、社内機能と商業的な利用の境目を、当局がどこまで具体的に示すかが注目される。</p>",
+  "articleType": "news",
+  "language": "ja",
+  "publishAt": "2027-01-03T02:50:00+09:00",
+  "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/canva/malaysia-software-withholding-tax-exemption-internal-use-pua-457-january-2027.jpg"
+}

@@ -1,0 +1,3 @@
+module.exports = (L, a) => ({
+  sun: [1090, 130, 46], body: L.hills(440, '#A8B9C9') + L.ground(440, '#9AA5B5') + '<rect x="0" y="500" width="1200" height="130" fill="#5B6B85"/><path d="M40 590 H1160" stroke="#F7F4EE" stroke-width="6" stroke-dasharray="50 34"/>' + L.g(430, 500, 1, '<rect x="-330" y="-190" width="300" height="130" rx="8" fill="#D6DEE8"/><rect x="-314" y="-170" width="268" height="60" rx="4" fill="#8FA6C4"/><rect x="-330" y="-60" width="300" height="60" fill="#A9B5C6"/>') + L.plane(660, 400, 1.15) + L.person(470, 555, 1, L.C.navy) + L.person(540, 555, 1, L.C.gold) + L.flag('ph', 1030, 290, 0.9, 167),
+});

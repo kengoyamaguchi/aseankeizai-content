@@ -1,0 +1,60 @@
+{
+  "slug": "vietnam-ho-chi-minh-city-tourism-2027-target-13-million-foreign-visitors",
+  "country": "ベトナム",
+  "category": "観光・航空",
+  "title": "ホーチミン市、2027年の外国人客は1,300万人を目標 観光収入は21%増の440兆ドンへ",
+  "lead": "ベトナムのホーチミン市は、2027年に外国人客1,300万人、国内客5,500万人を迎える目標を掲げた。観光収入は26年から約21%多い440兆ドン（約2兆6,800億円）をめざす。客数より収入の伸びを大きく見込み、ホテルや小売りを営む日系企業の需要の見通しにも関わる。",
+  "dataFigure": "1,300万人",
+  "dataLabel": "2027年にホーチミン市が目標とする外国人客の数",
+  "dataSource": "VietnamPlus、2027年1月1日",
+  "chart": {
+    "bars": [
+      {
+        "label": "26年実績",
+        "value": 1130,
+        "display": "1,130万人"
+      },
+      {
+        "label": "27年目標",
+        "value": 1300,
+        "display": "1,300万人"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "name": "VietnamPlus",
+      "title": "Du lịch Thành phố Hồ Chí Minh khởi động năm 2027 với mục tiêu doanh thu 440.000 tỷ đồng",
+      "url": "https://www.vietnamplus.vn/du-lich-thanh-pho-ho-chi-minh-khoi-dong-nam-2027-voi-muc-tieu-doanh-thu-440000-ty-dong-post1157860.vnp",
+      "date": "2027-01-01"
+    },
+    {
+      "name": "Viet Nam News",
+      "title": "HCM City welcomes first visitors of New Year 2027",
+      "url": "https://vietnamnews.vn/life-style/1807665/hcm-city-welcomes-first-visitors-of-new-year-2027.html",
+      "date": "2027-01-01"
+    },
+    {
+      "name": "SGGP",
+      "title": "Tourists flock to Ho Chi Minh City to welcome 2027",
+      "url": "https://en.sggp.org.vn/tourists-flock-to-ho-chi-minh-city-to-welcome-2027-post132021.html",
+      "date": "2027-01-01"
+    }
+  ],
+  "seoTitle": "ホーチミン市、外国人客1,300万人目標",
+  "seoDescription": "ホーチミン市は2027年に外国人客1,300万人、観光収入440兆ドンをめざす。26年は1,130万人、365兆ドンだった。客数より収入を伸ばす計画と、日系のホテル・小売りへの影響を整理する。",
+  "tags": [
+    "ベトナム",
+    "ホーチミン市",
+    "観光",
+    "ベトナム航空",
+    "外国人客",
+    "タンソンニャット空港"
+  ],
+  "summaryHtml": "<ul><li>2026年の外国人客は約1,130万人、国内客は約5,250万人だった。</li><li>26年の観光収入は約365兆ドン（約2兆2,300億円）で、前年より31.3%増えた。</li><li>27年の目標は、外国人客で約15%、国内客で約5%の増加に当たる。</li><li>元日の早朝、ロンドン発のベトナム航空の便を迎える行事を空港で開いた。</li></ul>",
+  "bodyHtml": "<h3>収入の伸びが客数を上回る計画</h3><p>27年の計画で目を引くのは、収入の伸びの大きさだ。外国人客は約15%増の1,300万人、国内客は約5%増の5,500万人なのに対し、収入は約21%増の440兆ドンを見込む。市の観光部門は、支出の拡大と滞在の長期化に取り組むとしている。</p><p>26年の実績で割ると、客1人当たりの収入は約570万ドンになる。27年の目標では約650万ドンで、1割を超える上積みが必要な計算だ。外国人と国内客を合わせた単純な割り算のため、実際の支出額とは異なる。</p><h3>高い伸びを続けられるか</h3><p>26年は収入が3割増えた。27年の目標は伸び率では下回るものの、増える金額は約75兆ドン（約4,600億円）に上る。</p><p>市がめざす水準に届くには、空港の受け入れ能力や、宿泊と買い物の選択肢の広がりが欠かせない。航空運賃や海外の景気によって、客足が左右される点も変わらない。</p><h3>日系は客層ごとの見極めを</h3><p>同市でホテルや百貨店、飲食店を営む日系企業にとって、外国人客の増加は追い風になり得る。ただし、国や地域によって使い道は異なる。目標の総数だけで出店や増員を決めず、四半期ごとの国別の客数と自店の売り上げを照らし合わせることが大切になる。</p><p>客数の8割を国内客が占める点も見落とせない。国内客の伸びは約5%と緩やかな想定だが、人数では外国人客を大きく上回る。国内客向けの需要も合わせて見ておきたい。旧正月の休暇は、27年の計画が順調に滑り出すかを見る最初の機会になりそうだ。</p>",
+  "articleType": "news",
+  "language": "ja",
+  "publishAt": "2027-01-03T03:50:00+09:00",
+  "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/vietnam-ho-chi-minh-city-tourism-2027-target-13-million-foreign-visitors.png"
+}

@@ -1,0 +1,52 @@
+{
+  "slug": "singapore-caged-lorry-worker-transport-ban-january-2027-fine-20000",
+  "country": "シンガポール",
+  "category": "企業・産業",
+  "title": "シンガポール、かご付きトラックでの労働者輸送を禁止 1日から、初回の罰金は最大2万Sドル",
+  "lead": "シンガポールで1日、荷台にかごを取り付けたトラックで労働者を運ぶことが禁じられた。扉が外から閉められていると、緊急時に逃げられないおそれがあるためだ。違反には罰金や禁錮が科される。建設や設備工事で作業員を送り迎えする企業は、車両と手配の見直しを迫られる。",
+  "dataFigure": "2万Sドル",
+  "dataLabel": "初回の違反に科される罰金の上限",
+  "dataSource": "CNA、2027年1月1日",
+  "sources": [
+    {
+      "name": "CNA",
+      "title": "From ERP 2 to higher CPF contributions: What's changing in Singapore in 2027",
+      "url": "https://www.channelnewsasia.com/singapore/new-rules-key-changes-jan-1-6740946",
+      "date": "2027-01-01"
+    },
+    {
+      "name": "Malay Mail",
+      "title": "A safer ride in 2027? Singapore bans workers in caged lorries, tightens rules for drivers",
+      "url": "https://www.malaymail.com/news/singapore/2027/01/01/a-safer-ride-in-2027-singapore-bans-workers-in-caged-lorries-tightens-rules-for-drivers/249181",
+      "date": "2027-01-01"
+    },
+    {
+      "name": "シンガポール陸上交通庁（LTA）",
+      "title": "Additional Measure for Safer Worker Transportation",
+      "url": "https://www.lta.gov.sg/content/ltagov/en/newsroom/2026/3/news-releases/additional-measure-safer-worker-transportation.html",
+      "date": "2026-03-04"
+    },
+    {
+      "name": "Malay Mail",
+      "title": "Singapore to outlaw caged lorries for worker transport from 2027",
+      "url": "https://malaymail.com/news/singapore/2026/03/05/singapore-to-outlaw-caged-lorries-for-worker-transport-from-2027/211386",
+      "date": "2026-03-05"
+    }
+  ],
+  "seoTitle": "シンガポール、かご付き車の人員輸送禁止",
+  "seoDescription": "シンガポールは2027年1月1日、かご付きトラックでの労働者輸送を禁止した。初回の罰金は最大2万Sドル。対象になる車両、求められる改造、建設関連の日系企業の注意点を整理する。",
+  "tags": [
+    "シンガポール",
+    "陸上交通庁",
+    "LTA",
+    "建設",
+    "労働安全",
+    "外国人労働者"
+  ],
+  "summaryHtml": "<ul><li>初回の違反は最大2万Sドル（約250万円）の罰金か最長2年の禁錮、またはその両方。</li><li>再犯は最大4万Sドル（約500万円）の罰金か最長4年の禁錮、またはその両方。</li><li>資材や貨物を運ぶ用途では、かご付きトラックを引き続き使える。</li><li>人も運ぶ場合は、かごを外して幌や側面の手すりなどを付ける必要がある。</li></ul>",
+  "bodyHtml": "<h3>閉じ込めの危険をなくす</h3><p>規制は2026年3月の国会の予算審議で、スン・シュエリン（Sun Xueling）運輸担当上級国務相が明らかにしていた。陸上交通庁（LTA）は、かごの扉が外側の掛け金や錠で閉まっていると、事故や火災などの緊急時に中の人が取り残されるおそれがあると説明する。</p><p>禁止されるのは、かごの付いた荷台で人を運ぶことだ。トラックの荷台で労働者を運ぶこと全体が禁じられたわけではない。</p><h3>対象は全体の一部</h3><p>3月の報道では、かご付きのトラックは約500〜1,000台で、国内のトラック約5万台に占める割合は1〜2%とみられる。台数は限られるが、少ない車両を資材と人の両方に使う小さな工事会社ほど影響は大きいとみられる。</p><p>対応の方法は、荷台を改造する、人の移動をバスなどに切り替える、資材用と人員用の車を分ける、の3つが考えられる。いずれも費用や手配の手間が増えるため、工事の見積もりにも響き得る。</p><h3>元請けも下請けの車両を確認</h3><p>シンガポールで建設や設備工事、工場の保守を手がける日系企業では、作業員の移動を協力会社に任せる場合もある。自社の車が対象でなくても、現場に出入りする協力会社の車両が新しい規則に合っているかを確かめておきたい。違反で車や作業員が止まれば、工程の遅れにつながる。</p><p>点検では、かごの有無だけでなく、幌や手すり、雨よけの状態も見る必要がある。改造せず資材用として使い続ける場合は、人を乗せない運用を運転手と現場の責任者に徹底することが欠かせない。今後は、取り締まりの進め方と、荷台での輸送全般の安全策が次の論点になりそうだ。</p>",
+  "articleType": "news",
+  "language": "ja",
+  "publishAt": "2027-01-03T03:20:00+09:00",
+  "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/singapore-caged-lorry-worker-transport-ban-january-2027-fine-20000.png"
+}

@@ -1,0 +1,40 @@
+{
+  "slug": "philippines-erc-reserve-market-secondary-price-cap-regional-december-2026",
+  "country": "フィリピン",
+  "category": "エネルギー・環境",
+  "title": "フィリピン、電力の予備力市場に地域別の価格上限 規制委が決議、ビサヤの高騰受け",
+  "lead": "フィリピンのエネルギー規制委員会（ERC）は、電力の需給を調整する予備力の市場に、地域別の二次的な価格上限を設ける。平均価格が基準に達すると取引価格に上限をかける仕組みだ。価格の高騰で停止した市場の再開に向けた備えで、企業の電気料金にも関わる。",
+  "dataFigure": "14.115ペソ",
+  "dataLabel": "出力を上げる調整力に適用する二次的な価格上限（1kWh当たり）",
+  "dataSource": "The Philippine Star、2027年1月2日",
+  "sources": [
+    {
+      "name": "The Philippine Star",
+      "title": "ERC rolls out rules on reserve market price cap",
+      "url": "https://www.philstar.com/business/2027/01/02/2580377/erc-rolls-out-rules-reserve-market-price-cap",
+      "date": "2027-01-02"
+    },
+    {
+      "name": "BusinessWorld",
+      "title": "ERC considering power-reserve trading price cap",
+      "url": "https://bworldonline.com/economy/2026/11/08/792135/erc-considering-power-reserve-trading-price-cap/",
+      "date": "2026-11-08"
+    }
+  ],
+  "seoTitle": "比の電力予備力市場に地域別の価格上限",
+  "seoDescription": "フィリピンのERCが予備力市場に地域別の二次的な価格上限を設ける。ビサヤなどの価格高騰で停止した市場の再開への備えとなる。仕組みと、企業の電気料金への影響を整理する。",
+  "tags": [
+    "フィリピン",
+    "ERC",
+    "予備力市場",
+    "電気料金",
+    "ビサヤ",
+    "ミンダナオ"
+  ],
+  "summaryHtml": "<ul><li>決議は2026年12月29日付。予備力の4つの区分ごとに基準と上限を決めた。</li><li>出力を上げる調整力は、3日平均が1kWh15.816ペソ（約40円）に達すると14.115ペソ（約36円）に抑える。</li><li>上限の適用中、石油火力は4区分すべてで追加の補償の対象になり得る。</li><li>ERCは2026年10月に予備力市場を停止していた。</li></ul>",
+  "bodyHtml": "<h3>予備力とは何か</h3><p>電気は、使う量と発電する量を常に合わせる必要がある。発電所の急な停止や需要の変動に備えて確保しておく供給力が予備力で、フィリピンでは市場でも取引してきた。予備力の費用は電気料金の一部として利用者に回る。</p><p>BusinessWorldが11月に伝えたERCの検証では、市場で調達した予備力はビサヤの電気料金を1kWh当たり約1.29ペソ（約3.3円）押し上げていた。個別の契約で確保した分の影響は0.02ペソにとどまり、市場の価格の高さが際立った。</p><h3>上限は地域ごとに発動</h3><p>決定では、上限の監視、発動、解除を予備力の区分ごと、地域ごとに独立して行う。11月の案の報道では、地域はルソン、ビサヤ、ミンダナオの3つとされた。ERCは当時、一部の地域の価格急騰が他の地域に不利に働かないようにすると説明していた。案の段階の試算では、8〜9月の価格に当てはめた場合、平均の予備力価格はビサヤで12〜50%、ミンダナオで17〜33%下がるとされた。</p><p>価格を抑えすぎると、発電会社が予備力を出さなくなるおそれがある。石油火力などに追加の補償の道を残したのは、供給力を保つためとみられる。天然ガス火力の補償は、4区分のうち2区分に限られる。</p><h3>再開の時期と料金への影響が焦点</h3><p>確認できた報道では、市場をいつ再開するかは示されていない。上限が決まっても、電気料金がすぐに下がるとは限らない。停止中の予備力の調達方法と、再開後の実際の価格を見極める必要がある。</p><p>セブ島などビサヤに工場や事務所を持つ日系企業は、電力契約のうち予備力などの費用がどう転嫁されるかを確かめておきたい。市場の再開後に、上限がどの地域で何回発動するかが、制度の効き目を測る目安になる。</p>",
+  "articleType": "news",
+  "language": "ja",
+  "publishAt": "2027-01-03T04:20:00+09:00",
+  "heroImage": "https://raw.githubusercontent.com/yuiichirosasaki-afk/aseankeizai-content/main/images/illust/philippines-erc-reserve-market-secondary-price-cap-regional-december-2026.png"
+}
